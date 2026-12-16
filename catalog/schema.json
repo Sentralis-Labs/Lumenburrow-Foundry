@@ -1,0 +1,194 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Cinderfair static GLB catalog v1",
+  "type": "object",
+  "minProperties": 1,
+  "propertyNames": {
+    "pattern": "^[a-z][a-z0-9-]*[.][a-z][a-z0-9-]*$"
+  },
+  "additionalProperties": {
+    "type": "object",
+    "required": [
+      "animation",
+      "bounds_m",
+      "category",
+      "collision",
+      "dependencies",
+      "description",
+      "dimensions_m",
+      "file",
+      "license",
+      "material",
+      "name",
+      "pivot",
+      "preview",
+      "provenance",
+      "rig",
+      "scale_m",
+      "sha256",
+      "sockets_m",
+      "source",
+      "style",
+      "subcategory",
+      "tags",
+      "targets",
+      "tested",
+      "texture",
+      "theme",
+      "triangles",
+      "validation",
+      "version"
+    ],
+    "properties": {
+      "animation": {
+        "type": "null"
+      },
+      "bounds_m": {
+        "type": "array",
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "minItems": 2,
+        "maxItems": 2
+      },
+      "category": {
+        "type": "string",
+        "minLength": 1
+      },
+      "collision": {
+        "type": "string",
+        "minLength": 1
+      },
+      "dependencies": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "uniqueItems": true
+      },
+      "description": {
+        "type": "string",
+        "minLength": 1
+      },
+      "dimensions_m": {
+        "type": "array",
+        "items": {
+          "type": "number"
+        },
+        "minItems": 3,
+        "maxItems": 3
+      },
+      "file": {
+        "type": "string",
+        "minLength": 1
+      },
+      "license": {
+        "const": "CC0-1.0"
+      },
+      "material": {
+        "type": "string",
+        "minLength": 1
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "pivot": {
+        "type": "string",
+        "minLength": 1
+      },
+      "preview": {
+        "type": "string",
+        "minLength": 1
+      },
+      "provenance": {
+        "type": "string",
+        "minLength": 1
+      },
+      "rig": {
+        "type": "null"
+      },
+      "scale_m": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "sha256": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[a-f0-9]{64}$"
+      },
+      "sockets_m": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        }
+      },
+      "source": {
+        "type": "string",
+        "minLength": 1
+      },
+      "style": {
+        "type": "string",
+        "minLength": 1
+      },
+      "subcategory": {
+        "type": "string",
+        "minLength": 1
+      },
+      "tags": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "uniqueItems": true
+      },
+      "targets": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "uniqueItems": true
+      },
+      "tested": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "uniqueItems": true
+      },
+      "texture": {
+        "type": "null"
+      },
+      "theme": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "uniqueItems": true
+      },
+      "triangles": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "validation": {
+        "type": "string",
+        "minLength": 1
+      },
+      "version": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "additionalProperties": false
+  }
+}

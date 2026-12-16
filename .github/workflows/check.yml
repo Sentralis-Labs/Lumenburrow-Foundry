@@ -1,0 +1,34 @@
+name: Foundry
+on:
+  pull_request:
+    paths-ignore: ['**.md']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: foundry-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - run: |
+          python3 -m unittest
+          if [[ "$GITHUB_EVENT_NAME" == pull_request ]]; then
+            python3 foundry.py check --base HEAD^1
+          else
+            python3 foundry.py check
+          fi
+      - name: Verify official Godot 4.8 stable and load market
+        run: |
+          engine=Godot_v4.8-stable_linux.x86_64
+          curl -fsSL --retry 3 "https://github.com/godotengine/godot/releases/download/4.8-stable/$engine.zip" -o "$RUNNER_TEMP/engine.zip"
+          echo "3b56f9fe8f0ea24c9af9ed820d6f7897664aef4aa0fba5fa8cfc2ed6022782bba1a7a1ca69b940e680b0e942b3e154c651db1609c9eb9c96f31f2fad8352193b  $RUNNER_TEMP/engine.zip" | sha512sum -c -
+          unzip -q "$RUNNER_TEMP/engine.zip" -d "$RUNNER_TEMP"
+          python3 godot_test.py "$RUNNER_TEMP/$engine" --record
+          git diff --exit-code -- catalog

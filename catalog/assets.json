@@ -1,0 +1,726 @@
+{
+  "cinderfair.apples": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.33,
+        0.0,
+        -0.24
+      ],
+      [
+        0.33,
+        0.28845,
+        0.24
+      ]
+    ],
+    "category": "food",
+    "collision": "none",
+    "dependencies": [],
+    "description": "Orchard fruit tray for a medieval market.",
+    "dimensions_m": [
+      0.66,
+      0.28845,
+      0.48
+    ],
+    "file": "portable/apples.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Orchard fruit tray",
+    "pivot": "ground",
+    "preview": "previews/apples.png",
+    "provenance": "Sentralis Labs / original procedural pilot, AI-assisted",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ee4240c64d6c984ae4bacf21312498f5c0c31fa2dd3345424bcd788424ecfd78",
+    "sockets_m": {},
+    "source": "source/market.py#apples",
+    "style": "stylized-low-poly",
+    "subcategory": "apples",
+    "tags": [
+      "apple",
+      "produce",
+      "vendor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 396,
+    "validation": "geometry",
+    "version": "0.1.0"
+  },
+  "cinderfair.banner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.565,
+        0,
+        -0.28
+      ],
+      [
+        0.565,
+        2.57,
+        0.28
+      ]
+    ],
+    "category": "signage",
+    "collision": "suggested AABB",
+    "dependencies": [],
+    "description": "Diamond pennant for a medieval market.",
+    "dimensions_m": [
+      1.13,
+      2.57,
+      0.56
+    ],
+    "file": "portable/banner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Diamond pennant",
+    "pivot": "ground",
+    "preview": "previews/banner.png",
+    "provenance": "Sentralis Labs / original procedural pilot, AI-assisted",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5ab4ae8e3bebe4d17a2173dfafa90fba40dccec567c5a6916e991d5210d236af",
+    "sockets_m": {},
+    "source": "source/market.py#banner",
+    "style": "stylized-low-poly",
+    "subcategory": "banner",
+    "tags": [
+      "flag",
+      "guild",
+      "marker"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 284,
+    "validation": "geometry",
+    "version": "0.1.0"
+  },
+  "cinderfair.barrel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.37,
+        0,
+        -0.37
+      ],
+      [
+        0.37,
+        0.97,
+        0.37
+      ]
+    ],
+    "category": "storage",
+    "collision": "suggested AABB",
+    "dependencies": [],
+    "description": "Iron-bound cask for a medieval market.",
+    "dimensions_m": [
+      0.74,
+      0.97,
+      0.74
+    ],
+    "file": "portable/barrel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Iron-bound cask",
+    "pivot": "ground",
+    "preview": "previews/barrel.png",
+    "provenance": "Sentralis Labs / original procedural pilot, AI-assisted",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "330022fe62f6650c98823c202e35cb10109d45c1dc45144d7b2b2367c04794cd",
+    "sockets_m": {},
+    "source": "source/market.py#barrel",
+    "style": "stylized-low-poly",
+    "subcategory": "barrel",
+    "tags": [
+      "ale",
+      "beer",
+      "cooper"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 364,
+    "validation": "geometry",
+    "version": "0.1.0"
+  },
+  "cinderfair.bench": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.825,
+        0.0,
+        -0.2374
+      ],
+      [
+        0.825,
+        0.495,
+        0.2374
+      ]
+    ],
+    "category": "furniture",
+    "collision": "suggested AABB",
+    "dependencies": [],
+    "description": "Trestle bench for a medieval market.",
+    "dimensions_m": [
+      1.65,
+      0.495,
+      0.4748
+    ],
+    "file": "portable/bench.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Trestle bench",
+    "pivot": "ground",
+    "preview": "previews/bench.png",
+    "provenance": "Sentralis Labs / original procedural pilot, AI-assisted",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2d01fcc3bdc26ed483daceef985befb545eef68997f3b3f3c5f0e50e35a9ea8f",
+    "sockets_m": {},
+    "source": "source/market.py#bench",
+    "style": "stylized-low-poly",
+    "subcategory": "bench",
+    "tags": [
+      "seat",
+      "tavern",
+      "rest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 108,
+    "validation": "geometry",
+    "version": "0.1.0"
+  },
+  "cinderfair.bread": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.26,
+        0,
+        -0.26
+      ],
+      [
+        0.26,
+        0.52,
+        0.26
+      ]
+    ],
+    "category": "food",
+    "collision": "none",
+    "dependencies": [],
+    "description": "Baker\u2019s loaf basket for a medieval market.",
+    "dimensions_m": [
+      0.52,
+      0.52,
+      0.52
+    ],
+    "file": "portable/bread.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Baker\u2019s loaf basket",
+    "pivot": "ground",
+    "preview": "previews/bread.png",
+    "provenance": "Sentralis Labs / original procedural pilot, AI-assisted",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b46028a0832aeba2b5627d2672fb3ca88c7a7fb5215bd4ddfaccc6281e822574",
+    "sockets_m": {},
+    "source": "source/market.py#bread",
+    "style": "stylized-low-poly",
+    "subcategory": "bread",
+    "tags": [
+      "bakery",
+      "provision"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 588,
+    "validation": "geometry",
+    "version": "0.1.0"
+  },
+  "cinderfair.canopy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.53,
+        0.0,
+        -0.97763
+      ],
+      [
+        1.53,
+        3.04,
+        0.97763
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "dependencies": [],
+    "description": "Striped festival shelter for a medieval market.",
+    "dimensions_m": [
+      3.06,
+      3.04,
+      1.95526
+    ],
+    "file": "portable/canopy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Striped festival shelter",
+    "pivot": "ground",
+    "preview": "previews/canopy.png",
+    "provenance": "Sentralis Labs / original procedural pilot, AI-assisted",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6c194a7518c641283be95537deb171257f8cafce4bfa8973d0864ce1fe31de1d",
+    "sockets_m": {},
+    "source": "source/market.py#canopy",
+    "style": "stylized-low-poly",
+    "subcategory": "canopy",
+    "tags": [
+      "awning",
+      "stall",
+      "shade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1336,
+    "validation": "geometry",
+    "version": "0.1.0"
+  },
+  "cinderfair.counter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.17,
+        0.0,
+        -0.418
+      ],
+      [
+        1.17,
+        0.94,
+        0.418
+      ]
+    ],
+    "category": "furniture",
+    "collision": "suggested AABB",
+    "dependencies": [],
+    "description": "Plank sales counter for a medieval market.",
+    "dimensions_m": [
+      2.34,
+      0.94,
+      0.836
+    ],
+    "file": "portable/counter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Plank sales counter",
+    "pivot": "ground",
+    "preview": "previews/counter.png",
+    "provenance": "Sentralis Labs / original procedural pilot, AI-assisted",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b6c9c71e55a277f5ca8254be8eb46562cf842bdc49fd791e50ae1598c36ccd08",
+    "sockets_m": {
+      "surface": [
+        0,
+        0.94,
+        0
+      ]
+    },
+    "source": "source/market.py#counter",
+    "style": "stylized-low-poly",
+    "subcategory": "counter",
+    "tags": [
+      "table",
+      "shop",
+      "display"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 288,
+    "validation": "geometry",
+    "version": "0.1.0"
+  },
+  "cinderfair.crate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.38,
+        -0.0,
+        -0.39796
+      ],
+      [
+        0.38,
+        0.7,
+        0.39796
+      ]
+    ],
+    "category": "storage",
+    "collision": "suggested AABB",
+    "dependencies": [],
+    "description": "Braced shipping crate for a medieval market.",
+    "dimensions_m": [
+      0.76,
+      0.7,
+      0.79592
+    ],
+    "file": "portable/crate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Braced shipping crate",
+    "pivot": "ground",
+    "preview": "previews/crate.png",
+    "provenance": "Sentralis Labs / original procedural pilot, AI-assisted",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e60a74993461825c8e9c6a42c02718ea048639e8f21997f23765cfedc6572905",
+    "sockets_m": {
+      "surface": [
+        0,
+        0.7,
+        0
+      ]
+    },
+    "source": "source/market.py#crate",
+    "style": "stylized-low-poly",
+    "subcategory": "crate",
+    "tags": [
+      "box",
+      "cargo",
+      "stack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 228,
+    "validation": "geometry",
+    "version": "0.1.0"
+  },
+  "cinderfair.fence": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.025,
+        0.0,
+        -0.085
+      ],
+      [
+        1.025,
+        1.18,
+        0.085
+      ]
+    ],
+    "category": "structure",
+    "collision": "suggested AABB",
+    "dependencies": [],
+    "description": "Pasture rail for a medieval market.",
+    "dimensions_m": [
+      2.05,
+      1.18,
+      0.17
+    ],
+    "file": "portable/fence.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pasture rail",
+    "pivot": "ground",
+    "preview": "previews/fence.png",
+    "provenance": "Sentralis Labs / original procedural pilot, AI-assisted",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "61f33192793ee085ab0980b61fb9dba11674b9e52c9ab17f4db2a214704581e4",
+    "sockets_m": {
+      "left": [
+        -1,
+        0,
+        0
+      ],
+      "right": [
+        1,
+        0,
+        0
+      ]
+    },
+    "source": "source/market.py#fence",
+    "style": "stylized-low-poly",
+    "subcategory": "fence",
+    "tags": [
+      "boundary",
+      "barrier",
+      "modular"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 108,
+    "validation": "geometry",
+    "version": "0.1.0"
+  },
+  "cinderfair.fir": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9115,
+        0,
+        -0.95526
+      ],
+      [
+        0.97,
+        3.41,
+        0.95526
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "suggested AABB",
+    "dependencies": [],
+    "description": "Tiered evergreen for a medieval market.",
+    "dimensions_m": [
+      1.8815,
+      3.41,
+      1.91052
+    ],
+    "file": "portable/fir.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tiered evergreen",
+    "pivot": "ground",
+    "preview": "previews/fir.png",
+    "provenance": "Sentralis Labs / original procedural pilot, AI-assisted",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8893f2767e5983008dcb0dd4ec022a1f8ae7d32fae22bed6f601d52a69c46558",
+    "sockets_m": {},
+    "source": "source/market.py#fir",
+    "style": "stylized-low-poly",
+    "subcategory": "fir",
+    "tags": [
+      "pine",
+      "tree",
+      "forest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 178,
+    "validation": "geometry",
+    "version": "0.1.0"
+  },
+  "cinderfair.jug": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.214,
+        0,
+        -0.214
+      ],
+      [
+        0.304,
+        0.532,
+        0.214
+      ]
+    ],
+    "category": "pottery",
+    "collision": "none",
+    "dependencies": [],
+    "description": "Glazed cider pitcher for a medieval market.",
+    "dimensions_m": [
+      0.518,
+      0.532,
+      0.428
+    ],
+    "file": "portable/jug.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Glazed cider pitcher",
+    "pivot": "ground",
+    "preview": "previews/jug.png",
+    "provenance": "Sentralis Labs / original procedural pilot, AI-assisted",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "82a85e6196c3995db333c8400013456d9102d8b9238b85c92714a9f9f240b817",
+    "sockets_m": {},
+    "source": "source/market.py#jug",
+    "style": "stylized-low-poly",
+    "subcategory": "jug",
+    "tags": [
+      "drink",
+      "ceramic",
+      "vessel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 376,
+    "validation": "geometry",
+    "version": "0.1.0"
+  },
+  "cinderfair.lantern": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.19,
+        0,
+        -0.19
+      ],
+      [
+        0.19,
+        0.725,
+        0.19
+      ]
+    ],
+    "category": "lighting",
+    "collision": "none",
+    "dependencies": [],
+    "description": "Amber travel lantern for a medieval market.",
+    "dimensions_m": [
+      0.38,
+      0.725,
+      0.38
+    ],
+    "file": "portable/lantern.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Amber travel lantern",
+    "pivot": "ground",
+    "preview": "previews/lantern.png",
+    "provenance": "Sentralis Labs / original procedural pilot, AI-assisted",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e532a05a3ce5c2b602083333803c84454cdba598f8f5fd2056c64c9cf0a405cd",
+    "sockets_m": {
+      "handle": [
+        0,
+        0.71,
+        0
+      ]
+    },
+    "source": "source/market.py#lantern",
+    "style": "stylized-low-poly",
+    "subcategory": "lantern",
+    "tags": [
+      "lamp",
+      "light",
+      "handle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 204,
+    "validation": "geometry",
+    "version": "0.1.0"
+  }
+}
