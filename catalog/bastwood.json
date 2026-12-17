@@ -1,0 +1,428 @@
+{
+  "bastwood.beetle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.551,
+        0,
+        -0.52403
+      ],
+      [
+        0.55983,
+        1.13052,
+        0.52403
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4535,
+          0
+        ],
+        "size": [
+          0.947,
+          0.907,
+          0.887
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Beetling block from Bastwood   /   Fiber preparation",
+    "dimensions_m": [
+      1.11083,
+      1.13052,
+      1.04806
+    ],
+    "file": "portable/bastwood/beetle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Beetling block",
+    "pivot": "ground",
+    "preview": "previews/bastwood/beetle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0976680026a4009eed9af156bac70ba3ec9fae5032e189842947f9cb83efc40b",
+    "sockets_m": {},
+    "source": "source/bastwood.py#beetle",
+    "style": "stylized-low-poly",
+    "subcategory": "beetle",
+    "tags": [
+      "mallet",
+      "cloth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bastwood.brake": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7615,
+        0.0,
+        -0.314
+      ],
+      [
+        0.9926,
+        1.4756,
+        0.314
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5635,
+          0
+        ],
+        "size": [
+          1.53,
+          1.127,
+          0.524
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flax brake from Bastwood   /   Fiber preparation",
+    "dimensions_m": [
+      1.7541,
+      1.4756,
+      0.628
+    ],
+    "file": "portable/bastwood/brake.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flax brake",
+    "pivot": "ground",
+    "preview": "previews/bastwood/brake.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8dd15ea2331a7159c8e320c6785a284e83feef593a42271e83b1c5c26568993c",
+    "sockets_m": {},
+    "source": "source/bastwood.py#brake",
+    "style": "stylized-low-poly",
+    "subcategory": "brake",
+    "tags": [
+      "hinge",
+      "beam"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 188,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bastwood.distaff": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.377,
+        0,
+        -0.377
+      ],
+      [
+        0.377,
+        1.748,
+        0.377
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.827,
+          0
+        ],
+        "size": [
+          0.452,
+          1.654,
+          0.449
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bound distaff from Bastwood   /   Fiber preparation",
+    "dimensions_m": [
+      0.754,
+      1.748,
+      0.754
+    ],
+    "file": "portable/bastwood/distaff.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bound distaff",
+    "pivot": "ground",
+    "preview": "previews/bastwood/distaff.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "653fb17396c4a451092833dad36ce6c4a80404ef89a72fada11a59511a89fe83",
+    "sockets_m": {},
+    "source": "source/bastwood.py#distaff",
+    "style": "stylized-low-poly",
+    "subcategory": "distaff",
+    "tags": [
+      "spinning",
+      "fiber"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 320,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bastwood.hackle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7555,
+        0.0,
+        -0.408
+      ],
+      [
+        0.7555,
+        1.14,
+        0.408
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.493,
+          0
+        ],
+        "size": [
+          1.48,
+          0.986,
+          0.779
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hackle bench from Bastwood   /   Fiber preparation",
+    "dimensions_m": [
+      1.511,
+      1.14,
+      0.816
+    ],
+    "file": "portable/bastwood/hackle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hackle bench",
+    "pivot": "ground",
+    "preview": "previews/bastwood/hackle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b7d2233f308121c3cbc6aeb2ff16789031d8f264ee94084641df7e4b13964fe7",
+    "sockets_m": {},
+    "source": "source/bastwood.py#hackle",
+    "style": "stylized-low-poly",
+    "subcategory": "hackle",
+    "tags": [
+      "fine",
+      "combs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 804,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bastwood.pleat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.868,
+        0.0,
+        -0.4685
+      ],
+      [
+        0.868,
+        1.196,
+        0.4685
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5235,
+          0
+        ],
+        "size": [
+          1.692,
+          1.047,
+          0.87
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pleat frame from Bastwood   /   Fiber preparation",
+    "dimensions_m": [
+      1.736,
+      1.196,
+      0.937
+    ],
+    "file": "portable/bastwood/pleat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pleat frame",
+    "pivot": "ground",
+    "preview": "previews/bastwood/pleat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fbb0e427f6b30e40e282f73d1e78549a90ad35b5ec57784327f10860b36334aa",
+    "sockets_m": {},
+    "source": "source/bastwood.py#pleat",
+    "style": "stylized-low-poly",
+    "subcategory": "pleat",
+    "tags": [
+      "fold",
+      "guides"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 292,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bastwood.scutch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.422,
+        0.0,
+        -0.315
+      ],
+      [
+        0.422,
+        1.37548,
+        0.315
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6415,
+          0
+        ],
+        "size": [
+          0.659,
+          1.283,
+          0.296
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Scutching board from Bastwood   /   Fiber preparation",
+    "dimensions_m": [
+      0.844,
+      1.37548,
+      0.63
+    ],
+    "file": "portable/bastwood/scutch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Scutching board",
+    "pivot": "ground",
+    "preview": "previews/bastwood/scutch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bce88d0518b37d28e718896e48a1c5c66ce31d47f4921b51306688aef08cfef2",
+    "sockets_m": {},
+    "source": "source/bastwood.py#scutch",
+    "style": "stylized-low-poly",
+    "subcategory": "scutch",
+    "tags": [
+      "paddle",
+      "fiber"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 332,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

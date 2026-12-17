@@ -1,0 +1,402 @@
+{
+  "flaxfen.bloom": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.19779,
+        0,
+        -0.3046
+      ],
+      [
+        0.34183,
+        0.971,
+        0.28914
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Blue flax from Flaxfen   /   Linen harvest",
+    "dimensions_m": [
+      0.53962,
+      0.971,
+      0.59374
+    ],
+    "file": "portable/flaxfen/bloom.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Blue flax",
+    "pivot": "ground",
+    "preview": "previews/flaxfen/bloom.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3629b72a4d1d714cc038544a3ed3df3f4b900119b2d9215308f1a25d46bec52a",
+    "sockets_m": {},
+    "source": "source/flaxfen.py#bloom",
+    "style": "stylized-low-poly",
+    "subcategory": "bloom",
+    "tags": [
+      "flowering",
+      "stems"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flaxfen.comb": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6385,
+        0.0,
+        -0.287
+      ],
+      [
+        0.6385,
+        1.016,
+        0.287
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4125,
+          0
+        ],
+        "size": [
+          1.16,
+          0.825,
+          0.528
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ripple comb from Flaxfen   /   Linen harvest",
+    "dimensions_m": [
+      1.277,
+      1.016,
+      0.574
+    ],
+    "file": "portable/flaxfen/comb.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ripple comb",
+    "pivot": "ground",
+    "preview": "previews/flaxfen/comb.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "49d84f46a94529945d9020c0df9d1e8184ea2e3018feffbdcc6f3cd9ee04d153",
+    "sockets_m": {},
+    "source": "source/flaxfen.py#comb",
+    "style": "stylized-low-poly",
+    "subcategory": "comb",
+    "tags": [
+      "seed",
+      "stripping"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 464,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flaxfen.pit": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.335,
+        0.0,
+        -0.922
+      ],
+      [
+        1.335,
+        0.765,
+        0.922
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2645,
+          0
+        ],
+        "size": [
+          2.623,
+          0.529,
+          1.808
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Retting pit from Flaxfen   /   Linen harvest",
+    "dimensions_m": [
+      2.67,
+      0.765,
+      1.844
+    ],
+    "file": "portable/flaxfen/pit.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Retting pit",
+    "pivot": "ground",
+    "preview": "previews/flaxfen/pit.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a350f793ee8b3f9df08b773778ed50a10f8a0818878abbe00c51770255dbc46e",
+    "sockets_m": {},
+    "source": "source/flaxfen.py#pit",
+    "style": "stylized-low-poly",
+    "subcategory": "pit",
+    "tags": [
+      "soak",
+      "weights"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flaxfen.ripe": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2875,
+        0,
+        -0.203
+      ],
+      [
+        0.2875,
+        0.927,
+        0.203
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Seed flax from Flaxfen   /   Linen harvest",
+    "dimensions_m": [
+      0.575,
+      0.927,
+      0.406
+    ],
+    "file": "portable/flaxfen/ripe.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Seed flax",
+    "pivot": "ground",
+    "preview": "previews/flaxfen/ripe.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4b0ac0261c896c2534d47aa288024463aa511d3650144b8f71702d40a7957fc3",
+    "sockets_m": {},
+    "source": "source/flaxfen.py#ripe",
+    "style": "stylized-low-poly",
+    "subcategory": "ripe",
+    "tags": [
+      "ripe",
+      "bolls"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 256,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flaxfen.sled": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.27693,
+        0.0,
+        -0.59
+      ],
+      [
+        0.97538,
+        0.9198,
+        0.59
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.368,
+          0
+        ],
+        "size": [
+          1.845,
+          0.736,
+          1.117
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bundle sled from Flaxfen   /   Linen harvest",
+    "dimensions_m": [
+      2.25231,
+      0.9198,
+      1.18
+    ],
+    "file": "portable/flaxfen/sled.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bundle sled",
+    "pivot": "ground",
+    "preview": "previews/flaxfen/sled.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cb5b72530a63c9391464316a55ffc2ab309a9e8157a2941012994e732300c12a",
+    "sockets_m": {},
+    "source": "source/flaxfen.py#sled",
+    "style": "stylized-low-poly",
+    "subcategory": "sled",
+    "tags": [
+      "haul",
+      "runners"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 584,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flaxfen.stook": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.54132,
+        0,
+        -0.57319
+      ],
+      [
+        0.584,
+        1.59,
+        0.57319
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.681,
+          0
+        ],
+        "size": [
+          0.768,
+          1.362,
+          0.824
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drying stook from Flaxfen   /   Linen harvest",
+    "dimensions_m": [
+      1.12532,
+      1.59,
+      1.14638
+    ],
+    "file": "portable/flaxfen/stook.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drying stook",
+    "pivot": "ground",
+    "preview": "previews/flaxfen/stook.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4b2328855f78a93b8f94b24526f4ab6d6545d8169b4865f2183dd15a9ad11ac6",
+    "sockets_m": {},
+    "source": "source/flaxfen.py#stook",
+    "style": "stylized-low-poly",
+    "subcategory": "stook",
+    "tags": [
+      "sheaf",
+      "stand"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 910,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
