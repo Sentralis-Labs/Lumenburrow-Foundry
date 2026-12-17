@@ -1134,6 +1134,7 @@
 [Autumngate](showcase/autumngate-v0.1.0-contact-sheet.png) · [Sprites](portable/autumngate) · [Godot render](previews/autumngate/autumngate-v0.1.0-showcase.png) · [Setup](docs/AUTUMNGATE.md)
 [Garretglow](showcase/garretglow-v0.1.0-contact-sheet.png) · [Sprites](portable/garretglow) · [Godot render](previews/garretglow/garretglow-v0.1.0-showcase.png) · [Setup](docs/GARRETGLOW.md)
 [Petalflight](showcase/petalflight-v0.1.0-contact-sheet.png) · [Sprites](portable/petalflight) · [Godot render](previews/petalflight/petalflight-v0.1.0-showcase.png) · [Setup](docs/PETALFLIGHT.md)
+[Shoretin](showcase/shoretin-v0.1.0-contact-sheet.png) · [Sprites](portable/shoretin) · [Godot render](previews/shoretin/shoretin-v0.1.0-showcase.png) · [Setup](docs/SHORETIN.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
