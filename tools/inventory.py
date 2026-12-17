@@ -226,6 +226,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+squashbell
 croproot
 shellstride
 tariffway
@@ -317,6 +318,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "squashbell": ("squashbell.json", "0.1.0"),
     "croproot": ("croproot.json", "0.1.0"),
     "ringrill": ("ringrill.json", "0.1.0"),
     "dateloom": ("dateloom.json", "0.1.0"),
@@ -1518,6 +1520,9 @@ def audit(base):
     croproot = "portable/croproot/atlas.png"
     png(croproot, (512,32))
     claim(files, croproot, "croproot atlas")
+    squashbell = "portable/squashbell/atlas.png"
+    png(squashbell, (512,32))
+    claim(files, squashbell, "squashbell atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")

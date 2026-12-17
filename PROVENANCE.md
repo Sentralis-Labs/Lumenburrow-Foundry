@@ -233,3 +233,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Dateloom | source/dateloom.py, source/mesh.py | Original AI-assisted oasis date palms and harvest equipment. |
 | Ringrill | source/ringrill.py, source/mesh.py | Original AI-assisted stone irrigation channels, planting basins and water lift. |
 | Croproot | source/croproot.py | Original AI-assisted sixteen root harvest and cellar sprites drawn on a pixel grid with a derived atlas. |
+| Squashbell | source/squashbell.py | Original AI-assisted sixteen indoor squash court sprites drawn on a pixel grid with a derived atlas. |

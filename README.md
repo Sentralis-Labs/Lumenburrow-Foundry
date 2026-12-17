@@ -1194,6 +1194,7 @@
 [Tariffway](showcase/tariffway-v0.1.0-contact-sheet.png) · [Sprites](portable/tariffway) · [Godot render](previews/tariffway/tariffway-v0.1.0-showcase.png) · [Setup](docs/TARIFFWAY.md)
 [Shellstride](showcase/shellstride-v0.1.0-contact-sheet.png) · [Sprites](portable/shellstride) · [Godot render](previews/shellstride/shellstride-v0.1.0-showcase.png) · [Setup](docs/SHELLSTRIDE.md)
 [Croproot](showcase/croproot-v0.1.0-contact-sheet.png) · [Sprites](portable/croproot) · [Godot render](previews/croproot/croproot-v0.1.0-showcase.png) · [Setup](docs/CROPROOT.md)
+[Squashbell](showcase/squashbell-v0.1.0-contact-sheet.png) · [Sprites](portable/squashbell) · [Godot render](previews/squashbell/squashbell-v0.1.0-showcase.png) · [Setup](docs/SQUASHBELL.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)

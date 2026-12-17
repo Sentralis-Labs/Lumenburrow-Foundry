@@ -1,0 +1,738 @@
+{
+  "squashbell.ball": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art ball",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/squashbell/ball.png",
+    "license": "CC0-1.0",
+    "name": "Ball",
+    "preview": "portable/squashbell/ball.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1a9f72c2f2bdec9eb7d0b6f63b9906c17a226befe40142193aab19507757621d",
+    "source": "source/squashbell.py",
+    "style": "pixel-art",
+    "subcategory": "ball",
+    "tags": [
+      "sport",
+      "squash",
+      "court",
+      "ball"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "squashbell.court": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art court",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/squashbell/court.png",
+    "license": "CC0-1.0",
+    "name": "Court",
+    "preview": "portable/squashbell/court.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "bd4527323a7abe6e0eb3211d6211672e6291da42c48dfc526c6aafeb4a0f9c9a",
+    "source": "source/squashbell.py",
+    "style": "pixel-art",
+    "subcategory": "court",
+    "tags": [
+      "sport",
+      "squash",
+      "court",
+      "court"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "squashbell.entry": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art entry",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/squashbell/entry.png",
+    "license": "CC0-1.0",
+    "name": "Entry",
+    "preview": "portable/squashbell/entry.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "448c720d72f25882e49583699e7b5c4125814376b15c037d24a6469fb5614842",
+    "source": "source/squashbell.py",
+    "style": "pixel-art",
+    "subcategory": "entry",
+    "tags": [
+      "sport",
+      "squash",
+      "court",
+      "entry"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "squashbell.grips": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art grips",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/squashbell/grips.png",
+    "license": "CC0-1.0",
+    "name": "Grips",
+    "preview": "portable/squashbell/grips.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7daf4cded4336c2bce4bf2f046748a13f288712f8c71d6354d809b1fb4800269",
+    "source": "source/squashbell.py",
+    "style": "pixel-art",
+    "subcategory": "grips",
+    "tags": [
+      "sport",
+      "squash",
+      "court",
+      "grips"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "squashbell.lunge": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art lunge",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/squashbell/lunge.png",
+    "license": "CC0-1.0",
+    "name": "Lunge",
+    "preview": "portable/squashbell/lunge.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "90bbd8e0f1390c507b2a22f9609e59e40bc813ff0c149c3c84585f3318ec085c",
+    "source": "source/squashbell.py",
+    "style": "pixel-art",
+    "subcategory": "lunge",
+    "tags": [
+      "sport",
+      "squash",
+      "court",
+      "lunge"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "squashbell.marker": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art marker",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/squashbell/marker.png",
+    "license": "CC0-1.0",
+    "name": "Marker",
+    "preview": "portable/squashbell/marker.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "dd415b8cb8825229806734bf351b3386f02c0fb02f702df2128bf8aff8d74945",
+    "source": "source/squashbell.py",
+    "style": "pixel-art",
+    "subcategory": "marker",
+    "tags": [
+      "sport",
+      "squash",
+      "court",
+      "marker"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "squashbell.perch": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art perch",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/squashbell/perch.png",
+    "license": "CC0-1.0",
+    "name": "Perch",
+    "preview": "portable/squashbell/perch.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "61349e86b460719bf37998bed814e2069c443389d52773d4f7e27a56827b4296",
+    "source": "source/squashbell.py",
+    "style": "pixel-art",
+    "subcategory": "perch",
+    "tags": [
+      "sport",
+      "squash",
+      "court",
+      "perch"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "squashbell.rack": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art rack",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/squashbell/rack.png",
+    "license": "CC0-1.0",
+    "name": "Rack",
+    "preview": "portable/squashbell/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "538952c979150577f2b200b1e66cb1027f8e1a696670660807cc6eacdce9eb56",
+    "source": "source/squashbell.py",
+    "style": "pixel-art",
+    "subcategory": "rack",
+    "tags": [
+      "sport",
+      "squash",
+      "court",
+      "rack"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "squashbell.racquet": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art racquet",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/squashbell/racquet.png",
+    "license": "CC0-1.0",
+    "name": "Racquet",
+    "preview": "portable/squashbell/racquet.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a6548c25173b0b08e7b495ec3d7f60cbeda4e4ffcc4ccb2c2302070a16ae1544",
+    "source": "source/squashbell.py",
+    "style": "pixel-art",
+    "subcategory": "racquet",
+    "tags": [
+      "sport",
+      "squash",
+      "court",
+      "racquet"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "squashbell.return": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art return",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/squashbell/return.png",
+    "license": "CC0-1.0",
+    "name": "Return",
+    "preview": "portable/squashbell/return.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "deb3a5f7a2f5c43425f74d74438574d186ce8ba9e73b6a6b4d3ba11421b7b7d7",
+    "source": "source/squashbell.py",
+    "style": "pixel-art",
+    "subcategory": "return",
+    "tags": [
+      "sport",
+      "squash",
+      "court",
+      "return"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "squashbell.serve": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art serve",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/squashbell/serve.png",
+    "license": "CC0-1.0",
+    "name": "Serve",
+    "preview": "portable/squashbell/serve.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b4a15ac7893122aa5808dc0bbda2cf1da5b0db6fb3b2c4b46cdafea151d4d573",
+    "source": "source/squashbell.py",
+    "style": "pixel-art",
+    "subcategory": "serve",
+    "tags": [
+      "sport",
+      "squash",
+      "court",
+      "serve"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "squashbell.shoe": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art shoe",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/squashbell/shoe.png",
+    "license": "CC0-1.0",
+    "name": "Shoe",
+    "preview": "portable/squashbell/shoe.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "abc73a5da895eba20de52fc2be19d800a9f867dcfc806b2552a7d02c1c0f8d69",
+    "source": "source/squashbell.py",
+    "style": "pixel-art",
+    "subcategory": "shoe",
+    "tags": [
+      "sport",
+      "squash",
+      "court",
+      "shoe"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "squashbell.side": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art side",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/squashbell/side.png",
+    "license": "CC0-1.0",
+    "name": "Side",
+    "preview": "portable/squashbell/side.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b9f745ff339686b07d7703f2e9940f7542b366a10c3bf7b151b446017635caa5",
+    "source": "source/squashbell.py",
+    "style": "pixel-art",
+    "subcategory": "side",
+    "tags": [
+      "sport",
+      "squash",
+      "court",
+      "side"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "squashbell.stringer": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art stringer",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/squashbell/stringer.png",
+    "license": "CC0-1.0",
+    "name": "Stringer",
+    "preview": "portable/squashbell/stringer.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "eee895434d0408a48c5e684f0dcf7ce8e91be3c9146430fd792193fa9de3a22f",
+    "source": "source/squashbell.py",
+    "style": "pixel-art",
+    "subcategory": "stringer",
+    "tags": [
+      "sport",
+      "squash",
+      "court",
+      "stringer"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "squashbell.tin": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tin",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/squashbell/tin.png",
+    "license": "CC0-1.0",
+    "name": "Tin",
+    "preview": "portable/squashbell/tin.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1911c78761d684f026f5525ebbbdbc81e90439153966ffa7be20300b120c5353",
+    "source": "source/squashbell.py",
+    "style": "pixel-art",
+    "subcategory": "tin",
+    "tags": [
+      "sport",
+      "squash",
+      "court",
+      "tin"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "squashbell.warmer": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art warmer",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/squashbell/warmer.png",
+    "license": "CC0-1.0",
+    "name": "Warmer",
+    "preview": "portable/squashbell/warmer.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d2af0fdce2cdbd140d1107dbe09991b7e63d12723e6cdc1122afb191feab8e31",
+    "source": "source/squashbell.py",
+    "style": "pixel-art",
+    "subcategory": "warmer",
+    "tags": [
+      "sport",
+      "squash",
+      "court",
+      "warmer"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}
