@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Ivorycamp](showcase/ivorycamp-v0.1.0-contact-sheet.png) · [Models](portable/ivorycamp) · [Demo](previews/ivorycamp/ivorycamp-v0.1.0-preview.png) · [Guide](docs/IVORYCAMP.md)
+
+[Russetwall](showcase/russetwall-v0.1.0-contact-sheet.png) · [Models](portable/russetwall) · [Demo](previews/russetwall/russetwall-v0.1.0-preview.png) · [Guide](docs/RUSSETWALL.md)
+
 [Sunpane](showcase/sunpane-v0.1.0-contact-sheet.png) · [Models](portable/sunpane) · [Demo](previews/sunpane/sunpane-v0.1.0-preview.png) · [Guide](docs/SUNPANE.md)
 
 [Goldrind](showcase/goldrind-v0.1.0-contact-sheet.png) · [Models](portable/goldrind) · [Demo](previews/goldrind/goldrind-v0.1.0-preview.png) · [Guide](docs/GOLDRIND.md)

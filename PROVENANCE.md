@@ -4,3 +4,5 @@ This continues the [provenance register](LICENSING.md) for new 3D collections. O
 
 | Collection | Original sources | Production notes |
 | --- | --- | --- |
+| Russetwall | source/russetwall.py, source/mesh.py | Original AI-assisted invented mineral reliefs and a painted cave gateway. |
+| Ivorycamp | source/ivorycamp.py, source/mesh.py | Original AI-assisted imaginary prehistoric winter shelter and camp props. |
