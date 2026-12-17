@@ -136,6 +136,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+goldleaf
 dopgem
 setclub
 ashhoist
@@ -184,6 +185,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "goldleaf": ("goldleaf.json", "0.1.0"),
     "redladle": ("redladle.json", "0.1.0"),
     "stockrail": ("stockrail.json", "0.1.0"),
     "oysterline": ("oysterline.json", "0.1.0"),
@@ -1123,6 +1125,9 @@ def audit(base):
     dopgem = "portable/dopgem/atlas.png"
     png(dopgem, (512,32))
     claim(files, dopgem, "dopgem atlas")
+    goldleaf = "portable/goldleaf/atlas.png"
+    png(goldleaf, (512,32))
+    claim(files, goldleaf, "goldleaf atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")

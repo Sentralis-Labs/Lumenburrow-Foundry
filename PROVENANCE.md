@@ -100,3 +100,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Oysterline | source/oysterline.py, source/mesh.py | Original AI-assisted oyster farming gear, mesh bag and shell grading station. |
 | Stockrail | source/stockrail.py, source/mesh.py | Original AI-assisted six commercial kitchen stations for a noodle shop. |
 | Redladle | source/redladle.py, source/mesh.py | Original AI-assisted six counter dining and ticket service modules. |
+| Goldleaf | source/goldleaf.py | Original AI-assisted sixteen manuscript illumination tools and motifs drawn on a pixel grid with a derived atlas. |
