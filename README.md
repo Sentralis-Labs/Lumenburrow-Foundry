@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Waxmark](showcase/waxmark-v0.1.0-contact-sheet.png) · [Models](portable/waxmark) · [Demo](previews/waxmark/waxmark-v0.1.0-preview.png) · [Guide](docs/WAXMARK.md)
+
+[Chimehall](showcase/chimehall-v0.1.0-contact-sheet.png) · [Models](portable/chimehall) · [Demo](previews/chimehall/chimehall-v0.1.0-preview.png) · [Guide](docs/CHIMEHALL.md)
+
 [Wellveil](showcase/wellveil-v0.1.0-contact-sheet.png) · [Models](portable/wellveil) · [Demo](previews/wellveil/wellveil-v0.1.0-preview.png) · [Guide](docs/WELLVEIL.md)
 
 [Mistpipe](showcase/mistpipe-v0.1.0-contact-sheet.png) · [Models](portable/mistpipe) · [Demo](previews/mistpipe/mistpipe-v0.1.0-preview.png) · [Guide](docs/MISTPIPE.md)

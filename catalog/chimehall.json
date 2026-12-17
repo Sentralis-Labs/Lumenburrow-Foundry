@@ -1,0 +1,439 @@
+{
+  "chimehall.dais": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9065,
+        0.0,
+        -0.7665
+      ],
+      [
+        0.9065,
+        1.536,
+        1.154
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6585,
+          0
+        ],
+        "size": [
+          1.735,
+          1.317,
+          1.394
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reader platform from Chimehall   /   Village school",
+    "dimensions_m": [
+      1.813,
+      1.536,
+      1.9205
+    ],
+    "file": "portable/chimehall/dais.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reader platform",
+    "pivot": "ground",
+    "preview": "previews/chimehall/dais.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f91dd6f1827135f536ffefb72847d936d5c21ae9e492a775d9757b5b1609a56b",
+    "sockets_m": {},
+    "source": "source/chimehall.py#dais",
+    "style": "stylized-low-poly",
+    "subcategory": "dais",
+    "tags": [
+      "teacher",
+      "stand"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "village"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chimehall.entry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.1835,
+        0.0,
+        -2.73943
+      ],
+      [
+        0.475,
+        5.44417,
+        2.73943
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.729,
+          -1.591
+        ],
+        "size": [
+          0.318,
+          3.458,
+          1.713
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.729,
+          1.591
+        ],
+        "size": [
+          0.318,
+          3.458,
+          1.713
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.382,
+          0
+        ],
+        "size": [
+          0.281,
+          2.181,
+          1.459
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Porch arch from Chimehall   /   Village school",
+    "dimensions_m": [
+      0.6585,
+      5.44417,
+      5.47886
+    ],
+    "file": "portable/chimehall/entry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Porch arch",
+    "pivot": "ground",
+    "preview": "previews/chimehall/entry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d5b74d3a8aa485679cbe4da1df533038e05b01b376f75450292d47230b017636",
+    "sockets_m": {},
+    "source": "source/chimehall.py#entry",
+    "style": "stylized-low-poly",
+    "subcategory": "entry",
+    "tags": [
+      "timber",
+      "gate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "village"
+    ],
+    "triangles": 720,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chimehall.gable": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.1545,
+        0.0,
+        -2.73943
+      ],
+      [
+        0.24656,
+        5.44417,
+        2.73943
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.834,
+          0
+        ],
+        "size": [
+          0.251,
+          3.668,
+          4.893
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rose gable from Chimehall   /   Village school",
+    "dimensions_m": [
+      0.40106,
+      5.44417,
+      5.47886
+    ],
+    "file": "portable/chimehall/gable.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rose gable",
+    "pivot": "ground",
+    "preview": "previews/chimehall/gable.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "13fb860a4e1ffa9a562058163113537657c3c9290fcfa686118cea537f144c31",
+    "sockets_m": {},
+    "source": "source/chimehall.py#gable",
+    "style": "stylized-low-poly",
+    "subcategory": "gable",
+    "tags": [
+      "sun",
+      "window"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "village"
+    ],
+    "triangles": 488,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chimehall.lancet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.25,
+        0.0,
+        -0.1745
+      ],
+      [
+        1.25,
+        3.434,
+        0.2575
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.685,
+          0
+        ],
+        "size": [
+          2.5,
+          3.37,
+          0.214
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Triple lancet from Chimehall   /   Village school",
+    "dimensions_m": [
+      2.5,
+      3.434,
+      0.432
+    ],
+    "file": "portable/chimehall/lancet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Triple lancet",
+    "pivot": "ground",
+    "preview": "previews/chimehall/lancet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "00b8276340a21839afc7da4a643b487ae7feb2d85ba3211f56f528b5d020a8d3",
+    "sockets_m": {},
+    "source": "source/chimehall.py#lancet",
+    "style": "stylized-low-poly",
+    "subcategory": "lancet",
+    "tags": [
+      "stained",
+      "glass"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "village"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chimehall.roof": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.75,
+        -0.0,
+        -2.8215
+      ],
+      [
+        3.75,
+        4.616,
+        2.8215
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Bell roof from Chimehall   /   Village school",
+    "dimensions_m": [
+      7.5,
+      4.616,
+      5.643
+    ],
+    "file": "portable/chimehall/roof.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bell roof",
+    "pivot": "ground",
+    "preview": "previews/chimehall/roof.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b5ea5c696d5bc0dc040b432ff597437341210339daa9e8ee6265c57f579cd146",
+    "sockets_m": {},
+    "source": "source/chimehall.py#roof",
+    "style": "stylized-low-poly",
+    "subcategory": "roof",
+    "tags": [
+      "school",
+      "bell"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "village"
+    ],
+    "triangles": 472,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chimehall.stalls": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.148,
+        0.0,
+        -0.81
+      ],
+      [
+        1.148,
+        1.763,
+        0.81
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7555,
+          0
+        ],
+        "size": [
+          2.193,
+          1.511,
+          1.598
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Choir stalls from Chimehall   /   Village school",
+    "dimensions_m": [
+      2.296,
+      1.763,
+      1.62
+    ],
+    "file": "portable/chimehall/stalls.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Choir stalls",
+    "pivot": "ground",
+    "preview": "previews/chimehall/stalls.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d714406a7b64d9fb2bf1e73aa2b57867508718eb936099809c38bd36c3558812",
+    "sockets_m": {},
+    "source": "source/chimehall.py#stalls",
+    "style": "stylized-low-poly",
+    "subcategory": "stalls",
+    "tags": [
+      "stepped",
+      "benches"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "village"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
