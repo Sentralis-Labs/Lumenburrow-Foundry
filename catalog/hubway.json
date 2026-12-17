@@ -1,0 +1,428 @@
+{
+  "hubway.clamp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3055,
+        0.0,
+        -0.476
+      ],
+      [
+        0.5425,
+        1.88997,
+        0.568
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.83,
+          0
+        ],
+        "size": [
+          0.482,
+          1.66,
+          0.487
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Repair clamp from Hubway   /   Bicycle repair",
+    "dimensions_m": [
+      0.848,
+      1.88997,
+      1.044
+    ],
+    "file": "portable/hubway/clamp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Repair clamp",
+    "pivot": "ground",
+    "preview": "previews/hubway/clamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0b166fe8186f6e3412652cd8e5b0db2d91776ef6c56b67c52b4d03a6d101286c",
+    "sockets_m": {},
+    "source": "source/hubway.py#clamp",
+    "style": "stylized-low-poly",
+    "subcategory": "clamp",
+    "tags": [
+      "stand",
+      "jaws"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hubway.levers": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3835,
+        0.0,
+        -0.176
+      ],
+      [
+        0.3835,
+        1.0705,
+        0.176
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.531,
+          0
+        ],
+        "size": [
+          0.73,
+          1.062,
+          0.211
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tyre lever display from Hubway   /   Bicycle repair",
+    "dimensions_m": [
+      0.767,
+      1.0705,
+      0.352
+    ],
+    "file": "portable/hubway/levers.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tyre lever display",
+    "pivot": "ground",
+    "preview": "previews/hubway/levers.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ea8a5f513352601dacd260c515b6a55d0515a0000fca57011d0edd7a2f7c2ab8",
+    "sockets_m": {},
+    "source": "source/hubway.py#levers",
+    "style": "stylized-low-poly",
+    "subcategory": "levers",
+    "tags": [
+      "tools",
+      "hooks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 624,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hubway.pump": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.194,
+        0.0,
+        -0.106
+      ],
+      [
+        0.30499,
+        0.85405,
+        0.14166
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4085,
+          0
+        ],
+        "size": [
+          0.292,
+          0.817,
+          0.212
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Floor pump from Hubway   /   Bicycle repair",
+    "dimensions_m": [
+      0.49899,
+      0.85405,
+      0.24766
+    ],
+    "file": "portable/hubway/pump.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Floor pump",
+    "pivot": "ground",
+    "preview": "previews/hubway/pump.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7569b822c7f7bd9c7cc534989422fef3438a56b80b75c89872e45b67979e0a1b",
+    "sockets_m": {},
+    "source": "source/hubway.py#pump",
+    "style": "stylized-low-poly",
+    "subcategory": "pump",
+    "tags": [
+      "hose",
+      "gauge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hubway.rims": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2285,
+        0.0,
+        -0.316
+      ],
+      [
+        1.2285,
+        1.686,
+        0.316
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8065,
+          0
+        ],
+        "size": [
+          2.416,
+          1.613,
+          0.288
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rim rack from Hubway   /   Bicycle repair",
+    "dimensions_m": [
+      2.457,
+      1.686,
+      0.632
+    ],
+    "file": "portable/hubway/rims.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rim rack",
+    "pivot": "ground",
+    "preview": "previews/hubway/rims.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "de1caf806fcbd73cb8d54b6a224c95d8ede63e527f6ec8dfd82a551bfe8c467c",
+    "sockets_m": {},
+    "source": "source/hubway.py#rims",
+    "style": "stylized-low-poly",
+    "subcategory": "rims",
+    "tags": [
+      "hoops",
+      "hooks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 684,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hubway.truing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.368,
+        0.0,
+        -0.217
+      ],
+      [
+        0.368,
+        0.937,
+        0.217
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4395,
+          0
+        ],
+        "size": [
+          0.679,
+          0.879,
+          0.321
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Truing stand from Hubway   /   Bicycle repair",
+    "dimensions_m": [
+      0.736,
+      0.937,
+      0.434
+    ],
+    "file": "portable/hubway/truing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Truing stand",
+    "pivot": "ground",
+    "preview": "previews/hubway/truing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "28d07759d5544681459a53798ab0cd0a9be143132d29240befde266a2c92e7f5",
+    "sockets_m": {},
+    "source": "source/hubway.py#truing",
+    "style": "stylized-low-poly",
+    "subcategory": "truing",
+    "tags": [
+      "spokes",
+      "wheel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 436,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hubway.tubes": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6455,
+        0.0,
+        -0.3575
+      ],
+      [
+        0.6455,
+        0.956,
+        0.3575
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.387,
+          0
+        ],
+        "size": [
+          1.254,
+          0.774,
+          0.655
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inner tube bin from Hubway   /   Bicycle repair",
+    "dimensions_m": [
+      1.291,
+      0.956,
+      0.715
+    ],
+    "file": "portable/hubway/tubes.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inner tube bin",
+    "pivot": "ground",
+    "preview": "previews/hubway/tubes.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0d3d60d4adea8e3f5ac3bcc9859cf58e23d2a56cafa3dd5dbb1fffe84a2710a4",
+    "sockets_m": {},
+    "source": "source/hubway.py#tubes",
+    "style": "stylized-low-poly",
+    "subcategory": "tubes",
+    "tags": [
+      "rubber",
+      "loops"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 1104,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
