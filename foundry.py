@@ -131,7 +131,7 @@ if __name__=='__main__':
                 p.error('supply IDs and a new output directory')
             for v in selection.values():
                 path=Path(v['file'])
-                if not re.fullmatch(r'portable/(?:[a-z0-9_-]+[.]glb|(?:wayfinding|hearthmarks|guild|starvault|burrowfolk|saltmarsh|deepvault|pantry|frostpass|oldroad|meadowflight)/[a-z]+[.]png|(?:wayside|ravenfell|emberpost|brinehook|runwood|ironvein|havenflat|crustmill|solstice|eastbank|glimmerdeep|cutstone|rosebank|gilden|bookhaven|lockwater|sunvale|claywick|crosswalk|vaultdeep|millbank|greenhollow|timbercross|oakrest)/[a-z-]+[.]glb)',v['file']):
+                if not re.fullmatch(r'portable/(?:[a-z0-9_-]+[.]glb|(?:wayfinding|hearthmarks|guild|starvault|burrowfolk|saltmarsh|deepvault|castleward|pantry|frostpass|oldroad|meadowflight)/[a-z]+[.]png|(?:wayside|ravenfell|emberpost|brinehook|runwood|ironvein|havenflat|crustmill|solstice|eastbank|glimmerdeep|cutstone|rosebank|gilden|bookhaven|lockwater|sunvale|claywick|crosswalk|vaultdeep|millbank|greenhollow|timbercross|oakrest)/[a-z-]+[.]glb)',v['file']):
                     raise ValueError(path)
                 # Partial clones lazily fetch only selected Git blobs.
                 data = path.read_bytes() if path.exists() else subprocess.check_output(

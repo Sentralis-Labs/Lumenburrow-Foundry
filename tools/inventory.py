@@ -9,6 +9,7 @@ from tools.rights import check_record
 from tools.validate import png
 
 COLLECTIONS = {
+    "castleward": ("castleward.json", "0.1.0"),
     "deepvault": ("deepvault.json", "0.1.0"),
     "ravenfell": ("ravenfell.json", "0.1.0"),
     "emberpost": ("emberpost.json", "0.1.0"),
@@ -101,6 +102,9 @@ def audit(base):
     deepvault = "portable/deepvault/atlas.png"
     png(deepvault, (512,32))
     claim(files, deepvault, "deepvault atlas")
+    castleward = "portable/castleward/atlas.png"
+    png(castleward, (512,32))
+    claim(files, castleward, "castleward atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
