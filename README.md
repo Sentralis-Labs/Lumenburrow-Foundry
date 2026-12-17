@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Keywatch](showcase/keywatch-v0.1.0-contact-sheet.png) · [Models](portable/keywatch) · [Demo](previews/keywatch/keywatch-v0.1.0-preview.png) · [Guide](docs/KEYWATCH.md)
+
+[Sealbench](showcase/sealbench-v0.1.0-contact-sheet.png) · [Models](portable/sealbench) · [Demo](previews/sealbench/sealbench-v0.1.0-preview.png) · [Guide](docs/SEALBENCH.md)
+
 [Freshwalk](showcase/freshwalk-v0.1.0-contact-sheet.png) · [Models](portable/freshwalk) · [Demo](previews/freshwalk/freshwalk-v0.1.0-preview.png) · [Guide](docs/FRESHWALK.md)
 
 [Batchbay](showcase/batchbay-v0.1.0-contact-sheet.png) · [Models](portable/batchbay) · [Demo](previews/batchbay/batchbay-v0.1.0-preview.png) · [Guide](docs/BATCHBAY.md)
