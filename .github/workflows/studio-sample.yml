@@ -1,0 +1,44 @@
+name: Studio sample file preflight
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - '.github/workflows/studio-sample.yml'
+      - 'tools/studio_sample.py'
+      - 'tools/validate.py'
+      - 'tools/rights.py'
+      - 'tools/showcase.py'
+      - 'source/market.py'
+      - 'source/mesh.py'
+      - 'source/collision.py'
+      - 'catalog/assets.json'
+      - 'portable/canopy.glb'
+      - 'portable/fence.glb'
+      - 'portable/jug.glb'
+      - 'foundry.py'
+      - 'LICENSING.md'
+permissions:
+  contents: read
+jobs:
+  preflight:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify three GLBs without launching Studio
+        run: |
+          python3 -m tools.studio_sample
+          cd build/studio-sample
+          sha256sum -c SHA256SUMS
+          echo 'Automated file checks only. Studio compatibility is untested by this workflow.' >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: sample-preflight-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            build/studio-sample/*.zip
+            build/studio-sample/observations.json
+            build/studio-sample/SHA256SUMS
+          retention-days: 3
+          if-no-files-found: error
