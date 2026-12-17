@@ -1,0 +1,452 @@
+{
+  "rootbank.burrow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.21842,
+        0.0,
+        -2.23961
+      ],
+      [
+        2.21842,
+        3.406,
+        2.1775
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.207,
+          0
+        ],
+        "size": [
+          3.781,
+          2.414,
+          3.568
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chestnut door from Rootbank   /   The lower terrace",
+    "dimensions_m": [
+      4.43684,
+      3.406,
+      4.41711
+    ],
+    "file": "portable/rootbank/burrow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chestnut door",
+    "pivot": "ground",
+    "preview": "previews/rootbank/burrow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "23d4f1cbee89699fdeb1490cdef87b2e6abddf51958ee95da4ccd09dae747329",
+    "sockets_m": {},
+    "source": "source/rootbank.py#burrow",
+    "style": "stylized-low-poly",
+    "subcategory": "burrow",
+    "tags": [
+      "hill",
+      "home"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1126,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rootbank.embankment": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.583
+      ],
+      [
+        1.5,
+        1.493,
+        0.4325
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6265,
+          0
+        ],
+        "size": [
+          2.986,
+          1.253,
+          0.797
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Terrace edge from Rootbank   /   The lower terrace",
+    "dimensions_m": [
+      3.0,
+      1.493,
+      1.0155
+    ],
+    "file": "portable/rootbank/embankment.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Terrace edge",
+    "pivot": "ground",
+    "preview": "previews/rootbank/embankment.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a67a8c9cebcf7c3ee12ef225d0031cde7e7b87d0730e911c2de85c5eb92cbec0",
+    "sockets_m": {},
+    "source": "source/rootbank.py#embankment",
+    "style": "stylized-low-poly",
+    "subcategory": "embankment",
+    "tags": [
+      "grass",
+      "wall"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 364,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rootbank.flue": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.426,
+        0,
+        -0.426
+      ],
+      [
+        0.426,
+        1.591,
+        0.426
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.577,
+          0
+        ],
+        "size": [
+          0.552,
+          1.154,
+          0.543
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cellar vent from Rootbank   /   The lower terrace",
+    "dimensions_m": [
+      0.852,
+      1.591,
+      0.852
+    ],
+    "file": "portable/rootbank/flue.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cellar vent",
+    "pivot": "ground",
+    "preview": "previews/rootbank/flue.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ec6f2a73353939a5cfd7d6dad2ab88e8138b691e0960b047896175d617c6eefb",
+    "sockets_m": {},
+    "source": "source/rootbank.py#flue",
+    "style": "stylized-low-poly",
+    "subcategory": "flue",
+    "tags": [
+      "brick",
+      "cowl"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 164,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rootbank.postbox": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3455,
+        0,
+        -0.25446
+      ],
+      [
+        0.4,
+        1.8775,
+        0.352
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.692,
+          0
+        ],
+        "size": [
+          0.527,
+          1.384,
+          0.404
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hill post from Rootbank   /   The lower terrace",
+    "dimensions_m": [
+      0.7455,
+      1.8775,
+      0.60646
+    ],
+    "file": "portable/rootbank/postbox.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hill post",
+    "pivot": "ground",
+    "preview": "previews/rootbank/postbox.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6b7f93fb24f94e958cc76566e8cc62049ba0291f4f002df09669180def85bffc",
+    "sockets_m": {},
+    "source": "source/rootbank.py#postbox",
+    "style": "stylized-low-poly",
+    "subcategory": "postbox",
+    "tags": [
+      "mail",
+      "drop"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rootbank.rootcellar": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.59009,
+        0.0,
+        -1.7702
+      ],
+      [
+        1.59009,
+        1.994,
+        1.82788
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8595,
+          0
+        ],
+        "size": [
+          2.572,
+          1.719,
+          2.812
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Buried pantry from Rootbank   /   The lower terrace",
+    "dimensions_m": [
+      3.18018,
+      1.994,
+      3.59808
+    ],
+    "file": "portable/rootbank/rootcellar.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Buried pantry",
+    "pivot": "ground",
+    "preview": "previews/rootbank/rootcellar.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6adfabe2f8092988e48a6f6350bba4ccc08ff91e12738ab3aeefb4bcb8a1ff53",
+    "sockets_m": {},
+    "source": "source/rootbank.py#rootcellar",
+    "style": "stylized-low-poly",
+    "subcategory": "rootcellar",
+    "tags": [
+      "cellar",
+      "hatch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 614,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rootbank.walk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.43933,
+        0,
+        -1.5246
+      ],
+      [
+        1.476,
+        3.214,
+        1.5246
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.034,
+          1.223,
+          0
+        ],
+        "size": [
+          0.274,
+          2.446,
+          2.484
+        ]
+      },
+      {
+        "center": [
+          1.034,
+          1.223,
+          0
+        ],
+        "size": [
+          0.274,
+          2.446,
+          2.484
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.747,
+          0
+        ],
+        "size": [
+          2.627,
+          0.406,
+          2.951
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Turf arcade from Rootbank   /   The lower terrace",
+    "dimensions_m": [
+      2.91533,
+      3.214,
+      3.0492
+    ],
+    "file": "portable/rootbank/walk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Turf arcade",
+    "pivot": "ground",
+    "preview": "previews/rootbank/walk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8995b8912a994e37a0a66eaa4b2d2de67807f2fdb98d20a9f3632720da08c5b6",
+    "sockets_m": {},
+    "source": "source/rootbank.py#walk",
+    "style": "stylized-low-poly",
+    "subcategory": "walk",
+    "tags": [
+      "garden",
+      "passage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 972,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
