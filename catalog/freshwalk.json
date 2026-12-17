@@ -1,0 +1,484 @@
+{
+  "freshwalk.bay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.0
+      ],
+      [
+        1.5,
+        0.247,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.12,
+          0
+        ],
+        "size": [
+          3,
+          0.24,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cured bay from Freshwalk   /   Street renewal",
+    "dimensions_m": [
+      3.0,
+      0.247,
+      2.0
+    ],
+    "file": "portable/freshwalk/bay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cured bay",
+    "pivot": "ground",
+    "preview": "previews/freshwalk/bay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "45633dab44e20d92a020b297e86002c8f166a7c4d2a84ef0562c444c5389be88",
+    "sockets_m": {},
+    "source": "source/freshwalk.py#bay",
+    "style": "stylized-low-poly",
+    "subcategory": "bay",
+    "tags": [
+      "walkway",
+      "slab"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 48,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "freshwalk.curb": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -1.0
+      ],
+      [
+        1.5,
+        0.24,
+        1
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.118,
+          0.12,
+          0
+        ],
+        "size": [
+          0.764,
+          0.24,
+          2
+        ]
+      },
+      {
+        "center": [
+          1.118,
+          0.12,
+          0
+        ],
+        "size": [
+          0.764,
+          0.24,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.12,
+          -0.705
+        ],
+        "size": [
+          1.472,
+          0.24,
+          0.59
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.028749999999999998,
+          0.8825000000000001
+        ],
+        "size": [
+          1.472,
+          0.057499999999999996,
+          0.235
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.047,
+          0.6475
+        ],
+        "size": [
+          1.472,
+          0.094,
+          0.235
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.06524999999999999,
+          0.4125000000000001
+        ],
+        "size": [
+          1.472,
+          0.13049999999999998,
+          0.235
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.08349999999999999,
+          0.1775
+        ],
+        "size": [
+          1.472,
+          0.16699999999999998,
+          0.235
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.10175,
+          -0.057499999999999885
+        ],
+        "size": [
+          1.472,
+          0.2035,
+          0.235
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.11999999999999998,
+          -0.2925
+        ],
+        "size": [
+          1.472,
+          0.23999999999999996,
+          0.235
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dropped curb from Freshwalk   /   Street renewal",
+    "dimensions_m": [
+      3.0,
+      0.24,
+      2.0
+    ],
+    "file": "portable/freshwalk/curb.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dropped curb",
+    "pivot": "ground",
+    "preview": "previews/freshwalk/curb.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a1831aae7462f6ddb8cc804e5ed57cbbcc0d51a8c94d2c4375ddf5992a689a09",
+    "sockets_m": {},
+    "source": "source/freshwalk.py#curb",
+    "style": "stylized-low-poly",
+    "subcategory": "curb",
+    "tags": [
+      "tactile",
+      "slope"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 928,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "freshwalk.floatboard": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6645,
+        0.0,
+        -1.06114
+      ],
+      [
+        0.6645,
+        1.70356,
+        0.148
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Bull float from Freshwalk   /   Street renewal",
+    "dimensions_m": [
+      1.329,
+      1.70356,
+      1.20914
+    ],
+    "file": "portable/freshwalk/floatboard.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bull float",
+    "pivot": "ground",
+    "preview": "previews/freshwalk/floatboard.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "32cd7da0bc5e07d9eba16b8c6c95028cbf023d085bef30165627c2430806ad01",
+    "sockets_m": {},
+    "source": "source/freshwalk.py#floatboard",
+    "style": "stylized-low-poly",
+    "subcategory": "floatboard",
+    "tags": [
+      "concrete",
+      "tool"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 92,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "freshwalk.forms": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.177
+      ],
+      [
+        1.5,
+        0.412,
+        1.177
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Casting frame from Freshwalk   /   Street renewal",
+    "dimensions_m": [
+      3.0,
+      0.412,
+      2.354
+    ],
+    "file": "portable/freshwalk/forms.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Casting frame",
+    "pivot": "ground",
+    "preview": "previews/freshwalk/forms.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b90fe39f0335df0a2bccbaa4123925c87a96e728ab3770961ae1fd5d48af07bf",
+    "sockets_m": {},
+    "source": "source/freshwalk.py#forms",
+    "style": "stylized-low-poly",
+    "subcategory": "forms",
+    "tags": [
+      "side",
+      "forms"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "freshwalk.mesh": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.392,
+        0.0,
+        -0.99
+      ],
+      [
+        1.392,
+        0.082,
+        0.99
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Steel grid from Freshwalk   /   Street renewal",
+    "dimensions_m": [
+      2.784,
+      0.082,
+      1.98
+    ],
+    "file": "portable/freshwalk/mesh.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Steel grid",
+    "pivot": "ground",
+    "preview": "previews/freshwalk/mesh.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a2635059a1084dd152dd2dd5ae664d075eab689fa3a5179c265213ce84b333f7",
+    "sockets_m": {},
+    "source": "source/freshwalk.py#mesh",
+    "style": "stylized-low-poly",
+    "subcategory": "mesh",
+    "tags": [
+      "reinforcement"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 560,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "freshwalk.saw": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.321,
+        0.0,
+        -0.90635
+      ],
+      [
+        0.461,
+        1.17325,
+        0.77601
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3715,
+          0
+        ],
+        "size": [
+          0.753,
+          0.743,
+          1.316
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Slab saw from Freshwalk   /   Street renewal",
+    "dimensions_m": [
+      0.782,
+      1.17325,
+      1.68236
+    ],
+    "file": "portable/freshwalk/saw.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Slab saw",
+    "pivot": "ground",
+    "preview": "previews/freshwalk/saw.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ffaf9c7ab49c6c276cd0f9a2a92312b116001f484731b3067dc6055fb9f34230",
+    "sockets_m": {},
+    "source": "source/freshwalk.py#saw",
+    "style": "stylized-low-poly",
+    "subcategory": "saw",
+    "tags": [
+      "road",
+      "cutter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 560,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

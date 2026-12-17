@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Freshwalk](showcase/freshwalk-v0.1.0-contact-sheet.png) · [Models](portable/freshwalk) · [Demo](previews/freshwalk/freshwalk-v0.1.0-preview.png) · [Guide](docs/FRESHWALK.md)
+
+[Batchbay](showcase/batchbay-v0.1.0-contact-sheet.png) · [Models](portable/batchbay) · [Demo](previews/batchbay/batchbay-v0.1.0-preview.png) · [Guide](docs/BATCHBAY.md)
+
 [Ochrepool](showcase/ochrepool-v0.1.0-contact-sheet.png) · [Models](portable/ochrepool) · [Demo](previews/ochrepool/ochrepool-v0.1.0-preview.png) · [Guide](docs/OCHREPOOL.md)
 
 [Sunbark](showcase/sunbark-v0.1.0-contact-sheet.png) · [Models](portable/sunbark) · [Demo](previews/sunbark/sunbark-v0.1.0-preview.png) · [Guide](docs/SUNBARK.md)

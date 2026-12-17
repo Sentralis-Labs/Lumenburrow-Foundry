@@ -1,0 +1,440 @@
+{
+  "batchbay.chute": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.537,
+        0.0,
+        -1.226
+      ],
+      [
+        0.537,
+        2.232,
+        1.226
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7605,
+          0
+        ],
+        "size": [
+          0.933,
+          1.521,
+          2.414
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Loading chute from Batchbay   /   Concrete plant",
+    "dimensions_m": [
+      1.074,
+      2.232,
+      2.452
+    ],
+    "file": "portable/batchbay/chute.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Loading chute",
+    "pivot": "ground",
+    "preview": "previews/batchbay/chute.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cd1776c3aa9cd6c0cef9044513cba36816cde9db73b8b07f46f5e9ed99c1c87d",
+    "sockets_m": {},
+    "source": "source/batchbay.py#chute",
+    "style": "stylized-low-poly",
+    "subcategory": "chute",
+    "tags": [
+      "pour",
+      "ramp"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "batchbay.conveyor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.742,
+        0.0,
+        -0.599
+      ],
+      [
+        2.70004,
+        3.957,
+        0.599
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.076,
+          1.332,
+          0
+        ],
+        "size": [
+          2.16,
+          2.664,
+          0.963
+        ]
+      },
+      {
+        "center": [
+          0.963,
+          1.742,
+          0
+        ],
+        "size": [
+          1.815,
+          3.484,
+          0.963
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Feed conveyor from Batchbay   /   Concrete plant",
+    "dimensions_m": [
+      5.44204,
+      3.957,
+      1.198
+    ],
+    "file": "portable/batchbay/conveyor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Feed conveyor",
+    "pivot": "ground",
+    "preview": "previews/batchbay/conveyor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "84d12dd3528c3c08151264126f4d6fe1abe5705a3a9255938f5dc470b0d79d6d",
+    "sockets_m": {},
+    "source": "source/batchbay.py#conveyor",
+    "style": "stylized-low-poly",
+    "subcategory": "conveyor",
+    "tags": [
+      "incline",
+      "belt"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 516,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "batchbay.dose": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7835,
+        0.0,
+        -0.729
+      ],
+      [
+        0.948,
+        2.781,
+        0.729
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.328,
+          0
+        ],
+        "size": [
+          1.391,
+          2.656,
+          1.391
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Water meter from Batchbay   /   Concrete plant",
+    "dimensions_m": [
+      1.7315,
+      2.781,
+      1.458
+    ],
+    "file": "portable/batchbay/dose.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Water meter",
+    "pivot": "ground",
+    "preview": "previews/batchbay/dose.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "82da64b9016feed51990f145b84c6ca77173b7fd2d8765e2536566f2b2c40a0b",
+    "sockets_m": {},
+    "source": "source/batchbay.py#dose",
+    "style": "stylized-low-poly",
+    "subcategory": "dose",
+    "tags": [
+      "dosing",
+      "tank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 352,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "batchbay.hopper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.164,
+        0.0,
+        -0.952
+      ],
+      [
+        1.164,
+        3.00499,
+        1.02792
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.4145,
+          0
+        ],
+        "size": [
+          2.078,
+          2.829,
+          1.715
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Aggregate hopper from Batchbay   /   Concrete plant",
+    "dimensions_m": [
+      2.328,
+      3.00499,
+      1.97992
+    ],
+    "file": "portable/batchbay/hopper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Aggregate hopper",
+    "pivot": "ground",
+    "preview": "previews/batchbay/hopper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3e3066c37f2320366f54f29d20672266d3055776473fea503a8f429bced2a923",
+    "sockets_m": {},
+    "source": "source/batchbay.py#hopper",
+    "style": "stylized-low-poly",
+    "subcategory": "hopper",
+    "tags": [
+      "gravel",
+      "bin"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 764,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "batchbay.mixer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.391,
+        0.0,
+        -1.187
+      ],
+      [
+        1.381,
+        3.51868,
+        1.21692
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.7215,
+          0
+        ],
+        "size": [
+          2.427,
+          3.443,
+          2.282
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin drum from Batchbay   /   Concrete plant",
+    "dimensions_m": [
+      2.772,
+      3.51868,
+      2.40392
+    ],
+    "file": "portable/batchbay/mixer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin drum",
+    "pivot": "ground",
+    "preview": "previews/batchbay/mixer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "260558423b2e74bf165a97da0c6008fa100931923ae056a95534955104cdd13c",
+    "sockets_m": {},
+    "source": "source/batchbay.py#mixer",
+    "style": "stylized-low-poly",
+    "subcategory": "mixer",
+    "tags": [
+      "batch",
+      "mixer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 388,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "batchbay.silo": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.318,
+        0,
+        -1.318
+      ],
+      [
+        1.318,
+        8.121,
+        1.391
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          3.8485,
+          0
+        ],
+        "size": [
+          2.281,
+          7.697,
+          2.317
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bulk silo from Batchbay   /   Concrete plant",
+    "dimensions_m": [
+      2.636,
+      8.121,
+      2.709
+    ],
+    "file": "portable/batchbay/silo.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bulk silo",
+    "pivot": "ground",
+    "preview": "previews/batchbay/silo.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b0231274f115b68cda618744dbc70114037aac538a137453386359641c285047",
+    "sockets_m": {},
+    "source": "source/batchbay.py#silo",
+    "style": "stylized-low-poly",
+    "subcategory": "silo",
+    "tags": [
+      "cement",
+      "tank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 884,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

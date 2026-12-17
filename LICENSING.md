@@ -400,6 +400,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Roseling | source/roseling.py, source/mesh.py | Original AI-assisted imaginary salt cave invertebrates, brine skate and crystal armadillo. |
 | Sunbark | source/sunbark.py, source/mesh.py | Original AI-assisted dry grassland trees and understory plants. |
 | Ochrepool | source/ochrepool.py, source/mesh.py | Original AI-assisted dry season waterhole terrain, weathered sandstone and hanging bird nests. |
+| Batchbay | source/batchbay.py, source/mesh.py | Original AI-assisted urban concrete batching machinery, silo and aggregate conveyor. |
+| Freshwalk | source/freshwalk.py, source/mesh.py | Original AI-assisted sidewalk renewal modules, tactile curb cut and finishing tools. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
