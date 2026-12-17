@@ -133,3 +133,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Riftmouth | source/riftmouth.py, source/mesh.py | Original AI-assisted basalt cavern deposits, vents and cave pearls. |
 | Frostjar | source/frostjar.py | Original AI-assisted sixteen winter planting and pickling sprites drawn on a pixel grid with a derived atlas. |
 | Willripple | source/willripple.py | Original AI-assisted amphibian, invertebrate and pond plant sprites drawn on a pixel grid with a derived atlas. |
+| Driftbit | source/driftbit.py | Original AI-assisted diving fixtures, cold water life and fantasy salvage sprites drawn on a pixel grid with a derived atlas. |
