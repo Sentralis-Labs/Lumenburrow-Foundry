@@ -202,6 +202,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+thimbleway
 shoretin
 petalflight
 garretglow
@@ -282,6 +283,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "thimbleway": ("thimbleway.json", "0.1.0"),
     "shoretin": ("shoretin.json", "0.1.0"),
     "petalflight": ("petalflight.json", "0.1.0"),
     "nuthearth": ("nuthearth.json", "0.1.0"),
@@ -1415,6 +1417,9 @@ def audit(base):
     shoretin = "portable/shoretin/atlas.png"
     png(shoretin, (512,32))
     claim(files, shoretin, "shoretin atlas")
+    thimbleway = "portable/thimbleway/atlas.png"
+    png(thimbleway, (512,32))
+    claim(files, thimbleway, "thimbleway atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
