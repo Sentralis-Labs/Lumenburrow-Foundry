@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Reedmere](showcase/reedmere-v0.1.0-contact-sheet.png) · [Models](portable/reedmere) · [Demo](previews/reedmere/reedmere-v0.1.0-preview.png) · [Guide](docs/REEDMERE.md)
+
 [Cragwatch](showcase/cragwatch-v0.1.0-contact-sheet.png) · [Models](portable/cragwatch) · [Demo](previews/cragwatch/cragwatch-v0.1.0-preview.png) · [Guide](docs/CRAGWATCH.md)
 
 [Oakstain](showcase/oakstain-v0.1.0-contact-sheet.png) · [Models](portable/oakstain) · [Demo](previews/oakstain/oakstain-v0.1.0-preview.png) · [Guide](docs/OAKSTAIN.md)
