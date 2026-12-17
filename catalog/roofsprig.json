@@ -1,0 +1,452 @@
+{
+  "roofsprig.bay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.55242,
+        0,
+        -2.0
+      ],
+      [
+        1.55242,
+        0.918,
+        0.0065
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.422,
+          -1
+        ],
+        "size": [
+          3.011,
+          0.814,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Roof vent bay from Roofsprig   /   Urban greenhouse",
+    "dimensions_m": [
+      3.10484,
+      0.918,
+      2.0065
+    ],
+    "file": "portable/roofsprig/bay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Roof vent bay",
+    "pivot": "ground",
+    "preview": "previews/roofsprig/bay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ebc715046d0d6070da689b9336187a921321c59519bb8bf372598a8b2c4a8189",
+    "sockets_m": {},
+    "source": "source/roofsprig.py#bay",
+    "style": "stylized-low-poly",
+    "subcategory": "bay",
+    "tags": [
+      "raised",
+      "skylight"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 328,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roofsprig.corner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -2.0
+      ],
+      [
+        1.5,
+        2.35,
+        0.1055
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.438,
+          1.176,
+          -0.94
+        ],
+        "size": [
+          0.124,
+          2.349,
+          2
+        ]
+      },
+      {
+        "center": [
+          1.438,
+          1.176,
+          -0.94
+        ],
+        "size": [
+          0.124,
+          2.349,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.283,
+          0
+        ],
+        "size": [
+          2.955,
+          0.132,
+          0.191
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Glazed corner pair from Roofsprig   /   Urban greenhouse",
+    "dimensions_m": [
+      3.0,
+      2.35,
+      2.1055
+    ],
+    "file": "portable/roofsprig/corner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Glazed corner pair",
+    "pivot": "ground",
+    "preview": "previews/roofsprig/corner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6c0bc918b4c10d98c20e6ea910b8de0b54734acf474c8d1670ecb99cff9bcab5",
+    "sockets_m": {},
+    "source": "source/roofsprig.py#corner",
+    "style": "stylized-low-poly",
+    "subcategory": "corner",
+    "tags": [
+      "greenhouse",
+      "sides"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roofsprig.dose": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.397,
+        0.0,
+        -0.2955
+      ],
+      [
+        0.397,
+        1.5805,
+        0.2955
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.746,
+          0
+        ],
+        "size": [
+          0.717,
+          1.492,
+          0.467
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Nutrient dosing unit from Roofsprig   /   Urban greenhouse",
+    "dimensions_m": [
+      0.794,
+      1.5805,
+      0.591
+    ],
+    "file": "portable/roofsprig/dose.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Nutrient dosing unit",
+    "pivot": "ground",
+    "preview": "previews/roofsprig/dose.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2b50bc5fd1567b8845e345fc8e70b1e1855c488628446390f0dc2b8866ce5721",
+    "sockets_m": {},
+    "source": "source/roofsprig.py#dose",
+    "style": "stylized-low-poly",
+    "subcategory": "dose",
+    "tags": [
+      "fertilizer",
+      "pumps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roofsprig.drip": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.42649,
+        0,
+        -0.43725
+      ],
+      [
+        0.444,
+        2.07801,
+        0.43725
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.961,
+          0
+        ],
+        "size": [
+          0.558,
+          1.922,
+          0.53
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drip tower from Roofsprig   /   Urban greenhouse",
+    "dimensions_m": [
+      0.87049,
+      2.07801,
+      0.8745
+    ],
+    "file": "portable/roofsprig/drip.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drip tower",
+    "pivot": "ground",
+    "preview": "previews/roofsprig/drip.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9adef25444c0ebadee4ca5fd20410f1229f033bb08f8bb6acd0def80b7833b9d",
+    "sockets_m": {},
+    "source": "source/roofsprig.py#drip",
+    "style": "stylized-low-poly",
+    "subcategory": "drip",
+    "tags": [
+      "vertical",
+      "herbs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 738,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roofsprig.greens": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.791,
+        0.0,
+        -0.342
+      ],
+      [
+        0.791,
+        1.942,
+        0.342
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9105,
+          0
+        ],
+        "size": [
+          1.569,
+          1.821,
+          0.635
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Microgreen rack from Roofsprig   /   Urban greenhouse",
+    "dimensions_m": [
+      1.582,
+      1.942,
+      0.684
+    ],
+    "file": "portable/roofsprig/greens.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Microgreen rack",
+    "pivot": "ground",
+    "preview": "previews/roofsprig/greens.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "844a4803d07137039705c9eb62931b3de008a1e819c2ffa506ed08b184815e48",
+    "sockets_m": {},
+    "source": "source/roofsprig.py#greens",
+    "style": "stylized-low-poly",
+    "subcategory": "greens",
+    "tags": [
+      "seed",
+      "trays"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 1248,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roofsprig.tank": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.573,
+        0.0,
+        -0.4855
+      ],
+      [
+        0.573,
+        1.111,
+        0.661
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.517,
+          0
+        ],
+        "size": [
+          1.087,
+          1.034,
+          0.922
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Water reservoir from Roofsprig   /   Urban greenhouse",
+    "dimensions_m": [
+      1.146,
+      1.111,
+      1.1465
+    ],
+    "file": "portable/roofsprig/tank.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Water reservoir",
+    "pivot": "ground",
+    "preview": "previews/roofsprig/tank.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "63b766453d729364ac1c3befd81e144cc8d0f23b242b4a1192377c63b123ad8d",
+    "sockets_m": {},
+    "source": "source/roofsprig.py#tank",
+    "style": "stylized-low-poly",
+    "subcategory": "tank",
+    "tags": [
+      "caged",
+      "tank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 516,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -1,0 +1,428 @@
+{
+  "liftline.hatch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.713,
+        0.0,
+        -1.128
+      ],
+      [
+        0.713,
+        1.379,
+        0.6535
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1735,
+          0
+        ],
+        "size": [
+          1.381,
+          0.347,
+          1.318
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inspection hatch from Liftline   /   Roof services",
+    "dimensions_m": [
+      1.426,
+      1.379,
+      1.7815
+    ],
+    "file": "portable/liftline/hatch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inspection hatch",
+    "pivot": "ground",
+    "preview": "previews/liftline/hatch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cc1937585758da0dd88dd34798812362465adde1d4951cef17dd5404f83bab50",
+    "sockets_m": {},
+    "source": "source/liftline.py#hatch",
+    "style": "stylized-low-poly",
+    "subcategory": "hatch",
+    "tags": [
+      "open",
+      "cover"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 136,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "liftline.ladder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4695,
+        0.0,
+        -0.394
+      ],
+      [
+        0.4695,
+        2.60262,
+        0.346
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.189,
+          0
+        ],
+        "size": [
+          0.772,
+          2.378,
+          0.498
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Parapet ladder from Liftline   /   Roof services",
+    "dimensions_m": [
+      0.939,
+      2.60262,
+      0.74
+    ],
+    "file": "portable/liftline/ladder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Parapet ladder",
+    "pivot": "ground",
+    "preview": "previews/liftline/ladder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6ee7dba8166a0ee1aead5424683ff9c728521c1c9e0a060c1d7f1ba31c501fa2",
+    "sockets_m": {},
+    "source": "source/liftline.py#ladder",
+    "style": "stylized-low-poly",
+    "subcategory": "ladder",
+    "tags": [
+      "wall",
+      "rails"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 380,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "liftline.lift": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.374,
+        0.0,
+        -0.9735
+      ],
+      [
+        1.374,
+        3.1225,
+        0.8395
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5005,
+          0
+        ],
+        "size": [
+          2.599,
+          3.001,
+          1.496
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Service lift from Liftline   /   Roof services",
+    "dimensions_m": [
+      2.748,
+      3.1225,
+      1.813
+    ],
+    "file": "portable/liftline/lift.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Service lift",
+    "pivot": "ground",
+    "preview": "previews/liftline/lift.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2427b479e840833fdc34808d58452ce7738898e6311c45814b612124bedc6620",
+    "sockets_m": {},
+    "source": "source/liftline.py#lift",
+    "style": "stylized-low-poly",
+    "subcategory": "lift",
+    "tags": [
+      "roof",
+      "freight",
+      "doors"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "liftline.line": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.589,
+        0,
+        -0.25679
+      ],
+      [
+        1.589,
+        1.107,
+        0.25679
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5155,
+          0
+        ],
+        "size": [
+          2.917,
+          1.031,
+          0.191
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Anchor line from Liftline   /   Roof services",
+    "dimensions_m": [
+      3.178,
+      1.107,
+      0.51358
+    ],
+    "file": "portable/liftline/line.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Anchor line",
+    "pivot": "ground",
+    "preview": "previews/liftline/line.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c35771a137bccab3f8e77a34ee9296ac01633bdf9cedda15e0dd89208def8fd1",
+    "sockets_m": {},
+    "source": "source/liftline.py#line",
+    "style": "stylized-low-poly",
+    "subcategory": "line",
+    "tags": [
+      "cable",
+      "shuttle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 520,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "liftline.mast": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.683,
+        0,
+        -0.52897
+      ],
+      [
+        0.665,
+        2.73093,
+        0.59847
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1905,
+          0
+        ],
+        "size": [
+          0.518,
+          2.381,
+          0.542
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Weather mast from Liftline   /   Roof services",
+    "dimensions_m": [
+      1.348,
+      2.73093,
+      1.12744
+    ],
+    "file": "portable/liftline/mast.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Weather mast",
+    "pivot": "ground",
+    "preview": "previews/liftline/mast.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "94427094b62c8edd40bd5c349ab6b22d24e3bfe2b307db28c9f34f60d92ccac4",
+    "sockets_m": {},
+    "source": "source/liftline.py#mast",
+    "style": "stylized-low-poly",
+    "subcategory": "mast",
+    "tags": [
+      "wind",
+      "sensor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 472,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "liftline.rain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.628,
+        0.0,
+        -0.3555
+      ],
+      [
+        0.628,
+        2.157,
+        0.3555
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8735,
+          0
+        ],
+        "size": [
+          0.874,
+          1.747,
+          0.541
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rain diverter from Liftline   /   Roof services",
+    "dimensions_m": [
+      1.256,
+      2.157,
+      0.711
+    ],
+    "file": "portable/liftline/rain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rain diverter",
+    "pivot": "ground",
+    "preview": "previews/liftline/rain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a6ec0dd9d9b1dae7d6a044a5afac754caf232ca4749db6e67a04d5a3696d2963",
+    "sockets_m": {},
+    "source": "source/liftline.py#rain",
+    "style": "stylized-low-poly",
+    "subcategory": "rain",
+    "tags": [
+      "downpipe"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 352,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
