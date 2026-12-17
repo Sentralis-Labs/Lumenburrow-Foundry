@@ -16,7 +16,7 @@ Triangle ceilings are 1,500 for structures, 650 for food clusters, 300 for veget
 | <img src="../previews/canopy.png" width="128" alt="Striped festival shelter"> | [Striped festival shelter](../portable/canopy.glb) | cinderfair.canopy | 3.06 x 3.04 x 1.96 | 1336 |
 | <img src="../previews/counter.png" width="128" alt="Plank sales counter"> | [Plank sales counter](../portable/counter.glb) | cinderfair.counter | 2.34 x 0.94 x 0.84 | 288 |
 | <img src="../previews/crate.png" width="128" alt="Braced shipping crate"> | [Braced shipping crate](../portable/crate.glb) | cinderfair.crate | 0.76 x 0.70 x 0.80 | 228 |
-| <img src="../previews/fence.png" width="128" alt="Pasture rail"> | [Pasture rail](../portable/fence.glb) | cinderfair.fence | 2.05 x 1.18 x 0.17 | 108 |
+| <img src="../previews/fence.png" width="128" alt="Pasture rail"> | [Pasture rail](../portable/fence.glb) | cinderfair.fence | 2.00 x 1.18 x 0.17 | 108 |
 | <img src="../previews/fir.png" width="128" alt="Tiered evergreen"> | [Tiered evergreen](../portable/fir.glb) | cinderfair.fir | 1.88 x 3.41 x 1.91 | 178 |
 | <img src="../previews/jug.png" width="128" alt="Glazed cider pitcher"> | [Glazed cider pitcher](../portable/jug.glb) | cinderfair.jug | 0.52 x 0.53 x 0.43 | 376 |
 | <img src="../previews/lantern.png" width="128" alt="Amber travel lantern"> | [Amber travel lantern](../portable/lantern.glb) | cinderfair.lantern | 0.38 x 0.72 x 0.38 | 204 |
