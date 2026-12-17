@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Scaldbeck](showcase/scaldbeck-v0.1.0-contact-sheet.png) · [Models](portable/scaldbeck) · [Demo](previews/scaldbeck/scaldbeck-v0.1.0-preview.png) · [Guide](docs/SCALDBECK.md)
+
+[Cloverpail](showcase/cloverpail-v0.1.0-contact-sheet.png) · [Models](portable/cloverpail) · [Demo](previews/cloverpail/cloverpail-v0.1.0-preview.png) · [Guide](docs/CLOVERPAIL.md)
+
 [Bowhollow](showcase/bowhollow-v0.1.0-contact-sheet.png) · [Models](portable/bowhollow) · [Demo](previews/bowhollow/bowhollow-v0.1.0-preview.png) · [Guide](docs/BOWHOLLOW.md)
 
 [Chordstead](showcase/chordstead-v0.1.0-contact-sheet.png) · [Models](portable/chordstead) · [Demo](previews/chordstead/chordstead-v0.1.0-preview.png) · [Guide](docs/CHORDSTEAD.md)

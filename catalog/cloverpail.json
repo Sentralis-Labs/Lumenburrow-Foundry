@@ -1,0 +1,428 @@
+{
+  "cloverpail.carrier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.667,
+        0.0,
+        -0.553
+      ],
+      [
+        0.667,
+        1.1875,
+        1.24642
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5615,
+          0
+        ],
+        "size": [
+          1.214,
+          1.123,
+          1.108
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Milk carrier from Cloverpail   /   Dairy pasture",
+    "dimensions_m": [
+      1.334,
+      1.1875,
+      1.79942
+    ],
+    "file": "portable/cloverpail/carrier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Milk carrier",
+    "pivot": "ground",
+    "preview": "previews/cloverpail/carrier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d714aedb67b5bca207cc0a832b429d0fc472f63d635293226da4ff457982f640",
+    "sockets_m": {},
+    "source": "source/cloverpail.py#carrier",
+    "style": "stylized-low-poly",
+    "subcategory": "carrier",
+    "tags": [
+      "dairy",
+      "cart"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm"
+    ],
+    "triangles": 756,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cloverpail.grain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0105,
+        0.0,
+        -0.3205
+      ],
+      [
+        1.0105,
+        0.612,
+        0.3205
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.295,
+          0
+        ],
+        "size": [
+          1.957,
+          0.59,
+          0.605
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Partition feeder from Cloverpail   /   Dairy pasture",
+    "dimensions_m": [
+      2.021,
+      0.612,
+      0.641
+    ],
+    "file": "portable/cloverpail/grain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Partition feeder",
+    "pivot": "ground",
+    "preview": "previews/cloverpail/grain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0e1e366d45507c02a94642d2fac80e29f0fe099dd57cf9a737394dd4184fb7e2",
+    "sockets_m": {},
+    "source": "source/cloverpail.py#grain",
+    "style": "stylized-low-poly",
+    "subcategory": "grain",
+    "tags": [
+      "grain",
+      "trough"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cloverpail.hay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.87531,
+        0,
+        -0.8552
+      ],
+      [
+        0.87531,
+        1.33394,
+        0.8552
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.563,
+          0
+        ],
+        "size": [
+          1.464,
+          1.126,
+          1.468
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bale ring from Cloverpail   /   Dairy pasture",
+    "dimensions_m": [
+      1.75062,
+      1.33394,
+      1.7104
+    ],
+    "file": "portable/cloverpail/hay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bale ring",
+    "pivot": "ground",
+    "preview": "previews/cloverpail/hay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "27bec0d48b8318e35ef7b15dcf92f05c4782e968b905e803b419b6b7b6e34c62",
+    "sockets_m": {},
+    "source": "source/cloverpail.py#hay",
+    "style": "stylized-low-poly",
+    "subcategory": "hay",
+    "tags": [
+      "hay",
+      "cradle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm"
+    ],
+    "triangles": 884,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cloverpail.nursery": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.159,
+        0.0,
+        -0.978
+      ],
+      [
+        1.159,
+        1.977,
+        1.047
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9195,
+          0
+        ],
+        "size": [
+          2.147,
+          1.839,
+          1.654
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Calf nursery from Cloverpail   /   Dairy pasture",
+    "dimensions_m": [
+      2.318,
+      1.977,
+      2.025
+    ],
+    "file": "portable/cloverpail/nursery.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Calf nursery",
+    "pivot": "ground",
+    "preview": "previews/cloverpail/nursery.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c5af0eae88f4de5c9c90dfa23229c3c6dc1988a7b5d60f342ae9b8d1dbcd61b7",
+    "sockets_m": {},
+    "source": "source/cloverpail.py#nursery",
+    "style": "stylized-low-poly",
+    "subcategory": "nursery",
+    "tags": [
+      "shelter",
+      "feeders"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cloverpail.pump": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.27627,
+        0,
+        -0.88271
+      ],
+      [
+        0.294,
+        1.57181,
+        0.61
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.709,
+          0
+        ],
+        "size": [
+          0.417,
+          1.418,
+          0.581
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Yard pump from Cloverpail   /   Dairy pasture",
+    "dimensions_m": [
+      0.57027,
+      1.57181,
+      1.49271
+    ],
+    "file": "portable/cloverpail/pump.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Yard pump",
+    "pivot": "ground",
+    "preview": "previews/cloverpail/pump.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a87a6e5d7cdc1e3f69bd8ec1088768fe37f3dcaea95edeee963d935bd061ea33",
+    "sockets_m": {},
+    "source": "source/cloverpail.py#pump",
+    "style": "stylized-low-poly",
+    "subcategory": "pump",
+    "tags": [
+      "hand",
+      "spout"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cloverpail.salt": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3185,
+        0.0,
+        -0.2585
+      ],
+      [
+        0.3185,
+        1.0345,
+        0.2585
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5055,
+          0
+        ],
+        "size": [
+          0.49,
+          1.011,
+          0.469
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Salt lick from Cloverpail   /   Dairy pasture",
+    "dimensions_m": [
+      0.637,
+      1.0345,
+      0.517
+    ],
+    "file": "portable/cloverpail/salt.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Salt lick",
+    "pivot": "ground",
+    "preview": "previews/cloverpail/salt.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c4d9e121571c7c1caf66355150b14dd62dc1a1374f2a5adc1d9f4ad9d088c85e",
+    "sockets_m": {},
+    "source": "source/cloverpail.py#salt",
+    "style": "stylized-low-poly",
+    "subcategory": "salt",
+    "tags": [
+      "block",
+      "post"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
