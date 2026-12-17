@@ -116,3 +116,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Ashvault | source/ashvault.py, source/mesh.py | Original AI-assisted six kiln spirit maintenance fixtures and a walk-in cooling bay. |
 | Pinecourse | source/pinecourse.py, source/mesh.py | Original AI-assisted six treetop obstacle spans on a common grid. |
 | Zipwake | source/zipwake.py, source/mesh.py | Original AI-assisted forest adventure park fittings and launch bay. |
+| Oakcircuit | source/oakcircuit.py, source/mesh.py | Original AI-assisted six walnut and green courtroom fittings and seating groups. |
+| Docketrow | source/docketrow.py, source/mesh.py | Original AI-assisted six public records room furnishings with blank documents. |

@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Docketrow](showcase/docketrow-v0.1.0-contact-sheet.png) · [Models](portable/docketrow) · [Demo](previews/docketrow/docketrow-v0.1.0-preview.png) · [Guide](docs/DOCKETROW.md)
+
+[Oakcircuit](showcase/oakcircuit-v0.1.0-contact-sheet.png) · [Models](portable/oakcircuit) · [Demo](previews/oakcircuit/oakcircuit-v0.1.0-preview.png) · [Guide](docs/OAKCIRCUIT.md)
+
 [Zipwake](showcase/zipwake-v0.1.0-contact-sheet.png) · [Models](portable/zipwake) · [Demo](previews/zipwake/zipwake-v0.1.0-preview.png) · [Guide](docs/ZIPWAKE.md)
 
 [Pinecourse](showcase/pinecourse-v0.1.0-contact-sheet.png) · [Models](portable/pinecourse) · [Demo](previews/pinecourse/pinecourse-v0.1.0-preview.png) · [Guide](docs/PINECOURSE.md)
