@@ -1,0 +1,415 @@
+{
+  "kestrel.armor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.625,
+        0.0,
+        -0.361
+      ],
+      [
+        0.625,
+        1.795,
+        0.3654
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7975,
+          0
+        ],
+        "size": [
+          0.917,
+          1.595,
+          0.579
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cuirass dummy from Kestrel   /   Castle armory",
+    "dimensions_m": [
+      1.25,
+      1.795,
+      0.7264
+    ],
+    "file": "portable/kestrel/armor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cuirass dummy",
+    "pivot": "ground",
+    "preview": "previews/kestrel/armor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "abdc9e45774ca600369e0b41ffdf97e653f0a807c666f1e42e2c0d3e8014a8cd",
+    "sockets_m": {},
+    "source": "source/kestrel.py#armor",
+    "style": "stylized-low-poly",
+    "subcategory": "armor",
+    "tags": [
+      "armor",
+      "stand"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 400,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "kestrel.bolts": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.207,
+        0,
+        -0.19687
+      ],
+      [
+        0.207,
+        0.642,
+        0.19687
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Bolt bundle from Kestrel   /   Castle armory",
+    "dimensions_m": [
+      0.414,
+      0.642,
+      0.39374
+    ],
+    "file": "portable/kestrel/bolts.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bolt bundle",
+    "pivot": "ground",
+    "preview": "previews/kestrel/bolts.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "66f61123aa47f221f7c7245859e1bb31fa95062b5bfdcfadeecab11a658efb5d",
+    "sockets_m": {},
+    "source": "source/kestrel.py#bolts",
+    "style": "stylized-low-poly",
+    "subcategory": "bolts",
+    "tags": [
+      "fletching",
+      "quiver"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 452,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "kestrel.embrasure": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.687,
+        0.0,
+        -0.3305
+      ],
+      [
+        0.687,
+        2.1115,
+        0.323
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.04,
+          0
+        ],
+        "size": [
+          1.291,
+          2.08,
+          0.526
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Arrow slit rack from Kestrel   /   Castle armory",
+    "dimensions_m": [
+      1.374,
+      2.1115,
+      0.6535
+    ],
+    "file": "portable/kestrel/embrasure.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Arrow slit rack",
+    "pivot": "ground",
+    "preview": "previews/kestrel/embrasure.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bc9c226f9153d38fb78bf320b828fe894436943ad88530ee4047d0624c929ecd",
+    "sockets_m": {},
+    "source": "source/kestrel.py#embrasure",
+    "style": "stylized-low-poly",
+    "subcategory": "embrasure",
+    "tags": [
+      "stone",
+      "window"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "kestrel.helmet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3735,
+        0.0,
+        -0.3255
+      ],
+      [
+        0.3735,
+        1.6185,
+        0.3255
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7485,
+          0
+        ],
+        "size": [
+          0.708,
+          1.497,
+          0.616
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crest plinth from Kestrel   /   Castle armory",
+    "dimensions_m": [
+      0.747,
+      1.6185,
+      0.651
+    ],
+    "file": "portable/kestrel/helmet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crest plinth",
+    "pivot": "ground",
+    "preview": "previews/kestrel/helmet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8619ba9a3406b8e63762efbd912d2de5a997aeb8d0b40f6572677c2da8aef2fe",
+    "sockets_m": {},
+    "source": "source/kestrel.py#helmet",
+    "style": "stylized-low-poly",
+    "subcategory": "helmet",
+    "tags": [
+      "helmet",
+      "visor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "kestrel.polearms": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.729,
+        0.0,
+        -0.246
+      ],
+      [
+        0.729,
+        2.531,
+        0.246
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0475,
+          0
+        ],
+        "size": [
+          1.453,
+          2.095,
+          0.45
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pike stand from Kestrel   /   Castle armory",
+    "dimensions_m": [
+      1.458,
+      2.531,
+      0.492
+    ],
+    "file": "portable/kestrel/polearms.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pike stand",
+    "pivot": "ground",
+    "preview": "previews/kestrel/polearms.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c7b83a570a0afd72c60e25ef23394478658bdfa3a77460fde0fd49eb61b4ea91",
+    "sockets_m": {},
+    "source": "source/kestrel.py#polearms",
+    "style": "stylized-low-poly",
+    "subcategory": "polearms",
+    "tags": [
+      "lance",
+      "spear"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 604,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "kestrel.shield": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6105,
+        0.0,
+        -0.256
+      ],
+      [
+        0.6105,
+        1.8635,
+        0.256
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.92,
+          0
+        ],
+        "size": [
+          1.131,
+          1.84,
+          0.431
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gilt shield from Kestrel   /   Castle armory",
+    "dimensions_m": [
+      1.221,
+      1.8635,
+      0.512
+    ],
+    "file": "portable/kestrel/shield.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gilt shield",
+    "pivot": "ground",
+    "preview": "previews/kestrel/shield.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2162240554a6033a559dac9fba3d5ae1d4dfdb549f5a4a6a6a8bc4e504d1a176",
+    "sockets_m": {},
+    "source": "source/kestrel.py#shield",
+    "style": "stylized-low-poly",
+    "subcategory": "shield",
+    "tags": [
+      "heraldic",
+      "tree"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 212,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
