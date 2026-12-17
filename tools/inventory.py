@@ -9,6 +9,8 @@ from tools.rights import check_record
 from tools.validate import png
 
 COLLECTIONS = {
+    "scaldbeck": ("scaldbeck.json", "0.1.0"),
+    "cloverpail": ("cloverpail.json", "0.1.0"),
     "bowhollow": ("bowhollow.json", "0.1.0"),
     "chordstead": ("chordstead.json", "0.1.0"),
     "miredawn": ("miredawn.json", "0.1.0"),
