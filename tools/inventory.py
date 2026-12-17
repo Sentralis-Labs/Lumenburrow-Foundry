@@ -10,6 +10,8 @@ from tools.rights import check_record
 from tools.validate import png
 
 MODEL_FOLDERS = frozenset("""
+ivorycamp
+russetwall
 wayside sunpane goldrind hearthpine wavewyrm deepbore looprail needleway emberwood
 tickwatch hourspire floeherd tundramat ribbonbay brinebreak keelpit ribshore
 cherryplate jetmalt vaultsilk giltstripe reedspire cinnapool ditchward latchspan
@@ -66,6 +68,8 @@ def model_path(path):
 
 
 COLLECTIONS = {
+    "ivorycamp": ("ivorycamp.json", "0.1.0"),
+    "russetwall": ("russetwall.json", "0.1.0"),
     "sunpane": ("sunpane.json", "0.1.0"),
     "goldrind": ("goldrind.json", "0.1.0"),
     "hearthpine": ("hearthpine.json", "0.1.0"),

@@ -1,0 +1,452 @@
+{
+  "russetwall.bull": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.78643,
+        0.0,
+        -0.32214
+      ],
+      [
+        1.83874,
+        2.38771,
+        0.496
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0055,
+          0
+        ],
+        "size": [
+          3.039,
+          2.011,
+          0.672
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bison panel from Russetwall   /   Ochre chambers",
+    "dimensions_m": [
+      3.62517,
+      2.38771,
+      0.81814
+    ],
+    "file": "portable/russetwall/bull.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bison panel",
+    "pivot": "ground",
+    "preview": "previews/russetwall/bull.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "18284fac0eae520a30e20df70fee3a28676d18eedab36535053739358d33ec35",
+    "sockets_m": {},
+    "source": "source/russetwall.py#bull",
+    "style": "stylized-low-poly",
+    "subcategory": "bull",
+    "tags": [
+      "herd",
+      "mural"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 524,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "russetwall.hands": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9039,
+        0.0,
+        -0.32214
+      ],
+      [
+        0.93353,
+        3.44532,
+        0.48024
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.471,
+          0
+        ],
+        "size": [
+          1.369,
+          2.942,
+          0.676
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Palm rock from Russetwall   /   Ochre chambers",
+    "dimensions_m": [
+      1.83743,
+      3.44532,
+      0.80238
+    ],
+    "file": "portable/russetwall/hands.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Palm rock",
+    "pivot": "ground",
+    "preview": "previews/russetwall/hands.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d6b9de3314d7fb73ffae18cfefc1b8c98c844f82f28878f79c15e5cf8419d4a8",
+    "sockets_m": {},
+    "source": "source/russetwall.py#hands",
+    "style": "stylized-low-poly",
+    "subcategory": "hands",
+    "tags": [
+      "stencil",
+      "marks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "russetwall.passage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.311,
+        0,
+        -0.6805
+      ],
+      [
+        2.311,
+        3.492,
+        0.752
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.576,
+          1.298,
+          0
+        ],
+        "size": [
+          1.331,
+          2.596,
+          1.117
+        ]
+      },
+      {
+        "center": [
+          1.576,
+          1.298,
+          0
+        ],
+        "size": [
+          1.331,
+          2.596,
+          1.117
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.022,
+          0
+        ],
+        "size": [
+          4.416,
+          0.472,
+          0.917
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Painted gateway from Russetwall   /   Ochre chambers",
+    "dimensions_m": [
+      4.622,
+      3.492,
+      1.4325
+    ],
+    "file": "portable/russetwall/passage.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Painted gateway",
+    "pivot": "ground",
+    "preview": "previews/russetwall/passage.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "672754fe0af94d6c3d13e2ea314631b42d8236718045c7248566c63b624b6882",
+    "sockets_m": {},
+    "source": "source/russetwall.py#passage",
+    "style": "stylized-low-poly",
+    "subcategory": "passage",
+    "tags": [
+      "cave",
+      "arch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "russetwall.shoal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.99118,
+        0.0,
+        -0.32214
+      ],
+      [
+        2.04876,
+        2.01076,
+        0.451
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8315,
+          0
+        ],
+        "size": [
+          3.344,
+          1.663,
+          0.664
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fish tablet from Russetwall   /   Ochre chambers",
+    "dimensions_m": [
+      4.03994,
+      2.01076,
+      0.77314
+    ],
+    "file": "portable/russetwall/shoal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fish tablet",
+    "pivot": "ground",
+    "preview": "previews/russetwall/shoal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dadbf6a38b67ba740fb899836200a557aa09294d7551d68759ef1e58f9c6d084",
+    "sockets_m": {},
+    "source": "source/russetwall.py#shoal",
+    "style": "stylized-low-poly",
+    "subcategory": "shoal",
+    "tags": [
+      "river",
+      "sign"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 508,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "russetwall.stag": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.48508,
+        0.0,
+        -0.32214
+      ],
+      [
+        1.52965,
+        2.8562,
+        0.458
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1905,
+          0
+        ],
+        "size": [
+          2.514,
+          2.381,
+          0.64
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Antler slab from Russetwall   /   Ochre chambers",
+    "dimensions_m": [
+      3.01473,
+      2.8562,
+      0.78014
+    ],
+    "file": "portable/russetwall/stag.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Antler slab",
+    "pivot": "ground",
+    "preview": "previews/russetwall/stag.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a688b5a4a6415b3b43ae4eed360e5b0787c3e53ebcca1ab8d4199d072a6b7ea0",
+    "sockets_m": {},
+    "source": "source/russetwall.py#stag",
+    "style": "stylized-low-poly",
+    "subcategory": "stag",
+    "tags": [
+      "deer",
+      "carving"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 476,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "russetwall.sun": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.15433,
+        0.0,
+        -0.32214
+      ],
+      [
+        1.19039,
+        2.45987,
+        0.468
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0185,
+          0
+        ],
+        "size": [
+          1.861,
+          2.037,
+          0.637
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Noon stone from Russetwall   /   Ochre chambers",
+    "dimensions_m": [
+      2.34472,
+      2.45987,
+      0.79014
+    ],
+    "file": "portable/russetwall/sun.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Noon stone",
+    "pivot": "ground",
+    "preview": "previews/russetwall/sun.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dc17359bc1ec7ac3851a3ed63446a344fe3442479ce2fa9957a65f1d9ed12d7e",
+    "sockets_m": {},
+    "source": "source/russetwall.py#sun",
+    "style": "stylized-low-poly",
+    "subcategory": "sun",
+    "tags": [
+      "sun",
+      "rays"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
