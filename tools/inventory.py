@@ -234,6 +234,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+surfwalk
 datewell
 fangroom
 tessera
@@ -330,6 +331,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "surfwalk": ("surfwalk.json", "0.1.0"),
     "sapburrow": ("sapburrow.json", "0.1.0"),
     "leafraid": ("leafraid.json", "0.1.0"),
     "barkmill": ("barkmill.json", "0.1.0"),
@@ -1559,6 +1561,9 @@ def audit(base):
     datewell = "portable/datewell/atlas.png"
     png(datewell, (512,32))
     claim(files, datewell, "datewell atlas")
+    surfwalk = "portable/surfwalk/atlas.png"
+    png(surfwalk, (512,32))
+    claim(files, surfwalk, "surfwalk atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
