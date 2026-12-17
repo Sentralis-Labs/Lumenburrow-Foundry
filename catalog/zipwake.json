@@ -1,0 +1,452 @@
+{
+  "zipwake.guide": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9485,
+        0.0,
+        -0.236
+      ],
+      [
+        0.9485,
+        1.9565,
+        0.236
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.956,
+          0
+        ],
+        "size": [
+          1.642,
+          1.912,
+          0.324
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Trail plan from Zipwake   /   Adventure landing",
+    "dimensions_m": [
+      1.897,
+      1.9565,
+      0.472
+    ],
+    "file": "portable/zipwake/guide.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Trail plan",
+    "pivot": "ground",
+    "preview": "previews/zipwake/guide.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8432705b83f294558610bdadc43c54b277196daed6e7603b0c9a1e761d7d97f4",
+    "sockets_m": {},
+    "source": "source/zipwake.py#guide",
+    "style": "stylized-low-poly",
+    "subcategory": "guide",
+    "tags": [
+      "route",
+      "map"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "adventure"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "zipwake.harness": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9075,
+        0,
+        -0.52392
+      ],
+      [
+        0.9075,
+        1.933,
+        0.52392
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8995,
+          0
+        ],
+        "size": [
+          1.619,
+          1.799,
+          0.384
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Harness tree from Zipwake   /   Adventure landing",
+    "dimensions_m": [
+      1.815,
+      1.933,
+      1.04784
+    ],
+    "file": "portable/zipwake/harness.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Harness tree",
+    "pivot": "ground",
+    "preview": "previews/zipwake/harness.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "05d3906cccddaf02be13174dc78add255444b2beb8110a5bb6d731a3b881848a",
+    "sockets_m": {},
+    "source": "source/zipwake.py#harness",
+    "style": "stylized-low-poly",
+    "subcategory": "harness",
+    "tags": [
+      "belt",
+      "hanger"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "adventure"
+    ],
+    "triangles": 308,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "zipwake.helmets": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.802,
+        0.0,
+        -0.273
+      ],
+      [
+        0.802,
+        1.323,
+        0.273
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.652,
+          0
+        ],
+        "size": [
+          1.56,
+          1.304,
+          0.524
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Helmet bank from Zipwake   /   Adventure landing",
+    "dimensions_m": [
+      1.604,
+      1.323,
+      0.546
+    ],
+    "file": "portable/zipwake/helmets.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Helmet bank",
+    "pivot": "ground",
+    "preview": "previews/zipwake/helmets.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "da02ffbab1bfc2c5bc6b0a104eb4df60514278fb392ceeec4a6aafaa970d4fdf",
+    "sockets_m": {},
+    "source": "source/zipwake.py#helmets",
+    "style": "stylized-low-poly",
+    "subcategory": "helmets",
+    "tags": [
+      "gear",
+      "shelf"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "adventure"
+    ],
+    "triangles": 876,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "zipwake.nest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.33359,
+        0,
+        -0.34961
+      ],
+      [
+        0.355,
+        2.5695,
+        1.301
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2345,
+          0
+        ],
+        "size": [
+          0.643,
+          2.469,
+          0.644
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spring stop from Zipwake   /   Adventure landing",
+    "dimensions_m": [
+      0.68859,
+      2.5695,
+      1.65061
+    ],
+    "file": "portable/zipwake/nest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spring stop",
+    "pivot": "ground",
+    "preview": "previews/zipwake/nest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9fd3cbf60c54ec7329cee416ce922991627717fc368ba8788913241304481bf7",
+    "sockets_m": {},
+    "source": "source/zipwake.py#nest",
+    "style": "stylized-low-poly",
+    "subcategory": "nest",
+    "tags": [
+      "braking",
+      "pad"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "adventure"
+    ],
+    "triangles": 436,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "zipwake.pulley": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.446,
+        0.0,
+        -0.431
+      ],
+      [
+        0.446,
+        1.83403,
+        0.431
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5105,
+          0
+        ],
+        "size": [
+          0.814,
+          1.021,
+          0.706
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tandem trolley from Zipwake   /   Adventure landing",
+    "dimensions_m": [
+      0.892,
+      1.83403,
+      0.862
+    ],
+    "file": "portable/zipwake/pulley.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tandem trolley",
+    "pivot": "ground",
+    "preview": "previews/zipwake/pulley.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1a92bf62e9972cf714f22d06b8c9709f58952d9607de3c5f0a5b563460d3056e",
+    "sockets_m": {},
+    "source": "source/zipwake.py#pulley",
+    "style": "stylized-low-poly",
+    "subcategory": "pulley",
+    "tags": [
+      "training",
+      "chair"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "adventure"
+    ],
+    "triangles": 220,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "zipwake.tower": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.997,
+        0,
+        -0.823
+      ],
+      [
+        0.997,
+        3.194,
+        0.95529
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2055,
+          0
+        ],
+        "size": [
+          1.851,
+          0.411,
+          1.637
+        ]
+      },
+      {
+        "center": [
+          -0.822,
+          1.021,
+          0
+        ],
+        "size": [
+          0.196,
+          1.22,
+          1.498
+        ]
+      },
+      {
+        "center": [
+          0.822,
+          1.021,
+          0
+        ],
+        "size": [
+          0.196,
+          1.22,
+          1.498
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Launch deck from Zipwake   /   Adventure landing",
+    "dimensions_m": [
+      1.994,
+      3.194,
+      1.77829
+    ],
+    "file": "portable/zipwake/tower.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Launch deck",
+    "pivot": "ground",
+    "preview": "previews/zipwake/tower.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "babb3ded031b376028b5084d2a3ea31c4376e914cc4f5e4a52082d173de0a7ef",
+    "sockets_m": {},
+    "source": "source/zipwake.py#tower",
+    "style": "stylized-low-poly",
+    "subcategory": "tower",
+    "tags": [
+      "timber",
+      "zipline"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "adventure"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

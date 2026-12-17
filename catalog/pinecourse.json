@@ -1,0 +1,992 @@
+{
+  "pinecourse.beam": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0,
+        -0.84466
+      ],
+      [
+        2.0,
+        2.55,
+        0.84466
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.816,
+          0.334,
+          0
+        ],
+        "size": [
+          0.368,
+          0.154,
+          1.633
+        ]
+      },
+      {
+        "center": [
+          1.816,
+          0.334,
+          0
+        ],
+        "size": [
+          0.368,
+          0.154,
+          1.633
+        ]
+      },
+      {
+        "center": [
+          -1.823,
+          1.276,
+          -0.752
+        ],
+        "size": [
+          0.188,
+          2.552,
+          0.188
+        ]
+      },
+      {
+        "center": [
+          -1.823,
+          1.276,
+          0.752
+        ],
+        "size": [
+          0.188,
+          2.552,
+          0.188
+        ]
+      },
+      {
+        "center": [
+          1.823,
+          1.276,
+          -0.752
+        ],
+        "size": [
+          0.188,
+          2.552,
+          0.188
+        ]
+      },
+      {
+        "center": [
+          1.823,
+          1.276,
+          0.752
+        ],
+        "size": [
+          0.188,
+          2.552,
+          0.188
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.326,
+          0
+        ],
+        "size": [
+          3.264,
+          0.17,
+          0.246
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Balance timber from Pinecourse   /   Suspended spans",
+    "dimensions_m": [
+      4.0,
+      2.55,
+      1.68932
+    ],
+    "file": "portable/pinecourse/beam.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Balance timber",
+    "pivot": "ground",
+    "preview": "previews/pinecourse/beam.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e269ff6aa5df093efa48ffc113bf702d34f3e7797f4f1265a9bca11e66c5ac7c",
+    "sockets_m": {},
+    "source": "source/pinecourse.py#beam",
+    "style": "stylized-low-poly",
+    "subcategory": "beam",
+    "tags": [
+      "wobble",
+      "beam"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "adventure"
+    ],
+    "triangles": 524,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pinecourse.crawl": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0,
+        -0.88391
+      ],
+      [
+        2.0,
+        2.55,
+        0.88391
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.816,
+          0.334,
+          0
+        ],
+        "size": [
+          0.368,
+          0.154,
+          1.633
+        ]
+      },
+      {
+        "center": [
+          1.816,
+          0.334,
+          0
+        ],
+        "size": [
+          0.368,
+          0.154,
+          1.633
+        ]
+      },
+      {
+        "center": [
+          -1.823,
+          1.276,
+          -0.752
+        ],
+        "size": [
+          0.188,
+          2.552,
+          0.188
+        ]
+      },
+      {
+        "center": [
+          -1.823,
+          1.276,
+          0.752
+        ],
+        "size": [
+          0.188,
+          2.552,
+          0.188
+        ]
+      },
+      {
+        "center": [
+          1.823,
+          1.276,
+          -0.752
+        ],
+        "size": [
+          0.188,
+          2.552,
+          0.188
+        ]
+      },
+      {
+        "center": [
+          1.823,
+          1.276,
+          0.752
+        ],
+        "size": [
+          0.188,
+          2.552,
+          0.188
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.463,
+          0
+        ],
+        "size": [
+          3.264,
+          0.17,
+          1.327
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.073,
+          -0.689
+        ],
+        "size": [
+          3.261,
+          1.324,
+          0.129
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.073,
+          0.689
+        ],
+        "size": [
+          3.261,
+          1.324,
+          0.129
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.7970000000000002,
+          0
+        ],
+        "size": [
+          3.261,
+          0.124,
+          1.371
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Barrel crawl from Pinecourse   /   Suspended spans",
+    "dimensions_m": [
+      4.0,
+      2.55,
+      1.76782
+    ],
+    "file": "portable/pinecourse/crawl.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Barrel crawl",
+    "pivot": "ground",
+    "preview": "previews/pinecourse/crawl.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2578570998c40059c88eb65c8617765dd8b5a926fd80b7d60b0ac6a555704049",
+    "sockets_m": {},
+    "source": "source/pinecourse.py#crawl",
+    "style": "stylized-low-poly",
+    "subcategory": "crawl",
+    "tags": [
+      "wood",
+      "tunnel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "adventure"
+    ],
+    "triangles": 948,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pinecourse.grid": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0,
+        -0.84466
+      ],
+      [
+        2.0,
+        2.55,
+        0.84466
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.816,
+          0.334,
+          0
+        ],
+        "size": [
+          0.368,
+          0.154,
+          1.633
+        ]
+      },
+      {
+        "center": [
+          1.816,
+          0.334,
+          0
+        ],
+        "size": [
+          0.368,
+          0.154,
+          1.633
+        ]
+      },
+      {
+        "center": [
+          -1.823,
+          1.276,
+          -0.752
+        ],
+        "size": [
+          0.188,
+          2.552,
+          0.188
+        ]
+      },
+      {
+        "center": [
+          -1.823,
+          1.276,
+          0.752
+        ],
+        "size": [
+          0.188,
+          2.552,
+          0.188
+        ]
+      },
+      {
+        "center": [
+          1.823,
+          1.276,
+          -0.752
+        ],
+        "size": [
+          0.188,
+          2.552,
+          0.188
+        ]
+      },
+      {
+        "center": [
+          1.823,
+          1.276,
+          0.752
+        ],
+        "size": [
+          0.188,
+          2.552,
+          0.188
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.326,
+          0
+        ],
+        "size": [
+          3.264,
+          0.17,
+          1.327
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cargo web from Pinecourse   /   Suspended spans",
+    "dimensions_m": [
+      4.0,
+      2.55,
+      1.68932
+    ],
+    "file": "portable/pinecourse/grid.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cargo web",
+    "pivot": "ground",
+    "preview": "previews/pinecourse/grid.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "05152c27109fd85015f5b92895954e77c763357c311a101691a7eab7a7b356b0",
+    "sockets_m": {},
+    "source": "source/pinecourse.py#grid",
+    "style": "stylized-low-poly",
+    "subcategory": "grid",
+    "tags": [
+      "knotted",
+      "crossing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "adventure"
+    ],
+    "triangles": 684,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pinecourse.slat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0,
+        -0.84466
+      ],
+      [
+        2.0,
+        2.55,
+        0.84466
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.816,
+          0.334,
+          0
+        ],
+        "size": [
+          0.368,
+          0.154,
+          1.633
+        ]
+      },
+      {
+        "center": [
+          1.816,
+          0.334,
+          0
+        ],
+        "size": [
+          0.368,
+          0.154,
+          1.633
+        ]
+      },
+      {
+        "center": [
+          -1.823,
+          1.276,
+          -0.752
+        ],
+        "size": [
+          0.188,
+          2.552,
+          0.188
+        ]
+      },
+      {
+        "center": [
+          -1.823,
+          1.276,
+          0.752
+        ],
+        "size": [
+          0.188,
+          2.552,
+          0.188
+        ]
+      },
+      {
+        "center": [
+          1.823,
+          1.276,
+          -0.752
+        ],
+        "size": [
+          0.188,
+          2.552,
+          0.188
+        ]
+      },
+      {
+        "center": [
+          1.823,
+          1.276,
+          0.752
+        ],
+        "size": [
+          0.188,
+          2.552,
+          0.188
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.326,
+          0
+        ],
+        "size": [
+          3.264,
+          0.17,
+          1.327
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Plank ladder from Pinecourse   /   Suspended spans",
+    "dimensions_m": [
+      4.0,
+      2.55,
+      1.68932
+    ],
+    "file": "portable/pinecourse/slat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Plank ladder",
+    "pivot": "ground",
+    "preview": "previews/pinecourse/slat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "90c29aecfc7dc9ad749f6800db4f4a6575a1d7650630bd4e6960d8b1fa9def25",
+    "sockets_m": {},
+    "source": "source/pinecourse.py#slat",
+    "style": "stylized-low-poly",
+    "subcategory": "slat",
+    "tags": [
+      "slat",
+      "bridge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "adventure"
+    ],
+    "triangles": 716,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pinecourse.step": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0,
+        -0.84466
+      ],
+      [
+        2.0,
+        2.55,
+        0.84466
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.816,
+          0.334,
+          0
+        ],
+        "size": [
+          0.368,
+          0.154,
+          1.633
+        ]
+      },
+      {
+        "center": [
+          1.816,
+          0.334,
+          0
+        ],
+        "size": [
+          0.368,
+          0.154,
+          1.633
+        ]
+      },
+      {
+        "center": [
+          -1.823,
+          1.276,
+          -0.752
+        ],
+        "size": [
+          0.188,
+          2.552,
+          0.188
+        ]
+      },
+      {
+        "center": [
+          -1.823,
+          1.276,
+          0.752
+        ],
+        "size": [
+          0.188,
+          2.552,
+          0.188
+        ]
+      },
+      {
+        "center": [
+          1.823,
+          1.276,
+          -0.752
+        ],
+        "size": [
+          0.188,
+          2.552,
+          0.188
+        ]
+      },
+      {
+        "center": [
+          1.823,
+          1.276,
+          0.752
+        ],
+        "size": [
+          0.188,
+          2.552,
+          0.188
+        ]
+      },
+      {
+        "center": [
+          -1.395,
+          0.345,
+          -0.222
+        ],
+        "size": [
+          0.455,
+          0.132,
+          0.792
+        ]
+      },
+      {
+        "center": [
+          -0.8370000000000001,
+          0.345,
+          0.222
+        ],
+        "size": [
+          0.455,
+          0.132,
+          0.792
+        ]
+      },
+      {
+        "center": [
+          -0.279,
+          0.345,
+          -0.222
+        ],
+        "size": [
+          0.455,
+          0.132,
+          0.792
+        ]
+      },
+      {
+        "center": [
+          0.279,
+          0.345,
+          0.222
+        ],
+        "size": [
+          0.455,
+          0.132,
+          0.792
+        ]
+      },
+      {
+        "center": [
+          0.8370000000000001,
+          0.345,
+          -0.222
+        ],
+        "size": [
+          0.455,
+          0.132,
+          0.792
+        ]
+      },
+      {
+        "center": [
+          1.395,
+          0.345,
+          0.222
+        ],
+        "size": [
+          0.455,
+          0.132,
+          0.792
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Swing steps from Pinecourse   /   Suspended spans",
+    "dimensions_m": [
+      4.0,
+      2.55,
+      1.68932
+    ],
+    "file": "portable/pinecourse/step.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Swing steps",
+    "pivot": "ground",
+    "preview": "previews/pinecourse/step.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6bd51eeb796a6ff0406c77d4f2352f140b518a5594f90d07c09c0280250f545b",
+    "sockets_m": {},
+    "source": "source/pinecourse.py#step",
+    "style": "stylized-low-poly",
+    "subcategory": "step",
+    "tags": [
+      "offset",
+      "pads"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "adventure"
+    ],
+    "triangles": 648,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pinecourse.tunnel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0,
+        -0.84466
+      ],
+      [
+        2.0,
+        2.55,
+        0.84466
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.816,
+          0.334,
+          0
+        ],
+        "size": [
+          0.368,
+          0.154,
+          1.633
+        ]
+      },
+      {
+        "center": [
+          1.816,
+          0.334,
+          0
+        ],
+        "size": [
+          0.368,
+          0.154,
+          1.633
+        ]
+      },
+      {
+        "center": [
+          -1.823,
+          1.276,
+          -0.752
+        ],
+        "size": [
+          0.188,
+          2.552,
+          0.188
+        ]
+      },
+      {
+        "center": [
+          -1.823,
+          1.276,
+          0.752
+        ],
+        "size": [
+          0.188,
+          2.552,
+          0.188
+        ]
+      },
+      {
+        "center": [
+          1.823,
+          1.276,
+          -0.752
+        ],
+        "size": [
+          0.188,
+          2.552,
+          0.188
+        ]
+      },
+      {
+        "center": [
+          1.823,
+          1.276,
+          0.752
+        ],
+        "size": [
+          0.188,
+          2.552,
+          0.188
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.326,
+          0
+        ],
+        "size": [
+          3.264,
+          0.17,
+          1.327
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.3995,
+          -0.689
+        ],
+        "size": [
+          3.261,
+          1.9769999999999999,
+          0.129
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.3995,
+          0.689
+        ],
+        "size": [
+          3.261,
+          1.9769999999999999,
+          0.129
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.4499999999999997,
+          0
+        ],
+        "size": [
+          3.261,
+          0.124,
+          1.371
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Net tunnel from Pinecourse   /   Suspended spans",
+    "dimensions_m": [
+      4.0,
+      2.55,
+      1.68932
+    ],
+    "file": "portable/pinecourse/tunnel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Net tunnel",
+    "pivot": "ground",
+    "preview": "previews/pinecourse/tunnel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eaff57a035b93a99f8a3769eba5df7d22d3c49b4293f59402163419b15d45136",
+    "sockets_m": {},
+    "source": "source/pinecourse.py#tunnel",
+    "style": "stylized-low-poly",
+    "subcategory": "tunnel",
+    "tags": [
+      "enclosed",
+      "walk"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "adventure"
+    ],
+    "triangles": 828,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Zipwake](showcase/zipwake-v0.1.0-contact-sheet.png) · [Models](portable/zipwake) · [Demo](previews/zipwake/zipwake-v0.1.0-preview.png) · [Guide](docs/ZIPWAKE.md)
+
+[Pinecourse](showcase/pinecourse-v0.1.0-contact-sheet.png) · [Models](portable/pinecourse) · [Demo](previews/pinecourse/pinecourse-v0.1.0-preview.png) · [Guide](docs/PINECOURSE.md)
+
 [Ashvault](showcase/ashvault-v0.1.0-contact-sheet.png) · [Models](portable/ashvault) · [Demo](previews/ashvault/ashvault-v0.1.0-preview.png) · [Guide](docs/ASHVAULT.md)
 
 [Claykin](showcase/claykin-v0.1.0-contact-sheet.png) · [Models](portable/claykin) · [Demo](previews/claykin/claykin-v0.1.0-preview.png) · [Guide](docs/CLAYKIN.md)
