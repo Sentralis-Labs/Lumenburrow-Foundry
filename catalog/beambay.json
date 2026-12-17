@@ -1,0 +1,536 @@
+{
+  "beambay.boards": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.5
+      ],
+      [
+        2.0,
+        0.183,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.09,
+          0
+        ],
+        "size": [
+          4,
+          0.18,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Boarded bay from Beambay   /   Open rafters",
+    "dimensions_m": [
+      4.0,
+      0.183,
+      3.0
+    ],
+    "file": "portable/beambay/boards.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Boarded bay",
+    "pivot": "ground",
+    "preview": "previews/beambay/boards.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e7574de4c36c419236b94108ee5d20384e569e9a9e78dce1444395366ea07bd8",
+    "sockets_m": {},
+    "source": "source/beambay.py#boards",
+    "style": "stylized-low-poly",
+    "subcategory": "boards",
+    "tags": [
+      "nailed",
+      "floor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "interior"
+    ],
+    "triangles": 624,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "beambay.chimney": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2,
+        0.0,
+        -1.5
+      ],
+      [
+        0,
+        3.7045,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.383,
+          1.842,
+          0
+        ],
+        "size": [
+          0.69,
+          3.684,
+          0.785
+        ]
+      },
+      {
+        "center": [
+          -1.91,
+          0.6,
+          0
+        ],
+        "size": [
+          0.159,
+          1.2,
+          2.971
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chimney slope from Beambay   /   Open rafters",
+    "dimensions_m": [
+      2,
+      3.7045,
+      3.0
+    ],
+    "file": "portable/beambay/chimney.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chimney slope",
+    "pivot": "ground",
+    "preview": "previews/beambay/chimney.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ddf43c3811a9d07ac3cba65e2d62a084ae034435ab17f4aa5d566aae71102340",
+    "sockets_m": {},
+    "source": "source/beambay.py#chimney",
+    "style": "stylized-low-poly",
+    "subcategory": "chimney",
+    "tags": [
+      "brick",
+      "stack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "interior"
+    ],
+    "triangles": 564,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "beambay.dormer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        0,
+        0.0,
+        -1.5
+      ],
+      [
+        2.043,
+        3.308,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          1.901,
+          1.16,
+          0
+        ],
+        "size": [
+          0.161,
+          2.32,
+          1.545
+        ]
+      },
+      {
+        "center": [
+          1.899,
+          0.606,
+          -1.137
+        ],
+        "size": [
+          0.132,
+          1.212,
+          0.718
+        ]
+      },
+      {
+        "center": [
+          1.899,
+          0.606,
+          1.137
+        ],
+        "size": [
+          0.132,
+          1.212,
+          0.718
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dormer slope from Beambay   /   Open rafters",
+    "dimensions_m": [
+      2.043,
+      3.308,
+      3.0
+    ],
+    "file": "portable/beambay/dormer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dormer slope",
+    "pivot": "ground",
+    "preview": "previews/beambay/dormer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4fd86db3efc7288b35bcaa4a533674bf3572a7ecf4fb0924f43fc336819bf9b8",
+    "sockets_m": {},
+    "source": "source/beambay.py#dormer",
+    "style": "stylized-low-poly",
+    "subcategory": "dormer",
+    "tags": [
+      "teal",
+      "window"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "interior"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "beambay.gable": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.1105
+      ],
+      [
+        2.0,
+        3.389,
+        0.2875
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.14,
+          0
+        ],
+        "size": [
+          4,
+          2.28,
+          0.204
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Louvre gable from Beambay   /   Open rafters",
+    "dimensions_m": [
+      4.0,
+      3.389,
+      0.398
+    ],
+    "file": "portable/beambay/gable.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Louvre gable",
+    "pivot": "ground",
+    "preview": "previews/beambay/gable.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3349f55055649daf79023af7a4ee2d96848ea6a2f83bd98662adaa9212b3320a",
+    "sockets_m": {},
+    "source": "source/beambay.py#gable",
+    "style": "stylized-low-poly",
+    "subcategory": "gable",
+    "tags": [
+      "slatted",
+      "vent"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "interior"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "beambay.hatch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.5
+      ],
+      [
+        2.0,
+        1.3265,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.8,
+          0.09,
+          0
+        ],
+        "size": [
+          0.4,
+          0.18,
+          3
+        ]
+      },
+      {
+        "center": [
+          0.7,
+          0.09,
+          0
+        ],
+        "size": [
+          2.6,
+          0.18,
+          3
+        ]
+      },
+      {
+        "center": [
+          -1.1,
+          0.09,
+          -1.107
+        ],
+        "size": [
+          1,
+          0.18,
+          0.786
+        ]
+      },
+      {
+        "center": [
+          -1.1,
+          0.09,
+          1.107
+        ],
+        "size": [
+          1,
+          0.18,
+          0.786
+        ]
+      },
+      {
+        "center": [
+          -1.599,
+          0.787,
+          0
+        ],
+        "size": [
+          0.1,
+          1.07,
+          1.399
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hatch frame from Beambay   /   Open rafters",
+    "dimensions_m": [
+      4.0,
+      1.3265,
+      3.0
+    ],
+    "file": "portable/beambay/hatch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hatch frame",
+    "pivot": "ground",
+    "preview": "previews/beambay/hatch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f7737254b4f7b1a9ae14c6df34f8f9569147c443663303561fa2a3c595dbc243",
+    "sockets_m": {},
+    "source": "source/beambay.py#hatch",
+    "style": "stylized-low-poly",
+    "subcategory": "hatch",
+    "tags": [
+      "opening",
+      "lid"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "interior"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "beambay.truss": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.022,
+        0.0,
+        -0.1175
+      ],
+      [
+        2.022,
+        3.424,
+        0.1175
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.819,
+          0.76,
+          0
+        ],
+        "size": [
+          0.319,
+          1.52,
+          0.2
+        ]
+      },
+      {
+        "center": [
+          1.819,
+          0.76,
+          0
+        ],
+        "size": [
+          0.319,
+          1.52,
+          0.2
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.515,
+          0
+        ],
+        "size": [
+          1.662,
+          0.163,
+          0.157
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open truss from Beambay   /   Open rafters",
+    "dimensions_m": [
+      4.044,
+      3.424,
+      0.235
+    ],
+    "file": "portable/beambay/truss.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open truss",
+    "pivot": "ground",
+    "preview": "previews/beambay/truss.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b90c401e0c527423e3dfb25eed0e83ad3d45055084451f068c725e4904dc1a1b",
+    "sockets_m": {},
+    "source": "source/beambay.py#truss",
+    "style": "stylized-low-poly",
+    "subcategory": "truss",
+    "tags": [
+      "king",
+      "post"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "interior"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

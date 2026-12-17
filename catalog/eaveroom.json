@@ -1,0 +1,464 @@
+{
+  "eaveroom.coffer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.614,
+        0.0,
+        -0.50692
+      ],
+      [
+        0.614,
+        1.089,
+        0.38
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.371,
+          0
+        ],
+        "size": [
+          1.178,
+          0.742,
+          0.664
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Linen coffer from Eaveroom   /   Garret furniture",
+    "dimensions_m": [
+      1.228,
+      1.089,
+      0.88692
+    ],
+    "file": "portable/eaveroom/coffer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Linen coffer",
+    "pivot": "ground",
+    "preview": "previews/eaveroom/coffer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4d914757d7717544dd27c135fe5e1d01e1062883d5fadf501a9ecba473296fc9",
+    "sockets_m": {},
+    "source": "source/eaveroom.py#coffer",
+    "style": "stylized-low-poly",
+    "subcategory": "coffer",
+    "tags": [
+      "folded",
+      "cloth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "interior"
+    ],
+    "triangles": 96,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "eaveroom.drawers": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7245,
+        0.0,
+        -0.317
+      ],
+      [
+        0.7245,
+        1.079,
+        0.4165
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.484,
+          0.5395,
+          0
+        ],
+        "size": [
+          0.479,
+          1.079,
+          0.615
+        ]
+      },
+      {
+        "center": [
+          0.0,
+          0.3855,
+          0
+        ],
+        "size": [
+          0.479,
+          0.771,
+          0.615
+        ]
+      },
+      {
+        "center": [
+          0.484,
+          0.2315,
+          0
+        ],
+        "size": [
+          0.479,
+          0.463,
+          0.615
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Nesting drawers from Eaveroom   /   Garret furniture",
+    "dimensions_m": [
+      1.449,
+      1.079,
+      0.7335
+    ],
+    "file": "portable/eaveroom/drawers.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Nesting drawers",
+    "pivot": "ground",
+    "preview": "previews/eaveroom/drawers.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "da98b66b7d1925770189268104f3593e095656e6308d2bd658e4499513800250",
+    "sockets_m": {},
+    "source": "source/eaveroom.py#drawers",
+    "style": "stylized-low-poly",
+    "subcategory": "drawers",
+    "tags": [
+      "step",
+      "profile"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "interior"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "eaveroom.screen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.814,
+        0,
+        -0.238
+      ],
+      [
+        0.814,
+        1.438,
+        0.238
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6705,
+          0
+        ],
+        "size": [
+          1.568,
+          1.341,
+          0.421
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Folding screen from Eaveroom   /   Garret furniture",
+    "dimensions_m": [
+      1.628,
+      1.438,
+      0.476
+    ],
+    "file": "portable/eaveroom/screen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Folding screen",
+    "pivot": "ground",
+    "preview": "previews/eaveroom/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4df3cd3e2ddae224cca44024101089acec6a07309d91c9cde80f3e035d3e242d",
+    "sockets_m": {},
+    "source": "source/eaveroom.py#screen",
+    "style": "stylized-low-poly",
+    "subcategory": "screen",
+    "tags": [
+      "teal",
+      "panels"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "interior"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "eaveroom.seat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.297,
+        0.0,
+        -0.271
+      ],
+      [
+        0.297,
+        0.851,
+        0.271
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.348,
+          0
+        ],
+        "size": [
+          0.536,
+          0.696,
+          0.427
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Study seat from Eaveroom   /   Garret furniture",
+    "dimensions_m": [
+      0.594,
+      0.851,
+      0.542
+    ],
+    "file": "portable/eaveroom/seat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Study seat",
+    "pivot": "ground",
+    "preview": "previews/eaveroom/seat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "611e4b33fa7500bc7f8f15597e883c95fefd8066f5eccf1a29267b4a4d2ae751",
+    "sockets_m": {},
+    "source": "source/eaveroom.py#seat",
+    "style": "stylized-low-poly",
+    "subcategory": "seat",
+    "tags": [
+      "low",
+      "cushion"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "interior"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "eaveroom.trundle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.062,
+        0.0,
+        -0.5205
+      ],
+      [
+        1.062,
+        0.7065,
+        1.4425
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.294,
+          0
+        ],
+        "size": [
+          2.1,
+          0.588,
+          1.035
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.158,
+          0.954
+        ],
+        "size": [
+          2.01,
+          0.316,
+          0.837
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Trundle bed from Eaveroom   /   Garret furniture",
+    "dimensions_m": [
+      2.124,
+      0.7065,
+      1.963
+    ],
+    "file": "portable/eaveroom/trundle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Trundle bed",
+    "pivot": "ground",
+    "preview": "previews/eaveroom/trundle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "db81b1569430b0e6e3947bbed702339dc6a88e501560866a5247e3886f5b12b1",
+    "sockets_m": {},
+    "source": "source/eaveroom.py#trundle",
+    "style": "stylized-low-poly",
+    "subcategory": "trundle",
+    "tags": [
+      "open",
+      "pullout"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "interior"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "eaveroom.wardrobe": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.754,
+        0,
+        -0.352
+      ],
+      [
+        0.754,
+        1.79396,
+        0.496
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.761,
+          0
+        ],
+        "size": [
+          1.508,
+          1.522,
+          0.744
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Eave wardrobe from Eaveroom   /   Garret furniture",
+    "dimensions_m": [
+      1.508,
+      1.79396,
+      0.848
+    ],
+    "file": "portable/eaveroom/wardrobe.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Eave wardrobe",
+    "pivot": "ground",
+    "preview": "previews/eaveroom/wardrobe.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b30222685ef5f85046d6b9a97c11b8c752a019bcc85a179d8707062998e016d3",
+    "sockets_m": {},
+    "source": "source/eaveroom.py#wardrobe",
+    "style": "stylized-low-poly",
+    "subcategory": "wardrobe",
+    "tags": [
+      "sloping",
+      "top"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "interior"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

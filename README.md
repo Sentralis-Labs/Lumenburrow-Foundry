@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Eaveroom](showcase/eaveroom-v0.1.0-contact-sheet.png) · [Models](portable/eaveroom) · [Demo](previews/eaveroom/eaveroom-v0.1.0-preview.png) · [Guide](docs/EAVEROOM.md)
+
+[Beambay](showcase/beambay-v0.1.0-contact-sheet.png) · [Models](portable/beambay) · [Demo](previews/beambay/beambay-v0.1.0-preview.png) · [Guide](docs/BEAMBAY.md)
+
 [Rainsill](showcase/rainsill-v0.1.0-contact-sheet.png) · [Models](portable/rainsill) · [Demo](previews/rainsill/rainsill-v0.1.0-preview.png) · [Guide](docs/RAINSILL.md)
 
 [Ginkgowalk](showcase/ginkgowalk-v0.1.0-contact-sheet.png) · [Models](portable/ginkgowalk) · [Demo](previews/ginkgowalk/ginkgowalk-v0.1.0-preview.png) · [Guide](docs/GINKGOWALK.md)
