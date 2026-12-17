@@ -1,0 +1,389 @@
+{
+  "vinebell.canopy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.639,
+        0.0,
+        -0.69975
+      ],
+      [
+        1.639,
+        1.332,
+        0.69975
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Hanging canopy from Vinebell   /   Hanging flowers",
+    "dimensions_m": [
+      3.278,
+      1.332,
+      1.3995
+    ],
+    "file": "portable/vinebell/canopy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hanging canopy",
+    "pivot": "ground",
+    "preview": "previews/vinebell/canopy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "82d3ec2113f74a7284b23a71bdec089aa68d6d082d81550a1fcba7c64c693e0b",
+    "sockets_m": {},
+    "source": "source/vinebell.py#canopy",
+    "style": "stylized-low-poly",
+    "subcategory": "canopy",
+    "tags": [
+      "trailing",
+      "blooms"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vinebell.panel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.07437,
+        0.0,
+        -0.32162
+      ],
+      [
+        1.146,
+        2.43,
+        0.456
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.118,
+          0
+        ],
+        "size": [
+          1.729,
+          2.236,
+          0.117
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Climbing vine from Vinebell   /   Hanging flowers",
+    "dimensions_m": [
+      2.22037,
+      2.43,
+      0.77762
+    ],
+    "file": "portable/vinebell/panel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Climbing vine",
+    "pivot": "ground",
+    "preview": "previews/vinebell/panel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ea19337d94885d0a7878248578277294ab38271a83505e0f7348832ea2e77a81",
+    "sockets_m": {},
+    "source": "source/vinebell.py#panel",
+    "style": "stylized-low-poly",
+    "subcategory": "panel",
+    "tags": [
+      "training",
+      "frame"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 284,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vinebell.petals": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.94026,
+        0,
+        -0.6757
+      ],
+      [
+        1.03374,
+        0.054,
+        0.60576
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Petal scatter from Vinebell   /   Hanging flowers",
+    "dimensions_m": [
+      1.974,
+      0.054,
+      1.28146
+    ],
+    "file": "portable/vinebell/petals.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Petal scatter",
+    "pivot": "ground",
+    "preview": "previews/vinebell/petals.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "749b5e40043eb8bdb9547acafcc51c505337d6d1b61b86b580774f88985f129c",
+    "sockets_m": {},
+    "source": "source/vinebell.py#petals",
+    "style": "stylized-low-poly",
+    "subcategory": "petals",
+    "tags": [
+      "violet",
+      "carpet"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vinebell.spray": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.23914,
+        0.0,
+        -0.17406
+      ],
+      [
+        0.23914,
+        0.84214,
+        0.18213
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Flower spray from Vinebell   /   Hanging flowers",
+    "dimensions_m": [
+      0.47828,
+      0.84214,
+      0.35619
+    ],
+    "file": "portable/vinebell/spray.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flower spray",
+    "pivot": "ground",
+    "preview": "previews/vinebell/spray.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "72af563da62fb0574032454857216881e977be64e06b0b000276cb8921c5c7dd",
+    "sockets_m": {},
+    "source": "source/vinebell.py#spray",
+    "style": "stylized-low-poly",
+    "subcategory": "spray",
+    "tags": [
+      "pendant",
+      "raceme"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 224,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vinebell.standard": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.714,
+        0,
+        -0.67757
+      ],
+      [
+        0.714,
+        1.762,
+        0.67757
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.261,
+          0
+        ],
+        "size": [
+          0.576,
+          0.522,
+          0.576
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Patio standard from Vinebell   /   Hanging flowers",
+    "dimensions_m": [
+      1.428,
+      1.762,
+      1.35514
+    ],
+    "file": "portable/vinebell/standard.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Patio standard",
+    "pivot": "ground",
+    "preview": "previews/vinebell/standard.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7aa1134de49d7c63325040cda410f799342cb847d90d90610dfa8ba4345d8aa7",
+    "sockets_m": {},
+    "source": "source/vinebell.py#standard",
+    "style": "stylized-low-poly",
+    "subcategory": "standard",
+    "tags": [
+      "terracotta",
+      "pot"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 246,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vinebell.tree": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.84423,
+        0,
+        -0.99481
+      ],
+      [
+        2.044,
+        3.448,
+        0.99481
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.186,
+          0
+        ],
+        "size": [
+          0.512,
+          2.372,
+          0.512
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wisteria from Vinebell   /   Hanging flowers",
+    "dimensions_m": [
+      3.88823,
+      3.448,
+      1.98962
+    ],
+    "file": "portable/vinebell/tree.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wisteria",
+    "pivot": "ground",
+    "preview": "previews/vinebell/tree.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5117b27b90f2ed68177cf049aafd2dda460ba3f65f32e244dc81ac0ef1476d31",
+    "sockets_m": {},
+    "source": "source/vinebell.py#tree",
+    "style": "stylized-low-poly",
+    "subcategory": "tree",
+    "tags": [
+      "twisted",
+      "trunk"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 278,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

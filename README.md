@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Arborbend](showcase/arborbend-v0.1.0-contact-sheet.png) · [Models](portable/arborbend) · [Demo](previews/arborbend/arborbend-v0.1.0-preview.png) · [Guide](docs/ARBORBEND.md)
+
+[Vinebell](showcase/vinebell-v0.1.0-contact-sheet.png) · [Models](portable/vinebell) · [Demo](previews/vinebell/vinebell-v0.1.0-preview.png) · [Guide](docs/VINEBELL.md)
+
 [Maskfire](showcase/maskfire-v0.1.0-contact-sheet.png) · [Models](portable/maskfire) · [Demo](previews/maskfire/maskfire-v0.1.0-preview.png) · [Guide](docs/MASKFIRE.md)
 
 [Finwake](showcase/finwake-v0.1.0-contact-sheet.png) · [Models](portable/finwake) · [Demo](previews/finwake/finwake-v0.1.0-preview.png) · [Guide](docs/FINWAKE.md)
