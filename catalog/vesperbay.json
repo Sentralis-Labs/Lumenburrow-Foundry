@@ -1,0 +1,415 @@
+{
+  "vesperbay.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.778,
+        0.0,
+        -0.2865
+      ],
+      [
+        1.778,
+        1.7955,
+        0.3225
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Lancet bay from Vesperbay   /   Abbey cloister",
+    "dimensions_m": [
+      3.556,
+      1.7955,
+      0.609
+    ],
+    "file": "portable/vesperbay/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lancet bay",
+    "pivot": "ground",
+    "preview": "previews/vesperbay/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c2468c9b41b8641847fc8990e0ad90a8b171274da279be3973fa05f8ca025a8a",
+    "sockets_m": {},
+    "source": "source/vesperbay.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "pointed",
+      "arch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "garden"
+    ],
+    "triangles": 1080,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vesperbay.bench": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.874,
+        0.0,
+        -0.266
+      ],
+      [
+        0.874,
+        0.8715,
+        0.266
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.401,
+          0
+        ],
+        "size": [
+          1.702,
+          0.802,
+          0.474
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Carved seat from Vesperbay   /   Abbey cloister",
+    "dimensions_m": [
+      1.748,
+      0.8715,
+      0.532
+    ],
+    "file": "portable/vesperbay/bench.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Carved seat",
+    "pivot": "ground",
+    "preview": "previews/vesperbay/bench.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "317edacd52cac585b87ba55b3c6c997718ed9449a48edebf2856a3d664bc232b",
+    "sockets_m": {},
+    "source": "source/vesperbay.py#bench",
+    "style": "stylized-low-poly",
+    "subcategory": "bench",
+    "tags": [
+      "stone",
+      "bench"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "garden"
+    ],
+    "triangles": 212,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vesperbay.paving": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.8,
+        0.0,
+        -1.4
+      ],
+      [
+        1.8,
+        0.158,
+        1.4
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.078,
+          0
+        ],
+        "size": [
+          3.6,
+          0.156,
+          2.8
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cloister floor from Vesperbay   /   Abbey cloister",
+    "dimensions_m": [
+      3.6,
+      0.158,
+      2.8
+    ],
+    "file": "portable/vesperbay/paving.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cloister floor",
+    "pivot": "ground",
+    "preview": "previews/vesperbay/paving.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c0058ea633a55fe9e92a3b5518d9fb959f5dc096c755dd6d6334e8eefcb192bd",
+    "sockets_m": {},
+    "source": "source/vesperbay.py#paving",
+    "style": "stylized-low-poly",
+    "subcategory": "paving",
+    "tags": [
+      "tile",
+      "tessera"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "garden"
+    ],
+    "triangles": 984,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vesperbay.pier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.322,
+        0.0,
+        -0.322
+      ],
+      [
+        0.322,
+        2.208,
+        0.322
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.104,
+          0
+        ],
+        "size": [
+          0.482,
+          2.208,
+          0.482
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Clustered pier from Vesperbay   /   Abbey cloister",
+    "dimensions_m": [
+      0.644,
+      2.208,
+      0.644
+    ],
+    "file": "portable/vesperbay/pier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Clustered pier",
+    "pivot": "ground",
+    "preview": "previews/vesperbay/pier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5e8e38bf7e5aaed5d9c20397c7087027fdc4703f7eb0ae2faf865d9bb156f3bb",
+    "sockets_m": {},
+    "source": "source/vesperbay.py#pier",
+    "style": "stylized-low-poly",
+    "subcategory": "pier",
+    "tags": [
+      "pillar",
+      "capital"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "garden"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vesperbay.roof": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.8,
+        0.0,
+        -1.49061
+      ],
+      [
+        1.8,
+        0.94902,
+        1.49061
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.257,
+          0
+        ],
+        "size": [
+          3.598,
+          0.514,
+          2.799
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tile lean-to from Vesperbay   /   Abbey cloister",
+    "dimensions_m": [
+      3.6,
+      0.94902,
+      2.98122
+    ],
+    "file": "portable/vesperbay/roof.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tile lean-to",
+    "pivot": "ground",
+    "preview": "previews/vesperbay/roof.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f6f72032f785a449ce111b859ce9aaf4e48083c2cbecdd0c8f7b476ba1e8e11d",
+    "sockets_m": {},
+    "source": "source/vesperbay.py#roof",
+    "style": "stylized-low-poly",
+    "subcategory": "roof",
+    "tags": [
+      "roof",
+      "eaves"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "garden"
+    ],
+    "triangles": 1400,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vesperbay.screen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2055,
+        0.0,
+        -0.1435
+      ],
+      [
+        1.2055,
+        1.9235,
+        0.1435
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.947,
+          0
+        ],
+        "size": [
+          2.334,
+          1.894,
+          0.226
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tracery panel from Vesperbay   /   Abbey cloister",
+    "dimensions_m": [
+      2.411,
+      1.9235,
+      0.287
+    ],
+    "file": "portable/vesperbay/screen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tracery panel",
+    "pivot": "ground",
+    "preview": "previews/vesperbay/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1bcac69b393a435d7fc34177eaa77a8d68bdc926e1a62fc8fff557fc59cddd71",
+    "sockets_m": {},
+    "source": "source/vesperbay.py#screen",
+    "style": "stylized-low-poly",
+    "subcategory": "screen",
+    "tags": [
+      "garden",
+      "arcade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "garden"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
