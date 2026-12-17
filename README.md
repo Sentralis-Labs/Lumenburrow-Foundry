@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Pinehalter](showcase/pinehalter-v0.1.0-contact-sheet.png) · [Models](portable/pinehalter) · [Demo](previews/pinehalter/pinehalter-v0.1.0-preview.png) · [Guide](docs/PINEHALTER.md)
+
+[Snowiron](showcase/snowiron-v0.1.0-contact-sheet.png) · [Models](portable/snowiron) · [Demo](previews/snowiron/snowiron-v0.1.0-preview.png) · [Guide](docs/SNOWIRON.md)
+
 [Packridge](showcase/packridge-v0.1.0-contact-sheet.png) · [Models](portable/packridge) · [Demo](previews/packridge/packridge-v0.1.0-preview.png) · [Guide](docs/PACKRIDGE.md)
 
 [Spanrock](showcase/spanrock-v0.1.0-contact-sheet.png) · [Models](portable/spanrock) · [Demo](previews/spanrock/spanrock-v0.1.0-preview.png) · [Guide](docs/SPANROCK.md)

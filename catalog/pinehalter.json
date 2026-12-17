@@ -1,0 +1,452 @@
+{
+  "pinehalter.blankets": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7705,
+        0.0,
+        -0.379
+      ],
+      [
+        0.7705,
+        1.493,
+        0.379
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.713,
+          0
+        ],
+        "size": [
+          1.429,
+          1.426,
+          0.351
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Blanket stand from Pinehalter   /   Winter stable",
+    "dimensions_m": [
+      1.541,
+      1.493,
+      0.758
+    ],
+    "file": "portable/pinehalter/blankets.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Blanket stand",
+    "pivot": "ground",
+    "preview": "previews/pinehalter/blankets.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fc8a84502fa54f83531277cf063a50d3ff12f1917777f17d6f83cbe9c7d4be0b",
+    "sockets_m": {},
+    "source": "source/pinehalter.py#blankets",
+    "style": "stylized-low-poly",
+    "subcategory": "blankets",
+    "tags": [
+      "horse",
+      "blankets"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "winter"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pinehalter.cart": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.696,
+        0.0,
+        -0.542
+      ],
+      [
+        1.18293,
+        1.279,
+        0.542
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.569,
+          0
+        ],
+        "size": [
+          1.348,
+          1.138,
+          0.977
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Straw cart from Pinehalter   /   Winter stable",
+    "dimensions_m": [
+      1.87893,
+      1.279,
+      1.084
+    ],
+    "file": "portable/pinehalter/cart.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Straw cart",
+    "pivot": "ground",
+    "preview": "previews/pinehalter/cart.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d9ba20f61910013c553eeef9aa68643502f607688a9bbbb8f1232d527d771336",
+    "sockets_m": {},
+    "source": "source/pinehalter.py#cart",
+    "style": "stylized-low-poly",
+    "subcategory": "cart",
+    "tags": [
+      "stable",
+      "bales"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "winter"
+    ],
+    "triangles": 416,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pinehalter.chute": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4815,
+        0.0,
+        -0.4005
+      ],
+      [
+        0.4815,
+        1.533,
+        0.8555
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.715,
+          0
+        ],
+        "size": [
+          0.861,
+          1.43,
+          0.878
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Feed chute from Pinehalter   /   Winter stable",
+    "dimensions_m": [
+      0.963,
+      1.533,
+      1.256
+    ],
+    "file": "portable/pinehalter/chute.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Feed chute",
+    "pivot": "ground",
+    "preview": "previews/pinehalter/chute.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d4dc7f7f3b3ca952b35be78600aab6a974b23d7bc8f68bcfb763a73764e949da",
+    "sockets_m": {},
+    "source": "source/pinehalter.py#chute",
+    "style": "stylized-low-poly",
+    "subcategory": "chute",
+    "tags": [
+      "oat",
+      "hopper"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "winter"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pinehalter.hood": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.224,
+        0,
+        -0.2015
+      ],
+      [
+        2.224,
+        0.611,
+        0.879
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.315,
+          0.304
+        ],
+        "size": [
+          4.44,
+          0.497,
+          1.011
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Snow hood from Pinehalter   /   Winter stable",
+    "dimensions_m": [
+      4.448,
+      0.611,
+      1.0805
+    ],
+    "file": "portable/pinehalter/hood.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Snow hood",
+    "pivot": "ground",
+    "preview": "previews/pinehalter/hood.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0b44dc9ec314b4a0c242f66cf0c1cfa8ae952d331c5c3ca738cda69002c8b178",
+    "sockets_m": {},
+    "source": "source/pinehalter.py#hood",
+    "style": "stylized-low-poly",
+    "subcategory": "hood",
+    "tags": [
+      "sloping",
+      "canopy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "winter"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pinehalter.hooks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7165,
+        0.0,
+        -0.2145
+      ],
+      [
+        0.7165,
+        1.708,
+        0.308
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8405,
+          0
+        ],
+        "size": [
+          1.366,
+          1.681,
+          0.389
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Harness hooks from Pinehalter   /   Winter stable",
+    "dimensions_m": [
+      1.433,
+      1.708,
+      0.5225
+    ],
+    "file": "portable/pinehalter/hooks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Harness hooks",
+    "pivot": "ground",
+    "preview": "previews/pinehalter/hooks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cd1e150c6173ebd8a1444a9e64ed7f2f6294f603b4afd25c699dcb38a9cb3a75",
+    "sockets_m": {},
+    "source": "source/pinehalter.py#hooks",
+    "style": "stylized-low-poly",
+    "subcategory": "hooks",
+    "tags": [
+      "leather",
+      "straps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "winter"
+    ],
+    "triangles": 888,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pinehalter.stall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.3235,
+        0.0,
+        -0.147
+      ],
+      [
+        2.097,
+        2.5555,
+        0.3535
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.517,
+          1.157,
+          0.068
+        ],
+        "size": [
+          1.615,
+          2.314,
+          0.437
+        ]
+      },
+      {
+        "center": [
+          1.397,
+          1.157,
+          0
+        ],
+        "size": [
+          1.38,
+          2.314,
+          0.304
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.444,
+          0
+        ],
+        "size": [
+          4.176,
+          0.223,
+          0.337
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stall front from Pinehalter   /   Winter stable",
+    "dimensions_m": [
+      4.4205,
+      2.5555,
+      0.5005
+    ],
+    "file": "portable/pinehalter/stall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stall front",
+    "pivot": "ground",
+    "preview": "previews/pinehalter/stall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a4235ef21910946fc5d509e22d97a2909763d67f5d24f21f8f565f60f669f08b",
+    "sockets_m": {},
+    "source": "source/pinehalter.py#stall",
+    "style": "stylized-low-poly",
+    "subcategory": "stall",
+    "tags": [
+      "sliding",
+      "wood"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "winter"
+    ],
+    "triangles": 576,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
