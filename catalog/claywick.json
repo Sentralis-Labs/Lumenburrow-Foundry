@@ -1,0 +1,431 @@
+{
+  "claywick.clay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.39,
+        0.0,
+        -0.345
+      ],
+      [
+        0.39,
+        0.474,
+        0.345
+      ]
+    ],
+    "category": "workshop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.235,
+          0
+        ],
+        "size": [
+          0.75,
+          0.47,
+          0.61
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bound clay blocks from Claywick   /   Potter\u2019s yard",
+    "dimensions_m": [
+      0.78,
+      0.474,
+      0.69
+    ],
+    "file": "portable/claywick/clay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bound clay blocks",
+    "pivot": "ground",
+    "preview": "previews/claywick/clay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5962981be56a5f10c5fe18facd3f4efcbd8e8d1cdd6b8db30afe7c569b37a1b3",
+    "sockets_m": {},
+    "source": "source/claywick.py#clay",
+    "style": "stylized-low-poly",
+    "subcategory": "clay",
+    "tags": [
+      "raw",
+      "material",
+      "slab"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "claywick.drying": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.84,
+        0.0,
+        -0.3135
+      ],
+      [
+        0.84,
+        1.58,
+        0.3135
+      ]
+    ],
+    "category": "workshop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.78,
+          0
+        ],
+        "size": [
+          1.62,
+          1.56,
+          0.58
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drying shelves from Claywick   /   Potter\u2019s yard",
+    "dimensions_m": [
+      1.68,
+      1.58,
+      0.627
+    ],
+    "file": "portable/claywick/drying.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drying shelves",
+    "pivot": "ground",
+    "preview": "previews/claywick/drying.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dc1de3c8033ae2dadfc5a67b89d3ffd5a90d23e46c8c9d793c25fbab760f3d9f",
+    "sockets_m": {},
+    "source": "source/claywick.py#drying",
+    "style": "stylized-low-poly",
+    "subcategory": "drying",
+    "tags": [
+      "cups",
+      "vase",
+      "bowl"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 462,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "claywick.glaze": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.324,
+        0,
+        -0.27676
+      ],
+      [
+        0.324,
+        0.83062,
+        0.27676
+      ]
+    ],
+    "category": "workshop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.225,
+          0
+        ],
+        "size": [
+          0.52,
+          0.45,
+          0.52
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Glaze pail from Claywick   /   Potter\u2019s yard",
+    "dimensions_m": [
+      0.648,
+      0.83062,
+      0.55352
+    ],
+    "file": "portable/claywick/glaze.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Glaze pail",
+    "pivot": "ground",
+    "preview": "previews/claywick/glaze.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c103dff08fa6ce7c9e8f3c90e30e0d6e552d1d88b1e25a10067ab99fa7840e25",
+    "sockets_m": {},
+    "source": "source/claywick.py#glaze",
+    "style": "stylized-low-poly",
+    "subcategory": "glaze",
+    "tags": [
+      "bucket",
+      "stirrer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 256,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "claywick.kiln": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.88,
+        0,
+        -0.88
+      ],
+      [
+        0.88,
+        2.284,
+        1.1
+      ]
+    ],
+    "category": "workshop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8,
+          0
+        ],
+        "size": [
+          1.61,
+          1.6,
+          1.61
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Firing kiln from Claywick   /   Potter\u2019s yard",
+    "dimensions_m": [
+      1.76,
+      2.284,
+      1.98
+    ],
+    "file": "portable/claywick/kiln.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Firing kiln",
+    "pivot": "ground",
+    "preview": "previews/claywick/kiln.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "52950afb74dd15b959b2633ea2a7fbd9970154c3e0216cfc6777dcaae53ee72f",
+    "sockets_m": {},
+    "source": "source/claywick.py#kiln",
+    "style": "stylized-low-poly",
+    "subcategory": "kiln",
+    "tags": [
+      "chimney",
+      "ceramic",
+      "brick"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "claywick.stool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.295,
+        0.0,
+        -0.28056
+      ],
+      [
+        0.295,
+        0.526,
+        0.28056
+      ]
+    ],
+    "category": "workshop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.26,
+          0
+        ],
+        "size": [
+          0.49,
+          0.52,
+          0.49
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Three leg stool from Claywick   /   Potter\u2019s yard",
+    "dimensions_m": [
+      0.59,
+      0.526,
+      0.56112
+    ],
+    "file": "portable/claywick/stool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Three leg stool",
+    "pivot": "ground",
+    "preview": "previews/claywick/stool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b35fec2a7bcd0caba4034819186549e658763fd25178aa8f0680fca1bbd7753f",
+    "sockets_m": {},
+    "source": "source/claywick.py#stool",
+    "style": "stylized-low-poly",
+    "subcategory": "stool",
+    "tags": [
+      "potter",
+      "seat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 164,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "claywick.wheel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.49,
+        0.0,
+        -0.42
+      ],
+      [
+        0.49,
+        1.16,
+        0.42
+      ]
+    ],
+    "category": "workshop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          0.95,
+          0.9,
+          0.84
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Kick wheel from Claywick   /   Potter\u2019s yard",
+    "dimensions_m": [
+      0.98,
+      1.16,
+      0.84
+    ],
+    "file": "portable/claywick/wheel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Kick wheel",
+    "pivot": "ground",
+    "preview": "previews/claywick/wheel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "419a4c810b3cae386efc4ac35425225c62ee1beb2608cf87758588a4b8676cd3",
+    "sockets_m": {},
+    "source": "source/claywick.py#wheel",
+    "style": "stylized-low-poly",
+    "subcategory": "wheel",
+    "tags": [
+      "turntable",
+      "pottery"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
