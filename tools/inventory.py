@@ -214,6 +214,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+violetbay
 foxwake
 burrgold
 slagrow
@@ -299,6 +300,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "violetbay": ("violetbay.json", "0.1.0"),
     "foxwake": ("foxwake.json", "0.1.0"),
     "mossrein": ("mossrein.json", "0.1.0"),
     "trailhorn": ("trailhorn.json", "0.1.0"),
@@ -1464,6 +1466,9 @@ def audit(base):
     foxwake = "portable/foxwake/atlas.png"
     png(foxwake, (512,32))
     claim(files, foxwake, "foxwake atlas")
+    violetbay = "portable/violetbay/atlas.png"
+    png(violetbay, (512,32))
+    claim(files, violetbay, "violetbay atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
