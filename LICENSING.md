@@ -35,6 +35,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Bitgarden | source/bitgarden.py | Original AI-assisted rooted crops drawn on a pixel grid with a derived atlas. |
 | Runeplate | source/runeplate.py | Original AI-assisted adventure gear and armor icons drawn on a pixel grid with a derived atlas. |
 | Nightbloom | source/nightbloom.py | Original AI-assisted enchanted forest floor icons drawn on a pixel grid with a derived atlas. |
+| Ironworks | source/ironworks.py | Original AI-assisted urban utilities and maintenance icons drawn on a pixel grid with a derived atlas. |
 | Pantry Row | source/pantry.py | Original AI-assisted provisions drawn on a pixel grid with a derived atlas. |
 | Bookhaven | source/bookhaven.py, source/mesh.py | Original AI-assisted library furnishings in walnut and brass. |
 | Gilden | source/gilden.py, source/mesh.py | Original AI-assisted modular shop facades. |
