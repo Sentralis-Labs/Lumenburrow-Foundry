@@ -1,0 +1,574 @@
+{
+  "northline.clock": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.53736,
+        0.0,
+        -0.21758
+      ],
+      [
+        0.53736,
+        2.87336,
+        0.21758
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.31,
+          0
+        ],
+        "size": [
+          0.292,
+          2.62,
+          0.29
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Platform clock from Northline   /   Transit hall",
+    "dimensions_m": [
+      1.07472,
+      2.87336,
+      0.43516
+    ],
+    "file": "portable/northline/clock.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Platform clock",
+    "pivot": "ground",
+    "preview": "previews/northline/clock.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "16d4cd5dc78a48d3e9336382d6a8a3951fab38507a868abc6e44795b5474ac6c",
+    "sockets_m": {},
+    "source": "source/northline.py#clock",
+    "style": "stylized-low-poly",
+    "subcategory": "clock",
+    "tags": [
+      "time",
+      "timetable"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 692,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "northline.gates": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.884,
+        0.0,
+        -0.5815
+      ],
+      [
+        0.884,
+        1.091,
+        0.62385
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.72,
+          0.527,
+          0
+        ],
+        "size": [
+          0.354,
+          1.054,
+          1.17
+        ]
+      },
+      {
+        "center": [
+          0.72,
+          0.527,
+          0
+        ],
+        "size": [
+          0.354,
+          1.054,
+          1.17
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open fare gate from Northline   /   Transit hall",
+    "dimensions_m": [
+      1.768,
+      1.091,
+      1.20535
+    ],
+    "file": "portable/northline/gates.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open fare gate",
+    "pivot": "ground",
+    "preview": "previews/northline/gates.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "32bd96dd5be4c6f8a8d2f580532d2f925c34868d0f25b28f1d53e1e729e913e6",
+    "sockets_m": {},
+    "source": "source/northline.py#gates",
+    "style": "stylized-low-poly",
+    "subcategory": "gates",
+    "tags": [
+      "passage",
+      "entry"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "northline.queue": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.032,
+        0,
+        -0.19592
+      ],
+      [
+        1.032,
+        1.099,
+        0.19592
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5,
+          0
+        ],
+        "size": [
+          1.76,
+          1,
+          0.158
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Queue barrier from Northline   /   Transit hall",
+    "dimensions_m": [
+      2.064,
+      1.099,
+      0.39184
+    ],
+    "file": "portable/northline/queue.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Queue barrier",
+    "pivot": "ground",
+    "preview": "previews/northline/queue.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4615477f7e668d1e7dfc71c6277d7bb3d173bd2c5c2becd1958ea999bedd12bf",
+    "sockets_m": {},
+    "source": "source/northline.py#queue",
+    "style": "stylized-low-poly",
+    "subcategory": "queue",
+    "tags": [
+      "belt",
+      "stanchion"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 376,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "northline.sign": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6135,
+        0,
+        -0.218
+      ],
+      [
+        0.6135,
+        2.799,
+        0.218
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.34,
+          0
+        ],
+        "size": [
+          0.321,
+          2.68,
+          0.281
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Station sign from Northline   /   Transit hall",
+    "dimensions_m": [
+      1.227,
+      2.799,
+      0.436
+    ],
+    "file": "portable/northline/sign.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Station sign",
+    "pivot": "ground",
+    "preview": "previews/northline/sign.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8921ab3fa504d37da90b7aa8b85438ab8971edbd72144733f1d047ceddc3f8e1",
+    "sockets_m": {},
+    "source": "source/northline.py#sign",
+    "style": "stylized-low-poly",
+    "subcategory": "sign",
+    "tags": [
+      "underground",
+      "arrow"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 236,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "northline.stairs": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.793,
+        0.0,
+        -1.63068
+      ],
+      [
+        0.793,
+        2.60337,
+        1.62968
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          1.44
+        ],
+        "size": [
+          1.166,
+          0.16,
+          0.32
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.16,
+          1.1199999999999999
+        ],
+        "size": [
+          1.166,
+          0.32,
+          0.32
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.24,
+          0.7999999999999999
+        ],
+        "size": [
+          1.166,
+          0.48,
+          0.32
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.32,
+          0.48
+        ],
+        "size": [
+          1.166,
+          0.64,
+          0.32
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.4,
+          0.15999999999999992
+        ],
+        "size": [
+          1.166,
+          0.8,
+          0.32
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.48,
+          -0.16000000000000014
+        ],
+        "size": [
+          1.166,
+          0.96,
+          0.32
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.56,
+          -0.48
+        ],
+        "size": [
+          1.166,
+          1.12,
+          0.32
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.64,
+          -0.8000000000000003
+        ],
+        "size": [
+          1.166,
+          1.28,
+          0.32
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.72,
+          -1.12
+        ],
+        "size": [
+          1.166,
+          1.44,
+          0.32
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.8,
+          -1.44
+        ],
+        "size": [
+          1.166,
+          1.6,
+          0.32
+        ]
+      },
+      {
+        "center": [
+          -0.693,
+          0.83,
+          0
+        ],
+        "size": [
+          0.212,
+          1.66,
+          3.2
+        ]
+      },
+      {
+        "center": [
+          0.693,
+          0.83,
+          0
+        ],
+        "size": [
+          0.212,
+          1.66,
+          3.2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Escalator from Northline   /   Transit hall",
+    "dimensions_m": [
+      1.586,
+      2.60337,
+      3.26036
+    ],
+    "file": "portable/northline/stairs.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Escalator",
+    "pivot": "ground",
+    "preview": "previews/northline/stairs.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "293c41349ae9012e65f09def58bb0788f82ac637b4840b181deb1726edbffe10",
+    "sockets_m": {},
+    "source": "source/northline.py#stairs",
+    "style": "stylized-low-poly",
+    "subcategory": "stairs",
+    "tags": [
+      "treads",
+      "ascent",
+      "rails"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 536,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "northline.ticket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.382,
+        0.0,
+        -0.29
+      ],
+      [
+        0.382,
+        1.7255,
+        0.4885
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.855,
+          0
+        ],
+        "size": [
+          0.71,
+          1.71,
+          0.564
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fare machine from Northline   /   Transit hall",
+    "dimensions_m": [
+      0.764,
+      1.7255,
+      0.7785
+    ],
+    "file": "portable/northline/ticket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fare machine",
+    "pivot": "ground",
+    "preview": "previews/northline/ticket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4edc00c952c07178fc88226a0a03efe9469f602c75ef219dd133b161821725bd",
+    "sockets_m": {},
+    "source": "source/northline.py#ticket",
+    "style": "stylized-low-poly",
+    "subcategory": "ticket",
+    "tags": [
+      "payment",
+      "card",
+      "kiosk"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
