@@ -1,0 +1,511 @@
+{
+  "barterhall.corner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        4.373,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.343,
+          1.392,
+          -1.343
+        ],
+        "size": [
+          0.237,
+          2.784,
+          0.237
+        ]
+      },
+      {
+        "center": [
+          -1.343,
+          1.392,
+          1.343
+        ],
+        "size": [
+          0.237,
+          2.784,
+          0.237
+        ]
+      },
+      {
+        "center": [
+          1.343,
+          1.392,
+          -1.343
+        ],
+        "size": [
+          0.237,
+          2.784,
+          0.237
+        ]
+      },
+      {
+        "center": [
+          1.343,
+          1.392,
+          1.343
+        ],
+        "size": [
+          0.237,
+          2.784,
+          0.237
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.091,
+          0
+        ],
+        "size": [
+          3,
+          0.516,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hipped bay from Barterhall   /   Market arcade",
+    "dimensions_m": [
+      3.0,
+      4.373,
+      3.0
+    ],
+    "file": "portable/barterhall/corner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hipped bay",
+    "pivot": "ground",
+    "preview": "previews/barterhall/corner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1e2ba5eb4149adfc920c62b719783ae025b27ce5743ebd527b4a1230c26e9d0e",
+    "sockets_m": {},
+    "source": "source/barterhall.py#corner",
+    "style": "stylized-low-poly",
+    "subcategory": "corner",
+    "tags": [
+      "corner",
+      "roof"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "market"
+    ],
+    "triangles": 344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "barterhall.desk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.078,
+        0.0,
+        -0.412
+      ],
+      [
+        1.078,
+        1.267,
+        0.412
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5445,
+          0
+        ],
+        "size": [
+          2.062,
+          1.089,
+          0.768
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Counting counter from Barterhall   /   Market arcade",
+    "dimensions_m": [
+      2.156,
+      1.267,
+      0.824
+    ],
+    "file": "portable/barterhall/desk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Counting counter",
+    "pivot": "ground",
+    "preview": "previews/barterhall/desk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "889f35b7604969df03a7fb81c5d5c62c24158f5a819a8a7ea38de26c28240186",
+    "sockets_m": {},
+    "source": "source/barterhall.py#desk",
+    "style": "stylized-low-poly",
+    "subcategory": "desk",
+    "tags": [
+      "ledger",
+      "coins"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "market"
+    ],
+    "triangles": 612,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "barterhall.endwall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.097,
+        0.0,
+        -1.29878
+      ],
+      [
+        0.097,
+        2.726,
+        1.29878
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3515,
+          0
+        ],
+        "size": [
+          0.186,
+          2.703,
+          2.495
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "End partition from Barterhall   /   Market arcade",
+    "dimensions_m": [
+      0.194,
+      2.726,
+      2.59756
+    ],
+    "file": "portable/barterhall/endwall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "End partition",
+    "pivot": "ground",
+    "preview": "previews/barterhall/endwall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5f6d6e6f58dfc03de1100e6d10683919fa4a78b51e6ca46ff4c1817e867658ad",
+    "sockets_m": {},
+    "source": "source/barterhall.py#endwall",
+    "style": "stylized-low-poly",
+    "subcategory": "endwall",
+    "tags": [
+      "timber",
+      "infill"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "market"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "barterhall.shutter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1405,
+        0.0,
+        -0.085
+      ],
+      [
+        1.1405,
+        2.422,
+        0.20776
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2105,
+          0
+        ],
+        "size": [
+          2.196,
+          2.421,
+          0.186
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Plank shutter from Barterhall   /   Market arcade",
+    "dimensions_m": [
+      2.281,
+      2.422,
+      0.29276
+    ],
+    "file": "portable/barterhall/shutter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Plank shutter",
+    "pivot": "ground",
+    "preview": "previews/barterhall/shutter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "22b2688d0585767ccffa2f910b0de9df03f148fa60a529b44d055b33ce43b74f",
+    "sockets_m": {},
+    "source": "source/barterhall.py#shutter",
+    "style": "stylized-low-poly",
+    "subcategory": "shutter",
+    "tags": [
+      "latch",
+      "boards"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "market"
+    ],
+    "triangles": 236,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "barterhall.straight": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.8035,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.343,
+          1.392,
+          -1.343
+        ],
+        "size": [
+          0.237,
+          2.784,
+          0.237
+        ]
+      },
+      {
+        "center": [
+          -1.343,
+          1.392,
+          1.343
+        ],
+        "size": [
+          0.237,
+          2.784,
+          0.237
+        ]
+      },
+      {
+        "center": [
+          1.343,
+          1.392,
+          -1.343
+        ],
+        "size": [
+          0.237,
+          2.784,
+          0.237
+        ]
+      },
+      {
+        "center": [
+          1.343,
+          1.392,
+          1.343
+        ],
+        "size": [
+          0.237,
+          2.784,
+          0.237
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.091,
+          0
+        ],
+        "size": [
+          3,
+          0.516,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gabled stall from Barterhall   /   Market arcade",
+    "dimensions_m": [
+      3.0,
+      3.8035,
+      3.0
+    ],
+    "file": "portable/barterhall/straight.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gabled stall",
+    "pivot": "ground",
+    "preview": "previews/barterhall/straight.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "27bc3526b2956c920f26206636c8ada88c8666caf8b16a72b7d4512190ffc0df",
+    "sockets_m": {},
+    "source": "source/barterhall.py#straight",
+    "style": "stylized-low-poly",
+    "subcategory": "straight",
+    "tags": [
+      "roof",
+      "posts"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "market"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "barterhall.truss": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.1135,
+        0.0,
+        -1.34064
+      ],
+      [
+        0.1135,
+        1.024,
+        1.34064
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Tie truss from Barterhall   /   Market arcade",
+    "dimensions_m": [
+      0.227,
+      1.024,
+      2.68128
+    ],
+    "file": "portable/barterhall/truss.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tie truss",
+    "pivot": "ground",
+    "preview": "previews/barterhall/truss.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "20a47d8f83b7806083a1cc147a46c6631115422f2472ef5433391c636fe9c76c",
+    "sockets_m": {},
+    "source": "source/barterhall.py#truss",
+    "style": "stylized-low-poly",
+    "subcategory": "truss",
+    "tags": [
+      "king",
+      "post"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "market"
+    ],
+    "triangles": 60,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

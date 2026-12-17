@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Barterhall](showcase/barterhall-v0.1.0-contact-sheet.png) · [Models](portable/barterhall) · [Demo](previews/barterhall/barterhall-v0.1.0-preview.png) · [Guide](docs/BARTERHALL.md)
+
 [Seedfoot](showcase/seedfoot-v0.1.0-contact-sheet.png) · [Models](portable/seedfoot) · [Demo](previews/seedfoot/seedfoot-v0.1.0-preview.png) · [Guide](docs/SEEDFOOT.md)
 
 [Wolfbar](showcase/wolfbar-v0.1.0-contact-sheet.png) · [Models](portable/wolfbar) · [Demo](previews/wolfbar/wolfbar-v0.1.0-preview.png) · [Guide](docs/WOLFBAR.md)
