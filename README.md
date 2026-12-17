@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Petalcourt](showcase/petalcourt-v0.1.0-contact-sheet.png) · [Models](portable/petalcourt) · [Demo](previews/petalcourt/petalcourt-v0.1.0-preview.png) · [Guide](docs/PETALCOURT.md)
+
+[Blossomford](showcase/blossomford-v0.1.0-contact-sheet.png) · [Models](portable/blossomford) · [Demo](previews/blossomford/blossomford-v0.1.0-preview.png) · [Guide](docs/BLOSSOMFORD.md)
+
 [Plumbdeep](showcase/plumbdeep-v0.1.0-contact-sheet.png) · [Models](portable/plumbdeep) · [Demo](previews/plumbdeep/plumbdeep-v0.1.0-preview.png) · [Guide](docs/PLUMBDEEP.md)
 
 [Batspire](showcase/batspire-v0.1.0-contact-sheet.png) · [Models](portable/batspire) · [Demo](previews/batspire/batspire-v0.1.0-preview.png) · [Guide](docs/BATSPIRE.md)

@@ -245,6 +245,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Silkfold | source/silkfold.py, source/mesh.py | Original AI-assisted village draper and cloth shop fixtures. |
 | Batspire | source/batspire.py, source/mesh.py | Original AI-assisted limestone gallery and hanging cave roost. |
 | Plumbdeep | source/plumbdeep.py, source/mesh.py | Original AI-assisted cave surveying equipment and rope descent rig. |
+| Blossomford | source/blossomford.py, source/mesh.py | Original AI-assisted orchard bridge and spring garden landscaping. |
+| Petalcourt | source/petalcourt.py, source/mesh.py | Original AI-assisted modular orchard tea pavilion and garden furniture. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
