@@ -198,6 +198,7 @@
 [Russetrow](showcase/russetrow-v0.1.0-contact-sheet.png) · [Roof tiles](portable/russetrow) · [Godot render](previews/russetrow/russetrow-v0.1.0-showcase.png) · [Setup](docs/RUSSETROW.md)
 [Loomfloor](showcase/loomfloor-v0.1.0-contact-sheet.png) · [Floor tiles](portable/loomfloor) · [Godot render](previews/loomfloor/loomfloor-v0.1.0-showcase.png) · [Setup](docs/LOOMFLOOR.md)
 [Orehaul](showcase/orehaul-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/orehaul) · [Godot render](previews/orehaul/orehaul-v0.1.0-showcase.png) · [Setup](docs/OREHAUL.md)
+[Darkchain](showcase/darkchain-v0.1.0-contact-sheet.png) · [Sprites](portable/darkchain) · [Godot render](previews/darkchain/darkchain-v0.1.0-showcase.png) · [Setup](docs/DARKCHAIN.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)

@@ -52,6 +52,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Russetrow | source/russetrow.py | Original AI-assisted terracotta town roof tiles drawn on a pixel grid with a derived atlas. |
 | Loomfloor | source/loomfloor.py | Original AI-assisted workshop floor and modular rug tiles drawn on a pixel grid with a derived atlas. |
 | Orehaul | source/orehaul.py | Original AI-assisted mining logistics icons drawn on a pixel grid with a derived atlas. |
+| Darkchain | source/darkchain.py | Original AI-assisted dungeon machinery sprites drawn on a pixel grid with a derived atlas. |
 | Pantry Row | source/pantry.py | Original AI-assisted provisions drawn on a pixel grid with a derived atlas. |
 | Bookhaven | source/bookhaven.py, source/mesh.py | Original AI-assisted library furnishings in walnut and brass. |
 | Gilden | source/gilden.py, source/mesh.py | Original AI-assisted modular shop facades. |

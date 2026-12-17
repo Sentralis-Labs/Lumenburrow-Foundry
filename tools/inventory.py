@@ -9,6 +9,7 @@ from tools.rights import check_record
 from tools.validate import png
 
 COLLECTIONS = {
+    "darkchain": ("darkchain.json", "0.1.0"),
     "hubway": ("hubway.json", "0.1.0"),
     "mycelune": ("mycelune.json", "0.1.0"),
     "fluxhill": ("fluxhill.json", "0.1.0"),
@@ -257,6 +258,9 @@ def audit(base):
     orehaul = "portable/orehaul/atlas.png"
     png(orehaul, (512,32))
     claim(files, orehaul, "orehaul atlas")
+    darkchain = "portable/darkchain/atlas.png"
+    png(darkchain, (512,32))
+    claim(files, darkchain, "darkchain atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
