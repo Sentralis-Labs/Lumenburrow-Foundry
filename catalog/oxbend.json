@@ -1,0 +1,390 @@
+{
+  "oxbend.crowfoot": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.47115,
+        0,
+        -0.47023
+      ],
+      [
+        0.562,
+        0.268,
+        0.40923
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Water crowfoot from Oxbend   /   Still water",
+    "dimensions_m": [
+      1.03315,
+      0.268,
+      0.87946
+    ],
+    "file": "portable/oxbend/crowfoot.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Water crowfoot",
+    "pivot": "ground",
+    "preview": "previews/oxbend/crowfoot.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d6deae8c47cc823f1d0bfcad538abdde543ec8a2eec06b103f1d12a6973507e8",
+    "sockets_m": {},
+    "source": "source/oxbend.py#crowfoot",
+    "style": "stylized-low-poly",
+    "subcategory": "crowfoot",
+    "tags": [
+      "white",
+      "flowers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "wetland"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oxbend.hollow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.79232,
+        0,
+        -0.83522
+      ],
+      [
+        0.85,
+        1.251,
+        0.67471
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Hollow bole from Oxbend   /   Still water",
+    "dimensions_m": [
+      1.64232,
+      1.251,
+      1.50993
+    ],
+    "file": "portable/oxbend/hollow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hollow bole",
+    "pivot": "ground",
+    "preview": "previews/oxbend/hollow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a722c0614d9b566f0e92e0f9b6b128c1fa53f489317bf1bee1a0f7f868bb1b59",
+    "sockets_m": {},
+    "source": "source/oxbend.py#hollow",
+    "style": "stylized-low-poly",
+    "subcategory": "hollow",
+    "tags": [
+      "shaded",
+      "cavity"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "wetland"
+    ],
+    "triangles": 248,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oxbend.pollard": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.778,
+        0,
+        -0.778
+      ],
+      [
+        0.778,
+        2.576,
+        0.778
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.663,
+          0
+        ],
+        "size": [
+          0.681,
+          1.326,
+          0.681
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pollard crown from Oxbend   /   Still water",
+    "dimensions_m": [
+      1.556,
+      2.576,
+      1.556
+    ],
+    "file": "portable/oxbend/pollard.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pollard crown",
+    "pivot": "ground",
+    "preview": "previews/oxbend/pollard.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3d855777eafc2e77e33ff091d71a6927015cfcd05bc5b76d4fcf80e4e6a7dec2",
+    "sockets_m": {},
+    "source": "source/oxbend.py#pollard",
+    "style": "stylized-low-poly",
+    "subcategory": "pollard",
+    "tags": [
+      "willow",
+      "shoots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "wetland"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oxbend.roots": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.07489,
+        0,
+        -1.10822
+      ],
+      [
+        1.07799,
+        0.48699,
+        1.04704
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Root fan from Oxbend   /   Still water",
+    "dimensions_m": [
+      2.15288,
+      0.48699,
+      2.15526
+    ],
+    "file": "portable/oxbend/roots.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Root fan",
+    "pivot": "ground",
+    "preview": "previews/oxbend/roots.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f85818414d4d60ce3e69bd719d2e52c8daa6cc4531a1b493b0ce1f79e69bd661",
+    "sockets_m": {},
+    "source": "source/oxbend.py#roots",
+    "style": "stylized-low-poly",
+    "subcategory": "roots",
+    "tags": [
+      "radial",
+      "roots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "wetland"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oxbend.snag": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.229,
+        0.0,
+        -0.3326
+      ],
+      [
+        1.229,
+        1.23471,
+        0.3326
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3265,
+          0
+        ],
+        "size": [
+          2.425,
+          0.653,
+          0.614
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Moss log from Oxbend   /   Still water",
+    "dimensions_m": [
+      2.458,
+      1.23471,
+      0.6652
+    ],
+    "file": "portable/oxbend/snag.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Moss log",
+    "pivot": "ground",
+    "preview": "previews/oxbend/snag.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4d157753d0e9dfa1adcdc80b1701f9a1c47b8882c9a66e5af36b6d430251b0b8",
+    "sockets_m": {},
+    "source": "source/oxbend.py#snag",
+    "style": "stylized-low-poly",
+    "subcategory": "snag",
+    "tags": [
+      "stranded",
+      "branch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "wetland"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oxbend.willow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.54848,
+        0,
+        -1.55501
+      ],
+      [
+        1.54848,
+        3.274,
+        1.55501
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0435,
+          0
+        ],
+        "size": [
+          0.551,
+          2.087,
+          0.551
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Curtain willow from Oxbend   /   Still water",
+    "dimensions_m": [
+      3.09696,
+      3.274,
+      3.11002
+    ],
+    "file": "portable/oxbend/willow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Curtain willow",
+    "pivot": "ground",
+    "preview": "previews/oxbend/willow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c9407a9c2cc55a82446f892cccdcd4e02a235c0757aaccc59d226d21bc5893e4",
+    "sockets_m": {},
+    "source": "source/oxbend.py#willow",
+    "style": "stylized-low-poly",
+    "subcategory": "willow",
+    "tags": [
+      "long",
+      "hanging",
+      "leaves"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "wetland"
+    ],
+    "triangles": 282,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
