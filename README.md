@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Alderpad](showcase/alderpad-v0.1.0-contact-sheet.png) · [Models](portable/alderpad) · [Demo](previews/alderpad/alderpad-v0.1.0-preview.png) · [Guide](docs/ALDERPAD.md)
+
 [Meridian](showcase/meridian-v0.1.0-contact-sheet.png) · [Models](portable/meridian) · [Demo](previews/meridian/meridian-v0.1.0-preview.png) · [Guide](docs/MERIDIAN.md)
 
 [Jessvale](showcase/jessvale-v0.1.0-contact-sheet.png) · [Models](portable/jessvale) · [Demo](previews/jessvale/jessvale-v0.1.0-preview.png) · [Guide](docs/JESSVALE.md)
