@@ -1,0 +1,476 @@
+{
+  "tiltvale.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.69,
+        0.0,
+        -0.308
+      ],
+      [
+        1.69,
+        4.121,
+        0.308
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.412,
+          1.824,
+          0
+        ],
+        "size": [
+          0.27,
+          3.648,
+          0.243
+        ]
+      },
+      {
+        "center": [
+          1.412,
+          1.824,
+          0
+        ],
+        "size": [
+          0.27,
+          3.648,
+          0.243
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.339,
+          0
+        ],
+        "size": [
+          3.18,
+          0.616,
+          0.173
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pennant arch from Tiltvale   /   Lists",
+    "dimensions_m": [
+      3.38,
+      4.121,
+      0.616
+    ],
+    "file": "portable/tiltvale/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pennant arch",
+    "pivot": "ground",
+    "preview": "previews/tiltvale/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dedc1f8a3b78610e170ff7c4e532d2826d04cb04b463e3c324b6fcbf24505b07",
+    "sockets_m": {},
+    "source": "source/tiltvale.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "entry",
+      "banner"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tiltvale.barrier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3495,
+        0.0,
+        -1.0
+      ],
+      [
+        0.3495,
+        1.433,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.62,
+          0
+        ],
+        "size": [
+          0.203,
+          1.24,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Striped tilt from Tiltvale   /   Lists",
+    "dimensions_m": [
+      0.699,
+      1.433,
+      2.0
+    ],
+    "file": "portable/tiltvale/barrier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Striped tilt",
+    "pivot": "ground",
+    "preview": "previews/tiltvale/barrier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "da83f070ac30cd178a8d38b31dc6397bd04074884e81dd20117f615e54d36011",
+    "sockets_m": {},
+    "source": "source/tiltvale.py#barrier",
+    "style": "stylized-low-poly",
+    "subcategory": "barrier",
+    "tags": [
+      "divider",
+      "joust"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 220,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tiltvale.drum": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.834,
+        0.0,
+        -0.43368
+      ],
+      [
+        0.834,
+        1.668,
+        0.4575
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.77,
+          0
+        ],
+        "size": [
+          1.449,
+          1.54,
+          0.753
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Score drum from Tiltvale   /   Lists",
+    "dimensions_m": [
+      1.668,
+      1.668,
+      0.89118
+    ],
+    "file": "portable/tiltvale/drum.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Score drum",
+    "pivot": "ground",
+    "preview": "previews/tiltvale/drum.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a0be09c80a2b242a7940db5aa909c79122b8c977b5312113b61dd35e97e0f165",
+    "sockets_m": {},
+    "source": "source/tiltvale.py#drum",
+    "style": "stylized-low-poly",
+    "subcategory": "drum",
+    "tags": [
+      "tally",
+      "roller"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 236,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tiltvale.lances": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.612,
+        0.0,
+        -0.214
+      ],
+      [
+        0.612,
+        2.786,
+        0.245
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.213,
+          0
+        ],
+        "size": [
+          1.173,
+          2.426,
+          0.362
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lance stand from Tiltvale   /   Lists",
+    "dimensions_m": [
+      1.224,
+      2.786,
+      0.459
+    ],
+    "file": "portable/tiltvale/lances.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lance stand",
+    "pivot": "ground",
+    "preview": "previews/tiltvale/lances.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d1745b4181e85b137f9821492bd0b379611364835cdeb5edb921101be99d372c",
+    "sockets_m": {},
+    "source": "source/tiltvale.py#lances",
+    "style": "stylized-low-poly",
+    "subcategory": "lances",
+    "tags": [
+      "weapons",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 752,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tiltvale.target": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.63457,
+        0.0,
+        -0.4775
+      ],
+      [
+        0.63457,
+        1.96257,
+        0.3355
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.907,
+          0
+        ],
+        "size": [
+          0.876,
+          1.814,
+          0.391
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Five ring target from Tiltvale   /   Lists",
+    "dimensions_m": [
+      1.26914,
+      1.96257,
+      0.813
+    ],
+    "file": "portable/tiltvale/target.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Five ring target",
+    "pivot": "ground",
+    "preview": "previews/tiltvale/target.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "99bf01cc809e4b38fa531db8cdee314c620e68be3d2efa2408cc5f195c3e53b0",
+    "sockets_m": {},
+    "source": "source/tiltvale.py#target",
+    "style": "stylized-low-poly",
+    "subcategory": "target",
+    "tags": [
+      "mark",
+      "shield"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tiltvale.tent": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.27,
+        0.0,
+        -1.0033
+      ],
+      [
+        1.27,
+        4.812,
+        1.0085
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.092,
+          1.613,
+          0
+        ],
+        "size": [
+          0.09,
+          3.226,
+          1.731
+        ]
+      },
+      {
+        "center": [
+          1.092,
+          1.613,
+          0
+        ],
+        "size": [
+          0.09,
+          3.226,
+          1.731
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.576,
+          0
+        ],
+        "size": [
+          2.43,
+          0.828,
+          1.92
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Riders pavilion from Tiltvale   /   Lists",
+    "dimensions_m": [
+      2.54,
+      4.812,
+      2.0118
+    ],
+    "file": "portable/tiltvale/tent.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Riders pavilion",
+    "pivot": "ground",
+    "preview": "previews/tiltvale/tent.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "22950c1885c37798c6e3630515a8384731d2fd358edca922df7b1c7a35dcaee0",
+    "sockets_m": {},
+    "source": "source/tiltvale.py#tent",
+    "style": "stylized-low-poly",
+    "subcategory": "tent",
+    "tags": [
+      "striped",
+      "shelter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 476,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

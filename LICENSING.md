@@ -314,6 +314,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Larkden | source/larkden.py, source/mesh.py | Original AI-assisted compact lounge furniture and pet accessories. |
 | Marrowarch | source/marrowarch.py, source/mesh.py | Original AI-assisted ossuary vaults, entry fittings and burial sculpture. |
 | Vigilwax | source/vigilwax.py, source/mesh.py | Original AI-assisted ossuary records furniture and memorial furnishings. |
+| Tiltvale | source/tiltvale.py, source/mesh.py | Original AI-assisted striped jousting lane equipment, arch and tent. |
+| Crownrow | source/crownrow.py, source/mesh.py | Original AI-assisted tiered tourney seating, heraldry and awards. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
