@@ -108,6 +108,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+hoprise
 prizepin
 sluicedrop
 weircatch
@@ -144,6 +145,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "hoprise": ("hoprise.json", "0.1.0"),
     "sproutmalt": ("sproutmalt.json", "0.1.0"),
     "binehill": ("binehill.json", "0.1.0"),
     "prizepin": ("prizepin.json", "0.1.0"),
@@ -1007,6 +1009,9 @@ def audit(base):
     prizepin = "portable/prizepin/atlas.png"
     png(prizepin, (512,32))
     claim(files, prizepin, "prizepin atlas")
+    hoprise = "portable/hoprise/atlas.png"
+    png(hoprise, (512,32))
+    claim(files, hoprise, "hoprise atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")

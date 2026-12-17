@@ -60,3 +60,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Prizepin | source/prizepin.py | Original AI-assisted sixteen original arcade prizes including toys and musical instruments drawn on a pixel grid with a derived atlas. |
 | Binehill | source/binehill.py, source/mesh.py | Original AI-assisted round hop kiln, trained bines and picking equipment. |
 | Sproutmalt | source/sproutmalt.py, source/mesh.py | Original AI-assisted six malt house fixtures including a rotary turner, drying bed and sieve. |
+| Hoprise | source/hoprise.py | Original AI-assisted four original farm crop growth sequences drawn on a pixel grid with a derived atlas. |
