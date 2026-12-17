@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Ochrestep](showcase/ochrestep-v0.1.0-contact-sheet.png) · [Models](portable/ochrestep) · [Demo](previews/ochrestep/ochrestep-v0.1.0-preview.png) · [Guide](docs/OCHRESTEP.md)
+
+[Feltstream](showcase/feltstream-v0.1.0-contact-sheet.png) · [Models](portable/feltstream) · [Demo](previews/feltstream/feltstream-v0.1.0-preview.png) · [Guide](docs/FELTSTREAM.md)
+
 [Rushbraid](showcase/rushbraid-v0.1.0-contact-sheet.png) · [Models](portable/rushbraid) · [Demo](previews/rushbraid/rushbraid-v0.1.0-preview.png) · [Guide](docs/RUSHBRAID.md)
 
 [Reedquay](showcase/reedquay-v0.1.0-contact-sheet.png) · [Models](portable/reedquay) · [Demo](previews/reedquay/reedquay-v0.1.0-preview.png) · [Guide](docs/REEDQUAY.md)
