@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Rosebank](showcase/rosebank-v0.1.0-contact-sheet.png) · [Models](portable/rosebank) · [Demo](previews/rosebank/rosebank-v0.1.0-preview.png) · [Guide](docs/ROSEBANK.md)
+
 [Gilden](showcase/gilden-v0.1.0-contact-sheet.png) · [Models](portable/gilden) · [Demo](previews/gilden/gilden-v0.1.0-preview.png) · [Guide](docs/GILDEN.md)
 
 [Bookhaven](showcase/bookhaven-v0.1.0-contact-sheet.png) · [Models](portable/bookhaven) · [Demo](previews/bookhaven/bookhaven-v0.1.0-preview.png) · [Guide](docs/BOOKHAVEN.md)
