@@ -1,0 +1,464 @@
+{
+  "brinehook.boat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.96235,
+        0,
+        -1.37438
+      ],
+      [
+        0.60021,
+        0.95956,
+        1.24724
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0.131,
+          0.289,
+          -0.068
+        ],
+        "size": [
+          1.057,
+          0.578,
+          2.414
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Moored dinghy from Brinehook   /   Fishing wharf",
+    "dimensions_m": [
+      1.56256,
+      0.95956,
+      2.62162
+    ],
+    "file": "portable/brinehook/boat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Moored dinghy",
+    "pivot": "ground",
+    "preview": "previews/brinehook/boat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "79093b39fe5db81aacbfa4e4b0dbdfdcf0d8769ca59ae560fd9e18fda7ae9145",
+    "sockets_m": {},
+    "source": "source/brinehook.py#boat",
+    "style": "stylized-low-poly",
+    "subcategory": "boat",
+    "tags": [
+      "rowboat",
+      "oars"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 440,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinehook.catch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.655,
+        0.0,
+        -0.369
+      ],
+      [
+        0.655,
+        1.033,
+        0.369
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4585,
+          0
+        ],
+        "size": [
+          1.26,
+          0.917,
+          0.691
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Catch counter from Brinehook   /   Fishing wharf",
+    "dimensions_m": [
+      1.31,
+      1.033,
+      0.738
+    ],
+    "file": "portable/brinehook/catch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Catch counter",
+    "pivot": "ground",
+    "preview": "previews/brinehook/catch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "54beaf4f07faac8911c6a537eb44cdb846fde4e6f5454ad26b084d79b88a0e33",
+    "sockets_m": {},
+    "source": "source/brinehook.py#catch",
+    "style": "stylized-low-poly",
+    "subcategory": "catch",
+    "tags": [
+      "market",
+      "fish",
+      "ice"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 560,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinehook.coil": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.35063,
+        0,
+        -0.39642
+      ],
+      [
+        0.51677,
+        0.08504,
+        0.35896
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Rope coil from Brinehook   /   Fishing wharf",
+    "dimensions_m": [
+      0.8674,
+      0.08504,
+      0.75538
+    ],
+    "file": "portable/brinehook/coil.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rope coil",
+    "pivot": "ground",
+    "preview": "previews/brinehook/coil.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "570d335982468fe7616967f4db16ebc6ab161aed38ec49dcff49d55af5048b0a",
+    "sockets_m": {},
+    "source": "source/brinehook.py#coil",
+    "style": "stylized-low-poly",
+    "subcategory": "coil",
+    "tags": [
+      "mooring",
+      "line"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 568,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinehook.nets": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.884,
+        0.0,
+        -0.2435
+      ],
+      [
+        0.884,
+        1.768,
+        0.2435
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.84,
+          0
+        ],
+        "size": [
+          1.52,
+          1.68,
+          0.23
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Net drying rack from Brinehook   /   Fishing wharf",
+    "dimensions_m": [
+      1.768,
+      1.768,
+      0.487
+    ],
+    "file": "portable/brinehook/nets.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Net drying rack",
+    "pivot": "ground",
+    "preview": "previews/brinehook/nets.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cb020cc70fbb19f2b51d34dd5481ef1d7ca3aa122d17425987e16194375aebbf",
+    "sockets_m": {},
+    "source": "source/brinehook.py#nets",
+    "style": "stylized-low-poly",
+    "subcategory": "nets",
+    "tags": [
+      "float",
+      "line"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 632,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinehook.pier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.251,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.861,
+          0
+        ],
+        "size": [
+          2,
+          0.078,
+          2
+        ]
+      },
+      {
+        "center": [
+          -0.855,
+          0.625,
+          -0.83
+        ],
+        "size": [
+          0.19,
+          1.25,
+          0.19
+        ]
+      },
+      {
+        "center": [
+          -0.855,
+          0.625,
+          0.83
+        ],
+        "size": [
+          0.19,
+          1.25,
+          0.19
+        ]
+      },
+      {
+        "center": [
+          0.855,
+          0.625,
+          -0.83
+        ],
+        "size": [
+          0.19,
+          1.25,
+          0.19
+        ]
+      },
+      {
+        "center": [
+          0.855,
+          0.625,
+          0.83
+        ],
+        "size": [
+          0.19,
+          1.25,
+          0.19
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pier section from Brinehook   /   Fishing wharf",
+    "dimensions_m": [
+      2.0,
+      1.251,
+      2.0
+    ],
+    "file": "portable/brinehook/pier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pier section",
+    "pivot": "ground",
+    "preview": "previews/brinehook/pier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "183a67007ce95dff4b57b5a608bd1d129faf17134c96be388184cb90e91d74a4",
+    "sockets_m": {},
+    "source": "source/brinehook.py#pier",
+    "style": "stylized-low-poly",
+    "subcategory": "pier",
+    "tags": [
+      "timber",
+      "landing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 628,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinehook.trap": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.506,
+        0.0,
+        -0.37665
+      ],
+      [
+        0.506,
+        0.566,
+        0.37665
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.21,
+          0
+        ],
+        "size": [
+          1,
+          0.42,
+          0.708
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lobster pot from Brinehook   /   Fishing wharf",
+    "dimensions_m": [
+      1.012,
+      0.566,
+      0.7533
+    ],
+    "file": "portable/brinehook/trap.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lobster pot",
+    "pivot": "ground",
+    "preview": "previews/brinehook/trap.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "12b830b7a6936c65d2cd27a48f19b969e43a1919e555f754dac2b617d9c5c50c",
+    "sockets_m": {},
+    "source": "source/brinehook.py#trap",
+    "style": "stylized-low-poly",
+    "subcategory": "trap",
+    "tags": [
+      "creel",
+      "basket"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 592,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

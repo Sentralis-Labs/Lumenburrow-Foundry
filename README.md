@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Brinehook](showcase/brinehook-v0.1.0-contact-sheet.png) · [Models](portable/brinehook) · [Demo](previews/brinehook/brinehook-v0.1.0-preview.png) · [Guide](docs/BRINEHOOK.md)
+
 [Runwood](showcase/runwood-v0.1.0-contact-sheet.png) · [Models](portable/runwood) · [Demo](previews/runwood/runwood-v0.1.0-preview.png) · [Guide](docs/RUNWOOD.md)
 
 [Ironvein](showcase/ironvein-v0.1.0-contact-sheet.png) · [Models](portable/ironvein) · [Demo](previews/ironvein/ironvein-v0.1.0-preview.png) · [Guide](docs/IRONVEIN.md)
