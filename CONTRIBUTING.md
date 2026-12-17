@@ -17,6 +17,6 @@ After approval use only the agreed sample from the hosted package in an isolated
 
 ## Committed inventory
 
-The Committed inventory job uses its own clean checkout for relevant PRs and manual runs. It reads the files before any regeneration. Its three-day inventory.json includes commit-specific links, SHA-256 hashes, file sizes, provenance and previously recorded tests. Open the summary to find the collection sheets. Run-specific engine results come from the production jobs. Studio evidence stays separate.
+The Committed inventory job uses its own clean checkout for relevant PRs, updates to main and manual runs. Use the post-merge artifact for links pinned to the permanent main commit. It reads the files before any regeneration. Its three-day inventory.json includes commit-specific links, SHA-256 hashes, file sizes, provenance and previously recorded tests. Open the summary to find the collection sheets. Run-specific engine results come from the production jobs. Studio evidence stays separate.
 
 When adding a collection or bumping a pack version, update COLLECTIONS in tools/inventory.py alongside the pack metadata and reviewed sheet. Register derived portable outputs such as the icon atlas separately from standalone asset IDs. Missing or unclaimed portable files fail review.

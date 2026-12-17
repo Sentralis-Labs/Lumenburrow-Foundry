@@ -4,13 +4,13 @@ The GitHub issue is the source of truth for each outstanding assignment. Search 
 
 | Priority | Lane | Assignment | Exit evidence |
 | --- | --- | --- | --- |
-| P1 | E · QA and optimization | [Committed inventory](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/23) | Independent inventory report and regression checks |
 | P2 | D · Roblox | [Import profile](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/6) | File preflight, approved representative session and scoped evidence |
 
 ### Completed assignments
 
 | Priority | Lane | Assignment | Exit evidence |
 | --- | --- | --- | --- |
+| P1 | E · QA and optimization | [Committed inventory](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/23) | Independent inventory report and regression checks |
 | P1 | A · Production infrastructure | [Collection staging and compressed previews](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/18) | All three collections on hosted runners and strict PR comparisons |
 | P2 | D · Roblox | [Sample file automation](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/19) | Hosted checksums and blank Studio form |
 | P1 | A · Production infrastructure | [Separate staging and PR validation](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/16) | Hosted generation and strict PR run |

@@ -1,5 +1,8 @@
 name: Committed inventory
 on:
+  push:
+    branches: [main]
+    paths: ['catalog/**', 'portable/**', 'previews/**', 'showcase/**', 'source/**', 'tools/**', '.github/workflows/inventory.yml']
   pull_request:
     paths:
       - 'catalog/**'
