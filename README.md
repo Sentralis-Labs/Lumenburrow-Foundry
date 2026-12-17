@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Rootwick](showcase/rootwick-v0.1.0-contact-sheet.png) · [Models](portable/rootwick) · [Demo](previews/rootwick/rootwick-v0.1.0-preview.png) · [Guide](docs/ROOTWICK.md)
+
+[Sporevault](showcase/sporevault-v0.1.0-contact-sheet.png) · [Models](portable/sporevault) · [Demo](previews/sporevault/sporevault-v0.1.0-preview.png) · [Guide](docs/SPOREVAULT.md)
+
 [Skerryfolk](showcase/skerryfolk-v0.1.0-contact-sheet.png) · [Models](portable/skerryfolk) · [Demo](previews/skerryfolk/skerryfolk-v0.1.0-preview.png) · [Guide](docs/SKERRYFOLK.md)
 
 [Spindrift](showcase/spindrift-v0.1.0-contact-sheet.png) · [Models](portable/spindrift) · [Demo](previews/spindrift/spindrift-v0.1.0-preview.png) · [Guide](docs/SPINDRIFT.md)

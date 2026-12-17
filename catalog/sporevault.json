@@ -1,0 +1,459 @@
+{
+  "sporevault.cartons": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8255,
+        0.0,
+        -0.448
+      ],
+      [
+        0.8255,
+        1.511,
+        0.448
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5855,
+          0
+        ],
+        "size": [
+          1.573,
+          1.171,
+          0.837
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Carton rollers from Sporevault   /   Mushroom works",
+    "dimensions_m": [
+      1.651,
+      1.511,
+      0.896
+    ],
+    "file": "portable/sporevault/cartons.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Carton rollers",
+    "pivot": "ground",
+    "preview": "previews/sporevault/cartons.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "275e61c3125ee213a046f428966ed9aeb6a2fc32c8ea87ad3521c7cdb94e6c93",
+    "sockets_m": {},
+    "source": "source/sporevault.py#cartons",
+    "style": "stylized-low-poly",
+    "subcategory": "cartons",
+    "tags": [
+      "packing",
+      "station"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 488,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sporevault.dial": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.34033,
+        0,
+        -0.301
+      ],
+      [
+        0.34033,
+        1.72633,
+        0.301
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8155,
+          0
+        ],
+        "size": [
+          0.27,
+          1.631,
+          0.187
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Humidity gauge from Sporevault   /   Mushroom works",
+    "dimensions_m": [
+      0.68066,
+      1.72633,
+      0.602
+    ],
+    "file": "portable/sporevault/dial.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Humidity gauge",
+    "pivot": "ground",
+    "preview": "previews/sporevault/dial.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e34739a55b96b3208731177d4786052d9fa8945602db743c6ad9d134f593dcf1",
+    "sockets_m": {},
+    "source": "source/sporevault.py#dial",
+    "style": "stylized-low-poly",
+    "subcategory": "dial",
+    "tags": [
+      "dial",
+      "bronze"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sporevault.drum": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.729,
+        0.0,
+        -0.50325
+      ],
+      [
+        1.077,
+        1.37925,
+        0.50325
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.681,
+          0
+        ],
+        "size": [
+          1.372,
+          1.362,
+          0.976
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Culture drum from Sporevault   /   Mushroom works",
+    "dimensions_m": [
+      1.806,
+      1.37925,
+      1.0065
+    ],
+    "file": "portable/sporevault/drum.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Culture drum",
+    "pivot": "ground",
+    "preview": "previews/sporevault/drum.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0be9f3a0be08414095631fe29db64e5d8648be8e0187cf7e9648b22d9d0c66ee",
+    "sockets_m": {},
+    "source": "source/sporevault.py#drum",
+    "style": "stylized-low-poly",
+    "subcategory": "drum",
+    "tags": [
+      "crank",
+      "cultivation"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 620,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sporevault.sacks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8655,
+        0.0,
+        -0.392
+      ],
+      [
+        0.8655,
+        2.263,
+        0.392
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.109,
+          0
+        ],
+        "size": [
+          1.614,
+          2.218,
+          0.379
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grow sacks from Sporevault   /   Mushroom works",
+    "dimensions_m": [
+      1.731,
+      2.263,
+      0.784
+    ],
+    "file": "portable/sporevault/sacks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grow sacks",
+    "pivot": "ground",
+    "preview": "previews/sporevault/sacks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aad21973246d6ff6025f14f5fd816d1eaf521692adc92e7ec819f8664461f1b4",
+    "sockets_m": {},
+    "source": "source/sporevault.py#sacks",
+    "style": "stylized-low-poly",
+    "subcategory": "sacks",
+    "tags": [
+      "oyster",
+      "cap",
+      "hanging"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 1392,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sporevault.trolley": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.462,
+        -0.0,
+        -0.41482
+      ],
+      [
+        0.64865,
+        1.21765,
+        0.41482
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4805,
+          0
+        ],
+        "size": [
+          0.898,
+          0.961,
+          0.602
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Harvest trolley from Sporevault   /   Mushroom works",
+    "dimensions_m": [
+      1.11065,
+      1.21765,
+      0.82964
+    ],
+    "file": "portable/sporevault/trolley.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Harvest trolley",
+    "pivot": "ground",
+    "preview": "previews/sporevault/trolley.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b3f318287dda7c6a0b6e8814e2465fe6e46977473031b5318a875ef4db404173",
+    "sockets_m": {},
+    "source": "source/sporevault.py#trolley",
+    "style": "stylized-low-poly",
+    "subcategory": "trolley",
+    "tags": [
+      "mushroom",
+      "rolling"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 1052,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sporevault.vault": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.4195,
+        0.0,
+        -0.423
+      ],
+      [
+        1.4195,
+        3.17885,
+        0.423
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.139,
+          1.019,
+          0
+        ],
+        "size": [
+          0.472,
+          2.038,
+          0.693
+        ]
+      },
+      {
+        "center": [
+          1.139,
+          1.019,
+          0
+        ],
+        "size": [
+          0.472,
+          2.038,
+          0.693
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.772,
+          0
+        ],
+        "size": [
+          1.966,
+          0.61,
+          0.744
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Damp brick vault from Sporevault   /   Mushroom works",
+    "dimensions_m": [
+      2.839,
+      3.17885,
+      0.846
+    ],
+    "file": "portable/sporevault/vault.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Damp brick vault",
+    "pivot": "ground",
+    "preview": "previews/sporevault/vault.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "642f23de03cb429845bfb249824561f2d8ae2cb57744dc5ed870fbe0ff1b39b5",
+    "sockets_m": {},
+    "source": "source/sporevault.py#vault",
+    "style": "stylized-low-poly",
+    "subcategory": "vault",
+    "tags": [
+      "arched",
+      "entrance"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 580,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
