@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Driftward](showcase/driftward-v0.1.0-contact-sheet.png) · [Models](portable/driftward) · [Demo](previews/driftward/driftward-v0.1.0-preview.png) · [Guide](docs/DRIFTWARD.md)
+
+[Rimeswitch](showcase/rimeswitch-v0.1.0-contact-sheet.png) · [Models](portable/rimeswitch) · [Demo](previews/rimeswitch/rimeswitch-v0.1.0-preview.png) · [Guide](docs/RIMESWITCH.md)
+
 [Twistfen](showcase/twistfen-v0.1.0-contact-sheet.png) · [Models](portable/twistfen) · [Demo](previews/twistfen/twistfen-v0.1.0-preview.png) · [Guide](docs/TWISTFEN.md)
 
 [Hartmere](showcase/hartmere-v0.1.0-contact-sheet.png) · [Models](portable/hartmere) · [Demo](previews/hartmere/hartmere-v0.1.0-preview.png) · [Guide](docs/HARTMERE.md)
