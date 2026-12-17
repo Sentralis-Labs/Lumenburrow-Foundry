@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Burloak](showcase/burloak-v0.1.0-contact-sheet.png) · [Models](portable/burloak) · [Demo](previews/burloak/burloak-v0.1.0-preview.png) · [Guide](docs/BURLOAK.md)
+
+[Mottlecap](showcase/mottlecap-v0.1.0-contact-sheet.png) · [Models](portable/mottlecap) · [Demo](previews/mottlecap/mottlecap-v0.1.0-preview.png) · [Guide](docs/MOTTLECAP.md)
+
 [Sunpalm](showcase/sunpalm-v0.1.0-contact-sheet.png) · [Models](portable/sunpalm) · [Demo](previews/sunpalm/sunpalm-v0.1.0-preview.png) · [Guide](docs/SUNPALM.md)
 
 [Ochrewell](showcase/ochrewell-v0.1.0-contact-sheet.png) · [Models](portable/ochrewell) · [Demo](previews/ochrewell/ochrewell-v0.1.0-preview.png) · [Guide](docs/OCHREWELL.md)
