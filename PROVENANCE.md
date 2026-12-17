@@ -212,3 +212,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Snareway | source/snareway.py, source/mesh.py | Original AI-assisted silk and slate cavern crossing and webbed furnishings. |
 | Tollstone | source/tollstone.py, source/mesh.py | Original AI-assisted four metre medieval causeway, customs gate and roadside masonry. |
 | Dutywick | source/dutywick.py, source/mesh.py | Original AI-assisted medieval toll collection booth and customs equipment. |
+| Trailhorn | source/trailhorn.py, source/mesh.py | Original AI-assisted fantasy snail caravan animals with sculpted shell spirals. |
+| Mossrein | source/mossrein.py, source/mesh.py | Original AI-assisted snail shelter, mounting steps and caravan equipment. |

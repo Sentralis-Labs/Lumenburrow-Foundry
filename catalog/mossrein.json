@@ -1,0 +1,548 @@
+{
+  "mossrein.harness": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9115,
+        0.0,
+        -0.445
+      ],
+      [
+        0.9115,
+        1.6385,
+        0.445
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.786,
+          0
+        ],
+        "size": [
+          1.567,
+          1.572,
+          0.237
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Harness rack from Mossrein   /   Moss merchants",
+    "dimensions_m": [
+      1.823,
+      1.6385,
+      0.89
+    ],
+    "file": "portable/mossrein/harness.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Harness rack",
+    "pivot": "ground",
+    "preview": "previews/mossrein/harness.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "afc152ff630d9185d22c70636eb5e6070373b04089647cc3bbd528aed2932a37",
+    "sockets_m": {},
+    "source": "source/mossrein.py#harness",
+    "style": "stylized-low-poly",
+    "subcategory": "harness",
+    "tags": [
+      "leather",
+      "straps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "woodland"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mossrein.manger": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.78622,
+        0.0,
+        -0.3835
+      ],
+      [
+        0.809,
+        0.962,
+        0.3835
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.379,
+          0
+        ],
+        "size": [
+          1.549,
+          0.758,
+          0.713
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Moss manger from Mossrein   /   Moss merchants",
+    "dimensions_m": [
+      1.59522,
+      0.962,
+      0.767
+    ],
+    "file": "portable/mossrein/manger.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Moss manger",
+    "pivot": "ground",
+    "preview": "previews/mossrein/manger.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8c9b24a8e8353acedf2eb46a2f379ad5e96a7ee4b445a55490f0d55337bea6f9",
+    "sockets_m": {},
+    "source": "source/mossrein.py#manger",
+    "style": "stylized-low-poly",
+    "subcategory": "manger",
+    "tags": [
+      "feeding",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "woodland"
+    ],
+    "triangles": 398,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mossrein.shelter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.8145,
+        0.0,
+        -2.061
+      ],
+      [
+        1.8145,
+        3.105,
+        2.061
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.654,
+          1.083,
+          0
+        ],
+        "size": [
+          0.316,
+          2.166,
+          3.744
+        ]
+      },
+      {
+        "center": [
+          1.654,
+          1.083,
+          0
+        ],
+        "size": [
+          0.316,
+          2.166,
+          3.744
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.313,
+          -1.794
+        ],
+        "size": [
+          2.971,
+          2.626,
+          0.129
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.703,
+          0
+        ],
+        "size": [
+          2.95,
+          0.567,
+          3.637
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shell shelter from Mossrein   /   Moss merchants",
+    "dimensions_m": [
+      3.629,
+      3.105,
+      4.122
+    ],
+    "file": "portable/mossrein/shelter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shell shelter",
+    "pivot": "ground",
+    "preview": "previews/mossrein/shelter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d8fc2cf2b8a13c96b3363efd91f0b7941c6fd14c8e2d2e78742bfc6abf1b8323",
+    "sockets_m": {},
+    "source": "source/mossrein.py#shelter",
+    "style": "stylized-low-poly",
+    "subcategory": "shelter",
+    "tags": [
+      "spiral",
+      "shelter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "woodland"
+    ],
+    "triangles": 932,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mossrein.stand": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.623,
+        0,
+        -0.518
+      ],
+      [
+        0.623,
+        1.9645,
+        0.518
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9165,
+          0
+        ],
+        "size": [
+          1.046,
+          1.833,
+          0.718
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Repair stand from Mossrein   /   Moss merchants",
+    "dimensions_m": [
+      1.246,
+      1.9645,
+      1.036
+    ],
+    "file": "portable/mossrein/stand.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Repair stand",
+    "pivot": "ground",
+    "preview": "previews/mossrein/stand.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "15cd054dcc9ced245b560ff80ef914fd216a6661fb0cdf743903f1ec65eb3f93",
+    "sockets_m": {},
+    "source": "source/mossrein.py#stand",
+    "style": "stylized-low-poly",
+    "subcategory": "stand",
+    "tags": [
+      "shell",
+      "clamp"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "woodland"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mossrein.steps": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.61236,
+        0.0,
+        -1.152
+      ],
+      [
+        0.604,
+        2.49264,
+        1.152
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1,
+          1.008
+        ],
+        "size": [
+          1.202,
+          0.2,
+          0.288
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.2,
+          0.72
+        ],
+        "size": [
+          1.202,
+          0.4,
+          0.288
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.30000000000000004,
+          0.43199999999999994
+        ],
+        "size": [
+          1.202,
+          0.6000000000000001,
+          0.288
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.4,
+          0.144
+        ],
+        "size": [
+          1.202,
+          0.8,
+          0.288
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.5,
+          -0.144
+        ],
+        "size": [
+          1.202,
+          1.0,
+          0.288
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.6000000000000001,
+          -0.43199999999999994
+        ],
+        "size": [
+          1.202,
+          1.2000000000000002,
+          0.288
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.7000000000000001,
+          -0.72
+        ],
+        "size": [
+          1.202,
+          1.4000000000000001,
+          0.288
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.8,
+          -1.008
+        ],
+        "size": [
+          1.202,
+          1.6,
+          0.288
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mounting steps from Mossrein   /   Moss merchants",
+    "dimensions_m": [
+      1.21636,
+      2.49264,
+      2.304
+    ],
+    "file": "portable/mossrein/steps.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mounting steps",
+    "pivot": "ground",
+    "preview": "previews/mossrein/steps.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bd1b8bfac859cd648fda98263a83d1da1f4d1dab0b1c577403c72aab2fd200fc",
+    "sockets_m": {},
+    "source": "source/mossrein.py#steps",
+    "style": "stylized-low-poly",
+    "subcategory": "steps",
+    "tags": [
+      "eight",
+      "treads"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "woodland"
+    ],
+    "triangles": 236,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mossrein.trough": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.35487,
+        0,
+        -0.468
+      ],
+      [
+        1.18834,
+        0.81857,
+        0.468
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3015,
+          0
+        ],
+        "size": [
+          1.881,
+          0.603,
+          0.748
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Leaf trough from Mossrein   /   Moss merchants",
+    "dimensions_m": [
+      2.54321,
+      0.81857,
+      0.936
+    ],
+    "file": "portable/mossrein/trough.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Leaf trough",
+    "pivot": "ground",
+    "preview": "previews/mossrein/trough.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8d5979100ac0e993c91aebaaf95796ea56cb9a749dfd2b82b308a1b48e1acfb7",
+    "sockets_m": {},
+    "source": "source/mossrein.py#trough",
+    "style": "stylized-low-poly",
+    "subcategory": "trough",
+    "tags": [
+      "water",
+      "cradle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "woodland"
+    ],
+    "triangles": 196,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
