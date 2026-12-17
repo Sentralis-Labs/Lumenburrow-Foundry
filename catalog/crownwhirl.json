@@ -1,0 +1,487 @@
+{
+  "crownwhirl.booth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0665,
+        0.0,
+        -0.891
+      ],
+      [
+        1.0665,
+        2.568,
+        0.947
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.265,
+          0
+        ],
+        "size": [
+          1.78,
+          2.53,
+          1.62
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Token office from Crownwhirl   /   Fairground",
+    "dimensions_m": [
+      2.133,
+      2.568,
+      1.838
+    ],
+    "file": "portable/crownwhirl/booth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Token office",
+    "pivot": "ground",
+    "preview": "previews/crownwhirl/booth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fd7031515d25412e4eb44d1fb8aadfe69398b2bb04218f80caed4d207b62366b",
+    "sockets_m": {},
+    "source": "source/crownwhirl.py#booth",
+    "style": "stylized-low-poly",
+    "subcategory": "booth",
+    "tags": [
+      "ride",
+      "tickets"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "festival"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crownwhirl.canopy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -4.62,
+        0,
+        -4.62
+      ],
+      [
+        4.62,
+        2.39,
+        4.62
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Striped canopy from Crownwhirl   /   Fairground",
+    "dimensions_m": [
+      9.24,
+      2.39,
+      9.24
+    ],
+    "file": "portable/crownwhirl/canopy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Striped canopy",
+    "pivot": "ground",
+    "preview": "previews/crownwhirl/canopy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "157d6bf01316873ffe373e0ceb1e8b435eefe5384653722adf827d09280d3e89",
+    "sockets_m": {},
+    "source": "source/crownwhirl.py#canopy",
+    "style": "stylized-low-poly",
+    "subcategory": "canopy",
+    "tags": [
+      "flag",
+      "roof"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "festival"
+    ],
+    "triangles": 1168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crownwhirl.deck": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -4.4,
+        0,
+        -4.4
+      ],
+      [
+        4.4,
+        0.41,
+        4.4
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.205,
+          0
+        ],
+        "size": [
+          8.6,
+          0.41,
+          1.66
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.205,
+          -1.58
+        ],
+        "size": [
+          7.54,
+          0.41,
+          1.5
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.205,
+          -2.93
+        ],
+        "size": [
+          5.92,
+          0.41,
+          1.2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.205,
+          -3.945
+        ],
+        "size": [
+          3.2,
+          0.41,
+          0.83
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.205,
+          1.58
+        ],
+        "size": [
+          7.54,
+          0.41,
+          1.5
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.205,
+          2.93
+        ],
+        "size": [
+          5.92,
+          0.41,
+          1.2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.205,
+          3.945
+        ],
+        "size": [
+          3.2,
+          0.41,
+          0.83
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Turntable from Crownwhirl   /   Fairground",
+    "dimensions_m": [
+      8.8,
+      0.41,
+      8.8
+    ],
+    "file": "portable/crownwhirl/deck.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Turntable",
+    "pivot": "ground",
+    "preview": "previews/crownwhirl/deck.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "463456c427bc1762694c27efd41b08e68c9505bd7741fa40152889179a278bd3",
+    "sockets_m": {},
+    "source": "source/crownwhirl.py#deck",
+    "style": "stylized-low-poly",
+    "subcategory": "deck",
+    "tags": [
+      "planked",
+      "round"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "festival"
+    ],
+    "triangles": 1092,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crownwhirl.drum": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.015,
+        0,
+        -1.015
+      ],
+      [
+        1.015,
+        2.65,
+        1.015
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.325,
+          0
+        ],
+        "size": [
+          1.6,
+          2.65,
+          1.6
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mirror drum from Crownwhirl   /   Fairground",
+    "dimensions_m": [
+      2.03,
+      2.65,
+      2.03
+    ],
+    "file": "portable/crownwhirl/drum.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mirror drum",
+    "pivot": "ground",
+    "preview": "previews/crownwhirl/drum.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8f33f1a230d19253868abd5b5cbf6aec8bf69b73dd728a5c8caaa94128b680b1",
+    "sockets_m": {},
+    "source": "source/crownwhirl.py#drum",
+    "style": "stylized-low-poly",
+    "subcategory": "drum",
+    "tags": [
+      "fluted",
+      "hub"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "festival"
+    ],
+    "triangles": 1204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crownwhirl.rail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.191,
+        0,
+        -0.211
+      ],
+      [
+        1.191,
+        1.18,
+        0.211
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.52,
+          0
+        ],
+        "size": [
+          2.09,
+          1.04,
+          0.21
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Queue rope from Crownwhirl   /   Fairground",
+    "dimensions_m": [
+      2.382,
+      1.18,
+      0.422
+    ],
+    "file": "portable/crownwhirl/rail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Queue rope",
+    "pivot": "ground",
+    "preview": "previews/crownwhirl/rail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "631514b5c621670eb0d42073cd591ebb97edec348071243757bd9ad920c13c11",
+    "sockets_m": {},
+    "source": "source/crownwhirl.py#rail",
+    "style": "stylized-low-poly",
+    "subcategory": "rail",
+    "tags": [
+      "velvet",
+      "cord"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "festival"
+    ],
+    "triangles": 496,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crownwhirl.step": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.976,
+        0.0,
+        -0.416
+      ],
+      [
+        0.976,
+        1.33164,
+        0.4355
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.137,
+          0
+        ],
+        "size": [
+          1.94,
+          0.274,
+          0.83
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Boarding step from Crownwhirl   /   Fairground",
+    "dimensions_m": [
+      1.952,
+      1.33164,
+      0.8515
+    ],
+    "file": "portable/crownwhirl/step.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Boarding step",
+    "pivot": "ground",
+    "preview": "previews/crownwhirl/step.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b8d991d9a133601e775c70781751d471489b159e2afe4d4e65662e67067a7522",
+    "sockets_m": {},
+    "source": "source/crownwhirl.py#step",
+    "style": "stylized-low-poly",
+    "subcategory": "step",
+    "tags": [
+      "brass",
+      "handrails"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "festival"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
