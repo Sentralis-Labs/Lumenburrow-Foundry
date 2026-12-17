@@ -447,6 +447,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Reedspire | source/reedspire.py, source/mesh.py | Original AI-assisted octagonal lakeside pavilion, railing and swept roof. |
 | Giltstripe | source/giltstripe.py, source/mesh.py | Original AI-assisted striped big top tent, ring border, ticket wagon and seating. |
 | Vaultsilk | source/vaultsilk.py, source/mesh.py | Original AI-assisted circus acts, balancing apparatus and juggling props. |
+| Jetmalt | source/jetmalt.py, source/mesh.py | Original AI-assisted roadside diner facade modules, chrome trim and coffee sign. |
+| Cherryplate | source/cherryplate.py, source/mesh.py | Original AI-assisted curved diner seating, breakfast service and jukebox. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |

@@ -1,0 +1,462 @@
+{
+  "jetmalt.bay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.21
+      ],
+      [
+        1.5,
+        3.0,
+        0.21
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          2.998,
+          3,
+          0.321
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chrome window from Jetmalt   /   Diner",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      0.42
+    ],
+    "file": "portable/jetmalt/bay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chrome window",
+    "pivot": "ground",
+    "preview": "previews/jetmalt/bay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f4dd8f0d1788d7183b55f0963b6198ba4e9c8baf0fc61f94cff20402420598fc",
+    "sockets_m": {},
+    "source": "source/jetmalt.py#bay",
+    "style": "stylized-low-poly",
+    "subcategory": "bay",
+    "tags": [
+      "diner",
+      "bay"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "jetmalt.corner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        0.0,
+        0,
+        -0.05752
+      ],
+      [
+        1.72,
+        3.0,
+        1.72
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          1.4711779206048456,
+          1.5,
+          0.2926354830241924
+        ],
+        "size": [
+          0.31669115455024155,
+          3,
+          0.7181812782860507
+        ]
+      },
+      {
+        "center": [
+          1.2472044184538178,
+          1.5,
+          0.8333553495294033
+        ],
+        "size": [
+          0.5008963890730167,
+          3,
+          0.6418809718866006
+        ]
+      },
+      {
+        "center": [
+          0.8333553495294035,
+          1.5,
+          1.2472044184538178
+        ],
+        "size": [
+          0.6418809718866006,
+          3,
+          0.5008963890730168
+        ]
+      },
+      {
+        "center": [
+          0.2926354830241925,
+          1.5,
+          1.4711779206048456
+        ],
+        "size": [
+          0.7181812782860507,
+          3,
+          0.31669115455024155
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Curving glass from Jetmalt   /   Diner",
+    "dimensions_m": [
+      1.72,
+      3.0,
+      1.77752
+    ],
+    "file": "portable/jetmalt/corner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Curving glass",
+    "pivot": "ground",
+    "preview": "previews/jetmalt/corner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "602c33c6570361050bf1c5cd374870bc9bbab83002a7c0a733be67be735bdcf4",
+    "sockets_m": {},
+    "source": "source/jetmalt.py#corner",
+    "style": "stylized-low-poly",
+    "subcategory": "corner",
+    "tags": [
+      "round",
+      "corner"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 864,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "jetmalt.cup": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.09356,
+        0.0,
+        -0.098
+      ],
+      [
+        1.09356,
+        2.37156,
+        0.2815
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Coffee roundel from Jetmalt   /   Diner",
+    "dimensions_m": [
+      2.18712,
+      2.37156,
+      0.3795
+    ],
+    "file": "portable/jetmalt/cup.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Coffee roundel",
+    "pivot": "ground",
+    "preview": "previews/jetmalt/cup.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "683bd6aeaf3153038d936cd8b5f5fdcaf17ede12bbd7fcc8535fb7d83c67597b",
+    "sockets_m": {},
+    "source": "source/jetmalt.py#cup",
+    "style": "stylized-low-poly",
+    "subcategory": "cup",
+    "tags": [
+      "neon",
+      "cup"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 616,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "jetmalt.entry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.228
+      ],
+      [
+        1.5,
+        3.0,
+        0.578
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.124,
+          1.338,
+          0
+        ],
+        "size": [
+          0.751,
+          2.676,
+          0.36
+        ]
+      },
+      {
+        "center": [
+          1.124,
+          1.338,
+          0
+        ],
+        "size": [
+          0.751,
+          2.676,
+          0.36
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.821,
+          0
+        ],
+        "size": [
+          2.998,
+          0.344,
+          0.484
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open vestibule from Jetmalt   /   Diner",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      0.806
+    ],
+    "file": "portable/jetmalt/entry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open vestibule",
+    "pivot": "ground",
+    "preview": "previews/jetmalt/entry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ca9fa2dcff5c6955a7f57146bfad90b474c5546927373e36b32b68434700da59",
+    "sockets_m": {},
+    "source": "source/jetmalt.py#entry",
+    "style": "stylized-low-poly",
+    "subcategory": "entry",
+    "tags": [
+      "door",
+      "surround"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "jetmalt.fascia": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.5295
+      ],
+      [
+        1.5,
+        0.402,
+        0.543
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Mint band from Jetmalt   /   Diner",
+    "dimensions_m": [
+      3.0,
+      0.402,
+      1.0725
+    ],
+    "file": "portable/jetmalt/fascia.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mint band",
+    "pivot": "ground",
+    "preview": "previews/jetmalt/fascia.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "703106226cd029b1e14c0373048bea986c2d5da27ac927335b8bacffd4d0aced",
+    "sockets_m": {},
+    "source": "source/jetmalt.py#fascia",
+    "style": "stylized-low-poly",
+    "subcategory": "fascia",
+    "tags": [
+      "roof",
+      "edge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 48,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "jetmalt.hatch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.289
+      ],
+      [
+        1.5,
+        3.0,
+        0.637
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.498,
+          0
+        ],
+        "size": [
+          2.996,
+          2.996,
+          0.396
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Takeout shutter from Jetmalt   /   Diner",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      0.926
+    ],
+    "file": "portable/jetmalt/hatch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Takeout shutter",
+    "pivot": "ground",
+    "preview": "previews/jetmalt/hatch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "659b975210433d851369c8081081d451d745100ad1c4477146a5033d949c7971",
+    "sockets_m": {},
+    "source": "source/jetmalt.py#hatch",
+    "style": "stylized-low-poly",
+    "subcategory": "hatch",
+    "tags": [
+      "service",
+      "hatch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
