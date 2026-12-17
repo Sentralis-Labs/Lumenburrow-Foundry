@@ -1,0 +1,524 @@
+{
+  "slatecut.blocks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.888,
+        0.0,
+        -0.6385
+      ],
+      [
+        0.888,
+        1.307,
+        0.6385
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6475,
+          0
+        ],
+        "size": [
+          1.791,
+          1.295,
+          1.262
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dressed stack from Slatecut   /   Quarry yard",
+    "dimensions_m": [
+      1.776,
+      1.307,
+      1.277
+    ],
+    "file": "portable/slatecut/blocks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dressed stack",
+    "pivot": "ground",
+    "preview": "previews/slatecut/blocks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "578f2e9c4e24723b4a468cd369883fcd0f66b08275ff5735f84b97993bdcd84a",
+    "sockets_m": {},
+    "source": "source/slatecut.py#blocks",
+    "style": "stylized-low-poly",
+    "subcategory": "blocks",
+    "tags": [
+      "masonry",
+      "blocks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 268,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slatecut.crane": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5915,
+        0.0,
+        -0.6345
+      ],
+      [
+        1.82758,
+        3.1015,
+        0.6345
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.175,
+          0
+        ],
+        "size": [
+          1.112,
+          0.35,
+          1.278
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.651,
+          0
+        ],
+        "size": [
+          0.315,
+          2.592,
+          0.318
+        ]
+      },
+      {
+        "center": [
+          0.613,
+          2.798,
+          0
+        ],
+        "size": [
+          2.363,
+          0.319,
+          0.297
+        ]
+      },
+      {
+        "center": [
+          1.64,
+          1.731,
+          0.116
+        ],
+        "size": [
+          0.291,
+          1.721,
+          0.279
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stone derrick from Slatecut   /   Quarry yard",
+    "dimensions_m": [
+      2.41908,
+      3.1015,
+      1.269
+    ],
+    "file": "portable/slatecut/crane.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stone derrick",
+    "pivot": "ground",
+    "preview": "previews/slatecut/crane.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "05403f2c22141d4932b9d591245721f24bec95d2428627ea154a38f40731aa7d",
+    "sockets_m": {},
+    "source": "source/slatecut.py#crane",
+    "style": "stylized-low-poly",
+    "subcategory": "crane",
+    "tags": [
+      "hoist",
+      "crane"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slatecut.shelter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.42,
+        0.0,
+        -1.163
+      ],
+      [
+        1.42,
+        3.105,
+        1.163
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.178,
+          1.167,
+          -0.851
+        ],
+        "size": [
+          0.213,
+          2.334,
+          0.217
+        ]
+      },
+      {
+        "center": [
+          -1.178,
+          1.167,
+          0.851
+        ],
+        "size": [
+          0.213,
+          2.334,
+          0.217
+        ]
+      },
+      {
+        "center": [
+          1.178,
+          1.167,
+          -0.851
+        ],
+        "size": [
+          0.213,
+          2.334,
+          0.217
+        ]
+      },
+      {
+        "center": [
+          1.178,
+          1.167,
+          0.851
+        ],
+        "size": [
+          0.213,
+          2.334,
+          0.217
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.641,
+          0
+        ],
+        "size": [
+          2.84,
+          0.804,
+          2.217
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.912,
+          -0.851
+        ],
+        "size": [
+          2.177,
+          1.47,
+          0.129
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mason shelter from Slatecut   /   Quarry yard",
+    "dimensions_m": [
+      2.84,
+      3.105,
+      2.326
+    ],
+    "file": "portable/slatecut/shelter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mason shelter",
+    "pivot": "ground",
+    "preview": "previews/slatecut/shelter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fd45848a2c47bd85de7b2109524299709f9e2218be72cfef629b5d3f103a1913",
+    "sockets_m": {},
+    "source": "source/slatecut.py#shelter",
+    "style": "stylized-low-poly",
+    "subcategory": "shelter",
+    "tags": [
+      "shed",
+      "slate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 500,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slatecut.sled": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.552,
+        0.0,
+        -0.8285
+      ],
+      [
+        0.552,
+        0.46162,
+        1.63628
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.168,
+          0
+        ],
+        "size": [
+          1.019,
+          0.336,
+          1.644
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stone sled from Slatecut   /   Quarry yard",
+    "dimensions_m": [
+      1.104,
+      0.46162,
+      2.46478
+    ],
+    "file": "portable/slatecut/sled.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stone sled",
+    "pivot": "ground",
+    "preview": "previews/slatecut/sled.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aa8bea31aff5a24ba9965c272befa7662696f17f3f7ba582d6dccb026e2fb3ac",
+    "sockets_m": {},
+    "source": "source/slatecut.py#sled",
+    "style": "stylized-low-poly",
+    "subcategory": "sled",
+    "tags": [
+      "hauling",
+      "runners"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slatecut.wedges": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8385,
+        0.0,
+        -0.524
+      ],
+      [
+        0.8385,
+        0.8325,
+        0.524
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3555,
+          0
+        ],
+        "size": [
+          1.681,
+          0.711,
+          1.038
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Splitting line from Slatecut   /   Quarry yard",
+    "dimensions_m": [
+      1.677,
+      0.8325,
+      1.048
+    ],
+    "file": "portable/slatecut/wedges.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Splitting line",
+    "pivot": "ground",
+    "preview": "previews/slatecut/wedges.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "35d930be984c89a446bd55c219b007c0e54e5ee007befff7fbccf713ac51258d",
+    "sockets_m": {},
+    "source": "source/slatecut.py#wedges",
+    "style": "stylized-low-poly",
+    "subcategory": "wedges",
+    "tags": [
+      "quarry",
+      "wedges"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 232,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slatecut.winch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.681,
+        0.0,
+        -0.431
+      ],
+      [
+        0.892,
+        1.22392,
+        0.431
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.587,
+          0
+        ],
+        "size": [
+          1.219,
+          1.174,
+          0.662
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hand winch from Slatecut   /   Quarry yard",
+    "dimensions_m": [
+      1.573,
+      1.22392,
+      0.862
+    ],
+    "file": "portable/slatecut/winch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hand winch",
+    "pivot": "ground",
+    "preview": "previews/slatecut/winch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bdaca094e1e9a03f4e8a3f9c719b4d48f3b28be82b1c0cc3e9143611d8036a15",
+    "sockets_m": {},
+    "source": "source/slatecut.py#winch",
+    "style": "stylized-low-poly",
+    "subcategory": "winch",
+    "tags": [
+      "rope",
+      "crank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 568,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
