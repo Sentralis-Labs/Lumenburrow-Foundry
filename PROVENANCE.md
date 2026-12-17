@@ -124,3 +124,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Peepbank | source/peepbank.py, source/mesh.py | Original AI-assisted fantasy amphibians from eggs to adult pond life. |
 | Emberling | source/emberling.py | Original AI-assisted six ceramic helpers and ten kiln room sprites drawn on a pixel grid with a derived atlas. |
 | Cordpine | source/cordpine.py | Original AI-assisted forest course sprites, a guide and equipment drawn on a pixel grid with a derived atlas. |
+| Writdesk | source/writdesk.py | Original AI-assisted fictional courtroom staff, furnishings and record sprites drawn on a pixel grid with a derived atlas. |
