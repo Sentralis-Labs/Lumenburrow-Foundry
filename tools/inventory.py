@@ -136,6 +136,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+slurprow
 mudrun
 goldleaf
 dopgem
@@ -186,6 +187,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "slurprow": ("slurprow.json", "0.1.0"),
     "mudrun": ("mudrun.json", "0.1.0"),
     "goldleaf": ("goldleaf.json", "0.1.0"),
     "redladle": ("redladle.json", "0.1.0"),
@@ -1133,6 +1135,9 @@ def audit(base):
     mudrun = "portable/mudrun/atlas.png"
     png(mudrun, (512,32))
     claim(files, mudrun, "mudrun atlas")
+    slurprow = "portable/slurprow/atlas.png"
+    png(slurprow, (512,32))
+    claim(files, slurprow, "slurprow atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")

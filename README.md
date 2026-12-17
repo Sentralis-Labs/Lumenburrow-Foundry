@@ -973,6 +973,7 @@
 [Dopgem](showcase/dopgem-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/dopgem) · [Godot render](previews/dopgem/dopgem-v0.1.0-showcase.png) · [Setup](docs/DOPGEM.md)
 [Goldleaf](showcase/goldleaf-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/goldleaf) · [Godot render](previews/goldleaf/goldleaf-v0.1.0-showcase.png) · [Setup](docs/GOLDLEAF.md)
 [Mudrun](showcase/mudrun-v0.1.0-contact-sheet.png) · [Channel tiles](portable/mudrun) · [Godot render](previews/mudrun/mudrun-v0.1.0-showcase.png) · [Setup](docs/MUDRUN.md)
+[Slurprow](showcase/slurprow-v0.1.0-contact-sheet.png) · [Sprites](portable/slurprow) · [Godot render](previews/slurprow/slurprow-v0.1.0-showcase.png) · [Setup](docs/SLURPROW.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
