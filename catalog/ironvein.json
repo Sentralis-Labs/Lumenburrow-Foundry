@@ -1,0 +1,477 @@
+{
+  "ironvein.cart": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.63381,
+        0.0,
+        -0.97432
+      ],
+      [
+        0.63381,
+        1.73298,
+        0.97432
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.685,
+          0
+        ],
+        "size": [
+          1.09,
+          1.37,
+          1.77
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Loaded ore cart from Ironvein   /   Mining camp",
+    "dimensions_m": [
+      1.26762,
+      1.73298,
+      1.94864
+    ],
+    "file": "portable/ironvein/cart.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Loaded ore cart",
+    "pivot": "ground",
+    "preview": "previews/ironvein/cart.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d42aed2bfa1cfc7d21118792ae78a4a506b33257662229e7f5e5198af296a77f",
+    "sockets_m": {},
+    "source": "source/ironvein.py#cart",
+    "style": "stylized-low-poly",
+    "subcategory": "cart",
+    "tags": [
+      "wagon",
+      "mineral",
+      "wheels"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 612,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ironvein.headframe": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7655,
+        0.0,
+        -0.6555
+      ],
+      [
+        0.7655,
+        4.52051,
+        0.6555
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.83,
+          0
+        ],
+        "size": [
+          1.33,
+          3.66,
+          1.16
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Winding tower from Ironvein   /   Mining camp",
+    "dimensions_m": [
+      1.531,
+      4.52051,
+      1.311
+    ],
+    "file": "portable/ironvein/headframe.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Winding tower",
+    "pivot": "ground",
+    "preview": "previews/ironvein/headframe.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dcc012fe87a057c291ab9211e10a7767895dbe63bf235849fd387c4228e71bf0",
+    "sockets_m": {},
+    "source": "source/ironvein.py#headframe",
+    "style": "stylized-low-poly",
+    "subcategory": "headframe",
+    "tags": [
+      "headgear",
+      "sheave"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 616,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ironvein.hopper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.86,
+        0.0,
+        -0.755
+      ],
+      [
+        0.86,
+        2.6495,
+        0.7655
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.255,
+          0
+        ],
+        "size": [
+          1.56,
+          2.51,
+          1.36
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ore hopper from Ironvein   /   Mining camp",
+    "dimensions_m": [
+      1.72,
+      2.6495,
+      1.5205
+    ],
+    "file": "portable/ironvein/hopper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ore hopper",
+    "pivot": "ground",
+    "preview": "previews/ironvein/hopper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f881772335c33baa2546742dad7daa544d2ce26c5df45a306107a933baae1d99",
+    "sockets_m": {},
+    "source": "source/ironvein.py#hopper",
+    "style": "stylized-low-poly",
+    "subcategory": "hopper",
+    "tags": [
+      "chute",
+      "discharge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 176,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ironvein.lamp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.193,
+        0,
+        -0.2035
+      ],
+      [
+        0.193,
+        2.073,
+        0.683
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.995,
+          0
+        ],
+        "size": [
+          0.25,
+          1.99,
+          0.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Caged lamp from Ironvein   /   Mining camp",
+    "dimensions_m": [
+      0.386,
+      2.073,
+      0.8865
+    ],
+    "file": "portable/ironvein/lamp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Caged lamp",
+    "pivot": "ground",
+    "preview": "previews/ironvein/lamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "175378b4158cfb0d3106f0c1e25c04f57c25ff2b5ccbb42eb0c2de88caec0876",
+    "sockets_m": {},
+    "source": "source/ironvein.py#lamp",
+    "style": "stylized-low-poly",
+    "subcategory": "lamp",
+    "tags": [
+      "post",
+      "lantern"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 248,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ironvein.portal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.4695,
+        0.0,
+        -0.716
+      ],
+      [
+        1.4695,
+        2.8085,
+        0.716
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.239,
+          1.192,
+          0
+        ],
+        "size": [
+          0.312,
+          2.384,
+          1.263
+        ]
+      },
+      {
+        "center": [
+          1.239,
+          1.192,
+          0
+        ],
+        "size": [
+          0.312,
+          2.384,
+          1.263
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.607,
+          0
+        ],
+        "size": [
+          2.941,
+          0.406,
+          1.38
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mine portal from Ironvein   /   Mining camp",
+    "dimensions_m": [
+      2.939,
+      2.8085,
+      1.432
+    ],
+    "file": "portable/ironvein/portal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mine portal",
+    "pivot": "ground",
+    "preview": "previews/ironvein/portal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f5c3aaf2f3f5fd22ae131b00136cc7a8f135de42f7464054e041fd6b6b92d0de",
+    "sockets_m": {},
+    "source": "source/ironvein.py#portal",
+    "style": "stylized-low-poly",
+    "subcategory": "portal",
+    "tags": [
+      "tunnel",
+      "shoring"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ironvein.switch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.335,
+        0.0,
+        -1.84772
+      ],
+      [
+        1.96,
+        0.857,
+        1.84
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0.007,
+          0.135,
+          0
+        ],
+        "size": [
+          1.468,
+          0.27,
+          3.68
+        ]
+      },
+      {
+        "center": [
+          1.206,
+          0.135,
+          -1.17
+        ],
+        "size": [
+          0.9,
+          0.27,
+          1.29
+        ]
+      },
+      {
+        "center": [
+          -1.07,
+          0.394,
+          0.78
+        ],
+        "size": [
+          0.37,
+          0.788,
+          0.312
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rail turnout from Ironvein   /   Mining camp",
+    "dimensions_m": [
+      3.295,
+      0.857,
+      3.68772
+    ],
+    "file": "portable/ironvein/switch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rail turnout",
+    "pivot": "ground",
+    "preview": "previews/ironvein/switch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9e13d4ad4acef207bc43fdb8a4ce0891e8a3dcbe84d33f23f87aa17c8c72ccd4",
+    "sockets_m": {},
+    "source": "source/ironvein.py#switch",
+    "style": "stylized-low-poly",
+    "subcategory": "switch",
+    "tags": [
+      "lever",
+      "junction"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 232,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
