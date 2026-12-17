@@ -1,0 +1,463 @@
+{
+  "foamcourt.dolphin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.41,
+        0,
+        -1.41
+      ],
+      [
+        1.41,
+        2.233,
+        1.41
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3995,
+          0
+        ],
+        "size": [
+          2.633,
+          0.799,
+          2.633
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dolphin fountain from Foamcourt   /   Fountain square",
+    "dimensions_m": [
+      2.82,
+      2.233,
+      2.82
+    ],
+    "file": "portable/foamcourt/dolphin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dolphin fountain",
+    "pivot": "ground",
+    "preview": "previews/foamcourt/dolphin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a3c468d5bfb815c2b30dd00a040bd2529e560772b6595c7fd38df2bb13e5659c",
+    "sockets_m": {},
+    "source": "source/foamcourt.py#dolphin",
+    "style": "stylized-low-poly",
+    "subcategory": "dolphin",
+    "tags": [
+      "basin",
+      "spout"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 924,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "foamcourt.drain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.462,
+        0.0,
+        -0.3265
+      ],
+      [
+        0.462,
+        0.076,
+        0.3265
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Cobbled drain from Foamcourt   /   Fountain square",
+    "dimensions_m": [
+      0.924,
+      0.076,
+      0.653
+    ],
+    "file": "portable/foamcourt/drain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cobbled drain",
+    "pivot": "ground",
+    "preview": "previews/foamcourt/drain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9121d34d6e57dff5164876362dae42fcf67c216e41473e6cd38a9aea7d605544",
+    "sockets_m": {},
+    "source": "source/foamcourt.py#drain",
+    "style": "stylized-low-poly",
+    "subcategory": "drain",
+    "tags": [
+      "grate",
+      "street"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "foamcourt.grille": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0315,
+        0.0,
+        -0.1155
+      ],
+      [
+        1.0315,
+        1.508,
+        0.1155
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6315,
+          0
+        ],
+        "size": [
+          1.951,
+          1.263,
+          0.168
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Diamond grille from Foamcourt   /   Fountain square",
+    "dimensions_m": [
+      2.063,
+      1.508,
+      0.231
+    ],
+    "file": "portable/foamcourt/grille.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Diamond grille",
+    "pivot": "ground",
+    "preview": "previews/foamcourt/grille.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9deca703eb815144ec653094ead5b7ed74f9699cc12f6bff040c22b10bb27fb3",
+    "sockets_m": {},
+    "source": "source/foamcourt.py#grille",
+    "style": "stylized-low-poly",
+    "subcategory": "grille",
+    "tags": [
+      "railing",
+      "bronze"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 536,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "foamcourt.planter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.273,
+        0,
+        -0.39
+      ],
+      [
+        1.273,
+        1.24749,
+        0.39
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3455,
+          0
+        ],
+        "size": [
+          2.419,
+          0.691,
+          0.663
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Planter seat from Foamcourt   /   Fountain square",
+    "dimensions_m": [
+      2.546,
+      1.24749,
+      0.78
+    ],
+    "file": "portable/foamcourt/planter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Planter seat",
+    "pivot": "ground",
+    "preview": "previews/foamcourt/planter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "70622bb37341de1e85421c65104a767a78889d80aa3704881b35ddce403edfed",
+    "sockets_m": {},
+    "source": "source/foamcourt.py#planter",
+    "style": "stylized-low-poly",
+    "subcategory": "planter",
+    "tags": [
+      "bench",
+      "succulents"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 472,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "foamcourt.shade": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.448,
+        0.0,
+        -1.0395
+      ],
+      [
+        1.448,
+        2.7065,
+        1.0395
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.148,
+          1.235,
+          -0.769
+        ],
+        "size": [
+          0.318,
+          2.47,
+          0.319
+        ]
+      },
+      {
+        "center": [
+          -1.148,
+          1.235,
+          0.769
+        ],
+        "size": [
+          0.318,
+          2.47,
+          0.319
+        ]
+      },
+      {
+        "center": [
+          1.148,
+          1.235,
+          -0.769
+        ],
+        "size": [
+          0.318,
+          2.47,
+          0.319
+        ]
+      },
+      {
+        "center": [
+          1.148,
+          1.235,
+          0.769
+        ],
+        "size": [
+          0.318,
+          2.47,
+          0.319
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.569,
+          0
+        ],
+        "size": [
+          2.863,
+          0.272,
+          2.059
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shade pergola from Foamcourt   /   Fountain square",
+    "dimensions_m": [
+      2.896,
+      2.7065,
+      2.079
+    ],
+    "file": "portable/foamcourt/shade.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shade pergola",
+    "pivot": "ground",
+    "preview": "previews/foamcourt/shade.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2867b060fae719e3dc22534c31715278e23605fcc8d365437b93583e6f327711",
+    "sockets_m": {},
+    "source": "source/foamcourt.py#shade",
+    "style": "stylized-low-poly",
+    "subcategory": "shade",
+    "tags": [
+      "canopy",
+      "trellis"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "foamcourt.yoke": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0,
+        -0.20733
+      ],
+      [
+        0.75,
+        0.9215,
+        0.20733
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4455,
+          0
+        ],
+        "size": [
+          1.453,
+          0.891,
+          0.377
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Water yoke from Foamcourt   /   Fountain square",
+    "dimensions_m": [
+      1.5,
+      0.9215,
+      0.41466
+    ],
+    "file": "portable/foamcourt/yoke.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Water yoke",
+    "pivot": "ground",
+    "preview": "previews/foamcourt/yoke.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "601fb39a12f4efc1d20ee9c5d19b8832974f301f59703fff8b4ccf8d4cd8bf91",
+    "sockets_m": {},
+    "source": "source/foamcourt.py#yoke",
+    "style": "stylized-low-poly",
+    "subcategory": "yoke",
+    "tags": [
+      "pails",
+      "carrier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

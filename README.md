@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Foamcourt](showcase/foamcourt-v0.1.0-contact-sheet.png) · [Models](portable/foamcourt) · [Demo](previews/foamcourt/foamcourt-v0.1.0-preview.png) · [Guide](docs/FOAMCOURT.md)
+
 [Crownscar](showcase/crownscar-v0.1.0-contact-sheet.png) · [Models](portable/crownscar) · [Demo](previews/crownscar/crownscar-v0.1.0-preview.png) · [Guide](docs/CROWNSCAR.md)
 
 [Chalkwick](showcase/chalkwick-v0.1.0-contact-sheet.png) · [Models](portable/chalkwick) · [Demo](previews/chalkwick/chalkwick-v0.1.0-preview.png) · [Guide](docs/CHALKWICK.md)
