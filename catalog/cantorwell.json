@@ -1,0 +1,452 @@
+{
+  "cantorwell.breath": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.512,
+        0.0,
+        -0.933
+      ],
+      [
+        0.512,
+        1.161,
+        1.271
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.417,
+          0
+        ],
+        "size": [
+          0.965,
+          0.834,
+          1.858
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Double bellows from Cantorwell   /   Choir loft",
+    "dimensions_m": [
+      1.024,
+      1.161,
+      2.204
+    ],
+    "file": "portable/cantorwell/breath.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Double bellows",
+    "pivot": "ground",
+    "preview": "previews/cantorwell/breath.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9cc87f7cc25a8306d0b4a2ebcba1093d7ee0a21804e3db6da7f68e25d7904019",
+    "sockets_m": {},
+    "source": "source/cantorwell.py#breath",
+    "style": "stylized-low-poly",
+    "subcategory": "breath",
+    "tags": [
+      "organ",
+      "wind"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cantorwell.dais": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.981,
+        0,
+        -0.981
+      ],
+      [
+        0.981,
+        1.19255,
+        0.981
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1235,
+          0
+        ],
+        "size": [
+          1.643,
+          0.247,
+          1.63
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Choirmaster dais from Cantorwell   /   Choir loft",
+    "dimensions_m": [
+      1.962,
+      1.19255,
+      1.962
+    ],
+    "file": "portable/cantorwell/dais.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Choirmaster dais",
+    "pivot": "ground",
+    "preview": "previews/cantorwell/dais.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a2ea5b18e2b168d43c5f49e0e28f02e2575bf94524c27c9241de84c766c296a3",
+    "sockets_m": {},
+    "source": "source/cantorwell.py#dais",
+    "style": "stylized-low-poly",
+    "subcategory": "dais",
+    "tags": [
+      "conductor",
+      "stand"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 268,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cantorwell.organ": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.406,
+        0.0,
+        -0.5115
+      ],
+      [
+        1.406,
+        4.143,
+        1.144
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.476,
+          0
+        ],
+        "size": [
+          2.559,
+          2.952,
+          0.937
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gallery organ from Cantorwell   /   Choir loft",
+    "dimensions_m": [
+      2.812,
+      4.143,
+      1.6555
+    ],
+    "file": "portable/cantorwell/organ.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gallery organ",
+    "pivot": "ground",
+    "preview": "previews/cantorwell/organ.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a8435ae84762a4015331391f77ac56715b5cdf450aeff98100799215157fdddf",
+    "sockets_m": {},
+    "source": "source/cantorwell.py#organ",
+    "style": "stylized-low-poly",
+    "subcategory": "organ",
+    "tags": [
+      "paired",
+      "keyboards"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cantorwell.rolls": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.585,
+        0,
+        -0.496
+      ],
+      [
+        0.585,
+        1.87,
+        0.496
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8265,
+          0
+        ],
+        "size": [
+          0.791,
+          1.653,
+          0.503
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Music roller from Cantorwell   /   Choir loft",
+    "dimensions_m": [
+      1.17,
+      1.87,
+      0.992
+    ],
+    "file": "portable/cantorwell/rolls.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Music roller",
+    "pivot": "ground",
+    "preview": "previews/cantorwell/rolls.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7fdc34438382503217be4e742acf25d162af4dd03c128146a8999418703bfffa",
+    "sockets_m": {},
+    "source": "source/cantorwell.py#rolls",
+    "style": "stylized-low-poly",
+    "subcategory": "rolls",
+    "tags": [
+      "score",
+      "stand"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 364,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cantorwell.screen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.81062,
+        0.0,
+        -0.198
+      ],
+      [
+        1.823,
+        2.98004,
+        0.198
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.232,
+          1.25,
+          0
+        ],
+        "size": [
+          1.05,
+          2.5,
+          0.411
+        ]
+      },
+      {
+        "center": [
+          1.232,
+          1.25,
+          0
+        ],
+        "size": [
+          1.05,
+          2.5,
+          0.411
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.677,
+          0
+        ],
+        "size": [
+          1.398,
+          0.557,
+          0.221
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chancel screen from Cantorwell   /   Choir loft",
+    "dimensions_m": [
+      3.63362,
+      2.98004,
+      0.396
+    ],
+    "file": "portable/cantorwell/screen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chancel screen",
+    "pivot": "ground",
+    "preview": "previews/cantorwell/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c406826653760e5dff4983dbfd9283e24497b6e5df8c8f329139ecc925adbcc3",
+    "sockets_m": {},
+    "source": "source/cantorwell.py#screen",
+    "style": "stylized-low-poly",
+    "subcategory": "screen",
+    "tags": [
+      "aisle",
+      "arch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 776,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cantorwell.stalls": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.4145,
+        0.0,
+        -0.423
+      ],
+      [
+        1.4145,
+        2.2125,
+        0.44992
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.808,
+          0
+        ],
+        "size": [
+          2.688,
+          1.616,
+          0.584
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Choir stalls from Cantorwell   /   Choir loft",
+    "dimensions_m": [
+      2.829,
+      2.2125,
+      0.87292
+    ],
+    "file": "portable/cantorwell/stalls.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Choir stalls",
+    "pivot": "ground",
+    "preview": "previews/cantorwell/stalls.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f95bc36772f371340ef9c8274dae53069b2ba9999ba4a86e4712de22c8e2bda5",
+    "sockets_m": {},
+    "source": "source/cantorwell.py#stalls",
+    "style": "stylized-low-poly",
+    "subcategory": "stalls",
+    "tags": [
+      "misericord",
+      "seats"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 972,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
