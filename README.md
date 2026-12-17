@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Liftline](showcase/liftline-v0.1.0-contact-sheet.png) · [Models](portable/liftline) · [Demo](previews/liftline/liftline-v0.1.0-preview.png) · [Guide](docs/LIFTLINE.md)
+
+[Roofsprig](showcase/roofsprig-v0.1.0-contact-sheet.png) · [Models](portable/roofsprig) · [Demo](previews/roofsprig/roofsprig-v0.1.0-preview.png) · [Guide](docs/ROOFSPRIG.md)
+
 [Chainford](showcase/chainford-v0.1.0-contact-sheet.png) · [Models](portable/chainford) · [Demo](previews/chainford/chainford-v0.1.0-preview.png) · [Guide](docs/CHAINFORD.md)
 
 [Tidemark](showcase/tidemark-v0.1.0-contact-sheet.png) · [Models](portable/tidemark) · [Demo](previews/tidemark/tidemark-v0.1.0-preview.png) · [Guide](docs/TIDEMARK.md)
