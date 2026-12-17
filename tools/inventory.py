@@ -202,6 +202,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+petalflight
 garretglow
 autumngate
 brinetrace
@@ -280,6 +281,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "petalflight": ("petalflight.json", "0.1.0"),
     "nuthearth": ("nuthearth.json", "0.1.0"),
     "burrvale": ("burrvale.json", "0.1.0"),
     "castwheel": ("castwheel.json", "0.1.0"),
@@ -1405,6 +1407,9 @@ def audit(base):
     garretglow = "portable/garretglow/atlas.png"
     png(garretglow, (512,32))
     claim(files, garretglow, "garretglow atlas")
+    petalflight = "portable/petalflight/atlas.png"
+    png(petalflight, (512,32))
+    claim(files, petalflight, "petalflight atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")

@@ -196,3 +196,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Castwheel | source/castwheel.py, source/mesh.py | Original AI-assisted fantasy ingot casting and finishing stations. |
 | Burrvale | source/burrvale.py, source/mesh.py | Original AI-assisted chestnut grove and harvest models. |
 | Nuthearth | source/nuthearth.py, source/mesh.py | Original AI-assisted chestnut drying house and vending fixtures. |
+| Petalflight | source/petalflight.py | Original AI-assisted sixteen wildflower, butterfly life cycle and garden sprites drawn on a pixel grid with a derived atlas. |
