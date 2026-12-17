@@ -1,0 +1,884 @@
+{
+  "dawnclose.basin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        4.175,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.104,
+          0
+        ],
+        "size": [
+          3,
+          0.208,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.629,
+          0
+        ],
+        "size": [
+          3,
+          0.614,
+          2.988
+        ]
+      },
+      {
+        "center": [
+          -1.291,
+          1.204,
+          1.204
+        ],
+        "size": [
+          0.392,
+          1.992,
+          0.411
+        ]
+      },
+      {
+        "center": [
+          1.291,
+          1.204,
+          1.204
+        ],
+        "size": [
+          0.392,
+          1.992,
+          0.411
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.761,
+          1.202
+        ],
+        "size": [
+          2.989,
+          1.122,
+          0.413
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.734,
+          -1.313
+        ],
+        "size": [
+          2.998,
+          3.052,
+          0.37
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.702,
+          -0.623
+        ],
+        "size": [
+          1.07,
+          0.988,
+          1.033
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lavabo from Dawnclose   /   Abbey walk",
+    "dimensions_m": [
+      3.0,
+      4.175,
+      3.0
+    ],
+    "file": "portable/dawnclose/basin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lavabo",
+    "pivot": "ground",
+    "preview": "previews/dawnclose/basin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "59fa2e7511d63f8d6f2dc502a92ffac59add990a33361d9ea73195f6b3a67c25",
+    "sockets_m": {},
+    "source": "source/dawnclose.py#basin",
+    "style": "stylized-low-poly",
+    "subcategory": "basin",
+    "tags": [
+      "hand",
+      "fountain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 748,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dawnclose.bell": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        4.175,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.104,
+          0
+        ],
+        "size": [
+          3,
+          0.208,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.629,
+          0
+        ],
+        "size": [
+          3,
+          0.614,
+          2.988
+        ]
+      },
+      {
+        "center": [
+          -1.291,
+          1.204,
+          1.204
+        ],
+        "size": [
+          0.392,
+          1.992,
+          0.411
+        ]
+      },
+      {
+        "center": [
+          1.291,
+          1.204,
+          1.204
+        ],
+        "size": [
+          0.392,
+          1.992,
+          0.411
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.761,
+          1.202
+        ],
+        "size": [
+          2.989,
+          1.122,
+          0.413
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.734,
+          -1.313
+        ],
+        "size": [
+          2.998,
+          3.052,
+          0.37
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.967,
+          -0.829
+        ],
+        "size": [
+          1.389,
+          1.466,
+          0.728
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Call bell from Dawnclose   /   Abbey walk",
+    "dimensions_m": [
+      3.0,
+      4.175,
+      3.0
+    ],
+    "file": "portable/dawnclose/bell.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Call bell",
+    "pivot": "ground",
+    "preview": "previews/dawnclose/bell.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "20e82b6ebe1693a6cff350f5ee75919f7310cfad47198a1caf3fe6b33dff7f01",
+    "sockets_m": {},
+    "source": "source/dawnclose.py#bell",
+    "style": "stylized-low-poly",
+    "subcategory": "bell",
+    "tags": [
+      "cloister",
+      "bronze"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 762,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dawnclose.chapter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        4.175,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.104,
+          0
+        ],
+        "size": [
+          3,
+          0.208,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.629,
+          0
+        ],
+        "size": [
+          3,
+          0.614,
+          2.988
+        ]
+      },
+      {
+        "center": [
+          -1.291,
+          1.204,
+          1.204
+        ],
+        "size": [
+          0.392,
+          1.992,
+          0.411
+        ]
+      },
+      {
+        "center": [
+          1.291,
+          1.204,
+          1.204
+        ],
+        "size": [
+          0.392,
+          1.992,
+          0.411
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.761,
+          1.202
+        ],
+        "size": [
+          2.989,
+          1.122,
+          0.413
+        ]
+      },
+      {
+        "center": [
+          -1.057,
+          1.297,
+          -1.241
+        ],
+        "size": [
+          0.857,
+          2.178,
+          0.429
+        ]
+      },
+      {
+        "center": [
+          1.057,
+          1.297,
+          -1.241
+        ],
+        "size": [
+          0.857,
+          2.178,
+          0.429
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.854,
+          -1.242
+        ],
+        "size": [
+          2.927,
+          0.936,
+          0.431
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chapter entrance from Dawnclose   /   Abbey walk",
+    "dimensions_m": [
+      3.0,
+      4.175,
+      3.0
+    ],
+    "file": "portable/dawnclose/chapter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chapter entrance",
+    "pivot": "ground",
+    "preview": "previews/dawnclose/chapter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4005cbe194ff0680e9ac5758f076a24b57424b92e1077d0c801f4ea1dae200df",
+    "sockets_m": {},
+    "source": "source/dawnclose.py#chapter",
+    "style": "stylized-low-poly",
+    "subcategory": "chapter",
+    "tags": [
+      "lintel",
+      "gate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 768,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dawnclose.elbow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        4.175,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.104,
+          0
+        ],
+        "size": [
+          3,
+          0.208,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.629,
+          0
+        ],
+        "size": [
+          3,
+          0.614,
+          2.988
+        ]
+      },
+      {
+        "center": [
+          -1.291,
+          1.204,
+          1.204
+        ],
+        "size": [
+          0.392,
+          1.992,
+          0.411
+        ]
+      },
+      {
+        "center": [
+          1.291,
+          1.204,
+          1.204
+        ],
+        "size": [
+          0.392,
+          1.992,
+          0.411
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.761,
+          1.202
+        ],
+        "size": [
+          2.989,
+          1.122,
+          0.413
+        ]
+      },
+      {
+        "center": [
+          1.355,
+          1.755,
+          0
+        ],
+        "size": [
+          0.289,
+          3.094,
+          2.016
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gallery return from Dawnclose   /   Abbey walk",
+    "dimensions_m": [
+      3.0,
+      4.175,
+      3.0
+    ],
+    "file": "portable/dawnclose/elbow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gallery return",
+    "pivot": "ground",
+    "preview": "previews/dawnclose/elbow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "032e7ce09c974964f732b8dc8251d06213aaf7de5c33ab49ec2f69b578a171b5",
+    "sockets_m": {},
+    "source": "source/dawnclose.py#elbow",
+    "style": "stylized-low-poly",
+    "subcategory": "elbow",
+    "tags": [
+      "corner",
+      "passage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 576,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dawnclose.gallery": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        4.175,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.104,
+          0
+        ],
+        "size": [
+          3,
+          0.208,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.629,
+          0
+        ],
+        "size": [
+          3,
+          0.614,
+          2.988
+        ]
+      },
+      {
+        "center": [
+          -1.291,
+          1.204,
+          1.204
+        ],
+        "size": [
+          0.392,
+          1.992,
+          0.411
+        ]
+      },
+      {
+        "center": [
+          1.291,
+          1.204,
+          1.204
+        ],
+        "size": [
+          0.392,
+          1.992,
+          0.411
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.761,
+          1.202
+        ],
+        "size": [
+          2.989,
+          1.122,
+          0.413
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.734,
+          -1.313
+        ],
+        "size": [
+          2.998,
+          3.052,
+          0.37
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Quiet arcade from Dawnclose   /   Abbey walk",
+    "dimensions_m": [
+      3.0,
+      4.175,
+      3.0
+    ],
+    "file": "portable/dawnclose/gallery.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Quiet arcade",
+    "pivot": "ground",
+    "preview": "previews/dawnclose/gallery.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "34b9aa080d48585504085817fade9f4a7547e3e598766ab6890e4b994c65b7f7",
+    "sockets_m": {},
+    "source": "source/dawnclose.py#gallery",
+    "style": "stylized-low-poly",
+    "subcategory": "gallery",
+    "tags": [
+      "recess",
+      "panels"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 600,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dawnclose.garden": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        4.175,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.104,
+          0
+        ],
+        "size": [
+          3,
+          0.208,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.629,
+          0
+        ],
+        "size": [
+          3,
+          0.614,
+          2.988
+        ]
+      },
+      {
+        "center": [
+          -1.291,
+          1.204,
+          1.204
+        ],
+        "size": [
+          0.392,
+          1.992,
+          0.411
+        ]
+      },
+      {
+        "center": [
+          1.291,
+          1.204,
+          1.204
+        ],
+        "size": [
+          0.392,
+          1.992,
+          0.411
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.761,
+          1.202
+        ],
+        "size": [
+          2.989,
+          1.122,
+          0.413
+        ]
+      },
+      {
+        "center": [
+          -1.057,
+          1.297,
+          -1.241
+        ],
+        "size": [
+          0.857,
+          2.178,
+          0.429
+        ]
+      },
+      {
+        "center": [
+          1.057,
+          1.297,
+          -1.241
+        ],
+        "size": [
+          0.857,
+          2.178,
+          0.429
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.854,
+          -1.242
+        ],
+        "size": [
+          2.927,
+          0.936,
+          0.431
+        ]
+      },
+      {
+        "center": [
+          -0.629,
+          0.958,
+          -0.863
+        ],
+        "size": [
+          0.129,
+          1.5,
+          0.556
+        ]
+      },
+      {
+        "center": [
+          0.629,
+          0.958,
+          -0.863
+        ],
+        "size": [
+          0.129,
+          1.5,
+          0.556
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Garden wicket from Dawnclose   /   Abbey walk",
+    "dimensions_m": [
+      3.0,
+      4.175,
+      3.0
+    ],
+    "file": "portable/dawnclose/garden.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Garden wicket",
+    "pivot": "ground",
+    "preview": "previews/dawnclose/garden.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "23f3134d1b8da133ccf129718b558b0ec060138691f6fab97a0e97816d80cbd4",
+    "sockets_m": {},
+    "source": "source/dawnclose.py#garden",
+    "style": "stylized-low-poly",
+    "subcategory": "garden",
+    "tags": [
+      "open",
+      "gate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 720,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
