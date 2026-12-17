@@ -1,0 +1,464 @@
+{
+  "greywold.basin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.552,
+        0,
+        -0.52498
+      ],
+      [
+        0.552,
+        1.006,
+        0.52498
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4935,
+          0
+        ],
+        "size": [
+          0.849,
+          0.987,
+          0.854
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Offering basin from Greywold   /   Windward stones",
+    "dimensions_m": [
+      1.104,
+      1.006,
+      1.04996
+    ],
+    "file": "portable/greywold/basin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Offering basin",
+    "pivot": "ground",
+    "preview": "previews/greywold/basin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ea4bf6acabf6a417b60c2299b12821cc80ee0e0c747a6422fe9a91f1076b2fbf",
+    "sockets_m": {},
+    "source": "source/greywold.py#basin",
+    "style": "stylized-low-poly",
+    "subcategory": "basin",
+    "tags": [
+      "pool",
+      "shrine"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "greywold.cleft": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.854,
+        0.0,
+        -0.491
+      ],
+      [
+        0.90231,
+        2.685,
+        0.597
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.22,
+          0
+        ],
+        "size": [
+          1.261,
+          2.44,
+          0.772
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Split monolith from Greywold   /   Windward stones",
+    "dimensions_m": [
+      1.75631,
+      2.685,
+      1.088
+    ],
+    "file": "portable/greywold/cleft.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Split monolith",
+    "pivot": "ground",
+    "preview": "previews/greywold/cleft.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cc744d0a800c7c565e9889b779d2ab351977e1aa962d59fd88986d30c84e8530",
+    "sockets_m": {},
+    "source": "source/greywold.py#cleft",
+    "style": "stylized-low-poly",
+    "subcategory": "cleft",
+    "tags": [
+      "crack",
+      "spire"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "greywold.dolmen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.4939,
+        0.0,
+        -0.4695
+      ],
+      [
+        1.5191,
+        2.837,
+        0.4695
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.06,
+          1.113,
+          0
+        ],
+        "size": [
+          0.691,
+          2.226,
+          0.876
+        ]
+      },
+      {
+        "center": [
+          1.06,
+          1.113,
+          0
+        ],
+        "size": [
+          0.691,
+          2.226,
+          0.876
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.529,
+          0
+        ],
+        "size": [
+          3.054,
+          0.623,
+          0.931
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lintel stones from Greywold   /   Windward stones",
+    "dimensions_m": [
+      3.013,
+      2.837,
+      0.939
+    ],
+    "file": "portable/greywold/dolmen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lintel stones",
+    "pivot": "ground",
+    "preview": "previews/greywold/dolmen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1a70a204a5d859fe16aa75c836cf2175468c40003c7d699188dd769d6c658e96",
+    "sockets_m": {},
+    "source": "source/greywold.py#dolmen",
+    "style": "stylized-low-poly",
+    "subcategory": "dolmen",
+    "tags": [
+      "arch",
+      "entrance"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "greywold.seat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.731,
+        0.0,
+        -0.4165
+      ],
+      [
+        0.731,
+        1.143,
+        0.4225
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.259,
+          0
+        ],
+        "size": [
+          1.43,
+          0.518,
+          0.76
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.83,
+          -0.291
+        ],
+        "size": [
+          1.347,
+          0.625,
+          0.235
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ceremonial seat from Greywold   /   Windward stones",
+    "dimensions_m": [
+      1.462,
+      1.143,
+      0.839
+    ],
+    "file": "portable/greywold/seat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ceremonial seat",
+    "pivot": "ground",
+    "preview": "previews/greywold/seat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8e95028774a1948e42c44ec541a74b675219aae4d33ec53707d4597e6d7ef208",
+    "sockets_m": {},
+    "source": "source/greywold.py#seat",
+    "style": "stylized-low-poly",
+    "subcategory": "seat",
+    "tags": [
+      "throne",
+      "moss"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "greywold.spiral": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6945,
+        0.0,
+        -0.3865
+      ],
+      [
+        0.6405,
+        1.907,
+        0.3865
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.915,
+          0
+        ],
+        "size": [
+          1.17,
+          1.83,
+          0.595
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spiral stone from Greywold   /   Windward stones",
+    "dimensions_m": [
+      1.335,
+      1.907,
+      0.773
+    ],
+    "file": "portable/greywold/spiral.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spiral stone",
+    "pivot": "ground",
+    "preview": "previews/greywold/spiral.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "806ea526ee9fab0e74f95a873ed6bd2483406cd902b9734d8ce0178f3f20da7f",
+    "sockets_m": {},
+    "source": "source/greywold.py#spiral",
+    "style": "stylized-low-poly",
+    "subcategory": "spiral",
+    "tags": [
+      "carved",
+      "glyph"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 996,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "greywold.tor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.91058,
+        0.0,
+        -0.595
+      ],
+      [
+        0.9314,
+        2.04,
+        0.595
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.922,
+          0
+        ],
+        "size": [
+          1.435,
+          1.844,
+          1.039
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Balanced tor from Greywold   /   Windward stones",
+    "dimensions_m": [
+      1.84198,
+      2.04,
+      1.19
+    ],
+    "file": "portable/greywold/tor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Balanced tor",
+    "pivot": "ground",
+    "preview": "previews/greywold/tor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1f1eeee20850329d272af82c56a7af8d993a3b7937f121c330ee7c3e91b65d5b",
+    "sockets_m": {},
+    "source": "source/greywold.py#tor",
+    "style": "stylized-low-poly",
+    "subcategory": "tor",
+    "tags": [
+      "rock",
+      "weathered"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
