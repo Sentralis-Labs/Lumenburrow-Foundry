@@ -183,3 +183,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Sparglow | source/sparglow.py | Original AI-assisted sixteen grotto growths and cave survey sprites drawn on a pixel grid with a derived atlas. |
 | Flutterrest | source/flutterrest.py, source/mesh.py | Original AI-assisted six fantasy pollinators with distinctive patterned and open wings. |
 | Nectarglen | source/nectarglen.py, source/mesh.py | Original AI-assisted four nectar plants, a mineral pool and a twig with hanging chrysalises. |
+| Mooncreel | source/mooncreel.py, source/mesh.py | Original AI-assisted cold water lobster fishing equipment and tide pen. |
+| Tideclaw | source/tideclaw.py, source/mesh.py | Original AI-assisted six rocky shore animals including a chiton, a fan-tailed lobster and a rock colony of limpets. |
