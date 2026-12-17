@@ -1164,6 +1164,7 @@
 [Slagrow](showcase/slagrow-v0.1.0-contact-sheet.png) · [Sprites](portable/slagrow) · [Godot render](previews/slagrow/slagrow-v0.1.0-showcase.png) · [Setup](docs/SLAGROW.md)
 [Burrgold](showcase/burrgold-v0.1.0-contact-sheet.png) · [Sprites](portable/burrgold) · [Godot render](previews/burrgold/burrgold-v0.1.0-showcase.png) · [Setup](docs/BURRGOLD.md)
 [Foxwake](showcase/foxwake-v0.1.0-contact-sheet.png) · [Sprites](portable/foxwake) · [Godot render](previews/foxwake/foxwake-v0.1.0-showcase.png) · [Setup](docs/FOXWAKE.md)
+[Violetbay](showcase/violetbay-v0.1.0-contact-sheet.png) · [Sprites](portable/violetbay) · [Godot render](previews/violetbay/violetbay-v0.1.0-showcase.png) · [Setup](docs/VIOLETBAY.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)

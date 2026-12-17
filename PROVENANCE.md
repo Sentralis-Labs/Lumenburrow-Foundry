@@ -215,3 +215,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Trailhorn | source/trailhorn.py, source/mesh.py | Original AI-assisted fantasy snail caravan animals with sculpted shell spirals. |
 | Mossrein | source/mossrein.py, source/mesh.py | Original AI-assisted snail shelter, mounting steps and caravan equipment. |
 | Foxwake | source/foxwake.py | Original AI-assisted sixteen festival lantern, mask workshop and procession sprites drawn on a pixel grid with a derived atlas. |
+| Violetbay | source/violetbay.py | Original AI-assisted sixteen flowering wisteria and pergola sprites drawn on a pixel grid with a derived atlas. |
