@@ -210,3 +210,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Burrgold | source/burrgold.py | Original AI-assisted sixteen chestnut orchard, drying house and market sprites drawn on a pixel grid with a derived atlas. |
 | Orbsilk | source/orbsilk.py, source/mesh.py | Original AI-assisted giant spiders, moult, nursery clutch and trapdoor models. |
 | Snareway | source/snareway.py, source/mesh.py | Original AI-assisted silk and slate cavern crossing and webbed furnishings. |
+| Tollstone | source/tollstone.py, source/mesh.py | Original AI-assisted four metre medieval causeway, customs gate and roadside masonry. |
+| Dutywick | source/dutywick.py, source/mesh.py | Original AI-assisted medieval toll collection booth and customs equipment. |
