@@ -5,7 +5,7 @@ from pathlib import Path
 
 from PIL import Image
 
-LIMIT = 180 * 1024
+LIMIT = 220 * 1024
 NAME = re.compile(r"[a-z0-9][a-z0-9.-]*-(contact-sheet|showcase)\.png")
 
 
@@ -20,9 +20,9 @@ def compact(data):
     for width in [1600, 1280, 1120, 960]:
         view = rgb.copy()
         view.thumbnail((width, width), Image.Resampling.LANCZOS)
-        for colors in (256, 128):
+        for colors in (256, 128, 64):
             buf = io.BytesIO()
-            view.quantize(colors, dither=Image.Dither.NONE).save(buf, format="PNG", optimize=True)
+            view.quantize(colors, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE).save(buf, format="PNG", optimize=True)
             if buf.tell() <= LIMIT:
                 return buf.getvalue()
     raise ValueError("Simplify this sheet before committing it")
