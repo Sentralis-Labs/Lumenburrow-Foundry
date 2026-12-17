@@ -1,0 +1,488 @@
+{
+  "tractionhill.canopy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.078,
+        0.0,
+        -1.316
+      ],
+      [
+        2.078,
+        3.339,
+        1.316
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.671,
+          1.314,
+          -0.946
+        ],
+        "size": [
+          0.237,
+          2.628,
+          0.233
+        ]
+      },
+      {
+        "center": [
+          -1.671,
+          1.314,
+          0.946
+        ],
+        "size": [
+          0.237,
+          2.628,
+          0.233
+        ]
+      },
+      {
+        "center": [
+          1.671,
+          1.314,
+          -0.946
+        ],
+        "size": [
+          0.237,
+          2.628,
+          0.233
+        ]
+      },
+      {
+        "center": [
+          1.671,
+          1.314,
+          0.946
+        ],
+        "size": [
+          0.237,
+          2.628,
+          0.233
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.915,
+          0
+        ],
+        "size": [
+          4.123,
+          0.566,
+          2.572
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tram canopy from Tractionhill   /   Tram depot",
+    "dimensions_m": [
+      4.156,
+      3.339,
+      2.632
+    ],
+    "file": "portable/tractionhill/canopy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tram canopy",
+    "pivot": "ground",
+    "preview": "previews/tractionhill/canopy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5baf3c2eccd566e27ab0f4ec550d85d2e82530a5caca7560b2b897c75a64ded2",
+    "sockets_m": {},
+    "source": "source/tractionhill.py#canopy",
+    "style": "stylized-low-poly",
+    "subcategory": "canopy",
+    "tags": [
+      "shelter",
+      "roof"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tractionhill.clock": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.55022,
+        0,
+        -0.29863
+      ],
+      [
+        0.55022,
+        2.71922,
+        0.29863
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.801,
+          0
+        ],
+        "size": [
+          0.276,
+          1.602,
+          0.274
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.169,
+          0
+        ],
+        "size": [
+          1.066,
+          1.093,
+          0.468
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Route clock from Tractionhill   /   Tram depot",
+    "dimensions_m": [
+      1.10044,
+      2.71922,
+      0.59726
+    ],
+    "file": "portable/tractionhill/clock.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Route clock",
+    "pivot": "ground",
+    "preview": "previews/tractionhill/clock.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c90ab7921d2547f771095beb8caa74a9ed741a63bd29635ae94f8006fbd0d5f7",
+    "sockets_m": {},
+    "source": "source/tractionhill.py#clock",
+    "style": "stylized-low-poly",
+    "subcategory": "clock",
+    "tags": [
+      "platform",
+      "dial"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 668,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tractionhill.destination": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9315,
+        0.0,
+        -0.3205
+      ],
+      [
+        0.9315,
+        2.276,
+        0.3205
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.104,
+          0
+        ],
+        "size": [
+          1.695,
+          2.208,
+          0.311
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Destination board from Tractionhill   /   Tram depot",
+    "dimensions_m": [
+      1.863,
+      2.276,
+      0.641
+    ],
+    "file": "portable/tractionhill/destination.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Destination board",
+    "pivot": "ground",
+    "preview": "previews/tractionhill/destination.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2c55ce541848b96e3c4d585cf668ad9a2511530c80c3804ed8ca9bdbb26626fd",
+    "sockets_m": {},
+    "source": "source/tractionhill.py#destination",
+    "style": "stylized-low-poly",
+    "subcategory": "destination",
+    "tags": [
+      "stop",
+      "arrows"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tractionhill.jack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.691,
+        0.0,
+        -0.3765
+      ],
+      [
+        0.804,
+        0.987,
+        0.3765
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.476,
+          0
+        ],
+        "size": [
+          1.152,
+          0.952,
+          0.724
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Service jack from Tractionhill   /   Tram depot",
+    "dimensions_m": [
+      1.495,
+      0.987,
+      0.753
+    ],
+    "file": "portable/tractionhill/jack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Service jack",
+    "pivot": "ground",
+    "preview": "previews/tractionhill/jack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4fa0b5181cc50c5067ae2b8eccdfd65679915b2284cc6682ad3846bb9534c961",
+    "sockets_m": {},
+    "source": "source/tractionhill.py#jack",
+    "style": "stylized-low-poly",
+    "subcategory": "jack",
+    "tags": [
+      "lifting",
+      "frame"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 196,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tractionhill.locker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.653,
+        0.0,
+        -0.3725
+      ],
+      [
+        0.653,
+        1.9015,
+        0.4405
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.941,
+          0
+        ],
+        "size": [
+          1.224,
+          1.882,
+          0.742
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tool locker from Tractionhill   /   Tram depot",
+    "dimensions_m": [
+      1.306,
+      1.9015,
+      0.813
+    ],
+    "file": "portable/tractionhill/locker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tool locker",
+    "pivot": "ground",
+    "preview": "previews/tractionhill/locker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5f9c61c94026ca8297873da3e47936c985589f86ca4b0a180ad4e0f5e798d388",
+    "sockets_m": {},
+    "source": "source/tractionhill.py#locker",
+    "style": "stylized-low-poly",
+    "subcategory": "locker",
+    "tags": [
+      "vented",
+      "doors"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tractionhill.punch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.322,
+        0,
+        -0.322
+      ],
+      [
+        0.531,
+        1.70336,
+        0.502
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7715,
+          0
+        ],
+        "size": [
+          0.571,
+          1.543,
+          0.553
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ticket punch from Tractionhill   /   Tram depot",
+    "dimensions_m": [
+      0.853,
+      1.70336,
+      0.824
+    ],
+    "file": "portable/tractionhill/punch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ticket punch",
+    "pivot": "ground",
+    "preview": "previews/tractionhill/punch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "197997c71b2f885f71c8a2046d0c677f2b735305a0e3fed0e891f28b67aa6769",
+    "sockets_m": {},
+    "source": "source/tractionhill.py#punch",
+    "style": "stylized-low-poly",
+    "subcategory": "punch",
+    "tags": [
+      "lever",
+      "slot"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 188,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
