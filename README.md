@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Dustbloom](showcase/dustbloom-v0.1.0-contact-sheet.png) · [Models](portable/dustbloom) · [Demo](previews/dustbloom/dustbloom-v0.1.0-preview.png) · [Guide](docs/DUSTBLOOM.md)
+
+[Ochregap](showcase/ochregap-v0.1.0-contact-sheet.png) · [Models](portable/ochregap) · [Demo](previews/ochregap/ochregap-v0.1.0-preview.png) · [Guide](docs/OCHREGAP.md)
+
 [Hidefair](showcase/hidefair-v0.1.0-contact-sheet.png) · [Models](portable/hidefair) · [Demo](previews/hidefair/hidefair-v0.1.0-preview.png) · [Guide](docs/HIDEFAIR.md)
 
 [Solewick](showcase/solewick-v0.1.0-contact-sheet.png) · [Models](portable/solewick) · [Demo](previews/solewick/solewick-v0.1.0-preview.png) · [Guide](docs/SOLEWICK.md)
