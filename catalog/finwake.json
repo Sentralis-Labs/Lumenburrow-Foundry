@@ -1,0 +1,498 @@
+{
+  "finwake.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.8225,
+        0,
+        -0.53563
+      ],
+      [
+        1.8225,
+        3.27,
+        0.53997
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.38,
+          1.521,
+          0
+        ],
+        "size": [
+          0.392,
+          3.042,
+          0.394
+        ]
+      },
+      {
+        "center": [
+          1.38,
+          1.521,
+          0
+        ],
+        "size": [
+          0.392,
+          3.042,
+          0.394
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.702,
+          0
+        ],
+        "size": [
+          2.761,
+          0.974,
+          0.414
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Carp gate from Finwake   /   Lantern river",
+    "dimensions_m": [
+      3.645,
+      3.27,
+      1.0756
+    ],
+    "file": "portable/finwake/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Carp gate",
+    "pivot": "ground",
+    "preview": "previews/finwake/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eb717656c32a193d3aeeb75acf3ebce9a290dc614b76a846e2a65f5beaad9473",
+    "sockets_m": {},
+    "source": "source/finwake.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "fish",
+      "lantern"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 824,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "finwake.canopy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.481,
+        0,
+        -1.231
+      ],
+      [
+        1.481,
+        3.686,
+        1.231
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.25,
+          1.432,
+          -1
+        ],
+        "size": [
+          0.32,
+          2.864,
+          0.32
+        ]
+      },
+      {
+        "center": [
+          -1.25,
+          1.432,
+          1
+        ],
+        "size": [
+          0.32,
+          2.864,
+          0.32
+        ]
+      },
+      {
+        "center": [
+          1.25,
+          1.432,
+          -1
+        ],
+        "size": [
+          0.32,
+          2.864,
+          0.32
+        ]
+      },
+      {
+        "center": [
+          1.25,
+          1.432,
+          1
+        ],
+        "size": [
+          0.32,
+          2.864,
+          0.32
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.91,
+          0
+        ],
+        "size": [
+          2.704,
+          0.192,
+          2.164
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Star canopy from Finwake   /   Lantern river",
+    "dimensions_m": [
+      2.962,
+      3.686,
+      2.462
+    ],
+    "file": "portable/finwake/canopy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Star canopy",
+    "pivot": "ground",
+    "preview": "previews/finwake/canopy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7cd07685d3750e4c26f0d044f92c8120fab73f40f8659247b843c118fa51fa75",
+    "sockets_m": {},
+    "source": "source/finwake.py#canopy",
+    "style": "stylized-low-poly",
+    "subcategory": "canopy",
+    "tags": [
+      "five",
+      "rays"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 1328,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "finwake.cart": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.86106,
+        0.0,
+        -0.48618
+      ],
+      [
+        0.86106,
+        2.02016,
+        1.464
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.891,
+          0
+        ],
+        "size": [
+          1.312,
+          1.782,
+          0.934
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Procession cart from Finwake   /   Lantern river",
+    "dimensions_m": [
+      1.72212,
+      2.02016,
+      1.95018
+    ],
+    "file": "portable/finwake/cart.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Procession cart",
+    "pivot": "ground",
+    "preview": "previews/finwake/cart.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8991e37f736ab759919314737ecc4ec3fefbe6af2b33e6bc3c26e77d98d1e0de",
+    "sockets_m": {},
+    "source": "source/finwake.py#cart",
+    "style": "stylized-low-poly",
+    "subcategory": "cart",
+    "tags": [
+      "hinged",
+      "lantern"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 812,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "finwake.floatlight": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.50273,
+        0,
+        -0.50273
+      ],
+      [
+        0.50273,
+        0.51764,
+        0.50273
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "River lamp from Finwake   /   Lantern river",
+    "dimensions_m": [
+      1.00546,
+      0.51764,
+      1.00546
+    ],
+    "file": "portable/finwake/floatlight.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "River lamp",
+    "pivot": "ground",
+    "preview": "previews/finwake/floatlight.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0e247d188cfc6822fbf7446ccee1375dcb2bcd7191082bc8d38530c09083103d",
+    "sockets_m": {},
+    "source": "source/finwake.py#floatlight",
+    "style": "stylized-low-poly",
+    "subcategory": "floatlight",
+    "tags": [
+      "lotus",
+      "petals"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 308,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "finwake.moon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.06091,
+        0,
+        -0.58
+      ],
+      [
+        0.71101,
+        2.10579,
+        0.58
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8005,
+          0
+        ],
+        "size": [
+          1.146,
+          1.601,
+          0.54
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Moon cradle from Finwake   /   Lantern river",
+    "dimensions_m": [
+      1.77192,
+      2.10579,
+      1.16
+    ],
+    "file": "portable/finwake/moon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Moon cradle",
+    "pivot": "ground",
+    "preview": "previews/finwake/moon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c690f858a95900336c74117a1b163d679ce8ed656473238c1b73b1ef23d56a3f",
+    "sockets_m": {},
+    "source": "source/finwake.py#moon",
+    "style": "stylized-low-poly",
+    "subcategory": "moon",
+    "tags": [
+      "crescent"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 464,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "finwake.pole": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.486,
+        0,
+        -0.30551
+      ],
+      [
+        1.02251,
+        2.839,
+        0.30551
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.38,
+          0
+        ],
+        "size": [
+          0.234,
+          2.76,
+          0.236
+        ]
+      },
+      {
+        "center": [
+          0.717,
+          1.892,
+          0
+        ],
+        "size": [
+          0.531,
+          0.603,
+          0.532
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tassel pole from Finwake   /   Lantern river",
+    "dimensions_m": [
+      1.50851,
+      2.839,
+      0.61102
+    ],
+    "file": "portable/finwake/pole.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tassel pole",
+    "pivot": "ground",
+    "preview": "previews/finwake/pole.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0630224b2c4e1af3a76f60b21c11bb5c2f56d73f23a2905e4b4431119d0cfcf2",
+    "sockets_m": {},
+    "source": "source/finwake.py#pole",
+    "style": "stylized-low-poly",
+    "subcategory": "pole",
+    "tags": [
+      "side",
+      "lantern"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 320,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
