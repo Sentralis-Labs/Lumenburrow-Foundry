@@ -37,3 +37,18 @@ def check(path):
             raise ValueError(path)
         image.verify()
     print(path, path.stat().st_size, "bytes")
+
+
+if __name__ == "__main__":
+    from tempfile import TemporaryDirectory
+
+    # Exercise compression even before the first sheet reaches the base branch.
+    with TemporaryDirectory() as directory:
+        sample = Path(directory) / "market-showcase.png"
+        sample.write_bytes(compact(Path("previews/market.png").read_bytes()))
+        check(sample)
+
+    for directory in ["showcase", "previews"]:
+        for path in Path(directory).rglob("*"):
+            if path.is_file() and (directory == "showcase" or path.stem.endswith(("-showcase", "-contact-sheet"))):
+                check(path)
