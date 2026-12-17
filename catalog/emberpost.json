@@ -1,0 +1,440 @@
+{
+  "emberpost.anvil": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4215,
+        0,
+        -0.34271
+      ],
+      [
+        0.628,
+        1.019,
+        0.34271
+      ]
+    ],
+    "category": "workshop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.461,
+          0
+        ],
+        "size": [
+          0.603,
+          0.922,
+          0.524
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Horn anvil from Emberpost   /   Village forge",
+    "dimensions_m": [
+      1.0495,
+      1.019,
+      0.68542
+    ],
+    "file": "portable/emberpost/anvil.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Horn anvil",
+    "pivot": "ground",
+    "preview": "previews/emberpost/anvil.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dea4cd57931ee7355e7ab0893ecead289d2e73d7c4960280a31a8c1196d55d4b",
+    "sockets_m": {},
+    "source": "source/emberpost.py#anvil",
+    "style": "stylized-low-poly",
+    "subcategory": "anvil",
+    "tags": [
+      "stump",
+      "hardy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 266,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "emberpost.grindstone": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5335,
+        0.0,
+        -0.336
+      ],
+      [
+        0.5335,
+        1.07087,
+        0.584
+      ]
+    ],
+    "category": "workshop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.419,
+          0
+        ],
+        "size": [
+          0.96,
+          0.838,
+          0.607
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grindstone from Emberpost   /   Village forge",
+    "dimensions_m": [
+      1.067,
+      1.07087,
+      0.92
+    ],
+    "file": "portable/emberpost/grindstone.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grindstone",
+    "pivot": "ground",
+    "preview": "previews/emberpost/grindstone.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2a1926a3d369f1ee0f6932c9c4f1c2c51cace676770c0aa9fb4a44b93dd5b03b",
+    "sockets_m": {},
+    "source": "source/emberpost.py#grindstone",
+    "style": "stylized-low-poly",
+    "subcategory": "grindstone",
+    "tags": [
+      "whetstone",
+      "crank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "emberpost.hearth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9275,
+        0.0,
+        -0.618
+      ],
+      [
+        1.557,
+        2.856,
+        0.618
+      ]
+    ],
+    "category": "workshop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.15,
+          0
+        ],
+        "size": [
+          1.69,
+          2.3,
+          1.18
+        ]
+      },
+      {
+        "center": [
+          1.159,
+          0.716,
+          0
+        ],
+        "size": [
+          0.62,
+          0.4,
+          0.501
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bellows hearth from Emberpost   /   Village forge",
+    "dimensions_m": [
+      2.4845,
+      2.856,
+      1.236
+    ],
+    "file": "portable/emberpost/hearth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bellows hearth",
+    "pivot": "ground",
+    "preview": "previews/emberpost/hearth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "26859d866d2b61b1d8b14af3f24aa30c929e4509d9fe52d594f9f24f3cb84d35",
+    "sockets_m": {},
+    "source": "source/emberpost.py#hearth",
+    "style": "stylized-low-poly",
+    "subcategory": "hearth",
+    "tags": [
+      "hood",
+      "coals"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 472,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "emberpost.ore": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5015,
+        0,
+        -0.42031
+      ],
+      [
+        0.5015,
+        0.75,
+        0.42031
+      ]
+    ],
+    "category": "workshop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.267,
+          0
+        ],
+        "size": [
+          0.761,
+          0.534,
+          0.763
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ore basket from Emberpost   /   Village forge",
+    "dimensions_m": [
+      1.003,
+      0.75,
+      0.84062
+    ],
+    "file": "portable/emberpost/ore.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ore basket",
+    "pivot": "ground",
+    "preview": "previews/emberpost/ore.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fac445a45c020b9cdbcf187b85b61539dafbc89a5f7ec34acf7cfee983a04399",
+    "sockets_m": {},
+    "source": "source/emberpost.py#ore",
+    "style": "stylized-low-poly",
+    "subcategory": "ore",
+    "tags": [
+      "minerals",
+      "iron"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 350,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "emberpost.quench": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4384,
+        0,
+        -0.435
+      ],
+      [
+        0.435,
+        1.25701,
+        0.435
+      ]
+    ],
+    "category": "workshop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2865,
+          0
+        ],
+        "size": [
+          0.789,
+          0.573,
+          0.786
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Quench tub from Emberpost   /   Village forge",
+    "dimensions_m": [
+      0.8734,
+      1.25701,
+      0.87
+    ],
+    "file": "portable/emberpost/quench.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Quench tub",
+    "pivot": "ground",
+    "preview": "previews/emberpost/quench.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "62dffbfbad4c345ea07dd5c2867acaa750b90b7810735e575ada75858dea3831",
+    "sockets_m": {},
+    "source": "source/emberpost.py#quench",
+    "style": "stylized-low-poly",
+    "subcategory": "quench",
+    "tags": [
+      "water",
+      "sword"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 248,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "emberpost.rail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.704,
+        0.0,
+        -0.235
+      ],
+      [
+        0.704,
+        1.546,
+        0.235
+      ]
+    ],
+    "category": "workshop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7555,
+          0
+        ],
+        "size": [
+          1.352,
+          1.511,
+          0.314
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tool rail from Emberpost   /   Village forge",
+    "dimensions_m": [
+      1.408,
+      1.546,
+      0.47
+    ],
+    "file": "portable/emberpost/rail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tool rail",
+    "pivot": "ground",
+    "preview": "previews/emberpost/rail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7d9182d93a33b2aea2908d134389854dc62468bd67258f3e5e1aacda29eb9a7b",
+    "sockets_m": {},
+    "source": "source/emberpost.py#rail",
+    "style": "stylized-low-poly",
+    "subcategory": "rail",
+    "tags": [
+      "hammers",
+      "tongs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 328,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
