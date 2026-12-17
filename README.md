@@ -2,6 +2,8 @@
 
 Reusable game art from Sentralis Labs. **Cinderfair** is a twelve-piece medieval market kit with editable procedural sources and standalone glTF 2.0 files. The pilot targets Godot 4.8 stable in 3D. Roblox Studio evidence covers only the canopy. [Wayfinding](showcase/wayfinding-v0.1.0-contact-sheet.png) adds four CC0 pixel-art icons for Godot 2D.
 
+[Wayside Rest](showcase/wayside-v0.1.0-contact-sheet.png) adds a signpost, two-meter hitching rail and covered water trough. [Get the models](portable/wayside) or view the [demo](previews/wayside/wayside-v0.1.0-preview.png). The [catalog](catalog/wayside.json) includes ground pivots, collision boxes and rail sockets.
+
 Download the [128 × 32 atlas](portable/wayfinding/atlas.png) or [individual PNGs](portable/wayfinding). Read the [frame metadata](catalog/wayfinding.json) for 32 × 32 regions and center anchors. Use lossless import and nearest filtering. The Wayfinding workflow verifies native and 4× views on two backgrounds before assembling the versioned ZIP.
 
 ![Cinderfair market rendered in Blender](previews/market.png)
@@ -10,7 +12,7 @@ Download the [128 × 32 atlas](portable/wayfinding/atlas.png) or [individual PNG
 
 Open the [illustrated inventory](docs/CINDERFAIR.md) for direct GLBs. Drop one into a Godot project and instantiate its imported scene. Use a material that reads vertex colors in other viewers.
 
-Search [the catalog](catalog/assets.json) or use `python foundry.py search medieval --category food --limit 3` in a checkout. For a custom bundle, maintainers can select IDs in the [hosted workflow](.github/workflows/check.yml). The package includes dependencies, a filtered manifest and the license notice.
+Search the combined catalog or use `python foundry.py search medieval --category food --limit 3` in a checkout. For a custom bundle, maintainers can select IDs in the [hosted workflow](.github/workflows/check.yml). The package includes dependencies, a filtered manifest, a pack license and hash inventory, and the license notice.
 
 ## Hosted production
 

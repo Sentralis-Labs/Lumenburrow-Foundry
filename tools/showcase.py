@@ -14,9 +14,9 @@ COLLECTION = "cinderfair"
 PREFIX = f"{COLLECTION}-v{VERSION}"
 
 
-def sheet(records, target):
+def sheet(records, target, title="Cinderfair   /   Medieval market", version=VERSION, status="CC0 1.0"):
     from PIL import Image, ImageDraw, ImageFont
-    cols = 4
+    cols = min(4, len(records))
     rows = (len(records) + cols - 1) // cols
     size = (cols * 360 + 56, 152 + rows * 400)
     canvas = Image.new("RGB", size, "#172927")
@@ -28,8 +28,8 @@ def sheet(records, target):
         face = ImageFont.truetype(font, scale)
         ink.text((x, y), value, font=face, fill=color)
 
-    label(40, 24, "Cinderfair   /   Medieval market", 42)
-    label(42, 86, f"FOUNDRY     •     v{VERSION}     •     {len(records)} MODELS     •     CC0 1.0", 18, gold)
+    label(40, 24, title, 42)
+    label(42, 86, f"FOUNDRY     •     v{version}     •     {len(records)} MODELS     •     {status}", 18, gold)
     for i, (key, record) in enumerate(sorted(records.items())):
         x, y = 40 + 360 * (i % cols), 140 + 400 * (i // cols)
         with Image.open(record["preview"]) as image:
@@ -75,6 +75,15 @@ def main():
         target = out / f"{PREFIX}-{name}.png"
         shutil.copyfile(source, target)
         png(target, size)
+    wayside_dir = ROOT / "wayside"
+    if (wayside_dir / "wayside.json").exists():
+        records = json.loads((wayside_dir / "wayside.json").read_text())
+        for record in records.values():
+            record["preview"] = str(wayside_dir / Path(record["preview"]).name)
+            png(record["preview"], (448, 448))
+        png(wayside_dir / "wayside-v0.1.0-preview.png", (1440, 960))
+        sheet(records, wayside_dir / "wayside-v0.1.0-contact-sheet.png",
+              "Wayside Rest   /   Roadside stop", "0.1.0", "CC0 1.0")
     sums = [f"{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.name}\n" for p in sorted(out.iterdir())]
     (out / f"{package_name}{suffix}-SHA256SUMS.txt").write_text("".join(sums))
     print("Review only. No publishing or Discord delivery.", *sums, sep="\n")
