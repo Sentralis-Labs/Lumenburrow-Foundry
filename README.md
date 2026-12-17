@@ -124,6 +124,7 @@
 [Glasshouse](showcase/glasshouse-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/glasshouse) · [Godot render](previews/glasshouse/glasshouse-v0.1.0-showcase.png) · [Setup](docs/GLASSHOUSE.md)
 [Ridgefold](showcase/ridgefold-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/ridgefold) · [Godot render](previews/ridgefold/ridgefold-v0.1.0-showcase.png) · [Setup](docs/RIDGEFOLD.md)
 [Posthorn](showcase/posthorn-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/posthorn) · [Godot render](previews/posthorn/posthorn-v0.1.0-showcase.png) · [Setup](docs/POSTHORN.md)
+[Orbitglass](showcase/orbitglass-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/orbitglass) · [Godot render](previews/orbitglass/orbitglass-v0.1.0-showcase.png) · [Setup](docs/ORBITGLASS.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
