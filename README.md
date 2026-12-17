@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Solpatio](showcase/solpatio-v0.1.0-contact-sheet.png) · [Models](portable/solpatio) · [Demo](previews/solpatio/solpatio-v0.1.0-preview.png) · [Guide](docs/SOLPATIO.md)
+
+[Nouvelle](showcase/nouvelle-v0.1.0-contact-sheet.png) · [Models](portable/nouvelle) · [Demo](previews/nouvelle/nouvelle-v0.1.0-preview.png) · [Guide](docs/NOUVELLE.md)
+
 [Driftward](showcase/driftward-v0.1.0-contact-sheet.png) · [Models](portable/driftward) · [Demo](previews/driftward/driftward-v0.1.0-preview.png) · [Guide](docs/DRIFTWARD.md)
 
 [Rimeswitch](showcase/rimeswitch-v0.1.0-contact-sheet.png) · [Models](portable/rimeswitch) · [Demo](previews/rimeswitch/rimeswitch-v0.1.0-preview.png) · [Guide](docs/RIMESWITCH.md)
