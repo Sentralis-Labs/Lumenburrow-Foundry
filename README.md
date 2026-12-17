@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Tractionhill](showcase/tractionhill-v0.1.0-contact-sheet.png) · [Models](portable/tractionhill) · [Demo](previews/tractionhill/tractionhill-v0.1.0-preview.png) · [Guide](docs/TRACTIONHILL.md)
+
 [Linenwake](showcase/linenwake-v0.1.0-contact-sheet.png) · [Models](portable/linenwake) · [Demo](previews/linenwake/linenwake-v0.1.0-preview.png) · [Guide](docs/LINENWAKE.md)
 
 [Scoriawake](showcase/scoriawake-v0.1.0-contact-sheet.png) · [Models](portable/scoriawake) · [Demo](previews/scoriawake/scoriawake-v0.1.0-preview.png) · [Guide](docs/SCORIAWAKE.md)
