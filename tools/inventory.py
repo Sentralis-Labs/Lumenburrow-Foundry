@@ -10,6 +10,8 @@ from tools.rights import check_record
 from tools.validate import png
 
 MODEL_FOLDERS = frozenset("""
+knotcourt
+chipglaze
 glimmerfen
 kneewater
 racketrow
@@ -308,6 +310,8 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "knotcourt": ("knotcourt.json", "0.1.0"),
+    "chipglaze": ("chipglaze.json", "0.1.0"),
     "webglen": ("webglen.json", "0.1.0"),
     "glimmerfen": ("glimmerfen.json", "0.1.0"),
     "kneewater": ("kneewater.json", "0.1.0"),

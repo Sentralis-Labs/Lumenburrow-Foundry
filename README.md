@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Knotcourt](showcase/knotcourt-v0.1.0-contact-sheet.png) · [Models](portable/knotcourt) · [Demo](previews/knotcourt/knotcourt-v0.1.0-preview.png) · [Guide](docs/KNOTCOURT.md)
+
+[Chipglaze](showcase/chipglaze-v0.1.0-contact-sheet.png) · [Models](portable/chipglaze) · [Demo](previews/chipglaze/chipglaze-v0.1.0-preview.png) · [Guide](docs/CHIPGLAZE.md)
+
 [Glimmerfen](showcase/glimmerfen-v0.1.0-contact-sheet.png) · [Models](portable/glimmerfen) · [Demo](previews/glimmerfen/glimmerfen-v0.1.0-preview.png) · [Guide](docs/GLIMMERFEN.md)
 
 [Kneewater](showcase/kneewater-v0.1.0-contact-sheet.png) · [Models](portable/kneewater) · [Demo](previews/kneewater/kneewater-v0.1.0-preview.png) · [Guide](docs/KNEEWATER.md)
