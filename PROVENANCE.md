@@ -205,3 +205,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Arborbend | source/arborbend.py, source/mesh.py | Original AI-assisted modular garden walk, gate and planter furniture. |
 | Jetlane | source/jetlane.py, source/mesh.py | Original AI-assisted modular urban vehicle wash tunnel fixtures. |
 | Vacrow | source/vacrow.py, source/mesh.py | Original AI-assisted self-service vacuum forecourt and detailing equipment. |
+| Kickline | source/kickline.py | Original AI-assisted sixteen street skatepark obstacle, equipment and skater sprites drawn on a pixel grid with a derived atlas. |
