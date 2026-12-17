@@ -2,11 +2,68 @@
 from hashlib import sha256
 import json
 import os
+import re
 from pathlib import Path
 from urllib.parse import quote
 
 from tools.rights import check_record
 from tools.validate import png
+
+MODEL_FOLDERS = frozenset("""
+wayside sunpane goldrind hearthpine wavewyrm deepbore looprail needleway emberwood
+tickwatch hourspire floeherd tundramat ribbonbay brinebreak keelpit ribshore
+cherryplate jetmalt vaultsilk giltstripe reedspire cinnapool ditchward latchspan
+rotturn shareleaf flarelock dayvault branchpin thistleline rillmark alderchew
+waxwelt quillcap pealcast rainmaw groovefold velvetake opalrime emberbirch
+shellfair reednest cutgalley rushcabin eaveskeep beamcroft puffwhirl hushfruit
+eelward underflow dayward bluewing stringbright toybriar highswath cragkid keywatch
+sealbench freshwalk batchbay ochrepool sunbark roseling brinehollow bellmoor
+cloudmedusa teaweald leafstep gemwright verdantcourt amberveil siroccourt mistfern
+bladeclub plumepaint moontroupe updrift snowcarrier heatworn cinderthroat
+canterpost reinwright braidvale cloudculm propbank brackroot stillpetal violetacre
+stratacamp relicshale wickglass gullflare doorbell brickmarch cantorwell ogeefall
+crowdfold pulsepark shellbarter reefspire bunlane wrenbrake embermint mintwell
+pawlkeep rayvault cocoonhill paddygold liftline roofsprig chainford tidemark
+sporevale gillsong vaultstep gripstone dustbloom ochregap hidefair solewick
+quillrun dovespire bastwood flaxfen pinlane pressbay prismhush deepfare sapstitch
+boughshell salttrace brinefold crownrow tiltvale vigilwax marrowarch larkden
+larkflat framegate staraisle charterbay pikehall vinecross bromelvale fleecebay
+gritfold voltpetal thunderward runstone roadwright nacregill blindwater lanehouse
+splitwake boltloft tarhaven ochrestep feltstream rushbraid reedquay rootwick
+sporevault skerryfolk spindrift solpatio nouvelle driftward rimeswitch twistfen
+hartmere scaldbeck cloverpail bowhollow chordstead warpcrest brinecot rosechapel
+vesperbay loanbridge stackmere underhaul veinspan bellowsrest hopgarth pearwain
+scoredeck railbend leafpress ochrecoil petalcourt blossomford plumbdeep batspire
+silkfold lockbend kettleacre pinehalter snowiron packridge spanrock dunepalm
+knotshore tallowquay routebell limebar woadvale flintwatch turnwell hyssopgate
+crustwick vespervine briarbank violetcut hushvault oatsway rushmere bronzechime
+sleetstar parkbend presswalk curbcraft branchwake foamline coalrest pomerill
+giltleaf tiderise woolgate oarholt goldskein stagfold voltrow winterhaul
+hearthstride ashlaunder rushford crusthaven swimwick vellumstar cairnwatch pipledge
+mintcourt brinepear slatechain tractionhill linenwake scoriawake codexmere curdwell
+luxrow chafford kitespur cragvow underspill hoofwell sedgehide barterhall seedfoot
+wolfbar walnutrise twinegate roundsett astralock spoutlane rainline wispbank
+violetwell hearthcourt dunford quireford shalewind cragline pipwell hubway mycelune
+fluxhill brasswick kitepark butterfold reedmere cragwatch oakstain velvetpin
+irisrun embercopse vaultwater alderpad meridian jessvale veinfall vitrelle
+leaflight bellreach spokehill rushfen oatwatch capcellar flintbend gloamleaf
+spinrow crustmere lowstrand combwell brinebell mossveil saffronway foamcourt
+crownscar chalkwick pinekerf driftice summergold rainford pearlfen fernline
+maltfield coppersnout slatecut peakrest vesperhall skyrail fernwick foxrelay
+boughway walnut drownwell lockmere redwick reedbend kestrel skerry pennypop
+greywold fellbeck brooklinen rowanstep honeystring frosthearth asterhall westmere
+saffron weftwood northline lanecrest hillfold ravenfell emberpost brinehook runwood
+ironvein havenflat crustmill solstice eastbank glimmerdeep cutstone rosebank gilden
+bookhaven lockwater sunvale claywick crosswalk vaultdeep millbank greenhollow
+timbercross
+oakrest
+""".split())
+
+
+def model_path(path):
+    match = re.fullmatch(r'portable/([a-z]+)/[a-z-]+[.]glb', path)
+    return bool(match and match[1] in MODEL_FOLDERS)
+
 
 COLLECTIONS = {
     "sunpane": ("sunpane.json", "0.1.0"),
@@ -773,6 +830,9 @@ def audit(base):
             if key != name+"."+record["subcategory"]:
                 raise ValueError(f"ID mismatch for {key}")
             path = record["file"]
+            if path.endswith(".glb") and name != "cinderfair":
+                if not model_path(path) or path.split("/")[1] != name:
+                    raise ValueError(f"Bad model path for {key}")
             preview = record["preview"]
             claim(files, path, key)
             claim(previews, preview, key)

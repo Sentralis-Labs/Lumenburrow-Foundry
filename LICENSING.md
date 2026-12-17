@@ -12,6 +12,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 
 ## Provenance register
 
+Additional original model collections are listed in [the model register](PROVENANCE.md) in the source repository. Every distributed selection records the individual sources, rights and provenance in its manifest.
+
 | Collection | Original sources | Production notes |
 | --- | --- | --- |
 | Hearthmarks | source/hearthmarks.py | Original AI-assisted trade signs and derived atlas, using the Wayfinding palette. |
