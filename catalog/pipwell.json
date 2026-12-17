@@ -1,0 +1,428 @@
+{
+  "pipwell.cask": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.47479,
+        0.0,
+        -0.603
+      ],
+      [
+        0.47479,
+        1.115,
+        0.85972
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.493,
+          0
+        ],
+        "size": [
+          0.894,
+          0.986,
+          1.209
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Juice cask from Pipwell   /   Cider mill",
+    "dimensions_m": [
+      0.94958,
+      1.115,
+      1.46272
+    ],
+    "file": "portable/pipwell/cask.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Juice cask",
+    "pivot": "ground",
+    "preview": "previews/pipwell/cask.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2c801b6d38fa6943964a7dd7d6a7441c249743a2195b79ab9fa6842630f35b79",
+    "sockets_m": {},
+    "source": "source/pipwell.py#cask",
+    "style": "stylized-low-poly",
+    "subcategory": "cask",
+    "tags": [
+      "tap",
+      "barrel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "orchard"
+    ],
+    "triangles": 368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pipwell.hopper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.683,
+        0.0,
+        -0.544
+      ],
+      [
+        0.683,
+        1.45965,
+        0.544
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.637,
+          0
+        ],
+        "size": [
+          1.188,
+          1.274,
+          0.917
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Apple hopper from Pipwell   /   Cider mill",
+    "dimensions_m": [
+      1.366,
+      1.45965,
+      1.088
+    ],
+    "file": "portable/pipwell/hopper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Apple hopper",
+    "pivot": "ground",
+    "preview": "previews/pipwell/hopper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4bad8cc17cc9d25ad43348c170bef3ea6b55dd92df9fc8b2ec5916c81d5251ef",
+    "sockets_m": {},
+    "source": "source/pipwell.py#hopper",
+    "style": "stylized-low-poly",
+    "subcategory": "hopper",
+    "tags": [
+      "fruit",
+      "loader"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "orchard"
+    ],
+    "triangles": 1100,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pipwell.mill": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.354,
+        0,
+        -1.1805
+      ],
+      [
+        1.354,
+        1.399,
+        1.1805
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.531,
+          0
+        ],
+        "size": [
+          2.177,
+          1.062,
+          2.174
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Edge mill from Pipwell   /   Cider mill",
+    "dimensions_m": [
+      2.708,
+      1.399,
+      2.361
+    ],
+    "file": "portable/pipwell/mill.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Edge mill",
+    "pivot": "ground",
+    "preview": "previews/pipwell/mill.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1d15fe48d9b3df1e9ec5ecd53b6e3b5b0aaacb114cb7e27e35d47320a408e6d4",
+    "sockets_m": {},
+    "source": "source/pipwell.py#mill",
+    "style": "stylized-low-poly",
+    "subcategory": "mill",
+    "tags": [
+      "stone",
+      "runner"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "orchard"
+    ],
+    "triangles": 424,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pipwell.pulp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4585,
+        0,
+        -0.4585
+      ],
+      [
+        0.4585,
+        0.77033,
+        0.4585
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3255,
+          0
+        ],
+        "size": [
+          0.775,
+          0.651,
+          0.788
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pomace basket from Pipwell   /   Cider mill",
+    "dimensions_m": [
+      0.917,
+      0.77033,
+      0.917
+    ],
+    "file": "portable/pipwell/pulp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pomace basket",
+    "pivot": "ground",
+    "preview": "previews/pipwell/pulp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "32e978539ea70d94a26500a2324546b0c806bfa6af0c1f9d07de00dc46cad4c3",
+    "sockets_m": {},
+    "source": "source/pipwell.py#pulp",
+    "style": "stylized-low-poly",
+    "subcategory": "pulp",
+    "tags": [
+      "apple",
+      "pulp"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "orchard"
+    ],
+    "triangles": 486,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pipwell.rollers": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6375,
+        0.0,
+        -0.3535
+      ],
+      [
+        0.946,
+        0.94052,
+        0.3535
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.457,
+          0
+        ],
+        "size": [
+          1.167,
+          0.914,
+          0.687
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Apple crusher from Pipwell   /   Cider mill",
+    "dimensions_m": [
+      1.5835,
+      0.94052,
+      0.707
+    ],
+    "file": "portable/pipwell/rollers.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Apple crusher",
+    "pivot": "ground",
+    "preview": "previews/pipwell/rollers.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8ab69a2344afb0f87bc9ac962f85261e4714919abc778b8ec2bd2625a59f04a4",
+    "sockets_m": {},
+    "source": "source/pipwell.py#rollers",
+    "style": "stylized-low-poly",
+    "subcategory": "rollers",
+    "tags": [
+      "hand",
+      "rollers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "orchard"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pipwell.strain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6465,
+        0,
+        -0.582
+      ],
+      [
+        0.6915,
+        0.8125,
+        0.582
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.402,
+          0
+        ],
+        "size": [
+          1.023,
+          0.804,
+          1.057
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Straining tub from Pipwell   /   Cider mill",
+    "dimensions_m": [
+      1.338,
+      0.8125,
+      1.164
+    ],
+    "file": "portable/pipwell/strain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Straining tub",
+    "pivot": "ground",
+    "preview": "previews/pipwell/strain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "45863486f27bf1c61134600b8401d3d97904d6bdbf9a75ffc676ece8b28f9744",
+    "sockets_m": {},
+    "source": "source/pipwell.py#strain",
+    "style": "stylized-low-poly",
+    "subcategory": "strain",
+    "tags": [
+      "filter",
+      "cloth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "orchard"
+    ],
+    "triangles": 316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
