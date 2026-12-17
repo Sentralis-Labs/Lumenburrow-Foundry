@@ -1,0 +1,488 @@
+{
+  "redladle.corner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.658,
+        0,
+        -0.658
+      ],
+      [
+        0.353,
+        1.227,
+        0.353
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0.108,
+          0.531,
+          -0.108
+        ],
+        "size": [
+          0.488,
+          1.062,
+          0.488
+        ]
+      },
+      {
+        "center": [
+          -0.429,
+          0.531,
+          0.067
+        ],
+        "size": [
+          0.454,
+          1.062,
+          0.777
+        ]
+      },
+      {
+        "center": [
+          0.068,
+          0.531,
+          -0.475
+        ],
+        "size": [
+          0.586,
+          1.062,
+          0.359
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Curved return from Redladle   /   Corner service",
+    "dimensions_m": [
+      1.011,
+      1.227,
+      1.011
+    ],
+    "file": "portable/redladle/corner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Curved return",
+    "pivot": "ground",
+    "preview": "previews/redladle/corner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b4579e59b624b90722f7da1d8f12116c5d0baf12fa32e56748ea417c61c8b272",
+    "sockets_m": {},
+    "source": "source/redladle.py#corner",
+    "style": "stylized-low-poly",
+    "subcategory": "corner",
+    "tags": [
+      "counter",
+      "elbow"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "redladle.curtain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.187,
+        0.0,
+        -0.191
+      ],
+      [
+        1.187,
+        2.38213,
+        0.191
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.029,
+          1.164,
+          0
+        ],
+        "size": [
+          0.116,
+          2.328,
+          0.382
+        ]
+      },
+      {
+        "center": [
+          1.029,
+          1.164,
+          0
+        ],
+        "size": [
+          0.116,
+          2.328,
+          0.382
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.339,
+          0
+        ],
+        "size": [
+          1.908,
+          0.114,
+          0.106
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Door split from Redladle   /   Corner service",
+    "dimensions_m": [
+      2.374,
+      2.38213,
+      0.382
+    ],
+    "file": "portable/redladle/curtain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Door split",
+    "pivot": "ground",
+    "preview": "previews/redladle/curtain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4e661983217832b88de8120c8f5a3d4f09deba2d9e9633fd0587a525a9eaf707",
+    "sockets_m": {},
+    "source": "source/redladle.py#curtain",
+    "style": "stylized-low-poly",
+    "subcategory": "curtain",
+    "tags": [
+      "hanging",
+      "cloth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "redladle.refill": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4615,
+        0.0,
+        -0.3185
+      ],
+      [
+        0.4615,
+        1.986,
+        0.3185
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7005,
+          0
+        ],
+        "size": [
+          0.912,
+          1.401,
+          0.602
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pitcher bar from Redladle   /   Corner service",
+    "dimensions_m": [
+      0.923,
+      1.986,
+      0.637
+    ],
+    "file": "portable/redladle/refill.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pitcher bar",
+    "pivot": "ground",
+    "preview": "previews/redladle/refill.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7b04164d4998cb59a298b4599a3215c4e8530ee86bb488af2fc347dcf0c7a16d",
+    "sockets_m": {},
+    "source": "source/redladle.py#refill",
+    "style": "stylized-low-poly",
+    "subcategory": "refill",
+    "tags": [
+      "cup",
+      "station"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "redladle.returnrack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5945,
+        0.0,
+        -0.292
+      ],
+      [
+        0.5945,
+        1.51,
+        0.292
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.726,
+          0
+        ],
+        "size": [
+          1.172,
+          1.452,
+          0.563
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dish return from Redladle   /   Corner service",
+    "dimensions_m": [
+      1.189,
+      1.51,
+      0.584
+    ],
+    "file": "portable/redladle/returnrack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dish return",
+    "pivot": "ground",
+    "preview": "previews/redladle/returnrack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "445fe56364c934f8d2ae2d24bf8da5eb5ad000b9d6530ff6c6a52a574626d5ca",
+    "sockets_m": {},
+    "source": "source/redladle.py#returnrack",
+    "style": "stylized-low-poly",
+    "subcategory": "returnrack",
+    "tags": [
+      "tray",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "redladle.seat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.45,
+        0.0,
+        -0.3535
+      ],
+      [
+        0.45,
+        1.2275,
+        0.925
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.528,
+          0
+        ],
+        "size": [
+          0.899,
+          1.056,
+          0.671
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.353,
+          0.707
+        ],
+        "size": [
+          0.406,
+          0.706,
+          0.406
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Single place from Redladle   /   Corner service",
+    "dimensions_m": [
+      0.9,
+      1.2275,
+      1.2785
+    ],
+    "file": "portable/redladle/seat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Single place",
+    "pivot": "ground",
+    "preview": "previews/redladle/seat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cd0efba125ca5b4d05c5ca46b158e53a788fdd26b9e06994e3b3b4e04dd78d49",
+    "sockets_m": {},
+    "source": "source/redladle.py#seat",
+    "style": "stylized-low-poly",
+    "subcategory": "seat",
+    "tags": [
+      "stool",
+      "bowl"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "redladle.ticket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3735,
+        0.0,
+        -0.284
+      ],
+      [
+        0.3735,
+        1.7765,
+        0.3755
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.86,
+          0
+        ],
+        "size": [
+          0.723,
+          1.72,
+          0.538
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Meal kiosk from Redladle   /   Corner service",
+    "dimensions_m": [
+      0.747,
+      1.7765,
+      0.6595
+    ],
+    "file": "portable/redladle/ticket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Meal kiosk",
+    "pivot": "ground",
+    "preview": "previews/redladle/ticket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3110815ff7dc09130bab15f0cf02b9f1a3ccf7707a8b26c1b5fa30b6218e0455",
+    "sockets_m": {},
+    "source": "source/redladle.py#ticket",
+    "style": "stylized-low-poly",
+    "subcategory": "ticket",
+    "tags": [
+      "button",
+      "tickets"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -1,0 +1,428 @@
+{
+  "stockrail.boil": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5755,
+        0.0,
+        -0.364
+      ],
+      [
+        0.5755,
+        1.44273,
+        0.44588
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.562,
+          0
+        ],
+        "size": [
+          1.138,
+          1.124,
+          0.716
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Basket boiler from Stockrail   /   Broth kitchen",
+    "dimensions_m": [
+      1.151,
+      1.44273,
+      0.80988
+    ],
+    "file": "portable/stockrail/boil.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Basket boiler",
+    "pivot": "ground",
+    "preview": "previews/stockrail/boil.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "90d0fd46eceef18bbd6b07ccafc90c5936408243603807dbb4a4554b29bb63fe",
+    "sockets_m": {},
+    "source": "source/stockrail.py#boil",
+    "style": "stylized-low-poly",
+    "subcategory": "boil",
+    "tags": [
+      "noodle",
+      "bath"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 1028,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stockrail.broth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.467,
+        0.0,
+        -0.368
+      ],
+      [
+        0.467,
+        1.94309,
+        0.4105
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7575,
+          0
+        ],
+        "size": [
+          0.887,
+          1.515,
+          0.72
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Broth kettle from Stockrail   /   Broth kitchen",
+    "dimensions_m": [
+      0.934,
+      1.94309,
+      0.7785
+    ],
+    "file": "portable/stockrail/broth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Broth kettle",
+    "pivot": "ground",
+    "preview": "previews/stockrail/broth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "932cb0671706ad4a2fd17a75caffc5950c9c5ecf577b5a975a41a536d9f15824",
+    "sockets_m": {},
+    "source": "source/stockrail.py#broth",
+    "style": "stylized-low-poly",
+    "subcategory": "broth",
+    "tags": [
+      "simmer",
+      "ladle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 364,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stockrail.garnish": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.681,
+        0.0,
+        -0.246
+      ],
+      [
+        0.681,
+        0.6325,
+        0.246
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.287,
+          0
+        ],
+        "size": [
+          1.351,
+          0.574,
+          0.484
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Garnish rail from Stockrail   /   Broth kitchen",
+    "dimensions_m": [
+      1.362,
+      0.6325,
+      0.492
+    ],
+    "file": "portable/stockrail/garnish.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Garnish rail",
+    "pivot": "ground",
+    "preview": "previews/stockrail/garnish.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "18d697dcdc84c304448189ddc4ad54f38f74e583f9254a65ec3ad4314441c725",
+    "sockets_m": {},
+    "source": "source/stockrail.py#garnish",
+    "style": "stylized-low-poly",
+    "subcategory": "garnish",
+    "tags": [
+      "topping",
+      "pans"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 528,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stockrail.rinse": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4095,
+        0.0,
+        -0.364
+      ],
+      [
+        0.4095,
+        1.49865,
+        0.4105
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5265,
+          0
+        ],
+        "size": [
+          0.794,
+          1.053,
+          0.705
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bowl rinser from Stockrail   /   Broth kitchen",
+    "dimensions_m": [
+      0.819,
+      1.49865,
+      0.7745
+    ],
+    "file": "portable/stockrail/rinse.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bowl rinser",
+    "pivot": "ground",
+    "preview": "previews/stockrail/rinse.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7e8ed7d55259d6dc912748d9c59982fb62785305e276e457da0113769eeddceb",
+    "sockets_m": {},
+    "source": "source/stockrail.py#rinse",
+    "style": "stylized-low-poly",
+    "subcategory": "rinse",
+    "tags": [
+      "spray",
+      "nozzle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stockrail.roll": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5335,
+        0.0,
+        -0.364
+      ],
+      [
+        0.691,
+        1.395,
+        0.4415
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.677,
+          0
+        ],
+        "size": [
+          1.083,
+          1.354,
+          0.724
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dough roller from Stockrail   /   Broth kitchen",
+    "dimensions_m": [
+      1.2245,
+      1.395,
+      0.8055
+    ],
+    "file": "portable/stockrail/roll.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dough roller",
+    "pivot": "ground",
+    "preview": "previews/stockrail/roll.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "41ad93e7c9147ef24c88c4362c536ff7766f65e7cca290e4d53d4e57e1605db5",
+    "sockets_m": {},
+    "source": "source/stockrail.py#roll",
+    "style": "stylized-low-poly",
+    "subcategory": "roll",
+    "tags": [
+      "crank",
+      "sheet"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 332,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stockrail.strain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5905,
+        0.0,
+        -0.2105
+      ],
+      [
+        0.5905,
+        1.315,
+        0.2105
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.641,
+          0
+        ],
+        "size": [
+          1.112,
+          1.282,
+          0.316
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Strainer stand from Stockrail   /   Broth kitchen",
+    "dimensions_m": [
+      1.181,
+      1.315,
+      0.421
+    ],
+    "file": "portable/stockrail/strain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Strainer stand",
+    "pivot": "ground",
+    "preview": "previews/stockrail/strain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "97718fd777d12a75e967e9c770c849918ac459f0e41efaef9c0efd04e41c1b9c",
+    "sockets_m": {},
+    "source": "source/stockrail.py#strain",
+    "style": "stylized-low-poly",
+    "subcategory": "strain",
+    "tags": [
+      "basket",
+      "drain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 784,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
