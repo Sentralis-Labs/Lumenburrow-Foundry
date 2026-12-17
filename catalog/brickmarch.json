@@ -1,0 +1,524 @@
+{
+  "brickmarch.cornice": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.2225
+      ],
+      [
+        2.0,
+        0.68,
+        0.5605
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.331,
+          0
+        ],
+        "size": [
+          4,
+          0.662,
+          0.47
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dentil cornice from Brickmarch   /   Avenue",
+    "dimensions_m": [
+      4.0,
+      0.68,
+      0.783
+    ],
+    "file": "portable/brickmarch/cornice.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dentil cornice",
+    "pivot": "ground",
+    "preview": "previews/brickmarch/cornice.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d627ec52812f8a62ae43bb964aecc763ecb92fe0b6fc503b0fa563ab146fcdd6",
+    "sockets_m": {},
+    "source": "source/brickmarch.py#cornice",
+    "style": "stylized-low-poly",
+    "subcategory": "cornice",
+    "tags": [
+      "roof",
+      "trim"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brickmarch.flat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.179
+      ],
+      [
+        2.0,
+        3.0,
+        0.448
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          4,
+          3,
+          0.36
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin sash from Brickmarch   /   Avenue",
+    "dimensions_m": [
+      4.0,
+      3.0,
+      0.627
+    ],
+    "file": "portable/brickmarch/flat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin sash",
+    "pivot": "ground",
+    "preview": "previews/brickmarch/flat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6106dfae8670ce844268ee3c609374aad6de2ad99568ed9a6b9633f499ed0468",
+    "sockets_m": {},
+    "source": "source/brickmarch.py#flat",
+    "style": "stylized-low-poly",
+    "subcategory": "flat",
+    "tags": [
+      "brick",
+      "facade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 696,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brickmarch.landing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.863,
+        0.0,
+        -0.657
+      ],
+      [
+        1.863,
+        3.0,
+        0.796
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.09,
+          0
+        ],
+        "size": [
+          3.716,
+          0.18,
+          1.314
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.697,
+          0.607
+        ],
+        "size": [
+          3.716,
+          1.034,
+          0.083
+        ]
+      },
+      {
+        "center": [
+          1.368,
+          1.5,
+          0.756
+        ],
+        "size": [
+          0.681,
+          3,
+          0.084
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fire landing from Brickmarch   /   Avenue",
+    "dimensions_m": [
+      3.726,
+      3.0,
+      1.453
+    ],
+    "file": "portable/brickmarch/landing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fire landing",
+    "pivot": "ground",
+    "preview": "previews/brickmarch/landing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "51dccc776d310636650e48c70cda3185b769d37d85583420f70867f81cdd9bfa",
+    "sockets_m": {},
+    "source": "source/brickmarch.py#landing",
+    "style": "stylized-low-poly",
+    "subcategory": "landing",
+    "tags": [
+      "escape",
+      "ladder"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 516,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brickmarch.oriel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.179
+      ],
+      [
+        2.0,
+        3.0,
+        1.188
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          4,
+          3,
+          0.36
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.442,
+          0.632
+        ],
+        "size": [
+          2.263,
+          2.783,
+          0.903
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Oriel bay from Brickmarch   /   Avenue",
+    "dimensions_m": [
+      4.0,
+      3.0,
+      1.367
+    ],
+    "file": "portable/brickmarch/oriel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Oriel bay",
+    "pivot": "ground",
+    "preview": "previews/brickmarch/oriel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f2c4d63b4430789cb3cc3c977b6a0961f609fcf3d2c9b840b2ab47861d0c0fb9",
+    "sockets_m": {},
+    "source": "source/brickmarch.py#oriel",
+    "style": "stylized-low-poly",
+    "subcategory": "oriel",
+    "tags": [
+      "projecting",
+      "windows"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 528,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brickmarch.stoop": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.179
+      ],
+      [
+        2.0,
+        3.0,
+        1.584
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          4,
+          3,
+          0.36
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.316,
+          0.366
+        ],
+        "size": [
+          1.685,
+          0.632,
+          0.348
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.237,
+          0.714
+        ],
+        "size": [
+          1.685,
+          0.474,
+          0.348
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.158,
+          1.0619999999999998
+        ],
+        "size": [
+          1.685,
+          0.316,
+          0.348
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.079,
+          1.4100000000000001
+        ],
+        "size": [
+          1.685,
+          0.158,
+          0.348
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Entrance stoop from Brickmarch   /   Avenue",
+    "dimensions_m": [
+      4.0,
+      3.0,
+      1.763
+    ],
+    "file": "portable/brickmarch/stoop.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Entrance stoop",
+    "pivot": "ground",
+    "preview": "previews/brickmarch/stoop.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "18bab68c6d6e726e4a5acc95d71a999cc796321c9804beb151d90d0da4c776f9",
+    "sockets_m": {},
+    "source": "source/brickmarch.py#stoop",
+    "style": "stylized-low-poly",
+    "subcategory": "stoop",
+    "tags": [
+      "closed",
+      "doors"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 632,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brickmarch.wrap": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0165
+      ],
+      [
+        2.0165,
+        3.0,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          -1.802
+        ],
+        "size": [
+          4,
+          3,
+          0.396
+        ]
+      },
+      {
+        "center": [
+          1.802,
+          1.5,
+          0.198
+        ],
+        "size": [
+          0.396,
+          3,
+          3.604
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Corner return from Brickmarch   /   Avenue",
+    "dimensions_m": [
+      4.0165,
+      3.0,
+      4.0165
+    ],
+    "file": "portable/brickmarch/wrap.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Corner return",
+    "pivot": "ground",
+    "preview": "previews/brickmarch/wrap.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eb91f67fb651a01ba15eb3c8d366a0f0d73750edea8e0572747d00d31bc6ca99",
+    "sockets_m": {},
+    "source": "source/brickmarch.py#wrap",
+    "style": "stylized-low-poly",
+    "subcategory": "wrap",
+    "tags": [
+      "side",
+      "windows"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 648,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
