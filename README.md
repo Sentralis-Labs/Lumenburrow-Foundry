@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Madderweft](showcase/madderweft-v0.1.0-contact-sheet.png) · [Models](portable/madderweft) · [Demo](previews/madderweft/madderweft-v0.1.0-preview.png) · [Guide](docs/MADDERWEFT.md)
+
+[Fringegate](showcase/fringegate-v0.1.0-contact-sheet.png) · [Models](portable/fringegate) · [Demo](previews/fringegate/fringegate-v0.1.0-preview.png) · [Guide](docs/FRINGEGATE.md)
+
 [Redladle](showcase/redladle-v0.1.0-contact-sheet.png) · [Models](portable/redladle) · [Demo](previews/redladle/redladle-v0.1.0-preview.png) · [Guide](docs/REDLADLE.md)
 
 [Stockrail](showcase/stockrail-v0.1.0-contact-sheet.png) · [Models](portable/stockrail) · [Demo](previews/stockrail/stockrail-v0.1.0-preview.png) · [Guide](docs/STOCKRAIL.md)
