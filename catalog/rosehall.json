@@ -1,0 +1,440 @@
+{
+  "rosehall.chaise": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.127,
+        0.0,
+        -0.49
+      ],
+      [
+        1.021,
+        1.37554,
+        0.506
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.332,
+          0
+        ],
+        "size": [
+          2.04,
+          0.664,
+          0.915
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Scroll chaise from Rosehall   /   Manor seats",
+    "dimensions_m": [
+      2.148,
+      1.37554,
+      0.996
+    ],
+    "file": "portable/rosehall/chaise.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Scroll chaise",
+    "pivot": "ground",
+    "preview": "previews/rosehall/chaise.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "82c31ffb7b088700fbbbeae2fd2f659e89b9a4e491f3f369b4adac10cab44720",
+    "sockets_m": {},
+    "source": "source/rosehall.py#chaise",
+    "style": "stylized-low-poly",
+    "subcategory": "chaise",
+    "tags": [
+      "reclining",
+      "couch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "manor"
+    ],
+    "triangles": 436,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rosehall.coffer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.763,
+        0.0,
+        -0.367
+      ],
+      [
+        0.763,
+        0.7445,
+        0.4205
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3525,
+          0
+        ],
+        "size": [
+          1.486,
+          0.705,
+          0.724
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Coffer seat from Rosehall   /   Manor seats",
+    "dimensions_m": [
+      1.526,
+      0.7445,
+      0.7875
+    ],
+    "file": "portable/rosehall/coffer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Coffer seat",
+    "pivot": "ground",
+    "preview": "previews/rosehall/coffer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f6db9c946df821ee242b150c23b848bc5352b0cdcf93fca5f162d0d35a458f14",
+    "sockets_m": {},
+    "source": "source/rosehall.py#coffer",
+    "style": "stylized-low-poly",
+    "subcategory": "coffer",
+    "tags": [
+      "storage",
+      "bench"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "manor"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rosehall.corner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.001,
+        0.0,
+        -0.9895
+      ],
+      [
+        0.9875,
+        1.26,
+        0.9625
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.409,
+          -0.514
+        ],
+        "size": [
+          1.972,
+          0.818,
+          0.857
+        ]
+      },
+      {
+        "center": [
+          -0.569,
+          0.409,
+          0.437
+        ],
+        "size": [
+          0.843,
+          0.818,
+          1.044
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Corner settle from Rosehall   /   Manor seats",
+    "dimensions_m": [
+      1.9885,
+      1.26,
+      1.952
+    ],
+    "file": "portable/rosehall/corner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Corner settle",
+    "pivot": "ground",
+    "preview": "previews/rosehall/corner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "62bd8bbe71ba99c46ed33187d699ad7eff706885463b2794cee18d0e0a6d6e4c",
+    "sockets_m": {},
+    "source": "source/rosehall.py#corner",
+    "style": "stylized-low-poly",
+    "subcategory": "corner",
+    "tags": [
+      "angled",
+      "bench"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "manor"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rosehall.rest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.341,
+        0.0,
+        -0.239
+      ],
+      [
+        0.341,
+        0.41,
+        0.2495
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1995,
+          0
+        ],
+        "size": [
+          0.646,
+          0.399,
+          0.451
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ribbon rest from Rosehall   /   Manor seats",
+    "dimensions_m": [
+      0.682,
+      0.41,
+      0.4885
+    ],
+    "file": "portable/rosehall/rest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ribbon rest",
+    "pivot": "ground",
+    "preview": "previews/rosehall/rest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e8eb09342c8cad867d5bfa4e0dcb54959c85f4688e0b7a413f4b896838943170",
+    "sockets_m": {},
+    "source": "source/rosehall.py#rest",
+    "style": "stylized-low-poly",
+    "subcategory": "rest",
+    "tags": [
+      "foot",
+      "stool"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "manor"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rosehall.throne": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.535,
+        0.0,
+        -0.4315
+      ],
+      [
+        0.535,
+        2.183,
+        0.4315
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9315,
+          0
+        ],
+        "size": [
+          0.969,
+          1.863,
+          0.801
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "High rose from Rosehall   /   Manor seats",
+    "dimensions_m": [
+      1.07,
+      2.183,
+      0.863
+    ],
+    "file": "portable/rosehall/throne.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "High rose",
+    "pivot": "ground",
+    "preview": "previews/rosehall/throne.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dbbdf741a7ff2e346dc27d36eee7cff54ca21f3ace16a14d9037822283e837de",
+    "sockets_m": {},
+    "source": "source/rosehall.py#throne",
+    "style": "stylized-low-poly",
+    "subcategory": "throne",
+    "tags": [
+      "carved",
+      "throne"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "manor"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rosehall.window": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0795,
+        0.0,
+        -0.391
+      ],
+      [
+        1.0795,
+        0.95877,
+        0.444
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.316,
+          0
+        ],
+        "size": [
+          2.117,
+          0.632,
+          0.777
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Window divan from Rosehall   /   Manor seats",
+    "dimensions_m": [
+      2.159,
+      0.95877,
+      0.835
+    ],
+    "file": "portable/rosehall/window.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Window divan",
+    "pivot": "ground",
+    "preview": "previews/rosehall/window.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2d531f913401dd35085818c9be5bb08f32ec668f0eb9e891cf49e8e90f270708",
+    "sockets_m": {},
+    "source": "source/rosehall.py#window",
+    "style": "stylized-low-poly",
+    "subcategory": "window",
+    "tags": [
+      "bolster",
+      "pair"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "manor"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

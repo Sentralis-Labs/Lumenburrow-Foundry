@@ -134,3 +134,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Frostjar | source/frostjar.py | Original AI-assisted sixteen winter planting and pickling sprites drawn on a pixel grid with a derived atlas. |
 | Willripple | source/willripple.py | Original AI-assisted amphibian, invertebrate and pond plant sprites drawn on a pixel grid with a derived atlas. |
 | Driftbit | source/driftbit.py | Original AI-assisted diving fixtures, cold water life and fantasy salvage sprites drawn on a pixel grid with a derived atlas. |
+| Rosethread | source/rosethread.py, source/mesh.py | Original AI-assisted rose embroidery frames, trestles and thread storage. |
+| Rosehall | source/rosehall.py, source/mesh.py | Original AI-assisted six manor seats with embroidered backs, brass trim and red bolsters. |

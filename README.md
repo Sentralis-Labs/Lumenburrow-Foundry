@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Rosehall](showcase/rosehall-v0.1.0-contact-sheet.png) · [Models](portable/rosehall) · [Demo](previews/rosehall/rosehall-v0.1.0-preview.png) · [Guide](docs/ROSEHALL.md)
+
+[Rosethread](showcase/rosethread-v0.1.0-contact-sheet.png) · [Models](portable/rosethread) · [Demo](previews/rosethread/rosethread-v0.1.0-preview.png) · [Guide](docs/ROSETHREAD.md)
+
 [Riftmouth](showcase/riftmouth-v0.1.0-contact-sheet.png) · [Models](portable/riftmouth) · [Demo](previews/riftmouth/riftmouth-v0.1.0-preview.png) · [Guide](docs/RIFTMOUTH.md)
 
 [Nightspan](showcase/nightspan-v0.1.0-contact-sheet.png) · [Models](portable/nightspan) · [Demo](previews/nightspan/nightspan-v0.1.0-preview.png) · [Guide](docs/NIGHTSPAN.md)
