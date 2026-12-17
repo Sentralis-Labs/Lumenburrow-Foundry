@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
+
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
 
 [Frostpass](showcase/frostpass-v0.1.0-contact-sheet.png) · [Terrain atlas](portable/frostpass) · [Godot view](previews/frostpass/frostpass-v0.1.0-showcase.png) · [Corner matching](docs/FROSTPASS.md)
