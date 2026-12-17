@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Briarjaw](showcase/briarjaw-v0.1.0-contact-sheet.png) · [Models](portable/briarjaw) · [Demo](previews/briarjaw/briarjaw-v0.1.0-preview.png) · [Guide](docs/BRIARJAW.md)
+
+[Dewsnare](showcase/dewsnare-v0.1.0-contact-sheet.png) · [Models](portable/dewsnare) · [Demo](previews/dewsnare/dewsnare-v0.1.0-preview.png) · [Guide](docs/DEWSNARE.md)
+
 [Dillhouse](showcase/dillhouse-v0.1.0-contact-sheet.png) · [Models](portable/dillhouse) · [Demo](previews/dillhouse/dillhouse-v0.1.0-preview.png) · [Guide](docs/DILLHOUSE.md)
 
 [Tendrilrow](showcase/tendrilrow-v0.1.0-contact-sheet.png) · [Models](portable/tendrilrow) · [Demo](previews/tendrilrow/tendrilrow-v0.1.0-preview.png) · [Guide](docs/TENDRILROW.md)

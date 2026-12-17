@@ -259,3 +259,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Dillhouse | source/dillhouse.py, source/mesh.py | Original AI-assisted farmhouse brining vessels, herbs, preserves and cleaning equipment. |
 | Brassguest | source/brassguest.py | Original AI-assisted sixteen Art Deco city hotel sprites drawn on a pixel grid with a derived atlas. |
 | Jarvine | source/jarvine.py | Original AI-assisted sixteen vegetable and pickling sprites drawn on a pixel grid with a derived atlas. |
+| Dewsnare | source/dewsnare.py, source/mesh.py | Original AI-assisted six stylized carnivorous wetland plants. |
+| Briarjaw | source/briarjaw.py, source/mesh.py | Original AI-assisted giant flytrap, thorn hedge, lure plants and a ribbed bog bridge. |
