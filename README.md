@@ -273,6 +273,7 @@
 [Hourspring](showcase/hourspring-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/hourspring) · [Godot render](previews/hourspring/hourspring-v0.1.0-showcase.png) · [Setup](docs/HOURSPRING.md)
 [Rimeveil](showcase/rimeveil-v0.1.0-contact-sheet.png) · [Sprites](portable/rimeveil) · [Godot render](previews/rimeveil/rimeveil-v0.1.0-showcase.png) · [Setup](docs/RIMEVEIL.md)
 [Finknot](showcase/finknot-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/finknot) · [Godot render](previews/finknot/finknot-v0.1.0-showcase.png) · [Setup](docs/FINKNOT.md)
+[Pennquay](showcase/pennquay-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pennquay) · [Godot render](previews/pennquay/pennquay-v0.1.0-showcase.png) · [Setup](docs/PENNQUAY.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
