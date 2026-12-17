@@ -1,0 +1,428 @@
+{
+  "cueclub.chalk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.378,
+        0.0,
+        -0.305
+      ],
+      [
+        0.378,
+        1.2925,
+        0.305
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.553,
+          0
+        ],
+        "size": [
+          0.541,
+          1.106,
+          0.511
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chalk station from Cueclub   /   Corner lounge",
+    "dimensions_m": [
+      0.756,
+      1.2925,
+      0.61
+    ],
+    "file": "portable/cueclub/chalk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chalk station",
+    "pivot": "ground",
+    "preview": "previews/cueclub/chalk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b0ea1b376e6c35856ff036967d852418feba9cc0e2f37c6551cf710f7238a907",
+    "sockets_m": {},
+    "source": "source/cueclub.py#chalk",
+    "style": "stylized-low-poly",
+    "subcategory": "chalk",
+    "tags": [
+      "cue",
+      "care"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 188,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cueclub.cues": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.373,
+        0,
+        -0.35474
+      ],
+      [
+        0.373,
+        1.67817,
+        0.35474
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.765,
+          0
+        ],
+        "size": [
+          0.504,
+          1.53,
+          0.516
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cue tree from Cueclub   /   Corner lounge",
+    "dimensions_m": [
+      0.746,
+      1.67817,
+      0.70948
+    ],
+    "file": "portable/cueclub/cues.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cue tree",
+    "pivot": "ground",
+    "preview": "previews/cueclub/cues.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bb5a458197d651e0e9cd87707bc6928646c0c66350c765c1f172ccc693811047",
+    "sockets_m": {},
+    "source": "source/cueclub.py#cues",
+    "style": "stylized-low-poly",
+    "subcategory": "cues",
+    "tags": [
+      "eight",
+      "cues"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cueclub.seat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.386,
+        0,
+        -0.36711
+      ],
+      [
+        0.386,
+        1.318,
+        0.36711
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5615,
+          0
+        ],
+        "size": [
+          0.584,
+          1.123,
+          0.566
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rail perch from Cueclub   /   Corner lounge",
+    "dimensions_m": [
+      0.772,
+      1.318,
+      0.73422
+    ],
+    "file": "portable/cueclub/seat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rail perch",
+    "pivot": "ground",
+    "preview": "previews/cueclub/seat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "02b5a4988ab51d41a2abf4990a9190b0351f4ca62132e14e0aa62b241cbea224",
+    "sockets_m": {},
+    "source": "source/cueclub.py#seat",
+    "style": "stylized-low-poly",
+    "subcategory": "seat",
+    "tags": [
+      "spectator",
+      "stool"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 224,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cueclub.table": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.4195,
+        0,
+        -0.7975
+      ],
+      [
+        1.4195,
+        0.927,
+        0.7975
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.434,
+          0
+        ],
+        "size": [
+          2.821,
+          0.868,
+          1.516
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pocket table from Cueclub   /   Corner lounge",
+    "dimensions_m": [
+      2.839,
+      0.927,
+      1.595
+    ],
+    "file": "portable/cueclub/table.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pocket table",
+    "pivot": "ground",
+    "preview": "previews/cueclub/table.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "511483419d6ac00d0cf3cce6f4a6e38b7c00485f11963a99895969cf78ab56b8",
+    "sockets_m": {},
+    "source": "source/cueclub.py#table",
+    "style": "stylized-low-poly",
+    "subcategory": "table",
+    "tags": [
+      "green",
+      "baize"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 1368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cueclub.tally": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.889,
+        0.0,
+        -0.3355
+      ],
+      [
+        0.889,
+        1.876,
+        0.3355
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9075,
+          0
+        ],
+        "size": [
+          1.627,
+          1.815,
+          0.277
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Score beads from Cueclub   /   Corner lounge",
+    "dimensions_m": [
+      1.778,
+      1.876,
+      0.671
+    ],
+    "file": "portable/cueclub/tally.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Score beads",
+    "pivot": "ground",
+    "preview": "previews/cueclub/tally.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "77d5029a25d5a4ada9358c0b0c7696698e2f9a69db8e5af11496c68328597948",
+    "sockets_m": {},
+    "source": "source/cueclub.py#tally",
+    "style": "stylized-low-poly",
+    "subcategory": "tally",
+    "tags": [
+      "tally",
+      "rail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 696,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cueclub.trolley": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.501,
+        0,
+        -0.3355
+      ],
+      [
+        0.501,
+        0.978,
+        0.3355
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4575,
+          0
+        ],
+        "size": [
+          1.001,
+          0.915,
+          0.647
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Triangle trolley from Cueclub   /   Corner lounge",
+    "dimensions_m": [
+      1.002,
+      0.978,
+      0.671
+    ],
+    "file": "portable/cueclub/trolley.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Triangle trolley",
+    "pivot": "ground",
+    "preview": "previews/cueclub/trolley.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a287236600e05c47e52326950c126df06929c835ab6e0d6ed5a31300aa15035e",
+    "sockets_m": {},
+    "source": "source/cueclub.py#trolley",
+    "style": "stylized-low-poly",
+    "subcategory": "trolley",
+    "tags": [
+      "ball",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 616,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
