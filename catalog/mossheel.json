@@ -1,0 +1,487 @@
+{
+  "mossheel.foundation": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -4.1685
+      ],
+      [
+        2.0,
+        1.426,
+        7.372
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.713,
+          0
+        ],
+        "size": [
+          3.994,
+          1.426,
+          7.993
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.713,
+          4.347
+        ],
+        "size": [
+          4,
+          1.426,
+          0.55
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.594,
+          4.897
+        ],
+        "size": [
+          4,
+          1.188,
+          0.55
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.475,
+          5.447000000000001
+        ],
+        "size": [
+          4,
+          0.95,
+          0.55
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.356,
+          5.997000000000001
+        ],
+        "size": [
+          4,
+          0.712,
+          0.55
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.237,
+          6.547000000000001
+        ],
+        "size": [
+          4,
+          0.474,
+          0.55
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.118,
+          7.097
+        ],
+        "size": [
+          4,
+          0.236,
+          0.55
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hillside plinth from Mossheel   /   Hill cottage",
+    "dimensions_m": [
+      4.0,
+      1.426,
+      11.5405
+    ],
+    "file": "portable/mossheel/foundation.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hillside plinth",
+    "pivot": "ground",
+    "preview": "previews/mossheel/foundation.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7449585aafbb5d58ec0e49615b15bea02573f235ffaee5fb723cd81b4cd7bb07",
+    "sockets_m": {},
+    "source": "source/mossheel.py#foundation",
+    "style": "stylized-low-poly",
+    "subcategory": "foundation",
+    "tags": [
+      "stone",
+      "steps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "rural"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mossheel.stack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.02976,
+        0,
+        -2.16439
+      ],
+      [
+        2.19965,
+        8.654,
+        2.16773
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          4.3065,
+          0
+        ],
+        "size": [
+          1.483,
+          8.613,
+          1.481
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Root chimney from Mossheel   /   Hill cottage",
+    "dimensions_m": [
+      4.22941,
+      8.654,
+      4.33212
+    ],
+    "file": "portable/mossheel/stack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Root chimney",
+    "pivot": "ground",
+    "preview": "previews/mossheel/stack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ba06800a74e21bf4fb5c97ac0b09335f607bfd99c251319676b01596aee38ea4",
+    "sockets_m": {},
+    "source": "source/mossheel.py#stack",
+    "style": "stylized-low-poly",
+    "subcategory": "stack",
+    "tags": [
+      "smoke",
+      "flue"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "rural"
+    ],
+    "triangles": 520,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mossheel.thatch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2,
+        0.0,
+        -4.8495
+      ],
+      [
+        2,
+        3.421,
+        4.8495
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Wheat thatch from Mossheel   /   Hill cottage",
+    "dimensions_m": [
+      4,
+      3.421,
+      9.699
+    ],
+    "file": "portable/mossheel/thatch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wheat thatch",
+    "pivot": "ground",
+    "preview": "previews/mossheel/thatch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "89a0b567141f574c3b2e8037d8d303751092660d780ecad087b9223fd7cd8cc1",
+    "sockets_m": {},
+    "source": "source/mossheel.py#thatch",
+    "style": "stylized-low-poly",
+    "subcategory": "thatch",
+    "tags": [
+      "straw",
+      "ridge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "rural"
+    ],
+    "triangles": 996,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mossheel.wattle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.301
+      ],
+      [
+        2.0,
+        5.2,
+        0.32544
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.6,
+          0
+        ],
+        "size": [
+          4,
+          5.2,
+          0.42
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Woven bay from Mossheel   /   Hill cottage",
+    "dimensions_m": [
+      4.0,
+      5.2,
+      0.62644
+    ],
+    "file": "portable/mossheel/wattle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Woven bay",
+    "pivot": "ground",
+    "preview": "previews/mossheel/wattle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "23feca0c5dddaac54a166f1a6837b8598e7d93a8c80ecb2dfb58c658f2a37c16",
+    "sockets_m": {},
+    "source": "source/mossheel.py#wattle",
+    "style": "stylized-low-poly",
+    "subcategory": "wattle",
+    "tags": [
+      "timber",
+      "wattle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "rural"
+    ],
+    "triangles": 1080,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mossheel.wicket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.3465
+      ],
+      [
+        2.0,
+        5.2,
+        0.67563
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.6,
+          0
+        ],
+        "size": [
+          4,
+          5.2,
+          0.51
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ring door from Mossheel   /   Hill cottage",
+    "dimensions_m": [
+      4.0,
+      5.2,
+      1.02213
+    ],
+    "file": "portable/mossheel/wicket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ring door",
+    "pivot": "ground",
+    "preview": "previews/mossheel/wicket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ead1f00e4c3f727f8d146d24eb413c64f7d37f2b4d61e135314b0ec6952a61fe",
+    "sockets_m": {},
+    "source": "source/mossheel.py#wicket",
+    "style": "stylized-low-poly",
+    "subcategory": "wicket",
+    "tags": [
+      "giant",
+      "entrance"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "rural"
+    ],
+    "triangles": 600,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mossheel.window": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.301
+      ],
+      [
+        2.0,
+        5.2,
+        0.7095
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.6,
+          0
+        ],
+        "size": [
+          4,
+          5.2,
+          0.456
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Honey lights from Mossheel   /   Hill cottage",
+    "dimensions_m": [
+      4.0,
+      5.2,
+      1.0105
+    ],
+    "file": "portable/mossheel/window.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Honey lights",
+    "pivot": "ground",
+    "preview": "previews/mossheel/window.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2177abc128d2ff787feba18b486e17650d23a823a42677b597b4a3116ba6a76f",
+    "sockets_m": {},
+    "source": "source/mossheel.py#window",
+    "style": "stylized-low-poly",
+    "subcategory": "window",
+    "tags": [
+      "lattice",
+      "windows"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "rural"
+    ],
+    "triangles": 556,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

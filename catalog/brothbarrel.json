@@ -1,0 +1,402 @@
+{
+  "brothbarrel.block": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.27204,
+        0,
+        -1.28906
+      ],
+      [
+        1.27204,
+        1.47231,
+        1.28906
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.726,
+          0
+        ],
+        "size": [
+          2.164,
+          1.452,
+          2.134
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chopping stump from Brothbarrel   /   Giant's kitchen",
+    "dimensions_m": [
+      2.54408,
+      1.47231,
+      2.57812
+    ],
+    "file": "portable/brothbarrel/block.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chopping stump",
+    "pivot": "ground",
+    "preview": "previews/brothbarrel/block.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1f69476e1e51b7037d474e96b335cbfc1d2f387f274b26b9955e0b0d08d66efe",
+    "sockets_m": {},
+    "source": "source/brothbarrel.py#block",
+    "style": "stylized-low-poly",
+    "subcategory": "block",
+    "tags": [
+      "end",
+      "grain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "rural"
+    ],
+    "triangles": 664,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brothbarrel.kettle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.28681,
+        0,
+        -1.18551
+      ],
+      [
+        1.28681,
+        3.05617,
+        1.18551
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.951,
+          0
+        ],
+        "size": [
+          2.127,
+          1.902,
+          2.054
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stew cauldron from Brothbarrel   /   Giant's kitchen",
+    "dimensions_m": [
+      2.57362,
+      3.05617,
+      2.37102
+    ],
+    "file": "portable/brothbarrel/kettle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stew cauldron",
+    "pivot": "ground",
+    "preview": "previews/brothbarrel/kettle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7a86c9b6d76cf670b23aaa8a154905c7b82a0edfbc58367ce2e200ca326c6fd1",
+    "sockets_m": {},
+    "source": "source/brothbarrel.py#kettle",
+    "style": "stylized-low-poly",
+    "subcategory": "kettle",
+    "tags": [
+      "soup",
+      "bail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "rural"
+    ],
+    "triangles": 796,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brothbarrel.loaf": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.676,
+        0,
+        -0.418
+      ],
+      [
+        0.676,
+        0.43386,
+        0.418
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Split loaf from Brothbarrel   /   Giant's kitchen",
+    "dimensions_m": [
+      1.352,
+      0.43386,
+      0.836
+    ],
+    "file": "portable/brothbarrel/loaf.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Split loaf",
+    "pivot": "ground",
+    "preview": "previews/brothbarrel/loaf.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7a47a2f1102f2d36635d60c852ac38fb7d5e9d3bbc55656ce656924b8e544517",
+    "sockets_m": {},
+    "source": "source/brothbarrel.py#loaf",
+    "style": "stylized-low-poly",
+    "subcategory": "loaf",
+    "tags": [
+      "giant",
+      "bread"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "rural"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brothbarrel.mug": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.45435,
+        0,
+        -0.43393
+      ],
+      [
+        0.81097,
+        0.90926,
+        0.43393
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Antler cup from Brothbarrel   /   Giant's kitchen",
+    "dimensions_m": [
+      1.26532,
+      0.90926,
+      0.86786
+    ],
+    "file": "portable/brothbarrel/mug.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Antler cup",
+    "pivot": "ground",
+    "preview": "previews/brothbarrel/mug.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4e9ed7ae227e14fc0429b43f7f612fb1e4b73978a925021379b55dd7dba894c4",
+    "sockets_m": {},
+    "source": "source/brothbarrel.py#mug",
+    "style": "stylized-low-poly",
+    "subcategory": "mug",
+    "tags": [
+      "branched",
+      "handle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "rural"
+    ],
+    "triangles": 388,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brothbarrel.pan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.066,
+        0,
+        -1.03927
+      ],
+      [
+        3.14017,
+        0.78351,
+        1.03927
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1585,
+          0
+        ],
+        "size": [
+          1.738,
+          0.317,
+          1.734
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Long skillet from Brothbarrel   /   Giant's kitchen",
+    "dimensions_m": [
+      4.20617,
+      0.78351,
+      2.07854
+    ],
+    "file": "portable/brothbarrel/pan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Long skillet",
+    "pivot": "ground",
+    "preview": "previews/brothbarrel/pan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5ca7f4a35567b1c282b0918cdc3f8b4588ef028318cc231bea3a7d14dd636122",
+    "sockets_m": {},
+    "source": "source/brothbarrel.py#pan",
+    "style": "stylized-low-poly",
+    "subcategory": "pan",
+    "tags": [
+      "pan",
+      "grip"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "rural"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brothbarrel.spoons": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.652,
+        0.0,
+        -0.4705
+      ],
+      [
+        1.652,
+        3.351,
+        0.4705
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.4365,
+          0
+        ],
+        "size": [
+          2.992,
+          2.873,
+          0.481
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Utensil beam from Brothbarrel   /   Giant's kitchen",
+    "dimensions_m": [
+      3.304,
+      3.351,
+      0.941
+    ],
+    "file": "portable/brothbarrel/spoons.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Utensil beam",
+    "pivot": "ground",
+    "preview": "previews/brothbarrel/spoons.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c6eda36db3809c948642bb55f494563deef7f0dbc66347e9f9762e4f40c1f5a3",
+    "sockets_m": {},
+    "source": "source/brothbarrel.py#spoons",
+    "style": "stylized-low-poly",
+    "subcategory": "spoons",
+    "tags": [
+      "paddle",
+      "fork"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "rural"
+    ],
+    "triangles": 532,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
