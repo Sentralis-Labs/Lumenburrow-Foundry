@@ -84,6 +84,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+woodmark
 friezegold
 rowrise
 wayfinding hearthmarks guild starvault burrowfolk saltmarsh deepvault
@@ -108,6 +109,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "woodmark": ("woodmark.json", "0.1.0"),
     "delfbloom": ("delfbloom.json", "0.1.0"),
     "hearthblue": ("hearthblue.json", "0.1.0"),
     "friezegold": ("friezegold.json", "0.1.0"),
@@ -899,6 +901,9 @@ def audit(base):
     friezegold = "portable/friezegold/atlas.png"
     png(friezegold, (512,32))
     claim(files, friezegold, "friezegold atlas")
+    woodmark = "portable/woodmark/atlas.png"
+    png(woodmark, (512,32))
+    claim(files, woodmark, "woodmark atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
