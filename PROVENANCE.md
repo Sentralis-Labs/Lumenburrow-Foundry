@@ -45,3 +45,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Mazeglen | source/mazeglen.py | Original AI-assisted sixteen formal garden hedge connections and grass tiles drawn on a pixel grid with a derived atlas. |
 | Sealwind | source/sealwind.py, source/mesh.py | Original AI-assisted compact fantasy courier airship with paired drive units, tail fins and mail derrick. |
 | Postloft | source/postloft.py, source/mesh.py | Original AI-assisted six cabin fixtures for a flying mail carrier. |
+| Rimewatch | source/rimewatch.py, source/mesh.py | Original AI-assisted covered alpine checkpoint with timber braces, snow guards and a drift fence. |
+| Loafkeep | source/loafkeep.py, source/mesh.py | Original AI-assisted six winter pantry fittings from a bread safe to a lever slicer. |

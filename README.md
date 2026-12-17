@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Loafkeep](showcase/loafkeep-v0.1.0-contact-sheet.png) · [Models](portable/loafkeep) · [Demo](previews/loafkeep/loafkeep-v0.1.0-preview.png) · [Guide](docs/LOAFKEEP.md)
+
+[Rimewatch](showcase/rimewatch-v0.1.0-contact-sheet.png) · [Models](portable/rimewatch) · [Demo](previews/rimewatch/rimewatch-v0.1.0-preview.png) · [Guide](docs/RIMEWATCH.md)
+
 [Postloft](showcase/postloft-v0.1.0-contact-sheet.png) · [Models](portable/postloft) · [Demo](previews/postloft/postloft-v0.1.0-preview.png) · [Guide](docs/POSTLOFT.md)
 
 [Sealwind](showcase/sealwind-v0.1.0-contact-sheet.png) · [Models](portable/sealwind) · [Demo](previews/sealwind/sealwind-v0.1.0-preview.png) · [Guide](docs/SEALWIND.md)
