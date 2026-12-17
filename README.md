@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Eastbank](showcase/eastbank-v0.1.0-contact-sheet.png) · [Models](portable/eastbank) · [Demo](previews/eastbank/eastbank-v0.1.0-preview.png) · [Guide](docs/EASTBANK.md)
+
 [Glimmerdeep](showcase/glimmerdeep-v0.1.0-contact-sheet.png) · [Models](portable/glimmerdeep) · [Demo](previews/glimmerdeep/glimmerdeep-v0.1.0-preview.png) · [Guide](docs/GLIMMERDEEP.md)
 
 [Cutstone](showcase/cutstone-v0.1.0-contact-sheet.png) · [Models](portable/cutstone) · [Demo](previews/cutstone/cutstone-v0.1.0-preview.png) · [Guide](docs/CUTSTONE.md)
