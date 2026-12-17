@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Meridian](showcase/meridian-v0.1.0-contact-sheet.png) · [Models](portable/meridian) · [Demo](previews/meridian/meridian-v0.1.0-preview.png) · [Guide](docs/MERIDIAN.md)
+
 [Jessvale](showcase/jessvale-v0.1.0-contact-sheet.png) · [Models](portable/jessvale) · [Demo](previews/jessvale/jessvale-v0.1.0-preview.png) · [Guide](docs/JESSVALE.md)
 
 [Veinfall](showcase/veinfall-v0.1.0-contact-sheet.png) · [Models](portable/veinfall) · [Demo](previews/veinfall/veinfall-v0.1.0-preview.png) · [Guide](docs/VEINFALL.md)
