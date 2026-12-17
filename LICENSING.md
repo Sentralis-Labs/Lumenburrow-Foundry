@@ -40,6 +40,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Tideglass | source/tideglass.py | Original AI-assisted nautical equipment and cargo icons drawn on a pixel grid with a derived atlas. |
 | Winterkeep | source/winterkeep.py | Original AI-assisted cold-weather clothing and survival supplies drawn on a pixel grid with a derived atlas. |
 | Glasshouse | source/glasshouse.py | Original AI-assisted fantasy alchemy ingredients drawn on a pixel grid with a derived atlas. |
+| Ridgefold | source/ridgefold.py | Original AI-assisted terrain map symbols drawn on a pixel grid with a derived atlas. |
 | Pantry Row | source/pantry.py | Original AI-assisted provisions drawn on a pixel grid with a derived atlas. |
 | Bookhaven | source/bookhaven.py, source/mesh.py | Original AI-assisted library furnishings in walnut and brass. |
 | Gilden | source/gilden.py, source/mesh.py | Original AI-assisted modular shop facades. |
