@@ -1,0 +1,463 @@
+{
+  "bellowsrest.chest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5615,
+        0.0,
+        -0.3175
+      ],
+      [
+        0.5615,
+        0.7005,
+        0.3575
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3355,
+          0
+        ],
+        "size": [
+          1.076,
+          0.671,
+          0.59
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Strap chest from Bellowsrest   /   Smith's lodgings",
+    "dimensions_m": [
+      1.123,
+      0.7005,
+      0.675
+    ],
+    "file": "portable/bellowsrest/chest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Strap chest",
+    "pivot": "ground",
+    "preview": "previews/bellowsrest/chest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "db2c2b7d7d75d6693c7f1e403b9843bf77c43f3afa4a21a5645d85e676b4d5fe",
+    "sockets_m": {},
+    "source": "source/bellowsrest.py#chest",
+    "style": "stylized-low-poly",
+    "subcategory": "chest",
+    "tags": [
+      "tools",
+      "storage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellowsrest.coat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.60494,
+        0.0,
+        -0.1245
+      ],
+      [
+        0.60494,
+        1.17619,
+        0.22403
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Work coat from Bellowsrest   /   Smith's lodgings",
+    "dimensions_m": [
+      1.20988,
+      1.17619,
+      0.34853
+    ],
+    "file": "portable/bellowsrest/coat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Work coat",
+    "pivot": "ground",
+    "preview": "previews/bellowsrest/coat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "29f8a7eb9cf496dbd11c1ee5366d31386d42ec6e9546b739b10c5f871a2ed3c3",
+    "sockets_m": {},
+    "source": "source/bellowsrest.py#coat",
+    "style": "stylized-low-poly",
+    "subcategory": "coat",
+    "tags": [
+      "wool",
+      "pegs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellowsrest.ladder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.412,
+        0.0,
+        -0.472
+      ],
+      [
+        0.412,
+        2.76164,
+        0.4015
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.349,
+          0
+        ],
+        "size": [
+          0.711,
+          2.698,
+          0.657
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hook ladder from Bellowsrest   /   Smith's lodgings",
+    "dimensions_m": [
+      0.824,
+      2.76164,
+      0.8735
+    ],
+    "file": "portable/bellowsrest/ladder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hook ladder",
+    "pivot": "ground",
+    "preview": "previews/bellowsrest/ladder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "698079a67cb842fc4996b5d7ac07e99874fcc0e072c4cf7a8217db0a7335d135",
+    "sockets_m": {},
+    "source": "source/bellowsrest.py#ladder",
+    "style": "stylized-low-poly",
+    "subcategory": "ladder",
+    "tags": [
+      "rungs",
+      "timber"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellowsrest.loft": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.7185,
+        0.0,
+        -1.1625
+      ],
+      [
+        1.7185,
+        3.2795,
+        1.1625
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.496,
+          1.131,
+          -0.978
+        ],
+        "size": [
+          0.192,
+          2.262,
+          0.191
+        ]
+      },
+      {
+        "center": [
+          -1.496,
+          1.131,
+          0.978
+        ],
+        "size": [
+          0.192,
+          2.262,
+          0.191
+        ]
+      },
+      {
+        "center": [
+          1.496,
+          1.131,
+          -0.978
+        ],
+        "size": [
+          0.192,
+          2.262,
+          0.191
+        ]
+      },
+      {
+        "center": [
+          1.496,
+          1.131,
+          0.978
+        ],
+        "size": [
+          0.192,
+          2.262,
+          0.191
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.333,
+          0
+        ],
+        "size": [
+          3.426,
+          0.291,
+          2.325
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sleeping loft from Bellowsrest   /   Smith's lodgings",
+    "dimensions_m": [
+      3.437,
+      3.2795,
+      2.325
+    ],
+    "file": "portable/bellowsrest/loft.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sleeping loft",
+    "pivot": "ground",
+    "preview": "previews/bellowsrest/loft.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f3a6781ff76cea47343b3be13e6d467c9a9d049c555fe3a15a48221b9ff5e497",
+    "sockets_m": {},
+    "source": "source/bellowsrest.py#loft",
+    "style": "stylized-low-poly",
+    "subcategory": "loft",
+    "tags": [
+      "platform",
+      "joists"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellowsrest.mattress": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0055,
+        0.0,
+        -0.4815
+      ],
+      [
+        0.989,
+        0.531,
+        0.4815
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1395,
+          0
+        ],
+        "size": [
+          1.975,
+          0.279,
+          0.91
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bedroll mattress from Bellowsrest   /   Smith's lodgings",
+    "dimensions_m": [
+      1.9945,
+      0.531,
+      0.963
+    ],
+    "file": "portable/bellowsrest/mattress.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bedroll mattress",
+    "pivot": "ground",
+    "preview": "previews/bellowsrest/mattress.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "70bf713a14b9916e58f7aed2b827ef53230ce2db69bd16dd88ea42f86cf47eb2",
+    "sockets_m": {},
+    "source": "source/bellowsrest.py#mattress",
+    "style": "stylized-low-poly",
+    "subcategory": "mattress",
+    "tags": [
+      "blanket",
+      "bolster"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellowsrest.shutter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.77,
+        0.0,
+        -0.1265
+      ],
+      [
+        0.77,
+        1.54,
+        0.1595
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.768,
+          0
+        ],
+        "size": [
+          1.466,
+          1.536,
+          0.173
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Forge shutter from Bellowsrest   /   Smith's lodgings",
+    "dimensions_m": [
+      1.54,
+      1.54,
+      0.286
+    ],
+    "file": "portable/bellowsrest/shutter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Forge shutter",
+    "pivot": "ground",
+    "preview": "previews/bellowsrest/shutter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "81fa56b9178eae80266934b04cc278511f5582bbc0b12336d266f5d5840ad2c6",
+    "sockets_m": {},
+    "source": "source/bellowsrest.py#shutter",
+    "style": "stylized-low-poly",
+    "subcategory": "shutter",
+    "tags": [
+      "iron",
+      "fittings"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
