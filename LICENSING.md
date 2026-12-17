@@ -70,6 +70,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Reedbend | source/reedbend.py, source/mesh.py | Original AI-assisted marsh hut, lighting and raised paths. |
 | Redwick | source/redwick.py, source/mesh.py | Original AI-assisted castle kitchen equipment and cooking fires. |
 | Lockmere | source/lockmere.py, source/mesh.py | Original AI-assisted canal barge, wool trade and dock furniture. |
+| Drownwell | source/drownwell.py, source/mesh.py | Original AI-assisted subterranean flood controls and stone spillway. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
