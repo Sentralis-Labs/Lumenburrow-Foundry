@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Wickglass](showcase/wickglass-v0.1.0-contact-sheet.png) · [Models](portable/wickglass) · [Demo](previews/wickglass/wickglass-v0.1.0-preview.png) · [Guide](docs/WICKGLASS.md)
+
+[Gullflare](showcase/gullflare-v0.1.0-contact-sheet.png) · [Models](portable/gullflare) · [Demo](previews/gullflare/gullflare-v0.1.0-preview.png) · [Guide](docs/GULLFLARE.md)
+
 [Doorbell](showcase/doorbell-v0.1.0-contact-sheet.png) · [Models](portable/doorbell) · [Demo](previews/doorbell/doorbell-v0.1.0-preview.png) · [Guide](docs/DOORBELL.md)
 
 [Brickmarch](showcase/brickmarch-v0.1.0-contact-sheet.png) · [Models](portable/brickmarch) · [Demo](previews/brickmarch/brickmarch-v0.1.0-preview.png) · [Guide](docs/BRICKMARCH.md)
