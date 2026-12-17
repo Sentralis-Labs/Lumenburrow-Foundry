@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Hillfold](showcase/hillfold-v0.1.0-contact-sheet.png) · [Models](portable/hillfold) · [Demo](previews/hillfold/hillfold-v0.1.0-preview.png) · [Guide](docs/HILLFOLD.md)
+
 [Ravenfell](showcase/ravenfell-v0.1.0-contact-sheet.png) · [Models](portable/ravenfell) · [Demo](previews/ravenfell/ravenfell-v0.1.0-preview.png) · [Guide](docs/RAVENFELL.md)
 
 [Emberpost](showcase/emberpost-v0.1.0-contact-sheet.png) · [Models](portable/emberpost) · [Demo](previews/emberpost/emberpost-v0.1.0-preview.png) · [Guide](docs/EMBERPOST.md)
