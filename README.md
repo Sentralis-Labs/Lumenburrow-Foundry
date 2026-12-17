@@ -469,6 +469,7 @@
 [Alpenguard](showcase/alpenguard-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/alpenguard) · [Godot render](previews/alpenguard/alpenguard-v0.1.0-showcase.png) · [Setup](docs/ALPENGUARD.md)
 [Fishyard](showcase/fishyard-v0.1.0-contact-sheet.png) · [Sprites](portable/fishyard) · [Godot render](previews/fishyard/fishyard-v0.1.0-showcase.png) · [Setup](docs/FISHYARD.md)
 [Quaybeat](showcase/quaybeat-v0.1.0-contact-sheet.png) · [Sprites](portable/quaybeat) · [Godot render](previews/quaybeat/quaybeat-v0.1.0-showcase.png) · [Setup](docs/QUAYBEAT.md)
+[Towbank](showcase/towbank-v0.1.0-contact-sheet.png) · [Canal towpaths](portable/towbank) · [Godot render](previews/towbank/towbank-v0.1.0-showcase.png) · [Setup](docs/TOWBANK.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
