@@ -205,6 +205,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Giltleaf | source/giltleaf.py, source/mesh.py | Original AI-assisted abbey scriptorium and pigment preparation furniture. |
 | Pomerill | source/pomerill.py, source/mesh.py | Original AI-assisted orchard pressing equipment and graded fruit baskets. |
 | Coalrest | source/coalrest.py, source/mesh.py | Original AI-assisted mine shift sleeping quarters and washroom fittings. |
+| Foamline | source/foamline.py, source/mesh.py | Original AI-assisted mint enamel coin laundry fixtures and linen handling props. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
