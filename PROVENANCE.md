@@ -31,3 +31,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Honeyturn | source/honeyturn.py, source/mesh.py | Original AI-assisted sugar works with a triple roller press, syrup chute and draining molds. |
 | Limbcrest | source/limbcrest.py | Original AI-assisted sixteen distinct rainforest canopy dwellers drawn on a pixel grid with a derived atlas. |
 | Syruprow | source/syruprow.py | Original AI-assisted sixteen confectionery and cane product icons drawn on a pixel grid with a derived atlas. |
+| Chordsink | source/chordsink.py, source/mesh.py | Original AI-assisted musical dungeon devices, chime bridge and resonant portal. |
+| Pingkin | source/pingkin.py, source/mesh.py | Original AI-assisted six imaginary acoustic cave creatures with resonating shells and fins. |

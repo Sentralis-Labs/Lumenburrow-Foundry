@@ -1,0 +1,452 @@
+{
+  "chordsink.bridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.921,
+        0.0,
+        -2.0
+      ],
+      [
+        0.921,
+        0.327,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.159,
+          0
+        ],
+        "size": [
+          1.843,
+          0.318,
+          4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chime deck from Chordsink   /   Listening chamber",
+    "dimensions_m": [
+      1.842,
+      0.327,
+      4.0
+    ],
+    "file": "portable/chordsink/bridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chime deck",
+    "pivot": "ground",
+    "preview": "previews/chordsink/bridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "78d774d3c86bd0bfc4fd022c4a6bdb1cf39606bf8b4f5ef3eb3c1506f8eef06f",
+    "sockets_m": {},
+    "source": "source/chordsink.py#bridge",
+    "style": "stylized-low-poly",
+    "subcategory": "bridge",
+    "tags": [
+      "key",
+      "walkway"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cavern",
+      "fantasy"
+    ],
+    "triangles": 688,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chordsink.dial": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.681,
+        0,
+        -0.681
+      ],
+      [
+        0.681,
+        1.208,
+        0.681
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.573,
+          0
+        ],
+        "size": [
+          1.041,
+          1.146,
+          1.041
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Octave dial from Chordsink   /   Listening chamber",
+    "dimensions_m": [
+      1.362,
+      1.208,
+      1.362
+    ],
+    "file": "portable/chordsink/dial.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Octave dial",
+    "pivot": "ground",
+    "preview": "previews/chordsink/dial.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c49f18424edb1b5c7b7887dc11450ccff4b0693d86e1e75e99ffd04ebf8f0aae",
+    "sockets_m": {},
+    "source": "source/chordsink.py#dial",
+    "style": "stylized-low-poly",
+    "subcategory": "dial",
+    "tags": [
+      "sequence",
+      "puzzle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cavern",
+      "fantasy"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chordsink.drum": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.3945
+      ],
+      [
+        1.5,
+        2.476,
+        0.8847
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2355,
+          0
+        ],
+        "size": [
+          3,
+          2.471,
+          0.579
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mallet wall from Chordsink   /   Listening chamber",
+    "dimensions_m": [
+      3.0,
+      2.476,
+      1.2792
+    ],
+    "file": "portable/chordsink/drum.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mallet wall",
+    "pivot": "ground",
+    "preview": "previews/chordsink/drum.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4edff69cea7e8dc7c061bb95908af18850fbbe8691c22249cfce0bdfe5ed18a2",
+    "sockets_m": {},
+    "source": "source/chordsink.py#drum",
+    "style": "stylized-low-poly",
+    "subcategory": "drum",
+    "tags": [
+      "drum",
+      "rhythm"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cavern",
+      "fantasy"
+    ],
+    "triangles": 672,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chordsink.fork": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.546,
+        0,
+        -0.546
+      ],
+      [
+        0.546,
+        2.544,
+        0.546
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2175,
+          0
+        ],
+        "size": [
+          0.784,
+          2.435,
+          0.532
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crystal fork from Chordsink   /   Listening chamber",
+    "dimensions_m": [
+      1.092,
+      2.544,
+      1.092
+    ],
+    "file": "portable/chordsink/fork.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crystal fork",
+    "pivot": "ground",
+    "preview": "previews/chordsink/fork.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ad90e59d3711dbd8a36e730a9604275d3bac28adfc56e38d0c599e3de62c694c",
+    "sockets_m": {},
+    "source": "source/chordsink.py#fork",
+    "style": "stylized-low-poly",
+    "subcategory": "fork",
+    "tags": [
+      "tuning",
+      "note"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cavern",
+      "fantasy"
+    ],
+    "triangles": 220,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chordsink.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.481,
+        0.0,
+        -0.726
+      ],
+      [
+        2.481,
+        4.1495,
+        0.941
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.748,
+          1.913,
+          0
+        ],
+        "size": [
+          1.466,
+          3.826,
+          1.285
+        ]
+      },
+      {
+        "center": [
+          1.748,
+          1.913,
+          0
+        ],
+        "size": [
+          1.466,
+          3.826,
+          1.285
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.377,
+          0
+        ],
+        "size": [
+          1.998,
+          1.338,
+          1.244
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Resonant portal from Chordsink   /   Listening chamber",
+    "dimensions_m": [
+      4.962,
+      4.1495,
+      1.667
+    ],
+    "file": "portable/chordsink/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Resonant portal",
+    "pivot": "ground",
+    "preview": "previews/chordsink/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5cf16e729c55ade7af5f99a42acc75a07d2e4851366d4e56a9af588aefd02ba8",
+    "sockets_m": {},
+    "source": "source/chordsink.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "pipe",
+      "puzzle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cavern",
+      "fantasy"
+    ],
+    "triangles": 1056,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chordsink.horn": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.782,
+        0.0,
+        -0.749
+      ],
+      [
+        0.851,
+        1.68,
+        0.749
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7365,
+          0
+        ],
+        "size": [
+          1.656,
+          1.473,
+          0.986
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Whisper horn from Chordsink   /   Listening chamber",
+    "dimensions_m": [
+      1.633,
+      1.68,
+      1.498
+    ],
+    "file": "portable/chordsink/horn.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Whisper horn",
+    "pivot": "ground",
+    "preview": "previews/chordsink/horn.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f04c2136c42dda4caeeb55fdbafeeac6599356cb7f385ab59741c09520eb27d3",
+    "sockets_m": {},
+    "source": "source/chordsink.py#horn",
+    "style": "stylized-low-poly",
+    "subcategory": "horn",
+    "tags": [
+      "amplifier",
+      "stone"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cavern",
+      "fantasy"
+    ],
+    "triangles": 304,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

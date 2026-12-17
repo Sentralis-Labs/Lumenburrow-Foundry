@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Pingkin](showcase/pingkin-v0.1.0-contact-sheet.png) · [Models](portable/pingkin) · [Demo](previews/pingkin/pingkin-v0.1.0-preview.png) · [Guide](docs/PINGKIN.md)
+
+[Chordsink](showcase/chordsink-v0.1.0-contact-sheet.png) · [Models](portable/chordsink) · [Demo](previews/chordsink/chordsink-v0.1.0-preview.png) · [Guide](docs/CHORDSINK.md)
+
 [Honeyturn](showcase/honeyturn-v0.1.0-contact-sheet.png) · [Models](portable/honeyturn) · [Demo](previews/honeyturn/honeyturn-v0.1.0-preview.png) · [Guide](docs/HONEYTURN.md)
 
 [Caneshade](showcase/caneshade-v0.1.0-contact-sheet.png) · [Models](portable/caneshade) · [Demo](previews/caneshade/caneshade-v0.1.0-preview.png) · [Guide](docs/CANESHADE.md)
