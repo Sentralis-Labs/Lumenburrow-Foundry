@@ -1,0 +1,415 @@
+{
+  "riftmouth.fissure": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2595,
+        0,
+        -0.63966
+      ],
+      [
+        1.2595,
+        0.92282,
+        0.63182
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Steam crack from Riftmouth   /   Deep formations",
+    "dimensions_m": [
+      2.519,
+      0.92282,
+      1.27148
+    ],
+    "file": "portable/riftmouth/fissure.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Steam crack",
+    "pivot": "ground",
+    "preview": "previews/riftmouth/fissure.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "24dd6257ec3f76a8b2ba59428c850c5cfaf8743a0b9892d5d3f9d8aaae6b7a69",
+    "sockets_m": {},
+    "source": "source/riftmouth.py#fissure",
+    "style": "stylized-low-poly",
+    "subcategory": "fissure",
+    "tags": [
+      "fissure",
+      "static"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 624,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "riftmouth.organ": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.467,
+        0,
+        -0.349
+      ],
+      [
+        1.467,
+        2.62239,
+        0.35595
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7125,
+          0
+        ],
+        "size": [
+          2.734,
+          1.425,
+          0.499
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stone organ from Riftmouth   /   Deep formations",
+    "dimensions_m": [
+      2.934,
+      2.62239,
+      0.70495
+    ],
+    "file": "portable/riftmouth/organ.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stone organ",
+    "pivot": "ground",
+    "preview": "previews/riftmouth/organ.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cbf2927c10ba96317ce36b6a0c113bd8a523767ba4466a9f43e9fcc9e56a5ab2",
+    "sockets_m": {},
+    "source": "source/riftmouth.py#organ",
+    "style": "stylized-low-poly",
+    "subcategory": "organ",
+    "tags": [
+      "basalt",
+      "pipes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 640,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "riftmouth.pearls": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.982,
+        0,
+        -0.91132
+      ],
+      [
+        0.982,
+        0.551,
+        0.91132
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2255,
+          0
+        ],
+        "size": [
+          1.521,
+          0.451,
+          1.556
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pearl basin from Riftmouth   /   Deep formations",
+    "dimensions_m": [
+      1.964,
+      0.551,
+      1.82264
+    ],
+    "file": "portable/riftmouth/pearls.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pearl basin",
+    "pivot": "ground",
+    "preview": "previews/riftmouth/pearls.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a6d36de50a0aff74df5f38b64494418e35ce785046c860c2d56dabf221d286d2",
+    "sockets_m": {},
+    "source": "source/riftmouth.py#pearls",
+    "style": "stylized-low-poly",
+    "subcategory": "pearls",
+    "tags": [
+      "blue",
+      "water"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 580,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "riftmouth.split": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.06942,
+        0,
+        -0.987
+      ],
+      [
+        1.06942,
+        2.739,
+        0.987
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9045,
+          0
+        ],
+        "size": [
+          1.399,
+          1.809,
+          1.166
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Split geode from Riftmouth   /   Deep formations",
+    "dimensions_m": [
+      2.13884,
+      2.739,
+      1.974
+    ],
+    "file": "portable/riftmouth/split.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Split geode",
+    "pivot": "ground",
+    "preview": "previews/riftmouth/split.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9dac15a7175a7ae6a10f4fcfd25169ecc5adca3ac527a7ef88dc6230eb11c61a",
+    "sockets_m": {},
+    "source": "source/riftmouth.py#split",
+    "style": "stylized-low-poly",
+    "subcategory": "split",
+    "tags": [
+      "crystal",
+      "pillar"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "riftmouth.tubes": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.929,
+        0,
+        -0.929
+      ],
+      [
+        0.929,
+        1.716,
+        0.929
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4405,
+          0
+        ],
+        "size": [
+          1.352,
+          0.881,
+          1.36
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lava tubes from Riftmouth   /   Deep formations",
+    "dimensions_m": [
+      1.858,
+      1.716,
+      1.858
+    ],
+    "file": "portable/riftmouth/tubes.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lava tubes",
+    "pivot": "ground",
+    "preview": "previews/riftmouth/tubes.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "46f66795bb3c338f008846b396ad795c2871603399434d50b2275a46eccc8cce",
+    "sockets_m": {},
+    "source": "source/riftmouth.py#tubes",
+    "style": "stylized-low-poly",
+    "subcategory": "tubes",
+    "tags": [
+      "hot",
+      "vents"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 412,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "riftmouth.veil": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.34466,
+        0,
+        -0.42094
+      ],
+      [
+        1.371,
+        2.404,
+        0.53382
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0825,
+          0
+        ],
+        "size": [
+          2.537,
+          2.165,
+          0.617
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flowstone veil from Riftmouth   /   Deep formations",
+    "dimensions_m": [
+      2.71566,
+      2.404,
+      0.95476
+    ],
+    "file": "portable/riftmouth/veil.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flowstone veil",
+    "pivot": "ground",
+    "preview": "previews/riftmouth/veil.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "52b0f80b5f5ebac40f15dc75a672b454120b0f21c1076351cb8a023aae17d438",
+    "sockets_m": {},
+    "source": "source/riftmouth.py#veil",
+    "style": "stylized-low-poly",
+    "subcategory": "veil",
+    "tags": [
+      "mineral",
+      "wall"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 1034,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

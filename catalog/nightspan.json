@@ -1,0 +1,704 @@
+{
+  "nightspan.breach": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.0
+      ],
+      [
+        0.672,
+        0.5,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.5,
+          0.25,
+          0
+        ],
+        "size": [
+          1,
+          0.5,
+          2
+        ]
+      },
+      {
+        "center": [
+          -0.5820000000000001,
+          0.25,
+          0.8
+        ],
+        "size": [
+          0.836,
+          0.5,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          -0.16400000000000003,
+          0.25,
+          0.4
+        ],
+        "size": [
+          1.672,
+          0.5,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          -0.791,
+          0.25,
+          0.0
+        ],
+        "size": [
+          0.418,
+          0.5,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          -0.373,
+          0.25,
+          -0.40000000000000013
+        ],
+        "size": [
+          1.254,
+          0.5,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          -0.5820000000000001,
+          0.25,
+          -0.8
+        ],
+        "size": [
+          0.836,
+          0.5,
+          0.4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shattered end from Nightspan   /   Rift crossing",
+    "dimensions_m": [
+      2.672,
+      0.5,
+      2.0
+    ],
+    "file": "portable/nightspan/breach.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shattered end",
+    "pivot": "ground",
+    "preview": "previews/nightspan/breach.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cdc96098928bee685cbfa8aba3928fde4398b4352d0698b0eb5c8726d72e7fe4",
+    "sockets_m": {},
+    "source": "source/nightspan.py#breach",
+    "style": "stylized-low-poly",
+    "subcategory": "breach",
+    "tags": [
+      "broken",
+      "ledge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nightspan.court": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        1.829,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.25,
+          0
+        ],
+        "size": [
+          4,
+          0.5,
+          4
+        ]
+      },
+      {
+        "center": [
+          -1.578,
+          1.129,
+          -1.578
+        ],
+        "size": [
+          0.366,
+          1.258,
+          0.366
+        ]
+      },
+      {
+        "center": [
+          -1.578,
+          1.129,
+          1.578
+        ],
+        "size": [
+          0.366,
+          1.258,
+          0.366
+        ]
+      },
+      {
+        "center": [
+          1.578,
+          1.129,
+          -1.578
+        ],
+        "size": [
+          0.366,
+          1.258,
+          0.366
+        ]
+      },
+      {
+        "center": [
+          1.578,
+          1.129,
+          1.578
+        ],
+        "size": [
+          0.366,
+          1.258,
+          0.366
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Four way landing from Nightspan   /   Rift crossing",
+    "dimensions_m": [
+      4.0,
+      1.829,
+      4.0
+    ],
+    "file": "portable/nightspan/court.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Four way landing",
+    "pivot": "ground",
+    "preview": "previews/nightspan/court.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d03792a13276abdbaf86b9beffe8e0c82f25138c4c7e0362ddeee4072ef3b1ce",
+    "sockets_m": {},
+    "source": "source/nightspan.py#court",
+    "style": "stylized-low-poly",
+    "subcategory": "court",
+    "tags": [
+      "crossing",
+      "plaza"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nightspan.crossing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.0
+      ],
+      [
+        2.0,
+        1.46,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.359,
+          0
+        ],
+        "size": [
+          4,
+          0.282,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.9815,
+          -0.826
+        ],
+        "size": [
+          4,
+          0.963,
+          0.318
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.9815,
+          0.826
+        ],
+        "size": [
+          4,
+          0.963,
+          0.318
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Watch bridge from Nightspan   /   Rift crossing",
+    "dimensions_m": [
+      4.0,
+      1.46,
+      2.0
+    ],
+    "file": "portable/nightspan/crossing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Watch bridge",
+    "pivot": "ground",
+    "preview": "previews/nightspan/crossing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e135088acc31930d2d982c790451437fd3c9f6eba35c08fe10132219dc3ebc39",
+    "sockets_m": {},
+    "source": "source/nightspan.py#crossing",
+    "style": "stylized-low-poly",
+    "subcategory": "crossing",
+    "tags": [
+      "railing",
+      "torches"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 600,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nightspan.elbow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        1.0,
+        1.621,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.5,
+          0.25,
+          0
+        ],
+        "size": [
+          3,
+          0.5,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.25,
+          -1.5
+        ],
+        "size": [
+          2,
+          0.5,
+          1
+        ]
+      },
+      {
+        "center": [
+          -0.5,
+          0.796,
+          0.81
+        ],
+        "size": [
+          3,
+          0.592,
+          0.35
+        ]
+      },
+      {
+        "center": [
+          0.841,
+          0.721,
+          -0.591
+        ],
+        "size": [
+          0.31,
+          0.442,
+          2.818
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Left turn from Nightspan   /   Rift crossing",
+    "dimensions_m": [
+      3.0,
+      1.621,
+      3.0
+    ],
+    "file": "portable/nightspan/elbow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Left turn",
+    "pivot": "ground",
+    "preview": "previews/nightspan/elbow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "701aae4c148d3a31391465e3c222e90d9fea0534741009c693329175a974199b",
+    "sockets_m": {},
+    "source": "source/nightspan.py#elbow",
+    "style": "stylized-low-poly",
+    "subcategory": "elbow",
+    "tags": [
+      "corner",
+      "curb"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nightspan.path": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.0
+      ],
+      [
+        2.0,
+        0.689,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.359,
+          0
+        ],
+        "size": [
+          4,
+          0.282,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.5895,
+          -0.826
+        ],
+        "size": [
+          4,
+          0.179,
+          0.318
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.5895,
+          0.826
+        ],
+        "size": [
+          4,
+          0.179,
+          0.318
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ember path from Nightspan   /   Rift crossing",
+    "dimensions_m": [
+      4.0,
+      0.689,
+      2.0
+    ],
+    "file": "portable/nightspan/path.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ember path",
+    "pivot": "ground",
+    "preview": "previews/nightspan/path.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b54f33a10062bc3260886130a1596ddf7308b6c33ab55b5303309237eef9b87b",
+    "sockets_m": {},
+    "source": "source/nightspan.py#path",
+    "style": "stylized-low-poly",
+    "subcategory": "path",
+    "tags": [
+      "floor",
+      "strip"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nightspan.stairs": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0015,
+        0.0,
+        -1.0
+      ],
+      [
+        2.0,
+        1.5555,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.75,
+          0.25,
+          0
+        ],
+        "size": [
+          0.5,
+          0.5,
+          2
+        ]
+      },
+      {
+        "center": [
+          -1.25,
+          0.325,
+          0
+        ],
+        "size": [
+          0.5,
+          0.65,
+          2
+        ]
+      },
+      {
+        "center": [
+          -0.75,
+          0.4,
+          0
+        ],
+        "size": [
+          0.5,
+          0.8,
+          2
+        ]
+      },
+      {
+        "center": [
+          -0.25,
+          0.475,
+          0
+        ],
+        "size": [
+          0.5,
+          0.95,
+          2
+        ]
+      },
+      {
+        "center": [
+          0.25,
+          0.55,
+          0
+        ],
+        "size": [
+          0.5,
+          1.1,
+          2
+        ]
+      },
+      {
+        "center": [
+          0.75,
+          0.625,
+          0
+        ],
+        "size": [
+          0.5,
+          1.25,
+          2
+        ]
+      },
+      {
+        "center": [
+          1.25,
+          0.7,
+          0
+        ],
+        "size": [
+          0.5,
+          1.4,
+          2
+        ]
+      },
+      {
+        "center": [
+          1.75,
+          0.775,
+          0
+        ],
+        "size": [
+          0.5,
+          1.55,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rising flight from Nightspan   /   Rift crossing",
+    "dimensions_m": [
+      4.0015,
+      1.5555,
+      2.0
+    ],
+    "file": "portable/nightspan/stairs.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rising flight",
+    "pivot": "ground",
+    "preview": "previews/nightspan/stairs.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6c06714459c8201c38e39d3053f285bd07d3dddfced02084d6de00f407f8dbf2",
+    "sockets_m": {},
+    "source": "source/nightspan.py#stairs",
+    "style": "stylized-low-poly",
+    "subcategory": "stairs",
+    "tags": [
+      "eight",
+      "treads"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
