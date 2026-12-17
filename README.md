@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Cairnwatch](showcase/cairnwatch-v0.1.0-contact-sheet.png) · [Models](portable/cairnwatch) · [Demo](previews/cairnwatch/cairnwatch-v0.1.0-preview.png) · [Guide](docs/CAIRNWATCH.md)
+
 [Pipledge](showcase/pipledge-v0.1.0-contact-sheet.png) · [Models](portable/pipledge) · [Demo](previews/pipledge/pipledge-v0.1.0-preview.png) · [Guide](docs/PIPLEDGE.md)
 
 [Mintcourt](showcase/mintcourt-v0.1.0-contact-sheet.png) · [Models](portable/mintcourt) · [Demo](previews/mintcourt/mintcourt-v0.1.0-preview.png) · [Guide](docs/MINTCOURT.md)

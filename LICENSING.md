@@ -184,6 +184,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Brinepear | source/brinepear.py, source/mesh.py | Original AI-assisted coastal orchard canals and irrigation fixtures. |
 | Mintcourt | source/mintcourt.py, source/mesh.py | Original AI-assisted modular conservatory framing and nursery fixtures. |
 | Pipledge | source/pipledge.py, source/mesh.py | Original AI-assisted limestone orchard terraces and berry planter. |
+| Cairnwatch | source/cairnwatch.py, source/mesh.py | Original AI-assisted mountain watch shelter and guard equipment. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
