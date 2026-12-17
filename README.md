@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Pealcast](showcase/pealcast-v0.1.0-contact-sheet.png) · [Models](portable/pealcast) · [Demo](previews/pealcast/pealcast-v0.1.0-preview.png) · [Guide](docs/PEALCAST.md)
+
+[Rainmaw](showcase/rainmaw-v0.1.0-contact-sheet.png) · [Models](portable/rainmaw) · [Demo](previews/rainmaw/rainmaw-v0.1.0-preview.png) · [Guide](docs/RAINMAW.md)
+
 [Groovefold](showcase/groovefold-v0.1.0-contact-sheet.png) · [Models](portable/groovefold) · [Demo](previews/groovefold/groovefold-v0.1.0-preview.png) · [Guide](docs/GROOVEFOLD.md)
 
 [Velvetake](showcase/velvetake-v0.1.0-contact-sheet.png) · [Models](portable/velvetake) · [Demo](previews/velvetake/velvetake-v0.1.0-preview.png) · [Guide](docs/VELVETAKE.md)

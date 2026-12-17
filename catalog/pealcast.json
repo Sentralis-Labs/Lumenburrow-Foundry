@@ -1,0 +1,415 @@
+{
+  "pealcast.bell": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.74,
+        0,
+        -0.74
+      ],
+      [
+        0.74,
+        1.2915,
+        0.74
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5805,
+          0
+        ],
+        "size": [
+          1.11,
+          1.161,
+          1.11
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lozenge bell from Pealcast   /   Bell foundry",
+    "dimensions_m": [
+      1.48,
+      1.2915,
+      1.48
+    ],
+    "file": "portable/pealcast/bell.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lozenge bell",
+    "pivot": "ground",
+    "preview": "previews/pealcast/bell.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bd9ce8ee0fc5ecf92e6dcfa1383d92dbbf1cf9fe3641968337c929f3b1405241",
+    "sockets_m": {},
+    "source": "source/pealcast.py#bell",
+    "style": "stylized-low-poly",
+    "subcategory": "bell",
+    "tags": [
+      "bronze",
+      "clapper"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 828,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pealcast.cope": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3805,
+        0.0,
+        -0.946
+      ],
+      [
+        1.3805,
+        2.57,
+        0.946
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.206,
+          0
+        ],
+        "size": [
+          2.336,
+          2.412,
+          1.466
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cope gantry from Pealcast   /   Bell foundry",
+    "dimensions_m": [
+      2.761,
+      2.57,
+      1.892
+    ],
+    "file": "portable/pealcast/cope.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cope gantry",
+    "pivot": "ground",
+    "preview": "previews/pealcast/cope.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7de1788780d760b114664ac99c0f7099feacdd06c84991c2026a146598cecb47",
+    "sockets_m": {},
+    "source": "source/pealcast.py#cope",
+    "style": "stylized-low-poly",
+    "subcategory": "cope",
+    "tags": [
+      "mould",
+      "hoist"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 328,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pealcast.core": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.775,
+        0,
+        -0.75557
+      ],
+      [
+        0.775,
+        1.574,
+        0.75557
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.567,
+          0
+        ],
+        "size": [
+          1.21,
+          1.134,
+          1.21
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Clay former from Pealcast   /   Bell foundry",
+    "dimensions_m": [
+      1.55,
+      1.574,
+      1.51114
+    ],
+    "file": "portable/pealcast/core.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Clay former",
+    "pivot": "ground",
+    "preview": "previews/pealcast/core.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f38f5e0b41efb7560eb90226a6f7c3bcbbe0d3237c6c596d4871e5a4f761987d",
+    "sockets_m": {},
+    "source": "source/pealcast.py#core",
+    "style": "stylized-low-poly",
+    "subcategory": "core",
+    "tags": [
+      "casting",
+      "core"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 452,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pealcast.lathe": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.909,
+        0,
+        -0.88621
+      ],
+      [
+        1.2395,
+        1.854,
+        0.88621
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7955,
+          0
+        ],
+        "size": [
+          1.811,
+          1.591,
+          1.369
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tuning lathe from Pealcast   /   Bell foundry",
+    "dimensions_m": [
+      2.1485,
+      1.854,
+      1.77242
+    ],
+    "file": "portable/pealcast/lathe.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tuning lathe",
+    "pivot": "ground",
+    "preview": "previews/pealcast/lathe.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c7e3e89be1acda864f200c3404325418721b4b203f2c4eff02a1bbd0ee644096",
+    "sockets_m": {},
+    "source": "source/pealcast.py#lathe",
+    "style": "stylized-low-poly",
+    "subcategory": "lathe",
+    "tags": [
+      "bell",
+      "cutter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pealcast.pour": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.183,
+        0.0,
+        -0.61533
+      ],
+      [
+        1.321,
+        1.348,
+        0.95226
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.554,
+          0
+        ],
+        "size": [
+          1.787,
+          1.108,
+          1.139
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Trunnion ladle from Pealcast   /   Bell foundry",
+    "dimensions_m": [
+      2.504,
+      1.348,
+      1.56759
+    ],
+    "file": "portable/pealcast/pour.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Trunnion ladle",
+    "pivot": "ground",
+    "preview": "previews/pealcast/pour.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fc3f8b3331a59c8bc0d9db0853597ae53a84bc95209f5a1329f6dc690770a6b1",
+    "sockets_m": {},
+    "source": "source/pealcast.py#pour",
+    "style": "stylized-low-poly",
+    "subcategory": "pour",
+    "tags": [
+      "bronze",
+      "pour"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pealcast.yoke": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.149,
+        0.0,
+        -0.188
+      ],
+      [
+        1.149,
+        0.395,
+        0.217
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Ironbound stock from Pealcast   /   Bell foundry",
+    "dimensions_m": [
+      2.298,
+      0.395,
+      0.405
+    ],
+    "file": "portable/pealcast/yoke.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ironbound stock",
+    "pivot": "ground",
+    "preview": "previews/pealcast/yoke.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "05f8491c4aba39fb404bd26096ad3958e7c4f99fad3e31e2fb6d520124d6baf1",
+    "sockets_m": {},
+    "source": "source/pealcast.py#yoke",
+    "style": "stylized-low-poly",
+    "subcategory": "yoke",
+    "tags": [
+      "swing",
+      "beam"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 160,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

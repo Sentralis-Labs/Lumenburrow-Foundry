@@ -1,0 +1,375 @@
+{
+  "rainmaw.bat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.06107,
+        0.0,
+        -0.3725
+      ],
+      [
+        1.06841,
+        0.8236,
+        1.446
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Winged gargoyle from Rainmaw   /   Cathedral roof",
+    "dimensions_m": [
+      2.12948,
+      0.8236,
+      1.8185
+    ],
+    "file": "portable/rainmaw/bat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Winged gargoyle",
+    "pivot": "ground",
+    "preview": "previews/rainmaw/bat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ed44fc4e0a22b422b4501c8759577603f585c394ea0e9e097420170b6e29a9c5",
+    "sockets_m": {},
+    "source": "source/rainmaw.py#bat",
+    "style": "stylized-low-poly",
+    "subcategory": "bat",
+    "tags": [
+      "bat",
+      "spout"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rainmaw.carp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8046,
+        0.0,
+        -0.3725
+      ],
+      [
+        0.80761,
+        0.51281,
+        1.37584
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Carved carp from Rainmaw   /   Cathedral roof",
+    "dimensions_m": [
+      1.61221,
+      0.51281,
+      1.74834
+    ],
+    "file": "portable/rainmaw/carp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Carved carp",
+    "pivot": "ground",
+    "preview": "previews/rainmaw/carp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "947b8689196da3d60b51244390022cc55eb83ee69afc74f75badaa4627dc87d4",
+    "sockets_m": {},
+    "source": "source/rainmaw.py#carp",
+    "style": "stylized-low-poly",
+    "subcategory": "carp",
+    "tags": [
+      "fish",
+      "spout"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 672,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rainmaw.collector": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.54977,
+        0,
+        -0.52625
+      ],
+      [
+        0.54977,
+        0.563,
+        0.52625
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Lead hopper from Rainmaw   /   Cathedral roof",
+    "dimensions_m": [
+      1.09954,
+      0.563,
+      1.0525
+    ],
+    "file": "portable/rainmaw/collector.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lead hopper",
+    "pivot": "ground",
+    "preview": "previews/rainmaw/collector.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fe33b7c8477b34c6fbee136e26b030534fae15bc248524a9b6a878d689e1da36",
+    "sockets_m": {},
+    "source": "source/rainmaw.py#collector",
+    "style": "stylized-low-poly",
+    "subcategory": "collector",
+    "tags": [
+      "rain",
+      "receiver"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 536,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rainmaw.parapet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.362
+      ],
+      [
+        1.5,
+        1.2855,
+        0.397
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.625,
+          0
+        ],
+        "size": [
+          3,
+          1.25,
+          0.577
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pierced coping from Rainmaw   /   Cathedral roof",
+    "dimensions_m": [
+      3.0,
+      1.2855,
+      0.759
+    ],
+    "file": "portable/rainmaw/parapet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pierced coping",
+    "pivot": "ground",
+    "preview": "previews/rainmaw/parapet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "56111f0aeac0ed1e90eafffef52362a83b1135b711d2b5ce1e76514083e292f4",
+    "sockets_m": {},
+    "source": "source/rainmaw.py#parapet",
+    "style": "stylized-low-poly",
+    "subcategory": "parapet",
+    "tags": [
+      "scupper",
+      "stone"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rainmaw.pipe": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.213,
+        0,
+        -0.3165
+      ],
+      [
+        0.213,
+        2.5,
+        0.20258
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.25,
+          0
+        ],
+        "size": [
+          0.328,
+          2.5,
+          0.328
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fluted leader from Rainmaw   /   Cathedral roof",
+    "dimensions_m": [
+      0.426,
+      2.5,
+      0.51908
+    ],
+    "file": "portable/rainmaw/pipe.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fluted leader",
+    "pivot": "ground",
+    "preview": "previews/rainmaw/pipe.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b83ebdede2ade696c0745b10986f6f47419fa0f1cbce294d406552dc957c1b08",
+    "sockets_m": {},
+    "source": "source/rainmaw.py#pipe",
+    "style": "stylized-low-poly",
+    "subcategory": "pipe",
+    "tags": [
+      "downpipe"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 400,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rainmaw.valley": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.81439,
+        0.0,
+        -1.2805
+      ],
+      [
+        0.81439,
+        0.72636,
+        1.2805
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Open channel from Rainmaw   /   Cathedral roof",
+    "dimensions_m": [
+      1.62878,
+      0.72636,
+      2.561
+    ],
+    "file": "portable/rainmaw/valley.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open channel",
+    "pivot": "ground",
+    "preview": "previews/rainmaw/valley.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "488ff35b281b701afee3f8866cef07ba22c1ad64bc0e1244b23f79ced0d9550d",
+    "sockets_m": {},
+    "source": "source/rainmaw.py#valley",
+    "style": "stylized-low-poly",
+    "subcategory": "valley",
+    "tags": [
+      "roof",
+      "valley"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 212,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
