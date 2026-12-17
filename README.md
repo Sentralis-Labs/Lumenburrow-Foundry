@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Sapburrow](showcase/sapburrow-v0.1.0-contact-sheet.png) · [Models](portable/sapburrow) · [Demo](previews/sapburrow/sapburrow-v0.1.0-preview.png) · [Guide](docs/SAPBURROW.md)
+
+[Leafraid](showcase/leafraid-v0.1.0-contact-sheet.png) · [Models](portable/leafraid) · [Demo](previews/leafraid/leafraid-v0.1.0-preview.png) · [Guide](docs/LEAFRAID.md)
+
 [Barkmill](showcase/barkmill-v0.1.0-contact-sheet.png) · [Models](portable/barkmill) · [Demo](previews/barkmill/barkmill-v0.1.0-preview.png) · [Guide](docs/BARKMILL.md)
 
 [Emberseed](showcase/emberseed-v0.1.0-contact-sheet.png) · [Models](portable/emberseed) · [Demo](previews/emberseed/emberseed-v0.1.0-preview.png) · [Guide](docs/EMBERSEED.md)

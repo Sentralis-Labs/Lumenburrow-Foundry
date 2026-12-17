@@ -244,3 +244,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Datewell | source/datewell.py | Original AI-assisted sixteen palm grove and irrigation sprites drawn on a pixel grid with a derived atlas. |
 | Emberseed | source/emberseed.py, source/mesh.py | Original AI-assisted medieval spice market displays and ingredient bundles. |
 | Barkmill | source/barkmill.py, source/mesh.py | Original AI-assisted spice grinding, drying and sorting equipment. |
+| Leafraid | source/leafraid.py, source/mesh.py | Original AI-assisted giant ants, winged scout and segmented grub. |
+| Sapburrow | source/sapburrow.py, source/mesh.py | Original AI-assisted clay ant galleries, entrance and nursery furnishings. |

@@ -1,0 +1,475 @@
+{
+  "sapburrow.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.278,
+        0.0,
+        -0.718
+      ],
+      [
+        2.278,
+        3.274,
+        0.718
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.645,
+          1.128,
+          0
+        ],
+        "size": [
+          1.164,
+          2.256,
+          1.168
+        ]
+      },
+      {
+        "center": [
+          1.645,
+          1.128,
+          0
+        ],
+        "size": [
+          1.164,
+          2.256,
+          1.168
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.752,
+          0
+        ],
+        "size": [
+          2.297,
+          0.787,
+          1.035
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gallery arch from Sapburrow   /   Sugar vaults",
+    "dimensions_m": [
+      4.556,
+      3.274,
+      1.436
+    ],
+    "file": "portable/sapburrow/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gallery arch",
+    "pivot": "ground",
+    "preview": "previews/sapburrow/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fffb581473e9e35f0a4e65f9fe59a94a7667f80f7a564bcc4ad571161fd5c2b7",
+    "sockets_m": {},
+    "source": "source/sapburrow.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "clay",
+      "ribs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 780,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sapburrow.brace": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.999,
+        0.0,
+        -0.739
+      ],
+      [
+        0.873,
+        2.479,
+        0.848
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.908,
+          0
+        ],
+        "size": [
+          0.932,
+          1.816,
+          1.067
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gallery brace from Sapburrow   /   Sugar vaults",
+    "dimensions_m": [
+      1.872,
+      2.479,
+      1.587
+    ],
+    "file": "portable/sapburrow/brace.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gallery brace",
+    "pivot": "ground",
+    "preview": "previews/sapburrow/brace.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8e78296f6d23507d2ed4ce0645220354a1c97f05f2e486a46875942d853fc938",
+    "sockets_m": {},
+    "source": "source/sapburrow.py#brace",
+    "style": "stylized-low-poly",
+    "subcategory": "brace",
+    "tags": [
+      "curved",
+      "buttress"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 600,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sapburrow.compost": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.174,
+        0.0,
+        -0.78651
+      ],
+      [
+        1.174,
+        0.51516,
+        0.781
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.177,
+          0
+        ],
+        "size": [
+          1.781,
+          0.354,
+          1.251
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Leaf heap from Sapburrow   /   Sugar vaults",
+    "dimensions_m": [
+      2.348,
+      0.51516,
+      1.56751
+    ],
+    "file": "portable/sapburrow/compost.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Leaf heap",
+    "pivot": "ground",
+    "preview": "previews/sapburrow/compost.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6e6c3ce252e42eb3fb8ab97ba8e41b2f4d0dcaf8243c05a3081d8c45cff071b4",
+    "sockets_m": {},
+    "source": "source/sapburrow.py#compost",
+    "style": "stylized-low-poly",
+    "subcategory": "compost",
+    "tags": [
+      "cuttings"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sapburrow.mouth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.281,
+        0.0,
+        -1.597
+      ],
+      [
+        3.281,
+        3.422,
+        1.754
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -2.041,
+          1.121,
+          0
+        ],
+        "size": [
+          2.027,
+          2.242,
+          2.677
+        ]
+      },
+      {
+        "center": [
+          2.041,
+          1.121,
+          0
+        ],
+        "size": [
+          2.027,
+          2.242,
+          2.677
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.773,
+          0
+        ],
+        "size": [
+          2.972,
+          0.853,
+          1.915
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mound portal from Sapburrow   /   Sugar vaults",
+    "dimensions_m": [
+      6.562,
+      3.422,
+      3.351
+    ],
+    "file": "portable/sapburrow/mouth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mound portal",
+    "pivot": "ground",
+    "preview": "previews/sapburrow/mouth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "053bcde06a723999994994ca8a969353dda188686943aed09146f95a6438b386",
+    "sockets_m": {},
+    "source": "source/sapburrow.py#mouth",
+    "style": "stylized-low-poly",
+    "subcategory": "mouth",
+    "tags": [
+      "packed",
+      "earth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 1200,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sapburrow.nursery": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.65491,
+        0,
+        -0.71968
+      ],
+      [
+        0.742,
+        0.801,
+        0.71968
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.228,
+          0
+        ],
+        "size": [
+          1.213,
+          0.456,
+          1.129
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Nursery cups from Sapburrow   /   Sugar vaults",
+    "dimensions_m": [
+      1.39691,
+      0.801,
+      1.43936
+    ],
+    "file": "portable/sapburrow/nursery.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Nursery cups",
+    "pivot": "ground",
+    "preview": "previews/sapburrow/nursery.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f875e81de9a546c3e0939ceaf232e4219b0d168443cf182960ce21bf846137ad",
+    "sockets_m": {},
+    "source": "source/sapburrow.py#nursery",
+    "style": "stylized-low-poly",
+    "subcategory": "nursery",
+    "tags": [
+      "egg",
+      "cluster"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 660,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sapburrow.sap": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.86,
+        0.0,
+        -0.638
+      ],
+      [
+        0.86,
+        1.376,
+        0.638
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4855,
+          0
+        ],
+        "size": [
+          1.441,
+          0.971,
+          0.517
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sap silos from Sapburrow   /   Sugar vaults",
+    "dimensions_m": [
+      1.72,
+      1.376,
+      1.276
+    ],
+    "file": "portable/sapburrow/sap.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sap silos",
+    "pivot": "ground",
+    "preview": "previews/sapburrow/sap.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "637b797152c7c4d462eaa4fc5f28e6407c51decb192f8c19b15acb28be7bf2e7",
+    "sockets_m": {},
+    "source": "source/sapburrow.py#sap",
+    "style": "stylized-low-poly",
+    "subcategory": "sap",
+    "tags": [
+      "amber",
+      "beads"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
