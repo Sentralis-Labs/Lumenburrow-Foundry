@@ -1,0 +1,462 @@
+{
+  "sealwind.bridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.95,
+        0.0,
+        -1.8
+      ],
+      [
+        0.95,
+        1.357,
+        1.8
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.111,
+          0
+        ],
+        "size": [
+          1.884,
+          0.222,
+          3.6
+        ]
+      },
+      {
+        "center": [
+          -0.891,
+          0.787,
+          0
+        ],
+        "size": [
+          0.088,
+          1.13,
+          3.6
+        ]
+      },
+      {
+        "center": [
+          0.891,
+          0.787,
+          0
+        ],
+        "size": [
+          0.088,
+          1.13,
+          3.6
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mooring spur from Sealwind   /   Express post",
+    "dimensions_m": [
+      1.9,
+      1.357,
+      3.6
+    ],
+    "file": "portable/sealwind/bridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mooring spur",
+    "pivot": "ground",
+    "preview": "previews/sealwind/bridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bd26843e57c8b083a72eb32248f409fe8f3e518f1b9276aed10ade8c8fade3c1",
+    "sockets_m": {},
+    "source": "source/sealwind.py#bridge",
+    "style": "stylized-low-poly",
+    "subcategory": "bridge",
+    "tags": [
+      "boarding",
+      "ramp"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "travel"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sealwind.cage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6425,
+        0.0,
+        -0.425
+      ],
+      [
+        0.6425,
+        1.24,
+        0.425
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.617,
+          0
+        ],
+        "size": [
+          1.289,
+          1.234,
+          0.842
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Post cage from Sealwind   /   Express post",
+    "dimensions_m": [
+      1.285,
+      1.24,
+      0.85
+    ],
+    "file": "portable/sealwind/cage.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Post cage",
+    "pivot": "ground",
+    "preview": "previews/sealwind/cage.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d2a69a3c9872693d7bd64700b8fdd9ab93001fb67dac2b92daba830139a4d04c",
+    "sockets_m": {},
+    "source": "source/sealwind.py#cage",
+    "style": "stylized-low-poly",
+    "subcategory": "cage",
+    "tags": [
+      "sealed",
+      "freight"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "travel"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sealwind.courier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -6.92,
+        0,
+        -2.32314
+      ],
+      [
+        6.741,
+        8.18514,
+        2.32314
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.609,
+          0
+        ],
+        "size": [
+          5.39,
+          1.218,
+          2.011
+        ]
+      },
+      {
+        "center": [
+          0,
+          5.858,
+          0
+        ],
+        "size": [
+          10.484,
+          3.656,
+          3.7
+        ]
+      },
+      {
+        "center": [
+          -1.584,
+          2.194,
+          0
+        ],
+        "size": [
+          2.112,
+          1.926,
+          1.949
+        ]
+      },
+      {
+        "center": [
+          1.584,
+          2.194,
+          0
+        ],
+        "size": [
+          2.112,
+          1.926,
+          1.949
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Postal dirigible from Sealwind   /   Express post",
+    "dimensions_m": [
+      13.661,
+      8.18514,
+      4.64628
+    ],
+    "file": "portable/sealwind/courier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Postal dirigible",
+    "pivot": "ground",
+    "preview": "previews/sealwind/courier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4fdb3ca3a738cdd3808e8ee4af716342162147c08a97389a836265b1a2eb1c92",
+    "sockets_m": {},
+    "source": "source/sealwind.py#courier",
+    "style": "stylized-low-poly",
+    "subcategory": "courier",
+    "tags": [
+      "mail",
+      "envelope"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "travel"
+    ],
+    "triangles": 1132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sealwind.crane": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.74,
+        0,
+        -0.74
+      ],
+      [
+        2.6585,
+        3.492,
+        0.74
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.61,
+          0
+        ],
+        "size": [
+          0.706,
+          3.22,
+          0.674
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mail derrick from Sealwind   /   Express post",
+    "dimensions_m": [
+      3.3985,
+      3.492,
+      1.48
+    ],
+    "file": "portable/sealwind/crane.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mail derrick",
+    "pivot": "ground",
+    "preview": "previews/sealwind/crane.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "75248feb5ba1b7e269e93025b58bd8838cde9fcec09137cb7ea7e69932d2178e",
+    "sockets_m": {},
+    "source": "source/sealwind.py#crane",
+    "style": "stylized-low-poly",
+    "subcategory": "crane",
+    "tags": [
+      "dock",
+      "hoist"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "travel"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sealwind.motor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.612,
+        0.0,
+        -1.89341
+      ],
+      [
+        1.108,
+        1.71487,
+        0.99008
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Screw drive from Sealwind   /   Express post",
+    "dimensions_m": [
+      1.72,
+      1.71487,
+      2.88349
+    ],
+    "file": "portable/sealwind/motor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Screw drive",
+    "pivot": "ground",
+    "preview": "previews/sealwind/motor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1523522620fb909c947346c6cbbbda8232b89c422b8beb424d52e70f38050288",
+    "sockets_m": {},
+    "source": "source/sealwind.py#motor",
+    "style": "stylized-low-poly",
+    "subcategory": "motor",
+    "tags": [
+      "propeller",
+      "outrigger"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "travel"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sealwind.rudder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        0,
+        0.0,
+        -2.983
+      ],
+      [
+        2.033,
+        4.34,
+        2.983
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Tail fins from Sealwind   /   Express post",
+    "dimensions_m": [
+      2.033,
+      4.34,
+      5.966
+    ],
+    "file": "portable/sealwind/rudder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tail fins",
+    "pivot": "ground",
+    "preview": "previews/sealwind/rudder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "45e43c5d7d5c277bb04f22bf637a203f66c2453906b183ad07125fa63fbced56",
+    "sockets_m": {},
+    "source": "source/sealwind.py#rudder",
+    "style": "stylized-low-poly",
+    "subcategory": "rudder",
+    "tags": [
+      "rudder",
+      "planes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "travel"
+    ],
+    "triangles": 96,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

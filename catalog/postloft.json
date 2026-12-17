@@ -1,0 +1,415 @@
+{
+  "postloft.ballast": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.406,
+        0.0,
+        -0.317
+      ],
+      [
+        0.406,
+        1.42142,
+        0.332
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5735,
+          0
+        ],
+        "size": [
+          0.741,
+          1.147,
+          0.588
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Trim controls from Postloft   /   Mail cabin",
+    "dimensions_m": [
+      0.812,
+      1.42142,
+      0.649
+    ],
+    "file": "portable/postloft/ballast.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Trim controls",
+    "pivot": "ground",
+    "preview": "previews/postloft/ballast.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "83489f98735bee1da72ae75ce0b5c1b850fbafc5eaf68cdbdcdd27aa1d7f4dab",
+    "sockets_m": {},
+    "source": "source/postloft.py#ballast",
+    "style": "stylized-low-poly",
+    "subcategory": "ballast",
+    "tags": [
+      "ballast",
+      "levers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "travel"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "postloft.berth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.426
+      ],
+      [
+        1.0,
+        1.8065,
+        0.4545
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8325,
+          0
+        ],
+        "size": [
+          1.929,
+          1.665,
+          0.776
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cabin berth from Postloft   /   Mail cabin",
+    "dimensions_m": [
+      2.0,
+      1.8065,
+      0.8805
+    ],
+    "file": "portable/postloft/berth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cabin berth",
+    "pivot": "ground",
+    "preview": "previews/postloft/berth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f1a25c3f5e90671a3dadc48960f764033a574152aab6fd85541137688b15c7d5",
+    "sockets_m": {},
+    "source": "source/postloft.py#berth",
+    "style": "stylized-low-poly",
+    "subcategory": "berth",
+    "tags": [
+      "sleep",
+      "drawer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "travel"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "postloft.chart": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7045,
+        0.0,
+        -0.3745
+      ],
+      [
+        0.7045,
+        1.03784,
+        0.447
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4435,
+          0
+        ],
+        "size": [
+          1.352,
+          0.887,
+          0.713
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chart rollers from Postloft   /   Mail cabin",
+    "dimensions_m": [
+      1.409,
+      1.03784,
+      0.8215
+    ],
+    "file": "portable/postloft/chart.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chart rollers",
+    "pivot": "ground",
+    "preview": "previews/postloft/chart.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d10f222fedaf891137f2b5a476cbdfeb6efbb39077e002b5255ad6942d03b889",
+    "sockets_m": {},
+    "source": "source/postloft.py#chart",
+    "style": "stylized-low-poly",
+    "subcategory": "chart",
+    "tags": [
+      "map",
+      "desk"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "travel"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "postloft.gyro": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.332,
+        0,
+        -0.33188
+      ],
+      [
+        0.337,
+        1.15927,
+        0.33188
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.562,
+          0
+        ],
+        "size": [
+          0.571,
+          1.124,
+          0.526
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gyro stand from Postloft   /   Mail cabin",
+    "dimensions_m": [
+      0.669,
+      1.15927,
+      0.66376
+    ],
+    "file": "portable/postloft/gyro.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gyro stand",
+    "pivot": "ground",
+    "preview": "previews/postloft/gyro.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c2241cddd48e719b1688880ae13055fc5cebb0578ed62a7898cebe9ddd70b392",
+    "sockets_m": {},
+    "source": "source/postloft.py#gyro",
+    "style": "stylized-low-poly",
+    "subcategory": "gyro",
+    "tags": [
+      "navigation",
+      "spindle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "travel"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "postloft.sorter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75415,
+        0.0,
+        -0.193
+      ],
+      [
+        0.75415,
+        1.404,
+        0.2235
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Hanging sorter from Postloft   /   Mail cabin",
+    "dimensions_m": [
+      1.5083,
+      1.404,
+      0.4165
+    ],
+    "file": "portable/postloft/sorter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hanging sorter",
+    "pivot": "ground",
+    "preview": "previews/postloft/sorter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e128f24cab7ae4d85c2843ee54e39be3f31edd7f3d24b25e908bcf08e81b0a60",
+    "sockets_m": {},
+    "source": "source/postloft.py#sorter",
+    "style": "stylized-low-poly",
+    "subcategory": "sorter",
+    "tags": [
+      "letter",
+      "slots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "travel"
+    ],
+    "triangles": 468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "postloft.tube": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2755,
+        0.0,
+        -0.512
+      ],
+      [
+        0.2755,
+        2.01981,
+        0.292
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8685,
+          0
+        ],
+        "size": [
+          0.394,
+          1.737,
+          0.358
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tube station from Postloft   /   Mail cabin",
+    "dimensions_m": [
+      0.551,
+      2.01981,
+      0.804
+    ],
+    "file": "portable/postloft/tube.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tube station",
+    "pivot": "ground",
+    "preview": "previews/postloft/tube.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8e0befa062fdee78b8ce64d18d547ea31e5200a322e479efbf21247633ace28e",
+    "sockets_m": {},
+    "source": "source/postloft.py#tube",
+    "style": "stylized-low-poly",
+    "subcategory": "tube",
+    "tags": [
+      "dispatch",
+      "post"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "travel"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
