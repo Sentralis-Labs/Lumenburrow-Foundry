@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Shellgold](showcase/shellgold-v0.1.0-contact-sheet.png) · [Models](portable/shellgold) · [Demo](previews/shellgold/shellgold-v0.1.0-preview.png) · [Guide](docs/SHELLGOLD.md)
+
+[Dawnclose](showcase/dawnclose-v0.1.0-contact-sheet.png) · [Models](portable/dawnclose) · [Demo](previews/dawnclose/dawnclose-v0.1.0-preview.png) · [Guide](docs/DAWNCLOSE.md)
+
 [Cutglow](showcase/cutglow-v0.1.0-contact-sheet.png) · [Models](portable/cutglow) · [Demo](previews/cutglow/cutglow-v0.1.0-preview.png) · [Guide](docs/CUTGLOW.md)
 
 [Violetfault](showcase/violetfault-v0.1.0-contact-sheet.png) · [Models](portable/violetfault) · [Demo](previews/violetfault/violetfault-v0.1.0-preview.png) · [Guide](docs/VIOLETFAULT.md)

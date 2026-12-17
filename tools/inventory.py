@@ -10,6 +10,8 @@ from tools.rights import check_record
 from tools.validate import png
 
 MODEL_FOLDERS = frozenset("""
+shellgold
+dawnclose
 cutglow
 violetfault
 limecourt
@@ -178,6 +180,8 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "shellgold": ("shellgold.json", "0.1.0"),
+    "dawnclose": ("dawnclose.json", "0.1.0"),
     "dopgem": ("dopgem.json", "0.1.0"),
     "setclub": ("setclub.json", "0.1.0"),
     "ashhoist": ("ashhoist.json", "0.1.0"),
