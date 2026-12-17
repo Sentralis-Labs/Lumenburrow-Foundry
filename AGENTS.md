@@ -6,7 +6,7 @@ Read CONTRIBUTING.md and the relevant collection guide before editing. Preserve 
 
 ## Execution policy
 
-Use standard GitHub-hosted runners exclusively for all possible asset generation, rendering, Godot imports, testing, packaging and validation. Use the owner's PC only for editing, Git operations and reviewing hosted results. Never use it as a worker, cache, fallback or scheduled dependency. Do not configure self-hosted or larger runners. Fix failures on the development branch and rerun Actions. Keep job tokens read-only and untrusted contributions isolated from secrets.
+Use standard GitHub-hosted runners exclusively for all possible asset generation, rendering, Godot imports, testing, packaging and validation. Use the cloud exclusively. Any owner desktop access requires separate, explicit approval. Never use it as a worker, cache, fallback or scheduled dependency. Do not configure self-hosted or larger runners. Fix failures on the development branch and rerun Actions. Keep job tokens read-only and untrusted contributions isolated from secrets.
 
 Roblox Studio on the owner's PC requires explicit approval for the specific session and scope before launch. Limit it to small representative batches, new categories or significant pipeline changes. Never iterate through the whole library. No background Studio automation. Keep uploads off. Report manual observations separately from automated preflight checks and never extrapolate to untested IDs.
 
