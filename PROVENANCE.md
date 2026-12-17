@@ -63,3 +63,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Hoprise | source/hoprise.py | Original AI-assisted four original farm crop growth sequences drawn on a pixel grid with a derived atlas. |
 | Shellstead | source/shellstead.py, source/mesh.py | Original AI-assisted giant tortoise with a saddle village, railings, canopy, lookout and boarding ladder. |
 | Hearthstrap | source/hearthstrap.py, source/mesh.py | Original AI-assisted six domestic caravan fixtures including a striped hammock and rain funnel. |
+| Burrwood | source/burrwood.py, source/mesh.py | Original AI-assisted autumn chestnut woodland, leaf berm, split burs and coppice. |
+| Nutglean | source/nutglean.py, source/mesh.py | Original AI-assisted six posed woodland animals including a nut-carrying jay and climbing dormouse. |
