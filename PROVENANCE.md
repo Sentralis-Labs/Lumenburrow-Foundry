@@ -76,3 +76,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Hearthvale | source/hearthvale.py | Original AI-assisted sixteen arched home interior and furnishing sprites drawn on a pixel grid with a derived atlas. |
 | Chiselcut | source/chiselcut.py | Original AI-assisted sixteen marble quarry hand tools and carving studies drawn on a pixel grid with a derived atlas. |
 | Gatecrowd | source/gatecrowd.py | Original AI-assisted sixteen airport passenger and staff sprites drawn on a pixel grid with a derived atlas. |
+| Miststep | source/miststep.py, source/mesh.py | Original AI-assisted travertine pools, mineral vent and geothermal crossing. |
+| Mistlinen | source/mistlinen.py, source/mesh.py | Original AI-assisted six cedar bathhouse fixtures for a hot spring. |
