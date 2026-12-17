@@ -1,0 +1,426 @@
+{
+  "sunpane.bed": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.489,
+        0.0,
+        -0.5755
+      ],
+      [
+        1.489,
+        0.775,
+        0.5755
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.381,
+          0
+        ],
+        "size": [
+          2.954,
+          0.762,
+          1.103
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tiled bed from Sunpane   /   Estate orangery",
+    "dimensions_m": [
+      2.978,
+      0.775,
+      1.151
+    ],
+    "file": "portable/sunpane/bed.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tiled bed",
+    "pivot": "ground",
+    "preview": "previews/sunpane/bed.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2889d73d29bfc605dc739d8bbeb3e6934292e29f94768252c1b12e59fce9b735",
+    "sockets_m": {},
+    "source": "source/sunpane.py#bed",
+    "style": "stylized-low-poly",
+    "subcategory": "bed",
+    "tags": [
+      "planter",
+      "trough"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "garden"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunpane.entry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.207,
+        0.0,
+        -3.11741
+      ],
+      [
+        0.207,
+        5.70327,
+        3.11741
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.96,
+          -1.969
+        ],
+        "size": [
+          0.341,
+          3.92,
+          2.055
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.96,
+          1.969
+        ],
+        "size": [
+          0.341,
+          3.92,
+          2.055
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.673,
+          0
+        ],
+        "size": [
+          0.29,
+          1.102,
+          1.87
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Arch entrance from Sunpane   /   Estate orangery",
+    "dimensions_m": [
+      0.414,
+      5.70327,
+      6.23482
+    ],
+    "file": "portable/sunpane/entry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Arch entrance",
+    "pivot": "ground",
+    "preview": "previews/sunpane/entry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6a7cd0044d1bd78875383d1987db085d3f31e59279e899878a973f2cbfb4900c",
+    "sockets_m": {},
+    "source": "source/sunpane.py#entry",
+    "style": "stylized-low-poly",
+    "subcategory": "entry",
+    "tags": [
+      "terracotta",
+      "portal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "garden"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunpane.ridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.5315
+      ],
+      [
+        1.5,
+        0.942,
+        0.5315
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Vent crown from Sunpane   /   Estate orangery",
+    "dimensions_m": [
+      3.0,
+      0.942,
+      1.063
+    ],
+    "file": "portable/sunpane/ridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Vent crown",
+    "pivot": "ground",
+    "preview": "previews/sunpane/ridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7bf710916de2b74aa6cd8bf40940afe27c32910549962d53680c62b02e037f61",
+    "sockets_m": {},
+    "source": "source/sunpane.py#ridge",
+    "style": "stylized-low-poly",
+    "subcategory": "ridge",
+    "tags": [
+      "roof",
+      "louver"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "garden"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunpane.roof": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -3.179
+      ],
+      [
+        1.5,
+        1.595,
+        3.179
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Glass slope from Sunpane   /   Estate orangery",
+    "dimensions_m": [
+      3.0,
+      1.595,
+      6.358
+    ],
+    "file": "portable/sunpane/roof.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Glass slope",
+    "pivot": "ground",
+    "preview": "previews/sunpane/roof.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c27c4e18d709c9490ed06be697b02f94478726d523bc0e0dede916de4db47193",
+    "sockets_m": {},
+    "source": "source/sunpane.py#roof",
+    "style": "stylized-low-poly",
+    "subcategory": "roof",
+    "tags": [
+      "skylight",
+      "panels"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "garden"
+    ],
+    "triangles": 528,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunpane.shutter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.163,
+        0.0,
+        -3.11741
+      ],
+      [
+        0.256,
+        5.70327,
+        3.11741
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.0,
+          0
+        ],
+        "size": [
+          0.29,
+          4,
+          5.931
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shutter wall from Sunpane   /   Estate orangery",
+    "dimensions_m": [
+      0.419,
+      5.70327,
+      6.23482
+    ],
+    "file": "portable/sunpane/shutter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shutter wall",
+    "pivot": "ground",
+    "preview": "previews/sunpane/shutter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4d613dced3f8b8f029fe9529465fbf23c082b74d270e29cab59d6c3db11e43c5",
+    "sockets_m": {},
+    "source": "source/sunpane.py#shutter",
+    "style": "stylized-low-poly",
+    "subcategory": "shutter",
+    "tags": [
+      "louver",
+      "end"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "garden"
+    ],
+    "triangles": 624,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunpane.window": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2165
+      ],
+      [
+        1.5,
+        4.0,
+        0.2165
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.0,
+          0
+        ],
+        "size": [
+          3,
+          4,
+          0.33
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Citrus window from Sunpane   /   Estate orangery",
+    "dimensions_m": [
+      3.0,
+      4.0,
+      0.433
+    ],
+    "file": "portable/sunpane/window.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Citrus window",
+    "pivot": "ground",
+    "preview": "previews/sunpane/window.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b306a195cb6da799070222b69767e4ea3968f309f11326e01c4aa2c4bc78ef0e",
+    "sockets_m": {},
+    "source": "source/sunpane.py#window",
+    "style": "stylized-low-poly",
+    "subcategory": "window",
+    "tags": [
+      "glazing",
+      "bay"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "garden"
+    ],
+    "triangles": 648,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -1,0 +1,415 @@
+{
+  "goldrind.apron": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.386,
+        0,
+        -0.36711
+      ],
+      [
+        0.386,
+        1.18315,
+        0.4005
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Picking bag from Goldrind   /   Citrus grove",
+    "dimensions_m": [
+      0.772,
+      1.18315,
+      0.76761
+    ],
+    "file": "portable/goldrind/apron.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Picking bag",
+    "pivot": "ground",
+    "preview": "previews/goldrind/apron.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6de30540d82ce33d41f74c4fbc7436a33457035c8b391bdb418612aa873dad1f",
+    "sockets_m": {},
+    "source": "source/goldrind.py#apron",
+    "style": "stylized-low-poly",
+    "subcategory": "apron",
+    "tags": [
+      "harvest",
+      "sling"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "garden"
+    ],
+    "triangles": 412,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "goldrind.bin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.689,
+        0.0,
+        -0.5025
+      ],
+      [
+        0.689,
+        0.82,
+        0.5025
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4105,
+          0
+        ],
+        "size": [
+          1.311,
+          0.821,
+          0.935
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Harvest bin from Goldrind   /   Citrus grove",
+    "dimensions_m": [
+      1.378,
+      0.82,
+      1.005
+    ],
+    "file": "portable/goldrind/bin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Harvest bin",
+    "pivot": "ground",
+    "preview": "previews/goldrind/bin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "351b6cc8c4670540539bbfd1dbe2d0d468f82c58333316a1fb3e1149dadbe0e7",
+    "sockets_m": {},
+    "source": "source/goldrind.py#bin",
+    "style": "stylized-low-poly",
+    "subcategory": "bin",
+    "tags": [
+      "oranges",
+      "fruit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "garden"
+    ],
+    "triangles": 904,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "goldrind.ladder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5055,
+        0.0,
+        -0.9845
+      ],
+      [
+        0.5055,
+        2.43654,
+        0.6825
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.915,
+          0
+        ],
+        "size": [
+          0.629,
+          1.83,
+          0.816
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tripod ladder from Goldrind   /   Citrus grove",
+    "dimensions_m": [
+      1.011,
+      2.43654,
+      1.667
+    ],
+    "file": "portable/goldrind/ladder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tripod ladder",
+    "pivot": "ground",
+    "preview": "previews/goldrind/ladder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "78b22a57c6acab90fbaa0dc00cdd1cb51c991f8bd49a9d4724623ef51d324eab",
+    "sockets_m": {},
+    "source": "source/goldrind.py#ladder",
+    "style": "stylized-low-poly",
+    "subcategory": "ladder",
+    "tags": [
+      "orchard",
+      "steps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "garden"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "goldrind.lemon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.4545,
+        0,
+        -0.2701
+      ],
+      [
+        1.4545,
+        2.34,
+        0.29653
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.087,
+          0
+        ],
+        "size": [
+          2.807,
+          2.174,
+          0.387
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lemon espalier from Goldrind   /   Citrus grove",
+    "dimensions_m": [
+      2.909,
+      2.34,
+      0.56663
+    ],
+    "file": "portable/goldrind/lemon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lemon espalier",
+    "pivot": "ground",
+    "preview": "previews/goldrind/lemon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3d124a14f9a2b2113e821f1ff186c84ee74dea8488f95eadc20683c340ca3f7f",
+    "sockets_m": {},
+    "source": "source/goldrind.py#lemon",
+    "style": "stylized-low-poly",
+    "subcategory": "lemon",
+    "tags": [
+      "citrus",
+      "bloom"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "garden"
+    ],
+    "triangles": 1440,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "goldrind.orange": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.58328,
+        0,
+        -1.5122
+      ],
+      [
+        1.92,
+        3.853,
+        1.75955
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.718,
+          0
+        ],
+        "size": [
+          0.334,
+          1.436,
+          0.334
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sweet orange from Goldrind   /   Citrus grove",
+    "dimensions_m": [
+      3.50328,
+      3.853,
+      3.27175
+    ],
+    "file": "portable/goldrind/orange.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sweet orange",
+    "pivot": "ground",
+    "preview": "previews/goldrind/orange.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "61f4d45ed9bcc9e078c6b1ff7cd89654c97b6f1526a7c8dce65faee1d06bb8fe",
+    "sockets_m": {},
+    "source": "source/goldrind.py#orange",
+    "style": "stylized-low-poly",
+    "subcategory": "orange",
+    "tags": [
+      "fruit",
+      "tree"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "garden"
+    ],
+    "triangles": 1452,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "goldrind.sapling": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.30446,
+        0,
+        -0.39951
+      ],
+      [
+        0.53111,
+        1.87876,
+        0.41127
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2465,
+          0
+        ],
+        "size": [
+          0.501,
+          0.493,
+          0.51
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Nursery tree from Goldrind   /   Citrus grove",
+    "dimensions_m": [
+      0.83557,
+      1.87876,
+      0.81078
+    ],
+    "file": "portable/goldrind/sapling.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Nursery tree",
+    "pivot": "ground",
+    "preview": "previews/goldrind/sapling.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "71497897c796521f03842dd73793a302f120a28fb9cfc65aba8f5e3bddd7ddba",
+    "sockets_m": {},
+    "source": "source/goldrind.py#sapling",
+    "style": "stylized-low-poly",
+    "subcategory": "sapling",
+    "tags": [
+      "terracotta",
+      "seedling"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "garden"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

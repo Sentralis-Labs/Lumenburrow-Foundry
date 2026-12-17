@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Sunpane](showcase/sunpane-v0.1.0-contact-sheet.png) · [Models](portable/sunpane) · [Demo](previews/sunpane/sunpane-v0.1.0-preview.png) · [Guide](docs/SUNPANE.md)
+
+[Goldrind](showcase/goldrind-v0.1.0-contact-sheet.png) · [Models](portable/goldrind) · [Demo](previews/goldrind/goldrind-v0.1.0-preview.png) · [Guide](docs/GOLDRIND.md)
+
 [Hearthpine](showcase/hearthpine-v0.1.0-contact-sheet.png) · [Models](portable/hearthpine) · [Demo](previews/hearthpine/hearthpine-v0.1.0-preview.png) · [Guide](docs/HEARTHPINE.md)
 
 [Wavewyrm](showcase/wavewyrm-v0.1.0-contact-sheet.png) · [Models](portable/wavewyrm) · [Demo](previews/wavewyrm/wavewyrm-v0.1.0-preview.png) · [Guide](docs/WAVEWYRM.md)
