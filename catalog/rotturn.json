@@ -1,0 +1,402 @@
+{
+  "rotturn.caddy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.308,
+        0,
+        -0.2701
+      ],
+      [
+        0.308,
+        0.80928,
+        0.2701
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Scrap pail from Rotturn   /   Compost",
+    "dimensions_m": [
+      0.616,
+      0.80928,
+      0.5402
+    ],
+    "file": "portable/rotturn/caddy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Scrap pail",
+    "pivot": "ground",
+    "preview": "previews/rotturn/caddy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ddf568956a24945d38f9c1dc3d0ff2cc9810bfd413527031b8723bbdf7f17c19",
+    "sockets_m": {},
+    "source": "source/rotturn.py#caddy",
+    "style": "stylized-low-poly",
+    "subcategory": "caddy",
+    "tags": [
+      "counter",
+      "caddy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 400,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rotturn.cage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.703,
+        0.0,
+        -0.6035
+      ],
+      [
+        0.703,
+        1.222,
+        0.6035
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6005,
+          0
+        ],
+        "size": [
+          1.372,
+          1.201,
+          1.168
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Leaf cage from Rotturn   /   Compost",
+    "dimensions_m": [
+      1.406,
+      1.222,
+      1.207
+    ],
+    "file": "portable/rotturn/cage.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Leaf cage",
+    "pivot": "ground",
+    "preview": "previews/rotturn/cage.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6e68b32b3759a6dc911753a99fcde66d132820452e124c14bcba7903c0243fff",
+    "sockets_m": {},
+    "source": "source/rotturn.py#cage",
+    "style": "stylized-low-poly",
+    "subcategory": "cage",
+    "tags": [
+      "leaf",
+      "mould"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 1164,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rotturn.drum": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.083,
+        0.0,
+        -0.662
+      ],
+      [
+        1.303,
+        1.556,
+        0.691
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7465,
+          0
+        ],
+        "size": [
+          2.122,
+          1.493,
+          1.209
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dual tumbler from Rotturn   /   Compost",
+    "dimensions_m": [
+      2.386,
+      1.556,
+      1.353
+    ],
+    "file": "portable/rotturn/drum.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dual tumbler",
+    "pivot": "ground",
+    "preview": "previews/rotturn/drum.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dde462fd86c4c01a9817218e9adf3ed4afcea49b3f8aae7728b44fabda776f77",
+    "sockets_m": {},
+    "source": "source/rotturn.py#drum",
+    "style": "stylized-low-poly",
+    "subcategory": "drum",
+    "tags": [
+      "compost",
+      "bin"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 464,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rotturn.fork": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.296,
+        0.0,
+        -0.23207
+      ],
+      [
+        0.296,
+        1.68123,
+        0.17721
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Broad fork from Rotturn   /   Compost",
+    "dimensions_m": [
+      0.592,
+      1.68123,
+      0.40928
+    ],
+    "file": "portable/rotturn/fork.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Broad fork",
+    "pivot": "ground",
+    "preview": "previews/rotturn/fork.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fb1181ac9176c72de93473edc814de319012e0cc1c071901b448bbf913a79b99",
+    "sockets_m": {},
+    "source": "source/rotturn.py#fork",
+    "style": "stylized-low-poly",
+    "subcategory": "fork",
+    "tags": [
+      "aeration",
+      "tool"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rotturn.sieve": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.229,
+        0.0,
+        -0.662
+      ],
+      [
+        1.449,
+        1.6201,
+        0.662
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.746,
+          0
+        ],
+        "size": [
+          2.287,
+          1.492,
+          1.171
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rotary sieve from Rotturn   /   Compost",
+    "dimensions_m": [
+      2.678,
+      1.6201,
+      1.324
+    ],
+    "file": "portable/rotturn/sieve.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rotary sieve",
+    "pivot": "ground",
+    "preview": "previews/rotturn/sieve.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "acf3d280a84e25ea96b400938e88eef718731c416cb865933995191b0b4163f4",
+    "sockets_m": {},
+    "source": "source/rotturn.py#sieve",
+    "style": "stylized-low-poly",
+    "subcategory": "sieve",
+    "tags": [
+      "soil",
+      "screen"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 1184,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rotturn.worms": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.455,
+        0.0,
+        -0.349
+      ],
+      [
+        0.455,
+        1.0805,
+        0.493
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5115,
+          0
+        ],
+        "size": [
+          0.872,
+          1.023,
+          0.683
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Worm trays from Rotturn   /   Compost",
+    "dimensions_m": [
+      0.91,
+      1.0805,
+      0.842
+    ],
+    "file": "portable/rotturn/worms.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Worm trays",
+    "pivot": "ground",
+    "preview": "previews/rotturn/worms.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "46ecf0c2a399a43dfde3bbaf05fe8849f6b71248960a56195e209056708706dc",
+    "sockets_m": {},
+    "source": "source/rotturn.py#worms",
+    "style": "stylized-low-poly",
+    "subcategory": "worms",
+    "tags": [
+      "stacked",
+      "compost"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 236,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Rotturn](showcase/rotturn-v0.1.0-contact-sheet.png) · [Models](portable/rotturn) · [Demo](previews/rotturn/rotturn-v0.1.0-preview.png) · [Guide](docs/ROTTURN.md)
+
+[Shareleaf](showcase/shareleaf-v0.1.0-contact-sheet.png) · [Models](portable/shareleaf) · [Demo](previews/shareleaf/shareleaf-v0.1.0-preview.png) · [Guide](docs/SHARELEAF.md)
+
 [Flarelock](showcase/flarelock-v0.1.0-contact-sheet.png) · [Models](portable/flarelock) · [Demo](previews/flarelock/flarelock-v0.1.0-preview.png) · [Guide](docs/FLARELOCK.md)
 
 [Dayvault](showcase/dayvault-v0.1.0-contact-sheet.png) · [Models](portable/dayvault) · [Demo](previews/dayvault/dayvault-v0.1.0-preview.png) · [Guide](docs/DAYVAULT.md)
