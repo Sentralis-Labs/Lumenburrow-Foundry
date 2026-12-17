@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Teaweald](showcase/teaweald-v0.1.0-contact-sheet.png) · [Models](portable/teaweald) · [Demo](previews/teaweald/teaweald-v0.1.0-preview.png) · [Guide](docs/TEAWEALD.md)
+
+[Leafstep](showcase/leafstep-v0.1.0-contact-sheet.png) · [Models](portable/leafstep) · [Demo](previews/leafstep/leafstep-v0.1.0-preview.png) · [Guide](docs/LEAFSTEP.md)
+
 [Gemwright](showcase/gemwright-v0.1.0-contact-sheet.png) · [Models](portable/gemwright) · [Demo](previews/gemwright/gemwright-v0.1.0-preview.png) · [Guide](docs/GEMWRIGHT.md)
 
 [Verdantcourt](showcase/verdantcourt-v0.1.0-contact-sheet.png) · [Models](portable/verdantcourt) · [Demo](previews/verdantcourt/verdantcourt-v0.1.0-preview.png) · [Guide](docs/VERDANTCOURT.md)
