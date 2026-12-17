@@ -436,6 +436,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Rillmark | source/rillmark.py, source/mesh.py | Original AI-assisted wetland survey gear, depth staff, trail camera and map table. |
 | Thistleline | source/thistleline.py, source/mesh.py | Original AI-assisted steam tank locomotive, coal bunker and branch line rolling stock. |
 | Branchpin | source/branchpin.py, source/mesh.py | Original AI-assisted branch railway track, signs, semaphore and stops. |
+| Dayvault | source/dayvault.py, source/mesh.py | Original AI-assisted tapered sandstone pylon entrance, fluted pillars and winged sun masonry. |
+| Flarelock | source/flarelock.py, source/mesh.py | Original AI-assisted sun cipher dial, reflector and tomb trap props. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |

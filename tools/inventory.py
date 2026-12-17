@@ -9,6 +9,8 @@ from tools.rights import check_record
 from tools.validate import png
 
 COLLECTIONS = {
+    "flarelock": ("flarelock.json", "0.1.0"),
+    "dayvault": ("dayvault.json", "0.1.0"),
     "glintbug": ("glintbug.json", "0.1.0"),
     "branchpin": ("branchpin.json", "0.1.0"),
     "thistleline": ("thistleline.json", "0.1.0"),
