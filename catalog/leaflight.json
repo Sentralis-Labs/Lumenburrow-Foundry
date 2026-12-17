@@ -1,0 +1,488 @@
+{
+  "leaflight.bench": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8145,
+        0.0,
+        -0.393
+      ],
+      [
+        0.8145,
+        1.619,
+        0.382
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.586,
+          0
+        ],
+        "size": [
+          1.561,
+          1.172,
+          0.74
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Potting bench from Leaflight   /   Kitchen garden",
+    "dimensions_m": [
+      1.629,
+      1.619,
+      0.775
+    ],
+    "file": "portable/leaflight/bench.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Potting bench",
+    "pivot": "ground",
+    "preview": "previews/leaflight/bench.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dae49e9c09cb198c1094885408cabfebfad8ff9133f74c31006a2f473106ec89",
+    "sockets_m": {},
+    "source": "source/leaflight.py#bench",
+    "style": "stylized-low-poly",
+    "subcategory": "bench",
+    "tags": [
+      "planter",
+      "pots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "garden"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "leaflight.coldframe": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7405,
+        0.0,
+        -0.45438
+      ],
+      [
+        0.7405,
+        0.52801,
+        0.4885
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1855,
+          0
+        ],
+        "size": [
+          1.358,
+          0.371,
+          0.839
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cold frame from Leaflight   /   Kitchen garden",
+    "dimensions_m": [
+      1.481,
+      0.52801,
+      0.94288
+    ],
+    "file": "portable/leaflight/coldframe.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cold frame",
+    "pivot": "ground",
+    "preview": "previews/leaflight/coldframe.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7a1d8f4db2a5204c82edab9206113ecc7aa6a056ef731eb142335358c4c55ccd",
+    "sockets_m": {},
+    "source": "source/leaflight.py#coldframe",
+    "style": "stylized-low-poly",
+    "subcategory": "coldframe",
+    "tags": [
+      "glass",
+      "lid"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "garden"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "leaflight.house": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.3695,
+        0.0,
+        -2.1685
+      ],
+      [
+        2.3695,
+        3.16,
+        2.1685
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -2.247,
+          1.137,
+          0
+        ],
+        "size": [
+          0.129,
+          2.274,
+          4.118
+        ]
+      },
+      {
+        "center": [
+          2.247,
+          1.137,
+          0
+        ],
+        "size": [
+          0.129,
+          2.274,
+          4.118
+        ]
+      },
+      {
+        "center": [
+          -1.609,
+          1.137,
+          2.024
+        ],
+        "size": [
+          1.297,
+          2.274,
+          0.121
+        ]
+      },
+      {
+        "center": [
+          1.609,
+          1.137,
+          2.024
+        ],
+        "size": [
+          1.297,
+          2.274,
+          0.121
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.137,
+          -2.026
+        ],
+        "size": [
+          4.496,
+          2.274,
+          0.121
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.66,
+          0
+        ],
+        "size": [
+          4.546,
+          0.844,
+          4.194
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Glazed house from Leaflight   /   Kitchen garden",
+    "dimensions_m": [
+      4.739,
+      3.16,
+      4.337
+    ],
+    "file": "portable/leaflight/house.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Glazed house",
+    "pivot": "ground",
+    "preview": "previews/leaflight/house.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "72a57298b50d51e4093f9009a1a4416412201d7b8eb59d315cc89073bda1be80",
+    "sockets_m": {},
+    "source": "source/leaflight.py#house",
+    "style": "stylized-low-poly",
+    "subcategory": "house",
+    "tags": [
+      "propagation",
+      "shed"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "garden"
+    ],
+    "triangles": 828,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "leaflight.tank": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.431,
+        0,
+        -0.431
+      ],
+      [
+        0.431,
+        2.342,
+        0.5485
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6415,
+          0
+        ],
+        "size": [
+          0.802,
+          1.283,
+          0.8
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rain chain tank from Leaflight   /   Kitchen garden",
+    "dimensions_m": [
+      0.862,
+      2.342,
+      0.9795
+    ],
+    "file": "portable/leaflight/tank.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rain chain tank",
+    "pivot": "ground",
+    "preview": "previews/leaflight/tank.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5ae4c66cf6b45ddd0d1859aaa60d73b260ae874e55c4a61a19e1beaa46317f17",
+    "sockets_m": {},
+    "source": "source/leaflight.py#tank",
+    "style": "stylized-low-poly",
+    "subcategory": "tank",
+    "tags": [
+      "water",
+      "cistern"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "garden"
+    ],
+    "triangles": 680,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "leaflight.trays": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.562,
+        0.0,
+        -0.2895
+      ],
+      [
+        0.562,
+        1.33852,
+        0.2895
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6185,
+          0
+        ],
+        "size": [
+          1.113,
+          1.237,
+          0.539
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Seed trays from Leaflight   /   Kitchen garden",
+    "dimensions_m": [
+      1.124,
+      1.33852,
+      0.579
+    ],
+    "file": "portable/leaflight/trays.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Seed trays",
+    "pivot": "ground",
+    "preview": "previews/leaflight/trays.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3ec5f1ba07cea07be2b9cb5b9c54d3ebc940214620adef4f72f98cdf6987020c",
+    "sockets_m": {},
+    "source": "source/leaflight.py#trays",
+    "style": "stylized-low-poly",
+    "subcategory": "trays",
+    "tags": [
+      "rack",
+      "seedlings"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "garden"
+    ],
+    "triangles": 948,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "leaflight.vine": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.734,
+        0.0,
+        -0.238
+      ],
+      [
+        0.734,
+        2.202,
+        0.238
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0395,
+          0
+        ],
+        "size": [
+          1.331,
+          2.079,
+          0.253
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Climbing frame from Leaflight   /   Kitchen garden",
+    "dimensions_m": [
+      1.468,
+      2.202,
+      0.476
+    ],
+    "file": "portable/leaflight/vine.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Climbing frame",
+    "pivot": "ground",
+    "preview": "previews/leaflight/vine.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4494c74baaae9ff23508fe9753a037120a3572877f5078210b2543e804ad794f",
+    "sockets_m": {},
+    "source": "source/leaflight.py#vine",
+    "style": "stylized-low-poly",
+    "subcategory": "vine",
+    "tags": [
+      "vine",
+      "trellis"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "garden"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
