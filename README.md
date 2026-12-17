@@ -837,6 +837,7 @@
 [Bellgear](showcase/bellgear-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/bellgear) · [Godot render](previews/bellgear/bellgear-v0.1.0-showcase.png) · [Setup](docs/BELLGEAR.md)
 [Rillkin](showcase/rillkin-v0.1.0-contact-sheet.png) · [Sprites](portable/rillkin) · [Godot render](previews/rillkin/rillkin-v0.1.0-showcase.png) · [Setup](docs/RILLKIN.md)
 [Chimecrew](showcase/chimecrew-v0.1.0-contact-sheet.png) · [Sprites](portable/chimecrew) · [Godot render](previews/chimecrew/chimecrew-v0.1.0-showcase.png) · [Setup](docs/CHIMECREW.md)
+[Rowrise](showcase/rowrise-v0.1.0-contact-sheet.png) · [Sprites](portable/rowrise) · [Godot render](previews/rowrise/rowrise-v0.1.0-showcase.png) · [Setup](docs/ROWRISE.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)

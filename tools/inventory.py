@@ -82,6 +82,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+rowrise
 wayfinding hearthmarks guild starvault burrowfolk saltmarsh deepvault
 castleward bitgarden runeplate nightbloom ironworks stonecourt tideglass
 winterkeep glasshouse ridgefold posthorn orbitglass cairnview shellbay
@@ -104,6 +105,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "rowrise": ("rowrise.json", "0.1.0"),
     "reinwake": ("reinwake.json", "0.1.0"),
     "sunbull": ("sunbull.json", "0.1.0"),
     "eavesfolk": ("eavesfolk.json", "0.1.0"),
@@ -885,6 +887,9 @@ def audit(base):
     chimecrew = "portable/chimecrew/atlas.png"
     png(chimecrew, (512,32))
     claim(files, chimecrew, "chimecrew atlas")
+    rowrise = "portable/rowrise/atlas.png"
+    png(rowrise, (512,32))
+    claim(files, rowrise, "rowrise atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
