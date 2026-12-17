@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Loanbridge](showcase/loanbridge-v0.1.0-contact-sheet.png) · [Models](portable/loanbridge) · [Demo](previews/loanbridge/loanbridge-v0.1.0-preview.png) · [Guide](docs/LOANBRIDGE.md)
+
+[Stackmere](showcase/stackmere-v0.1.0-contact-sheet.png) · [Models](portable/stackmere) · [Demo](previews/stackmere/stackmere-v0.1.0-preview.png) · [Guide](docs/STACKMERE.md)
+
 [Underhaul](showcase/underhaul-v0.1.0-contact-sheet.png) · [Models](portable/underhaul) · [Demo](previews/underhaul/underhaul-v0.1.0-preview.png) · [Guide](docs/UNDERHAUL.md)
 
 [Veinspan](showcase/veinspan-v0.1.0-contact-sheet.png) · [Models](portable/veinspan) · [Demo](previews/veinspan/veinspan-v0.1.0-preview.png) · [Guide](docs/VEINSPAN.md)
