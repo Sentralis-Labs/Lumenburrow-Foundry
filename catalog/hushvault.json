@@ -1,0 +1,452 @@
+{
+  "hushvault.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3995,
+        0.0,
+        -0.26
+      ],
+      [
+        1.3995,
+        3.42847,
+        0.2925
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.19,
+          1.04,
+          0
+        ],
+        "size": [
+          0.42,
+          2.08,
+          0.489
+        ]
+      },
+      {
+        "center": [
+          1.19,
+          1.04,
+          0
+        ],
+        "size": [
+          0.42,
+          2.08,
+          0.489
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.769,
+          0
+        ],
+        "size": [
+          2.8,
+          1.378,
+          0.427
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ribbed arch from Hushvault   /   Memorial passage",
+    "dimensions_m": [
+      2.799,
+      3.42847,
+      0.5525
+    ],
+    "file": "portable/hushvault/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ribbed arch",
+    "pivot": "ground",
+    "preview": "previews/hushvault/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "db51e167d10239b2c174ff9f28fdb35498fd3aaebe3deab0f58f834114f42aa7",
+    "sockets_m": {},
+    "source": "source/hushvault.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "stone",
+      "doorway"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hushvault.cap": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.4,
+        0.0,
+        -0.235
+      ],
+      [
+        1.4,
+        2.647,
+        0.3665
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3155,
+          0
+        ],
+        "size": [
+          2.8,
+          2.631,
+          0.42
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Blind end from Hushvault   /   Memorial passage",
+    "dimensions_m": [
+      2.8,
+      2.647,
+      0.6015
+    ],
+    "file": "portable/hushvault/cap.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Blind end",
+    "pivot": "ground",
+    "preview": "previews/hushvault/cap.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "36ffcf3e04d283cc48acca8054de6727d955f8f0e7fea6671663d36bc007100e",
+    "sockets_m": {},
+    "source": "source/hushvault.py#cap",
+    "style": "stylized-low-poly",
+    "subcategory": "cap",
+    "tags": [
+      "rune",
+      "seal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hushvault.floor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.4,
+        0.0,
+        -1.2
+      ],
+      [
+        1.4,
+        0.18,
+        1.2
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.09,
+          0
+        ],
+        "size": [
+          2.8,
+          0.18,
+          2.4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paving bay from Hushvault   /   Memorial passage",
+    "dimensions_m": [
+      2.8,
+      0.18,
+      2.4
+    ],
+    "file": "portable/hushvault/floor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paving bay",
+    "pivot": "ground",
+    "preview": "previews/hushvault/floor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c76a8553053f522e4cb8c1e4fed6dc357d680fd859d46c9183e3c5c244e42017",
+    "sockets_m": {},
+    "source": "source/hushvault.py#floor",
+    "style": "stylized-low-poly",
+    "subcategory": "floor",
+    "tags": [
+      "stone",
+      "flagstones"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hushvault.niche": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2,
+        0.0,
+        -0.2115
+      ],
+      [
+        1.2,
+        2.596,
+        0.2115
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.295,
+          0
+        ],
+        "size": [
+          2.4,
+          2.59,
+          0.42
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Burial niches from Hushvault   /   Memorial passage",
+    "dimensions_m": [
+      2.4,
+      2.596,
+      0.423
+    ],
+    "file": "portable/hushvault/niche.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Burial niches",
+    "pivot": "ground",
+    "preview": "previews/hushvault/niche.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "429643ffca3df107f54cd894a04a2a86160aa43451e015c87e6841ea464a7f81",
+    "sockets_m": {},
+    "source": "source/hushvault.py#niche",
+    "style": "stylized-low-poly",
+    "subcategory": "niche",
+    "tags": [
+      "recessed",
+      "coffers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hushvault.panel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2,
+        0.0,
+        -0.205
+      ],
+      [
+        1.2,
+        1.248,
+        0.238
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.62,
+          0
+        ],
+        "size": [
+          2.4,
+          1.24,
+          0.41
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ossuary panel from Hushvault   /   Memorial passage",
+    "dimensions_m": [
+      2.4,
+      1.248,
+      0.443
+    ],
+    "file": "portable/hushvault/panel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ossuary panel",
+    "pivot": "ground",
+    "preview": "previews/hushvault/panel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d434637a6fb18920748a2bf694cdb6e74bd621d16bc46687ce5616ff5b30b870",
+    "sockets_m": {},
+    "source": "source/hushvault.py#panel",
+    "style": "stylized-low-poly",
+    "subcategory": "panel",
+    "tags": [
+      "bone",
+      "shelf"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 872,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hushvault.sill": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.4,
+        0.0,
+        -0.26
+      ],
+      [
+        1.4,
+        0.19302,
+        0.26
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.09,
+          0
+        ],
+        "size": [
+          2.8,
+          0.18,
+          0.52
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rune sill from Hushvault   /   Memorial passage",
+    "dimensions_m": [
+      2.8,
+      0.19302,
+      0.52
+    ],
+    "file": "portable/hushvault/sill.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rune sill",
+    "pivot": "ground",
+    "preview": "previews/hushvault/sill.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7bb620c0cc371f973020ad7e913f0d0970a8f79588f8f60322f5a01971da3648",
+    "sockets_m": {},
+    "source": "source/hushvault.py#sill",
+    "style": "stylized-low-poly",
+    "subcategory": "sill",
+    "tags": [
+      "glowing",
+      "threshold"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
