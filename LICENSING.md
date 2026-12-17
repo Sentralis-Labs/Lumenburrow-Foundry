@@ -422,6 +422,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Cutgalley | source/cutgalley.py, source/mesh.py | Original AI-assisted narrowboat furnishings and compact galley. |
 | Reednest | source/reednest.py, source/mesh.py | Original AI-assisted pond farm, duck brood, floating shelter and feeding raft. |
 | Shellfair | source/shellfair.py, source/mesh.py | Original AI-assisted farm egg seller stand, grading and candling equipment. |
+| Emberbirch | source/emberbirch.py, source/mesh.py | Original AI-assisted snow roof sauna and sauna room equipment. |
+| Opalrime | source/opalrime.py, source/mesh.py | Original AI-assisted travertine spring terraces and ice formations. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |

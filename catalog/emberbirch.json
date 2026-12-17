@@ -1,0 +1,462 @@
+{
+  "emberbirch.bench": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1425,
+        0.0,
+        -0.3785
+      ],
+      [
+        1.1425,
+        0.6,
+        0.3785
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3635,
+          0
+        ],
+        "size": [
+          2.248,
+          0.727,
+          0.596
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sweat shelf from Emberbirch   /   Steam hut",
+    "dimensions_m": [
+      2.285,
+      0.6,
+      0.757
+    ],
+    "file": "portable/emberbirch/bench.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sweat shelf",
+    "pivot": "ground",
+    "preview": "previews/emberbirch/bench.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e1f393be3a1d27a96f15c31ecb2020783ea9763578c90a492b2a3aa81eec5199",
+    "sockets_m": {},
+    "source": "source/emberbirch.py#bench",
+    "style": "stylized-low-poly",
+    "subcategory": "bench",
+    "tags": [
+      "slatted",
+      "seating"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "emberbirch.heater": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.486,
+        0,
+        -0.46221
+      ],
+      [
+        0.486,
+        1.118,
+        0.4835
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5065,
+          0
+        ],
+        "size": [
+          0.85,
+          1.013,
+          0.846
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stone stove from Emberbirch   /   Steam hut",
+    "dimensions_m": [
+      0.972,
+      1.118,
+      0.94571
+    ],
+    "file": "portable/emberbirch/heater.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stone stove",
+    "pivot": "ground",
+    "preview": "previews/emberbirch/heater.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cdc11663b4c32be16beb7565599fb3149e82d2834b28bccd9cfaca2eadcf68be",
+    "sockets_m": {},
+    "source": "source/emberbirch.py#heater",
+    "style": "stylized-low-poly",
+    "subcategory": "heater",
+    "tags": [
+      "sauna",
+      "rocks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 810,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "emberbirch.hut": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.244,
+        0.0,
+        -2.119
+      ],
+      [
+        2.244,
+        3.918,
+        2.19
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -2.13,
+          1.141,
+          0
+        ],
+        "size": [
+          0.16,
+          2.282,
+          4.204
+        ]
+      },
+      {
+        "center": [
+          2.13,
+          1.141,
+          0
+        ],
+        "size": [
+          0.16,
+          2.282,
+          4.204
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.511,
+          -1.974
+        ],
+        "size": [
+          4.211,
+          3.022,
+          0.16
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.823,
+          1.974
+        ],
+        "size": [
+          1.177,
+          1.209,
+          0.164
+        ]
+      },
+      {
+        "center": [
+          -1.335,
+          1.31,
+          1.974
+        ],
+        "size": [
+          1.498,
+          2.62,
+          0.16
+        ]
+      },
+      {
+        "center": [
+          1.335,
+          1.31,
+          1.974
+        ],
+        "size": [
+          1.498,
+          2.62,
+          0.16
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Arched cedar hut from Emberbirch   /   Steam hut",
+    "dimensions_m": [
+      4.488,
+      3.918,
+      4.309
+    ],
+    "file": "portable/emberbirch/hut.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Arched cedar hut",
+    "pivot": "ground",
+    "preview": "previews/emberbirch/hut.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4b7059e208ba2c975269171d5369de5573399f887ab9e6d8f55474b7177ff76b",
+    "sockets_m": {},
+    "source": "source/emberbirch.py#hut",
+    "style": "stylized-low-poly",
+    "subcategory": "hut",
+    "tags": [
+      "snow",
+      "sauna"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "emberbirch.pail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.26674,
+        0,
+        -0.27517
+      ],
+      [
+        0.56066,
+        0.83562,
+        0.27517
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Dipping ladle from Emberbirch   /   Steam hut",
+    "dimensions_m": [
+      0.8274,
+      0.83562,
+      0.55034
+    ],
+    "file": "portable/emberbirch/pail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dipping ladle",
+    "pivot": "ground",
+    "preview": "previews/emberbirch/pail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5869bdc983f9ec3db212cd90d85cebf36159e0faa7d35a185c95874ca308f5fd",
+    "sockets_m": {},
+    "source": "source/emberbirch.py#pail",
+    "style": "stylized-low-poly",
+    "subcategory": "pail",
+    "tags": [
+      "water",
+      "bucket"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "emberbirch.vent": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.423,
+        0.0,
+        -0.367
+      ],
+      [
+        0.4028,
+        1.11989,
+        0.411
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Split timber vent from Emberbirch   /   Steam hut",
+    "dimensions_m": [
+      0.8258,
+      1.11989,
+      0.778
+    ],
+    "file": "portable/emberbirch/vent.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Split timber vent",
+    "pivot": "ground",
+    "preview": "previews/emberbirch/vent.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6335e62e06126e5ee23beb810cb92aaeac4959740e66f1b82d163a20ae089574",
+    "sockets_m": {},
+    "source": "source/emberbirch.py#vent",
+    "style": "stylized-low-poly",
+    "subcategory": "vent",
+    "tags": [
+      "roof",
+      "chimney"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "emberbirch.whisk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.548,
+        0.0,
+        -0.265
+      ],
+      [
+        0.548,
+        1.4785,
+        0.29273
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7205,
+          0
+        ],
+        "size": [
+          1.041,
+          1.441,
+          0.273
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Birch switch rack from Emberbirch   /   Steam hut",
+    "dimensions_m": [
+      1.096,
+      1.4785,
+      0.55773
+    ],
+    "file": "portable/emberbirch/whisk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Birch switch rack",
+    "pivot": "ground",
+    "preview": "previews/emberbirch/whisk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e015a79e7a47e38dab45e8233d578b1e86d52e7f41e6ddd731db33f8d6de1f07",
+    "sockets_m": {},
+    "source": "source/emberbirch.py#whisk",
+    "style": "stylized-low-poly",
+    "subcategory": "whisk",
+    "tags": [
+      "leaf",
+      "bundle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 924,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

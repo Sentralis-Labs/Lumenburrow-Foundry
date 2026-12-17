@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Opalrime](showcase/opalrime-v0.1.0-contact-sheet.png) · [Models](portable/opalrime) · [Demo](previews/opalrime/opalrime-v0.1.0-preview.png) · [Guide](docs/OPALRIME.md)
+
+[Emberbirch](showcase/emberbirch-v0.1.0-contact-sheet.png) · [Models](portable/emberbirch) · [Demo](previews/emberbirch/emberbirch-v0.1.0-preview.png) · [Guide](docs/EMBERBIRCH.md)
+
 [Shellfair](showcase/shellfair-v0.1.0-contact-sheet.png) · [Models](portable/shellfair) · [Demo](previews/shellfair/shellfair-v0.1.0-preview.png) · [Guide](docs/SHELLFAIR.md)
 
 [Reednest](showcase/reednest-v0.1.0-contact-sheet.png) · [Models](portable/reednest) · [Demo](previews/reednest/reednest-v0.1.0-preview.png) · [Guide](docs/REEDNEST.md)

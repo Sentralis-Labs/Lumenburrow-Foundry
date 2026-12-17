@@ -1,0 +1,449 @@
+{
+  "opalrime.crust": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.83353,
+        0,
+        -0.83708
+      ],
+      [
+        1.384,
+        1.16786,
+        0.87202
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4285,
+          0
+        ],
+        "size": [
+          1.74,
+          0.857,
+          1.005
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Capped granite from Opalrime   /   Hot springs",
+    "dimensions_m": [
+      2.21753,
+      1.16786,
+      1.7091
+    ],
+    "file": "portable/opalrime/crust.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Capped granite",
+    "pivot": "ground",
+    "preview": "previews/opalrime/crust.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f3a275c30acc9dd50d51bfea872f4d09cfa31ca111da95e1e0cb164b2f25f93d",
+    "sockets_m": {},
+    "source": "source/opalrime.py#crust",
+    "style": "stylized-low-poly",
+    "subcategory": "crust",
+    "tags": [
+      "icicle",
+      "boulders"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "opalrime.fan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.40517,
+        0,
+        -0.659
+      ],
+      [
+        1.41556,
+        1.74547,
+        0.659
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.425,
+          0
+        ],
+        "size": [
+          2.334,
+          0.85,
+          0.35
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Malachite blades from Opalrime   /   Hot springs",
+    "dimensions_m": [
+      2.82073,
+      1.74547,
+      1.318
+    ],
+    "file": "portable/opalrime/fan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Malachite blades",
+    "pivot": "ground",
+    "preview": "previews/opalrime/fan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "93cc971c5adb7bfd6928100391f5f4ac1b0d6d67df37c3286835b3f19ef5499f",
+    "sockets_m": {},
+    "source": "source/opalrime.py#fan",
+    "style": "stylized-low-poly",
+    "subcategory": "fan",
+    "tags": [
+      "mineral",
+      "fan"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 484,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "opalrime.fissure": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.834,
+        0,
+        -0.79318
+      ],
+      [
+        0.834,
+        1.721,
+        0.79318
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Steam curls from Opalrime   /   Hot springs",
+    "dimensions_m": [
+      1.668,
+      1.721,
+      1.58636
+    ],
+    "file": "portable/opalrime/fissure.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Steam curls",
+    "pivot": "ground",
+    "preview": "previews/opalrime/fissure.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "36c61891a8836c26bef44a56512cd511a7eddda9da0c94c0e58f9d06a309fba1",
+    "sockets_m": {},
+    "source": "source/opalrime.py#fissure",
+    "style": "stylized-low-poly",
+    "subcategory": "fissure",
+    "tags": [
+      "vent",
+      "plume"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 332,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "opalrime.pools": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.01221,
+        0,
+        -2.20201
+      ],
+      [
+        2.33901,
+        1.169,
+        1.59667
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Travertine bowls from Opalrime   /   Hot springs",
+    "dimensions_m": [
+      4.35122,
+      1.169,
+      3.79868
+    ],
+    "file": "portable/opalrime/pools.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Travertine bowls",
+    "pivot": "ground",
+    "preview": "previews/opalrime/pools.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "56c76bbcd02f7bd3508c2689dd550f4fbde9fc4b6a4116aec975e412d6c1c0e0",
+    "sockets_m": {},
+    "source": "source/opalrime.py#pools",
+    "style": "stylized-low-poly",
+    "subcategory": "pools",
+    "tags": [
+      "thermal",
+      "terraces"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "opalrime.runoff": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6975,
+        0.0,
+        -1.011
+      ],
+      [
+        0.6975,
+        1.0865,
+        1.0315
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.0865,
+          0.8425
+        ],
+        "size": [
+          1.388,
+          0.173,
+          0.337
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.173,
+          0.5055000000000001
+        ],
+        "size": [
+          1.388,
+          0.346,
+          0.337
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.25949999999999995,
+          0.1685
+        ],
+        "size": [
+          1.388,
+          0.5189999999999999,
+          0.337
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.346,
+          -0.1685
+        ],
+        "size": [
+          1.388,
+          0.692,
+          0.337
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.4325,
+          -0.5055000000000001
+        ],
+        "size": [
+          1.388,
+          0.865,
+          0.337
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.5189999999999999,
+          -0.8425
+        ],
+        "size": [
+          1.388,
+          1.0379999999999998,
+          0.337
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Glazed runoff from Opalrime   /   Hot springs",
+    "dimensions_m": [
+      1.395,
+      1.0865,
+      2.0425
+    ],
+    "file": "portable/opalrime/runoff.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Glazed runoff",
+    "pivot": "ground",
+    "preview": "previews/opalrime/runoff.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "894adae3729de615243de3a309589c2dd896bfd5ba9fa1a96b47f26e66c2ad73",
+    "sockets_m": {},
+    "source": "source/opalrime.py#runoff",
+    "style": "stylized-low-poly",
+    "subcategory": "runoff",
+    "tags": [
+      "spring",
+      "steps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "opalrime.soak": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.12201,
+        0,
+        -0.899
+      ],
+      [
+        1.12201,
+        0.584,
+        0.75848
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Foot basin from Opalrime   /   Hot springs",
+    "dimensions_m": [
+      2.24402,
+      0.584,
+      1.65748
+    ],
+    "file": "portable/opalrime/soak.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Foot basin",
+    "pivot": "ground",
+    "preview": "previews/opalrime/soak.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "531babe3569b035f38191079bb1e5e4cc3a3d35e48b9a0a007313558ae94b8f7",
+    "sockets_m": {},
+    "source": "source/opalrime.py#soak",
+    "style": "stylized-low-poly",
+    "subcategory": "soak",
+    "tags": [
+      "spring",
+      "seat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
