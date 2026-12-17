@@ -1,0 +1,378 @@
+{
+  "rubyfen.corral": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.02905,
+        0,
+        -1.02905
+      ],
+      [
+        1.02905,
+        0.269,
+        1.02905
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Floating ring from Rubyfen   /   Harvest water",
+    "dimensions_m": [
+      2.0581,
+      0.269,
+      2.0581
+    ],
+    "file": "portable/rubyfen/corral.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Floating ring",
+    "pivot": "ground",
+    "preview": "previews/rubyfen/corral.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "152d597f74e5ad071e2e47eda9324a6aac7a0f50549597d99835859880c7dc45",
+    "sockets_m": {},
+    "source": "source/rubyfen.py#corral",
+    "style": "stylized-low-poly",
+    "subcategory": "corral",
+    "tags": [
+      "gathered",
+      "berries"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "autumn"
+    ],
+    "triangles": 1084,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rubyfen.harvest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.39,
+        0.0,
+        -0.7535
+      ],
+      [
+        1.39,
+        0.266,
+        0.7535
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Flooded strip from Rubyfen   /   Harvest water",
+    "dimensions_m": [
+      2.78,
+      0.266,
+      1.507
+    ],
+    "file": "portable/rubyfen/harvest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flooded strip",
+    "pivot": "ground",
+    "preview": "previews/rubyfen/harvest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0e40bbc166e88b85da1e1433fc977049c25a89713dc4b31ed9a734d11329ad3f",
+    "sockets_m": {},
+    "source": "source/rubyfen.py#harvest",
+    "style": "stylized-low-poly",
+    "subcategory": "harvest",
+    "tags": [
+      "floating",
+      "cranberries"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "autumn"
+    ],
+    "triangles": 1020,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rubyfen.mat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5865,
+        0.0,
+        -0.455
+      ],
+      [
+        0.5865,
+        0.271,
+        0.455
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Berry mat from Rubyfen   /   Harvest water",
+    "dimensions_m": [
+      1.173,
+      0.271,
+      0.91
+    ],
+    "file": "portable/rubyfen/mat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Berry mat",
+    "pivot": "ground",
+    "preview": "previews/rubyfen/mat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2e5d263c41c11dbc9d332432e88ba0233748254adb7c226b7ed0f606c9a5471a",
+    "sockets_m": {},
+    "source": "source/rubyfen.py#mat",
+    "style": "stylized-low-poly",
+    "subcategory": "mat",
+    "tags": [
+      "ripe",
+      "cranberry"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "autumn"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rubyfen.rakes": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.941,
+        0.0,
+        -0.364
+      ],
+      [
+        0.941,
+        1.94412,
+        0.364
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.688,
+          0
+        ],
+        "size": [
+          1.687,
+          1.376,
+          0.463
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Harvest combs from Rubyfen   /   Harvest water",
+    "dimensions_m": [
+      1.882,
+      1.94412,
+      0.728
+    ],
+    "file": "portable/rubyfen/rakes.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Harvest combs",
+    "pivot": "ground",
+    "preview": "previews/rubyfen/rakes.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3505ce06122e10a285fcb28e8584dd642d55bac67179ff5d271751d4dfaf7e85",
+    "sockets_m": {},
+    "source": "source/rubyfen.py#rakes",
+    "style": "stylized-low-poly",
+    "subcategory": "rakes",
+    "tags": [
+      "berry",
+      "rake",
+      "stand"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "autumn"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rubyfen.sluice": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.96,
+        0.0,
+        -0.423
+      ],
+      [
+        0.96,
+        2.172,
+        0.423
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9215,
+          0
+        ],
+        "size": [
+          1.697,
+          1.843,
+          0.433
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flood gate from Rubyfen   /   Harvest water",
+    "dimensions_m": [
+      1.92,
+      2.172,
+      0.846
+    ],
+    "file": "portable/rubyfen/sluice.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flood gate",
+    "pivot": "ground",
+    "preview": "previews/rubyfen/sluice.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c8c9f58b9be3358ae21a61f64bea403ef0d141786df288caae09470928ceaafe",
+    "sockets_m": {},
+    "source": "source/rubyfen.py#sluice",
+    "style": "stylized-low-poly",
+    "subcategory": "sluice",
+    "tags": [
+      "sluice",
+      "valve"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "autumn"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rubyfen.vine": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.42959,
+        0,
+        -0.50501
+      ],
+      [
+        0.531,
+        0.287,
+        0.50501
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Bloom runners from Rubyfen   /   Harvest water",
+    "dimensions_m": [
+      0.96059,
+      0.287,
+      1.01002
+    ],
+    "file": "portable/rubyfen/vine.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bloom runners",
+    "pivot": "ground",
+    "preview": "previews/rubyfen/vine.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "525e6ee2f0373e08d45f3237912ad8ae093f6487870782fac40ac908ae07cd69",
+    "sockets_m": {},
+    "source": "source/rubyfen.py#vine",
+    "style": "stylized-low-poly",
+    "subcategory": "vine",
+    "tags": [
+      "pink",
+      "cranberry",
+      "flowers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "autumn"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

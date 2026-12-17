@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Crimsoncrate](showcase/crimsoncrate-v0.1.0-contact-sheet.png) · [Models](portable/crimsoncrate) · [Demo](previews/crimsoncrate/crimsoncrate-v0.1.0-preview.png) · [Guide](docs/CRIMSONCRATE.md)
+
+[Rubyfen](showcase/rubyfen-v0.1.0-contact-sheet.png) · [Models](portable/rubyfen) · [Demo](previews/rubyfen/rubyfen-v0.1.0-preview.png) · [Guide](docs/RUBYFEN.md)
+
 [Vesperkey](showcase/vesperkey-v0.1.0-contact-sheet.png) · [Models](portable/vesperkey) · [Demo](previews/vesperkey/vesperkey-v0.1.0-preview.png) · [Guide](docs/VESPERKEY.md)
 
 [Lumeniris](showcase/lumeniris-v0.1.0-contact-sheet.png) · [Models](portable/lumeniris) · [Demo](previews/lumeniris/lumeniris-v0.1.0-preview.png) · [Guide](docs/LUMENIRIS.md)

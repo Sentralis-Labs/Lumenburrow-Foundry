@@ -156,3 +156,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Softreel | source/softreel.py, source/mesh.py | Original AI-assisted silk sorting, reeling, weighing and display fixtures. |
 | Lumeniris | source/lumeniris.py, source/mesh.py | Original AI-assisted fantasy mirror fixtures and iris gateway. |
 | Vesperkey | source/vesperkey.py, source/mesh.py | Original AI-assisted celestial puzzle ornaments, key and altar. |
+| Rubyfen | source/rubyfen.py, source/mesh.py | Original AI-assisted cranberry beds and flooded harvest scenery. |
+| Crimsoncrate | source/crimsoncrate.py, source/mesh.py | Original AI-assisted cranberry packing shed fixtures and loads. |
