@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Doorbell](showcase/doorbell-v0.1.0-contact-sheet.png) · [Models](portable/doorbell) · [Demo](previews/doorbell/doorbell-v0.1.0-preview.png) · [Guide](docs/DOORBELL.md)
+
+[Brickmarch](showcase/brickmarch-v0.1.0-contact-sheet.png) · [Models](portable/brickmarch) · [Demo](previews/brickmarch/brickmarch-v0.1.0-preview.png) · [Guide](docs/BRICKMARCH.md)
+
 [Cantorwell](showcase/cantorwell-v0.1.0-contact-sheet.png) · [Models](portable/cantorwell) · [Demo](previews/cantorwell/cantorwell-v0.1.0-preview.png) · [Guide](docs/CANTORWELL.md)
 
 [Ogeefall](showcase/ogeefall-v0.1.0-contact-sheet.png) · [Models](portable/ogeefall) · [Demo](previews/ogeefall/ogeefall-v0.1.0-preview.png) · [Guide](docs/OGEEFALL.md)

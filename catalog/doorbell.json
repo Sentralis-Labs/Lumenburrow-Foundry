@@ -1,0 +1,488 @@
+{
+  "doorbell.closet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.20651,
+        0,
+        -0.411
+      ],
+      [
+        1.20351,
+        2.54757,
+        0.5195
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.834,
+          1.102,
+          0
+        ],
+        "size": [
+          0.553,
+          2.204,
+          0.866
+        ]
+      },
+      {
+        "center": [
+          -0.2809999999999999,
+          0.9080000000000001,
+          0
+        ],
+        "size": [
+          0.553,
+          1.8160000000000003,
+          0.866
+        ]
+      },
+      {
+        "center": [
+          0.27200000000000013,
+          0.7140000000000001,
+          0
+        ],
+        "size": [
+          0.553,
+          1.4280000000000002,
+          0.866
+        ]
+      },
+      {
+        "center": [
+          0.8250000000000003,
+          0.52,
+          0
+        ],
+        "size": [
+          0.553,
+          1.04,
+          0.866
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stair cupboard from Doorbell   /   Shared lobby",
+    "dimensions_m": [
+      2.41002,
+      2.54757,
+      0.9305
+    ],
+    "file": "portable/doorbell/closet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stair cupboard",
+    "pivot": "ground",
+    "preview": "previews/doorbell/closet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "76086b4627bfcd56d76915cbab14e7c28417e393142d8e3586c34c392ce9c053",
+    "sockets_m": {},
+    "source": "source/doorbell.py#closet",
+    "style": "stylized-low-poly",
+    "subcategory": "closet",
+    "tags": [
+      "sloped",
+      "storage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 320,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "doorbell.intercom": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.466,
+        0.0,
+        -1.049
+      ],
+      [
+        1.466,
+        2.77,
+        0.3945
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.163,
+          1.326,
+          -0.349
+        ],
+        "size": [
+          0.583,
+          2.652,
+          1.302
+        ]
+      },
+      {
+        "center": [
+          1.163,
+          1.326,
+          -0.349
+        ],
+        "size": [
+          0.583,
+          2.652,
+          1.302
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.677,
+          -0.445
+        ],
+        "size": [
+          1.746,
+          0.186,
+          1.208
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Entry phone from Doorbell   /   Shared lobby",
+    "dimensions_m": [
+      2.932,
+      2.77,
+      1.4435
+    ],
+    "file": "portable/doorbell/intercom.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Entry phone",
+    "pivot": "ground",
+    "preview": "previews/doorbell/intercom.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d80dd292a2bdf0029214b33f043135c9899dba5ac44026a24d246c1d6edea315",
+    "sockets_m": {},
+    "source": "source/doorbell.py#intercom",
+    "style": "stylized-low-poly",
+    "subcategory": "intercom",
+    "tags": [
+      "open",
+      "vestibule"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "doorbell.mail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.969,
+        0.0,
+        -0.1825
+      ],
+      [
+        0.969,
+        2.038,
+        0.2435
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.016,
+          0
+        ],
+        "size": [
+          1.897,
+          2.032,
+          0.388
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Letter bank from Doorbell   /   Shared lobby",
+    "dimensions_m": [
+      1.938,
+      2.038,
+      0.426
+    ],
+    "file": "portable/doorbell/mail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Letter bank",
+    "pivot": "ground",
+    "preview": "previews/doorbell/mail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e6fb606ee9832df3bfe09985ce08d11702c8aaeaffea7ad3466c91cf1fdb5cff",
+    "sockets_m": {},
+    "source": "source/doorbell.py#mail",
+    "style": "stylized-low-poly",
+    "subcategory": "mail",
+    "tags": [
+      "mail",
+      "boxes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 1452,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "doorbell.meters": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.817,
+        0.0,
+        -0.0935
+      ],
+      [
+        0.817,
+        2.246,
+        0.35302
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1195,
+          0
+        ],
+        "size": [
+          1.629,
+          2.239,
+          0.306
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Meter board from Doorbell   /   Shared lobby",
+    "dimensions_m": [
+      1.634,
+      2.246,
+      0.44652
+    ],
+    "file": "portable/doorbell/meters.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Meter board",
+    "pivot": "ground",
+    "preview": "previews/doorbell/meters.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ea64c458265b55b7956787933cf2eea46f09686dfc23c7edfcf82b1acc1a6a17",
+    "sockets_m": {},
+    "source": "source/doorbell.py#meters",
+    "style": "stylized-low-poly",
+    "subcategory": "meters",
+    "tags": [
+      "utility",
+      "dials"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 904,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "doorbell.pram": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8855,
+        0.0,
+        -0.77
+      ],
+      [
+        0.8855,
+        1.091,
+        0.77
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4195,
+          0
+        ],
+        "size": [
+          1.647,
+          0.839,
+          1.414
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stroller bay from Doorbell   /   Shared lobby",
+    "dimensions_m": [
+      1.771,
+      1.091,
+      1.54
+    ],
+    "file": "portable/doorbell/pram.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stroller bay",
+    "pivot": "ground",
+    "preview": "previews/doorbell/pram.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3a99573899051729387874713baaed939f97ed73b29ed3af4f3e72438cf2cf3f",
+    "sockets_m": {},
+    "source": "source/doorbell.py#pram",
+    "style": "stylized-low-poly",
+    "subcategory": "pram",
+    "tags": [
+      "pram",
+      "parking"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "doorbell.slide": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5045,
+        0.0,
+        -0.489
+      ],
+      [
+        0.5045,
+        1.4375,
+        0.7815
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7145,
+          0
+        ],
+        "size": [
+          0.987,
+          1.429,
+          1.104
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Package drop from Doorbell   /   Shared lobby",
+    "dimensions_m": [
+      1.009,
+      1.4375,
+      1.2705
+    ],
+    "file": "portable/doorbell/slide.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Package drop",
+    "pivot": "ground",
+    "preview": "previews/doorbell/slide.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "062f8169b8426fda309eb52e0fe56fd1c3f3e240523c8f8d5e53916904dbe534",
+    "sockets_m": {},
+    "source": "source/doorbell.py#slide",
+    "style": "stylized-low-poly",
+    "subcategory": "slide",
+    "tags": [
+      "parcel",
+      "chute"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
