@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Nuthearth](showcase/nuthearth-v0.1.0-contact-sheet.png) · [Models](portable/nuthearth) · [Demo](previews/nuthearth/nuthearth-v0.1.0-preview.png) · [Guide](docs/NUTHEARTH.md)
+
+[Burrvale](showcase/burrvale-v0.1.0-contact-sheet.png) · [Models](portable/burrvale) · [Demo](previews/burrvale/burrvale-v0.1.0-preview.png) · [Guide](docs/BURRVALE.md)
+
 [Castwheel](showcase/castwheel-v0.1.0-contact-sheet.png) · [Models](portable/castwheel) · [Demo](previews/castwheel/castwheel-v0.1.0-preview.png) · [Guide](docs/CASTWHEEL.md)
 
 [Hammerdeep](showcase/hammerdeep-v0.1.0-contact-sheet.png) · [Models](portable/hammerdeep) · [Demo](previews/hammerdeep/hammerdeep-v0.1.0-preview.png) · [Guide](docs/HAMMERDEEP.md)

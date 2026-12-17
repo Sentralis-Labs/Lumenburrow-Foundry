@@ -1,0 +1,428 @@
+{
+  "nuthearth.bed": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.966,
+        0.0,
+        -0.5445
+      ],
+      [
+        0.966,
+        0.854,
+        0.5445
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.411,
+          0
+        ],
+        "size": [
+          1.902,
+          0.822,
+          1.032
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drying bed from Nuthearth   /   Chestnut yard",
+    "dimensions_m": [
+      1.932,
+      0.854,
+      1.089
+    ],
+    "file": "portable/nuthearth/bed.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drying bed",
+    "pivot": "ground",
+    "preview": "previews/nuthearth/bed.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f909a2b861a69a632fe9b539778e275833b0e17aa8ca3d7a4a47279684f723ce",
+    "sockets_m": {},
+    "source": "source/nuthearth.py#bed",
+    "style": "stylized-low-poly",
+    "subcategory": "bed",
+    "tags": [
+      "filled",
+      "slats"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "rural"
+    ],
+    "triangles": 1300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nuthearth.cart": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.406,
+        0.0,
+        -0.618
+      ],
+      [
+        0.859,
+        2.2875,
+        0.618
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.552,
+          0
+        ],
+        "size": [
+          1.536,
+          1.104,
+          1.087
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Nut cart from Nuthearth   /   Chestnut yard",
+    "dimensions_m": [
+      2.265,
+      2.2875,
+      1.236
+    ],
+    "file": "portable/nuthearth/cart.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Nut cart",
+    "pivot": "ground",
+    "preview": "previews/nuthearth/cart.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "24c17c5bba1b242e18f61c42e6aaae97e93f9c907a21ab05ea0a56d6fa5e1cd1",
+    "sockets_m": {},
+    "source": "source/nuthearth.py#cart",
+    "style": "stylized-low-poly",
+    "subcategory": "cart",
+    "tags": [
+      "striped",
+      "shade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "rural"
+    ],
+    "triangles": 1176,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nuthearth.grader": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.59323,
+        0.0,
+        -0.79124
+      ],
+      [
+        0.59323,
+        1.27318,
+        0.79124
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5235,
+          0
+        ],
+        "size": [
+          1.133,
+          1.047,
+          1.477
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grading chute from Nuthearth   /   Chestnut yard",
+    "dimensions_m": [
+      1.18646,
+      1.27318,
+      1.58248
+    ],
+    "file": "portable/nuthearth/grader.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grading chute",
+    "pivot": "ground",
+    "preview": "previews/nuthearth/grader.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b57c17a2bb4dcf15abfcd6f32f807a0b1bce04b03bc4a67edb41de84e254eff9",
+    "sockets_m": {},
+    "source": "source/nuthearth.py#grader",
+    "style": "stylized-low-poly",
+    "subcategory": "grader",
+    "tags": [
+      "diverging",
+      "bars"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "rural"
+    ],
+    "triangles": 562,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nuthearth.loftbay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.58341,
+        0.0,
+        -1.061
+      ],
+      [
+        1.58341,
+        3.58945,
+        1.061
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.379,
+          0
+        ],
+        "size": [
+          2.612,
+          2.758,
+          1.823
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drying loft from Nuthearth   /   Chestnut yard",
+    "dimensions_m": [
+      3.16682,
+      3.58945,
+      2.122
+    ],
+    "file": "portable/nuthearth/loftbay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drying loft",
+    "pivot": "ground",
+    "preview": "previews/nuthearth/loftbay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "153594915675fb97a1acbcef9f30e6cb2d9e2defea0775e6ea6724799bccd3c5",
+    "sockets_m": {},
+    "source": "source/nuthearth.py#loftbay",
+    "style": "stylized-low-poly",
+    "subcategory": "loftbay",
+    "tags": [
+      "ventilated",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "rural"
+    ],
+    "triangles": 952,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nuthearth.roast": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.546,
+        0,
+        -0.546
+      ],
+      [
+        1.4621,
+        1.13447,
+        0.546
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.464,
+          0
+        ],
+        "size": [
+          0.94,
+          0.928,
+          0.948
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Roaster from Nuthearth   /   Chestnut yard",
+    "dimensions_m": [
+      2.0081,
+      1.13447,
+      1.092
+    ],
+    "file": "portable/nuthearth/roast.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Roaster",
+    "pivot": "ground",
+    "preview": "previews/nuthearth/roast.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "48438da0e47ee17507954a8a3c29cc5fc3e8d7fb35b8c593de22d222650b17c9",
+    "sockets_m": {},
+    "source": "source/nuthearth.py#roast",
+    "style": "stylized-low-poly",
+    "subcategory": "roast",
+    "tags": [
+      "long",
+      "pan"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "rural"
+    ],
+    "triangles": 1176,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nuthearth.sacks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.794,
+        0,
+        -0.757
+      ],
+      [
+        0.719,
+        1.1,
+        0.715
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.387,
+          0
+        ],
+        "size": [
+          1.297,
+          0.774,
+          1.177
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chestnut flour from Nuthearth   /   Chestnut yard",
+    "dimensions_m": [
+      1.513,
+      1.1,
+      1.472
+    ],
+    "file": "portable/nuthearth/sacks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chestnut flour",
+    "pivot": "ground",
+    "preview": "previews/nuthearth/sacks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "11afc760d46b5448e52e340d05477205fc1efd33234ccdcbafdf2f8052d0933e",
+    "sockets_m": {},
+    "source": "source/nuthearth.py#sacks",
+    "style": "stylized-low-poly",
+    "subcategory": "sacks",
+    "tags": [
+      "corded",
+      "sacks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "rural"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
