@@ -9,6 +9,7 @@ from tools.rights import check_record
 from tools.validate import png
 
 COLLECTIONS = {
+    "crewfleet": ("crewfleet.json", "0.1.0"),
     "vaultstep": ("vaultstep.json", "0.1.0"),
     "gripstone": ("gripstone.json", "0.1.0"),
     "dustbloom": ("dustbloom.json", "0.1.0"),
@@ -576,6 +577,9 @@ def audit(base):
     riftspill = "portable/riftspill/atlas.png"
     png(riftspill, (512,32))
     claim(files, riftspill, "riftspill atlas")
+    crewfleet = "portable/crewfleet/atlas.png"
+    png(crewfleet, (512,32))
+    claim(files, crewfleet, "crewfleet atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
