@@ -1,0 +1,559 @@
+{
+  "dayvault.dais": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.933,
+        0.0,
+        -1.4495
+      ],
+      [
+        1.933,
+        0.847,
+        1.4495
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.087,
+          0
+        ],
+        "size": [
+          3.866,
+          0.174,
+          2.899
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.261,
+          0
+        ],
+        "size": [
+          3.452,
+          0.174,
+          2.485
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.43499999999999994,
+          0
+        ],
+        "size": [
+          3.0380000000000003,
+          0.174,
+          2.071
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.609,
+          0
+        ],
+        "size": [
+          2.624,
+          0.174,
+          1.657
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Offering steps from Dayvault   /   Sun tomb",
+    "dimensions_m": [
+      3.866,
+      0.847,
+      2.899
+    ],
+    "file": "portable/dayvault/dais.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Offering steps",
+    "pivot": "ground",
+    "preview": "previews/dayvault/dais.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "04477be04e5d9d48fe0fe332c0e7e7252e5a07f7e02bbb0a86fd87e98ac184ea",
+    "sockets_m": {},
+    "source": "source/dayvault.py#dais",
+    "style": "stylized-low-poly",
+    "subcategory": "dais",
+    "tags": [
+      "burial",
+      "plinth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 224,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dayvault.lintel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.899,
+        0.0,
+        -0.8955
+      ],
+      [
+        1.899,
+        1.072,
+        0.934
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.495,
+          0
+        ],
+        "size": [
+          3.364,
+          0.99,
+          1.476
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Winged disk from Dayvault   /   Sun tomb",
+    "dimensions_m": [
+      3.798,
+      1.072,
+      1.8295
+    ],
+    "file": "portable/dayvault/lintel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Winged disk",
+    "pivot": "ground",
+    "preview": "previews/dayvault/lintel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "71274d04583267f9a34e046dd6ff8d431fd7a74c767020da04170fb9a0a4ff51",
+    "sockets_m": {},
+    "source": "source/dayvault.py#lintel",
+    "style": "stylized-low-poly",
+    "subcategory": "lintel",
+    "tags": [
+      "crossbeam"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 524,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dayvault.pillar": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.813,
+        0,
+        -0.813
+      ],
+      [
+        0.813,
+        4.241,
+        0.813
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.106,
+          0
+        ],
+        "size": [
+          1.065,
+          4.212,
+          1.065
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reed column from Dayvault   /   Sun tomb",
+    "dimensions_m": [
+      1.626,
+      4.241,
+      1.626
+    ],
+    "file": "portable/dayvault/pillar.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reed column",
+    "pivot": "ground",
+    "preview": "previews/dayvault/pillar.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cff6aa9779a58ba9e5f83a4793bd74769f89ae97b8b7196c970f48b39498bc68",
+    "sockets_m": {},
+    "source": "source/dayvault.py#pillar",
+    "style": "stylized-low-poly",
+    "subcategory": "pillar",
+    "tags": [
+      "fluted",
+      "support"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dayvault.pylon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.981,
+        0,
+        -1.2595
+      ],
+      [
+        3.981,
+        5.193,
+        1.27579
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -2.463,
+          2.591,
+          0
+        ],
+        "size": [
+          2.979,
+          5.182,
+          2.469
+        ]
+      },
+      {
+        "center": [
+          2.463,
+          2.591,
+          0
+        ],
+        "size": [
+          2.979,
+          5.182,
+          2.469
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Taper gate from Dayvault   /   Sun tomb",
+    "dimensions_m": [
+      7.962,
+      5.193,
+      2.53529
+    ],
+    "file": "portable/dayvault/pylon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Taper gate",
+    "pivot": "ground",
+    "preview": "previews/dayvault/pylon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e7dfcbb870fee27211ad07ecb29c765cc6dde5427d6d2c636e61880462d36818",
+    "sockets_m": {},
+    "source": "source/dayvault.py#pylon",
+    "style": "stylized-low-poly",
+    "subcategory": "pylon",
+    "tags": [
+      "sun",
+      "pylon"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1072,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dayvault.seal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9165,
+        0.0,
+        -0.2245
+      ],
+      [
+        0.9165,
+        3.388,
+        0.455
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.685,
+          0
+        ],
+        "size": [
+          1.811,
+          3.37,
+          0.455
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sun lock from Dayvault   /   Sun tomb",
+    "dimensions_m": [
+      1.833,
+      3.388,
+      0.6795
+    ],
+    "file": "portable/dayvault/seal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sun lock",
+    "pivot": "ground",
+    "preview": "previews/dayvault/seal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "efaa64d1859f95d3628e4956ec3bb38a9fde8994891f914b76bcb709c02288a9",
+    "sockets_m": {},
+    "source": "source/dayvault.py#seal",
+    "style": "stylized-low-poly",
+    "subcategory": "seal",
+    "tags": [
+      "sealed",
+      "door"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 560,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dayvault.slope": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.471,
+        0.0,
+        -1.92
+      ],
+      [
+        0.471,
+        3.6035,
+        1.92
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.621,
+          1.68
+        ],
+        "size": [
+          0.782,
+          1.242,
+          0.48
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.783,
+          1.2
+        ],
+        "size": [
+          0.782,
+          1.566,
+          0.48
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.9450000000000001,
+          0.72
+        ],
+        "size": [
+          0.782,
+          1.8900000000000001,
+          0.48
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.107,
+          0.24
+        ],
+        "size": [
+          0.782,
+          2.214,
+          0.48
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.2690000000000001,
+          -0.24
+        ],
+        "size": [
+          0.782,
+          2.5380000000000003,
+          0.48
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.431,
+          -0.72
+        ],
+        "size": [
+          0.782,
+          2.862,
+          0.48
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.593,
+          -1.2
+        ],
+        "size": [
+          0.782,
+          3.186,
+          0.48
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.7550000000000001,
+          -1.68
+        ],
+        "size": [
+          0.782,
+          3.5100000000000002,
+          0.48
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sloping return from Dayvault   /   Sun tomb",
+    "dimensions_m": [
+      0.942,
+      3.6035,
+      3.84
+    ],
+    "file": "portable/dayvault/slope.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sloping return",
+    "pivot": "ground",
+    "preview": "previews/dayvault/slope.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dc3e15f9aec40dfac034a886b436f9c54c09ed6d85add555eb63a8aa6c26a3ab",
+    "sockets_m": {},
+    "source": "source/dayvault.py#slope",
+    "style": "stylized-low-poly",
+    "subcategory": "slope",
+    "tags": [
+      "passage",
+      "wall"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

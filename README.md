@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Flarelock](showcase/flarelock-v0.1.0-contact-sheet.png) · [Models](portable/flarelock) · [Demo](previews/flarelock/flarelock-v0.1.0-preview.png) · [Guide](docs/FLARELOCK.md)
+
+[Dayvault](showcase/dayvault-v0.1.0-contact-sheet.png) · [Models](portable/dayvault) · [Demo](previews/dayvault/dayvault-v0.1.0-preview.png) · [Guide](docs/DAYVAULT.md)
+
 [Branchpin](showcase/branchpin-v0.1.0-contact-sheet.png) · [Models](portable/branchpin) · [Demo](previews/branchpin/branchpin-v0.1.0-preview.png) · [Guide](docs/BRANCHPIN.md)
 
 [Thistleline](showcase/thistleline-v0.1.0-contact-sheet.png) · [Models](portable/thistleline) · [Demo](previews/thistleline/thistleline-v0.1.0-preview.png) · [Guide](docs/THISTLELINE.md)
