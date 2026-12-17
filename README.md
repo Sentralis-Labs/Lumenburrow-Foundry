@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Airfold](showcase/airfold-v0.1.0-contact-sheet.png) · [Models](portable/airfold) · [Demo](previews/airfold/airfold-v0.1.0-preview.png) · [Guide](docs/AIRFOLD.md)
+
+[Ironzig](showcase/ironzig-v0.1.0-contact-sheet.png) · [Models](portable/ironzig) · [Demo](previews/ironzig/ironzig-v0.1.0-preview.png) · [Guide](docs/IRONZIG.md)
+
 [Pingkin](showcase/pingkin-v0.1.0-contact-sheet.png) · [Models](portable/pingkin) · [Demo](previews/pingkin/pingkin-v0.1.0-preview.png) · [Guide](docs/PINGKIN.md)
 
 [Chordsink](showcase/chordsink-v0.1.0-contact-sheet.png) · [Models](portable/chordsink) · [Demo](previews/chordsink/chordsink-v0.1.0-preview.png) · [Guide](docs/CHORDSINK.md)
