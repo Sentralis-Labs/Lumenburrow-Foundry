@@ -465,6 +465,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Deepbore | source/deepbore.py, source/mesh.py | Original AI-assisted segmented rail tunnel, signals and trackside service fixtures. |
 | Wavewyrm | source/wavewyrm.py, source/mesh.py | Original AI-assisted clinker longship with striped sail and dragon carving. |
 | Hearthpine | source/hearthpine.py, source/mesh.py | Original AI-assisted turf longhouse bays, carved gable and hearth furniture. |
+| Goldrind | source/goldrind.py, source/mesh.py | Original AI-assisted orange grove with flowering lemon espalier and harvest tools. |
+| Sunpane | source/sunpane.py, source/mesh.py | Original AI-assisted arched orangery with glazed bays, ridge louvers and tiled beds. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
