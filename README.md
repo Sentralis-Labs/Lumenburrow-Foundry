@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Twistfen](showcase/twistfen-v0.1.0-contact-sheet.png) · [Models](portable/twistfen) · [Demo](previews/twistfen/twistfen-v0.1.0-preview.png) · [Guide](docs/TWISTFEN.md)
+
+[Hartmere](showcase/hartmere-v0.1.0-contact-sheet.png) · [Models](portable/hartmere) · [Demo](previews/hartmere/hartmere-v0.1.0-preview.png) · [Guide](docs/HARTMERE.md)
+
 [Scaldbeck](showcase/scaldbeck-v0.1.0-contact-sheet.png) · [Models](portable/scaldbeck) · [Demo](previews/scaldbeck/scaldbeck-v0.1.0-preview.png) · [Guide](docs/SCALDBECK.md)
 
 [Cloverpail](showcase/cloverpail-v0.1.0-contact-sheet.png) · [Models](portable/cloverpail) · [Demo](previews/cloverpail/cloverpail-v0.1.0-preview.png) · [Guide](docs/CLOVERPAIL.md)
