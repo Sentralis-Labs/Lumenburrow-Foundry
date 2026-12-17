@@ -187,6 +187,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Cairnwatch | source/cairnwatch.py, source/mesh.py | Original AI-assisted mountain watch shelter and guard equipment. |
 | Vellumstar | source/vellumstar.py, source/mesh.py | Original AI-assisted arcane bookbinding workshop and celestial instruments. |
 | Swimwick | source/swimwick.py, source/mesh.py | Original AI-assisted municipal swimming pool and changing room fixtures. |
+| Crusthaven | source/crusthaven.py, source/mesh.py | Original AI-assisted harbor bakery counter and street oven. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
