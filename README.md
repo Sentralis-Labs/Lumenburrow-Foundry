@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Bankroot](showcase/bankroot-v0.1.0-contact-sheet.png) · [Models](portable/bankroot) · [Demo](previews/bankroot/bankroot-v0.1.0-preview.png) · [Guide](docs/BANKROOT.md)
+
+[Ridgecrop](showcase/ridgecrop-v0.1.0-contact-sheet.png) · [Models](portable/ridgecrop) · [Demo](previews/ridgecrop/ridgecrop-v0.1.0-preview.png) · [Guide](docs/RIDGECROP.md)
+
 [Mossrein](showcase/mossrein-v0.1.0-contact-sheet.png) · [Models](portable/mossrein) · [Demo](previews/mossrein/mossrein-v0.1.0-preview.png) · [Guide](docs/MOSSREIN.md)
 
 [Trailhorn](showcase/trailhorn-v0.1.0-contact-sheet.png) · [Models](portable/trailhorn) · [Demo](previews/trailhorn/trailhorn-v0.1.0-preview.png) · [Guide](docs/TRAILHORN.md)
