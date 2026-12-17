@@ -1,0 +1,440 @@
+{
+  "woolgate.bench": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.993,
+        0.0,
+        -0.5135
+      ],
+      [
+        0.993,
+        1.061,
+        0.5135
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4455,
+          0
+        ],
+        "size": [
+          1.962,
+          0.891,
+          0.986
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shearing bench from Woolgate   /   Stock pen",
+    "dimensions_m": [
+      1.986,
+      1.061,
+      1.027
+    ],
+    "file": "portable/woolgate/bench.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shearing bench",
+    "pivot": "ground",
+    "preview": "previews/woolgate/bench.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2147e2745857a9fbf2a5e80674589dd6d3a2c5814229cd0b65333d102d9c34f5",
+    "sockets_m": {},
+    "source": "source/woolgate.py#bench",
+    "style": "stylized-low-poly",
+    "subcategory": "bench",
+    "tags": [
+      "wool",
+      "shears"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 464,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "woolgate.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.133,
+        0.0,
+        -0.133
+      ],
+      [
+        1.7925,
+        1.372,
+        0.1765
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0.847,
+          0.664,
+          0
+        ],
+        "size": [
+          1.81,
+          1.293,
+          0.197
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Swing gate from Woolgate   /   Stock pen",
+    "dimensions_m": [
+      1.9255,
+      1.372,
+      0.3095
+    ],
+    "file": "portable/woolgate/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Swing gate",
+    "pivot": "ground",
+    "preview": "previews/woolgate/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "44578807775d669d37df6b2586264b7f0a55ab8773ec66cb42cbad1070d24de7",
+    "sockets_m": {},
+    "source": "source/woolgate.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "pivot",
+      "latch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 164,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "woolgate.hay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7305,
+        0.0,
+        -0.53855
+      ],
+      [
+        0.7305,
+        1.588,
+        0.53855
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.743,
+          0
+        ],
+        "size": [
+          1.339,
+          1.486,
+          0.797
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hay net from Woolgate   /   Stock pen",
+    "dimensions_m": [
+      1.461,
+      1.588,
+      1.0771
+    ],
+    "file": "portable/woolgate/hay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hay net",
+    "pivot": "ground",
+    "preview": "previews/woolgate/hay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a3bde43663f7a41fece9fc9c6361bfa55dd150250d67aae89cf6ff4bddd04ef8",
+    "sockets_m": {},
+    "source": "source/woolgate.py#hay",
+    "style": "stylized-low-poly",
+    "subcategory": "hay",
+    "tags": [
+      "suspended",
+      "feed"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 804,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "woolgate.hurdle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1205,
+        0.0,
+        -0.13676
+      ],
+      [
+        1.1205,
+        1.1545,
+        0.13676
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5645,
+          0
+        ],
+        "size": [
+          2.189,
+          1.129,
+          0.221
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Woven hurdle from Woolgate   /   Stock pen",
+    "dimensions_m": [
+      2.241,
+      1.1545,
+      0.27352
+    ],
+    "file": "portable/woolgate/hurdle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Woven hurdle",
+    "pivot": "ground",
+    "preview": "previews/woolgate/hurdle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e5519d6b5f4b912d3f318df6280147a732b8adf2e0c12a9bdbb6f8c21c48aaaf",
+    "sockets_m": {},
+    "source": "source/woolgate.py#hurdle",
+    "style": "stylized-low-poly",
+    "subcategory": "hurdle",
+    "tags": [
+      "wattle",
+      "rails"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 888,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "woolgate.pen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.712,
+        0.0,
+        -0.712
+      ],
+      [
+        0.712,
+        1.294,
+        0.712
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.654,
+          -0.633
+        ],
+        "size": [
+          1.403,
+          1.278,
+          0.164
+        ]
+      },
+      {
+        "center": [
+          -0.633,
+          0.654,
+          0.067
+        ],
+        "size": [
+          0.151,
+          1.278,
+          1.191
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pen return from Woolgate   /   Stock pen",
+    "dimensions_m": [
+      1.424,
+      1.294,
+      1.424
+    ],
+    "file": "portable/woolgate/pen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pen return",
+    "pivot": "ground",
+    "preview": "previews/woolgate/pen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a5ac9e027ff5ee7f41f22c43391bbb89f43ee27a2ef73e4b11fa1d92f531a25f",
+    "sockets_m": {},
+    "source": "source/woolgate.py#pen",
+    "style": "stylized-low-poly",
+    "subcategory": "pen",
+    "tags": [
+      "corner",
+      "rails"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "woolgate.salt": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7925,
+        0.0,
+        -0.3605
+      ],
+      [
+        0.7925,
+        0.574,
+        0.3605
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2655,
+          0
+        ],
+        "size": [
+          1.552,
+          0.531,
+          0.697
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Salt trough from Woolgate   /   Stock pen",
+    "dimensions_m": [
+      1.585,
+      0.574,
+      0.721
+    ],
+    "file": "portable/woolgate/salt.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Salt trough",
+    "pivot": "ground",
+    "preview": "previews/woolgate/salt.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "513d9e253729ef92402db2d64fce0136cf4f1020815e9f9ca1b2e40010f11757",
+    "sockets_m": {},
+    "source": "source/woolgate.py#salt",
+    "style": "stylized-low-poly",
+    "subcategory": "salt",
+    "tags": [
+      "mineral",
+      "blocks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
