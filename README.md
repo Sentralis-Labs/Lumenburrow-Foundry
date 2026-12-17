@@ -958,6 +958,7 @@
 [Oilmark](showcase/oilmark-v0.1.0-contact-sheet.png) · [Sprites](portable/oilmark) · [Godot render](previews/oilmark/oilmark-v0.1.0-showcase.png) · [Setup](docs/OILMARK.md)
 [Ashhoist](showcase/ashhoist-v0.1.0-contact-sheet.png) · [Sprites](portable/ashhoist) · [Godot render](previews/ashhoist/ashhoist-v0.1.0-showcase.png) · [Setup](docs/ASHHOIST.md)
 [Setclub](showcase/setclub-v0.1.0-contact-sheet.png) · [Sprites](portable/setclub) · [Godot render](previews/setclub/setclub-v0.1.0-showcase.png) · [Setup](docs/SETCLUB.md)
+[Dopgem](showcase/dopgem-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/dopgem) · [Godot render](previews/dopgem/dopgem-v0.1.0-showcase.png) · [Setup](docs/DOPGEM.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
