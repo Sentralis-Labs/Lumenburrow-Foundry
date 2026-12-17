@@ -56,3 +56,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Latchtail | source/latchtail.py, source/mesh.py | Original AI-assisted drain keeper equipment and hand tools with a rotating cage design. |
 | Pulsehall | source/pulsehall.py, source/mesh.py | Original AI-assisted six original geometric arcade machines and game tables. |
 | Tokenloop | source/tokenloop.py, source/mesh.py | Original AI-assisted ticket counter, toy display, dispensers and prize wheel for an urban arcade. |
+| Sluicedrop | source/sluicedrop.py | Original AI-assisted four animated sewer effects including a foraging rat drawn on a pixel grid with a derived atlas. |

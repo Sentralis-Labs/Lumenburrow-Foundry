@@ -106,6 +106,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+sluicedrop
 weircatch
 rimepuff
 skymark
@@ -140,6 +141,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "sluicedrop": ("sluicedrop.json", "0.1.0"),
     "tokenloop": ("tokenloop.json", "0.1.0"),
     "pulsehall": ("pulsehall.json", "0.1.0"),
     "latchtail": ("latchtail.json", "0.1.0"),
@@ -993,6 +995,9 @@ def audit(base):
     weircatch = "portable/weircatch/atlas.png"
     png(weircatch, (512,32))
     claim(files, weircatch, "weircatch atlas")
+    sluicedrop = "portable/sluicedrop/atlas.png"
+    png(sluicedrop, (512,32))
+    claim(files, sluicedrop, "sluicedrop atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
