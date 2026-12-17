@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Vesperkey](showcase/vesperkey-v0.1.0-contact-sheet.png) · [Models](portable/vesperkey) · [Demo](previews/vesperkey/vesperkey-v0.1.0-preview.png) · [Guide](docs/VESPERKEY.md)
+
+[Lumeniris](showcase/lumeniris-v0.1.0-contact-sheet.png) · [Models](portable/lumeniris) · [Demo](previews/lumeniris/lumeniris-v0.1.0-preview.png) · [Guide](docs/LUMENIRIS.md)
+
 [Softreel](showcase/softreel-v0.1.0-contact-sheet.png) · [Models](portable/softreel) · [Demo](previews/softreel/softreel-v0.1.0-preview.png) · [Guide](docs/SOFTREEL.md)
 
 [Berryspindle](showcase/berryspindle-v0.1.0-contact-sheet.png) · [Models](portable/berryspindle) · [Demo](previews/berryspindle/berryspindle-v0.1.0-preview.png) · [Guide](docs/BERRYSPINDLE.md)

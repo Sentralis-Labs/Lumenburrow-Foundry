@@ -154,3 +154,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Ridespur | source/ridespur.py | Original AI-assisted urban cyclist and interchange equipment sprites drawn on a pixel grid with a derived atlas. |
 | Berryspindle | source/berryspindle.py, source/mesh.py | Original AI-assisted mulberry trees and rural leaf harvesting equipment. |
 | Softreel | source/softreel.py, source/mesh.py | Original AI-assisted silk sorting, reeling, weighing and display fixtures. |
+| Lumeniris | source/lumeniris.py, source/mesh.py | Original AI-assisted fantasy mirror fixtures and iris gateway. |
+| Vesperkey | source/vesperkey.py, source/mesh.py | Original AI-assisted celestial puzzle ornaments, key and altar. |
