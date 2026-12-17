@@ -96,6 +96,7 @@
 [Ironworks](showcase/ironworks-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/ironworks) · [Godot render](previews/ironworks/ironworks-v0.1.0-showcase.png) · [Setup](docs/IRONWORKS.md)
 [Stonecourt](showcase/stonecourt-v0.1.0-contact-sheet.png) · [Floor tiles](portable/stonecourt) · [Godot render](previews/stonecourt/stonecourt-v0.1.0-showcase.png) · [Setup](docs/STONECOURT.md)
 [Tideglass](showcase/tideglass-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/tideglass) · [Godot render](previews/tideglass/tideglass-v0.1.0-showcase.png) · [Setup](docs/TIDEGLASS.md)
+[Winterkeep](showcase/winterkeep-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/winterkeep) · [Godot render](previews/winterkeep/winterkeep-v0.1.0-showcase.png) · [Setup](docs/WINTERKEEP.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)

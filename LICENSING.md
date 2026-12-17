@@ -38,6 +38,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Ironworks | source/ironworks.py | Original AI-assisted urban utilities and maintenance icons drawn on a pixel grid with a derived atlas. |
 | Stonecourt | source/stonecourt.py | Original AI-assisted palace floor tiles drawn on a pixel grid with a derived atlas. |
 | Tideglass | source/tideglass.py | Original AI-assisted nautical equipment and cargo icons drawn on a pixel grid with a derived atlas. |
+| Winterkeep | source/winterkeep.py | Original AI-assisted cold-weather clothing and survival supplies drawn on a pixel grid with a derived atlas. |
 | Pantry Row | source/pantry.py | Original AI-assisted provisions drawn on a pixel grid with a derived atlas. |
 | Bookhaven | source/bookhaven.py, source/mesh.py | Original AI-assisted library furnishings in walnut and brass. |
 | Gilden | source/gilden.py, source/mesh.py | Original AI-assisted modular shop facades. |
