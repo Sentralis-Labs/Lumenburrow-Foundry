@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Gloamleaf](showcase/gloamleaf-v0.1.0-contact-sheet.png) · [Models](portable/gloamleaf) · [Demo](previews/gloamleaf/gloamleaf-v0.1.0-preview.png) · [Guide](docs/GLOAMLEAF.md)
+
 [Spinrow](showcase/spinrow-v0.1.0-contact-sheet.png) · [Models](portable/spinrow) · [Demo](previews/spinrow/spinrow-v0.1.0-preview.png) · [Guide](docs/SPINROW.md)
 
 [Crustmere](showcase/crustmere-v0.1.0-contact-sheet.png) · [Models](portable/crustmere) · [Demo](previews/crustmere/crustmere-v0.1.0-preview.png) · [Guide](docs/CRUSTMERE.md)
