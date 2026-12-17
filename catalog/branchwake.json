@@ -1,0 +1,476 @@
+{
+  "branchwake.drum": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.38546,
+        0,
+        -0.38546
+      ],
+      [
+        0.38546,
+        0.747,
+        0.38546
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3305,
+          0
+        ],
+        "size": [
+          0.704,
+          0.661,
+          0.704
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lookout drum from Branchwake   /   Canopy lookout",
+    "dimensions_m": [
+      0.77092,
+      0.747,
+      0.77092
+    ],
+    "file": "portable/branchwake/drum.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lookout drum",
+    "pivot": "ground",
+    "preview": "previews/branchwake/drum.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "616a58f585aa7d1a5f135ac8b2b741f341ec69bac04d7b210235b93e7854f10e",
+    "sockets_m": {},
+    "source": "source/branchwake.py#drum",
+    "style": "stylized-low-poly",
+    "subcategory": "drum",
+    "tags": [
+      "signal",
+      "mallet"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "fantasy"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "branchwake.ladder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.438,
+        0,
+        -0.086
+      ],
+      [
+        0.438,
+        2.21,
+        0.086
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.095,
+          0
+        ],
+        "size": [
+          0.799,
+          2.19,
+          0.143
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Trunk ladder from Branchwake   /   Canopy lookout",
+    "dimensions_m": [
+      0.876,
+      2.21,
+      0.172
+    ],
+    "file": "portable/branchwake/ladder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Trunk ladder",
+    "pivot": "ground",
+    "preview": "previews/branchwake/ladder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8602ef415e54c5f478ec43678ca6e3a1e32b211399bfc4f89527bbcef65f909e",
+    "sockets_m": {},
+    "source": "source/branchwake.py#ladder",
+    "style": "stylized-low-poly",
+    "subcategory": "ladder",
+    "tags": [
+      "bound",
+      "poles"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "fantasy"
+    ],
+    "triangles": 356,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "branchwake.lift": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.761,
+        0.0,
+        -0.34
+      ],
+      [
+        0.3955,
+        2.066,
+        0.34
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0.236,
+          1.026,
+          0
+        ],
+        "size": [
+          0.159,
+          2.052,
+          0.18
+        ]
+      },
+      {
+        "center": [
+          -0.421,
+          0.331,
+          0
+        ],
+        "size": [
+          0.629,
+          0.451,
+          0.625
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Basket lift from Branchwake   /   Canopy lookout",
+    "dimensions_m": [
+      1.1565,
+      2.066,
+      0.68
+    ],
+    "file": "portable/branchwake/lift.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Basket lift",
+    "pivot": "ground",
+    "preview": "previews/branchwake/lift.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b3a786bd8844b24f6232c87ea07dbc46b5ca681a96c70c3eb6a6c62d5c6f85b1",
+    "sockets_m": {},
+    "source": "source/branchwake.py#lift",
+    "style": "stylized-low-poly",
+    "subcategory": "lift",
+    "tags": [
+      "pulley",
+      "basket"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "fantasy"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "branchwake.platform": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.098,
+        0,
+        -1.6
+      ],
+      [
+        2.098,
+        1.525,
+        1.6
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.46,
+          0
+        ],
+        "size": [
+          4.2,
+          0.12,
+          3.2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.693,
+          0
+        ],
+        "size": [
+          1.144,
+          1.386,
+          1.144
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tree platform from Branchwake   /   Canopy lookout",
+    "dimensions_m": [
+      4.196,
+      1.525,
+      3.2
+    ],
+    "file": "portable/branchwake/platform.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tree platform",
+    "pivot": "ground",
+    "preview": "previews/branchwake/platform.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "45daa2eb0fbd418cd97fb9342b7094a7bff4e4ca98b1c6d317b145dd468b6f30",
+    "sockets_m": {},
+    "source": "source/branchwake.py#platform",
+    "style": "stylized-low-poly",
+    "subcategory": "platform",
+    "tags": [
+      "cedar",
+      "supports"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "fantasy"
+    ],
+    "triangles": 932,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "branchwake.rail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.999,
+        0,
+        -0.08677
+      ],
+      [
+        1.005,
+        1.051,
+        0.08677
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5185,
+          0
+        ],
+        "size": [
+          2.0,
+          1.037,
+          0.156
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rope rail from Branchwake   /   Canopy lookout",
+    "dimensions_m": [
+      2.004,
+      1.051,
+      0.17354
+    ],
+    "file": "portable/branchwake/rail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rope rail",
+    "pivot": "ground",
+    "preview": "previews/branchwake/rail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dfb9be68b3dbcd77188ae44e43c927f011835868dd86736646135311944862b4",
+    "sockets_m": {},
+    "source": "source/branchwake.py#rail",
+    "style": "stylized-low-poly",
+    "subcategory": "rail",
+    "tags": [
+      "sagging",
+      "lines"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "fantasy"
+    ],
+    "triangles": 424,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "branchwake.tarp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6915,
+        0,
+        -0.806
+      ],
+      [
+        0.6915,
+        1.912,
+        0.806
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.941,
+          -0.694
+        ],
+        "size": [
+          0.102,
+          1.882,
+          0.101
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.941,
+          0.694
+        ],
+        "size": [
+          0.102,
+          1.882,
+          0.101
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.596,
+          0
+        ],
+        "size": [
+          1.369,
+          0.501,
+          1.603
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rain tarp from Branchwake   /   Canopy lookout",
+    "dimensions_m": [
+      1.383,
+      1.912,
+      1.612
+    ],
+    "file": "portable/branchwake/tarp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rain tarp",
+    "pivot": "ground",
+    "preview": "previews/branchwake/tarp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0245a29aec99e1ffa519d67ca0f386bf2f108e0b5040a52bd98955e607193b60",
+    "sockets_m": {},
+    "source": "source/branchwake.py#tarp",
+    "style": "stylized-low-poly",
+    "subcategory": "tarp",
+    "tags": [
+      "ridge",
+      "shelter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "fantasy"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
