@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Latchtail](showcase/latchtail-v0.1.0-contact-sheet.png) · [Models](portable/latchtail) · [Demo](previews/latchtail/latchtail-v0.1.0-preview.png) · [Guide](docs/LATCHTAIL.md)
+
+[Siltvault](showcase/siltvault-v0.1.0-contact-sheet.png) · [Models](portable/siltvault) · [Demo](previews/siltvault/siltvault-v0.1.0-preview.png) · [Guide](docs/SILTVAULT.md)
+
 [Nileplume](showcase/nileplume-v0.1.0-contact-sheet.png) · [Models](portable/nileplume) · [Demo](previews/nileplume/nileplume-v0.1.0-preview.png) · [Guide](docs/NILEPLUME.md)
 
 [Rushwing](showcase/rushwing-v0.1.0-contact-sheet.png) · [Models](portable/rushwing) · [Demo](previews/rushwing/rushwing-v0.1.0-preview.png) · [Guide](docs/RUSHWING.md)

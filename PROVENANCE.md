@@ -52,3 +52,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Rushwing | source/rushwing.py, source/mesh.py | Original AI-assisted reed skiff, woven sail, ferry landing and boatbuilding equipment. |
 | Nileplume | source/nileplume.py, source/mesh.py | Original AI-assisted papyrus, reedmace, lotus, floating rosette, heron and nesting islet. |
 | Weircatch | source/weircatch.py | Original AI-assisted sixteen river landing props for a fishing camp drawn on a pixel grid with a derived atlas. |
+| Siltvault | source/siltvault.py, source/mesh.py | Original AI-assisted two brick drain sections with a maintenance crossing, gate, access ladder and marker. |
+| Latchtail | source/latchtail.py, source/mesh.py | Original AI-assisted drain keeper equipment and hand tools with a rotating cage design. |
