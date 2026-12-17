@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Griffstone](showcase/griffstone-v0.1.0-contact-sheet.png) · [Models](portable/griffstone) · [Demo](previews/griffstone/griffstone-v0.1.0-preview.png) · [Guide](docs/GRIFFSTONE.md)
+
+[Veinrise](showcase/veinrise-v0.1.0-contact-sheet.png) · [Models](portable/veinrise) · [Demo](previews/veinrise/veinrise-v0.1.0-preview.png) · [Guide](docs/VEINRISE.md)
+
 [Nookettle](showcase/nookettle-v0.1.0-contact-sheet.png) · [Models](portable/nookettle) · [Demo](previews/nookettle/nookettle-v0.1.0-preview.png) · [Guide](docs/NOOKETTLE.md)
 
 [Rootbank](showcase/rootbank-v0.1.0-contact-sheet.png) · [Models](portable/rootbank) · [Demo](previews/rootbank/rootbank-v0.1.0-preview.png) · [Guide](docs/ROOTBANK.md)
