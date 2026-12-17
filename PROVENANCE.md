@@ -171,3 +171,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Surveyorn | source/surveyorn.py, source/mesh.py | Original AI-assisted underground survey gear, mineral samples and chart table. |
 | Prismveil | source/prismveil.py | Original AI-assisted sixteen mirror puzzle sprites, beam optics and vault locks drawn on a pixel grid with a derived atlas. |
 | Blushbog | source/blushbog.py | Original AI-assisted sixteen pixel sprites for harvesting, grading and transporting cranberries drawn on a pixel grid with a derived atlas. |
+| Coronetfair | source/coronetfair.py | Original AI-assisted sixteen carnival sprites with carousel mounts, prizes, performers and brass instruments drawn on a pixel grid with a derived atlas. |

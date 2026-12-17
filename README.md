@@ -1090,6 +1090,7 @@
 [Loomvale](showcase/loomvale-v0.1.0-contact-sheet.png) · [Sprites](portable/loomvale) · [Godot render](previews/loomvale/loomvale-v0.1.0-showcase.png) · [Setup](docs/LOOMVALE.md)
 [Prismveil](showcase/prismveil-v0.1.0-contact-sheet.png) · [Sprites](portable/prismveil) · [Godot render](previews/prismveil/prismveil-v0.1.0-showcase.png) · [Setup](docs/PRISMVEIL.md)
 [Blushbog](showcase/blushbog-v0.1.0-contact-sheet.png) · [Sprites](portable/blushbog) · [Godot render](previews/blushbog/blushbog-v0.1.0-showcase.png) · [Setup](docs/BLUSHBOG.md)
+[Coronetfair](showcase/coronetfair-v0.1.0-contact-sheet.png) · [Sprites](portable/coronetfair) · [Godot render](previews/coronetfair/coronetfair-v0.1.0-showcase.png) · [Setup](docs/CORONETFAIR.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
