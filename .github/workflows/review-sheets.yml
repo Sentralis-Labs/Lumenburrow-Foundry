@@ -1,0 +1,24 @@
+name: Check review sheets
+on:
+  pull_request:
+    paths:
+      - 'showcase/**'
+      - 'previews/*-contact-sheet.png'
+      - 'previews/*-showcase.png'
+      - 'tools/review_png.py'
+      - '.github/workflows/review-sheets.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check-sheets:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check compression and review PNGs
+        run: |
+          python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 -m tools.review_png

@@ -69,6 +69,12 @@ jobs:
         run: |
           python3 foundry.py check
           python3 -m tools.package
+      - name: Build versioned review candidates and verify checksums
+        run: |
+          python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 -m tools.showcase
+          cd build/review/candidates
+          sha256sum --check *-SHA256SUMS.txt
       - name: Keep review bundle for three days
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
         with:

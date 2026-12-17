@@ -1,7 +1,7 @@
-name: Wayfinding prototype
+name: Wayfinding
 on:
   pull_request:
-    paths: ['prototypes/wayfinding/**', '.github/workflows/wayfinding.yml']
+    paths: ['source/wayfinding.py', 'engines/godot2d/**', 'portable/wayfinding/**', 'catalog/wayfinding.json', 'tools/pack_icons.py', 'LICENSING.md', '.github/workflows/wayfinding.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -16,8 +16,8 @@ jobs:
       - name: Draw transparent cells and a comparison sheet
         run: |
           python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
-          PYTHONPATH="$RUNNER_TEMP/imaging" python3 prototypes/wayfinding/generate.py
-          cp prototypes/wayfinding/{check.gd,project.godot} build/wayfinding/
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 source/wayfinding.py
+          cp engines/godot2d/{check.gd,project.godot} build/wayfinding/
       - name: Compare imported atlas regions and render both scales
         env:
           LIBGL_ALWAYS_SOFTWARE: '1'
@@ -28,12 +28,24 @@ jobs:
           unzip -q "$RUNNER_TEMP/engine.zip" -d "$RUNNER_TEMP"
           "$RUNNER_TEMP/$engine" --headless --path build/wayfinding --import
           timeout 90 xvfb-run -a "$RUNNER_TEMP/$engine" --path build/wayfinding --resolution 800x400 --script check.gd
-          test -s build/wayfinding/wayfinding-v0.1.0-rc1-showcase.png
+          test -s build/wayfinding/wayfinding-v0.1.0-showcase.png
+          "$RUNNER_TEMP/$engine" --headless --version | grep -Fx '4.8.stable.official.6b1d9928d'
+          python3 -m tools.pack_icons
+          python3 - <<'PY'
+          import base64
+          from pathlib import Path
+          for path in [ *Path("build/wayfinding").glob("*.png"), Path("build/wayfinding/wayfinding.json")]:
+              encoded = base64.b64encode(path.read_bytes()).decode()
+              for i in range(0,len(encoded),2048):
+                  print(f"PUBLIC_ASSET:{path.name}:{i}:{encoded[i:i+2048]}")
+          PY
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
         with:
-          name: wayfinding-review-${{ github.run_id }}
+          name: wayfinding-v0.1.0-${{ github.run_id }}
           retention-days: 3
           if-no-files-found: error
           path: |
             build/wayfinding/*.png
-            build/wayfinding/review.json
+            build/wayfinding/wayfinding.json
+            build/wayfinding/*.zip
+            build/wayfinding/*.sha256

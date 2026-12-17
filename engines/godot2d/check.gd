@@ -8,6 +8,7 @@ func verify():
     if not texture or texture.get_size() != Vector2(128,32):
         quit(1)
         return
+    var opaque = 0
     var names = ["inn","water","market","stable"]
     var atlas = texture.get_image()
     for i in range(4):
@@ -21,6 +22,8 @@ func verify():
             for y in range(32):
                 var pixel = original.get_pixel(x,y)
                 var seen = imported.get_pixel(x,y)
+                if pixel.a > 0:
+                    opaque += 1
                 if seen.a != pixel.a or (pixel.a > 0 and seen != pixel):
                     push_error("Atlas mismatch in " + names[i])
                     quit(3)
@@ -63,5 +66,8 @@ func verify():
                                 push_error("Nearest scaling mismatch")
                                 quit(5)
                                 return
+    if opaque == 0 or frame.get_pixel(8,84) == frame.get_pixel(8,284):
+        quit(6)
+        return
     print("Four Godot atlas regions and nearest 1x/4x views passed")
-    quit(frame.save_png("res://wayfinding-v0.1.0-rc1-showcase.png"))
+    quit(frame.save_png("res://wayfinding-v0.1.0-showcase.png"))

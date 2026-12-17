@@ -79,19 +79,23 @@ for i, name in enumerate(["inn", "water", "market", "stable"]):
         raise ValueError(name)
     atlas.paste(cell,(32*i,0))
     cell.save(out / (name+".png"))
-    records["wayfinding."+name] = dict(region=[32*i,0,32,32],anchor=[16,16],
-        file=name+".png",version="0.1.0-rc1",style="pixel-art",
+    records["wayfinding."+name] = dict(
+        name=name.title(), description=f"Pixel-art {name} wayfinding marker",
+        region=[32*i,0,32,32], anchor=[16,16], dimensions_px=[32,32],
+        category="icon", subcategory=name, tags=["map","marker","navigation",name],
+        theme=["medieval","travel"], file=f"portable/wayfinding/{name}.png",
+        preview=f"portable/wayfinding/{name}.png", version="0.1.0", style="pixel-art",
+        source="source/wayfinding.py", license="CC0-1.0", dependencies=[],
+        provenance="Original AI-assisted Sentralis Labs pixel recipes",
+        targets=["godot-2d"], tested=[], validation="alpha and cell bounds",
         sha256=hashlib.sha256((out/(name+".png")).read_bytes()).hexdigest())
 
 atlas.save(out/"atlas.png")
-(out/"review.json").write_text(json.dumps(dict(assets=records,palette=colors,
-    atlas_sha256=hashlib.sha256((out/"atlas.png").read_bytes()).hexdigest(),
-    source="prototypes/wayfinding/generate.py",provenance="Original AI-assisted pixel recipes",
-    distribution="Held for review"),indent=2))
+(out/"wayfinding.json").write_text(json.dumps(records,indent=2,sort_keys=True)+"\n")
 sheet=Image.new("RGB",(800,480),ink)
 pen=ImageDraw.Draw(sheet)
 font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",22)
-pen.text((28,20),"Wayfinding    /    32 px    •    prototype 0.1.0-rc1",fill=light,font=font)
+pen.text((28,20),"Wayfinding    /    32 px    •    v0.1.0    /    CC0 1.0",fill=light,font=font)
 pen.rectangle((0,270,799,479),fill=light)
 for i,key in enumerate(records):
     x=i*200
@@ -101,4 +105,4 @@ for i,key in enumerate(records):
         big=icon.resize((128,128),Image.Resampling.NEAREST)
         sheet.paste(big,(x+52,y),big)
         pen.text((x+52,y+140),key.split(".")[1].title(),fill=light if y==70 else ink,font=font)
-sheet.save(out/"wayfinding-v0.1.0-rc1-contact-sheet.png")
+sheet.save(out/"wayfinding-v0.1.0-contact-sheet.png")
