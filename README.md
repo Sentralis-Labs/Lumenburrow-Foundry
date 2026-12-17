@@ -620,6 +620,7 @@
 [Mothsigil](showcase/mothsigil-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/mothsigil) · [Godot render](previews/mothsigil/mothsigil-v0.1.0-showcase.png) · [Setup](docs/MOTHSIGIL.md)
 [Glimclick](showcase/glimclick-v0.1.0-contact-sheet.png) · [Sprites](portable/glimclick) · [Godot render](previews/glimclick/glimclick-v0.1.0-showcase.png) · [Setup](docs/GLIMCLICK.md)
 [Mintpool](showcase/mintpool-v0.1.0-contact-sheet.png) · [Mosaic baths](portable/mintpool) · [Godot render](previews/mintpool/mintpool-v0.1.0-showcase.png) · [Setup](docs/MINTPOOL.md)
+[Harborfive](showcase/harborfive-v0.1.0-contact-sheet.png) · [Sprites](portable/harborfive) · [Godot render](previews/harborfive/harborfive-v0.1.0-showcase.png) · [Setup](docs/HARBORFIVE.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
