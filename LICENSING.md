@@ -46,6 +46,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Cairnview | source/cairnview.py | Original AI-assisted underground exploration and hazard markers drawn on a pixel grid with a derived atlas. |
 | Shellbay | source/shellbay.py | Original AI-assisted coastal terrain transitions drawn on a pixel grid with a derived atlas. |
 | Seedplot | source/seedplot.py | Original AI-assisted garden prop sprites drawn on a pixel grid with a derived atlas. |
+| Craftfolk | source/craftfolk.py | Original AI-assisted village worker sprites drawn on a pixel grid with a derived atlas. |
 | Pantry Row | source/pantry.py | Original AI-assisted provisions drawn on a pixel grid with a derived atlas. |
 | Bookhaven | source/bookhaven.py, source/mesh.py | Original AI-assisted library furnishings in walnut and brass. |
 | Gilden | source/gilden.py, source/mesh.py | Original AI-assisted modular shop facades. |
