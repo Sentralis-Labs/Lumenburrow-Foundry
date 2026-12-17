@@ -230,3 +230,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Shellstride | source/shellstride.py | Original AI-assisted sixteen travelling snail and camp sprites drawn on a pixel grid with a derived atlas. |
 | Bitewood | source/bitewood.py, source/mesh.py | Original AI-assisted six living furniture mimics in static poses. |
 | Crookguest | source/crookguest.py, source/mesh.py | Original AI-assisted haunted guest suite, candle frame and watching portrait. |
+| Dateloom | source/dateloom.py, source/mesh.py | Original AI-assisted oasis date palms and harvest equipment. |
+| Ringrill | source/ringrill.py, source/mesh.py | Original AI-assisted stone irrigation channels, planting basins and water lift. |
