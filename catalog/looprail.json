@@ -1,0 +1,486 @@
+{
+  "looprail.bench": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.65188,
+        0.0,
+        -0.264
+      ],
+      [
+        1.65188,
+        2.29,
+        0.2505
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4755,
+          0
+        ],
+        "size": [
+          3.189,
+          0.951,
+          0.517
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Priority bench from Looprail   /   City line",
+    "dimensions_m": [
+      3.30376,
+      2.29,
+      0.5145
+    ],
+    "file": "portable/looprail/bench.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Priority bench",
+    "pivot": "ground",
+    "preview": "previews/looprail/bench.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "91623197f85d1a06d1463e121c937f38d171c2bfdd333a91ec9144767ed5df11",
+    "sockets_m": {},
+    "source": "source/looprail.py#bench",
+    "style": "stylized-low-poly",
+    "subcategory": "bench",
+    "tags": [
+      "passenger",
+      "seats"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 236,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "looprail.car": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -5.598,
+        0.0,
+        -1.4665
+      ],
+      [
+        5.598,
+        3.87,
+        1.4665
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.55,
+          0
+        ],
+        "size": [
+          11,
+          1.1,
+          2.9
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.265,
+          -1.383
+        ],
+        "size": [
+          11,
+          2.33,
+          0.134
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.244,
+          1.383
+        ],
+        "size": [
+          11,
+          0.372,
+          0.134
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.508,
+          0
+        ],
+        "size": [
+          11,
+          0.156,
+          2.913
+        ]
+      },
+      {
+        "center": [
+          -3.175,
+          2.079,
+          1.383
+        ],
+        "size": [
+          4.65,
+          1.958,
+          0.134
+        ]
+      },
+      {
+        "center": [
+          3.175,
+          2.079,
+          1.383
+        ],
+        "size": [
+          4.65,
+          1.958,
+          0.134
+        ]
+      },
+      {
+        "center": [
+          -5.426,
+          2.23,
+          0
+        ],
+        "size": [
+          0.148,
+          2.26,
+          2.62
+        ]
+      },
+      {
+        "center": [
+          5.426,
+          2.23,
+          0
+        ],
+        "size": [
+          0.148,
+          2.26,
+          2.62
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Loop service car from Looprail   /   City line",
+    "dimensions_m": [
+      11.196,
+      3.87,
+      2.933
+    ],
+    "file": "portable/looprail/car.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Loop service car",
+    "pivot": "ground",
+    "preview": "previews/looprail/car.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ce46f8442b7fb42b14f67e2e93490892d4067aee374cad737ceed9ec188af918",
+    "sockets_m": {},
+    "source": "source/looprail.py#car",
+    "style": "stylized-low-poly",
+    "subcategory": "car",
+    "tags": [
+      "open",
+      "subway"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 1408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "looprail.platform": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.5
+      ],
+      [
+        2.0,
+        1.123,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.55,
+          0
+        ],
+        "size": [
+          4,
+          1.1,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Boarding edge from Looprail   /   City line",
+    "dimensions_m": [
+      4.0,
+      1.123,
+      3.0
+    ],
+    "file": "portable/looprail/platform.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Boarding edge",
+    "pivot": "ground",
+    "preview": "previews/looprail/platform.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ef2e1b050eb07b80e9df04c7dc817b07eabba7332c6c3d97055ac1535aed4fef",
+    "sockets_m": {},
+    "source": "source/looprail.py#platform",
+    "style": "stylized-low-poly",
+    "subcategory": "platform",
+    "tags": [
+      "tactile",
+      "strip"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 516,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "looprail.screen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.168,
+        0.0,
+        -1.3005
+      ],
+      [
+        0.064,
+        2.322,
+        1.3005
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1565,
+          0
+        ],
+        "size": [
+          0.132,
+          2.313,
+          2.599
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cab partition from Looprail   /   City line",
+    "dimensions_m": [
+      0.232,
+      2.322,
+      2.601
+    ],
+    "file": "portable/looprail/screen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cab partition",
+    "pivot": "ground",
+    "preview": "previews/looprail/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a1d2098c48bea379cf22a440ba17a8340d899bea6c034cbb0ff9bb48cae2d38c",
+    "sockets_m": {},
+    "source": "source/looprail.py#screen",
+    "style": "stylized-low-poly",
+    "subcategory": "screen",
+    "tags": [
+      "crew",
+      "door"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "looprail.slider": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8305,
+        0.0,
+        -0.032
+      ],
+      [
+        0.8305,
+        1.95,
+        0.0745
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Pocket door from Looprail   /   City line",
+    "dimensions_m": [
+      1.661,
+      1.95,
+      0.1065
+    ],
+    "file": "portable/looprail/slider.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pocket door",
+    "pivot": "ground",
+    "preview": "previews/looprail/slider.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5d554e7508b9232ad03d134cb043706361d117d354df2997f1bbabcb5a6028c6",
+    "sockets_m": {},
+    "source": "source/looprail.py#slider",
+    "style": "stylized-low-poly",
+    "subcategory": "slider",
+    "tags": [
+      "sliding",
+      "panel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "looprail.straps": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.924,
+        0.0,
+        -0.043
+      ],
+      [
+        1.924,
+        0.71,
+        0.043
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Triangle grips from Looprail   /   City line",
+    "dimensions_m": [
+      3.848,
+      0.71,
+      0.086
+    ],
+    "file": "portable/looprail/straps.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Triangle grips",
+    "pivot": "ground",
+    "preview": "previews/looprail/straps.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4db610f3fde681958b178223629c87efaf9bb7512ea354659f8045ea5091ad5b",
+    "sockets_m": {},
+    "source": "source/looprail.py#straps",
+    "style": "stylized-low-poly",
+    "subcategory": "straps",
+    "tags": [
+      "standing",
+      "rail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 516,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

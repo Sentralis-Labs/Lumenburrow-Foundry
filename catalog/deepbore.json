@@ -1,0 +1,487 @@
+{
+  "deepbore.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -3.548
+      ],
+      [
+        1.5,
+        5.348,
+        3.548
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.261,
+          -3.386
+        ],
+        "size": [
+          3,
+          2.522,
+          0.237
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.261,
+          3.386
+        ],
+        "size": [
+          3,
+          2.522,
+          0.237
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tunnel ring from Deepbore   /   Signal block",
+    "dimensions_m": [
+      3.0,
+      5.348,
+      7.096
+    ],
+    "file": "portable/deepbore/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tunnel ring",
+    "pivot": "ground",
+    "preview": "previews/deepbore/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b375c9f44689b572815d83f422031ff4745915a3f04c531da1936ddf49b5f370",
+    "sockets_m": {},
+    "source": "source/deepbore.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "segmented",
+      "lining"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "deepbore.conduit": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.3595
+      ],
+      [
+        1.5,
+        0.405,
+        0.3595
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          0
+        ],
+        "size": [
+          3,
+          0.36,
+          0.691
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cable trough from Deepbore   /   Signal block",
+    "dimensions_m": [
+      3.0,
+      0.405,
+      0.719
+    ],
+    "file": "portable/deepbore/conduit.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cable trough",
+    "pivot": "ground",
+    "preview": "previews/deepbore/conduit.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c01ebfef1a7a3f663c991294b23d72723a7eee98af3db3ec178c739d19c7f454",
+    "sockets_m": {},
+    "source": "source/deepbore.py#conduit",
+    "style": "stylized-low-poly",
+    "subcategory": "conduit",
+    "tags": [
+      "power",
+      "conduit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 172,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "deepbore.refuge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.505,
+        0.0,
+        -0.9325
+      ],
+      [
+        1.505,
+        2.9655,
+        1.6825
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.332,
+          0.375
+        ],
+        "size": [
+          2.606,
+          0.664,
+          2.615
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.42,
+          -0.59
+        ],
+        "size": [
+          2.998,
+          2.84,
+          0.194
+        ]
+      },
+      {
+        "center": [
+          -1.401,
+          1.42,
+          0.239
+        ],
+        "size": [
+          0.192,
+          2.84,
+          1.538
+        ]
+      },
+      {
+        "center": [
+          1.401,
+          1.42,
+          0.239
+        ],
+        "size": [
+          0.192,
+          2.84,
+          1.538
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Emergency recess from Deepbore   /   Signal block",
+    "dimensions_m": [
+      3.01,
+      2.9655,
+      2.615
+    ],
+    "file": "portable/deepbore/refuge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Emergency recess",
+    "pivot": "ground",
+    "preview": "previews/deepbore/refuge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "394fe17b0e5cdb194241e21cac52fc6800925ac01920d0af2fbc48f0ea87fc54",
+    "sockets_m": {},
+    "source": "source/deepbore.py#refuge",
+    "style": "stylized-low-poly",
+    "subcategory": "refuge",
+    "tags": [
+      "first",
+      "aid"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "deepbore.signal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.1705,
+        0.0,
+        -1.8695
+      ],
+      [
+        0.4805,
+        4.6355,
+        1.8695
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.072,
+          -1.729
+        ],
+        "size": [
+          0.174,
+          4.144,
+          0.163
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.072,
+          1.729
+        ],
+        "size": [
+          0.174,
+          4.144,
+          0.163
+        ]
+      },
+      {
+        "center": [
+          0,
+          4.228,
+          0
+        ],
+        "size": [
+          0.269,
+          0.176,
+          3.617
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Block signal from Deepbore   /   Signal block",
+    "dimensions_m": [
+      0.651,
+      4.6355,
+      3.739
+    ],
+    "file": "portable/deepbore/signal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Block signal",
+    "pivot": "ground",
+    "preview": "previews/deepbore/signal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "518c141439c62d08efd579d4d0ad2d378c2102da01f33a76555157ef086c6b85",
+    "sockets_m": {},
+    "source": "source/deepbore.py#signal",
+    "style": "stylized-low-poly",
+    "subcategory": "signal",
+    "tags": [
+      "light",
+      "gantry"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "deepbore.vent": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0825,
+        0.0,
+        -0.1095
+      ],
+      [
+        1.0825,
+        1.422,
+        0.253
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Extraction grille from Deepbore   /   Signal block",
+    "dimensions_m": [
+      2.165,
+      1.422,
+      0.3625
+    ],
+    "file": "portable/deepbore/vent.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Extraction grille",
+    "pivot": "ground",
+    "preview": "previews/deepbore/vent.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "46434ab1687c177ac0178966b4151485f6dff3292d4623cfac60e8fc5c548071",
+    "sockets_m": {},
+    "source": "source/deepbore.py#vent",
+    "style": "stylized-low-poly",
+    "subcategory": "vent",
+    "tags": [
+      "vent",
+      "slats"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "deepbore.walk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.555
+      ],
+      [
+        1.5,
+        1.663,
+        0.555
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.332,
+          0
+        ],
+        "size": [
+          3,
+          0.664,
+          1.11
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inspection ledge from Deepbore   /   Signal block",
+    "dimensions_m": [
+      3.0,
+      1.663,
+      1.11
+    ],
+    "file": "portable/deepbore/walk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inspection ledge",
+    "pivot": "ground",
+    "preview": "previews/deepbore/walk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1cfb77de8fd890c3de4ec4fc0288eba32e07ba2574a2ef0ff4d726dc6927e852",
+    "sockets_m": {},
+    "source": "source/deepbore.py#walk",
+    "style": "stylized-low-poly",
+    "subcategory": "walk",
+    "tags": [
+      "raised",
+      "walkway"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
