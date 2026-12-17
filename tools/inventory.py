@@ -220,6 +220,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+webglen
 washwheel
 violetbay
 foxwake
@@ -307,6 +308,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "webglen": ("webglen.json", "0.1.0"),
     "glimmerfen": ("glimmerfen.json", "0.1.0"),
     "kneewater": ("kneewater.json", "0.1.0"),
     "racketrow": ("racketrow.json", "0.1.0"),
@@ -1486,6 +1488,9 @@ def audit(base):
     washwheel = "portable/washwheel/atlas.png"
     png(washwheel, (512,32))
     claim(files, washwheel, "washwheel atlas")
+    webglen = "portable/webglen/atlas.png"
+    png(webglen, (512,32))
+    claim(files, webglen, "webglen atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")

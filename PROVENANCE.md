@@ -223,3 +223,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Racketrow | source/racketrow.py, source/mesh.py | Original AI-assisted racquet maintenance, equipment storage and scoring fixtures. |
 | Kneewater | source/kneewater.py, source/mesh.py | Original AI-assisted cypress wetland trees, hanging moss and floating plants. |
 | Glimmerfen | source/glimmerfen.py, source/mesh.py | Original AI-assisted fantasy firefly keeper equipment, observation tent and lantern skiff. |
+| Webglen | source/webglen.py | Original AI-assisted sixteen webbed passage, spider and trapped traveller sprites drawn on a pixel grid with a derived atlas. |
