@@ -1,0 +1,452 @@
+{
+  "limebar.board": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3745,
+        0.0,
+        -0.3045
+      ],
+      [
+        0.3745,
+        1.221,
+        0.3045
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5685,
+          0
+        ],
+        "size": [
+          0.631,
+          1.137,
+          0.391
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pavement menu from Limebar   /   Cafe terrace",
+    "dimensions_m": [
+      0.749,
+      1.221,
+      0.609
+    ],
+    "file": "portable/limebar/board.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pavement menu",
+    "pivot": "ground",
+    "preview": "previews/limebar/board.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "74d2d7b3a6ef72d0cf77379dd076739b6f02bb3ae6a64028b7b8e3d057566ebc",
+    "sockets_m": {},
+    "source": "source/limebar.py#board",
+    "style": "stylized-low-poly",
+    "subcategory": "board",
+    "tags": [
+      "coffee",
+      "sign"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 256,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "limebar.chair": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2585,
+        0.0,
+        -0.30941
+      ],
+      [
+        0.2585,
+        0.91682,
+        0.2665
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.429,
+          0
+        ],
+        "size": [
+          0.467,
+          0.858,
+          0.456
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Folding chair from Limebar   /   Cafe terrace",
+    "dimensions_m": [
+      0.517,
+      0.91682,
+      0.57591
+    ],
+    "file": "portable/limebar/chair.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Folding chair",
+    "pivot": "ground",
+    "preview": "previews/limebar/chair.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "001a29c35e5c543b44a77bf32cee08ab8483f5016056da2e48f2e14c30443f81",
+    "sockets_m": {},
+    "source": "source/limebar.py#chair",
+    "style": "stylized-low-poly",
+    "subcategory": "chair",
+    "tags": [
+      "patio",
+      "seat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "limebar.divider": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.933,
+        0.0,
+        -0.2325
+      ],
+      [
+        0.933,
+        1.383,
+        0.2325
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.566,
+          0
+        ],
+        "size": [
+          1.829,
+          1.132,
+          0.445
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Partition planter from Limebar   /   Cafe terrace",
+    "dimensions_m": [
+      1.866,
+      1.383,
+      0.465
+    ],
+    "file": "portable/limebar/divider.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Partition planter",
+    "pivot": "ground",
+    "preview": "previews/limebar/divider.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2803f15fff2e7162c7b31bb8228d167de6511ad65d660778947308e54ab7682f",
+    "sockets_m": {},
+    "source": "source/limebar.py#divider",
+    "style": "stylized-low-poly",
+    "subcategory": "divider",
+    "tags": [
+      "patio",
+      "foliage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 496,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "limebar.hatch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0465,
+        0.0,
+        -0.5105
+      ],
+      [
+        1.0465,
+        2.2345,
+        0.6305
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.516,
+          0
+        ],
+        "size": [
+          1.938,
+          1.032,
+          0.899
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cafe hatch from Limebar   /   Cafe terrace",
+    "dimensions_m": [
+      2.093,
+      2.2345,
+      1.141
+    ],
+    "file": "portable/limebar/hatch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cafe hatch",
+    "pivot": "ground",
+    "preview": "previews/limebar/hatch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c2d5de227796b199fa949b57371d0f5209c3203d2fd72a9f2ad3b60d07a22990",
+    "sockets_m": {},
+    "source": "source/limebar.py#hatch",
+    "style": "stylized-low-poly",
+    "subcategory": "hatch",
+    "tags": [
+      "outdoor",
+      "counter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "limebar.umbrella": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.168,
+        0,
+        -1.11083
+      ],
+      [
+        1.168,
+        2.737,
+        1.11083
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.389,
+          0
+        ],
+        "size": [
+          1.144,
+          0.778,
+          1.144
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.445,
+          0
+        ],
+        "size": [
+          0.101,
+          1.334,
+          0.101
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.371,
+          0
+        ],
+        "size": [
+          2.229,
+          0.513,
+          2.229
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sun table from Limebar   /   Cafe terrace",
+    "dimensions_m": [
+      2.336,
+      2.737,
+      2.22166
+    ],
+    "file": "portable/limebar/umbrella.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sun table",
+    "pivot": "ground",
+    "preview": "previews/limebar/umbrella.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0dcdd51d8f6a5f0c2f0ad6b6436e3726159399b3bf9ce272c945b992c82203fc",
+    "sockets_m": {},
+    "source": "source/limebar.py#umbrella",
+    "style": "stylized-low-poly",
+    "subcategory": "umbrella",
+    "tags": [
+      "striped",
+      "umbrella"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 604,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "limebar.water": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3615,
+        0.0,
+        -0.317
+      ],
+      [
+        0.3615,
+        1.621,
+        0.409
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.798,
+          0
+        ],
+        "size": [
+          0.638,
+          1.596,
+          0.57
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Water dispenser from Limebar   /   Cafe terrace",
+    "dimensions_m": [
+      0.723,
+      1.621,
+      0.726
+    ],
+    "file": "portable/limebar/water.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Water dispenser",
+    "pivot": "ground",
+    "preview": "previews/limebar/water.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0e3336bfdbd3135d32ebbe7c61e73be2969c44bb979bbc70d270dc3e10a46f69",
+    "sockets_m": {},
+    "source": "source/limebar.py#water",
+    "style": "stylized-low-poly",
+    "subcategory": "water",
+    "tags": [
+      "lemon",
+      "jar"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

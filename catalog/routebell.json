@@ -1,0 +1,452 @@
+{
+  "routebell.bay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.406,
+        0,
+        -0.28
+      ],
+      [
+        0.406,
+        2.5995,
+        0.28
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2805,
+          0
+        ],
+        "size": [
+          0.331,
+          2.561,
+          0.344
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bus bay sign from Routebell   /   Local buses",
+    "dimensions_m": [
+      0.812,
+      2.5995,
+      0.56
+    ],
+    "file": "portable/routebell/bay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bus bay sign",
+    "pivot": "ground",
+    "preview": "previews/routebell/bay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e054538b5073a0db14fc7306a771b5e8509292a18ab409c0d84a1b923a5d3085",
+    "sockets_m": {},
+    "source": "source/routebell.py#bay",
+    "style": "stylized-low-poly",
+    "subcategory": "bay",
+    "tags": [
+      "vehicle",
+      "pictogram"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "routebell.booth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.882,
+        0.0,
+        -0.7665
+      ],
+      [
+        0.882,
+        2.4495,
+        0.9025
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.195,
+          0
+        ],
+        "size": [
+          1.605,
+          2.39,
+          1.302
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ticket booth from Routebell   /   Local buses",
+    "dimensions_m": [
+      1.764,
+      2.4495,
+      1.669
+    ],
+    "file": "portable/routebell/booth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ticket booth",
+    "pivot": "ground",
+    "preview": "previews/routebell/booth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fd99b72d803193f6f5d763354e8dc2fec6375697cb05763176bc9f33becbda24",
+    "sockets_m": {},
+    "source": "source/routebell.py#booth",
+    "style": "stylized-low-poly",
+    "subcategory": "booth",
+    "tags": [
+      "fare",
+      "window"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "routebell.call": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.232,
+        0,
+        -0.232
+      ],
+      [
+        0.232,
+        1.66,
+        0.239
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7975,
+          0
+        ],
+        "size": [
+          0.296,
+          1.595,
+          0.292
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Request post from Routebell   /   Local buses",
+    "dimensions_m": [
+      0.464,
+      1.66,
+      0.471
+    ],
+    "file": "portable/routebell/call.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Request post",
+    "pivot": "ground",
+    "preview": "previews/routebell/call.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0396d4b41c8a6ee222d0b75621eeb6d90683b960776aa23fd7685f3fa86b51d2",
+    "sockets_m": {},
+    "source": "source/routebell.py#call",
+    "style": "stylized-low-poly",
+    "subcategory": "call",
+    "tags": [
+      "stop",
+      "button"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "routebell.luggage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7275,
+        0.0,
+        -0.308
+      ],
+      [
+        0.7275,
+        1.108,
+        0.308
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4885,
+          0
+        ],
+        "size": [
+          1.439,
+          0.977,
+          0.587
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Luggage stand from Routebell   /   Local buses",
+    "dimensions_m": [
+      1.455,
+      1.108,
+      0.616
+    ],
+    "file": "portable/routebell/luggage.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Luggage stand",
+    "pivot": "ground",
+    "preview": "previews/routebell/luggage.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "318fc16ef204934703fdd7c0cec3f89723bafd7484c940eed5e0fcdc4e179791",
+    "sockets_m": {},
+    "source": "source/routebell.py#luggage",
+    "style": "stylized-low-poly",
+    "subcategory": "luggage",
+    "tags": [
+      "passenger",
+      "cases"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "routebell.seat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.306,
+        0.0,
+        -0.713
+      ],
+      [
+        1.306,
+        2.24,
+        0.729
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.536,
+          0
+        ],
+        "size": [
+          2.299,
+          1.072,
+          0.694
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.568,
+          -0.357
+        ],
+        "size": [
+          2.281,
+          0.981,
+          0.126
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.151,
+          0
+        ],
+        "size": [
+          2.611,
+          0.172,
+          1.42
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sheltered seat from Routebell   /   Local buses",
+    "dimensions_m": [
+      2.612,
+      2.24,
+      1.442
+    ],
+    "file": "portable/routebell/seat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sheltered seat",
+    "pivot": "ground",
+    "preview": "previews/routebell/seat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a03e6b2d3d784b1965c935b54de4be980a437ac10940032966d67c0c46786348",
+    "sockets_m": {},
+    "source": "source/routebell.py#seat",
+    "style": "stylized-low-poly",
+    "subcategory": "seat",
+    "tags": [
+      "waiting",
+      "area"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "routebell.times": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5795,
+        0.0,
+        -0.2115
+      ],
+      [
+        0.5795,
+        2.111,
+        0.2115
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0485,
+          0
+        ],
+        "size": [
+          1.081,
+          2.097,
+          0.208
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Timetable case from Routebell   /   Local buses",
+    "dimensions_m": [
+      1.159,
+      2.111,
+      0.423
+    ],
+    "file": "portable/routebell/times.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Timetable case",
+    "pivot": "ground",
+    "preview": "previews/routebell/times.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bee69cda6b6b2c050bb2f60bb519bb124ead1ac675b001b5dd19f092830ae208",
+    "sockets_m": {},
+    "source": "source/routebell.py#times",
+    "style": "stylized-low-poly",
+    "subcategory": "times",
+    "tags": [
+      "route",
+      "list"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
