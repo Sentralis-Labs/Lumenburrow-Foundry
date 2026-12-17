@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Vacrow](showcase/vacrow-v0.1.0-contact-sheet.png) · [Models](portable/vacrow) · [Demo](previews/vacrow/vacrow-v0.1.0-preview.png) · [Guide](docs/VACROW.md)
+
+[Jetlane](showcase/jetlane-v0.1.0-contact-sheet.png) · [Models](portable/jetlane) · [Demo](previews/jetlane/jetlane-v0.1.0-preview.png) · [Guide](docs/JETLANE.md)
+
 [Arborbend](showcase/arborbend-v0.1.0-contact-sheet.png) · [Models](portable/arborbend) · [Demo](previews/arborbend/arborbend-v0.1.0-preview.png) · [Guide](docs/ARBORBEND.md)
 
 [Vinebell](showcase/vinebell-v0.1.0-contact-sheet.png) · [Models](portable/vinebell) · [Demo](previews/vinebell/vinebell-v0.1.0-preview.png) · [Guide](docs/VINEBELL.md)

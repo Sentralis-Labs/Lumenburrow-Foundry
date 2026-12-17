@@ -1,0 +1,548 @@
+{
+  "jetlane.blower": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0295,
+        0.0,
+        -0.436
+      ],
+      [
+        2.0295,
+        3.54091,
+        0.573
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.764,
+          1.555,
+          0
+        ],
+        "size": [
+          0.441,
+          3.11,
+          0.54
+        ]
+      },
+      {
+        "center": [
+          1.764,
+          1.555,
+          0
+        ],
+        "size": [
+          0.441,
+          3.11,
+          0.54
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.8505000000000003,
+          0
+        ],
+        "size": [
+          3.084,
+          1.1389999999999998,
+          0.612
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dryer from Jetlane   /   Wash tunnel",
+    "dimensions_m": [
+      4.059,
+      3.54091,
+      1.009
+    ],
+    "file": "portable/jetlane/blower.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dryer",
+    "pivot": "ground",
+    "preview": "previews/jetlane/blower.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "083b42599adcd5e17051141d46b9e25413d13bb68062be9d1b1a83f8abddf8be",
+    "sockets_m": {},
+    "source": "source/jetlane.py#blower",
+    "style": "stylized-low-poly",
+    "subcategory": "blower",
+    "tags": [
+      "three",
+      "blowers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 1072,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "jetlane.brush": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0352,
+        0.0,
+        -0.53416
+      ],
+      [
+        2.0352,
+        3.419,
+        0.53416
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.764,
+          1.555,
+          0
+        ],
+        "size": [
+          0.441,
+          3.11,
+          0.54
+        ]
+      },
+      {
+        "center": [
+          1.764,
+          1.555,
+          0
+        ],
+        "size": [
+          0.441,
+          3.11,
+          0.54
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.6595,
+          0
+        ],
+        "size": [
+          3.084,
+          1.521,
+          0.612
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Top brush from Jetlane   /   Wash tunnel",
+    "dimensions_m": [
+      4.0704,
+      3.419,
+      1.06832
+    ],
+    "file": "portable/jetlane/brush.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Top brush",
+    "pivot": "ground",
+    "preview": "previews/jetlane/brush.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d6f3b33bc1b73a3018540d74f86b4d693c607069f965b7b600406987148badf1",
+    "sockets_m": {},
+    "source": "source/jetlane.py#brush",
+    "style": "stylized-low-poly",
+    "subcategory": "brush",
+    "tags": [
+      "overhead",
+      "axle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 1036,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "jetlane.exitlight": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.268,
+        0.0,
+        -0.395
+      ],
+      [
+        0.268,
+        2.4895,
+        0.395
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.221,
+          0
+        ],
+        "size": [
+          0.506,
+          2.442,
+          0.332
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Exit light from Jetlane   /   Wash tunnel",
+    "dimensions_m": [
+      0.536,
+      2.4895,
+      0.79
+    ],
+    "file": "portable/jetlane/exitlight.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Exit light",
+    "pivot": "ground",
+    "preview": "previews/jetlane/exitlight.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d803b9a5b92de95f306d98f2ecb3d735735d5a3ac58ee6d5a71abe45cf625cce",
+    "sockets_m": {},
+    "source": "source/jetlane.py#exitlight",
+    "style": "stylized-low-poly",
+    "subcategory": "exitlight",
+    "tags": [
+      "green",
+      "signal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "jetlane.rails": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.25,
+        0.0,
+        -2.0
+      ],
+      [
+        1.25,
+        0.14,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.173,
+          0.069,
+          0
+        ],
+        "size": [
+          0.154,
+          0.138,
+          4
+        ]
+      },
+      {
+        "center": [
+          1.173,
+          0.069,
+          0
+        ],
+        "size": [
+          0.154,
+          0.138,
+          4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Guide rails from Jetlane   /   Wash tunnel",
+    "dimensions_m": [
+      2.5,
+      0.14,
+      4.0
+    ],
+    "file": "portable/jetlane/rails.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Guide rails",
+    "pivot": "ground",
+    "preview": "previews/jetlane/rails.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "02e195bde311d0712dd7e7cce18bf7dfa9618a513876b3df4f7fb54ddb82161f",
+    "sockets_m": {},
+    "source": "source/jetlane.py#rails",
+    "style": "stylized-low-poly",
+    "subcategory": "rails",
+    "tags": [
+      "threshold",
+      "stripes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "jetlane.rollers": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.401,
+        0.0,
+        -0.671
+      ],
+      [
+        2.401,
+        3.185,
+        0.671
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.73,
+          1.623,
+          0
+        ],
+        "size": [
+          1.285,
+          2.786,
+          1.282
+        ]
+      },
+      {
+        "center": [
+          1.73,
+          1.623,
+          0
+        ],
+        "size": [
+          1.285,
+          2.786,
+          1.282
+        ]
+      },
+      {
+        "center": [
+          -1.73,
+          0.114,
+          0
+        ],
+        "size": [
+          0.52,
+          0.228,
+          0.776
+        ]
+      },
+      {
+        "center": [
+          1.73,
+          0.114,
+          0
+        ],
+        "size": [
+          0.52,
+          0.228,
+          0.776
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Side rollers from Jetlane   /   Wash tunnel",
+    "dimensions_m": [
+      4.802,
+      3.185,
+      1.342
+    ],
+    "file": "portable/jetlane/rollers.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Side rollers",
+    "pivot": "ground",
+    "preview": "previews/jetlane/rollers.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dbb1fb71ac7b1af969b4b16dcd41d20d49c7630c2c832e2e4c16b406e6e9e388",
+    "sockets_m": {},
+    "source": "source/jetlane.py#rollers",
+    "style": "stylized-low-poly",
+    "subcategory": "rollers",
+    "tags": [
+      "paired",
+      "drums"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 1280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "jetlane.spray": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0295,
+        0.0,
+        -0.395
+      ],
+      [
+        2.0295,
+        3.419,
+        0.395
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.764,
+          1.555,
+          0
+        ],
+        "size": [
+          0.441,
+          3.11,
+          0.54
+        ]
+      },
+      {
+        "center": [
+          1.764,
+          1.555,
+          0
+        ],
+        "size": [
+          0.441,
+          3.11,
+          0.54
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.1305,
+          0
+        ],
+        "size": [
+          3.084,
+          0.5789999999999997,
+          0.612
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spray arch from Jetlane   /   Wash tunnel",
+    "dimensions_m": [
+      4.059,
+      3.419,
+      0.79
+    ],
+    "file": "portable/jetlane/spray.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spray arch",
+    "pivot": "ground",
+    "preview": "previews/jetlane/spray.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d490d4fcbd6665304f46aa2b0573550bcf5f28c674a8c1965c316c856e20a12b",
+    "sockets_m": {},
+    "source": "source/jetlane.py#spray",
+    "style": "stylized-low-poly",
+    "subcategory": "spray",
+    "tags": [
+      "brass",
+      "jets"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 996,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

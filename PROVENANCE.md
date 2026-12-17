@@ -203,3 +203,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Maskfire | source/maskfire.py, source/mesh.py | Original AI-assisted festival mask workshop and drum fixtures. |
 | Vinebell | source/vinebell.py, source/mesh.py | Original AI-assisted flowering wisteria trees, trellis and hanging racemes. |
 | Arborbend | source/arborbend.py, source/mesh.py | Original AI-assisted modular garden walk, gate and planter furniture. |
+| Jetlane | source/jetlane.py, source/mesh.py | Original AI-assisted modular urban vehicle wash tunnel fixtures. |
+| Vacrow | source/vacrow.py, source/mesh.py | Original AI-assisted self-service vacuum forecourt and detailing equipment. |
