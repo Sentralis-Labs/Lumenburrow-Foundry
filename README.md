@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Sporevale](showcase/sporevale-v0.1.0-contact-sheet.png) · [Models](portable/sporevale) · [Demo](previews/sporevale/sporevale-v0.1.0-preview.png) · [Guide](docs/SPOREVALE.md)
+
+[Gillsong](showcase/gillsong-v0.1.0-contact-sheet.png) · [Models](portable/gillsong) · [Demo](previews/gillsong/gillsong-v0.1.0-preview.png) · [Guide](docs/GILLSONG.md)
+
 [Vaultstep](showcase/vaultstep-v0.1.0-contact-sheet.png) · [Models](portable/vaultstep) · [Demo](previews/vaultstep/vaultstep-v0.1.0-preview.png) · [Guide](docs/VAULTSTEP.md)
 
 [Gripstone](showcase/gripstone-v0.1.0-contact-sheet.png) · [Models](portable/gripstone) · [Demo](previews/gripstone/gripstone-v0.1.0-preview.png) · [Guide](docs/GRIPSTONE.md)
