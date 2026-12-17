@@ -379,6 +379,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Canterpost | source/canterpost.py, source/mesh.py | Original AI-assisted riding school jumps and practice furniture. |
 | Cinderthroat | source/cinderthroat.py, source/mesh.py | Original AI-assisted lava skylight tunnel, volcanic formations and sulfur deposits. |
 | Heatworn | source/heatworn.py, source/mesh.py | Original AI-assisted geothermal chamber machinery, rotor and pipework. |
+| Snowcarrier | source/snowcarrier.py, source/mesh.py | Original AI-assisted alpine passenger gondola, hangers and line equipment. |
+| Updrift | source/updrift.py, source/mesh.py | Original AI-assisted passenger boarding deck, ticket gate and ski station fittings. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
