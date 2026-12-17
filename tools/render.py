@@ -52,7 +52,7 @@ def render(name, recipe, directory=Path("previews"), sources=None):
     points=[rot.inverted()@(o.matrix_world@v.co) for o in objects for v in o.data.vertices]
     low,high=[Vector([f(axis) for axis in zip(*points)]) for f in (min,max)]
     cam.location=rot@((low+high)/2+Vector((0,0,24)))
-    demo=name in ('market', 'wayside-v0.1.0-rc1-preview')
+    demo=name in ('market', 'wayside-v0.1.0-preview')
     s.render.resolution_x=1440 if demo else 448
     s.render.resolution_y=960 if demo else 448
     cam.data.ortho_scale=max(high.x-low.x,(high.y-low.y)*s.render.resolution_x/s.render.resolution_y)*1.2
@@ -68,9 +68,9 @@ for key in keys:
 render('market',layout)
 
 
-draft = Path("build/review/wayside")
-if (draft / "review.json").exists():
+wayside_dir = Path("build/review/wayside")
+if (wayside_dir / "wayside.json").exists():
     from source import wayside
     for slug in wayside.recipes:
-        render(slug, {slug: [(0,0,0,0)]}, draft, wayside.recipes)
-    render("wayside-v0.1.0-rc1-preview", wayside.layout, draft, wayside.recipes)
+        render(slug, {slug: [(0,0,0,0)]}, wayside_dir, wayside.recipes)
+    render("wayside-v0.1.0-preview", wayside.layout, wayside_dir, wayside.recipes)

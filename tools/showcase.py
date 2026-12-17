@@ -65,7 +65,8 @@ def main():
         "\n".join(sorted(selected)).encode()).hexdigest()[:12]
     out = ROOT / "candidates"
     out.mkdir()
-    archive(folder, out / f"{PREFIX}{suffix}.zip")
+    package_name = PREFIX if complete else "foundry"
+    archive(folder, out / f"{package_name}{suffix}.zip")
     sheet(models, out / f"{PREFIX}-contact-sheet.png")
     for name, source, size in [
         ("preview", Path("previews/market.png"), (1440, 960)),
@@ -74,16 +75,17 @@ def main():
         target = out / f"{PREFIX}-{name}.png"
         shutil.copyfile(source, target)
         png(target, size)
-    draft = ROOT / "wayside"
-    if (draft / "review.json").exists():
-        records = json.loads((draft / "review.json").read_text())
+    wayside_dir = ROOT / "wayside"
+    if (wayside_dir / "wayside.json").exists():
+        records = json.loads((wayside_dir / "wayside.json").read_text())
         for record in records.values():
+            record["preview"] = str(wayside_dir / Path(record["preview"]).name)
             png(record["preview"], (448, 448))
-        png(draft / "wayside-v0.1.0-rc1-preview.png", (1440, 960))
-        sheet(records, draft / "wayside-v0.1.0-rc1-contact-sheet.png",
-              "Wayside Rest   /   Roadside stop", "0.1.0-rc1", "PROTOTYPE")
+        png(wayside_dir / "wayside-v0.1.0-preview.png", (1440, 960))
+        sheet(records, wayside_dir / "wayside-v0.1.0-contact-sheet.png",
+              "Wayside Rest   /   Roadside stop", "0.1.0", "CC0 1.0")
     sums = [f"{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.name}\n" for p in sorted(out.iterdir())]
-    (out / f"{PREFIX}{suffix}-SHA256SUMS.txt").write_text("".join(sums))
+    (out / f"{package_name}{suffix}-SHA256SUMS.txt").write_text("".join(sums))
     print("Review only. No publishing or Discord delivery.", *sums, sep="\n")
 
 
