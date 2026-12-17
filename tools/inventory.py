@@ -208,6 +208,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+kickline
 thimbleway
 shoretin
 petalflight
@@ -289,6 +290,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "kickline": ("kickline.json", "0.1.0"),
     "vacrow": ("vacrow.json", "0.1.0"),
     "jetlane": ("jetlane.json", "0.1.0"),
     "arborbend": ("arborbend.json", "0.1.0"),
@@ -1432,6 +1434,9 @@ def audit(base):
     thimbleway = "portable/thimbleway/atlas.png"
     png(thimbleway, (512,32))
     claim(files, thimbleway, "thimbleway atlas")
+    kickline = "portable/kickline/atlas.png"
+    png(kickline, (512,32))
+    claim(files, kickline, "kickline atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
