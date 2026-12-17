@@ -1,0 +1,428 @@
+{
+  "sleetstar.circle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75379,
+        0,
+        -0.418
+      ],
+      [
+        0.75379,
+        1.93056,
+        0.418
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.943,
+          0
+        ],
+        "size": [
+          1.483,
+          1.886,
+          0.502
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Altitude wheel from Sleetstar   /   Mountain observatory",
+    "dimensions_m": [
+      1.50758,
+      1.93056,
+      0.836
+    ],
+    "file": "portable/sleetstar/circle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Altitude wheel",
+    "pivot": "ground",
+    "preview": "previews/sleetstar/circle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c8e09bc8c9011ff229333e6731aaeb946c9c0754f54687c69877cfee742a39a0",
+    "sockets_m": {},
+    "source": "source/sleetstar.py#circle",
+    "style": "stylized-low-poly",
+    "subcategory": "circle",
+    "tags": [
+      "brass",
+      "sight"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "winter",
+      "fantasy"
+    ],
+    "triangles": 1004,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sleetstar.dome": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.134,
+        0,
+        -1.134
+      ],
+      [
+        1.134,
+        2.433,
+        1.35874
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.007,
+          0
+        ],
+        "size": [
+          2.157,
+          2.014,
+          2.157
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Clockwork dome from Sleetstar   /   Mountain observatory",
+    "dimensions_m": [
+      2.268,
+      2.433,
+      2.49274
+    ],
+    "file": "portable/sleetstar/dome.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Clockwork dome",
+    "pivot": "ground",
+    "preview": "previews/sleetstar/dome.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bbb30b21204c1301f6c891ba6838a112ac3ba643f3bbfb3788f5ac52e372580c",
+    "sockets_m": {},
+    "source": "source/sleetstar.py#dome",
+    "style": "stylized-low-poly",
+    "subcategory": "dome",
+    "tags": [
+      "sky",
+      "lens"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "winter",
+      "fantasy"
+    ],
+    "triangles": 1284,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sleetstar.screen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.743,
+        0.0,
+        -0.3305
+      ],
+      [
+        0.743,
+        1.74,
+        0.3305
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8315,
+          0
+        ],
+        "size": [
+          1.343,
+          1.663,
+          0.195
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Frost screen from Sleetstar   /   Mountain observatory",
+    "dimensions_m": [
+      1.486,
+      1.74,
+      0.661
+    ],
+    "file": "portable/sleetstar/screen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Frost screen",
+    "pivot": "ground",
+    "preview": "previews/sleetstar/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5a49182cebc7414ee6e271342f5f381c67bc4f0f0d4067cff32e6aac82d3b5f1",
+    "sockets_m": {},
+    "source": "source/sleetstar.py#screen",
+    "style": "stylized-low-poly",
+    "subcategory": "screen",
+    "tags": [
+      "wind",
+      "shield"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "winter",
+      "fantasy"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sleetstar.shutter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8135,
+        0.0,
+        -0.2755
+      ],
+      [
+        0.8135,
+        1.5785,
+        0.2755
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7835,
+          0
+        ],
+        "size": [
+          1.531,
+          1.567,
+          0.437
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Roof shutter from Sleetstar   /   Mountain observatory",
+    "dimensions_m": [
+      1.627,
+      1.5785,
+      0.551
+    ],
+    "file": "portable/sleetstar/shutter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Roof shutter",
+    "pivot": "ground",
+    "preview": "previews/sleetstar/shutter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f4e9dfdac77f16c5ea8f0eadc68ec66200eae2f29d44e54883a1626302594364",
+    "sockets_m": {},
+    "source": "source/sleetstar.py#shutter",
+    "style": "stylized-low-poly",
+    "subcategory": "shutter",
+    "tags": [
+      "vent",
+      "louvres"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "winter",
+      "fantasy"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sleetstar.table": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.805,
+        0,
+        -0.805
+      ],
+      [
+        0.805,
+        1.136,
+        0.805
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.477,
+          0
+        ],
+        "size": [
+          1.571,
+          0.954,
+          1.571
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Star table from Sleetstar   /   Mountain observatory",
+    "dimensions_m": [
+      1.61,
+      1.136,
+      1.61
+    ],
+    "file": "portable/sleetstar/table.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Star table",
+    "pivot": "ground",
+    "preview": "previews/sleetstar/table.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e60fa4aa287134e1034f1323aa8b5574545eaabdd9a5f39acfb717c7e39af701",
+    "sockets_m": {},
+    "source": "source/sleetstar.py#table",
+    "style": "stylized-low-poly",
+    "subcategory": "table",
+    "tags": [
+      "orbit",
+      "lines"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "winter",
+      "fantasy"
+    ],
+    "triangles": 904,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sleetstar.tools": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4965,
+        0.0,
+        -0.253
+      ],
+      [
+        0.4965,
+        1.528,
+        0.253
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5525,
+          0
+        ],
+        "size": [
+          0.986,
+          1.105,
+          0.475
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Snow tools from Sleetstar   /   Mountain observatory",
+    "dimensions_m": [
+      0.993,
+      1.528,
+      0.506
+    ],
+    "file": "portable/sleetstar/tools.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Snow tools",
+    "pivot": "ground",
+    "preview": "previews/sleetstar/tools.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c698e8a9df53608f2c05ff90fc82b1d3022eb88db6d69007a5235005ebf87e80",
+    "sockets_m": {},
+    "source": "source/sleetstar.py#tools",
+    "style": "stylized-low-poly",
+    "subcategory": "tools",
+    "tags": [
+      "shovel",
+      "broom"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "winter",
+      "fantasy"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

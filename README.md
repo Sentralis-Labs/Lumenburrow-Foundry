@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Sleetstar](showcase/sleetstar-v0.1.0-contact-sheet.png) · [Models](portable/sleetstar) · [Demo](previews/sleetstar/sleetstar-v0.1.0-preview.png) · [Guide](docs/SLEETSTAR.md)
+
 [Parkbend](showcase/parkbend-v0.1.0-contact-sheet.png) · [Models](portable/parkbend) · [Demo](previews/parkbend/parkbend-v0.1.0-preview.png) · [Guide](docs/PARKBEND.md)
 
 [Presswalk](showcase/presswalk-v0.1.0-contact-sheet.png) · [Models](portable/presswalk) · [Demo](previews/presswalk/presswalk-v0.1.0-preview.png) · [Guide](docs/PRESSWALK.md)
