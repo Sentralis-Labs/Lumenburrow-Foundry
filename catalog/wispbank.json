@@ -1,0 +1,389 @@
+{
+  "wispbank.alder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.044,
+        0,
+        -0.98224
+      ],
+      [
+        1.044,
+        3.219,
+        0.98224
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1055,
+          0
+        ],
+        "size": [
+          0.212,
+          2.211,
+          0.213
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Alder sapling from Wispbank   /   Streamside foliage",
+    "dimensions_m": [
+      2.088,
+      3.219,
+      1.96448
+    ],
+    "file": "portable/wispbank/alder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Alder sapling",
+    "pivot": "ground",
+    "preview": "previews/wispbank/alder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f2d33499acd417d09b5c90d5e104b9c0f939d0d08b859eb645953f327ce06268",
+    "sockets_m": {},
+    "source": "source/wispbank.py#alder",
+    "style": "stylized-low-poly",
+    "subcategory": "alder",
+    "tags": [
+      "stream",
+      "tree"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "river",
+      "forest"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wispbank.burr": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.41424,
+        0,
+        -0.44987
+      ],
+      [
+        0.462,
+        1.292,
+        0.44987
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Bur reed from Wispbank   /   Streamside foliage",
+    "dimensions_m": [
+      0.87624,
+      1.292,
+      0.89974
+    ],
+    "file": "portable/wispbank/burr.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bur reed",
+    "pivot": "ground",
+    "preview": "previews/wispbank/burr.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7f5bfc4d412825de656eaa00154d37e4a455ab10b6fb7b3403773e99784d5db2",
+    "sockets_m": {},
+    "source": "source/wispbank.py#burr",
+    "style": "stylized-low-poly",
+    "subcategory": "burr",
+    "tags": [
+      "spiny",
+      "sedge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "river",
+      "forest"
+    ],
+    "triangles": 250,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wispbank.coppice": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.06488,
+        0,
+        -1.02989
+      ],
+      [
+        1.147,
+        2.765,
+        1.02989
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3845,
+          0
+        ],
+        "size": [
+          0.822,
+          0.769,
+          0.843
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Coppiced willow from Wispbank   /   Streamside foliage",
+    "dimensions_m": [
+      2.21188,
+      2.765,
+      2.05978
+    ],
+    "file": "portable/wispbank/coppice.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Coppiced willow",
+    "pivot": "ground",
+    "preview": "previews/wispbank/coppice.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fd34456a936103cc398b6477ae5c8a6cc8b4628bf7bb971077172dae09a1f370",
+    "sockets_m": {},
+    "source": "source/wispbank.py#coppice",
+    "style": "stylized-low-poly",
+    "subcategory": "coppice",
+    "tags": [
+      "stump",
+      "shoots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "river",
+      "forest"
+    ],
+    "triangles": 290,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wispbank.marsh": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.25747,
+        0,
+        -0.28023
+      ],
+      [
+        0.288,
+        0.461,
+        0.28023
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Marsh marigold from Wispbank   /   Streamside foliage",
+    "dimensions_m": [
+      0.54547,
+      0.461,
+      0.56046
+    ],
+    "file": "portable/wispbank/marsh.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Marsh marigold",
+    "pivot": "ground",
+    "preview": "previews/wispbank/marsh.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "92d43818e3fb139abc5687bd8700bb73110b5010f40010a86b9a169c59dfe749",
+    "sockets_m": {},
+    "source": "source/wispbank.py#marsh",
+    "style": "stylized-low-poly",
+    "subcategory": "marsh",
+    "tags": [
+      "gold",
+      "flowers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "river",
+      "forest"
+    ],
+    "triangles": 296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wispbank.watermint": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.25949,
+        0,
+        -0.2993
+      ],
+      [
+        0.271,
+        0.624,
+        0.17606
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Water mint from Wispbank   /   Streamside foliage",
+    "dimensions_m": [
+      0.53049,
+      0.624,
+      0.47536
+    ],
+    "file": "portable/wispbank/watermint.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Water mint",
+    "pivot": "ground",
+    "preview": "previews/wispbank/watermint.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "63e757524a09f6787d99296df1b86d72ebe3464e1f7a5a8e6ba795ce567e561e",
+    "sockets_m": {},
+    "source": "source/wispbank.py#watermint",
+    "style": "stylized-low-poly",
+    "subcategory": "watermint",
+    "tags": [
+      "lilac",
+      "blooms"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "river",
+      "forest"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wispbank.weeping": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.92951,
+        0,
+        -2.26827
+      ],
+      [
+        2.385,
+        4.627,
+        2.26827
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.4655,
+          0
+        ],
+        "size": [
+          0.569,
+          2.931,
+          0.584
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Weeping willow from Wispbank   /   Streamside foliage",
+    "dimensions_m": [
+      4.31451,
+      4.627,
+      4.53654
+    ],
+    "file": "portable/wispbank/weeping.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Weeping willow",
+    "pivot": "ground",
+    "preview": "previews/wispbank/weeping.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "183eb4a679bd8b1c2d92d2d3e8a2a7338d7505e2f860f0ec90e6903e2c86b055",
+    "sockets_m": {},
+    "source": "source/wispbank.py#weeping",
+    "style": "stylized-low-poly",
+    "subcategory": "weeping",
+    "tags": [
+      "tree",
+      "canopy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "river",
+      "forest"
+    ],
+    "triangles": 284,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

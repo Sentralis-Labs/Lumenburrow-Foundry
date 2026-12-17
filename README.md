@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Wispbank](showcase/wispbank-v0.1.0-contact-sheet.png) · [Models](portable/wispbank) · [Demo](previews/wispbank/wispbank-v0.1.0-preview.png) · [Guide](docs/WISPBANK.md)
+
 [Violetwell](showcase/violetwell-v0.1.0-contact-sheet.png) · [Models](portable/violetwell) · [Demo](previews/violetwell/violetwell-v0.1.0-preview.png) · [Guide](docs/VIOLETWELL.md)
 
 [Hearthcourt](showcase/hearthcourt-v0.1.0-contact-sheet.png) · [Models](portable/hearthcourt) · [Demo](previews/hearthcourt/hearthcourt-v0.1.0-preview.png) · [Guide](docs/HEARTHCOURT.md)
