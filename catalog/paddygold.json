@@ -1,0 +1,401 @@
+{
+  "paddygold.levee": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.2245,
+        0.0,
+        -2.11
+      ],
+      [
+        2.2245,
+        0.3775,
+        2.11
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.166,
+          0
+        ],
+        "size": [
+          4.449,
+          0.332,
+          1.528
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Switch levee from Paddygold   /   Rice terrace",
+    "dimensions_m": [
+      4.449,
+      0.3775,
+      4.22
+    ],
+    "file": "portable/paddygold/levee.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Switch levee",
+    "pivot": "ground",
+    "preview": "previews/paddygold/levee.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aa9e550df7f2324af6fbe3282e29dbd5217a67c4a8d60e25112b23e016422dd1",
+    "sockets_m": {},
+    "source": "source/paddygold.py#levee",
+    "style": "stylized-low-poly",
+    "subcategory": "levee",
+    "tags": [
+      "bund",
+      "path"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "paddygold.pond": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.0
+      ],
+      [
+        1.5,
+        0.3175,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1185,
+          0
+        ],
+        "size": [
+          3,
+          0.237,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flooded terrace from Paddygold   /   Rice terrace",
+    "dimensions_m": [
+      3.0,
+      0.3175,
+      2.0
+    ],
+    "file": "portable/paddygold/pond.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flooded terrace",
+    "pivot": "ground",
+    "preview": "previews/paddygold/pond.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "655b83fc29efdf8b76b35e6066d77e0125f7f1660a81ca290acdd6a567d58b2e",
+    "sockets_m": {},
+    "source": "source/paddygold.py#pond",
+    "style": "stylized-low-poly",
+    "subcategory": "pond",
+    "tags": [
+      "irrigation",
+      "bay"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "paddygold.rice": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.24449,
+        0,
+        -0.33282
+      ],
+      [
+        0.29127,
+        0.89906,
+        0.3385
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Rice panicles from Paddygold   /   Rice terrace",
+    "dimensions_m": [
+      0.53576,
+      0.89906,
+      0.67132
+    ],
+    "file": "portable/paddygold/rice.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rice panicles",
+    "pivot": "ground",
+    "preview": "previews/paddygold/rice.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f6c6d067156304cb932247822111dfdf0901ddfb7390b98350a713d795eed25f",
+    "sockets_m": {},
+    "source": "source/paddygold.py#rice",
+    "style": "stylized-low-poly",
+    "subcategory": "rice",
+    "tags": [
+      "mature",
+      "stalks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "paddygold.seedlings": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.483,
+        0.0,
+        -0.3365
+      ],
+      [
+        0.483,
+        0.39251,
+        0.3365
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Seedling mat from Paddygold   /   Rice terrace",
+    "dimensions_m": [
+      0.966,
+      0.39251,
+      0.673
+    ],
+    "file": "portable/paddygold/seedlings.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Seedling mat",
+    "pivot": "ground",
+    "preview": "previews/paddygold/seedlings.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "629e904ebbb3a15e8fd4ee2b229772eb9a3698a684ec2f73fc2ee27ed07a945c",
+    "sockets_m": {},
+    "source": "source/paddygold.py#seedlings",
+    "style": "stylized-low-poly",
+    "subcategory": "seedlings",
+    "tags": [
+      "young",
+      "shoots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "paddygold.sled": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.587,
+        0.0,
+        -0.727
+      ],
+      [
+        0.587,
+        0.932,
+        1.166
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4095,
+          0
+        ],
+        "size": [
+          1.123,
+          0.819,
+          1.461
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Basket sled from Paddygold   /   Rice terrace",
+    "dimensions_m": [
+      1.174,
+      0.932,
+      1.893
+    ],
+    "file": "portable/paddygold/sled.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Basket sled",
+    "pivot": "ground",
+    "preview": "previews/paddygold/sled.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c99a8adf88d3e601ce076af19acb83dec71102ab8904c8424ca34ecff3631f92",
+    "sockets_m": {},
+    "source": "source/paddygold.py#sled",
+    "style": "stylized-low-poly",
+    "subcategory": "sled",
+    "tags": [
+      "paddy",
+      "harvest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 928,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "paddygold.spill": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4715,
+        0.0,
+        -0.732
+      ],
+      [
+        0.4715,
+        1.046,
+        0.86
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.443,
+          0
+        ],
+        "size": [
+          0.715,
+          0.886,
+          1.411
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bamboo spillway from Paddygold   /   Rice terrace",
+    "dimensions_m": [
+      0.943,
+      1.046,
+      1.592
+    ],
+    "file": "portable/paddygold/spill.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bamboo spillway",
+    "pivot": "ground",
+    "preview": "previews/paddygold/spill.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "83ecfbebe0febfecb6c9599ae288f4998663c0f82241dcfbfd9257ecaf27ed22",
+    "sockets_m": {},
+    "source": "source/paddygold.py#spill",
+    "style": "stylized-low-poly",
+    "subcategory": "spill",
+    "tags": [
+      "flume"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 620,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

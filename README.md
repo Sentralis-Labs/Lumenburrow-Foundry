@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Cocoonhill](showcase/cocoonhill-v0.1.0-contact-sheet.png) · [Models](portable/cocoonhill) · [Demo](previews/cocoonhill/cocoonhill-v0.1.0-preview.png) · [Guide](docs/COCOONHILL.md)
+
+[Paddygold](showcase/paddygold-v0.1.0-contact-sheet.png) · [Models](portable/paddygold) · [Demo](previews/paddygold/paddygold-v0.1.0-preview.png) · [Guide](docs/PADDYGOLD.md)
+
 [Liftline](showcase/liftline-v0.1.0-contact-sheet.png) · [Models](portable/liftline) · [Demo](previews/liftline/liftline-v0.1.0-preview.png) · [Guide](docs/LIFTLINE.md)
 
 [Roofsprig](showcase/roofsprig-v0.1.0-contact-sheet.png) · [Models](portable/roofsprig) · [Demo](previews/roofsprig/roofsprig-v0.1.0-preview.png) · [Guide](docs/ROOFSPRIG.md)
