@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Ribbonbay](showcase/ribbonbay-v0.1.0-contact-sheet.png) · [Models](portable/ribbonbay) · [Demo](previews/ribbonbay/ribbonbay-v0.1.0-preview.png) · [Guide](docs/RIBBONBAY.md)
+
+[Brinebreak](showcase/brinebreak-v0.1.0-contact-sheet.png) · [Models](portable/brinebreak) · [Demo](previews/brinebreak/brinebreak-v0.1.0-preview.png) · [Guide](docs/BRINEBREAK.md)
+
 [Keelpit](showcase/keelpit-v0.1.0-contact-sheet.png) · [Models](portable/keelpit) · [Demo](previews/keelpit/keelpit-v0.1.0-preview.png) · [Guide](docs/KEELPIT.md)
 
 [Ribshore](showcase/ribshore-v0.1.0-contact-sheet.png) · [Models](portable/ribshore) · [Demo](previews/ribshore/ribshore-v0.1.0-preview.png) · [Guide](docs/RIBSHORE.md)
