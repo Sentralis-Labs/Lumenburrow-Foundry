@@ -83,6 +83,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Peakrest | source/peakrest.py, source/mesh.py | Original AI-assisted attic furnishings and roof framing. |
 | Slatecut | source/slatecut.py, source/mesh.py | Original AI-assisted stone yard, block splitting and lifting equipment. |
 | Coppersnout | source/coppersnout.py, source/mesh.py | Original AI-assisted goblin metalworking props, furnace and chute. |
+| Maltfield | source/maltfield.py, source/mesh.py | Original AI-assisted bakery oven, tools and bread workstations. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |

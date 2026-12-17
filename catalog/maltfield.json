@@ -1,0 +1,415 @@
+{
+  "maltfield.baskets": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6285,
+        0.0,
+        -0.44518
+      ],
+      [
+        0.6285,
+        0.404,
+        0.4315
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Proofing baskets from Maltfield   /   Morning bread",
+    "dimensions_m": [
+      1.257,
+      0.404,
+      0.87668
+    ],
+    "file": "portable/maltfield/baskets.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Proofing baskets",
+    "pivot": "ground",
+    "preview": "previews/maltfield/baskets.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d033190b08489fbd811d444a8426d1a257e51bdfcdf2f4e8c1714c33ed419c82",
+    "sockets_m": {},
+    "source": "source/maltfield.py#baskets",
+    "style": "stylized-low-poly",
+    "subcategory": "baskets",
+    "tags": [
+      "linen",
+      "rise"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 552,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "maltfield.bench": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8365,
+        0.0,
+        -0.4345
+      ],
+      [
+        0.8365,
+        1.12,
+        0.4345
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.467,
+          0
+        ],
+        "size": [
+          1.603,
+          0.934,
+          0.837
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dough table from Maltfield   /   Morning bread",
+    "dimensions_m": [
+      1.673,
+      1.12,
+      0.869
+    ],
+    "file": "portable/maltfield/bench.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dough table",
+    "pivot": "ground",
+    "preview": "previews/maltfield/bench.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "592570d7a408618d38b7523aab9a0b20bc66c1e92b878c9654c4bbd0ec2141e5",
+    "sockets_m": {},
+    "source": "source/maltfield.py#bench",
+    "style": "stylized-low-poly",
+    "subcategory": "bench",
+    "tags": [
+      "knead",
+      "pin"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 284,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "maltfield.flour": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.682,
+        0.0,
+        -0.422
+      ],
+      [
+        0.682,
+        0.8855,
+        0.46651
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4365,
+          0
+        ],
+        "size": [
+          1.324,
+          0.873,
+          0.794
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flour chest from Maltfield   /   Morning bread",
+    "dimensions_m": [
+      1.364,
+      0.8855,
+      0.88851
+    ],
+    "file": "portable/maltfield/flour.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flour chest",
+    "pivot": "ground",
+    "preview": "previews/maltfield/flour.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "95a725c24a6beb4979da83a1d22097bad611d4d709a5c0229ee2cb1ce5c86874",
+    "sockets_m": {},
+    "source": "source/maltfield.py#flour",
+    "style": "stylized-low-poly",
+    "subcategory": "flour",
+    "tags": [
+      "wheat",
+      "chest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "maltfield.oven": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0255,
+        0.0,
+        -0.938
+      ],
+      [
+        1.0255,
+        2.3785,
+        1.17333
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9465,
+          0
+        ],
+        "size": [
+          1.836,
+          1.893,
+          1.674
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Brick bread oven from Maltfield   /   Morning bread",
+    "dimensions_m": [
+      2.051,
+      2.3785,
+      2.11133
+    ],
+    "file": "portable/maltfield/oven.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Brick bread oven",
+    "pivot": "ground",
+    "preview": "previews/maltfield/oven.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "36b7f340273166c9d0e6b330ddffa9f4d5586d6a798a16a4176fa8157af16959",
+    "sockets_m": {},
+    "source": "source/maltfield.py#oven",
+    "style": "stylized-low-poly",
+    "subcategory": "oven",
+    "tags": [
+      "kiln",
+      "loaf"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 696,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "maltfield.peel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4805,
+        0.0,
+        -0.188
+      ],
+      [
+        0.4805,
+        2.066,
+        0.188
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9205,
+          0
+        ],
+        "size": [
+          0.912,
+          1.841,
+          0.294
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Peel stand from Maltfield   /   Morning bread",
+    "dimensions_m": [
+      0.961,
+      2.066,
+      0.376
+    ],
+    "file": "portable/maltfield/peel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Peel stand",
+    "pivot": "ground",
+    "preview": "previews/maltfield/peel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "73bc3e0c1bf0ede179b366501edd6c67be68d57878d7277a41fb600a001bff9a",
+    "sockets_m": {},
+    "source": "source/maltfield.py#peel",
+    "style": "stylized-low-poly",
+    "subcategory": "peel",
+    "tags": [
+      "paddles",
+      "tools"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "maltfield.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7615,
+        0.0,
+        -0.3055
+      ],
+      [
+        0.7615,
+        1.926,
+        0.3055
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9255,
+          0
+        ],
+        "size": [
+          1.506,
+          1.851,
+          0.616
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cooling rack from Maltfield   /   Morning bread",
+    "dimensions_m": [
+      1.523,
+      1.926,
+      0.611
+    ],
+    "file": "portable/maltfield/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cooling rack",
+    "pivot": "ground",
+    "preview": "previews/maltfield/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9b3d192d334eef76d944054dc049a761a17af71730610fc40ecb38fb12f2507c",
+    "sockets_m": {},
+    "source": "source/maltfield.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "bread",
+      "storage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 864,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
