@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Canterpost](showcase/canterpost-v0.1.0-contact-sheet.png) · [Models](portable/canterpost) · [Demo](previews/canterpost/canterpost-v0.1.0-preview.png) · [Guide](docs/CANTERPOST.md)
+
+[Reinwright](showcase/reinwright-v0.1.0-contact-sheet.png) · [Models](portable/reinwright) · [Demo](previews/reinwright/reinwright-v0.1.0-preview.png) · [Guide](docs/REINWRIGHT.md)
+
 [Braidvale](showcase/braidvale-v0.1.0-contact-sheet.png) · [Models](portable/braidvale) · [Demo](previews/braidvale/braidvale-v0.1.0-preview.png) · [Guide](docs/BRAIDVALE.md)
 
 [Cloudculm](showcase/cloudculm-v0.1.0-contact-sheet.png) · [Models](portable/cloudculm) · [Demo](previews/cloudculm/cloudculm-v0.1.0-preview.png) · [Guide](docs/CLOUDCULM.md)
