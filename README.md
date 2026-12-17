@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Cueclub](showcase/cueclub-v0.1.0-contact-sheet.png) · [Models](portable/cueclub) · [Demo](previews/cueclub/cueclub-v0.1.0-preview.png) · [Guide](docs/CUECLUB.md)
+
+[Strikebay](showcase/strikebay-v0.1.0-contact-sheet.png) · [Models](portable/strikebay) · [Demo](previews/strikebay/strikebay-v0.1.0-preview.png) · [Guide](docs/STRIKEBAY.md)
+
 [Rosehall](showcase/rosehall-v0.1.0-contact-sheet.png) · [Models](portable/rosehall) · [Demo](previews/rosehall/rosehall-v0.1.0-preview.png) · [Guide](docs/ROSEHALL.md)
 
 [Rosethread](showcase/rosethread-v0.1.0-contact-sheet.png) · [Models](portable/rosethread) · [Demo](previews/rosethread/rosethread-v0.1.0-preview.png) · [Guide](docs/ROSETHREAD.md)
