@@ -1,0 +1,415 @@
+{
+  "cocoonhill.leaves": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.60849,
+        0,
+        -0.59086
+      ],
+      [
+        0.60191,
+        1.30831,
+        0.62259
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.412,
+          0
+        ],
+        "size": [
+          0.862,
+          0.824,
+          0.855
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mulberry basket from Cocoonhill   /   Silk farm",
+    "dimensions_m": [
+      1.2104,
+      1.30831,
+      1.21345
+    ],
+    "file": "portable/cocoonhill/leaves.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mulberry basket",
+    "pivot": "ground",
+    "preview": "previews/cocoonhill/leaves.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5d9661f33c522cc088fadff4993463505459482d43d7224cf827de2654b2873d",
+    "sockets_m": {},
+    "source": "source/cocoonhill.py#leaves",
+    "style": "stylized-low-poly",
+    "subcategory": "leaves",
+    "tags": [
+      "leaf",
+      "carrier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cocoonhill.mat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.781,
+        0.0,
+        -0.5325
+      ],
+      [
+        0.781,
+        0.207,
+        0.5325
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Silkworm mat from Cocoonhill   /   Silk farm",
+    "dimensions_m": [
+      1.562,
+      0.207,
+      1.065
+    ],
+    "file": "portable/cocoonhill/mat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Silkworm mat",
+    "pivot": "ground",
+    "preview": "previews/cocoonhill/mat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "96c09825804d224544ee0b86d9da635c9ce131db6573393692e6e369dbd712e6",
+    "sockets_m": {},
+    "source": "source/cocoonhill.py#mat",
+    "style": "stylized-low-poly",
+    "subcategory": "mat",
+    "tags": [
+      "feeding",
+      "tray"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 944,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cocoonhill.mulberry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.274,
+        0,
+        -1.19482
+      ],
+      [
+        1.274,
+        2.237,
+        1.19482
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.407,
+          0
+        ],
+        "size": [
+          0.441,
+          0.814,
+          0.439
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mulberry coppice from Cocoonhill   /   Silk farm",
+    "dimensions_m": [
+      2.548,
+      2.237,
+      2.38964
+    ],
+    "file": "portable/cocoonhill/mulberry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mulberry coppice",
+    "pivot": "ground",
+    "preview": "previews/cocoonhill/mulberry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "04486fd15c7aec4e74041436d276d357a409eb6ec24372a84bf855d1db114cf5",
+    "sockets_m": {},
+    "source": "source/cocoonhill.py#mulberry",
+    "style": "stylized-low-poly",
+    "subcategory": "mulberry",
+    "tags": [
+      "feed",
+      "leaves"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cocoonhill.skein": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.824,
+        0.0,
+        -0.363
+      ],
+      [
+        0.824,
+        1.668,
+        0.363
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.771,
+          0
+        ],
+        "size": [
+          1.502,
+          1.542,
+          0.373
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Skein frame from Cocoonhill   /   Silk farm",
+    "dimensions_m": [
+      1.648,
+      1.668,
+      0.726
+    ],
+    "file": "portable/cocoonhill/skein.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Skein frame",
+    "pivot": "ground",
+    "preview": "previews/cocoonhill/skein.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "51d8bc886f23e59085a23b4f95e8f2f794eed6a6c59de0911f6a1e9a74e7c643",
+    "sockets_m": {},
+    "source": "source/cocoonhill.py#skein",
+    "style": "stylized-low-poly",
+    "subcategory": "skein",
+    "tags": [
+      "hanging",
+      "strands"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 604,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cocoonhill.tower": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.552,
+        0.0,
+        -0.437
+      ],
+      [
+        0.552,
+        1.874,
+        0.437
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.893,
+          0
+        ],
+        "size": [
+          1.061,
+          1.786,
+          0.842
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cocoon trays from Cocoonhill   /   Silk farm",
+    "dimensions_m": [
+      1.104,
+      1.874,
+      0.874
+    ],
+    "file": "portable/cocoonhill/tower.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cocoon trays",
+    "pivot": "ground",
+    "preview": "previews/cocoonhill/tower.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a9755b6e599f648f85d721e9321d2a8e75bce0b7197c785e34184c1315639d78",
+    "sockets_m": {},
+    "source": "source/cocoonhill.py#tower",
+    "style": "stylized-low-poly",
+    "subcategory": "tower",
+    "tags": [
+      "sorting",
+      "tower"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1138,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cocoonhill.wheel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4125,
+        0.0,
+        -0.6845
+      ],
+      [
+        0.761,
+        1.45624,
+        0.6845
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6645,
+          0
+        ],
+        "size": [
+          0.834,
+          1.329,
+          1.231
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Silk reel from Cocoonhill   /   Silk farm",
+    "dimensions_m": [
+      1.1735,
+      1.45624,
+      1.369
+    ],
+    "file": "portable/cocoonhill/wheel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Silk reel",
+    "pivot": "ground",
+    "preview": "previews/cocoonhill/wheel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4d81222bf647a23f9cd3bfcd1ae5a3583243c4727bce3cb8a0089d2cb058d91f",
+    "sockets_m": {},
+    "source": "source/cocoonhill.py#wheel",
+    "style": "stylized-low-poly",
+    "subcategory": "wheel",
+    "tags": [
+      "thread",
+      "spooling"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 860,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
