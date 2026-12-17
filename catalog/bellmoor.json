@@ -1,0 +1,451 @@
+{
+  "bellmoor.ballast": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0695,
+        0.0,
+        -0.4485
+      ],
+      [
+        1.0695,
+        1.5335,
+        0.4485
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.717,
+          0
+        ],
+        "size": [
+          1.955,
+          1.434,
+          0.576
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Trim bags from Bellmoor   /   Sky harbor",
+    "dimensions_m": [
+      2.139,
+      1.5335,
+      0.897
+    ],
+    "file": "portable/bellmoor/ballast.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Trim bags",
+    "pivot": "ground",
+    "preview": "previews/bellmoor/ballast.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0bf201e9c617755f1ebf02ea7dd30ea6e1d22c5af5926056a1738c590e50a862",
+    "sockets_m": {},
+    "source": "source/bellmoor.py#ballast",
+    "style": "stylized-low-poly",
+    "subcategory": "ballast",
+    "tags": [
+      "rack",
+      "weights"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 564,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellmoor.boarding": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.991,
+        0.0,
+        -2.99
+      ],
+      [
+        0.991,
+        1.389,
+        2.4
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.111,
+          0
+        ],
+        "size": [
+          1.882,
+          0.222,
+          4.8
+        ]
+      },
+      {
+        "center": [
+          -0.894,
+          0.795,
+          0
+        ],
+        "size": [
+          0.118,
+          1.142,
+          4.738
+        ]
+      },
+      {
+        "center": [
+          0.894,
+          0.795,
+          0
+        ],
+        "size": [
+          0.118,
+          1.142,
+          4.738
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Boarding bridge from Bellmoor   /   Sky harbor",
+    "dimensions_m": [
+      1.982,
+      1.389,
+      5.39
+    ],
+    "file": "portable/bellmoor/boarding.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Boarding bridge",
+    "pivot": "ground",
+    "preview": "previews/bellmoor/boarding.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "50d24a8bfc185990a5427ecef0836e1b93c0b48b5c0930d07951b63f769ac742",
+    "sockets_m": {},
+    "source": "source/bellmoor.py#boarding",
+    "style": "stylized-low-poly",
+    "subcategory": "boarding",
+    "tags": [
+      "gangway"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 716,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellmoor.drum": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.304,
+        0,
+        -2.304
+      ],
+      [
+        2.304,
+        1.22,
+        2.6085
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.61,
+          0
+        ],
+        "size": [
+          4.448,
+          1.22,
+          4.448
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lookout drum from Bellmoor   /   Sky harbor",
+    "dimensions_m": [
+      4.608,
+      1.22,
+      4.9125
+    ],
+    "file": "portable/bellmoor/drum.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lookout drum",
+    "pivot": "ground",
+    "preview": "previews/bellmoor/drum.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a826caba8221a02e21b8a54d11484fd6a6af51737ee0a53d3fdc6a6e1e54c43e",
+    "sockets_m": {},
+    "source": "source/bellmoor.py#drum",
+    "style": "stylized-low-poly",
+    "subcategory": "drum",
+    "tags": [
+      "landing",
+      "tower"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 664,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellmoor.fork": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.681,
+        0,
+        -0.37091
+      ],
+      [
+        0.681,
+        2.22,
+        0.37091
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.967,
+          0
+        ],
+        "size": [
+          0.587,
+          1.934,
+          0.463
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Berthing fork from Bellmoor   /   Sky harbor",
+    "dimensions_m": [
+      1.362,
+      2.22,
+      0.74182
+    ],
+    "file": "portable/bellmoor/fork.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Berthing fork",
+    "pivot": "ground",
+    "preview": "previews/bellmoor/fork.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fe0109a62b5e45767b1f755fa554eb886bd42e24b9e9dea7fdc800e26ef25185",
+    "sockets_m": {},
+    "source": "source/bellmoor.py#fork",
+    "style": "stylized-low-poly",
+    "subcategory": "fork",
+    "tags": [
+      "airship",
+      "tie"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellmoor.schedule": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.957,
+        0.0,
+        -0.2645
+      ],
+      [
+        0.957,
+        2.308,
+        0.2645
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.079,
+          0
+        ],
+        "size": [
+          1.726,
+          2.158,
+          0.313
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Departure board from Bellmoor   /   Sky harbor",
+    "dimensions_m": [
+      1.914,
+      2.308,
+      0.529
+    ],
+    "file": "portable/bellmoor/schedule.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Departure board",
+    "pivot": "ground",
+    "preview": "previews/bellmoor/schedule.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d6637abf1e6b3ff7c97ff8bf312bec39ac1373ecb92cf2f48a36ad9b621198a9",
+    "sockets_m": {},
+    "source": "source/bellmoor.py#schedule",
+    "style": "stylized-low-poly",
+    "subcategory": "schedule",
+    "tags": [
+      "flight",
+      "times"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellmoor.windsock": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.318,
+        0,
+        -0.3483
+      ],
+      [
+        2.35472,
+        3.36726,
+        0.3483
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.6125,
+          0
+        ],
+        "size": [
+          0.279,
+          3.225,
+          0.279
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wind streamer from Bellmoor   /   Sky harbor",
+    "dimensions_m": [
+      2.67272,
+      3.36726,
+      0.6966
+    ],
+    "file": "portable/bellmoor/windsock.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wind streamer",
+    "pivot": "ground",
+    "preview": "previews/bellmoor/windsock.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "79fd0ce01a9f295f30ba345419216e029d0db56b2fdbba1d0f5627c905012f58",
+    "sockets_m": {},
+    "source": "source/bellmoor.py#windsock",
+    "style": "stylized-low-poly",
+    "subcategory": "windsock",
+    "tags": [
+      "wind",
+      "flag"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

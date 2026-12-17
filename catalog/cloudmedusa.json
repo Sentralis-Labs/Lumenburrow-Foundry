@@ -1,0 +1,435 @@
+{
+  "cloudmedusa.basket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.838,
+        0.0,
+        -1.2875
+      ],
+      [
+        1.838,
+        1.206,
+        1.309
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          0
+        ],
+        "size": [
+          3.66,
+          0.36,
+          2.56
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.75,
+          -1.177
+        ],
+        "size": [
+          3.312,
+          0.763,
+          0.171
+        ]
+      },
+      {
+        "center": [
+          -1.735,
+          0.753,
+          0
+        ],
+        "size": [
+          0.181,
+          0.766,
+          2.526
+        ]
+      },
+      {
+        "center": [
+          1.735,
+          0.753,
+          0
+        ],
+        "size": [
+          0.181,
+          0.766,
+          2.526
+        ]
+      },
+      {
+        "center": [
+          -1.125,
+          0.753,
+          1.172
+        ],
+        "size": [
+          1.052,
+          0.766,
+          0.153
+        ]
+      },
+      {
+        "center": [
+          1.125,
+          0.753,
+          1.172
+        ],
+        "size": [
+          1.052,
+          0.766,
+          0.153
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Boarding basket from Cloudmedusa   /   Sky ferry",
+    "dimensions_m": [
+      3.676,
+      1.206,
+      2.5965
+    ],
+    "file": "portable/cloudmedusa/basket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Boarding basket",
+    "pivot": "ground",
+    "preview": "previews/cloudmedusa/basket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "12ba05cc76ae313a42773747e6c9a46d8dc7866e81e7b644831d935c92502e92",
+    "sockets_m": {},
+    "source": "source/cloudmedusa.py#basket",
+    "style": "stylized-low-poly",
+    "subcategory": "basket",
+    "tags": [
+      "passenger",
+      "well"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cloudmedusa.cabin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.76,
+        0.0,
+        -0.569
+      ],
+      [
+        0.76,
+        2.301,
+        0.569
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.988,
+          0
+        ],
+        "size": [
+          1.39,
+          1.976,
+          0.847
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pilot house from Cloudmedusa   /   Sky ferry",
+    "dimensions_m": [
+      1.52,
+      2.301,
+      1.138
+    ],
+    "file": "portable/cloudmedusa/cabin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pilot house",
+    "pivot": "ground",
+    "preview": "previews/cloudmedusa/cabin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "69cab34004b281a9293b3a2b13ddbcd4f1f4db40c7c7120dbbfb96fcae05be0e",
+    "sockets_m": {},
+    "source": "source/cloudmedusa.py#cabin",
+    "style": "stylized-low-poly",
+    "subcategory": "cabin",
+    "tags": [
+      "window",
+      "pod"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 164,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cloudmedusa.envelope": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.316,
+        0,
+        -3.21472
+      ],
+      [
+        3.316,
+        3.237,
+        3.21472
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Medusa bell from Cloudmedusa   /   Sky ferry",
+    "dimensions_m": [
+      6.632,
+      3.237,
+      6.42944
+    ],
+    "file": "portable/cloudmedusa/envelope.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Medusa bell",
+    "pivot": "ground",
+    "preview": "previews/cloudmedusa/envelope.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3b46d5594f8ee4c235625d19bc1dff894f5c8e4457935a5297c545466674c071",
+    "sockets_m": {},
+    "source": "source/cloudmedusa.py#envelope",
+    "style": "stylized-low-poly",
+    "subcategory": "envelope",
+    "tags": [
+      "air",
+      "bladder"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cloudmedusa.fan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.97192,
+        0.0,
+        -0.421
+      ],
+      [
+        0.97192,
+        1.94204,
+        0.511
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Steering fan from Cloudmedusa   /   Sky ferry",
+    "dimensions_m": [
+      1.94384,
+      1.94204,
+      0.932
+    ],
+    "file": "portable/cloudmedusa/fan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Steering fan",
+    "pivot": "ground",
+    "preview": "previews/cloudmedusa/fan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "35e7a61f84d5f4c74fe233248ef3e9ddd84858e34c17b4c8e23acb8a3f7e126f",
+    "sockets_m": {},
+    "source": "source/cloudmedusa.py#fan",
+    "style": "stylized-low-poly",
+    "subcategory": "fan",
+    "tags": [
+      "ring",
+      "propeller"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cloudmedusa.skids": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.593,
+        0.0,
+        -1.69187
+      ],
+      [
+        1.593,
+        0.86,
+        1.69187
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Landing skids from Cloudmedusa   /   Sky ferry",
+    "dimensions_m": [
+      3.186,
+      0.86,
+      3.38374
+    ],
+    "file": "portable/cloudmedusa/skids.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Landing skids",
+    "pivot": "ground",
+    "preview": "previews/cloudmedusa/skids.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "457a3d87d788833aa018fab5dc9a8716d0a5eddb5d7852afca9af3494ddaa667",
+    "sockets_m": {},
+    "source": "source/cloudmedusa.py#skids",
+    "style": "stylized-low-poly",
+    "subcategory": "skids",
+    "tags": [
+      "gold",
+      "struts"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cloudmedusa.tendrils": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.3501,
+        0,
+        -2.3501
+      ],
+      [
+        2.3501,
+        3.59945,
+        2.3501
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Trailing ribbons from Cloudmedusa   /   Sky ferry",
+    "dimensions_m": [
+      4.7002,
+      3.59945,
+      4.7002
+    ],
+    "file": "portable/cloudmedusa/tendrils.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Trailing ribbons",
+    "pivot": "ground",
+    "preview": "previews/cloudmedusa/tendrils.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bdb0a69295521b0a710048704082d32276e40ba3fcac3256c7f88129e12dce3f",
+    "sockets_m": {},
+    "source": "source/cloudmedusa.py#tendrils",
+    "style": "stylized-low-poly",
+    "subcategory": "tendrils",
+    "tags": [
+      "rigging"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1104,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -393,6 +393,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Gemwright | source/gemwright.py, source/mesh.py | Original AI-assisted court jeweler workstations, tools and jeweled display stands. |
 | Leafstep | source/leafstep.py, source/mesh.py | Original AI-assisted tea terraces, shade frame and plucking equipment. |
 | Teaweald | source/teaweald.py, source/mesh.py | Original AI-assisted tea processing equipment from withering bed to packed bricks. |
+| Cloudmedusa | source/cloudmedusa.py, source/mesh.py | Original AI-assisted fantasy jellyfish sky ferry with modular passenger basket and flight rig. |
+| Bellmoor | source/bellmoor.py, source/mesh.py | Original AI-assisted sky harbor tower, boarding span and airship station equipment. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
