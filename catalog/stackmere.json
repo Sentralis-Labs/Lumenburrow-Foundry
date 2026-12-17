@@ -1,0 +1,415 @@
+{
+  "stackmere.carrel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7315,
+        0.0,
+        -0.454
+      ],
+      [
+        0.7315,
+        1.292,
+        0.454
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.646,
+          0
+        ],
+        "size": [
+          1.397,
+          1.292,
+          0.836
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Quiet carrel from Stackmere   /   Reading room",
+    "dimensions_m": [
+      1.463,
+      1.292,
+      0.908
+    ],
+    "file": "portable/stackmere/carrel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Quiet carrel",
+    "pivot": "ground",
+    "preview": "previews/stackmere/carrel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cac4287ccf355f24156025500659d3be1ae6e6fab395183c2210179ac779ba17",
+    "sockets_m": {},
+    "source": "source/stackmere.py#carrel",
+    "style": "stylized-low-poly",
+    "subcategory": "carrel",
+    "tags": [
+      "study",
+      "book"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stackmere.lamp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.271,
+        0,
+        -0.15597
+      ],
+      [
+        0.20812,
+        0.63838,
+        0.15597
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Articulated lamp from Stackmere   /   Reading room",
+    "dimensions_m": [
+      0.47912,
+      0.63838,
+      0.31194
+    ],
+    "file": "portable/stackmere/lamp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Articulated lamp",
+    "pivot": "ground",
+    "preview": "previews/stackmere/lamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d646af2b0eff648f58d16c4ab567d7a9e210f6bc826002a571b8e72192269018",
+    "sockets_m": {},
+    "source": "source/stackmere.py#lamp",
+    "style": "stylized-low-poly",
+    "subcategory": "lamp",
+    "tags": [
+      "reading",
+      "light"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 232,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stackmere.returns": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4655,
+        0.0,
+        -0.386
+      ],
+      [
+        0.4655,
+        1.3025,
+        0.628
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6495,
+          0
+        ],
+        "size": [
+          0.857,
+          1.299,
+          0.753
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Return cabinet from Stackmere   /   Reading room",
+    "dimensions_m": [
+      0.931,
+      1.3025,
+      1.014
+    ],
+    "file": "portable/stackmere/returns.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Return cabinet",
+    "pivot": "ground",
+    "preview": "previews/stackmere/returns.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "02fcf83fbb4b51df4080ad03ae4f3df8949c097f934d79e6b92e38d94ec3472b",
+    "sockets_m": {},
+    "source": "source/stackmere.py#returns",
+    "style": "stylized-low-poly",
+    "subcategory": "returns",
+    "tags": [
+      "book",
+      "drop"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 96,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stackmere.rolling": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.412,
+        0.0,
+        -0.54306
+      ],
+      [
+        0.412,
+        2.30108,
+        0.46315
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1055,
+          0
+        ],
+        "size": [
+          0.714,
+          2.211,
+          0.741
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rolling ladder from Stackmere   /   Reading room",
+    "dimensions_m": [
+      0.824,
+      2.30108,
+      1.00621
+    ],
+    "file": "portable/stackmere/rolling.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rolling ladder",
+    "pivot": "ground",
+    "preview": "previews/stackmere/rolling.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c63c6975e62561011f52dc7ad6138141f82074a4764225da59b660c05d259059",
+    "sockets_m": {},
+    "source": "source/stackmere.py#rolling",
+    "style": "stylized-low-poly",
+    "subcategory": "rolling",
+    "tags": [
+      "wheels",
+      "library"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 212,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stackmere.stacks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.071,
+        0.0,
+        -0.377
+      ],
+      [
+        1.071,
+        2.342,
+        0.47556
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.159,
+          0
+        ],
+        "size": [
+          2.122,
+          2.318,
+          0.743
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Island stacks from Stackmere   /   Reading room",
+    "dimensions_m": [
+      2.142,
+      2.342,
+      0.85256
+    ],
+    "file": "portable/stackmere/stacks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Island stacks",
+    "pivot": "ground",
+    "preview": "previews/stackmere/stacks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cd21427a7199733020ac10e06942fd867c389d2bf45577d86a64c12b1fc6f9ef",
+    "sockets_m": {},
+    "source": "source/stackmere.py#stacks",
+    "style": "stylized-low-poly",
+    "subcategory": "stacks",
+    "tags": [
+      "books",
+      "birch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 1264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stackmere.stool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.297,
+        0.0,
+        -0.282
+      ],
+      [
+        0.297,
+        0.48,
+        0.282
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.236,
+          0
+        ],
+        "size": [
+          0.583,
+          0.472,
+          0.551
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Step stool from Stackmere   /   Reading room",
+    "dimensions_m": [
+      0.594,
+      0.48,
+      0.564
+    ],
+    "file": "portable/stackmere/stool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Step stool",
+    "pivot": "ground",
+    "preview": "previews/stackmere/stool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f80c585b063f63e91204f2ca98a3b50caac5e3adf40a181e12c3aea4e608c559",
+    "sockets_m": {},
+    "source": "source/stackmere.py#stool",
+    "style": "stylized-low-poly",
+    "subcategory": "stool",
+    "tags": [
+      "treads",
+      "library"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

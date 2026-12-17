@@ -1,0 +1,440 @@
+{
+  "loanbridge.bin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5615,
+        0.0,
+        -0.3795
+      ],
+      [
+        0.5615,
+        0.9605,
+        0.3795
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4455,
+          0
+        ],
+        "size": [
+          1.064,
+          0.891,
+          0.721
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Return trolley from Loanbridge   /   Library entrance",
+    "dimensions_m": [
+      1.123,
+      0.9605,
+      0.759
+    ],
+    "file": "portable/loanbridge/bin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Return trolley",
+    "pivot": "ground",
+    "preview": "previews/loanbridge/bin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8d464e6117ec0c6536a9a858066340ec8056e184840ad501b2a5e2c57d62609b",
+    "sockets_m": {},
+    "source": "source/loanbridge.py#bin",
+    "style": "stylized-low-poly",
+    "subcategory": "bin",
+    "tags": [
+      "book",
+      "bin"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 400,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "loanbridge.counter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0865,
+        0.0,
+        -0.4305
+      ],
+      [
+        1.0865,
+        1.1245,
+        0.4305
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.397,
+          0
+        ],
+        "size": [
+          2.147,
+          0.794,
+          0.837
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Loan counter from Loanbridge   /   Library entrance",
+    "dimensions_m": [
+      2.173,
+      1.1245,
+      0.861
+    ],
+    "file": "portable/loanbridge/counter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Loan counter",
+    "pivot": "ground",
+    "preview": "previews/loanbridge/counter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3f604c23815859907346077ff0871601d26c222a9379069181f05c73af822f2f",
+    "sockets_m": {},
+    "source": "source/loanbridge.py#counter",
+    "style": "stylized-low-poly",
+    "subcategory": "counter",
+    "tags": [
+      "service",
+      "desk"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "loanbridge.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.84,
+        0.0,
+        -0.3955
+      ],
+      [
+        0.84,
+        1.514,
+        0.3955
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.72,
+          0.759,
+          0
+        ],
+        "size": [
+          0.24,
+          1.518,
+          0.791
+        ]
+      },
+      {
+        "center": [
+          0.72,
+          0.759,
+          0
+        ],
+        "size": [
+          0.24,
+          1.518,
+          0.791
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reader gate from Loanbridge   /   Library entrance",
+    "dimensions_m": [
+      1.68,
+      1.514,
+      0.791
+    ],
+    "file": "portable/loanbridge/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reader gate",
+    "pivot": "ground",
+    "preview": "previews/loanbridge/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "abb7ba121abf3a645aaff513bd8d85e873b1bf69acb859097ae00e6495f0701e",
+    "sockets_m": {},
+    "source": "source/loanbridge.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "exit",
+      "panels"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "loanbridge.holds": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8805,
+        0.0,
+        -0.2745
+      ],
+      [
+        0.8805,
+        1.698,
+        0.2745
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8385,
+          0
+        ],
+        "size": [
+          1.746,
+          1.677,
+          0.547
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reserve cubbies from Loanbridge   /   Library entrance",
+    "dimensions_m": [
+      1.761,
+      1.698,
+      0.549
+    ],
+    "file": "portable/loanbridge/holds.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reserve cubbies",
+    "pivot": "ground",
+    "preview": "previews/loanbridge/holds.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8952350407e696e25ee167061033230e833f1c9ca009d3bc5f3e55631cc8ddda",
+    "sockets_m": {},
+    "source": "source/loanbridge.py#holds",
+    "style": "stylized-low-poly",
+    "subcategory": "holds",
+    "tags": [
+      "holds",
+      "lockers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 600,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "loanbridge.queue": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.987,
+        0,
+        -0.19306
+      ],
+      [
+        0.987,
+        0.961,
+        0.19306
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4755,
+          0
+        ],
+        "size": [
+          1.652,
+          0.951,
+          0.164
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Queue belt from Loanbridge   /   Library entrance",
+    "dimensions_m": [
+      1.974,
+      0.961,
+      0.38612
+    ],
+    "file": "portable/loanbridge/queue.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Queue belt",
+    "pivot": "ground",
+    "preview": "previews/loanbridge/queue.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8b0cf43a890d0e5b3ef888aadfa71afbc81b9ee2ab9a10558db956873a3b9a69",
+    "sockets_m": {},
+    "source": "source/loanbridge.py#queue",
+    "style": "stylized-low-poly",
+    "subcategory": "queue",
+    "tags": [
+      "retractable",
+      "rail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 236,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "loanbridge.scanner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.249,
+        0.0,
+        -0.27
+      ],
+      [
+        0.249,
+        0.669,
+        0.331
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2695,
+          0
+        ],
+        "size": [
+          0.468,
+          0.539,
+          0.537
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Book scanner from Loanbridge   /   Library entrance",
+    "dimensions_m": [
+      0.498,
+      0.669,
+      0.601
+    ],
+    "file": "portable/loanbridge/scanner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Book scanner",
+    "pivot": "ground",
+    "preview": "previews/loanbridge/scanner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4751d985932ac43bf7e45339d7fd595ea7ec15ad28e2253dc8d3fedbcdec493e",
+    "sockets_m": {},
+    "source": "source/loanbridge.py#scanner",
+    "style": "stylized-low-poly",
+    "subcategory": "scanner",
+    "tags": [
+      "checkout",
+      "reader"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -260,6 +260,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Bellowsrest | source/bellowsrest.py, source/mesh.py | Original AI-assisted smith’s compact sleeping loft and living quarters. |
 | Veinspan | source/veinspan.py, source/mesh.py | Original AI-assisted rope walkway and mineral cave landings. |
 | Underhaul | source/underhaul.py, source/mesh.py | Original AI-assisted cave lift cage, chain and suspension hardware. |
+| Stackmere | source/stackmere.py, source/mesh.py | Original AI-assisted birch library stacks and study area. |
+| Loanbridge | source/loanbridge.py, source/mesh.py | Original AI-assisted modern library circulation and entrance furniture. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
