@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Spokehill](showcase/spokehill-v0.1.0-contact-sheet.png) · [Models](portable/spokehill) · [Demo](previews/spokehill/spokehill-v0.1.0-preview.png) · [Guide](docs/SPOKEHILL.md)
+
 [Rushfen](showcase/rushfen-v0.1.0-contact-sheet.png) · [Models](portable/rushfen) · [Demo](previews/rushfen/rushfen-v0.1.0-preview.png) · [Guide](docs/RUSHFEN.md)
 
 [Oatwatch](showcase/oatwatch-v0.1.0-contact-sheet.png) · [Models](portable/oatwatch) · [Demo](previews/oatwatch/oatwatch-v0.1.0-preview.png) · [Guide](docs/OATWATCH.md)
