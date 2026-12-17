@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Sunvane](showcase/sunvane-v0.1.0-contact-sheet.png) · [Models](portable/sunvane) · [Demo](previews/sunvane/sunvane-v0.1.0-preview.png) · [Guide](docs/SUNVANE.md)
+
+[Haliteway](showcase/haliteway-v0.1.0-contact-sheet.png) · [Models](portable/haliteway) · [Demo](previews/haliteway/haliteway-v0.1.0-preview.png) · [Guide](docs/HALITEWAY.md)
+
 [Surveyorn](showcase/surveyorn-v0.1.0-contact-sheet.png) · [Models](portable/surveyorn) · [Demo](previews/surveyorn/surveyorn-v0.1.0-preview.png) · [Guide](docs/SURVEYORN.md)
 
 [Gypslight](showcase/gypslight-v0.1.0-contact-sheet.png) · [Models](portable/gypslight) · [Demo](previews/gypslight/gypslight-v0.1.0-preview.png) · [Guide](docs/GYPSLIGHT.md)
