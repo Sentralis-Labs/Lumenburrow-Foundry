@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Propbank](showcase/propbank-v0.1.0-contact-sheet.png) · [Models](portable/propbank) · [Demo](previews/propbank/propbank-v0.1.0-preview.png) · [Guide](docs/PROPBANK.md)
+
+[Brackroot](showcase/brackroot-v0.1.0-contact-sheet.png) · [Models](portable/brackroot) · [Demo](previews/brackroot/brackroot-v0.1.0-preview.png) · [Guide](docs/BRACKROOT.md)
+
 [Stillpetal](showcase/stillpetal-v0.1.0-contact-sheet.png) · [Models](portable/stillpetal) · [Demo](previews/stillpetal/stillpetal-v0.1.0-preview.png) · [Guide](docs/STILLPETAL.md)
 
 [Violetacre](showcase/violetacre-v0.1.0-contact-sheet.png) · [Models](portable/violetacre) · [Demo](previews/violetacre/violetacre-v0.1.0-preview.png) · [Guide](docs/VIOLETACRE.md)

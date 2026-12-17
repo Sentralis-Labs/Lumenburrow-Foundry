@@ -1,0 +1,415 @@
+{
+  "propbank.clock": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.56893,
+        0.0,
+        -0.333
+      ],
+      [
+        0.56893,
+        2.25693,
+        0.333
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.039,
+          0
+        ],
+        "size": [
+          0.567,
+          2.078,
+          0.31
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tide dial from Propbank   /   Tidal restoration",
+    "dimensions_m": [
+      1.13786,
+      2.25693,
+      0.666
+    ],
+    "file": "portable/propbank/clock.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tide dial",
+    "pivot": "ground",
+    "preview": "previews/propbank/clock.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9c7a7b0871fe0ccff8c43ebca13d915b87e617b3b07161bea3e8aac54dea32bb",
+    "sockets_m": {},
+    "source": "source/propbank.py#clock",
+    "style": "stylized-low-poly",
+    "subcategory": "clock",
+    "tags": [
+      "high",
+      "low",
+      "water"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "propbank.gauge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.21237,
+        0,
+        -0.22257
+      ],
+      [
+        0.226,
+        2.338,
+        0.22257
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1655,
+          0
+        ],
+        "size": [
+          0.252,
+          2.331,
+          0.237
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mud gauge from Propbank   /   Tidal restoration",
+    "dimensions_m": [
+      0.43837,
+      2.338,
+      0.44514
+    ],
+    "file": "portable/propbank/gauge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mud gauge",
+    "pivot": "ground",
+    "preview": "previews/propbank/gauge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d4a7b5ddff5746bc11af5fb2238438bd018221716a10dee2c768d70d18928bb2",
+    "sockets_m": {},
+    "source": "source/propbank.py#gauge",
+    "style": "stylized-low-poly",
+    "subcategory": "gauge",
+    "tags": [
+      "sediment",
+      "level"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 364,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "propbank.guard": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.42052,
+        0,
+        -0.40991
+      ],
+      [
+        0.431,
+        1.351,
+        0.40991
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6155,
+          0
+        ],
+        "size": [
+          0.722,
+          1.231,
+          0.711
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Root exclosure from Propbank   /   Tidal restoration",
+    "dimensions_m": [
+      0.85152,
+      1.351,
+      0.81982
+    ],
+    "file": "portable/propbank/guard.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Root exclosure",
+    "pivot": "ground",
+    "preview": "previews/propbank/guard.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d5823eed3fa89a3255f961c88c77dfc93efd65b930f2e00301fb2314243bef5f",
+    "sockets_m": {},
+    "source": "source/propbank.py#guard",
+    "style": "stylized-low-poly",
+    "subcategory": "guard",
+    "tags": [
+      "protective",
+      "cage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 600,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "propbank.nursery": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.602,
+        0.0,
+        -0.4485
+      ],
+      [
+        0.60543,
+        0.75354,
+        0.4485
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1605,
+          0
+        ],
+        "size": [
+          1.131,
+          0.321,
+          0.824
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Seedling trays from Propbank   /   Tidal restoration",
+    "dimensions_m": [
+      1.20743,
+      0.75354,
+      0.897
+    ],
+    "file": "portable/propbank/nursery.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Seedling trays",
+    "pivot": "ground",
+    "preview": "previews/propbank/nursery.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "21e1f7d700698f4c56cc1e59fc309642ea4e6f99b494e79174a49227feb08996",
+    "sockets_m": {},
+    "source": "source/propbank.py#nursery",
+    "style": "stylized-low-poly",
+    "subcategory": "nursery",
+    "tags": [
+      "restoration",
+      "stock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 940,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "propbank.pontoon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2,
+        0.0,
+        -1.2
+      ],
+      [
+        1.2,
+        0.7125,
+        1.2
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.295,
+          0
+        ],
+        "size": [
+          2.4,
+          0.59,
+          2.4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Nursery float from Propbank   /   Tidal restoration",
+    "dimensions_m": [
+      2.4,
+      0.7125,
+      2.4
+    ],
+    "file": "portable/propbank/pontoon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Nursery float",
+    "pivot": "ground",
+    "preview": "previews/propbank/pontoon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7a0f527be13daea80b8be0655fa28068b9ccdf5fcf6847cd86b962ed39cef7d0",
+    "sockets_m": {},
+    "source": "source/propbank.py#pontoon",
+    "style": "stylized-low-poly",
+    "subcategory": "pontoon",
+    "tags": [
+      "floating",
+      "platform"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 532,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "propbank.seeds": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.41244,
+        0,
+        -0.41541
+      ],
+      [
+        0.41968,
+        1.06397,
+        0.41541
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Seed basket from Propbank   /   Tidal restoration",
+    "dimensions_m": [
+      0.83212,
+      1.06397,
+      0.83082
+    ],
+    "file": "portable/propbank/seeds.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Seed basket",
+    "pivot": "ground",
+    "preview": "previews/propbank/seeds.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "44d649cf4a0ee5e8053746a325dd08f1997009eefe4955e43d4f98422036eaee",
+    "sockets_m": {},
+    "source": "source/propbank.py#seeds",
+    "style": "stylized-low-poly",
+    "subcategory": "seeds",
+    "tags": [
+      "propagules"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 774,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
