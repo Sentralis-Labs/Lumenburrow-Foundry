@@ -1,0 +1,512 @@
+{
+  "skygirder.curve": {
+    "animation": null,
+    "bounds_m": [
+      [
+        0.0,
+        0,
+        -1.03255
+      ],
+      [
+        4.77107,
+        1.2,
+        0.434
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0.39266793062210015,
+          0.6,
+          -0.004283512561635616
+        ],
+        "size": [
+          0.777,
+          1.2,
+          0.893
+        ]
+      },
+      {
+        "center": [
+          1.177256326142575,
+          0.6,
+          -0.03853938170513738
+        ],
+        "size": [
+          0.777,
+          1.2,
+          0.893
+        ]
+      },
+      {
+        "center": [
+          1.9596037473353622,
+          0.6,
+          -0.10698591199824636
+        ],
+        "size": [
+          0.777,
+          1.2,
+          0.893
+        ]
+      },
+      {
+        "center": [
+          2.7382209514185005,
+          0.6,
+          -0.20949281158030808
+        ],
+        "size": [
+          0.777,
+          1.2,
+          0.893
+        ]
+      },
+      {
+        "center": [
+          3.5116257962903084,
+          0.6,
+          -0.34586495274185225
+        ],
+        "size": [
+          0.777,
+          1.2,
+          0.893
+        ]
+      },
+      {
+        "center": [
+          4.278346061871115,
+          0.6,
+          -0.5158427433612942
+        ],
+        "size": [
+          0.777,
+          1.2,
+          0.893
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sweep beam from Skygirder   /   Metro loop",
+    "dimensions_m": [
+      4.77107,
+      1.2,
+      1.46655
+    ],
+    "file": "portable/skygirder/curve.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sweep beam",
+    "pivot": "ground",
+    "preview": "previews/skygirder/curve.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "00aee96151d81d8c071af2ad0773d946432e0c9d4921b835009f5dec418d5120",
+    "sockets_m": {},
+    "source": "source/skygirder.py#curve",
+    "style": "stylized-low-poly",
+    "subcategory": "curve",
+    "tags": [
+      "fifteen",
+      "degrees"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skygirder.offset": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9665,
+        0.0,
+        -0.711
+      ],
+      [
+        0.9665,
+        5.0,
+        3.689
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.206,
+          2.771
+        ],
+        "size": [
+          1.204,
+          4.412,
+          1.064
+        ]
+      },
+      {
+        "center": [
+          0,
+          4.638,
+          1.324
+        ],
+        "size": [
+          1.412,
+          0.412,
+          4.07
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Offset pier from Skygirder   /   Metro loop",
+    "dimensions_m": [
+      1.933,
+      5.0,
+      4.4
+    ],
+    "file": "portable/skygirder/offset.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Offset pier",
+    "pivot": "ground",
+    "preview": "previews/skygirder/offset.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8bf2c9fbd56a40d1c18632b14d2cce065db21f981d98e5e236a50ae393149cb0",
+    "sockets_m": {},
+    "source": "source/skygirder.py#offset",
+    "style": "stylized-low-poly",
+    "subcategory": "offset",
+    "tags": [
+      "cantilever"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 72,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skygirder.path": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.0,
+        0.0,
+        -1.922
+      ],
+      [
+        3.0,
+        1.42573,
+        0.60873
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.156,
+          0
+        ],
+        "size": [
+          6,
+          0.312,
+          1.206
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.853,
+          0.569
+        ],
+        "size": [
+          6,
+          1.082,
+          0.059
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Evacuation walk from Skygirder   /   Metro loop",
+    "dimensions_m": [
+      6.0,
+      1.42573,
+      2.53073
+    ],
+    "file": "portable/skygirder/path.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Evacuation walk",
+    "pivot": "ground",
+    "preview": "previews/skygirder/path.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f09586d792f57576b5651c303de59cf31c16a789f9e881a289e6e1815a47b0c4",
+    "sockets_m": {},
+    "source": "source/skygirder.py#path",
+    "style": "stylized-low-poly",
+    "subcategory": "path",
+    "tags": [
+      "guard",
+      "rail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skygirder.pier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9245,
+        0.0,
+        -1.3555
+      ],
+      [
+        0.9245,
+        5.0,
+        1.3555
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.3915,
+          0
+        ],
+        "size": [
+          1.117,
+          4.783,
+          1.186
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hammerhead pier from Skygirder   /   Metro loop",
+    "dimensions_m": [
+      1.849,
+      5.0,
+      2.711
+    ],
+    "file": "portable/skygirder/pier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hammerhead pier",
+    "pivot": "ground",
+    "preview": "previews/skygirder/pier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "61c2814ffc7b500ecaf45989324581e24bec4bc08b01b6bac4e63425bc15c1c8",
+    "sockets_m": {},
+    "source": "source/skygirder.py#pier",
+    "style": "stylized-low-poly",
+    "subcategory": "pier",
+    "tags": [
+      "central",
+      "support"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 88,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skygirder.stop": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.847,
+        0.0,
+        -0.881
+      ],
+      [
+        0.847,
+        2.185,
+        0.881
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.697,
+          0
+        ],
+        "size": [
+          1.547,
+          1.394,
+          0.902
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Buffer stop from Skygirder   /   Metro loop",
+    "dimensions_m": [
+      1.694,
+      2.185,
+      1.762
+    ],
+    "file": "portable/skygirder/stop.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Buffer stop",
+    "pivot": "ground",
+    "preview": "previews/skygirder/stop.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7c562852801c4df37854b1fa46a43a787141b2317977befcaa997c8fdc4db4db",
+    "sockets_m": {},
+    "source": "source/skygirder.py#stop",
+    "style": "stylized-low-poly",
+    "subcategory": "stop",
+    "tags": [
+      "warning",
+      "beacon"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 188,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skygirder.straight": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.0,
+        0.0,
+        -0.435
+      ],
+      [
+        3.0,
+        1.2,
+        0.435
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6,
+          0
+        ],
+        "size": [
+          6,
+          1.2,
+          0.838
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Guideway from Skygirder   /   Metro loop",
+    "dimensions_m": [
+      6.0,
+      1.2,
+      0.87
+    ],
+    "file": "portable/skygirder/straight.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Guideway",
+    "pivot": "ground",
+    "preview": "previews/skygirder/straight.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c367d1fcdf50d126babd2bc22dfe15b068946134bf27342121658c7c4669e33c",
+    "sockets_m": {},
+    "source": "source/skygirder.py#straight",
+    "style": "stylized-low-poly",
+    "subcategory": "straight",
+    "tags": [
+      "six",
+      "metre",
+      "beam"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

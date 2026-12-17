@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Loopliner](showcase/loopliner-v0.1.0-contact-sheet.png) · [Models](portable/loopliner) · [Demo](previews/loopliner/loopliner-v0.1.0-preview.png) · [Guide](docs/LOOPLINER.md)
+
+[Skygirder](showcase/skygirder-v0.1.0-contact-sheet.png) · [Models](portable/skygirder) · [Demo](previews/skygirder/skygirder-v0.1.0-preview.png) · [Guide](docs/SKYGIRDER.md)
+
 [Briarjaw](showcase/briarjaw-v0.1.0-contact-sheet.png) · [Models](portable/briarjaw) · [Demo](previews/briarjaw/briarjaw-v0.1.0-preview.png) · [Guide](docs/BRIARJAW.md)
 
 [Dewsnare](showcase/dewsnare-v0.1.0-contact-sheet.png) · [Models](portable/dewsnare) · [Demo](previews/dewsnare/dewsnare-v0.1.0-preview.png) · [Guide](docs/DEWSNARE.md)
