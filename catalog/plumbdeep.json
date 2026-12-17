@@ -1,0 +1,452 @@
+{
+  "plumbdeep.charts": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.462,
+        0.0,
+        -0.306
+      ],
+      [
+        0.462,
+        0.19749,
+        0.306
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.075,
+          0
+        ],
+        "size": [
+          0.914,
+          0.15,
+          0.598
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Folded survey from Plumbdeep   /   Cave survey",
+    "dimensions_m": [
+      0.924,
+      0.19749,
+      0.612
+    ],
+    "file": "portable/plumbdeep/charts.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Folded survey",
+    "pivot": "ground",
+    "preview": "previews/plumbdeep/charts.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "54012df145a61d21d0cef787c862fef0fd9db4f0d8c8212f6b8ebd88376e3c26",
+    "sockets_m": {},
+    "source": "source/plumbdeep.py#charts",
+    "style": "stylized-low-poly",
+    "subcategory": "charts",
+    "tags": [
+      "map",
+      "compass"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "industrial",
+      "cave"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "plumbdeep.drill": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4145,
+        0.0,
+        -0.3345
+      ],
+      [
+        0.51018,
+        1.722,
+        0.3345
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8065,
+          0
+        ],
+        "size": [
+          0.726,
+          1.613,
+          0.557
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Core drill from Plumbdeep   /   Cave survey",
+    "dimensions_m": [
+      0.92468,
+      1.722,
+      0.669
+    ],
+    "file": "portable/plumbdeep/drill.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Core drill",
+    "pivot": "ground",
+    "preview": "previews/plumbdeep/drill.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b56056775a08d156ea01b760d8d5eff0a4984a5a772c77d5de566d30d0b72ffb",
+    "sockets_m": {},
+    "source": "source/plumbdeep.py#drill",
+    "style": "stylized-low-poly",
+    "subcategory": "drill",
+    "tags": [
+      "specimen",
+      "rig"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "industrial",
+      "cave"
+    ],
+    "triangles": 712,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "plumbdeep.gantry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.4655,
+        0.0,
+        -1.54182
+      ],
+      [
+        1.4655,
+        2.772,
+        0.7235
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.213,
+          1.34,
+          0
+        ],
+        "size": [
+          0.323,
+          2.68,
+          1.238
+        ]
+      },
+      {
+        "center": [
+          1.213,
+          1.34,
+          0
+        ],
+        "size": [
+          0.323,
+          2.68,
+          1.238
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.61,
+          0
+        ],
+        "size": [
+          2.924,
+          0.211,
+          0.276
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drop frame from Plumbdeep   /   Cave survey",
+    "dimensions_m": [
+      2.931,
+      2.772,
+      2.26532
+    ],
+    "file": "portable/plumbdeep/gantry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drop frame",
+    "pivot": "ground",
+    "preview": "previews/plumbdeep/gantry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f68b94f1dd2ac372ccd1e3fa72b5766fcb74f5c421b24d84825322efadefad22",
+    "sockets_m": {},
+    "source": "source/plumbdeep.py#gantry",
+    "style": "stylized-low-poly",
+    "subcategory": "gantry",
+    "tags": [
+      "shaft",
+      "gantry"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "industrial",
+      "cave"
+    ],
+    "triangles": 224,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "plumbdeep.lamp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.287,
+        0,
+        -0.287
+      ],
+      [
+        0.287,
+        1.16,
+        0.287
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5605,
+          0
+        ],
+        "size": [
+          0.424,
+          1.121,
+          0.418
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hazard beacon from Plumbdeep   /   Cave survey",
+    "dimensions_m": [
+      0.574,
+      1.16,
+      0.574
+    ],
+    "file": "portable/plumbdeep/lamp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hazard beacon",
+    "pivot": "ground",
+    "preview": "previews/plumbdeep/lamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4e2bcaa0900a2caf776658ec7d69b90cd43d9f1bc79054d4184d47cda6d98bae",
+    "sockets_m": {},
+    "source": "source/plumbdeep.py#lamp",
+    "style": "stylized-low-poly",
+    "subcategory": "lamp",
+    "tags": [
+      "warning",
+      "lamp"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "industrial",
+      "cave"
+    ],
+    "triangles": 332,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "plumbdeep.transit": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5254,
+        0,
+        -0.58676
+      ],
+      [
+        0.5254,
+        1.7,
+        0.32326
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.798,
+          0
+        ],
+        "size": [
+          0.691,
+          1.596,
+          0.689
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Survey transit from Plumbdeep   /   Cave survey",
+    "dimensions_m": [
+      1.0508,
+      1.7,
+      0.91002
+    ],
+    "file": "portable/plumbdeep/transit.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Survey transit",
+    "pivot": "ground",
+    "preview": "previews/plumbdeep/transit.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ed63fd981f5747737c26416f257b330bb0d3b9a06585adfe4ae2593023229603",
+    "sockets_m": {},
+    "source": "source/plumbdeep.py#transit",
+    "style": "stylized-low-poly",
+    "subcategory": "transit",
+    "tags": [
+      "tripod",
+      "optic"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "industrial",
+      "cave"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "plumbdeep.winch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.378,
+        0.0,
+        -0.2915
+      ],
+      [
+        0.561,
+        0.69822,
+        0.2915
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2985,
+          0
+        ],
+        "size": [
+          0.732,
+          0.597,
+          0.564
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Winch pack from Plumbdeep   /   Cave survey",
+    "dimensions_m": [
+      0.939,
+      0.69822,
+      0.583
+    ],
+    "file": "portable/plumbdeep/winch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Winch pack",
+    "pivot": "ground",
+    "preview": "previews/plumbdeep/winch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "073f95e68c7c1cc6370c7c29a89136cbeb60bd3414c664b9dd3a6c039255efe0",
+    "sockets_m": {},
+    "source": "source/plumbdeep.py#winch",
+    "style": "stylized-low-poly",
+    "subcategory": "winch",
+    "tags": [
+      "rope",
+      "reel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "industrial",
+      "cave"
+    ],
+    "triangles": 588,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

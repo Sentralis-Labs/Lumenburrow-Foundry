@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Plumbdeep](showcase/plumbdeep-v0.1.0-contact-sheet.png) · [Models](portable/plumbdeep) · [Demo](previews/plumbdeep/plumbdeep-v0.1.0-preview.png) · [Guide](docs/PLUMBDEEP.md)
+
+[Batspire](showcase/batspire-v0.1.0-contact-sheet.png) · [Models](portable/batspire) · [Demo](previews/batspire/batspire-v0.1.0-preview.png) · [Guide](docs/BATSPIRE.md)
+
 [Silkfold](showcase/silkfold-v0.1.0-contact-sheet.png) · [Models](portable/silkfold) · [Demo](previews/silkfold/silkfold-v0.1.0-preview.png) · [Guide](docs/SILKFOLD.md)
 
 [Lockbend](showcase/lockbend-v0.1.0-contact-sheet.png) · [Models](portable/lockbend) · [Demo](previews/lockbend/lockbend-v0.1.0-preview.png) · [Guide](docs/LOCKBEND.md)
