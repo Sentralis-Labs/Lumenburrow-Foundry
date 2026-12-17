@@ -159,6 +159,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Roundsett | source/roundsett.py, source/mesh.py | Original AI-assisted town paving and curved stonework. |
 | Twinegate | source/twinegate.py, source/mesh.py | Original AI-assisted rope making workshop fixtures. |
 | Walnutrise | source/walnutrise.py, source/mesh.py | Original AI-assisted two-level merchant stair furnishings. |
+| Wolfbar | source/wolfbar.py, source/mesh.py | Original AI-assisted castle gatehouse mechanisms. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
