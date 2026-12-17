@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Glimmerfen](showcase/glimmerfen-v0.1.0-contact-sheet.png) · [Models](portable/glimmerfen) · [Demo](previews/glimmerfen/glimmerfen-v0.1.0-preview.png) · [Guide](docs/GLIMMERFEN.md)
+
+[Kneewater](showcase/kneewater-v0.1.0-contact-sheet.png) · [Models](portable/kneewater) · [Demo](previews/kneewater/kneewater-v0.1.0-preview.png) · [Guide](docs/KNEEWATER.md)
+
 [Racketrow](showcase/racketrow-v0.1.0-contact-sheet.png) · [Models](portable/racketrow) · [Demo](previews/racketrow/racketrow-v0.1.0-preview.png) · [Guide](docs/RACKETROW.md)
 
 [Squashway](showcase/squashway-v0.1.0-contact-sheet.png) · [Models](portable/squashway) · [Demo](previews/squashway/squashway-v0.1.0-preview.png) · [Guide](docs/SQUASHWAY.md)
