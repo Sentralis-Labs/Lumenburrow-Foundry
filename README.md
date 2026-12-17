@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Loamrest](showcase/loamrest-v0.1.0-contact-sheet.png) · [Models](portable/loamrest) · [Demo](previews/loamrest/loamrest-v0.1.0-preview.png) · [Guide](docs/LOAMREST.md)
+
+[Mosscradle](showcase/mosscradle-v0.1.0-contact-sheet.png) · [Models](portable/mosscradle) · [Demo](previews/mosscradle/mosscradle-v0.1.0-preview.png) · [Guide](docs/MOSSCRADLE.md)
+
 [Pivotreed](showcase/pivotreed-v0.1.0-contact-sheet.png) · [Models](portable/pivotreed) · [Demo](previews/pivotreed/pivotreed-v0.1.0-preview.png) · [Guide](docs/PIVOTREED.md)
 
 [Tickmantel](showcase/tickmantel-v0.1.0-contact-sheet.png) · [Models](portable/tickmantel) · [Demo](previews/tickmantel/tickmantel-v0.1.0-preview.png) · [Guide](docs/TICKMANTEL.md)

@@ -1,0 +1,428 @@
+{
+  "loamrest.bend": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.481,
+        0.0,
+        -0.2345
+      ],
+      [
+        0.49805,
+        0.67325,
+        0.2345
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2775,
+          0
+        ],
+        "size": [
+          0.881,
+          0.555,
+          0.417
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Branch bender from Loamrest   /   Bonsai yard",
+    "dimensions_m": [
+      0.97905,
+      0.67325,
+      0.469
+    ],
+    "file": "portable/loamrest/bend.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Branch bender",
+    "pivot": "ground",
+    "preview": "previews/loamrest/bend.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6255190412de631068d4f1c2ba1582bb4db68aa3b4891b712f660e3a226b3a00",
+    "sockets_m": {},
+    "source": "source/loamrest.py#bend",
+    "style": "stylized-low-poly",
+    "subcategory": "bend",
+    "tags": [
+      "training",
+      "screw"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "garden"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "loamrest.moss": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4605,
+        0.0,
+        -0.336
+      ],
+      [
+        0.4605,
+        0.7045,
+        0.336
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3455,
+          0
+        ],
+        "size": [
+          0.911,
+          0.691,
+          0.644
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Moss nursery from Loamrest   /   Bonsai yard",
+    "dimensions_m": [
+      0.921,
+      0.7045,
+      0.672
+    ],
+    "file": "portable/loamrest/moss.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Moss nursery",
+    "pivot": "ground",
+    "preview": "previews/loamrest/moss.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0783543e9d44cd37d091534df46f7e54ffb230c6d948e6f02cdd7cd70f28606b",
+    "sockets_m": {},
+    "source": "source/loamrest.py#moss",
+    "style": "stylized-low-poly",
+    "subcategory": "moss",
+    "tags": [
+      "slatted",
+      "shade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "garden"
+    ],
+    "triangles": 672,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "loamrest.prune": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4955,
+        0.0,
+        -0.367
+      ],
+      [
+        0.4955,
+        0.287,
+        0.367
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.107,
+          0
+        ],
+        "size": [
+          0.981,
+          0.214,
+          0.736
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pruning basin from Loamrest   /   Bonsai yard",
+    "dimensions_m": [
+      0.991,
+      0.287,
+      0.734
+    ],
+    "file": "portable/loamrest/prune.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pruning basin",
+    "pivot": "ground",
+    "preview": "previews/loamrest/prune.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b673ba1f5afdef61b51fa3b91204da9823a11fdbf8c00c5b92e7176776d818b9",
+    "sockets_m": {},
+    "source": "source/loamrest.py#prune",
+    "style": "stylized-low-poly",
+    "subcategory": "prune",
+    "tags": [
+      "root",
+      "rake"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "garden"
+    ],
+    "triangles": 274,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "loamrest.sieve": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.374,
+        0.0,
+        -0.374
+      ],
+      [
+        0.374,
+        0.3665,
+        0.374
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1845,
+          0
+        ],
+        "size": [
+          0.682,
+          0.369,
+          0.676
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Nested screens from Loamrest   /   Bonsai yard",
+    "dimensions_m": [
+      0.748,
+      0.3665,
+      0.748
+    ],
+    "file": "portable/loamrest/sieve.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Nested screens",
+    "pivot": "ground",
+    "preview": "previews/loamrest/sieve.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aaf238ac9dd6b1f3f364b693e48b992e4f8f7c3b352b8c6bf70544b2062095c6",
+    "sockets_m": {},
+    "source": "source/loamrest.py#sieve",
+    "style": "stylized-low-poly",
+    "subcategory": "sieve",
+    "tags": [
+      "soil",
+      "sieve"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "garden"
+    ],
+    "triangles": 488,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "loamrest.tiers": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0515,
+        0.0,
+        -0.7835
+      ],
+      [
+        1.0515,
+        1.1745,
+        0.7835
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.459,
+          0
+        ],
+        "size": [
+          1.937,
+          0.918,
+          1.489
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Three tier stand from Loamrest   /   Bonsai yard",
+    "dimensions_m": [
+      2.103,
+      1.1745,
+      1.567
+    ],
+    "file": "portable/loamrest/tiers.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Three tier stand",
+    "pivot": "ground",
+    "preview": "previews/loamrest/tiers.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dc5eb5c802ee30dcbf1b7ca614ef442c90adc1b8bd8ea531717f4c12323d98d7",
+    "sockets_m": {},
+    "source": "source/loamrest.py#tiers",
+    "style": "stylized-low-poly",
+    "subcategory": "tiers",
+    "tags": [
+      "bench",
+      "levels"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "garden"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "loamrest.turn": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.419,
+        0,
+        -0.40849
+      ],
+      [
+        0.493,
+        0.956,
+        0.40849
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4735,
+          0
+        ],
+        "size": [
+          0.672,
+          0.947,
+          0.671
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rotating plinth from Loamrest   /   Bonsai yard",
+    "dimensions_m": [
+      0.912,
+      0.956,
+      0.81698
+    ],
+    "file": "portable/loamrest/turn.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rotating plinth",
+    "pivot": "ground",
+    "preview": "previews/loamrest/turn.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "94398f55e9e6c9c0ae39add9c4d605c0afede16ca8fb49c35a71b95a50ba6e2e",
+    "sockets_m": {},
+    "source": "source/loamrest.py#turn",
+    "style": "stylized-low-poly",
+    "subcategory": "turn",
+    "tags": [
+      "tree",
+      "display"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "garden"
+    ],
+    "triangles": 248,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

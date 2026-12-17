@@ -107,3 +107,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Madderweft | source/madderweft.py, source/mesh.py | Original AI-assisted six relief floor coverings with distinct woven borders. |
 | Tickmantel | source/tickmantel.py, source/mesh.py | Original AI-assisted six period clocks with fixed hands. |
 | Pivotreed | source/pivotreed.py, source/mesh.py | Original AI-assisted watch repair fixtures and an exposed escapement study. |
+| Mosscradle | source/mosscradle.py, source/mesh.py | Original AI-assisted six miniature tree compositions in ceramic pots. |
+| Loamrest | source/loamrest.py, source/mesh.py | Original AI-assisted bonsai nursery fixtures and miniature garden tools. |
