@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Sproutmalt](showcase/sproutmalt-v0.1.0-contact-sheet.png) · [Models](portable/sproutmalt) · [Demo](previews/sproutmalt/sproutmalt-v0.1.0-preview.png) · [Guide](docs/SPROUTMALT.md)
+
+[Binehill](showcase/binehill-v0.1.0-contact-sheet.png) · [Models](portable/binehill) · [Demo](previews/binehill/binehill-v0.1.0-preview.png) · [Guide](docs/BINEHILL.md)
+
 [Tokenloop](showcase/tokenloop-v0.1.0-contact-sheet.png) · [Models](portable/tokenloop) · [Demo](previews/tokenloop/tokenloop-v0.1.0-preview.png) · [Guide](docs/TOKENLOOP.md)
 
 [Pulsehall](showcase/pulsehall-v0.1.0-contact-sheet.png) · [Models](portable/pulsehall) · [Demo](previews/pulsehall/pulsehall-v0.1.0-preview.png) · [Guide](docs/PULSEHALL.md)

@@ -1,0 +1,415 @@
+{
+  "binehill.bine": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.6145,
+        0.0,
+        -0.24247
+      ],
+      [
+        1.6145,
+        3.746,
+        0.23707
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.787,
+          0
+        ],
+        "size": [
+          3.019,
+          3.574,
+          0.317
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Trained hop row from Binehill   /   Hop harvest",
+    "dimensions_m": [
+      3.229,
+      3.746,
+      0.47954
+    ],
+    "file": "portable/binehill/bine.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Trained hop row",
+    "pivot": "ground",
+    "preview": "previews/binehill/bine.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cee50de0c2ad2a6135af5312d4a0337fe58664fe478653e191bc131f508da749",
+    "sockets_m": {},
+    "source": "source/binehill.py#bine",
+    "style": "stylized-low-poly",
+    "subcategory": "bine",
+    "tags": [
+      "climbing",
+      "poles"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 924,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "binehill.hopper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.752,
+        0.0,
+        -0.453
+      ],
+      [
+        0.752,
+        1.00408,
+        0.453
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4095,
+          0
+        ],
+        "size": [
+          1.28,
+          0.819,
+          0.791
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Picker bin from Binehill   /   Hop harvest",
+    "dimensions_m": [
+      1.504,
+      1.00408,
+      0.906
+    ],
+    "file": "portable/binehill/hopper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Picker bin",
+    "pivot": "ground",
+    "preview": "previews/binehill/hopper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "860c2edbe63264a2158fa18ba58a91159f62fa4a9bc881e4f26111b9623171d6",
+    "sockets_m": {},
+    "source": "source/binehill.py#hopper",
+    "style": "stylized-low-poly",
+    "subcategory": "hopper",
+    "tags": [
+      "fresh",
+      "hops"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 580,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "binehill.oast": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.63,
+        0,
+        -1.63
+      ],
+      [
+        1.63,
+        5.689,
+        1.681
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.8865,
+          0
+        ],
+        "size": [
+          2.721,
+          3.773,
+          2.721
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Round oast from Binehill   /   Hop harvest",
+    "dimensions_m": [
+      3.26,
+      5.689,
+      3.311
+    ],
+    "file": "portable/binehill/oast.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Round oast",
+    "pivot": "ground",
+    "preview": "previews/binehill/oast.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9438c846a4d4f2073f61eb08dfa9e10415b9b3521dc47f169acf06e103d7df03",
+    "sockets_m": {},
+    "source": "source/binehill.py#oast",
+    "style": "stylized-low-poly",
+    "subcategory": "oast",
+    "tags": [
+      "drying",
+      "kiln"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 1100,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "binehill.press": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.642,
+        0.0,
+        -0.4405
+      ],
+      [
+        0.642,
+        2.038,
+        0.4405
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8155,
+          0
+        ],
+        "size": [
+          1.083,
+          1.631,
+          0.774
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hop pocket press from Binehill   /   Hop harvest",
+    "dimensions_m": [
+      1.284,
+      2.038,
+      0.881
+    ],
+    "file": "portable/binehill/press.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hop pocket press",
+    "pivot": "ground",
+    "preview": "previews/binehill/press.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6abf7663d76ca169fd257f96e681d7ab6334626b9cb25ded378af9c8f484b0c3",
+    "sockets_m": {},
+    "source": "source/binehill.py#press",
+    "style": "stylized-low-poly",
+    "subcategory": "press",
+    "tags": [
+      "bale",
+      "screw"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 304,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "binehill.rake": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.423,
+        0.0,
+        -0.0635
+      ],
+      [
+        0.423,
+        1.913,
+        0.0635
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Cone rake from Binehill   /   Hop harvest",
+    "dimensions_m": [
+      0.846,
+      1.913,
+      0.127
+    ],
+    "file": "portable/binehill/rake.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cone rake",
+    "pivot": "ground",
+    "preview": "previews/binehill/rake.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e30ff54565a9424e044e1390e40947932896ee89771dc77948c2bf621e5bd788",
+    "sockets_m": {},
+    "source": "source/binehill.py#rake",
+    "style": "stylized-low-poly",
+    "subcategory": "rake",
+    "tags": [
+      "harvest",
+      "teeth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "binehill.stilts": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.496,
+        0.0,
+        -0.5335
+      ],
+      [
+        0.496,
+        3.004,
+        0.2955
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.321,
+          0
+        ],
+        "size": [
+          0.811,
+          2.642,
+          0.349
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stilt stand from Binehill   /   Hop harvest",
+    "dimensions_m": [
+      0.992,
+      3.004,
+      0.829
+    ],
+    "file": "portable/binehill/stilts.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stilt stand",
+    "pivot": "ground",
+    "preview": "previews/binehill/stilts.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "df20ccbb449f08880bb5869c5d44837fb274e75d35af785e9204c25196d76310",
+    "sockets_m": {},
+    "source": "source/binehill.py#stilts",
+    "style": "stylized-low-poly",
+    "subcategory": "stilts",
+    "tags": [
+      "pole",
+      "work"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
