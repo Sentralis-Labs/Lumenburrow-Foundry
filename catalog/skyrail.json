@@ -1,0 +1,440 @@
+{
+  "skyrail.access": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3365,
+        0.0,
+        -1.03
+      ],
+      [
+        1.3365,
+        2.7475,
+        0.768
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3685,
+          0
+        ],
+        "size": [
+          2.464,
+          2.737,
+          1.363
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Roof access from Skyrail   /   Roof services",
+    "dimensions_m": [
+      2.673,
+      2.7475,
+      1.798
+    ],
+    "file": "portable/skyrail/access.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Roof access",
+    "pivot": "ground",
+    "preview": "previews/skyrail/access.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ca2fd8f550ca510ad1f28d94db25498a7c7f28953a4bb2a3bc4147ab7c9b3259",
+    "sockets_m": {},
+    "source": "source/skyrail.py#access",
+    "style": "stylized-low-poly",
+    "subcategory": "access",
+    "tags": [
+      "stairhead",
+      "exit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skyrail.beacon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.266,
+        0,
+        -0.266
+      ],
+      [
+        0.266,
+        1.16,
+        0.266
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5495,
+          0
+        ],
+        "size": [
+          0.391,
+          1.099,
+          0.387
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Parapet light from Skyrail   /   Roof services",
+    "dimensions_m": [
+      0.532,
+      1.16,
+      0.532
+    ],
+    "file": "portable/skyrail/beacon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Parapet light",
+    "pivot": "ground",
+    "preview": "previews/skyrail/beacon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5c1da1815546800fdd76e79195cf1db7e32b4f38961fb9f74a4d726f715b2c0f",
+    "sockets_m": {},
+    "source": "source/skyrail.py#beacon",
+    "style": "stylized-low-poly",
+    "subcategory": "beacon",
+    "tags": [
+      "warning",
+      "lamp"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skyrail.chiller": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0235,
+        0.0,
+        -0.6305
+      ],
+      [
+        1.0235,
+        1.9665,
+        0.706
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.926,
+          0
+        ],
+        "size": [
+          2.041,
+          1.852,
+          1.218
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cooling tower from Skyrail   /   Roof services",
+    "dimensions_m": [
+      2.047,
+      1.9665,
+      1.3365
+    ],
+    "file": "portable/skyrail/chiller.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cooling tower",
+    "pivot": "ground",
+    "preview": "previews/skyrail/chiller.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ca5645a5e1b65210e43e44ed93e6734fa4d058a2c499b45adcde572b6491f427",
+    "sockets_m": {},
+    "source": "source/skyrail.py#chiller",
+    "style": "stylized-low-poly",
+    "subcategory": "chiller",
+    "tags": [
+      "hvac",
+      "vents"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 608,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skyrail.dish": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.772,
+        0.0,
+        -0.4145
+      ],
+      [
+        0.772,
+        2.15791,
+        0.93449
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.943,
+          0
+        ],
+        "size": [
+          1.194,
+          1.886,
+          0.872
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Uplink dish from Skyrail   /   Roof services",
+    "dimensions_m": [
+      1.544,
+      2.15791,
+      1.34899
+    ],
+    "file": "portable/skyrail/dish.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Uplink dish",
+    "pivot": "ground",
+    "preview": "previews/skyrail/dish.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e6218f1d9f65df4a03b60e6782878aaa283230eaeef39ac8e7a50f48a71562f9",
+    "sockets_m": {},
+    "source": "source/skyrail.py#dish",
+    "style": "stylized-low-poly",
+    "subcategory": "dish",
+    "tags": [
+      "satellite",
+      "receiver"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skyrail.duct": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.479,
+        0.0,
+        -0.476
+      ],
+      [
+        1.4545,
+        1.885,
+        0.476
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.649,
+          0
+        ],
+        "size": [
+          0.857,
+          1.298,
+          0.845
+        ]
+      },
+      {
+        "center": [
+          0.789,
+          1.471,
+          0
+        ],
+        "size": [
+          1.239,
+          0.721,
+          0.842
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Duct elbow from Skyrail   /   Roof services",
+    "dimensions_m": [
+      1.9335,
+      1.885,
+      0.952
+    ],
+    "file": "portable/skyrail/duct.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Duct elbow",
+    "pivot": "ground",
+    "preview": "previews/skyrail/duct.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4b07f30d8a7addbdb82c586ed6613ac415e52961c8ce196a4ff2d41b0b65f2a2",
+    "sockets_m": {},
+    "source": "source/skyrail.py#duct",
+    "style": "stylized-low-poly",
+    "subcategory": "duct",
+    "tags": [
+      "ventilation",
+      "grille"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 148,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skyrail.fan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.668,
+        0.0,
+        -0.669
+      ],
+      [
+        0.668,
+        0.8865,
+        0.669
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.426,
+          0
+        ],
+        "size": [
+          1.305,
+          0.852,
+          1.291
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Axial extractor from Skyrail   /   Roof services",
+    "dimensions_m": [
+      1.336,
+      0.8865,
+      1.338
+    ],
+    "file": "portable/skyrail/fan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Axial extractor",
+    "pivot": "ground",
+    "preview": "previews/skyrail/fan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9af59adc30c06ede533f28a3ead1d712f1315a7177f48a860c6da8c63b192e94",
+    "sockets_m": {},
+    "source": "source/skyrail.py#fan",
+    "style": "stylized-low-poly",
+    "subcategory": "fan",
+    "tags": [
+      "exhaust",
+      "fan"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
