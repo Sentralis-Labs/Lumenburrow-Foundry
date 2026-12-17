@@ -327,6 +327,7 @@
 [Canalwick](showcase/canalwick-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/canalwick) · [Godot render](previews/canalwick/canalwick-v0.1.0-showcase.png) · [Setup](docs/CANALWICK.md)
 [Teabrim](showcase/teabrim-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/teabrim) · [Godot render](previews/teabrim/teabrim-v0.1.0-showcase.png) · [Setup](docs/TEABRIM.md)
 [Driftlane](showcase/driftlane-v0.1.0-contact-sheet.png) · [Snowy streets](portable/driftlane) · [Godot render](previews/driftlane/driftlane-v0.1.0-showcase.png) · [Setup](docs/DRIFTLANE.md)
+[Latchwell](showcase/latchwell-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/latchwell) · [Godot render](previews/latchwell/latchwell-v0.1.0-showcase.png) · [Setup](docs/LATCHWELL.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
