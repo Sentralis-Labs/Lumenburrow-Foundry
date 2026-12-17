@@ -1,0 +1,429 @@
+{
+  "reinwright.block": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.342,
+        0,
+        -0.32526
+      ],
+      [
+        0.56296,
+        0.96359,
+        0.32526
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4135,
+          0
+        ],
+        "size": [
+          0.579,
+          0.827,
+          0.581
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rivet stump from Reinwright   /   Saddler",
+    "dimensions_m": [
+      0.90496,
+      0.96359,
+      0.65052
+    ],
+    "file": "portable/reinwright/block.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rivet stump",
+    "pivot": "ground",
+    "preview": "previews/reinwright/block.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9fe3ca4df0cb110217752b39c0f3c2d686ee9442c3214a44dd9a74a15d855935",
+    "sockets_m": {},
+    "source": "source/reinwright.py#block",
+    "style": "stylized-low-poly",
+    "subcategory": "block",
+    "tags": [
+      "fastener",
+      "dies"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reinwright.irons": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7715,
+        0.0,
+        -0.294
+      ],
+      [
+        0.7715,
+        1.488,
+        0.294
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7205,
+          0
+        ],
+        "size": [
+          1.358,
+          1.441,
+          0.191
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stirrup rail from Reinwright   /   Saddler",
+    "dimensions_m": [
+      1.543,
+      1.488,
+      0.588
+    ],
+    "file": "portable/reinwright/irons.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stirrup rail",
+    "pivot": "ground",
+    "preview": "previews/reinwright/irons.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2aaa979434495cc969bb5c3e3bd397fa9b4339acaace548de35bc82fe62f4821",
+    "sockets_m": {},
+    "source": "source/reinwright.py#irons",
+    "style": "stylized-low-poly",
+    "subcategory": "irons",
+    "tags": [
+      "saddle",
+      "irons"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 572,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reinwright.mold": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.53409,
+        0.0,
+        -0.51
+      ],
+      [
+        0.53409,
+        1.46321,
+        0.50099
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6455,
+          0
+        ],
+        "size": [
+          0.956,
+          1.291,
+          0.843
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shaping block from Reinwright   /   Saddler",
+    "dimensions_m": [
+      1.06818,
+      1.46321,
+      1.01099
+    ],
+    "file": "portable/reinwright/mold.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shaping block",
+    "pivot": "ground",
+    "preview": "previews/reinwright/mold.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4a8d38e6716a2a89dc9c7c443d4c8c547ec642b43f3d072031f39b60db43fdc7",
+    "sockets_m": {},
+    "source": "source/reinwright.py#mold",
+    "style": "stylized-low-poly",
+    "subcategory": "mold",
+    "tags": [
+      "curved",
+      "leather",
+      "form"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 724,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reinwright.reel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.91,
+        0.0,
+        -0.49842
+      ],
+      [
+        0.65,
+        1.15042,
+        0.49842
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.53,
+          0
+        ],
+        "size": [
+          1.123,
+          1.06,
+          0.891
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reins drum from Reinwright   /   Saddler",
+    "dimensions_m": [
+      1.56,
+      1.15042,
+      0.99684
+    ],
+    "file": "portable/reinwright/reel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reins drum",
+    "pivot": "ground",
+    "preview": "previews/reinwright/reel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6ec7566db9ace827e70e56a1f438a5f2745554c8c266559b1910c16aa60ea075",
+    "sockets_m": {},
+    "source": "source/reinwright.py#reel",
+    "style": "stylized-low-poly",
+    "subcategory": "reel",
+    "tags": [
+      "leather",
+      "straps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 536,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reinwright.tack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7705,
+        0.0,
+        -0.4255
+      ],
+      [
+        0.7705,
+        1.37889,
+        0.533
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5685,
+          0
+        ],
+        "size": [
+          1.438,
+          1.137,
+          0.832
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tack chest from Reinwright   /   Saddler",
+    "dimensions_m": [
+      1.541,
+      1.37889,
+      0.9585
+    ],
+    "file": "portable/reinwright/tack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tack chest",
+    "pivot": "ground",
+    "preview": "previews/reinwright/tack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0b779b47c208872cbcc4a8d12bb7618ff397d2bf22884171742c32a230234e89",
+    "sockets_m": {},
+    "source": "source/reinwright.py#tack",
+    "style": "stylized-low-poly",
+    "subcategory": "tack",
+    "tags": [
+      "saddle",
+      "blanket"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 544,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reinwright.tree": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.58395,
+        0.0,
+        -0.461
+      ],
+      [
+        0.58782,
+        1.41235,
+        0.45337
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6435,
+          0
+        ],
+        "size": [
+          1.042,
+          1.287,
+          0.788
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Saddle tree from Reinwright   /   Saddler",
+    "dimensions_m": [
+      1.17177,
+      1.41235,
+      0.91437
+    ],
+    "file": "portable/reinwright/tree.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Saddle tree",
+    "pivot": "ground",
+    "preview": "previews/reinwright/tree.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a556d925334215176c6983da70a6a0eb89cc352a9cef7968f41747448b557f5f",
+    "sockets_m": {},
+    "source": "source/reinwright.py#tree",
+    "style": "stylized-low-poly",
+    "subcategory": "tree",
+    "tags": [
+      "seat",
+      "ribs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 544,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

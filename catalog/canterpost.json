@@ -1,0 +1,476 @@
+{
+  "canterpost.block": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.413,
+        0.0,
+        -0.5195
+      ],
+      [
+        0.4231,
+        1.14,
+        0.5195
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.131,
+          0.348
+        ],
+        "size": [
+          0.81,
+          0.262,
+          0.348
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.237,
+          0.0
+        ],
+        "size": [
+          0.81,
+          0.474,
+          0.348
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.343,
+          -0.348
+        ],
+        "size": [
+          0.81,
+          0.686,
+          0.348
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mounting stairs from Canterpost   /   Schooling ground",
+    "dimensions_m": [
+      0.8361,
+      1.14,
+      1.039
+    ],
+    "file": "portable/canterpost/block.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mounting stairs",
+    "pivot": "ground",
+    "preview": "previews/canterpost/block.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5b07b817a7547d5eb72590e5e3f8457c0287574e4972d51229fc16dc17e64955",
+    "sockets_m": {},
+    "source": "source/canterpost.py#block",
+    "style": "stylized-low-poly",
+    "subcategory": "block",
+    "tags": [
+      "mount",
+      "block"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 116,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "canterpost.brush": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3265,
+        0.0,
+        -0.414
+      ],
+      [
+        1.3265,
+        1.1657,
+        0.414
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4585,
+          0
+        ],
+        "size": [
+          2.63,
+          0.917,
+          0.777
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Brush hurdle from Canterpost   /   Schooling ground",
+    "dimensions_m": [
+      2.653,
+      1.1657,
+      0.828
+    ],
+    "file": "portable/canterpost/brush.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Brush hurdle",
+    "pivot": "ground",
+    "preview": "previews/canterpost/brush.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "592cb23c5e7ec0c25035c5bb266b9919fe3d1720ac1c9dd78569dc62c32aa65c",
+    "sockets_m": {},
+    "source": "source/canterpost.py#brush",
+    "style": "stylized-low-poly",
+    "subcategory": "brush",
+    "tags": [
+      "hedge",
+      "jump"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 548,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "canterpost.cross": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.531,
+        0.0,
+        -0.56
+      ],
+      [
+        1.531,
+        1.631,
+        0.56
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.582,
+          0
+        ],
+        "size": [
+          2.879,
+          1.164,
+          0.253
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crossed poles from Canterpost   /   Schooling ground",
+    "dimensions_m": [
+      3.062,
+      1.631,
+      1.12
+    ],
+    "file": "portable/canterpost/cross.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crossed poles",
+    "pivot": "ground",
+    "preview": "previews/canterpost/cross.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e259567ecd731661f6e63feee5344230d4cf6a413cb4983d2c62415556446e6f",
+    "sockets_m": {},
+    "source": "source/canterpost.py#cross",
+    "style": "stylized-low-poly",
+    "subcategory": "cross",
+    "tags": [
+      "jump",
+      "rails"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 672,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "canterpost.entry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.2895,
+        0.0,
+        -0.2885
+      ],
+      [
+        2.2895,
+        4.0665,
+        0.2885
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.962,
+          1.942,
+          0
+        ],
+        "size": [
+          0.403,
+          3.884,
+          0.417
+        ]
+      },
+      {
+        "center": [
+          1.962,
+          1.942,
+          0
+        ],
+        "size": [
+          0.403,
+          3.884,
+          0.417
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.662,
+          0
+        ],
+        "size": [
+          3.558,
+          0.579,
+          0.349
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Schooling gate from Canterpost   /   Schooling ground",
+    "dimensions_m": [
+      4.579,
+      4.0665,
+      0.577
+    ],
+    "file": "portable/canterpost/entry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Schooling gate",
+    "pivot": "ground",
+    "preview": "previews/canterpost/entry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "49da36baddfdf2e7de0d73c6649b2078980d31573ddb612044fbefe63559636f",
+    "sockets_m": {},
+    "source": "source/canterpost.py#entry",
+    "style": "stylized-low-poly",
+    "subcategory": "entry",
+    "tags": [
+      "ring",
+      "crest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 808,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "canterpost.letter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.313,
+        0,
+        -0.313
+      ],
+      [
+        0.313,
+        0.704,
+        0.34256
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.319,
+          0
+        ],
+        "size": [
+          0.47,
+          0.638,
+          0.479
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Arena marker from Canterpost   /   Schooling ground",
+    "dimensions_m": [
+      0.626,
+      0.704,
+      0.65556
+    ],
+    "file": "portable/canterpost/letter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Arena marker",
+    "pivot": "ground",
+    "preview": "previews/canterpost/letter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0056cdbb6526bdc2c34a6f4c023754642767586b2f2c3d419fad881a16314e5f",
+    "sockets_m": {},
+    "source": "source/canterpost.py#letter",
+    "style": "stylized-low-poly",
+    "subcategory": "letter",
+    "tags": [
+      "letter",
+      "A"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 76,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "canterpost.low": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.26,
+        0.0,
+        -0.343
+      ],
+      [
+        1.26,
+        0.61535,
+        0.343
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2505,
+          0
+        ],
+        "size": [
+          2.498,
+          0.501,
+          0.319
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Low cavaletti from Canterpost   /   Schooling ground",
+    "dimensions_m": [
+      2.52,
+      0.61535,
+      0.686
+    ],
+    "file": "portable/canterpost/low.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Low cavaletti",
+    "pivot": "ground",
+    "preview": "previews/canterpost/low.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "11b3d47121e5d83420c0288331f281b258fbfcbf276f519e5d466b8adfccbcb7",
+    "sockets_m": {},
+    "source": "source/canterpost.py#low",
+    "style": "stylized-low-poly",
+    "subcategory": "low",
+    "tags": [
+      "ground",
+      "pole"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 292,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
