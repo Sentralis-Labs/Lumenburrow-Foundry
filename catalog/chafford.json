@@ -1,0 +1,464 @@
+{
+  "chafford.auger": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.6535,
+        0.0,
+        -0.621
+      ],
+      [
+        1.479,
+        2.27764,
+        0.621
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.189,
+          0.282,
+          0
+        ],
+        "size": [
+          0.819,
+          0.564,
+          0.641
+        ]
+      },
+      {
+        "center": [
+          -0.112,
+          0.577,
+          0
+        ],
+        "size": [
+          1.156,
+          1.154,
+          1.169
+        ]
+      },
+      {
+        "center": [
+          0.992,
+          1.756,
+          0
+        ],
+        "size": [
+          1.013,
+          0.986,
+          0.444
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Portable auger from Chafford   /   Grain works",
+    "dimensions_m": [
+      3.1325,
+      2.27764,
+      1.242
+    ],
+    "file": "portable/chafford/auger.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Portable auger",
+    "pivot": "ground",
+    "preview": "previews/chafford/auger.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "da8978686f46db17324c18d1a28825e1ec54869d67891e15806dad1d15b24cee",
+    "sockets_m": {},
+    "source": "source/chafford.py#auger",
+    "style": "stylized-low-poly",
+    "subcategory": "auger",
+    "tags": [
+      "tube",
+      "wheels"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm"
+    ],
+    "triangles": 296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chafford.chute": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.518,
+        0.0,
+        -1.107
+      ],
+      [
+        0.518,
+        2.695,
+        1.217
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0575,
+          0
+        ],
+        "size": [
+          0.978,
+          2.115,
+          2.179
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Loading chute from Chafford   /   Grain works",
+    "dimensions_m": [
+      1.036,
+      2.695,
+      2.324
+    ],
+    "file": "portable/chafford/chute.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Loading chute",
+    "pivot": "ground",
+    "preview": "previews/chafford/chute.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "164fcaaf99eb7679d967797d6df3d4e974fc788c3bf183c4fb4041fe86babc1c",
+    "sockets_m": {},
+    "source": "source/chafford.py#chute",
+    "style": "stylized-low-poly",
+    "subcategory": "chute",
+    "tags": [
+      "gravity",
+      "slide"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chafford.elevator": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6865,
+        0.0,
+        -0.5445
+      ],
+      [
+        0.6865,
+        3.8275,
+        0.58573
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.8915,
+          0
+        ],
+        "size": [
+          1.223,
+          3.783,
+          1.073
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sack elevator from Chafford   /   Grain works",
+    "dimensions_m": [
+      1.373,
+      3.8275,
+      1.13023
+    ],
+    "file": "portable/chafford/elevator.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sack elevator",
+    "pivot": "ground",
+    "preview": "previews/chafford/elevator.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5097fa9dbf4dbf4ca7636df5c82ba4095789812065e5f68f57cfc99c7f4cfbff",
+    "sockets_m": {},
+    "source": "source/chafford.py#elevator",
+    "style": "stylized-low-poly",
+    "subcategory": "elevator",
+    "tags": [
+      "belt",
+      "bags"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm"
+    ],
+    "triangles": 462,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chafford.hopper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.856,
+        0.0,
+        -0.856
+      ],
+      [
+        0.856,
+        2.288,
+        0.856
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1235,
+          0
+        ],
+        "size": [
+          1.338,
+          2.247,
+          1.337
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Discharge hopper from Chafford   /   Grain works",
+    "dimensions_m": [
+      1.712,
+      2.288,
+      1.712
+    ],
+    "file": "portable/chafford/hopper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Discharge hopper",
+    "pivot": "ground",
+    "preview": "previews/chafford/hopper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "08d9f7ff3308c52cec0edaec47f14796165388c80a7946211c4698e672a91105",
+    "sockets_m": {},
+    "source": "source/chafford.py#hopper",
+    "style": "stylized-low-poly",
+    "subcategory": "hopper",
+    "tags": [
+      "feed",
+      "funnel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm"
+    ],
+    "triangles": 256,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chafford.scale": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.557,
+        0.0,
+        -0.553
+      ],
+      [
+        0.557,
+        1.80634,
+        0.5395
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.161,
+          0
+        ],
+        "size": [
+          1.109,
+          0.322,
+          1.066
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.049,
+          -0.39
+        ],
+        "size": [
+          0.533,
+          1.454,
+          0.275
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Platform scale from Chafford   /   Grain works",
+    "dimensions_m": [
+      1.114,
+      1.80634,
+      1.0925
+    ],
+    "file": "portable/chafford/scale.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Platform scale",
+    "pivot": "ground",
+    "preview": "previews/chafford/scale.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7c81d25a8e9581318a2d6f36c72bb98859be6266923858607aa16490a3886d24",
+    "sockets_m": {},
+    "source": "source/chafford.py#scale",
+    "style": "stylized-low-poly",
+    "subcategory": "scale",
+    "tags": [
+      "weight",
+      "dial"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chafford.tower": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.157,
+        0,
+        -1.12799
+      ],
+      [
+        1.157,
+        5.032,
+        1.161
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.3815,
+          0
+        ],
+        "size": [
+          2.167,
+          4.763,
+          2.184
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grain bin from Chafford   /   Grain works",
+    "dimensions_m": [
+      2.314,
+      5.032,
+      2.28899
+    ],
+    "file": "portable/chafford/tower.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grain bin",
+    "pivot": "ground",
+    "preview": "previews/chafford/tower.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d8e0793a84da292ba387bcd8f949edbaf59448a2b890053e4d741b716961bc43",
+    "sockets_m": {},
+    "source": "source/chafford.py#tower",
+    "style": "stylized-low-poly",
+    "subcategory": "tower",
+    "tags": [
+      "silo",
+      "ladder"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm"
+    ],
+    "triangles": 940,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
