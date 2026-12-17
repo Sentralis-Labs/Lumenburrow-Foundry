@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Nutletter](showcase/nutletter-v0.1.0-contact-sheet.png) · [Models](portable/nutletter) · [Demo](previews/nutletter/nutletter-v0.1.0-preview.png) · [Guide](docs/NUTLETTER.md)
+
+[Catkinrail](showcase/catkinrail-v0.1.0-contact-sheet.png) · [Models](portable/catkinrail) · [Demo](previews/catkinrail/catkinrail-v0.1.0-preview.png) · [Guide](docs/CATKINRAIL.md)
+
 [Crownwhirl](showcase/crownwhirl-v0.1.0-contact-sheet.png) · [Models](portable/crownwhirl) · [Demo](previews/crownwhirl/crownwhirl-v0.1.0-preview.png) · [Guide](docs/CROWNWHIRL.md)
 
 [Giltstride](showcase/giltstride-v0.1.0-contact-sheet.png) · [Models](portable/giltstride) · [Demo](previews/giltstride/giltstride-v0.1.0-preview.png) · [Guide](docs/GILTSTRIDE.md)

@@ -1,0 +1,439 @@
+{
+  "nutletter.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.544,
+        0.0,
+        -0.2945
+      ],
+      [
+        1.544,
+        3.30987,
+        0.2945
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.265,
+          1.2,
+          0
+        ],
+        "size": [
+          0.524,
+          2.4,
+          0.588
+        ]
+      },
+      {
+        "center": [
+          1.265,
+          1.2,
+          0
+        ],
+        "size": [
+          0.524,
+          2.4,
+          0.588
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.549,
+          0
+        ],
+        "size": [
+          3.088,
+          0.23,
+          0.396
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Post horn arch from Nutletter   /   Canopy post",
+    "dimensions_m": [
+      3.088,
+      3.30987,
+      0.589
+    ],
+    "file": "portable/nutletter/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Post horn arch",
+    "pivot": "ground",
+    "preview": "previews/nutletter/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0546e6ccae7d0e487acb0c38fb05d8d4bfa087d1a862aede420240a62190c325",
+    "sockets_m": {},
+    "source": "source/nutletter.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "courier",
+      "gate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "woodland"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nutletter.cubbies": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.987,
+        0.0,
+        -0.314
+      ],
+      [
+        0.987,
+        2.53895,
+        0.3435
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.925,
+          0
+        ],
+        "size": [
+          1.973,
+          1.85,
+          0.633
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Squirrel cubbies from Nutletter   /   Canopy post",
+    "dimensions_m": [
+      1.974,
+      2.53895,
+      0.6575
+    ],
+    "file": "portable/nutletter/cubbies.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Squirrel cubbies",
+    "pivot": "ground",
+    "preview": "previews/nutletter/cubbies.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "77ba13fe477f1de1e30b4dbacf89e3a5ddb11c29d9b2d6ae1398dea8ea277360",
+    "sockets_m": {},
+    "source": "source/nutletter.py#cubbies",
+    "style": "stylized-low-poly",
+    "subcategory": "cubbies",
+    "tags": [
+      "pigeon",
+      "holes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "woodland"
+    ],
+    "triangles": 788,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nutletter.flag": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.92644,
+        0,
+        -0.391
+      ],
+      [
+        0.92644,
+        2.772,
+        0.391
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.248,
+          0
+        ],
+        "size": [
+          0.422,
+          2.496,
+          0.422
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Leaf signals from Nutletter   /   Canopy post",
+    "dimensions_m": [
+      1.85288,
+      2.772,
+      0.782
+    ],
+    "file": "portable/nutletter/flag.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Leaf signals",
+    "pivot": "ground",
+    "preview": "previews/nutletter/flag.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6d054507725902e05898208c90bf131f34f1f60dbd196bed2b85addc7bfe84ba",
+    "sockets_m": {},
+    "source": "source/nutletter.py#flag",
+    "style": "stylized-low-poly",
+    "subcategory": "flag",
+    "tags": [
+      "dispatch",
+      "flags"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "woodland"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nutletter.lift": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7456,
+        0.0,
+        -0.481
+      ],
+      [
+        0.7456,
+        2.5235,
+        0.481
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2655,
+          0
+        ],
+        "size": [
+          1.382,
+          2.531,
+          0.841
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Letter lift from Nutletter   /   Canopy post",
+    "dimensions_m": [
+      1.4912,
+      2.5235,
+      0.962
+    ],
+    "file": "portable/nutletter/lift.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Letter lift",
+    "pivot": "ground",
+    "preview": "previews/nutletter/lift.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c091fd62811a743e64b5a25376779438277a27670f71f4f304657c8020fc6385",
+    "sockets_m": {},
+    "source": "source/nutletter.py#lift",
+    "style": "stylized-low-poly",
+    "subcategory": "lift",
+    "tags": [
+      "pulley",
+      "hoist"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "woodland"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nutletter.parcels": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.79736,
+        0,
+        -0.74189
+      ],
+      [
+        0.70897,
+        0.77051,
+        0.83136
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Shell parcels from Nutletter   /   Canopy post",
+    "dimensions_m": [
+      1.50633,
+      0.77051,
+      1.57325
+    ],
+    "file": "portable/nutletter/parcels.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shell parcels",
+    "pivot": "ground",
+    "preview": "previews/nutletter/parcels.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1856278580bdc7cfe4fd42832e19fc4d40e84ca512a1aa0c225be1551264ca26",
+    "sockets_m": {},
+    "source": "source/nutletter.py#parcels",
+    "style": "stylized-low-poly",
+    "subcategory": "parcels",
+    "tags": [
+      "sealed",
+      "acorns"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "woodland"
+    ],
+    "triangles": 516,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nutletter.scale": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.935,
+        0,
+        -0.416
+      ],
+      [
+        1.04141,
+        1.35484,
+        0.416
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.631,
+          0
+        ],
+        "size": [
+          1.793,
+          1.262,
+          0.624
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Feather scales from Nutletter   /   Canopy post",
+    "dimensions_m": [
+      1.97641,
+      1.35484,
+      0.832
+    ],
+    "file": "portable/nutletter/scale.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Feather scales",
+    "pivot": "ground",
+    "preview": "previews/nutletter/scale.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "91faac2deb1dfc519f309a925cb1633a79c91965aa78a56e4226a93dfb02fcf7",
+    "sockets_m": {},
+    "source": "source/nutletter.py#scale",
+    "style": "stylized-low-poly",
+    "subcategory": "scale",
+    "tags": [
+      "post",
+      "balance"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "woodland"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
