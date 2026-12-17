@@ -66,6 +66,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Pennquay | source/pennquay.py | Original AI-assisted fictional coastal trade flags and guild emblems drawn on a pixel grid with a derived atlas. |
 | Duskcap | source/duskcap.py | Original AI-assisted cave garden sprites and mushroom clusters drawn on a pixel grid with a derived atlas. |
 | Pawamble | source/pawamble.py | Original AI-assisted four original woodland character walk cycles drawn on a pixel grid with a derived atlas. |
+| Canalwick | source/canalwick.py | Original AI-assisted overhead canal scenery and towboat sprites drawn on a pixel grid with a derived atlas. |
 | Pantry Row | source/pantry.py | Original AI-assisted provisions drawn on a pixel grid with a derived atlas. |
 | Bookhaven | source/bookhaven.py, source/mesh.py | Original AI-assisted library furnishings in walnut and brass. |
 | Gilden | source/gilden.py, source/mesh.py | Original AI-assisted modular shop facades. |
