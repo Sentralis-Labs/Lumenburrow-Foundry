@@ -927,6 +927,7 @@
 [Towild](showcase/towild-v0.1.0-contact-sheet.png) · [Sprites](portable/towild) · [Godot render](previews/towild/towild-v0.1.0-showcase.png) · [Setup](docs/TOWILD.md)
 [Leafroad](showcase/leafroad-v0.1.0-contact-sheet.png) · [Autumn trail tiles](portable/leafroad) · [Godot render](previews/leafroad/leafroad-v0.1.0-showcase.png) · [Setup](docs/LEAFROAD.md)
 [Hearthvale](showcase/hearthvale-v0.1.0-contact-sheet.png) · [Sprites](portable/hearthvale) · [Godot render](previews/hearthvale/hearthvale-v0.1.0-showcase.png) · [Setup](docs/HEARTHVALE.md)
+[Chiselcut](showcase/chiselcut-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/chiselcut) · [Godot render](previews/chiselcut/chiselcut-v0.1.0-showcase.png) · [Setup](docs/CHISELCUT.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
