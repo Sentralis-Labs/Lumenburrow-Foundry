@@ -1,0 +1,475 @@
+{
+  "keywatch.cell": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.494,
+        0.0,
+        -1.32645
+      ],
+      [
+        1.494,
+        2.724,
+        1.3695
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.357,
+          1.285,
+          0
+        ],
+        "size": [
+          0.157,
+          2.57,
+          2.465
+        ]
+      },
+      {
+        "center": [
+          1.357,
+          1.285,
+          0
+        ],
+        "size": [
+          0.157,
+          2.57,
+          2.465
+        ]
+      },
+      {
+        "center": [
+          -0.924,
+          1.27,
+          1.209
+        ],
+        "size": [
+          0.759,
+          2.54,
+          0.16
+        ]
+      },
+      {
+        "center": [
+          0.924,
+          1.27,
+          1.209
+        ],
+        "size": [
+          0.759,
+          2.54,
+          0.16
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.271,
+          -1.198
+        ],
+        "size": [
+          2.563,
+          2.542,
+          0.136
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.363,
+          1.209
+        ],
+        "size": [
+          1.085,
+          0.336,
+          0.131
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open cell from Keywatch   /   Watch house",
+    "dimensions_m": [
+      2.988,
+      2.724,
+      2.69595
+    ],
+    "file": "portable/keywatch/cell.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open cell",
+    "pivot": "ground",
+    "preview": "previews/keywatch/cell.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "16b68d61e2fef01d89184e603ec51a68ca8abcadc3a4ec834443729e99ecdcdb",
+    "sockets_m": {},
+    "source": "source/keywatch.py#cell",
+    "style": "stylized-low-poly",
+    "subcategory": "cell",
+    "tags": [
+      "barred",
+      "room"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 768,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "keywatch.cot": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.088,
+        0.0,
+        -0.469
+      ],
+      [
+        1.088,
+        0.7845,
+        0.506
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.34,
+          0
+        ],
+        "size": [
+          2.067,
+          0.68,
+          0.881
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Watch cot from Keywatch   /   Watch house",
+    "dimensions_m": [
+      2.176,
+      0.7845,
+      0.975
+    ],
+    "file": "portable/keywatch/cot.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Watch cot",
+    "pivot": "ground",
+    "preview": "previews/keywatch/cot.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "06aba041948b5cd5af9888fc8e8e166fc120818c1f2e9a5d80e50c9e2cc2583d",
+    "sockets_m": {},
+    "source": "source/keywatch.py#cot",
+    "style": "stylized-low-poly",
+    "subcategory": "cot",
+    "tags": [
+      "folding",
+      "bed"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "keywatch.hatch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.529,
+        0.0,
+        -0.068
+      ],
+      [
+        0.529,
+        2.1485,
+        0.149
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.072,
+          0
+        ],
+        "size": [
+          1.052,
+          2.144,
+          0.164
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Viewing slot door from Keywatch   /   Watch house",
+    "dimensions_m": [
+      1.058,
+      2.1485,
+      0.217
+    ],
+    "file": "portable/keywatch/hatch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Viewing slot door",
+    "pivot": "ground",
+    "preview": "previews/keywatch/hatch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4e4f67b73f9d577ad632ced5bc21ce17773954afd65720a5de7c3bdde21ab8e1",
+    "sockets_m": {},
+    "source": "source/keywatch.py#hatch",
+    "style": "stylized-low-poly",
+    "subcategory": "hatch",
+    "tags": [
+      "cell",
+      "hatch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "keywatch.keys": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5475,
+        0.0,
+        -0.153
+      ],
+      [
+        0.5475,
+        1.6465,
+        0.1785
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8095,
+          0
+        ],
+        "size": [
+          1.039,
+          1.619,
+          0.284
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Key cupboard from Keywatch   /   Watch house",
+    "dimensions_m": [
+      1.095,
+      1.6465,
+      0.3315
+    ],
+    "file": "portable/keywatch/keys.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Key cupboard",
+    "pivot": "ground",
+    "preview": "previews/keywatch/keys.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "037dff50b6beb1f7a9d08b4b083b75d58fa1962ce6e5382aeae8cca692066086",
+    "sockets_m": {},
+    "source": "source/keywatch.py#keys",
+    "style": "stylized-low-poly",
+    "subcategory": "keys",
+    "tags": [
+      "watch",
+      "rings"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1000,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "keywatch.roster": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.055,
+        0.0,
+        -0.1015
+      ],
+      [
+        1.055,
+        1.3565,
+        0.184
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Duty roster from Keywatch   /   Watch house",
+    "dimensions_m": [
+      2.11,
+      1.3565,
+      0.2855
+    ],
+    "file": "portable/keywatch/roster.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Duty roster",
+    "pivot": "ground",
+    "preview": "previews/keywatch/roster.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "22d59ba2da9e284a4be9eb15b53107d6c319e9f08ed2461cfd32060e380bbe46",
+    "sockets_m": {},
+    "source": "source/keywatch.py#roster",
+    "style": "stylized-low-poly",
+    "subcategory": "roster",
+    "tags": [
+      "shift",
+      "board"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 540,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "keywatch.signal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.74044,
+        0.0,
+        -0.37
+      ],
+      [
+        0.695,
+        1.61379,
+        0.37
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5885,
+          0
+        ],
+        "size": [
+          1.306,
+          1.177,
+          0.348
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Signal horn from Keywatch   /   Watch house",
+    "dimensions_m": [
+      1.43544,
+      1.61379,
+      0.74
+    ],
+    "file": "portable/keywatch/signal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Signal horn",
+    "pivot": "ground",
+    "preview": "previews/keywatch/signal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d2b2b80b088bc7a7d54d95156e41b0ae01ede8cb560e13bb186fba07d564c22c",
+    "sockets_m": {},
+    "source": "source/keywatch.py#signal",
+    "style": "stylized-low-poly",
+    "subcategory": "signal",
+    "tags": [
+      "brass",
+      "call"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 440,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
