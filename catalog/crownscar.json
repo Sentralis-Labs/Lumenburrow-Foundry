@@ -1,0 +1,452 @@
+{
+  "crownscar.arrow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.367
+      ],
+      [
+        1.0,
+        3.5755,
+        0.367
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.77,
+          0
+        ],
+        "size": [
+          2,
+          3.54,
+          0.696
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Archer parapet from Crownscar   /   Citadel",
+    "dimensions_m": [
+      2.0,
+      3.5755,
+      0.734
+    ],
+    "file": "portable/crownscar/arrow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Archer parapet",
+    "pivot": "ground",
+    "preview": "previews/crownscar/arrow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "888527ef14b83f790be179e4d39b7eb257955068b72b8c27a0c49248002348ce",
+    "sockets_m": {},
+    "source": "source/crownscar.py#arrow",
+    "style": "stylized-low-poly",
+    "subcategory": "arrow",
+    "tags": [
+      "loophole",
+      "embrasure"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crownscar.brace": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4145,
+        0,
+        -0.4905
+      ],
+      [
+        0.4145,
+        2.277,
+        0.4905
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1065,
+          0
+        ],
+        "size": [
+          0.781,
+          2.213,
+          0.873
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Raking buttress from Crownscar   /   Citadel",
+    "dimensions_m": [
+      0.829,
+      2.277,
+      0.981
+    ],
+    "file": "portable/crownscar/brace.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Raking buttress",
+    "pivot": "ground",
+    "preview": "previews/crownscar/brace.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c896346802624af1b0da1f33fb0fcbedec3aa69298bd6ba8189459a9dd983bd4",
+    "sockets_m": {},
+    "source": "source/crownscar.py#brace",
+    "style": "stylized-low-poly",
+    "subcategory": "brace",
+    "tags": [
+      "reinforcement",
+      "slope"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 48,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crownscar.curtain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.367
+      ],
+      [
+        1.0,
+        3.1255,
+        0.367
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.55,
+          0
+        ],
+        "size": [
+          2,
+          3.1,
+          0.693
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Merlon wall from Crownscar   /   Citadel",
+    "dimensions_m": [
+      2.0,
+      3.1255,
+      0.734
+    ],
+    "file": "portable/crownscar/curtain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Merlon wall",
+    "pivot": "ground",
+    "preview": "previews/crownscar/curtain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5f2033e623a18cc9a1cd1125d654574d71a81be471044d8dde19886e4dcd2768",
+    "sockets_m": {},
+    "source": "source/crownscar.py#curtain",
+    "style": "stylized-low-poly",
+    "subcategory": "curtain",
+    "tags": [
+      "battlement",
+      "curtain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crownscar.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.866
+      ],
+      [
+        2.0,
+        4.161,
+        0.9215
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.46,
+          1.23,
+          0
+        ],
+        "size": [
+          1.08,
+          2.46,
+          1.576
+        ]
+      },
+      {
+        "center": [
+          1.46,
+          1.23,
+          0
+        ],
+        "size": [
+          1.08,
+          2.46,
+          1.576
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.286,
+          0
+        ],
+        "size": [
+          4,
+          1.66,
+          1.548
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Guard passage from Crownscar   /   Citadel",
+    "dimensions_m": [
+      4.0,
+      4.161,
+      1.7875
+    ],
+    "file": "portable/crownscar/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Guard passage",
+    "pivot": "ground",
+    "preview": "previews/crownscar/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7d05319a8039fa3049e41e3cf48c4a49decdde531445af04dc6dd70750dfdc64",
+    "sockets_m": {},
+    "source": "source/crownscar.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "gateway",
+      "banners"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crownscar.pillar": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7195,
+        0.0,
+        -0.7195
+      ],
+      [
+        0.7195,
+        3.828,
+        0.7195
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.888,
+          0
+        ],
+        "size": [
+          1.094,
+          3.776,
+          1.094
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Corner pier from Crownscar   /   Citadel",
+    "dimensions_m": [
+      1.439,
+      3.828,
+      1.439
+    ],
+    "file": "portable/crownscar/pillar.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Corner pier",
+    "pivot": "ground",
+    "preview": "previews/crownscar/pillar.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e5881f999adc2b3545edcc4e9c7ce6f09813af65708d57831360042ac3b2bd18",
+    "sockets_m": {},
+    "source": "source/crownscar.py#pillar",
+    "style": "stylized-low-poly",
+    "subcategory": "pillar",
+    "tags": [
+      "return",
+      "post"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crownscar.steps": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.367
+      ],
+      [
+        1.0,
+        3.4275,
+        0.367
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.59,
+          0
+        ],
+        "size": [
+          2,
+          3.18,
+          0.682
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stepped coping from Crownscar   /   Citadel",
+    "dimensions_m": [
+      2.0,
+      3.4275,
+      0.734
+    ],
+    "file": "portable/crownscar/steps.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stepped coping",
+    "pivot": "ground",
+    "preview": "previews/crownscar/steps.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "54bcc0e7fd41ac53d974022d717f945a03377af27e1e6cd24fc5c1e089f7d8fa",
+    "sockets_m": {},
+    "source": "source/crownscar.py#steps",
+    "style": "stylized-low-poly",
+    "subcategory": "steps",
+    "tags": [
+      "incline",
+      "cap"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

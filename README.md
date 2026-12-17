@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Crownscar](showcase/crownscar-v0.1.0-contact-sheet.png) · [Models](portable/crownscar) · [Demo](previews/crownscar/crownscar-v0.1.0-preview.png) · [Guide](docs/CROWNSCAR.md)
+
 [Chalkwick](showcase/chalkwick-v0.1.0-contact-sheet.png) · [Models](portable/chalkwick) · [Demo](previews/chalkwick/chalkwick-v0.1.0-preview.png) · [Guide](docs/CHALKWICK.md)
 
 [Pinekerf](showcase/pinekerf-v0.1.0-contact-sheet.png) · [Models](portable/pinekerf) · [Demo](previews/pinekerf/pinekerf-v0.1.0-preview.png) · [Guide](docs/PINEKERF.md)
