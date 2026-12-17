@@ -382,6 +382,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Heatworn | source/heatworn.py, source/mesh.py | Original AI-assisted geothermal chamber machinery, rotor and pipework. |
 | Snowcarrier | source/snowcarrier.py, source/mesh.py | Original AI-assisted alpine passenger gondola, hangers and line equipment. |
 | Updrift | source/updrift.py, source/mesh.py | Original AI-assisted passenger boarding deck, ticket gate and ski station fittings. |
+| Moontroupe | source/moontroupe.py, source/mesh.py | Original AI-assisted medieval touring theater, painted scenery and sound props. |
+| Plumepaint | source/plumepaint.py, source/mesh.py | Original AI-assisted fantasy theater costume furniture and dressing supplies. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |

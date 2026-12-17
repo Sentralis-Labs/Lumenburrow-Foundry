@@ -1,0 +1,523 @@
+{
+  "moontroupe.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.353,
+        0.0,
+        -0.337
+      ],
+      [
+        2.353,
+        3.388,
+        0.37126
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.773,
+          1.522,
+          0
+        ],
+        "size": [
+          0.858,
+          3.044,
+          0.483
+        ]
+      },
+      {
+        "center": [
+          1.773,
+          1.522,
+          0
+        ],
+        "size": [
+          0.858,
+          3.044,
+          0.483
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.008,
+          0
+        ],
+        "size": [
+          2.733,
+          0.667,
+          0.466
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Velvet gateway from Moontroupe   /   Night play",
+    "dimensions_m": [
+      4.706,
+      3.388,
+      0.70826
+    ],
+    "file": "portable/moontroupe/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Velvet gateway",
+    "pivot": "ground",
+    "preview": "previews/moontroupe/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e78a1f9bf5189155366a11e2f25ab4f539446083183a1983d6ef8ac9aa080cc5",
+    "sockets_m": {},
+    "source": "source/moontroupe.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "scalloped",
+      "curtains"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1472,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moontroupe.clouds": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2085,
+        0.0,
+        -0.39
+      ],
+      [
+        1.2085,
+        2.6805,
+        0.39
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.323,
+          0
+        ],
+        "size": [
+          2.094,
+          2.646,
+          0.153
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hanging clouds from Moontroupe   /   Night play",
+    "dimensions_m": [
+      2.417,
+      2.6805,
+      0.78
+    ],
+    "file": "portable/moontroupe/clouds.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hanging clouds",
+    "pivot": "ground",
+    "preview": "previews/moontroupe/clouds.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ad6f41bf3a3d74ecffcd6ffe222f8b25b6ac02ed03229da3dc499437cdeb7705",
+    "sockets_m": {},
+    "source": "source/moontroupe.py#clouds",
+    "style": "stylized-low-poly",
+    "subcategory": "clouds",
+    "tags": [
+      "scenery",
+      "rig"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moontroupe.footlights": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0805,
+        0.0,
+        -0.24824
+      ],
+      [
+        1.0805,
+        0.4785,
+        0.2005
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Footlight row from Moontroupe   /   Night play",
+    "dimensions_m": [
+      2.161,
+      0.4785,
+      0.44874
+    ],
+    "file": "portable/moontroupe/footlights.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Footlight row",
+    "pivot": "ground",
+    "preview": "previews/moontroupe/footlights.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e7554e49f55239093324f1dcc2f84157ab6c6a5bb3aa5d4c001c8ce163f5ec37",
+    "sockets_m": {},
+    "source": "source/moontroupe.py#footlights",
+    "style": "stylized-low-poly",
+    "subcategory": "footlights",
+    "tags": [
+      "stage",
+      "lighting"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 352,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moontroupe.moon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.912,
+        0.0,
+        -0.3295
+      ],
+      [
+        0.912,
+        2.342,
+        0.3295
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.148,
+          0
+        ],
+        "size": [
+          1.793,
+          2.296,
+          0.196
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crescent scene from Moontroupe   /   Night play",
+    "dimensions_m": [
+      1.824,
+      2.342,
+      0.659
+    ],
+    "file": "portable/moontroupe/moon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crescent scene",
+    "pivot": "ground",
+    "preview": "previews/moontroupe/moon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a56e5db6e8ad9f9dc04254f72e1e69df31ec36544e018e2d5922c69c4ed2cb41",
+    "sockets_m": {},
+    "source": "source/moontroupe.py#moon",
+    "style": "stylized-low-poly",
+    "subcategory": "moon",
+    "tags": [
+      "painted",
+      "flat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 476,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moontroupe.stage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.4,
+        0.0,
+        -1.28399
+      ],
+      [
+        2.4,
+        1.048,
+        2.9615
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.524,
+          0
+        ],
+        "size": [
+          4.8,
+          1.048,
+          2.404
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.52395,
+          1.343
+        ],
+        "size": [
+          1.152,
+          1.0479,
+          0.249
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.4491,
+          1.592
+        ],
+        "size": [
+          1.152,
+          0.8982,
+          0.249
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.37424999999999997,
+          1.841
+        ],
+        "size": [
+          1.152,
+          0.7484999999999999,
+          0.249
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.2994,
+          2.09
+        ],
+        "size": [
+          1.152,
+          0.5988,
+          0.249
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.22455,
+          2.339
+        ],
+        "size": [
+          1.152,
+          0.4491,
+          0.249
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.1497,
+          2.588
+        ],
+        "size": [
+          1.152,
+          0.2994,
+          0.249
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.07485,
+          2.8369999999999997
+        ],
+        "size": [
+          1.152,
+          0.1497,
+          0.249
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wagon boards from Moontroupe   /   Night play",
+    "dimensions_m": [
+      4.8,
+      1.048,
+      4.24549
+    ],
+    "file": "portable/moontroupe/stage.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wagon boards",
+    "pivot": "ground",
+    "preview": "previews/moontroupe/stage.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "473762bfba774938bdc05b3e9056cd6c6f91f5c0002b680f327279e6de9a4aab",
+    "sockets_m": {},
+    "source": "source/moontroupe.py#stage",
+    "style": "stylized-low-poly",
+    "subcategory": "stage",
+    "tags": [
+      "stage",
+      "stair"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 980,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moontroupe.thunder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.844,
+        0.0,
+        -0.314
+      ],
+      [
+        0.844,
+        1.994,
+        0.314
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.98,
+          0
+        ],
+        "size": [
+          1.509,
+          1.96,
+          0.188
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Thunder sheet from Moontroupe   /   Night play",
+    "dimensions_m": [
+      1.688,
+      1.994,
+      0.628
+    ],
+    "file": "portable/moontroupe/thunder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Thunder sheet",
+    "pivot": "ground",
+    "preview": "previews/moontroupe/thunder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "72490f072b82547e61d19cd51595b76c70a06ee27bd5478dbf3d4a1ddd2af436",
+    "sockets_m": {},
+    "source": "source/moontroupe.py#thunder",
+    "style": "stylized-low-poly",
+    "subcategory": "thunder",
+    "tags": [
+      "sound",
+      "effect"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
