@@ -10,6 +10,8 @@ from tools.rights import check_record
 from tools.validate import png
 
 MODEL_FOLDERS = frozenset("""
+boghitch
+logspan
 mistlinen
 miststep
 loopport
@@ -162,6 +164,8 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "boghitch": ("boghitch.json", "0.1.0"),
+    "logspan": ("logspan.json", "0.1.0"),
     "mistlinen": ("mistlinen.json", "0.1.0"),
     "miststep": ("miststep.json", "0.1.0"),
     "gatecrowd": ("gatecrowd.json", "0.1.0"),

@@ -78,3 +78,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Gatecrowd | source/gatecrowd.py | Original AI-assisted sixteen airport passenger and staff sprites drawn on a pixel grid with a derived atlas. |
 | Miststep | source/miststep.py, source/mesh.py | Original AI-assisted travertine pools, mineral vent and geothermal crossing. |
 | Mistlinen | source/mistlinen.py, source/mesh.py | Original AI-assisted six cedar bathhouse fixtures for a hot spring. |
+| Logspan | source/logspan.py, source/mesh.py | Original AI-assisted modular log roads over peat. |
+| Boghitch | source/boghitch.py, source/mesh.py | Original AI-assisted roadside lifting, cutting and pole hauling equipment. |
