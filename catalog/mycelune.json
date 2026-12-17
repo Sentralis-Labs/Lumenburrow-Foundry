@@ -1,0 +1,402 @@
+{
+  "mycelune.blossom": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.50054,
+        0,
+        -0.52627
+      ],
+      [
+        0.535,
+        1.163,
+        0.52627
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Spore flower from Mycelune   /   Cave ecology",
+    "dimensions_m": [
+      1.03554,
+      1.163,
+      1.05254
+    ],
+    "file": "portable/mycelune/blossom.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spore flower",
+    "pivot": "ground",
+    "preview": "previews/mycelune/blossom.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "490c527f3ddecdc1941b8fb6784c8527561dea7cd79764ea7b0f8f0fc82be1c1",
+    "sockets_m": {},
+    "source": "source/mycelune.py#blossom",
+    "style": "stylized-low-poly",
+    "subcategory": "blossom",
+    "tags": [
+      "bloom",
+      "crown"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 230,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mycelune.caps": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.87467,
+        0,
+        -0.59016
+      ],
+      [
+        0.82097,
+        2.18451,
+        0.58323
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.592,
+          0
+        ],
+        "size": [
+          0.893,
+          1.184,
+          0.555
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tide caps from Mycelune   /   Cave ecology",
+    "dimensions_m": [
+      1.69564,
+      2.18451,
+      1.17339
+    ],
+    "file": "portable/mycelune/caps.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tide caps",
+    "pivot": "ground",
+    "preview": "previews/mycelune/caps.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cb109f0e5cea25b33c2907bee12f182fb350c8cb0f8d9a8e4671747cf879af2e",
+    "sockets_m": {},
+    "source": "source/mycelune.py#caps",
+    "style": "stylized-low-poly",
+    "subcategory": "caps",
+    "tags": [
+      "glow",
+      "mushroom"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 270,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mycelune.colony": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.82876,
+        0,
+        -0.74427
+      ],
+      [
+        0.849,
+        0.716,
+        0.74427
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.268,
+          0
+        ],
+        "size": [
+          0.643,
+          0.536,
+          0.651
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Star roots from Mycelune   /   Cave ecology",
+    "dimensions_m": [
+      1.67776,
+      0.716,
+      1.48854
+    ],
+    "file": "portable/mycelune/colony.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Star roots",
+    "pivot": "ground",
+    "preview": "previews/mycelune/colony.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "abac8449069913a529c51db2b02bcb68bb7d3d8780815b7efc3a40ccec739bf2",
+    "sockets_m": {},
+    "source": "source/mycelune.py#colony",
+    "style": "stylized-low-poly",
+    "subcategory": "colony",
+    "tags": [
+      "colony",
+      "shoots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 266,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mycelune.puff": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.59268,
+        0,
+        -0.61725
+      ],
+      [
+        0.62307,
+        1.005,
+        0.61072
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Honey puff from Mycelune   /   Cave ecology",
+    "dimensions_m": [
+      1.21575,
+      1.005,
+      1.22797
+    ],
+    "file": "portable/mycelune/puff.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Honey puff",
+    "pivot": "ground",
+    "preview": "previews/mycelune/puff.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8a14e2b2d0d0ce7144b78b5894d4ec8a4e4e127d778743998c50f64e55cc37c8",
+    "sockets_m": {},
+    "source": "source/mycelune.py#puff",
+    "style": "stylized-low-poly",
+    "subcategory": "puff",
+    "tags": [
+      "puffball",
+      "spots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 282,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mycelune.shelves": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.677,
+        0,
+        -0.45033
+      ],
+      [
+        0.727,
+        1.638,
+        0.55088
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6105,
+          0
+        ],
+        "size": [
+          0.719,
+          1.221,
+          0.72
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rose shelves from Mycelune   /   Cave ecology",
+    "dimensions_m": [
+      1.404,
+      1.638,
+      1.00121
+    ],
+    "file": "portable/mycelune/shelves.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rose shelves",
+    "pivot": "ground",
+    "preview": "previews/mycelune/shelves.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f1956fe61222a0d240eba0e2aff211c48c34ddf0253b7069ddc6415b32606689",
+    "sockets_m": {},
+    "source": "source/mycelune.py#shelves",
+    "style": "stylized-low-poly",
+    "subcategory": "shelves",
+    "tags": [
+      "bracket",
+      "fungus"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mycelune.tendrils": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.44921,
+        0,
+        -0.49455
+      ],
+      [
+        0.52,
+        2.302,
+        0.49455
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7825,
+          0
+        ],
+        "size": [
+          0.713,
+          1.565,
+          0.698
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wisp tendrils from Mycelune   /   Cave ecology",
+    "dimensions_m": [
+      0.96921,
+      2.302,
+      0.9891
+    ],
+    "file": "portable/mycelune/tendrils.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wisp tendrils",
+    "pivot": "ground",
+    "preview": "previews/mycelune/tendrils.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4b0ec3097cd1b626cdab181da147e118e7b6c9eae5c8ebe9968d92236efe33d6",
+    "sockets_m": {},
+    "source": "source/mycelune.py#tendrils",
+    "style": "stylized-low-poly",
+    "subcategory": "tendrils",
+    "tags": [
+      "curl",
+      "lights"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
