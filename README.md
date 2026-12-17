@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Brinebell](showcase/brinebell-v0.1.0-contact-sheet.png) · [Models](portable/brinebell) · [Demo](previews/brinebell/brinebell-v0.1.0-preview.png) · [Guide](docs/BRINEBELL.md)
+
 [Mossveil](showcase/mossveil-v0.1.0-contact-sheet.png) · [Models](portable/mossveil) · [Demo](previews/mossveil/mossveil-v0.1.0-preview.png) · [Guide](docs/MOSSVEIL.md)
 
 [Saffronway](showcase/saffronway-v0.1.0-contact-sheet.png) · [Models](portable/saffronway) · [Demo](previews/saffronway/saffronway-v0.1.0-preview.png) · [Guide](docs/SAFFRONWAY.md)
