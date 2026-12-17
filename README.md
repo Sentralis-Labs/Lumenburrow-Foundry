@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Violetwell](showcase/violetwell-v0.1.0-contact-sheet.png) · [Models](portable/violetwell) · [Demo](previews/violetwell/violetwell-v0.1.0-preview.png) · [Guide](docs/VIOLETWELL.md)
+
 [Hearthcourt](showcase/hearthcourt-v0.1.0-contact-sheet.png) · [Models](portable/hearthcourt) · [Demo](previews/hearthcourt/hearthcourt-v0.1.0-preview.png) · [Guide](docs/HEARTHCOURT.md)
 
 [Dunford](showcase/dunford-v0.1.0-contact-sheet.png) · [Models](portable/dunford) · [Demo](previews/dunford/dunford-v0.1.0-preview.png) · [Guide](docs/DUNFORD.md)
