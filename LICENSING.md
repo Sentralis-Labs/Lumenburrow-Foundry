@@ -420,6 +420,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Eaveskeep | source/eaveskeep.py, source/mesh.py | Original AI-assisted townhouse heirlooms, covered portrait and patchwork textile furniture. |
 | Rushcabin | source/rushcabin.py, source/mesh.py | Original AI-assisted canal narrowboat deck, tiller, shell and boarding fixtures. |
 | Cutgalley | source/cutgalley.py, source/mesh.py | Original AI-assisted narrowboat furnishings and compact galley. |
+| Reednest | source/reednest.py, source/mesh.py | Original AI-assisted pond farm, duck brood, floating shelter and feeding raft. |
+| Shellfair | source/shellfair.py, source/mesh.py | Original AI-assisted farm egg seller stand, grading and candling equipment. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |

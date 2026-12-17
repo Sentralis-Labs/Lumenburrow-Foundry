@@ -1,0 +1,389 @@
+{
+  "shellfair.basket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.344,
+        0,
+        -0.344
+      ],
+      [
+        0.344,
+        0.61348,
+        0.344
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Hay lined hamper from Shellfair   /   Farmgate",
+    "dimensions_m": [
+      0.688,
+      0.61348,
+      0.688
+    ],
+    "file": "portable/shellfair/basket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hay lined hamper",
+    "pivot": "ground",
+    "preview": "previews/shellfair/basket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8d48f629d70ed6d6e335388707c0c0eb7dc2a11b6132e5e9cbfe7553c60d036d",
+    "sockets_m": {},
+    "source": "source/shellfair.py#basket",
+    "style": "stylized-low-poly",
+    "subcategory": "basket",
+    "tags": [
+      "egg",
+      "wicker"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 922,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shellfair.candle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.15599,
+        0,
+        -0.16348
+      ],
+      [
+        0.26433,
+        0.57392,
+        0.16348
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Shell tester from Shellfair   /   Farmgate",
+    "dimensions_m": [
+      0.42032,
+      0.57392,
+      0.32696
+    ],
+    "file": "portable/shellfair/candle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shell tester",
+    "pivot": "ground",
+    "preview": "previews/shellfair/candle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "550763087b6bb7fabce2a004f8501315f15ca7efb196559f958eaf33d92a1766",
+    "sockets_m": {},
+    "source": "source/shellfair.py#candle",
+    "style": "stylized-low-poly",
+    "subcategory": "candle",
+    "tags": [
+      "candling",
+      "lamp"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 452,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shellfair.canopy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.61137,
+        0.0,
+        -1.09908
+      ],
+      [
+        1.61137,
+        2.91836,
+        1.119
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5,
+          0
+        ],
+        "size": [
+          2.777,
+          1,
+          1.087
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Scalloped awning counter from Shellfair   /   Farmgate",
+    "dimensions_m": [
+      3.22274,
+      2.91836,
+      2.21808
+    ],
+    "file": "portable/shellfair/canopy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Scalloped awning counter",
+    "pivot": "ground",
+    "preview": "previews/shellfair/canopy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b7694d7d9b010fba60ca5f1b6a7b2367a6322e2257a012856101d824aed0ab5c",
+    "sockets_m": {},
+    "source": "source/shellfair.py#canopy",
+    "style": "stylized-low-poly",
+    "subcategory": "canopy",
+    "tags": [
+      "farm",
+      "stall"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1074,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shellfair.grader": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.516,
+        0.0,
+        -0.243
+      ],
+      [
+        0.516,
+        0.49752,
+        0.243
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Four slot gauge from Shellfair   /   Farmgate",
+    "dimensions_m": [
+      1.032,
+      0.49752,
+      0.486
+    ],
+    "file": "portable/shellfair/grader.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Four slot gauge",
+    "pivot": "ground",
+    "preview": "previews/shellfair/grader.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "36950644226ca2664e929704d1598da9b22f14357664e56ea6ea5c6aa5692bde",
+    "sockets_m": {},
+    "source": "source/shellfair.py#grader",
+    "style": "stylized-low-poly",
+    "subcategory": "grader",
+    "tags": [
+      "egg",
+      "sizing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 318,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shellfair.seat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.351,
+        0.0,
+        -0.2955
+      ],
+      [
+        0.351,
+        0.5925,
+        0.2955
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2755,
+          0
+        ],
+        "size": [
+          0.638,
+          0.551,
+          0.574
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crossfold stool from Shellfair   /   Farmgate",
+    "dimensions_m": [
+      0.702,
+      0.5925,
+      0.591
+    ],
+    "file": "portable/shellfair/seat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crossfold stool",
+    "pivot": "ground",
+    "preview": "previews/shellfair/seat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2e35e82f2c89c795cff464c849c5553f01ed15cc7bbacd040cc8b257df8b0868",
+    "sockets_m": {},
+    "source": "source/shellfair.py#seat",
+    "style": "stylized-low-poly",
+    "subcategory": "seat",
+    "tags": [
+      "vendor",
+      "sling"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 236,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shellfair.trays": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4225,
+        0.0,
+        -0.281
+      ],
+      [
+        0.4915,
+        0.48336,
+        0.281
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2695,
+          0
+        ],
+        "size": [
+          0.858,
+          0.539,
+          0.384
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stacked flats from Shellfair   /   Farmgate",
+    "dimensions_m": [
+      0.914,
+      0.48336,
+      0.562
+    ],
+    "file": "portable/shellfair/trays.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stacked flats",
+    "pivot": "ground",
+    "preview": "previews/shellfair/trays.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cae036fa642dc40dd87e984cec2a71f23b75da78ac8acf5a08e6ec5e2769a8f8",
+    "sockets_m": {},
+    "source": "source/shellfair.py#trays",
+    "style": "stylized-low-poly",
+    "subcategory": "trays",
+    "tags": [
+      "egg",
+      "crates"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 954,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
