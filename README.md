@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Peepbank](showcase/peepbank-v0.1.0-contact-sheet.png) · [Models](portable/peepbank) · [Demo](previews/peepbank/peepbank-v0.1.0-preview.png) · [Guide](docs/PEEPBANK.md)
+
+[Oxbend](showcase/oxbend-v0.1.0-contact-sheet.png) · [Models](portable/oxbend) · [Demo](previews/oxbend/oxbend-v0.1.0-preview.png) · [Guide](docs/OXBEND.md)
+
 [Dillcroft](showcase/dillcroft-v0.1.0-contact-sheet.png) · [Models](portable/dillcroft) · [Demo](previews/dillcroft/dillcroft-v0.1.0-preview.png) · [Guide](docs/DILLCROFT.md)
 
 [Coldrow](showcase/coldrow-v0.1.0-contact-sheet.png) · [Models](portable/coldrow) · [Demo](previews/coldrow/coldrow-v0.1.0-preview.png) · [Guide](docs/COLDROW.md)

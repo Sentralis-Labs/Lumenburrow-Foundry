@@ -120,3 +120,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Docketrow | source/docketrow.py, source/mesh.py | Original AI-assisted six public records room furnishings with blank documents. |
 | Coldrow | source/coldrow.py, source/mesh.py | Original AI-assisted six distinct winter vegetable beds with exposed crowns. |
 | Dillcroft | source/dillcroft.py, source/mesh.py | Original AI-assisted six pickling cellar fixtures and food stores. |
+| Oxbend | source/oxbend.py, source/mesh.py | Original AI-assisted freshwater bank trees, root formations and flowering water plants. |
+| Peepbank | source/peepbank.py, source/mesh.py | Original AI-assisted fantasy amphibians from eggs to adult pond life. |
