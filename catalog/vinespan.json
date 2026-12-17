@@ -1,0 +1,547 @@
+{
+  "vinespan.anchor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.56049,
+        0,
+        -0.63701
+      ],
+      [
+        0.65118,
+        1.74455,
+        0.63701
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6805,
+          0
+        ],
+        "size": [
+          0.517,
+          1.361,
+          0.517
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Leaf bollard from Vinespan   /   Rain forest crossing",
+    "dimensions_m": [
+      1.21167,
+      1.74455,
+      1.27402
+    ],
+    "file": "portable/vinespan/anchor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Leaf bollard",
+    "pivot": "ground",
+    "preview": "previews/vinespan/anchor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f251392c114f9dbca17c1db10694edbfad4a957b9e44157e87df26fe17a02a56",
+    "sockets_m": {},
+    "source": "source/vinespan.py#anchor",
+    "style": "stylized-low-poly",
+    "subcategory": "anchor",
+    "tags": [
+      "vine",
+      "mooring"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rainforest",
+      "fantasy"
+    ],
+    "triangles": 440,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vinespan.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.218,
+        0,
+        -1.3495
+      ],
+      [
+        0.218,
+        2.967,
+        1.3495
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.477,
+          -0.882
+        ],
+        "size": [
+          0.316,
+          2.954,
+          0.321
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.477,
+          0.882
+        ],
+        "size": [
+          0.316,
+          2.954,
+          0.321
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lashing gate from Vinespan   /   Rain forest crossing",
+    "dimensions_m": [
+      0.436,
+      2.967,
+      2.699
+    ],
+    "file": "portable/vinespan/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lashing gate",
+    "pivot": "ground",
+    "preview": "previews/vinespan/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "47d2a29673272168d65c8d2054de8387b3e8e3b70b3056c7b7018196404e8da9",
+    "sockets_m": {},
+    "source": "source/vinespan.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "banner",
+      "portal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rainforest",
+      "fantasy"
+    ],
+    "triangles": 524,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vinespan.incline": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.35089,
+        0,
+        -0.896
+      ],
+      [
+        1.35,
+        2.3762,
+        0.896
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.2,
+          0.095,
+          0
+        ],
+        "size": [
+          0.3,
+          0.238,
+          1.792
+        ]
+      },
+      {
+        "center": [
+          -0.8999999999999999,
+          0.215,
+          0
+        ],
+        "size": [
+          0.3,
+          0.238,
+          1.792
+        ]
+      },
+      {
+        "center": [
+          -0.6,
+          0.33499999999999996,
+          0
+        ],
+        "size": [
+          0.3,
+          0.238,
+          1.792
+        ]
+      },
+      {
+        "center": [
+          -0.30000000000000004,
+          0.45499999999999996,
+          0
+        ],
+        "size": [
+          0.3,
+          0.238,
+          1.792
+        ]
+      },
+      {
+        "center": [
+          0.0,
+          0.575,
+          0
+        ],
+        "size": [
+          0.3,
+          0.238,
+          1.792
+        ]
+      },
+      {
+        "center": [
+          0.30000000000000004,
+          0.695,
+          0
+        ],
+        "size": [
+          0.3,
+          0.238,
+          1.792
+        ]
+      },
+      {
+        "center": [
+          0.5999999999999999,
+          0.815,
+          0
+        ],
+        "size": [
+          0.3,
+          0.238,
+          1.792
+        ]
+      },
+      {
+        "center": [
+          0.9000000000000001,
+          0.9349999999999999,
+          0
+        ],
+        "size": [
+          0.3,
+          0.238,
+          1.792
+        ]
+      },
+      {
+        "center": [
+          1.2,
+          1.055,
+          0
+        ],
+        "size": [
+          0.3,
+          0.238,
+          1.792
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Uphill landing from Vinespan   /   Rain forest crossing",
+    "dimensions_m": [
+      2.70089,
+      2.3762,
+      1.792
+    ],
+    "file": "portable/vinespan/incline.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Uphill landing",
+    "pivot": "ground",
+    "preview": "previews/vinespan/incline.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "47e1c80b280625c89055cc7dbef65770b2adc421f862bcf9a594bf98f662b196",
+    "sockets_m": {},
+    "source": "source/vinespan.py#incline",
+    "style": "stylized-low-poly",
+    "subcategory": "incline",
+    "tags": [
+      "ramp",
+      "railing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rainforest",
+      "fantasy"
+    ],
+    "triangles": 332,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vinespan.ladder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.483,
+        0,
+        -0.05976
+      ],
+      [
+        0.483,
+        3.182,
+        0.05976
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Drop ladder from Vinespan   /   Rain forest crossing",
+    "dimensions_m": [
+      0.966,
+      3.182,
+      0.11952
+    ],
+    "file": "portable/vinespan/ladder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drop ladder",
+    "pivot": "ground",
+    "preview": "previews/vinespan/ladder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "42ce2f67206aa656742a5ff9ee29e8cb6f1a76b8e2cca551eae62bf4f03b4bd6",
+    "sockets_m": {},
+    "source": "source/vinespan.py#ladder",
+    "style": "stylized-low-poly",
+    "subcategory": "ladder",
+    "tags": [
+      "rung",
+      "rope"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rainforest",
+      "fantasy"
+    ],
+    "triangles": 640,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vinespan.lookout": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5535
+      ],
+      [
+        1.5,
+        1.45,
+        1.5535
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.107,
+          0
+        ],
+        "size": [
+          3,
+          0.214,
+          3.107
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fork platform from Vinespan   /   Rain forest crossing",
+    "dimensions_m": [
+      3.0,
+      1.45,
+      3.107
+    ],
+    "file": "portable/vinespan/lookout.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fork platform",
+    "pivot": "ground",
+    "preview": "previews/vinespan/lookout.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "72674fb263bfc172542edd0fad778eaac7cc63f7ffee66fec6af1153a17a50a3",
+    "sockets_m": {},
+    "source": "source/vinespan.py#lookout",
+    "style": "stylized-low-poly",
+    "subcategory": "lookout",
+    "tags": [
+      "split",
+      "lookout"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rainforest",
+      "fantasy"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vinespan.span": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.01838,
+        0.0,
+        -0.93
+      ],
+      [
+        3.01838,
+        1.51226,
+        0.92973
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.107,
+          0
+        ],
+        "size": [
+          6,
+          0.214,
+          1.737
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.718,
+          -0.741
+        ],
+        "size": [
+          5.6,
+          1,
+          0.077
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.718,
+          0.741
+        ],
+        "size": [
+          5.6,
+          1,
+          0.077
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crossing deck from Vinespan   /   Rain forest crossing",
+    "dimensions_m": [
+      6.03676,
+      1.51226,
+      1.85973
+    ],
+    "file": "portable/vinespan/span.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crossing deck",
+    "pivot": "ground",
+    "preview": "previews/vinespan/span.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7035bb28ec3517e329c2081e421aa64af4a67000337163a1fe35d800f8e2dfb2",
+    "sockets_m": {},
+    "source": "source/vinespan.py#span",
+    "style": "stylized-low-poly",
+    "subcategory": "span",
+    "tags": [
+      "plank",
+      "rope"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rainforest",
+      "fantasy"
+    ],
+    "triangles": 1344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
