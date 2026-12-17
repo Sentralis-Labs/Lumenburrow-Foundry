@@ -10,6 +10,8 @@ from tools.rights import check_record
 from tools.validate import png
 
 MODEL_FOLDERS = frozenset("""
+wellveil
+mistpipe
 bellrun
 turncall
 reedholm
@@ -74,6 +76,8 @@ def model_path(path):
 
 
 COLLECTIONS = {
+    "wellveil": ("wellveil.json", "0.1.0"),
+    "mistpipe": ("mistpipe.json", "0.1.0"),
     "bellrun": ("bellrun.json", "0.1.0"),
     "turncall": ("turncall.json", "0.1.0"),
     "floodstep": ("floodstep.json", "0.1.0"),

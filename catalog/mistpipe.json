@@ -1,0 +1,451 @@
+{
+  "mistpipe.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.391,
+        0,
+        -1.183
+      ],
+      [
+        3.391,
+        3.625,
+        1.183
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -2.208,
+          1.187,
+          0
+        ],
+        "size": [
+          1.918,
+          2.374,
+          1.713
+        ]
+      },
+      {
+        "center": [
+          2.208,
+          1.187,
+          0
+        ],
+        "size": [
+          1.918,
+          2.374,
+          1.713
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.938,
+          0
+        ],
+        "size": [
+          4.534,
+          0.727,
+          1.421
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dripstone span from Mistpipe   /   Geothermal hollows",
+    "dimensions_m": [
+      6.782,
+      3.625,
+      2.366
+    ],
+    "file": "portable/mistpipe/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dripstone span",
+    "pivot": "ground",
+    "preview": "previews/mistpipe/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "577531d0761ae0318d7fb87da465812860113eae94f22d76f061a4527d374bf9",
+    "sockets_m": {},
+    "source": "source/mistpipe.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "cave",
+      "gateway"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 998,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mistpipe.bubbler": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.906,
+        0,
+        -0.83312
+      ],
+      [
+        0.906,
+        1.511,
+        0.83312
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Bubble colony from Mistpipe   /   Geothermal hollows",
+    "dimensions_m": [
+      1.812,
+      1.511,
+      1.66624
+    ],
+    "file": "portable/mistpipe/bubbler.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bubble colony",
+    "pivot": "ground",
+    "preview": "previews/mistpipe/bubbler.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6ab71d6ed018086adb3b699c8b5cd7a7fae0aa12614fad6fdb102db076368d89",
+    "sockets_m": {},
+    "source": "source/mistpipe.py#bubbler",
+    "style": "stylized-low-poly",
+    "subcategory": "bubbler",
+    "tags": [
+      "fizzing",
+      "rock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 1144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mistpipe.cauldron": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.41909,
+        0,
+        -1.7077
+      ],
+      [
+        2.476,
+        2.15038,
+        1.7077
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.071,
+          0.207,
+          0.317
+        ],
+        "size": [
+          1.93,
+          0.414,
+          2.186
+        ]
+      },
+      {
+        "center": [
+          1.071,
+          0.207,
+          -0.317
+        ],
+        "size": [
+          1.93,
+          0.414,
+          2.186
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin hot wells from Mistpipe   /   Geothermal hollows",
+    "dimensions_m": [
+      4.89509,
+      2.15038,
+      3.4154
+    ],
+    "file": "portable/mistpipe/cauldron.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin hot wells",
+    "pivot": "ground",
+    "preview": "previews/mistpipe/cauldron.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8f60ba349b847d5a4d78cb822525d74cf8a1d6bf95413d42344ed772f8342482",
+    "sockets_m": {},
+    "source": "source/mistpipe.py#cauldron",
+    "style": "stylized-low-poly",
+    "subcategory": "cauldron",
+    "tags": [
+      "steaming",
+      "basin"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 1108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mistpipe.pipe": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.76617,
+        0,
+        -0.96644
+      ],
+      [
+        1.039,
+        3.06799,
+        0.96644
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7915,
+          0
+        ],
+        "size": [
+          1.417,
+          1.583,
+          1.386
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chimney cluster from Mistpipe   /   Geothermal hollows",
+    "dimensions_m": [
+      1.80517,
+      3.06799,
+      1.93288
+    ],
+    "file": "portable/mistpipe/pipe.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chimney cluster",
+    "pivot": "ground",
+    "preview": "previews/mistpipe/pipe.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "63b946f660157283f1f640a8391332e9828f92971fb107f9535c55f4c0b90a39",
+    "sockets_m": {},
+    "source": "source/mistpipe.py#pipe",
+    "style": "stylized-low-poly",
+    "subcategory": "pipe",
+    "tags": [
+      "deep",
+      "vents"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 1200,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mistpipe.shelves": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.76168,
+        0,
+        -1.68353
+      ],
+      [
+        1.666,
+        3.089,
+        1.41388
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.473,
+          0
+        ],
+        "size": [
+          1.351,
+          2.946,
+          1.318
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Calcite column from Mistpipe   /   Geothermal hollows",
+    "dimensions_m": [
+      3.42768,
+      3.089,
+      3.09741
+    ],
+    "file": "portable/mistpipe/shelves.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Calcite column",
+    "pivot": "ground",
+    "preview": "previews/mistpipe/shelves.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "68b333aeb59e56d16be0d0aef29ad35714efc661b65bb099cfc243142b289c6b",
+    "sockets_m": {},
+    "source": "source/mistpipe.py#shelves",
+    "style": "stylized-low-poly",
+    "subcategory": "shelves",
+    "tags": [
+      "travertine",
+      "shelves"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 1304,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mistpipe.sulfur": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.26761,
+        0,
+        -1.25858
+      ],
+      [
+        1.278,
+        1.695,
+        1.29174
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4225,
+          0
+        ],
+        "size": [
+          1.87,
+          0.845,
+          1.918
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sulfur rosette from Mistpipe   /   Geothermal hollows",
+    "dimensions_m": [
+      2.54561,
+      1.695,
+      2.55032
+    ],
+    "file": "portable/mistpipe/sulfur.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sulfur rosette",
+    "pivot": "ground",
+    "preview": "previews/mistpipe/sulfur.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6fd5efde95c83e52ae5b80c45000b203143dab42dfa1655b695789fa4d8b283e",
+    "sockets_m": {},
+    "source": "source/mistpipe.py#sulfur",
+    "style": "stylized-low-poly",
+    "subcategory": "sulfur",
+    "tags": [
+      "gold",
+      "crystal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 472,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

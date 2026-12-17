@@ -1,0 +1,426 @@
+{
+  "wellveil.aqueduct": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.989,
+        0,
+        -0.462
+      ],
+      [
+        1.989,
+        3.9015,
+        1.669
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.437,
+          1.013,
+          0
+        ],
+        "size": [
+          0.652,
+          2.026,
+          0.641
+        ]
+      },
+      {
+        "center": [
+          1.437,
+          1.013,
+          0
+        ],
+        "size": [
+          0.652,
+          2.026,
+          0.641
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.278,
+          0
+        ],
+        "size": [
+          3.008,
+          0.546,
+          0.603
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spring arch from Wellveil   /   Hidden sanctuary",
+    "dimensions_m": [
+      3.978,
+      3.9015,
+      2.131
+    ],
+    "file": "portable/wellveil/aqueduct.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spring arch",
+    "pivot": "ground",
+    "preview": "previews/wellveil/aqueduct.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6237b2fa9d696f742b9653b027ccc1cd180031a7c6136afd69e994c374eab780",
+    "sockets_m": {},
+    "source": "source/wellveil.py#aqueduct",
+    "style": "stylized-low-poly",
+    "subcategory": "aqueduct",
+    "tags": [
+      "water",
+      "spout"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 508,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wellveil.bath": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.38515,
+        0,
+        -2.38515
+      ],
+      [
+        2.38515,
+        1.003,
+        2.38515
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.486,
+          0
+        ],
+        "size": [
+          3.837,
+          0.972,
+          3.837
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Round spring from Wellveil   /   Hidden sanctuary",
+    "dimensions_m": [
+      4.7703,
+      1.003,
+      4.7703
+    ],
+    "file": "portable/wellveil/bath.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Round spring",
+    "pivot": "ground",
+    "preview": "previews/wellveil/bath.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6b3e95c9338fc6f3aedbdef5cff81829b3d48f07d17c4c7a7de6da365ce84f61",
+    "sockets_m": {},
+    "source": "source/wellveil.py#bath",
+    "style": "stylized-low-poly",
+    "subcategory": "bath",
+    "tags": [
+      "stone",
+      "pool"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 1144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wellveil.ladder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.53,
+        0,
+        -0.5525
+      ],
+      [
+        0.53,
+        1.73289,
+        0.591
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Double ladder from Wellveil   /   Hidden sanctuary",
+    "dimensions_m": [
+      1.06,
+      1.73289,
+      1.1435
+    ],
+    "file": "portable/wellveil/ladder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Double ladder",
+    "pivot": "ground",
+    "preview": "previews/wellveil/ladder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a35d35b3985befda57a25423f5ac92c368b46078b5b97fe73f19188ddd3fdac3",
+    "sockets_m": {},
+    "source": "source/wellveil.py#ladder",
+    "style": "stylized-low-poly",
+    "subcategory": "ladder",
+    "tags": [
+      "pool",
+      "entry"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wellveil.lamp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.42568,
+        0,
+        -0.44612
+      ],
+      [
+        0.453,
+        1.273,
+        0.44612
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Petal brazier from Wellveil   /   Hidden sanctuary",
+    "dimensions_m": [
+      0.87868,
+      1.273,
+      0.89224
+    ],
+    "file": "portable/wellveil/lamp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Petal brazier",
+    "pivot": "ground",
+    "preview": "previews/wellveil/lamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e838edb1bcccee64d47640d026e4575c019b04d2698cc9a65f5a26a84dbe4c5f",
+    "sockets_m": {},
+    "source": "source/wellveil.py#lamp",
+    "style": "stylized-low-poly",
+    "subcategory": "lamp",
+    "tags": [
+      "flame",
+      "bowl"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 364,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wellveil.screen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.694,
+        0,
+        -0.467
+      ],
+      [
+        1.694,
+        2.617,
+        0.467
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0865,
+          0
+        ],
+        "size": [
+          3.167,
+          2.173,
+          0.471
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Moss screen from Wellveil   /   Hidden sanctuary",
+    "dimensions_m": [
+      3.388,
+      2.617,
+      0.934
+    ],
+    "file": "portable/wellveil/screen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Moss screen",
+    "pivot": "ground",
+    "preview": "previews/wellveil/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "627e68b13c6c245fb5a46fd0f681147f0a5e81ae09e701b8b25d8ec296c8af0f",
+    "sockets_m": {},
+    "source": "source/wellveil.py#screen",
+    "style": "stylized-low-poly",
+    "subcategory": "screen",
+    "tags": [
+      "reed",
+      "divider"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 1316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wellveil.shrine": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.273,
+        0,
+        -0.963
+      ],
+      [
+        1.273,
+        3.6224,
+        0.963
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.857,
+          0
+        ],
+        "size": [
+          1.481,
+          1.714,
+          1.419
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crystal halo from Wellveil   /   Hidden sanctuary",
+    "dimensions_m": [
+      2.546,
+      3.6224,
+      1.926
+    ],
+    "file": "portable/wellveil/shrine.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crystal halo",
+    "pivot": "ground",
+    "preview": "previews/wellveil/shrine.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "58d9dd3600b3dbf666015868c1120266bb5c9b9f8a8c1ef6a07d37a0ee309278",
+    "sockets_m": {},
+    "source": "source/wellveil.py#shrine",
+    "style": "stylized-low-poly",
+    "subcategory": "shrine",
+    "tags": [
+      "spring",
+      "altar"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 828,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

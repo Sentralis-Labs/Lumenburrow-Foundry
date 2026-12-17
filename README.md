@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Wellveil](showcase/wellveil-v0.1.0-contact-sheet.png) · [Models](portable/wellveil) · [Demo](previews/wellveil/wellveil-v0.1.0-preview.png) · [Guide](docs/WELLVEIL.md)
+
+[Mistpipe](showcase/mistpipe-v0.1.0-contact-sheet.png) · [Models](portable/mistpipe) · [Demo](previews/mistpipe/mistpipe-v0.1.0-preview.png) · [Guide](docs/MISTPIPE.md)
+
 [Bellrun](showcase/bellrun-v0.1.0-contact-sheet.png) · [Models](portable/bellrun) · [Demo](previews/bellrun/bellrun-v0.1.0-preview.png) · [Guide](docs/BELLRUN.md)
 
 [Turncall](showcase/turncall-v0.1.0-contact-sheet.png) · [Models](portable/turncall) · [Demo](previews/turncall/turncall-v0.1.0-preview.png) · [Guide](docs/TURNCALL.md)

@@ -12,3 +12,5 @@ This continues the [provenance register](LICENSING.md) for new 3D collections. O
 | Reedholm | source/reedholm.py, source/mesh.py | Original AI-assisted upland rice hamlet, covered stair and harvesting machinery. |
 | Turncall | source/turncall.py, source/mesh.py | Original AI-assisted two-bay engine house and station furnishings. |
 | Bellrun | source/bellrun.py, source/mesh.py | Original AI-assisted municipal ladder truck and detachable rescue equipment. |
+| Mistpipe | source/mistpipe.py, source/mesh.py | Original AI-assisted geothermal cave vents, paired hot wells and natural limestone formations. |
+| Wellveil | source/wellveil.py, source/mesh.py | Original AI-assisted mineral sanctuary with a halo shrine and aqueduct-fed round bath. |
