@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Mossveil](showcase/mossveil-v0.1.0-contact-sheet.png) · [Models](portable/mossveil) · [Demo](previews/mossveil/mossveil-v0.1.0-preview.png) · [Guide](docs/MOSSVEIL.md)
+
 [Saffronway](showcase/saffronway-v0.1.0-contact-sheet.png) · [Models](portable/saffronway) · [Demo](previews/saffronway/saffronway-v0.1.0-preview.png) · [Guide](docs/SAFFRONWAY.md)
 
 [Foamcourt](showcase/foamcourt-v0.1.0-contact-sheet.png) · [Models](portable/foamcourt) · [Demo](previews/foamcourt/foamcourt-v0.1.0-preview.png) · [Guide](docs/FOAMCOURT.md)
