@@ -1,0 +1,560 @@
+{
+  "lockmere.awning": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.188,
+        0.0,
+        -1.07
+      ],
+      [
+        1.188,
+        2.66892,
+        1.09
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.027,
+          1.128,
+          -0.872
+        ],
+        "size": [
+          0.129,
+          2.256,
+          0.128
+        ]
+      },
+      {
+        "center": [
+          -1.027,
+          1.128,
+          0.872
+        ],
+        "size": [
+          0.129,
+          2.256,
+          0.128
+        ]
+      },
+      {
+        "center": [
+          1.027,
+          1.128,
+          -0.872
+        ],
+        "size": [
+          0.129,
+          2.256,
+          0.128
+        ]
+      },
+      {
+        "center": [
+          1.027,
+          1.128,
+          0.872
+        ],
+        "size": [
+          0.129,
+          2.256,
+          0.128
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.342,
+          0
+        ],
+        "size": [
+          2.389,
+          0.606,
+          2.146
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stripe awning from Lockmere   /   Wool merchants",
+    "dimensions_m": [
+      2.376,
+      2.66892,
+      2.16
+    ],
+    "file": "portable/lockmere/awning.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stripe awning",
+    "pivot": "ground",
+    "preview": "previews/lockmere/awning.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e26c603e3de6b173a625cdfce141df84372a54f558e020fc70192549f674db6d",
+    "sockets_m": {},
+    "source": "source/lockmere.py#awning",
+    "style": "stylized-low-poly",
+    "subcategory": "awning",
+    "tags": [
+      "canopy",
+      "sail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lockmere.balance": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.817,
+        0.0,
+        -0.318
+      ],
+      [
+        0.817,
+        1.646,
+        0.318
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7385,
+          0
+        ],
+        "size": [
+          1.436,
+          1.477,
+          0.571
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cargo balance from Lockmere   /   Wool merchants",
+    "dimensions_m": [
+      1.634,
+      1.646,
+      0.636
+    ],
+    "file": "portable/lockmere/balance.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cargo balance",
+    "pivot": "ground",
+    "preview": "previews/lockmere/balance.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7e3903a39c669ab6584f7e16f1ce40778c566011f689c3624a7ddc0923c423d4",
+    "sockets_m": {},
+    "source": "source/lockmere.py#balance",
+    "style": "stylized-low-poly",
+    "subcategory": "balance",
+    "tags": [
+      "weighbridge",
+      "scales"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lockmere.barge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.36536,
+        0,
+        -2.863
+      ],
+      [
+        1.36536,
+        1.1,
+        2.863
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.32,
+          0
+        ],
+        "size": [
+          2.421,
+          0.64,
+          4.328
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.32,
+          -2.49
+        ],
+        "size": [
+          1.746,
+          0.64,
+          0.652
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.32,
+          2.49
+        ],
+        "size": [
+          1.746,
+          0.64,
+          0.652
+        ]
+      },
+      {
+        "center": [
+          -1.283,
+          0.723,
+          0
+        ],
+        "size": [
+          0.127,
+          0.263,
+          4.479
+        ]
+      },
+      {
+        "center": [
+          1.283,
+          0.723,
+          0
+        ],
+        "size": [
+          0.127,
+          0.263,
+          4.479
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.73,
+          -2.782
+        ],
+        "size": [
+          1.877,
+          0.272,
+          0.157
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.73,
+          2.782
+        ],
+        "size": [
+          1.877,
+          0.272,
+          0.157
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wool barge from Lockmere   /   Wool merchants",
+    "dimensions_m": [
+      2.73072,
+      1.1,
+      5.726
+    ],
+    "file": "portable/lockmere/barge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wool barge",
+    "pivot": "ground",
+    "preview": "previews/lockmere/barge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "532096537c9c488570c64c5ddb2f17113108e84bcf275f66fae6e7a9e63e98e7",
+    "sockets_m": {},
+    "source": "source/lockmere.py#barge",
+    "style": "stylized-low-poly",
+    "subcategory": "barge",
+    "tags": [
+      "canal",
+      "boat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 640,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lockmere.bell": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.352,
+        0.0,
+        -0.342
+      ],
+      [
+        0.836,
+        2.3045,
+        0.342
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.145,
+          0
+        ],
+        "size": [
+          0.19,
+          2.29,
+          0.172
+        ]
+      },
+      {
+        "center": [
+          0.563,
+          1.838,
+          0
+        ],
+        "size": [
+          0.523,
+          0.881,
+          0.481
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dock bell from Lockmere   /   Wool merchants",
+    "dimensions_m": [
+      1.188,
+      2.3045,
+      0.684
+    ],
+    "file": "portable/lockmere/bell.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dock bell",
+    "pivot": "ground",
+    "preview": "previews/lockmere/bell.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3d3ea9ac9c0337afe9df368db342f19e1d92c582c2acdba39841e75b35091461",
+    "sockets_m": {},
+    "source": "source/lockmere.py#bell",
+    "style": "stylized-low-poly",
+    "subcategory": "bell",
+    "tags": [
+      "arrival",
+      "chime"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 220,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lockmere.ledger": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.579,
+        0.0,
+        -0.368
+      ],
+      [
+        0.579,
+        1.40766,
+        0.383
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.498,
+          0
+        ],
+        "size": [
+          1.113,
+          0.996,
+          0.713
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Counting desk from Lockmere   /   Wool merchants",
+    "dimensions_m": [
+      1.158,
+      1.40766,
+      0.751
+    ],
+    "file": "portable/lockmere/ledger.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Counting desk",
+    "pivot": "ground",
+    "preview": "previews/lockmere/ledger.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7bec67a67b19c9e3f2c77b54447475baae0c8bcc7d9637e7afa9ef52edfa1743",
+    "sockets_m": {},
+    "source": "source/lockmere.py#ledger",
+    "style": "stylized-low-poly",
+    "subcategory": "ledger",
+    "tags": [
+      "book",
+      "accounts"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 224,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lockmere.wool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.428,
+        0.0,
+        -0.306
+      ],
+      [
+        0.428,
+        0.842,
+        0.306
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.422,
+          0
+        ],
+        "size": [
+          0.849,
+          0.844,
+          0.59
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bound bales from Lockmere   /   Wool merchants",
+    "dimensions_m": [
+      0.856,
+      0.842,
+      0.612
+    ],
+    "file": "portable/lockmere/wool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bound bales",
+    "pivot": "ground",
+    "preview": "previews/lockmere/wool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "791483b880941d90fac43043856795ab82c2adb511059d13ef847ca2ac2ba6ce",
+    "sockets_m": {},
+    "source": "source/lockmere.py#wool",
+    "style": "stylized-low-poly",
+    "subcategory": "wool",
+    "tags": [
+      "wool",
+      "rope"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 128,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
