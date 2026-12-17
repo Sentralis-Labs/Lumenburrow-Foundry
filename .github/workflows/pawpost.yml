@@ -1,0 +1,52 @@
+name: Pawpost
+on:
+  push:
+    branches: ['batch/pawpost']
+  pull_request:
+    paths: ['source/pawpost.py', 'engines/godot2d/**', 'engines/pixel/pawpost/**', 'portable/pawpost/**', 'catalog/pawpost.json', 'tools/review_bundle.py', 'tools/review_png.py', 'tools/pack_pawpost.py', 'tools/rights.py', 'foundry.py', 'LICENSING.md', '.github/workflows/pawpost.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  atlas:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Draw transparent cells and a comparison sheet
+        run: |
+          python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 source/pawpost.py
+          cp engines/pixel/pawpost/pawpost.gd engines/godot2d/project.godot build/pawpost/
+      - name: Compare imported atlas regions and render both scales
+        env:
+          LIBGL_ALWAYS_SOFTWARE: '1'
+        run: |
+          engine=Godot_v4.8-stable_linux.x86_64
+          curl -fsSL --retry 3 "https://github.com/godotengine/godot/releases/download/4.8-stable/$engine.zip" -o "$RUNNER_TEMP/engine.zip"
+          echo "3b56f9fe8f0ea24c9af9ed820d6f7897664aef4aa0fba5fa8cfc2ed6022782bba1a7a1ca69b940e680b0e942b3e154c651db1609c9eb9c96f31f2fad8352193b  $RUNNER_TEMP/engine.zip" | sha512sum -c -
+          unzip -q "$RUNNER_TEMP/engine.zip" -d "$RUNNER_TEMP"
+          "$RUNNER_TEMP/$engine" --headless --path build/pawpost --import
+          timeout 90 xvfb-run -a "$RUNNER_TEMP/$engine" --path build/pawpost --audio-driver Dummy --resolution 1600x800 --script pawpost.gd
+          test -s build/pawpost/pawpost-v0.1.0-showcase.png
+          "$RUNNER_TEMP/$engine" --headless --version | grep -Fx '4.8.stable.official.6b1d9928d'
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 -m tools.pack_pawpost
+          (cd build/pawpost && sha256sum -c *.sha256)
+          if [[ "$GITHUB_EVENT_NAME" == pull_request ]]; then
+            python3 foundry.py pack pawpost.lead pawpost.sit --out build/selected-pawpost
+            cmp build/pawpost/pawpost.json catalog/pawpost.json
+            diff -qr build/pawpost/package/portable/pawpost portable/pawpost
+          fi
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: pawpost-v0.1.0-${{ github.run_id }}
+          retention-days: 3
+          if-no-files-found: error
+          path: |
+            build/pawpost/showcase/*.png
+            build/pawpost/*.png
+            build/pawpost/pawpost.json
+            build/pawpost/*.zip
+            build/pawpost/*.sha256
