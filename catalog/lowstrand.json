@@ -1,0 +1,389 @@
+{
+  "lowstrand.kelp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.37755,
+        0.0,
+        -0.42455
+      ],
+      [
+        0.47155,
+        1.437,
+        0.42455
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Kelp holdfast from Lowstrand   /   Tide pools",
+    "dimensions_m": [
+      0.8491,
+      1.437,
+      0.8491
+    ],
+    "file": "portable/lowstrand/kelp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Kelp holdfast",
+    "pivot": "ground",
+    "preview": "previews/lowstrand/kelp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "694ac6e9140722b4cb4649997e978c5bb5f976a99096efa70c8e13bf1370c606",
+    "sockets_m": {},
+    "source": "source/lowstrand.py#kelp",
+    "style": "stylized-low-poly",
+    "subcategory": "kelp",
+    "tags": [
+      "fronds",
+      "seaweed"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 294,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lowstrand.limpets": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.47012,
+        0.0,
+        -0.31772
+      ],
+      [
+        0.44865,
+        0.239,
+        0.30896
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Limpet colony from Lowstrand   /   Tide pools",
+    "dimensions_m": [
+      0.91877,
+      0.239,
+      0.62668
+    ],
+    "file": "portable/lowstrand/limpets.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Limpet colony",
+    "pivot": "ground",
+    "preview": "previews/lowstrand/limpets.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "82733a04216a677268eb9666f87fca6bd84a3b78d33ffe035a10b359254fbf40",
+    "sockets_m": {},
+    "source": "source/lowstrand.py#limpets",
+    "style": "stylized-low-poly",
+    "subcategory": "limpets",
+    "tags": [
+      "shell",
+      "cluster"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 398,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lowstrand.pool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.315,
+        0,
+        -1.23257
+      ],
+      [
+        1.34706,
+        0.383,
+        1.23257
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1285,
+          0
+        ],
+        "size": [
+          2.312,
+          0.257,
+          2.248
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tide pool from Lowstrand   /   Tide pools",
+    "dimensions_m": [
+      2.66206,
+      0.383,
+      2.46514
+    ],
+    "file": "portable/lowstrand/pool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tide pool",
+    "pivot": "ground",
+    "preview": "previews/lowstrand/pool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "81913722ae03455a305eca55008c1c3f32ad2647b67eb85e5bf681c45bc2487c",
+    "sockets_m": {},
+    "source": "source/lowstrand.py#pool",
+    "style": "stylized-low-poly",
+    "subcategory": "pool",
+    "tags": [
+      "lagoon",
+      "basalt"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 584,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lowstrand.shelf": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.30106,
+        0.0,
+        -0.59054
+      ],
+      [
+        1.45572,
+        0.531,
+        0.63123
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2155,
+          0
+        ],
+        "size": [
+          2.326,
+          0.431,
+          1.013
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stone shelf from Lowstrand   /   Tide pools",
+    "dimensions_m": [
+      2.75678,
+      0.531,
+      1.22177
+    ],
+    "file": "portable/lowstrand/shelf.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stone shelf",
+    "pivot": "ground",
+    "preview": "previews/lowstrand/shelf.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6a6d953e80cbba8dad21693d46b8c68b0db60ee550ba70975678c76daa5a82f2",
+    "sockets_m": {},
+    "source": "source/lowstrand.py#shelf",
+    "style": "stylized-low-poly",
+    "subcategory": "shelf",
+    "tags": [
+      "ledge",
+      "reef"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 190,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lowstrand.spur": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.77786,
+        0.0,
+        -0.48791
+      ],
+      [
+        0.62321,
+        1.794,
+        0.5261
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.735,
+          0
+        ],
+        "size": [
+          1.178,
+          1.47,
+          0.726
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Split spur from Lowstrand   /   Tide pools",
+    "dimensions_m": [
+      1.40107,
+      1.794,
+      1.01401
+    ],
+    "file": "portable/lowstrand/spur.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Split spur",
+    "pivot": "ground",
+    "preview": "previews/lowstrand/spur.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1fee447f6a665d2bfa79bf2f5ed461accc5374caebdf321ee070ce0aa98b6358",
+    "sockets_m": {},
+    "source": "source/lowstrand.py#spur",
+    "style": "stylized-low-poly",
+    "subcategory": "spur",
+    "tags": [
+      "columns",
+      "rock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 152,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lowstrand.whelk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.171,
+        0,
+        -0.16263
+      ],
+      [
+        0.171,
+        0.472,
+        0.2381
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Whelk shell from Lowstrand   /   Tide pools",
+    "dimensions_m": [
+      0.342,
+      0.472,
+      0.40073
+    ],
+    "file": "portable/lowstrand/whelk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Whelk shell",
+    "pivot": "ground",
+    "preview": "previews/lowstrand/whelk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3d37c2e025774cc4e7467960f04d0abca50670589bbe10de909f570c06a383f5",
+    "sockets_m": {},
+    "source": "source/lowstrand.py#whelk",
+    "style": "stylized-low-poly",
+    "subcategory": "whelk",
+    "tags": [
+      "spiral",
+      "shell"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 412,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
