@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Oysterline](showcase/oysterline-v0.1.0-contact-sheet.png) · [Models](portable/oysterline) · [Demo](previews/oysterline/oysterline-v0.1.0-preview.png) · [Guide](docs/OYSTERLINE.md)
+
+[Ebbcut](showcase/ebbcut-v0.1.0-contact-sheet.png) · [Models](portable/ebbcut) · [Demo](previews/ebbcut/ebbcut-v0.1.0-preview.png) · [Guide](docs/EBBCUT.md)
+
 [Shellgold](showcase/shellgold-v0.1.0-contact-sheet.png) · [Models](portable/shellgold) · [Demo](previews/shellgold/shellgold-v0.1.0-preview.png) · [Guide](docs/SHELLGOLD.md)
 
 [Dawnclose](showcase/dawnclose-v0.1.0-contact-sheet.png) · [Models](portable/dawnclose) · [Demo](previews/dawnclose/dawnclose-v0.1.0-preview.png) · [Guide](docs/DAWNCLOSE.md)

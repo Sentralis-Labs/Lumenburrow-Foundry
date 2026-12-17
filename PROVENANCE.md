@@ -96,3 +96,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Dopgem | source/dopgem.py | Original AI-assisted sixteen mineral and lapidary inventory icons drawn on a pixel grid with a derived atlas. |
 | Dawnclose | source/dawnclose.py, source/mesh.py | Original AI-assisted six Romanesque cloister corridor modules. |
 | Shellgold | source/shellgold.py, source/mesh.py | Original AI-assisted six manuscript illumination workstations and supplies. |
+| Ebbcut | source/ebbcut.py, source/mesh.py | Original AI-assisted six tidal channel sections with stepped landing, branches and eroded banks. |
+| Oysterline | source/oysterline.py, source/mesh.py | Original AI-assisted oyster farming gear, mesh bag and shell grading station. |
