@@ -184,6 +184,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+blushbog
 prismveil
 loomvale
 hearthcap
@@ -254,6 +255,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "blushbog": ("blushbog.json", "0.1.0"),
     "prismveil": ("prismveil.json", "0.1.0"),
     "surveyorn": ("surveyorn.json", "0.1.0"),
     "gypslight": ("gypslight.json", "0.1.0"),
@@ -1329,6 +1331,9 @@ def audit(base):
     prismveil = "portable/prismveil/atlas.png"
     png(prismveil, (512,32))
     claim(files, prismveil, "prismveil atlas")
+    blushbog = "portable/blushbog/atlas.png"
+    png(blushbog, (512,32))
+    claim(files, blushbog, "blushbog atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
