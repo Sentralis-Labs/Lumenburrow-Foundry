@@ -1,0 +1,476 @@
+{
+  "driftice.curtain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.7414,
+        0,
+        -0.49819
+      ],
+      [
+        1.792,
+        3.005,
+        0.49819
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.281,
+          1.226,
+          0
+        ],
+        "size": [
+          0.842,
+          2.452,
+          0.827
+        ]
+      },
+      {
+        "center": [
+          1.281,
+          1.226,
+          0
+        ],
+        "size": [
+          0.842,
+          2.452,
+          0.827
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.557,
+          0
+        ],
+        "size": [
+          3.071,
+          0.896,
+          0.746
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Icicle curtain from Driftice   /   Glacial rift",
+    "dimensions_m": [
+      3.5334,
+      3.005,
+      0.99638
+    ],
+    "file": "portable/driftice/curtain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Icicle curtain",
+    "pivot": "ground",
+    "preview": "previews/driftice/curtain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a2f538d3fd6dd48b67ec0d09f6bc49daa898829d438a438f31b265c513e1db79",
+    "sockets_m": {},
+    "source": "source/driftice.py#curtain",
+    "style": "stylized-low-poly",
+    "subcategory": "curtain",
+    "tags": [
+      "cave",
+      "portal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "frozen",
+      "cave"
+    ],
+    "triangles": 526,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "driftice.dome": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.123,
+        0,
+        -1.123
+      ],
+      [
+        1.123,
+        1.459,
+        1.123
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.612,
+          0
+        ],
+        "size": [
+          1.932,
+          1.224,
+          1.911
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cracked dome from Driftice   /   Glacial rift",
+    "dimensions_m": [
+      2.246,
+      1.459,
+      2.246
+    ],
+    "file": "portable/driftice/dome.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cracked dome",
+    "pivot": "ground",
+    "preview": "previews/driftice/dome.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "280a6172418c5e28b9dcd2366fd0055425a024bd897b897e0d1db192f3422d99",
+    "sockets_m": {},
+    "source": "source/driftice.py#dome",
+    "style": "stylized-low-poly",
+    "subcategory": "dome",
+    "tags": [
+      "ice",
+      "shell"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "frozen",
+      "cave"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "driftice.melt": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.14,
+        0,
+        -1.16404
+      ],
+      [
+        1.182,
+        0.437,
+        1.17051
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1725,
+          0
+        ],
+        "size": [
+          1.991,
+          0.345,
+          2.052
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Melt pool from Driftice   /   Glacial rift",
+    "dimensions_m": [
+      2.322,
+      0.437,
+      2.33455
+    ],
+    "file": "portable/driftice/melt.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Melt pool",
+    "pivot": "ground",
+    "preview": "previews/driftice/melt.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e3898528c6c625a27033e177fb7c4b5c81acc95e3ad08b57f17fe25c89178332",
+    "sockets_m": {},
+    "source": "source/driftice.py#melt",
+    "style": "stylized-low-poly",
+    "subcategory": "melt",
+    "tags": [
+      "water",
+      "floes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "frozen",
+      "cave"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "driftice.ridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.41959,
+        0.0,
+        -0.399
+      ],
+      [
+        1.372,
+        1.164,
+        0.52812
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4185,
+          0
+        ],
+        "size": [
+          2.564,
+          0.837,
+          0.647
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pressure ridge from Driftice   /   Glacial rift",
+    "dimensions_m": [
+      2.79159,
+      1.164,
+      0.92712
+    ],
+    "file": "portable/driftice/ridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pressure ridge",
+    "pivot": "ground",
+    "preview": "previews/driftice/ridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "792f3d5544b163d820432e86082285eb849b1722fe1fafa6c1b23aad753abd31",
+    "sockets_m": {},
+    "source": "source/driftice.py#ridge",
+    "style": "stylized-low-poly",
+    "subcategory": "ridge",
+    "tags": [
+      "frozen",
+      "shards"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "frozen",
+      "cave"
+    ],
+    "triangles": 322,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "driftice.span": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.019,
+        0.0,
+        -1.56699
+      ],
+      [
+        1.019,
+        0.977,
+        1.56699
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.393,
+          0
+        ],
+        "size": [
+          1.891,
+          0.296,
+          3.132
+        ]
+      },
+      {
+        "center": [
+          -0.823,
+          0.729,
+          0
+        ],
+        "size": [
+          0.251,
+          0.376,
+          3.132
+        ]
+      },
+      {
+        "center": [
+          0.823,
+          0.729,
+          0
+        ],
+        "size": [
+          0.251,
+          0.376,
+          3.132
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Glacier crossing from Driftice   /   Glacial rift",
+    "dimensions_m": [
+      2.038,
+      0.977,
+      3.13398
+    ],
+    "file": "portable/driftice/span.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Glacier crossing",
+    "pivot": "ground",
+    "preview": "previews/driftice/span.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fe2fd6aa3801c9168577f7f7a920ed6e9ffcdb68d17cb6a0057364dab463c29d",
+    "sockets_m": {},
+    "source": "source/driftice.py#span",
+    "style": "stylized-low-poly",
+    "subcategory": "span",
+    "tags": [
+      "ice",
+      "bridge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "frozen",
+      "cave"
+    ],
+    "triangles": 672,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "driftice.strata": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2312,
+        0.0,
+        -0.5994
+      ],
+      [
+        1.39244,
+        2.887,
+        0.6372
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.293,
+          0
+        ],
+        "size": [
+          2.342,
+          2.586,
+          0.964
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Blue strata from Driftice   /   Glacial rift",
+    "dimensions_m": [
+      2.62364,
+      2.887,
+      1.2366
+    ],
+    "file": "portable/driftice/strata.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Blue strata",
+    "pivot": "ground",
+    "preview": "previews/driftice/strata.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "14bd850a4cab0568ceaa1cfba59dd2db64be95226bd95b7a12941a233b85b4ea",
+    "sockets_m": {},
+    "source": "source/driftice.py#strata",
+    "style": "stylized-low-poly",
+    "subcategory": "strata",
+    "tags": [
+      "ice",
+      "cliff"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "frozen",
+      "cave"
+    ],
+    "triangles": 256,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
