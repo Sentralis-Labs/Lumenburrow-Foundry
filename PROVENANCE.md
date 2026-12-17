@@ -172,3 +172,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Prismveil | source/prismveil.py | Original AI-assisted sixteen mirror puzzle sprites, beam optics and vault locks drawn on a pixel grid with a derived atlas. |
 | Blushbog | source/blushbog.py | Original AI-assisted sixteen pixel sprites for harvesting, grading and transporting cranberries drawn on a pixel grid with a derived atlas. |
 | Coronetfair | source/coronetfair.py | Original AI-assisted sixteen carnival sprites with carousel mounts, prizes, performers and brass instruments drawn on a pixel grid with a derived atlas. |
+| Haliteway | source/haliteway.py, source/mesh.py | Original AI-assisted six salt road modules with two continuous wheel tracks and split crust. |
+| Sunvane | source/sunvane.py, source/mesh.py | Original AI-assisted optical desert waymarkers with lenses, shade and signal discs. |

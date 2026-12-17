@@ -1,0 +1,644 @@
+{
+  "haliteway.bay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        0.42651,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.095,
+          0
+        ],
+        "size": [
+          4,
+          0.19,
+          4
+        ]
+      },
+      {
+        "center": [
+          -0.547,
+          0.305,
+          1.612
+        ],
+        "size": [
+          0.363,
+          0.23,
+          0.363
+        ]
+      },
+      {
+        "center": [
+          0.0,
+          0.305,
+          1.612
+        ],
+        "size": [
+          0.363,
+          0.23,
+          0.363
+        ]
+      },
+      {
+        "center": [
+          0.547,
+          0.305,
+          1.612
+        ],
+        "size": [
+          0.363,
+          0.23,
+          0.363
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pull aside from Haliteway   /   Salt roads",
+    "dimensions_m": [
+      4.0,
+      0.42651,
+      4.0
+    ],
+    "file": "portable/haliteway/bay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pull aside",
+    "pivot": "ground",
+    "preview": "previews/haliteway/bay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3e59ca5781888ff95bc2e1fa8eaa6de7f422f386b00223e952fd6f7d64f636b9",
+    "sockets_m": {},
+    "source": "source/haliteway.py#bay",
+    "style": "stylized-low-poly",
+    "subcategory": "bay",
+    "tags": [
+      "passing",
+      "place"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "desert"
+    ],
+    "triangles": 676,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "haliteway.bend": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        1.43435,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.095,
+          0
+        ],
+        "size": [
+          4,
+          0.19,
+          4
+        ]
+      },
+      {
+        "center": [
+          -1.415,
+          0.772,
+          -1.415
+        ],
+        "size": [
+          0.818,
+          1.164,
+          0.818
+        ]
+      },
+      {
+        "center": [
+          -1.526,
+          0.4625,
+          -0.56
+        ],
+        "size": [
+          0.41,
+          0.545,
+          0.41
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Arc turn from Haliteway   /   Salt roads",
+    "dimensions_m": [
+      4.0,
+      1.43435,
+      4.0
+    ],
+    "file": "portable/haliteway/bend.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Arc turn",
+    "pivot": "ground",
+    "preview": "previews/haliteway/bend.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c1b6cc05bea621657d2982433bccf7d9dee9a64d6c863df30ea2d357b229b652",
+    "sockets_m": {},
+    "source": "source/haliteway.py#bend",
+    "style": "stylized-low-poly",
+    "subcategory": "bend",
+    "tags": [
+      "right",
+      "angle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "desert"
+    ],
+    "triangles": 844,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "haliteway.cross": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        0.233,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.095,
+          0
+        ],
+        "size": [
+          4,
+          0.19,
+          4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Four ways from Haliteway   /   Salt roads",
+    "dimensions_m": [
+      4.0,
+      0.233,
+      4.0
+    ],
+    "file": "portable/haliteway/cross.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Four ways",
+    "pivot": "ground",
+    "preview": "previews/haliteway/cross.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4c23e09efb43e562db8b8d8b925c2fbb0e9fe99511f6de19f56209cdb1d227d5",
+    "sockets_m": {},
+    "source": "source/haliteway.py#cross",
+    "style": "stylized-low-poly",
+    "subcategory": "cross",
+    "tags": [
+      "compass",
+      "stone"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "desert"
+    ],
+    "triangles": 508,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "haliteway.end": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        1.41842,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.095,
+          0
+        ],
+        "size": [
+          4,
+          0.19,
+          4
+        ]
+      },
+      {
+        "center": [
+          1.54,
+          0.5635,
+          -0.0
+        ],
+        "size": [
+          0.616,
+          0.747,
+          0.616
+        ]
+      },
+      {
+        "center": [
+          1.3336791218280357,
+          0.774,
+          -0.7749999999999999
+        ],
+        "size": [
+          0.616,
+          1.168,
+          0.616
+        ]
+      },
+      {
+        "center": [
+          0.7700000000000002,
+          0.5635,
+          -1.34233937586588
+        ],
+        "size": [
+          0.616,
+          0.747,
+          0.616
+        ]
+      },
+      {
+        "center": [
+          9.42978035343462e-17,
+          0.774,
+          -1.55
+        ],
+        "size": [
+          0.616,
+          1.168,
+          0.616
+        ]
+      },
+      {
+        "center": [
+          -0.7699999999999997,
+          0.5635,
+          -1.34233937586588
+        ],
+        "size": [
+          0.616,
+          0.747,
+          0.616
+        ]
+      },
+      {
+        "center": [
+          -1.3336791218280357,
+          0.774,
+          -0.7749999999999999
+        ],
+        "size": [
+          0.616,
+          1.168,
+          0.616
+        ]
+      },
+      {
+        "center": [
+          -1.54,
+          0.5635,
+          -1.8982025386783975e-16
+        ],
+        "size": [
+          0.616,
+          0.747,
+          0.616
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rock bowl from Haliteway   /   Salt roads",
+    "dimensions_m": [
+      4.0,
+      1.41842,
+      4.0
+    ],
+    "file": "portable/haliteway/end.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rock bowl",
+    "pivot": "ground",
+    "preview": "previews/haliteway/end.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b008344ebf452591f15af24c834c532c6ddb239d8385c39edf395e5689245f13",
+    "sockets_m": {},
+    "source": "source/haliteway.py#end",
+    "style": "stylized-low-poly",
+    "subcategory": "end",
+    "tags": [
+      "end",
+      "stop"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "desert"
+    ],
+    "triangles": 1012,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "haliteway.fork": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        1.41948,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.095,
+          0
+        ],
+        "size": [
+          4,
+          0.19,
+          4
+        ]
+      },
+      {
+        "center": [
+          -0.9239999999999999,
+          0.41300000000000003,
+          -1.55
+        ],
+        "size": [
+          0.511,
+          0.446,
+          0.511
+        ]
+      },
+      {
+        "center": [
+          -0.308,
+          0.5335000000000001,
+          -1.55
+        ],
+        "size": [
+          0.511,
+          0.687,
+          0.511
+        ]
+      },
+      {
+        "center": [
+          0.308,
+          0.6539999999999999,
+          -1.55
+        ],
+        "size": [
+          0.511,
+          0.9279999999999999,
+          0.511
+        ]
+      },
+      {
+        "center": [
+          0.9239999999999999,
+          0.7745,
+          -1.55
+        ],
+        "size": [
+          0.511,
+          1.169,
+          0.511
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Three way fork from Haliteway   /   Salt roads",
+    "dimensions_m": [
+      4.0,
+      1.41948,
+      4.0
+    ],
+    "file": "portable/haliteway/fork.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Three way fork",
+    "pivot": "ground",
+    "preview": "previews/haliteway/fork.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "42c5eff025cfb94b42925ff59d117ad9d7538786868b39f75311a9998a056811",
+    "sockets_m": {},
+    "source": "source/haliteway.py#fork",
+    "style": "stylized-low-poly",
+    "subcategory": "fork",
+    "tags": [
+      "split",
+      "track"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "desert"
+    ],
+    "triangles": 740,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "haliteway.run": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        0.63678,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.095,
+          0
+        ],
+        "size": [
+          4,
+          0.19,
+          4
+        ]
+      },
+      {
+        "center": [
+          -0.709,
+          0.40049999999999997,
+          1.583
+        ],
+        "size": [
+          0.483,
+          0.421,
+          0.483
+        ]
+      },
+      {
+        "center": [
+          0.709,
+          0.40049999999999997,
+          -1.583
+        ],
+        "size": [
+          0.483,
+          0.421,
+          0.483
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cart ruts from Haliteway   /   Salt roads",
+    "dimensions_m": [
+      4.0,
+      0.63678,
+      4.0
+    ],
+    "file": "portable/haliteway/run.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cart ruts",
+    "pivot": "ground",
+    "preview": "previews/haliteway/run.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2b9efda3243f8f050b8660d98b2aa50f7309847f6988342348ca752b1fcaa87a",
+    "sockets_m": {},
+    "source": "source/haliteway.py#run",
+    "style": "stylized-low-poly",
+    "subcategory": "run",
+    "tags": [
+      "straight",
+      "road"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "desert"
+    ],
+    "triangles": 676,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

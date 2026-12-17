@@ -1,0 +1,428 @@
+{
+  "sunvane.lens": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.72,
+        0,
+        -0.623
+      ],
+      [
+        0.72,
+        2.33,
+        0.623
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0195,
+          0
+        ],
+        "size": [
+          1.063,
+          2.039,
+          0.442
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sun lens from Sunvane   /   Mirage beacons",
+    "dimensions_m": [
+      1.44,
+      2.33,
+      1.246
+    ],
+    "file": "portable/sunvane/lens.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sun lens",
+    "pivot": "ground",
+    "preview": "previews/sunvane/lens.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "25e225ecc695313ca7f2ad305758ff257d45d45f89e84b36bca1abac3db950c3",
+    "sockets_m": {},
+    "source": "source/sunvane.py#lens",
+    "style": "stylized-low-poly",
+    "subcategory": "lens",
+    "tags": [
+      "signal",
+      "glass"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "desert"
+    ],
+    "triangles": 668,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunvane.prism": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.691,
+        0,
+        -0.691
+      ],
+      [
+        0.691,
+        2.404,
+        0.691
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9765,
+          0
+        ],
+        "size": [
+          0.87,
+          1.953,
+          0.876
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Route prism from Sunvane   /   Mirage beacons",
+    "dimensions_m": [
+      1.382,
+      2.404,
+      1.382
+    ],
+    "file": "portable/sunvane/prism.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Route prism",
+    "pivot": "ground",
+    "preview": "previews/sunvane/prism.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "67f998d89ef5cd9fe38d4633c2508e83e8ccf77f56962aa45b7230c3a6dcb7c7",
+    "sockets_m": {},
+    "source": "source/sunvane.py#prism",
+    "style": "stylized-low-poly",
+    "subcategory": "prism",
+    "tags": [
+      "faceted",
+      "light"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "desert"
+    ],
+    "triangles": 346,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunvane.shade": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.11,
+        0,
+        -1.11
+      ],
+      [
+        1.11,
+        2.708,
+        1.11
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1655,
+          0
+        ],
+        "size": [
+          0.661,
+          2.331,
+          0.661
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shade marker from Sunvane   /   Mirage beacons",
+    "dimensions_m": [
+      2.22,
+      2.708,
+      2.22
+    ],
+    "file": "portable/sunvane/shade.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shade marker",
+    "pivot": "ground",
+    "preview": "previews/sunvane/shade.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "40686f73800f98a0d05ea94fce1ef946c4fafaa32fa1f392d7d3b0816aad7ba1",
+    "sockets_m": {},
+    "source": "source/sunvane.py#shade",
+    "style": "stylized-low-poly",
+    "subcategory": "shade",
+    "tags": [
+      "striped",
+      "canopy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "desert"
+    ],
+    "triangles": 304,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunvane.sight": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.692,
+        0,
+        -0.692
+      ],
+      [
+        0.692,
+        1.9605,
+        0.692
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9335,
+          0
+        ],
+        "size": [
+          1.072,
+          1.867,
+          0.583
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Horizon frame from Sunvane   /   Mirage beacons",
+    "dimensions_m": [
+      1.384,
+      1.9605,
+      1.384
+    ],
+    "file": "portable/sunvane/sight.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Horizon frame",
+    "pivot": "ground",
+    "preview": "previews/sunvane/sight.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2dc635fcb1dbedcbf1a686c5163451ca7872b703d4af496202582ebc90ec1c06",
+    "sockets_m": {},
+    "source": "source/sunvane.py#sight",
+    "style": "stylized-low-poly",
+    "subcategory": "sight",
+    "tags": [
+      "cross",
+      "hairs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "desert"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunvane.signals": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.91593,
+        0,
+        -0.582
+      ],
+      [
+        0.91593,
+        2.65,
+        0.582
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.215,
+          0
+        ],
+        "size": [
+          0.828,
+          2.43,
+          0.551
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin signals from Sunvane   /   Mirage beacons",
+    "dimensions_m": [
+      1.83186,
+      2.65,
+      1.164
+    ],
+    "file": "portable/sunvane/signals.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin signals",
+    "pivot": "ground",
+    "preview": "previews/sunvane/signals.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e0d82759bad024ddf4ce8304d4b24b13960978c75e44c58eb6670742e99a1673",
+    "sockets_m": {},
+    "source": "source/sunvane.py#signals",
+    "style": "stylized-low-poly",
+    "subcategory": "signals",
+    "tags": [
+      "route",
+      "code"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "desert"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunvane.vane": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.98161,
+        0,
+        -0.447
+      ],
+      [
+        0.98161,
+        2.928,
+        0.447
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.306,
+          0
+        ],
+        "size": [
+          0.571,
+          2.612,
+          0.542
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Distance vane from Sunvane   /   Mirage beacons",
+    "dimensions_m": [
+      1.96322,
+      2.928,
+      0.894
+    ],
+    "file": "portable/sunvane/vane.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Distance vane",
+    "pivot": "ground",
+    "preview": "previews/sunvane/vane.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7e9208ef0a15e7592c59289e82d56f3804430e98edd3de3f2ab14dac18e63bc4",
+    "sockets_m": {},
+    "source": "source/sunvane.py#vane",
+    "style": "stylized-low-poly",
+    "subcategory": "vane",
+    "tags": [
+      "three",
+      "arrows"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "desert"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
