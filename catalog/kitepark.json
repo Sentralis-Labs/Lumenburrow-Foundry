@@ -1,0 +1,488 @@
+{
+  "kitepark.beam": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.4305,
+        0.0,
+        -0.3215
+      ],
+      [
+        1.4305,
+        0.452,
+        0.3215
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.219,
+          0
+        ],
+        "size": [
+          2.811,
+          0.438,
+          0.299
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Balance beam from Kitepark   /   City playground",
+    "dimensions_m": [
+      2.861,
+      0.452,
+      0.643
+    ],
+    "file": "portable/kitepark/beam.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Balance beam",
+    "pivot": "ground",
+    "preview": "previews/kitepark/beam.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1ed6e5ac6fbecb59511ec2c0b0ca5a6f5a2b3893578a3996e7f87edd2300afa7",
+    "sockets_m": {},
+    "source": "source/kitepark.py#beam",
+    "style": "stylized-low-poly",
+    "subcategory": "beam",
+    "tags": [
+      "stepping",
+      "path"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "kitepark.rider": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.346,
+        0,
+        -0.364
+      ],
+      [
+        0.346,
+        1.1975,
+        0.7215
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4705,
+          0
+        ],
+        "size": [
+          0.377,
+          0.941,
+          0.737
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spring duck from Kitepark   /   City playground",
+    "dimensions_m": [
+      0.692,
+      1.1975,
+      1.0855
+    ],
+    "file": "portable/kitepark/rider.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spring duck",
+    "pivot": "ground",
+    "preview": "previews/kitepark/rider.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0ee447aaf62fe49edf1b2e7471275a571bbbf86ee605a0d126a85c94efee3051",
+    "sockets_m": {},
+    "source": "source/kitepark.py#rider",
+    "style": "stylized-low-poly",
+    "subcategory": "rider",
+    "tags": [
+      "rocker",
+      "coil"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 984,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "kitepark.sandbox": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1865,
+        0.0,
+        -1.01
+      ],
+      [
+        1.1865,
+        0.512,
+        1.01
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1865,
+          0
+        ],
+        "size": [
+          2.278,
+          0.373,
+          1.939
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sand fort from Kitepark   /   City playground",
+    "dimensions_m": [
+      2.373,
+      0.512,
+      2.02
+    ],
+    "file": "portable/kitepark/sandbox.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sand fort",
+    "pivot": "ground",
+    "preview": "previews/kitepark/sandbox.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c625be911e83141b65e7fcb37feda16a1e42e756c60a45499d7b570abc0daea5",
+    "sockets_m": {},
+    "source": "source/kitepark.py#sandbox",
+    "style": "stylized-low-poly",
+    "subcategory": "sandbox",
+    "tags": [
+      "castle",
+      "sand"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "kitepark.slide": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.428,
+        0.0,
+        -0.9155
+      ],
+      [
+        0.428,
+        2.058,
+        1.559
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.752,
+          -0.583
+        ],
+        "size": [
+          0.839,
+          1.504,
+          0.773
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.441,
+          0.677
+        ],
+        "size": [
+          0.824,
+          0.882,
+          1.747
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chute slide from Kitepark   /   City playground",
+    "dimensions_m": [
+      0.856,
+      2.058,
+      2.4745
+    ],
+    "file": "portable/kitepark/slide.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chute slide",
+    "pivot": "ground",
+    "preview": "previews/kitepark/slide.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b18faacdb5159c11cea2171507310a130aa5675be1174bed75c02d6f64a9c524",
+    "sockets_m": {},
+    "source": "source/kitepark.py#slide",
+    "style": "stylized-low-poly",
+    "subcategory": "slide",
+    "tags": [
+      "ladder",
+      "ramp"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "kitepark.swings": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.633,
+        0,
+        -0.951
+      ],
+      [
+        1.633,
+        2.59384,
+        0.951
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.484,
+          1.241,
+          0
+        ],
+        "size": [
+          0.166,
+          2.482,
+          1.659
+        ]
+      },
+      {
+        "center": [
+          1.484,
+          1.241,
+          0
+        ],
+        "size": [
+          0.166,
+          2.482,
+          1.659
+        ]
+      },
+      {
+        "center": [
+          -0.619,
+          0.397,
+          0
+        ],
+        "size": [
+          0.676,
+          0.794,
+          0.377
+        ]
+      },
+      {
+        "center": [
+          0.619,
+          0.397,
+          0
+        ],
+        "size": [
+          0.676,
+          0.794,
+          0.377
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.514,
+          0
+        ],
+        "size": [
+          2.842,
+          0.189,
+          0.19
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin swings from Kitepark   /   City playground",
+    "dimensions_m": [
+      3.266,
+      2.59384,
+      1.902
+    ],
+    "file": "portable/kitepark/swings.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin swings",
+    "pivot": "ground",
+    "preview": "previews/kitepark/swings.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "78f9df95643e6abe9bdac273724ee8429dc3b5e8b33914d366c6004862e22c05",
+    "sockets_m": {},
+    "source": "source/kitepark.py#swings",
+    "style": "stylized-low-poly",
+    "subcategory": "swings",
+    "tags": [
+      "play",
+      "seats"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 380,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "kitepark.tower": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.912,
+        0.0,
+        -0.912
+      ],
+      [
+        0.912,
+        3.417,
+        0.912
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.27,
+          0
+        ],
+        "size": [
+          1.461,
+          2.54,
+          1.456
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Play tower from Kitepark   /   City playground",
+    "dimensions_m": [
+      1.824,
+      3.417,
+      1.824
+    ],
+    "file": "portable/kitepark/tower.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Play tower",
+    "pivot": "ground",
+    "preview": "previews/kitepark/tower.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ee6f79a84ec4ec14f44680b74e313d82949266959bb2faaa3f9830db50126b7d",
+    "sockets_m": {},
+    "source": "source/kitepark.py#tower",
+    "style": "stylized-low-poly",
+    "subcategory": "tower",
+    "tags": [
+      "roof",
+      "platform"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
