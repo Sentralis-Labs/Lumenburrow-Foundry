@@ -543,6 +543,7 @@
 [Verdelark](showcase/verdelark-v0.1.0-contact-sheet.png) · [Sprites](portable/verdelark) · [Godot render](previews/verdelark/verdelark-v0.1.0-showcase.png) · [Setup](docs/VERDELARK.md)
 [Pasturetide](showcase/pasturetide-v0.1.0-contact-sheet.png) · [Sprites](portable/pasturetide) · [Godot render](previews/pasturetide/pasturetide-v0.1.0-showcase.png) · [Setup](docs/PASTURETIDE.md)
 [Mossremedy](showcase/mossremedy-v0.1.0-contact-sheet.png) · [Sprites](portable/mossremedy) · [Godot render](previews/mossremedy/mossremedy-v0.1.0-showcase.png) · [Setup](docs/MOSSREMEDY.md)
+[Riftspill](showcase/riftspill-v0.1.0-contact-sheet.png) · [Lava channels](portable/riftspill) · [Godot render](previews/riftspill/riftspill-v0.1.0-showcase.png) · [Setup](docs/RIFTSPILL.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
