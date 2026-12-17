@@ -36,7 +36,18 @@ jobs:
           (cd build/hearthcap && sha256sum -c *.sha256)
           if [[ "$GITHUB_EVENT_NAME" == pull_request ]]; then
             python3 foundry.py pack hearthcap.tavern hearthcap.booth --out build/selected-hearthcap
-            cmp build/hearthcap/hearthcap.json catalog/hearthcap.json
+            diff -u catalog/hearthcap.json build/hearthcap/hearthcap.json || {
+              PYTHONPATH="$RUNNER_TEMP/imaging" python3 - <<'PY'
+          from PIL import Image
+          from pathlib import Path
+          for f in Path("portable/hearthcap").glob("*.png"):
+              other = Path("build/hearthcap") / f.name
+              if f.read_bytes() != other.read_bytes():
+                  same = Image.open(f).convert("RGBA").tobytes() == Image.open(other).convert("RGBA").tobytes()
+                  print(f, "matching pixels" if same else "different artwork")
+          PY
+              exit 1
+            }
             diff -qr build/hearthcap/package/portable/hearthcap portable/hearthcap
           fi
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
