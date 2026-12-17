@@ -1,0 +1,474 @@
+{
+  "olivefold.ancient": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.76614,
+        0,
+        -1.5595
+      ],
+      [
+        2.016,
+        3.27672,
+        1.35357
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.715,
+          0
+        ],
+        "size": [
+          0.61,
+          1.43,
+          0.61
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Old olive from Olivefold   /   Hillside harvest",
+    "dimensions_m": [
+      3.78214,
+      3.27672,
+      2.91307
+    ],
+    "file": "portable/olivefold/ancient.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Old olive",
+    "pivot": "ground",
+    "preview": "previews/olivefold/ancient.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bf23e8393c8f411ce9edfaa0556d0f6568a54ea07b22ff3bcc28db17bbce6495",
+    "sockets_m": {},
+    "source": "source/olivefold.py#ancient",
+    "style": "stylized-low-poly",
+    "subcategory": "ancient",
+    "tags": [
+      "twisted",
+      "trunk"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "orchard"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "olivefold.cloth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.944,
+        0.0,
+        -0.7225
+      ],
+      [
+        0.944,
+        0.112,
+        0.7225
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Picking cloth from Olivefold   /   Hillside harvest",
+    "dimensions_m": [
+      1.888,
+      0.112,
+      1.445
+    ],
+    "file": "portable/olivefold/cloth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Picking cloth",
+    "pivot": "ground",
+    "preview": "previews/olivefold/cloth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0abb540feffc97347bc91ac4390eb0665abbab6d44713d55fc82c05f3c0e1683",
+    "sockets_m": {},
+    "source": "source/olivefold.py#cloth",
+    "style": "stylized-low-poly",
+    "subcategory": "cloth",
+    "tags": [
+      "scattered",
+      "fruit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "orchard"
+    ],
+    "triangles": 590,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "olivefold.comb": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.24235,
+        0.0,
+        -0.8175
+      ],
+      [
+        0.24235,
+        0.12935,
+        0.83121
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Olive comb from Olivefold   /   Hillside harvest",
+    "dimensions_m": [
+      0.4847,
+      0.12935,
+      1.64871
+    ],
+    "file": "portable/olivefold/comb.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Olive comb",
+    "pivot": "ground",
+    "preview": "previews/olivefold/comb.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e553ee4b5d35ac109f85a7c421c1a2186b7a3558933bab6102d1e3d669c862d9",
+    "sockets_m": {},
+    "source": "source/olivefold.py#comb",
+    "style": "stylized-low-poly",
+    "subcategory": "comb",
+    "tags": [
+      "harvest",
+      "rake"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "orchard"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "olivefold.graft": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.305,
+        0,
+        -0.272
+      ],
+      [
+        0.305,
+        1.54776,
+        0.272
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.495,
+          0
+        ],
+        "size": [
+          0.35,
+          0.99,
+          0.35
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Staked graft from Olivefold   /   Hillside harvest",
+    "dimensions_m": [
+      0.61,
+      1.54776,
+      0.544
+    ],
+    "file": "portable/olivefold/graft.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Staked graft",
+    "pivot": "ground",
+    "preview": "previews/olivefold/graft.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3dea327fb70a7aa5dc3c4c83093a3c15ae2be388afb826642781a57d82627bbf",
+    "sockets_m": {},
+    "source": "source/olivefold.py#graft",
+    "style": "stylized-low-poly",
+    "subcategory": "graft",
+    "tags": [
+      "sapling",
+      "burlap"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "orchard"
+    ],
+    "triangles": 254,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "olivefold.pollard": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.09936,
+        0,
+        -0.56984
+      ],
+      [
+        1.04734,
+        2.00764,
+        0.8556
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.61,
+          0
+        ],
+        "size": [
+          0.44,
+          1.22,
+          0.44
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pollarded tree from Olivefold   /   Hillside harvest",
+    "dimensions_m": [
+      2.1467,
+      2.00764,
+      1.42544
+    ],
+    "file": "portable/olivefold/pollard.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pollarded tree",
+    "pivot": "ground",
+    "preview": "previews/olivefold/pollard.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3c7a088120ce8bdb2dcbe16a9f3b69c10cef2689ffc866443b5a8c47f3a362c2",
+    "sockets_m": {},
+    "source": "source/olivefold.py#pollard",
+    "style": "stylized-low-poly",
+    "subcategory": "pollard",
+    "tags": [
+      "pruning",
+      "buds"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "orchard"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "olivefold.terrace": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.4975,
+        0.0,
+        -0.7995
+      ],
+      [
+        1.4975,
+        0.906,
+        0.7995
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.956,
+          0.453,
+          -0.353
+        ],
+        "size": [
+          1.08,
+          0.906,
+          0.701
+        ]
+      },
+      {
+        "center": [
+          0.956,
+          0.453,
+          -0.353
+        ],
+        "size": [
+          1.08,
+          0.906,
+          0.701
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.0906,
+          0.64
+        ],
+        "size": [
+          0.828,
+          0.1812,
+          0.32
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.1812,
+          0.32
+        ],
+        "size": [
+          0.828,
+          0.3624,
+          0.32
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.2718,
+          0.0
+        ],
+        "size": [
+          0.828,
+          0.5436,
+          0.32
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.3624,
+          -0.32
+        ],
+        "size": [
+          0.828,
+          0.7248,
+          0.32
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.453,
+          -0.64
+        ],
+        "size": [
+          0.828,
+          0.906,
+          0.32
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Orchard stair from Olivefold   /   Hillside harvest",
+    "dimensions_m": [
+      2.995,
+      0.906,
+      1.599
+    ],
+    "file": "portable/olivefold/terrace.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Orchard stair",
+    "pivot": "ground",
+    "preview": "previews/olivefold/terrace.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dee70d53b7d0c422894938c1bc7f35acf0933c53879da1b6b8ee9b079c6f36d4",
+    "sockets_m": {},
+    "source": "source/olivefold.py#terrace",
+    "style": "stylized-low-poly",
+    "subcategory": "terrace",
+    "tags": [
+      "dry",
+      "stone"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "orchard"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

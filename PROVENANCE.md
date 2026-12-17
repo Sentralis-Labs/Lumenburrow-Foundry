@@ -80,3 +80,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Mistlinen | source/mistlinen.py, source/mesh.py | Original AI-assisted six cedar bathhouse fixtures for a hot spring. |
 | Logspan | source/logspan.py, source/mesh.py | Original AI-assisted modular log roads over peat. |
 | Boghitch | source/boghitch.py, source/mesh.py | Original AI-assisted roadside lifting, cutting and pole hauling equipment. |
+| Olivefold | source/olivefold.py, source/mesh.py | Original AI-assisted olive orchard trees, dry terrace steps and harvest tools. |
+| Matstone | source/matstone.py, source/mesh.py | Original AI-assisted stone olive mill, screw press, filling and settling fixtures. |
