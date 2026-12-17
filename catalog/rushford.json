@@ -1,0 +1,569 @@
+{
+  "rushford.bridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0595,
+        0.0,
+        -0.9075
+      ],
+      [
+        1.0595,
+        0.979,
+        0.9075
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.9275,
+          0.06,
+          0
+        ],
+        "size": [
+          0.265,
+          0.12,
+          1.8
+        ]
+      },
+      {
+        "center": [
+          -0.6625000000000001,
+          0.089,
+          0
+        ],
+        "size": [
+          0.265,
+          0.178,
+          1.8
+        ]
+      },
+      {
+        "center": [
+          -0.3975,
+          0.118,
+          0
+        ],
+        "size": [
+          0.265,
+          0.236,
+          1.8
+        ]
+      },
+      {
+        "center": [
+          -0.1325,
+          0.14700000000000002,
+          0
+        ],
+        "size": [
+          0.265,
+          0.29400000000000004,
+          1.8
+        ]
+      },
+      {
+        "center": [
+          0.1325,
+          0.176,
+          0
+        ],
+        "size": [
+          0.265,
+          0.352,
+          1.8
+        ]
+      },
+      {
+        "center": [
+          0.3975,
+          0.20500000000000002,
+          0
+        ],
+        "size": [
+          0.265,
+          0.41000000000000003,
+          1.8
+        ]
+      },
+      {
+        "center": [
+          0.6625000000000001,
+          0.234,
+          0
+        ],
+        "size": [
+          0.265,
+          0.468,
+          1.8
+        ]
+      },
+      {
+        "center": [
+          0.9275,
+          0.263,
+          0
+        ],
+        "size": [
+          0.265,
+          0.526,
+          1.8
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bridge incline from Rushford   /   River footpath",
+    "dimensions_m": [
+      2.119,
+      0.979,
+      1.815
+    ],
+    "file": "portable/rushford/bridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bridge incline",
+    "pivot": "ground",
+    "preview": "previews/rushford/bridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "58f60d9ecf28407d3aaf3ac286a74420c6b92c00d31e5ed22f7035f1cb9d7aa7",
+    "sockets_m": {},
+    "source": "source/rushford.py#bridge",
+    "style": "stylized-low-poly",
+    "subcategory": "bridge",
+    "tags": [
+      "plank",
+      "approach"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "river"
+    ],
+    "triangles": 488,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rushford.curve": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.134,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          3,
+          0.12,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Silt curve from Rushford   /   River footpath",
+    "dimensions_m": [
+      3.0,
+      0.134,
+      3.0
+    ],
+    "file": "portable/rushford/curve.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Silt curve",
+    "pivot": "ground",
+    "preview": "previews/rushford/curve.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8acabeb07c45694c7a9d1dbd502c012e8611ef08d2f96c588bf27d4544dc1039",
+    "sockets_m": {},
+    "source": "source/rushford.py#curve",
+    "style": "stylized-low-poly",
+    "subcategory": "curve",
+    "tags": [
+      "stepping",
+      "stones"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "river"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rushford.ford": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2,
+        0.0,
+        -0.9
+      ],
+      [
+        1.2,
+        0.12,
+        0.9
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.96,
+          0.06,
+          0
+        ],
+        "size": [
+          0.48,
+          0.12,
+          1.28
+        ]
+      },
+      {
+        "center": [
+          -0.48,
+          0.06,
+          0
+        ],
+        "size": [
+          0.48,
+          0.12,
+          1.28
+        ]
+      },
+      {
+        "center": [
+          0.0,
+          0.06,
+          0
+        ],
+        "size": [
+          0.48,
+          0.12,
+          1.28
+        ]
+      },
+      {
+        "center": [
+          0.48,
+          0.06,
+          0
+        ],
+        "size": [
+          0.48,
+          0.12,
+          1.28
+        ]
+      },
+      {
+        "center": [
+          0.96,
+          0.06,
+          0
+        ],
+        "size": [
+          0.48,
+          0.12,
+          1.28
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stone ford from Rushford   /   River footpath",
+    "dimensions_m": [
+      2.4,
+      0.12,
+      1.8
+    ],
+    "file": "portable/rushford/ford.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stone ford",
+    "pivot": "ground",
+    "preview": "previews/rushford/ford.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c746051dd129ceebfe95dd8fcdc7e9bdf0270b9356b5e0a8a4d49459c3bba35d",
+    "sockets_m": {},
+    "source": "source/rushford.py#ford",
+    "style": "stylized-low-poly",
+    "subcategory": "ford",
+    "tags": [
+      "shallows"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "river"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rushford.fork": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.241,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          3,
+          0.12,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dirt junction from Rushford   /   River footpath",
+    "dimensions_m": [
+      3.0,
+      0.241,
+      3.0
+    ],
+    "file": "portable/rushford/fork.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dirt junction",
+    "pivot": "ground",
+    "preview": "previews/rushford/fork.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "38671093a69a364e40a30711628885219d30e17b5fcab56f8679675490651797",
+    "sockets_m": {},
+    "source": "source/rushford.py#fork",
+    "style": "stylized-low-poly",
+    "subcategory": "fork",
+    "tags": [
+      "grass",
+      "fork"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "river"
+    ],
+    "triangles": 412,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rushford.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.31508,
+        0.0,
+        -0.148
+      ],
+      [
+        1.31508,
+        2.8795,
+        0.24133
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.973,
+          1.189,
+          0
+        ],
+        "size": [
+          0.218,
+          2.378,
+          0.253
+        ]
+      },
+      {
+        "center": [
+          0.973,
+          1.189,
+          0
+        ],
+        "size": [
+          0.218,
+          2.378,
+          0.253
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.488,
+          0
+        ],
+        "size": [
+          1.72,
+          0.504,
+          0.331
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Way gate from Rushford   /   River footpath",
+    "dimensions_m": [
+      2.63016,
+      2.8795,
+      0.38933
+    ],
+    "file": "portable/rushford/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Way gate",
+    "pivot": "ground",
+    "preview": "previews/rushford/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e36f45dea5b4edb16cb7363cd803b5392bc88d30f743f1a544ee7a81e4bc8311",
+    "sockets_m": {},
+    "source": "source/rushford.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "direction",
+      "board"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "river"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rushford.reeds": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.20841,
+        0.0,
+        -0.2245
+      ],
+      [
+        1.2094,
+        0.891,
+        0.2245
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Reed bank from Rushford   /   River footpath",
+    "dimensions_m": [
+      2.41781,
+      0.891,
+      0.449
+    ],
+    "file": "portable/rushford/reeds.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reed bank",
+    "pivot": "ground",
+    "preview": "previews/rushford/reeds.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ea57af6138524ea4c02f482a9479de1b6993e9ac63af0246a6b0ba39ac4bdff7",
+    "sockets_m": {},
+    "source": "source/rushford.py#reeds",
+    "style": "stylized-low-poly",
+    "subcategory": "reeds",
+    "tags": [
+      "cattails"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "river"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
