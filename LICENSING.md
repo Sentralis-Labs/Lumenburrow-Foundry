@@ -94,6 +94,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Riftspill | source/riftspill.py | Original AI-assisted volcanic channels, branching flows and isolated vent tiles drawn on a pixel grid with a derived atlas. |
 | Crewfleet | source/crewfleet.py | Original AI-assisted side-view construction and road maintenance vehicles drawn on a pixel grid with a derived atlas. |
 | Mothsigil | source/mothsigil.py | Original AI-assisted enchanted quest reward icons drawn on a pixel grid with a derived atlas. |
+| Glimclick | source/glimclick.py | Original AI-assisted fantasy cave invertebrates with bioluminescent markings drawn on a pixel grid with a derived atlas. |
 | Pantry Row | source/pantry.py | Original AI-assisted provisions drawn on a pixel grid with a derived atlas. |
 | Bookhaven | source/bookhaven.py, source/mesh.py | Original AI-assisted library furnishings in walnut and brass. |
 | Gilden | source/gilden.py, source/mesh.py | Original AI-assisted modular shop facades. |

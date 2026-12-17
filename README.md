@@ -586,6 +586,7 @@
 [Riftspill](showcase/riftspill-v0.1.0-contact-sheet.png) · [Lava channels](portable/riftspill) · [Godot render](previews/riftspill/riftspill-v0.1.0-showcase.png) · [Setup](docs/RIFTSPILL.md)
 [Crewfleet](showcase/crewfleet-v0.1.0-contact-sheet.png) · [Sprites](portable/crewfleet) · [Godot render](previews/crewfleet/crewfleet-v0.1.0-showcase.png) · [Setup](docs/CREWFLEET.md)
 [Mothsigil](showcase/mothsigil-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/mothsigil) · [Godot render](previews/mothsigil/mothsigil-v0.1.0-showcase.png) · [Setup](docs/MOTHSIGIL.md)
+[Glimclick](showcase/glimclick-v0.1.0-contact-sheet.png) · [Sprites](portable/glimclick) · [Godot render](previews/glimclick/glimclick-v0.1.0-showcase.png) · [Setup](docs/GLIMCLICK.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
