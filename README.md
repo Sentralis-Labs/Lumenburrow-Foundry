@@ -823,6 +823,7 @@
 [Cloudbean](showcase/cloudbean-v0.1.0-contact-sheet.png) · [Sprites](portable/cloudbean) · [Godot render](previews/cloudbean/cloudbean-v0.1.0-showcase.png) · [Setup](docs/CLOUDBEAN.md)
 [Floodstep](showcase/floodstep-v0.1.0-contact-sheet.png) · [Rice terraces](portable/floodstep) · [Godot render](previews/floodstep/floodstep-v0.1.0-showcase.png) · [Setup](docs/FLOODSTEP.md)
 [Bellgear](showcase/bellgear-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/bellgear) · [Godot render](previews/bellgear/bellgear-v0.1.0-showcase.png) · [Setup](docs/BELLGEAR.md)
+[Rillkin](showcase/rillkin-v0.1.0-contact-sheet.png) · [Sprites](portable/rillkin) · [Godot render](previews/rillkin/rillkin-v0.1.0-showcase.png) · [Setup](docs/RILLKIN.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)

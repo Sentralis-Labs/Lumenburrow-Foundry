@@ -76,6 +76,7 @@ def model_path(path):
 
 
 COLLECTIONS = {
+    "rillkin": ("rillkin.json", "0.1.0"),
     "bellgear": ("bellgear.json", "0.1.0"),
     "wellveil": ("wellveil.json", "0.1.0"),
     "mistpipe": ("mistpipe.json", "0.1.0"),
@@ -843,6 +844,9 @@ def audit(base):
     bellgear = "portable/bellgear/atlas.png"
     png(bellgear, (512,32))
     claim(files, bellgear, "bellgear atlas")
+    rillkin = "portable/rillkin/atlas.png"
+    png(rillkin, (512,32))
+    claim(files, rillkin, "rillkin atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
