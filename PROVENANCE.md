@@ -48,3 +48,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Rimewatch | source/rimewatch.py, source/mesh.py | Original AI-assisted covered alpine checkpoint with timber braces, snow guards and a drift fence. |
 | Loafkeep | source/loafkeep.py, source/mesh.py | Original AI-assisted six winter pantry fittings from a bread safe to a lever slicer. |
 | Skymark | source/skymark.py | Original AI-assisted sixteen illustrated airmail and navigation items drawn on a pixel grid with a derived atlas. |
+| Rimepuff | source/rimepuff.py | Original AI-assisted four animated winter weather effects drawn on a pixel grid with a derived atlas. |
