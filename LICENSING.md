@@ -264,6 +264,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Loanbridge | source/loanbridge.py, source/mesh.py | Original AI-assisted modern library circulation and entrance furniture. |
 | Vesperbay | source/vesperbay.py, source/mesh.py | Original AI-assisted pointed cloister gallery and modular tiled roof. |
 | Rosechapel | source/rosechapel.py, source/mesh.py | Original AI-assisted abbey herb beds and flower walk fixtures. |
+| Brinecot | source/brinecot.py, source/mesh.py | Original AI-assisted coastal net maker’s cottage and bait supplies. |
+| Warpcrest | source/warpcrest.py, source/mesh.py | Original AI-assisted upright weighted loom and wool preparation tools. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
