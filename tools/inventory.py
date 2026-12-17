@@ -70,6 +70,7 @@ def model_path(path):
 
 
 COLLECTIONS = {
+    "feastboard": ("feastboard.json", "0.1.0"),
     "brothbarrel": ("brothbarrel.json", "0.1.0"),
     "mossheel": ("mossheel.json", "0.1.0"),
     "ivorycamp": ("ivorycamp.json", "0.1.0"),
@@ -815,6 +816,9 @@ def audit(base):
     rushbell = "portable/rushbell/atlas.png"
     png(rushbell, (512,32))
     claim(files, rushbell, "rushbell atlas")
+    feastboard = "portable/feastboard/atlas.png"
+    png(feastboard, (512,32))
+    claim(files, feastboard, "feastboard atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
