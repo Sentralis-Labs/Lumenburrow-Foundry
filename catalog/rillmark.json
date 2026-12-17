@@ -1,0 +1,402 @@
+{
+  "rillmark.camera": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.1745,
+        0,
+        -0.169
+      ],
+      [
+        0.22484,
+        1.95334,
+        0.3225
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8605,
+          0
+        ],
+        "size": [
+          0.218,
+          1.721,
+          0.193
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Trail camera from Rillmark   /   Field survey",
+    "dimensions_m": [
+      0.39934,
+      1.95334,
+      0.4915
+    ],
+    "file": "portable/rillmark/camera.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Trail camera",
+    "pivot": "ground",
+    "preview": "previews/rillmark/camera.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7d754238e42df4090d2800a47a457791893bc3e59f7658b5a9073bfcff8c5177",
+    "sockets_m": {},
+    "source": "source/rillmark.py#camera",
+    "style": "stylized-low-poly",
+    "subcategory": "camera",
+    "tags": [
+      "motion",
+      "lens"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "nature"
+    ],
+    "triangles": 248,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rillmark.dip": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.32124,
+        0,
+        -0.30775
+      ],
+      [
+        1.59979,
+        0.48,
+        0.30775
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Dip net from Rillmark   /   Field survey",
+    "dimensions_m": [
+      1.92103,
+      0.48,
+      0.6155
+    ],
+    "file": "portable/rillmark/dip.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dip net",
+    "pivot": "ground",
+    "preview": "previews/rillmark/dip.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b3ea6401a99d11d242b1369d8f8e5ed25ac80cd3505dc1d30b2e30b984737afd",
+    "sockets_m": {},
+    "source": "source/rillmark.py#dip",
+    "style": "stylized-low-poly",
+    "subcategory": "dip",
+    "tags": [
+      "stream",
+      "sampling"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "nature"
+    ],
+    "triangles": 512,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rillmark.gauge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.1205,
+        0.0,
+        -0.109
+      ],
+      [
+        0.1205,
+        2.194,
+        0.148
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.096,
+          0
+        ],
+        "size": [
+          0.195,
+          2.192,
+          0.179
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Depth staff from Rillmark   /   Field survey",
+    "dimensions_m": [
+      0.241,
+      2.194,
+      0.257
+    ],
+    "file": "portable/rillmark/gauge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Depth staff",
+    "pivot": "ground",
+    "preview": "previews/rillmark/gauge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d5b694007f82bb5bb9790ef0bc033f60ac116d9d41794356b4b6e14fc47ddea2",
+    "sockets_m": {},
+    "source": "source/rillmark.py#gauge",
+    "style": "stylized-low-poly",
+    "subcategory": "gauge",
+    "tags": [
+      "graduated",
+      "scale"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "nature"
+    ],
+    "triangles": 516,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rillmark.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.614,
+        0.0,
+        -0.371
+      ],
+      [
+        0.614,
+        1.496,
+        0.493
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6945,
+          0
+        ],
+        "size": [
+          1.111,
+          1.389,
+          0.447
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hanging waders from Rillmark   /   Field survey",
+    "dimensions_m": [
+      1.228,
+      1.496,
+      0.864
+    ],
+    "file": "portable/rillmark/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hanging waders",
+    "pivot": "ground",
+    "preview": "previews/rillmark/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "912e06d23eb81ad44ecaa2555261595f01e3ceed9131c288290a2360d7669129",
+    "sockets_m": {},
+    "source": "source/rillmark.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "field",
+      "clothing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "nature"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rillmark.table": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8095,
+        0.0,
+        -0.527
+      ],
+      [
+        0.8095,
+        1.01,
+        0.527
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4695,
+          0
+        ],
+        "size": [
+          1.581,
+          0.939,
+          0.984
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "River map from Rillmark   /   Field survey",
+    "dimensions_m": [
+      1.619,
+      1.01,
+      1.054
+    ],
+    "file": "portable/rillmark/table.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "River map",
+    "pivot": "ground",
+    "preview": "previews/rillmark/table.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5e0d71b6060d7eed1e4804ea8b6f751c79c8dd3ede120e1bd1723eda61458c84",
+    "sockets_m": {},
+    "source": "source/rillmark.py#table",
+    "style": "stylized-low-poly",
+    "subcategory": "table",
+    "tags": [
+      "folding",
+      "desk"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "nature"
+    ],
+    "triangles": 284,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rillmark.tray": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2955,
+        0.0,
+        -0.2045
+      ],
+      [
+        0.2955,
+        0.254,
+        0.2045
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Specimen tray from Rillmark   /   Field survey",
+    "dimensions_m": [
+      0.591,
+      0.254,
+      0.409
+    ],
+    "file": "portable/rillmark/tray.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Specimen tray",
+    "pivot": "ground",
+    "preview": "previews/rillmark/tray.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d46bf5a9e0d5804a3c8b953c882670d9099ae5b9180fdb3310f7a857871d18d8",
+    "sockets_m": {},
+    "source": "source/rillmark.py#tray",
+    "style": "stylized-low-poly",
+    "subcategory": "tray",
+    "tags": [
+      "sample",
+      "containers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "nature"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

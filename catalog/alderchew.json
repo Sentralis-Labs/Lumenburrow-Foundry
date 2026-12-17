@@ -1,0 +1,389 @@
+{
+  "alderchew.beaver": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.518,
+        0.0,
+        -0.25874
+      ],
+      [
+        0.879,
+        0.583,
+        0.25874
+      ]
+    ],
+    "category": "animal",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Paddle tail from Alderchew   /   Beaver bend",
+    "dimensions_m": [
+      1.397,
+      0.583,
+      0.51748
+    ],
+    "file": "portable/alderchew/beaver.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paddle tail",
+    "pivot": "ground",
+    "preview": "previews/alderchew/beaver.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1a2da3f14824b89cc44147c91d9afd97347247035a86463031a06d59897ee51e",
+    "sockets_m": {},
+    "source": "source/alderchew.py#beaver",
+    "style": "stylized-low-poly",
+    "subcategory": "beaver",
+    "tags": [
+      "beaver",
+      "incisors"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 704,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "alderchew.dam": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.63418,
+        0.0,
+        -0.32476
+      ],
+      [
+        2.4657,
+        1.46425,
+        0.6841
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.529,
+          0
+        ],
+        "size": [
+          4.541,
+          1.058,
+          0.727
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Woven barrier from Alderchew   /   Beaver bend",
+    "dimensions_m": [
+      5.09988,
+      1.46425,
+      1.00886
+    ],
+    "file": "portable/alderchew/dam.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Woven barrier",
+    "pivot": "ground",
+    "preview": "previews/alderchew/dam.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d3dbdc6d3c62694f89e3e4cd08f0703ebdc08a3882114827c561f77998d005d3",
+    "sockets_m": {},
+    "source": "source/alderchew.py#dam",
+    "style": "stylized-low-poly",
+    "subcategory": "dam",
+    "tags": [
+      "stream",
+      "dam"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 940,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "alderchew.lodge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.85423,
+        0,
+        -1.85292
+      ],
+      [
+        1.85013,
+        1.47439,
+        1.85363
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5385,
+          0
+        ],
+        "size": [
+          2.514,
+          1.077,
+          2.411
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Branch den from Alderchew   /   Beaver bend",
+    "dimensions_m": [
+      3.70436,
+      1.47439,
+      3.70655
+    ],
+    "file": "portable/alderchew/lodge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Branch den",
+    "pivot": "ground",
+    "preview": "previews/alderchew/lodge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2e88aba12bec4eccb69ae147cef5270089d71d07cc19bfaeb237fc06e3131faf",
+    "sockets_m": {},
+    "source": "source/alderchew.py#lodge",
+    "style": "stylized-low-poly",
+    "subcategory": "lodge",
+    "tags": [
+      "beaver",
+      "lodge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 852,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "alderchew.saplings": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.50947,
+        0,
+        -0.13593
+      ],
+      [
+        0.517,
+        0.778,
+        0.22635
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Cut stems from Alderchew   /   Beaver bend",
+    "dimensions_m": [
+      1.02647,
+      0.778,
+      0.36228
+    ],
+    "file": "portable/alderchew/saplings.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cut stems",
+    "pivot": "ground",
+    "preview": "previews/alderchew/saplings.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d36b12d327fd9397f737f13c3e3cc081b44d794d99ecdc7e0177cd4c5b397029",
+    "sockets_m": {},
+    "source": "source/alderchew.py#saplings",
+    "style": "stylized-low-poly",
+    "subcategory": "saplings",
+    "tags": [
+      "sapling",
+      "stumps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 512,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "alderchew.slide": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.994,
+        0.0,
+        -1.271
+      ],
+      [
+        0.994,
+        0.684,
+        1.271
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Muddy chute from Alderchew   /   Beaver bend",
+    "dimensions_m": [
+      1.988,
+      0.684,
+      2.542
+    ],
+    "file": "portable/alderchew/slide.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Muddy chute",
+    "pivot": "ground",
+    "preview": "previews/alderchew/slide.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7b2a3b563a565f801ca93f957b3eec07a0db146428d7093540582d320c0cdfa8",
+    "sockets_m": {},
+    "source": "source/alderchew.py#slide",
+    "style": "stylized-low-poly",
+    "subcategory": "slide",
+    "tags": [
+      "bank",
+      "slide"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "alderchew.tree": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.75512,
+        0,
+        -1.81686
+      ],
+      [
+        2.05,
+        4.256,
+        2.0459
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.398,
+          0
+        ],
+        "size": [
+          0.611,
+          2.796,
+          0.613
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gnawed alder from Alderchew   /   Beaver bend",
+    "dimensions_m": [
+      3.80512,
+      4.256,
+      3.86276
+    ],
+    "file": "portable/alderchew/tree.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gnawed alder",
+    "pivot": "ground",
+    "preview": "previews/alderchew/tree.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "69708056e44eb1a948b2b348f0856c72c0e61f9987c19fe03d902b45a4ff3f28",
+    "sockets_m": {},
+    "source": "source/alderchew.py#tree",
+    "style": "stylized-low-poly",
+    "subcategory": "tree",
+    "tags": [
+      "tree",
+      "bite"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 554,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
