@@ -1,0 +1,464 @@
+{
+  "vaultwater.lip": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.581,
+        0.0,
+        -0.654
+      ],
+      [
+        0.581,
+        0.443,
+        0.654
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1985,
+          0
+        ],
+        "size": [
+          1.15,
+          0.397,
+          1.191
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Overflow lip from Vaultwater   /   Aqueduct",
+    "dimensions_m": [
+      1.162,
+      0.443,
+      1.308
+    ],
+    "file": "portable/vaultwater/lip.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Overflow lip",
+    "pivot": "ground",
+    "preview": "previews/vaultwater/lip.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cd0c018966069eace52ad3a3bb9cb26387fa2793e913b24f7fc622c2bf0c467f",
+    "sockets_m": {},
+    "source": "source/vaultwater.py#lip",
+    "style": "stylized-low-poly",
+    "subcategory": "lip",
+    "tags": [
+      "spout",
+      "chute"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "ruins"
+    ],
+    "triangles": 60,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultwater.pier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7185,
+        0.0,
+        -0.9325
+      ],
+      [
+        0.7185,
+        4.118,
+        0.9325
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.9685,
+          0
+        ],
+        "size": [
+          1.288,
+          3.937,
+          1.694
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Channel pier from Vaultwater   /   Aqueduct",
+    "dimensions_m": [
+      1.437,
+      4.118,
+      1.865
+    ],
+    "file": "portable/vaultwater/pier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Channel pier",
+    "pivot": "ground",
+    "preview": "previews/vaultwater/pier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3a77eefb6051a791383376d55a6a7999426cd88922d0892e60ad6029a935ed62",
+    "sockets_m": {},
+    "source": "source/vaultwater.py#pier",
+    "style": "stylized-low-poly",
+    "subcategory": "pier",
+    "tags": [
+      "support",
+      "cap"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "ruins"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultwater.pool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.136,
+        0,
+        -1.136
+      ],
+      [
+        1.136,
+        0.424,
+        1.136
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2035,
+          0
+        ],
+        "size": [
+          2.048,
+          0.407,
+          2.039
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spill basin from Vaultwater   /   Aqueduct",
+    "dimensions_m": [
+      2.272,
+      0.424,
+      2.272
+    ],
+    "file": "portable/vaultwater/pool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spill basin",
+    "pivot": "ground",
+    "preview": "previews/vaultwater/pool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e271c4abe2db3cbb4459319e41e5db47f15d86634f2b8e209753516a91940f8f",
+    "sockets_m": {},
+    "source": "source/vaultwater.py#pool",
+    "style": "stylized-low-poly",
+    "subcategory": "pool",
+    "tags": [
+      "round",
+      "pool"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "ruins"
+    ],
+    "triangles": 244,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultwater.ruin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.6405
+      ],
+      [
+        1.0,
+        4.088,
+        0.6405
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0885,
+          0
+        ],
+        "size": [
+          1.967,
+          2.177,
+          1.126
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Broken span from Vaultwater   /   Aqueduct",
+    "dimensions_m": [
+      2.0,
+      4.088,
+      1.281
+    ],
+    "file": "portable/vaultwater/ruin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Broken span",
+    "pivot": "ground",
+    "preview": "previews/vaultwater/ruin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ed0911577b3b0983aba77783fd3d913f490258be670fd3938746989228d1fb5e",
+    "sockets_m": {},
+    "source": "source/vaultwater.py#ruin",
+    "style": "stylized-low-poly",
+    "subcategory": "ruin",
+    "tags": [
+      "ruined",
+      "masonry"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "ruins"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultwater.span": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.6485
+      ],
+      [
+        2.0,
+        4.118,
+        0.6485
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.666,
+          1.198,
+          0
+        ],
+        "size": [
+          0.668,
+          2.396,
+          1.176
+        ]
+      },
+      {
+        "center": [
+          1.666,
+          1.198,
+          0
+        ],
+        "size": [
+          0.668,
+          2.396,
+          1.176
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.243,
+          0
+        ],
+        "size": [
+          4,
+          1.698,
+          1.126
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Channel arch from Vaultwater   /   Aqueduct",
+    "dimensions_m": [
+      4.0,
+      4.118,
+      1.297
+    ],
+    "file": "portable/vaultwater/span.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Channel arch",
+    "pivot": "ground",
+    "preview": "previews/vaultwater/span.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8ca1d084e01462a70d254f30b0dca7c92fb09c81ffcd89325c8695192f40e259",
+    "sockets_m": {},
+    "source": "source/vaultwater.py#span",
+    "style": "stylized-low-poly",
+    "subcategory": "span",
+    "tags": [
+      "flow",
+      "aqueduct"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "ruins"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultwater.walk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.977,
+        0.0,
+        -0.553
+      ],
+      [
+        1.977,
+        1.2845,
+        0.553
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.133,
+          0
+        ],
+        "size": [
+          3.943,
+          0.266,
+          1.087
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.778,
+          0.489
+        ],
+        "size": [
+          3.914,
+          1.031,
+          0.097
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inspection walk from Vaultwater   /   Aqueduct",
+    "dimensions_m": [
+      3.954,
+      1.2845,
+      1.106
+    ],
+    "file": "portable/vaultwater/walk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inspection walk",
+    "pivot": "ground",
+    "preview": "previews/vaultwater/walk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "45e28753be151cc62886e96f988fe5c0d931b4ef3781ffe5d864bcdb4ac77647",
+    "sockets_m": {},
+    "source": "source/vaultwater.py#walk",
+    "style": "stylized-low-poly",
+    "subcategory": "walk",
+    "tags": [
+      "planks",
+      "rail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "ruins"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
