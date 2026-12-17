@@ -161,3 +161,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Giltstride | source/giltstride.py, source/mesh.py | Original AI-assisted six hand-shaped carousel creatures on brass poles. |
 | Crownwhirl | source/crownwhirl.py, source/mesh.py | Original AI-assisted striped carousel pavilion with queue and ticket fixtures. |
 | Clayvista | source/clayvista.py | Original AI-assisted sixteen dryland village structures, plantings, keeper and court furnishings drawn on a pixel grid with a derived atlas. |
+| Hearthcap | source/hearthcap.py | Original AI-assisted sixteen mushroom inn and woodland pantry sprites drawn on a pixel grid with a derived atlas. |

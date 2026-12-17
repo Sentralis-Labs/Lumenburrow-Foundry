@@ -1074,6 +1074,7 @@
 [Briarbell](showcase/briarbell-v0.1.0-contact-sheet.png) · [Sprites](portable/briarbell) · [Godot render](previews/briarbell/briarbell-v0.1.0-showcase.png) · [Setup](docs/BRIARBELL.md)
 [Ridespur](showcase/ridespur-v0.1.0-contact-sheet.png) · [Sprites](portable/ridespur) · [Godot render](previews/ridespur/ridespur-v0.1.0-showcase.png) · [Setup](docs/RIDESPUR.md)
 [Clayvista](showcase/clayvista-v0.1.0-contact-sheet.png) · [Sprites](portable/clayvista) · [Godot render](previews/clayvista/clayvista-v0.1.0-showcase.png) · [Setup](docs/CLAYVISTA.md)
+[Hearthcap](showcase/hearthcap-v0.1.0-contact-sheet.png) · [Sprites](portable/hearthcap) · [Godot render](previews/hearthcap/hearthcap-v0.1.0-showcase.png) · [Setup](docs/HEARTHCAP.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
