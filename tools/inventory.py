@@ -240,6 +240,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+brassguest
 reedgable
 clayhive
 cloverow
@@ -341,6 +342,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "brassguest": ("brassguest.json", "0.1.0"),
     "dillhouse": ("dillhouse.json", "0.1.0"),
     "tendrilrow": ("tendrilrow.json", "0.1.0"),
     "velvetkey": ("velvetkey.json", "0.1.0"),
@@ -1596,6 +1598,9 @@ def audit(base):
     reedgable = "portable/reedgable/atlas.png"
     png(reedgable, (512,32))
     claim(files, reedgable, "reedgable atlas")
+    brassguest = "portable/brassguest/atlas.png"
+    png(brassguest, (512,32))
+    claim(files, brassguest, "brassguest atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
