@@ -1,0 +1,452 @@
+{
+  "packridge.awning": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.756,
+        0,
+        -0.964
+      ],
+      [
+        1.756,
+        2.713,
+        1.003
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.476,
+          1.307,
+          -0.66
+        ],
+        "size": [
+          0.31,
+          2.614,
+          0.371
+        ]
+      },
+      {
+        "center": [
+          1.476,
+          1.307,
+          -0.66
+        ],
+        "size": [
+          0.31,
+          2.614,
+          0.371
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.357,
+          0.02
+        ],
+        "size": [
+          3.506,
+          0.596,
+          1.955
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Caravan awning from Packridge   /   Caravan halt",
+    "dimensions_m": [
+      3.512,
+      2.713,
+      1.967
+    ],
+    "file": "portable/packridge/awning.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Caravan awning",
+    "pivot": "ground",
+    "preview": "previews/packridge/awning.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a110bc4b0b7970696ec134ed8624b6d4165bf3232aa09a91f4c1717b0e1a96e0",
+    "sockets_m": {},
+    "source": "source/packridge.py#awning",
+    "style": "stylized-low-poly",
+    "subcategory": "awning",
+    "tags": [
+      "trail",
+      "canopy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "rural"
+    ],
+    "triangles": 364,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "packridge.feed": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9745,
+        0.0,
+        -0.4325
+      ],
+      [
+        0.9745,
+        0.888,
+        0.4325
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4105,
+          0
+        ],
+        "size": [
+          1.904,
+          0.821,
+          0.643
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Raised manger from Packridge   /   Caravan halt",
+    "dimensions_m": [
+      1.949,
+      0.888,
+      0.865
+    ],
+    "file": "portable/packridge/feed.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Raised manger",
+    "pivot": "ground",
+    "preview": "previews/packridge/feed.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f4313b1f3e0b9c049aeae6774fd85b03b1dadd4dcbaed802f6b9ddf679978887",
+    "sockets_m": {},
+    "source": "source/packridge.py#feed",
+    "style": "stylized-low-poly",
+    "subcategory": "feed",
+    "tags": [
+      "hay",
+      "trough"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "rural"
+    ],
+    "triangles": 388,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "packridge.hitch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.113,
+        0,
+        -0.14039
+      ],
+      [
+        1.113,
+        0.943,
+        0.16834
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4405,
+          0
+        ],
+        "size": [
+          2.103,
+          0.881,
+          0.223
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hitching rail from Packridge   /   Caravan halt",
+    "dimensions_m": [
+      2.226,
+      0.943,
+      0.30873
+    ],
+    "file": "portable/packridge/hitch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hitching rail",
+    "pivot": "ground",
+    "preview": "previews/packridge/hitch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e123985a47cb4fcaa8a7b8d59bffced3ff895c47b725ae2e9840053ca799a768",
+    "sockets_m": {},
+    "source": "source/packridge.py#hitch",
+    "style": "stylized-low-poly",
+    "subcategory": "hitch",
+    "tags": [
+      "rope",
+      "ties"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "rural"
+    ],
+    "triangles": 256,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "packridge.net": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6225,
+        0.0,
+        -0.48783
+      ],
+      [
+        0.6225,
+        1.06887,
+        0.48783
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5265,
+          0
+        ],
+        "size": [
+          1.179,
+          1.053,
+          0.883
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cargo net from Packridge   /   Caravan halt",
+    "dimensions_m": [
+      1.245,
+      1.06887,
+      0.97566
+    ],
+    "file": "portable/packridge/net.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cargo net",
+    "pivot": "ground",
+    "preview": "previews/packridge/net.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6845091b51d604f5e58150eba8f28b4a42bd9eafdc3fd57da453bfc7930c8845",
+    "sockets_m": {},
+    "source": "source/packridge.py#net",
+    "style": "stylized-low-poly",
+    "subcategory": "net",
+    "tags": [
+      "tied",
+      "baggage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "rural"
+    ],
+    "triangles": 564,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "packridge.saddle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.607,
+        0.0,
+        -0.3435
+      ],
+      [
+        0.607,
+        1.3015,
+        0.3435
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5995,
+          0
+        ],
+        "size": [
+          1.043,
+          1.199,
+          0.523
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Saddle rest from Packridge   /   Caravan halt",
+    "dimensions_m": [
+      1.214,
+      1.3015,
+      0.687
+    ],
+    "file": "portable/packridge/saddle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Saddle rest",
+    "pivot": "ground",
+    "preview": "previews/packridge/saddle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3635768685ed0e675b08b787691bc6d306a1952cdd368768135104d44fef1370",
+    "sockets_m": {},
+    "source": "source/packridge.py#saddle",
+    "style": "stylized-low-poly",
+    "subcategory": "saddle",
+    "tags": [
+      "saddle",
+      "blanket"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "rural"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "packridge.tether": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3685,
+        0,
+        -0.39875
+      ],
+      [
+        0.409,
+        1.171,
+        0.39875
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.518,
+          0
+        ],
+        "size": [
+          0.507,
+          1.036,
+          0.481
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stone tether from Packridge   /   Caravan halt",
+    "dimensions_m": [
+      0.7775,
+      1.171,
+      0.7975
+    ],
+    "file": "portable/packridge/tether.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stone tether",
+    "pivot": "ground",
+    "preview": "previews/packridge/tether.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "de7ac9fedf9b68c3b281ee4f0be076d26590d64e852e14f4e4fa59eb965e7e4b",
+    "sockets_m": {},
+    "source": "source/packridge.py#tether",
+    "style": "stylized-low-poly",
+    "subcategory": "tether",
+    "tags": [
+      "iron",
+      "ring"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "rural"
+    ],
+    "triangles": 358,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
