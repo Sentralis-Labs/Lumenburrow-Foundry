@@ -12,7 +12,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 
 ## Provenance register
 
-Additional original model collections are listed in [the model register](PROVENANCE.md) in the source repository. Every distributed selection records the individual sources, rights and provenance in its manifest.
+Additional original collections are listed in [the collection register](PROVENANCE.md) in the source repository. Every distributed selection records the individual sources, rights and provenance in its manifest.
 
 | Collection | Original sources | Production notes |
 | --- | --- | --- |
@@ -114,6 +114,7 @@ Additional original model collections are listed in [the model register](PROVENA
 | Floodstep | source/floodstep.py | Original AI-assisted mountain paddy cells, raised banks and transplant bundles drawn on a pixel grid with a derived atlas. |
 | Bellgear | source/bellgear.py | Original AI-assisted sixteen modern firefighting and communication equipment icons drawn on a pixel grid with a derived atlas. |
 | Rillkin | source/rillkin.py | Original AI-assisted sixteen fantasy mineral spring creature sprites drawn on a pixel grid with a derived atlas. |
+| Chimecrew | source/chimecrew.py | Original AI-assisted sixteen village choir school teachers, pupils and animal helpers drawn on a pixel grid with a derived atlas. |
 | Pantry Row | source/pantry.py | Original AI-assisted provisions drawn on a pixel grid with a derived atlas. |
 | Bookhaven | source/bookhaven.py, source/mesh.py | Original AI-assisted library furnishings in walnut and brass. |
 | Gilden | source/gilden.py, source/mesh.py | Original AI-assisted modular shop facades. |

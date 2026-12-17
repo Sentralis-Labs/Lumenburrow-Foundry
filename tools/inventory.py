@@ -77,7 +77,30 @@ def model_path(path):
     return bool(match and match[1] in MODEL_FOLDERS)
 
 
+PIXEL_FOLDERS = frozenset("""
+wayfinding hearthmarks guild starvault burrowfolk saltmarsh deepvault
+castleward bitgarden runeplate nightbloom ironworks stonecourt tideglass
+winterkeep glasshouse ridgefold posthorn orbitglass cairnview shellbay
+seedplot craftfolk boughbell brookcast russetrow loomfloor orehaul darkchain
+hedgefield cityway grottofen civicdesk taluspass atollight dunewick
+hourspring rimeveil finknot pennquay duskcap pawamble canalwick teabrim
+driftlane latchwell moontide nacreway ridgepost grovebag tidebrim rivetkit
+leafscurry cragroute fieldbeat cogwrit miredawn storecell alpenguard
+fishyard quaybeat towbank railholt innbet verdelark pasturetide mossremedy
+riftspill crewfleet mothsigil glimclick mintpool harborfive rootspell
+charterward grasscall kerbline duskflare gearfield glintbug cacheglow
+sunward rushbell feastboard cloudbean floodstep bellgear rillkin chimecrew
+pantry frostpass oldroad meadowflight
+""".split())
+
+
+def pixel_path(path):
+    match = re.fullmatch(r'portable/([a-z]+)/[a-z]+[.]png', path)
+    return bool(match and match[1] in PIXEL_FOLDERS)
+
+
 COLLECTIONS = {
+    "chimecrew": ("chimecrew.json", "0.1.0"),
     "waxmark": ("waxmark.json", "0.1.0"),
     "chimehall": ("chimehall.json", "0.1.0"),
     "rillkin": ("rillkin.json", "0.1.0"),
@@ -851,6 +874,9 @@ def audit(base):
     rillkin = "portable/rillkin/atlas.png"
     png(rillkin, (512,32))
     claim(files, rillkin, "rillkin atlas")
+    chimecrew = "portable/chimecrew/atlas.png"
+    png(chimecrew, (512,32))
+    claim(files, chimecrew, "chimecrew atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
@@ -877,6 +903,9 @@ def audit(base):
             if path.endswith(".glb") and name != "cinderfair":
                 if not model_path(path) or path.split("/")[1] != name:
                     raise ValueError(f"Bad model path for {key}")
+            if path.endswith(".png"):
+                if not pixel_path(path) or path.split("/")[1] != name:
+                    raise ValueError(f"Bad pixel path for {key}")
             preview = record["preview"]
             claim(files, path, key)
             claim(previews, preview, key)
