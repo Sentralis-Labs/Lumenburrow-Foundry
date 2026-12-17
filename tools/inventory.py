@@ -208,6 +208,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+burrgold
 slagrow
 kickline
 thimbleway
@@ -291,6 +292,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "burrgold": ("burrgold.json", "0.1.0"),
     "slagrow": ("slagrow.json", "0.1.0"),
     "kickline": ("kickline.json", "0.1.0"),
     "vacrow": ("vacrow.json", "0.1.0"),
@@ -1442,6 +1444,9 @@ def audit(base):
     slagrow = "portable/slagrow/atlas.png"
     png(slagrow, (512,32))
     claim(files, slagrow, "slagrow atlas")
+    burrgold = "portable/burrgold/atlas.png"
+    png(burrgold, (512,32))
+    claim(files, burrgold, "burrgold atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
