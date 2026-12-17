@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Voltpetal](showcase/voltpetal-v0.1.0-contact-sheet.png) · [Models](portable/voltpetal) · [Demo](previews/voltpetal/voltpetal-v0.1.0-preview.png) · [Guide](docs/VOLTPETAL.md)
+
+[Thunderward](showcase/thunderward-v0.1.0-contact-sheet.png) · [Models](portable/thunderward) · [Demo](previews/thunderward/thunderward-v0.1.0-preview.png) · [Guide](docs/THUNDERWARD.md)
+
 [Runstone](showcase/runstone-v0.1.0-contact-sheet.png) · [Models](portable/runstone) · [Demo](previews/runstone/runstone-v0.1.0-preview.png) · [Guide](docs/RUNSTONE.md)
 
 [Roadwright](showcase/roadwright-v0.1.0-contact-sheet.png) · [Models](portable/roadwright) · [Demo](previews/roadwright/roadwright-v0.1.0-preview.png) · [Guide](docs/ROADWRIGHT.md)
