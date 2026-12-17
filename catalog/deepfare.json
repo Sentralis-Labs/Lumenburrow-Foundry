@@ -1,0 +1,439 @@
+{
+  "deepfare.cable": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.037,
+        0.0,
+        -1.2
+      ],
+      [
+        0.037,
+        0.074,
+        1.2
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Tow cable from Deepfare   /   Underground railway",
+    "dimensions_m": [
+      0.074,
+      0.074,
+      2.4
+    ],
+    "file": "portable/deepfare/cable.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tow cable",
+    "pivot": "ground",
+    "preview": "previews/deepfare/cable.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2ef5e8cf7dfa20be56775f84f7bdaadd9d2c973f29e846d5cf22cef860e4e502",
+    "sockets_m": {},
+    "source": "source/deepfare.py#cable",
+    "style": "stylized-low-poly",
+    "subcategory": "cable",
+    "tags": [
+      "grip",
+      "line"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 196,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "deepfare.capstan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.87,
+        0,
+        -0.799
+      ],
+      [
+        0.87,
+        1.676,
+        0.799
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.741,
+          0
+        ],
+        "size": [
+          1.357,
+          1.482,
+          1.35
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drive capstan from Deepfare   /   Underground railway",
+    "dimensions_m": [
+      1.74,
+      1.676,
+      1.598
+    ],
+    "file": "portable/deepfare/capstan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drive capstan",
+    "pivot": "ground",
+    "preview": "previews/deepfare/capstan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "405b0c0b8e4bedc809cd0079989f7a02b14acab11fe3aff07d0238bbfbdeb178",
+    "sockets_m": {},
+    "source": "source/deepfare.py#capstan",
+    "style": "stylized-low-poly",
+    "subcategory": "capstan",
+    "tags": [
+      "winding",
+      "machine"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 656,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "deepfare.coach": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8915,
+        0.0,
+        -1.239
+      ],
+      [
+        0.8915,
+        2.6145,
+        1.239
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.285,
+          0
+        ],
+        "size": [
+          1.606,
+          2.57,
+          2.357
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cliff tram from Deepfare   /   Underground railway",
+    "dimensions_m": [
+      1.783,
+      2.6145,
+      2.478
+    ],
+    "file": "portable/deepfare/coach.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cliff tram",
+    "pivot": "ground",
+    "preview": "previews/deepfare/coach.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c739a0ce876e4dac35c8a98470838bd6897cbef7b7ec6096017a383b853b32aa",
+    "sockets_m": {},
+    "source": "source/deepfare.py#coach",
+    "style": "stylized-low-poly",
+    "subcategory": "coach",
+    "tags": [
+      "passenger",
+      "car"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 864,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "deepfare.station": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.009,
+        0.0,
+        -1.203
+      ],
+      [
+        1.009,
+        3.5685,
+        1.203
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.7365,
+          0
+        ],
+        "size": [
+          1.814,
+          3.473,
+          2.377
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cliff station from Deepfare   /   Underground railway",
+    "dimensions_m": [
+      2.018,
+      3.5685,
+      2.406
+    ],
+    "file": "portable/deepfare/station.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cliff station",
+    "pivot": "ground",
+    "preview": "previews/deepfare/station.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "12a33e3f7bb63369ef26fdf274588c795e0d3eb9846544c7cfe0e0c2f60cbd57",
+    "sockets_m": {},
+    "source": "source/deepfare.py#station",
+    "style": "stylized-low-poly",
+    "subcategory": "station",
+    "tags": [
+      "platform",
+      "stop"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "deepfare.tower": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.732,
+        0.0,
+        -0.31
+      ],
+      [
+        1.732,
+        3.7035,
+        0.31
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.46,
+          1.787,
+          0
+        ],
+        "size": [
+          0.316,
+          3.574,
+          0.386
+        ]
+      },
+      {
+        "center": [
+          1.46,
+          1.787,
+          0
+        ],
+        "size": [
+          0.316,
+          3.574,
+          0.386
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.419,
+          0
+        ],
+        "size": [
+          3.282,
+          0.636,
+          0.433
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Return tower from Deepfare   /   Underground railway",
+    "dimensions_m": [
+      3.464,
+      3.7035,
+      0.62
+    ],
+    "file": "portable/deepfare/tower.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Return tower",
+    "pivot": "ground",
+    "preview": "previews/deepfare/tower.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ef68899d263a74ee38dafb9ed2a0afbc6d36cdaccc8d734bbc11ca74b960ec26",
+    "sockets_m": {},
+    "source": "source/deepfare.py#tower",
+    "style": "stylized-low-poly",
+    "subcategory": "tower",
+    "tags": [
+      "idler",
+      "guide"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "deepfare.track": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7905,
+        0.0,
+        -1.2
+      ],
+      [
+        0.7905,
+        0.35,
+        1.2
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.175,
+          0
+        ],
+        "size": [
+          1.581,
+          0.35,
+          2.4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rail cradle from Deepfare   /   Underground railway",
+    "dimensions_m": [
+      1.581,
+      0.35,
+      2.4
+    ],
+    "file": "portable/deepfare/track.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rail cradle",
+    "pivot": "ground",
+    "preview": "previews/deepfare/track.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0bb294b7bfb73817f134eacf578df10535af92a43417f4827c206bfaf19d7f9f",
+    "sockets_m": {},
+    "source": "source/deepfare.py#track",
+    "style": "stylized-low-poly",
+    "subcategory": "track",
+    "tags": [
+      "sleeper",
+      "track"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

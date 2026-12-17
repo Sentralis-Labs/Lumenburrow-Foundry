@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Prismhush](showcase/prismhush-v0.1.0-contact-sheet.png) · [Models](portable/prismhush) · [Demo](previews/prismhush/prismhush-v0.1.0-preview.png) · [Guide](docs/PRISMHUSH.md)
+
+[Deepfare](showcase/deepfare-v0.1.0-contact-sheet.png) · [Models](portable/deepfare) · [Demo](previews/deepfare/deepfare-v0.1.0-preview.png) · [Guide](docs/DEEPFARE.md)
+
 [Sapstitch](showcase/sapstitch-v0.1.0-contact-sheet.png) · [Models](portable/sapstitch) · [Demo](previews/sapstitch/sapstitch-v0.1.0-preview.png) · [Guide](docs/SAPSTITCH.md)
 
 [Boughshell](showcase/boughshell-v0.1.0-contact-sheet.png) · [Models](portable/boughshell) · [Demo](previews/boughshell/boughshell-v0.1.0-preview.png) · [Guide](docs/BOUGHSHELL.md)
