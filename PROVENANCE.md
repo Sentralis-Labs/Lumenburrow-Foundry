@@ -66,3 +66,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Burrwood | source/burrwood.py, source/mesh.py | Original AI-assisted autumn chestnut woodland, leaf berm, split burs and coppice. |
 | Nutglean | source/nutglean.py, source/mesh.py | Original AI-assisted six posed woodland animals including a nut-carrying jay and climbing dormouse. |
 | Towild | source/towild.py | Original AI-assisted sixteen pixel sprites for a traveling tortoise caravan drawn on a pixel grid with a derived atlas. |
+| Leafroad | source/leafroad.py | Original AI-assisted sixteen connections between autumn leaf trails and a mossy forest floor drawn on a pixel grid with a derived atlas. |
