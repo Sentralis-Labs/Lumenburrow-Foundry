@@ -92,6 +92,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Pasturetide | source/pasturetide.py | Original AI-assisted four farm animal feeding cycles drawn on a pixel grid with a derived atlas. |
 | Mossremedy | source/mossremedy.py | Original AI-assisted forest apothecary fixtures and equipment drawn on a pixel grid with a derived atlas. |
 | Riftspill | source/riftspill.py | Original AI-assisted volcanic channels, branching flows and isolated vent tiles drawn on a pixel grid with a derived atlas. |
+| Crewfleet | source/crewfleet.py | Original AI-assisted side-view construction and road maintenance vehicles drawn on a pixel grid with a derived atlas. |
 | Pantry Row | source/pantry.py | Original AI-assisted provisions drawn on a pixel grid with a derived atlas. |
 | Bookhaven | source/bookhaven.py, source/mesh.py | Original AI-assisted library furnishings in walnut and brass. |
 | Gilden | source/gilden.py, source/mesh.py | Original AI-assisted modular shop facades. |
