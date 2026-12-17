@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Vaultdeep](showcase/vaultdeep-v0.1.0-contact-sheet.png) · [Models](portable/vaultdeep) · [Demo](previews/vaultdeep/vaultdeep-v0.1.0-preview.png) · [Guide](docs/VAULTDEEP.md)
+
 [Millbank](showcase/millbank-v0.1.0-contact-sheet.png) · [Models](portable/millbank) · [Demo](previews/millbank/millbank-v0.1.0-preview.png) · [Guide](docs/MILLBANK.md)
 
 [Oldroad](showcase/oldroad-v0.1.0-contact-sheet.png) · [Terrain atlas](portable/oldroad) · [Godot tile demo](previews/oldroad/oldroad-v0.1.0-showcase.png) · [Tile guide](docs/OLDROAD.md)
