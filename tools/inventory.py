@@ -88,6 +88,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+syruprow
 limbcrest
 woodmark
 friezegold
@@ -114,6 +115,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "syruprow": ("syruprow.json", "0.1.0"),
     "limbcrest": ("limbcrest.json", "0.1.0"),
     "honeyturn": ("honeyturn.json", "0.1.0"),
     "caneshade": ("caneshade.json", "0.1.0"),
@@ -917,6 +919,9 @@ def audit(base):
     limbcrest = "portable/limbcrest/atlas.png"
     png(limbcrest, (512,32))
     claim(files, limbcrest, "limbcrest atlas")
+    syruprow = "portable/syruprow/atlas.png"
+    png(syruprow, (512,32))
+    claim(files, syruprow, "syruprow atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
