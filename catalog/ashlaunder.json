@@ -1,0 +1,452 @@
+{
+  "ashlaunder.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0055,
+        0.0,
+        -0.17
+      ],
+      [
+        2.0055,
+        2.4,
+        0.17
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.551,
+          1.178,
+          0
+        ],
+        "size": [
+          0.906,
+          2.356,
+          0.298
+        ]
+      },
+      {
+        "center": [
+          1.551,
+          1.178,
+          0
+        ],
+        "size": [
+          0.906,
+          2.356,
+          0.298
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.215,
+          0
+        ],
+        "size": [
+          2.19,
+          0.368,
+          0.252
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bathhouse arch from Ashlaunder   /   Washhouse",
+    "dimensions_m": [
+      4.011,
+      2.4,
+      0.34
+    ],
+    "file": "portable/ashlaunder/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bathhouse arch",
+    "pivot": "ground",
+    "preview": "previews/ashlaunder/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b5b07372b41992a2d148ddc2705281baa8f4060cab93e7c2fa21e14f89a8d7f3",
+    "sockets_m": {},
+    "source": "source/ashlaunder.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "entry",
+      "stones"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "urban"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ashlaunder.flue": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.617,
+        0.0,
+        -0.617
+      ],
+      [
+        0.617,
+        1.808,
+        0.617
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.128,
+          0
+        ],
+        "size": [
+          0.618,
+          1.241,
+          0.632
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Smoke hood from Ashlaunder   /   Washhouse",
+    "dimensions_m": [
+      1.234,
+      1.808,
+      1.234
+    ],
+    "file": "portable/ashlaunder/flue.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Smoke hood",
+    "pivot": "ground",
+    "preview": "previews/ashlaunder/flue.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "083835b9ae563ba4055ac3da39fdfda27709f14856605309314974675fe5271b",
+    "sockets_m": {},
+    "source": "source/ashlaunder.py#flue",
+    "style": "stylized-low-poly",
+    "subcategory": "flue",
+    "tags": [
+      "chimney",
+      "cap"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "urban"
+    ],
+    "triangles": 148,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ashlaunder.hearth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.676,
+        0.0,
+        -0.549
+      ],
+      [
+        0.676,
+        1.281,
+        0.549
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.594,
+          0
+        ],
+        "size": [
+          1.277,
+          1.188,
+          1.071
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Corner hearth from Ashlaunder   /   Washhouse",
+    "dimensions_m": [
+      1.352,
+      1.281,
+      1.098
+    ],
+    "file": "portable/ashlaunder/hearth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Corner hearth",
+    "pivot": "ground",
+    "preview": "previews/ashlaunder/hearth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "095466f1c8e86089d604a71a5d6ddc5ee75cb2f60e25b8e20aa04b42b5338661",
+    "sockets_m": {},
+    "source": "source/ashlaunder.py#hearth",
+    "style": "stylized-low-poly",
+    "subcategory": "hearth",
+    "tags": [
+      "water",
+      "kettle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "urban"
+    ],
+    "triangles": 316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ashlaunder.roof": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.192,
+        0.0,
+        -1
+      ],
+      [
+        2.192,
+        1.496,
+        1
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5855,
+          0
+        ],
+        "size": [
+          4.109,
+          1.171,
+          1.886
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Louver roof from Ashlaunder   /   Washhouse",
+    "dimensions_m": [
+      4.384,
+      1.496,
+      2
+    ],
+    "file": "portable/ashlaunder/roof.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Louver roof",
+    "pivot": "ground",
+    "preview": "previews/ashlaunder/roof.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fe89e305a03c52a5fe5096e4351e726542f8c19dc2607800eec47511d54a7527",
+    "sockets_m": {},
+    "source": "source/ashlaunder.py#roof",
+    "style": "stylized-low-poly",
+    "subcategory": "roof",
+    "tags": [
+      "slate",
+      "vents"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "urban"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ashlaunder.tympanum": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0,
+        -0.134
+      ],
+      [
+        2.0,
+        1.26659,
+        0.134
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5405,
+          0
+        ],
+        "size": [
+          3.812,
+          1.081,
+          0.177
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Timber gable from Ashlaunder   /   Washhouse",
+    "dimensions_m": [
+      4.0,
+      1.26659,
+      0.268
+    ],
+    "file": "portable/ashlaunder/tympanum.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Timber gable",
+    "pivot": "ground",
+    "preview": "previews/ashlaunder/tympanum.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c42ebab0bebdd9c7343700d3b786ba1434a43a45afa64ce093eef4eb31d04b03",
+    "sockets_m": {},
+    "source": "source/ashlaunder.py#tympanum",
+    "style": "stylized-low-poly",
+    "subcategory": "tympanum",
+    "tags": [
+      "plaster",
+      "panel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "urban"
+    ],
+    "triangles": 104,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ashlaunder.wall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.1495
+      ],
+      [
+        1.0,
+        2.4,
+        0.1495
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2,
+          0
+        ],
+        "size": [
+          2,
+          2.4,
+          0.241
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Coursed stone from Ashlaunder   /   Washhouse",
+    "dimensions_m": [
+      2.0,
+      2.4,
+      0.299
+    ],
+    "file": "portable/ashlaunder/wall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Coursed stone",
+    "pivot": "ground",
+    "preview": "previews/ashlaunder/wall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6565d0218b14fec5e330d8882f0e571ae576a6b1ab291dbc8b72bf017f3912bd",
+    "sockets_m": {},
+    "source": "source/ashlaunder.py#wall",
+    "style": "stylized-low-poly",
+    "subcategory": "wall",
+    "tags": [
+      "masonry",
+      "wall"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "urban"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
