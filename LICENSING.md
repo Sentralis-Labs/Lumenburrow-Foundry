@@ -72,6 +72,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Lockmere | source/lockmere.py, source/mesh.py | Original AI-assisted canal barge, wool trade and dock furniture. |
 | Drownwell | source/drownwell.py, source/mesh.py | Original AI-assisted subterranean flood controls and stone spillway. |
 | Walnut | source/walnut.py, source/mesh.py | Original AI-assisted modular staircase, trim and under-stair storage. |
+| Boughway | source/boughway.py, source/mesh.py | Original AI-assisted woodland paths, hollow log and living arch. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |

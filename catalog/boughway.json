@@ -1,0 +1,536 @@
+{
+  "boughway.bridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.74249,
+        0,
+        -1.40759
+      ],
+      [
+        0.752,
+        1.456,
+        1.40759
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.392,
+          0
+        ],
+        "size": [
+          1.429,
+          0.136,
+          2.819
+        ]
+      },
+      {
+        "center": [
+          -0.655,
+          0.879,
+          0
+        ],
+        "size": [
+          0.108,
+          0.861,
+          2.796
+        ]
+      },
+      {
+        "center": [
+          0.655,
+          0.879,
+          0
+        ],
+        "size": [
+          0.108,
+          0.861,
+          2.796
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rope bridge from Boughway   /   Deep woods",
+    "dimensions_m": [
+      1.49449,
+      1.456,
+      2.81518
+    ],
+    "file": "portable/boughway/bridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rope bridge",
+    "pivot": "ground",
+    "preview": "previews/boughway/bridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9859669a28b44b6acef6397ed368f60745f2bd1fca726ed74fa8c29eed4fd8de",
+    "sockets_m": {},
+    "source": "source/boughway.py#bridge",
+    "style": "stylized-low-poly",
+    "subcategory": "bridge",
+    "tags": [
+      "forest",
+      "footbridge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 892,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boughway.log": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.76777,
+        0.0,
+        -1.2755
+      ],
+      [
+        1.77019,
+        2.713,
+        1.401
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.126,
+          1.018,
+          0
+        ],
+        "size": [
+          0.478,
+          2.036,
+          2.578
+        ]
+      },
+      {
+        "center": [
+          1.126,
+          1.018,
+          0
+        ],
+        "size": [
+          0.478,
+          2.036,
+          2.578
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.378,
+          0
+        ],
+        "size": [
+          1.961,
+          0.65,
+          2.562
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hollow log from Boughway   /   Deep woods",
+    "dimensions_m": [
+      3.53796,
+      2.713,
+      2.6765
+    ],
+    "file": "portable/boughway/log.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hollow log",
+    "pivot": "ground",
+    "preview": "previews/boughway/log.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9be50fb99847df6f2b9f8c8f84364dbec51928d264dfe95958217a25214d7af4",
+    "sockets_m": {},
+    "source": "source/boughway.py#log",
+    "style": "stylized-low-poly",
+    "subcategory": "log",
+    "tags": [
+      "bark",
+      "tunnel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 522,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boughway.marker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.46826,
+        0,
+        -0.47966
+      ],
+      [
+        0.492,
+        1.157,
+        0.47966
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4955,
+          0
+        ],
+        "size": [
+          0.621,
+          0.991,
+          0.598
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Moss waystone from Boughway   /   Deep woods",
+    "dimensions_m": [
+      0.96026,
+      1.157,
+      0.95932
+    ],
+    "file": "portable/boughway/marker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Moss waystone",
+    "pivot": "ground",
+    "preview": "previews/boughway/marker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bffc8137a5940752132f191c937bbdb426f5906f5a83febbbd3dff9959f33537",
+    "sockets_m": {},
+    "source": "source/boughway.py#marker",
+    "style": "stylized-low-poly",
+    "subcategory": "marker",
+    "tags": [
+      "direction",
+      "stone"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boughway.roots": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.74467,
+        0,
+        -0.62546
+      ],
+      [
+        1.74467,
+        3.013,
+        0.62546
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.159,
+          1.143,
+          0
+        ],
+        "size": [
+          0.556,
+          2.286,
+          0.52
+        ]
+      },
+      {
+        "center": [
+          1.159,
+          1.143,
+          0
+        ],
+        "size": [
+          0.556,
+          2.286,
+          0.52
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.587,
+          0
+        ],
+        "size": [
+          1.939,
+          0.627,
+          0.548
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Root arch from Boughway   /   Deep woods",
+    "dimensions_m": [
+      3.48934,
+      3.013,
+      1.25092
+    ],
+    "file": "portable/boughway/roots.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Root arch",
+    "pivot": "ground",
+    "preview": "previews/boughway/roots.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e89701f726603f425a04100a22121008e05f84669ab283c6a1da02d48877ad7a",
+    "sockets_m": {},
+    "source": "source/boughway.py#roots",
+    "style": "stylized-low-poly",
+    "subcategory": "roots",
+    "tags": [
+      "vines",
+      "entrance"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 772,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boughway.stones": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.48269,
+        0,
+        -1.6133
+      ],
+      [
+        0.544,
+        0.265,
+        1.6133
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0.116,
+          0.1225,
+          1.2165000000000001
+        ],
+        "size": [
+          0.583,
+          0.245,
+          0.593
+        ]
+      },
+      {
+        "center": [
+          -0.116,
+          0.1225,
+          0.4055
+        ],
+        "size": [
+          0.583,
+          0.245,
+          0.593
+        ]
+      },
+      {
+        "center": [
+          0.116,
+          0.1225,
+          -0.4055
+        ],
+        "size": [
+          0.583,
+          0.245,
+          0.593
+        ]
+      },
+      {
+        "center": [
+          -0.116,
+          0.1225,
+          -1.2165000000000001
+        ],
+        "size": [
+          0.583,
+          0.245,
+          0.593
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stream crossing from Boughway   /   Deep woods",
+    "dimensions_m": [
+      1.02669,
+      0.265,
+      3.2266
+    ],
+    "file": "portable/boughway/stones.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stream crossing",
+    "pivot": "ground",
+    "preview": "previews/boughway/stones.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6379cc5984352d942ab197f3ca45ad271f22abbc8cecb8e044c0dd515a7b6119",
+    "sockets_m": {},
+    "source": "source/boughway.py#stones",
+    "style": "stylized-low-poly",
+    "subcategory": "stones",
+    "tags": [
+      "stepping",
+      "stones"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 232,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boughway.trail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.823,
+        0,
+        -0.14136
+      ],
+      [
+        0.823,
+        2.09,
+        0.17597
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9745,
+          0
+        ],
+        "size": [
+          0.216,
+          1.949,
+          0.22
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Switchback post from Boughway   /   Deep woods",
+    "dimensions_m": [
+      1.646,
+      2.09,
+      0.31733
+    ],
+    "file": "portable/boughway/trail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Switchback post",
+    "pivot": "ground",
+    "preview": "previews/boughway/trail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "710902de41bdeb6753a27c9b3b4514160363675ccbced756875f971e078f0ec6",
+    "sockets_m": {},
+    "source": "source/boughway.py#trail",
+    "style": "stylized-low-poly",
+    "subcategory": "trail",
+    "tags": [
+      "chevrons",
+      "route"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 254,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
