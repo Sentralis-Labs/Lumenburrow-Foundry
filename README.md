@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Hearthpine](showcase/hearthpine-v0.1.0-contact-sheet.png) · [Models](portable/hearthpine) · [Demo](previews/hearthpine/hearthpine-v0.1.0-preview.png) · [Guide](docs/HEARTHPINE.md)
+
+[Wavewyrm](showcase/wavewyrm-v0.1.0-contact-sheet.png) · [Models](portable/wavewyrm) · [Demo](previews/wavewyrm/wavewyrm-v0.1.0-preview.png) · [Guide](docs/WAVEWYRM.md)
+
 [Deepbore](showcase/deepbore-v0.1.0-contact-sheet.png) · [Models](portable/deepbore) · [Demo](previews/deepbore/deepbore-v0.1.0-preview.png) · [Guide](docs/DEEPBORE.md)
 
 [Looprail](showcase/looprail-v0.1.0-contact-sheet.png) · [Models](portable/looprail) · [Demo](previews/looprail/looprail-v0.1.0-preview.png) · [Guide](docs/LOOPRAIL.md)

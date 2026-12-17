@@ -1,0 +1,376 @@
+{
+  "wavewyrm.bench": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.181,
+        0.0,
+        -1.16
+      ],
+      [
+        0.181,
+        0.508,
+        1.16
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Rowing thwart from Wavewyrm   /   Northern sea",
+    "dimensions_m": [
+      0.362,
+      0.508,
+      2.32
+    ],
+    "file": "portable/wavewyrm/bench.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rowing thwart",
+    "pivot": "ground",
+    "preview": "previews/wavewyrm/bench.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7dadaeb54e4e275626cce4714990e850aea76324b70faba10c723a31867c9527",
+    "sockets_m": {},
+    "source": "source/wavewyrm.py#bench",
+    "style": "stylized-low-poly",
+    "subcategory": "bench",
+    "tags": [
+      "seated",
+      "rower"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "coastal"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wavewyrm.hull": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -6.32721,
+        0,
+        -1.49226
+      ],
+      [
+        6.32721,
+        2.61561,
+        1.49226
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.656,
+          0
+        ],
+        "size": [
+          9.612,
+          1.312,
+          2.632
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Clinker hull from Wavewyrm   /   Northern sea",
+    "dimensions_m": [
+      12.65442,
+      2.61561,
+      2.98452
+    ],
+    "file": "portable/wavewyrm/hull.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Clinker hull",
+    "pivot": "ground",
+    "preview": "previews/wavewyrm/hull.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8c0869147389440625f41afe51764077337adb34589f2bbe6a2b2cd4f3955348",
+    "sockets_m": {},
+    "source": "source/wavewyrm.py#hull",
+    "style": "stylized-low-poly",
+    "subcategory": "hull",
+    "tags": [
+      "keel",
+      "strakes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "coastal"
+    ],
+    "triangles": 952,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wavewyrm.prow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.20656,
+        0.0,
+        -0.39361
+      ],
+      [
+        1.2555,
+        2.95103,
+        0.40021
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Dragon finial from Wavewyrm   /   Northern sea",
+    "dimensions_m": [
+      1.46206,
+      2.95103,
+      0.79382
+    ],
+    "file": "portable/wavewyrm/prow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dragon finial",
+    "pivot": "ground",
+    "preview": "previews/wavewyrm/prow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "67cfd8eeb6f59cd441f84467123db590d0c993e9edd4bb7a0d9c40cd9ab2d23a",
+    "sockets_m": {},
+    "source": "source/wavewyrm.py#prow",
+    "style": "stylized-low-poly",
+    "subcategory": "prow",
+    "tags": [
+      "carved",
+      "figurehead"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "coastal"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wavewyrm.rudder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.695,
+        0,
+        -0.913
+      ],
+      [
+        0.311,
+        2.23582,
+        0.143
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Steering oar from Wavewyrm   /   Northern sea",
+    "dimensions_m": [
+      1.006,
+      2.23582,
+      1.056
+    ],
+    "file": "portable/wavewyrm/rudder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Steering oar",
+    "pivot": "ground",
+    "preview": "previews/wavewyrm/rudder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "695b377f8dbce0a21575cc6ba8cfe97c6aca996a5904269eb93923ea4389ea4e",
+    "sockets_m": {},
+    "source": "source/wavewyrm.py#rudder",
+    "style": "stylized-low-poly",
+    "subcategory": "rudder",
+    "tags": [
+      "side",
+      "paddle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "coastal"
+    ],
+    "triangles": 104,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wavewyrm.sail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -4.85041,
+        0,
+        -3.48
+      ],
+      [
+        2.93915,
+        6.741,
+        3.48
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          3.634,
+          0
+        ],
+        "size": [
+          0.171,
+          5.788,
+          0.167
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Striped rig from Wavewyrm   /   Northern sea",
+    "dimensions_m": [
+      7.78956,
+      6.741,
+      6.96
+    ],
+    "file": "portable/wavewyrm/sail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Striped rig",
+    "pivot": "ground",
+    "preview": "previews/wavewyrm/sail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4ce0358e6dc1935f92157eec5c71cac6b3c00283fd3d9c99c863c9fcc9be0451",
+    "sockets_m": {},
+    "source": "source/wavewyrm.py#sail",
+    "style": "stylized-low-poly",
+    "subcategory": "sail",
+    "tags": [
+      "sail",
+      "mast"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "coastal"
+    ],
+    "triangles": 912,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wavewyrm.shields": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.2095,
+        0.0,
+        -0.0395
+      ],
+      [
+        2.2095,
+        0.802,
+        0.204
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Shield rail from Wavewyrm   /   Northern sea",
+    "dimensions_m": [
+      4.419,
+      0.802,
+      0.2435
+    ],
+    "file": "portable/wavewyrm/shields.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shield rail",
+    "pivot": "ground",
+    "preview": "previews/wavewyrm/shields.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eeac20357db8afbed458c073a495afdee738cb4ff8f288bb9d50209d7f1bd30a",
+    "sockets_m": {},
+    "source": "source/wavewyrm.py#shields",
+    "style": "stylized-low-poly",
+    "subcategory": "shields",
+    "tags": [
+      "guard",
+      "boards"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "coastal"
+    ],
+    "triangles": 712,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
