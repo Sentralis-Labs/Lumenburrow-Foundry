@@ -1,0 +1,424 @@
+{
+  "brackroot.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.813,
+        0,
+        -0.68044
+      ],
+      [
+        1.813,
+        3.452,
+        0.68044
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.349,
+          1.183,
+          0
+        ],
+        "size": [
+          0.714,
+          2.366,
+          1.12
+        ]
+      },
+      {
+        "center": [
+          1.349,
+          1.183,
+          0
+        ],
+        "size": [
+          0.714,
+          2.366,
+          1.12
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.785,
+          0
+        ],
+        "size": [
+          1.992,
+          0.674,
+          0.517
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Root tunnel from Brackroot   /   Mangroves",
+    "dimensions_m": [
+      3.626,
+      3.452,
+      1.36088
+    ],
+    "file": "portable/brackroot/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Root tunnel",
+    "pivot": "ground",
+    "preview": "previews/brackroot/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a564502eeb9d0bbb6cae211aedf48f8638c192c72252ba30ce5521f164ec110a",
+    "sockets_m": {},
+    "source": "source/brackroot.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "arch",
+      "canopy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coast",
+      "nature"
+    ],
+    "triangles": 640,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brackroot.mud": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.68316,
+        0,
+        -0.70475
+      ],
+      [
+        0.712,
+        0.34157,
+        0.70475
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.129,
+          0
+        ],
+        "size": [
+          0.893,
+          0.258,
+          0.861
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mudskipper hollow from Brackroot   /   Mangroves",
+    "dimensions_m": [
+      1.39516,
+      0.34157,
+      1.4095
+    ],
+    "file": "portable/brackroot/mud.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mudskipper hollow",
+    "pivot": "ground",
+    "preview": "previews/brackroot/mud.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6407ccb2836a06fb21d561e1b17c963b25d459edd0188516d2916b6ff09e5a6d",
+    "sockets_m": {},
+    "source": "source/brackroot.py#mud",
+    "style": "stylized-low-poly",
+    "subcategory": "mud",
+    "tags": [
+      "burrow"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coast",
+      "nature"
+    ],
+    "triangles": 338,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brackroot.pod": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.29349,
+        0,
+        -0.24185
+      ],
+      [
+        0.38256,
+        0.90565,
+        0.27588
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Live propagules from Brackroot   /   Mangroves",
+    "dimensions_m": [
+      0.67605,
+      0.90565,
+      0.51773
+    ],
+    "file": "portable/brackroot/pod.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Live propagules",
+    "pivot": "ground",
+    "preview": "previews/brackroot/pod.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bef4b5543c72dde993d888a8d63e55478390be03b8d53dfb32139c2ac83fc8b6",
+    "sockets_m": {},
+    "source": "source/brackroot.py#pod",
+    "style": "stylized-low-poly",
+    "subcategory": "pod",
+    "tags": [
+      "mangrove",
+      "pods"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coast",
+      "nature"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brackroot.reef": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.673,
+        0,
+        -0.69287
+      ],
+      [
+        0.71934,
+        0.75819,
+        0.73872
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.312,
+          0
+        ],
+        "size": [
+          1.14,
+          0.624,
+          1.096
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Oyster colony from Brackroot   /   Mangroves",
+    "dimensions_m": [
+      1.39234,
+      0.75819,
+      1.43159
+    ],
+    "file": "portable/brackroot/reef.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Oyster colony",
+    "pivot": "ground",
+    "preview": "previews/brackroot/reef.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7feeaec82c7f580e87ee5eb865b141b61afe1cc589f65be83818a0d13ecc0af8",
+    "sockets_m": {},
+    "source": "source/brackroot.py#reef",
+    "style": "stylized-low-poly",
+    "subcategory": "reef",
+    "tags": [
+      "shell",
+      "bed"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coast",
+      "nature"
+    ],
+    "triangles": 1196,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brackroot.roots": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.25247,
+        0,
+        -1.50543
+      ],
+      [
+        1.598,
+        3.378,
+        1.50502
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.21,
+          0
+        ],
+        "size": [
+          0.877,
+          2.42,
+          0.864
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Prop mangrove from Brackroot   /   Mangroves",
+    "dimensions_m": [
+      2.85047,
+      3.378,
+      3.01045
+    ],
+    "file": "portable/brackroot/roots.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Prop mangrove",
+    "pivot": "ground",
+    "preview": "previews/brackroot/roots.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4a75f76c9576e254767abac2f784a0ba5517d6bd3c4f41733a2c018e257cfad4",
+    "sockets_m": {},
+    "source": "source/brackroot.py#roots",
+    "style": "stylized-low-poly",
+    "subcategory": "roots",
+    "tags": [
+      "stilt",
+      "roots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coast",
+      "nature"
+    ],
+    "triangles": 292,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brackroot.spikes": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.64658,
+        0,
+        -0.72254
+      ],
+      [
+        0.62934,
+        0.539,
+        0.66746
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Air roots from Brackroot   /   Mangroves",
+    "dimensions_m": [
+      1.27592,
+      0.539,
+      1.39
+    ],
+    "file": "portable/brackroot/spikes.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Air roots",
+    "pivot": "ground",
+    "preview": "previews/brackroot/spikes.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "daf82c569422b10599c152a4caa5537ed7009cdfc2cc53860b20d76f96fc5a40",
+    "sockets_m": {},
+    "source": "source/brackroot.py#spikes",
+    "style": "stylized-low-poly",
+    "subcategory": "spikes",
+    "tags": [
+      "pneumatophores"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coast",
+      "nature"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
