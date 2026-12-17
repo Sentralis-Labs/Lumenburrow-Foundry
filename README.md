@@ -868,6 +868,7 @@
 [Syruprow](showcase/syruprow-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/syruprow) · [Godot render](previews/syruprow/syruprow-v0.1.0-showcase.png) · [Setup](docs/SYRUPROW.md)
 [Humkey](showcase/humkey-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/humkey) · [Godot render](previews/humkey/humkey-v0.1.0-showcase.png) · [Setup](docs/HUMKEY.md)
 [Potglen](showcase/potglen-v0.1.0-contact-sheet.png) · [Sprites](portable/potglen) · [Godot render](previews/potglen/potglen-v0.1.0-showcase.png) · [Setup](docs/POTGLEN.md)
+[Trekcrest](showcase/trekcrest-v0.1.0-contact-sheet.png) · [Sprites](portable/trekcrest) · [Godot render](previews/trekcrest/trekcrest-v0.1.0-showcase.png) · [Setup](docs/TREKCREST.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
