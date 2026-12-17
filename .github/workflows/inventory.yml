@@ -1,0 +1,33 @@
+name: Committed inventory
+on:
+  pull_request:
+    paths:
+      - 'catalog/**'
+      - 'portable/**'
+      - 'previews/**'
+      - 'showcase/**'
+      - 'source/**'
+      - 'tools/**'
+      - 'test_inventory.py'
+      - '.github/workflows/inventory.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check files as committed, without regenerating assets
+        run: |
+          python3 -m unittest test_inventory
+          python3 -m tools.inventory
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: inventory-${{ github.run_id }}-${{ github.run_attempt }}
+          path: build/inventory.json
+          retention-days: 3
+          if-no-files-found: error

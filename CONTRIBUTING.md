@@ -14,3 +14,9 @@ Use a development branch and a pull request. All routine work runs on standard G
 Automated geometry checks, metadata checks and Godot tests provide no Studio compatibility result. Keep Studio outside CI. Request explicit owner approval **before each session** with a reason and a short list of IDs. Allowed reasons are a representative batch, a new category or a significant pipeline change. Skip this step for routine throughput. Never test thousands of assets individually.
 
 After approval use only the agreed sample from the hosted package in an isolated place. Disable Upload to Roblox, choose Meter, enable Anchored for static scenery and set the pivot to scene origin. Check dimensions, orientation, color, pivot and clearance. Record the Studio build, date, tested file hashes, observed results and untested behavior separately. Do not promote a sample to a collection-wide claim.
+
+## Committed inventory
+
+The Committed inventory job uses its own clean checkout for relevant PRs and manual runs. It reads the files before any regeneration. Its three-day inventory.json includes commit-specific links, SHA-256 hashes, file sizes, provenance and previously recorded tests. Open the summary to find the collection sheets. Run-specific engine results come from the production jobs. Studio evidence stays separate.
+
+When adding a collection or bumping a pack version, update COLLECTIONS in tools/inventory.py alongside the pack metadata and reviewed sheet. Register derived portable outputs such as the icon atlas separately from standalone asset IDs. Missing or unclaimed portable files fail review.

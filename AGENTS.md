@@ -12,7 +12,7 @@ Roblox Studio on the owner's PC requires explicit approval for the specific sess
 
 For Cinderfair, Wayside Rest and Wayfinding batches needing generated files, use stage/<batch> for hosted generation before submitting the reviewed outputs on a development PR. Only successful pull_request checks qualify for merge. Never count a push or manual generation run as PR validation.
 
-Merge reviewed, non-draft PRs only after checking the exact head, intended base, successful required checks and absence of unresolved issues. Keep changes needing owner decisions open. Obtain owner approval before publishing releases, destructive operations, changing the licensing policy or incurring costs.
+Cam grants standing approval to merge clean, validated PRs through the existing merge lane. Do not ask again for routine merges. Merge reviewed, non-draft PRs only after checking the exact head, intended base, successful required checks and absence of unresolved issues. Keep changes needing owner decisions open. Obtain owner approval before publishing releases, destructive operations, changing the licensing policy or incurring costs.
 
 
 Use owner-action only for specific decisions or actions pending from Cam. State the ask on the issue. Remove the label promptly after the decision, even if routine production continues. Keep routine work unlabeled. Commit one reviewed compressed contact-sheet or showcase PNG per collection under showcase/ on its development branch when ready for visual review. The existing Worker handles delivery.
