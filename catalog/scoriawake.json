@@ -1,0 +1,376 @@
+{
+  "scoriawake.fern": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.49514,
+        0,
+        -0.67496
+      ],
+      [
+        0.71504,
+        0.57393,
+        0.68628
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Ash fern from Scoriawake   /   Caldera flora",
+    "dimensions_m": [
+      1.21018,
+      0.57393,
+      1.36124
+    ],
+    "file": "portable/scoriawake/fern.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ash fern",
+    "pivot": "ground",
+    "preview": "previews/scoriawake/fern.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e41249c8f2c37a67e4b403a89cc834c82e6171d3f9e26d00ced83ba691a81553",
+    "sockets_m": {},
+    "source": "source/scoriawake.py#fern",
+    "style": "stylized-low-poly",
+    "subcategory": "fern",
+    "tags": [
+      "silver",
+      "fronds"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "volcanic",
+      "fantasy"
+    ],
+    "triangles": 200,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scoriawake.lantern": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.87488,
+        0,
+        -0.21969
+      ],
+      [
+        0.919,
+        1.412,
+        0.21969
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Coal lantern from Scoriawake   /   Caldera flora",
+    "dimensions_m": [
+      1.79388,
+      1.412,
+      0.43938
+    ],
+    "file": "portable/scoriawake/lantern.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Coal lantern",
+    "pivot": "ground",
+    "preview": "previews/scoriawake/lantern.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "533010a448f00ad09aa54383bfbba28b2b19464f543e7d3afae348d93d5d2af6",
+    "sockets_m": {},
+    "source": "source/scoriawake.py#lantern",
+    "style": "stylized-low-poly",
+    "subcategory": "lantern",
+    "tags": [
+      "hanging",
+      "fruit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "volcanic",
+      "fantasy"
+    ],
+    "triangles": 210,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scoriawake.petals": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3398,
+        0,
+        -0.42985
+      ],
+      [
+        0.4628,
+        0.77226,
+        0.42985
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Basalt bloom from Scoriawake   /   Caldera flora",
+    "dimensions_m": [
+      0.8026,
+      0.77226,
+      0.8597
+    ],
+    "file": "portable/scoriawake/petals.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Basalt bloom",
+    "pivot": "ground",
+    "preview": "previews/scoriawake/petals.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3e482a3008fbde30d9e98b371bbfc37b3e98713f1ccc82ac91b954d9d75b5c9b",
+    "sockets_m": {},
+    "source": "source/scoriawake.py#petals",
+    "style": "stylized-low-poly",
+    "subcategory": "petals",
+    "tags": [
+      "cluster",
+      "flowers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "volcanic",
+      "fantasy"
+    ],
+    "triangles": 226,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scoriawake.shelf": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.58668,
+        0,
+        -0.49142
+      ],
+      [
+        0.591,
+        0.876,
+        0.54852
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3925,
+          0
+        ],
+        "size": [
+          0.571,
+          0.785,
+          0.554
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lava bracket from Scoriawake   /   Caldera flora",
+    "dimensions_m": [
+      1.17768,
+      0.876,
+      1.03994
+    ],
+    "file": "portable/scoriawake/shelf.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lava bracket",
+    "pivot": "ground",
+    "preview": "previews/scoriawake/shelf.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b70ce9ae5757d31d3d7e7b32083cd61a2389f83987f820affdebe9e771ff7581",
+    "sockets_m": {},
+    "source": "source/scoriawake.py#shelf",
+    "style": "stylized-low-poly",
+    "subcategory": "shelf",
+    "tags": [
+      "shelf",
+      "fungus"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "volcanic",
+      "fantasy"
+    ],
+    "triangles": 292,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scoriawake.spears": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.47121,
+        0,
+        -0.41824
+      ],
+      [
+        0.429,
+        1.315,
+        0.50989
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Sulfur spears from Scoriawake   /   Caldera flora",
+    "dimensions_m": [
+      0.90021,
+      1.315,
+      0.92813
+    ],
+    "file": "portable/scoriawake/spears.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sulfur spears",
+    "pivot": "ground",
+    "preview": "previews/scoriawake/spears.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "726faf7c25308dd632330674a6644e3f77b641afde60e8d7f48082c96c16d05a",
+    "sockets_m": {},
+    "source": "source/scoriawake.py#spears",
+    "style": "stylized-low-poly",
+    "subcategory": "spears",
+    "tags": [
+      "spiny",
+      "rosette"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "volcanic",
+      "fantasy"
+    ],
+    "triangles": 186,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scoriawake.tree": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.31659,
+        0,
+        -1.39315
+      ],
+      [
+        1.41953,
+        3.698,
+        1.39315
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.087,
+          0
+        ],
+        "size": [
+          0.537,
+          2.174,
+          0.529
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ember tree from Scoriawake   /   Caldera flora",
+    "dimensions_m": [
+      2.73612,
+      3.698,
+      2.7863
+    ],
+    "file": "portable/scoriawake/tree.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ember tree",
+    "pivot": "ground",
+    "preview": "previews/scoriawake/tree.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8ab956b432870b8e650366e5e2c57d0946180f27ed5e7bbc2b476b31b82b32c1",
+    "sockets_m": {},
+    "source": "source/scoriawake.py#tree",
+    "style": "stylized-low-poly",
+    "subcategory": "tree",
+    "tags": [
+      "burning",
+      "crown"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "volcanic",
+      "fantasy"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
