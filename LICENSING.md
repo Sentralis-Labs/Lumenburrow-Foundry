@@ -56,6 +56,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Hedgefield | source/hedgefield.py | Original AI-assisted farmyard and field sprites drawn on a pixel grid with a derived atlas. |
 | Cityway | source/cityway.py | Original AI-assisted urban transit signs drawn on a pixel grid with a derived atlas. |
 | Grottofen | source/grottofen.py | Original AI-assisted mineral cave pool edge tiles drawn on a pixel grid with a derived atlas. |
+| Civicdesk | source/civicdesk.py | Original AI-assisted civic office icons drawn on a pixel grid with a derived atlas. |
 | Pantry Row | source/pantry.py | Original AI-assisted provisions drawn on a pixel grid with a derived atlas. |
 | Bookhaven | source/bookhaven.py, source/mesh.py | Original AI-assisted library furnishings in walnut and brass. |
 | Gilden | source/gilden.py, source/mesh.py | Original AI-assisted modular shop facades. |
