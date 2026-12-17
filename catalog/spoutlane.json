@@ -1,0 +1,451 @@
+{
+  "spoutlane.cistern": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.819,
+        0,
+        -0.77892
+      ],
+      [
+        0.819,
+        2.136,
+        0.77892
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5925,
+          0
+        ],
+        "size": [
+          1.493,
+          1.185,
+          1.471
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Street cistern from Spoutlane   /   Street drains",
+    "dimensions_m": [
+      1.638,
+      2.136,
+      1.55784
+    ],
+    "file": "portable/spoutlane/cistern.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Street cistern",
+    "pivot": "ground",
+    "preview": "previews/spoutlane/cistern.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3ccd8b2b4ff6cbf4982f27eb2b0c6913b8eda319b665a416e67b9f19e2845eb3",
+    "sockets_m": {},
+    "source": "source/spoutlane.py#cistern",
+    "style": "stylized-low-poly",
+    "subcategory": "cistern",
+    "tags": [
+      "bucket",
+      "well"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "town"
+    ],
+    "triangles": 320,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "spoutlane.crossing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.632,
+        0.0,
+        -0.9
+      ],
+      [
+        0.632,
+        0.246,
+        0.9
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.12,
+          0
+        ],
+        "size": [
+          1.264,
+          0.24,
+          1.8
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Plank crossing from Spoutlane   /   Street drains",
+    "dimensions_m": [
+      1.264,
+      0.246,
+      1.8
+    ],
+    "file": "portable/spoutlane/crossing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Plank crossing",
+    "pivot": "ground",
+    "preview": "previews/spoutlane/crossing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2f6fe2f70e5d2f1d1a215ddce655602b2754db9e8b3641da542f44033c9dc177",
+    "sockets_m": {},
+    "source": "source/spoutlane.py#crossing",
+    "style": "stylized-low-poly",
+    "subcategory": "crossing",
+    "tags": [
+      "footbridge",
+      "boards"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "town"
+    ],
+    "triangles": 584,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "spoutlane.grate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.632,
+        0.0,
+        -0.9
+      ],
+      [
+        0.632,
+        0.24,
+        0.9
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.12,
+          0
+        ],
+        "size": [
+          1.264,
+          0.24,
+          1.8
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Outlet grate from Spoutlane   /   Street drains",
+    "dimensions_m": [
+      1.264,
+      0.24,
+      1.8
+    ],
+    "file": "portable/spoutlane/grate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Outlet grate",
+    "pivot": "ground",
+    "preview": "previews/spoutlane/grate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eb2d0596947a2dac7061db09f397b3f541bb05b9f84ea0e5df07bcb3df46d46b",
+    "sockets_m": {},
+    "source": "source/spoutlane.py#grate",
+    "style": "stylized-low-poly",
+    "subcategory": "grate",
+    "tags": [
+      "iron",
+      "grate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "town"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "spoutlane.pipe": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.22365,
+        0.0,
+        -0.23438
+      ],
+      [
+        0.238,
+        2.868,
+        0.4942
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3655,
+          0
+        ],
+        "size": [
+          0.389,
+          2.731,
+          0.381
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rain pipe from Spoutlane   /   Street drains",
+    "dimensions_m": [
+      0.46165,
+      2.868,
+      0.72858
+    ],
+    "file": "portable/spoutlane/pipe.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rain pipe",
+    "pivot": "ground",
+    "preview": "previews/spoutlane/pipe.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4aa32b9fe0b9e9a28e7903d66a275905bd776e443804e1a352cec660096b28a0",
+    "sockets_m": {},
+    "source": "source/spoutlane.py#pipe",
+    "style": "stylized-low-poly",
+    "subcategory": "pipe",
+    "tags": [
+      "downspout"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "town"
+    ],
+    "triangles": 308,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "spoutlane.run": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.632,
+        0.0,
+        -0.9
+      ],
+      [
+        0.632,
+        0.24,
+        0.9
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.497,
+          0.12,
+          0
+        ],
+        "size": [
+          0.264,
+          0.24,
+          1.8
+        ]
+      },
+      {
+        "center": [
+          0.497,
+          0.12,
+          0
+        ],
+        "size": [
+          0.264,
+          0.24,
+          1.8
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.041,
+          0
+        ],
+        "size": [
+          0.73,
+          0.082,
+          1.8
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cobbled channel from Spoutlane   /   Street drains",
+    "dimensions_m": [
+      1.264,
+      0.24,
+      1.8
+    ],
+    "file": "portable/spoutlane/run.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cobbled channel",
+    "pivot": "ground",
+    "preview": "previews/spoutlane/run.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cba2144b4334b977b273e0fe0a686ed30d3af91bb8e68122fbe83ab510dcf35b",
+    "sockets_m": {},
+    "source": "source/spoutlane.py#run",
+    "style": "stylized-low-poly",
+    "subcategory": "run",
+    "tags": [
+      "open",
+      "gutter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "town"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "spoutlane.scupper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.523,
+        0.0,
+        -0.5045
+      ],
+      [
+        0.523,
+        0.9325,
+        0.64
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4255,
+          0
+        ],
+        "size": [
+          0.977,
+          0.851,
+          0.918
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Beast scupper from Spoutlane   /   Street drains",
+    "dimensions_m": [
+      1.046,
+      0.9325,
+      1.1445
+    ],
+    "file": "portable/spoutlane/scupper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Beast scupper",
+    "pivot": "ground",
+    "preview": "previews/spoutlane/scupper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "45494709284c175e0e2997b6b631c693c43e1c065c8f50ca3e585d7eb7ffe85c",
+    "sockets_m": {},
+    "source": "source/spoutlane.py#scupper",
+    "style": "stylized-low-poly",
+    "subcategory": "scupper",
+    "tags": [
+      "teeth",
+      "drain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "town"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
