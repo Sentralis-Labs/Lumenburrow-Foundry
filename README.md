@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Butterfold](showcase/butterfold-v0.1.0-contact-sheet.png) · [Models](portable/butterfold) · [Demo](previews/butterfold/butterfold-v0.1.0-preview.png) · [Guide](docs/BUTTERFOLD.md)
+
 [Reedmere](showcase/reedmere-v0.1.0-contact-sheet.png) · [Models](portable/reedmere) · [Demo](previews/reedmere/reedmere-v0.1.0-preview.png) · [Guide](docs/REEDMERE.md)
 
 [Cragwatch](showcase/cragwatch-v0.1.0-contact-sheet.png) · [Models](portable/cragwatch) · [Demo](previews/cragwatch/cragwatch-v0.1.0-preview.png) · [Guide](docs/CRAGWATCH.md)
