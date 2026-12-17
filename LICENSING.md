@@ -454,6 +454,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Keelpit | source/keelpit.py, source/mesh.py | Original AI-assisted dry dock masonry, caisson, water pump, launch cradle and carriage. |
 | Brinebreak | source/brinebreak.py, source/mesh.py | Original AI-assisted sunken ship hull pieces, wheel, broken mast and rigging. |
 | Ribbonbay | source/ribbonbay.py, source/mesh.py | Original AI-assisted tropical reef corals, pearl clam and ribbon eel in a reef den. |
+| Tundramat | source/tundramat.py, source/mesh.py | Original AI-assisted arctic ground cover and lichen formations. |
+| Floeherd | source/floeherd.py, source/mesh.py | Original AI-assisted polar wildlife from musk ox to ptarmigan. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |

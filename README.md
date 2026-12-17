@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Floeherd](showcase/floeherd-v0.1.0-contact-sheet.png) · [Models](portable/floeherd) · [Demo](previews/floeherd/floeherd-v0.1.0-preview.png) · [Guide](docs/FLOEHERD.md)
+
+[Tundramat](showcase/tundramat-v0.1.0-contact-sheet.png) · [Models](portable/tundramat) · [Demo](previews/tundramat/tundramat-v0.1.0-preview.png) · [Guide](docs/TUNDRAMAT.md)
+
 [Ribbonbay](showcase/ribbonbay-v0.1.0-contact-sheet.png) · [Models](portable/ribbonbay) · [Demo](previews/ribbonbay/ribbonbay-v0.1.0-preview.png) · [Guide](docs/RIBBONBAY.md)
 
 [Brinebreak](showcase/brinebreak-v0.1.0-contact-sheet.png) · [Models](portable/brinebreak) · [Demo](previews/brinebreak/brinebreak-v0.1.0-preview.png) · [Guide](docs/BRINEBREAK.md)
