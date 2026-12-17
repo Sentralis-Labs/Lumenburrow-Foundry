@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Boghitch](showcase/boghitch-v0.1.0-contact-sheet.png) · [Models](portable/boghitch) · [Demo](previews/boghitch/boghitch-v0.1.0-preview.png) · [Guide](docs/BOGHITCH.md)
+
+[Logspan](showcase/logspan-v0.1.0-contact-sheet.png) · [Models](portable/logspan) · [Demo](previews/logspan/logspan-v0.1.0-preview.png) · [Guide](docs/LOGSPAN.md)
+
 [Mistlinen](showcase/mistlinen-v0.1.0-contact-sheet.png) · [Models](portable/mistlinen) · [Demo](previews/mistlinen/mistlinen-v0.1.0-preview.png) · [Guide](docs/MISTLINEN.md)
 
 [Miststep](showcase/miststep-v0.1.0-contact-sheet.png) · [Models](portable/miststep) · [Demo](previews/miststep/miststep-v0.1.0-preview.png) · [Guide](docs/MISTSTEP.md)

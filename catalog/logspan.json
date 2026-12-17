@@ -1,0 +1,488 @@
+{
+  "logspan.elbow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.504,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.246,
+          0
+        ],
+        "size": [
+          3,
+          0.492,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Radial turn from Logspan   /   Bog road",
+    "dimensions_m": [
+      3.0,
+      0.504,
+      3.0
+    ],
+    "file": "portable/logspan/elbow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Radial turn",
+    "pivot": "ground",
+    "preview": "previews/logspan/elbow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "37ebb136b65e0fd4826f25606a93ae82399bf3447995cb3ca5a9d6a64d8d08be",
+    "sockets_m": {},
+    "source": "source/logspan.py#elbow",
+    "style": "stylized-low-poly",
+    "subcategory": "elbow",
+    "tags": [
+      "fan",
+      "planks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "forest"
+    ],
+    "triangles": 412,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "logspan.fork": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.903,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.246,
+          0
+        ],
+        "size": [
+          3,
+          0.492,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.709,
+          -1.367
+        ],
+        "size": [
+          2.206,
+          0.263,
+          0.138
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spur fork from Logspan   /   Bog road",
+    "dimensions_m": [
+      3.0,
+      0.903,
+      3.0
+    ],
+    "file": "portable/logspan/fork.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spur fork",
+    "pivot": "ground",
+    "preview": "previews/logspan/fork.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "57b3bb94fac0bcb6d83136a6709fec9ac611d53e9a37627f36db8c49c97bb4af",
+    "sockets_m": {},
+    "source": "source/logspan.py#fork",
+    "style": "stylized-low-poly",
+    "subcategory": "fork",
+    "tags": [
+      "three",
+      "directions"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "forest"
+    ],
+    "triangles": 1152,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "logspan.patch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.492,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.246,
+          0
+        ],
+        "size": [
+          3,
+          0.492,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Board repair from Logspan   /   Bog road",
+    "dimensions_m": [
+      3.0,
+      0.492,
+      3.0
+    ],
+    "file": "portable/logspan/patch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Board repair",
+    "pivot": "ground",
+    "preview": "previews/logspan/patch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6883c9768b2aaa43c6a4571ed34bc68e469ddf5d4ec97a1a7cd249c9d6a2e77e",
+    "sockets_m": {},
+    "source": "source/logspan.py#patch",
+    "style": "stylized-low-poly",
+    "subcategory": "patch",
+    "tags": [
+      "replacement",
+      "patch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "forest"
+    ],
+    "triangles": 1020,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "logspan.pipe": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.0575,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.246,
+          0
+        ],
+        "size": [
+          3,
+          0.492,
+          3
+        ]
+      },
+      {
+        "center": [
+          -1.262,
+          0.764,
+          0
+        ],
+        "size": [
+          0.188,
+          0.544,
+          1.667
+        ]
+      },
+      {
+        "center": [
+          1.262,
+          0.764,
+          0
+        ],
+        "size": [
+          0.188,
+          0.544,
+          1.667
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sluice deck from Logspan   /   Bog road",
+    "dimensions_m": [
+      3.0,
+      1.0575,
+      3.0
+    ],
+    "file": "portable/logspan/pipe.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sluice deck",
+    "pivot": "ground",
+    "preview": "previews/logspan/pipe.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8a4542c11da8ce3db90e2d1253769b0eaca9d95fadd49878fa62343664254e2f",
+    "sockets_m": {},
+    "source": "source/logspan.py#pipe",
+    "style": "stylized-low-poly",
+    "subcategory": "pipe",
+    "tags": [
+      "bog",
+      "culvert"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "forest"
+    ],
+    "triangles": 344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "logspan.rest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.9295,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.246,
+          0
+        ],
+        "size": [
+          3,
+          0.492,
+          3
+        ]
+      },
+      {
+        "center": [
+          -1.262,
+          0.6739999999999999,
+          0
+        ],
+        "size": [
+          0.188,
+          0.364,
+          1.667
+        ]
+      },
+      {
+        "center": [
+          1.262,
+          0.6739999999999999,
+          0
+        ],
+        "size": [
+          0.188,
+          0.364,
+          1.667
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Passing stand from Logspan   /   Bog road",
+    "dimensions_m": [
+      3.0,
+      0.9295,
+      3.0
+    ],
+    "file": "portable/logspan/rest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Passing stand",
+    "pivot": "ground",
+    "preview": "previews/logspan/rest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "34ad3cb7a29d93076378bce8a909f668b6d3a97d7bf51b137e1bb7b2cc71c190",
+    "sockets_m": {},
+    "source": "source/logspan.py#rest",
+    "style": "stylized-low-poly",
+    "subcategory": "rest",
+    "tags": [
+      "seat",
+      "verge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "forest"
+    ],
+    "triangles": 1172,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "logspan.straight": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.568,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.246,
+          0
+        ],
+        "size": [
+          3,
+          0.492,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Corduroy run from Logspan   /   Bog road",
+    "dimensions_m": [
+      3.0,
+      0.568,
+      3.0
+    ],
+    "file": "portable/logspan/straight.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Corduroy run",
+    "pivot": "ground",
+    "preview": "previews/logspan/straight.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8b5c40976e2bf02526bb37c95b6ba8cd5ee0d7154dcde24c6498b567cafd4e40",
+    "sockets_m": {},
+    "source": "source/logspan.py#straight",
+    "style": "stylized-low-poly",
+    "subcategory": "straight",
+    "tags": [
+      "log",
+      "road"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "forest"
+    ],
+    "triangles": 1172,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
