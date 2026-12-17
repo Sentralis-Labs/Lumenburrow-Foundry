@@ -9,6 +9,7 @@ from tools.rights import check_record
 from tools.validate import png
 
 COLLECTIONS = {
+    "meadowflight": ("meadowflight.json", "0.1.0"),
     "crosswalk": ("crosswalk.json", "0.1.0"),
     "vaultdeep": ("vaultdeep.json", "0.1.0"),
     "millbank": ("millbank.json", "0.1.0"),
@@ -55,6 +56,9 @@ def audit(base):
     roads = "portable/oldroad/atlas.png"
     png(roads, (256,32))
     claim(files, roads, "oldroad atlas")
+    flight = "portable/meadowflight/atlas.png"
+    png(flight, (128,128))
+    claim(files, flight, "meadowflight atlas")
     trades = "portable/hearthmarks/atlas.png"
     png(trades, (256,32))
     claim(files, trades, "hearthmarks atlas")
@@ -82,7 +86,7 @@ def audit(base):
             digest = sha256(data).hexdigest()
             if digest != record["sha256"]:
                 raise ValueError(f"Stale digest for {key}")
-            png(preview, (32, 32) if name in ("wayfinding", "hearthmarks", "oldroad") else (448, 448))
+            png(preview, tuple(record.get("dimensions_px", (448,448))))
             if name == "cinderfair":
                 tested[digest] = record["tested"]
             assets[key] = dict(file=base+quote(path), preview=base+quote(preview),
