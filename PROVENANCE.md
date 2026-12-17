@@ -151,3 +151,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Burloak | source/burloak.py, source/mesh.py | Original AI-assisted woodland pantry furniture with acorns and mushroom stores. |
 | Pocketlane | source/pocketlane.py | Original AI-assisted bowling and billiard hall sprites and clerk drawn on a pixel grid with a derived atlas. |
 | Briarbell | source/briarbell.py | Original AI-assisted heather, bees and a traveling apiary in sixteen sprites drawn on a pixel grid with a derived atlas. |
+| Ridespur | source/ridespur.py | Original AI-assisted urban cyclist and interchange equipment sprites drawn on a pixel grid with a derived atlas. |

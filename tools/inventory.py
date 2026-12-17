@@ -170,6 +170,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+ridespur
 briarbell
 pocketlane
 silkstitch
@@ -235,6 +236,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "ridespur": ("ridespur.json", "0.1.0"),
     "briarbell": ("briarbell.json", "0.1.0"),
     "pocketlane": ("pocketlane.json", "0.1.0"),
     "burloak": ("burloak.json", "0.1.0"),
@@ -1276,6 +1278,9 @@ def audit(base):
     briarbell = "portable/briarbell/atlas.png"
     png(briarbell, (512,32))
     claim(files, briarbell, "briarbell atlas")
+    ridespur = "portable/ridespur/atlas.png"
+    png(ridespur, (512,32))
+    claim(files, ridespur, "ridespur atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
