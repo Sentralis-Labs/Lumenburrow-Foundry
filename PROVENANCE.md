@@ -227,3 +227,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Chipglaze | source/chipglaze.py, source/mesh.py | Original AI-assisted medieval mosaic workshop and tile craft equipment. |
 | Knotcourt | source/knotcourt.py, source/mesh.py | Original AI-assisted mosaic courtyard paving, seat and ceramic drinking basin. |
 | Tariffway | source/tariffway.py | Original AI-assisted sixteen medieval causeway and toll collection sprites drawn on a pixel grid with a derived atlas. |
+| Shellstride | source/shellstride.py | Original AI-assisted sixteen travelling snail and camp sprites drawn on a pixel grid with a derived atlas. |
