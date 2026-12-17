@@ -1,0 +1,535 @@
+{
+  "snowcarrier.bull": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.02083,
+        0,
+        -2.02083
+      ],
+      [
+        2.02083,
+        0.998,
+        2.02083
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.472,
+          0
+        ],
+        "size": [
+          3.341,
+          0.944,
+          3.343
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Return wheel from Snowcarrier   /   Cable line",
+    "dimensions_m": [
+      4.04166,
+      0.998,
+      4.04166
+    ],
+    "file": "portable/snowcarrier/bull.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Return wheel",
+    "pivot": "ground",
+    "preview": "previews/snowcarrier/bull.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5d7744e1f73348d51a3ef682ae30f941ca811f945bca617b70cbdfb6ed072ee7",
+    "sockets_m": {},
+    "source": "source/snowcarrier.py#bull",
+    "style": "stylized-low-poly",
+    "subcategory": "bull",
+    "tags": [
+      "terminal",
+      "bullwheel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "alpine"
+    ],
+    "triangles": 760,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "snowcarrier.cabin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.24581,
+        0,
+        -0.875
+      ],
+      [
+        1.24581,
+        2.2905,
+        0.9205
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1345,
+          0
+        ],
+        "size": [
+          2.213,
+          2.269,
+          1.493
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Alpine cabin from Snowcarrier   /   Cable line",
+    "dimensions_m": [
+      2.49162,
+      2.2905,
+      1.7955
+    ],
+    "file": "portable/snowcarrier/cabin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Alpine cabin",
+    "pivot": "ground",
+    "preview": "previews/snowcarrier/cabin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e643330a2d46c30e47abc8470f3baff1656675da2c17dff1bf1291e1dadf8903",
+    "sockets_m": {},
+    "source": "source/snowcarrier.py#cabin",
+    "style": "stylized-low-poly",
+    "subcategory": "cabin",
+    "tags": [
+      "passenger",
+      "gondola"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "alpine"
+    ],
+    "triangles": 392,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "snowcarrier.hanger": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6905,
+        0.0,
+        -0.43532
+      ],
+      [
+        0.6905,
+        1.9059,
+        0.381
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Curved hanger from Snowcarrier   /   Cable line",
+    "dimensions_m": [
+      1.381,
+      1.9059,
+      0.81632
+    ],
+    "file": "portable/snowcarrier/hanger.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Curved hanger",
+    "pivot": "ground",
+    "preview": "previews/snowcarrier/hanger.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6eb2bdfe8e330ac872e24f62ef2ea01ce91918f072d3a0a63aac6b0d41b08706",
+    "sockets_m": {},
+    "source": "source/snowcarrier.py#hanger",
+    "style": "stylized-low-poly",
+    "subcategory": "hanger",
+    "tags": [
+      "cable",
+      "clamp"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "alpine"
+    ],
+    "triangles": 232,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "snowcarrier.line": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.0,
+        0.0,
+        -0.045
+      ],
+      [
+        3.0,
+        0.09,
+        0.045
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Haul line from Snowcarrier   /   Cable line",
+    "dimensions_m": [
+      6.0,
+      0.09,
+      0.09
+    ],
+    "file": "portable/snowcarrier/line.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Haul line",
+    "pivot": "ground",
+    "preview": "previews/snowcarrier/line.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0b7086cc9e257ec844fafc52c3a22209927aa6a657830d0f899591b3ada9e5f9",
+    "sockets_m": {},
+    "source": "source/snowcarrier.py#line",
+    "style": "stylized-low-poly",
+    "subcategory": "line",
+    "tags": [
+      "six",
+      "meter",
+      "span"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "alpine"
+    ],
+    "triangles": 28,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "snowcarrier.ramp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.106,
+        0,
+        -1.50208
+      ],
+      [
+        1.106,
+        1.46833,
+        1.50208
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.0365,
+          1.375
+        ],
+        "size": [
+          2.212,
+          0.073,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.05499999999999999,
+          1.125
+        ],
+        "size": [
+          2.212,
+          0.10999999999999999,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.0735,
+          0.875
+        ],
+        "size": [
+          2.212,
+          0.147,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.092,
+          0.625
+        ],
+        "size": [
+          2.212,
+          0.184,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.1105,
+          0.375
+        ],
+        "size": [
+          2.212,
+          0.221,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.12899999999999998,
+          0.125
+        ],
+        "size": [
+          2.212,
+          0.25799999999999995,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.1475,
+          -0.125
+        ],
+        "size": [
+          2.212,
+          0.295,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.16599999999999998,
+          -0.375
+        ],
+        "size": [
+          2.212,
+          0.33199999999999996,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.18449999999999997,
+          -0.625
+        ],
+        "size": [
+          2.212,
+          0.36899999999999994,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.20299999999999999,
+          -0.875
+        ],
+        "size": [
+          2.212,
+          0.40599999999999997,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.22149999999999997,
+          -1.125
+        ],
+        "size": [
+          2.212,
+          0.44299999999999995,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.23999999999999996,
+          -1.375
+        ],
+        "size": [
+          2.212,
+          0.4799999999999999,
+          0.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Station ramp from Snowcarrier   /   Cable line",
+    "dimensions_m": [
+      2.212,
+      1.46833,
+      3.00416
+    ],
+    "file": "portable/snowcarrier/ramp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Station ramp",
+    "pivot": "ground",
+    "preview": "previews/snowcarrier/ramp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eb83790edaac7516060758fb0fb9a031bdfd0dee5c50e47131ebf0b7903a982d",
+    "sockets_m": {},
+    "source": "source/snowcarrier.py#ramp",
+    "style": "stylized-low-poly",
+    "subcategory": "ramp",
+    "tags": [
+      "boarding",
+      "incline"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "alpine"
+    ],
+    "triangles": 172,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "snowcarrier.tower": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.174,
+        0,
+        -2.203
+      ],
+      [
+        1.174,
+        6.9382,
+        2.203
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          3.197,
+          0
+        ],
+        "size": [
+          0.816,
+          6.394,
+          0.81
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sheave mast from Snowcarrier   /   Cable line",
+    "dimensions_m": [
+      2.348,
+      6.9382,
+      4.406
+    ],
+    "file": "portable/snowcarrier/tower.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sheave mast",
+    "pivot": "ground",
+    "preview": "previews/snowcarrier/tower.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "294c78662be09972ad60ec99bd563f5b1460e532308b547636d6a1b62448dba2",
+    "sockets_m": {},
+    "source": "source/snowcarrier.py#tower",
+    "style": "stylized-low-poly",
+    "subcategory": "tower",
+    "tags": [
+      "support",
+      "pylon"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "alpine"
+    ],
+    "triangles": 1104,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

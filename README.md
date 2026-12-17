@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Updrift](showcase/updrift-v0.1.0-contact-sheet.png) · [Models](portable/updrift) · [Demo](previews/updrift/updrift-v0.1.0-preview.png) · [Guide](docs/UPDRIFT.md)
+
+[Snowcarrier](showcase/snowcarrier-v0.1.0-contact-sheet.png) · [Models](portable/snowcarrier) · [Demo](previews/snowcarrier/snowcarrier-v0.1.0-preview.png) · [Guide](docs/SNOWCARRIER.md)
+
 [Heatworn](showcase/heatworn-v0.1.0-contact-sheet.png) · [Models](portable/heatworn) · [Demo](previews/heatworn/heatworn-v0.1.0-preview.png) · [Guide](docs/HEATWORN.md)
 
 [Cinderthroat](showcase/cinderthroat-v0.1.0-contact-sheet.png) · [Models](portable/cinderthroat) · [Demo](previews/cinderthroat/cinderthroat-v0.1.0-preview.png) · [Guide](docs/CINDERTHROAT.md)
