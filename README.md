@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Warpcrest](showcase/warpcrest-v0.1.0-contact-sheet.png) · [Models](portable/warpcrest) · [Demo](previews/warpcrest/warpcrest-v0.1.0-preview.png) · [Guide](docs/WARPCREST.md)
+
+[Brinecot](showcase/brinecot-v0.1.0-contact-sheet.png) · [Models](portable/brinecot) · [Demo](previews/brinecot/brinecot-v0.1.0-preview.png) · [Guide](docs/BRINECOT.md)
+
 [Rosechapel](showcase/rosechapel-v0.1.0-contact-sheet.png) · [Models](portable/rosechapel) · [Demo](previews/rosechapel/rosechapel-v0.1.0-preview.png) · [Guide](docs/ROSECHAPEL.md)
 
 [Vesperbay](showcase/vesperbay-v0.1.0-contact-sheet.png) · [Models](portable/vesperbay) · [Demo](previews/vesperbay/vesperbay-v0.1.0-preview.png) · [Guide](docs/VESPERBAY.md)

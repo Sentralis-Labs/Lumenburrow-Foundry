@@ -1,0 +1,415 @@
+{
+  "brinecot.basket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.401,
+        0,
+        -0.38137
+      ],
+      [
+        0.401,
+        0.6491,
+        0.38137
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2455,
+          0
+        ],
+        "size": [
+          0.626,
+          0.491,
+          0.621
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Net mending from Brinecot   /   Fisherman's cottage",
+    "dimensions_m": [
+      0.802,
+      0.6491,
+      0.76274
+    ],
+    "file": "portable/brinecot/basket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Net mending",
+    "pivot": "ground",
+    "preview": "previews/brinecot/basket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "98058b973e66c87c04d28801948e1e2be7620f38c0a9d3f8e28db9e609f7e93a",
+    "sockets_m": {},
+    "source": "source/brinecot.py#basket",
+    "style": "stylized-low-poly",
+    "subcategory": "basket",
+    "tags": [
+      "basket",
+      "twine"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "coastal"
+    ],
+    "triangles": 462,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinecot.bunk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1375,
+        0.0,
+        -0.493
+      ],
+      [
+        1.1375,
+        0.938,
+        0.508
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4155,
+          0
+        ],
+        "size": [
+          2.147,
+          0.831,
+          0.943
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cabin bunk from Brinecot   /   Fisherman's cottage",
+    "dimensions_m": [
+      2.275,
+      0.938,
+      1.001
+    ],
+    "file": "portable/brinecot/bunk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cabin bunk",
+    "pivot": "ground",
+    "preview": "previews/brinecot/bunk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c0ea19dfa52f8ddb0f4ec7facb8c364b3e42b67c6f18e73f56b3f385dc5a8d42",
+    "sockets_m": {},
+    "source": "source/brinecot.py#bunk",
+    "style": "stylized-low-poly",
+    "subcategory": "bunk",
+    "tags": [
+      "striped",
+      "berth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "coastal"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinecot.counter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8535,
+        0.0,
+        -0.3775
+      ],
+      [
+        0.8535,
+        1.12685,
+        0.3775
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.489,
+          0
+        ],
+        "size": [
+          1.677,
+          0.978,
+          0.724
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bait counter from Brinecot   /   Fisherman's cottage",
+    "dimensions_m": [
+      1.707,
+      1.12685,
+      0.755
+    ],
+    "file": "portable/brinecot/counter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bait counter",
+    "pivot": "ground",
+    "preview": "previews/brinecot/counter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e912d75e932d627934c6c1a293cfade24aea351e45b55c8112dd964c0211805a",
+    "sockets_m": {},
+    "source": "source/brinecot.py#counter",
+    "style": "stylized-low-poly",
+    "subcategory": "counter",
+    "tags": [
+      "fishing",
+      "lures"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "coastal"
+    ],
+    "triangles": 696,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinecot.loft": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.339,
+        0.0,
+        -0.3905
+      ],
+      [
+        1.339,
+        2.488,
+        0.512
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1075,
+          0
+        ],
+        "size": [
+          2.347,
+          2.215,
+          0.571
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Net loft from Brinecot   /   Fisherman's cottage",
+    "dimensions_m": [
+      2.678,
+      2.488,
+      0.9025
+    ],
+    "file": "portable/brinecot/loft.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Net loft",
+    "pivot": "ground",
+    "preview": "previews/brinecot/loft.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "afd3ad9feb3d6f09068cafdef9585d5b715a045b43bcefc633befe3889897ecf",
+    "sockets_m": {},
+    "source": "source/brinecot.py#loft",
+    "style": "stylized-low-poly",
+    "subcategory": "loft",
+    "tags": [
+      "line",
+      "weights"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "coastal"
+    ],
+    "triangles": 1334,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinecot.oilskins": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7305,
+        0,
+        -0.21391
+      ],
+      [
+        0.7305,
+        1.455,
+        0.21391
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Oilskin hooks from Brinecot   /   Fisherman's cottage",
+    "dimensions_m": [
+      1.461,
+      1.455,
+      0.42782
+    ],
+    "file": "portable/brinecot/oilskins.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Oilskin hooks",
+    "pivot": "ground",
+    "preview": "previews/brinecot/oilskins.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fce8af4d95cd628808173231cc0205750ea73e54f04a95e4c892e7f87497ea96",
+    "sockets_m": {},
+    "source": "source/brinecot.py#oilskins",
+    "style": "stylized-low-poly",
+    "subcategory": "oilskins",
+    "tags": [
+      "raincoat",
+      "pegs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "coastal"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinecot.salt": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.626,
+        0.0,
+        -0.272
+      ],
+      [
+        0.626,
+        1.894,
+        0.397
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.812,
+          0
+        ],
+        "size": [
+          1.171,
+          1.624,
+          0.491
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Salt cupboard from Brinecot   /   Fisherman's cottage",
+    "dimensions_m": [
+      1.252,
+      1.894,
+      0.669
+    ],
+    "file": "portable/brinecot/salt.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Salt cupboard",
+    "pivot": "ground",
+    "preview": "previews/brinecot/salt.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5eb05699f8adfdd3152de556d77a94ab936a75339d289e5cc8bc7ec032728a0c",
+    "sockets_m": {},
+    "source": "source/brinecot.py#salt",
+    "style": "stylized-low-poly",
+    "subcategory": "salt",
+    "tags": [
+      "jars",
+      "provisions"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "coastal"
+    ],
+    "triangles": 438,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
