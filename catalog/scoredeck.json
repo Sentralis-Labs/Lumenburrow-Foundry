@@ -1,0 +1,428 @@
+{
+  "scoredeck.fountain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.64139,
+        0,
+        -0.30529
+      ],
+      [
+        0.64139,
+        1.17657,
+        0.30529
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.47,
+          0
+        ],
+        "size": [
+          0.967,
+          0.94,
+          0.435
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin fountain from Scoredeck   /   Skate park seating",
+    "dimensions_m": [
+      1.28278,
+      1.17657,
+      0.61058
+    ],
+    "file": "portable/scoredeck/fountain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin fountain",
+    "pivot": "ground",
+    "preview": "previews/scoredeck/fountain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fc379e0a54748d25a0cc10a2ad9497e1b88279c4ae3056a0b4149b7414383007",
+    "sockets_m": {},
+    "source": "source/scoredeck.py#fountain",
+    "style": "stylized-low-poly",
+    "subcategory": "fountain",
+    "tags": [
+      "water",
+      "tap"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 356,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scoredeck.hooks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.667,
+        0.0,
+        -0.2775
+      ],
+      [
+        0.667,
+        1.503,
+        0.3545
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7135,
+          0
+        ],
+        "size": [
+          1.253,
+          1.427,
+          0.334
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bag rail from Scoredeck   /   Skate park seating",
+    "dimensions_m": [
+      1.334,
+      1.503,
+      0.632
+    ],
+    "file": "portable/scoredeck/hooks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bag rail",
+    "pivot": "ground",
+    "preview": "previews/scoredeck/hooks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "24a800778cf078f0870fd49f4ee768f4b305e8dfa9e100f296253d2303faa47d",
+    "sockets_m": {},
+    "source": "source/scoredeck.py#hooks",
+    "style": "stylized-low-poly",
+    "subcategory": "hooks",
+    "tags": [
+      "storage",
+      "hooks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scoredeck.lockers": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.899,
+        0.0,
+        -0.266
+      ],
+      [
+        0.899,
+        1.986,
+        0.334
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9895,
+          0
+        ],
+        "size": [
+          1.784,
+          1.979,
+          0.542
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Day lockers from Scoredeck   /   Skate park seating",
+    "dimensions_m": [
+      1.798,
+      1.986,
+      0.6
+    ],
+    "file": "portable/scoredeck/lockers.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Day lockers",
+    "pivot": "ground",
+    "preview": "previews/scoredeck/lockers.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "80b799c402b412343d53ba8c590a7b465745aea21dda1b68983af48356d7c3ec",
+    "sockets_m": {},
+    "source": "source/scoredeck.py#lockers",
+    "style": "stylized-low-poly",
+    "subcategory": "lockers",
+    "tags": [
+      "equipment",
+      "storage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 876,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scoredeck.scoreboard": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8855,
+        0.0,
+        -0.3085
+      ],
+      [
+        0.8855,
+        2.2055,
+        0.3085
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0855,
+          0
+        ],
+        "size": [
+          1.571,
+          2.171,
+          0.284
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Score kiosk from Scoredeck   /   Skate park seating",
+    "dimensions_m": [
+      1.771,
+      2.2055,
+      0.617
+    ],
+    "file": "portable/scoredeck/scoreboard.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Score kiosk",
+    "pivot": "ground",
+    "preview": "previews/scoredeck/scoreboard.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "905a36df598ecb0a46b8e5596d28a0af9aacd3512980b4be58c133f6a28e935a",
+    "sockets_m": {},
+    "source": "source/scoredeck.py#scoreboard",
+    "style": "stylized-low-poly",
+    "subcategory": "scoreboard",
+    "tags": [
+      "contest",
+      "panel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scoredeck.seats": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.576,
+        0.0,
+        -1.0185
+      ],
+      [
+        1.576,
+        1.456,
+        1.0185
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.622,
+          0
+        ],
+        "size": [
+          3.135,
+          1.244,
+          1.887
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Three tier stand from Scoredeck   /   Skate park seating",
+    "dimensions_m": [
+      3.152,
+      1.456,
+      2.037
+    ],
+    "file": "portable/scoredeck/seats.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Three tier stand",
+    "pivot": "ground",
+    "preview": "previews/scoredeck/seats.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7e2204364a586823de831ea60f5e5640aef47b61cd4e5b93e31ca25bde843d4c",
+    "sockets_m": {},
+    "source": "source/scoredeck.py#seats",
+    "style": "stylized-low-poly",
+    "subcategory": "seats",
+    "tags": [
+      "bleachers",
+      "crowd"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 588,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scoredeck.shade": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3675,
+        0.0,
+        -0.678
+      ],
+      [
+        1.3675,
+        2.4725,
+        0.806
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4695,
+          0
+        ],
+        "size": [
+          2.334,
+          0.939,
+          0.684
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sheltered bench from Scoredeck   /   Skate park seating",
+    "dimensions_m": [
+      2.735,
+      2.4725,
+      1.484
+    ],
+    "file": "portable/scoredeck/shade.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sheltered bench",
+    "pivot": "ground",
+    "preview": "previews/scoredeck/shade.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fe904d7a46e37a2d040f1c169462c1505886ad197d96f7dfb17029d4cba3ce8b",
+    "sockets_m": {},
+    "source": "source/scoredeck.py#shade",
+    "style": "stylized-low-poly",
+    "subcategory": "shade",
+    "tags": [
+      "outdoor",
+      "shade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
