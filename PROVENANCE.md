@@ -239,3 +239,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Finwax | source/finwax.py, source/mesh.py | Original AI-assisted longboard rentals and repair fixtures. |
 | Froststride | source/froststride.py, source/mesh.py | Original AI-assisted six alpine sled dogs at work and rest. |
 | Pawstation | source/pawstation.py, source/mesh.py | Original AI-assisted two sleds and four winter dog camp fixtures. |
+| Tessera | source/tessera.py | Original AI-assisted sixteen mosaic workshop and courtyard sprites drawn on a pixel grid with a derived atlas. |

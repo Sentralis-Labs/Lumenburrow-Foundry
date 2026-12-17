@@ -230,6 +230,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+tessera
 fenlit
 squashbell
 croproot
@@ -323,6 +324,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "tessera": ("tessera.json", "0.1.0"),
     "pawstation": ("pawstation.json", "0.1.0"),
     "froststride": ("froststride.json", "0.1.0"),
     "finwax": ("finwax.json", "0.1.0"),
@@ -1536,6 +1538,9 @@ def audit(base):
     fenlit = "portable/fenlit/atlas.png"
     png(fenlit, (512,32))
     claim(files, fenlit, "fenlit atlas")
+    tessera = "portable/tessera/atlas.png"
+    png(tessera, (512,32))
+    claim(files, tessera, "tessera atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
