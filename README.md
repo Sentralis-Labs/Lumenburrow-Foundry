@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Plumepaint](showcase/plumepaint-v0.1.0-contact-sheet.png) · [Models](portable/plumepaint) · [Demo](previews/plumepaint/plumepaint-v0.1.0-preview.png) · [Guide](docs/PLUMEPAINT.md)
+
+[Moontroupe](showcase/moontroupe-v0.1.0-contact-sheet.png) · [Models](portable/moontroupe) · [Demo](previews/moontroupe/moontroupe-v0.1.0-preview.png) · [Guide](docs/MOONTROUPE.md)
+
 [Updrift](showcase/updrift-v0.1.0-contact-sheet.png) · [Models](portable/updrift) · [Demo](previews/updrift/updrift-v0.1.0-preview.png) · [Guide](docs/UPDRIFT.md)
 
 [Snowcarrier](showcase/snowcarrier-v0.1.0-contact-sheet.png) · [Models](portable/snowcarrier) · [Demo](previews/snowcarrier/snowcarrier-v0.1.0-preview.png) · [Guide](docs/SNOWCARRIER.md)
