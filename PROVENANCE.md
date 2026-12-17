@@ -226,3 +226,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Webglen | source/webglen.py | Original AI-assisted sixteen webbed passage, spider and trapped traveller sprites drawn on a pixel grid with a derived atlas. |
 | Chipglaze | source/chipglaze.py, source/mesh.py | Original AI-assisted medieval mosaic workshop and tile craft equipment. |
 | Knotcourt | source/knotcourt.py, source/mesh.py | Original AI-assisted mosaic courtyard paving, seat and ceramic drinking basin. |
+| Tariffway | source/tariffway.py | Original AI-assisted sixteen medieval causeway and toll collection sprites drawn on a pixel grid with a derived atlas. |
