@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Pipwell](showcase/pipwell-v0.1.0-contact-sheet.png) · [Models](portable/pipwell) · [Demo](previews/pipwell/pipwell-v0.1.0-preview.png) · [Guide](docs/PIPWELL.md)
+
 [Hubway](showcase/hubway-v0.1.0-contact-sheet.png) · [Models](portable/hubway) · [Demo](previews/hubway/hubway-v0.1.0-preview.png) · [Guide](docs/HUBWAY.md)
 
 [Mycelune](showcase/mycelune-v0.1.0-contact-sheet.png) · [Models](portable/mycelune) · [Demo](previews/mycelune/mycelune-v0.1.0-preview.png) · [Guide](docs/MYCELUNE.md)
