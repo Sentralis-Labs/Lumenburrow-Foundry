@@ -1,0 +1,824 @@
+{
+  "railbend.grind": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.259,
+        0.0,
+        -0.364
+      ],
+      [
+        1.259,
+        0.4315,
+        0.364
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.216,
+          0
+        ],
+        "size": [
+          2.511,
+          0.432,
+          0.683
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Capped grind box from Railbend   /   Riverside skate park",
+    "dimensions_m": [
+      2.518,
+      0.4315,
+      0.728
+    ],
+    "file": "portable/railbend/grind.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Capped grind box",
+    "pivot": "ground",
+    "preview": "previews/railbend/grind.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cfe459f2973a6bd8a0e0611f6385b93ac56a5176cbc69a87909f4ceeb56fad51",
+    "sockets_m": {},
+    "source": "source/railbend.py#grind",
+    "style": "stylized-low-poly",
+    "subcategory": "grind",
+    "tags": [
+      "ledge",
+      "skate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "railbend.helmets": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.916,
+        0.0,
+        -0.3665
+      ],
+      [
+        0.916,
+        1.672,
+        0.3665
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.797,
+          0
+        ],
+        "size": [
+          1.716,
+          1.594,
+          0.468
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Helmet station from Railbend   /   Riverside skate park",
+    "dimensions_m": [
+      1.832,
+      1.672,
+      0.733
+    ],
+    "file": "portable/railbend/helmets.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Helmet station",
+    "pivot": "ground",
+    "preview": "previews/railbend/helmets.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6bbf0e4aaec62422a385ef6252bec3ff7126e73506c546ee9256648a502c2cdc",
+    "sockets_m": {},
+    "source": "source/railbend.py#helmets",
+    "style": "stylized-low-poly",
+    "subcategory": "helmets",
+    "tags": [
+      "safety",
+      "shelf"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 1236,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "railbend.quarter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3795,
+        0,
+        -1.115
+      ],
+      [
+        1.3795,
+        2.38804,
+        1.115
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.009263203471096881,
+          1.075
+        ],
+        "size": [
+          2.694,
+          0.018526406942193763,
+          0.08
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.011372123004967594,
+          0.995
+        ],
+        "size": [
+          2.694,
+          0.022744246009935187,
+          0.08
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.015607671926505473,
+          0.915
+        ],
+        "size": [
+          2.694,
+          0.031215343853010946,
+          0.08
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.022006024120676093,
+          0.835
+        ],
+        "size": [
+          2.694,
+          0.044012048241352186,
+          0.08
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.030623402321010684,
+          0.755
+        ],
+        "size": [
+          2.694,
+          0.06124680464202137,
+          0.08
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.041538660821071605,
+          0.675
+        ],
+        "size": [
+          2.694,
+          0.08307732164214321,
+          0.08
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.05485715714571504,
+          0.595
+        ],
+        "size": [
+          2.694,
+          0.10971431429143008,
+          0.08
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.07071638999615637,
+          0.515
+        ],
+        "size": [
+          2.694,
+          0.14143277999231274,
+          0.08
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.08929418128134292,
+          0.43499999999999994
+        ],
+        "size": [
+          2.694,
+          0.17858836256268584,
+          0.08
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.11082069312382659,
+          0.355
+        ],
+        "size": [
+          2.694,
+          0.22164138624765317,
+          0.08
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.13559649511547545,
+          0.275
+        ],
+        "size": [
+          2.694,
+          0.2711929902309509,
+          0.08
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.16402066150983308,
+          0.19499999999999995
+        ],
+        "size": [
+          2.694,
+          0.32804132301966615,
+          0.08
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.19663647914983262,
+          0.11499999999999999
+        ],
+        "size": [
+          2.694,
+          0.39327295829966524,
+          0.08
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.23421032171516254,
+          0.03499999999999992
+        ],
+        "size": [
+          2.694,
+          0.4684206434303251,
+          0.08
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.277878833687653,
+          -0.04499999999999993
+        ],
+        "size": [
+          2.694,
+          0.555757667375306,
+          0.08
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.3294547804832818,
+          -0.125
+        ],
+        "size": [
+          2.694,
+          0.6589095609665636,
+          0.08
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.3921711263716646,
+          -0.20500000000000007
+        ],
+        "size": [
+          2.694,
+          0.7843422527433292,
+          0.08
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.47302702826102533,
+          -0.28500000000000014
+        ],
+        "size": [
+          2.694,
+          0.9460540565220507,
+          0.08
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.5957949192431122,
+          -0.365
+        ],
+        "size": [
+          2.694,
+          1.1915898384862245,
+          0.08
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.769,
+          -0.76
+        ],
+        "size": [
+          2.694,
+          1.538,
+          0.71
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Quarter pipe from Railbend   /   Riverside skate park",
+    "dimensions_m": [
+      2.759,
+      2.38804,
+      2.23
+    ],
+    "file": "portable/railbend/quarter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Quarter pipe",
+    "pivot": "ground",
+    "preview": "previews/railbend/quarter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d5b960ae0b841ae6a9c8ee1c501c7cd1d0db0d66e019cfeb4790fcbd9ee207f9",
+    "sockets_m": {},
+    "source": "source/railbend.py#quarter",
+    "style": "stylized-low-poly",
+    "subcategory": "quarter",
+    "tags": [
+      "curved",
+      "concrete"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 424,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "railbend.rail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.939,
+        0.0,
+        -0.94322
+      ],
+      [
+        0.939,
+        1.44949,
+        0.94322
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.0675,
+          0.674
+        ],
+        "size": [
+          1.878,
+          0.135,
+          0.337
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.135,
+          0.337
+        ],
+        "size": [
+          1.878,
+          0.27,
+          0.337
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.2025,
+          -0.0
+        ],
+        "size": [
+          1.878,
+          0.405,
+          0.337
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.27,
+          -0.337
+        ],
+        "size": [
+          1.878,
+          0.54,
+          0.337
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.3375,
+          -0.674
+        ],
+        "size": [
+          1.878,
+          0.675,
+          0.337
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Five stair rail from Railbend   /   Riverside skate park",
+    "dimensions_m": [
+      1.878,
+      1.44949,
+      1.88644
+    ],
+    "file": "portable/railbend/rail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Five stair rail",
+    "pivot": "ground",
+    "preview": "previews/railbend/rail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "71f863e693bf903aaf556d6827efee320bf379e1d3a18432850ca2ee1b09f055",
+    "sockets_m": {},
+    "source": "source/railbend.py#rail",
+    "style": "stylized-low-poly",
+    "subcategory": "rail",
+    "tags": [
+      "stair",
+      "handrail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "railbend.tools": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4635,
+        0.0,
+        -0.297
+      ],
+      [
+        0.4635,
+        1.5655,
+        0.297
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7255,
+          0
+        ],
+        "size": [
+          0.679,
+          1.451,
+          0.334
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Board service from Railbend   /   Riverside skate park",
+    "dimensions_m": [
+      0.927,
+      1.5655,
+      0.594
+    ],
+    "file": "portable/railbend/tools.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Board service",
+    "pivot": "ground",
+    "preview": "previews/railbend/tools.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "59615e5355291f5ce04bd42f47426506022f71e4ce2bb981b2ef41326d6cfcbb",
+    "sockets_m": {},
+    "source": "source/railbend.py#tools",
+    "style": "stylized-low-poly",
+    "subcategory": "tools",
+    "tags": [
+      "skate",
+      "tools"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 320,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "railbend.wedge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0745,
+        0,
+        -1.27
+      ],
+      [
+        1.0745,
+        0.62119,
+        1.27
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.025625000000000002,
+          1.167
+        ],
+        "size": [
+          2.132,
+          0.051250000000000004,
+          0.206
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.05487500000000001,
+          0.9610000000000001
+        ],
+        "size": [
+          2.132,
+          0.10975000000000001,
+          0.206
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.084125,
+          0.755
+        ],
+        "size": [
+          2.132,
+          0.16825,
+          0.206
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.113375,
+          0.549
+        ],
+        "size": [
+          2.132,
+          0.22675,
+          0.206
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.14262500000000003,
+          0.3430000000000001
+        ],
+        "size": [
+          2.132,
+          0.28525000000000006,
+          0.206
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.17187500000000003,
+          0.137
+        ],
+        "size": [
+          2.132,
+          0.34375000000000006,
+          0.206
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.20112500000000003,
+          -0.06899999999999995
+        ],
+        "size": [
+          2.132,
+          0.40225000000000005,
+          0.206
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.23037500000000002,
+          -0.2749999999999999
+        ],
+        "size": [
+          2.132,
+          0.46075000000000005,
+          0.206
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.259625,
+          -0.48099999999999987
+        ],
+        "size": [
+          2.132,
+          0.51925,
+          0.206
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.28887500000000005,
+          -0.6869999999999998
+        ],
+        "size": [
+          2.132,
+          0.5777500000000001,
+          0.206
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.3035,
+          -1.03
+        ],
+        "size": [
+          2.132,
+          0.607,
+          0.48
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Launch wedge from Railbend   /   Riverside skate park",
+    "dimensions_m": [
+      2.149,
+      0.62119,
+      2.54
+    ],
+    "file": "portable/railbend/wedge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Launch wedge",
+    "pivot": "ground",
+    "preview": "previews/railbend/wedge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "95dcceab14e9e63231cd329f6480a727146dd92c20e8e88a094aa48bb9d664a5",
+    "sockets_m": {},
+    "source": "source/railbend.py#wedge",
+    "style": "stylized-low-poly",
+    "subcategory": "wedge",
+    "tags": [
+      "inclined",
+      "bank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 88,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
