@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Mossrein](showcase/mossrein-v0.1.0-contact-sheet.png) · [Models](portable/mossrein) · [Demo](previews/mossrein/mossrein-v0.1.0-preview.png) · [Guide](docs/MOSSREIN.md)
+
+[Trailhorn](showcase/trailhorn-v0.1.0-contact-sheet.png) · [Models](portable/trailhorn) · [Demo](previews/trailhorn/trailhorn-v0.1.0-preview.png) · [Guide](docs/TRAILHORN.md)
+
 [Dutywick](showcase/dutywick-v0.1.0-contact-sheet.png) · [Models](portable/dutywick) · [Demo](previews/dutywick/dutywick-v0.1.0-preview.png) · [Guide](docs/DUTYWICK.md)
 
 [Tollstone](showcase/tollstone-v0.1.0-contact-sheet.png) · [Models](portable/tollstone) · [Demo](previews/tollstone/tollstone-v0.1.0-preview.png) · [Guide](docs/TOLLSTONE.md)
