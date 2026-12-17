@@ -9,6 +9,7 @@ from tools.rights import check_record
 from tools.validate import png
 
 COLLECTIONS = {
+    "burrowfolk": ("burrowfolk.json", "0.1.0"),
     "eastbank": ("eastbank.json", "0.1.0"),
     "glimmerdeep": ("glimmerdeep.json", "0.1.0"),
     "cutstone": ("cutstone.json", "0.1.0"),
@@ -81,6 +82,9 @@ def audit(base):
     magic = "portable/starvault/atlas.png"
     png(magic, (512,32))
     claim(files, magic, "starvault atlas")
+    folk = "portable/burrowfolk/atlas.png"
+    png(folk, (256,32))
+    claim(files, folk, "burrowfolk atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
