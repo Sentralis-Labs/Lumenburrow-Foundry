@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Giltleaf](showcase/giltleaf-v0.1.0-contact-sheet.png) · [Models](portable/giltleaf) · [Demo](previews/giltleaf/giltleaf-v0.1.0-preview.png) · [Guide](docs/GILTLEAF.md)
+
 [Tiderise](showcase/tiderise-v0.1.0-contact-sheet.png) · [Models](portable/tiderise) · [Demo](previews/tiderise/tiderise-v0.1.0-preview.png) · [Guide](docs/TIDERISE.md)
 
 [Woolgate](showcase/woolgate-v0.1.0-contact-sheet.png) · [Models](portable/woolgate) · [Demo](previews/woolgate/woolgate-v0.1.0-preview.png) · [Guide](docs/WOOLGATE.md)
