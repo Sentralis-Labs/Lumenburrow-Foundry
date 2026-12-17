@@ -1,0 +1,428 @@
+{
+  "loopliner.cab": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.0,
+        0.0,
+        -1.3065
+      ],
+      [
+        3.26972,
+        3.293,
+        1.3065
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5845,
+          0
+        ],
+        "size": [
+          6,
+          3.169,
+          2.402
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Driving coach from Loopliner   /   Metro loop",
+    "dimensions_m": [
+      6.26972,
+      3.293,
+      2.613
+    ],
+    "file": "portable/loopliner/cab.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Driving coach",
+    "pivot": "ground",
+    "preview": "previews/loopliner/cab.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7cf1a7e407361782108cde5d13eb03d355656f188862a51bbd8eafeb5f3b5831",
+    "sockets_m": {},
+    "source": "source/loopliner.py#cab",
+    "style": "stylized-low-poly",
+    "subcategory": "cab",
+    "tags": [
+      "sloped",
+      "nose"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 668,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "loopliner.carriage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.0,
+        0.0,
+        -1.3065
+      ],
+      [
+        3.0,
+        3.3695,
+        1.3065
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5845,
+          0
+        ],
+        "size": [
+          6,
+          3.169,
+          2.402
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Middle coach from Loopliner   /   Metro loop",
+    "dimensions_m": [
+      6.0,
+      3.3695,
+      2.613
+    ],
+    "file": "portable/loopliner/carriage.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Middle coach",
+    "pivot": "ground",
+    "preview": "previews/loopliner/carriage.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1a7501127041588e7bb1cb92153629bb9d255fc6794d56ffa7d08400f79bc937",
+    "sockets_m": {},
+    "source": "source/loopliner.py#carriage",
+    "style": "stylized-low-poly",
+    "subcategory": "carriage",
+    "tags": [
+      "twin",
+      "doors"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 740,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "loopliner.joint": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3885,
+        0.0,
+        -1.1775
+      ],
+      [
+        0.3885,
+        2.236,
+        1.1775
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1,
+          0
+        ],
+        "size": [
+          0.747,
+          2.2,
+          2.171
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gangway from Loopliner   /   Metro loop",
+    "dimensions_m": [
+      0.777,
+      2.236,
+      2.355
+    ],
+    "file": "portable/loopliner/joint.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gangway",
+    "pivot": "ground",
+    "preview": "previews/loopliner/joint.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fc11207cfa606c88bad8eefc38c8c94b35fa5d03117642e36e60cf481c8e0af3",
+    "sockets_m": {},
+    "source": "source/loopliner.py#joint",
+    "style": "stylized-low-poly",
+    "subcategory": "joint",
+    "tags": [
+      "accordion",
+      "joint"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "loopliner.motor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.962,
+        0.0,
+        -1.256
+      ],
+      [
+        1.962,
+        3.078,
+        1.256
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3655,
+          0
+        ],
+        "size": [
+          3.911,
+          2.731,
+          2.372
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Works motor from Loopliner   /   Metro loop",
+    "dimensions_m": [
+      3.924,
+      3.078,
+      2.512
+    ],
+    "file": "portable/loopliner/motor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Works motor",
+    "pivot": "ground",
+    "preview": "previews/loopliner/motor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "14e07169c002f60970a0ddf0c89be264bb64d63a549932b660036ca712dc6c8a",
+    "sockets_m": {},
+    "source": "source/loopliner.py#motor",
+    "style": "stylized-low-poly",
+    "subcategory": "motor",
+    "tags": [
+      "vented",
+      "engine"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 580,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "loopliner.pod": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.4955,
+        0.0,
+        -1.213
+      ],
+      [
+        1.4955,
+        3.237,
+        1.213
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2585,
+          0
+        ],
+        "size": [
+          2.981,
+          2.517,
+          2.361
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Survey pod from Loopliner   /   Metro loop",
+    "dimensions_m": [
+      2.991,
+      3.237,
+      2.426
+    ],
+    "file": "portable/loopliner/pod.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Survey pod",
+    "pivot": "ground",
+    "preview": "previews/loopliner/pod.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "240b1ee6797bb9f552d62592065c0bff157cb80df21d58193e8a1902f84d9949",
+    "sockets_m": {},
+    "source": "source/loopliner.py#pod",
+    "style": "stylized-low-poly",
+    "subcategory": "pod",
+    "tags": [
+      "sensor",
+      "disc"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 616,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "loopliner.rescue": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.4235,
+        0.0,
+        -1.308
+      ],
+      [
+        2.4235,
+        3.2535,
+        1.308
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.468,
+          0
+        ],
+        "size": [
+          4.819,
+          2.936,
+          2.379
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rescue cabin from Loopliner   /   Metro loop",
+    "dimensions_m": [
+      4.847,
+      3.2535,
+      2.616
+    ],
+    "file": "portable/loopliner/rescue.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rescue cabin",
+    "pivot": "ground",
+    "preview": "previews/loopliner/rescue.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b12a78490ac8f9fe39bfd2742755474b9e91229e5318666e5200c506138b5337",
+    "sockets_m": {},
+    "source": "source/loopliner.py#rescue",
+    "style": "stylized-low-poly",
+    "subcategory": "rescue",
+    "tags": [
+      "wide",
+      "doors"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 588,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

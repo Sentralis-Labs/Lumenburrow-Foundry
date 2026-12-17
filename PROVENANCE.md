@@ -261,3 +261,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Jarvine | source/jarvine.py | Original AI-assisted sixteen vegetable and pickling sprites drawn on a pixel grid with a derived atlas. |
 | Dewsnare | source/dewsnare.py, source/mesh.py | Original AI-assisted six stylized carnivorous wetland plants. |
 | Briarjaw | source/briarjaw.py, source/mesh.py | Original AI-assisted giant flytrap, thorn hedge, lure plants and a ribbed bog bridge. |
+| Skygirder | source/skygirder.py, source/mesh.py | Original AI-assisted elevated monorail beams, supports, walkway and buffer stop. |
+| Loopliner | source/loopliner.py, source/mesh.py | Original AI-assisted urban straddle monorail rolling stock and passenger gangway. |
