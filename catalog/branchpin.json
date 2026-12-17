@@ -1,0 +1,402 @@
+{
+  "branchpin.buffers": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7705,
+        0.0,
+        -0.9655
+      ],
+      [
+        0.7705,
+        1.064,
+        0.9655
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.505,
+          0
+        ],
+        "size": [
+          1.362,
+          1.01,
+          1.608
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "End stop from Branchpin   /   Wayside",
+    "dimensions_m": [
+      1.541,
+      1.064,
+      1.931
+    ],
+    "file": "portable/branchpin/buffers.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "End stop",
+    "pivot": "ground",
+    "preview": "previews/branchpin/buffers.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c726314942fe330a81309a0ab8b08152f8116ee9cc465d529ca921dfa05057f9",
+    "sockets_m": {},
+    "source": "source/branchpin.py#buffers",
+    "style": "stylized-low-poly",
+    "subcategory": "buffers",
+    "tags": [
+      "buffer",
+      "beam"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "industrial"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "branchpin.curve": {
+    "animation": null,
+    "bounds_m": [
+      [
+        0.0,
+        0,
+        -2.42851
+      ],
+      [
+        6.37172,
+        0.24,
+        1.02499
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Thirty degree bend from Branchpin   /   Wayside",
+    "dimensions_m": [
+      6.37172,
+      0.24,
+      3.4535
+    ],
+    "file": "portable/branchpin/curve.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Thirty degree bend",
+    "pivot": "ground",
+    "preview": "previews/branchpin/curve.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "454a440fad578d2be881e39945c3acdd0ed2dde256204d8a05d2683ec8f51691",
+    "sockets_m": {},
+    "source": "source/branchpin.py#curve",
+    "style": "stylized-low-poly",
+    "subcategory": "curve",
+    "tags": [
+      "curved",
+      "rails"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "industrial"
+    ],
+    "triangles": 1008,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "branchpin.signal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.341,
+        0.0,
+        -0.324
+      ],
+      [
+        1.423,
+        3.694,
+        0.324
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.799,
+          0
+        ],
+        "size": [
+          0.431,
+          3.598,
+          0.467
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Home semaphore from Branchpin   /   Wayside",
+    "dimensions_m": [
+      1.764,
+      3.694,
+      0.648
+    ],
+    "file": "portable/branchpin/signal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Home semaphore",
+    "pivot": "ground",
+    "preview": "previews/branchpin/signal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "83e02afca338e1c16bf83fa0610c1356bd337634ab5878e23a565c0bc4dcccb1",
+    "sockets_m": {},
+    "source": "source/branchpin.py#signal",
+    "style": "stylized-low-poly",
+    "subcategory": "signal",
+    "tags": [
+      "signal",
+      "ladder"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "industrial"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "branchpin.stack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.541,
+        0.0,
+        -1.07006
+      ],
+      [
+        0.541,
+        0.6075,
+        1.07249
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.304,
+          0
+        ],
+        "size": [
+          1.043,
+          0.608,
+          2.041
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bound sleepers from Branchpin   /   Wayside",
+    "dimensions_m": [
+      1.082,
+      0.6075,
+      2.14255
+    ],
+    "file": "portable/branchpin/stack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bound sleepers",
+    "pivot": "ground",
+    "preview": "previews/branchpin/stack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3591ac7ec7b73a7ed2898e551adbcad7be584392431515b639fe85088995dfe7",
+    "sockets_m": {},
+    "source": "source/branchpin.py#stack",
+    "style": "stylized-low-poly",
+    "subcategory": "stack",
+    "tags": [
+      "timber",
+      "stock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "industrial"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "branchpin.straight": {
+    "animation": null,
+    "bounds_m": [
+      [
+        0.0,
+        0,
+        -1.026
+      ],
+      [
+        4.4,
+        0.24,
+        1.026
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Tangent from Branchpin   /   Wayside",
+    "dimensions_m": [
+      4.4,
+      0.24,
+      2.052
+    ],
+    "file": "portable/branchpin/straight.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tangent",
+    "pivot": "ground",
+    "preview": "previews/branchpin/straight.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "805c9e2b5b73c20734233f8bacd360f7869428e6cbedefc8d628dd5609976dc1",
+    "sockets_m": {},
+    "source": "source/branchpin.py#straight",
+    "style": "stylized-low-poly",
+    "subcategory": "straight",
+    "tags": [
+      "straight",
+      "rails"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "industrial"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "branchpin.whistle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.309,
+        0,
+        -0.123
+      ],
+      [
+        0.309,
+        2.088,
+        0.17341
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.017,
+          0
+        ],
+        "size": [
+          0.221,
+          2.034,
+          0.22
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Whistle board from Branchpin   /   Wayside",
+    "dimensions_m": [
+      0.618,
+      2.088,
+      0.29641
+    ],
+    "file": "portable/branchpin/whistle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Whistle board",
+    "pivot": "ground",
+    "preview": "previews/branchpin/whistle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7dc8039be0b4983eeeb8cdf0482a56fd0c73627d106e8c566152524a98fa1d6e",
+    "sockets_m": {},
+    "source": "source/branchpin.py#whistle",
+    "style": "stylized-low-poly",
+    "subcategory": "whistle",
+    "tags": [
+      "track",
+      "sign"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "industrial"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

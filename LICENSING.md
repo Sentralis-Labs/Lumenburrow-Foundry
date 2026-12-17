@@ -433,6 +433,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Waxwelt | source/waxwelt.py, source/mesh.py | Original AI-assisted leather finishing equipment, thread spools, heated irons and drying rack. |
 | Alderchew | source/alderchew.py, source/mesh.py | Original AI-assisted beaver colony, gnawed wood, slide, dam and stick shelter. |
 | Rillmark | source/rillmark.py, source/mesh.py | Original AI-assisted wetland survey gear, depth staff, trail camera and map table. |
+| Thistleline | source/thistleline.py, source/mesh.py | Original AI-assisted steam tank locomotive, coal bunker and branch line rolling stock. |
+| Branchpin | source/branchpin.py, source/mesh.py | Original AI-assisted branch railway track, signs, semaphore and stops. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |

@@ -1,0 +1,428 @@
+{
+  "thistleline.boxcar": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.2,
+        0.0,
+        -0.9835
+      ],
+      [
+        2.2,
+        2.58,
+        0.9835
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2645,
+          0
+        ],
+        "size": [
+          4.066,
+          2.529,
+          1.812
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Enclosed van from Thistleline   /   Rural rail",
+    "dimensions_m": [
+      4.4,
+      2.58,
+      1.967
+    ],
+    "file": "portable/thistleline/boxcar.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Enclosed van",
+    "pivot": "ground",
+    "preview": "previews/thistleline/boxcar.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3a23fcfe5b2f819af2d0eaf2c2478dc3aaac003d7a54345be7e745a31d685578",
+    "sockets_m": {},
+    "source": "source/thistleline.py#boxcar",
+    "style": "stylized-low-poly",
+    "subcategory": "boxcar",
+    "tags": [
+      "sliding",
+      "freight"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "industrial"
+    ],
+    "triangles": 884,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "thistleline.brake": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.2,
+        0.0,
+        -0.92
+      ],
+      [
+        2.2,
+        2.824,
+        0.92
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.087,
+          0
+        ],
+        "size": [
+          4.066,
+          2.174,
+          1.745
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lookout van from Thistleline   /   Rural rail",
+    "dimensions_m": [
+      4.4,
+      2.824,
+      1.84
+    ],
+    "file": "portable/thistleline/brake.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lookout van",
+    "pivot": "ground",
+    "preview": "previews/thistleline/brake.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6685ad49576e4656e0730a7407fadd942cca9c274311ec882243b91aed2c449a",
+    "sockets_m": {},
+    "source": "source/thistleline.py#brake",
+    "style": "stylized-low-poly",
+    "subcategory": "brake",
+    "tags": [
+      "brake",
+      "cupola"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "industrial"
+    ],
+    "triangles": 812,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "thistleline.coach": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.2,
+        0.0,
+        -0.979
+      ],
+      [
+        2.2,
+        2.797,
+        0.979
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.323,
+          0
+        ],
+        "size": [
+          4.091,
+          2.646,
+          1.727
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Five bay coach from Thistleline   /   Rural rail",
+    "dimensions_m": [
+      4.4,
+      2.797,
+      1.958
+    ],
+    "file": "portable/thistleline/coach.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Five bay coach",
+    "pivot": "ground",
+    "preview": "previews/thistleline/coach.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c9a135945c120a08f823ec3cf9a823ecd26e21aafab32860033e7675d1c76958",
+    "sockets_m": {},
+    "source": "source/thistleline.py#coach",
+    "style": "stylized-low-poly",
+    "subcategory": "coach",
+    "tags": [
+      "passenger",
+      "carriage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "industrial"
+    ],
+    "triangles": 1024,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "thistleline.engine": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.2,
+        0.0,
+        -0.994
+      ],
+      [
+        2.2,
+        2.7045,
+        0.994
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1915,
+          0
+        ],
+        "size": [
+          4.091,
+          2.383,
+          1.784
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tank engine from Thistleline   /   Rural rail",
+    "dimensions_m": [
+      4.4,
+      2.7045,
+      1.988
+    ],
+    "file": "portable/thistleline/engine.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tank engine",
+    "pivot": "ground",
+    "preview": "previews/thistleline/engine.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7e2df1b2b8c64d6b1d39c9f92b8fed4290cc3f419011f31d9fdc4a4bf3dced9f",
+    "sockets_m": {},
+    "source": "source/thistleline.py#engine",
+    "style": "stylized-low-poly",
+    "subcategory": "engine",
+    "tags": [
+      "locomotive",
+      "boiler"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "industrial"
+    ],
+    "triangles": 1216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "thistleline.tender": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.2,
+        0.0,
+        -0.8895
+      ],
+      [
+        2.2,
+        2.1809,
+        0.8895
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.959,
+          0
+        ],
+        "size": [
+          4.079,
+          1.918,
+          1.742
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Coal tender from Thistleline   /   Rural rail",
+    "dimensions_m": [
+      4.4,
+      2.1809,
+      1.779
+    ],
+    "file": "portable/thistleline/tender.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Coal tender",
+    "pivot": "ground",
+    "preview": "previews/thistleline/tender.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "33e7c999c6a6d1855d4c66d7a85a84fae029a3e57e83877918c6a507b9baf5a5",
+    "sockets_m": {},
+    "source": "source/thistleline.py#tender",
+    "style": "stylized-low-poly",
+    "subcategory": "tender",
+    "tags": [
+      "fuel",
+      "bunker"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "industrial"
+    ],
+    "triangles": 1340,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "thistleline.wagon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.2,
+        0.0,
+        -0.905
+      ],
+      [
+        2.2,
+        1.5895,
+        0.905
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7565,
+          0
+        ],
+        "size": [
+          4.084,
+          1.513,
+          1.778
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drop side from Thistleline   /   Rural rail",
+    "dimensions_m": [
+      4.4,
+      1.5895,
+      1.81
+    ],
+    "file": "portable/thistleline/wagon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drop side",
+    "pivot": "ground",
+    "preview": "previews/thistleline/wagon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0a52d5073bf2c278110c48d7751a346d7efd2d59b73179c116b823eed46358c2",
+    "sockets_m": {},
+    "source": "source/thistleline.py#wagon",
+    "style": "stylized-low-poly",
+    "subcategory": "wagon",
+    "tags": [
+      "timber",
+      "wagon"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "industrial"
+    ],
+    "triangles": 908,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
