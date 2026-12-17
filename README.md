@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Vespervine](showcase/vespervine-v0.1.0-contact-sheet.png) · [Models](portable/vespervine) · [Demo](previews/vespervine/vespervine-v0.1.0-preview.png) · [Guide](docs/VESPERVINE.md)
+
+[Briarbank](showcase/briarbank-v0.1.0-contact-sheet.png) · [Models](portable/briarbank) · [Demo](previews/briarbank/briarbank-v0.1.0-preview.png) · [Guide](docs/BRIARBANK.md)
+
 [Violetcut](showcase/violetcut-v0.1.0-contact-sheet.png) · [Models](portable/violetcut) · [Demo](previews/violetcut/violetcut-v0.1.0-preview.png) · [Guide](docs/VIOLETCUT.md)
 
 [Hushvault](showcase/hushvault-v0.1.0-contact-sheet.png) · [Models](portable/hushvault) · [Demo](previews/hushvault/hushvault-v0.1.0-preview.png) · [Guide](docs/HUSHVAULT.md)
