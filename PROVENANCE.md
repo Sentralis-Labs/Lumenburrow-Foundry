@@ -181,3 +181,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Nutpost | source/nutpost.py | Original AI-assisted sixteen pixel woodland courier and hanging cabin sprites drawn on a pixel grid with a derived atlas. |
 | Twistfloor | source/twistfloor.py | Original AI-assisted sixteen gymnastics apparatus, athlete poses, officials and award sprites drawn on a pixel grid with a derived atlas. |
 | Sparglow | source/sparglow.py | Original AI-assisted sixteen grotto growths and cave survey sprites drawn on a pixel grid with a derived atlas. |
+| Flutterrest | source/flutterrest.py, source/mesh.py | Original AI-assisted six fantasy pollinators with distinctive patterned and open wings. |
+| Nectarglen | source/nectarglen.py, source/mesh.py | Original AI-assisted four nectar plants, a mineral pool and a twig with hanging chrysalises. |

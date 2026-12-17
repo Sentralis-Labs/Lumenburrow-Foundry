@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Nectarglen](showcase/nectarglen-v0.1.0-contact-sheet.png) · [Models](portable/nectarglen) · [Demo](previews/nectarglen/nectarglen-v0.1.0-preview.png) · [Guide](docs/NECTARGLEN.md)
+
+[Flutterrest](showcase/flutterrest-v0.1.0-contact-sheet.png) · [Models](portable/flutterrest) · [Demo](previews/flutterrest/flutterrest-v0.1.0-preview.png) · [Guide](docs/FLUTTERREST.md)
+
 [Eaveroom](showcase/eaveroom-v0.1.0-contact-sheet.png) · [Models](portable/eaveroom) · [Demo](previews/eaveroom/eaveroom-v0.1.0-preview.png) · [Guide](docs/EAVEROOM.md)
 
 [Beambay](showcase/beambay-v0.1.0-contact-sheet.png) · [Models](portable/beambay) · [Demo](previews/beambay/beambay-v0.1.0-preview.png) · [Guide](docs/BEAMBAY.md)
