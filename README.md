@@ -897,6 +897,7 @@
 [Skymark](showcase/skymark-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/skymark) · [Godot render](previews/skymark/skymark-v0.1.0-showcase.png) · [Setup](docs/SKYMARK.md)
 [Rimepuff](showcase/rimepuff-v0.1.0-contact-sheet.png) · [Sprites](portable/rimepuff) · [Godot render](previews/rimepuff/rimepuff-v0.1.0-showcase.png) · [Setup](docs/RIMEPUFF.md)
 [Weircatch](showcase/weircatch-v0.1.0-contact-sheet.png) · [Sprites](portable/weircatch) · [Godot render](previews/weircatch/weircatch-v0.1.0-showcase.png) · [Setup](docs/WEIRCATCH.md)
+[Sluicedrop](showcase/sluicedrop-v0.1.0-contact-sheet.png) · [Sprites](portable/sluicedrop) · [Godot render](previews/sluicedrop/sluicedrop-v0.1.0-showcase.png) · [Setup](docs/SLUICEDROP.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
