@@ -10,6 +10,8 @@ from tools.rights import check_record
 from tools.validate import png
 
 MODEL_FOLDERS = frozenset("""
+cutglow
+violetfault
 limecourt
 bluebreak
 mortarcamp
@@ -173,6 +175,8 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "cutglow": ("cutglow.json", "0.1.0"),
+    "violetfault": ("violetfault.json", "0.1.0"),
     "limecourt": ("limecourt.json", "0.1.0"),
     "bluebreak": ("bluebreak.json", "0.1.0"),
     "mortarcamp": ("mortarcamp.json", "0.1.0"),
