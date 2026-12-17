@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Eaveskeep](showcase/eaveskeep-v0.1.0-contact-sheet.png) · [Models](portable/eaveskeep) · [Demo](previews/eaveskeep/eaveskeep-v0.1.0-preview.png) · [Guide](docs/EAVESKEEP.md)
+
+[Beamcroft](showcase/beamcroft-v0.1.0-contact-sheet.png) · [Models](portable/beamcroft) · [Demo](previews/beamcroft/beamcroft-v0.1.0-preview.png) · [Guide](docs/BEAMCROFT.md)
+
 [Puffwhirl](showcase/puffwhirl-v0.1.0-contact-sheet.png) · [Models](portable/puffwhirl) · [Demo](previews/puffwhirl/puffwhirl-v0.1.0-preview.png) · [Guide](docs/PUFFWHIRL.md)
 
 [Hushfruit](showcase/hushfruit-v0.1.0-contact-sheet.png) · [Models](portable/hushfruit) · [Demo](previews/hushfruit/hushfruit-v0.1.0-preview.png) · [Guide](docs/HUSHFRUIT.md)
