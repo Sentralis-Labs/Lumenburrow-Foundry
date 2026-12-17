@@ -1,0 +1,389 @@
+{
+  "toybriar.blocks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.525,
+        0.0,
+        -0.147
+      ],
+      [
+        0.525,
+        0.947,
+        0.287
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Toy skyline from Toybriar   /   Wooden wonders",
+    "dimensions_m": [
+      1.05,
+      0.947,
+      0.434
+    ],
+    "file": "portable/toybriar/blocks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Toy skyline",
+    "pivot": "ground",
+    "preview": "previews/toybriar/blocks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f96e6d3f5cfee8559aaa62d1f143aae6fccae0f9b38520542934efd6dfaacba5",
+    "sockets_m": {},
+    "source": "source/toybriar.py#blocks",
+    "style": "stylized-low-poly",
+    "subcategory": "blocks",
+    "tags": [
+      "wood",
+      "blocks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 576,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "toybriar.griffin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5315,
+        0.0,
+        -0.287
+      ],
+      [
+        0.532,
+        0.827,
+        0.287
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Griffin pull toy from Toybriar   /   Wooden wonders",
+    "dimensions_m": [
+      1.0635,
+      0.827,
+      0.574
+    ],
+    "file": "portable/toybriar/griffin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Griffin pull toy",
+    "pivot": "ground",
+    "preview": "previews/toybriar/griffin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b56bef40047909a4fc5fd4a53906b3d69be0b5c5f120dc699a2e3f8a9228ade2",
+    "sockets_m": {},
+    "source": "source/toybriar.py#griffin",
+    "style": "stylized-low-poly",
+    "subcategory": "griffin",
+    "tags": [
+      "rolling",
+      "wheels"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 614,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "toybriar.perch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.61739,
+        0,
+        -0.317
+      ],
+      [
+        0.61739,
+        1.648,
+        0.317
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.742,
+          0
+        ],
+        "size": [
+          0.542,
+          1.484,
+          0.477
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Doll tree from Toybriar   /   Wooden wonders",
+    "dimensions_m": [
+      1.23478,
+      1.648,
+      0.634
+    ],
+    "file": "portable/toybriar/perch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Doll tree",
+    "pivot": "ground",
+    "preview": "previews/toybriar/perch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6a16b41f9aee1516b3e3a71eb3740b54ecb10098180df5aec7da2f9a994fb803",
+    "sockets_m": {},
+    "source": "source/toybriar.py#perch",
+    "style": "stylized-low-poly",
+    "subcategory": "perch",
+    "tags": [
+      "puppet",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 678,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "toybriar.rocker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.945,
+        0.0,
+        -0.379
+      ],
+      [
+        0.929,
+        1.292,
+        0.379
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.432,
+          0
+        ],
+        "size": [
+          1.441,
+          0.864,
+          0.627
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rocking dragon from Toybriar   /   Wooden wonders",
+    "dimensions_m": [
+      1.874,
+      1.292,
+      0.758
+    ],
+    "file": "portable/toybriar/rocker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rocking dragon",
+    "pivot": "ground",
+    "preview": "previews/toybriar/rocker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "db6ff927fe273c973a4da2c5f782742879ee3531db86ad1bf1a056770cc3c1f4",
+    "sockets_m": {},
+    "source": "source/toybriar.py#rocker",
+    "style": "stylized-low-poly",
+    "subcategory": "rocker",
+    "tags": [
+      "carved",
+      "rocker"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 758,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "toybriar.surprise": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2645,
+        0.0,
+        -0.2605
+      ],
+      [
+        0.2645,
+        1.355,
+        0.30052
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Spring fool from Toybriar   /   Wooden wonders",
+    "dimensions_m": [
+      0.529,
+      1.355,
+      0.56102
+    ],
+    "file": "portable/toybriar/surprise.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spring fool",
+    "pivot": "ground",
+    "preview": "previews/toybriar/surprise.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "efe5115ad097d415899aa33669e396b29c7dccfc121a36ee6a0ea1b2ac3fc6a9",
+    "sockets_m": {},
+    "source": "source/toybriar.py#surprise",
+    "style": "stylized-low-poly",
+    "subcategory": "surprise",
+    "tags": [
+      "jack",
+      "box"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 776,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "toybriar.tops": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.689,
+        0,
+        -0.689
+      ],
+      [
+        0.689,
+        1.065,
+        0.689
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3845,
+          0
+        ],
+        "size": [
+          1.178,
+          0.769,
+          1.166
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Top tray from Toybriar   /   Wooden wonders",
+    "dimensions_m": [
+      1.378,
+      1.065,
+      1.378
+    ],
+    "file": "portable/toybriar/tops.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Top tray",
+    "pivot": "ground",
+    "preview": "previews/toybriar/tops.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6a6e2b9b6b012f7a53ed77df89d1ed1e97932c10884e45d25cf646e4b04c213c",
+    "sockets_m": {},
+    "source": "source/toybriar.py#tops",
+    "style": "stylized-low-poly",
+    "subcategory": "tops",
+    "tags": [
+      "colorful",
+      "spinners"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 764,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

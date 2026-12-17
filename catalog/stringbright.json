@@ -1,0 +1,363 @@
+{
+  "stringbright.booth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.8115,
+        0.0,
+        -0.8655
+      ],
+      [
+        1.8115,
+        3.625,
+        0.9495
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.4725,
+          0
+        ],
+        "size": [
+          3.344,
+          2.945,
+          1.473
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Painted proscenium from Stringbright   /   Marionettes",
+    "dimensions_m": [
+      3.623,
+      3.625,
+      1.815
+    ],
+    "file": "portable/stringbright/booth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Painted proscenium",
+    "pivot": "ground",
+    "preview": "previews/stringbright/booth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "470f85eff1fe8424c081daa937722860c3ba28348c0399a7d7ae5daa262b1c1e",
+    "sockets_m": {},
+    "source": "source/stringbright.py#booth",
+    "style": "stylized-low-poly",
+    "subcategory": "booth",
+    "tags": [
+      "puppet",
+      "theatre"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 952,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stringbright.bridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3855,
+        0.0,
+        -0.212
+      ],
+      [
+        1.3855,
+        0.2855,
+        0.21
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Pulley beam from Stringbright   /   Marionettes",
+    "dimensions_m": [
+      2.771,
+      0.2855,
+      0.422
+    ],
+    "file": "portable/stringbright/bridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pulley beam",
+    "pivot": "ground",
+    "preview": "previews/stringbright/bridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a94ed6036db7e03063fff7eb1fb6dee063db8c126cbd3d3b52d73ffad65d3a44",
+    "sockets_m": {},
+    "source": "source/stringbright.py#bridge",
+    "style": "stylized-low-poly",
+    "subcategory": "bridge",
+    "tags": [
+      "string",
+      "rig"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stringbright.crank": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.461,
+        0.0,
+        -0.3755
+      ],
+      [
+        0.811,
+        0.83582,
+        0.437
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Winding case from Stringbright   /   Marionettes",
+    "dimensions_m": [
+      1.272,
+      0.83582,
+      0.8125
+    ],
+    "file": "portable/stringbright/crank.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Winding case",
+    "pivot": "ground",
+    "preview": "previews/stringbright/crank.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2c12b27f29c2c1a79affccbe4f8ccf6527102554bbfe60f2b91a26fcff041530",
+    "sockets_m": {},
+    "source": "source/stringbright.py#crank",
+    "style": "stylized-low-poly",
+    "subcategory": "crank",
+    "tags": [
+      "handle",
+      "crank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 308,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stringbright.drum": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.472,
+        0.0,
+        -0.224
+      ],
+      [
+        1.472,
+        1.808,
+        0.224
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Rolling mountains from Stringbright   /   Marionettes",
+    "dimensions_m": [
+      2.944,
+      1.808,
+      0.448
+    ],
+    "file": "portable/stringbright/drum.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rolling mountains",
+    "pivot": "ground",
+    "preview": "previews/stringbright/drum.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ff2901d53917139fa6a3e38369567fd0b9a6155e5b43137e68de4ba5ac30975f",
+    "sockets_m": {},
+    "source": "source/stringbright.py#drum",
+    "style": "stylized-low-poly",
+    "subcategory": "drum",
+    "tags": [
+      "scenery",
+      "drum"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stringbright.owl": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.50933,
+        0.0,
+        -0.3071
+      ],
+      [
+        0.50933,
+        1.58155,
+        0.3071
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Turquoise owl from Stringbright   /   Marionettes",
+    "dimensions_m": [
+      1.01866,
+      1.58155,
+      0.6142
+    ],
+    "file": "portable/stringbright/owl.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Turquoise owl",
+    "pivot": "ground",
+    "preview": "previews/stringbright/owl.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fca67e49ef0cfee24c60b682d9670b4af03ffdd742d8ff4128a3aa966750d741",
+    "sockets_m": {},
+    "source": "source/stringbright.py#owl",
+    "style": "stylized-low-poly",
+    "subcategory": "owl",
+    "tags": [
+      "bird",
+      "strings"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 452,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stringbright.puppeteer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.40728,
+        0.0,
+        -0.243
+      ],
+      [
+        0.415,
+        1.581,
+        0.243
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Little conjurer from Stringbright   /   Marionettes",
+    "dimensions_m": [
+      0.82228,
+      1.581,
+      0.486
+    ],
+    "file": "portable/stringbright/puppeteer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Little conjurer",
+    "pivot": "ground",
+    "preview": "previews/stringbright/puppeteer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8ea4d3e343ed376f3b1cd343e56c625265feb6b584c40662d31f914a97b6798e",
+    "sockets_m": {},
+    "source": "source/stringbright.py#puppeteer",
+    "style": "stylized-low-poly",
+    "subcategory": "puppeteer",
+    "tags": [
+      "player",
+      "strings"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 572,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -406,6 +406,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Keywatch | source/keywatch.py, source/mesh.py | Original AI-assisted village watch room, cell bars, keys and viewing hatch door. |
 | Cragkid | source/cragkid.py, source/mesh.py | Original AI-assisted goat shelter with raised shelves, dairy equipment and kid play yard. |
 | Highswath | source/highswath.py, source/mesh.py | Original AI-assisted alpine fodder harvesting tools, packing gear and drying frames. |
+| Toybriar | source/toybriar.py, source/mesh.py | Original AI-assisted wooden fantasy nursery toys and doll displays. |
+| Stringbright | source/stringbright.py, source/mesh.py | Original AI-assisted mechanical puppet theatre with two original marionettes. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
