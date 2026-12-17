@@ -22,3 +22,5 @@ The Committed inventory job uses its own clean checkout for relevant PRs, update
 When adding a collection or bumping a pack version, update COLLECTIONS in tools/inventory.py alongside the pack metadata and reviewed sheet. Register derived portable outputs such as the icon atlas separately from standalone asset IDs. Missing or unclaimed portable files fail review.
 
 For new 3D packs, register the folder in MODEL_FOLDERS alongside COLLECTIONS and add a source and production note to PROVENANCE.md. Keep individual catalog and pack provenance complete. A new model collection alone requires no changes to the pack command or shared license notice.
+
+For 2D packs register the folder in PIXEL_FOLDERS and COLLECTIONS, check the atlas in the inventory audit and add a source note to PROVENANCE.md. Put new collection-specific Godot checks under engines/pixel/<collection>/ and import with the shared engines/godot2d/project.godot. Trigger the pack workflow on both paths. Preserve validation of all existing packs on shared changes.

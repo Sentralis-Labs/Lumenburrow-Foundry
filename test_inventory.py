@@ -33,17 +33,22 @@ class InventoryTests(unittest.TestCase):
     def test_all_registered_paths(self):
         from foundry import catalog, portable_path
         folders = set()
+        pixels = set()
         for key, record in catalog().items():
             path = record["file"]
             self.assertTrue(portable_path(path), key)
             if path.endswith(".glb") and path.count("/") == 2:
                 folders.add(path.split("/")[1])
+            if path.endswith(".png"):
+                pixels.add(path.split("/")[1])
+        self.assertEqual(pixels, inventory.PIXEL_FOLDERS)
         self.assertEqual(folders, inventory.MODEL_FOLDERS)
 
     def test_pack_folders(self):
         from foundry import portable_path
         self.assertTrue(portable_path("portable/wayside/water-trough.glb"))
-        for path in ("portable/wayside/../jug.glb", "portable/unknown/test.glb",
+        for path in ("portable/unknown/item.png", "portable/wayfinding/../item.png",
+                     "portable/wayfinding/1.png", "portable/wayside/../jug.glb", "portable/unknown/test.glb",
                      "portable/wayfinding/water.glb", "portable/wayside/test.png",
                      "portable/wayside/sub/item.glb", "portable/wayside/test.glb.bak",
                      "portable//test.glb", "portable/wayside/test_1.glb",
