@@ -1,0 +1,511 @@
+{
+  "lumeniris.iris": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.53501,
+        0.0,
+        -1.3805
+      ],
+      [
+        1.53501,
+        3.406,
+        1.3805
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.197,
+          1.59,
+          0
+        ],
+        "size": [
+          0.476,
+          3.18,
+          0.682
+        ]
+      },
+      {
+        "center": [
+          1.197,
+          1.59,
+          0
+        ],
+        "size": [
+          0.476,
+          3.18,
+          0.682
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.947,
+          0
+        ],
+        "size": [
+          2.311,
+          0.899,
+          0.646
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.212,
+          0
+        ],
+        "size": [
+          2.072,
+          0.424,
+          1.321
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.142,
+          -0.838
+        ],
+        "size": [
+          2.071,
+          0.284,
+          0.361
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.071,
+          -1.1989999999999998
+        ],
+        "size": [
+          2.071,
+          0.142,
+          0.361
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.142,
+          0.838
+        ],
+        "size": [
+          2.071,
+          0.284,
+          0.361
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.071,
+          1.1989999999999998
+        ],
+        "size": [
+          2.071,
+          0.142,
+          0.361
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Iris gate from Lumeniris   /   Mirror vault",
+    "dimensions_m": [
+      3.07002,
+      3.406,
+      2.761
+    ],
+    "file": "portable/lumeniris/iris.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Iris gate",
+    "pivot": "ground",
+    "preview": "previews/lumeniris/iris.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1b1da59d171f195287e84e23e7a255705a4ba51a94298fde578bee456d8f6fda",
+    "sockets_m": {},
+    "source": "source/lumeniris.py#iris",
+    "style": "stylized-low-poly",
+    "subcategory": "iris",
+    "tags": [
+      "round",
+      "passage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 588,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lumeniris.pivot": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.965,
+        0,
+        -0.599
+      ],
+      [
+        0.966,
+        2.35369,
+        0.599
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.992,
+          0
+        ],
+        "size": [
+          1.254,
+          1.984,
+          0.536
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pivot mirror from Lumeniris   /   Mirror vault",
+    "dimensions_m": [
+      1.931,
+      2.35369,
+      1.198
+    ],
+    "file": "portable/lumeniris/pivot.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pivot mirror",
+    "pivot": "ground",
+    "preview": "previews/lumeniris/pivot.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "208880c6b6b9ef2afe42ecd935bfc7231152a4bf337bef3e223e71dbc464a6c1",
+    "sockets_m": {},
+    "source": "source/lumeniris.py#pivot",
+    "style": "stylized-low-poly",
+    "subcategory": "pivot",
+    "tags": [
+      "silver",
+      "glass"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 428,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lumeniris.prism": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.768,
+        0,
+        -0.768
+      ],
+      [
+        0.768,
+        2.185,
+        0.768
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7655,
+          0
+        ],
+        "size": [
+          1.166,
+          1.531,
+          1.122
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Prism stand from Lumeniris   /   Mirror vault",
+    "dimensions_m": [
+      1.536,
+      2.185,
+      1.536
+    ],
+    "file": "portable/lumeniris/prism.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Prism stand",
+    "pivot": "ground",
+    "preview": "previews/lumeniris/prism.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0d28462d75eb93d4601c26544cde25e4bd9879f1de723d231eb2bde0fc1f5aa6",
+    "sockets_m": {},
+    "source": "source/lumeniris.py#prism",
+    "style": "stylized-low-poly",
+    "subcategory": "prism",
+    "tags": [
+      "three",
+      "faces"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 196,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lumeniris.receiver": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.60306,
+        0,
+        -0.518
+      ],
+      [
+        0.60306,
+        1.99106,
+        0.518
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8755,
+          0
+        ],
+        "size": [
+          0.791,
+          1.751,
+          0.61
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Light target from Lumeniris   /   Mirror vault",
+    "dimensions_m": [
+      1.20612,
+      1.99106,
+      1.036
+    ],
+    "file": "portable/lumeniris/receiver.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Light target",
+    "pivot": "ground",
+    "preview": "previews/lumeniris/receiver.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "338435a5c4e836525c6c87a56eb3f17a2b227888aa188cb681238b95d9a12173",
+    "sockets_m": {},
+    "source": "source/lumeniris.py#receiver",
+    "style": "stylized-low-poly",
+    "subcategory": "receiver",
+    "tags": [
+      "receiver"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lumeniris.shutter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.06,
+        0.0,
+        -0.448
+      ],
+      [
+        1.06,
+        2.745,
+        0.448
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.225,
+          0
+        ],
+        "size": [
+          1.832,
+          2.45,
+          0.344
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Slatted shutter from Lumeniris   /   Mirror vault",
+    "dimensions_m": [
+      2.12,
+      2.745,
+      0.896
+    ],
+    "file": "portable/lumeniris/shutter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Slatted shutter",
+    "pivot": "ground",
+    "preview": "previews/lumeniris/shutter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f1586f2e8643e9c15d43529cffaa9a39a2fc903d5a0d15b84784ca17951cda36",
+    "sockets_m": {},
+    "source": "source/lumeniris.py#shutter",
+    "style": "stylized-low-poly",
+    "subcategory": "shutter",
+    "tags": [
+      "beam",
+      "stop"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 424,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lumeniris.twins": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.10075,
+        0,
+        -0.772
+      ],
+      [
+        1.10075,
+        2.01541,
+        0.772
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.796,
+          0
+        ],
+        "size": [
+          1.932,
+          1.592,
+          0.599
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Linked mirrors from Lumeniris   /   Mirror vault",
+    "dimensions_m": [
+      2.2015,
+      2.01541,
+      1.544
+    ],
+    "file": "portable/lumeniris/twins.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Linked mirrors",
+    "pivot": "ground",
+    "preview": "previews/lumeniris/twins.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bb59c3a1bcc80ad40ba024e5a34f3b4551e1985dd9139937cfd52cb6663d1dab",
+    "sockets_m": {},
+    "source": "source/lumeniris.py#twins",
+    "style": "stylized-low-poly",
+    "subcategory": "twins",
+    "tags": [
+      "double",
+      "reflection"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 544,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
