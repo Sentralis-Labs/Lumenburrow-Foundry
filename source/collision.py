@@ -6,6 +6,9 @@ def box(x, y, z, width, height, depth):
 
 
 profiles = {
+    'balance': [],
+    'handcart': [box(0,.265,0,1.40,.53,1.32)] +
+                [box(x,.415,1.15,.10,.11,.98) for x in (-.31,.31)],
     'canopy': [box(x, 1.10, z, .18, 2.20, .18)
                for x in (-1.28, 1.28) for z in (-.62, .62)]
               + [box(0, 2.30, 0, 3.06, .44, 1.88)],

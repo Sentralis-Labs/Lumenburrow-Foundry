@@ -153,7 +153,54 @@ def fir():
         pot(0,0,z,[(0,r*.7),(.18,r),(1.46,.015)],c,9)
 
 
+def handcart():
+    from math import sin, cos, tau
+    # Level deck, resting on the axle and two front feet.
+    for i in range(6):
+        box((i-2.5)*.16,0,.49,.156,1.30,.08,2+i%2)
+    rod((-.73,0,.4),(.73,0,.4),.065,5,8)
+    for side in sides:
+        x = side*.63
+        for j in range(12):
+            def arc(angle, radius, offset):
+                return (x+offset, radius*cos(angle), .4+radius*sin(angle))
+            a,b = j*tau/12,(j+1)*tau/12
+            loft([[arc(angle,r,dx) for angle,r in [(a,.32),(a,.4),(b,.4),(b,.32)]]
+                  for dx in (-.052,.052)], 1 if j%2 else 2)
+            if j%2 == 0:
+                rod((x,0,.4),arc(a,.34,0),.033,3)
+        rod((x-side*.067,0,.4),(x+side*.085,0,.4),.105,6,8)
+        rod((x+side*.085,0,.4),(x+side*.11,0,.4),.061,15,6)
+        box(side*.31,-.52,.415,.08,2.24,.09,1)
+        box(side*.31,-1.50,.415,.094,.29,.103,11)
+        box(side*.31,-.55,.19,.09,.10,.38,1)
+        for end in sides:
+            box(side*.48,end*.58,.71,.08,.09,.52,1)
+            box(side*.48,end*.58,.93,.09,.1,.055,6)
+        for height in (.62,.82):
+            box(side*.47,0,height,.06,1.32,.14,11 if height>.7 else 2)
+        box(0,side*.62,.62,.88,.06,.14,2)
+
+
+def balance():
+    from math import sin, cos, tau
+    pot(0,0,0,[(0,.15),(.045,.15),(.08,.09)],11,8)
+    pot(0,0,.08,[(0,.055),(.07,.029),(.41,.029),(.46,.055)],15,8)
+    box(0,0,.52,.62,.04,.042,5)
+    rod((0,-.046,.52),(0,.046,.52),.047,15,8)
+    pot(0,0,.55,[(0,.028),(.043,.047),(.096,.005)],15,6)
+    for side in sides:
+        x = .28*side
+        pot(x,0,.15,[(0,.057),(.05,.135),(.066,.135)],15,10)
+        pot(x,0,.216,[(0,.123),(.003,.123)],3,10)
+        for j in range(3):
+            angle = tau*j/3
+            rod((x,0,.52),(x+.126*cos(angle),.126*sin(angle),.208),.008,6)
+
+
 items = {
+    handcart: ('vehicle','Teal vendor handcart','wagon cargo cart transport'),
+    balance: ('equipment','Brass balance scale','vendor scales weighing pans'),
     canopy: ('structure','Striped festival shelter','awning stall shade'),
     counter: ('furniture','Plank sales counter','table shop display'),
     crate: ('storage','Braced shipping crate','box cargo stack'),
@@ -171,11 +218,12 @@ items = {
 # Ground plane x,y, elevation, rotation in degrees
 layout = {
     'canopy': [(0,0,0,0)], 'counter': [(0,-.38,0,0)],
-    'apples': [(-.58,-.38,.94,0)], 'bread': [(.12,-.37,.94,0)],
-    'jug': [(.77,-.44,.94,-16)], 'bench': [(-2.6,-1.6,0,-28)],
-    'crate': [(1.96,-.68,0,12),(2.92,-.93,0,-8)],
+    'apples': [(-.70,-.38,.94,0)], 'bread': [(1.96,-.68,.70,0)],
+    'jug': [(.84,-.44,.94,-16)], 'bench': [(-2.6,-1.6,0,-28)],
+    'crate': [(1.96,-.68,0,12),(3.10,-1.47,.53,0)],
     'barrel': [(-1.93,-.28,0,0),(-2.65,.12,0,0)],
-    'lantern': [(1.96,-.68,.7,0),(-1.98,-.28,.95,0)],
+    'balance': [(.14,-.38,.94,0)], 'handcart': [(3.10,-1.47,0,0)],
+    'lantern': [(-1.98,-.28,.95,0)],
     'banner': [(3.12,.18,0,18)], 'fence': [(2.28,1.39,0,0),(-2.28,1.39,0,0)],
     'fir': [(-3.96,1.55,0,0),(-2.12,2.68,0,0),(2.57,2.66,0,0)]
 }

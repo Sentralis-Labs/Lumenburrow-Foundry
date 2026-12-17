@@ -4,7 +4,7 @@ Medieval fantasy market, stylized low poly. Use broad silhouettes, planar facets
 
 One rough nonmetallic vertex-color material per mesh, no texture maps. Light from upper front left with warm sun and cool fill. Design around a 1.8 m person and 0.94 m sales surface. Use a 0.1 m planning grid and connect fence sockets every 2 m. Static scenery only. No character or animation standard yet.
 
-Triangle ceilings are 1,500 for structures, 650 for food clusters, 300 for vegetation and 500 for other props.
+Triangle ceilings are 1,500 for structures, 1,000 for vehicles with spoked wheels, 650 for food clusters, 300 for vegetation and 500 for other props.
 
 | Preview | Download GLB | ID | XYZ meters | Tris |
 | --- | --- | --- | --- | ---: |
@@ -20,3 +20,9 @@ Triangle ceilings are 1,500 for structures, 650 for food clusters, 300 for veget
 | <img src="../previews/fir.png" width="128" alt="Tiered evergreen"> | [Tiered evergreen](../portable/fir.glb) | cinderfair.fir | 1.88 x 3.41 x 1.91 | 178 |
 | <img src="../previews/jug.png" width="128" alt="Glazed cider pitcher"> | [Glazed cider pitcher](../portable/jug.glb) | cinderfair.jug | 0.52 x 0.53 x 0.43 | 376 |
 | <img src="../previews/lantern.png" width="128" alt="Amber travel lantern"> | [Amber travel lantern](../portable/lantern.glb) | cinderfair.lantern | 0.38 x 0.72 x 0.38 | 204 |
+| <img src="../previews/handcart.png" width="128" alt="Teal vendor handcart"> | [Teal vendor handcart](../portable/handcart.glb) | cinderfair.handcart | 1.48 x 0.97 x 2.31 | 868 |
+| <img src="../previews/balance.png" width="128" alt="Brass balance scale"> | [Brass balance scale](../portable/balance.glb) | cinderfair.balance | 0.83 x 0.65 x 0.30 | 432 |
+
+## Trader setup
+
+The static handcart pivots on the ground below its axle. Place cinderfair.crate at the cargo socket (0, 0.53, 0) in local glTF meters. The crate is optional. Three boxes represent the cart bed and handles. The balance is decorative and shares the support surface of the counter. Neither model has animated parts.

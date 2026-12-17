@@ -9,7 +9,7 @@ from pathlib import Path
 from tools.validate import png
 
 ROOT = Path("build/review")
-VERSION = "0.1.1"
+VERSION = "0.2.0"
 COLLECTION = "cinderfair"
 PREFIX = f"{COLLECTION}-v{VERSION}"
 
