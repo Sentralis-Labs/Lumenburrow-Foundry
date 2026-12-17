@@ -158,6 +158,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+frostjar
 writdesk
 cordpine
 emberling
@@ -215,6 +216,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "frostjar": ("frostjar.json", "0.1.0"),
     "riftmouth": ("riftmouth.json", "0.1.0"),
     "nightspan": ("nightspan.json", "0.1.0"),
     "campquill": ("campquill.json", "0.1.0"),
@@ -1212,6 +1214,9 @@ def audit(base):
     writdesk = "portable/writdesk/atlas.png"
     png(writdesk, (512,32))
     claim(files, writdesk, "writdesk atlas")
+    frostjar = "portable/frostjar/atlas.png"
+    png(frostjar, (512,32))
+    claim(files, frostjar, "frostjar atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
