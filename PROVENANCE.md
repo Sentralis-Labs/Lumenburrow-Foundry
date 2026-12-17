@@ -21,3 +21,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Sunbull | source/sunbull.py, source/mesh.py | Original AI-assisted imagined palace hall with painted lilies, horn lintel and ring hearth. |
 | Reinwake | source/reinwake.py, source/mesh.py | Original AI-assisted spoked chariot, wheel jig and court equipment. |
 | Rowrise | source/rowrise.py | Original AI-assisted sixteen mansard storefront sprites for an old city map drawn on a pixel grid with a derived atlas. |
+| Friezegold | source/friezegold.py | Original AI-assisted sixteen stylized palace wall ornaments drawn on a pixel grid with a derived atlas. |
