@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Postloft](showcase/postloft-v0.1.0-contact-sheet.png) · [Models](portable/postloft) · [Demo](previews/postloft/postloft-v0.1.0-preview.png) · [Guide](docs/POSTLOFT.md)
+
+[Sealwind](showcase/sealwind-v0.1.0-contact-sheet.png) · [Models](portable/sealwind) · [Demo](previews/sealwind/sealwind-v0.1.0-preview.png) · [Guide](docs/SEALWIND.md)
+
 [Leafcourt](showcase/leafcourt-v0.1.0-contact-sheet.png) · [Models](portable/leafcourt) · [Demo](previews/leafcourt/leafcourt-v0.1.0-preview.png) · [Guide](docs/LEAFCOURT.md)
 
 [Larkmaze](showcase/larkmaze-v0.1.0-contact-sheet.png) · [Models](portable/larkmaze) · [Demo](previews/larkmaze/larkmaze-v0.1.0-preview.png) · [Guide](docs/LARKMAZE.md)
