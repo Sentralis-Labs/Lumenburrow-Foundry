@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Nookettle](showcase/nookettle-v0.1.0-contact-sheet.png) · [Models](portable/nookettle) · [Demo](previews/nookettle/nookettle-v0.1.0-preview.png) · [Guide](docs/NOOKETTLE.md)
+
+[Rootbank](showcase/rootbank-v0.1.0-contact-sheet.png) · [Models](portable/rootbank) · [Demo](previews/rootbank/rootbank-v0.1.0-preview.png) · [Guide](docs/ROOTBANK.md)
+
 [Nutglean](showcase/nutglean-v0.1.0-contact-sheet.png) · [Models](portable/nutglean) · [Demo](previews/nutglean/nutglean-v0.1.0-preview.png) · [Guide](docs/NUTGLEAN.md)
 
 [Burrwood](showcase/burrwood-v0.1.0-contact-sheet.png) · [Models](portable/burrwood) · [Demo](previews/burrwood/burrwood-v0.1.0-preview.png) · [Guide](docs/BURRWOOD.md)
@@ -905,7 +909,7 @@
 [Humkey](showcase/humkey-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/humkey) · [Godot render](previews/humkey/humkey-v0.1.0-showcase.png) · [Setup](docs/HUMKEY.md)
 [Potglen](showcase/potglen-v0.1.0-contact-sheet.png) · [Sprites](portable/potglen) · [Godot render](previews/potglen/potglen-v0.1.0-showcase.png) · [Setup](docs/POTGLEN.md)
 [Trekcrest](showcase/trekcrest-v0.1.0-contact-sheet.png) · [Sprites](portable/trekcrest) · [Godot render](previews/trekcrest/trekcrest-v0.1.0-showcase.png) · [Setup](docs/TREKCREST.md)
-[Mazeglen](showcase/mazeglen-v0.1.0-contact-sheet.png) · [Rice terraces](portable/mazeglen) · [Godot render](previews/mazeglen/mazeglen-v0.1.0-showcase.png) · [Setup](docs/MAZEGLEN.md)
+[Mazeglen](showcase/mazeglen-v0.1.0-contact-sheet.png) · [Hedge maze tiles](portable/mazeglen) · [Godot render](previews/mazeglen/mazeglen-v0.1.0-showcase.png) · [Setup](docs/MAZEGLEN.md)
 [Skymark](showcase/skymark-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/skymark) · [Godot render](previews/skymark/skymark-v0.1.0-showcase.png) · [Setup](docs/SKYMARK.md)
 [Rimepuff](showcase/rimepuff-v0.1.0-contact-sheet.png) · [Sprites](portable/rimepuff) · [Godot render](previews/rimepuff/rimepuff-v0.1.0-showcase.png) · [Setup](docs/RIMEPUFF.md)
 [Weircatch](showcase/weircatch-v0.1.0-contact-sheet.png) · [Sprites](portable/weircatch) · [Godot render](previews/weircatch/weircatch-v0.1.0-showcase.png) · [Setup](docs/WEIRCATCH.md)
@@ -913,7 +917,7 @@
 [Prizepin](showcase/prizepin-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/prizepin) · [Godot render](previews/prizepin/prizepin-v0.1.0-showcase.png) · [Setup](docs/PRIZEPIN.md)
 [Hoprise](showcase/hoprise-v0.1.0-contact-sheet.png) · [Sprites](portable/hoprise) · [Godot render](previews/hoprise/hoprise-v0.1.0-showcase.png) · [Setup](docs/HOPRISE.md)
 [Towild](showcase/towild-v0.1.0-contact-sheet.png) · [Sprites](portable/towild) · [Godot render](previews/towild/towild-v0.1.0-showcase.png) · [Setup](docs/TOWILD.md)
-[Leafroad](showcase/leafroad-v0.1.0-contact-sheet.png) · [Rice terraces](portable/leafroad) · [Godot render](previews/leafroad/leafroad-v0.1.0-showcase.png) · [Setup](docs/LEAFROAD.md)
+[Leafroad](showcase/leafroad-v0.1.0-contact-sheet.png) · [Autumn trail tiles](portable/leafroad) · [Godot render](previews/leafroad/leafroad-v0.1.0-showcase.png) · [Setup](docs/LEAFROAD.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)

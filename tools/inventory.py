@@ -10,6 +10,8 @@ from tools.rights import check_record
 from tools.validate import png
 
 MODEL_FOLDERS = frozenset("""
+nookettle
+rootbank
 nutglean
 burrwood
 hearthstrap
@@ -151,6 +153,8 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "nookettle": ("nookettle.json", "0.1.0"),
+    "rootbank": ("rootbank.json", "0.1.0"),
     "leafroad": ("leafroad.json", "0.1.0"),
     "towild": ("towild.json", "0.1.0"),
     "nutglean": ("nutglean.json", "0.1.0"),
