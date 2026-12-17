@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Woolgate](showcase/woolgate-v0.1.0-contact-sheet.png) · [Models](portable/woolgate) · [Demo](previews/woolgate/woolgate-v0.1.0-preview.png) · [Guide](docs/WOOLGATE.md)
+
 [Oarholt](showcase/oarholt-v0.1.0-contact-sheet.png) · [Models](portable/oarholt) · [Demo](previews/oarholt/oarholt-v0.1.0-preview.png) · [Guide](docs/OARHOLT.md)
 
 [Goldskein](showcase/goldskein-v0.1.0-contact-sheet.png) · [Models](portable/goldskein) · [Demo](previews/goldskein/goldskein-v0.1.0-preview.png) · [Guide](docs/GOLDSKEIN.md)
