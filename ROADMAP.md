@@ -1,4 +1,24 @@
-# Continuous production roadmap
+# Milestone 1 · 500 unique assets
+
+[Live tracker and inventory progress](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/25). Start at 21 accepted assets. Aim for 300 distinctive 3D models and 200 2D sprites, tiles and icons. Adjust the mix as game scenes need it. A model shared across engines counts once. Do not count palette swaps, transformations, animation frames, packaging, demos or format conversions. Judge functional and visual differences as well as file hashes.
+
+| Priority · lane | Collection issue | Art direction and scope |
+| --- | --- | --- |
+| P1 · B | [Oakrest cottage interior](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/26) | Bed with pillow and coverlet, high-backed chair, trestle dining table, iron-bound chest, three-shelf bookcase and hearth |
+| P1 · C | [Hearthmarks trade icons](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/27) | Eight original 32 px signs for village trades |
+| P1 · B | [Timbercross modular buildings](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/28) | Build timber infill wall, doorway, mullioned window, floor, roof slope and gable |
+| P1 · B | [Greenhollow woodland](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/29) | Broadleaf oak, silver birch, stump, fallen log, fern and mushroom cluster |
+| P2 · C | [Oldroad path tiles](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/30) | Top-down dirt road straights, bend, junctions, terminus and stepping stones |
+| P2 · B | [Millbank smallholding](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/31) | Hay rack, wheeled plough, feed bin, chicken coop, well and millstone |
+| P2 · B | [Vaultdeep underground kit](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/32) | Stone arch, broken column, cave mouth, rock shelf, stalagmite and drain |
+| P2 · B | [Crosswalk urban streets](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/33) | Start a separate contemporary palette with transit shelter, hydrant, streetlight, bollard, bin and utility cabinet. |
+| P2 · C | [Meadow life sprites](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/34) | Draw original animated insect and bird sprites |
+
+Follow the open issues for current status. When a batch lands, update the tracker from the merged inventory and promote the next unblocked assignment. Maintain at least six open art assignments. At each completion add the next distinct collection brief from the reserve below, checking for overlap first. Use the GitHub connector for issue writes. Keep job tokens read-only.
+
+Reserve in order: artisan workshop equipment, orchard and vineyard, canal locks and footbridges, alpine trail tiles, town facades, quarry props, garden herbs, library furnishings, temple mosaics, fishing wharf, urban park equipment and mushroom cave flora. Refill the reserve before it runs out. Keep Studio sample approval independent of all production lanes.
+
+## Production process
 
 The GitHub issue is the source of truth for each outstanding assignment. Search open issues and PRs before starting. Claim one issue per change, identify shared file owners, and link the development branch, PR and successful Actions run. When validation finishes, record the evidence and pick the highest-priority unblocked issue. Leave authorization-dependent items in review. Rebase dependent work through review when its base changes. A Discord Done button never closes a GitHub issue.
 

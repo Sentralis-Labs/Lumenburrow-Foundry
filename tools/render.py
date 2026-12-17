@@ -44,6 +44,8 @@ def render(name, recipe, directory=Path("previews"), sources=None):
             bpy.ops.import_scene.gltf(filepath=str((folder / (key + ".glb")).resolve()))
             ob=bpy.context.selected_objects[0]
             ob.location=(x,y,z)
+            if sources and directory.parent == Path("build"):
+                ob.rotation_mode = 'XYZ'
             ob.rotation_euler.z=radians(angle)
             objects.append(ob)
     bpy.context.view_layer.update()
@@ -52,7 +54,7 @@ def render(name, recipe, directory=Path("previews"), sources=None):
     points=[rot.inverted()@(o.matrix_world@v.co) for o in objects for v in o.data.vertices]
     low,high=[Vector([f(axis) for axis in zip(*points)]) for f in (min,max)]
     cam.location=rot@((low+high)/2+Vector((0,0,24)))
-    demo=name in ('market', 'wayside-v0.1.0-preview')
+    demo=name == 'market' or name.endswith('-preview')
     s.render.resolution_x=1440 if demo else 448
     s.render.resolution_y=960 if demo else 448
     cam.data.ortho_scale=max(high.x-low.x,(high.y-low.y)*s.render.resolution_x/s.render.resolution_y)*1.2
@@ -62,15 +64,17 @@ def render(name, recipe, directory=Path("previews"), sources=None):
         bpy.data.objects.remove(ob,do_unlink=True)
 
 
-keys=sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else layout
-for key in keys:
-    render(key,{key:[(0,0,0,0)]})
-render('market',layout)
+if __name__ == "__main__":
+    keys=sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else layout
+    for key in keys:
+        render(key,{key:[(0,0,0,0)]})
+    render('market',layout)
 
 
-wayside_dir = Path("build/review/wayside")
-if (wayside_dir / "wayside.json").exists():
-    from source import wayside
-    for slug in wayside.recipes:
-        render(slug, {slug: [(0,0,0,0)]}, wayside_dir, wayside.recipes)
-    render("wayside-v0.1.0-preview", wayside.layout, wayside_dir, wayside.recipes)
+    wayside_dir = Path("build/review/wayside")
+    if (wayside_dir / "wayside.json").exists():
+        from source import wayside
+        for slug in wayside.recipes:
+            render(slug, {slug: [(0,0,0,0)]}, wayside_dir, wayside.recipes)
+        render("wayside-v0.1.0-preview", wayside.layout, wayside_dir, wayside.recipes)
+
