@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Reedbend](showcase/reedbend-v0.1.0-contact-sheet.png) · [Models](portable/reedbend) · [Demo](previews/reedbend/reedbend-v0.1.0-preview.png) · [Guide](docs/REEDBEND.md)
+
 [Kestrel](showcase/kestrel-v0.1.0-contact-sheet.png) · [Models](portable/kestrel) · [Demo](previews/kestrel/kestrel-v0.1.0-preview.png) · [Guide](docs/KESTREL.md)
 
 [Skerry](showcase/skerry-v0.1.0-contact-sheet.png) · [Models](portable/skerry) · [Demo](previews/skerry/skerry-v0.1.0-preview.png) · [Guide](docs/SKERRY.md)

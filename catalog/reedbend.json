@@ -1,0 +1,968 @@
+{
+  "reedbend.hut": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.303,
+        0,
+        -1.076
+      ],
+      [
+        1.303,
+        3.8625,
+        1.076
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.639,
+          0
+        ],
+        "size": [
+          2.132,
+          0.162,
+          1.768
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.756,
+          -0.698
+        ],
+        "size": [
+          1.811,
+          2.101,
+          0.113
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.2,
+          0
+        ],
+        "size": [
+          2.534,
+          0.916,
+          2.099
+        ]
+      },
+      {
+        "center": [
+          -0.926,
+          1.737,
+          0
+        ],
+        "size": [
+          0.119,
+          2.034,
+          1.419
+        ]
+      },
+      {
+        "center": [
+          0.926,
+          1.737,
+          0
+        ],
+        "size": [
+          0.119,
+          2.034,
+          1.419
+        ]
+      },
+      {
+        "center": [
+          -0.716,
+          1.721,
+          0.729
+        ],
+        "size": [
+          0.472,
+          2.002,
+          0.132
+        ]
+      },
+      {
+        "center": [
+          0.716,
+          1.721,
+          0.729
+        ],
+        "size": [
+          0.472,
+          2.002,
+          0.132
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reed hut from Reedbend   /   Stilt hamlet",
+    "dimensions_m": [
+      2.606,
+      3.8625,
+      2.152
+    ],
+    "file": "portable/reedbend/hut.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reed hut",
+    "pivot": "ground",
+    "preview": "previews/reedbend/hut.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1517862c6e10fb10a2620f57c888b268cd931ef05e8b4c3d83b3f6b379d56f7e",
+    "sockets_m": {},
+    "source": "source/reedbend.py#hut",
+    "style": "stylized-low-poly",
+    "subcategory": "hut",
+    "tags": [
+      "thatched",
+      "dwelling"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 352,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedbend.mast": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.1635,
+        0,
+        -0.174
+      ],
+      [
+        0.767,
+        2.679,
+        0.174
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.269,
+          0
+        ],
+        "size": [
+          0.196,
+          2.538,
+          0.196
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lantern mast from Reedbend   /   Stilt hamlet",
+    "dimensions_m": [
+      0.9305,
+      2.679,
+      0.348
+    ],
+    "file": "portable/reedbend/mast.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lantern mast",
+    "pivot": "ground",
+    "preview": "previews/reedbend/mast.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fab200ec0f5b364f4c9b6fab31d5c8c80954cbb507684ed5c9c6a581afb98c86",
+    "sockets_m": {},
+    "source": "source/reedbend.py#mast",
+    "style": "stylized-low-poly",
+    "subcategory": "mast",
+    "tags": [
+      "lamp",
+      "beacon"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 212,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedbend.platform": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.096,
+        0,
+        -0.9
+      ],
+      [
+        1.096,
+        0.89,
+        0.9
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.657,
+          0
+        ],
+        "size": [
+          2.162,
+          0.126,
+          1.8
+        ]
+      },
+      {
+        "center": [
+          -0.986,
+          0.44,
+          -0.763
+        ],
+        "size": [
+          0.193,
+          0.88,
+          0.193
+        ]
+      },
+      {
+        "center": [
+          -0.986,
+          0.44,
+          0.763
+        ],
+        "size": [
+          0.193,
+          0.88,
+          0.193
+        ]
+      },
+      {
+        "center": [
+          0.986,
+          0.44,
+          -0.763
+        ],
+        "size": [
+          0.193,
+          0.88,
+          0.193
+        ]
+      },
+      {
+        "center": [
+          0.986,
+          0.44,
+          0.763
+        ],
+        "size": [
+          0.193,
+          0.88,
+          0.193
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wading platform from Reedbend   /   Stilt hamlet",
+    "dimensions_m": [
+      2.192,
+      0.89,
+      1.8
+    ],
+    "file": "portable/reedbend/platform.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wading platform",
+    "pivot": "ground",
+    "preview": "previews/reedbend/platform.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b87fbd16019ae23dd6546ebf66fa5f13d01730ae1bc01f55a85aa0ac42c8d040",
+    "sockets_m": {},
+    "source": "source/reedbend.py#platform",
+    "style": "stylized-low-poly",
+    "subcategory": "platform",
+    "tags": [
+      "landing",
+      "stilt"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 356,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedbend.ramp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.744,
+        0,
+        -1.2
+      ],
+      [
+        0.744,
+        0.7992,
+        1.2
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.05578125,
+          1.125
+        ],
+        "size": [
+          1.488,
+          0.1115625,
+          0.15
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.0760625,
+          0.975
+        ],
+        "size": [
+          1.488,
+          0.152125,
+          0.15
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.09634375,
+          0.825
+        ],
+        "size": [
+          1.488,
+          0.1926875,
+          0.15
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.116625,
+          0.675
+        ],
+        "size": [
+          1.488,
+          0.23325,
+          0.15
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.13690625,
+          0.525
+        ],
+        "size": [
+          1.488,
+          0.2738125,
+          0.15
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.1571875,
+          0.375
+        ],
+        "size": [
+          1.488,
+          0.314375,
+          0.15
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.17746875,
+          0.2250000000000001
+        ],
+        "size": [
+          1.488,
+          0.3549375,
+          0.15
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.19775,
+          0.07499999999999996
+        ],
+        "size": [
+          1.488,
+          0.3955,
+          0.15
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.21803125,
+          -0.07499999999999996
+        ],
+        "size": [
+          1.488,
+          0.4360625,
+          0.15
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.2383125,
+          -0.22499999999999987
+        ],
+        "size": [
+          1.488,
+          0.476625,
+          0.15
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.25859375,
+          -0.375
+        ],
+        "size": [
+          1.488,
+          0.5171875,
+          0.15
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.278875,
+          -0.5249999999999999
+        ],
+        "size": [
+          1.488,
+          0.55775,
+          0.15
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.29915625,
+          -0.6749999999999998
+        ],
+        "size": [
+          1.488,
+          0.5983125,
+          0.15
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.3194375,
+          -0.825
+        ],
+        "size": [
+          1.488,
+          0.638875,
+          0.15
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.33971874999999996,
+          -0.9750000000000001
+        ],
+        "size": [
+          1.488,
+          0.6794374999999999,
+          0.15
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.36,
+          -1.125
+        ],
+        "size": [
+          1.488,
+          0.72,
+          0.15
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dock ramp from Reedbend   /   Stilt hamlet",
+    "dimensions_m": [
+      1.488,
+      0.7992,
+      2.4
+    ],
+    "file": "portable/reedbend/ramp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dock ramp",
+    "pivot": "ground",
+    "preview": "previews/reedbend/ramp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "624d1d48d7be7fe0e2bdf0e5b6182bd7e5e0b15414f708834ce1016ca1124586",
+    "sockets_m": {},
+    "source": "source/reedbend.py#ramp",
+    "style": "stylized-low-poly",
+    "subcategory": "ramp",
+    "tags": [
+      "gangway",
+      "incline"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedbend.span": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.77438,
+        0,
+        -1.19901
+      ],
+      [
+        1.116,
+        1.488,
+        1.2
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0.09349999999999997,
+          0.659,
+          1
+        ],
+        "size": [
+          1.509,
+          0.122,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          0.22949999999999998,
+          0.659,
+          0.6
+        ],
+        "size": [
+          1.509,
+          0.122,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          0.2975,
+          0.659,
+          0.2
+        ],
+        "size": [
+          1.509,
+          0.122,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          0.2975,
+          0.659,
+          -0.2
+        ],
+        "size": [
+          1.509,
+          0.122,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          0.22949999999999998,
+          0.659,
+          -0.6
+        ],
+        "size": [
+          1.509,
+          0.122,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          0.09349999999999997,
+          0.659,
+          -1
+        ],
+        "size": [
+          1.509,
+          0.122,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          -0.6345000000000001,
+          1.064,
+          1
+        ],
+        "size": [
+          0.146,
+          0.819,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          -0.4985,
+          1.064,
+          0.6
+        ],
+        "size": [
+          0.146,
+          0.819,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          -0.4305,
+          1.064,
+          0.2
+        ],
+        "size": [
+          0.146,
+          0.819,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          -0.4305,
+          1.064,
+          -0.2
+        ],
+        "size": [
+          0.146,
+          0.819,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          -0.4985,
+          1.064,
+          -0.6
+        ],
+        "size": [
+          0.146,
+          0.819,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          -0.6345000000000001,
+          1.064,
+          -1
+        ],
+        "size": [
+          0.146,
+          0.819,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          0.8214999999999999,
+          1.064,
+          1
+        ],
+        "size": [
+          0.146,
+          0.819,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          0.9575,
+          1.064,
+          0.6
+        ],
+        "size": [
+          0.146,
+          0.819,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          1.0255,
+          1.064,
+          0.2
+        ],
+        "size": [
+          0.146,
+          0.819,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          1.0255,
+          1.064,
+          -0.2
+        ],
+        "size": [
+          0.146,
+          0.819,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          0.9575,
+          1.064,
+          -0.6
+        ],
+        "size": [
+          0.146,
+          0.819,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          0.8214999999999999,
+          1.064,
+          -1
+        ],
+        "size": [
+          0.146,
+          0.819,
+          0.4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bowed span from Reedbend   /   Stilt hamlet",
+    "dimensions_m": [
+      1.89038,
+      1.488,
+      2.39901
+    ],
+    "file": "portable/reedbend/span.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bowed span",
+    "pivot": "ground",
+    "preview": "previews/reedbend/span.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "67573879e756a0f14a8e8bea9e0184bc335ee0613ecfd44aa3753108c930c07f",
+    "sockets_m": {},
+    "source": "source/reedbend.py#span",
+    "style": "stylized-low-poly",
+    "subcategory": "span",
+    "tags": [
+      "boardwalk",
+      "curve"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 640,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedbend.stairs": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7385,
+        0.0,
+        -0.659
+      ],
+      [
+        0.7385,
+        0.72,
+        0.659
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.09,
+          0.49650000000000005
+        ],
+        "size": [
+          1.477,
+          0.18,
+          0.331
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.18,
+          0.1655
+        ],
+        "size": [
+          1.477,
+          0.36,
+          0.331
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.27,
+          -0.1655
+        ],
+        "size": [
+          1.477,
+          0.54,
+          0.331
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.36,
+          -0.49650000000000005
+        ],
+        "size": [
+          1.477,
+          0.72,
+          0.331
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stilt steps from Reedbend   /   Stilt hamlet",
+    "dimensions_m": [
+      1.477,
+      0.72,
+      1.318
+    ],
+    "file": "portable/reedbend/stairs.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stilt steps",
+    "pivot": "ground",
+    "preview": "previews/reedbend/stairs.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c11165c930e2876f23ffe0e44a37bc87439f3c5a14db1959d397c901375e33d1",
+    "sockets_m": {},
+    "source": "source/reedbend.py#stairs",
+    "style": "stylized-low-poly",
+    "subcategory": "stairs",
+    "tags": [
+      "stair",
+      "approach"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
