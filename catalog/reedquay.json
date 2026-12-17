@@ -1,0 +1,668 @@
+{
+  "reedquay.blind": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.88094,
+        0.0,
+        -0.39685
+      ],
+      [
+        0.88094,
+        1.696,
+        0.04385
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.805,
+          0
+        ],
+        "size": [
+          1.656,
+          1.61,
+          0.32
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Folding blind from Reedquay   /   Cargo landing",
+    "dimensions_m": [
+      1.76188,
+      1.696,
+      0.4407
+    ],
+    "file": "portable/reedquay/blind.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Folding blind",
+    "pivot": "ground",
+    "preview": "previews/reedquay/blind.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dc3a18fa22cc46f7cd4f65a1deafab1ee8f666688e233a589a1f4658079f6593",
+    "sockets_m": {},
+    "source": "source/reedquay.py#blind",
+    "style": "stylized-low-poly",
+    "subcategory": "blind",
+    "tags": [
+      "reed",
+      "privacy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "medieval"
+    ],
+    "triangles": 588,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedquay.bollard": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.328,
+        0,
+        -0.21863
+      ],
+      [
+        0.498,
+        0.864,
+        0.39266
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.416,
+          0
+        ],
+        "size": [
+          0.352,
+          0.832,
+          0.347
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mooring post from Reedquay   /   Cargo landing",
+    "dimensions_m": [
+      0.826,
+      0.864,
+      0.61129
+    ],
+    "file": "portable/reedquay/bollard.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mooring post",
+    "pivot": "ground",
+    "preview": "previews/reedquay/bollard.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6e93472e198ec8f7b8137bc4d7bf43fab7d35d6b5654cf3726142e270c27214c",
+    "sockets_m": {},
+    "source": "source/reedquay.py#bollard",
+    "style": "stylized-low-poly",
+    "subcategory": "bollard",
+    "tags": [
+      "tether",
+      "rope"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "medieval"
+    ],
+    "triangles": 376,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedquay.catcher": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.689,
+        0,
+        -0.689
+      ],
+      [
+        0.689,
+        1.24,
+        0.689
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5785,
+          0
+        ],
+        "size": [
+          0.777,
+          1.157,
+          0.762
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rain funnel from Reedquay   /   Cargo landing",
+    "dimensions_m": [
+      1.378,
+      1.24,
+      1.378
+    ],
+    "file": "portable/reedquay/catcher.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rain funnel",
+    "pivot": "ground",
+    "preview": "previews/reedquay/catcher.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6e924b1261bd54e08c74217d305ee35e463f683abb30cf249d8309a4ecc68b04",
+    "sockets_m": {},
+    "source": "source/reedquay.py#catcher",
+    "style": "stylized-low-poly",
+    "subcategory": "catcher",
+    "tags": [
+      "collector",
+      "tap"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "medieval"
+    ],
+    "triangles": 268,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedquay.hoist": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3405,
+        0.0,
+        -0.362
+      ],
+      [
+        1.473,
+        2.212,
+        0.362
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0485,
+          0
+        ],
+        "size": [
+          0.499,
+          2.097,
+          0.516
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Basket crane from Reedquay   /   Cargo landing",
+    "dimensions_m": [
+      1.8135,
+      2.212,
+      0.724
+    ],
+    "file": "portable/reedquay/hoist.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Basket crane",
+    "pivot": "ground",
+    "preview": "previews/reedquay/hoist.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "501e30d0b6439da99d931d8f06ef5f9d3436340358b7dc89fd37b84558e712ac",
+    "sockets_m": {},
+    "source": "source/reedquay.py#hoist",
+    "style": "stylized-low-poly",
+    "subcategory": "hoist",
+    "tags": [
+      "cargo",
+      "lift"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "medieval"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedquay.jetty": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.0,
+        0,
+        -1.0
+      ],
+      [
+        3.0,
+        1.2,
+        2.8
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6,
+          0
+        ],
+        "size": [
+          6,
+          1.2,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.6,
+          1.9
+        ],
+        "size": [
+          2,
+          1.2,
+          1.8
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Freight junction from Reedquay   /   Cargo landing",
+    "dimensions_m": [
+      6.0,
+      1.2,
+      3.8
+    ],
+    "file": "portable/reedquay/jetty.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Freight junction",
+    "pivot": "ground",
+    "preview": "previews/reedquay/jetty.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c8b9e5a6d339f71f910d3dbaf84071312696e1e8bad6fa7fbb3338b289567773",
+    "sockets_m": {},
+    "source": "source/reedquay.py#jetty",
+    "style": "stylized-low-poly",
+    "subcategory": "jetty",
+    "tags": [
+      "stilt",
+      "pier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "medieval"
+    ],
+    "triangles": 636,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedquay.ramp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1,
+        0,
+        -2.40169
+      ],
+      [
+        1,
+        1.2,
+        2.4
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.03,
+          2.28
+        ],
+        "size": [
+          2,
+          0.06,
+          0.24
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.06,
+          2.04
+        ],
+        "size": [
+          2,
+          0.12,
+          0.24
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.09,
+          1.7999999999999998
+        ],
+        "size": [
+          2,
+          0.18,
+          0.24
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.12,
+          1.56
+        ],
+        "size": [
+          2,
+          0.24,
+          0.24
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.15,
+          1.3199999999999998
+        ],
+        "size": [
+          2,
+          0.3,
+          0.24
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.18,
+          1.08
+        ],
+        "size": [
+          2,
+          0.36,
+          0.24
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.21,
+          0.84
+        ],
+        "size": [
+          2,
+          0.42,
+          0.24
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.24,
+          0.6
+        ],
+        "size": [
+          2,
+          0.48,
+          0.24
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.27,
+          0.36
+        ],
+        "size": [
+          2,
+          0.54,
+          0.24
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.3,
+          0.12
+        ],
+        "size": [
+          2,
+          0.6,
+          0.24
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.32999999999999996,
+          -0.12
+        ],
+        "size": [
+          2,
+          0.6599999999999999,
+          0.24
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.36,
+          -0.36
+        ],
+        "size": [
+          2,
+          0.72,
+          0.24
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.39,
+          -0.6
+        ],
+        "size": [
+          2,
+          0.78,
+          0.24
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.42,
+          -0.84
+        ],
+        "size": [
+          2,
+          0.84,
+          0.24
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.44999999999999996,
+          -1.08
+        ],
+        "size": [
+          2,
+          0.8999999999999999,
+          0.24
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.48,
+          -1.3199999999999998
+        ],
+        "size": [
+          2,
+          0.96,
+          0.24
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.51,
+          -1.56
+        ],
+        "size": [
+          2,
+          1.02,
+          0.24
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.54,
+          -1.7999999999999998
+        ],
+        "size": [
+          2,
+          1.08,
+          0.24
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.57,
+          -2.04
+        ],
+        "size": [
+          2,
+          1.14,
+          0.24
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.6,
+          -2.28
+        ],
+        "size": [
+          2,
+          1.2,
+          0.24
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cargo incline from Reedquay   /   Cargo landing",
+    "dimensions_m": [
+      2,
+      1.2,
+      4.80169
+    ],
+    "file": "portable/reedquay/ramp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cargo incline",
+    "pivot": "ground",
+    "preview": "previews/reedquay/ramp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c9cbd660e2abb25e4817ea0c0fb97f3ecf5b08f783385353aa2d79a9457e7623",
+    "sockets_m": {},
+    "source": "source/reedquay.py#ramp",
+    "style": "stylized-low-poly",
+    "subcategory": "ramp",
+    "tags": [
+      "ramp",
+      "boards"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "medieval"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

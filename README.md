@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Rushbraid](showcase/rushbraid-v0.1.0-contact-sheet.png) · [Models](portable/rushbraid) · [Demo](previews/rushbraid/rushbraid-v0.1.0-preview.png) · [Guide](docs/RUSHBRAID.md)
+
+[Reedquay](showcase/reedquay-v0.1.0-contact-sheet.png) · [Models](portable/reedquay) · [Demo](previews/reedquay/reedquay-v0.1.0-preview.png) · [Guide](docs/REEDQUAY.md)
+
 [Rootwick](showcase/rootwick-v0.1.0-contact-sheet.png) · [Models](portable/rootwick) · [Demo](previews/rootwick/rootwick-v0.1.0-preview.png) · [Guide](docs/ROOTWICK.md)
 
 [Sporevault](showcase/sporevault-v0.1.0-contact-sheet.png) · [Models](portable/sporevault) · [Demo](previews/sporevault/sporevault-v0.1.0-preview.png) · [Guide](docs/SPOREVAULT.md)

@@ -282,6 +282,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Skerryfolk | source/skerryfolk.py, source/mesh.py | Original AI-assisted seabirds, sea thrift and nesting ledge. |
 | Sporevault | source/sporevault.py, source/mesh.py | Original AI-assisted mushroom grow sacks, vaulted entrance and harvest equipment. |
 | Rootwick | source/rootwick.py, source/mesh.py | Original AI-assisted root storage, fruit crates and winter produce handling fixtures. |
+| Reedquay | source/reedquay.py, source/mesh.py | Original AI-assisted marsh cargo landing, ramp and hoisting fixtures. |
+| Rushbraid | source/rushbraid.py, source/mesh.py | Original AI-assisted thatching, mat making and wicker forming equipment. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
