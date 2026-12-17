@@ -1,0 +1,632 @@
+{
+  "ebbcut.fan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        0.525,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.068,
+          0
+        ],
+        "size": [
+          4,
+          0.136,
+          4
+        ]
+      },
+      {
+        "center": [
+          -1.613,
+          0.2985,
+          0
+        ],
+        "size": [
+          0.774,
+          0.325,
+          4
+        ]
+      },
+      {
+        "center": [
+          1.613,
+          0.2985,
+          0
+        ],
+        "size": [
+          0.774,
+          0.325,
+          4
+        ]
+      },
+      {
+        "center": [
+          -0.969,
+          0.286,
+          0.142
+        ],
+        "size": [
+          0.52,
+          0.3,
+          1.733
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Silt fan from Ebbcut   /   Outgoing tide",
+    "dimensions_m": [
+      4.0,
+      0.525,
+      4.0
+    ],
+    "file": "portable/ebbcut/fan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Silt fan",
+    "pivot": "ground",
+    "preview": "previews/ebbcut/fan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3fec2407a36a3de42d02e6c78b5d341930acb899099ad4f36789a2908f6f5c48",
+    "sockets_m": {},
+    "source": "source/ebbcut.py#fan",
+    "style": "stylized-low-poly",
+    "subcategory": "fan",
+    "tags": [
+      "outwash",
+      "delta"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "estuary"
+    ],
+    "triangles": 800,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ebbcut.landing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        1.018,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.068,
+          0
+        ],
+        "size": [
+          4,
+          0.136,
+          4
+        ]
+      },
+      {
+        "center": [
+          -1.613,
+          0.2985,
+          0
+        ],
+        "size": [
+          0.774,
+          0.325,
+          4
+        ]
+      },
+      {
+        "center": [
+          1.613,
+          0.2985,
+          0
+        ],
+        "size": [
+          0.774,
+          0.325,
+          4
+        ]
+      },
+      {
+        "center": [
+          -0.964,
+          0.248,
+          0
+        ],
+        "size": [
+          0.516,
+          0.224,
+          1.376
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Clay landing from Ebbcut   /   Outgoing tide",
+    "dimensions_m": [
+      4.0,
+      1.018,
+      4.0
+    ],
+    "file": "portable/ebbcut/landing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Clay landing",
+    "pivot": "ground",
+    "preview": "previews/ebbcut/landing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4b3aa915e3d5dec3b4a7c36d37216e375fa21f538646c91e315f89b523cd77c7",
+    "sockets_m": {},
+    "source": "source/ebbcut.py#landing",
+    "style": "stylized-low-poly",
+    "subcategory": "landing",
+    "tags": [
+      "cut",
+      "stair"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "estuary"
+    ],
+    "triangles": 780,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ebbcut.ledge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        1.115,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.068,
+          0
+        ],
+        "size": [
+          4,
+          0.136,
+          4
+        ]
+      },
+      {
+        "center": [
+          -1.613,
+          0.2985,
+          0
+        ],
+        "size": [
+          0.774,
+          0.325,
+          4
+        ]
+      },
+      {
+        "center": [
+          1.613,
+          0.5965,
+          0
+        ],
+        "size": [
+          0.774,
+          0.921,
+          4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Undercut from Ebbcut   /   Outgoing tide",
+    "dimensions_m": [
+      4.0,
+      1.115,
+      4.0
+    ],
+    "file": "portable/ebbcut/ledge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Undercut",
+    "pivot": "ground",
+    "preview": "previews/ebbcut/ledge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "01c17dbdfb6284d2345cd776921d2e66fea986b9e9d329f9c9c1928dc57f1a6a",
+    "sockets_m": {},
+    "source": "source/ebbcut.py#ledge",
+    "style": "stylized-low-poly",
+    "subcategory": "ledge",
+    "tags": [
+      "eroded",
+      "bluff"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "estuary"
+    ],
+    "triangles": 872,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ebbcut.meander": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        0.98751,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.068,
+          0
+        ],
+        "size": [
+          4,
+          0.136,
+          4
+        ]
+      },
+      {
+        "center": [
+          -1.613,
+          0.2985,
+          0
+        ],
+        "size": [
+          0.774,
+          0.325,
+          4
+        ]
+      },
+      {
+        "center": [
+          1.613,
+          0.2985,
+          0
+        ],
+        "size": [
+          0.774,
+          0.325,
+          4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reed bend from Ebbcut   /   Outgoing tide",
+    "dimensions_m": [
+      4.0,
+      0.98751,
+      4.0
+    ],
+    "file": "portable/ebbcut/meander.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reed bend",
+    "pivot": "ground",
+    "preview": "previews/ebbcut/meander.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b1631b99d37ee8cbd1e2a3bc01cf1c4b394a2999d02af6168e713f491e673f0d",
+    "sockets_m": {},
+    "source": "source/ebbcut.py#meander",
+    "style": "stylized-low-poly",
+    "subcategory": "meander",
+    "tags": [
+      "meander",
+      "reeds"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "estuary"
+    ],
+    "triangles": 1012,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ebbcut.shallows": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        0.483,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.068,
+          0
+        ],
+        "size": [
+          4,
+          0.136,
+          4
+        ]
+      },
+      {
+        "center": [
+          -1.613,
+          0.2985,
+          0
+        ],
+        "size": [
+          0.774,
+          0.325,
+          4
+        ]
+      },
+      {
+        "center": [
+          1.613,
+          0.2985,
+          0
+        ],
+        "size": [
+          0.774,
+          0.325,
+          4
+        ]
+      },
+      {
+        "center": [
+          -0.866,
+          0.246,
+          -0.113
+        ],
+        "size": [
+          0.568,
+          0.22,
+          0.515
+        ]
+      },
+      {
+        "center": [
+          0.866,
+          0.246,
+          -0.113
+        ],
+        "size": [
+          0.568,
+          0.22,
+          0.515
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tidal ford from Ebbcut   /   Outgoing tide",
+    "dimensions_m": [
+      4.0,
+      0.483,
+      4.0
+    ],
+    "file": "portable/ebbcut/shallows.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tidal ford",
+    "pivot": "ground",
+    "preview": "previews/ebbcut/shallows.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7a48cbbda4937f9a3e5e4d130e03425fb9caa9d72aa888e1336ce582e6d10e39",
+    "sockets_m": {},
+    "source": "source/ebbcut.py#shallows",
+    "style": "stylized-low-poly",
+    "subcategory": "shallows",
+    "tags": [
+      "stone",
+      "step"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "estuary"
+    ],
+    "triangles": 736,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ebbcut.snag": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        1.14364,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.068,
+          0
+        ],
+        "size": [
+          4,
+          0.136,
+          4
+        ]
+      },
+      {
+        "center": [
+          -1.613,
+          0.2985,
+          0
+        ],
+        "size": [
+          0.774,
+          0.325,
+          4
+        ]
+      },
+      {
+        "center": [
+          1.613,
+          0.2985,
+          0
+        ],
+        "size": [
+          0.774,
+          0.325,
+          4
+        ]
+      },
+      {
+        "center": [
+          0.936,
+          0.488,
+          -0.443
+        ],
+        "size": [
+          0.347,
+          0.654,
+          1.676
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Snared limb from Ebbcut   /   Outgoing tide",
+    "dimensions_m": [
+      4.0,
+      1.14364,
+      4.0
+    ],
+    "file": "portable/ebbcut/snag.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Snared limb",
+    "pivot": "ground",
+    "preview": "previews/ebbcut/snag.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7c33e6686901e8311e690152b1f7d6100b4ca1d659562b265b2e7c55f21c1726",
+    "sockets_m": {},
+    "source": "source/ebbcut.py#snag",
+    "style": "stylized-low-poly",
+    "subcategory": "snag",
+    "tags": [
+      "root",
+      "snag"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "estuary"
+    ],
+    "triangles": 696,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

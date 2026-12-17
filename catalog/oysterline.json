@@ -1,0 +1,428 @@
+{
+  "oysterline.bag": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.966,
+        0.0,
+        -0.68443
+      ],
+      [
+        0.966,
+        0.289,
+        0.68443
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.134,
+          0
+        ],
+        "size": [
+          1.894,
+          0.268,
+          1.243
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grow bag from Oysterline   /   Shellfish farm",
+    "dimensions_m": [
+      1.932,
+      0.289,
+      1.36886
+    ],
+    "file": "portable/oysterline/bag.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grow bag",
+    "pivot": "ground",
+    "preview": "previews/oysterline/bag.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7001002bf27b0b2003d0e4ee4a869c1c0ea883a68d96fe6740f4d04a9d437ca7",
+    "sockets_m": {},
+    "source": "source/oysterline.py#bag",
+    "style": "stylized-low-poly",
+    "subcategory": "bag",
+    "tags": [
+      "mesh",
+      "float"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "rural"
+    ],
+    "triangles": 1284,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oysterline.basket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.49261,
+        0,
+        -0.482
+      ],
+      [
+        0.49261,
+        0.68351,
+        0.482
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.283,
+          0
+        ],
+        "size": [
+          0.798,
+          0.566,
+          0.814
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shell basket from Oysterline   /   Shellfish farm",
+    "dimensions_m": [
+      0.98522,
+      0.68351,
+      0.964
+    ],
+    "file": "portable/oysterline/basket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shell basket",
+    "pivot": "ground",
+    "preview": "previews/oysterline/basket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4c7be781e8f8107f83fc0d6f8ee418e435d10a6618e3128ffb4eacf76d1c6f7c",
+    "sockets_m": {},
+    "source": "source/oysterline.py#basket",
+    "style": "stylized-low-poly",
+    "subcategory": "basket",
+    "tags": [
+      "harvest",
+      "oysters"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "rural"
+    ],
+    "triangles": 1224,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oysterline.floatmark": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.25278,
+        0,
+        -0.26491
+      ],
+      [
+        0.4685,
+        1.56,
+        0.26491
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6915,
+          0
+        ],
+        "size": [
+          0.383,
+          1.383,
+          0.377
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Farm limit from Oysterline   /   Shellfish farm",
+    "dimensions_m": [
+      0.72128,
+      1.56,
+      0.52982
+    ],
+    "file": "portable/oysterline/floatmark.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Farm limit",
+    "pivot": "ground",
+    "preview": "previews/oysterline/floatmark.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "73ad27d835e8df8338c113481545cd8fe12a8be948cf92c22cb18791edccbee8",
+    "sockets_m": {},
+    "source": "source/oysterline.py#floatmark",
+    "style": "stylized-low-poly",
+    "subcategory": "floatmark",
+    "tags": [
+      "buoy",
+      "pennant"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "rural"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oysterline.grade": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.919,
+        0.0,
+        -0.5465
+      ],
+      [
+        0.919,
+        1.0945,
+        0.5465
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5015,
+          0
+        ],
+        "size": [
+          1.811,
+          1.003,
+          1.067
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grading screen from Oysterline   /   Shellfish farm",
+    "dimensions_m": [
+      1.838,
+      1.0945,
+      1.093
+    ],
+    "file": "portable/oysterline/grade.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grading screen",
+    "pivot": "ground",
+    "preview": "previews/oysterline/grade.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4e3f0fc634b70b8f7b603f4224dd7f014f77064cdd8d0683a11ec18b882ffc41",
+    "sockets_m": {},
+    "source": "source/oysterline.py#grade",
+    "style": "stylized-low-poly",
+    "subcategory": "grade",
+    "tags": [
+      "sorting",
+      "rails"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "rural"
+    ],
+    "triangles": 756,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oysterline.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.046,
+        0,
+        -0.10529
+      ],
+      [
+        1.046,
+        1.679,
+        0.23503
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8375,
+          0
+        ],
+        "size": [
+          2.01,
+          1.675,
+          0.347
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cultch stakes from Oysterline   /   Shellfish farm",
+    "dimensions_m": [
+      2.092,
+      1.679,
+      0.34032
+    ],
+    "file": "portable/oysterline/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cultch stakes",
+    "pivot": "ground",
+    "preview": "previews/oysterline/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "188ed5ddd3b1724f1b11405bd92e57596e7e58760a871e211373a2681145da54",
+    "sockets_m": {},
+    "source": "source/oysterline.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "shell",
+      "strings"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "rural"
+    ],
+    "triangles": 996,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oysterline.rake": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.38604,
+        0.0,
+        -0.04518
+      ],
+      [
+        0.38604,
+        1.8006,
+        0.6515
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.711,
+          0
+        ],
+        "size": [
+          0.463,
+          1.422,
+          0.495
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Harvest tongs from Oysterline   /   Shellfish farm",
+    "dimensions_m": [
+      0.77208,
+      1.8006,
+      0.69668
+    ],
+    "file": "portable/oysterline/rake.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Harvest tongs",
+    "pivot": "ground",
+    "preview": "previews/oysterline/rake.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b47ab02df5e56e2a6baeae52b88e94bc33a6b23d618bb9d2aca41016405226e8",
+    "sockets_m": {},
+    "source": "source/oysterline.py#rake",
+    "style": "stylized-low-poly",
+    "subcategory": "rake",
+    "tags": [
+      "oyster",
+      "rake"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "rural"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
