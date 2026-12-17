@@ -207,6 +207,9 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Coalrest | source/coalrest.py, source/mesh.py | Original AI-assisted mine shift sleeping quarters and washroom fittings. |
 | Foamline | source/foamline.py, source/mesh.py | Original AI-assisted mint enamel coin laundry fixtures and linen handling props. |
 | Branchwake | source/branchwake.py, source/mesh.py | Original AI-assisted timber canopy deck with a signal station and low rain shelter. |
+| Curbcraft | source/curbcraft.py, source/mesh.py | Original AI-assisted road repair equipment, drain grate and utility access cover. |
+| Presswalk | source/presswalk.py, source/mesh.py | Original AI-assisted urban newspaper kiosk, magazine stands and parcel lockers. |
+| Parkbend | source/parkbend.py, source/mesh.py | Original AI-assisted street parking and scooter plaza props. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |

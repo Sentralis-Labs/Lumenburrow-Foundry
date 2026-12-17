@@ -1,0 +1,440 @@
+{
+  "parkbend.arm": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.4085,
+        0.0,
+        -0.232
+      ],
+      [
+        1.3475,
+        1.241,
+        0.314
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.147,
+          0.612,
+          0
+        ],
+        "size": [
+          0.426,
+          1.224,
+          0.389
+        ]
+      },
+      {
+        "center": [
+          0.191,
+          1.1,
+          0.234
+        ],
+        "size": [
+          2.282,
+          0.138,
+          0.099
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Entry arm from Parkbend   /   Transit plaza",
+    "dimensions_m": [
+      2.756,
+      1.241,
+      0.546
+    ],
+    "file": "portable/parkbend/arm.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Entry arm",
+    "pivot": "ground",
+    "preview": "previews/parkbend/arm.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3f7e1d944548897b582c06d2a4c19122938f6eee8463c439eeb7c2c74a070266",
+    "sockets_m": {},
+    "source": "source/parkbend.py#arm",
+    "style": "stylized-low-poly",
+    "subcategory": "arm",
+    "tags": [
+      "parking",
+      "gate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 164,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "parkbend.meter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.298,
+        0.0,
+        -0.2305
+      ],
+      [
+        0.298,
+        1.7835,
+        0.3285
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.87,
+          0
+        ],
+        "size": [
+          0.487,
+          1.74,
+          0.363
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pay station from Parkbend   /   Transit plaza",
+    "dimensions_m": [
+      0.596,
+      1.7835,
+      0.559
+    ],
+    "file": "portable/parkbend/meter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pay station",
+    "pivot": "ground",
+    "preview": "previews/parkbend/meter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "573beb3c4e54e6f0d0348f2f0fbf7ac08a3a6c365de79e6274d10fcf9cbbbc75",
+    "sockets_m": {},
+    "source": "source/parkbend.py#meter",
+    "style": "stylized-low-poly",
+    "subcategory": "meter",
+    "tags": [
+      "keypad",
+      "terminal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "parkbend.post": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5615,
+        0,
+        -0.231
+      ],
+      [
+        0.5615,
+        2.31,
+        0.231
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.149,
+          0
+        ],
+        "size": [
+          0.32,
+          2.298,
+          0.32
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Direction post from Parkbend   /   Transit plaza",
+    "dimensions_m": [
+      1.123,
+      2.31,
+      0.462
+    ],
+    "file": "portable/parkbend/post.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Direction post",
+    "pivot": "ground",
+    "preview": "previews/parkbend/post.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "46ed1737d5328ce8f33501f6326ec5d007f192d73ba103315c7b551d4513cd86",
+    "sockets_m": {},
+    "source": "source/parkbend.py#post",
+    "style": "stylized-low-poly",
+    "subcategory": "post",
+    "tags": [
+      "exit",
+      "arrows"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "parkbend.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8655,
+        0.0,
+        -0.36
+      ],
+      [
+        0.8655,
+        0.907,
+        0.36
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4315,
+          0
+        ],
+        "size": [
+          1.624,
+          0.863,
+          0.442
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Scooter rack from Parkbend   /   Transit plaza",
+    "dimensions_m": [
+      1.731,
+      0.907,
+      0.72
+    ],
+    "file": "portable/parkbend/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Scooter rack",
+    "pivot": "ground",
+    "preview": "previews/parkbend/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0ed0d94feaaa94ba36ee0e75c3eac30eed8e97efdbd99caff9eba5055c6bbbf8",
+    "sockets_m": {},
+    "source": "source/parkbend.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "handle",
+      "clips"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "parkbend.seat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.079,
+        0.0,
+        -0.4265
+      ],
+      [
+        1.079,
+        1.066,
+        0.4265
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4125,
+          0
+        ],
+        "size": [
+          2.148,
+          0.825,
+          0.842
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Planter seat from Parkbend   /   Transit plaza",
+    "dimensions_m": [
+      2.158,
+      1.066,
+      0.853
+    ],
+    "file": "portable/parkbend/seat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Planter seat",
+    "pivot": "ground",
+    "preview": "previews/parkbend/seat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cb5e00ed5317e6a01993ed21134a6fb3ddb684e224dc6dd413708b00076a6c46",
+    "sockets_m": {},
+    "source": "source/parkbend.py#seat",
+    "style": "stylized-low-poly",
+    "subcategory": "seat",
+    "tags": [
+      "shrub",
+      "bench"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "parkbend.stop": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8595,
+        0.0,
+        -0.123
+      ],
+      [
+        0.8595,
+        0.162,
+        0.123
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.0755,
+          0
+        ],
+        "size": [
+          1.718,
+          0.151,
+          0.235
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Curb stop from Parkbend   /   Transit plaza",
+    "dimensions_m": [
+      1.719,
+      0.162,
+      0.246
+    ],
+    "file": "portable/parkbend/stop.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Curb stop",
+    "pivot": "ground",
+    "preview": "previews/parkbend/stop.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "158b85f15ec3129248e3be1ae052a38766fad7811add0e745f1362bd63437834",
+    "sockets_m": {},
+    "source": "source/parkbend.py#stop",
+    "style": "stylized-low-poly",
+    "subcategory": "stop",
+    "tags": [
+      "tire",
+      "buffer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 128,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

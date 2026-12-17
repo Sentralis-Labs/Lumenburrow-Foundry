@@ -1,0 +1,428 @@
+{
+  "curbcraft.barrier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9725,
+        0.0,
+        -0.3775
+      ],
+      [
+        0.9725,
+        1.185,
+        0.3775
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5205,
+          0
+        ],
+        "size": [
+          1.937,
+          1.041,
+          0.554
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Folding barrier from Curbcraft   /   Street maintenance",
+    "dimensions_m": [
+      1.945,
+      1.185,
+      0.755
+    ],
+    "file": "portable/curbcraft/barrier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Folding barrier",
+    "pivot": "ground",
+    "preview": "previews/curbcraft/barrier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1c48421499ee94ea7b73c0c71d97159035ba9ff0b8ecbda2356c28ed39a174db",
+    "sockets_m": {},
+    "source": "source/curbcraft.py#barrier",
+    "style": "stylized-low-poly",
+    "subcategory": "barrier",
+    "tags": [
+      "reflective",
+      "boards"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "curbcraft.barrow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.85306,
+        0.0,
+        -0.38
+      ],
+      [
+        1.04924,
+        0.912,
+        0.38
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.389,
+          0
+        ],
+        "size": [
+          1.414,
+          0.778,
+          0.691
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gravel barrow from Curbcraft   /   Street maintenance",
+    "dimensions_m": [
+      1.9023,
+      0.912,
+      0.76
+    ],
+    "file": "portable/curbcraft/barrow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gravel barrow",
+    "pivot": "ground",
+    "preview": "previews/curbcraft/barrow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "757d339854754a248d035ef38f62fe95bcf4542ce8a92941d5f8b136508a4e46",
+    "sockets_m": {},
+    "source": "source/curbcraft.py#barrow",
+    "style": "stylized-low-poly",
+    "subcategory": "barrow",
+    "tags": [
+      "road",
+      "repair"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "curbcraft.grid": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.672,
+        0.0,
+        -0.3605
+      ],
+      [
+        0.672,
+        0.1,
+        0.3605
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.0475,
+          0
+        ],
+        "size": [
+          1.336,
+          0.095,
+          0.708
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drain grid from Curbcraft   /   Street maintenance",
+    "dimensions_m": [
+      1.344,
+      0.1,
+      0.721
+    ],
+    "file": "portable/curbcraft/grid.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drain grid",
+    "pivot": "ground",
+    "preview": "previews/curbcraft/grid.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cfea6acb6ba01a58a217b855d4be6144557b8153211b21d2576455b31712c321",
+    "sockets_m": {},
+    "source": "source/curbcraft.py#grid",
+    "style": "stylized-low-poly",
+    "subcategory": "grid",
+    "tags": [
+      "cast",
+      "grate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "curbcraft.roller": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.618,
+        0.0,
+        -0.482
+      ],
+      [
+        0.98251,
+        1.20051,
+        0.482
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5345,
+          0
+        ],
+        "size": [
+          0.671,
+          1.069,
+          0.927
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Patch roller from Curbcraft   /   Street maintenance",
+    "dimensions_m": [
+      1.60051,
+      1.20051,
+      0.964
+    ],
+    "file": "portable/curbcraft/roller.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Patch roller",
+    "pivot": "ground",
+    "preview": "previews/curbcraft/roller.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ec49144b2bcadc7b165fd66f5189306dcfeeb96472fe3979320badbc6f65ecbf",
+    "sockets_m": {},
+    "source": "source/curbcraft.py#roller",
+    "style": "stylized-low-poly",
+    "subcategory": "roller",
+    "tags": [
+      "asphalt",
+      "drum"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 356,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "curbcraft.trolley": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.691,
+        0.0,
+        -0.426
+      ],
+      [
+        0.70397,
+        1.192,
+        0.426
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.59,
+          0
+        ],
+        "size": [
+          1.366,
+          1.18,
+          0.846
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bollard trolley from Curbcraft   /   Street maintenance",
+    "dimensions_m": [
+      1.39497,
+      1.192,
+      0.852
+    ],
+    "file": "portable/curbcraft/trolley.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bollard trolley",
+    "pivot": "ground",
+    "preview": "previews/curbcraft/trolley.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "67c72e421b6a3861bb8bbd5d1a1bb965dfe898fc14335248a1a0955f78d10517",
+    "sockets_m": {},
+    "source": "source/curbcraft.py#trolley",
+    "style": "stylized-low-poly",
+    "subcategory": "trolley",
+    "tags": [
+      "flexible",
+      "posts"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 1328,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "curbcraft.vault": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.596,
+        0.0,
+        -0.509
+      ],
+      [
+        0.596,
+        0.4995,
+        0.509
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2305,
+          0
+        ],
+        "size": [
+          1.189,
+          0.461,
+          1.01
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Utility vault from Curbcraft   /   Street maintenance",
+    "dimensions_m": [
+      1.192,
+      0.4995,
+      1.018
+    ],
+    "file": "portable/curbcraft/vault.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Utility vault",
+    "pivot": "ground",
+    "preview": "previews/curbcraft/vault.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cdfa5bbdce597cdfc00f23481a615efc4e8131a21516fbbfa66c92ea4ad2a4c9",
+    "sockets_m": {},
+    "source": "source/curbcraft.py#vault",
+    "style": "stylized-low-poly",
+    "subcategory": "vault",
+    "tags": [
+      "service",
+      "hatch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

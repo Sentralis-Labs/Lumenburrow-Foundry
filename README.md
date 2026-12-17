@@ -1,5 +1,11 @@
 # Lumenburrow Foundry
 
+[Parkbend](showcase/parkbend-v0.1.0-contact-sheet.png) · [Models](portable/parkbend) · [Demo](previews/parkbend/parkbend-v0.1.0-preview.png) · [Guide](docs/PARKBEND.md)
+
+[Presswalk](showcase/presswalk-v0.1.0-contact-sheet.png) · [Models](portable/presswalk) · [Demo](previews/presswalk/presswalk-v0.1.0-preview.png) · [Guide](docs/PRESSWALK.md)
+
+[Curbcraft](showcase/curbcraft-v0.1.0-contact-sheet.png) · [Models](portable/curbcraft) · [Demo](previews/curbcraft/curbcraft-v0.1.0-preview.png) · [Guide](docs/CURBCRAFT.md)
+
 [Branchwake](showcase/branchwake-v0.1.0-contact-sheet.png) · [Models](portable/branchwake) · [Demo](previews/branchwake/branchwake-v0.1.0-preview.png) · [Guide](docs/BRANCHWAKE.md)
 
 [Foamline](showcase/foamline-v0.1.0-contact-sheet.png) · [Models](portable/foamline) · [Demo](previews/foamline/foamline-v0.1.0-preview.png) · [Guide](docs/FOAMLINE.md)
