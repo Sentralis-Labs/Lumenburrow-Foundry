@@ -102,6 +102,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Grasscall | source/grasscall.py | Original AI-assisted side-view savanna mammals and grassland birds drawn on a pixel grid with a derived atlas. |
 | Kerbline | source/kerbline.py | Original AI-assisted asphalt and urban sidewalk junctions with yellow curbs drawn on a pixel grid with a derived atlas. |
 | Duskflare | source/duskflare.py | Original AI-assisted four animated dungeon lights drawn on a pixel grid with a derived atlas. |
+| Gearfield | source/gearfield.py | Original AI-assisted four animated farm machines drawn on a pixel grid with a derived atlas. |
 | Pantry Row | source/pantry.py | Original AI-assisted provisions drawn on a pixel grid with a derived atlas. |
 | Bookhaven | source/bookhaven.py, source/mesh.py | Original AI-assisted library furnishings in walnut and brass. |
 | Gilden | source/gilden.py, source/mesh.py | Original AI-assisted modular shop facades. |
