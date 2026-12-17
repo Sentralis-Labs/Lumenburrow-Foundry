@@ -1,0 +1,428 @@
+{
+  "havenflat.cooker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3,
+        0.0,
+        -0.3
+      ],
+      [
+        0.3,
+        0.933,
+        0.356
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          0.6,
+          0.9,
+          0.6
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Electric cooker from Havenflat   /   Apartment galley",
+    "dimensions_m": [
+      0.6,
+      0.933,
+      0.656
+    ],
+    "file": "portable/havenflat/cooker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Electric cooker",
+    "pivot": "ground",
+    "preview": "previews/havenflat/cooker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4c6eebe06865ba21882a0bf5bded7f656196edd03c0fcb08f5819461668a4012",
+    "sockets_m": {},
+    "source": "source/havenflat.py#cooker",
+    "style": "stylized-low-poly",
+    "subcategory": "cooker",
+    "tags": [
+      "oven",
+      "hob"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 488,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "havenflat.cupboard": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.299,
+        0.0,
+        -0.1665
+      ],
+      [
+        0.299,
+        0.652,
+        0.206
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.326,
+          0
+        ],
+        "size": [
+          0.596,
+          0.652,
+          0.332
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Upper cabinet from Havenflat   /   Apartment galley",
+    "dimensions_m": [
+      0.598,
+      0.652,
+      0.3725
+    ],
+    "file": "portable/havenflat/cupboard.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Upper cabinet",
+    "pivot": "ground",
+    "preview": "previews/havenflat/cupboard.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4573dd5d750602de6324792b4a32de90402fbac8203b47fd5d5f44ea3fbbb395",
+    "sockets_m": {},
+    "source": "source/havenflat.py#cupboard",
+    "style": "stylized-low-poly",
+    "subcategory": "cupboard",
+    "tags": [
+      "wall",
+      "storage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 72,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "havenflat.drawers": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3,
+        0.0,
+        -0.3
+      ],
+      [
+        0.3,
+        0.9,
+        0.342
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          0.6,
+          0.9,
+          0.6
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drawer unit from Havenflat   /   Apartment galley",
+    "dimensions_m": [
+      0.6,
+      0.9,
+      0.642
+    ],
+    "file": "portable/havenflat/drawers.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drawer unit",
+    "pivot": "ground",
+    "preview": "previews/havenflat/drawers.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7fc273fac87066cd2dc1bc5810db1d87ad39c095acfb82ad31fcb70f83ec3f87",
+    "sockets_m": {},
+    "source": "source/havenflat.py#drawers",
+    "style": "stylized-low-poly",
+    "subcategory": "drawers",
+    "tags": [
+      "cabinets",
+      "worktop"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "havenflat.fridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2965,
+        0.0,
+        -0.299
+      ],
+      [
+        0.2965,
+        1.86,
+        0.347
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.93,
+          0
+        ],
+        "size": [
+          0.596,
+          1.86,
+          0.6
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Refrigerator from Havenflat   /   Apartment galley",
+    "dimensions_m": [
+      0.593,
+      1.86,
+      0.646
+    ],
+    "file": "portable/havenflat/fridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Refrigerator",
+    "pivot": "ground",
+    "preview": "previews/havenflat/fridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9d2c98a2233bb6c0f3e8066c54858284b36feae71d4565735852c7f7c729185c",
+    "sockets_m": {},
+    "source": "source/havenflat.py#fridge",
+    "style": "stylized-low-poly",
+    "subcategory": "fridge",
+    "tags": [
+      "freezer",
+      "magnets"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "havenflat.hood": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2985,
+        0.0,
+        -0.257
+      ],
+      [
+        0.2985,
+        0.586,
+        0.271
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.29,
+          0
+        ],
+        "size": [
+          0.596,
+          0.58,
+          0.51
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Range hood from Havenflat   /   Apartment galley",
+    "dimensions_m": [
+      0.597,
+      0.586,
+      0.528
+    ],
+    "file": "portable/havenflat/hood.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Range hood",
+    "pivot": "ground",
+    "preview": "previews/havenflat/hood.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d7a2e29621867fb6b625174ec9e35ec1c17431dbb933f278ea23c7eb435f811f",
+    "sockets_m": {},
+    "source": "source/havenflat.py#hood",
+    "style": "stylized-low-poly",
+    "subcategory": "hood",
+    "tags": [
+      "extractor",
+      "vents"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "havenflat.sink": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3,
+        0.0,
+        -0.3
+      ],
+      [
+        0.3,
+        1.20033,
+        0.337
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          0.6,
+          0.9,
+          0.6
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Kitchen sink from Havenflat   /   Apartment galley",
+    "dimensions_m": [
+      0.6,
+      1.20033,
+      0.637
+    ],
+    "file": "portable/havenflat/sink.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Kitchen sink",
+    "pivot": "ground",
+    "preview": "previews/havenflat/sink.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "17b5d40b787967d878f65066796753482d32111bc2edc9caef830eb97f680fad",
+    "sockets_m": {},
+    "source": "source/havenflat.py#sink",
+    "style": "stylized-low-poly",
+    "subcategory": "sink",
+    "tags": [
+      "faucet",
+      "basin"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
