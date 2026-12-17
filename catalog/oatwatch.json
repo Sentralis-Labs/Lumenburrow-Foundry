@@ -1,0 +1,415 @@
+{
+  "oatwatch.cap": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.456,
+        0,
+        -1.456
+      ],
+      [
+        1.456,
+        2.722,
+        2.182
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.104,
+          0
+        ],
+        "size": [
+          2.531,
+          2.208,
+          2.53
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drive cap from Oatwatch   /   Windmill",
+    "dimensions_m": [
+      2.912,
+      2.722,
+      3.638
+    ],
+    "file": "portable/oatwatch/cap.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drive cap",
+    "pivot": "ground",
+    "preview": "previews/oatwatch/cap.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "36f08601e7686d9d1b34831af3e4f64de1dda60b97ac64a925de97705c8722c7",
+    "sockets_m": {},
+    "source": "source/oatwatch.py#cap",
+    "style": "stylized-low-poly",
+    "subcategory": "cap",
+    "tags": [
+      "axle",
+      "roof"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oatwatch.hoist": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.598,
+        0.0,
+        -0.511
+      ],
+      [
+        0.931,
+        2.171,
+        0.511
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0695,
+          0
+        ],
+        "size": [
+          1.011,
+          2.139,
+          0.751
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grain winch from Oatwatch   /   Windmill",
+    "dimensions_m": [
+      1.529,
+      2.171,
+      1.022
+    ],
+    "file": "portable/oatwatch/hoist.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grain winch",
+    "pivot": "ground",
+    "preview": "previews/oatwatch/hoist.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "122316424590fe340a53832193f1fb019f3949e13389220ea8356e07be2703a7",
+    "sockets_m": {},
+    "source": "source/oatwatch.py#hoist",
+    "style": "stylized-low-poly",
+    "subcategory": "hoist",
+    "tags": [
+      "hoist",
+      "hook"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oatwatch.sacks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7675,
+        0.0,
+        -0.49
+      ],
+      [
+        0.7675,
+        0.983,
+        0.49
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.448,
+          0
+        ],
+        "size": [
+          1.498,
+          0.896,
+          0.961
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sack stage from Oatwatch   /   Windmill",
+    "dimensions_m": [
+      1.535,
+      0.983,
+      0.98
+    ],
+    "file": "portable/oatwatch/sacks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sack stage",
+    "pivot": "ground",
+    "preview": "previews/oatwatch/sacks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3e1df27bf52930df979f831ce77e76adbf3790eae8167d2810beb4b756acf304",
+    "sockets_m": {},
+    "source": "source/oatwatch.py#sacks",
+    "style": "stylized-low-poly",
+    "subcategory": "sacks",
+    "tags": [
+      "grain",
+      "pallet"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oatwatch.sails": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.4,
+        0.0,
+        -0.224
+      ],
+      [
+        2.4,
+        4.8,
+        0.283
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Sail wheel from Oatwatch   /   Windmill",
+    "dimensions_m": [
+      4.8,
+      4.8,
+      0.507
+    ],
+    "file": "portable/oatwatch/sails.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sail wheel",
+    "pivot": "ground",
+    "preview": "previews/oatwatch/sails.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d49593fbb9f90f19faadd662e2a9065fe24e9fd3eb28e9bb16d868232fcfd9ba",
+    "sockets_m": {},
+    "source": "source/oatwatch.py#sails",
+    "style": "stylized-low-poly",
+    "subcategory": "sails",
+    "tags": [
+      "rotor",
+      "canvas"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oatwatch.stone": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.669,
+        0,
+        -0.65223
+      ],
+      [
+        0.669,
+        0.814,
+        0.65223
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2565,
+          0
+        ],
+        "size": [
+          1.183,
+          0.513,
+          1.187
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Millstone from Oatwatch   /   Windmill",
+    "dimensions_m": [
+      1.338,
+      0.814,
+      1.30446
+    ],
+    "file": "portable/oatwatch/stone.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Millstone",
+    "pivot": "ground",
+    "preview": "previews/oatwatch/stone.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d2993d83f5889ff8a2ddff9ff2d66a6ada3b93d8db445beef73103c2d7193e1e",
+    "sockets_m": {},
+    "source": "source/oatwatch.py#stone",
+    "style": "stylized-low-poly",
+    "subcategory": "stone",
+    "tags": [
+      "grind",
+      "handle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oatwatch.tower": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.668,
+        0,
+        -1.668
+      ],
+      [
+        1.668,
+        4.04,
+        1.797
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.02,
+          0
+        ],
+        "size": [
+          2.846,
+          4.04,
+          2.976
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mill tower from Oatwatch   /   Windmill",
+    "dimensions_m": [
+      3.336,
+      4.04,
+      3.465
+    ],
+    "file": "portable/oatwatch/tower.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mill tower",
+    "pivot": "ground",
+    "preview": "previews/oatwatch/tower.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0148af4851781ba13b6418b3053e8d5100ca8643dca2146ce6d7b9eb3f47d42c",
+    "sockets_m": {},
+    "source": "source/oatwatch.py#tower",
+    "style": "stylized-low-poly",
+    "subcategory": "tower",
+    "tags": [
+      "taper",
+      "door"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm"
+    ],
+    "triangles": 484,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
