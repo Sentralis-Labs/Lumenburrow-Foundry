@@ -1,0 +1,500 @@
+{
+  "brooklinen.boiler": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.593,
+        0,
+        -0.52
+      ],
+      [
+        0.593,
+        1.395,
+        0.52
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.505,
+          0
+        ],
+        "size": [
+          0.875,
+          1.01,
+          0.847
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Copper boiler from Brooklinen   /   Wash day",
+    "dimensions_m": [
+      1.186,
+      1.395,
+      1.04
+    ],
+    "file": "portable/brooklinen/boiler.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Copper boiler",
+    "pivot": "ground",
+    "preview": "previews/brooklinen/boiler.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2d264e1d137d15eb5f2c0461eee739a83f57d5eb2205f4ca2cdc0fb9254caace",
+    "sockets_m": {},
+    "source": "source/brooklinen.py#boiler",
+    "style": "stylized-low-poly",
+    "subcategory": "boiler",
+    "tags": [
+      "furnace",
+      "kettle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 464,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brooklinen.clothesline": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.539,
+        0.0,
+        -0.118
+      ],
+      [
+        1.539,
+        2.04,
+        0.118
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.417,
+          1,
+          0
+        ],
+        "size": [
+          0.158,
+          2,
+          0.151
+        ]
+      },
+      {
+        "center": [
+          1.417,
+          1,
+          0
+        ],
+        "size": [
+          0.158,
+          2,
+          0.151
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.281,
+          0
+        ],
+        "size": [
+          2.61,
+          1.079,
+          0.095
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drying line from Brooklinen   /   Wash day",
+    "dimensions_m": [
+      3.078,
+      2.04,
+      0.236
+    ],
+    "file": "portable/brooklinen/clothesline.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drying line",
+    "pivot": "ground",
+    "preview": "previews/brooklinen/clothesline.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f6c20b78f3f5061cb937af837c6454af1b9c6da1d56e9a8737b7d4385a31264f",
+    "sockets_m": {},
+    "source": "source/brooklinen.py#clothesline",
+    "style": "stylized-low-poly",
+    "subcategory": "clothesline",
+    "tags": [
+      "laundry",
+      "cloth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brooklinen.linen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.587,
+        0.0,
+        -0.25
+      ],
+      [
+        0.587,
+        1.6275,
+        0.25
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.83,
+          0
+        ],
+        "size": [
+          1.161,
+          1.66,
+          0.494
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Linen shelf from Brooklinen   /   Wash day",
+    "dimensions_m": [
+      1.174,
+      1.6275,
+      0.5
+    ],
+    "file": "portable/brooklinen/linen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Linen shelf",
+    "pivot": "ground",
+    "preview": "previews/brooklinen/linen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3147e3fd480012a210a1bd88c6700847dbba32db2a686a9d91a2abafa31fe44f",
+    "sockets_m": {},
+    "source": "source/brooklinen.py#linen",
+    "style": "stylized-low-poly",
+    "subcategory": "linen",
+    "tags": [
+      "folded",
+      "towels"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brooklinen.press": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4165,
+        0.0,
+        -0.285
+      ],
+      [
+        0.4165,
+        1.5955,
+        0.285
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7035,
+          0
+        ],
+        "size": [
+          0.736,
+          1.407,
+          0.539
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Soap press from Brooklinen   /   Wash day",
+    "dimensions_m": [
+      0.833,
+      1.5955,
+      0.57
+    ],
+    "file": "portable/brooklinen/press.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Soap press",
+    "pivot": "ground",
+    "preview": "previews/brooklinen/press.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "88a1f35389cd01fc1a4ea570477259de8b7ac0d5838015994c2d55f9a886a3cb",
+    "sockets_m": {},
+    "source": "source/brooklinen.py#press",
+    "style": "stylized-low-poly",
+    "subcategory": "press",
+    "tags": [
+      "screw",
+      "mold"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 248,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brooklinen.shelter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.4,
+        0.0,
+        -1.195
+      ],
+      [
+        1.4,
+        2.71939,
+        1.195
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.19,
+          1.12,
+          -0.881
+        ],
+        "size": [
+          0.167,
+          2.24,
+          0.168
+        ]
+      },
+      {
+        "center": [
+          -1.19,
+          1.12,
+          0.881
+        ],
+        "size": [
+          0.167,
+          2.24,
+          0.168
+        ]
+      },
+      {
+        "center": [
+          1.19,
+          1.12,
+          -0.881
+        ],
+        "size": [
+          0.167,
+          2.24,
+          0.168
+        ]
+      },
+      {
+        "center": [
+          1.19,
+          1.12,
+          0.881
+        ],
+        "size": [
+          0.167,
+          2.24,
+          0.168
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.358,
+          0
+        ],
+        "size": [
+          2.8,
+          0.82,
+          2.366
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wash shelter from Brooklinen   /   Wash day",
+    "dimensions_m": [
+      2.8,
+      2.71939,
+      2.39
+    ],
+    "file": "portable/brooklinen/shelter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wash shelter",
+    "pivot": "ground",
+    "preview": "previews/brooklinen/shelter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7ae37e05a15dec8f6fe5bd0996c2875485a58ff17da09d84bf8beddef4550617",
+    "sockets_m": {},
+    "source": "source/brooklinen.py#shelter",
+    "style": "stylized-low-poly",
+    "subcategory": "shelter",
+    "tags": [
+      "lean",
+      "shed"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brooklinen.trough": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5685,
+        0.0,
+        -0.35248
+      ],
+      [
+        0.5685,
+        1.24348,
+        0.337
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4495,
+          0
+        ],
+        "size": [
+          1.136,
+          0.899,
+          0.619
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Washboard tub from Brooklinen   /   Wash day",
+    "dimensions_m": [
+      1.137,
+      1.24348,
+      0.68948
+    ],
+    "file": "portable/brooklinen/trough.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Washboard tub",
+    "pivot": "ground",
+    "preview": "previews/brooklinen/trough.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "67ac1b084e9f27d56e77ac87f929e055785dc63138e90cbf664f331134f1a841",
+    "sockets_m": {},
+    "source": "source/brooklinen.py#trough",
+    "style": "stylized-low-poly",
+    "subcategory": "trough",
+    "tags": [
+      "rinse",
+      "basin"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
