@@ -1,0 +1,656 @@
+{
+  "walnut.cupboard": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5095,
+        0.0,
+        -0.33
+      ],
+      [
+        0.5095,
+        0.8045,
+        0.426
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.397,
+          0
+        ],
+        "size": [
+          0.984,
+          0.794,
+          0.678
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Under stair press from Walnut   /   Stair hall",
+    "dimensions_m": [
+      1.019,
+      0.8045,
+      0.756
+    ],
+    "file": "portable/walnut/cupboard.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Under stair press",
+    "pivot": "ground",
+    "preview": "previews/walnut/cupboard.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9114b7f442098470c81237052724332946d0c3bf0c5fddb2d80da8b6baf6c598",
+    "sockets_m": {},
+    "source": "source/walnut.py#cupboard",
+    "style": "stylized-low-poly",
+    "subcategory": "cupboard",
+    "tags": [
+      "storage",
+      "cabinet"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 140,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "walnut.flight": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.72,
+        0.0,
+        -1.44
+      ],
+      [
+        0.72,
+        1.28,
+        1.457
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.114,
+          1.26
+        ],
+        "size": [
+          1.44,
+          0.092,
+          0.36
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.274,
+          0.8999999999999999
+        ],
+        "size": [
+          1.44,
+          0.092,
+          0.36
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.434,
+          0.54
+        ],
+        "size": [
+          1.44,
+          0.092,
+          0.36
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.594,
+          0.18
+        ],
+        "size": [
+          1.44,
+          0.092,
+          0.36
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.754,
+          -0.18
+        ],
+        "size": [
+          1.44,
+          0.092,
+          0.36
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.9139999999999999,
+          -0.54
+        ],
+        "size": [
+          1.44,
+          0.092,
+          0.36
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.074,
+          -0.8999999999999999
+        ],
+        "size": [
+          1.44,
+          0.092,
+          0.36
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.234,
+          -1.26
+        ],
+        "size": [
+          1.44,
+          0.092,
+          0.36
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Oak flight from Walnut   /   Stair hall",
+    "dimensions_m": [
+      1.44,
+      1.28,
+      2.897
+    ],
+    "file": "portable/walnut/flight.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Oak flight",
+    "pivot": "ground",
+    "preview": "previews/walnut/flight.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7354701ab7e2f7f74f026f76bde1d0f836c9a0d6c5e6276048bb56b75ecd2a50",
+    "sockets_m": {},
+    "source": "source/walnut.py#flight",
+    "style": "stylized-low-poly",
+    "subcategory": "flight",
+    "tags": [
+      "stair",
+      "run"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "walnut.landing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7445,
+        0.0,
+        -0.72
+      ],
+      [
+        0.7445,
+        2.2165,
+        0.72
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.191,
+          0
+        ],
+        "size": [
+          1.44,
+          0.178,
+          1.44
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.724,
+          -0.664
+        ],
+        "size": [
+          1.429,
+          0.888,
+          0.118
+        ]
+      },
+      {
+        "center": [
+          -0.629,
+          0.55,
+          -0.624
+        ],
+        "size": [
+          0.138,
+          1.1,
+          0.138
+        ]
+      },
+      {
+        "center": [
+          -0.629,
+          0.55,
+          0.624
+        ],
+        "size": [
+          0.138,
+          1.1,
+          0.138
+        ]
+      },
+      {
+        "center": [
+          0.629,
+          0.55,
+          -0.624
+        ],
+        "size": [
+          0.138,
+          1.1,
+          0.138
+        ]
+      },
+      {
+        "center": [
+          0.629,
+          0.55,
+          0.624
+        ],
+        "size": [
+          0.138,
+          1.1,
+          0.138
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Turn landing from Walnut   /   Stair hall",
+    "dimensions_m": [
+      1.489,
+      2.2165,
+      1.44
+    ],
+    "file": "portable/walnut/landing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Turn landing",
+    "pivot": "ground",
+    "preview": "previews/walnut/landing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5dfe4b2aefd630d48bc4cff8adee372361474fb39b5e875e9c6f0f479ab25676",
+    "sockets_m": {},
+    "source": "source/walnut.py#landing",
+    "style": "stylized-low-poly",
+    "subcategory": "landing",
+    "tags": [
+      "corner",
+      "return"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "walnut.newel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.128,
+        0.0,
+        -0.128
+      ],
+      [
+        0.128,
+        1.324,
+        0.128
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5985,
+          0
+        ],
+        "size": [
+          0.208,
+          1.197,
+          0.208
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Brass newel from Walnut   /   Stair hall",
+    "dimensions_m": [
+      0.256,
+      1.324,
+      0.256
+    ],
+    "file": "portable/walnut/newel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Brass newel",
+    "pivot": "ground",
+    "preview": "previews/walnut/newel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d44fc39a8e43aa684799edf76cb5ab03507313682d4c154cabf1aa8929880c4a",
+    "sockets_m": {},
+    "source": "source/walnut.py#newel",
+    "style": "stylized-low-poly",
+    "subcategory": "newel",
+    "tags": [
+      "post",
+      "finial"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "walnut.rail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.056,
+        0.0,
+        -1.47397
+      ],
+      [
+        0.056,
+        2.16017,
+        1.47397
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.463,
+          1.26
+        ],
+        "size": [
+          0.104,
+          0.926,
+          0.36
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.623,
+          0.8999999999999999
+        ],
+        "size": [
+          0.104,
+          0.926,
+          0.36
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.783,
+          0.54
+        ],
+        "size": [
+          0.104,
+          0.926,
+          0.36
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.9430000000000001,
+          0.18
+        ],
+        "size": [
+          0.104,
+          0.926,
+          0.36
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.103,
+          -0.18
+        ],
+        "size": [
+          0.104,
+          0.926,
+          0.36
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.2630000000000001,
+          -0.54
+        ],
+        "size": [
+          0.104,
+          0.926,
+          0.36
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.423,
+          -0.8999999999999999
+        ],
+        "size": [
+          0.104,
+          0.926,
+          0.36
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.5830000000000002,
+          -1.26
+        ],
+        "size": [
+          0.104,
+          0.926,
+          0.36
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Raking rail from Walnut   /   Stair hall",
+    "dimensions_m": [
+      0.112,
+      2.16017,
+      2.94794
+    ],
+    "file": "portable/walnut/rail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Raking rail",
+    "pivot": "ground",
+    "preview": "previews/walnut/rail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "67d7232de808a02d696e14cb4e2ff05df67658b1ad986d6b7ff7978d3380c9d6",
+    "sockets_m": {},
+    "source": "source/walnut.py#rail",
+    "style": "stylized-low-poly",
+    "subcategory": "rail",
+    "tags": [
+      "balusters",
+      "handrail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 440,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "walnut.trim": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7305,
+        0.0,
+        -0.086
+      ],
+      [
+        0.7305,
+        1.056,
+        0.086
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.519,
+          0
+        ],
+        "size": [
+          1.434,
+          1.038,
+          0.144
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stairwell guard from Walnut   /   Stair hall",
+    "dimensions_m": [
+      1.461,
+      1.056,
+      0.172
+    ],
+    "file": "portable/walnut/trim.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stairwell guard",
+    "pivot": "ground",
+    "preview": "previews/walnut/trim.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2661b247808a48d44f7e32384caa7e3974b600fbbb217d0983008f5d823073e8",
+    "sockets_m": {},
+    "source": "source/walnut.py#trim",
+    "style": "stylized-low-poly",
+    "subcategory": "trim",
+    "tags": [
+      "balustrade",
+      "trim"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
