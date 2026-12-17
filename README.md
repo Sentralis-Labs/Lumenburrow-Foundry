@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Nacregill](showcase/nacregill-v0.1.0-contact-sheet.png) · [Models](portable/nacregill) · [Demo](previews/nacregill/nacregill-v0.1.0-preview.png) · [Guide](docs/NACREGILL.md)
+
+[Blindwater](showcase/blindwater-v0.1.0-contact-sheet.png) · [Models](portable/blindwater) · [Demo](previews/blindwater/blindwater-v0.1.0-preview.png) · [Guide](docs/BLINDWATER.md)
+
 [Lanehouse](showcase/lanehouse-v0.1.0-contact-sheet.png) · [Models](portable/lanehouse) · [Demo](previews/lanehouse/lanehouse-v0.1.0-preview.png) · [Guide](docs/LANEHOUSE.md)
 
 [Splitwake](showcase/splitwake-v0.1.0-contact-sheet.png) · [Models](portable/splitwake) · [Demo](previews/splitwake/splitwake-v0.1.0-preview.png) · [Guide](docs/SPLITWAKE.md)
