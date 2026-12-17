@@ -218,6 +218,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Oatsway | source/oatsway.py, source/mesh.py | Original AI-assisted threshing yard tools and grain processing equipment. |
 | Hushvault | source/hushvault.py, source/mesh.py | Original AI-assisted modular crypt passage and mortuary fittings. |
 | Violetcut | source/violetcut.py, source/mesh.py | Original AI-assisted faceted amethyst mine and sorting workshop. |
+| Briarbank | source/briarbank.py, source/mesh.py | Original AI-assisted flowering bramble hedges, hawthorn and wayside wildflowers. |
+| Vespervine | source/vespervine.py, source/mesh.py | Original AI-assisted harvest vineyard, trellises and tasting equipment. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |

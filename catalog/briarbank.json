@@ -1,0 +1,426 @@
+{
+  "briarbank.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.372,
+        0,
+        -0.32625
+      ],
+      [
+        1.372,
+        2.797,
+        0.39335
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.037,
+          1.06,
+          0
+        ],
+        "size": [
+          0.552,
+          2.12,
+          0.54
+        ]
+      },
+      {
+        "center": [
+          1.037,
+          1.06,
+          0
+        ],
+        "size": [
+          0.552,
+          2.12,
+          0.54
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.399,
+          0
+        ],
+        "size": [
+          1.581,
+          0.477,
+          0.477
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bramble arch from Briarbank   /   Wayside flowers",
+    "dimensions_m": [
+      2.744,
+      2.797,
+      0.7196
+    ],
+    "file": "portable/briarbank/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bramble arch",
+    "pivot": "ground",
+    "preview": "previews/briarbank/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "62a51df39ea26ea35ad9309656f76886a6035f52e14e6d3105aef9444960d05a",
+    "sockets_m": {},
+    "source": "source/briarbank.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "flowering",
+      "passage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "rural"
+    ],
+    "triangles": 1088,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "briarbank.foxglove": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.28257,
+        0,
+        -0.16713
+      ],
+      [
+        0.34488,
+        1.1129,
+        0.19913
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Foxgloves from Briarbank   /   Wayside flowers",
+    "dimensions_m": [
+      0.62745,
+      1.1129,
+      0.36626
+    ],
+    "file": "portable/briarbank/foxglove.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Foxgloves",
+    "pivot": "ground",
+    "preview": "previews/briarbank/foxglove.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b8eb7bc5c6fc851784eb6cfd733fb6b432643ced5e08b792275f3cd3cc1aa6f3",
+    "sockets_m": {},
+    "source": "source/briarbank.py#foxglove",
+    "style": "stylized-low-poly",
+    "subcategory": "foxglove",
+    "tags": [
+      "violet",
+      "bells"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "rural"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "briarbank.hedge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.086,
+        0,
+        -0.351
+      ],
+      [
+        1.086,
+        0.849,
+        0.351
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.38,
+          0
+        ],
+        "size": [
+          1.963,
+          0.76,
+          0.518
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dog rose from Briarbank   /   Wayside flowers",
+    "dimensions_m": [
+      2.172,
+      0.849,
+      0.702
+    ],
+    "file": "portable/briarbank/hedge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dog rose",
+    "pivot": "ground",
+    "preview": "previews/briarbank/hedge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "281981d29c40cc3d8f665506a53cf44d741b14ecd079716533dcb2de4f1908b8",
+    "sockets_m": {},
+    "source": "source/briarbank.py#hedge",
+    "style": "stylized-low-poly",
+    "subcategory": "hedge",
+    "tags": [
+      "flower",
+      "hedge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "rural"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "briarbank.lace": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3485,
+        0,
+        -0.38766
+      ],
+      [
+        0.402,
+        0.994,
+        0.38766
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Cow parsley from Briarbank   /   Wayside flowers",
+    "dimensions_m": [
+      0.7505,
+      0.994,
+      0.77532
+    ],
+    "file": "portable/briarbank/lace.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cow parsley",
+    "pivot": "ground",
+    "preview": "previews/briarbank/lace.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8a9ddca0c46f4bffc5637341832541ae8558fd07261cd01f90f57349115083db",
+    "sockets_m": {},
+    "source": "source/briarbank.py#lace",
+    "style": "stylized-low-poly",
+    "subcategory": "lace",
+    "tags": [
+      "white",
+      "umbels"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "rural"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "briarbank.thorn": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7685,
+        0,
+        -0.85737
+      ],
+      [
+        0.99,
+        2.456,
+        0.85737
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8805,
+          0
+        ],
+        "size": [
+          0.399,
+          1.761,
+          0.398
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hawthorn from Briarbank   /   Wayside flowers",
+    "dimensions_m": [
+      1.7585,
+      2.456,
+      1.71474
+    ],
+    "file": "portable/briarbank/thorn.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hawthorn",
+    "pivot": "ground",
+    "preview": "previews/briarbank/thorn.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "30d43929d6c0106a86b3d119e2a6e1c998a76e4984ab129b633f36b4c9448b33",
+    "sockets_m": {},
+    "source": "source/briarbank.py#thorn",
+    "style": "stylized-low-poly",
+    "subcategory": "thorn",
+    "tags": [
+      "berry",
+      "tree"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "rural"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "briarbank.woven": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.949,
+        0,
+        -0.23111
+      ],
+      [
+        0.949,
+        1.184,
+        0.23111
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.51,
+          0
+        ],
+        "size": [
+          1.896,
+          1.02,
+          0.222
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Woven hedge from Briarbank   /   Wayside flowers",
+    "dimensions_m": [
+      1.898,
+      1.184,
+      0.46222
+    ],
+    "file": "portable/briarbank/woven.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Woven hedge",
+    "pivot": "ground",
+    "preview": "previews/briarbank/woven.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f056a8a5385061eff5400df46526f9aa17642d9b47f0b8046cad9f42f2b62b5c",
+    "sockets_m": {},
+    "source": "source/briarbank.py#woven",
+    "style": "stylized-low-poly",
+    "subcategory": "woven",
+    "tags": [
+      "willow",
+      "fence"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "rural"
+    ],
+    "triangles": 716,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
