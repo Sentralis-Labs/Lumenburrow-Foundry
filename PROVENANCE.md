@@ -118,3 +118,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Zipwake | source/zipwake.py, source/mesh.py | Original AI-assisted forest adventure park fittings and launch bay. |
 | Oakcircuit | source/oakcircuit.py, source/mesh.py | Original AI-assisted six walnut and green courtroom fittings and seating groups. |
 | Docketrow | source/docketrow.py, source/mesh.py | Original AI-assisted six public records room furnishings with blank documents. |
+| Coldrow | source/coldrow.py, source/mesh.py | Original AI-assisted six distinct winter vegetable beds with exposed crowns. |
+| Dillcroft | source/dillcroft.py, source/mesh.py | Original AI-assisted six pickling cellar fixtures and food stores. |
