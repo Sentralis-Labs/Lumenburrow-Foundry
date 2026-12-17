@@ -222,6 +222,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+shellstride
 tariffway
 webglen
 washwheel
@@ -311,6 +312,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "shellstride": ("shellstride.json", "0.1.0"),
     "tariffway": ("tariffway.json", "0.1.0"),
     "knotcourt": ("knotcourt.json", "0.1.0"),
     "chipglaze": ("chipglaze.json", "0.1.0"),
@@ -1500,6 +1502,9 @@ def audit(base):
     tariffway = "portable/tariffway/atlas.png"
     png(tariffway, (512,32))
     claim(files, tariffway, "tariffway atlas")
+    shellstride = "portable/shellstride/atlas.png"
+    png(shellstride, (512,32))
+    claim(files, shellstride, "shellstride atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
