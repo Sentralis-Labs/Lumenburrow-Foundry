@@ -1,0 +1,428 @@
+{
+  "turnwell.basin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.888,
+        0.0,
+        -0.634
+      ],
+      [
+        0.888,
+        0.756,
+        0.634
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3655,
+          0
+        ],
+        "size": [
+          1.762,
+          0.731,
+          1.244
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Outlet basin from Turnwell   /   Waterworks",
+    "dimensions_m": [
+      1.776,
+      0.756,
+      1.268
+    ],
+    "file": "portable/turnwell/basin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Outlet basin",
+    "pivot": "ground",
+    "preview": "previews/turnwell/basin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dbeb70ff8f1acc907af6b1b5dba6767dc8944bf401a8b9d7811a5701eecd3f89",
+    "sockets_m": {},
+    "source": "source/turnwell.py#basin",
+    "style": "stylized-low-poly",
+    "subcategory": "basin",
+    "tags": [
+      "stone",
+      "cistern"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "turnwell.flume": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2,
+        0.0,
+        -0.4605
+      ],
+      [
+        1.2595,
+        1.805,
+        0.4605
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.895,
+          0
+        ],
+        "size": [
+          2.394,
+          1.79,
+          0.832
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Raised flume from Turnwell   /   Waterworks",
+    "dimensions_m": [
+      2.4595,
+      1.805,
+      0.921
+    ],
+    "file": "portable/turnwell/flume.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Raised flume",
+    "pivot": "ground",
+    "preview": "previews/turnwell/flume.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8afff934f85927e7265db9bff4966d31d2ce41e70d24c773f873ec70a7696277",
+    "sockets_m": {},
+    "source": "source/turnwell.py#flume",
+    "style": "stylized-low-poly",
+    "subcategory": "flume",
+    "tags": [
+      "water",
+      "channel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "turnwell.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.741,
+        0.0,
+        -0.41621
+      ],
+      [
+        0.741,
+        2.233,
+        0.41621
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9945,
+          0
+        ],
+        "size": [
+          1.371,
+          1.989,
+          0.426
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Valve gate from Turnwell   /   Waterworks",
+    "dimensions_m": [
+      1.482,
+      2.233,
+      0.83242
+    ],
+    "file": "portable/turnwell/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Valve gate",
+    "pivot": "ground",
+    "preview": "previews/turnwell/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fba5f1f82f9aafe0911800e87a2028b9bd95735c5b4565729eaf444d3c67fd54",
+    "sockets_m": {},
+    "source": "source/turnwell.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "sluice",
+      "boards"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "turnwell.pump": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.742,
+        0.0,
+        -0.501
+      ],
+      [
+        0.742,
+        2.093,
+        0.806
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0305,
+          0
+        ],
+        "size": [
+          1.38,
+          2.061,
+          0.937
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chain pump from Turnwell   /   Waterworks",
+    "dimensions_m": [
+      1.484,
+      2.093,
+      1.307
+    ],
+    "file": "portable/turnwell/pump.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chain pump",
+    "pivot": "ground",
+    "preview": "previews/turnwell/pump.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "19c2c521cda86d70b5de5131a57b7807a33e6acda8e1d8a537f1d4a4ec76a370",
+    "sockets_m": {},
+    "source": "source/turnwell.py#pump",
+    "style": "stylized-low-poly",
+    "subcategory": "pump",
+    "tags": [
+      "chain",
+      "paddles"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 484,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "turnwell.trough": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.056,
+        0.0,
+        -0.329
+      ],
+      [
+        1.056,
+        0.497,
+        0.329
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.239,
+          0
+        ],
+        "size": [
+          2.107,
+          0.478,
+          0.54
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Return trough from Turnwell   /   Waterworks",
+    "dimensions_m": [
+      2.112,
+      0.497,
+      0.658
+    ],
+    "file": "portable/turnwell/trough.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Return trough",
+    "pivot": "ground",
+    "preview": "previews/turnwell/trough.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cc3af8fa518c4c46b9940ba8ce53ec9461269f6340e14f8b23ae5b61b8b8a972",
+    "sockets_m": {},
+    "source": "source/turnwell.py#trough",
+    "style": "stylized-low-poly",
+    "subcategory": "trough",
+    "tags": [
+      "timber",
+      "baffles"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "turnwell.wheel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.07912,
+        0.0,
+        -0.616
+      ],
+      [
+        1.07912,
+        2.273,
+        0.616
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.108,
+          0
+        ],
+        "size": [
+          2.109,
+          2.216,
+          1.08
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bucket lift from Turnwell   /   Waterworks",
+    "dimensions_m": [
+      2.15824,
+      2.273,
+      1.232
+    ],
+    "file": "portable/turnwell/wheel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bucket lift",
+    "pivot": "ground",
+    "preview": "previews/turnwell/wheel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a4162835420af746a984b551aa8c17ce7e45c449bd85d9bf4d9cc1dfe5d734ae",
+    "sockets_m": {},
+    "source": "source/turnwell.py#wheel",
+    "style": "stylized-low-poly",
+    "subcategory": "wheel",
+    "tags": [
+      "water",
+      "wheel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "medieval"
+    ],
+    "triangles": 1140,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

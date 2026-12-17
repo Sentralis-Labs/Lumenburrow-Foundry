@@ -1,5 +1,11 @@
 # Lumenburrow Foundry
 
+[Woadvale](showcase/woadvale-v0.1.0-contact-sheet.png) · [Models](portable/woadvale) · [Demo](previews/woadvale/woadvale-v0.1.0-preview.png) · [Guide](docs/WOADVALE.md)
+
+[Flintwatch](showcase/flintwatch-v0.1.0-contact-sheet.png) · [Models](portable/flintwatch) · [Demo](previews/flintwatch/flintwatch-v0.1.0-preview.png) · [Guide](docs/FLINTWATCH.md)
+
+[Turnwell](showcase/turnwell-v0.1.0-contact-sheet.png) · [Models](portable/turnwell) · [Demo](previews/turnwell/turnwell-v0.1.0-preview.png) · [Guide](docs/TURNWELL.md)
+
 [Hyssopgate](showcase/hyssopgate-v0.1.0-contact-sheet.png) · [Models](portable/hyssopgate) · [Demo](previews/hyssopgate/hyssopgate-v0.1.0-preview.png) · [Guide](docs/HYSSOPGATE.md)
 
 [Crustwick](showcase/crustwick-v0.1.0-contact-sheet.png) · [Models](portable/crustwick) · [Demo](previews/crustwick/crustwick-v0.1.0-preview.png) · [Guide](docs/CRUSTWICK.md)

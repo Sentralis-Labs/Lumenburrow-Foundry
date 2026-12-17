@@ -1,0 +1,512 @@
+{
+  "flintwatch.brace": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7805,
+        0.0,
+        -0.1805
+      ],
+      [
+        0.7805,
+        1.586,
+        0.1805
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.57,
+          0
+        ],
+        "size": [
+          1.483,
+          1.14,
+          0.276
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Raking brace from Flintwatch   /   Tower ruins",
+    "dimensions_m": [
+      1.561,
+      1.586,
+      0.361
+    ],
+    "file": "portable/flintwatch/brace.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Raking brace",
+    "pivot": "ground",
+    "preview": "previews/flintwatch/brace.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7ecfa71d40a72d0735da5d6056eb9bec99d31bd57475927aa51a454dacd338b5",
+    "sockets_m": {},
+    "source": "source/flintwatch.py#brace",
+    "style": "stylized-low-poly",
+    "subcategory": "brace",
+    "tags": [
+      "timber",
+      "support"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "ruins"
+    ],
+    "triangles": 92,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flintwatch.landing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.6275,
+        0.0,
+        -1.2225
+      ],
+      [
+        1.6275,
+        1.256,
+        1.2225
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.628,
+          0
+        ],
+        "size": [
+          3.2,
+          1.256,
+          2.4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lookout landing from Flintwatch   /   Tower ruins",
+    "dimensions_m": [
+      3.255,
+      1.256,
+      2.445
+    ],
+    "file": "portable/flintwatch/landing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lookout landing",
+    "pivot": "ground",
+    "preview": "previews/flintwatch/landing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1b0649cba9eb21c14a378bf03b75d74a8bf5a2ceea768571fd19b7bd8b3dc1a8",
+    "sockets_m": {},
+    "source": "source/flintwatch.py#landing",
+    "style": "stylized-low-poly",
+    "subcategory": "landing",
+    "tags": [
+      "stone",
+      "deck"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "ruins"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flintwatch.parapet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0895,
+        0.0,
+        -0.2335
+      ],
+      [
+        1.0895,
+        0.9075,
+        0.2335
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3455,
+          0
+        ],
+        "size": [
+          2.155,
+          0.691,
+          0.425
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rubble parapet from Flintwatch   /   Tower ruins",
+    "dimensions_m": [
+      2.179,
+      0.9075,
+      0.467
+    ],
+    "file": "portable/flintwatch/parapet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rubble parapet",
+    "pivot": "ground",
+    "preview": "previews/flintwatch/parapet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0e47f6d583bf9162dacca68438f8dea3b0b04c5e44367709ca64f1b19d5e689f",
+    "sockets_m": {},
+    "source": "source/flintwatch.py#parapet",
+    "style": "stylized-low-poly",
+    "subcategory": "parapet",
+    "tags": [
+      "broken",
+      "stone"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "ruins"
+    ],
+    "triangles": 172,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flintwatch.slit": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8155,
+        0.0,
+        -0.248
+      ],
+      [
+        0.8155,
+        2.1895,
+        0.29
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.09,
+          0
+        ],
+        "size": [
+          1.586,
+          2.18,
+          0.429
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Arrow loop from Flintwatch   /   Tower ruins",
+    "dimensions_m": [
+      1.631,
+      2.1895,
+      0.538
+    ],
+    "file": "portable/flintwatch/slit.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Arrow loop",
+    "pivot": "ground",
+    "preview": "previews/flintwatch/slit.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d0a4ffd05a247ba46a6275fae8d90295c19339cde5c80fc5331cec7a7c90a388",
+    "sockets_m": {},
+    "source": "source/flintwatch.py#slit",
+    "style": "stylized-low-poly",
+    "subcategory": "slit",
+    "tags": [
+      "wall",
+      "slit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "ruins"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flintwatch.socket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.299,
+        0,
+        -0.299
+      ],
+      [
+        0.761,
+        2.261,
+        0.299
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0535,
+          0
+        ],
+        "size": [
+          0.478,
+          2.107,
+          0.458
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flag socket from Flintwatch   /   Tower ruins",
+    "dimensions_m": [
+      1.06,
+      2.261,
+      0.598
+    ],
+    "file": "portable/flintwatch/socket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flag socket",
+    "pivot": "ground",
+    "preview": "previews/flintwatch/socket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0c6c856dd376db38bc8563c1b8461c2dfc7b9891eaa39dddcca1ceee881ddfe1",
+    "sockets_m": {},
+    "source": "source/flintwatch.py#socket",
+    "style": "stylized-low-poly",
+    "subcategory": "socket",
+    "tags": [
+      "fort",
+      "banner"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "ruins"
+    ],
+    "triangles": 140,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "flintwatch.stair": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0385,
+        0.0,
+        -1.336
+      ],
+      [
+        1.0385,
+        1.36,
+        1.336
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.0785,
+          1.169
+        ],
+        "size": [
+          1.804,
+          0.157,
+          0.334
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.157,
+          0.8350000000000001
+        ],
+        "size": [
+          1.804,
+          0.314,
+          0.334
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.2355,
+          0.501
+        ],
+        "size": [
+          1.804,
+          0.471,
+          0.334
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.314,
+          0.167
+        ],
+        "size": [
+          1.804,
+          0.628,
+          0.334
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.3925,
+          -0.167
+        ],
+        "size": [
+          1.804,
+          0.785,
+          0.334
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.471,
+          -0.501
+        ],
+        "size": [
+          1.804,
+          0.942,
+          0.334
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.5495,
+          -0.8350000000000001
+        ],
+        "size": [
+          1.804,
+          1.099,
+          0.334
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.628,
+          -1.169
+        ],
+        "size": [
+          1.804,
+          1.256,
+          0.334
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tower steps from Flintwatch   /   Tower ruins",
+    "dimensions_m": [
+      2.077,
+      1.36,
+      2.672
+    ],
+    "file": "portable/flintwatch/stair.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tower steps",
+    "pivot": "ground",
+    "preview": "previews/flintwatch/stair.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2f0023de5fccdfbca81175f01dab40952b3e22365410ea2795f709a363f2ecd7",
+    "sockets_m": {},
+    "source": "source/flintwatch.py#stair",
+    "style": "stylized-low-poly",
+    "subcategory": "stair",
+    "tags": [
+      "stone",
+      "ascent"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "ruins"
+    ],
+    "triangles": 576,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
