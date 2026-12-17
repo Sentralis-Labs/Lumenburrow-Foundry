@@ -109,3 +109,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Pivotreed | source/pivotreed.py, source/mesh.py | Original AI-assisted watch repair fixtures and an exposed escapement study. |
 | Mosscradle | source/mosscradle.py, source/mesh.py | Original AI-assisted six miniature tree compositions in ceramic pots. |
 | Loamrest | source/loamrest.py, source/mesh.py | Original AI-assisted bonsai nursery fixtures and miniature garden tools. |
+| Knotmart | source/knotmart.py | Original AI-assisted sixteen woven textile, carpet seller and craft sprites drawn on a pixel grid with a derived atlas. |
