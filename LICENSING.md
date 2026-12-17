@@ -409,6 +409,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Highswath | source/highswath.py, source/mesh.py | Original AI-assisted alpine fodder harvesting tools, packing gear and drying frames. |
 | Toybriar | source/toybriar.py, source/mesh.py | Original AI-assisted wooden fantasy nursery toys and doll displays. |
 | Stringbright | source/stringbright.py, source/mesh.py | Original AI-assisted mechanical puppet theatre with two original marionettes. |
+| Bluewing | source/bluewing.py, source/mesh.py | Original AI-assisted hospital arrival counter, transport furniture and waiting area. |
+| Dayward | source/dayward.py, source/mesh.py | Original AI-assisted modern recovery room furniture and wall fixtures. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |

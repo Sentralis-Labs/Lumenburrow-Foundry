@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Dayward](showcase/dayward-v0.1.0-contact-sheet.png) · [Models](portable/dayward) · [Demo](previews/dayward/dayward-v0.1.0-preview.png) · [Guide](docs/DAYWARD.md)
+
+[Bluewing](showcase/bluewing-v0.1.0-contact-sheet.png) · [Models](portable/bluewing) · [Demo](previews/bluewing/bluewing-v0.1.0-preview.png) · [Guide](docs/BLUEWING.md)
+
 [Stringbright](showcase/stringbright-v0.1.0-contact-sheet.png) · [Models](portable/stringbright) · [Demo](previews/stringbright/stringbright-v0.1.0-preview.png) · [Guide](docs/STRINGBRIGHT.md)
 
 [Toybriar](showcase/toybriar-v0.1.0-contact-sheet.png) · [Models](portable/toybriar) · [Demo](previews/toybriar/toybriar-v0.1.0-preview.png) · [Guide](docs/TOYBRIAR.md)

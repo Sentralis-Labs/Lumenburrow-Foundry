@@ -1,0 +1,426 @@
+{
+  "bluewing.bands": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.322,
+        0,
+        -0.30624
+      ],
+      [
+        0.322,
+        1.6955,
+        0.5675
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8055,
+          0
+        ],
+        "size": [
+          0.491,
+          1.611,
+          0.586
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Band printer from Bluewing   /   Arrivals",
+    "dimensions_m": [
+      0.644,
+      1.6955,
+      0.87374
+    ],
+    "file": "portable/bluewing/bands.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Band printer",
+    "pivot": "ground",
+    "preview": "previews/bluewing/bands.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "890a6bb3151024325070d050871e644f939059fe559d027ffe745c40081bd46e",
+    "sockets_m": {},
+    "source": "source/bluewing.py#bands",
+    "style": "stylized-low-poly",
+    "subcategory": "bands",
+    "tags": [
+      "patient",
+      "kiosk"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 220,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bluewing.booth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3805,
+        0.0,
+        -0.667
+      ],
+      [
+        1.3805,
+        2.277,
+        0.709
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.117,
+          0
+        ],
+        "size": [
+          2.569,
+          2.234,
+          1.237
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Admission window from Bluewing   /   Arrivals",
+    "dimensions_m": [
+      2.761,
+      2.277,
+      1.376
+    ],
+    "file": "portable/bluewing/booth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Admission window",
+    "pivot": "ground",
+    "preview": "previews/bluewing/booth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bebcb06cb0eb50d70dbdb3ada15b4fc4abc0928a044f10240fd1560a84a34d4e",
+    "sockets_m": {},
+    "source": "source/bluewing.py#booth",
+    "style": "stylized-low-poly",
+    "subcategory": "booth",
+    "tags": [
+      "check",
+      "in"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 212,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bluewing.directory": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6185,
+        0.0,
+        -0.307
+      ],
+      [
+        0.6185,
+        2.3205,
+        0.307
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1655,
+          0
+        ],
+        "size": [
+          1.058,
+          2.331,
+          0.353
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Floor directory from Bluewing   /   Arrivals",
+    "dimensions_m": [
+      1.237,
+      2.3205,
+      0.614
+    ],
+    "file": "portable/bluewing/directory.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Floor directory",
+    "pivot": "ground",
+    "preview": "previews/bluewing/directory.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "02230994b674f841e5c64a16e888a816f7287a9d33221b96d19219bc3c68dafe",
+    "sockets_m": {},
+    "source": "source/bluewing.py#directory",
+    "style": "stylized-low-poly",
+    "subcategory": "directory",
+    "tags": [
+      "wayfinding"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 332,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bluewing.gurney": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0095,
+        0.0,
+        -0.457
+      ],
+      [
+        1.0095,
+        1.1685,
+        0.457
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.492,
+          0
+        ],
+        "size": [
+          2.012,
+          0.984,
+          0.824
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Transport trolley from Bluewing   /   Arrivals",
+    "dimensions_m": [
+      2.019,
+      1.1685,
+      0.914
+    ],
+    "file": "portable/bluewing/gurney.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Transport trolley",
+    "pivot": "ground",
+    "preview": "previews/bluewing/gurney.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "066e313f80b10dbb5fd27225ec650eca53ec931241d24209dc22b55575c88831",
+    "sockets_m": {},
+    "source": "source/bluewing.py#gurney",
+    "style": "stylized-low-poly",
+    "subcategory": "gurney",
+    "tags": [
+      "gurney",
+      "rails"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 500,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bluewing.seats": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2185,
+        0.0,
+        -0.398
+      ],
+      [
+        1.2185,
+        1.014,
+        0.3365
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4255,
+          0
+        ],
+        "size": [
+          2.443,
+          0.851,
+          0.573
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Waiting row from Bluewing   /   Arrivals",
+    "dimensions_m": [
+      2.437,
+      1.014,
+      0.7345
+    ],
+    "file": "portable/bluewing/seats.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Waiting row",
+    "pivot": "ground",
+    "preview": "previews/bluewing/seats.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "589e40a2460a092c077d4a45a6590a11e294ba616ebbf24126a6554d49677d63",
+    "sockets_m": {},
+    "source": "source/bluewing.py#seats",
+    "style": "stylized-low-poly",
+    "subcategory": "seats",
+    "tags": [
+      "linked",
+      "seating"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bluewing.wheelchair": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.39984,
+        0.0,
+        -0.5355
+      ],
+      [
+        0.39984,
+        1.207,
+        0.717
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4855,
+          0
+        ],
+        "size": [
+          0.74,
+          0.971,
+          0.959
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Transit chair from Bluewing   /   Arrivals",
+    "dimensions_m": [
+      0.79968,
+      1.207,
+      1.2525
+    ],
+    "file": "portable/bluewing/wheelchair.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Transit chair",
+    "pivot": "ground",
+    "preview": "previews/bluewing/wheelchair.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "691f93336b4f06438bb729c79f8bb4f89a2ad8b8151b171c9abe80a720c97cfb",
+    "sockets_m": {},
+    "source": "source/bluewing.py#wheelchair",
+    "style": "stylized-low-poly",
+    "subcategory": "wheelchair",
+    "tags": [
+      "wheelchair"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 1056,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
