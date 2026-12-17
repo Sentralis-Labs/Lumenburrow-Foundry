@@ -1,0 +1,433 @@
+{
+  "solstice.border": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5,
+        0.0,
+        -0.5
+      ],
+      [
+        0.5,
+        0.115,
+        0.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          1,
+          0.12,
+          1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Processional band from Solstice   /   Shrine court",
+    "dimensions_m": [
+      1.0,
+      0.115,
+      1.0
+    ],
+    "file": "portable/solstice/border.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Processional band",
+    "pivot": "ground",
+    "preview": "previews/solstice/border.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e41bf5e30101dcf37a21ce780adb51424adfcb7117366c78f4206646b80b2855",
+    "sockets_m": {},
+    "source": "source/solstice.py#border",
+    "style": "stylized-low-poly",
+    "subcategory": "border",
+    "tags": [
+      "floor",
+      "edge",
+      "stripe"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "solstice.brazier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.342,
+        0,
+        -0.32526
+      ],
+      [
+        0.342,
+        1.418,
+        0.32526
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.49,
+          0
+        ],
+        "size": [
+          0.52,
+          0.98,
+          0.52
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Offering bowl from Solstice   /   Shrine court",
+    "dimensions_m": [
+      0.684,
+      1.418,
+      0.65052
+    ],
+    "file": "portable/solstice/brazier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Offering bowl",
+    "pivot": "ground",
+    "preview": "previews/solstice/brazier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "22460797c72b9ac856f1966e33bfec2811a7fcf256adefdb857e276514e65785",
+    "sockets_m": {},
+    "source": "source/solstice.py#brazier",
+    "style": "stylized-low-poly",
+    "subcategory": "brazier",
+    "tags": [
+      "flame",
+      "pedestal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 356,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "solstice.moon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5,
+        0.0,
+        -0.5
+      ],
+      [
+        0.5,
+        0.12,
+        0.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          1,
+          0.12,
+          1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Moon phase from Solstice   /   Shrine court",
+    "dimensions_m": [
+      1.0,
+      0.12,
+      1.0
+    ],
+    "file": "portable/solstice/moon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Moon phase",
+    "pivot": "ground",
+    "preview": "previews/solstice/moon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "06c62b5268d13b8bae28df7d6512621bc03179167f6258842caae77124d139fa",
+    "sockets_m": {},
+    "source": "source/solstice.py#moon",
+    "style": "stylized-low-poly",
+    "subcategory": "moon",
+    "tags": [
+      "floor",
+      "crescent",
+      "stars"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "solstice.niche": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5,
+        0.0,
+        -0.415
+      ],
+      [
+        0.5,
+        2.5,
+        0.415
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0,
+          0
+        ],
+        "size": [
+          0.96,
+          2,
+          0.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Votive niche from Solstice   /   Shrine court",
+    "dimensions_m": [
+      1.0,
+      2.5,
+      0.83
+    ],
+    "file": "portable/solstice/niche.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Votive niche",
+    "pivot": "ground",
+    "preview": "previews/solstice/niche.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fa8c35c42a50eab5a915c32c2b707367582c6140a872c5ab0f89aedc0edb496c",
+    "sockets_m": {},
+    "source": "source/solstice.py#niche",
+    "style": "stylized-low-poly",
+    "subcategory": "niche",
+    "tags": [
+      "altar",
+      "shrine",
+      "crystal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "solstice.sun": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5,
+        0.0,
+        -0.5
+      ],
+      [
+        0.5,
+        0.12,
+        0.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          1,
+          0.12,
+          1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sun disk from Solstice   /   Shrine court",
+    "dimensions_m": [
+      1.0,
+      0.12,
+      1.0
+    ],
+    "file": "portable/solstice/sun.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sun disk",
+    "pivot": "ground",
+    "preview": "previews/solstice/sun.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "befa1182328cb6936befde7837e2e9bfc413012a407d05e6cef01262ee00c921",
+    "sockets_m": {},
+    "source": "source/solstice.py#sun",
+    "style": "stylized-low-poly",
+    "subcategory": "sun",
+    "tags": [
+      "floor",
+      "rays",
+      "inlay"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 256,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "solstice.turn": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5,
+        0.0,
+        -0.5
+      ],
+      [
+        0.5,
+        0.118,
+        0.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          1,
+          0.12,
+          1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gilded corner from Solstice   /   Shrine court",
+    "dimensions_m": [
+      1.0,
+      0.118,
+      1.0
+    ],
+    "file": "portable/solstice/turn.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gilded corner",
+    "pivot": "ground",
+    "preview": "previews/solstice/turn.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8b02a0f8d903b19ce9b24b0a661a4a86aafff3351154560da3709b33429d1ed3",
+    "sockets_m": {},
+    "source": "source/solstice.py#turn",
+    "style": "stylized-low-poly",
+    "subcategory": "turn",
+    "tags": [
+      "floor",
+      "elbow",
+      "bend"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
