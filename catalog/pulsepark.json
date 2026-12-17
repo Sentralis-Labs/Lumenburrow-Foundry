@@ -1,0 +1,438 @@
+{
+  "pulsepark.dimmer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5665,
+        0.0,
+        -0.3815
+      ],
+      [
+        0.5665,
+        0.984,
+        0.431
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.493,
+          0
+        ],
+        "size": [
+          1.108,
+          0.986,
+          0.743
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dimmer rack from Pulsepark   /   Outdoor sound",
+    "dimensions_m": [
+      1.133,
+      0.984,
+      0.8125
+    ],
+    "file": "portable/pulsepark/dimmer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dimmer rack",
+    "pivot": "ground",
+    "preview": "previews/pulsepark/dimmer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "de93c421fddb26a7c12d66dca26e29d0d6303839d293c2bc4beaff4a70a14e25",
+    "sockets_m": {},
+    "source": "source/pulsepark.py#dimmer",
+    "style": "stylized-low-poly",
+    "subcategory": "dimmer",
+    "tags": [
+      "flight",
+      "case"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 472,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pulsepark.mixer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.039,
+        0.0,
+        -0.5365
+      ],
+      [
+        1.039,
+        1.3025,
+        0.5365
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.553,
+          0
+        ],
+        "size": [
+          2.035,
+          1.106,
+          1.012
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mix position from Pulsepark   /   Outdoor sound",
+    "dimensions_m": [
+      2.078,
+      1.3025,
+      1.073
+    ],
+    "file": "portable/pulsepark/mixer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mix position",
+    "pivot": "ground",
+    "preview": "previews/pulsepark/mixer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1743586e9b3be3e6594f2eb364ac8a69a133913861fff6a7210763d4e8b167f3",
+    "sockets_m": {},
+    "source": "source/pulsepark.py#mixer",
+    "style": "stylized-low-poly",
+    "subcategory": "mixer",
+    "tags": [
+      "audio",
+      "console"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 1152,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pulsepark.snake": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.44602,
+        0.0,
+        -0.6735
+      ],
+      [
+        0.76596,
+        0.213,
+        0.77502
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Cable snake from Pulsepark   /   Outdoor sound",
+    "dimensions_m": [
+      1.21198,
+      0.213,
+      1.44852
+    ],
+    "file": "portable/pulsepark/snake.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cable snake",
+    "pivot": "ground",
+    "preview": "previews/pulsepark/snake.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "882e7d7944a1f27cafe56bd94b3e8722ce930d07f64acacde6a54d2908dac0b8",
+    "sockets_m": {},
+    "source": "source/pulsepark.py#snake",
+    "style": "stylized-low-poly",
+    "subcategory": "snake",
+    "tags": [
+      "stage",
+      "loom"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 660,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pulsepark.stack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.474,
+        0.0,
+        -0.4385
+      ],
+      [
+        0.474,
+        2.511,
+        0.499
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2315,
+          0
+        ],
+        "size": [
+          0.929,
+          2.463,
+          0.831
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Side fill from Pulsepark   /   Outdoor sound",
+    "dimensions_m": [
+      0.948,
+      2.511,
+      0.9375
+    ],
+    "file": "portable/pulsepark/stack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Side fill",
+    "pivot": "ground",
+    "preview": "previews/pulsepark/stack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f7c8b042f6b515bfb463e28a166e6530db7115990f5b5b4d1bee5c0935370201",
+    "sockets_m": {},
+    "source": "source/pulsepark.py#stack",
+    "style": "stylized-low-poly",
+    "subcategory": "stack",
+    "tags": [
+      "speaker",
+      "stack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pulsepark.truss": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.9825,
+        0.0,
+        -0.4755
+      ],
+      [
+        1.9825,
+        3.4415,
+        0.4755
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.65,
+          1.694,
+          0
+        ],
+        "size": [
+          0.485,
+          3.388,
+          0.638
+        ]
+      },
+      {
+        "center": [
+          1.65,
+          1.694,
+          0
+        ],
+        "size": [
+          0.485,
+          3.388,
+          0.638
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.096,
+          0
+        ],
+        "size": [
+          2.886,
+          0.692,
+          0.42
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Festival truss from Pulsepark   /   Outdoor sound",
+    "dimensions_m": [
+      3.965,
+      3.4415,
+      0.951
+    ],
+    "file": "portable/pulsepark/truss.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Festival truss",
+    "pivot": "ground",
+    "preview": "previews/pulsepark/truss.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b189abf06d823c7c582eb87b52dfc5d5fcf60cef953302043c5fae43dcdb8bb7",
+    "sockets_m": {},
+    "source": "source/pulsepark.py#truss",
+    "style": "stylized-low-poly",
+    "subcategory": "truss",
+    "tags": [
+      "overhead",
+      "lights"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 1096,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pulsepark.wedge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.41,
+        0,
+        -0.38
+      ],
+      [
+        0.41,
+        0.453,
+        0.3935
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1375,
+          0
+        ],
+        "size": [
+          0.792,
+          0.275,
+          0.738
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Foldback wedge from Pulsepark   /   Outdoor sound",
+    "dimensions_m": [
+      0.82,
+      0.453,
+      0.7735
+    ],
+    "file": "portable/pulsepark/wedge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Foldback wedge",
+    "pivot": "ground",
+    "preview": "previews/pulsepark/wedge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "551fdc5413633b68dee87e66e791c3f7e046ee242fb5dd06975cbc3383de2216",
+    "sockets_m": {},
+    "source": "source/pulsepark.py#wedge",
+    "style": "stylized-low-poly",
+    "subcategory": "wedge",
+    "tags": [
+      "monitor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 268,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -357,6 +357,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Bunlane | source/bunlane.py, source/mesh.py | Original AI-assisted sunken track, kissing gate, stile and wildlife crossings. |
 | Reefspire | source/reefspire.py, source/mesh.py | Original AI-assisted fantasy shell cottages, reef architecture and pearl nursery. |
 | Shellbarter | source/shellbarter.py, source/mesh.py | Original AI-assisted underwater shell market furnishings and aquaculture equipment. |
+| Pulsepark | source/pulsepark.py, source/mesh.py | Original AI-assisted open air stage hardware, mixing console and cable loom. |
+| Crowdfold | source/crowdfold.py, source/mesh.py | Original AI-assisted modern festival entry, refill fixtures and audience furnishings. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |

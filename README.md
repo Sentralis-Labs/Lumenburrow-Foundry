@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Crowdfold](showcase/crowdfold-v0.1.0-contact-sheet.png) · [Models](portable/crowdfold) · [Demo](previews/crowdfold/crowdfold-v0.1.0-preview.png) · [Guide](docs/CROWDFOLD.md)
+
+[Pulsepark](showcase/pulsepark-v0.1.0-contact-sheet.png) · [Models](portable/pulsepark) · [Demo](previews/pulsepark/pulsepark-v0.1.0-preview.png) · [Guide](docs/PULSEPARK.md)
+
 [Shellbarter](showcase/shellbarter-v0.1.0-contact-sheet.png) · [Models](portable/shellbarter) · [Demo](previews/shellbarter/shellbarter-v0.1.0-preview.png) · [Guide](docs/SHELLBARTER.md)
 
 [Reefspire](showcase/reefspire-v0.1.0-contact-sheet.png) · [Models](portable/reefspire) · [Demo](previews/reefspire/reefspire-v0.1.0-preview.png) · [Guide](docs/REEFSPIRE.md)
