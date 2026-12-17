@@ -449,6 +449,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Vaultsilk | source/vaultsilk.py, source/mesh.py | Original AI-assisted circus acts, balancing apparatus and juggling props. |
 | Jetmalt | source/jetmalt.py, source/mesh.py | Original AI-assisted roadside diner facade modules, chrome trim and coffee sign. |
 | Cherryplate | source/cherryplate.py, source/mesh.py | Original AI-assisted curved diner seating, breakfast service and jukebox. |
+| Ribshore | source/ribshore.py, source/mesh.py | Original AI-assisted shipyard stocks, keel, curved frames and hull maintenance tools. |
+| Keelpit | source/keelpit.py, source/mesh.py | Original AI-assisted dry dock masonry, caisson, water pump, launch cradle and carriage. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |

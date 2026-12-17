@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Keelpit](showcase/keelpit-v0.1.0-contact-sheet.png) · [Models](portable/keelpit) · [Demo](previews/keelpit/keelpit-v0.1.0-preview.png) · [Guide](docs/KEELPIT.md)
+
+[Ribshore](showcase/ribshore-v0.1.0-contact-sheet.png) · [Models](portable/ribshore) · [Demo](previews/ribshore/ribshore-v0.1.0-preview.png) · [Guide](docs/RIBSHORE.md)
+
 [Cherryplate](showcase/cherryplate-v0.1.0-contact-sheet.png) · [Models](portable/cherryplate) · [Demo](previews/cherryplate/cherryplate-v0.1.0-preview.png) · [Guide](docs/CHERRYPLATE.md)
 
 [Jetmalt](showcase/jetmalt-v0.1.0-contact-sheet.png) · [Models](portable/jetmalt) · [Demo](previews/jetmalt/jetmalt-v0.1.0-preview.png) · [Guide](docs/JETMALT.md)

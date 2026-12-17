@@ -1,0 +1,487 @@
+{
+  "ribshore.bench": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9805,
+        0.0,
+        -0.443
+      ],
+      [
+        0.9805,
+        1.27,
+        0.443
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4905,
+          0
+        ],
+        "size": [
+          1.935,
+          0.981,
+          0.833
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pitch bench from Ribshore   /   Timber yard",
+    "dimensions_m": [
+      1.961,
+      1.27,
+      0.886
+    ],
+    "file": "portable/ribshore/bench.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pitch bench",
+    "pivot": "ground",
+    "preview": "previews/ribshore/bench.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b9008b97bcc2119ceedb801ae6afc0ce393e72a314950ef98073478144de95fd",
+    "sockets_m": {},
+    "source": "source/ribshore.py#bench",
+    "style": "stylized-low-poly",
+    "subcategory": "bench",
+    "tags": [
+      "caulking",
+      "tools"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ribshore.capstan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.40729,
+        0,
+        -1.2446
+      ],
+      [
+        1.40729,
+        1.417,
+        1.2446
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6635,
+          0
+        ],
+        "size": [
+          1.069,
+          1.327,
+          1.053
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spoke winch from Ribshore   /   Timber yard",
+    "dimensions_m": [
+      2.81458,
+      1.417,
+      2.4892
+    ],
+    "file": "portable/ribshore/capstan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spoke winch",
+    "pivot": "ground",
+    "preview": "previews/ribshore/capstan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "181664f43fbbe7f74fa4b4bb36fe268489c1eee31542e587ba72d3d11ceedf70",
+    "sockets_m": {},
+    "source": "source/ribshore.py#capstan",
+    "style": "stylized-low-poly",
+    "subcategory": "capstan",
+    "tags": [
+      "hauling",
+      "drum"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 536,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ribshore.keel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -4.45075,
+        0.0,
+        -0.213
+      ],
+      [
+        4.45075,
+        2.7038,
+        0.213
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.186,
+          0
+        ],
+        "size": [
+          7.083,
+          0.372,
+          0.372
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Keel and posts from Ribshore   /   Timber yard",
+    "dimensions_m": [
+      8.9015,
+      2.7038,
+      0.426
+    ],
+    "file": "portable/ribshore/keel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Keel and posts",
+    "pivot": "ground",
+    "preview": "previews/ribshore/keel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c84983c8786aaac9a051f4de3fb4790fee41c8094e45dc383bbfc9c543d1b781",
+    "sockets_m": {},
+    "source": "source/ribshore.py#keel",
+    "style": "stylized-low-poly",
+    "subcategory": "keel",
+    "tags": [
+      "stem",
+      "stern"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ribshore.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.807,
+        0.0,
+        -0.5305
+      ],
+      [
+        1.87338,
+        2.2915,
+        0.5305
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0905,
+          0
+        ],
+        "size": [
+          3.289,
+          2.181,
+          0.941
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Planking rack from Ribshore   /   Timber yard",
+    "dimensions_m": [
+      3.68038,
+      2.2915,
+      1.061
+    ],
+    "file": "portable/ribshore/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Planking rack",
+    "pivot": "ground",
+    "preview": "previews/ribshore/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f9a2631e7a5c55ed392f03b39b947387806b17855d6f0e3a37a4c389a55267b1",
+    "sockets_m": {},
+    "source": "source/ribshore.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "timber",
+      "stock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ribshore.ribs": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.126,
+        0.0,
+        -1.57707
+      ],
+      [
+        0.126,
+        2.2555,
+        1.57707
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Midship frame from Ribshore   /   Timber yard",
+    "dimensions_m": [
+      0.252,
+      2.2555,
+      3.15414
+    ],
+    "file": "portable/ribshore/ribs.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Midship frame",
+    "pivot": "ground",
+    "preview": "previews/ribshore/ribs.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7b23cbdf3eee86f89cfed7709bc16afc87ea0a0ee0639603e42583e4646655de",
+    "sockets_m": {},
+    "source": "source/ribshore.py#ribs",
+    "style": "stylized-low-poly",
+    "subcategory": "ribs",
+    "tags": [
+      "curved",
+      "rib"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ribshore.stocks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.8235,
+        0.0,
+        -1.7845
+      ],
+      [
+        3.8235,
+        1.3744,
+        1.7845
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -3,
+          0.183,
+          0
+        ],
+        "size": [
+          0.23,
+          0.366,
+          3.498
+        ]
+      },
+      {
+        "center": [
+          -2,
+          0.183,
+          0
+        ],
+        "size": [
+          0.23,
+          0.366,
+          3.498
+        ]
+      },
+      {
+        "center": [
+          -1,
+          0.183,
+          0
+        ],
+        "size": [
+          0.23,
+          0.366,
+          3.498
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.183,
+          0
+        ],
+        "size": [
+          0.23,
+          0.366,
+          3.498
+        ]
+      },
+      {
+        "center": [
+          1,
+          0.183,
+          0
+        ],
+        "size": [
+          0.23,
+          0.366,
+          3.498
+        ]
+      },
+      {
+        "center": [
+          2,
+          0.183,
+          0
+        ],
+        "size": [
+          0.23,
+          0.366,
+          3.498
+        ]
+      },
+      {
+        "center": [
+          3,
+          0.183,
+          0
+        ],
+        "size": [
+          0.23,
+          0.366,
+          3.498
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Building cradle from Ribshore   /   Timber yard",
+    "dimensions_m": [
+      7.647,
+      1.3744,
+      3.569
+    ],
+    "file": "portable/ribshore/stocks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Building cradle",
+    "pivot": "ground",
+    "preview": "previews/ribshore/stocks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b95168cf683500062cad51b527d4ff7870fe3380eee597a89be307fb2454ea25",
+    "sockets_m": {},
+    "source": "source/ribshore.py#stocks",
+    "style": "stylized-low-poly",
+    "subcategory": "stocks",
+    "tags": [
+      "ship",
+      "supports"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
