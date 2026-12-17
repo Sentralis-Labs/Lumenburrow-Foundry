@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Winterhaul](showcase/winterhaul-v0.1.0-contact-sheet.png) · [Models](portable/winterhaul) · [Demo](previews/winterhaul/winterhaul-v0.1.0-preview.png) · [Guide](docs/WINTERHAUL.md)
+
 [Hearthstride](showcase/hearthstride-v0.1.0-contact-sheet.png) · [Models](portable/hearthstride) · [Demo](previews/hearthstride/hearthstride-v0.1.0-preview.png) · [Guide](docs/HEARTHSTRIDE.md)
 
 [Ashlaunder](showcase/ashlaunder-v0.1.0-contact-sheet.png) · [Models](portable/ashlaunder) · [Demo](previews/ashlaunder/ashlaunder-v0.1.0-preview.png) · [Guide](docs/ASHLAUNDER.md)

@@ -1,0 +1,428 @@
+{
+  "winterhaul.blocks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.87,
+        0.0,
+        -0.587
+      ],
+      [
+        0.87,
+        1.2425,
+        0.587
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6085,
+          0
+        ],
+        "size": [
+          1.746,
+          1.217,
+          1.113
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cut ice from Winterhaul   /   Ice yard",
+    "dimensions_m": [
+      1.74,
+      1.2425,
+      1.174
+    ],
+    "file": "portable/winterhaul/blocks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cut ice",
+    "pivot": "ground",
+    "preview": "previews/winterhaul/blocks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e2b6308d1359b57c56351d70f42b42d6ae3d1df95b12c7af0133d1fede6999ca",
+    "sockets_m": {},
+    "source": "source/winterhaul.py#blocks",
+    "style": "stylized-low-poly",
+    "subcategory": "blocks",
+    "tags": [
+      "stack",
+      "pallet"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "winter"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "winterhaul.cache": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0055,
+        0.0,
+        -0.7185
+      ],
+      [
+        1.0055,
+        1.2735,
+        0.7895
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.616,
+          0
+        ],
+        "size": [
+          1.954,
+          1.232,
+          1.392
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Insulated cache from Winterhaul   /   Ice yard",
+    "dimensions_m": [
+      2.011,
+      1.2735,
+      1.508
+    ],
+    "file": "portable/winterhaul/cache.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Insulated cache",
+    "pivot": "ground",
+    "preview": "previews/winterhaul/cache.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "127ac810ade0b318e1424599e14e1c5b3efa5d318a6d8dd9cb62f6ae1c12101d",
+    "sockets_m": {},
+    "source": "source/winterhaul.py#cache",
+    "style": "stylized-low-poly",
+    "subcategory": "cache",
+    "tags": [
+      "panel",
+      "chest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "winter"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "winterhaul.chisel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.321,
+        0,
+        -0.096
+      ],
+      [
+        0.321,
+        1.7146,
+        0.096
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8355,
+          0
+        ],
+        "size": [
+          0.267,
+          1.671,
+          0.194
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ground chisel from Winterhaul   /   Ice yard",
+    "dimensions_m": [
+      0.642,
+      1.7146,
+      0.192
+    ],
+    "file": "portable/winterhaul/chisel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ground chisel",
+    "pivot": "ground",
+    "preview": "previews/winterhaul/chisel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "20f0abcfc01e1ac31061a7e7f099b069448bc78f8e3448ffc3e62c3fbc6e6b18",
+    "sockets_m": {},
+    "source": "source/winterhaul.py#chisel",
+    "style": "stylized-low-poly",
+    "subcategory": "chisel",
+    "tags": [
+      "blade",
+      "handle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "winter"
+    ],
+    "triangles": 188,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "winterhaul.saw": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.899,
+        0.0,
+        -0.237
+      ],
+      [
+        0.899,
+        0.865,
+        0.237
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.406,
+          0
+        ],
+        "size": [
+          1.753,
+          0.812,
+          0.237
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Block saw from Winterhaul   /   Ice yard",
+    "dimensions_m": [
+      1.798,
+      0.865,
+      0.474
+    ],
+    "file": "portable/winterhaul/saw.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Block saw",
+    "pivot": "ground",
+    "preview": "previews/winterhaul/saw.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "66637af51496f96e66571aed1244760c9c120078b0569c716e76bdb68970ce08",
+    "sockets_m": {},
+    "source": "source/winterhaul.py#saw",
+    "style": "stylized-low-poly",
+    "subcategory": "saw",
+    "tags": [
+      "tooth",
+      "blade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "winter"
+    ],
+    "triangles": 232,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "winterhaul.sled": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.119,
+        0.0,
+        -0.56
+      ],
+      [
+        1.91289,
+        0.469,
+        0.56
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2115,
+          0
+        ],
+        "size": [
+          2.267,
+          0.423,
+          1.103
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Runner sled from Winterhaul   /   Ice yard",
+    "dimensions_m": [
+      3.03189,
+      0.469,
+      1.12
+    ],
+    "file": "portable/winterhaul/sled.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Runner sled",
+    "pivot": "ground",
+    "preview": "previews/winterhaul/sled.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a92d1f82495dff7c5171c376b3f90ddab8e89a42ea76f71af1eff1d8b13697f7",
+    "sockets_m": {},
+    "source": "source/winterhaul.py#sled",
+    "style": "stylized-low-poly",
+    "subcategory": "sled",
+    "tags": [
+      "haul",
+      "deck"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "winter"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "winterhaul.tongs": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.55235,
+        0.0,
+        -0.2225
+      ],
+      [
+        0.55235,
+        1.52507,
+        0.2225
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.647,
+          0
+        ],
+        "size": [
+          0.847,
+          1.294,
+          0.319
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ice tongs from Winterhaul   /   Ice yard",
+    "dimensions_m": [
+      1.1047,
+      1.52507,
+      0.445
+    ],
+    "file": "portable/winterhaul/tongs.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ice tongs",
+    "pivot": "ground",
+    "preview": "previews/winterhaul/tongs.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "01cc0aa2a4553af92d25cf8d91f453eeb8469fba894752b2f15f660b58992a8c",
+    "sockets_m": {},
+    "source": "source/winterhaul.py#tongs",
+    "style": "stylized-low-poly",
+    "subcategory": "tongs",
+    "tags": [
+      "lifting",
+      "pivot"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "winter"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
