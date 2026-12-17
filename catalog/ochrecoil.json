@@ -1,0 +1,428 @@
+{
+  "ochrecoil.cups": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.717,
+        0.0,
+        -0.484
+      ],
+      [
+        0.717,
+        1.16,
+        0.484
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5115,
+          0
+        ],
+        "size": [
+          1.404,
+          1.023,
+          0.946
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cup steps from Ochrecoil   /   Potter's stall",
+    "dimensions_m": [
+      1.434,
+      1.16,
+      0.968
+    ],
+    "file": "portable/ochrecoil/cups.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cup steps",
+    "pivot": "ground",
+    "preview": "previews/ochrecoil/cups.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "39d530ace8d8aeff80d9c67689f0c35d2855f5530fb2f6c5b03d4e1e05ba9182",
+    "sockets_m": {},
+    "source": "source/ochrecoil.py#cups",
+    "style": "stylized-low-poly",
+    "subcategory": "cups",
+    "tags": [
+      "display",
+      "porcelain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1332,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ochrecoil.glaze": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.342,
+        0,
+        -0.342
+      ],
+      [
+        0.407,
+        1.03858,
+        0.342
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2805,
+          0
+        ],
+        "size": [
+          0.62,
+          0.561,
+          0.615
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Glaze bucket from Ochrecoil   /   Potter's stall",
+    "dimensions_m": [
+      0.749,
+      1.03858,
+      0.684
+    ],
+    "file": "portable/ochrecoil/glaze.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Glaze bucket",
+    "pivot": "ground",
+    "preview": "previews/ochrecoil/glaze.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "16d64c9a712e18e3ef3659d4ad3026ecfaec69a21bbe8477ffbf485adf704a0a",
+    "sockets_m": {},
+    "source": "source/ochrecoil.py#glaze",
+    "style": "stylized-low-poly",
+    "subcategory": "glaze",
+    "tags": [
+      "mixing",
+      "paddle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 320,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ochrecoil.kiln": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.866,
+        0,
+        -0.866
+      ],
+      [
+        0.866,
+        2.209,
+        1.0435
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8855,
+          0
+        ],
+        "size": [
+          1.446,
+          1.771,
+          1.542
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Covered kiln from Ochrecoil   /   Potter's stall",
+    "dimensions_m": [
+      1.732,
+      2.209,
+      1.9095
+    ],
+    "file": "portable/ochrecoil/kiln.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Covered kiln",
+    "pivot": "ground",
+    "preview": "previews/ochrecoil/kiln.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c16b12bbe87cd3c72656139ef929fa620a50940687d1f4b5a0432be0dc1551fb",
+    "sockets_m": {},
+    "source": "source/ochrecoil.py#kiln",
+    "style": "stylized-low-poly",
+    "subcategory": "kiln",
+    "tags": [
+      "ceramic",
+      "firing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 688,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ochrecoil.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.973,
+        0.0,
+        -0.378
+      ],
+      [
+        0.973,
+        1.714,
+        0.378
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.832,
+          0
+        ],
+        "size": [
+          1.843,
+          1.664,
+          0.563
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Glazed jar rack from Ochrecoil   /   Potter's stall",
+    "dimensions_m": [
+      1.946,
+      1.714,
+      0.756
+    ],
+    "file": "portable/ochrecoil/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Glazed jar rack",
+    "pivot": "ground",
+    "preview": "previews/ochrecoil/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f7570da4c3d546be8e7a847be341becf5c7970b0036a2280bc5c89ec12add202",
+    "sockets_m": {},
+    "source": "source/ochrecoil.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "pottery",
+      "shelves"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1476,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ochrecoil.tray": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.70341,
+        0.0,
+        -0.3025
+      ],
+      [
+        0.70341,
+        0.384,
+        0.3025
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.186,
+          0
+        ],
+        "size": [
+          1.308,
+          0.372,
+          0.548
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bowl carrier from Ochrecoil   /   Potter's stall",
+    "dimensions_m": [
+      1.40682,
+      0.384,
+      0.605
+    ],
+    "file": "portable/ochrecoil/tray.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bowl carrier",
+    "pivot": "ground",
+    "preview": "previews/ochrecoil/tray.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4ecb6c4f6b0002bf5c729995114e0e4bd7aa273a5a12193dd3bd80d71e51d90e",
+    "sockets_m": {},
+    "source": "source/ochrecoil.py#tray",
+    "style": "stylized-low-poly",
+    "subcategory": "tray",
+    "tags": [
+      "stacked",
+      "crockery"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 896,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ochrecoil.wheel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.779,
+        0.0,
+        -0.4195
+      ],
+      [
+        0.779,
+        1.099,
+        0.4195
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4315,
+          0
+        ],
+        "size": [
+          1.534,
+          0.863,
+          0.804
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Throwing bench from Ochrecoil   /   Potter's stall",
+    "dimensions_m": [
+      1.558,
+      1.099,
+      0.839
+    ],
+    "file": "portable/ochrecoil/wheel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Throwing bench",
+    "pivot": "ground",
+    "preview": "previews/ochrecoil/wheel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fb034e5cbe98cd1ab5a5d339b1f01fd827fca6d368e1ccd3e72d5ea1b0d95c1b",
+    "sockets_m": {},
+    "source": "source/ochrecoil.py#wheel",
+    "style": "stylized-low-poly",
+    "subcategory": "wheel",
+    "tags": [
+      "clay",
+      "wheel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 380,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Leafpress](showcase/leafpress-v0.1.0-contact-sheet.png) · [Models](portable/leafpress) · [Demo](previews/leafpress/leafpress-v0.1.0-preview.png) · [Guide](docs/LEAFPRESS.md)
+
+[Ochrecoil](showcase/ochrecoil-v0.1.0-contact-sheet.png) · [Models](portable/ochrecoil) · [Demo](previews/ochrecoil/ochrecoil-v0.1.0-preview.png) · [Guide](docs/OCHRECOIL.md)
+
 [Petalcourt](showcase/petalcourt-v0.1.0-contact-sheet.png) · [Models](portable/petalcourt) · [Demo](previews/petalcourt/petalcourt-v0.1.0-preview.png) · [Guide](docs/PETALCOURT.md)
 
 [Blossomford](showcase/blossomford-v0.1.0-contact-sheet.png) · [Models](portable/blossomford) · [Demo](previews/blossomford/blossomford-v0.1.0-preview.png) · [Guide](docs/BLOSSOMFORD.md)
