@@ -1,0 +1,524 @@
+{
+  "roundsett.cap": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.274,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1255,
+          0
+        ],
+        "size": [
+          2,
+          0.251,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drain cap from Roundsett   /   Street corners",
+    "dimensions_m": [
+      2.0,
+      0.274,
+      2.0
+    ],
+    "file": "portable/roundsett/cap.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drain cap",
+    "pivot": "ground",
+    "preview": "previews/roundsett/cap.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "abb14627279da64d4bd5315b86454ae41939577a9ccc692aebbf76ac39e40fb9",
+    "sockets_m": {},
+    "source": "source/roundsett.py#cap",
+    "style": "stylized-low-poly",
+    "subcategory": "cap",
+    "tags": [
+      "metal",
+      "grille"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "town"
+    ],
+    "triangles": 716,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roundsett.channel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.294,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1,
+          0
+        ],
+        "size": [
+          2,
+          0.2,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gutter bend from Roundsett   /   Street corners",
+    "dimensions_m": [
+      2.0,
+      0.294,
+      2.0
+    ],
+    "file": "portable/roundsett/channel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gutter bend",
+    "pivot": "ground",
+    "preview": "previews/roundsett/channel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c3efffc5ff1fbe97c87fe349afcc6fc4a38d889ee7ed57261b069c2983f2ba8d",
+    "sockets_m": {},
+    "source": "source/roundsett.py#channel",
+    "style": "stylized-low-poly",
+    "subcategory": "channel",
+    "tags": [
+      "rainwater",
+      "arc"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "town"
+    ],
+    "triangles": 780,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roundsett.corner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.33,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1,
+          0
+        ],
+        "size": [
+          2,
+          0.2,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paved corner from Roundsett   /   Street corners",
+    "dimensions_m": [
+      2.0,
+      0.33,
+      2.0
+    ],
+    "file": "portable/roundsett/corner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paved corner",
+    "pivot": "ground",
+    "preview": "previews/roundsett/corner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5fdbb39af2395f39c08e77be899b098931ce85212d69799badad403f4d00d329",
+    "sockets_m": {},
+    "source": "source/roundsett.py#corner",
+    "style": "stylized-low-poly",
+    "subcategory": "corner",
+    "tags": [
+      "raised",
+      "curb"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "town"
+    ],
+    "triangles": 648,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roundsett.rose": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.252,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.12,
+          0
+        ],
+        "size": [
+          2,
+          0.24,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Courtyard rose from Roundsett   /   Street corners",
+    "dimensions_m": [
+      2.0,
+      0.252,
+      2.0
+    ],
+    "file": "portable/roundsett/rose.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Courtyard rose",
+    "pivot": "ground",
+    "preview": "previews/roundsett/rose.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dff5f73cf2d4a395c4a2a235f232b5da73d7a43da616302de36f76a1d2509904",
+    "sockets_m": {},
+    "source": "source/roundsett.py#rose",
+    "style": "stylized-low-poly",
+    "subcategory": "rose",
+    "tags": [
+      "sun",
+      "inlay"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "town"
+    ],
+    "triangles": 692,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roundsett.walk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.3195,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.153,
+          0
+        ],
+        "size": [
+          2,
+          0.306,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Street crossing from Roundsett   /   Street corners",
+    "dimensions_m": [
+      2.0,
+      0.3195,
+      2.0
+    ],
+    "file": "portable/roundsett/walk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Street crossing",
+    "pivot": "ground",
+    "preview": "previews/roundsett/walk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "43027ca2b0819d73b974c939b64b3a0c41f49c672f7e54195d557063ea440967",
+    "sockets_m": {},
+    "source": "source/roundsett.py#walk",
+    "style": "stylized-low-poly",
+    "subcategory": "walk",
+    "tags": [
+      "raised",
+      "path"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "town"
+    ],
+    "triangles": 552,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roundsett.wall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.9,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1,
+          0
+        ],
+        "size": [
+          2,
+          0.2,
+          2
+        ]
+      },
+      {
+        "center": [
+          0.5266133707151501,
+          0.548,
+          0.849641706734454
+        ],
+        "size": [
+          0.344,
+          0.697,
+          0.344
+        ]
+      },
+      {
+        "center": [
+          0.4679464750132083,
+          0.548,
+          0.5547033050916548
+        ],
+        "size": [
+          0.344,
+          0.697,
+          0.344
+        ]
+      },
+      {
+        "center": [
+          0.3528672195103766,
+          0.548,
+          0.2768774057089196
+        ],
+        "size": [
+          0.344,
+          0.697,
+          0.344
+        ]
+      },
+      {
+        "center": [
+          0.18579803545843854,
+          0.548,
+          0.02684070209296785
+        ],
+        "size": [
+          0.344,
+          0.697,
+          0.344
+        ]
+      },
+      {
+        "center": [
+          -0.02684070209296785,
+          0.548,
+          -0.18579803545843854
+        ],
+        "size": [
+          0.344,
+          0.697,
+          0.344
+        ]
+      },
+      {
+        "center": [
+          -0.2768774057089194,
+          0.548,
+          -0.3528672195103766
+        ],
+        "size": [
+          0.344,
+          0.697,
+          0.344
+        ]
+      },
+      {
+        "center": [
+          -0.5547033050916548,
+          0.548,
+          -0.4679464750132085
+        ],
+        "size": [
+          0.344,
+          0.697,
+          0.344
+        ]
+      },
+      {
+        "center": [
+          -0.8496417067344537,
+          0.548,
+          -0.5266133707151499
+        ],
+        "size": [
+          0.344,
+          0.697,
+          0.344
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Retaining arc from Roundsett   /   Street corners",
+    "dimensions_m": [
+      2.0,
+      0.9,
+      2.0
+    ],
+    "file": "portable/roundsett/wall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Retaining arc",
+    "pivot": "ground",
+    "preview": "previews/roundsett/wall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2054e0b3cec5460f347d0ac20644d2a55afb20ea8ff2b84e9808694178b74430",
+    "sockets_m": {},
+    "source": "source/roundsett.py#wall",
+    "style": "stylized-low-poly",
+    "subcategory": "wall",
+    "tags": [
+      "low",
+      "wall"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "town"
+    ],
+    "triangles": 828,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

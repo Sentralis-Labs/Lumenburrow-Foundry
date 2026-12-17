@@ -154,6 +154,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Rainline | source/rainline.py, source/mesh.py | Original AI-assisted urban bus terminal props. |
 | Spoutlane | source/spoutlane.py, source/mesh.py | Original AI-assisted town drainage and water supply models. |
 | Astralock | source/astralock.py, source/mesh.py | Original AI-assisted modular astronomical observatory. |
+| Roundsett | source/roundsett.py, source/mesh.py | Original AI-assisted town paving and curved stonework. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
