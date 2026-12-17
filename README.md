@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Pinekerf](showcase/pinekerf-v0.1.0-contact-sheet.png) · [Models](portable/pinekerf) · [Demo](previews/pinekerf/pinekerf-v0.1.0-preview.png) · [Guide](docs/PINEKERF.md)
+
 [Driftice](showcase/driftice-v0.1.0-contact-sheet.png) · [Models](portable/driftice) · [Demo](previews/driftice/driftice-v0.1.0-preview.png) · [Guide](docs/DRIFTICE.md)
 
 [Summergold](showcase/summergold-v0.1.0-contact-sheet.png) · [Models](portable/summergold) · [Demo](previews/summergold/summergold-v0.1.0-preview.png) · [Guide](docs/SUMMERGOLD.md)

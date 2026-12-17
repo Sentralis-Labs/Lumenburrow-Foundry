@@ -1,0 +1,440 @@
+{
+  "pinekerf.carriage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.574,
+        0.0,
+        -1.184
+      ],
+      [
+        0.574,
+        1.217,
+        1.184
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.564,
+          0
+        ],
+        "size": [
+          1.096,
+          1.128,
+          2.236
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Log carriage from Pinekerf   /   Saw yard",
+    "dimensions_m": [
+      1.148,
+      1.217,
+      2.368
+    ],
+    "file": "portable/pinekerf/carriage.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Log carriage",
+    "pivot": "ground",
+    "preview": "previews/pinekerf/carriage.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1b06bd0e07529d688ff47cfeec7c5608d4ccbfd2c3cdd453fc94f88bc62b4fb5",
+    "sockets_m": {},
+    "source": "source/pinekerf.py#carriage",
+    "style": "stylized-low-poly",
+    "subcategory": "carriage",
+    "tags": [
+      "rails",
+      "trolley"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pinekerf.dogs": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4935,
+        0.0,
+        -0.4085
+      ],
+      [
+        0.4935,
+        0.396,
+        0.4085
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1755,
+          0
+        ],
+        "size": [
+          0.974,
+          0.351,
+          0.792
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Timber dogs from Pinekerf   /   Saw yard",
+    "dimensions_m": [
+      0.987,
+      0.396,
+      0.817
+    ],
+    "file": "portable/pinekerf/dogs.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Timber dogs",
+    "pivot": "ground",
+    "preview": "previews/pinekerf/dogs.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d00bb18eea2467babb867498698c7d1e5323109fc236bf35e4a20dfd4205e6e2",
+    "sockets_m": {},
+    "source": "source/pinekerf.py#dogs",
+    "style": "stylized-low-poly",
+    "subcategory": "dogs",
+    "tags": [
+      "clamp",
+      "tray"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pinekerf.frame": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0805,
+        0.0,
+        -0.912
+      ],
+      [
+        1.576,
+        2.842,
+        0.912
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.412,
+          0
+        ],
+        "size": [
+          2.049,
+          2.824,
+          0.638
+        ]
+      },
+      {
+        "center": [
+          1.339,
+          1.289,
+          0
+        ],
+        "size": [
+          0.513,
+          1.843,
+          1.819
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wheel saw from Pinekerf   /   Saw yard",
+    "dimensions_m": [
+      2.6565,
+      2.842,
+      1.824
+    ],
+    "file": "portable/pinekerf/frame.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wheel saw",
+    "pivot": "ground",
+    "preview": "previews/pinekerf/frame.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8c7f51b0a53dfbce74d752c4ab9b6e98b786bb695e4a49fa163c5df4d7ede845",
+    "sockets_m": {},
+    "source": "source/pinekerf.py#frame",
+    "style": "stylized-low-poly",
+    "subcategory": "frame",
+    "tags": [
+      "blade",
+      "waterwheel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 680,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pinekerf.rollers": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.644,
+        0.0,
+        -1.043
+      ],
+      [
+        0.644,
+        0.925,
+        1.043
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.439,
+          0
+        ],
+        "size": [
+          1.189,
+          0.878,
+          2.096
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Roller table from Pinekerf   /   Saw yard",
+    "dimensions_m": [
+      1.288,
+      0.925,
+      2.086
+    ],
+    "file": "portable/pinekerf/rollers.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Roller table",
+    "pivot": "ground",
+    "preview": "previews/pinekerf/rollers.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8537e50a54943b610f5865af258ee7a922b24c05f875a8df1bd312ffb1eb48ca",
+    "sockets_m": {},
+    "source": "source/pinekerf.py#rollers",
+    "style": "stylized-low-poly",
+    "subcategory": "rollers",
+    "tags": [
+      "outfeed",
+      "bed"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 544,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pinekerf.shredder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.608,
+        0.0,
+        -0.4715
+      ],
+      [
+        0.974,
+        1.5925,
+        0.6015
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7465,
+          0
+        ],
+        "size": [
+          1.158,
+          1.493,
+          0.843
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bark mill from Pinekerf   /   Saw yard",
+    "dimensions_m": [
+      1.582,
+      1.5925,
+      1.073
+    ],
+    "file": "portable/pinekerf/shredder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bark mill",
+    "pivot": "ground",
+    "preview": "previews/pinekerf/shredder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a9bbf5482f6817f91ccae320235340cd2017f353dc8b5ee5e7b9f66f47f6fb6b",
+    "sockets_m": {},
+    "source": "source/pinekerf.py#shredder",
+    "style": "stylized-low-poly",
+    "subcategory": "shredder",
+    "tags": [
+      "hopper",
+      "crank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pinekerf.stock": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0205,
+        0.0,
+        -0.506
+      ],
+      [
+        1.0205,
+        1.666,
+        0.506
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7835,
+          0
+        ],
+        "size": [
+          2.024,
+          1.567,
+          0.877
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Plank rack from Pinekerf   /   Saw yard",
+    "dimensions_m": [
+      2.041,
+      1.666,
+      1.012
+    ],
+    "file": "portable/pinekerf/stock.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Plank rack",
+    "pivot": "ground",
+    "preview": "previews/pinekerf/stock.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d0ee49cf2a5282cfadf218b46473ea972b23be693d8db661fa5a5ae019e65c79",
+    "sockets_m": {},
+    "source": "source/pinekerf.py#stock",
+    "style": "stylized-low-poly",
+    "subcategory": "stock",
+    "tags": [
+      "lumber",
+      "stack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
