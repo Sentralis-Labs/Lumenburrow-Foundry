@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Boltloft](showcase/boltloft-v0.1.0-contact-sheet.png) · [Models](portable/boltloft) · [Demo](previews/boltloft/boltloft-v0.1.0-preview.png) · [Guide](docs/BOLTLOFT.md)
+
+[Tarhaven](showcase/tarhaven-v0.1.0-contact-sheet.png) · [Models](portable/tarhaven) · [Demo](previews/tarhaven/tarhaven-v0.1.0-preview.png) · [Guide](docs/TARHAVEN.md)
+
 [Ochrestep](showcase/ochrestep-v0.1.0-contact-sheet.png) · [Models](portable/ochrestep) · [Demo](previews/ochrestep/ochrestep-v0.1.0-preview.png) · [Guide](docs/OCHRESTEP.md)
 
 [Feltstream](showcase/feltstream-v0.1.0-contact-sheet.png) · [Models](portable/feltstream) · [Demo](previews/feltstream/feltstream-v0.1.0-preview.png) · [Guide](docs/FELTSTREAM.md)

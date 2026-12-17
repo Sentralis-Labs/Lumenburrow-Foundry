@@ -1,0 +1,415 @@
+{
+  "boltloft.battens": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.35844,
+        0.0,
+        -0.3955
+      ],
+      [
+        1.42112,
+        1.85285,
+        0.3955
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.881,
+          0
+        ],
+        "size": [
+          2.323,
+          1.762,
+          0.551
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Batten rack from Boltloft   /   Sail loft",
+    "dimensions_m": [
+      2.77956,
+      1.85285,
+      0.791
+    ],
+    "file": "portable/boltloft/battens.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Batten rack",
+    "pivot": "ground",
+    "preview": "previews/boltloft/battens.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1ce8c88aad9025f970c06c38e2af61a5d8298de9202edb084d7ff5c34ebf3238",
+    "sockets_m": {},
+    "source": "source/boltloft.py#battens",
+    "style": "stylized-low-poly",
+    "subcategory": "battens",
+    "tags": [
+      "curved",
+      "strips"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "medieval"
+    ],
+    "triangles": 528,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boltloft.clamp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.319,
+        0.0,
+        -0.3455
+      ],
+      [
+        0.3335,
+        1.474,
+        0.3455
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6805,
+          0
+        ],
+        "size": [
+          0.314,
+          1.361,
+          0.374
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Seam pony from Boltloft   /   Sail loft",
+    "dimensions_m": [
+      0.6525,
+      1.474,
+      0.691
+    ],
+    "file": "portable/boltloft/clamp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Seam pony",
+    "pivot": "ground",
+    "preview": "previews/boltloft/clamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "88f60d2c799a7eca3f0b41f548d3ba4e5c837393223d2ec460e69765cc8253a5",
+    "sockets_m": {},
+    "source": "source/boltloft.py#clamp",
+    "style": "stylized-low-poly",
+    "subcategory": "clamp",
+    "tags": [
+      "sewing",
+      "clamp"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "medieval"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boltloft.eyelet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.432,
+        0,
+        -0.41086
+      ],
+      [
+        0.432,
+        1.165,
+        0.41086
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.492,
+          0
+        ],
+        "size": [
+          0.695,
+          0.984,
+          0.693
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Eyelet block from Boltloft   /   Sail loft",
+    "dimensions_m": [
+      0.864,
+      1.165,
+      0.82172
+    ],
+    "file": "portable/boltloft/eyelet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Eyelet block",
+    "pivot": "ground",
+    "preview": "previews/boltloft/eyelet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "39223835a2bf051b0eb6b58d0489997f8c185f1d859def673dd0b47bd47f0d7d",
+    "sockets_m": {},
+    "source": "source/boltloft.py#eyelet",
+    "style": "stylized-low-poly",
+    "subcategory": "eyelet",
+    "tags": [
+      "punch",
+      "rings"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "medieval"
+    ],
+    "triangles": 388,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boltloft.floor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.5
+      ],
+      [
+        2.0,
+        0.15349,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.068,
+          0
+        ],
+        "size": [
+          4,
+          0.136,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lofting grid from Boltloft   /   Sail loft",
+    "dimensions_m": [
+      4.0,
+      0.15349,
+      3.0
+    ],
+    "file": "portable/boltloft/floor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lofting grid",
+    "pivot": "ground",
+    "preview": "previews/boltloft/floor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "378214d1c094bb88dec7435c2ce12ea4efda0850be4739d9a6fa01e7b73c5def",
+    "sockets_m": {},
+    "source": "source/boltloft.py#floor",
+    "style": "stylized-low-poly",
+    "subcategory": "floor",
+    "tags": [
+      "chalk",
+      "cutting"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "medieval"
+    ],
+    "triangles": 624,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boltloft.sail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.89,
+        0.0,
+        -0.635
+      ],
+      [
+        0.89,
+        0.362,
+        0.60726
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Folded sail from Boltloft   /   Sail loft",
+    "dimensions_m": [
+      1.78,
+      0.362,
+      1.24226
+    ],
+    "file": "portable/boltloft/sail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Folded sail",
+    "pivot": "ground",
+    "preview": "previews/boltloft/sail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4de4cf6c17b0bafd43b09e6dee196d7804fc58887fbfcd62f55b75a2b1a8c209",
+    "sockets_m": {},
+    "source": "source/boltloft.py#sail",
+    "style": "stylized-low-poly",
+    "subcategory": "sail",
+    "tags": [
+      "triangular",
+      "canvas"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "medieval"
+    ],
+    "triangles": 232,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boltloft.tackle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.894,
+        0.0,
+        -0.357
+      ],
+      [
+        0.894,
+        2.7165,
+        0.357
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.349,
+          0
+        ],
+        "size": [
+          1.576,
+          2.698,
+          0.29
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hauling tackle from Boltloft   /   Sail loft",
+    "dimensions_m": [
+      1.788,
+      2.7165,
+      0.714
+    ],
+    "file": "portable/boltloft/tackle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hauling tackle",
+    "pivot": "ground",
+    "preview": "previews/boltloft/tackle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b93b706cdd2d23d1ceaba2cb3a5e9dd1389a6203e17d5f0e5a9b881790894161",
+    "sockets_m": {},
+    "source": "source/boltloft.py#tackle",
+    "style": "stylized-low-poly",
+    "subcategory": "tackle",
+    "tags": [
+      "block",
+      "hook"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "medieval"
+    ],
+    "triangles": 436,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
