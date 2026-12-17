@@ -178,6 +178,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Scoriawake | source/scoriawake.py, source/mesh.py | Original AI-assisted imaginary volcanic plants and bracket fungus. |
 | Linenwake | source/linenwake.py, source/mesh.py | Original AI-assisted courtyard laundry and textile care fixtures. |
 | Tractionhill | source/tractionhill.py, source/mesh.py | Original AI-assisted tram stop and municipal depot equipment. |
+| Slatechain | source/slatechain.py, source/mesh.py | Original AI-assisted cavern mapping and geological field gear. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
