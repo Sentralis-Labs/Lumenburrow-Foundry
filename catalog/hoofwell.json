@@ -1,0 +1,450 @@
+{
+  "hoofwell.fitting": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7245,
+        0.0,
+        -0.3895
+      ],
+      [
+        0.7245,
+        1.16,
+        0.3895
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4855,
+          0
+        ],
+        "size": [
+          1.369,
+          0.971,
+          0.719
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fitting bench from Hoofwell   /   Farrier",
+    "dimensions_m": [
+      1.449,
+      1.16,
+      0.779
+    ],
+    "file": "portable/hoofwell/fitting.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fitting bench",
+    "pivot": "ground",
+    "preview": "previews/hoofwell/fitting.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c08179543622f8de4c95f30cc35d82bb4fcfb01018758974d36d270e1aadabde",
+    "sockets_m": {},
+    "source": "source/hoofwell.py#fitting",
+    "style": "stylized-low-poly",
+    "subcategory": "fitting",
+    "tags": [
+      "vise",
+      "hammer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm"
+    ],
+    "triangles": 172,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hoofwell.forge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6045,
+        0.0,
+        -0.554
+      ],
+      [
+        0.6045,
+        1.376,
+        0.62573
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.524,
+          0
+        ],
+        "size": [
+          1.227,
+          1.048,
+          1.071
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wheeled forge from Hoofwell   /   Farrier",
+    "dimensions_m": [
+      1.209,
+      1.376,
+      1.17973
+    ],
+    "file": "portable/hoofwell/forge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wheeled forge",
+    "pivot": "ground",
+    "preview": "previews/hoofwell/forge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3646a02778719cf999b1b798601d7055dcdc3fe841b61f9c22b5b703f3b8cafb",
+    "sockets_m": {},
+    "source": "source/hoofwell.py#forge",
+    "style": "stylized-low-poly",
+    "subcategory": "forge",
+    "tags": [
+      "coals",
+      "cart"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm"
+    ],
+    "triangles": 606,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hoofwell.hood": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9565,
+        0.0,
+        -0.7135
+      ],
+      [
+        0.9565,
+        3.4615,
+        0.7135
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.809,
+          1.041,
+          0
+        ],
+        "size": [
+          0.16,
+          2.082,
+          0.176
+        ]
+      },
+      {
+        "center": [
+          0.809,
+          1.041,
+          0
+        ],
+        "size": [
+          0.16,
+          2.082,
+          0.176
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.573,
+          0
+        ],
+        "size": [
+          1.848,
+          1.068,
+          1.39
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flue hood from Hoofwell   /   Farrier",
+    "dimensions_m": [
+      1.913,
+      3.4615,
+      1.427
+    ],
+    "file": "portable/hoofwell/hood.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flue hood",
+    "pivot": "ground",
+    "preview": "previews/hoofwell/hood.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9e959fcc58d4feb1a192b8b7dc9c11c7963bd98a47cbe59340e771064ca830d9",
+    "sockets_m": {},
+    "source": "source/hoofwell.py#hood",
+    "style": "stylized-low-poly",
+    "subcategory": "hood",
+    "tags": [
+      "chimney"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm"
+    ],
+    "triangles": 136,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hoofwell.quench": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.39,
+        0,
+        -0.39
+      ],
+      [
+        0.39,
+        1.10822,
+        0.39
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.358,
+          0
+        ],
+        "size": [
+          0.689,
+          0.716,
+          0.674
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Quench barrel from Hoofwell   /   Farrier",
+    "dimensions_m": [
+      0.78,
+      1.10822,
+      0.78
+    ],
+    "file": "portable/hoofwell/quench.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Quench barrel",
+    "pivot": "ground",
+    "preview": "previews/hoofwell/quench.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0d4ffd7dcf83f9022369bf0c180161adc10f789164602eb3f0c6e2125562054f",
+    "sockets_m": {},
+    "source": "source/hoofwell.py#quench",
+    "style": "stylized-low-poly",
+    "subcategory": "quench",
+    "tags": [
+      "steam",
+      "tongs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm"
+    ],
+    "triangles": 552,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hoofwell.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.769,
+        0.0,
+        -0.294
+      ],
+      [
+        0.769,
+        1.674,
+        0.294
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7865,
+          0
+        ],
+        "size": [
+          1.462,
+          1.573,
+          0.298
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shoe rack from Hoofwell   /   Farrier",
+    "dimensions_m": [
+      1.538,
+      1.674,
+      0.588
+    ],
+    "file": "portable/hoofwell/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shoe rack",
+    "pivot": "ground",
+    "preview": "previews/hoofwell/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a6ee3c91b3efd83ef634c660eae41fa965bf230842f4854661fed48ef26f6479",
+    "sockets_m": {},
+    "source": "source/hoofwell.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "horseshoes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm"
+    ],
+    "triangles": 1192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hoofwell.rest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.32607,
+        0,
+        -0.34173
+      ],
+      [
+        0.347,
+        0.79036,
+        0.34173
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3555,
+          0
+        ],
+        "size": [
+          0.407,
+          0.711,
+          0.41
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hoof rest from Hoofwell   /   Farrier",
+    "dimensions_m": [
+      0.67307,
+      0.79036,
+      0.68346
+    ],
+    "file": "portable/hoofwell/rest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hoof rest",
+    "pivot": "ground",
+    "preview": "previews/hoofwell/rest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4aaf7bba6182d7e38a7253aee1ca4fcbbe7ff500f9c6e1336b4b91d74383613e",
+    "sockets_m": {},
+    "source": "source/hoofwell.py#rest",
+    "style": "stylized-low-poly",
+    "subcategory": "rest",
+    "tags": [
+      "forked",
+      "stand"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "farm"
+    ],
+    "triangles": 218,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
