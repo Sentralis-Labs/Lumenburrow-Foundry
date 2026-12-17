@@ -198,3 +198,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Nuthearth | source/nuthearth.py, source/mesh.py | Original AI-assisted chestnut drying house and vending fixtures. |
 | Petalflight | source/petalflight.py | Original AI-assisted sixteen wildflower, butterfly life cycle and garden sprites drawn on a pixel grid with a derived atlas. |
 | Shoretin | source/shoretin.py | Original AI-assisted sixteen tide pool invertebrate and lobster landing sprites drawn on a pixel grid with a derived atlas. |
+| Thimbleway | source/thimbleway.py | Original AI-assisted sixteen village tailoring, clothing display and dress fitting sprites drawn on a pixel grid with a derived atlas. |
