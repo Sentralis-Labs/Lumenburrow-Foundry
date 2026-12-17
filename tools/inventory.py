@@ -9,6 +9,8 @@ from tools.rights import check_record
 from tools.validate import png
 
 COLLECTIONS = {
+    "routebell": ("routebell.json", "0.1.0"),
+    "limebar": ("limebar.json", "0.1.0"),
     "woadvale": ("woadvale.json", "0.1.0"),
     "flintwatch": ("flintwatch.json", "0.1.0"),
     "turnwell": ("turnwell.json", "0.1.0"),
