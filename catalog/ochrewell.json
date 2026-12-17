@@ -1,0 +1,464 @@
+{
+  "ochrewell.corner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        0.391,
+        3.0,
+        0.391
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.61,
+          1.5,
+          0
+        ],
+        "size": [
+          1.78,
+          3,
+          0.56
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.5,
+          -0.89
+        ],
+        "size": [
+          0.56,
+          3,
+          1.22
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Court return from Ochrewell   /   Sun court",
+    "dimensions_m": [
+      1.891,
+      3.0,
+      1.891
+    ],
+    "file": "portable/ochrewell/corner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Court return",
+    "pivot": "ground",
+    "preview": "previews/ochrewell/corner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cd1d403d8cf217a163341cf959e078e4648a380c7a8d1c37b4ebf4a72273946e",
+    "sockets_m": {},
+    "source": "source/ochrewell.py#corner",
+    "style": "stylized-low-poly",
+    "subcategory": "corner",
+    "tags": [
+      "left",
+      "bend"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dryland"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ochrewell.door": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.328
+      ],
+      [
+        1.5,
+        3.0,
+        0.488
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.154,
+          1.186,
+          0
+        ],
+        "size": [
+          0.692,
+          2.372,
+          0.57
+        ]
+      },
+      {
+        "center": [
+          1.154,
+          1.186,
+          0
+        ],
+        "size": [
+          0.692,
+          2.372,
+          0.57
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.64,
+          0
+        ],
+        "size": [
+          3,
+          0.72,
+          0.594
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Blue passage from Ochrewell   /   Sun court",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      0.816
+    ],
+    "file": "portable/ochrewell/door.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Blue passage",
+    "pivot": "ground",
+    "preview": "previews/ochrewell/door.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "de41e938e883613585265faea993cce98e7706cee49600a9e2a13a960d350908",
+    "sockets_m": {},
+    "source": "source/ochrewell.py#door",
+    "style": "stylized-low-poly",
+    "subcategory": "door",
+    "tags": [
+      "open",
+      "doorway"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dryland"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ochrewell.parapet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.324
+      ],
+      [
+        1.5,
+        1.21,
+        0.324
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.484,
+          0
+        ],
+        "size": [
+          3,
+          0.968,
+          0.554
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Roof parapet from Ochrewell   /   Sun court",
+    "dimensions_m": [
+      3.0,
+      1.21,
+      0.648
+    ],
+    "file": "portable/ochrewell/parapet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Roof parapet",
+    "pivot": "ground",
+    "preview": "previews/ochrewell/parapet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d41c2c6a25f06c4cbe5e0d77bd757e6e36328466228c87ab599c8787edde3290",
+    "sockets_m": {},
+    "source": "source/ochrewell.py#parapet",
+    "style": "stylized-low-poly",
+    "subcategory": "parapet",
+    "tags": [
+      "short",
+      "merlons"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dryland"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ochrewell.vent": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.328
+      ],
+      [
+        1.5,
+        3.0,
+        0.488
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          3,
+          3,
+          0.554
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Air slots from Ochrewell   /   Sun court",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      0.816
+    ],
+    "file": "portable/ochrewell/vent.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Air slots",
+    "pivot": "ground",
+    "preview": "previews/ochrewell/vent.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cacabcaa8142c0935a9c43a6ee71d17ac93588389db61e38f8f7171016b5cd60",
+    "sockets_m": {},
+    "source": "source/ochrewell.py#vent",
+    "style": "stylized-low-poly",
+    "subcategory": "vent",
+    "tags": [
+      "vent",
+      "band"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dryland"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ochrewell.wall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.328
+      ],
+      [
+        1.5,
+        3.0,
+        0.488
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          3,
+          3,
+          0.563
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Diamond wall from Ochrewell   /   Sun court",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      0.816
+    ],
+    "file": "portable/ochrewell/wall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Diamond wall",
+    "pivot": "ground",
+    "preview": "previews/ochrewell/wall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "715d07fcefa410353f4d55f796d42de1ffb058bfc7f2ce3904b4b6f8d127330f",
+    "sockets_m": {},
+    "source": "source/ochrewell.py#wall",
+    "style": "stylized-low-poly",
+    "subcategory": "wall",
+    "tags": [
+      "painted",
+      "relief"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dryland"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ochrewell.window": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.328
+      ],
+      [
+        1.5,
+        3.0,
+        0.5635
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          3,
+          3,
+          0.573
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Recessed grille from Ochrewell   /   Sun court",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      0.8915
+    ],
+    "file": "portable/ochrewell/window.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Recessed grille",
+    "pivot": "ground",
+    "preview": "previews/ochrewell/window.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "52302f5bf2dc54c689f40a16fe0fb1c142d953f35eae16ac9f76bb642a92e18e",
+    "sockets_m": {},
+    "source": "source/ochrewell.py#window",
+    "style": "stylized-low-poly",
+    "subcategory": "window",
+    "tags": [
+      "timber",
+      "shutters"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dryland"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
