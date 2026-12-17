@@ -1,0 +1,463 @@
+{
+  "latchspan.abutment": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.861,
+        0.0,
+        -2.2905
+      ],
+      [
+        2.861,
+        2.387,
+        0.3435
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.105,
+          -1.249
+        ],
+        "size": [
+          5.64,
+          2.21,
+          2.116
+        ]
+      },
+      {
+        "center": [
+          -2.329,
+          1.181,
+          -0.101
+        ],
+        "size": [
+          0.991,
+          2.362,
+          0.836
+        ]
+      },
+      {
+        "center": [
+          2.329,
+          1.181,
+          -0.101
+        ],
+        "size": [
+          0.991,
+          2.362,
+          0.836
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hinge masonry from Latchspan   /   Gate crossing",
+    "dimensions_m": [
+      5.722,
+      2.387,
+      2.634
+    ],
+    "file": "portable/latchspan/abutment.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hinge masonry",
+    "pivot": "ground",
+    "preview": "previews/latchspan/abutment.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "deb5fcb58e44acac75bcc1bf09214794bc1150b86ca486f29b09d7e72ba16b8a",
+    "sockets_m": {},
+    "source": "source/latchspan.py#abutment",
+    "style": "stylized-low-poly",
+    "subcategory": "abutment",
+    "tags": [
+      "bridge",
+      "seat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "latchspan.arms": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.547,
+        0.0,
+        -1.3965
+      ],
+      [
+        2.547,
+        4.3375,
+        3.2705
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -2.289,
+          2.109,
+          0
+        ],
+        "size": [
+          0.36,
+          4.218,
+          0.36
+        ]
+      },
+      {
+        "center": [
+          2.289,
+          2.109,
+          0
+        ],
+        "size": [
+          0.36,
+          4.218,
+          0.36
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Counterpoise from Latchspan   /   Gate crossing",
+    "dimensions_m": [
+      5.094,
+      4.3375,
+      4.667
+    ],
+    "file": "portable/latchspan/arms.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Counterpoise",
+    "pivot": "ground",
+    "preview": "previews/latchspan/arms.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8900c8ad06d0f17d79b7dcb8fe4831e4378f3c62447be0467f4acb36bbe34899",
+    "sockets_m": {},
+    "source": "source/latchspan.py#arms",
+    "style": "stylized-low-poly",
+    "subcategory": "arms",
+    "tags": [
+      "lifting",
+      "frame"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "latchspan.chains": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.346,
+        0.0,
+        3.04148
+      ],
+      [
+        2.346,
+        3.91796,
+        5.727
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Twin stays from Latchspan   /   Gate crossing",
+    "dimensions_m": [
+      4.692,
+      3.91796,
+      2.68552
+    ],
+    "file": "portable/latchspan/chains.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin stays",
+    "pivot": "ground",
+    "preview": "previews/latchspan/chains.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2d2a11cacf676508455505d143b6b161d3fd2f15566fcfc5cde5609862a34827",
+    "sockets_m": {},
+    "source": "source/latchspan.py#chains",
+    "style": "stylized-low-poly",
+    "subcategory": "chains",
+    "tags": [
+      "draw",
+      "chains"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 664,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "latchspan.leaf": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.061,
+        0.0,
+        -0.17483
+      ],
+      [
+        2.061,
+        0.4865,
+        6.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.188,
+          3
+        ],
+        "size": [
+          3.541,
+          0.376,
+          6
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pivot leaf from Latchspan   /   Gate crossing",
+    "dimensions_m": [
+      4.122,
+      0.4865,
+      6.17483
+    ],
+    "file": "portable/latchspan/leaf.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pivot leaf",
+    "pivot": "ground",
+    "preview": "previews/latchspan/leaf.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6c2bd23c335169b1dd449498e60a987d1c2be7ac5e6313c9db6c87fe3d59261e",
+    "sockets_m": {},
+    "source": "source/latchspan.py#leaf",
+    "style": "stylized-low-poly",
+    "subcategory": "leaf",
+    "tags": [
+      "oak",
+      "drawbridge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 764,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "latchspan.stops": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.1245,
+        0.0,
+        -0.716
+      ],
+      [
+        2.1245,
+        1.834,
+        0.716
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.578,
+          0.917,
+          0
+        ],
+        "size": [
+          1.051,
+          1.834,
+          1.349
+        ]
+      },
+      {
+        "center": [
+          1.578,
+          0.917,
+          0
+        ],
+        "size": [
+          1.051,
+          1.834,
+          1.349
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Landing pads from Latchspan   /   Gate crossing",
+    "dimensions_m": [
+      4.249,
+      1.834,
+      1.432
+    ],
+    "file": "portable/latchspan/stops.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Landing pads",
+    "pivot": "ground",
+    "preview": "previews/latchspan/stops.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "56b7f7fa00d0b534bf2829856db44a5855dd12bc617c0a0da01cfef656afed59",
+    "sockets_m": {},
+    "source": "source/latchspan.py#stops",
+    "style": "stylized-low-poly",
+    "subcategory": "stops",
+    "tags": [
+      "stop",
+      "stones"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "latchspan.winch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.789,
+        0.0,
+        -0.463
+      ],
+      [
+        1.016,
+        1.304,
+        0.463
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.587,
+          0
+        ],
+        "size": [
+          1.393,
+          1.174,
+          0.814
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Winding drum from Latchspan   /   Gate crossing",
+    "dimensions_m": [
+      1.805,
+      1.304,
+      0.926
+    ],
+    "file": "portable/latchspan/winch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Winding drum",
+    "pivot": "ground",
+    "preview": "previews/latchspan/winch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c4b46228f3358a9b4b16d4dfb2324097425064ad421481523e4860cdf8434e4f",
+    "sockets_m": {},
+    "source": "source/latchspan.py#winch",
+    "style": "stylized-low-poly",
+    "subcategory": "winch",
+    "tags": [
+      "gate",
+      "winch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 612,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

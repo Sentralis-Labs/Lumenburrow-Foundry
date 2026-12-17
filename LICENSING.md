@@ -440,6 +440,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Flarelock | source/flarelock.py, source/mesh.py | Original AI-assisted sun cipher dial, reflector and tomb trap props. |
 | Shareleaf | source/shareleaf.py, source/mesh.py | Original AI-assisted urban allotment furnishings, accessible planter and shared produce shelves. |
 | Rotturn | source/rotturn.py, source/mesh.py | Original AI-assisted compost station, leaf cage and sifting equipment. |
+| Latchspan | source/latchspan.py, source/mesh.py | Original AI-assisted castle timber drawbridge leaf, stonework, winch and lifting gear. |
+| Ditchward | source/ditchward.py, source/mesh.py | Original AI-assisted castle moat masonry and barriers. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
