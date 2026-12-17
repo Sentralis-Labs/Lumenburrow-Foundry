@@ -32,6 +32,7 @@
 [Starvault](showcase/starvault-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/starvault) · [Godot render](previews/starvault/starvault-v0.1.0-showcase.png) · [Setup](docs/STARVAULT.md)
 [Burrowfolk](showcase/burrowfolk-v0.1.0-contact-sheet.png) · [Villagers](portable/burrowfolk) · [Godot render](previews/burrowfolk/burrowfolk-v0.1.0-showcase.png) · [Setup](docs/BURROWFOLK.md)
 [Saltmarsh](showcase/saltmarsh-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/saltmarsh) · [Godot render](previews/saltmarsh/saltmarsh-v0.1.0-showcase.png) · [Setup](docs/SALTMARSH.md)
+[Deepvault](showcase/deepvault-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/deepvault) · [Godot render](previews/deepvault/deepvault-v0.1.0-showcase.png) · [Setup](docs/DEEPVAULT.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
