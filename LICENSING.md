@@ -63,6 +63,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Hourspring | source/hourspring.py | Original AI-assisted clockmaker inventory icons drawn on a pixel grid with a derived atlas. |
 | Rimeveil | source/rimeveil.py | Original AI-assisted glacial cave scenery, equipment and flora drawn on a pixel grid with a derived atlas. |
 | Finknot | source/finknot.py | Original AI-assisted marshland fishing equipment and lure icons drawn on a pixel grid with a derived atlas. |
+| Pennquay | source/pennquay.py | Original AI-assisted fictional coastal trade flags and guild emblems drawn on a pixel grid with a derived atlas. |
 | Pantry Row | source/pantry.py | Original AI-assisted provisions drawn on a pixel grid with a derived atlas. |
 | Bookhaven | source/bookhaven.py, source/mesh.py | Original AI-assisted library furnishings in walnut and brass. |
 | Gilden | source/gilden.py, source/mesh.py | Original AI-assisted modular shop facades. |
