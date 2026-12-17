@@ -1040,6 +1040,7 @@
 [Willripple](showcase/willripple-v0.1.0-contact-sheet.png) · [Sprites](portable/willripple) · [Godot render](previews/willripple/willripple-v0.1.0-showcase.png) · [Setup](docs/WILLRIPPLE.md)
 [Driftbit](showcase/driftbit-v0.1.0-contact-sheet.png) · [Sprites](portable/driftbit) · [Godot render](previews/driftbit/driftbit-v0.1.0-showcase.png) · [Setup](docs/DRIFTBIT.md)
 [Marchtent](showcase/marchtent-v0.1.0-contact-sheet.png) · [Sprites](portable/marchtent) · [Godot render](previews/marchtent/marchtent-v0.1.0-showcase.png) · [Setup](docs/MARCHTENT.md)
+[Duskvein](showcase/duskvein-v0.1.0-contact-sheet.png) · [Sprites](portable/duskvein) · [Godot render](previews/duskvein/duskvein-v0.1.0-showcase.png) · [Setup](docs/DUSKVEIN.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
