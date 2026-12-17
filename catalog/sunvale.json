@@ -1,0 +1,428 @@
+{
+  "sunvale.apple": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.45,
+        0,
+        -0.75148
+      ],
+      [
+        1.45,
+        2.62,
+        0.79371
+      ]
+    ],
+    "category": "agriculture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.705,
+          0
+        ],
+        "size": [
+          0.35,
+          1.41,
+          0.35
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Trained apple tree from Sunvale   /   Orchard row",
+    "dimensions_m": [
+      2.9,
+      2.62,
+      1.54519
+    ],
+    "file": "portable/sunvale/apple.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Trained apple tree",
+    "pivot": "ground",
+    "preview": "previews/sunvale/apple.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cc34f731bb6442001bd094567083ae2b1935713d9888768a240b38be1d5e8f55",
+    "sockets_m": {},
+    "source": "source/sunvale.py#apple",
+    "style": "stylized-low-poly",
+    "subcategory": "apple",
+    "tags": [
+      "orchard",
+      "fruit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 294,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunvale.bush": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.565,
+        0,
+        -0.63525
+      ],
+      [
+        0.723,
+        0.89,
+        0.63525
+      ]
+    ],
+    "category": "agriculture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.315,
+          0
+        ],
+        "size": [
+          1.14,
+          0.63,
+          1.09
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bramble patch from Sunvale   /   Orchard row",
+    "dimensions_m": [
+      1.288,
+      0.89,
+      1.2705
+    ],
+    "file": "portable/sunvale/bush.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bramble patch",
+    "pivot": "ground",
+    "preview": "previews/sunvale/bush.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bddcd59eb43b4d5331aa5e69a754ca89b3f0ba609da43be164307199abe8f2aa",
+    "sockets_m": {},
+    "source": "source/sunvale.py#bush",
+    "style": "stylized-low-poly",
+    "subcategory": "bush",
+    "tags": [
+      "berries",
+      "shrub"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunvale.ladder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4785,
+        0.0,
+        -0.959
+      ],
+      [
+        0.4785,
+        2.30379,
+        0.0815
+      ]
+    ],
+    "category": "agriculture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7,
+          0
+        ],
+        "size": [
+          0.78,
+          1.4,
+          0.31
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Harvest tripod from Sunvale   /   Orchard row",
+    "dimensions_m": [
+      0.957,
+      2.30379,
+      1.0405
+    ],
+    "file": "portable/sunvale/ladder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Harvest tripod",
+    "pivot": "ground",
+    "preview": "previews/sunvale/ladder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b3be77b89c7ac7136f0a51d1c08eb627711d9523579cdb073bbbc49da2cc1fbc",
+    "sockets_m": {},
+    "source": "source/sunvale.py#ladder",
+    "style": "stylized-low-poly",
+    "subcategory": "ladder",
+    "tags": [
+      "ladder",
+      "picking"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunvale.pannier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.38473,
+        0,
+        -0.36521
+      ],
+      [
+        0.38473,
+        0.77579,
+        0.36521
+      ]
+    ],
+    "category": "agriculture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.225,
+          0
+        ],
+        "size": [
+          0.73,
+          0.45,
+          0.73
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Orchard pannier from Sunvale   /   Orchard row",
+    "dimensions_m": [
+      0.76946,
+      0.77579,
+      0.73042
+    ],
+    "file": "portable/sunvale/pannier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Orchard pannier",
+    "pivot": "ground",
+    "preview": "previews/sunvale/pannier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a13306a5ec8259d249c44b7bc34667daaf25c6ff2490c30d6569a7d11d875616",
+    "sockets_m": {},
+    "source": "source/sunvale.py#pannier",
+    "style": "stylized-low-poly",
+    "subcategory": "pannier",
+    "tags": [
+      "basket",
+      "fruit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 442,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunvale.press": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.67,
+        0.0,
+        -0.415
+      ],
+      [
+        0.67,
+        1.962,
+        0.605
+      ]
+    ],
+    "category": "agriculture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.845,
+          0
+        ],
+        "size": [
+          1.18,
+          1.69,
+          0.82
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cider press from Sunvale   /   Orchard row",
+    "dimensions_m": [
+      1.34,
+      1.962,
+      1.02
+    ],
+    "file": "portable/sunvale/press.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cider press",
+    "pivot": "ground",
+    "preview": "previews/sunvale/press.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a4fcee4a84c993e97e2fbb86a8c840efb2945a5490562af2795e1b2becc5652a",
+    "sockets_m": {},
+    "source": "source/sunvale.py#press",
+    "style": "stylized-low-poly",
+    "subcategory": "press",
+    "tags": [
+      "fruit",
+      "juice"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunvale.trellis": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0155,
+        0.0,
+        -0.25013
+      ],
+      [
+        1.0155,
+        1.7,
+        0.251
+      ]
+    ],
+    "category": "agriculture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.47,
+          0
+        ],
+        "size": [
+          2,
+          0.94,
+          0.27
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grapevine trellis from Sunvale   /   Orchard row",
+    "dimensions_m": [
+      2.031,
+      1.7,
+      0.50113
+    ],
+    "file": "portable/sunvale/trellis.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grapevine trellis",
+    "pivot": "ground",
+    "preview": "previews/sunvale/trellis.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cf0082397e7846de7b5a464273952be707a43d83b9706ba94390ddabc02477c7",
+    "sockets_m": {},
+    "source": "source/sunvale.py#trellis",
+    "style": "stylized-low-poly",
+    "subcategory": "trellis",
+    "tags": [
+      "vineyard",
+      "grapes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 454,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
