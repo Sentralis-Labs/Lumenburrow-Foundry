@@ -1,0 +1,402 @@
+{
+  "dovespire.cage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.763,
+        0.0,
+        -0.5155
+      ],
+      [
+        0.763,
+        1.368,
+        0.532
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.677,
+          0
+        ],
+        "size": [
+          1.474,
+          1.354,
+          1.013
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flight cage from Dovespire   /   Pigeon loft",
+    "dimensions_m": [
+      1.526,
+      1.368,
+      1.0475
+    ],
+    "file": "portable/dovespire/cage.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flight cage",
+    "pivot": "ground",
+    "preview": "previews/dovespire/cage.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "97e3fdc1364c55f8ca28fe7b568a74828613f84ac64c78ed2a1a2a5a0ea979f8",
+    "sockets_m": {},
+    "source": "source/dovespire.py#cage",
+    "style": "stylized-low-poly",
+    "subcategory": "cage",
+    "tags": [
+      "pigeon",
+      "aviary"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 532,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dovespire.hatch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.542,
+        0.0,
+        -0.092
+      ],
+      [
+        0.542,
+        1.247,
+        0.716
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Raised hatch from Dovespire   /   Pigeon loft",
+    "dimensions_m": [
+      1.084,
+      1.247,
+      0.808
+    ],
+    "file": "portable/dovespire/hatch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Raised hatch",
+    "pivot": "ground",
+    "preview": "previews/dovespire/hatch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f9f74fd2ed8beee71795cbc830d26a24cdcf24a47d903a68d36584168c021a01",
+    "sockets_m": {},
+    "source": "source/dovespire.py#hatch",
+    "style": "stylized-low-poly",
+    "subcategory": "hatch",
+    "tags": [
+      "loft",
+      "shutter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 84,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dovespire.ladder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5515,
+        0.0,
+        -0.48088
+      ],
+      [
+        0.5515,
+        2.14194,
+        0.48088
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9605,
+          0
+        ],
+        "size": [
+          0.974,
+          1.921,
+          0.566
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Perch ladder from Dovespire   /   Pigeon loft",
+    "dimensions_m": [
+      1.103,
+      2.14194,
+      0.96176
+    ],
+    "file": "portable/dovespire/ladder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Perch ladder",
+    "pivot": "ground",
+    "preview": "previews/dovespire/ladder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0825a344cfb4e0755708d578143c7af3d43b704bc811ec757f5760c9e65d3dad",
+    "sockets_m": {},
+    "source": "source/dovespire.py#ladder",
+    "style": "stylized-low-poly",
+    "subcategory": "ladder",
+    "tags": [
+      "roost",
+      "rails"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 224,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dovespire.ledge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7595,
+        0.0,
+        -0.335
+      ],
+      [
+        0.7595,
+        0.8925,
+        0.335
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Landing shelf from Dovespire   /   Pigeon loft",
+    "dimensions_m": [
+      1.519,
+      0.8925,
+      0.67
+    ],
+    "file": "portable/dovespire/ledge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Landing shelf",
+    "pivot": "ground",
+    "preview": "previews/dovespire/ledge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d7e6630c589042442212d50431794f330f93cff1ef9a2718d7891639ab5b179f",
+    "sockets_m": {},
+    "source": "source/dovespire.py#ledge",
+    "style": "stylized-low-poly",
+    "subcategory": "ledge",
+    "tags": [
+      "flight",
+      "ledge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 172,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dovespire.nests": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.967,
+        0.0,
+        -0.3315
+      ],
+      [
+        0.967,
+        2.142,
+        0.3315
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.056,
+          0
+        ],
+        "size": [
+          1.86,
+          2.112,
+          0.548
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Nesting wall from Dovespire   /   Pigeon loft",
+    "dimensions_m": [
+      1.934,
+      2.142,
+      0.663
+    ],
+    "file": "portable/dovespire/nests.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Nesting wall",
+    "pivot": "ground",
+    "preview": "previews/dovespire/nests.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "67d526d14b06dc23dae3c2b5ffc4149013e4c4d3ea1ef06bca8af326befbe718",
+    "sockets_m": {},
+    "source": "source/dovespire.py#nests",
+    "style": "stylized-low-poly",
+    "subcategory": "nests",
+    "tags": [
+      "egg",
+      "cubbies"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 744,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dovespire.tower": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.249,
+        0,
+        -1.249
+      ],
+      [
+        1.249,
+        5.243,
+        1.249
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.124,
+          0
+        ],
+        "size": [
+          1.884,
+          4.248,
+          1.931
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pigeon tower from Dovespire   /   Pigeon loft",
+    "dimensions_m": [
+      2.498,
+      5.243,
+      2.498
+    ],
+    "file": "portable/dovespire/tower.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pigeon tower",
+    "pivot": "ground",
+    "preview": "previews/dovespire/tower.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "481cee8508c6635e1e4c128f7cd66c059f9f01dc9fcef9dc17b0b38283f09d85",
+    "sockets_m": {},
+    "source": "source/dovespire.py#tower",
+    "style": "stylized-low-poly",
+    "subcategory": "tower",
+    "tags": [
+      "courtyard",
+      "dovecote"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1220,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

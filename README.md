@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Quillrun](showcase/quillrun-v0.1.0-contact-sheet.png) · [Models](portable/quillrun) · [Demo](previews/quillrun/quillrun-v0.1.0-preview.png) · [Guide](docs/QUILLRUN.md)
+
+[Dovespire](showcase/dovespire-v0.1.0-contact-sheet.png) · [Models](portable/dovespire) · [Demo](previews/dovespire/dovespire-v0.1.0-preview.png) · [Guide](docs/DOVESPIRE.md)
+
 [Bastwood](showcase/bastwood-v0.1.0-contact-sheet.png) · [Models](portable/bastwood) · [Demo](previews/bastwood/bastwood-v0.1.0-preview.png) · [Guide](docs/BASTWOOD.md)
 
 [Flaxfen](showcase/flaxfen-v0.1.0-contact-sheet.png) · [Models](portable/flaxfen) · [Demo](previews/flaxfen/flaxfen-v0.1.0-preview.png) · [Guide](docs/FLAXFEN.md)
