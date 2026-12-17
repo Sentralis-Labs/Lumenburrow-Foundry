@@ -1,0 +1,461 @@
+{
+  "needleway.bridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0405,
+        0.0,
+        -0.6135
+      ],
+      [
+        2.0405,
+        1.161,
+        0.6135
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.075,
+          0
+        ],
+        "size": [
+          4,
+          0.15,
+          1.198
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.618,
+          -0.551
+        ],
+        "size": [
+          4,
+          1.066,
+          0.089
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.618,
+          0.551
+        ],
+        "size": [
+          4,
+          1.066,
+          0.089
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Canopy span from Needleway   /   Canopy trail",
+    "dimensions_m": [
+      4.081,
+      1.161,
+      1.227
+    ],
+    "file": "portable/needleway/bridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Canopy span",
+    "pivot": "ground",
+    "preview": "previews/needleway/bridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7e380787a5ea6cb4ca4a969418a4b3096f5861451b46172ae1e03ec9392c1706",
+    "sockets_m": {},
+    "source": "source/needleway.py#bridge",
+    "style": "stylized-low-poly",
+    "subcategory": "bridge",
+    "tags": [
+      "rail",
+      "planks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 416,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "needleway.deck": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.12132,
+        0,
+        -3.0
+      ],
+      [
+        3.0,
+        1.153,
+        3.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Split platform from Needleway   /   Canopy trail",
+    "dimensions_m": [
+      5.12132,
+      1.153,
+      6.0
+    ],
+    "file": "portable/needleway/deck.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Split platform",
+    "pivot": "ground",
+    "preview": "previews/needleway/deck.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5da37b7e520512165865e06aeaad4011006f67dcc3f471006fec3677aab4afde",
+    "sockets_m": {},
+    "source": "source/needleway.py#deck",
+    "style": "stylized-low-poly",
+    "subcategory": "deck",
+    "tags": [
+      "ring",
+      "deck"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1196,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "needleway.ladder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.455,
+        0.0,
+        -0.0735
+      ],
+      [
+        0.455,
+        3.83,
+        0.0735
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Rope ladder from Needleway   /   Canopy trail",
+    "dimensions_m": [
+      0.91,
+      3.83,
+      0.147
+    ],
+    "file": "portable/needleway/ladder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rope ladder",
+    "pivot": "ground",
+    "preview": "previews/needleway/ladder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c7537d033728d0d708cc62ae2a5ea6655e34ea0c26329de8ceeef64592b4a703",
+    "sockets_m": {},
+    "source": "source/needleway.py#ladder",
+    "style": "stylized-low-poly",
+    "subcategory": "ladder",
+    "tags": [
+      "hanging",
+      "rungs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 664,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "needleway.lift": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6585,
+        0.0,
+        -0.622
+      ],
+      [
+        0.6585,
+        3.63,
+        0.622
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.125,
+          0
+        ],
+        "size": [
+          1.22,
+          2.25,
+          1.15
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cargo cage from Needleway   /   Canopy trail",
+    "dimensions_m": [
+      1.317,
+      3.63,
+      1.244
+    ],
+    "file": "portable/needleway/lift.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cargo cage",
+    "pivot": "ground",
+    "preview": "previews/needleway/lift.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6f84dc8a6cb8d6d55b9687bcb4d9cb3b18c6bae566aec6a0a6835e715ce1e6cb",
+    "sockets_m": {},
+    "source": "source/needleway.py#lift",
+    "style": "stylized-low-poly",
+    "subcategory": "lift",
+    "tags": [
+      "sling",
+      "rope"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "needleway.nest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.711,
+        0.0,
+        -1.711
+      ],
+      [
+        1.711,
+        4.08,
+        1.711
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.075,
+          0
+        ],
+        "size": [
+          3,
+          0.15,
+          2.97
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.568,
+          -1.394
+        ],
+        "size": [
+          2.818,
+          0.836,
+          0.107
+        ]
+      },
+      {
+        "center": [
+          -0.952,
+          0.568,
+          1.394
+        ],
+        "size": [
+          0.897,
+          0.836,
+          0.107
+        ]
+      },
+      {
+        "center": [
+          0.952,
+          0.568,
+          1.394
+        ],
+        "size": [
+          0.897,
+          0.836,
+          0.107
+        ]
+      },
+      {
+        "center": [
+          1.396,
+          0.568,
+          0
+        ],
+        "size": [
+          0.101,
+          0.836,
+          2.772
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Watch nest from Needleway   /   Canopy trail",
+    "dimensions_m": [
+      3.422,
+      4.08,
+      3.422
+    ],
+    "file": "portable/needleway/nest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Watch nest",
+    "pivot": "ground",
+    "preview": "previews/needleway/nest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "de3b7f0373ad4e83a3d1ccdb4866e09c5848a95a6dbbced916197b8cd8640df8",
+    "sockets_m": {},
+    "source": "source/needleway.py#nest",
+    "style": "stylized-low-poly",
+    "subcategory": "nest",
+    "tags": [
+      "lookout",
+      "shelter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 376,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "needleway.spiral": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.0,
+        0,
+        -3.0
+      ],
+      [
+        2.14168,
+        4.783,
+        3.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Winding stair from Needleway   /   Canopy trail",
+    "dimensions_m": [
+      5.14168,
+      4.783,
+      6.0
+    ],
+    "file": "portable/needleway/spiral.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Winding stair",
+    "pivot": "ground",
+    "preview": "previews/needleway/spiral.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f99e833d04b8bf9fdfd921801c574f472fdde805b20f373ecd27b18e30f7fc87",
+    "sockets_m": {},
+    "source": "source/needleway.py#spiral",
+    "style": "stylized-low-poly",
+    "subcategory": "spiral",
+    "tags": [
+      "radial",
+      "steps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
