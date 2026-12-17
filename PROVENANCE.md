@@ -74,3 +74,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Apronlight | source/apronlight.py, source/mesh.py | Original AI-assisted modern passenger terminal with seating, gates, outline display and baggage gauge. |
 | Loopport | source/loopport.py, source/mesh.py | Original AI-assisted tow tractor, baggage cart, cargo pod, claim belt and roller suitcase. |
 | Hearthvale | source/hearthvale.py | Original AI-assisted sixteen arched home interior and furnishing sprites drawn on a pixel grid with a derived atlas. |
+| Chiselcut | source/chiselcut.py | Original AI-assisted sixteen marble quarry hand tools and carving studies drawn on a pixel grid with a derived atlas. |
