@@ -29,6 +29,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Guild kit | source/guild.py | Original AI-assisted crafting tools drawn on a pixel grid with a derived atlas. |
 | Starvault | source/starvault.py | Original AI-assisted fantasy spell icons drawn on a pixel grid with a derived atlas. |
 | Burrowfolk | source/burrowfolk.py | Original AI-assisted medieval character sprites drawn on a pixel grid with a derived atlas. |
+| Saltmarsh | source/saltmarsh.py | Original AI-assisted aquatic inventory illustrations drawn on a pixel grid with a derived atlas. |
 | Pantry Row | source/pantry.py | Original AI-assisted provisions drawn on a pixel grid with a derived atlas. |
 | Bookhaven | source/bookhaven.py, source/mesh.py | Original AI-assisted library furnishings in walnut and brass. |
 | Gilden | source/gilden.py, source/mesh.py | Original AI-assisted modular shop facades. |
