@@ -36,3 +36,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Humkey | source/humkey.py | Original AI-assisted sixteen sound puzzle inventory glyphs drawn on a pixel grid with a derived atlas. |
 | Ironzig | source/ironzig.py, source/mesh.py | Original AI-assisted steel switchback stairs, wall brackets, decks and service barrier. |
 | Airfold | source/airfold.py, source/mesh.py | Original AI-assisted compact drying racks, sock carousel, ironing trestle and apartment laundry. |
+| Droverbell | source/droverbell.py, source/mesh.py | Original AI-assisted red rock drove route, water gauge ford and herd fixtures. |
+| Cragbleat | source/cragbleat.py, source/mesh.py | Original AI-assisted six original goat models with distinct poses, proportions and equipment. |
