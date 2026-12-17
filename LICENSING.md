@@ -79,6 +79,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Leafscurry | source/leafscurry.py | Original AI-assisted small woodland creatures and forest floor sprites drawn on a pixel grid with a derived atlas. |
 | Cragroute | source/cragroute.py | Original AI-assisted transparent mountain path and stair junction tiles drawn on a pixel grid with a derived atlas. |
 | Fieldbeat | source/fieldbeat.py | Original AI-assisted four original farm workers and animated harvest tasks drawn on a pixel grid with a derived atlas. |
+| Cogwrit | source/cogwrit.py | Original AI-assisted dungeon trap and clockwork floor fixtures drawn on a pixel grid with a derived atlas. |
 | Pantry Row | source/pantry.py | Original AI-assisted provisions drawn on a pixel grid with a derived atlas. |
 | Bookhaven | source/bookhaven.py, source/mesh.py | Original AI-assisted library furnishings in walnut and brass. |
 | Gilden | source/gilden.py, source/mesh.py | Original AI-assisted modular shop facades. |
