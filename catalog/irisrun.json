@@ -1,0 +1,644 @@
+{
+  "irisrun.bridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1,
+        0.0,
+        -2.0
+      ],
+      [
+        1,
+        0.768,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.23412500000000008,
+          -1.875
+        ],
+        "size": [
+          2,
+          0.224,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.339125,
+          -1.625
+        ],
+        "size": [
+          2,
+          0.224,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.4291250000000001,
+          -1.375
+        ],
+        "size": [
+          2,
+          0.224,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.504125,
+          -1.125
+        ],
+        "size": [
+          2,
+          0.224,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.564125,
+          -0.875
+        ],
+        "size": [
+          2,
+          0.224,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.609125,
+          -0.625
+        ],
+        "size": [
+          2,
+          0.224,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.639125,
+          -0.375
+        ],
+        "size": [
+          2,
+          0.224,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.6541250000000001,
+          -0.125
+        ],
+        "size": [
+          2,
+          0.224,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.6541250000000001,
+          0.125
+        ],
+        "size": [
+          2,
+          0.224,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.639125,
+          0.375
+        ],
+        "size": [
+          2,
+          0.224,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.609125,
+          0.625
+        ],
+        "size": [
+          2,
+          0.224,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.564125,
+          0.875
+        ],
+        "size": [
+          2,
+          0.224,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.504125,
+          1.125
+        ],
+        "size": [
+          2,
+          0.224,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.4291250000000001,
+          1.375
+        ],
+        "size": [
+          2,
+          0.224,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.339125,
+          1.625
+        ],
+        "size": [
+          2,
+          0.224,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.23412500000000008,
+          1.875
+        ],
+        "size": [
+          2,
+          0.224,
+          0.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Curved crossing from Irisrun   /   Canal garden",
+    "dimensions_m": [
+      2,
+      0.768,
+      4.0
+    ],
+    "file": "portable/irisrun/bridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Curved crossing",
+    "pivot": "ground",
+    "preview": "previews/irisrun/bridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0bbc8a2577777407e25638ae7f2e078b4f448ef3890d5d03528c78b7c89f4447",
+    "sockets_m": {},
+    "source": "source/irisrun.py#bridge",
+    "style": "stylized-low-poly",
+    "subcategory": "bridge",
+    "tags": [
+      "bridge",
+      "arch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "garden"
+    ],
+    "triangles": 576,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "irisrun.channel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.575,
+        0.0,
+        -1.2085
+      ],
+      [
+        0.575,
+        0.462,
+        1.2085
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2205,
+          0
+        ],
+        "size": [
+          1.128,
+          0.441,
+          2.417
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Overflow channel from Irisrun   /   Canal garden",
+    "dimensions_m": [
+      1.15,
+      0.462,
+      2.417
+    ],
+    "file": "portable/irisrun/channel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Overflow channel",
+    "pivot": "ground",
+    "preview": "previews/irisrun/channel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "515ca243b85242b06d32adae4bb6d7d8d2b66d4a0dcbf63d8d17b9e9d5fd0f2e",
+    "sockets_m": {},
+    "source": "source/irisrun.py#channel",
+    "style": "stylized-low-poly",
+    "subcategory": "channel",
+    "tags": [
+      "water",
+      "run"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "garden"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "irisrun.landing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2115,
+        0.0,
+        -0.708
+      ],
+      [
+        1.2115,
+        0.526,
+        0.708
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.144,
+          0
+        ],
+        "size": [
+          2.409,
+          0.288,
+          1.416
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Canal landing from Irisrun   /   Canal garden",
+    "dimensions_m": [
+      2.423,
+      0.526,
+      1.416
+    ],
+    "file": "portable/irisrun/landing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Canal landing",
+    "pivot": "ground",
+    "preview": "previews/irisrun/landing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9a4202746717eff2f1653747d94c9b168e17cd6d90f8ec4331d06558e53afe21",
+    "sockets_m": {},
+    "source": "source/irisrun.py#landing",
+    "style": "stylized-low-poly",
+    "subcategory": "landing",
+    "tags": [
+      "curb",
+      "pavers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "garden"
+    ],
+    "triangles": 60,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "irisrun.rail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.08649,
+        0.0,
+        -2.09359
+      ],
+      [
+        0.096,
+        1.437,
+        2.09359
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.668,
+          -1.5
+        ],
+        "size": [
+          0.129,
+          0.697,
+          1
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.908,
+          -0.5
+        ],
+        "size": [
+          0.129,
+          0.697,
+          1
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.908,
+          0.5
+        ],
+        "size": [
+          0.129,
+          0.697,
+          1
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.668,
+          1.5
+        ],
+        "size": [
+          0.129,
+          0.697,
+          1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rising rail from Irisrun   /   Canal garden",
+    "dimensions_m": [
+      0.18249,
+      1.437,
+      4.18718
+    ],
+    "file": "portable/irisrun/rail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rising rail",
+    "pivot": "ground",
+    "preview": "previews/irisrun/rail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b3c69c6f6e9b633ed1e6c7139e4ba2b314be45bd366b4a8de2a79ac7df0a3d64",
+    "sockets_m": {},
+    "source": "source/irisrun.py#rail",
+    "style": "stylized-low-poly",
+    "subcategory": "rail",
+    "tags": [
+      "timber",
+      "handrail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "garden"
+    ],
+    "triangles": 570,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "irisrun.reeds": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.51401,
+        0,
+        -0.53869
+      ],
+      [
+        0.547,
+        1.48,
+        0.53869
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2745,
+          0
+        ],
+        "size": [
+          0.946,
+          0.549,
+          0.898
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rush planter from Irisrun   /   Canal garden",
+    "dimensions_m": [
+      1.06101,
+      1.48,
+      1.07738
+    ],
+    "file": "portable/irisrun/reeds.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rush planter",
+    "pivot": "ground",
+    "preview": "previews/irisrun/reeds.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6044e7752c7ddce2828cd0ba540d24c729304425305deb3782d3b4d633cb8948",
+    "sockets_m": {},
+    "source": "source/irisrun.py#reeds",
+    "style": "stylized-low-poly",
+    "subcategory": "reeds",
+    "tags": [
+      "reeds",
+      "bowl"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "garden"
+    ],
+    "triangles": 616,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "irisrun.weir": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9445,
+        0.0,
+        -0.796
+      ],
+      [
+        0.9445,
+        1.201,
+        0.697
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.386,
+          0
+        ],
+        "size": [
+          1.61,
+          0.772,
+          1.32
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tiered weir from Irisrun   /   Canal garden",
+    "dimensions_m": [
+      1.889,
+      1.201,
+      1.493
+    ],
+    "file": "portable/irisrun/weir.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tiered weir",
+    "pivot": "ground",
+    "preview": "previews/irisrun/weir.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d9d9c4e709de4886b712e23b1c3600a85b45f49a954dc3983642c31be71154cd",
+    "sockets_m": {},
+    "source": "source/irisrun.py#weir",
+    "style": "stylized-low-poly",
+    "subcategory": "weir",
+    "tags": [
+      "cascade",
+      "spill"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "garden"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
