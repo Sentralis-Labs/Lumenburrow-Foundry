@@ -1204,6 +1204,7 @@
 [Croproot](showcase/croproot-v0.1.0-contact-sheet.png) · [Sprites](portable/croproot) · [Godot render](previews/croproot/croproot-v0.1.0-showcase.png) · [Setup](docs/CROPROOT.md)
 [Squashbell](showcase/squashbell-v0.1.0-contact-sheet.png) · [Sprites](portable/squashbell) · [Godot render](previews/squashbell/squashbell-v0.1.0-showcase.png) · [Setup](docs/SQUASHBELL.md)
 [Fenlit](showcase/fenlit-v0.1.0-contact-sheet.png) · [Sprites](portable/fenlit) · [Godot render](previews/fenlit/fenlit-v0.1.0-showcase.png) · [Setup](docs/FENLIT.md)
+[Tessera](showcase/tessera-v0.1.0-contact-sheet.png) · [Sprites](portable/tessera) · [Godot render](previews/tessera/tessera-v0.1.0-showcase.png) · [Setup](docs/TESSERA.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
