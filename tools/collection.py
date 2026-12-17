@@ -34,7 +34,7 @@ if step == "build":
         proxy = [box(0,size[1]/2,0,*size)] if size else []
         proxy = getattr(recipe,"proxies",{}).get(slug,proxy)
         record = dict(name=title, description=title+" from "+recipe.title.strip(), category=getattr(recipe, "category", "structure" if name=="timbercross" or slug=="hearth" else "furniture"),
-            subcategory=slug, tags=tags.split(), style="stylized-low-poly", theme=["medieval","fantasy"],
+            subcategory=slug, tags=tags.split(), style="stylized-low-poly", theme=getattr(recipe,"theme",["medieval","fantasy"]),
             version="0.1.0", license="CC0-1.0", provenance="Original AI-assisted Sentralis Labs procedural geometry",
             source=f"source/{name}.py#{slug}", file=f"portable/{name}/{slug}.glb", preview=f"previews/{name}/{slug}.png",
             sha256=digest(data), dimensions_m=dims, bounds_m=bounds, scale_m=1, pivot="ground", triangles=tris,
