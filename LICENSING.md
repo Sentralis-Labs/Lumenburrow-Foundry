@@ -312,6 +312,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Framegate | source/framegate.py, source/mesh.py | Original AI-assisted projection booth equipment, film reels and viewing ports. |
 | Larkflat | source/larkflat.py, source/mesh.py | Original AI-assisted storage bed and space saving apartment bedroom furniture. |
 | Larkden | source/larkden.py, source/mesh.py | Original AI-assisted compact lounge furniture and pet accessories. |
+| Marrowarch | source/marrowarch.py, source/mesh.py | Original AI-assisted ossuary vaults, entry fittings and burial sculpture. |
+| Vigilwax | source/vigilwax.py, source/mesh.py | Original AI-assisted ossuary records furniture and memorial furnishings. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |

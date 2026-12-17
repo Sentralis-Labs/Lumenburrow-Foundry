@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Vigilwax](showcase/vigilwax-v0.1.0-contact-sheet.png) · [Models](portable/vigilwax) · [Demo](previews/vigilwax/vigilwax-v0.1.0-preview.png) · [Guide](docs/VIGILWAX.md)
+
+[Marrowarch](showcase/marrowarch-v0.1.0-contact-sheet.png) · [Models](portable/marrowarch) · [Demo](previews/marrowarch/marrowarch-v0.1.0-preview.png) · [Guide](docs/MARROWARCH.md)
+
 [Larkden](showcase/larkden-v0.1.0-contact-sheet.png) · [Models](portable/larkden) · [Demo](previews/larkden/larkden-v0.1.0-preview.png) · [Guide](docs/LARKDEN.md)
 
 [Larkflat](showcase/larkflat-v0.1.0-contact-sheet.png) · [Models](portable/larkflat) · [Demo](previews/larkflat/larkflat-v0.1.0-preview.png) · [Guide](docs/LARKFLAT.md)

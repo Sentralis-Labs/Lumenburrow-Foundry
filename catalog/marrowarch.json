@@ -1,0 +1,572 @@
+{
+  "marrowarch.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.43,
+        0.0,
+        -0.297
+      ],
+      [
+        1.43,
+        3.27839,
+        0.402
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.154,
+          1.392,
+          0
+        ],
+        "size": [
+          0.359,
+          2.784,
+          0.456
+        ]
+      },
+      {
+        "center": [
+          1.154,
+          1.392,
+          0
+        ],
+        "size": [
+          0.359,
+          2.784,
+          0.456
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.631,
+          0
+        ],
+        "size": [
+          2.661,
+          0.934,
+          0.52
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chain lift gate from Marrowarch   /   Ossuary passage",
+    "dimensions_m": [
+      2.86,
+      3.27839,
+      0.699
+    ],
+    "file": "portable/marrowarch/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chain lift gate",
+    "pivot": "ground",
+    "preview": "previews/marrowarch/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3d0096b81de7144f7e0038f34963f93c2f2872972a71be91d7d4833d5220faa4",
+    "sockets_m": {},
+    "source": "source/marrowarch.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "raised",
+      "door"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 688,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "marrowarch.lid": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.56,
+        0,
+        -1.13
+      ],
+      [
+        0.56,
+        0.365,
+        1.13
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.134,
+          0
+        ],
+        "size": [
+          1.062,
+          0.268,
+          2.209
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Carved lid from Marrowarch   /   Ossuary passage",
+    "dimensions_m": [
+      1.12,
+      0.365,
+      2.26
+    ],
+    "file": "portable/marrowarch/lid.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Carved lid",
+    "pivot": "ground",
+    "preview": "previews/marrowarch/lid.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "70a7edf176d6d60401190808d9a3da72fba7bc1b2ed1649a44babc7b21ce7412",
+    "sockets_m": {},
+    "source": "source/marrowarch.py#lid",
+    "style": "stylized-low-poly",
+    "subcategory": "lid",
+    "tags": [
+      "sarcophagus",
+      "ribs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "marrowarch.ramp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1,
+        0,
+        -1.0
+      ],
+      [
+        1,
+        0.272,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.010375,
+          0.875
+        ],
+        "size": [
+          2,
+          0.02075,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.02075,
+          0.625
+        ],
+        "size": [
+          2,
+          0.0415,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.031125,
+          0.375
+        ],
+        "size": [
+          2,
+          0.06225,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.0415,
+          0.125
+        ],
+        "size": [
+          2,
+          0.083,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.051875000000000004,
+          -0.125
+        ],
+        "size": [
+          2,
+          0.10375000000000001,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.06225,
+          -0.375
+        ],
+        "size": [
+          2,
+          0.1245,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.07262500000000001,
+          -0.625
+        ],
+        "size": [
+          2,
+          0.14525000000000002,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.083,
+          -0.875
+        ],
+        "size": [
+          2,
+          0.166,
+          0.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bronze edge ramp from Marrowarch   /   Ossuary passage",
+    "dimensions_m": [
+      2,
+      0.272,
+      2.0
+    ],
+    "file": "portable/marrowarch/ramp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bronze edge ramp",
+    "pivot": "ground",
+    "preview": "previews/marrowarch/ramp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e9840e866fff83a582b6e049a1930b12f1bc3fa3e29a7fb2d3cdfecd1895fe97",
+    "sockets_m": {},
+    "source": "source/marrowarch.py#ramp",
+    "style": "stylized-low-poly",
+    "subcategory": "ramp",
+    "tags": [
+      "approach",
+      "incline"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "marrowarch.reliquary": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7265,
+        0.0,
+        -0.389
+      ],
+      [
+        0.7265,
+        2.302,
+        0.39376
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.131,
+          0
+        ],
+        "size": [
+          1.334,
+          2.262,
+          0.696
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bone reliquary from Marrowarch   /   Ossuary passage",
+    "dimensions_m": [
+      1.453,
+      2.302,
+      0.78276
+    ],
+    "file": "portable/marrowarch/reliquary.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bone reliquary",
+    "pivot": "ground",
+    "preview": "previews/marrowarch/reliquary.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e1ca4d66b4a5486bc6ae835072783ba2e4d15c6030afa52ecffc9bf6251eb548",
+    "sockets_m": {},
+    "source": "source/marrowarch.py#reliquary",
+    "style": "stylized-low-poly",
+    "subcategory": "reliquary",
+    "tags": [
+      "urn",
+      "relic"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 376,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "marrowarch.rose": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.531,
+        0.0,
+        -0.359
+      ],
+      [
+        1.531,
+        3.383,
+        0.233
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.6915,
+          0
+        ],
+        "size": [
+          3.062,
+          3.383,
+          0.41
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Skeletal rose from Marrowarch   /   Ossuary passage",
+    "dimensions_m": [
+      3.062,
+      3.383,
+      0.592
+    ],
+    "file": "portable/marrowarch/rose.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Skeletal rose",
+    "pivot": "ground",
+    "preview": "previews/marrowarch/rose.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2a42eeaa25420bc07bddc121d16cdc484151bec97fe135ffb17c112bf179cd0f",
+    "sockets_m": {},
+    "source": "source/marrowarch.py#rose",
+    "style": "stylized-low-poly",
+    "subcategory": "rose",
+    "tags": [
+      "window",
+      "tracery"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 884,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "marrowarch.vault": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.553,
+        0.0,
+        -1.0
+      ],
+      [
+        1.553,
+        3.37192,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.083,
+          0
+        ],
+        "size": [
+          2.468,
+          0.166,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.978,
+          0
+        ],
+        "size": [
+          2.799,
+          0.557,
+          2
+        ]
+      },
+      {
+        "center": [
+          -1.367,
+          1.056,
+          0
+        ],
+        "size": [
+          0.327,
+          2.112,
+          2
+        ]
+      },
+      {
+        "center": [
+          1.367,
+          1.056,
+          0
+        ],
+        "size": [
+          0.327,
+          2.112,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Barrel vault from Marrowarch   /   Ossuary passage",
+    "dimensions_m": [
+      3.106,
+      3.37192,
+      2.0
+    ],
+    "file": "portable/marrowarch/vault.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Barrel vault",
+    "pivot": "ground",
+    "preview": "previews/marrowarch/vault.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3ef0a992f5091387054da992dc2091942cae192680fd5ef18cf29e90ddec62d2",
+    "sockets_m": {},
+    "source": "source/marrowarch.py#vault",
+    "style": "stylized-low-poly",
+    "subcategory": "vault",
+    "tags": [
+      "passage",
+      "module"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 864,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
