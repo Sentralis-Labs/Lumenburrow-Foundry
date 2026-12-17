@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Rillmark](showcase/rillmark-v0.1.0-contact-sheet.png) · [Models](portable/rillmark) · [Demo](previews/rillmark/rillmark-v0.1.0-preview.png) · [Guide](docs/RILLMARK.md)
+
+[Alderchew](showcase/alderchew-v0.1.0-contact-sheet.png) · [Models](portable/alderchew) · [Demo](previews/alderchew/alderchew-v0.1.0-preview.png) · [Guide](docs/ALDERCHEW.md)
+
 [Waxwelt](showcase/waxwelt-v0.1.0-contact-sheet.png) · [Models](portable/waxwelt) · [Demo](previews/waxwelt/waxwelt-v0.1.0-preview.png) · [Guide](docs/WAXWELT.md)
 
 [Quillcap](showcase/quillcap-v0.1.0-contact-sheet.png) · [Models](portable/quillcap) · [Demo](previews/quillcap/quillcap-v0.1.0-preview.png) · [Guide](docs/QUILLCAP.md)
