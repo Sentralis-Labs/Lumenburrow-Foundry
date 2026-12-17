@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Softreel](showcase/softreel-v0.1.0-contact-sheet.png) · [Models](portable/softreel) · [Demo](previews/softreel/softreel-v0.1.0-preview.png) · [Guide](docs/SOFTREEL.md)
+
+[Berryspindle](showcase/berryspindle-v0.1.0-contact-sheet.png) · [Models](portable/berryspindle) · [Demo](previews/berryspindle/berryspindle-v0.1.0-preview.png) · [Guide](docs/BERRYSPINDLE.md)
+
 [Burloak](showcase/burloak-v0.1.0-contact-sheet.png) · [Models](portable/burloak) · [Demo](previews/burloak/burloak-v0.1.0-preview.png) · [Guide](docs/BURLOAK.md)
 
 [Mottlecap](showcase/mottlecap-v0.1.0-contact-sheet.png) · [Models](portable/mottlecap) · [Demo](previews/mottlecap/mottlecap-v0.1.0-preview.png) · [Guide](docs/MOTTLECAP.md)
