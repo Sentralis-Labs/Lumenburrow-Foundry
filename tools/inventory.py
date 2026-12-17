@@ -76,6 +76,7 @@ def model_path(path):
 
 
 COLLECTIONS = {
+    "bellgear": ("bellgear.json", "0.1.0"),
     "wellveil": ("wellveil.json", "0.1.0"),
     "mistpipe": ("mistpipe.json", "0.1.0"),
     "bellrun": ("bellrun.json", "0.1.0"),
@@ -839,6 +840,9 @@ def audit(base):
     floodstep = "portable/floodstep/atlas.png"
     png(floodstep, (512,32))
     claim(files, floodstep, "floodstep atlas")
+    bellgear = "portable/bellgear/atlas.png"
+    png(bellgear, (512,32))
+    claim(files, bellgear, "bellgear atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")

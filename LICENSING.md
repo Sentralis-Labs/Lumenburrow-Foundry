@@ -112,6 +112,7 @@ Additional original model collections are listed in [the model register](PROVENA
 | Feastboard | source/feastboard.py | Original AI-assisted sixteen Nordic longhouse meal and serving icons drawn on a pixel grid with a derived atlas. |
 | Cloudbean | source/cloudbean.py | Original AI-assisted four original beanstalk growth sequences drawn on a pixel grid with a derived atlas. |
 | Floodstep | source/floodstep.py | Original AI-assisted mountain paddy cells, raised banks and transplant bundles drawn on a pixel grid with a derived atlas. |
+| Bellgear | source/bellgear.py | Original AI-assisted sixteen modern firefighting and communication equipment icons drawn on a pixel grid with a derived atlas. |
 | Pantry Row | source/pantry.py | Original AI-assisted provisions drawn on a pixel grid with a derived atlas. |
 | Bookhaven | source/bookhaven.py, source/mesh.py | Original AI-assisted library furnishings in walnut and brass. |
 | Gilden | source/gilden.py, source/mesh.py | Original AI-assisted modular shop facades. |
