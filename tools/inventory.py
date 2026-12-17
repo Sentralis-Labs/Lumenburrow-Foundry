@@ -130,6 +130,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+ashhoist
 oilmark
 peatwalk
 poolhiss
@@ -175,6 +176,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "ashhoist": ("ashhoist.json", "0.1.0"),
     "cutglow": ("cutglow.json", "0.1.0"),
     "violetfault": ("violetfault.json", "0.1.0"),
     "limecourt": ("limecourt.json", "0.1.0"),
@@ -1096,6 +1098,9 @@ def audit(base):
     oilmark = "portable/oilmark/atlas.png"
     png(oilmark, (512,32))
     claim(files, oilmark, "oilmark atlas")
+    ashhoist = "portable/ashhoist/atlas.png"
+    png(ashhoist, (512,32))
+    claim(files, ashhoist, "ashhoist atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
