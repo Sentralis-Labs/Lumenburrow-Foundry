@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Reinwake](showcase/reinwake-v0.1.0-contact-sheet.png) · [Models](portable/reinwake) · [Demo](previews/reinwake/reinwake-v0.1.0-preview.png) · [Guide](docs/REINWAKE.md)
+
+[Sunbull](showcase/sunbull-v0.1.0-contact-sheet.png) · [Models](portable/sunbull) · [Demo](previews/sunbull/sunbull-v0.1.0-preview.png) · [Guide](docs/SUNBULL.md)
+
 [Eavesfolk](showcase/eavesfolk-v0.1.0-contact-sheet.png) · [Models](portable/eavesfolk) · [Demo](previews/eavesfolk/eavesfolk-v0.1.0-preview.png) · [Guide](docs/EAVESFOLK.md)
 
 [Zincroft](showcase/zincroft-v0.1.0-contact-sheet.png) · [Models](portable/zincroft) · [Demo](previews/zincroft/zincroft-v0.1.0-preview.png) · [Guide](docs/ZINCROFT.md)
