@@ -132,3 +132,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Nightspan | source/nightspan.py, source/mesh.py | Original AI-assisted modular basalt dungeon floors and beacon bridge. |
 | Riftmouth | source/riftmouth.py, source/mesh.py | Original AI-assisted basalt cavern deposits, vents and cave pearls. |
 | Frostjar | source/frostjar.py | Original AI-assisted sixteen winter planting and pickling sprites drawn on a pixel grid with a derived atlas. |
+| Willripple | source/willripple.py | Original AI-assisted amphibian, invertebrate and pond plant sprites drawn on a pixel grid with a derived atlas. |
