@@ -411,6 +411,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Stringbright | source/stringbright.py, source/mesh.py | Original AI-assisted mechanical puppet theatre with two original marionettes. |
 | Bluewing | source/bluewing.py, source/mesh.py | Original AI-assisted hospital arrival counter, transport furniture and waiting area. |
 | Dayward | source/dayward.py, source/mesh.py | Original AI-assisted modern recovery room furniture and wall fixtures. |
+| Underflow | source/underflow.py, source/mesh.py | Original AI-assisted flooded dungeon passage modules, carved arch and weir. |
+| Eelward | source/eelward.py, source/mesh.py | Original AI-assisted flooded shrine puzzle scenery, pearl gate and carved river guardian. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
