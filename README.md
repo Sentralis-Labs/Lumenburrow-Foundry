@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Crookguest](showcase/crookguest-v0.1.0-contact-sheet.png) · [Models](portable/crookguest) · [Demo](previews/crookguest/crookguest-v0.1.0-preview.png) · [Guide](docs/CROOKGUEST.md)
+
+[Bitewood](showcase/bitewood-v0.1.0-contact-sheet.png) · [Models](portable/bitewood) · [Demo](previews/bitewood/bitewood-v0.1.0-preview.png) · [Guide](docs/BITEWOOD.md)
+
 [Knotcourt](showcase/knotcourt-v0.1.0-contact-sheet.png) · [Models](portable/knotcourt) · [Demo](previews/knotcourt/knotcourt-v0.1.0-preview.png) · [Guide](docs/KNOTCOURT.md)
 
 [Chipglaze](showcase/chipglaze-v0.1.0-contact-sheet.png) · [Models](portable/chipglaze) · [Demo](previews/chipglaze/chipglaze-v0.1.0-preview.png) · [Guide](docs/CHIPGLAZE.md)
