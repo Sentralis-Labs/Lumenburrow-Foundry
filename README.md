@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Embercopse](showcase/embercopse-v0.1.0-contact-sheet.png) · [Models](portable/embercopse) · [Demo](previews/embercopse/embercopse-v0.1.0-preview.png) · [Guide](docs/EMBERCOPSE.md)
+
 [Vaultwater](showcase/vaultwater-v0.1.0-contact-sheet.png) · [Models](portable/vaultwater) · [Demo](previews/vaultwater/vaultwater-v0.1.0-preview.png) · [Guide](docs/VAULTWATER.md)
 
 [Alderpad](showcase/alderpad-v0.1.0-contact-sheet.png) · [Models](portable/alderpad) · [Demo](previews/alderpad/alderpad-v0.1.0-preview.png) · [Guide](docs/ALDERPAD.md)
