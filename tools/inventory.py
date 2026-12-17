@@ -216,6 +216,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+washwheel
 violetbay
 foxwake
 burrgold
@@ -302,6 +303,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "washwheel": ("washwheel.json", "0.1.0"),
     "bankroot": ("bankroot.json", "0.1.0"),
     "ridgecrop": ("ridgecrop.json", "0.1.0"),
     "violetbay": ("violetbay.json", "0.1.0"),
@@ -1473,6 +1475,9 @@ def audit(base):
     violetbay = "portable/violetbay/atlas.png"
     png(violetbay, (512,32))
     claim(files, violetbay, "violetbay atlas")
+    washwheel = "portable/washwheel/atlas.png"
+    png(washwheel, (512,32))
+    claim(files, washwheel, "washwheel atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
