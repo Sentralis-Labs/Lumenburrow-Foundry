@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Hidefair](showcase/hidefair-v0.1.0-contact-sheet.png) · [Models](portable/hidefair) · [Demo](previews/hidefair/hidefair-v0.1.0-preview.png) · [Guide](docs/HIDEFAIR.md)
+
+[Solewick](showcase/solewick-v0.1.0-contact-sheet.png) · [Models](portable/solewick) · [Demo](previews/solewick/solewick-v0.1.0-preview.png) · [Guide](docs/SOLEWICK.md)
+
 [Quillrun](showcase/quillrun-v0.1.0-contact-sheet.png) · [Models](portable/quillrun) · [Demo](previews/quillrun/quillrun-v0.1.0-preview.png) · [Guide](docs/QUILLRUN.md)
 
 [Dovespire](showcase/dovespire-v0.1.0-contact-sheet.png) · [Models](portable/dovespire) · [Demo](previews/dovespire/dovespire-v0.1.0-preview.png) · [Guide](docs/DOVESPIRE.md)
