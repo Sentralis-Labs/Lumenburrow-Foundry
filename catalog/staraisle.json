@@ -1,0 +1,415 @@
+{
+  "staraisle.acoustic": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.052
+      ],
+      [
+        1.0,
+        3.0,
+        0.204
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          2,
+          3,
+          0.31
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Acoustic wedges from Staraisle   /   Screening hall",
+    "dimensions_m": [
+      2.0,
+      3.0,
+      0.256
+    ],
+    "file": "portable/staraisle/acoustic.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Acoustic wedges",
+    "pivot": "ground",
+    "preview": "previews/staraisle/acoustic.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "73ffbd2a1492511201e7d7ee8875929549b69b92db03786050fb1255ea2512b2",
+    "sockets_m": {},
+    "source": "source/staraisle.py#acoustic",
+    "style": "stylized-low-poly",
+    "subcategory": "acoustic",
+    "tags": [
+      "wall",
+      "panels"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "staraisle.aisle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.093,
+        0.0,
+        -0.1895
+      ],
+      [
+        0.093,
+        0.3245,
+        0.1895
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Aisle lamp from Staraisle   /   Screening hall",
+    "dimensions_m": [
+      0.186,
+      0.3245,
+      0.379
+    ],
+    "file": "portable/staraisle/aisle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Aisle lamp",
+    "pivot": "ground",
+    "preview": "previews/staraisle/aisle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d040ca62df149bfbe4a6b82e913eb06e4acba6c3428930478e20c045a49fd08e",
+    "sockets_m": {},
+    "source": "source/staraisle.py#aisle",
+    "style": "stylized-low-poly",
+    "subcategory": "aisle",
+    "tags": [
+      "guide",
+      "light"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 116,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "staraisle.curtain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.949,
+        0,
+        -0.213
+      ],
+      [
+        0.949,
+        3.158,
+        0.2095
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5545,
+          0
+        ],
+        "size": [
+          1.826,
+          3.109,
+          0.303
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Velvet curtain from Staraisle   /   Screening hall",
+    "dimensions_m": [
+      1.898,
+      3.158,
+      0.4225
+    ],
+    "file": "portable/staraisle/curtain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Velvet curtain",
+    "pivot": "ground",
+    "preview": "previews/staraisle/curtain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "51dc791212e5a6333f920aff12dbe192284d2028c78930de97e501512f4e3740",
+    "sockets_m": {},
+    "source": "source/staraisle.py#curtain",
+    "style": "stylized-low-poly",
+    "subcategory": "curtain",
+    "tags": [
+      "pleated",
+      "stage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 816,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "staraisle.screen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.452,
+        0.0,
+        -0.379
+      ],
+      [
+        2.452,
+        3.3335,
+        0.379
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.659,
+          0
+        ],
+        "size": [
+          4.758,
+          3.318,
+          0.227
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Projection screen from Staraisle   /   Screening hall",
+    "dimensions_m": [
+      4.904,
+      3.3335,
+      0.758
+    ],
+    "file": "portable/staraisle/screen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Projection screen",
+    "pivot": "ground",
+    "preview": "previews/staraisle/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "73fccfbdd2227a76c4856935908f2d68e618217119e1dee73a642a8144ae8ad0",
+    "sockets_m": {},
+    "source": "source/staraisle.py#screen",
+    "style": "stylized-low-poly",
+    "subcategory": "screen",
+    "tags": [
+      "movie",
+      "stage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 96,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "staraisle.seats": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.041,
+        0.0,
+        -0.306
+      ],
+      [
+        1.041,
+        1.33317,
+        0.52
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6335,
+          0
+        ],
+        "size": [
+          2.009,
+          1.267,
+          0.849
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Folding trio from Staraisle   /   Screening hall",
+    "dimensions_m": [
+      2.082,
+      1.33317,
+      0.826
+    ],
+    "file": "portable/staraisle/seats.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Folding trio",
+    "pivot": "ground",
+    "preview": "previews/staraisle/seats.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3965433f088e4845911bb48518adc19eb2eef19b99d9c6fa6fe2af2f168f4024",
+    "sockets_m": {},
+    "source": "source/staraisle.py#seats",
+    "style": "stylized-low-poly",
+    "subcategory": "seats",
+    "tags": [
+      "upholstered",
+      "seats"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 704,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "staraisle.speaker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3565,
+        0.0,
+        -0.2735
+      ],
+      [
+        0.3565,
+        1.462,
+        0.379
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7245,
+          0
+        ],
+        "size": [
+          0.694,
+          1.449,
+          0.611
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cinema speaker from Staraisle   /   Screening hall",
+    "dimensions_m": [
+      0.713,
+      1.462,
+      0.6525
+    ],
+    "file": "portable/staraisle/speaker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cinema speaker",
+    "pivot": "ground",
+    "preview": "previews/staraisle/speaker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aa8463009d01b21870d9472a2f3d8c49c54c799d523475acc8c1e638fba679c3",
+    "sockets_m": {},
+    "source": "source/staraisle.py#speaker",
+    "style": "stylized-low-poly",
+    "subcategory": "speaker",
+    "tags": [
+      "woofer",
+      "cabinet"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

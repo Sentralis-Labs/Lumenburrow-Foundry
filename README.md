@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Framegate](showcase/framegate-v0.1.0-contact-sheet.png) · [Models](portable/framegate) · [Demo](previews/framegate/framegate-v0.1.0-preview.png) · [Guide](docs/FRAMEGATE.md)
+
+[Staraisle](showcase/staraisle-v0.1.0-contact-sheet.png) · [Models](portable/staraisle) · [Demo](previews/staraisle/staraisle-v0.1.0-preview.png) · [Guide](docs/STARAISLE.md)
+
 [Charterbay](showcase/charterbay-v0.1.0-contact-sheet.png) · [Models](portable/charterbay) · [Demo](previews/charterbay/charterbay-v0.1.0-preview.png) · [Guide](docs/CHARTERBAY.md)
 
 [Pikehall](showcase/pikehall-v0.1.0-contact-sheet.png) · [Models](portable/pikehall) · [Demo](previews/pikehall/pikehall-v0.1.0-preview.png) · [Guide](docs/PIKEHALL.md)
