@@ -1,0 +1,418 @@
+{
+  "crustmill.cart": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.579,
+        0.0,
+        -0.31989
+      ],
+      [
+        0.579,
+        1.519,
+        0.31989
+      ]
+    ],
+    "category": "workshop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7565,
+          0
+        ],
+        "size": [
+          1.101,
+          1.513,
+          0.535
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cooling trolley from Crustmill   /   Bakehouse",
+    "dimensions_m": [
+      1.158,
+      1.519,
+      0.63978
+    ],
+    "file": "portable/crustmill/cart.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cooling trolley",
+    "pivot": "ground",
+    "preview": "previews/crustmill/cart.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e0e338e324736e2926d5586ba7d5f785a26420476de38427d95ad54d207aa453",
+    "sockets_m": {},
+    "source": "source/crustmill.py#cart",
+    "style": "stylized-low-poly",
+    "subcategory": "cart",
+    "tags": [
+      "rolls",
+      "sheet",
+      "pan"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crustmill.display": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.825,
+        0.0,
+        -0.4295
+      ],
+      [
+        0.825,
+        1.26542,
+        0.4295
+      ]
+    ],
+    "category": "workshop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5125,
+          0
+        ],
+        "size": [
+          1.59,
+          1.025,
+          0.78
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bread counter from Crustmill   /   Bakehouse",
+    "dimensions_m": [
+      1.65,
+      1.26542,
+      0.859
+    ],
+    "file": "portable/crustmill/display.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bread counter",
+    "pivot": "ground",
+    "preview": "previews/crustmill/display.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ccda60e10ed61f285824d746256d2091a2faf2916f450db1541bc589c86faa03",
+    "sockets_m": {},
+    "source": "source/crustmill.py#display",
+    "style": "stylized-low-poly",
+    "subcategory": "display",
+    "tags": [
+      "loaves",
+      "baguette"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 472,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crustmill.oven": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.882,
+        0.0,
+        -0.815
+      ],
+      [
+        0.882,
+        2.138,
+        1.0445
+      ]
+    ],
+    "category": "workshop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.73,
+          0
+        ],
+        "size": [
+          1.63,
+          1.46,
+          1.38
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Brick oven from Crustmill   /   Bakehouse",
+    "dimensions_m": [
+      1.764,
+      2.138,
+      1.8595
+    ],
+    "file": "portable/crustmill/oven.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Brick oven",
+    "pivot": "ground",
+    "preview": "previews/crustmill/oven.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "00b0ff7e0e7db841e08e624c293004bd449a48403b9aa036acda4720a95c515b",
+    "sockets_m": {},
+    "source": "source/crustmill.py#oven",
+    "style": "stylized-low-poly",
+    "subcategory": "oven",
+    "tags": [
+      "firewood",
+      "chimney",
+      "hearth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 466,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crustmill.peels": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4445,
+        0.0,
+        -0.2245
+      ],
+      [
+        0.4445,
+        2.0965,
+        0.2245
+      ]
+    ],
+    "category": "workshop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.78,
+          0
+        ],
+        "size": [
+          0.79,
+          1.56,
+          0.362
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Peel rack from Crustmill   /   Bakehouse",
+    "dimensions_m": [
+      0.889,
+      2.0965,
+      0.449
+    ],
+    "file": "portable/crustmill/peels.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Peel rack",
+    "pivot": "ground",
+    "preview": "previews/crustmill/peels.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0b80eff92d09efd44b54879c83d3802fff33fdd3b1396d9e51d46c42e4ff9cb0",
+    "sockets_m": {},
+    "source": "source/crustmill.py#peels",
+    "style": "stylized-low-poly",
+    "subcategory": "peels",
+    "tags": [
+      "bread",
+      "paddles"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crustmill.sieve": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.442,
+        0,
+        -0.304
+      ],
+      [
+        0.442,
+        0.16,
+        0.304
+      ]
+    ],
+    "category": "workshop",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Flour sifter from Crustmill   /   Bakehouse",
+    "dimensions_m": [
+      0.884,
+      0.16,
+      0.608
+    ],
+    "file": "portable/crustmill/sieve.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flour sifter",
+    "pivot": "ground",
+    "preview": "previews/crustmill/sieve.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dbf0dba551d04016630a67ffce057ee38b8087cef8c4ab2e035ac1a559e7910e",
+    "sockets_m": {},
+    "source": "source/crustmill.py#sieve",
+    "style": "stylized-low-poly",
+    "subcategory": "sieve",
+    "tags": [
+      "mesh",
+      "sieve"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 380,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crustmill.trough": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.678,
+        0.0,
+        -0.29545
+      ],
+      [
+        0.678,
+        1.09945,
+        0.2875
+      ]
+    ],
+    "category": "workshop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4745,
+          0
+        ],
+        "size": [
+          1.314,
+          0.949,
+          0.536
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Kneading trough from Crustmill   /   Bakehouse",
+    "dimensions_m": [
+      1.356,
+      1.09945,
+      0.58295
+    ],
+    "file": "portable/crustmill/trough.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Kneading trough",
+    "pivot": "ground",
+    "preview": "previews/crustmill/trough.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a6aeaf17583e1e9eb9e701aed304f0d24a1e6f4b6fc42a602e5b1d51928c6c3d",
+    "sockets_m": {},
+    "source": "source/crustmill.py#trough",
+    "style": "stylized-low-poly",
+    "subcategory": "trough",
+    "tags": [
+      "dough",
+      "rolling",
+      "pin"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
