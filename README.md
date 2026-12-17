@@ -441,6 +441,7 @@
 [Fieldbeat](showcase/fieldbeat-v0.1.0-contact-sheet.png) · [Sprites](portable/fieldbeat) · [Godot render](previews/fieldbeat/fieldbeat-v0.1.0-showcase.png) · [Setup](docs/FIELDBEAT.md)
 [Cogwrit](showcase/cogwrit-v0.1.0-contact-sheet.png) · [Sprites](portable/cogwrit) · [Godot render](previews/cogwrit/cogwrit-v0.1.0-showcase.png) · [Setup](docs/COGWRIT.md)
 [Miredawn](showcase/miredawn-v0.1.0-contact-sheet.png) · [Sprites](portable/miredawn) · [Godot render](previews/miredawn/miredawn-v0.1.0-showcase.png) · [Setup](docs/MIREDAWN.md)
+[Storecell](showcase/storecell-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/storecell) · [Godot render](previews/storecell/storecell-v0.1.0-showcase.png) · [Setup](docs/STORECELL.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)

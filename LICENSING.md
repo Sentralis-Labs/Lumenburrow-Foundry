@@ -81,6 +81,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Fieldbeat | source/fieldbeat.py | Original AI-assisted four original farm workers and animated harvest tasks drawn on a pixel grid with a derived atlas. |
 | Cogwrit | source/cogwrit.py | Original AI-assisted dungeon trap and clockwork floor fixtures drawn on a pixel grid with a derived atlas. |
 | Miredawn | source/miredawn.py | Original AI-assisted twilight marsh birds, mammals, invertebrates and fish drawn on a pixel grid with a derived atlas. |
+| Storecell | source/storecell.py | Original AI-assisted winter provisions and preserved pantry icons drawn on a pixel grid with a derived atlas. |
 | Pantry Row | source/pantry.py | Original AI-assisted provisions drawn on a pixel grid with a derived atlas. |
 | Bookhaven | source/bookhaven.py, source/mesh.py | Original AI-assisted library furnishings in walnut and brass. |
 | Gilden | source/gilden.py, source/mesh.py | Original AI-assisted modular shop facades. |
