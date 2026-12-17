@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Hazelbend](showcase/hazelbend-v0.1.0-contact-sheet.png) · [Models](portable/hazelbend) · [Demo](previews/hazelbend/hazelbend-v0.1.0-preview.png) · [Guide](docs/HAZELBEND.md)
+
+[Bowhall](showcase/bowhall-v0.1.0-contact-sheet.png) · [Models](portable/bowhall) · [Demo](previews/bowhall/bowhall-v0.1.0-preview.png) · [Guide](docs/BOWHALL.md)
+
 [Sapburrow](showcase/sapburrow-v0.1.0-contact-sheet.png) · [Models](portable/sapburrow) · [Demo](previews/sapburrow/sapburrow-v0.1.0-preview.png) · [Guide](docs/SAPBURROW.md)
 
 [Leafraid](showcase/leafraid-v0.1.0-contact-sheet.png) · [Models](portable/leafraid) · [Demo](previews/leafraid/leafraid-v0.1.0-preview.png) · [Guide](docs/LEAFRAID.md)

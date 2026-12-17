@@ -1,0 +1,424 @@
+{
+  "bowhall.entrance": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.2615,
+        0.0,
+        -0.142
+      ],
+      [
+        2.2615,
+        2.4725,
+        0.1954
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.49,
+          1.214,
+          0
+        ],
+        "size": [
+          1.516,
+          2.428,
+          0.236
+        ]
+      },
+      {
+        "center": [
+          1.49,
+          1.214,
+          0
+        ],
+        "size": [
+          1.516,
+          2.428,
+          0.236
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.32,
+          0
+        ],
+        "size": [
+          1.456,
+          0.295,
+          0.241
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cottage entry from Bowhall   /   Hazel hamlet",
+    "dimensions_m": [
+      4.523,
+      2.4725,
+      0.3374
+    ],
+    "file": "portable/bowhall/entrance.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cottage entry",
+    "pivot": "ground",
+    "preview": "previews/bowhall/entrance.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d5d96c99d057fdb50152267ed4d76dde8f43c90d61111aeefb2e6f56d4fb51c0",
+    "sockets_m": {},
+    "source": "source/bowhall.py#entrance",
+    "style": "stylized-low-poly",
+    "subcategory": "entrance",
+    "tags": [
+      "plaster",
+      "walls"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bowhall.frame": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.349,
+        0.0,
+        -0.22594
+      ],
+      [
+        2.349,
+        4.1475,
+        0.22594
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -2.012,
+          1.201,
+          0
+        ],
+        "size": [
+          0.491,
+          2.402,
+          0.314
+        ]
+      },
+      {
+        "center": [
+          2.012,
+          1.201,
+          0
+        ],
+        "size": [
+          0.491,
+          2.402,
+          0.314
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.786,
+          0
+        ],
+        "size": [
+          3.482,
+          0.207,
+          0.201
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cruck pair from Bowhall   /   Hazel hamlet",
+    "dimensions_m": [
+      4.698,
+      4.1475,
+      0.45188
+    ],
+    "file": "portable/bowhall/frame.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cruck pair",
+    "pivot": "ground",
+    "preview": "previews/bowhall/frame.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1f32c2f999599914253ab8f2f72b3cd40cbfe195538d745fd6d009970848ebc0",
+    "sockets_m": {},
+    "source": "source/bowhall.py#frame",
+    "style": "stylized-low-poly",
+    "subcategory": "frame",
+    "tags": [
+      "bowed",
+      "timber"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bowhall.gable": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.60267,
+        -0.0,
+        -0.321
+      ],
+      [
+        2.60267,
+        2.5135,
+        0.178
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Woven gable from Bowhall   /   Hazel hamlet",
+    "dimensions_m": [
+      5.20534,
+      2.5135,
+      0.499
+    ],
+    "file": "portable/bowhall/gable.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Woven gable",
+    "pivot": "ground",
+    "preview": "previews/bowhall/gable.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "109a598fe3819aa50b384d01fece6a560117a941b24c90f767bbed54d25bad49",
+    "sockets_m": {},
+    "source": "source/bowhall.py#gable",
+    "style": "stylized-low-poly",
+    "subcategory": "gable",
+    "tags": [
+      "hazel",
+      "infill"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 248,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bowhall.ridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.236,
+        0.0,
+        -1.0
+      ],
+      [
+        0.236,
+        0.27,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Pegged ridge from Bowhall   /   Hazel hamlet",
+    "dimensions_m": [
+      0.472,
+      0.27,
+      2.0
+    ],
+    "file": "portable/bowhall/ridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pegged ridge",
+    "pivot": "ground",
+    "preview": "previews/bowhall/ridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d3a5e9df2eb7a808446fd49a2c422566b84bbdb9b19d48a00a2bdb0904ffc9a9",
+    "sockets_m": {},
+    "source": "source/bowhall.py#ridge",
+    "style": "stylized-low-poly",
+    "subcategory": "ridge",
+    "tags": [
+      "joining",
+      "beam"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 80,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bowhall.roof": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.625,
+        0.0,
+        -1
+      ],
+      [
+        2.625,
+        2.615,
+        1
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Reed roof from Bowhall   /   Hazel hamlet",
+    "dimensions_m": [
+      5.25,
+      2.615,
+      2
+    ],
+    "file": "portable/bowhall/roof.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reed roof",
+    "pivot": "ground",
+    "preview": "previews/bowhall/roof.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "51058759d5cbdd41bf05dc14aee206dd296b614bb7eccca3168d7c8a9fa8e28d",
+    "sockets_m": {},
+    "source": "source/bowhall.py#roof",
+    "style": "stylized-low-poly",
+    "subcategory": "roof",
+    "tags": [
+      "bound",
+      "straw"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bowhall.vent": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.625,
+        0.0,
+        -1
+      ],
+      [
+        2.625,
+        3.325,
+        1
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Smoke hood from Bowhall   /   Hazel hamlet",
+    "dimensions_m": [
+      5.25,
+      3.325,
+      2
+    ],
+    "file": "portable/bowhall/vent.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Smoke hood",
+    "pivot": "ground",
+    "preview": "previews/bowhall/vent.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "068e7046f21014ecc8ca01c91b4d16c1d8823ce7633fec50d2f9fc5f448b1274",
+    "sockets_m": {},
+    "source": "source/bowhall.py#vent",
+    "style": "stylized-low-poly",
+    "subcategory": "vent",
+    "tags": [
+      "open",
+      "flue"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
