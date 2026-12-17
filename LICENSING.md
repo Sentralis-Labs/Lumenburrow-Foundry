@@ -224,6 +224,9 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Vespervine | source/vespervine.py, source/mesh.py | Original AI-assisted harvest vineyard, trellises and tasting equipment. |
 | Crustwick | source/crustwick.py, source/mesh.py | Original AI-assisted modular village bakery wall, pretzel and bread stand. |
 | Hyssopgate | source/hyssopgate.py, source/mesh.py | Original AI-assisted herbalist shopfront, stained glass and mortar sign. |
+| Turnwell | source/turnwell.py, source/mesh.py | Original AI-assisted water supply machinery and elevated timber water channel. |
+| Flintwatch | source/flintwatch.py, source/mesh.py | Original AI-assisted fort stairway, ruined stonework and lookout fittings. |
+| Woadvale | source/woadvale.py, source/mesh.py | Original AI-assisted woodland dye garden, pigment storage and yarn processing props. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |

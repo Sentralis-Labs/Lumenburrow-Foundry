@@ -1,0 +1,428 @@
+{
+  "woadvale.bed": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9485,
+        0.0,
+        -0.5015
+      ],
+      [
+        0.9485,
+        0.768,
+        0.5015
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2145,
+          0
+        ],
+        "size": [
+          1.866,
+          0.429,
+          0.973
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Woad bed from Woadvale   /   Woodland dyes",
+    "dimensions_m": [
+      1.897,
+      0.768,
+      1.003
+    ],
+    "file": "portable/woadvale/bed.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Woad bed",
+    "pivot": "ground",
+    "preview": "previews/woadvale/bed.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d3ac1d3dc0d52fc4a991d2936c272eb9fde63b0a28ed0597addc1769b1ff3c4b",
+    "sockets_m": {},
+    "source": "source/woadvale.py#bed",
+    "style": "stylized-low-poly",
+    "subcategory": "bed",
+    "tags": [
+      "flowering",
+      "herbs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "forest"
+    ],
+    "triangles": 1116,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "woadvale.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.961,
+        0.0,
+        -0.437
+      ],
+      [
+        0.961,
+        1.718,
+        0.437
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.84,
+          0
+        ],
+        "size": [
+          1.727,
+          1.68,
+          0.409
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Skein frame from Woadvale   /   Woodland dyes",
+    "dimensions_m": [
+      1.922,
+      1.718,
+      0.874
+    ],
+    "file": "portable/woadvale/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Skein frame",
+    "pivot": "ground",
+    "preview": "previews/woadvale/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "290f5a4de2bfa14a7ef7472d032fb7b5a5ce9295432fd0be9cb4fce7a2f68a39",
+    "sockets_m": {},
+    "source": "source/woadvale.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "hanging",
+      "yarn"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "forest"
+    ],
+    "triangles": 1336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "woadvale.rinse": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8435,
+        0.0,
+        -0.4735
+      ],
+      [
+        0.8435,
+        0.7975,
+        0.5235
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3745,
+          0
+        ],
+        "size": [
+          1.676,
+          0.749,
+          0.91
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rinse trough from Woadvale   /   Woodland dyes",
+    "dimensions_m": [
+      1.687,
+      0.7975,
+      0.997
+    ],
+    "file": "portable/woadvale/rinse.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rinse trough",
+    "pivot": "ground",
+    "preview": "previews/woadvale/rinse.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bedd308bf11f1a4ef34071a8afdb517c6752527002e27b8d7f28acb9ed920384",
+    "sockets_m": {},
+    "source": "source/woadvale.py#rinse",
+    "style": "stylized-low-poly",
+    "subcategory": "rinse",
+    "tags": [
+      "washed",
+      "cloth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "forest"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "woadvale.roots": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.53916,
+        0,
+        -0.17882
+      ],
+      [
+        0.55277,
+        0.62255,
+        0.17882
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2585,
+          0
+        ],
+        "size": [
+          1.049,
+          0.517,
+          0.331
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Madder bundles from Woadvale   /   Woodland dyes",
+    "dimensions_m": [
+      1.09193,
+      0.62255,
+      0.35764
+    ],
+    "file": "portable/woadvale/roots.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Madder bundles",
+    "pivot": "ground",
+    "preview": "previews/woadvale/roots.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "21554041035dc8bb6edadd91967cbdbed48ccb280d752ecabaa495e78f3c8477",
+    "sockets_m": {},
+    "source": "source/woadvale.py#roots",
+    "style": "stylized-low-poly",
+    "subcategory": "roots",
+    "tags": [
+      "dye",
+      "roots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "forest"
+    ],
+    "triangles": 636,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "woadvale.store": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7505,
+        0.0,
+        -0.275
+      ],
+      [
+        0.7505,
+        1.532,
+        0.275
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7145,
+          0
+        ],
+        "size": [
+          1.49,
+          1.429,
+          0.534
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pigment shelf from Woadvale   /   Woodland dyes",
+    "dimensions_m": [
+      1.501,
+      1.532,
+      0.55
+    ],
+    "file": "portable/woadvale/store.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pigment shelf",
+    "pivot": "ground",
+    "preview": "previews/woadvale/store.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "90028afef70e6be8d923fe48ebbb142cba71f3e45704e3d0b4a1dcdae554e3d4",
+    "sockets_m": {},
+    "source": "source/woadvale.py#store",
+    "style": "stylized-low-poly",
+    "subcategory": "store",
+    "tags": [
+      "dye",
+      "jars"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "forest"
+    ],
+    "triangles": 708,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "woadvale.vat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6705,
+        0,
+        -0.521
+      ],
+      [
+        0.6705,
+        1.55045,
+        0.521
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4405,
+          0
+        ],
+        "size": [
+          1.041,
+          0.881,
+          1.044
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Indigo pot from Woadvale   /   Woodland dyes",
+    "dimensions_m": [
+      1.341,
+      1.55045,
+      1.042
+    ],
+    "file": "portable/woadvale/vat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Indigo pot",
+    "pivot": "ground",
+    "preview": "previews/woadvale/vat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8a71ed34cb31bc08be41ec4819b3b1bfae73e10218d083f677b0ef661997a78a",
+    "sockets_m": {},
+    "source": "source/woadvale.py#vat",
+    "style": "stylized-low-poly",
+    "subcategory": "vat",
+    "tags": [
+      "dye",
+      "bath"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "forest"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
