@@ -1056,6 +1056,7 @@
 [Silkstitch](showcase/silkstitch-v0.1.0-contact-sheet.png) · [Sprites](portable/silkstitch) · [Godot render](previews/silkstitch/silkstitch-v0.1.0-showcase.png) · [Setup](docs/SILKSTITCH.md)
 [Pocketlane](showcase/pocketlane-v0.1.0-contact-sheet.png) · [Sprites](portable/pocketlane) · [Godot render](previews/pocketlane/pocketlane-v0.1.0-showcase.png) · [Setup](docs/POCKETLANE.md)
 [Briarbell](showcase/briarbell-v0.1.0-contact-sheet.png) · [Sprites](portable/briarbell) · [Godot render](previews/briarbell/briarbell-v0.1.0-showcase.png) · [Setup](docs/BRIARBELL.md)
+[Ridespur](showcase/ridespur-v0.1.0-contact-sheet.png) · [Sprites](portable/ridespur) · [Godot render](previews/ridespur/ridespur-v0.1.0-showcase.png) · [Setup](docs/RIDESPUR.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
