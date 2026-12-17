@@ -438,6 +438,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Branchpin | source/branchpin.py, source/mesh.py | Original AI-assisted branch railway track, signs, semaphore and stops. |
 | Dayvault | source/dayvault.py, source/mesh.py | Original AI-assisted tapered sandstone pylon entrance, fluted pillars and winged sun masonry. |
 | Flarelock | source/flarelock.py, source/mesh.py | Original AI-assisted sun cipher dial, reflector and tomb trap props. |
+| Shareleaf | source/shareleaf.py, source/mesh.py | Original AI-assisted urban allotment furnishings, accessible planter and shared produce shelves. |
+| Rotturn | source/rotturn.py, source/mesh.py | Original AI-assisted compost station, leaf cage and sifting equipment. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |

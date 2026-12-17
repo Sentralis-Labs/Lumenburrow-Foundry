@@ -1,0 +1,476 @@
+{
+  "shareleaf.bed": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.262,
+        0.0,
+        -0.559
+      ],
+      [
+        1.262,
+        1.36177,
+        0.559
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.872,
+          0
+        ],
+        "size": [
+          2.474,
+          0.246,
+          1.03
+        ]
+      },
+      {
+        "center": [
+          -1.129,
+          0.371,
+          0
+        ],
+        "size": [
+          0.209,
+          0.742,
+          0.918
+        ]
+      },
+      {
+        "center": [
+          1.129,
+          0.371,
+          0
+        ],
+        "size": [
+          0.209,
+          0.742,
+          0.918
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open knee bed from Shareleaf   /   Allotment",
+    "dimensions_m": [
+      2.524,
+      1.36177,
+      1.118
+    ],
+    "file": "portable/shareleaf/bed.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open knee bed",
+    "pivot": "ground",
+    "preview": "previews/shareleaf/bed.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cd5a16035fee1918722c644fd5cbee09fda667168b2acdb82860553a5127d904",
+    "sockets_m": {},
+    "source": "source/shareleaf.py#bed",
+    "style": "stylized-low-poly",
+    "subcategory": "bed",
+    "tags": [
+      "raised",
+      "herbs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 728,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shareleaf.bench": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.644,
+        0,
+        -0.467
+      ],
+      [
+        1.644,
+        1.31002,
+        0.467
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.296,
+          0
+        ],
+        "size": [
+          1.627,
+          0.592,
+          0.616
+        ]
+      },
+      {
+        "center": [
+          -1.177,
+          0.351,
+          0
+        ],
+        "size": [
+          0.765,
+          0.702,
+          0.779
+        ]
+      },
+      {
+        "center": [
+          1.177,
+          0.351,
+          0
+        ],
+        "size": [
+          0.765,
+          0.702,
+          0.779
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Planter seat from Shareleaf   /   Allotment",
+    "dimensions_m": [
+      3.288,
+      1.31002,
+      0.934
+    ],
+    "file": "portable/shareleaf/bench.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Planter seat",
+    "pivot": "ground",
+    "preview": "previews/shareleaf/bench.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f95919bd3f5dd157428e042541dea1a9cf8f07a817870f1d224c4a685d5e50c4",
+    "sockets_m": {},
+    "source": "source/shareleaf.py#bench",
+    "style": "stylized-low-poly",
+    "subcategory": "bench",
+    "tags": [
+      "joined",
+      "bench"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 696,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shareleaf.drip": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.401,
+        0.0,
+        -0.2485
+      ],
+      [
+        0.401,
+        1.342,
+        0.2485
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6485,
+          0
+        ],
+        "size": [
+          0.72,
+          1.297,
+          0.242
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drip manifold from Shareleaf   /   Allotment",
+    "dimensions_m": [
+      0.802,
+      1.342,
+      0.497
+    ],
+    "file": "portable/shareleaf/drip.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drip manifold",
+    "pivot": "ground",
+    "preview": "previews/shareleaf/drip.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4e31ec70184fdba179685a96e06ef7d8a3ba2d9872a627ee6015111bb4c0f0b4",
+    "sockets_m": {},
+    "source": "source/shareleaf.py#drip",
+    "style": "stylized-low-poly",
+    "subcategory": "drip",
+    "tags": [
+      "bottle",
+      "feed"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 516,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shareleaf.locker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9215,
+        0.0,
+        -0.423
+      ],
+      [
+        0.9215,
+        1.6815,
+        0.423
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7835,
+          0
+        ],
+        "size": [
+          1.624,
+          1.567,
+          0.62
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Share shelves from Shareleaf   /   Allotment",
+    "dimensions_m": [
+      1.843,
+      1.6815,
+      0.846
+    ],
+    "file": "portable/shareleaf/locker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Share shelves",
+    "pivot": "ground",
+    "preview": "previews/shareleaf/locker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d33aaf331a5f788be253db3e386a6ab1200e8b22ecbb5eddf7193da8ec91a52c",
+    "sockets_m": {},
+    "source": "source/shareleaf.py#locker",
+    "style": "stylized-low-poly",
+    "subcategory": "locker",
+    "tags": [
+      "produce",
+      "locker"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 996,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shareleaf.sacks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.68,
+        0,
+        -0.54
+      ],
+      [
+        0.633,
+        0.99287,
+        0.449
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.282,
+          0
+        ],
+        "size": [
+          0.997,
+          0.564,
+          0.796
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Potato bags from Shareleaf   /   Allotment",
+    "dimensions_m": [
+      1.313,
+      0.99287,
+      0.989
+    ],
+    "file": "portable/shareleaf/sacks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Potato bags",
+    "pivot": "ground",
+    "preview": "previews/shareleaf/sacks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "834c84e462e7e09b52d6c72efd4a9d95f50d84c9821a2247d689e53c9c6bca7a",
+    "sockets_m": {},
+    "source": "source/shareleaf.py#sacks",
+    "style": "stylized-low-poly",
+    "subcategory": "sacks",
+    "tags": [
+      "sack",
+      "crop"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 882,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shareleaf.seeds": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.542,
+        0.0,
+        -0.2855
+      ],
+      [
+        0.542,
+        2.2265,
+        0.2855
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9355,
+          0
+        ],
+        "size": [
+          0.808,
+          1.871,
+          0.421
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Seed exchange from Shareleaf   /   Allotment",
+    "dimensions_m": [
+      1.084,
+      2.2265,
+      0.571
+    ],
+    "file": "portable/shareleaf/seeds.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Seed exchange",
+    "pivot": "ground",
+    "preview": "previews/shareleaf/seeds.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "72f0ceb7cae4a8bae253f819578b121d858f09b58996fed513c03b05226407c6",
+    "sockets_m": {},
+    "source": "source/shareleaf.py#seeds",
+    "style": "stylized-low-poly",
+    "subcategory": "seeds",
+    "tags": [
+      "packet",
+      "kiosk"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 464,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
