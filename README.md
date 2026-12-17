@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Highswath](showcase/highswath-v0.1.0-contact-sheet.png) · [Models](portable/highswath) · [Demo](previews/highswath/highswath-v0.1.0-preview.png) · [Guide](docs/HIGHSWATH.md)
+
+[Cragkid](showcase/cragkid-v0.1.0-contact-sheet.png) · [Models](portable/cragkid) · [Demo](previews/cragkid/cragkid-v0.1.0-preview.png) · [Guide](docs/CRAGKID.md)
+
 [Keywatch](showcase/keywatch-v0.1.0-contact-sheet.png) · [Models](portable/keywatch) · [Demo](previews/keywatch/keywatch-v0.1.0-preview.png) · [Guide](docs/KEYWATCH.md)
 
 [Sealbench](showcase/sealbench-v0.1.0-contact-sheet.png) · [Models](portable/sealbench) · [Demo](previews/sealbench/sealbench-v0.1.0-preview.png) · [Guide](docs/SEALBENCH.md)

@@ -1,0 +1,414 @@
+{
+  "highswath.cradle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3297,
+        0.0,
+        -0.31121
+      ],
+      [
+        1.03129,
+        1.95326,
+        0.25169
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Reaping cradle from Highswath   /   Hay harvest",
+    "dimensions_m": [
+      1.36099,
+      1.95326,
+      0.5629
+    ],
+    "file": "portable/highswath/cradle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reaping cradle",
+    "pivot": "ground",
+    "preview": "previews/highswath/cradle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "92fc805cb604b0aa120b371df3930808046a3d520ef36ec17fb7c1ddcbf709b3",
+    "sockets_m": {},
+    "source": "source/highswath.py#cradle",
+    "style": "stylized-low-poly",
+    "subcategory": "cradle",
+    "tags": [
+      "scythe"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 520,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "highswath.frame": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.589,
+        0.0,
+        -0.45366
+      ],
+      [
+        0.589,
+        1.526,
+        0.42707
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.699,
+          0
+        ],
+        "size": [
+          0.816,
+          1.398,
+          0.584
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shoulder frame from Highswath   /   Hay harvest",
+    "dimensions_m": [
+      1.178,
+      1.526,
+      0.88073
+    ],
+    "file": "portable/highswath/frame.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shoulder frame",
+    "pivot": "ground",
+    "preview": "previews/highswath/frame.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5a793666915c9ac4f99c63500716667f897fa550b9068f6f3f0b5343690b5d36",
+    "sockets_m": {},
+    "source": "source/highswath.py#frame",
+    "style": "stylized-low-poly",
+    "subcategory": "frame",
+    "tags": [
+      "pack",
+      "forage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 380,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "highswath.knives": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.725,
+        0.0,
+        -0.2955
+      ],
+      [
+        0.725,
+        1.4445,
+        0.2955
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.707,
+          0
+        ],
+        "size": [
+          1.363,
+          1.414,
+          0.283
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hay blades from Highswath   /   Hay harvest",
+    "dimensions_m": [
+      1.45,
+      1.4445,
+      0.591
+    ],
+    "file": "portable/highswath/knives.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hay blades",
+    "pivot": "ground",
+    "preview": "previews/highswath/knives.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "692a9b42b01ebf9709f316b20a7eb51b96f5cc93102a3e963a16fe5122fa3c93",
+    "sockets_m": {},
+    "source": "source/highswath.py#knives",
+    "style": "stylized-low-poly",
+    "subcategory": "knives",
+    "tags": [
+      "knife",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 552,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "highswath.ledge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3005,
+        0.0,
+        -0.70565
+      ],
+      [
+        1.3005,
+        1.61964,
+        0.70565
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.602,
+          0
+        ],
+        "size": [
+          2.489,
+          1.204,
+          1.27
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drying screen from Highswath   /   Hay harvest",
+    "dimensions_m": [
+      2.601,
+      1.61964,
+      1.4113
+    ],
+    "file": "portable/highswath/ledge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drying screen",
+    "pivot": "ground",
+    "preview": "previews/highswath/ledge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "74fe01551d42242153f62b083076f7f1616f4074fda3efd699a37b4631dfa016",
+    "sockets_m": {},
+    "source": "source/highswath.py#ledge",
+    "style": "stylized-low-poly",
+    "subcategory": "ledge",
+    "tags": [
+      "sloped",
+      "mesh"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "highswath.mower": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8415,
+        0.0,
+        -1.2375
+      ],
+      [
+        0.8415,
+        1.2345,
+        0.871
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4155,
+          0
+        ],
+        "size": [
+          1.441,
+          0.831,
+          1.478
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hand cutter from Highswath   /   Hay harvest",
+    "dimensions_m": [
+      1.683,
+      1.2345,
+      2.1085
+    ],
+    "file": "portable/highswath/mower.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hand cutter",
+    "pivot": "ground",
+    "preview": "previews/highswath/mower.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a27a181f40fd2258db073fb4d613eab339a3dcf1d24e1abeb2a046de3b8da810",
+    "sockets_m": {},
+    "source": "source/highswath.py#mower",
+    "style": "stylized-low-poly",
+    "subcategory": "mower",
+    "tags": [
+      "grass",
+      "mower"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "highswath.tripod": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.45035,
+        0,
+        -1.4517
+      ],
+      [
+        1.45118,
+        3.27182,
+        1.45156
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2155,
+          0
+        ],
+        "size": [
+          2.039,
+          2.431,
+          1.977
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tripod stack from Highswath   /   Hay harvest",
+    "dimensions_m": [
+      2.90153,
+      3.27182,
+      2.90326
+    ],
+    "file": "portable/highswath/tripod.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tripod stack",
+    "pivot": "ground",
+    "preview": "previews/highswath/tripod.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1c5e1d056a55125dd18c325f0925c5293f18cc323c05502c804f7a693ebdcb22",
+    "sockets_m": {},
+    "source": "source/highswath.py#tripod",
+    "style": "stylized-low-poly",
+    "subcategory": "tripod",
+    "tags": [
+      "hillside",
+      "hay"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 562,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

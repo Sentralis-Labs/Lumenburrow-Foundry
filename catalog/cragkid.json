@@ -1,0 +1,488 @@
+{
+  "cragkid.brush": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.746,
+        0,
+        -0.461
+      ],
+      [
+        0.746,
+        1.5965,
+        0.461
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.674,
+          0
+        ],
+        "size": [
+          1.336,
+          1.348,
+          0.34
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grooming roller from Cragkid   /   Goat farm",
+    "dimensions_m": [
+      1.492,
+      1.5965,
+      0.922
+    ],
+    "file": "portable/cragkid/brush.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grooming roller",
+    "pivot": "ground",
+    "preview": "previews/cragkid/brush.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e0ab464e13bd02e1ebc5d4ec250f8d21db5ea6a3adb5deb2ff95c7c4c604e1ee",
+    "sockets_m": {},
+    "source": "source/cragkid.py#brush",
+    "style": "stylized-low-poly",
+    "subcategory": "brush",
+    "tags": [
+      "double",
+      "brush"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 824,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cragkid.leaves": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.79843,
+        0,
+        -0.83981
+      ],
+      [
+        0.86938,
+        1.76811,
+        0.85535
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8225,
+          0
+        ],
+        "size": [
+          1.283,
+          1.645,
+          1.283
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Browse tree from Cragkid   /   Goat farm",
+    "dimensions_m": [
+      1.66781,
+      1.76811,
+      1.69516
+    ],
+    "file": "portable/cragkid/leaves.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Browse tree",
+    "pivot": "ground",
+    "preview": "previews/cragkid/leaves.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c0b6162eba0e225129284a5210f6710e4d53fa85eb9b0e57b0cf9c8dd673400a",
+    "sockets_m": {},
+    "source": "source/cragkid.py#leaves",
+    "style": "stylized-low-poly",
+    "subcategory": "leaves",
+    "tags": [
+      "leaf",
+      "feeder"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 564,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cragkid.milk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.028,
+        0.0,
+        -0.4715
+      ],
+      [
+        1.272,
+        1.6565,
+        0.85267
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.569,
+          0
+        ],
+        "size": [
+          1.935,
+          1.138,
+          0.966
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Milking platform from Cragkid   /   Goat farm",
+    "dimensions_m": [
+      2.3,
+      1.6565,
+      1.32417
+    ],
+    "file": "portable/cragkid/milk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Milking platform",
+    "pivot": "ground",
+    "preview": "previews/cragkid/milk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e63d9a87e03f2b7d235b3a1e977e9293122516d59b6fd25dad34af2b966f5ca5",
+    "sockets_m": {},
+    "source": "source/cragkid.py#milk",
+    "style": "stylized-low-poly",
+    "subcategory": "milk",
+    "tags": [
+      "head",
+      "gate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 256,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cragkid.run": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.3005,
+        0.0,
+        -1.2105
+      ],
+      [
+        2.3005,
+        1.3575,
+        0.71102
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.518,
+          0
+        ],
+        "size": [
+          4.287,
+          1.036,
+          1.163
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Climbing slabs from Cragkid   /   Goat farm",
+    "dimensions_m": [
+      4.601,
+      1.3575,
+      1.92152
+    ],
+    "file": "portable/cragkid/run.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Climbing slabs",
+    "pivot": "ground",
+    "preview": "previews/cragkid/run.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b928f7eb0af3921d2bcc0986db7165580cd2858a52d10b947f13a662d43ab3e3",
+    "sockets_m": {},
+    "source": "source/cragkid.py#run",
+    "style": "stylized-low-poly",
+    "subcategory": "run",
+    "tags": [
+      "rock",
+      "run"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 236,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cragkid.shelter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.961,
+        0.0,
+        -1.67619
+      ],
+      [
+        1.961,
+        3.463,
+        1.67619
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.339,
+          0.371,
+          0
+        ],
+        "size": [
+          0.506,
+          0.742,
+          2.549
+        ]
+      },
+      {
+        "center": [
+          1.339,
+          0.371,
+          0
+        ],
+        "size": [
+          0.506,
+          0.742,
+          2.549
+        ]
+      },
+      {
+        "center": [
+          -1.647,
+          1.284,
+          0
+        ],
+        "size": [
+          0.155,
+          2.568,
+          2.767
+        ]
+      },
+      {
+        "center": [
+          1.647,
+          1.284,
+          0
+        ],
+        "size": [
+          0.155,
+          2.568,
+          2.767
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.166,
+          -1.287
+        ],
+        "size": [
+          3.121,
+          2.332,
+          0.125
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.846,
+          0
+        ],
+        "size": [
+          3.429,
+          0.995,
+          3.061
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin lofts from Cragkid   /   Goat farm",
+    "dimensions_m": [
+      3.922,
+      3.463,
+      3.35238
+    ],
+    "file": "portable/cragkid/shelter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin lofts",
+    "pivot": "ground",
+    "preview": "previews/cragkid/shelter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8b474fdcc3b23b2444459c4260965f550b7a3b89ac331af2ed9c685dedf6b7e2",
+    "sockets_m": {},
+    "source": "source/cragkid.py#shelter",
+    "style": "stylized-low-poly",
+    "subcategory": "shelter",
+    "tags": [
+      "goat",
+      "shelter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 616,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cragkid.yard": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.431,
+        0,
+        -1.41867
+      ],
+      [
+        1.431,
+        1.069,
+        1.41867
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.482,
+          0
+        ],
+        "size": [
+          2.413,
+          0.964,
+          2.413
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Kid ring from Cragkid   /   Goat farm",
+    "dimensions_m": [
+      2.862,
+      1.069,
+      2.83734
+    ],
+    "file": "portable/cragkid/yard.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Kid ring",
+    "pivot": "ground",
+    "preview": "previews/cragkid/yard.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bb8d47be58dc1042ef60f93ac2c9545a24c81ee375514976af301e5f4c3955a1",
+    "sockets_m": {},
+    "source": "source/cragkid.py#yard",
+    "style": "stylized-low-poly",
+    "subcategory": "yard",
+    "tags": [
+      "play",
+      "stumps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 712,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

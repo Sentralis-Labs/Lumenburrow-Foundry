@@ -404,6 +404,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Freshwalk | source/freshwalk.py, source/mesh.py | Original AI-assisted sidewalk renewal modules, tactile curb cut and finishing tools. |
 | Sealbench | source/sealbench.py, source/mesh.py | Original AI-assisted manor court furnishings, balance and petition fixtures. |
 | Keywatch | source/keywatch.py, source/mesh.py | Original AI-assisted village watch room, cell bars, keys and viewing hatch door. |
+| Cragkid | source/cragkid.py, source/mesh.py | Original AI-assisted goat shelter with raised shelves, dairy equipment and kid play yard. |
+| Highswath | source/highswath.py, source/mesh.py | Original AI-assisted alpine fodder harvesting tools, packing gear and drying frames. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
