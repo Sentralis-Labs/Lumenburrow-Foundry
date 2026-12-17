@@ -10,6 +10,8 @@ from tools.rights import check_record
 from tools.validate import png
 
 MODEL_FOLDERS = frozenset("""
+hearthstrap
+shellstead
 sproutmalt
 binehill
 tokenloop
@@ -145,6 +147,8 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "hearthstrap": ("hearthstrap.json", "0.1.0"),
+    "shellstead": ("shellstead.json", "0.1.0"),
     "hoprise": ("hoprise.json", "0.1.0"),
     "sproutmalt": ("sproutmalt.json", "0.1.0"),
     "binehill": ("binehill.json", "0.1.0"),

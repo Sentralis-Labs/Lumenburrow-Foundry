@@ -1,0 +1,475 @@
+{
+  "shellstead.baluster": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.889,
+        0.0,
+        -0.10046
+      ],
+      [
+        0.889,
+        1.044,
+        0.10046
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4865,
+          0
+        ],
+        "size": [
+          1.601,
+          0.973,
+          0.129
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Woven guard from Shellstead   /   The long walk",
+    "dimensions_m": [
+      1.778,
+      1.044,
+      0.20092
+    ],
+    "file": "portable/shellstead/baluster.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Woven guard",
+    "pivot": "ground",
+    "preview": "previews/shellstead/baluster.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d15fd16bb5f906dc7d8258f28a9e7e0a7f871a984805017e95b1d1e2cc67da66",
+    "sockets_m": {},
+    "source": "source/shellstead.py#baluster",
+    "style": "stylized-low-poly",
+    "subcategory": "baluster",
+    "tags": [
+      "deck",
+      "rail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "travel"
+    ],
+    "triangles": 208,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shellstead.lookout": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.664,
+        0.0,
+        -0.658
+      ],
+      [
+        0.7505,
+        2.992,
+        0.658
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9155,
+          0
+        ],
+        "size": [
+          1.126,
+          1.831,
+          1.064
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pennant shelter from Shellstead   /   The long walk",
+    "dimensions_m": [
+      1.4145,
+      2.992,
+      1.316
+    ],
+    "file": "portable/shellstead/lookout.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pennant shelter",
+    "pivot": "ground",
+    "preview": "previews/shellstead/lookout.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "472208d3d000eb73d59fef76e1f5bb4662fdfd914bda38bbf29f0850b7d6f11b",
+    "sockets_m": {},
+    "source": "source/shellstead.py#lookout",
+    "style": "stylized-low-poly",
+    "subcategory": "lookout",
+    "tags": [
+      "lookout",
+      "post"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "travel"
+    ],
+    "triangles": 308,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shellstead.pilgrim": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -4.372,
+        0,
+        -2.347
+      ],
+      [
+        3.561,
+        3.249,
+        2.347
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.753,
+          0
+        ],
+        "size": [
+          5.344,
+          1.952,
+          4.104
+        ]
+      },
+      {
+        "center": [
+          -3.535,
+          1.837,
+          0.184
+        ],
+        "size": [
+          1.542,
+          1.103,
+          1.038
+        ]
+      },
+      {
+        "center": [
+          -1.846,
+          0.411,
+          -1.257
+        ],
+        "size": [
+          0.957,
+          0.822,
+          0.894
+        ]
+      },
+      {
+        "center": [
+          -1.846,
+          0.411,
+          1.257
+        ],
+        "size": [
+          0.957,
+          0.822,
+          0.894
+        ]
+      },
+      {
+        "center": [
+          1.846,
+          0.411,
+          -1.257
+        ],
+        "size": [
+          0.957,
+          0.822,
+          0.894
+        ]
+      },
+      {
+        "center": [
+          1.846,
+          0.411,
+          1.257
+        ],
+        "size": [
+          0.957,
+          0.822,
+          0.894
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Old pilgrim from Shellstead   /   The long walk",
+    "dimensions_m": [
+      7.933,
+      3.249,
+      4.694
+    ],
+    "file": "portable/shellstead/pilgrim.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Old pilgrim",
+    "pivot": "ground",
+    "preview": "previews/shellstead/pilgrim.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "04b166ccfc16be01561ea047d8347add09c85171837293793db873eef7961e3f",
+    "sockets_m": {},
+    "source": "source/shellstead.py#pilgrim",
+    "style": "stylized-low-poly",
+    "subcategory": "pilgrim",
+    "tags": [
+      "giant",
+      "tortoise"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "travel"
+    ],
+    "triangles": 1388,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shellstead.saddle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.3355,
+        0.0,
+        -2.3885
+      ],
+      [
+        2.3355,
+        1.8995,
+        2.3885
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.7895,
+          0
+        ],
+        "size": [
+          4.639,
+          0.22,
+          3.631
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Saddle deck from Shellstead   /   The long walk",
+    "dimensions_m": [
+      4.671,
+      1.8995,
+      4.777
+    ],
+    "file": "portable/shellstead/saddle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Saddle deck",
+    "pivot": "ground",
+    "preview": "previews/shellstead/saddle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "429125488bb8dfd23d7cc3272be35e4cc7c34432bbce84389f46be2cadf686c4",
+    "sockets_m": {},
+    "source": "source/shellstead.py#saddle",
+    "style": "stylized-low-poly",
+    "subcategory": "saddle",
+    "tags": [
+      "strap",
+      "platform"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "travel"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shellstead.steps": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.517,
+        0,
+        -0.873
+      ],
+      [
+        0.517,
+        3.53522,
+        0.23782
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Trail ladder from Shellstead   /   The long walk",
+    "dimensions_m": [
+      1.034,
+      3.53522,
+      1.11082
+    ],
+    "file": "portable/shellstead/steps.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Trail ladder",
+    "pivot": "ground",
+    "preview": "previews/shellstead/steps.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bdbc4c48c4896e29a3fe291e4e109d24c7f5acf5cb44486440db8959e0380085",
+    "sockets_m": {},
+    "source": "source/shellstead.py#steps",
+    "style": "stylized-low-poly",
+    "subcategory": "steps",
+    "tags": [
+      "boarding",
+      "rungs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "travel"
+    ],
+    "triangles": 236,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shellstead.tent": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.826,
+        0.0,
+        -0.899
+      ],
+      [
+        0.826,
+        2.647,
+        0.9295
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9095,
+          0
+        ],
+        "size": [
+          1.336,
+          1.819,
+          1.446
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Folded canopy from Shellstead   /   The long walk",
+    "dimensions_m": [
+      1.652,
+      2.647,
+      1.8285
+    ],
+    "file": "portable/shellstead/tent.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Folded canopy",
+    "pivot": "ground",
+    "preview": "previews/shellstead/tent.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "02d3ca3c2d35149f63a114d674a0efb050797a016687995a869f70f95f778c62",
+    "sockets_m": {},
+    "source": "source/shellstead.py#tent",
+    "style": "stylized-low-poly",
+    "subcategory": "tent",
+    "tags": [
+      "saddle",
+      "tent"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "travel"
+    ],
+    "triangles": 296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

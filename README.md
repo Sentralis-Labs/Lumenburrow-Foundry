@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Hearthstrap](showcase/hearthstrap-v0.1.0-contact-sheet.png) · [Models](portable/hearthstrap) · [Demo](previews/hearthstrap/hearthstrap-v0.1.0-preview.png) · [Guide](docs/HEARTHSTRAP.md)
+
+[Shellstead](showcase/shellstead-v0.1.0-contact-sheet.png) · [Models](portable/shellstead) · [Demo](previews/shellstead/shellstead-v0.1.0-preview.png) · [Guide](docs/SHELLSTEAD.md)
+
 [Sproutmalt](showcase/sproutmalt-v0.1.0-contact-sheet.png) · [Models](portable/sproutmalt) · [Demo](previews/sproutmalt/sproutmalt-v0.1.0-preview.png) · [Guide](docs/SPROUTMALT.md)
 
 [Binehill](showcase/binehill-v0.1.0-contact-sheet.png) · [Models](portable/binehill) · [Demo](previews/binehill/binehill-v0.1.0-preview.png) · [Guide](docs/BINEHILL.md)
