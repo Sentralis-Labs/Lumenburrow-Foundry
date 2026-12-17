@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Castwheel](showcase/castwheel-v0.1.0-contact-sheet.png) · [Models](portable/castwheel) · [Demo](previews/castwheel/castwheel-v0.1.0-preview.png) · [Guide](docs/CASTWHEEL.md)
+
+[Hammerdeep](showcase/hammerdeep-v0.1.0-contact-sheet.png) · [Models](portable/hammerdeep) · [Demo](previews/hammerdeep/hammerdeep-v0.1.0-preview.png) · [Guide](docs/HAMMERDEEP.md)
+
 [Deckfix](showcase/deckfix-v0.1.0-contact-sheet.png) · [Models](portable/deckfix) · [Demo](previews/deckfix/deckfix-v0.1.0-preview.png) · [Guide](docs/DECKFIX.md)
 
 [Skatebolt](showcase/skatebolt-v0.1.0-contact-sheet.png) · [Models](portable/skatebolt) · [Demo](previews/skatebolt/skatebolt-v0.1.0-preview.png) · [Guide](docs/SKATEBOLT.md)
