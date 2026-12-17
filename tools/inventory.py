@@ -10,6 +10,8 @@ from tools.rights import check_record
 from tools.validate import png
 
 MODEL_FOLDERS = frozenset("""
+brothbarrel
+mossheel
 ivorycamp
 russetwall
 wayside sunpane goldrind hearthpine wavewyrm deepbore looprail needleway emberwood
@@ -68,6 +70,8 @@ def model_path(path):
 
 
 COLLECTIONS = {
+    "brothbarrel": ("brothbarrel.json", "0.1.0"),
+    "mossheel": ("mossheel.json", "0.1.0"),
     "ivorycamp": ("ivorycamp.json", "0.1.0"),
     "russetwall": ("russetwall.json", "0.1.0"),
     "sunpane": ("sunpane.json", "0.1.0"),

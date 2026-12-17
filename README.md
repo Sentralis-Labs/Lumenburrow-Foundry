@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Brothbarrel](showcase/brothbarrel-v0.1.0-contact-sheet.png) · [Models](portable/brothbarrel) · [Demo](previews/brothbarrel/brothbarrel-v0.1.0-preview.png) · [Guide](docs/BROTHBARREL.md)
+
+[Mossheel](showcase/mossheel-v0.1.0-contact-sheet.png) · [Models](portable/mossheel) · [Demo](previews/mossheel/mossheel-v0.1.0-preview.png) · [Guide](docs/MOSSHEEL.md)
+
 [Ivorycamp](showcase/ivorycamp-v0.1.0-contact-sheet.png) · [Models](portable/ivorycamp) · [Demo](previews/ivorycamp/ivorycamp-v0.1.0-preview.png) · [Guide](docs/IVORYCAMP.md)
 
 [Russetwall](showcase/russetwall-v0.1.0-contact-sheet.png) · [Models](portable/russetwall) · [Demo](previews/russetwall/russetwall-v0.1.0-preview.png) · [Guide](docs/RUSSETWALL.md)
