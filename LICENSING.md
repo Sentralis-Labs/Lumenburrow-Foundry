@@ -68,6 +68,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Pawamble | source/pawamble.py | Original AI-assisted four original woodland character walk cycles drawn on a pixel grid with a derived atlas. |
 | Canalwick | source/canalwick.py | Original AI-assisted overhead canal scenery and towboat sprites drawn on a pixel grid with a derived atlas. |
 | Teabrim | source/teabrim.py | Original AI-assisted enchanted tea service and ingredient icons drawn on a pixel grid with a derived atlas. |
+| Driftlane | source/driftlane.py | Original AI-assisted snowbank and cobbled street tiles drawn on a pixel grid with a derived atlas. |
 | Pantry Row | source/pantry.py | Original AI-assisted provisions drawn on a pixel grid with a derived atlas. |
 | Bookhaven | source/bookhaven.py, source/mesh.py | Original AI-assisted library furnishings in walnut and brass. |
 | Gilden | source/gilden.py, source/mesh.py | Original AI-assisted modular shop facades. |

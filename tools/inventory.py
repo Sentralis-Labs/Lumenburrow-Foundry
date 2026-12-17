@@ -9,6 +9,7 @@ from tools.rights import check_record
 from tools.validate import png
 
 COLLECTIONS = {
+    "driftlane": ("driftlane.json", "0.1.0"),
     "sleetstar": ("sleetstar.json", "0.1.0"),
     "parkbend": ("parkbend.json", "0.1.0"),
     "presswalk": ("presswalk.json", "0.1.0"),
@@ -377,6 +378,9 @@ def audit(base):
     teabrim = "portable/teabrim/atlas.png"
     png(teabrim, (512,32))
     claim(files, teabrim, "teabrim atlas")
+    driftlane = "portable/driftlane/atlas.png"
+    png(driftlane, (512,32))
+    claim(files, driftlane, "driftlane atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
