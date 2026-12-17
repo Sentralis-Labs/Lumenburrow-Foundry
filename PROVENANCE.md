@@ -207,3 +207,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Vacrow | source/vacrow.py, source/mesh.py | Original AI-assisted self-service vacuum forecourt and detailing equipment. |
 | Kickline | source/kickline.py | Original AI-assisted sixteen street skatepark obstacle, equipment and skater sprites drawn on a pixel grid with a derived atlas. |
 | Slagrow | source/slagrow.py | Original AI-assisted sixteen dwarven casting gallery and foundry sprites drawn on a pixel grid with a derived atlas. |
+| Burrgold | source/burrgold.py | Original AI-assisted sixteen chestnut orchard, drying house and market sprites drawn on a pixel grid with a derived atlas. |
