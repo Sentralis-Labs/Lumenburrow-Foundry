@@ -1,0 +1,104 @@
+"""Audit a fresh checkout before any generation. Report recorded evidence only."""
+from hashlib import sha256
+import json
+import os
+from pathlib import Path
+from urllib.parse import quote
+
+from tools.rights import check_record
+from tools.validate import png
+
+COLLECTIONS = {
+    "cinderfair": ("assets.json", "0.2.0"),
+    "wayside": ("wayside.json", "0.1.0"),
+    "wayfinding": ("wayfinding.json", "0.1.0"),
+}
+ATLAS = "portable/wayfinding/atlas.png"
+
+
+def unique(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError(f"Duplicate JSON key {key}")
+        result[key] = value
+    return result
+
+
+def read(path):
+    return json.loads(Path(path).read_text(), object_pairs_hook=unique)
+
+
+def claim(files, path, owner):
+    if path in files:
+        raise ValueError(f"{path} claimed by {files[path]} and {owner}")
+    files[path] = owner
+
+
+def same(label, expected, actual):
+    missing, extra = set(expected)-set(actual), set(actual)-set(expected)
+    if missing or extra:
+        raise ValueError(f"{label} missing {sorted(missing)}, unexpected {sorted(extra)}")
+
+
+def audit(base):
+    files, previews, tested, assets, collections = {ATLAS: "atlas"}, {}, {}, {}, {}
+    png(ATLAS, (128, 32))
+    for name, (index, version) in COLLECTIONS.items():
+        records = read(Path("catalog") / index)
+        if not records:
+            raise ValueError(f"Empty collection {name}")
+        stem = f"{name}-v{version}"
+        sheets = [folder / (stem + suffix + ".png")
+                  for folder in (Path("showcase"), Path("previews"))
+                  for suffix in ("-contact-sheet", "-showcase")
+                  if (folder / (stem + suffix + ".png")).is_file()]
+        if len(sheets) != 1:
+            raise ValueError(f"Expected one review image for {stem}, got {sheets}")
+        collections[name] = dict(count=len(records), version=version, sheet=base+str(sheets[0]))
+        for key, record in records.items():
+            check_record(key, record)
+            if key != name+"."+record["subcategory"]:
+                raise ValueError(f"ID mismatch for {key}")
+            path = record["file"]
+            preview = record["preview"]
+            claim(files, path, key)
+            claim(previews, preview, key)
+            data = Path(path).read_bytes()
+            digest = sha256(data).hexdigest()
+            if digest != record["sha256"]:
+                raise ValueError(f"Stale digest for {key}")
+            png(preview, (32, 32) if name == "wayfinding" else (448, 448))
+            if name == "cinderfair":
+                tested[digest] = record["tested"]
+            assets[key] = dict(file=base+quote(path), preview=base+quote(preview),
+                               bytes=len(data), sha256=digest, license=record["license"],
+                               source=record["source"], provenance=record["provenance"],
+                               version=record["version"], recorded_tests=record["tested"])
+    actual = {p.as_posix() for p in Path("portable").rglob("*") if p.is_file()}
+    same("Portable files", files, actual)
+    if tested != read("catalog/tested.json"):
+        raise ValueError("Cinderfair test evidence does not match the current asset hashes")
+    return dict(collections=collections, assets=assets)
+
+
+def main():
+    commit = os.environ["GITHUB_SHA"]
+    base = f"https://github.com/{os.environ['GITHUB_REPOSITORY']}/blob/{commit}/"
+    report = audit(base)
+    report["commit"] = commit
+    target = Path("build/inventory.json")
+    target.parent.mkdir(exist_ok=True)
+    target.write_text(json.dumps(report, sort_keys=True, indent=2)+"\n")
+    lines = [f"## {len(report['assets'])} committed assets verified", ""]
+    for name, entry in report["collections"].items():
+        lines.append(f"- [{name} {entry['version']}]({entry['sheet']}) · {entry['count']} assets")
+    lines.append("\nRecorded engine evidence only. No engine or Studio session runs in this job.")
+    summary = "\n".join(lines)
+    print(summary)
+    with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as stream:
+        print(summary, file=stream)
+
+
+if __name__ == "__main__":
+    main()
