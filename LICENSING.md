@@ -88,6 +88,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Towbank | source/towbank.py | Original AI-assisted canal towpath tiles with golden edge blocks and grassy verges drawn on a pixel grid with a derived atlas. |
 | Railholt | source/railholt.py | Original AI-assisted rural railway stop, cargo and track maintenance sprites drawn on a pixel grid with a derived atlas. |
 | Innbet | source/innbet.py | Original AI-assisted tavern tableware, music and tabletop game icons drawn on a pixel grid with a derived atlas. |
+| Verdelark | source/verdelark.py | Original AI-assisted rainforest wildlife on a 32 px grid drawn on a pixel grid with a derived atlas. |
 | Pantry Row | source/pantry.py | Original AI-assisted provisions drawn on a pixel grid with a derived atlas. |
 | Bookhaven | source/bookhaven.py, source/mesh.py | Original AI-assisted library furnishings in walnut and brass. |
 | Gilden | source/gilden.py, source/mesh.py | Original AI-assisted modular shop facades. |
