@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Hopgarth](showcase/hopgarth-v0.1.0-contact-sheet.png) · [Models](portable/hopgarth) · [Demo](previews/hopgarth/hopgarth-v0.1.0-preview.png) · [Guide](docs/HOPGARTH.md)
+
+[Pearwain](showcase/pearwain-v0.1.0-contact-sheet.png) · [Models](portable/pearwain) · [Demo](previews/pearwain/pearwain-v0.1.0-preview.png) · [Guide](docs/PEARWAIN.md)
+
 [Scoredeck](showcase/scoredeck-v0.1.0-contact-sheet.png) · [Models](portable/scoredeck) · [Demo](previews/scoredeck/scoredeck-v0.1.0-preview.png) · [Guide](docs/SCOREDECK.md)
 
 [Railbend](showcase/railbend-v0.1.0-contact-sheet.png) · [Models](portable/railbend) · [Demo](previews/railbend/railbend-v0.1.0-preview.png) · [Guide](docs/RAILBEND.md)

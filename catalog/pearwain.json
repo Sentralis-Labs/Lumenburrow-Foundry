@@ -1,0 +1,415 @@
+{
+  "pearwain.apron": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5515,
+        0.0,
+        -0.2885
+      ],
+      [
+        0.5515,
+        1.552,
+        0.2885
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.756,
+          0
+        ],
+        "size": [
+          0.904,
+          1.512,
+          0.271
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Picking apron from Pearwain   /   Cider orchard",
+    "dimensions_m": [
+      1.103,
+      1.552,
+      0.577
+    ],
+    "file": "portable/pearwain/apron.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Picking apron",
+    "pivot": "ground",
+    "preview": "previews/pearwain/apron.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9efbc70ed6cc1e9a2673b993b4c7bd209e32316699e05ded9e088ec93c857421",
+    "sockets_m": {},
+    "source": "source/pearwain.py#apron",
+    "style": "stylized-low-poly",
+    "subcategory": "apron",
+    "tags": [
+      "harvest",
+      "smock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pearwain.fallen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.42706,
+        0,
+        -0.58496
+      ],
+      [
+        0.38657,
+        0.26724,
+        0.63148
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Windfalls from Pearwain   /   Cider orchard",
+    "dimensions_m": [
+      0.81363,
+      0.26724,
+      1.21644
+    ],
+    "file": "portable/pearwain/fallen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Windfalls",
+    "pivot": "ground",
+    "preview": "previews/pearwain/fallen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fe54e9df646af0754a3c04be9140e3f3c88a65c2f37ed43c75042bb108dca89d",
+    "sockets_m": {},
+    "source": "source/pearwain.py#fallen",
+    "style": "stylized-low-poly",
+    "subcategory": "fallen",
+    "tags": [
+      "pears",
+      "ground"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 540,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pearwain.ladder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4605,
+        0.0,
+        -0.805
+      ],
+      [
+        0.4605,
+        2.64245,
+        0.52
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1865,
+          0
+        ],
+        "size": [
+          0.742,
+          2.373,
+          1.06
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tripod ladder from Pearwain   /   Cider orchard",
+    "dimensions_m": [
+      0.921,
+      2.64245,
+      1.325
+    ],
+    "file": "portable/pearwain/ladder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tripod ladder",
+    "pivot": "ground",
+    "preview": "previews/pearwain/ladder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3bcec750db641846406f723a095b45a092cc22d398e10e17c842f043dda66e95",
+    "sockets_m": {},
+    "source": "source/pearwain.py#ladder",
+    "style": "stylized-low-poly",
+    "subcategory": "ladder",
+    "tags": [
+      "picking",
+      "steps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 268,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pearwain.pear": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.45506,
+        0,
+        -1.57451
+      ],
+      [
+        1.615,
+        3.124,
+        1.57451
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.824,
+          0
+        ],
+        "size": [
+          0.463,
+          1.648,
+          0.441
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cider pear from Pearwain   /   Cider orchard",
+    "dimensions_m": [
+      3.07006,
+      3.124,
+      3.14902
+    ],
+    "file": "portable/pearwain/pear.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cider pear",
+    "pivot": "ground",
+    "preview": "previews/pearwain/pear.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1bc02e830137b2ee628a09806ff4de7bb4e0e7fabaabeb6d1fd5ad690f60ab15",
+    "sockets_m": {},
+    "source": "source/pearwain.py#pear",
+    "style": "stylized-low-poly",
+    "subcategory": "pear",
+    "tags": [
+      "tree",
+      "orchard"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 1432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pearwain.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.786,
+        0.0,
+        -0.3545
+      ],
+      [
+        0.786,
+        1.32,
+        0.3545
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6265,
+          0
+        ],
+        "size": [
+          1.509,
+          1.253,
+          0.625
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Padded store from Pearwain   /   Cider orchard",
+    "dimensions_m": [
+      1.572,
+      1.32,
+      0.709
+    ],
+    "file": "portable/pearwain/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Padded store",
+    "pivot": "ground",
+    "preview": "previews/pearwain/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "87bdf14f3c7f67d3f9d1cc2b9c1122d6f3d78dd704d5c693c1e53dee98d2f965",
+    "sockets_m": {},
+    "source": "source/pearwain.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "ripening",
+      "trays"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pearwain.sled": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4735,
+        0.0,
+        -0.824
+      ],
+      [
+        0.4735,
+        0.588,
+        1.55177
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2855,
+          0
+        ],
+        "size": [
+          0.891,
+          0.571,
+          1.522
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pear sled from Pearwain   /   Cider orchard",
+    "dimensions_m": [
+      0.947,
+      0.588,
+      2.37577
+    ],
+    "file": "portable/pearwain/sled.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pear sled",
+    "pivot": "ground",
+    "preview": "previews/pearwain/sled.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "648d8eb25fe407c2caaad2cd6f68c35d546208b6b18450e18996b655d0736fa5",
+    "sockets_m": {},
+    "source": "source/pearwain.py#sled",
+    "style": "stylized-low-poly",
+    "subcategory": "sled",
+    "tags": [
+      "fruit",
+      "transport"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 918,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

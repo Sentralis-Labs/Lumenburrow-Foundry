@@ -1,0 +1,415 @@
+{
+  "hopgarth.bines": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2375,
+        0.0,
+        -0.274
+      ],
+      [
+        1.2375,
+        2.628,
+        0.274
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.26,
+          0
+        ],
+        "size": [
+          2.214,
+          2.52,
+          0.274
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hop trellis from Hopgarth   /   Drying barn",
+    "dimensions_m": [
+      2.475,
+      2.628,
+      0.548
+    ],
+    "file": "portable/hopgarth/bines.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hop trellis",
+    "pivot": "ground",
+    "preview": "previews/hopgarth/bines.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e0929617bb2beb14499a5786c02b77549abb328078267eb8e4873feaede4b8e9",
+    "sockets_m": {},
+    "source": "source/hopgarth.py#bines",
+    "style": "stylized-low-poly",
+    "subcategory": "bines",
+    "tags": [
+      "bines",
+      "field"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 1128,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hopgarth.hanging": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.555,
+        0,
+        -0.555
+      ],
+      [
+        0.555,
+        1.263,
+        0.555
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Drying basket from Hopgarth   /   Drying barn",
+    "dimensions_m": [
+      1.11,
+      1.263,
+      1.11
+    ],
+    "file": "portable/hopgarth/hanging.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drying basket",
+    "pivot": "ground",
+    "preview": "previews/hopgarth/hanging.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d562ae3109f621457c1cf66728e5fab53c410399d6c18bd8824269dff753baf4",
+    "sockets_m": {},
+    "source": "source/hopgarth.py#hanging",
+    "style": "stylized-low-poly",
+    "subcategory": "hanging",
+    "tags": [
+      "suspended",
+      "hops"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 632,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hopgarth.pannier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.367,
+        0,
+        -0.54498
+      ],
+      [
+        0.367,
+        0.802,
+        0.34904
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3515,
+          0
+        ],
+        "size": [
+          0.578,
+          0.703,
+          0.612
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Picking pannier from Hopgarth   /   Drying barn",
+    "dimensions_m": [
+      0.734,
+      0.802,
+      0.89402
+    ],
+    "file": "portable/hopgarth/pannier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Picking pannier",
+    "pivot": "ground",
+    "preview": "previews/hopgarth/pannier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3c7305ed26bc56b2aa251cbbd58b3d0f6eecd5f5723069ad92bacbed24ba5ea3",
+    "sockets_m": {},
+    "source": "source/hopgarth.py#pannier",
+    "style": "stylized-low-poly",
+    "subcategory": "pannier",
+    "tags": [
+      "woven",
+      "harvest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 664,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hopgarth.scales": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.589,
+        0.0,
+        -0.4215
+      ],
+      [
+        0.589,
+        1.7615,
+        0.4215
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7365,
+          0
+        ],
+        "size": [
+          1.079,
+          1.473,
+          0.699
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sack scale from Hopgarth   /   Drying barn",
+    "dimensions_m": [
+      1.178,
+      1.7615,
+      0.843
+    ],
+    "file": "portable/hopgarth/scales.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sack scale",
+    "pivot": "ground",
+    "preview": "previews/hopgarth/scales.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c7d4ae90d9100a826af72cc9a47cbce2e3fb2611ea73de987e48f178281ec1f2",
+    "sockets_m": {},
+    "source": "source/hopgarth.py#scales",
+    "style": "stylized-low-poly",
+    "subcategory": "scales",
+    "tags": [
+      "weighing",
+      "balance"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 268,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hopgarth.screens": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9735,
+        0.0,
+        -0.5175
+      ],
+      [
+        0.9735,
+        1.838,
+        1.041
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9065,
+          0
+        ],
+        "size": [
+          1.928,
+          1.813,
+          1.006
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drying racks from Hopgarth   /   Drying barn",
+    "dimensions_m": [
+      1.947,
+      1.838,
+      1.5585
+    ],
+    "file": "portable/hopgarth/screens.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drying racks",
+    "pivot": "ground",
+    "preview": "previews/hopgarth/screens.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1c7edec709cbe1767b56483feaa7f826a37194495f0ce01e994b6dacda1caaf2",
+    "sockets_m": {},
+    "source": "source/hopgarth.py#screens",
+    "style": "stylized-low-poly",
+    "subcategory": "screens",
+    "tags": [
+      "oast",
+      "timber"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 1320,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hopgarth.vent": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8615,
+        0.0,
+        -0.146
+      ],
+      [
+        0.8615,
+        1.492,
+        0.1895
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7385,
+          0
+        ],
+        "size": [
+          1.693,
+          1.477,
+          0.282
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Barn vent from Hopgarth   /   Drying barn",
+    "dimensions_m": [
+      1.723,
+      1.492,
+      0.3355
+    ],
+    "file": "portable/hopgarth/vent.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Barn vent",
+    "pivot": "ground",
+    "preview": "previews/hopgarth/vent.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "37d25f1f67e0afbbe6ae69b540558a43a0c02c3a79e10bf9bcd6d3023b13834c",
+    "sockets_m": {},
+    "source": "source/hopgarth.py#vent",
+    "style": "stylized-low-poly",
+    "subcategory": "vent",
+    "tags": [
+      "louvers",
+      "shutter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
