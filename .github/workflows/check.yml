@@ -95,21 +95,6 @@ jobs:
           python3 -c "import json; p=json.load(open('build/mixed/pack.json')); assert len(p['files']) == 3 and p['license'] == 'CC0-1.0'"
           python3 foundry.py pack cinderfair.handcart cinderfair.balance --out build/traders
           python3 -m tools.trader_checks
-          PYTHONPATH="$RUNNER_TEMP/imaging" python3 - <<'PY'
-          import base64
-          from pathlib import Path
-          from tools.review_png import compact
-          review = Path("build/review")
-          paths = []
-          for original in [Path("previews/market.png"), review/"godot-detail.png"]:
-              dest = Path("build") / original.name
-              dest.write_bytes(compact(original.read_bytes()))
-              paths.append(dest)
-          for path in paths:
-              encoded = base64.b64encode(path.read_bytes()).decode()
-              for i in range(0,len(encoded),2048):
-                  print(f"PUBLIC_ASSET:{path.name}:{i}:{encoded[i:i+2048]}")
-          PY
           cd build/review/candidates
           sha256sum --check *-SHA256SUMS.txt
       - name: Keep review bundle for three days

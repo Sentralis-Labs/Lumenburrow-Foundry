@@ -58,6 +58,66 @@
     "validation": "geometry",
     "version": "0.1.0"
   },
+  "cinderfair.balance": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.415,
+        0,
+        -0.15
+      ],
+      [
+        0.415,
+        0.646,
+        0.15
+      ]
+    ],
+    "category": "equipment",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Brass balance scale for a medieval market.",
+    "dimensions_m": [
+      0.83,
+      0.646,
+      0.3
+    ],
+    "file": "portable/balance.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Brass balance scale",
+    "pivot": "ground",
+    "preview": "previews/balance.png",
+    "provenance": "Sentralis Labs / original procedural pilot, AI-assisted",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "56aaec8e1e65fdcfc31bc9da794133ee55b5f92bdede62f74f4c04662b8d5e79",
+    "sockets_m": {},
+    "source": "source/market.py#balance",
+    "style": "stylized-low-poly",
+    "subcategory": "balance",
+    "tags": [
+      "vendor",
+      "scales",
+      "weighing",
+      "pans"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 432,
+    "validation": "geometry",
+    "version": "0.1.0"
+  },
   "cinderfair.banner": {
     "animation": null,
     "bounds_m": [
@@ -772,6 +832,109 @@
       "fantasy"
     ],
     "triangles": 178,
+    "validation": "geometry",
+    "version": "0.1.0"
+  },
+  "cinderfair.handcart": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.74,
+        0.0,
+        -0.66
+      ],
+      [
+        0.74,
+        0.97,
+        1.645
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.265,
+          0
+        ],
+        "size": [
+          1.4,
+          0.53,
+          1.32
+        ]
+      },
+      {
+        "center": [
+          -0.31,
+          0.415,
+          1.15
+        ],
+        "size": [
+          0.1,
+          0.11,
+          0.98
+        ]
+      },
+      {
+        "center": [
+          0.31,
+          0.415,
+          1.15
+        ],
+        "size": [
+          0.1,
+          0.11,
+          0.98
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Teal vendor handcart for a medieval market.",
+    "dimensions_m": [
+      1.48,
+      0.97,
+      2.305
+    ],
+    "file": "portable/handcart.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Teal vendor handcart",
+    "pivot": "ground",
+    "preview": "previews/handcart.png",
+    "provenance": "Sentralis Labs / original procedural pilot, AI-assisted",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "97af1e2f8bb976cdb50c5d7a286940fd1f43894dd8275b66cc58dc947e2f4fe4",
+    "sockets_m": {
+      "cargo": [
+        0,
+        0.53,
+        0
+      ]
+    },
+    "source": "source/market.py#handcart",
+    "style": "stylized-low-poly",
+    "subcategory": "handcart",
+    "tags": [
+      "wagon",
+      "cargo",
+      "cart",
+      "transport"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 868,
     "validation": "geometry",
     "version": "0.1.0"
   },
