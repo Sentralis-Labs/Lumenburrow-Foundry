@@ -1,0 +1,560 @@
+{
+  "bellreach.bay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.798,
+        0.0,
+        -1.027
+      ],
+      [
+        1.798,
+        3.036,
+        1.027
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.305,
+          1.127,
+          0
+        ],
+        "size": [
+          0.498,
+          2.254,
+          1.681
+        ]
+      },
+      {
+        "center": [
+          1.305,
+          1.127,
+          0
+        ],
+        "size": [
+          0.498,
+          2.254,
+          1.681
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.581,
+          0
+        ],
+        "size": [
+          3.453,
+          0.766,
+          2.032
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Waiting bay from Bellreach   /   Ferry landing",
+    "dimensions_m": [
+      3.596,
+      3.036,
+      2.054
+    ],
+    "file": "portable/bellreach/bay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Waiting bay",
+    "pivot": "ground",
+    "preview": "previews/bellreach/bay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1fe6960ec91b79f4358bc3bafd2272c9a59aa5d0ef29a8765ec315910114646f",
+    "sockets_m": {},
+    "source": "source/bellreach.py#bay",
+    "style": "stylized-low-poly",
+    "subcategory": "bay",
+    "tags": [
+      "shelter",
+      "benches"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "river",
+      "medieval"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellreach.cleats": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2105,
+        0.0,
+        -0.5965
+      ],
+      [
+        0.2105,
+        0.636,
+        0.5965
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.296,
+          0
+        ],
+        "size": [
+          0.362,
+          0.592,
+          1.103
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mooring pair from Bellreach   /   Ferry landing",
+    "dimensions_m": [
+      0.421,
+      0.636,
+      1.193
+    ],
+    "file": "portable/bellreach/cleats.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mooring pair",
+    "pivot": "ground",
+    "preview": "previews/bellreach/cleats.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8b461fc759e0f51162b14ff9e0b138d9a0b535b5d134094b4ec295e8f91958bd",
+    "sockets_m": {},
+    "source": "source/bellreach.py#cleats",
+    "style": "stylized-low-poly",
+    "subcategory": "cleats",
+    "tags": [
+      "posts",
+      "rope"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "river",
+      "medieval"
+    ],
+    "triangles": 400,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellreach.paddles": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5935,
+        0.0,
+        -0.295
+      ],
+      [
+        0.5935,
+        1.948,
+        0.295
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9435,
+          0
+        ],
+        "size": [
+          1.158,
+          1.887,
+          0.323
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Oar station from Bellreach   /   Ferry landing",
+    "dimensions_m": [
+      1.187,
+      1.948,
+      0.59
+    ],
+    "file": "portable/bellreach/paddles.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Oar station",
+    "pivot": "ground",
+    "preview": "previews/bellreach/paddles.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "235d2dae9e58dca91cf214baf7b90acec8d83ce018cb7a8c752653b6b18d46a6",
+    "sockets_m": {},
+    "source": "source/bellreach.py#paddles",
+    "style": "stylized-low-poly",
+    "subcategory": "paddles",
+    "tags": [
+      "paddle",
+      "stand"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "river",
+      "medieval"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellreach.pier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0,
+        -2.5
+      ],
+      [
+        2.0,
+        0.768,
+        2.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.31,
+          0
+        ],
+        "size": [
+          4,
+          0.62,
+          5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ferry platform from Bellreach   /   Ferry landing",
+    "dimensions_m": [
+      4.0,
+      0.768,
+      5.0
+    ],
+    "file": "portable/bellreach/pier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ferry platform",
+    "pivot": "ground",
+    "preview": "previews/bellreach/pier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1e4bc6ece2a846af6fd5151939e474c25b8d7737d3fd6ada1af8317dc2ae0136",
+    "sockets_m": {},
+    "source": "source/bellreach.py#pier",
+    "style": "stylized-low-poly",
+    "subcategory": "pier",
+    "tags": [
+      "wharf",
+      "deck"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "river",
+      "medieval"
+    ],
+    "triangles": 468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellreach.ramp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1,
+        0.0,
+        -1
+      ],
+      [
+        1,
+        0.64817,
+        1
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.0725,
+          0.9
+        ],
+        "size": [
+          2,
+          0.145,
+          0.2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.0975,
+          0.7
+        ],
+        "size": [
+          2,
+          0.195,
+          0.2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.1225,
+          0.5
+        ],
+        "size": [
+          2,
+          0.245,
+          0.2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.14750000000000002,
+          0.29999999999999993
+        ],
+        "size": [
+          2,
+          0.29500000000000004,
+          0.2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.1725,
+          0.09999999999999998
+        ],
+        "size": [
+          2,
+          0.345,
+          0.2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.1975,
+          -0.09999999999999998
+        ],
+        "size": [
+          2,
+          0.395,
+          0.2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.22250000000000003,
+          -0.30000000000000016
+        ],
+        "size": [
+          2,
+          0.44500000000000006,
+          0.2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.2475,
+          -0.5000000000000001
+        ],
+        "size": [
+          2,
+          0.495,
+          0.2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.2725,
+          -0.7000000000000001
+        ],
+        "size": [
+          2,
+          0.545,
+          0.2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.2975,
+          -0.9
+        ],
+        "size": [
+          2,
+          0.595,
+          0.2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Boarding ramp from Bellreach   /   Ferry landing",
+    "dimensions_m": [
+      2,
+      0.64817,
+      2
+    ],
+    "file": "portable/bellreach/ramp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Boarding ramp",
+    "pivot": "ground",
+    "preview": "previews/bellreach/ramp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7accb7eb2186dccd2dce0138a1119587b488c4325ee0885e8aad5f24eb470f96",
+    "sockets_m": {},
+    "source": "source/bellreach.py#ramp",
+    "style": "stylized-low-poly",
+    "subcategory": "ramp",
+    "tags": [
+      "apron",
+      "incline"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "river",
+      "medieval"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellreach.signal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.224,
+        0.0,
+        -0.2855
+      ],
+      [
+        0.224,
+        2.272,
+        0.69204
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1055,
+          0
+        ],
+        "size": [
+          0.322,
+          2.211,
+          0.404
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Signal bell from Bellreach   /   Ferry landing",
+    "dimensions_m": [
+      0.448,
+      2.272,
+      0.97754
+    ],
+    "file": "portable/bellreach/signal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Signal bell",
+    "pivot": "ground",
+    "preview": "previews/bellreach/signal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3456934242735e3704a882f6a9d52c88824bd664676b84bef5281b70e8ff0b40",
+    "sockets_m": {},
+    "source": "source/bellreach.py#signal",
+    "style": "stylized-low-poly",
+    "subcategory": "signal",
+    "tags": [
+      "rope",
+      "gong"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "river",
+      "medieval"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
