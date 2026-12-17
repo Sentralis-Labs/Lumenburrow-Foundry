@@ -1,0 +1,561 @@
+{
+  "keelpit.cart": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9305,
+        0.0,
+        -0.741
+      ],
+      [
+        1.41532,
+        1.12069,
+        0.741
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.537,
+          0
+        ],
+        "size": [
+          1.824,
+          1.074,
+          1.153
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Launch dolly from Keelpit   /   Dry dock",
+    "dimensions_m": [
+      2.34582,
+      1.12069,
+      1.482
+    ],
+    "file": "portable/keelpit/cart.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Launch dolly",
+    "pivot": "ground",
+    "preview": "previews/keelpit/cart.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b52c7f08bb4d2512f847763d68be7ab062eacaedcf2966876c95b31e401cc850",
+    "sockets_m": {},
+    "source": "source/keelpit.py#cart",
+    "style": "stylized-low-poly",
+    "subcategory": "cart",
+    "tags": [
+      "haul",
+      "rollers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 224,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "keelpit.cradle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.523,
+        0.0,
+        -0.672
+      ],
+      [
+        0.523,
+        1.07552,
+        0.672
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4055,
+          0
+        ],
+        "size": [
+          1.014,
+          0.811,
+          1.183
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Keel stool from Keelpit   /   Dry dock",
+    "dimensions_m": [
+      1.046,
+      1.07552,
+      1.344
+    ],
+    "file": "portable/keelpit/cradle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Keel stool",
+    "pivot": "ground",
+    "preview": "previews/keelpit/cradle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "45f3b297a7ec3d0e92aa5a25b0fa93772c3f50ea02d7dde5f783e08073bc8e65",
+    "sockets_m": {},
+    "source": "source/keelpit.py#cradle",
+    "style": "stylized-low-poly",
+    "subcategory": "cradle",
+    "tags": [
+      "bilge",
+      "timber"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 84,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "keelpit.end": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.902,
+        0.0,
+        -2.9805
+      ],
+      [
+        1.902,
+        2.578,
+        2.9805
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.7435,
+          0.10225,
+          0
+        ],
+        "size": [
+          0.317,
+          0.2045,
+          5.96
+        ]
+      },
+      {
+        "center": [
+          -1.4265,
+          0.2045,
+          0
+        ],
+        "size": [
+          0.317,
+          0.409,
+          5.96
+        ]
+      },
+      {
+        "center": [
+          -1.1095,
+          0.30674999999999997,
+          0
+        ],
+        "size": [
+          0.317,
+          0.6134999999999999,
+          5.96
+        ]
+      },
+      {
+        "center": [
+          -0.7925,
+          0.409,
+          0
+        ],
+        "size": [
+          0.317,
+          0.818,
+          5.96
+        ]
+      },
+      {
+        "center": [
+          -0.47550000000000003,
+          0.51125,
+          0
+        ],
+        "size": [
+          0.317,
+          1.0225,
+          5.96
+        ]
+      },
+      {
+        "center": [
+          -0.1585,
+          0.6134999999999999,
+          0
+        ],
+        "size": [
+          0.317,
+          1.2269999999999999,
+          5.96
+        ]
+      },
+      {
+        "center": [
+          0.1585,
+          0.71575,
+          0
+        ],
+        "size": [
+          0.317,
+          1.4315,
+          5.96
+        ]
+      },
+      {
+        "center": [
+          0.47550000000000003,
+          0.818,
+          0
+        ],
+        "size": [
+          0.317,
+          1.636,
+          5.96
+        ]
+      },
+      {
+        "center": [
+          0.7925,
+          0.9202499999999999,
+          0
+        ],
+        "size": [
+          0.317,
+          1.8404999999999998,
+          5.96
+        ]
+      },
+      {
+        "center": [
+          1.1095,
+          1.0225,
+          0
+        ],
+        "size": [
+          0.317,
+          2.045,
+          5.96
+        ]
+      },
+      {
+        "center": [
+          1.4265,
+          1.12475,
+          0
+        ],
+        "size": [
+          0.317,
+          2.2495,
+          5.96
+        ]
+      },
+      {
+        "center": [
+          1.7435,
+          1.2269999999999999,
+          0
+        ],
+        "size": [
+          0.317,
+          2.4539999999999997,
+          5.96
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dock flight from Keelpit   /   Dry dock",
+    "dimensions_m": [
+      3.804,
+      2.578,
+      5.961
+    ],
+    "file": "portable/keelpit/end.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dock flight",
+    "pivot": "ground",
+    "preview": "previews/keelpit/end.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "85a961383cda9c02cd3c1f40548c083144d25924d6b5fdb08c544ab32d3e7fda",
+    "sockets_m": {},
+    "source": "source/keelpit.py#end",
+    "style": "stylized-low-poly",
+    "subcategory": "end",
+    "tags": [
+      "stepped",
+      "end"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "keelpit.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.447,
+        0.0,
+        -3.0995
+      ],
+      [
+        0.447,
+        2.511,
+        3.0995
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.238,
+          0
+        ],
+        "size": [
+          0.743,
+          2.476,
+          6.13
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flood gate from Keelpit   /   Dry dock",
+    "dimensions_m": [
+      0.894,
+      2.511,
+      6.199
+    ],
+    "file": "portable/keelpit/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flood gate",
+    "pivot": "ground",
+    "preview": "previews/keelpit/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b7458d7b8d7e964f98a138440eee454a411971f7a23c55ee756c19e03533e18b",
+    "sockets_m": {},
+    "source": "source/keelpit.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "dock",
+      "caisson"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 552,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "keelpit.pump": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.96,
+        0.0,
+        -0.831
+      ],
+      [
+        0.96,
+        3.218,
+        0.831
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5595,
+          0
+        ],
+        "size": [
+          1.369,
+          3.119,
+          1.249
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pump head from Keelpit   /   Dry dock",
+    "dimensions_m": [
+      1.92,
+      3.218,
+      1.662
+    ],
+    "file": "portable/keelpit/pump.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pump head",
+    "pivot": "ground",
+    "preview": "previews/keelpit/pump.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "84b1abb23031d4d4a9098cfab3a8d680021ec5ba923fddb51c228a62424a86b4",
+    "sockets_m": {},
+    "source": "source/keelpit.py#pump",
+    "style": "stylized-low-poly",
+    "subcategory": "pump",
+    "tags": [
+      "drain",
+      "tower"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 516,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "keelpit.wall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.5355
+      ],
+      [
+        1.5,
+        2.752,
+        0.6795
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.227,
+          0
+        ],
+        "size": [
+          2.998,
+          2.454,
+          0.866
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mooring bay from Keelpit   /   Dry dock",
+    "dimensions_m": [
+      3.0,
+      2.752,
+      1.215
+    ],
+    "file": "portable/keelpit/wall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mooring bay",
+    "pivot": "ground",
+    "preview": "previews/keelpit/wall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "53453d9c8091776cbb8f1c6b630256b4761d0855bd8871cf2bcfbd1ee3ca4109",
+    "sockets_m": {},
+    "source": "source/keelpit.py#wall",
+    "style": "stylized-low-poly",
+    "subcategory": "wall",
+    "tags": [
+      "dry",
+      "dock",
+      "wall"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 592,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
