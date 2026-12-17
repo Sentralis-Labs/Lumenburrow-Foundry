@@ -38,6 +38,12 @@ for side in (-1, 1):
         values = [p[axis] for p in hub]
         assert abs((min(values)+max(values))/2-target) < .001
     assert any(abs(x-side*.28)<.14 and abs(y-.15)<.001 for x,y,z in vertices(scale))
-assert max(y for x,y,z in points if abs(x)<.44 and abs(z)<.55) < .531
+# Reject any triangle bounds entering the loaded crate plus 20 mm side clearance.
+low, high = crate["bounds_m"]
+for start in range(0,len(points),3):
+    xs, ys, zs = zip(*points[start:start+3])
+    if max(ys) > .531:
+        assert (max(xs) <= low[0]-.02 or min(xs) >= high[0]+.02 or
+                max(zs) <= low[2]-.02 or min(zs) >= high[2]+.02), start
 assert any(abs(y-.53)<.001 and abs(x)<.1 for x,y,z in points)
 print("Verified trader selection, wheel contacts, axle centers, cargo clearance and twin pans")
