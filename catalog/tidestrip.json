@@ -1,0 +1,656 @@
+{
+  "tidestrip.bay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.75
+      ],
+      [
+        1.5,
+        1.42059,
+        0.75
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.15,
+          0
+        ],
+        "size": [
+          3,
+          0.3,
+          1.5
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.84,
+          -0.665
+        ],
+        "size": [
+          2.386,
+          1.08,
+          0.123
+        ]
+      },
+      {
+        "center": [
+          -1.397,
+          0.84,
+          0.085
+        ],
+        "size": [
+          0.144,
+          1.08,
+          1.322
+        ]
+      },
+      {
+        "center": [
+          1.397,
+          0.84,
+          0.085
+        ],
+        "size": [
+          0.144,
+          1.08,
+          1.322
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Viewing bay from Tidestrip   /   Surf district",
+    "dimensions_m": [
+      3.0,
+      1.42059,
+      1.5
+    ],
+    "file": "portable/tidestrip/bay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Viewing bay",
+    "pivot": "ground",
+    "preview": "previews/tidestrip/bay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d6c7f066164d72cd11fa38567fb6d8d0542740fbe2eadd69a6103d9e1128749a",
+    "sockets_m": {},
+    "source": "source/tidestrip.py#bay",
+    "style": "stylized-low-poly",
+    "subcategory": "bay",
+    "tags": [
+      "clipped",
+      "corners"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 708,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tidestrip.ramp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.5
+      ],
+      [
+        1.0,
+        0.372,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.01,
+          1.4000000000000001
+        ],
+        "size": [
+          2,
+          0.02,
+          0.2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.02,
+          1.2000000000000002
+        ],
+        "size": [
+          2,
+          0.04,
+          0.2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.03,
+          1.0
+        ],
+        "size": [
+          2,
+          0.06,
+          0.2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.04,
+          0.8
+        ],
+        "size": [
+          2,
+          0.08,
+          0.2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.05,
+          0.6000000000000001
+        ],
+        "size": [
+          2,
+          0.1,
+          0.2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.06,
+          0.4
+        ],
+        "size": [
+          2,
+          0.12,
+          0.2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.07,
+          0.2
+        ],
+        "size": [
+          2,
+          0.14,
+          0.2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.08,
+          0.0
+        ],
+        "size": [
+          2,
+          0.16,
+          0.2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.09,
+          -0.2
+        ],
+        "size": [
+          2,
+          0.18,
+          0.2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.1,
+          -0.4
+        ],
+        "size": [
+          2,
+          0.2,
+          0.2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.11,
+          -0.6000000000000001
+        ],
+        "size": [
+          2,
+          0.22,
+          0.2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.12,
+          -0.8
+        ],
+        "size": [
+          2,
+          0.24,
+          0.2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.13,
+          -1.0
+        ],
+        "size": [
+          2,
+          0.26,
+          0.2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.14,
+          -1.2000000000000002
+        ],
+        "size": [
+          2,
+          0.28,
+          0.2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.15,
+          -1.4000000000000001
+        ],
+        "size": [
+          2,
+          0.3,
+          0.2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sand approach from Tidestrip   /   Surf district",
+    "dimensions_m": [
+      2.0,
+      0.372,
+      3.0
+    ],
+    "file": "portable/tidestrip/ramp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sand approach",
+    "pivot": "ground",
+    "preview": "previews/tidestrip/ramp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8849b4fbf0ea003ae3afce9729cdaf388f873f5faa67c046b086b440f83272ee",
+    "sockets_m": {},
+    "source": "source/tidestrip.py#ramp",
+    "style": "stylized-low-poly",
+    "subcategory": "ramp",
+    "tags": [
+      "slatted",
+      "incline"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 540,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tidestrip.rinse": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4435,
+        0.0,
+        -0.604
+      ],
+      [
+        0.4435,
+        1.304,
+        0.604
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.052,
+          0
+        ],
+        "size": [
+          0.887,
+          0.104,
+          1.208
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.75,
+          -0.32
+        ],
+        "size": [
+          0.235,
+          1.292,
+          0.428
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Foot rinse from Tidestrip   /   Surf district",
+    "dimensions_m": [
+      0.887,
+      1.304,
+      1.208
+    ],
+    "file": "portable/tidestrip/rinse.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Foot rinse",
+    "pivot": "ground",
+    "preview": "previews/tidestrip/rinse.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d2195c0bc6a81294a0861ee94526669018705dfe71136016400e774cf906416f",
+    "sockets_m": {},
+    "source": "source/tidestrip.py#rinse",
+    "style": "stylized-low-poly",
+    "subcategory": "rinse",
+    "tags": [
+      "two",
+      "spouts"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 364,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tidestrip.seat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0135,
+        0.0,
+        -0.40246
+      ],
+      [
+        1.0135,
+        0.95439,
+        0.2855
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.228,
+          0
+        ],
+        "size": [
+          2,
+          0.456,
+          0.566
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.694,
+          -0.274
+        ],
+        "size": [
+          2,
+          0.476,
+          0.146
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wave bench from Tidestrip   /   Surf district",
+    "dimensions_m": [
+      2.027,
+      0.95439,
+      0.68796
+    ],
+    "file": "portable/tidestrip/seat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wave bench",
+    "pivot": "ground",
+    "preview": "previews/tidestrip/seat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8e43b2e640271740c0d2aa890c330135c32df8af8c88532a74bb2ec4befa0c5f",
+    "sockets_m": {},
+    "source": "source/tidestrip.py#seat",
+    "style": "stylized-low-poly",
+    "subcategory": "seat",
+    "tags": [
+      "slatted",
+      "back"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tidestrip.walk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.3,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.15,
+          0
+        ],
+        "size": [
+          3,
+          0.3,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tidal pavement from Tidestrip   /   Surf district",
+    "dimensions_m": [
+      3.0,
+      0.3,
+      3.0
+    ],
+    "file": "portable/tidestrip/walk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tidal pavement",
+    "pivot": "ground",
+    "preview": "previews/tidestrip/walk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "91b995fe1e0011aa9f7edfc09c9c31b9d7ebe2b506f7c391149f08bbb17e389f",
+    "sockets_m": {},
+    "source": "source/tidestrip.py#walk",
+    "style": "stylized-low-poly",
+    "subcategory": "walk",
+    "tags": [
+      "wave",
+      "mosaic"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 1452,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tidestrip.wall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.231
+      ],
+      [
+        1.5,
+        1.18298,
+        0.231
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5615,
+          0
+        ],
+        "size": [
+          3,
+          1.123,
+          0.405
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sea wall from Tidestrip   /   Surf district",
+    "dimensions_m": [
+      3.0,
+      1.18298,
+      0.462
+    ],
+    "file": "portable/tidestrip/wall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sea wall",
+    "pivot": "ground",
+    "preview": "previews/tidestrip/wall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ea36bd17b1fe4fb8340b5fd01c0a9ab1a65711bd2e8cad1df57359b83db9eee4",
+    "sockets_m": {},
+    "source": "source/tidestrip.py#wall",
+    "style": "stylized-low-poly",
+    "subcategory": "wall",
+    "tags": [
+      "cap",
+      "rail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 112,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

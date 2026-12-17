@@ -235,3 +235,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Croproot | source/croproot.py | Original AI-assisted sixteen root harvest and cellar sprites drawn on a pixel grid with a derived atlas. |
 | Squashbell | source/squashbell.py | Original AI-assisted sixteen indoor squash court sprites drawn on a pixel grid with a derived atlas. |
 | Fenlit | source/fenlit.py | Original AI-assisted sixteen bayou field station sprites drawn on a pixel grid with a derived atlas. |
+| Tidestrip | source/tidestrip.py, source/mesh.py | Original AI-assisted modular wave paving and seaside amenities. |
+| Finwax | source/finwax.py, source/mesh.py | Original AI-assisted longboard rentals and repair fixtures. |
