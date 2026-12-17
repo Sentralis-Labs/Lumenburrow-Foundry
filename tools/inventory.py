@@ -246,6 +246,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+skyplume
 metrojet
 mawfen
 jarvine
@@ -351,6 +352,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "skyplume": ("skyplume.json", "0.1.0"),
     "galeperch": ("galeperch.json", "0.1.0"),
     "crownclaw": ("crownclaw.json", "0.1.0"),
     "metrojet": ("metrojet.json", "0.1.0"),
@@ -1628,6 +1630,9 @@ def audit(base):
     metrojet = "portable/metrojet/atlas.png"
     png(metrojet, (512,32))
     claim(files, metrojet, "metrojet atlas")
+    skyplume = "portable/skyplume/atlas.png"
+    png(skyplume, (512,32))
+    claim(files, skyplume, "skyplume atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
