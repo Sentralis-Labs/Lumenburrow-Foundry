@@ -55,7 +55,7 @@ jobs:
       - name: Build affected Wayside Rest models
         id: wayside
         run: |
-          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]] || ! git diff --quiet HEAD^1 -- portable/wayside previews/wayside catalog/wayside.json tools/prepare_wayside.py tools/rights.py source/wayside.py source/collision.py tools/showcase.py source/mesh.py tools/wayside.py tools/render.py engines/godot/wayside.gd; then
+          if [[ "$GITHUB_EVENT_NAME" != pull_request ]] || ! git diff --quiet HEAD^1 -- portable/wayside previews/wayside catalog/wayside.json tools/review_bundle.py tools/review_png.py tools/prepare_wayside.py tools/rights.py source/wayside.py source/collision.py tools/showcase.py source/mesh.py tools/wayside.py tools/render.py engines/godot/wayside.gd; then
             python3 -m tools.wayside
             echo 'render=true' >> "$GITHUB_OUTPUT"
           fi
@@ -104,11 +104,15 @@ jobs:
           PYTHONPATH="$RUNNER_TEMP/imaging" python3 -m tools.showcase
           if [[ -f build/review/wayside/wayside.json ]]; then
             PYTHONPATH="$RUNNER_TEMP/imaging" python3 -m tools.prepare_wayside
-            cmp build/review/wayside/wayside.json catalog/wayside.json
-            for model in direction-post hitching-rail water-trough; do
-              cmp "build/review/wayside/$model.glb" "portable/wayside/$model.glb"
-            done
+            if [[ "$GITHUB_EVENT_NAME" == push ]]; then
+              cp build/review/wayside/wayside.json catalog/wayside.json
+              cp build/review/wayside/package/portable/wayside/*.glb portable/wayside/
+            else
+              cmp build/review/wayside/wayside.json catalog/wayside.json
+              diff -qr build/review/wayside/package/portable/wayside portable/wayside
+            fi
           fi
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 -m tools.review_bundle market
           python3 foundry.py pack wayside.water-trough wayfinding.water cinderfair.bench --out build/mixed
           python3 -c "import json; p=json.load(open('build/mixed/pack.json')); assert len(p['files']) == 3 and p['license'] == 'CC0-1.0'"
           python3 foundry.py pack cinderfair.handcart cinderfair.balance --out build/traders
