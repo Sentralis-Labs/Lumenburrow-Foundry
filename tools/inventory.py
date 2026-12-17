@@ -9,6 +9,7 @@ from tools.rights import check_record
 from tools.validate import png
 
 COLLECTIONS = {
+    "rimeveil": ("rimeveil.json", "0.1.0"),
     "hourspring": ("hourspring.json", "0.1.0"),
     "luxrow": ("luxrow.json", "0.1.0"),
     "chafford": ("chafford.json", "0.1.0"),
@@ -317,6 +318,9 @@ def audit(base):
     hourspring = "portable/hourspring/atlas.png"
     png(hourspring, (512,32))
     claim(files, hourspring, "hourspring atlas")
+    rimeveil = "portable/rimeveil/atlas.png"
+    png(rimeveil, (512,32))
+    claim(files, rimeveil, "rimeveil atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
