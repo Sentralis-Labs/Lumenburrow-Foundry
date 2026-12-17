@@ -176,3 +176,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Sunvane | source/sunvane.py, source/mesh.py | Original AI-assisted optical desert waymarkers with lenses, shade and signal discs. |
 | Ginkgowalk | source/ginkgowalk.py, source/mesh.py | Original AI-assisted ginkgo trees, fan leaves, fruiting sprig and leaf litter. |
 | Rainsill | source/rainsill.py, source/mesh.py | Original AI-assisted urban rain garden inlets, planting, drainage and seating. |
+| Beambay | source/beambay.py, source/mesh.py | Original AI-assisted medieval garret roof, truss, chimney, boards and access hatch. |
+| Eaveroom | source/eaveroom.py, source/mesh.py | Original AI-assisted six pieces of low household furniture for a converted attic. |
