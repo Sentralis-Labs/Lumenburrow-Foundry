@@ -1,0 +1,415 @@
+{
+  "ochrepool.colony": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.43441,
+        0,
+        -2.19249
+      ],
+      [
+        2.551,
+        4.02,
+        2.52155
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.281,
+          0
+        ],
+        "size": [
+          0.47,
+          2.562,
+          0.47
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Weaver colony from Ochrepool   /   Dry season",
+    "dimensions_m": [
+      4.98541,
+      4.02,
+      4.71404
+    ],
+    "file": "portable/ochrepool/colony.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Weaver colony",
+    "pivot": "ground",
+    "preview": "previews/ochrepool/colony.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a6ba1843e79e492bd81b4da9a1004f30603373db40a9cdc4827bcc9fb3597258",
+    "sockets_m": {},
+    "source": "source/ochrepool.py#colony",
+    "style": "stylized-low-poly",
+    "subcategory": "colony",
+    "tags": [
+      "pendant",
+      "nests"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1122,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ochrepool.cracked": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.47929,
+        0,
+        -1.34525
+      ],
+      [
+        1.78128,
+        0.158,
+        1.34525
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Shrunken clay from Ochrepool   /   Dry season",
+    "dimensions_m": [
+      3.26057,
+      0.158,
+      2.6905
+    ],
+    "file": "portable/ochrepool/cracked.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shrunken clay",
+    "pivot": "ground",
+    "preview": "previews/ochrepool/cracked.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fc7f74e890ea3cb6692bd73c8f1b8ad65c080604abc209fcf6817f4e2adf02d2",
+    "sockets_m": {},
+    "source": "source/ochrepool.py#cracked",
+    "style": "stylized-low-poly",
+    "subcategory": "cracked",
+    "tags": [
+      "earth",
+      "patch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 672,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ochrepool.erosion": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.99555,
+        0,
+        -0.72552
+      ],
+      [
+        2.052,
+        1.349,
+        0.73948
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4915,
+          0
+        ],
+        "size": [
+          3.588,
+          0.983,
+          0.768
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gullied bank from Ochrepool   /   Dry season",
+    "dimensions_m": [
+      4.04755,
+      1.349,
+      1.465
+    ],
+    "file": "portable/ochrepool/erosion.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gullied bank",
+    "pivot": "ground",
+    "preview": "previews/ochrepool/erosion.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e91607180d04e80e2c3b8682bb1695df3b16ef516c2119b3417c27c16c904581",
+    "sockets_m": {},
+    "source": "source/ochrepool.py#erosion",
+    "style": "stylized-low-poly",
+    "subcategory": "erosion",
+    "tags": [
+      "dry",
+      "creek"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 756,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ochrepool.mud": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.833,
+        0.0,
+        -1.21519
+      ],
+      [
+        1.833,
+        0.553,
+        1.21519
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1415,
+          0
+        ],
+        "size": [
+          3.221,
+          0.283,
+          2.191
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mud shelf from Ochrepool   /   Dry season",
+    "dimensions_m": [
+      3.666,
+      0.553,
+      2.43038
+    ],
+    "file": "portable/ochrepool/mud.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mud shelf",
+    "pivot": "ground",
+    "preview": "previews/ochrepool/mud.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fb76c0a2356a087ed541a870efcddff21f337a50f9498b0fb27cdbbae1d36c27",
+    "sockets_m": {},
+    "source": "source/ochrepool.py#mud",
+    "style": "stylized-low-poly",
+    "subcategory": "mud",
+    "tags": [
+      "basin",
+      "terrace"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 464,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ochrepool.rub": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.63557,
+        0,
+        -0.58939
+      ],
+      [
+        0.724,
+        2.37419,
+        0.58939
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.073,
+          0
+        ],
+        "size": [
+          0.52,
+          2.146,
+          0.545
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Polished post from Ochrepool   /   Dry season",
+    "dimensions_m": [
+      1.35957,
+      2.37419,
+      1.17878
+    ],
+    "file": "portable/ochrepool/rub.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Polished post",
+    "pivot": "ground",
+    "preview": "previews/ochrepool/rub.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8ec6e5f2bd4cc8796ff6a73e8dab899f3caf87e626c04f0a1951490b20a4e180",
+    "sockets_m": {},
+    "source": "source/ochrepool.py#rub",
+    "style": "stylized-low-poly",
+    "subcategory": "rub",
+    "tags": [
+      "elephant",
+      "rub"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ochrepool.stack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.25875,
+        0.0,
+        -1.38381
+      ],
+      [
+        1.467,
+        2.803,
+        1.24693
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3415,
+          0
+        ],
+        "size": [
+          1.871,
+          2.683,
+          1.828
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sandstone stack from Ochrepool   /   Dry season",
+    "dimensions_m": [
+      2.72575,
+      2.803,
+      2.63074
+    ],
+    "file": "portable/ochrepool/stack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sandstone stack",
+    "pivot": "ground",
+    "preview": "previews/ochrepool/stack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3438c47df416b7a4da4436ae4fde71c4bf5b06abfd5c625c2cbb8e8958ee6a22",
+    "sockets_m": {},
+    "source": "source/ochrepool.py#stack",
+    "style": "stylized-low-poly",
+    "subcategory": "stack",
+    "tags": [
+      "red",
+      "strata"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

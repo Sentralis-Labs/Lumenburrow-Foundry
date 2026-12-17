@@ -397,6 +397,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Bellmoor | source/bellmoor.py, source/mesh.py | Original AI-assisted sky harbor tower, boarding span and airship station equipment. |
 | Brinehollow | source/brinehollow.py, source/mesh.py | Original AI-assisted salt cave harvesting equipment and halite landscape. |
 | Roseling | source/roseling.py, source/mesh.py | Original AI-assisted imaginary salt cave invertebrates, brine skate and crystal armadillo. |
+| Sunbark | source/sunbark.py, source/mesh.py | Original AI-assisted dry grassland trees and understory plants. |
+| Ochrepool | source/ochrepool.py, source/mesh.py | Original AI-assisted dry season waterhole terrain, weathered sandstone and hanging bird nests. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
