@@ -406,6 +406,7 @@
 [Rivetkit](showcase/rivetkit-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/rivetkit) · [Godot render](previews/rivetkit/rivetkit-v0.1.0-showcase.png) · [Setup](docs/RIVETKIT.md)
 [Leafscurry](showcase/leafscurry-v0.1.0-contact-sheet.png) · [Sprites](portable/leafscurry) · [Godot render](previews/leafscurry/leafscurry-v0.1.0-showcase.png) · [Setup](docs/LEAFSCURRY.md)
 [Cragroute](showcase/cragroute-v0.1.0-contact-sheet.png) · [Mountain trails](portable/cragroute) · [Godot render](previews/cragroute/cragroute-v0.1.0-showcase.png) · [Setup](docs/CRAGROUTE.md)
+[Fieldbeat](showcase/fieldbeat-v0.1.0-contact-sheet.png) · [Sprites](portable/fieldbeat) · [Godot render](previews/fieldbeat/fieldbeat-v0.1.0-showcase.png) · [Setup](docs/FIELDBEAT.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
