@@ -61,7 +61,11 @@ def generate(check):
 def catalog():
     """Load the market and collection indexes once, never individual files."""
     db = json.loads(index.read_text())
-    for path in [index.with_name("timbercross.json"), index.with_name("wayfinding.json"), index.with_name("wayside.json"), index.with_name("oakrest.json"), index.with_name("hearthmarks.json")]:
+    from tools.inventory import COLLECTIONS
+    for filename, _version in COLLECTIONS.values():
+        if filename == index.name:
+            continue
+        path = index.with_name(filename)
         if not path.exists():
             continue
         records = json.loads(path.read_text())
