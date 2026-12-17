@@ -1,0 +1,402 @@
+{
+  "bitewood.book": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.82455,
+        0.0,
+        -0.398
+      ],
+      [
+        0.82455,
+        0.913,
+        0.44181
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Whisper book from Bitewood   /   Midnight lodgings",
+    "dimensions_m": [
+      1.6491,
+      0.913,
+      0.83981
+    ],
+    "file": "portable/bitewood/book.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Whisper book",
+    "pivot": "ground",
+    "preview": "previews/bitewood/book.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5f13ef787558e18d34d85de0d78501e90b6007fea3be1d356ac8d13d5c08f4cb",
+    "sockets_m": {},
+    "source": "source/bitewood.py#book",
+    "style": "stylized-low-poly",
+    "subcategory": "book",
+    "tags": [
+      "six",
+      "feelers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 528,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bitewood.chair": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.64498,
+        0,
+        -0.60128
+      ],
+      [
+        0.65338,
+        1.835,
+        0.60128
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4215,
+          0
+        ],
+        "size": [
+          0.992,
+          0.843,
+          0.864
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Talon chair from Bitewood   /   Midnight lodgings",
+    "dimensions_m": [
+      1.29836,
+      1.835,
+      1.20256
+    ],
+    "file": "portable/bitewood/chair.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Talon chair",
+    "pivot": "ground",
+    "preview": "previews/bitewood/chair.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "402355cac0968756c3af372aecb70a68d95dd6104400e59bd74ffbb961259b26",
+    "sockets_m": {},
+    "source": "source/bitewood.py#chair",
+    "style": "stylized-low-poly",
+    "subcategory": "chair",
+    "tags": [
+      "eye",
+      "back"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 560,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bitewood.chest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7485,
+        0.0,
+        -0.4835
+      ],
+      [
+        0.7485,
+        1.54227,
+        1.06203
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.651,
+          0
+        ],
+        "size": [
+          1.461,
+          1.302,
+          0.914
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tongue chest from Bitewood   /   Midnight lodgings",
+    "dimensions_m": [
+      1.497,
+      1.54227,
+      1.54553
+    ],
+    "file": "portable/bitewood/chest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tongue chest",
+    "pivot": "ground",
+    "preview": "previews/bitewood/chest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fd601861974117495c3b1da22a69e88354c2fca2d4c31666845a795e8232b9d5",
+    "sockets_m": {},
+    "source": "source/bitewood.py#chest",
+    "style": "stylized-low-poly",
+    "subcategory": "chest",
+    "tags": [
+      "toothed",
+      "lid"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 632,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bitewood.stand": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.55129,
+        0,
+        -0.62694
+      ],
+      [
+        0.55129,
+        2.15406,
+        0.62694
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.936,
+          0
+        ],
+        "size": [
+          0.426,
+          1.872,
+          0.43
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grasping stand from Bitewood   /   Midnight lodgings",
+    "dimensions_m": [
+      1.10258,
+      2.15406,
+      1.25388
+    ],
+    "file": "portable/bitewood/stand.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grasping stand",
+    "pivot": "ground",
+    "preview": "previews/bitewood/stand.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c28499cedf1fb301bb93a84933ec3a9337aa5562fe16ca447045c1929b119bd5",
+    "sockets_m": {},
+    "source": "source/bitewood.py#stand",
+    "style": "stylized-low-poly",
+    "subcategory": "stand",
+    "tags": [
+      "claw",
+      "hooks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 660,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bitewood.tea": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.62171,
+        0,
+        -0.33323
+      ],
+      [
+        0.4956,
+        0.872,
+        0.33323
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Walking teapot from Bitewood   /   Midnight lodgings",
+    "dimensions_m": [
+      1.11731,
+      0.872,
+      0.66646
+    ],
+    "file": "portable/bitewood/tea.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Walking teapot",
+    "pivot": "ground",
+    "preview": "previews/bitewood/tea.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8d430788896152bfbc65ce70774939a7a19d482b3397dd5f6c9546482edd5dba",
+    "sockets_m": {},
+    "source": "source/bitewood.py#tea",
+    "style": "stylized-low-poly",
+    "subcategory": "tea",
+    "tags": [
+      "jointed",
+      "legs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 672,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bitewood.wardrobe": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.85,
+        0.0,
+        -0.4385
+      ],
+      [
+        0.85,
+        2.255,
+        0.58289
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0985,
+          0
+        ],
+        "size": [
+          1.527,
+          2.197,
+          0.787
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Watcher wardrobe from Bitewood   /   Midnight lodgings",
+    "dimensions_m": [
+      1.7,
+      2.255,
+      1.02139
+    ],
+    "file": "portable/bitewood/wardrobe.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Watcher wardrobe",
+    "pivot": "ground",
+    "preview": "previews/bitewood/wardrobe.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3d574f90769f87ece785a2197496acca466b428377c161f0c708e66b81f6d478",
+    "sockets_m": {},
+    "source": "source/bitewood.py#wardrobe",
+    "style": "stylized-low-poly",
+    "subcategory": "wardrobe",
+    "tags": [
+      "six",
+      "eyes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 796,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

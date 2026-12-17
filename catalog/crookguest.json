@@ -1,0 +1,476 @@
+{
+  "crookguest.bed": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.956,
+        0.0,
+        -1.22659
+      ],
+      [
+        0.956,
+        2.77561,
+        1.22659
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.379,
+          0
+        ],
+        "size": [
+          1.762,
+          0.758,
+          2.231
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rib bed from Crookguest   /   Midnight lodgings",
+    "dimensions_m": [
+      1.912,
+      2.77561,
+      2.45318
+    ],
+    "file": "portable/crookguest/bed.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rib bed",
+    "pivot": "ground",
+    "preview": "previews/crookguest/bed.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "625f94df00ad836a417ccb444dada990233a0c8c599d1ff8e7ec7a36b63199fb",
+    "sockets_m": {},
+    "source": "source/crookguest.py#bed",
+    "style": "stylized-low-poly",
+    "subcategory": "bed",
+    "tags": [
+      "pointed",
+      "canopy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 400,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crookguest.door": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.1505
+      ],
+      [
+        1.5,
+        2.856,
+        0.31408
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.991,
+          1.407,
+          0
+        ],
+        "size": [
+          1.026,
+          2.814,
+          0.366
+        ]
+      },
+      {
+        "center": [
+          0.991,
+          1.407,
+          0
+        ],
+        "size": [
+          1.026,
+          2.814,
+          0.366
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.578,
+          0
+        ],
+        "size": [
+          0.944,
+          0.523,
+          0.313
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Eye lintel from Crookguest   /   Midnight lodgings",
+    "dimensions_m": [
+      3.0,
+      2.856,
+      0.46458
+    ],
+    "file": "portable/crookguest/door.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Eye lintel",
+    "pivot": "ground",
+    "preview": "previews/crookguest/door.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "481ceea867c43d2fef665906c26d248551ce73752f4604cdf533061f1b6f5fd4",
+    "sockets_m": {},
+    "source": "source/crookguest.py#door",
+    "style": "stylized-low-poly",
+    "subcategory": "door",
+    "tags": [
+      "narrow",
+      "door"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 268,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crookguest.hearth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1135,
+        0.0,
+        -0.555
+      ],
+      [
+        1.291,
+        2.826,
+        0.555
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7195,
+          0
+        ],
+        "size": [
+          2.146,
+          1.439,
+          1.022
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bent chimney from Crookguest   /   Midnight lodgings",
+    "dimensions_m": [
+      2.4045,
+      2.826,
+      1.11
+    ],
+    "file": "portable/crookguest/hearth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bent chimney",
+    "pivot": "ground",
+    "preview": "previews/crookguest/hearth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6b46cedf98202ac8ea2dbdb7725cba61b64d378c335d9a47b552cd79fac03140",
+    "sockets_m": {},
+    "source": "source/crookguest.py#hearth",
+    "style": "stylized-low-poly",
+    "subcategory": "hearth",
+    "tags": [
+      "witch",
+      "fire"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 210,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crookguest.lights": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.499,
+        0.0,
+        -0.61574
+      ],
+      [
+        1.499,
+        3.671,
+        0.61574
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.382,
+          1.793,
+          0
+        ],
+        "size": [
+          0.227,
+          3.586,
+          0.313
+        ]
+      },
+      {
+        "center": [
+          1.382,
+          1.793,
+          0
+        ],
+        "size": [
+          0.227,
+          3.586,
+          0.313
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.514,
+          0
+        ],
+        "size": [
+          1.406,
+          0.524,
+          1.203
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chain light from Crookguest   /   Midnight lodgings",
+    "dimensions_m": [
+      2.998,
+      3.671,
+      1.23148
+    ],
+    "file": "portable/crookguest/lights.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chain light",
+    "pivot": "ground",
+    "preview": "previews/crookguest/lights.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "842c7f83372066dd04fca8f7529a57c458cc2a1794560f2c6e1c02edff855699",
+    "sockets_m": {},
+    "source": "source/crookguest.py#lights",
+    "style": "stylized-low-poly",
+    "subcategory": "lights",
+    "tags": [
+      "six",
+      "candles"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 804,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crookguest.planks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.192,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.095,
+          0
+        ],
+        "size": [
+          3,
+          0.19,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Floor boards from Crookguest   /   Midnight lodgings",
+    "dimensions_m": [
+      3.0,
+      0.192,
+      3.0
+    ],
+    "file": "portable/crookguest/planks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Floor boards",
+    "pivot": "ground",
+    "preview": "previews/crookguest/planks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c37385c81ce726a18b3e1151c9d2a6f8bc1561d214eabf666e708f4564eb5817",
+    "sockets_m": {},
+    "source": "source/crookguest.py#planks",
+    "style": "stylized-low-poly",
+    "subcategory": "planks",
+    "tags": [
+      "nailed",
+      "oak"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crookguest.portrait": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.16995
+      ],
+      [
+        1.5,
+        2.848,
+        0.68395
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.4105,
+          0
+        ],
+        "size": [
+          3,
+          2.821,
+          0.24
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Watchful portrait from Crookguest   /   Midnight lodgings",
+    "dimensions_m": [
+      3.0,
+      2.848,
+      0.8539
+    ],
+    "file": "portable/crookguest/portrait.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Watchful portrait",
+    "pivot": "ground",
+    "preview": "previews/crookguest/portrait.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "712901148da3d138f2cddf5395ce05576b7f381dfcc0930e891648f3d51166c7",
+    "sockets_m": {},
+    "source": "source/crookguest.py#portrait",
+    "style": "stylized-low-poly",
+    "subcategory": "portrait",
+    "tags": [
+      "gilded",
+      "mount"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
