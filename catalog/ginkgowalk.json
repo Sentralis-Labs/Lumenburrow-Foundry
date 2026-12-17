@@ -1,0 +1,389 @@
+{
+  "ginkgowalk.drift": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.68034,
+        0,
+        -0.75862
+      ],
+      [
+        0.74794,
+        0.12868,
+        0.78942
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Leaf drift from Ginkgowalk   /   Fan leaves",
+    "dimensions_m": [
+      1.42828,
+      0.12868,
+      1.54804
+    ],
+    "file": "portable/ginkgowalk/drift.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Leaf drift",
+    "pivot": "ground",
+    "preview": "previews/ginkgowalk/drift.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7c1cea4d699e075ab1cedb5327cbdac1d2d88868d276e8eacf04f3a083fd34c2",
+    "sockets_m": {},
+    "source": "source/ginkgowalk.py#drift",
+    "style": "stylized-low-poly",
+    "subcategory": "drift",
+    "tags": [
+      "pavement",
+      "scatter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "autumn"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ginkgowalk.fork": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.89398,
+        0,
+        -2.10809
+      ],
+      [
+        2.22587,
+        4.76802,
+        1.99206
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.269,
+          0
+        ],
+        "size": [
+          0.483,
+          2.538,
+          0.488
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Forked ginkgo from Ginkgowalk   /   Fan leaves",
+    "dimensions_m": [
+      4.11985,
+      4.76802,
+      4.10015
+    ],
+    "file": "portable/ginkgowalk/fork.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Forked ginkgo",
+    "pivot": "ground",
+    "preview": "previews/ginkgowalk/fork.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ebc654a0dc56b4f6813d77798501c1cc9690e95e52a1e15a1446dbb3f69cdef7",
+    "sockets_m": {},
+    "source": "source/ginkgowalk.py#fork",
+    "style": "stylized-low-poly",
+    "subcategory": "fork",
+    "tags": [
+      "broad",
+      "crown"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "autumn"
+    ],
+    "triangles": 282,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ginkgowalk.fruit": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4695,
+        0,
+        -0.46941
+      ],
+      [
+        0.46933,
+        0.55668,
+        0.46959
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Golden sprig from Ginkgowalk   /   Fan leaves",
+    "dimensions_m": [
+      0.93883,
+      0.55668,
+      0.939
+    ],
+    "file": "portable/ginkgowalk/fruit.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Golden sprig",
+    "pivot": "ground",
+    "preview": "previews/ginkgowalk/fruit.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "53449bf8d1315a25d3df4db03d17af60d5bbbddc533ad04d5fa21d018b3f9c50",
+    "sockets_m": {},
+    "source": "source/ginkgowalk.py#fruit",
+    "style": "stylized-low-poly",
+    "subcategory": "fruit",
+    "tags": [
+      "fruit",
+      "stems"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "autumn"
+    ],
+    "triangles": 248,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ginkgowalk.spray": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.61681,
+        0,
+        -0.60412
+      ],
+      [
+        0.62792,
+        0.63068,
+        0.62476
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Fan spray from Ginkgowalk   /   Fan leaves",
+    "dimensions_m": [
+      1.24473,
+      0.63068,
+      1.22888
+    ],
+    "file": "portable/ginkgowalk/spray.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fan spray",
+    "pivot": "ground",
+    "preview": "previews/ginkgowalk/spray.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "41e6ad641004e7b7d014869744624d220275dabd206b29c919dceeec75208d48",
+    "sockets_m": {},
+    "source": "source/ginkgowalk.py#spray",
+    "style": "stylized-low-poly",
+    "subcategory": "spray",
+    "tags": [
+      "leaf",
+      "cluster"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "autumn"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ginkgowalk.wind": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.57192,
+        0,
+        -1.27452
+      ],
+      [
+        2.894,
+        3.0455,
+        1.21936
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.96,
+          0
+        ],
+        "size": [
+          0.683,
+          1.92,
+          0.352
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wind ginkgo from Ginkgowalk   /   Fan leaves",
+    "dimensions_m": [
+      4.46592,
+      3.0455,
+      2.49388
+    ],
+    "file": "portable/ginkgowalk/wind.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wind ginkgo",
+    "pivot": "ground",
+    "preview": "previews/ginkgowalk/wind.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ba632bd9edce397c65a87ec0bd2778877b01427ed19506e597cd5a9e5fe31282",
+    "sockets_m": {},
+    "source": "source/ginkgowalk.py#wind",
+    "style": "stylized-low-poly",
+    "subcategory": "wind",
+    "tags": [
+      "swept",
+      "limbs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "autumn"
+    ],
+    "triangles": 256,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ginkgowalk.young": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.79127,
+        0,
+        -0.859
+      ],
+      [
+        1.084,
+        2.84468,
+        0.90887
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1655,
+          0
+        ],
+        "size": [
+          0.19,
+          2.331,
+          0.189
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Young ginkgo from Ginkgowalk   /   Fan leaves",
+    "dimensions_m": [
+      1.87527,
+      2.84468,
+      1.76787
+    ],
+    "file": "portable/ginkgowalk/young.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Young ginkgo",
+    "pivot": "ground",
+    "preview": "previews/ginkgowalk/young.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8445cbb295a20d763ed5f73e08e5da3c52bd8ff7fcd4647fd7e2d3400744bd48",
+    "sockets_m": {},
+    "source": "source/ginkgowalk.py#young",
+    "style": "stylized-low-poly",
+    "subcategory": "young",
+    "tags": [
+      "street",
+      "standard"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "autumn"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

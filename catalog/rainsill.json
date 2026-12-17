@@ -1,0 +1,452 @@
+{
+  "rainsill.basin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.58611,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.103,
+          0
+        ],
+        "size": [
+          2,
+          0.206,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stone bed from Rainsill   /   Street planting",
+    "dimensions_m": [
+      2.0,
+      0.58611,
+      2.0
+    ],
+    "file": "portable/rainsill/basin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stone bed",
+    "pivot": "ground",
+    "preview": "previews/rainsill/basin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "33f140259bd648921a6189a96d4288af6ce82f2464e89f7c7866ccd112f9920f",
+    "sockets_m": {},
+    "source": "source/rainsill.py#basin",
+    "style": "stylized-low-poly",
+    "subcategory": "basin",
+    "tags": [
+      "planted",
+      "basin"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "autumn"
+    ],
+    "triangles": 950,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rainsill.drain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.469,
+        0.0,
+        -0.4945
+      ],
+      [
+        0.469,
+        0.5885,
+        0.4945
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.294,
+          0
+        ],
+        "size": [
+          0.924,
+          0.588,
+          0.921
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Overflow slot from Rainsill   /   Street planting",
+    "dimensions_m": [
+      0.938,
+      0.5885,
+      0.989
+    ],
+    "file": "portable/rainsill/drain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Overflow slot",
+    "pivot": "ground",
+    "preview": "previews/rainsill/drain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2575de04337df742787aed5cf7338a0964bbf0c032fee489209058672f514d13",
+    "sockets_m": {},
+    "source": "source/rainsill.py#drain",
+    "style": "stylized-low-poly",
+    "subcategory": "drain",
+    "tags": [
+      "flood",
+      "bypass"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "autumn"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rainsill.gauge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.257,
+        0,
+        -0.257
+      ],
+      [
+        0.257,
+        1.756,
+        0.257
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.861,
+          0
+        ],
+        "size": [
+          0.211,
+          1.722,
+          0.312
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rain gauge from Rainsill   /   Street planting",
+    "dimensions_m": [
+      0.514,
+      1.756,
+      0.514
+    ],
+    "file": "portable/rainsill/gauge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rain gauge",
+    "pivot": "ground",
+    "preview": "previews/rainsill/gauge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bb0e6e46e4f103b222c2c1c08f2f44a86ac0dc0332c1eb1c8f47c89f825079db",
+    "sockets_m": {},
+    "source": "source/rainsill.py#gauge",
+    "style": "stylized-low-poly",
+    "subcategory": "gauge",
+    "tags": [
+      "measuring",
+      "funnel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "autumn"
+    ],
+    "triangles": 400,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rainsill.grate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.547
+      ],
+      [
+        1.0,
+        0.219,
+        0.547
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1095,
+          0
+        ],
+        "size": [
+          2,
+          0.219,
+          1.094
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Step grate from Rainsill   /   Street planting",
+    "dimensions_m": [
+      2.0,
+      0.219,
+      1.094
+    ],
+    "file": "portable/rainsill/grate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Step grate",
+    "pivot": "ground",
+    "preview": "previews/rainsill/grate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6fbb6a00da6eead78714f755b10ba2f5879a8353e35fdd5d65db4c0269ee503b",
+    "sockets_m": {},
+    "source": "source/rainsill.py#grate",
+    "style": "stylized-low-poly",
+    "subcategory": "grate",
+    "tags": [
+      "metal",
+      "slats"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "autumn"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rainsill.inlet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.2405
+      ],
+      [
+        1.0,
+        0.332,
+        0.25
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.695,
+          0.166,
+          0
+        ],
+        "size": [
+          0.61,
+          0.332,
+          0.472
+        ]
+      },
+      {
+        "center": [
+          0.695,
+          0.166,
+          0
+        ],
+        "size": [
+          0.61,
+          0.332,
+          0.472
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.056,
+          0
+        ],
+        "size": [
+          0.78,
+          0.112,
+          0.472
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inlet curb from Rainsill   /   Street planting",
+    "dimensions_m": [
+      2.0,
+      0.332,
+      0.4905
+    ],
+    "file": "portable/rainsill/inlet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inlet curb",
+    "pivot": "ground",
+    "preview": "previews/rainsill/inlet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d4f32c3460e4b8dc8cea38b52fd6ed664e9211bb0a76e0dac1b21874b2f58cb5",
+    "sockets_m": {},
+    "source": "source/rainsill.py#inlet",
+    "style": "stylized-low-poly",
+    "subcategory": "inlet",
+    "tags": [
+      "street",
+      "runoff"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "autumn"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rainsill.seat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.3485
+      ],
+      [
+        1.0,
+        0.588,
+        0.3485
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.241,
+          0
+        ],
+        "size": [
+          2,
+          0.482,
+          0.683
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Seat wall from Rainsill   /   Street planting",
+    "dimensions_m": [
+      2.0,
+      0.588,
+      0.697
+    ],
+    "file": "portable/rainsill/seat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Seat wall",
+    "pivot": "ground",
+    "preview": "previews/rainsill/seat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a1a86e1069c9bfc0381a633c7968d682121abb0b6ab682459aa8559c60270d2f",
+    "sockets_m": {},
+    "source": "source/rainsill.py#seat",
+    "style": "stylized-low-poly",
+    "subcategory": "seat",
+    "tags": [
+      "timber",
+      "slats"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "autumn"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

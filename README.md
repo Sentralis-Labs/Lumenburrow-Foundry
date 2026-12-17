@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Rainsill](showcase/rainsill-v0.1.0-contact-sheet.png) · [Models](portable/rainsill) · [Demo](previews/rainsill/rainsill-v0.1.0-preview.png) · [Guide](docs/RAINSILL.md)
+
+[Ginkgowalk](showcase/ginkgowalk-v0.1.0-contact-sheet.png) · [Models](portable/ginkgowalk) · [Demo](previews/ginkgowalk/ginkgowalk-v0.1.0-preview.png) · [Guide](docs/GINKGOWALK.md)
+
 [Sunvane](showcase/sunvane-v0.1.0-contact-sheet.png) · [Models](portable/sunvane) · [Demo](previews/sunvane/sunvane-v0.1.0-preview.png) · [Guide](docs/SUNVANE.md)
 
 [Haliteway](showcase/haliteway-v0.1.0-contact-sheet.png) · [Models](portable/haliteway) · [Demo](previews/haliteway/haliteway-v0.1.0-preview.png) · [Guide](docs/HALITEWAY.md)
