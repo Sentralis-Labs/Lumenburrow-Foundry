@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Boughway](showcase/boughway-v0.1.0-contact-sheet.png) · [Models](portable/boughway) · [Demo](previews/boughway/boughway-v0.1.0-preview.png) · [Guide](docs/BOUGHWAY.md)
+
 [Walnut](showcase/walnut-v0.1.0-contact-sheet.png) · [Models](portable/walnut) · [Demo](previews/walnut/walnut-v0.1.0-preview.png) · [Guide](docs/WALNUT.md)
 
 [Drownwell](showcase/drownwell-v0.1.0-contact-sheet.png) · [Models](portable/drownwell) · [Demo](previews/drownwell/drownwell-v0.1.0-preview.png) · [Guide](docs/DROWNWELL.md)
