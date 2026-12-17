@@ -1,0 +1,450 @@
+{
+  "stepwater.ascent": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6985,
+        0.0,
+        -1.0
+      ],
+      [
+        0.6985,
+        1.80043,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.09,
+          0.8
+        ],
+        "size": [
+          1.397,
+          0.18,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.18,
+          0.4
+        ],
+        "size": [
+          1.397,
+          0.36,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.27,
+          0.0
+        ],
+        "size": [
+          1.397,
+          0.54,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.36,
+          -0.40000000000000013
+        ],
+        "size": [
+          1.397,
+          0.72,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.44999999999999996,
+          -0.8
+        ],
+        "size": [
+          1.397,
+          0.8999999999999999,
+          0.4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bank stairs from Stepwater   /   Mountain paddies",
+    "dimensions_m": [
+      1.397,
+      1.80043,
+      2.0
+    ],
+    "file": "portable/stepwater/ascent.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bank stairs",
+    "pivot": "ground",
+    "preview": "previews/stepwater/ascent.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a438c3682e559af0d43a67ca3c233b7a61ac56595c12ca2d062172b3a07dfb73",
+    "sockets_m": {},
+    "source": "source/stepwater.py#ascent",
+    "style": "stylized-low-poly",
+    "subcategory": "ascent",
+    "tags": [
+      "stone",
+      "flight"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "mountain"
+    ],
+    "triangles": 224,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stepwater.bank": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.0
+      ],
+      [
+        1.5,
+        0.9,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          3,
+          0.9,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stone riser from Stepwater   /   Mountain paddies",
+    "dimensions_m": [
+      3.0,
+      0.9,
+      2.0
+    ],
+    "file": "portable/stepwater/bank.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stone riser",
+    "pivot": "ground",
+    "preview": "previews/stepwater/bank.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5d8a1ca8608ed5a5354485e545b0f3750621135c032258c722f9432fb8591b0e",
+    "sockets_m": {},
+    "source": "source/stepwater.py#bank",
+    "style": "stylized-low-poly",
+    "subcategory": "bank",
+    "tags": [
+      "retaining",
+      "foundation"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "mountain"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stepwater.bundle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.274,
+        0,
+        -0.31796
+      ],
+      [
+        0.34417,
+        0.77841,
+        0.3223
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Transplant sheaf from Stepwater   /   Mountain paddies",
+    "dimensions_m": [
+      0.61817,
+      0.77841,
+      0.64026
+    ],
+    "file": "portable/stepwater/bundle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Transplant sheaf",
+    "pivot": "ground",
+    "preview": "previews/stepwater/bundle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "02ffeba5ef73bcf035f3db11519da9646862c570ab6dc8bb25298db0ba73fec4",
+    "sockets_m": {},
+    "source": "source/stepwater.py#bundle",
+    "style": "stylized-low-poly",
+    "subcategory": "bundle",
+    "tags": [
+      "mud",
+      "roots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "mountain"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stepwater.cascade": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4445,
+        0.0,
+        -0.365
+      ],
+      [
+        0.4445,
+        0.946,
+        0.58241
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Stone chute from Stepwater   /   Mountain paddies",
+    "dimensions_m": [
+      0.889,
+      0.946,
+      0.94741
+    ],
+    "file": "portable/stepwater/cascade.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stone chute",
+    "pivot": "ground",
+    "preview": "previews/stepwater/cascade.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1bd9d54711c3f3dd8c74db664df4d26e273bc808603d68e7d1af126aea57b948",
+    "sockets_m": {},
+    "source": "source/stepwater.py#cascade",
+    "style": "stylized-low-poly",
+    "subcategory": "cascade",
+    "tags": [
+      "water",
+      "drop"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "mountain"
+    ],
+    "triangles": 328,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stepwater.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5675,
+        0.0,
+        -0.288
+      ],
+      [
+        0.5675,
+        1.654,
+        0.288
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.657,
+          0
+        ],
+        "size": [
+          0.996,
+          1.314,
+          0.293
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Irrigation screw from Stepwater   /   Mountain paddies",
+    "dimensions_m": [
+      1.135,
+      1.654,
+      0.576
+    ],
+    "file": "portable/stepwater/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Irrigation screw",
+    "pivot": "ground",
+    "preview": "previews/stepwater/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c0de5bf27a586deceb0c759da93228e97179db16210bee054bf4a63942eb6daa",
+    "sockets_m": {},
+    "source": "source/stepwater.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "sluice",
+      "crank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "mountain"
+    ],
+    "triangles": 220,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stepwater.shoulder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1
+      ],
+      [
+        1.5,
+        0.9,
+        1
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.711,
+          0.45,
+          0
+        ],
+        "size": [
+          1.511,
+          0.9,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Splayed return from Stepwater   /   Mountain paddies",
+    "dimensions_m": [
+      3.0,
+      0.9,
+      2
+    ],
+    "file": "portable/stepwater/shoulder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Splayed return",
+    "pivot": "ground",
+    "preview": "previews/stepwater/shoulder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "365dd335e2df1756d2267875fe571b8244f9438b8dafe5cdc15580756313d8b7",
+    "sockets_m": {},
+    "source": "source/stepwater.py#shoulder",
+    "style": "stylized-low-poly",
+    "subcategory": "shoulder",
+    "tags": [
+      "terrace",
+      "corner"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "mountain"
+    ],
+    "triangles": 176,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

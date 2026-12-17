@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Reedholm](showcase/reedholm-v0.1.0-contact-sheet.png) · [Models](portable/reedholm) · [Demo](previews/reedholm/reedholm-v0.1.0-preview.png) · [Guide](docs/REEDHOLM.md)
+
+[Stepwater](showcase/stepwater-v0.1.0-contact-sheet.png) · [Models](portable/stepwater) · [Demo](previews/stepwater/stepwater-v0.1.0-preview.png) · [Guide](docs/STEPWATER.md)
+
 [Brothbarrel](showcase/brothbarrel-v0.1.0-contact-sheet.png) · [Models](portable/brothbarrel) · [Demo](previews/brothbarrel/brothbarrel-v0.1.0-preview.png) · [Guide](docs/BROTHBARREL.md)
 
 [Mossheel](showcase/mossheel-v0.1.0-contact-sheet.png) · [Models](portable/mossheel) · [Demo](previews/mossheel/mossheel-v0.1.0-preview.png) · [Guide](docs/MOSSHEEL.md)

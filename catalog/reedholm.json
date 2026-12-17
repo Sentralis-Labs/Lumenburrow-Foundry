@@ -1,0 +1,584 @@
+{
+  "reedholm.drag": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.846,
+        0.0,
+        -0.957
+      ],
+      [
+        2.76533,
+        0.79779,
+        0.957
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.699,
+          0.175,
+          0
+        ],
+        "size": [
+          2.183,
+          0.35,
+          1.247
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ox timber drag from Reedholm   /   Hill farms",
+    "dimensions_m": [
+      4.61133,
+      0.79779,
+      1.914
+    ],
+    "file": "portable/reedholm/drag.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ox timber drag",
+    "pivot": "ground",
+    "preview": "previews/reedholm/drag.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "09191cb60b3e9d3b9c74ce7c13cafdf09874b25b2e5923d2fc00e4c4d01ed9d9",
+    "sockets_m": {},
+    "source": "source/reedholm.py#drag",
+    "style": "stylized-low-poly",
+    "subcategory": "drag",
+    "tags": [
+      "harness",
+      "runners"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "mountain"
+    ],
+    "triangles": 380,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedholm.dryer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.638,
+        0.0,
+        -1.738
+      ],
+      [
+        2.638,
+        4.1385,
+        1.738
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.139,
+          0
+        ],
+        "size": [
+          3.544,
+          0.278,
+          2.547
+        ]
+      },
+      {
+        "center": [
+          -1.941,
+          1.29,
+          -1.196
+        ],
+        "size": [
+          0.156,
+          2.58,
+          0.163
+        ]
+      },
+      {
+        "center": [
+          -1.941,
+          1.29,
+          1.196
+        ],
+        "size": [
+          0.156,
+          2.58,
+          0.163
+        ]
+      },
+      {
+        "center": [
+          1.941,
+          1.29,
+          -1.196
+        ],
+        "size": [
+          0.156,
+          2.58,
+          0.163
+        ]
+      },
+      {
+        "center": [
+          1.941,
+          1.29,
+          1.196
+        ],
+        "size": [
+          0.156,
+          2.58,
+          0.163
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Air drying shed from Reedholm   /   Hill farms",
+    "dimensions_m": [
+      5.276,
+      4.1385,
+      3.476
+    ],
+    "file": "portable/reedholm/dryer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Air drying shed",
+    "pivot": "ground",
+    "preview": "previews/reedholm/dryer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "48d276ad7301530a52989793f09d7838a51945d0187f3752116323469b79320c",
+    "sockets_m": {},
+    "source": "source/reedholm.py#dryer",
+    "style": "stylized-low-poly",
+    "subcategory": "dryer",
+    "tags": [
+      "grain",
+      "trays"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "mountain"
+    ],
+    "triangles": 692,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedholm.flight": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.949,
+        0.0,
+        -1.505
+      ],
+      [
+        0.949,
+        4.227,
+        1.5645
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.138,
+          1.3545
+        ],
+        "size": [
+          1.502,
+          0.084,
+          0.301
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.318,
+          1.0535
+        ],
+        "size": [
+          1.502,
+          0.084,
+          0.301
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.498,
+          0.7525000000000001
+        ],
+        "size": [
+          1.502,
+          0.084,
+          0.301
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.678,
+          0.4515
+        ],
+        "size": [
+          1.502,
+          0.084,
+          0.301
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.858,
+          0.15050000000000008
+        ],
+        "size": [
+          1.502,
+          0.084,
+          0.301
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.0379999999999998,
+          -0.15049999999999986
+        ],
+        "size": [
+          1.502,
+          0.084,
+          0.301
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.218,
+          -0.4515
+        ],
+        "size": [
+          1.502,
+          0.084,
+          0.301
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.3980000000000001,
+          -0.7524999999999997
+        ],
+        "size": [
+          1.502,
+          0.084,
+          0.301
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.5779999999999998,
+          -1.0534999999999999
+        ],
+        "size": [
+          1.502,
+          0.084,
+          0.301
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.758,
+          -1.3545
+        ],
+        "size": [
+          1.502,
+          0.084,
+          0.301
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sheltered stair from Reedholm   /   Hill farms",
+    "dimensions_m": [
+      1.898,
+      4.227,
+      3.0695
+    ],
+    "file": "portable/reedholm/flight.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sheltered stair",
+    "pivot": "ground",
+    "preview": "previews/reedholm/flight.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "df9b78b6f140a8d83a02c7704fa6d3b186fb35d269d1f1db5f3e2fd750689395",
+    "sockets_m": {},
+    "source": "source/reedholm.py#flight",
+    "style": "stylized-low-poly",
+    "subcategory": "flight",
+    "tags": [
+      "covered",
+      "flight"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "mountain"
+    ],
+    "triangles": 388,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedholm.granary": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.396,
+        0,
+        -2.123
+      ],
+      [
+        2.396,
+        5.5155,
+        2.123
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.9945,
+          0
+        ],
+        "size": [
+          3.481,
+          3.989,
+          3.69
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Raised grain store from Reedholm   /   Hill farms",
+    "dimensions_m": [
+      4.792,
+      5.5155,
+      4.246
+    ],
+    "file": "portable/reedholm/granary.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Raised grain store",
+    "pivot": "ground",
+    "preview": "previews/reedholm/granary.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "01be45f7118b41178f45244c32c4d1fe6dd361e876d20f5d0b0e94e512f69c36",
+    "sockets_m": {},
+    "source": "source/reedholm.py#granary",
+    "style": "stylized-low-poly",
+    "subcategory": "granary",
+    "tags": [
+      "stilt",
+      "granary"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "mountain"
+    ],
+    "triangles": 912,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedholm.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.139,
+        0.0,
+        -0.5585
+      ],
+      [
+        1.128,
+        1.42172,
+        0.5585
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.639,
+          0
+        ],
+        "size": [
+          1.834,
+          1.278,
+          0.994
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Threshing drum from Reedholm   /   Hill farms",
+    "dimensions_m": [
+      2.267,
+      1.42172,
+      1.117
+    ],
+    "file": "portable/reedholm/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Threshing drum",
+    "pivot": "ground",
+    "preview": "previews/reedholm/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "24c95b049efa2ed3ad43c17e3df6a8513bdac8834b8601a95f49f6770d560c77",
+    "sockets_m": {},
+    "source": "source/reedholm.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "comb",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "mountain"
+    ],
+    "triangles": 876,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedholm.stack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.91105,
+        0,
+        -0.9379
+      ],
+      [
+        0.947,
+        2.513,
+        0.9379
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9265,
+          0
+        ],
+        "size": [
+          1.641,
+          1.853,
+          1.611
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Thatched stack from Reedholm   /   Hill farms",
+    "dimensions_m": [
+      1.85805,
+      2.513,
+      1.8758
+    ],
+    "file": "portable/reedholm/stack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Thatched stack",
+    "pivot": "ground",
+    "preview": "previews/reedholm/stack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "afa0e883d91eeb06d63570c17f812251e23ca87fd7c99b74c551836885f7f7ca",
+    "sockets_m": {},
+    "source": "source/reedholm.py#stack",
+    "style": "stylized-low-poly",
+    "subcategory": "stack",
+    "tags": [
+      "rice",
+      "straw"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "mountain"
+    ],
+    "triangles": 726,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

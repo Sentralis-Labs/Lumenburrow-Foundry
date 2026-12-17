@@ -8,3 +8,5 @@ This continues the [provenance register](LICENSING.md) for new 3D collections. O
 | Ivorycamp | source/ivorycamp.py, source/mesh.py | Original AI-assisted imaginary prehistoric winter shelter and camp props. |
 | Mossheel | source/mossheel.py, source/mesh.py | Original AI-assisted storybook giant cottage with woven bays and terraced foundation. |
 | Brothbarrel | source/brothbarrel.py, source/mesh.py | Original AI-assisted oversized hill giant kitchen and cookware. |
+| Stepwater | source/stepwater.py, source/mesh.py | Original AI-assisted raised stone paddy foundations, flume, gate and tied transplants. |
+| Reedholm | source/reedholm.py, source/mesh.py | Original AI-assisted upland rice hamlet, covered stair and harvesting machinery. |
