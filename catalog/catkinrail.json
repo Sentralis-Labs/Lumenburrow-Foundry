@@ -1,0 +1,388 @@
+{
+  "catkinrail.acorn": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.171,
+        0,
+        -1.14287
+      ],
+      [
+        1.171,
+        3.352,
+        1.14287
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Acorn coach from Catkinrail   /   Woodland line",
+    "dimensions_m": [
+      2.342,
+      3.352,
+      2.28574
+    ],
+    "file": "portable/catkinrail/acorn.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Acorn coach",
+    "pivot": "ground",
+    "preview": "previews/catkinrail/acorn.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7c250453ea2ff86b72b7e1d8d77c2f794d717b5838de74e02ed75f0d5b392a01",
+    "sockets_m": {},
+    "source": "source/catkinrail.py#acorn",
+    "style": "stylized-low-poly",
+    "subcategory": "acorn",
+    "tags": [
+      "oak",
+      "cabin"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "woodland"
+    ],
+    "triangles": 940,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "catkinrail.carriage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.95323,
+        0.0,
+        -0.392
+      ],
+      [
+        0.95323,
+        0.83123,
+        0.392
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4155,
+          0
+        ],
+        "size": [
+          1.878,
+          0.831,
+          0.677
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Triple carriage from Catkinrail   /   Woodland line",
+    "dimensions_m": [
+      1.90646,
+      0.83123,
+      0.784
+    ],
+    "file": "portable/catkinrail/carriage.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Triple carriage",
+    "pivot": "ground",
+    "preview": "previews/catkinrail/carriage.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6368433a72a0440c6a7b7013ea49a4e464f37d216be380b581acebdd670500a1",
+    "sockets_m": {},
+    "source": "source/catkinrail.py#carriage",
+    "style": "stylized-low-poly",
+    "subcategory": "carriage",
+    "tags": [
+      "pulley",
+      "wheels"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "woodland"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "catkinrail.hamper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8715,
+        0.0,
+        -0.68
+      ],
+      [
+        0.8715,
+        3.352,
+        0.68
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Baggage carrier from Catkinrail   /   Woodland line",
+    "dimensions_m": [
+      1.743,
+      3.352,
+      1.36
+    ],
+    "file": "portable/catkinrail/hamper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Baggage carrier",
+    "pivot": "ground",
+    "preview": "previews/catkinrail/hamper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "df1820f94703d7eeb9a3eb0fba7ec3c099073821fd626e4036e268030c5df376",
+    "sockets_m": {},
+    "source": "source/catkinrail.py#hamper",
+    "style": "stylized-low-poly",
+    "subcategory": "hamper",
+    "tags": [
+      "woven",
+      "hamper"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "woodland"
+    ],
+    "triangles": 532,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "catkinrail.terminus": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.868,
+        0,
+        -0.873
+      ],
+      [
+        0.868,
+        3.693,
+        0.873
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.6875,
+          0
+        ],
+        "size": [
+          1.138,
+          3.375,
+          0.85
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Line terminus from Catkinrail   /   Woodland line",
+    "dimensions_m": [
+      1.736,
+      3.693,
+      1.746
+    ],
+    "file": "portable/catkinrail/terminus.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Line terminus",
+    "pivot": "ground",
+    "preview": "previews/catkinrail/terminus.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "993675597271995dc35fe5454feca508cd522a1bf075eb0baf3e437be22e9f89",
+    "sockets_m": {},
+    "source": "source/catkinrail.py#terminus",
+    "style": "stylized-low-poly",
+    "subcategory": "terminus",
+    "tags": [
+      "paired",
+      "lights"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "woodland"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "catkinrail.tower": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.678,
+        0.0,
+        -0.612
+      ],
+      [
+        0.678,
+        3.48324,
+        0.612
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.675,
+          0
+        ],
+        "size": [
+          1.16,
+          3.35,
+          0.71
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tension tower from Catkinrail   /   Woodland line",
+    "dimensions_m": [
+      1.356,
+      3.48324,
+      1.224
+    ],
+    "file": "portable/catkinrail/tower.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tension tower",
+    "pivot": "ground",
+    "preview": "previews/catkinrail/tower.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6a20fe47febca83cdc4aa3fe974e7df2334bad6e4fc29d7101fa3baea9d41185",
+    "sockets_m": {},
+    "source": "source/catkinrail.py#tower",
+    "style": "stylized-low-poly",
+    "subcategory": "tower",
+    "tags": [
+      "counterweight"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "woodland"
+    ],
+    "triangles": 244,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "catkinrail.wing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.77255,
+        0,
+        -0.852
+      ],
+      [
+        1.77255,
+        3.352,
+        0.852
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Wing gondola from Catkinrail   /   Woodland line",
+    "dimensions_m": [
+      3.5451,
+      3.352,
+      1.704
+    ],
+    "file": "portable/catkinrail/wing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wing gondola",
+    "pivot": "ground",
+    "preview": "previews/catkinrail/wing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "02e2f700ad5db4ab9425c96477a46b8ddc571d0acd655a1ea31068110e26ef8a",
+    "sockets_m": {},
+    "source": "source/catkinrail.py#wing",
+    "style": "stylized-low-poly",
+    "subcategory": "wing",
+    "tags": [
+      "leaf",
+      "feathers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "woodland"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

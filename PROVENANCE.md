@@ -163,3 +163,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Clayvista | source/clayvista.py | Original AI-assisted sixteen dryland village structures, plantings, keeper and court furnishings drawn on a pixel grid with a derived atlas. |
 | Hearthcap | source/hearthcap.py | Original AI-assisted sixteen mushroom inn and woodland pantry sprites drawn on a pixel grid with a derived atlas. |
 | Loomvale | source/loomvale.py | Original AI-assisted sixteen mulberry orchard and silk workshop sprites drawn on a pixel grid with a derived atlas. |
+| Catkinrail | source/catkinrail.py, source/mesh.py | Original AI-assisted treetop line cars and terminal equipment. |
+| Nutletter | source/nutletter.py, source/mesh.py | Original AI-assisted woodland mail sorting room with squirrel carving and leaf signals. |
