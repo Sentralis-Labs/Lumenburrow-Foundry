@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Deckfix](showcase/deckfix-v0.1.0-contact-sheet.png) · [Models](portable/deckfix) · [Demo](previews/deckfix/deckfix-v0.1.0-preview.png) · [Guide](docs/DECKFIX.md)
+
+[Skatebolt](showcase/skatebolt-v0.1.0-contact-sheet.png) · [Models](portable/skatebolt) · [Demo](previews/skatebolt/skatebolt-v0.1.0-preview.png) · [Guide](docs/SKATEBOLT.md)
+
 [Garbrow](showcase/garbrow-v0.1.0-contact-sheet.png) · [Models](portable/garbrow) · [Demo](previews/garbrow/garbrow-v0.1.0-preview.png) · [Guide](docs/GARBROW.md)
 
 [Hemshop](showcase/hemshop-v0.1.0-contact-sheet.png) · [Models](portable/hemshop) · [Demo](previews/hemshop/hemshop-v0.1.0-preview.png) · [Guide](docs/HEMSHOP.md)
