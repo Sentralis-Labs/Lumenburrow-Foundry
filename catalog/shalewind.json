@@ -1,0 +1,488 @@
+{
+  "shalewind.corner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8,
+        0.0,
+        -0.8
+      ],
+      [
+        0.8,
+        1.7505,
+        0.8
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          1.6,
+          0.9,
+          1.6
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stepped corner from Shalewind   /   High passes",
+    "dimensions_m": [
+      1.6,
+      1.7505,
+      1.6
+    ],
+    "file": "portable/shalewind/corner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stepped corner",
+    "pivot": "ground",
+    "preview": "previews/shalewind/corner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5778202d6817f5fa15e3226a04f3b482981f524c347d7bdd9264c3f9cd062b4a",
+    "sockets_m": {},
+    "source": "source/shalewind.py#corner",
+    "style": "stylized-low-poly",
+    "subcategory": "corner",
+    "tags": [
+      "rail",
+      "turn"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "rural"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shalewind.drain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0085,
+        0.0,
+        -0.8845
+      ],
+      [
+        1.0085,
+        1.3655,
+        0.8845
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.657,
+          0
+        ],
+        "size": [
+          1.584,
+          1.314,
+          1.574
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drainage arch from Shalewind   /   High passes",
+    "dimensions_m": [
+      2.017,
+      1.3655,
+      1.769
+    ],
+    "file": "portable/shalewind/drain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drainage arch",
+    "pivot": "ground",
+    "preview": "previews/shalewind/drain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ed7e54b45e863542ceb0ebde3da8060cbce19b1ae546d268f6f45a0dc00d2fa3",
+    "sockets_m": {},
+    "source": "source/shalewind.py#drain",
+    "style": "stylized-low-poly",
+    "subcategory": "drain",
+    "tags": [
+      "culvert",
+      "brook"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "rural"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shalewind.passing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2,
+        0.0,
+        -1.2
+      ],
+      [
+        1.2,
+        1.352,
+        1.2
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          2.4,
+          0.9,
+          2.4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Passing bay from Shalewind   /   High passes",
+    "dimensions_m": [
+      2.4,
+      1.352,
+      2.4
+    ],
+    "file": "portable/shalewind/passing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Passing bay",
+    "pivot": "ground",
+    "preview": "previews/shalewind/passing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "03ad7bb40e33777a62622005fac670efa0e18b4de4fc3c17b158ce4b808de251",
+    "sockets_m": {},
+    "source": "source/shalewind.py#passing",
+    "style": "stylized-low-poly",
+    "subcategory": "passing",
+    "tags": [
+      "cairn",
+      "lookout"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "rural"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shalewind.stair": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8,
+        0.0,
+        -1.2
+      ],
+      [
+        0.8,
+        1.04,
+        1.2
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.075,
+          1.0
+        ],
+        "size": [
+          1.6,
+          0.15,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.15,
+          0.6
+        ],
+        "size": [
+          1.6,
+          0.3,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.22499999999999998,
+          0.19999999999999996
+        ],
+        "size": [
+          1.6,
+          0.44999999999999996,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.3,
+          -0.20000000000000018
+        ],
+        "size": [
+          1.6,
+          0.6,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.375,
+          -0.6000000000000001
+        ],
+        "size": [
+          1.6,
+          0.75,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.44999999999999996,
+          -1.0
+        ],
+        "size": [
+          1.6,
+          0.8999999999999999,
+          0.4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Trail stair from Shalewind   /   High passes",
+    "dimensions_m": [
+      1.6,
+      1.04,
+      2.4
+    ],
+    "file": "portable/shalewind/stair.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Trail stair",
+    "pivot": "ground",
+    "preview": "previews/shalewind/stair.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "39e7287cd238667d9c0fc3521516f91ebf71eb56d7fd866d081c00a89297f059",
+    "sockets_m": {},
+    "source": "source/shalewind.py#stair",
+    "style": "stylized-low-poly",
+    "subcategory": "stair",
+    "tags": [
+      "six",
+      "risers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "rural"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shalewind.verge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.479,
+        0,
+        -1.13211
+      ],
+      [
+        0.479,
+        0.998,
+        1.16411
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3575,
+          0
+        ],
+        "size": [
+          0.69,
+          0.715,
+          2.018
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rocky verge from Shalewind   /   High passes",
+    "dimensions_m": [
+      0.958,
+      0.998,
+      2.29622
+    ],
+    "file": "portable/shalewind/verge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rocky verge",
+    "pivot": "ground",
+    "preview": "previews/shalewind/verge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7b3c7e339bf924ff4b7eedc19dde9bc0d451df4ec534682e5a0759c2559c0479",
+    "sockets_m": {},
+    "source": "source/shalewind.py#verge",
+    "style": "stylized-low-poly",
+    "subcategory": "verge",
+    "tags": [
+      "moss",
+      "scree"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "rural"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shalewind.wedge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.507,
+        0,
+        -1.2
+      ],
+      [
+        0.507,
+        1.412,
+        1.2
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.693,
+          0
+        ],
+        "size": [
+          0.819,
+          1.386,
+          2.4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Retaining wedge from Shalewind   /   High passes",
+    "dimensions_m": [
+      1.014,
+      1.412,
+      2.4
+    ],
+    "file": "portable/shalewind/wedge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Retaining wedge",
+    "pivot": "ground",
+    "preview": "previews/shalewind/wedge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bafe0d57f5ad9f09c055c36ca780d2567f1a6676e9f390fc6742867fed5ff162",
+    "sockets_m": {},
+    "source": "source/shalewind.py#wedge",
+    "style": "stylized-low-poly",
+    "subcategory": "wedge",
+    "tags": [
+      "wall",
+      "batter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "rural"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Shalewind](showcase/shalewind-v0.1.0-contact-sheet.png) · [Models](portable/shalewind) · [Demo](previews/shalewind/shalewind-v0.1.0-preview.png) · [Guide](docs/SHALEWIND.md)
+
 [Cragline](showcase/cragline-v0.1.0-contact-sheet.png) · [Models](portable/cragline) · [Demo](previews/cragline/cragline-v0.1.0-preview.png) · [Guide](docs/CRAGLINE.md)
 
 [Pipwell](showcase/pipwell-v0.1.0-contact-sheet.png) · [Models](portable/pipwell) · [Demo](previews/pipwell/pipwell-v0.1.0-preview.png) · [Guide](docs/PIPWELL.md)
