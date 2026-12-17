@@ -227,6 +227,7 @@
 [Cityway](showcase/cityway-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/cityway) · [Godot render](previews/cityway/cityway-v0.1.0-showcase.png) · [Setup](docs/CITYWAY.md)
 [Grottofen](showcase/grottofen-v0.1.0-contact-sheet.png) · [Cave pool tiles](portable/grottofen) · [Godot render](previews/grottofen/grottofen-v0.1.0-showcase.png) · [Setup](docs/GROTTOFEN.md)
 [Civicdesk](showcase/civicdesk-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/civicdesk) · [Godot render](previews/civicdesk/civicdesk-v0.1.0-showcase.png) · [Setup](docs/CIVICDESK.md)
+[Taluspass](showcase/taluspass-v0.1.0-contact-sheet.png) · [Sprites](portable/taluspass) · [Godot render](previews/taluspass/taluspass-v0.1.0-showcase.png) · [Setup](docs/TALUSPASS.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
