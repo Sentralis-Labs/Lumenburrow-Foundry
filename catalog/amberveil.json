@@ -1,0 +1,476 @@
+{
+  "amberveil.canopy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.738,
+        0.0,
+        -1.5235
+      ],
+      [
+        1.738,
+        3.47,
+        1.5235
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.58,
+          1.5,
+          -1.308
+        ],
+        "size": [
+          0.257,
+          3,
+          0.257
+        ]
+      },
+      {
+        "center": [
+          -1.58,
+          1.5,
+          1.308
+        ],
+        "size": [
+          0.257,
+          3,
+          0.257
+        ]
+      },
+      {
+        "center": [
+          1.58,
+          1.5,
+          -1.308
+        ],
+        "size": [
+          0.257,
+          3,
+          0.257
+        ]
+      },
+      {
+        "center": [
+          1.58,
+          1.5,
+          1.308
+        ],
+        "size": [
+          0.257,
+          3,
+          0.257
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.019,
+          0
+        ],
+        "size": [
+          3.428,
+          0.566,
+          2.981
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shade pavilion from Amberveil   /   Shaded courtyard",
+    "dimensions_m": [
+      3.476,
+      3.47,
+      3.047
+    ],
+    "file": "portable/amberveil/canopy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shade pavilion",
+    "pivot": "ground",
+    "preview": "previews/amberveil/canopy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eded72cf0d5d83ad625785420a8d8c4fa99baffacb944d0b439a57967ae8ea9c",
+    "sockets_m": {},
+    "source": "source/amberveil.py#canopy",
+    "style": "stylized-low-poly",
+    "subcategory": "canopy",
+    "tags": [
+      "striped",
+      "awning"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 848,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "amberveil.cooler": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.403,
+        0.0,
+        -0.3685
+      ],
+      [
+        0.403,
+        1.612,
+        0.446
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.737,
+          0
+        ],
+        "size": [
+          0.734,
+          1.474,
+          0.712
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Clay cooler from Amberveil   /   Shaded courtyard",
+    "dimensions_m": [
+      0.806,
+      1.612,
+      0.8145
+    ],
+    "file": "portable/amberveil/cooler.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Clay cooler",
+    "pivot": "ground",
+    "preview": "previews/amberveil/cooler.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eb2c948a0580bb9c281c433932a95e319b92656dc10c4094a8bd30135d39d6ca",
+    "sockets_m": {},
+    "source": "source/amberveil.py#cooler",
+    "style": "stylized-low-poly",
+    "subcategory": "cooler",
+    "tags": [
+      "tap",
+      "stand"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 364,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "amberveil.copper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.623,
+        0,
+        -0.623
+      ],
+      [
+        0.623,
+        0.918,
+        0.623
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.307,
+          0
+        ],
+        "size": [
+          0.963,
+          0.614,
+          0.962
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Copper service from Amberveil   /   Shaded courtyard",
+    "dimensions_m": [
+      1.246,
+      0.918,
+      1.246
+    ],
+    "file": "portable/amberveil/copper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Copper service",
+    "pivot": "ground",
+    "preview": "previews/amberveil/copper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "576dea145ef748c5c9ac06f19c8132db1c6a23d939a61fc838412427196b9eef",
+    "sockets_m": {},
+    "source": "source/amberveil.py#copper",
+    "style": "stylized-low-poly",
+    "subcategory": "copper",
+    "tags": [
+      "table",
+      "pitcher"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 428,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "amberveil.daybed": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.192,
+        0.0,
+        -0.572
+      ],
+      [
+        1.192,
+        2.492,
+        0.572
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2555,
+          0
+        ],
+        "size": [
+          2.346,
+          0.511,
+          1.124
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Suspended couch from Amberveil   /   Shaded courtyard",
+    "dimensions_m": [
+      2.384,
+      2.492,
+      1.144
+    ],
+    "file": "portable/amberveil/daybed.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Suspended couch",
+    "pivot": "ground",
+    "preview": "previews/amberveil/daybed.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f530f4213206f56a760223e50c5d859cce17a8327278809ac4bcb6724d2e2469",
+    "sockets_m": {},
+    "source": "source/amberveil.py#daybed",
+    "style": "stylized-low-poly",
+    "subcategory": "daybed",
+    "tags": [
+      "swing",
+      "mattress"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 304,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "amberveil.divan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.18081,
+        0.0,
+        -0.461
+      ],
+      [
+        1.18081,
+        0.787,
+        0.461
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3275,
+          0
+        ],
+        "size": [
+          2.267,
+          0.655,
+          0.899
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Low divan from Amberveil   /   Shaded courtyard",
+    "dimensions_m": [
+      2.36162,
+      0.787,
+      0.922
+    ],
+    "file": "portable/amberveil/divan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Low divan",
+    "pivot": "ground",
+    "preview": "previews/amberveil/divan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cd1d910833c0fd17532c8d338f45763e17c9481e13e696c483d1ca0740a76d56",
+    "sockets_m": {},
+    "source": "source/amberveil.py#divan",
+    "style": "stylized-low-poly",
+    "subcategory": "divan",
+    "tags": [
+      "floor",
+      "seating"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 696,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "amberveil.fragrance": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.805,
+        0.0,
+        -0.2935
+      ],
+      [
+        0.805,
+        2.064,
+        0.2935
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9935,
+          0
+        ],
+        "size": [
+          1.492,
+          1.987,
+          0.215
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reed lattice from Amberveil   /   Shaded courtyard",
+    "dimensions_m": [
+      1.61,
+      2.064,
+      0.587
+    ],
+    "file": "portable/amberveil/fragrance.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reed lattice",
+    "pivot": "ground",
+    "preview": "previews/amberveil/fragrance.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4c172d69f7646e5f2326fe25570a61dd9a1cd08a93ed11582140e0f095937260",
+    "sockets_m": {},
+    "source": "source/amberveil.py#fragrance",
+    "style": "stylized-low-poly",
+    "subcategory": "fragrance",
+    "tags": [
+      "scent",
+      "screen"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 888,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

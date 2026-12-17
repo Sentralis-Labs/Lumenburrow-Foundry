@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Amberveil](showcase/amberveil-v0.1.0-contact-sheet.png) · [Models](portable/amberveil) · [Demo](previews/amberveil/amberveil-v0.1.0-preview.png) · [Guide](docs/AMBERVEIL.md)
+
+[Siroccourt](showcase/siroccourt-v0.1.0-contact-sheet.png) · [Models](portable/siroccourt) · [Demo](previews/siroccourt/siroccourt-v0.1.0-preview.png) · [Guide](docs/SIROCCOURT.md)
+
 [Mistfern](showcase/mistfern-v0.1.0-contact-sheet.png) · [Models](portable/mistfern) · [Demo](previews/mistfern/mistfern-v0.1.0-preview.png) · [Guide](docs/MISTFERN.md)
 
 [Bladeclub](showcase/bladeclub-v0.1.0-contact-sheet.png) · [Models](portable/bladeclub) · [Demo](previews/bladeclub/bladeclub-v0.1.0-preview.png) · [Guide](docs/BLADECLUB.md)
