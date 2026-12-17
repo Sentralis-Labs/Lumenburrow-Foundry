@@ -248,6 +248,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+scentstall
 skyplume
 metrojet
 mawfen
@@ -354,6 +355,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
     "resinrow": ("resinrow.json", "0.1.0"),
     "skyplume": ("skyplume.json", "0.1.0"),
@@ -1637,6 +1639,9 @@ def audit(base):
     skyplume = "portable/skyplume/atlas.png"
     png(skyplume, (512,32))
     claim(files, skyplume, "skyplume atlas")
+    scentstall = "portable/scentstall/atlas.png"
+    png(scentstall, (512,32))
+    claim(files, scentstall, "scentstall atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
