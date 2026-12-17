@@ -1,0 +1,500 @@
+{
+  "tidemark.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.6755,
+        0.0,
+        -0.487
+      ],
+      [
+        1.6755,
+        3.5402,
+        0.534
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.366,
+          1.121,
+          0
+        ],
+        "size": [
+          0.528,
+          2.242,
+          0.799
+        ]
+      },
+      {
+        "center": [
+          1.366,
+          1.121,
+          0
+        ],
+        "size": [
+          0.528,
+          2.242,
+          0.799
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.136,
+          0
+        ],
+        "size": [
+          2.631,
+          0.699,
+          0.805
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flood arch from Tidemark   /   Canal stairs",
+    "dimensions_m": [
+      3.351,
+      3.5402,
+      1.021
+    ],
+    "file": "portable/tidemark/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flood arch",
+    "pivot": "ground",
+    "preview": "previews/tidemark/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ca34171b3faf781da2ffa12388c48959289826062841a4cd94a9d861026adccc",
+    "sockets_m": {},
+    "source": "source/tidemark.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "water",
+      "gate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tidemark.bank": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2,
+        0.0,
+        -0.54
+      ],
+      [
+        1.2,
+        1.374,
+        0.529
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6575,
+          0
+        ],
+        "size": [
+          2.4,
+          1.315,
+          0.781
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stepped bank from Tidemark   /   Canal stairs",
+    "dimensions_m": [
+      2.4,
+      1.374,
+      1.069
+    ],
+    "file": "portable/tidemark/bank.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stepped bank",
+    "pivot": "ground",
+    "preview": "previews/tidemark/bank.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "019d5fdf4327376e8872dc624b9f5575e9f1850f8c9768e3886b445bca3ce5e3",
+    "sockets_m": {},
+    "source": "source/tidemark.py#bank",
+    "style": "stylized-low-poly",
+    "subcategory": "bank",
+    "tags": [
+      "retaining",
+      "wall"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tidemark.drain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7435,
+        0.0,
+        -0.515
+      ],
+      [
+        0.7435,
+        1.042,
+        0.489
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.504,
+          0
+        ],
+        "size": [
+          1.463,
+          1.008,
+          0.827
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grated outlet from Tidemark   /   Canal stairs",
+    "dimensions_m": [
+      1.487,
+      1.042,
+      1.004
+    ],
+    "file": "portable/tidemark/drain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grated outlet",
+    "pivot": "ground",
+    "preview": "previews/tidemark/drain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bbe222a8735ff2c1df2e81821c24088d12b72ea6b30e7df13c15558706e52a6a",
+    "sockets_m": {},
+    "source": "source/tidemark.py#drain",
+    "style": "stylized-low-poly",
+    "subcategory": "drain",
+    "tags": [
+      "canal",
+      "drain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tidemark.fan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.51764,
+        0,
+        -0.0
+      ],
+      [
+        1.51764,
+        0.62,
+        2.64297
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.31,
+          0.3975
+        ],
+        "size": [
+          1.508,
+          0.62,
+          0.795
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.31,
+          1.1255
+        ],
+        "size": [
+          1.213,
+          0.62,
+          0.661
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.23249999999999998,
+          1.6555
+        ],
+        "size": [
+          1.467,
+          0.46499999999999997,
+          0.399
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.155,
+          2.0545
+        ],
+        "size": [
+          1.467,
+          0.31,
+          0.399
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.0775,
+          2.4535
+        ],
+        "size": [
+          1.467,
+          0.155,
+          0.399
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fan stair from Tidemark   /   Canal stairs",
+    "dimensions_m": [
+      3.03528,
+      0.62,
+      2.64297
+    ],
+    "file": "portable/tidemark/fan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fan stair",
+    "pivot": "ground",
+    "preview": "previews/tidemark/fan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "051f55e9cf85edcd6f682c6e7cdea182bf1289176207064b3704ae330dac88f1",
+    "sockets_m": {},
+    "source": "source/tidemark.py#fan",
+    "style": "stylized-low-poly",
+    "subcategory": "fan",
+    "tags": [
+      "canal",
+      "descent"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tidemark.gauge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.39,
+        0.0,
+        -0.39
+      ],
+      [
+        0.39,
+        2.325,
+        0.39
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0665,
+          0
+        ],
+        "size": [
+          0.483,
+          2.133,
+          0.488
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "High water gauge from Tidemark   /   Canal stairs",
+    "dimensions_m": [
+      0.78,
+      2.325,
+      0.78
+    ],
+    "file": "portable/tidemark/gauge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "High water gauge",
+    "pivot": "ground",
+    "preview": "previews/tidemark/gauge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "54614264d557f0ff4577d8024dcec92880bfb077dc6b3e2a7410549d74fe59d3",
+    "sockets_m": {},
+    "source": "source/tidemark.py#gauge",
+    "style": "stylized-low-poly",
+    "subcategory": "gauge",
+    "tags": [
+      "depth",
+      "marker"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 320,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tidemark.landing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.666,
+        0.0,
+        -1.2
+      ],
+      [
+        1.666,
+        0.706,
+        1.2
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.31,
+          0
+        ],
+        "size": [
+          3.332,
+          0.62,
+          2.4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stone landing from Tidemark   /   Canal stairs",
+    "dimensions_m": [
+      3.332,
+      0.706,
+      2.4
+    ],
+    "file": "portable/tidemark/landing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stone landing",
+    "pivot": "ground",
+    "preview": "previews/tidemark/landing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "92d8a43120e01a862c21c09b030675c89e32235a0861d80bf07a0e164d6cf857",
+    "sockets_m": {},
+    "source": "source/tidemark.py#landing",
+    "style": "stylized-low-poly",
+    "subcategory": "landing",
+    "tags": [
+      "pier",
+      "tile"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

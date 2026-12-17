@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Chainford](showcase/chainford-v0.1.0-contact-sheet.png) · [Models](portable/chainford) · [Demo](previews/chainford/chainford-v0.1.0-preview.png) · [Guide](docs/CHAINFORD.md)
+
+[Tidemark](showcase/tidemark-v0.1.0-contact-sheet.png) · [Models](portable/tidemark) · [Demo](previews/tidemark/tidemark-v0.1.0-preview.png) · [Guide](docs/TIDEMARK.md)
+
 [Sporevale](showcase/sporevale-v0.1.0-contact-sheet.png) · [Models](portable/sporevale) · [Demo](previews/sporevale/sporevale-v0.1.0-preview.png) · [Guide](docs/SPOREVALE.md)
 
 [Gillsong](showcase/gillsong-v0.1.0-contact-sheet.png) · [Models](portable/gillsong) · [Demo](previews/gillsong/gillsong-v0.1.0-preview.png) · [Guide](docs/GILLSONG.md)
