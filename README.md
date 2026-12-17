@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Campquill](showcase/campquill-v0.1.0-contact-sheet.png) · [Models](portable/campquill) · [Demo](previews/campquill/campquill-v0.1.0-preview.png) · [Guide](docs/CAMPQUILL.md)
+
+[Rookfield](showcase/rookfield-v0.1.0-contact-sheet.png) · [Models](portable/rookfield) · [Demo](previews/rookfield/rookfield-v0.1.0-preview.png) · [Guide](docs/ROOKFIELD.md)
+
 [Brassdeep](showcase/brassdeep-v0.1.0-contact-sheet.png) · [Models](portable/brassdeep) · [Demo](previews/brassdeep/brassdeep-v0.1.0-preview.png) · [Guide](docs/BRASSDEEP.md)
 
 [Goldcurrent](showcase/goldcurrent-v0.1.0-contact-sheet.png) · [Models](portable/goldcurrent) · [Demo](previews/goldcurrent/goldcurrent-v0.1.0-preview.png) · [Guide](docs/GOLDCURRENT.md)
