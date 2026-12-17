@@ -1,0 +1,428 @@
+{
+  "quillrun.dial": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.66939,
+        0,
+        -0.422
+      ],
+      [
+        0.66939,
+        1.98839,
+        0.422
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9385,
+          0
+        ],
+        "size": [
+          1.083,
+          1.877,
+          0.369
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Route dial from Quillrun   /   Message station",
+    "dimensions_m": [
+      1.33878,
+      1.98839,
+      0.844
+    ],
+    "file": "portable/quillrun/dial.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Route dial",
+    "pivot": "ground",
+    "preview": "previews/quillrun/dial.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d6c0af1cfc8206458dbae2512877d393d6a467748db5af4776e7ccd1998d86ee",
+    "sockets_m": {},
+    "source": "source/quillrun.py#dial",
+    "style": "stylized-low-poly",
+    "subcategory": "dial",
+    "tags": [
+      "dispatch",
+      "compass"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 436,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quillrun.satchel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.578,
+        0.0,
+        -0.323
+      ],
+      [
+        0.578,
+        1.754,
+        0.369
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.826,
+          0
+        ],
+        "size": [
+          0.91,
+          1.652,
+          0.449
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Courier frame from Quillrun   /   Message station",
+    "dimensions_m": [
+      1.156,
+      1.754,
+      0.692
+    ],
+    "file": "portable/quillrun/satchel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Courier frame",
+    "pivot": "ground",
+    "preview": "previews/quillrun/satchel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "937dabf3648756d7b2065ba3c53bbcc9011abc6a1b43b3452a427dea32f5c4ee",
+    "sockets_m": {},
+    "source": "source/quillrun.py#satchel",
+    "style": "stylized-low-poly",
+    "subcategory": "satchel",
+    "tags": [
+      "satchel",
+      "hook"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 164,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quillrun.signal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.819,
+        0.0,
+        -0.447
+      ],
+      [
+        0.819,
+        3.097,
+        0.447
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.4205,
+          0
+        ],
+        "size": [
+          1.451,
+          2.841,
+          0.356
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Signal shutter from Quillrun   /   Message station",
+    "dimensions_m": [
+      1.638,
+      3.097,
+      0.894
+    ],
+    "file": "portable/quillrun/signal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Signal shutter",
+    "pivot": "ground",
+    "preview": "previews/quillrun/signal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8742094811d049452715afba5388fed1a3b07ba2e2660a2ab5181524e615637a",
+    "sockets_m": {},
+    "source": "source/quillrun.py#signal",
+    "style": "stylized-low-poly",
+    "subcategory": "signal",
+    "tags": [
+      "coded",
+      "slats"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quillrun.spools": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.687,
+        0.0,
+        -0.4375
+      ],
+      [
+        0.687,
+        1.0555,
+        0.421
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3545,
+          0
+        ],
+        "size": [
+          1.334,
+          0.709,
+          0.822
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spool chest from Quillrun   /   Message station",
+    "dimensions_m": [
+      1.374,
+      1.0555,
+      0.8585
+    ],
+    "file": "portable/quillrun/spools.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spool chest",
+    "pivot": "ground",
+    "preview": "previews/quillrun/spools.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "215418df4e0a3e6b9c3a33de52dcd3fd68b7df3ff201608fd42325df5b2b2630",
+    "sockets_m": {},
+    "source": "source/quillrun.py#spools",
+    "style": "stylized-low-poly",
+    "subcategory": "spools",
+    "tags": [
+      "message",
+      "thread"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quillrun.trap": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.661,
+        0.0,
+        -0.4995
+      ],
+      [
+        0.661,
+        0.965,
+        0.445
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4515,
+          0
+        ],
+        "size": [
+          1.131,
+          0.903,
+          0.804
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Return trap from Quillrun   /   Message station",
+    "dimensions_m": [
+      1.322,
+      0.965,
+      0.9445
+    ],
+    "file": "portable/quillrun/trap.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Return trap",
+    "pivot": "ground",
+    "preview": "previews/quillrun/trap.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b40e7261d1c74f6b62e3662466ae6b6ccc9e151d60593b79189766e521fa14ca",
+    "sockets_m": {},
+    "source": "source/quillrun.py#trap",
+    "style": "stylized-low-poly",
+    "subcategory": "trap",
+    "tags": [
+      "pigeon",
+      "entrance"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 292,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quillrun.tubes": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6485,
+        0.0,
+        -0.28
+      ],
+      [
+        0.6485,
+        1.304,
+        0.318
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6455,
+          0
+        ],
+        "size": [
+          1.213,
+          1.291,
+          0.498
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dispatch tubes from Quillrun   /   Message station",
+    "dimensions_m": [
+      1.297,
+      1.304,
+      0.598
+    ],
+    "file": "portable/quillrun/tubes.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dispatch tubes",
+    "pivot": "ground",
+    "preview": "previews/quillrun/tubes.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fb2817a9b77ef703c853508a37748e7233bf8d15aed709f507ed3848a4e340e6",
+    "sockets_m": {},
+    "source": "source/quillrun.py#tubes",
+    "style": "stylized-low-poly",
+    "subcategory": "tubes",
+    "tags": [
+      "scroll",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 744,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
