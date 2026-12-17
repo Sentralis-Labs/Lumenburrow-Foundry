@@ -70,6 +70,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Teabrim | source/teabrim.py | Original AI-assisted enchanted tea service and ingredient icons drawn on a pixel grid with a derived atlas. |
 | Driftlane | source/driftlane.py | Original AI-assisted snowbank and cobbled street tiles drawn on a pixel grid with a derived atlas. |
 | Latchwell | source/latchwell.py | Original AI-assisted dungeon mechanism glyphs drawn on a pixel grid with a derived atlas. |
+| Moontide | source/moontide.py | Original AI-assisted lantern festival stalls, decorations and parade masks drawn on a pixel grid with a derived atlas. |
 | Pantry Row | source/pantry.py | Original AI-assisted provisions drawn on a pixel grid with a derived atlas. |
 | Bookhaven | source/bookhaven.py, source/mesh.py | Original AI-assisted library furnishings in walnut and brass. |
 | Gilden | source/gilden.py, source/mesh.py | Original AI-assisted modular shop facades. |
