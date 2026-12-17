@@ -1,0 +1,428 @@
+{
+  "pomerill.board": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.895,
+        0.0,
+        -0.4535
+      ],
+      [
+        0.895,
+        0.6665,
+        0.4535
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.297,
+          0
+        ],
+        "size": [
+          1.749,
+          0.594,
+          0.868
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Press board from Pomerill   /   Press yard",
+    "dimensions_m": [
+      1.79,
+      0.6665,
+      0.907
+    ],
+    "file": "portable/pomerill/board.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Press board",
+    "pivot": "ground",
+    "preview": "previews/pomerill/board.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "53abe45b30cf88a2d87c48a58b6d81ea0d4b01f39de565abc823910fee8a10f3",
+    "sockets_m": {},
+    "source": "source/pomerill.py#board",
+    "style": "stylized-low-poly",
+    "subcategory": "board",
+    "tags": [
+      "draining",
+      "slats"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pomerill.cask": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6095,
+        0.0,
+        -0.777
+      ],
+      [
+        0.6095,
+        1.47661,
+        1.074
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.713,
+          0
+        ],
+        "size": [
+          1.227,
+          1.426,
+          1.57
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Barrel stand from Pomerill   /   Press yard",
+    "dimensions_m": [
+      1.219,
+      1.47661,
+      1.851
+    ],
+    "file": "portable/pomerill/cask.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Barrel stand",
+    "pivot": "ground",
+    "preview": "previews/pomerill/cask.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2b77ec79c9c9a2453e2f707ac881f07b251da2ceb42cfe3472d667f716e199e3",
+    "sockets_m": {},
+    "source": "source/pomerill.py#cask",
+    "style": "stylized-low-poly",
+    "subcategory": "cask",
+    "tags": [
+      "wooden",
+      "tap"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 376,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pomerill.crusher": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.82257,
+        0.0,
+        -0.517
+      ],
+      [
+        1.48857,
+        1.92556,
+        0.517
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7365,
+          0
+        ],
+        "size": [
+          1.548,
+          1.473,
+          0.981
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lever crusher from Pomerill   /   Press yard",
+    "dimensions_m": [
+      2.31114,
+      1.92556,
+      1.034
+    ],
+    "file": "portable/pomerill/crusher.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lever crusher",
+    "pivot": "ground",
+    "preview": "previews/pomerill/crusher.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a952de19444648314b21b5999553c5fb6966ae53e307593570fcc98dfd639d47",
+    "sockets_m": {},
+    "source": "source/pomerill.py#crusher",
+    "style": "stylized-low-poly",
+    "subcategory": "crusher",
+    "tags": [
+      "fruit",
+      "press"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 464,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pomerill.fruit": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.054,
+        0,
+        -0.32431
+      ],
+      [
+        1.054,
+        0.653,
+        0.32431
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3105,
+          0
+        ],
+        "size": [
+          2.079,
+          0.621,
+          0.652
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sorting baskets from Pomerill   /   Press yard",
+    "dimensions_m": [
+      2.108,
+      0.653,
+      0.64862
+    ],
+    "file": "portable/pomerill/fruit.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sorting baskets",
+    "pivot": "ground",
+    "preview": "previews/pomerill/fruit.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c785baea7f0c0a3c075de95809638deb4d3bff58f935acebae56ac823211b9ad",
+    "sockets_m": {},
+    "source": "source/pomerill.py#fruit",
+    "style": "stylized-low-poly",
+    "subcategory": "fruit",
+    "tags": [
+      "graded",
+      "fruit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 1080,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pomerill.mill": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.131,
+        0,
+        -1.10264
+      ],
+      [
+        1.735,
+        1.486,
+        1.10264
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.469,
+          0
+        ],
+        "size": [
+          2.137,
+          0.938,
+          2.134
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stone mill from Pomerill   /   Press yard",
+    "dimensions_m": [
+      2.866,
+      1.486,
+      2.20528
+    ],
+    "file": "portable/pomerill/mill.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stone mill",
+    "pivot": "ground",
+    "preview": "previews/pomerill/mill.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1ca39dc875b32bd066d5f18468c14eac0729ab5643052ee3ac017aa1d651e583",
+    "sockets_m": {},
+    "source": "source/pomerill.py#mill",
+    "style": "stylized-low-poly",
+    "subcategory": "mill",
+    "tags": [
+      "apple",
+      "roller"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 696,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pomerill.tub": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.657,
+        0,
+        -0.657
+      ],
+      [
+        0.657,
+        0.64,
+        0.657
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.299,
+          0
+        ],
+        "size": [
+          1.187,
+          0.598,
+          1.189
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pomace tub from Pomerill   /   Press yard",
+    "dimensions_m": [
+      1.314,
+      0.64,
+      1.314
+    ],
+    "file": "portable/pomerill/tub.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pomace tub",
+    "pivot": "ground",
+    "preview": "previews/pomerill/tub.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "90e38943aab790707a76306b166136f5bee2ea096c0c1643abb774ffc6082443",
+    "sockets_m": {},
+    "source": "source/pomerill.py#tub",
+    "style": "stylized-low-poly",
+    "subcategory": "tub",
+    "tags": [
+      "crushed",
+      "pulp"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 428,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
