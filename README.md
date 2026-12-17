@@ -1,5 +1,11 @@
 # Lumenburrow Foundry
 
+[Oatsway](showcase/oatsway-v0.1.0-contact-sheet.png) · [Models](portable/oatsway) · [Demo](previews/oatsway/oatsway-v0.1.0-preview.png) · [Guide](docs/OATSWAY.md)
+
+[Rushmere](showcase/rushmere-v0.1.0-contact-sheet.png) · [Models](portable/rushmere) · [Demo](previews/rushmere/rushmere-v0.1.0-preview.png) · [Guide](docs/RUSHMERE.md)
+
+[Bronzechime](showcase/bronzechime-v0.1.0-contact-sheet.png) · [Models](portable/bronzechime) · [Demo](previews/bronzechime/bronzechime-v0.1.0-preview.png) · [Guide](docs/BRONZECHIME.md)
+
 [Sleetstar](showcase/sleetstar-v0.1.0-contact-sheet.png) · [Models](portable/sleetstar) · [Demo](previews/sleetstar/sleetstar-v0.1.0-preview.png) · [Guide](docs/SLEETSTAR.md)
 
 [Parkbend](showcase/parkbend-v0.1.0-contact-sheet.png) · [Models](portable/parkbend) · [Demo](previews/parkbend/parkbend-v0.1.0-preview.png) · [Guide](docs/PARKBEND.md)
