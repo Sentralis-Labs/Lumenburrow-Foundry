@@ -1,0 +1,42 @@
+name: Prepare review sheets
+on:
+  pull_request:
+    paths: ['.github/workflows/review-sheets.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Retrieve the three pre-reviewed public build inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/17066986459/zip" > "$RUNNER_TEMP/0.zip"
+          echo "4f41324723596d8181e0ad0e86e675892fa42fd6a17f0bc53987628aeea216c6  $RUNNER_TEMP/0.zip" | sha256sum -c -
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/17065518450/zip" > "$RUNNER_TEMP/1.zip"
+          echo "46ffe4c55c68968787d70acbf0fc27a7caf8f0720698eefc4e0a570aed789fa2  $RUNNER_TEMP/1.zip" | sha256sum -c -
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/17067147058/zip" > "$RUNNER_TEMP/2.zip"
+          echo "5d2ca23fb749cc035384dc94aaaed1c1391880f6f9b85e272b22580b2755a072  $RUNNER_TEMP/2.zip" | sha256sum -c -
+      - name: Reduce public contact sheets for review
+        run: |
+          python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 - <<'PY'
+          from tools.review_png import compact, check
+          import base64, os, zipfile
+          from pathlib import Path
+          for i, name in enumerate(["candidates/cinderfair-v0.1.1-contact-sheet.png","wayside/wayside-v0.1.0-rc1-contact-sheet.png","wayfinding-v0.1.0-rc1-contact-sheet.png"]):
+              with zipfile.ZipFile(Path(os.environ["RUNNER_TEMP"], str(i)+".zip")) as source:
+                  path = Path(name).name
+                  data = compact(source.read(name))
+                  Path(path).write_bytes(data)
+                  check(path)
+                  encoded = base64.b64encode(data).decode()
+                  for n in range(0,len(encoded),2048):
+                      print(f"REVIEW_PNG_{i}_{n}={encoded[n:n+2048]}")
+          PY
