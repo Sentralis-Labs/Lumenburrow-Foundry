@@ -1,0 +1,7 @@
+# Sedgehide · 0.1.0
+
+[Contact sheet](../showcase/sedgehide-v0.1.0-contact-sheet.png) · [Demo](../previews/sedgehide/sedgehide-v0.1.0-preview.png) · [Catalog](../catalog/sedgehide.json) · [Recipe](../source/sedgehide.py)
+
+Set hide and corner centers 2.4 m apart. Rest the bench and cane screens at deck height, 0.6 m. Use the deck proxies for walking. The low rails on the trail are visual details.
+
+Import the CC0 GLBs in meters, with +Y up, ground pivots and vertex colors. Add the catalog proxy boxes separately using local centers and full sizes. Layout tuples give author X, depth, elevation and yaw in degrees. In Godot use (X, elevation, −depth). Hosted Blender 5.3.0 renders the collection. Godot 4.8 stable checks geometry, proxy centers and a capsule route. No Studio session or release.
