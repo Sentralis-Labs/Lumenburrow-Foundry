@@ -1,0 +1,452 @@
+{
+  "westmere.chute": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3825,
+        0.0,
+        -0.582
+      ],
+      [
+        0.3825,
+        1.628,
+        0.582
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.74,
+          0
+        ],
+        "size": [
+          0.71,
+          1.48,
+          1.068
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bagging chute from Westmere   /   Flour mill",
+    "dimensions_m": [
+      0.765,
+      1.628,
+      1.164
+    ],
+    "file": "portable/westmere/chute.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bagging chute",
+    "pivot": "ground",
+    "preview": "previews/westmere/chute.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8e156b5e9934709befddcf6b5805c5750e7d270c1038411b4f92c8744faf9c4a",
+    "sockets_m": {},
+    "source": "source/westmere.py#chute",
+    "style": "stylized-low-poly",
+    "subcategory": "chute",
+    "tags": [
+      "sack",
+      "filling"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 246,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "westmere.gear": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.808,
+        0.0,
+        -0.616
+      ],
+      [
+        0.801,
+        1.338,
+        0.616
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.58,
+          0
+        ],
+        "size": [
+          1.27,
+          1.16,
+          0.67
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Geared shaft from Westmere   /   Flour mill",
+    "dimensions_m": [
+      1.609,
+      1.338,
+      1.232
+    ],
+    "file": "portable/westmere/gear.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Geared shaft",
+    "pivot": "ground",
+    "preview": "previews/westmere/gear.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a665a68ae86ee5b2c76fd78f387fb0dbf60082f2689f1e3843c79ca6a642e494",
+    "sockets_m": {},
+    "source": "source/westmere.py#gear",
+    "style": "stylized-low-poly",
+    "subcategory": "gear",
+    "tags": [
+      "cog",
+      "axle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "westmere.grain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5475,
+        0.0,
+        -0.495
+      ],
+      [
+        0.5475,
+        1.5775,
+        0.495
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.77,
+          0
+        ],
+        "size": [
+          1.04,
+          1.54,
+          0.953
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grain hopper from Westmere   /   Flour mill",
+    "dimensions_m": [
+      1.095,
+      1.5775,
+      0.99
+    ],
+    "file": "portable/westmere/grain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grain hopper",
+    "pivot": "ground",
+    "preview": "previews/westmere/grain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d7a62b3efccce9d39ad9bcc9322804201c97dbfacca0c19c3a84866d8910bc0b",
+    "sockets_m": {},
+    "source": "source/westmere.py#grain",
+    "style": "stylized-low-poly",
+    "subcategory": "grain",
+    "tags": [
+      "hopper",
+      "grain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 176,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "westmere.grist": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.719,
+        0,
+        -0.70097
+      ],
+      [
+        0.719,
+        1.1385,
+        0.70097
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.255,
+          0
+        ],
+        "size": [
+          1.32,
+          0.51,
+          1.32
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Millstones from Westmere   /   Flour mill",
+    "dimensions_m": [
+      1.438,
+      1.1385,
+      1.40194
+    ],
+    "file": "portable/westmere/grist.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Millstones",
+    "pivot": "ground",
+    "preview": "previews/westmere/grist.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "37832308c5fdf8b20cebcfaeeef9cccd4ad19b93c7b4530e55241e4bc2e6466f",
+    "sockets_m": {},
+    "source": "source/westmere.py#grist",
+    "style": "stylized-low-poly",
+    "subcategory": "grist",
+    "tags": [
+      "flour",
+      "grinder"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "westmere.sails": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.49,
+        0.0,
+        -0.176
+      ],
+      [
+        3.49,
+        7.05,
+        0.324
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Sail cross from Westmere   /   Flour mill",
+    "dimensions_m": [
+      6.98,
+      7.05,
+      0.5
+    ],
+    "file": "portable/westmere/sails.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sail cross",
+    "pivot": "ground",
+    "preview": "previews/westmere/sails.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9dec7b603a3b7897269e3198a7cd5e9855f24701533a2451e8adaee7049508a8",
+    "sockets_m": {},
+    "source": "source/westmere.py#sails",
+    "style": "stylized-low-poly",
+    "subcategory": "sails",
+    "tags": [
+      "wind",
+      "rotor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 508,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "westmere.tower": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.06708,
+        0,
+        -2.06708
+      ],
+      [
+        2.06708,
+        7.664,
+        2.14408
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.912,
+          -1.623
+        ],
+        "size": [
+          2.53,
+          5.824,
+          0.563
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.999,
+          1.461
+        ],
+        "size": [
+          3.116,
+          3.314,
+          1.11
+        ]
+      },
+      {
+        "center": [
+          -1.114,
+          1.162,
+          0.344
+        ],
+        "size": [
+          1.337,
+          2.324,
+          3.101
+        ]
+      },
+      {
+        "center": [
+          1.114,
+          1.162,
+          0.344
+        ],
+        "size": [
+          1.337,
+          2.324,
+          3.101
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mill tower from Westmere   /   Flour mill",
+    "dimensions_m": [
+      4.13416,
+      7.664,
+      4.21116
+    ],
+    "file": "portable/westmere/tower.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mill tower",
+    "pivot": "ground",
+    "preview": "previews/westmere/tower.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9c3b46225646f9155e43ff21109b56c398093887b58168579401d553e99725e5",
+    "sockets_m": {},
+    "source": "source/westmere.py#tower",
+    "style": "stylized-low-poly",
+    "subcategory": "tower",
+    "tags": [
+      "stone",
+      "entry",
+      "roof"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 768,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
