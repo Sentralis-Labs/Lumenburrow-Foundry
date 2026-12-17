@@ -1,0 +1,415 @@
+{
+  "wickglass.barograph": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.682,
+        0.0,
+        -0.394
+      ],
+      [
+        0.682,
+        0.8655,
+        0.394
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4195,
+          0
+        ],
+        "size": [
+          1.309,
+          0.839,
+          0.748
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Barograph from Wickglass   /   Signal equipment",
+    "dimensions_m": [
+      1.364,
+      0.8655,
+      0.788
+    ],
+    "file": "portable/wickglass/barograph.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Barograph",
+    "pivot": "ground",
+    "preview": "previews/wickglass/barograph.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c9d64470913bc648bb5af94119add61ae70faae5270a61fae6f074ca888f2b4f",
+    "sockets_m": {},
+    "source": "source/wickglass.py#barograph",
+    "style": "stylized-low-poly",
+    "subcategory": "barograph",
+    "tags": [
+      "pressure",
+      "recorder"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "fantasy"
+    ],
+    "triangles": 720,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wickglass.cradle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.93412,
+        0.0,
+        -0.6159
+      ],
+      [
+        0.93412,
+        1.07039,
+        0.6159
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.432,
+          0
+        ],
+        "size": [
+          1.589,
+          0.864,
+          1.024
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lens carriage from Wickglass   /   Signal equipment",
+    "dimensions_m": [
+      1.86824,
+      1.07039,
+      1.2318
+    ],
+    "file": "portable/wickglass/cradle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lens carriage",
+    "pivot": "ground",
+    "preview": "previews/wickglass/cradle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d87f4e950271e7d351cf8b244df58babc417c2f7bb4f0eaaa0567f69824a2ebb",
+    "sockets_m": {},
+    "source": "source/wickglass.py#cradle",
+    "style": "stylized-low-poly",
+    "subcategory": "cradle",
+    "tags": [
+      "maintenance",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "fantasy"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wickglass.fog": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.774,
+        0,
+        -0.669
+      ],
+      [
+        0.774,
+        2.194,
+        1.157
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0185,
+          0
+        ],
+        "size": [
+          0.898,
+          2.037,
+          1.396
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fog trumpet from Wickglass   /   Signal equipment",
+    "dimensions_m": [
+      1.548,
+      2.194,
+      1.826
+    ],
+    "file": "portable/wickglass/fog.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fog trumpet",
+    "pivot": "ground",
+    "preview": "previews/wickglass/fog.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5ef6536cd834277cd53186a4073030e3c8977bf3682471542e5aabc825644560",
+    "sockets_m": {},
+    "source": "source/wickglass.py#fog",
+    "style": "stylized-low-poly",
+    "subcategory": "fog",
+    "tags": [
+      "warning",
+      "horn"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "fantasy"
+    ],
+    "triangles": 708,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wickglass.lens": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.669,
+        0,
+        -0.669
+      ],
+      [
+        0.669,
+        1.988,
+        0.739
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.961,
+          0
+        ],
+        "size": [
+          1.113,
+          1.922,
+          1.064
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fresnel assembly from Wickglass   /   Signal equipment",
+    "dimensions_m": [
+      1.338,
+      1.988,
+      1.408
+    ],
+    "file": "portable/wickglass/lens.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fresnel assembly",
+    "pivot": "ground",
+    "preview": "previews/wickglass/lens.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9ec88e470cf04bdfed26cbb107d0eb17f2ccfa31a245dabd062d671f64559d7a",
+    "sockets_m": {},
+    "source": "source/wickglass.py#lens",
+    "style": "stylized-low-poly",
+    "subcategory": "lens",
+    "tags": [
+      "stepped",
+      "lens"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "fantasy"
+    ],
+    "triangles": 1152,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wickglass.pump": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.772,
+        0.0,
+        -0.4315
+      ],
+      [
+        0.772,
+        2.07532,
+        0.4315
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.544,
+          0
+        ],
+        "size": [
+          1.495,
+          1.088,
+          0.788
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Keeper pump from Wickglass   /   Signal equipment",
+    "dimensions_m": [
+      1.544,
+      2.07532,
+      0.863
+    ],
+    "file": "portable/wickglass/pump.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Keeper pump",
+    "pivot": "ground",
+    "preview": "previews/wickglass/pump.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "92afe264a0c8318c8aa0c62fcdc97eea7d4f47def1eb820121ded14ee440847c",
+    "sockets_m": {},
+    "source": "source/wickglass.py#pump",
+    "style": "stylized-low-poly",
+    "subcategory": "pump",
+    "tags": [
+      "lamp",
+      "oil"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "fantasy"
+    ],
+    "triangles": 604,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wickglass.wicks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.467,
+        0.0,
+        -0.318
+      ],
+      [
+        0.467,
+        0.7815,
+        0.2975
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Wick case from Wickglass   /   Signal equipment",
+    "dimensions_m": [
+      0.934,
+      0.7815,
+      0.6155
+    ],
+    "file": "portable/wickglass/wicks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wick case",
+    "pivot": "ground",
+    "preview": "previews/wickglass/wicks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d7a39f724b77c5a4a3cdfe9edf44d8a11eac099103c7eb019214ac8dfb6d14d6",
+    "sockets_m": {},
+    "source": "source/wickglass.py#wicks",
+    "style": "stylized-low-poly",
+    "subcategory": "wicks",
+    "tags": [
+      "rolled",
+      "cotton"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "fantasy"
+    ],
+    "triangles": 588,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
