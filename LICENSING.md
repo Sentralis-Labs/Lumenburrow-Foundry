@@ -77,6 +77,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Tidebrim | source/tidebrim.py | Original AI-assisted coastal tidepool sprites and shoreline debris drawn on a pixel grid with a derived atlas. |
 | Rivetkit | source/rivetkit.py | Original AI-assisted tool repair and upgrade status icons drawn on a pixel grid with a derived atlas. |
 | Leafscurry | source/leafscurry.py | Original AI-assisted small woodland creatures and forest floor sprites drawn on a pixel grid with a derived atlas. |
+| Cragroute | source/cragroute.py | Original AI-assisted transparent mountain path and stair junction tiles drawn on a pixel grid with a derived atlas. |
 | Pantry Row | source/pantry.py | Original AI-assisted provisions drawn on a pixel grid with a derived atlas. |
 | Bookhaven | source/bookhaven.py, source/mesh.py | Original AI-assisted library furnishings in walnut and brass. |
 | Gilden | source/gilden.py, source/mesh.py | Original AI-assisted modular shop facades. |
