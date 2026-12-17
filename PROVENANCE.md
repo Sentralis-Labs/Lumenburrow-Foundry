@@ -218,3 +218,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Violetbay | source/violetbay.py | Original AI-assisted sixteen flowering wisteria and pergola sprites drawn on a pixel grid with a derived atlas. |
 | Ridgecrop | source/ridgecrop.py, source/mesh.py | Original AI-assisted root crop beds, lifting fork, riddle and fresh produce. |
 | Bankroot | source/bankroot.py, source/mesh.py | Original AI-assisted turf root cellar entrance, aisle and produce storage fixtures. |
+| Washwheel | source/washwheel.py | Original AI-assisted sixteen car wash tunnel, detailing and forecourt sprites drawn on a pixel grid with a derived atlas. |
