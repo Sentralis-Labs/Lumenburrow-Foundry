@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Snareway](showcase/snareway-v0.1.0-contact-sheet.png) · [Models](portable/snareway) · [Demo](previews/snareway/snareway-v0.1.0-preview.png) · [Guide](docs/SNAREWAY.md)
+
+[Orbsilk](showcase/orbsilk-v0.1.0-contact-sheet.png) · [Models](portable/orbsilk) · [Demo](previews/orbsilk/orbsilk-v0.1.0-preview.png) · [Guide](docs/ORBSILK.md)
+
 [Vacrow](showcase/vacrow-v0.1.0-contact-sheet.png) · [Models](portable/vacrow) · [Demo](previews/vacrow/vacrow-v0.1.0-preview.png) · [Guide](docs/VACROW.md)
 
 [Jetlane](showcase/jetlane-v0.1.0-contact-sheet.png) · [Models](portable/jetlane) · [Demo](previews/jetlane/jetlane-v0.1.0-preview.png) · [Guide](docs/JETLANE.md)

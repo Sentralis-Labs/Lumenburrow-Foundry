@@ -1,0 +1,439 @@
+{
+  "snareway.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.206,
+        0,
+        -0.476
+      ],
+      [
+        2.206,
+        3.682,
+        0.476
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.73,
+          1.343,
+          0
+        ],
+        "size": [
+          0.839,
+          2.686,
+          0.826
+        ]
+      },
+      {
+        "center": [
+          1.73,
+          1.343,
+          0
+        ],
+        "size": [
+          0.839,
+          2.686,
+          0.826
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.021,
+          0
+        ],
+        "size": [
+          2.685,
+          1.092,
+          0.604
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Web arch from Snareway   /   The webbed hollows",
+    "dimensions_m": [
+      4.412,
+      3.682,
+      0.952
+    ],
+    "file": "portable/snareway/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Web arch",
+    "pivot": "ground",
+    "preview": "previews/snareway/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "00b77f2edb186b3a55fbd15865d235ef6bb7c9b5b6da55925ee1bcd16cd12958",
+    "sockets_m": {},
+    "source": "source/snareway.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "slate",
+      "gate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 908,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "snareway.bridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.25,
+        0.0,
+        -1.25
+      ],
+      [
+        1.25,
+        0.26819,
+        1.25
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.126,
+          0
+        ],
+        "size": [
+          2.5,
+          0.252,
+          2.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Silk bridge from Snareway   /   The webbed hollows",
+    "dimensions_m": [
+      2.5,
+      0.26819,
+      2.5
+    ],
+    "file": "portable/snareway/bridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Silk bridge",
+    "pivot": "ground",
+    "preview": "previews/snareway/bridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "64a48053a5adfa615a1c03bec093469604ef3ed95997213106cfada60b80b280",
+    "sockets_m": {},
+    "source": "source/snareway.py#bridge",
+    "style": "stylized-low-poly",
+    "subcategory": "bridge",
+    "tags": [
+      "strand",
+      "deck"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "snareway.cart": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.82,
+        0.0,
+        -0.7245
+      ],
+      [
+        0.82,
+        1.504,
+        1.755
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.567,
+          0
+        ],
+        "size": [
+          1.506,
+          1.134,
+          1.473
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stranded cart from Snareway   /   The webbed hollows",
+    "dimensions_m": [
+      1.64,
+      1.504,
+      2.4795
+    ],
+    "file": "portable/snareway/cart.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stranded cart",
+    "pivot": "ground",
+    "preview": "previews/snareway/cart.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f3697601d534ecba240556686e25ac3028299bf9edde3ea8f3e7cad46d5037d9",
+    "sockets_m": {},
+    "source": "source/snareway.py#cart",
+    "style": "stylized-low-poly",
+    "subcategory": "cart",
+    "tags": [
+      "wrapped",
+      "cargo"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 592,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "snareway.column": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.476,
+        0,
+        -0.476
+      ],
+      [
+        0.476,
+        2.731,
+        0.501
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3605,
+          0
+        ],
+        "size": [
+          0.716,
+          2.721,
+          0.712
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spun pillar from Snareway   /   The webbed hollows",
+    "dimensions_m": [
+      0.952,
+      2.731,
+      0.977
+    ],
+    "file": "portable/snareway/column.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spun pillar",
+    "pivot": "ground",
+    "preview": "previews/snareway/column.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4d45d41d3ed9829af5d30e29b8a9b2d076a146bdea8751051ad8671b644669f1",
+    "sockets_m": {},
+    "source": "source/snareway.py#column",
+    "style": "stylized-low-poly",
+    "subcategory": "column",
+    "tags": [
+      "silk",
+      "winding"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 536,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "snareway.supplies": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.512,
+        0,
+        -0.512
+      ],
+      [
+        0.512,
+        2.357,
+        0.5266
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Supply cocoon from Snareway   /   The webbed hollows",
+    "dimensions_m": [
+      1.024,
+      2.357,
+      1.0386
+    ],
+    "file": "portable/snareway/supplies.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Supply cocoon",
+    "pivot": "ground",
+    "preview": "previews/snareway/supplies.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3bd9541940e5d87d389230b0e905688d91c11f65aa467f7e60455933c06c84ce",
+    "sockets_m": {},
+    "source": "source/snareway.py#supplies",
+    "style": "stylized-low-poly",
+    "subcategory": "supplies",
+    "tags": [
+      "bound",
+      "chest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "snareway.wall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.4115,
+        0.0,
+        -0.251
+      ],
+      [
+        1.4115,
+        2.66465,
+        0.4225
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3115,
+          0
+        ],
+        "size": [
+          2.746,
+          2.623,
+          0.576
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wall snare from Snareway   /   The webbed hollows",
+    "dimensions_m": [
+      2.823,
+      2.66465,
+      0.6735
+    ],
+    "file": "portable/snareway/wall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wall snare",
+    "pivot": "ground",
+    "preview": "previews/snareway/wall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "207ceaba1b2526d6d1663d292e478993f361a60d461005e6d0c29fb7d2a3e880",
+    "sockets_m": {},
+    "source": "source/snareway.py#wall",
+    "style": "stylized-low-poly",
+    "subcategory": "wall",
+    "tags": [
+      "radial",
+      "web"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 640,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

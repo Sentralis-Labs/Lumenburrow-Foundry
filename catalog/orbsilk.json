@@ -1,0 +1,376 @@
+{
+  "orbsilk.burrow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.17567,
+        0,
+        -1.30373
+      ],
+      [
+        1.1856,
+        0.8046,
+        1.30373
+      ]
+    ],
+    "category": "animal",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Burrow spider from Orbsilk   /   The webbed hollows",
+    "dimensions_m": [
+      2.36127,
+      0.8046,
+      2.60746
+    ],
+    "file": "portable/orbsilk/burrow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Burrow spider",
+    "pivot": "ground",
+    "preview": "previews/orbsilk/burrow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "949d4b094bd721fb86da7d57858f308a82938738ee4fe2a831cad686ca21f970",
+    "sockets_m": {},
+    "source": "source/orbsilk.py#burrow",
+    "style": "stylized-low-poly",
+    "subcategory": "burrow",
+    "tags": [
+      "overlapping",
+      "plates"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 956,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orbsilk.clutch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.797,
+        0,
+        -0.75799
+      ],
+      [
+        0.797,
+        0.391,
+        0.75799
+      ]
+    ],
+    "category": "animal",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Hatchlings from Orbsilk   /   The webbed hollows",
+    "dimensions_m": [
+      1.594,
+      0.391,
+      1.51598
+    ],
+    "file": "portable/orbsilk/clutch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hatchlings",
+    "pivot": "ground",
+    "preview": "previews/orbsilk/clutch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "91a4382f7fffe4bd7525c511c762754d3e5ac7aab7dad2c177b786b45dabf5d1",
+    "sockets_m": {},
+    "source": "source/orbsilk.py#clutch",
+    "style": "stylized-low-poly",
+    "subcategory": "clutch",
+    "tags": [
+      "nursery",
+      "clutch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 800,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orbsilk.door": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.003,
+        0,
+        -1.11695
+      ],
+      [
+        1.032,
+        1.42093,
+        1.003
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.173,
+          0
+        ],
+        "size": [
+          1.721,
+          0.346,
+          1.706
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Trapdoor from Orbsilk   /   The webbed hollows",
+    "dimensions_m": [
+      2.035,
+      1.42093,
+      2.11995
+    ],
+    "file": "portable/orbsilk/door.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Trapdoor",
+    "pivot": "ground",
+    "preview": "previews/orbsilk/door.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f5c4ffbe46902353bcacc97d83a51046a8848c7bceb98d3c65751c7385674dcf",
+    "sockets_m": {},
+    "source": "source/orbsilk.py#door",
+    "style": "stylized-low-poly",
+    "subcategory": "door",
+    "tags": [
+      "stone",
+      "hatch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 648,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orbsilk.eggs": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.59859,
+        0,
+        -0.62493
+      ],
+      [
+        0.712,
+        1.992,
+        0.65644
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.858,
+          0
+        ],
+        "size": [
+          0.843,
+          1.716,
+          0.819
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Egg tower from Orbsilk   /   The webbed hollows",
+    "dimensions_m": [
+      1.31059,
+      1.992,
+      1.28137
+    ],
+    "file": "portable/orbsilk/eggs.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Egg tower",
+    "pivot": "ground",
+    "preview": "previews/orbsilk/eggs.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5373126285595ea9c1cba97f81e88226725e1997fc8501c571f16cc5f261b2e5",
+    "sockets_m": {},
+    "source": "source/orbsilk.py#eggs",
+    "style": "stylized-low-poly",
+    "subcategory": "eggs",
+    "tags": [
+      "silken",
+      "sacs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 932,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orbsilk.moult": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.83044,
+        0,
+        -1.23735
+      ],
+      [
+        0.83189,
+        0.78584,
+        1.18936
+      ]
+    ],
+    "category": "animal",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Hollow moult from Orbsilk   /   The webbed hollows",
+    "dimensions_m": [
+      1.66233,
+      0.78584,
+      2.42671
+    ],
+    "file": "portable/orbsilk/moult.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hollow moult",
+    "pivot": "ground",
+    "preview": "previews/orbsilk/moult.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fe81db0e66356c0c7e5e4b2bef07ddceaf4bf84345366b1d0929390bbbc48d2a",
+    "sockets_m": {},
+    "source": "source/orbsilk.py#moult",
+    "style": "stylized-low-poly",
+    "subcategory": "moult",
+    "tags": [
+      "split",
+      "shell"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 668,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orbsilk.weaver": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.50815,
+        0,
+        -1.31394
+      ],
+      [
+        1.51947,
+        1.499,
+        1.31394
+      ]
+    ],
+    "category": "animal",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Orb weaver from Orbsilk   /   The webbed hollows",
+    "dimensions_m": [
+      3.02762,
+      1.499,
+      2.62788
+    ],
+    "file": "portable/orbsilk/weaver.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Orb weaver",
+    "pivot": "ground",
+    "preview": "previews/orbsilk/weaver.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8b17d35f25afd70a6001acd8895104a206f8babc9ddfee526f4997f4b9cff6d0",
+    "sockets_m": {},
+    "source": "source/orbsilk.py#weaver",
+    "style": "stylized-low-poly",
+    "subcategory": "weaver",
+    "tags": [
+      "amber",
+      "spots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 964,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
