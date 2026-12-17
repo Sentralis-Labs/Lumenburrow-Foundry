@@ -1,0 +1,428 @@
+{
+  "brinepear.elbow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6,
+        0.0,
+        -0.6
+      ],
+      [
+        0.6,
+        0.61,
+        0.6
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3045,
+          0
+        ],
+        "size": [
+          1.198,
+          0.609,
+          1.19
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Canal bend from Brinepear   /   Orchard irrigation",
+    "dimensions_m": [
+      1.2,
+      0.61,
+      1.2
+    ],
+    "file": "portable/brinepear/elbow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Canal bend",
+    "pivot": "ground",
+    "preview": "previews/brinepear/elbow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6b79435407d597ec64054a3e4b756e2436fab92b955ea811824574d0559cf5e2",
+    "sockets_m": {},
+    "source": "source/brinepear.py#elbow",
+    "style": "stylized-low-poly",
+    "subcategory": "elbow",
+    "tags": [
+      "right",
+      "angle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "coastal"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinepear.pool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2305,
+        0.0,
+        -1.2295
+      ],
+      [
+        1.2305,
+        0.667,
+        1.2295
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.305,
+          0
+        ],
+        "size": [
+          2.398,
+          0.61,
+          2.398
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Settling pool from Brinepear   /   Orchard irrigation",
+    "dimensions_m": [
+      2.461,
+      0.667,
+      2.459
+    ],
+    "file": "portable/brinepear/pool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Settling pool",
+    "pivot": "ground",
+    "preview": "previews/brinepear/pool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aee541abe817dd5d9156618760ee127c75b399d6ee4144a4ab1b8dacc54f69c9",
+    "sockets_m": {},
+    "source": "source/brinepear.py#pool",
+    "style": "stylized-low-poly",
+    "subcategory": "pool",
+    "tags": [
+      "storage",
+      "basin"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "coastal"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinepear.pump": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.97256,
+        0,
+        -0.38708
+      ],
+      [
+        0.616,
+        2.01007,
+        0.38708
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.763,
+          0
+        ],
+        "size": [
+          0.683,
+          1.526,
+          0.675
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Orchard pump from Brinepear   /   Orchard irrigation",
+    "dimensions_m": [
+      1.58856,
+      2.01007,
+      0.77416
+    ],
+    "file": "portable/brinepear/pump.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Orchard pump",
+    "pivot": "ground",
+    "preview": "previews/brinepear/pump.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f1b83bfbec3999602964ffe8fbaa44a3ea923673ac346d2ecc706c62f7a24795",
+    "sockets_m": {},
+    "source": "source/brinepear.py#pump",
+    "style": "stylized-low-poly",
+    "subcategory": "pump",
+    "tags": [
+      "well",
+      "handle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "coastal"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinepear.screen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6,
+        0.0,
+        -0.6
+      ],
+      [
+        0.6,
+        0.861,
+        0.6
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.397,
+          0
+        ],
+        "size": [
+          1.198,
+          0.794,
+          1.192
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Raked screen from Brinepear   /   Orchard irrigation",
+    "dimensions_m": [
+      1.2,
+      0.861,
+      1.2
+    ],
+    "file": "portable/brinepear/screen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Raked screen",
+    "pivot": "ground",
+    "preview": "previews/brinepear/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "978fa0c3798ad9d03783390c6e25f0db1d7496685b642cc0f05410cae5a78803",
+    "sockets_m": {},
+    "source": "source/brinepear.py#screen",
+    "style": "stylized-low-poly",
+    "subcategory": "screen",
+    "tags": [
+      "filter",
+      "bars"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "coastal"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinepear.sluice": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6,
+        0.0,
+        -0.695
+      ],
+      [
+        0.6,
+        1.79141,
+        0.695
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.795,
+          0
+        ],
+        "size": [
+          1.198,
+          1.59,
+          1.19
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lifting sluice from Brinepear   /   Orchard irrigation",
+    "dimensions_m": [
+      1.2,
+      1.79141,
+      1.39
+    ],
+    "file": "portable/brinepear/sluice.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lifting sluice",
+    "pivot": "ground",
+    "preview": "previews/brinepear/sluice.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1e56f96f3b654ce7b444e917cf207081a2e5b368196e84329a633a6e33d1c8fb",
+    "sockets_m": {},
+    "source": "source/brinepear.py#sluice",
+    "style": "stylized-low-poly",
+    "subcategory": "sluice",
+    "tags": [
+      "gate",
+      "handle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "coastal"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinepear.trough": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2,
+        0.0,
+        -0.631
+      ],
+      [
+        1.2,
+        0.61,
+        0.631
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.304,
+          0
+        ],
+        "size": [
+          2.398,
+          0.608,
+          1.2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stone trough from Brinepear   /   Orchard irrigation",
+    "dimensions_m": [
+      2.4,
+      0.61,
+      1.262
+    ],
+    "file": "portable/brinepear/trough.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stone trough",
+    "pivot": "ground",
+    "preview": "previews/brinepear/trough.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7545707acd3e83d7a76bcbb3b18890aac63c2be0d1c4b49dcac254559e90153b",
+    "sockets_m": {},
+    "source": "source/brinepear.py#trough",
+    "style": "stylized-low-poly",
+    "subcategory": "trough",
+    "tags": [
+      "straight",
+      "channel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "coastal"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
