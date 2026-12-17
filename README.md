@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Roseling](showcase/roseling-v0.1.0-contact-sheet.png) · [Models](portable/roseling) · [Demo](previews/roseling/roseling-v0.1.0-preview.png) · [Guide](docs/ROSELING.md)
+
+[Brinehollow](showcase/brinehollow-v0.1.0-contact-sheet.png) · [Models](portable/brinehollow) · [Demo](previews/brinehollow/brinehollow-v0.1.0-preview.png) · [Guide](docs/BRINEHOLLOW.md)
+
 [Bellmoor](showcase/bellmoor-v0.1.0-contact-sheet.png) · [Models](portable/bellmoor) · [Demo](previews/bellmoor/bellmoor-v0.1.0-preview.png) · [Guide](docs/BELLMOOR.md)
 
 [Cloudmedusa](showcase/cloudmedusa-v0.1.0-contact-sheet.png) · [Models](portable/cloudmedusa) · [Demo](previews/cloudmedusa/cloudmedusa-v0.1.0-preview.png) · [Guide](docs/CLOUDMEDUSA.md)

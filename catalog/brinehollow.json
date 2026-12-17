@@ -1,0 +1,463 @@
+{
+  "brinehollow.bore": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.637,
+        0,
+        -0.60582
+      ],
+      [
+        0.637,
+        1.913,
+        0.98
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.786,
+          0
+        ],
+        "size": [
+          0.917,
+          1.572,
+          0.821
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Brine valve from Brinehollow   /   Cave salt works",
+    "dimensions_m": [
+      1.274,
+      1.913,
+      1.58582
+    ],
+    "file": "portable/brinehollow/bore.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Brine valve",
+    "pivot": "ground",
+    "preview": "previews/brinehollow/bore.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f7d943b4daacff8033d0400dbfddd8b6aae073db9f4d287366d114c134b6e4c4",
+    "sockets_m": {},
+    "source": "source/brinehollow.py#bore",
+    "style": "stylized-low-poly",
+    "subcategory": "bore",
+    "tags": [
+      "well",
+      "pump"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinehollow.pan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.6,
+        0.0,
+        -1.2
+      ],
+      [
+        1.6,
+        0.3675,
+        1.2
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.172,
+          0
+        ],
+        "size": [
+          3.2,
+          0.344,
+          2.4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Evaporation pan from Brinehollow   /   Cave salt works",
+    "dimensions_m": [
+      3.2,
+      0.3675,
+      2.4
+    ],
+    "file": "portable/brinehollow/pan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Evaporation pan",
+    "pivot": "ground",
+    "preview": "previews/brinehollow/pan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6a05b30b1db65c59949a58425c5a74fbc7e96ef078e32c782221b7bfcaeaa450",
+    "sockets_m": {},
+    "source": "source/brinehollow.py#pan",
+    "style": "stylized-low-poly",
+    "subcategory": "pan",
+    "tags": [
+      "brine",
+      "pool"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 452,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinehollow.pyramid": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.902,
+        0.0,
+        -0.834
+      ],
+      [
+        0.902,
+        1.565,
+        0.834
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5395,
+          0
+        ],
+        "size": [
+          1.683,
+          1.079,
+          1.628
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stacked halite from Brinehollow   /   Cave salt works",
+    "dimensions_m": [
+      1.804,
+      1.565,
+      1.668
+    ],
+    "file": "portable/brinehollow/pyramid.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stacked halite",
+    "pivot": "ground",
+    "preview": "previews/brinehollow/pyramid.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1b7d8c43a1f23bf2e4ad28c81be47de6c69d174b5e759eb17a6f5779854b2833",
+    "sockets_m": {},
+    "source": "source/brinehollow.py#pyramid",
+    "style": "stylized-low-poly",
+    "subcategory": "pyramid",
+    "tags": [
+      "salt",
+      "blocks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 386,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinehollow.rake": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.56,
+        0.0,
+        -0.417
+      ],
+      [
+        0.56,
+        1.97565,
+        0.0515
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Salt rake from Brinehollow   /   Cave salt works",
+    "dimensions_m": [
+      1.12,
+      1.97565,
+      0.4685
+    ],
+    "file": "portable/brinehollow/rake.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Salt rake",
+    "pivot": "ground",
+    "preview": "previews/brinehollow/rake.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1c5c0d238d87a23496294994f24f0a1b1ef0c43b94fcf20b7044775ac32b4110",
+    "sockets_m": {},
+    "source": "source/brinehollow.py#rake",
+    "style": "stylized-low-poly",
+    "subcategory": "rake",
+    "tags": [
+      "hand",
+      "tool"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinehollow.sled": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.584,
+        0.0,
+        -1.1315
+      ],
+      [
+        0.584,
+        0.718,
+        1.41854
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.397,
+          0
+        ],
+        "size": [
+          1.123,
+          0.794,
+          2.224
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Block dray from Brinehollow   /   Cave salt works",
+    "dimensions_m": [
+      1.168,
+      0.718,
+      2.55004
+    ],
+    "file": "portable/brinehollow/sled.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Block dray",
+    "pivot": "ground",
+    "preview": "previews/brinehollow/sled.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a3ac08cef3ebbc18553b18caa2d1ee092a1d74073bc7f20076d4faf82f1ee14d",
+    "sockets_m": {},
+    "source": "source/brinehollow.py#sled",
+    "style": "stylized-low-poly",
+    "subcategory": "sled",
+    "tags": [
+      "slab",
+      "sled"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinehollow.steps": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.17828,
+        0.0,
+        -1.077
+      ],
+      [
+        1.218,
+        1.76116,
+        1.0865
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1,
+          0.862
+        ],
+        "size": [
+          1.728,
+          0.2,
+          0.431
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.2,
+          0.431
+        ],
+        "size": [
+          1.728,
+          0.4,
+          0.431
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.30000000000000004,
+          0.0
+        ],
+        "size": [
+          1.728,
+          0.6000000000000001,
+          0.431
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.4,
+          -0.431
+        ],
+        "size": [
+          1.728,
+          0.8,
+          0.431
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.5,
+          -0.862
+        ],
+        "size": [
+          1.728,
+          1.0,
+          0.431
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Salt ascent from Brinehollow   /   Cave salt works",
+    "dimensions_m": [
+      2.39628,
+      1.76116,
+      2.1635
+    ],
+    "file": "portable/brinehollow/steps.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Salt ascent",
+    "pivot": "ground",
+    "preview": "previews/brinehollow/steps.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d211b5336adff87b86e4a6c372ef0c330133e1b3af724f341724c6386d85bf82",
+    "sockets_m": {},
+    "source": "source/brinehollow.py#steps",
+    "style": "stylized-low-poly",
+    "subcategory": "steps",
+    "tags": [
+      "halite",
+      "steps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 500,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

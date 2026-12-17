@@ -395,6 +395,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Teaweald | source/teaweald.py, source/mesh.py | Original AI-assisted tea processing equipment from withering bed to packed bricks. |
 | Cloudmedusa | source/cloudmedusa.py, source/mesh.py | Original AI-assisted fantasy jellyfish sky ferry with modular passenger basket and flight rig. |
 | Bellmoor | source/bellmoor.py, source/mesh.py | Original AI-assisted sky harbor tower, boarding span and airship station equipment. |
+| Brinehollow | source/brinehollow.py, source/mesh.py | Original AI-assisted salt cave harvesting equipment and halite landscape. |
+| Roseling | source/roseling.py, source/mesh.py | Original AI-assisted imaginary salt cave invertebrates, brine skate and crystal armadillo. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
