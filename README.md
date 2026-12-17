@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Cragvow](showcase/cragvow-v0.1.0-contact-sheet.png) · [Models](portable/cragvow) · [Demo](previews/cragvow/cragvow-v0.1.0-preview.png) · [Guide](docs/CRAGVOW.md)
+
 [Underspill](showcase/underspill-v0.1.0-contact-sheet.png) · [Models](portable/underspill) · [Demo](previews/underspill/underspill-v0.1.0-preview.png) · [Guide](docs/UNDERSPILL.md)
 
 [Hoofwell](showcase/hoofwell-v0.1.0-contact-sheet.png) · [Models](portable/hoofwell) · [Demo](previews/hoofwell/hoofwell-v0.1.0-preview.png) · [Guide](docs/HOOFWELL.md)
