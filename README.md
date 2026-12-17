@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Luxrow](showcase/luxrow-v0.1.0-contact-sheet.png) · [Models](portable/luxrow) · [Demo](previews/luxrow/luxrow-v0.1.0-preview.png) · [Guide](docs/LUXROW.md)
+
 [Chafford](showcase/chafford-v0.1.0-contact-sheet.png) · [Models](portable/chafford) · [Demo](previews/chafford/chafford-v0.1.0-preview.png) · [Guide](docs/CHAFFORD.md)
 
 [Kitespur](showcase/kitespur-v0.1.0-contact-sheet.png) · [Models](portable/kitespur) · [Demo](previews/kitespur/kitespur-v0.1.0-preview.png) · [Guide](docs/KITESPUR.md)
