@@ -1,0 +1,426 @@
+{
+  "hearthpine.dais": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3415,
+        0.0,
+        -0.637
+      ],
+      [
+        1.3415,
+        0.8035,
+        0.637
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.338,
+          0
+        ],
+        "size": [
+          2.651,
+          0.676,
+          1.257
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fur dais from Hearthpine   /   Longhouse",
+    "dimensions_m": [
+      2.683,
+      0.8035,
+      1.274
+    ],
+    "file": "portable/hearthpine/dais.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fur dais",
+    "pivot": "ground",
+    "preview": "previews/hearthpine/dais.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3e7d11042403b73ad81e925ea4674979588262ec3e9747aa7800e245ec9a969a",
+    "sockets_m": {},
+    "source": "source/hearthpine.py#dais",
+    "style": "stylized-low-poly",
+    "subcategory": "dais",
+    "tags": [
+      "sleeping",
+      "platform"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearthpine.gable": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.1945,
+        0.0,
+        -3.59883
+      ],
+      [
+        0.30211,
+        5.25832,
+        3.59883
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.317,
+          -1.963
+        ],
+        "size": [
+          0.323,
+          2.634,
+          2.405
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.317,
+          1.963
+        ],
+        "size": [
+          0.323,
+          2.634,
+          2.405
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.348,
+          0
+        ],
+        "size": [
+          0.319,
+          2.137,
+          1.513
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sunwheel entry from Hearthpine   /   Longhouse",
+    "dimensions_m": [
+      0.49661,
+      5.25832,
+      7.19766
+    ],
+    "file": "portable/hearthpine/gable.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sunwheel entry",
+    "pivot": "ground",
+    "preview": "previews/hearthpine/gable.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0ef5946ea12f097f1816521aada1dad742812ea789de7d13599675c35b4ccf9f",
+    "sockets_m": {},
+    "source": "source/hearthpine.py#gable",
+    "style": "stylized-low-poly",
+    "subcategory": "gable",
+    "tags": [
+      "carved",
+      "lintel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 944,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearthpine.hearth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.38463,
+        0,
+        -0.72632
+      ],
+      [
+        1.408,
+        0.919,
+        0.72632
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.206,
+          0
+        ],
+        "size": [
+          2.621,
+          0.412,
+          1.31
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fire ring from Hearthpine   /   Longhouse",
+    "dimensions_m": [
+      2.79263,
+      0.919,
+      1.45264
+    ],
+    "file": "portable/hearthpine/hearth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fire ring",
+    "pivot": "ground",
+    "preview": "previews/hearthpine/hearth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eba00ea75b8a68b7307088be69b18271e09fde4706c39a5ff18374b4d5702e6e",
+    "sockets_m": {},
+    "source": "source/hearthpine.py#hearth",
+    "style": "stylized-low-poly",
+    "subcategory": "hearth",
+    "tags": [
+      "hearth",
+      "stones"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 768,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearthpine.roof": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -3.932
+      ],
+      [
+        1.5,
+        2.7365,
+        3.932
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Turf roof from Hearthpine   /   Longhouse",
+    "dimensions_m": [
+      3.0,
+      2.7365,
+      7.864
+    ],
+    "file": "portable/hearthpine/roof.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Turf roof",
+    "pivot": "ground",
+    "preview": "previews/hearthpine/roof.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "56a7670d9a19d5184e09cd955cd21379a7f9869131d36a8693dd8edb177d833b",
+    "sockets_m": {},
+    "source": "source/hearthpine.py#roof",
+    "style": "stylized-low-poly",
+    "subcategory": "roof",
+    "tags": [
+      "smoke",
+      "opening"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 376,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearthpine.vent": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.944,
+        0.0,
+        -1.437
+      ],
+      [
+        0.944,
+        1.975,
+        1.437
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Smoke hood from Hearthpine   /   Longhouse",
+    "dimensions_m": [
+      1.888,
+      1.975,
+      2.874
+    ],
+    "file": "portable/hearthpine/vent.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Smoke hood",
+    "pivot": "ground",
+    "preview": "previews/hearthpine/vent.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3bf184f8faef6fea6f166fa26339f45e564679c48962bdc97df73c4f4612f9a3",
+    "sockets_m": {},
+    "source": "source/hearthpine.py#vent",
+    "style": "stylized-low-poly",
+    "subcategory": "vent",
+    "tags": [
+      "ridge",
+      "cap"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 148,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearthpine.wall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.1865
+      ],
+      [
+        1.5,
+        2.604,
+        0.1865
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.302,
+          0
+        ],
+        "size": [
+          3,
+          2.604,
+          0.327
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stave bay from Hearthpine   /   Longhouse",
+    "dimensions_m": [
+      3.0,
+      2.604,
+      0.373
+    ],
+    "file": "portable/hearthpine/wall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stave bay",
+    "pivot": "ground",
+    "preview": "previews/hearthpine/wall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "02facad2a945aa11966e9787340cd22f71a34628d8812947c848e7796a647105",
+    "sockets_m": {},
+    "source": "source/hearthpine.py#wall",
+    "style": "stylized-low-poly",
+    "subcategory": "wall",
+    "tags": [
+      "post",
+      "wall"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
