@@ -42,3 +42,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Trekcrest | source/trekcrest.py | Original AI-assisted sixteen mountain caravan travelers and pack animals drawn on a pixel grid with a derived atlas. |
 | Larkmaze | source/larkmaze.py, source/mesh.py | Original AI-assisted six modular palace hedges with a recessed seat, secret cut and bud arch. |
 | Leafcourt | source/leafcourt.py, source/mesh.py | Original AI-assisted six clipped palace garden plants including a swan and dragon. |
+| Mazeglen | source/mazeglen.py | Original AI-assisted sixteen formal garden hedge connections and grass tiles drawn on a pixel grid with a derived atlas. |
