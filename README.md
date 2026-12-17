@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Loopport](showcase/loopport-v0.1.0-contact-sheet.png) · [Models](portable/loopport) · [Demo](previews/loopport/loopport-v0.1.0-preview.png) · [Guide](docs/LOOPPORT.md)
+
+[Apronlight](showcase/apronlight-v0.1.0-contact-sheet.png) · [Models](portable/apronlight) · [Demo](previews/apronlight/apronlight-v0.1.0-preview.png) · [Guide](docs/APRONLIGHT.md)
+
 [Griffstone](showcase/griffstone-v0.1.0-contact-sheet.png) · [Models](portable/griffstone) · [Demo](previews/griffstone/griffstone-v0.1.0-preview.png) · [Guide](docs/GRIFFSTONE.md)
 
 [Veinrise](showcase/veinrise-v0.1.0-contact-sheet.png) · [Models](portable/veinrise) · [Demo](previews/veinrise/veinrise-v0.1.0-preview.png) · [Guide](docs/VEINRISE.md)

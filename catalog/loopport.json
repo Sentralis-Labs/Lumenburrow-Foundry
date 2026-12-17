@@ -1,0 +1,427 @@
+{
+  "loopport.cart": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.761,
+        0.0,
+        -1.2355
+      ],
+      [
+        0.761,
+        1.666,
+        1.72811
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7955,
+          0
+        ],
+        "size": [
+          1.354,
+          1.591,
+          2.053
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bag trailer from Loopport   /   Ground service",
+    "dimensions_m": [
+      1.522,
+      1.666,
+      2.96361
+    ],
+    "file": "portable/loopport/cart.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bag trailer",
+    "pivot": "ground",
+    "preview": "previews/loopport/cart.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ed36434ed3d2a54a985e068bf3f81e1eb53a1264446216ab2a7d76816db7bd44",
+    "sockets_m": {},
+    "source": "source/loopport.py#cart",
+    "style": "stylized-low-poly",
+    "subcategory": "cart",
+    "tags": [
+      "roller",
+      "dolly"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 732,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "loopport.case": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2565,
+        -0.0,
+        -0.172
+      ],
+      [
+        0.2565,
+        1.2225,
+        0.187
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Cabin roller from Loopport   /   Ground service",
+    "dimensions_m": [
+      0.513,
+      1.2225,
+      0.359
+    ],
+    "file": "portable/loopport/case.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cabin roller",
+    "pivot": "ground",
+    "preview": "previews/loopport/case.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "084ec05c46b94d5292e917f42062e51e6406d10780233d55b893fa3b9693c691",
+    "sockets_m": {},
+    "source": "source/loopport.py#case",
+    "style": "stylized-low-poly",
+    "subcategory": "case",
+    "tags": [
+      "wheeled",
+      "case"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 244,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "loopport.curve": {
+    "animation": null,
+    "bounds_m": [
+      [
+        0.0,
+        0,
+        -1.818
+      ],
+      [
+        1.818,
+        0.7725,
+        -0.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0.472,
+          0.36,
+          -1.107
+        ],
+        "size": [
+          0.944,
+          0.72,
+          1.175
+        ]
+      },
+      {
+        "center": [
+          1.292,
+          0.36,
+          -0.482
+        ],
+        "size": [
+          0.719,
+          0.72,
+          0.964
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Carousel turn from Loopport   /   Ground service",
+    "dimensions_m": [
+      1.818,
+      0.7725,
+      1.818
+    ],
+    "file": "portable/loopport/curve.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Carousel turn",
+    "pivot": "ground",
+    "preview": "previews/loopport/curve.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8fcee3b218e2f44a88cb8dc13f54e4fd6fc820d4b7cebbc86fd776580552a8c5",
+    "sockets_m": {},
+    "source": "source/loopport.py#curve",
+    "style": "stylized-low-poly",
+    "subcategory": "curve",
+    "tags": [
+      "slat",
+      "corner"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 720,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "loopport.pod": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.991,
+        0,
+        -0.799
+      ],
+      [
+        1.178,
+        1.566,
+        0.9105
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.771,
+          0
+        ],
+        "size": [
+          1.995,
+          1.542,
+          1.578
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cargo pod from Loopport   /   Ground service",
+    "dimensions_m": [
+      2.169,
+      1.566,
+      1.7095
+    ],
+    "file": "portable/loopport/pod.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cargo pod",
+    "pivot": "ground",
+    "preview": "previews/loopport/pod.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d98d655070937e1ad4cf21f1aa5c1239501c7ad19652226e1716f84773331c60",
+    "sockets_m": {},
+    "source": "source/loopport.py#pod",
+    "style": "stylized-low-poly",
+    "subcategory": "pod",
+    "tags": [
+      "hold",
+      "container"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 148,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "loopport.returnline": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2,
+        0.0,
+        -0.618
+      ],
+      [
+        1.2,
+        0.7725,
+        0.618
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.36,
+          0
+        ],
+        "size": [
+          2.4,
+          0.72,
+          1.214
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Claim belt from Loopport   /   Ground service",
+    "dimensions_m": [
+      2.4,
+      0.7725,
+      1.236
+    ],
+    "file": "portable/loopport/returnline.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Claim belt",
+    "pivot": "ground",
+    "preview": "previews/loopport/returnline.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "45ab1b6c26000fad38157466db02b23418a5eab8f8d41c68f95ad733c2bb32a1",
+    "sockets_m": {},
+    "source": "source/loopport.py#returnline",
+    "style": "stylized-low-poly",
+    "subcategory": "returnline",
+    "tags": [
+      "slat",
+      "straight"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "loopport.tug": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.78,
+        0.0,
+        -1.6
+      ],
+      [
+        0.78,
+        2.238,
+        1.407
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6335,
+          0
+        ],
+        "size": [
+          1.417,
+          1.267,
+          2.629
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Apron tug from Loopport   /   Ground service",
+    "dimensions_m": [
+      1.56,
+      2.238,
+      3.007
+    ],
+    "file": "portable/loopport/tug.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Apron tug",
+    "pivot": "ground",
+    "preview": "previews/loopport/tug.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "27142d4b4c002c0a6050be6e62b27425c6f19b5394b7673109dec27771e5c0cc",
+    "sockets_m": {},
+    "source": "source/loopport.py#tug",
+    "style": "stylized-low-poly",
+    "subcategory": "tug",
+    "tags": [
+      "tow",
+      "vehicle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 612,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
