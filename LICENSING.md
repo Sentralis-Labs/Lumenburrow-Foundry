@@ -97,6 +97,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Glimclick | source/glimclick.py | Original AI-assisted fantasy cave invertebrates with bioluminescent markings drawn on a pixel grid with a derived atlas. |
 | Mintpool | source/mintpool.py | Original AI-assisted overhead mosaic bath pools, water channels and junctions drawn on a pixel grid with a derived atlas. |
 | Harborfive | source/harborfive.py | Original AI-assisted port vehicles, workboats and harbor service craft drawn on a pixel grid with a derived atlas. |
+| Rootspell | source/rootspell.py | Original AI-assisted four original alchemical plant growth sequences drawn on a pixel grid with a derived atlas. |
 | Pantry Row | source/pantry.py | Original AI-assisted provisions drawn on a pixel grid with a derived atlas. |
 | Bookhaven | source/bookhaven.py, source/mesh.py | Original AI-assisted library furnishings in walnut and brass. |
 | Gilden | source/gilden.py, source/mesh.py | Original AI-assisted modular shop facades. |
