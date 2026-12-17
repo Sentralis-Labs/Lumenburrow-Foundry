@@ -1,0 +1,415 @@
+{
+  "hearthstrap.catcher": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.571,
+        0,
+        -0.54305
+      ],
+      [
+        0.571,
+        1.376,
+        0.548
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6035,
+          0
+        ],
+        "size": [
+          0.639,
+          1.207,
+          0.632
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rain funnel from Hearthstrap   /   Camp on the move",
+    "dimensions_m": [
+      1.142,
+      1.376,
+      1.09105
+    ],
+    "file": "portable/hearthstrap/catcher.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rain funnel",
+    "pivot": "ground",
+    "preview": "previews/hearthstrap/catcher.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8a87d4d426552eefbbecb6823aec8cf27e1d06e0e1d9fab53857fe7ccd01ae51",
+    "sockets_m": {},
+    "source": "source/hearthstrap.py#catcher",
+    "style": "stylized-low-poly",
+    "subcategory": "catcher",
+    "tags": [
+      "water",
+      "cistern"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "travel"
+    ],
+    "triangles": 318,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearthstrap.galley": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4865,
+        0.0,
+        -0.38506
+      ],
+      [
+        0.4865,
+        1.05,
+        0.4495
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4445,
+          0
+        ],
+        "size": [
+          0.732,
+          0.889,
+          0.685
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lashed stove from Hearthstrap   /   Camp on the move",
+    "dimensions_m": [
+      0.973,
+      1.05,
+      0.83456
+    ],
+    "file": "portable/hearthstrap/galley.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lashed stove",
+    "pivot": "ground",
+    "preview": "previews/hearthstrap/galley.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "31255800a35097acd5cf2d63410da6b9b17335a1f8f93eb895054e7f7736a9d5",
+    "sockets_m": {},
+    "source": "source/hearthstrap.py#galley",
+    "style": "stylized-low-poly",
+    "subcategory": "galley",
+    "tags": [
+      "pot",
+      "galley"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "travel"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearthstrap.hammock": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.19386,
+        0.0,
+        -0.374
+      ],
+      [
+        1.19386,
+        1.40179,
+        0.374
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3445,
+          0
+        ],
+        "size": [
+          2.038,
+          0.689,
+          0.548
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Deck hammock from Hearthstrap   /   Camp on the move",
+    "dimensions_m": [
+      2.38772,
+      1.40179,
+      0.748
+    ],
+    "file": "portable/hearthstrap/hammock.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Deck hammock",
+    "pivot": "ground",
+    "preview": "previews/hearthstrap/hammock.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f02bbec1caefddcf388ccb68afd6857ae70a7142253b74fb4dfe1fd2ed32c6bf",
+    "sockets_m": {},
+    "source": "source/hearthstrap.py#hammock",
+    "style": "stylized-low-poly",
+    "subcategory": "hammock",
+    "tags": [
+      "woven",
+      "berth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "travel"
+    ],
+    "triangles": 452,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearthstrap.nested": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.43226,
+        0.0,
+        -0.45301
+      ],
+      [
+        0.46,
+        1.127,
+        0.45301
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3685,
+          0
+        ],
+        "size": [
+          0.742,
+          0.737,
+          0.712
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Nested panniers from Hearthstrap   /   Camp on the move",
+    "dimensions_m": [
+      0.89226,
+      1.127,
+      0.90602
+    ],
+    "file": "portable/hearthstrap/nested.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Nested panniers",
+    "pivot": "ground",
+    "preview": "previews/hearthstrap/nested.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "19b9df187a5ac99a504df5fe9a816e712c0ec428376dff74f65419ecb3c10703",
+    "sockets_m": {},
+    "source": "source/hearthstrap.py#nested",
+    "style": "stylized-low-poly",
+    "subcategory": "nested",
+    "tags": [
+      "reed",
+      "baskets"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "travel"
+    ],
+    "triangles": 414,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearthstrap.pantry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4705,
+        0.0,
+        -0.2975
+      ],
+      [
+        0.4705,
+        0.9905,
+        0.343
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4515,
+          0
+        ],
+        "size": [
+          0.882,
+          0.903,
+          0.511
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Strap chest from Hearthstrap   /   Camp on the move",
+    "dimensions_m": [
+      0.941,
+      0.9905,
+      0.6405
+    ],
+    "file": "portable/hearthstrap/pantry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Strap chest",
+    "pivot": "ground",
+    "preview": "previews/hearthstrap/pantry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b3e66099f7fa8b737db4cdefee297c24607eaea8d201de21187d957f013114e7",
+    "sockets_m": {},
+    "source": "source/hearthstrap.py#pantry",
+    "style": "stylized-low-poly",
+    "subcategory": "pantry",
+    "tags": [
+      "fastened",
+      "drawers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "travel"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearthstrap.stepshelf": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2915,
+        0.0,
+        -0.251
+      ],
+      [
+        0.2915,
+        1.69263,
+        0.251
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Rope shelves from Hearthstrap   /   Camp on the move",
+    "dimensions_m": [
+      0.583,
+      1.69263,
+      0.502
+    ],
+    "file": "portable/hearthstrap/stepshelf.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rope shelves",
+    "pivot": "ground",
+    "preview": "previews/hearthstrap/stepshelf.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "06d9d177c6275765625d1f03daef080c5d38375e6489c3cf16c1b1795111c21b",
+    "sockets_m": {},
+    "source": "source/hearthstrap.py#stepshelf",
+    "style": "stylized-low-poly",
+    "subcategory": "stepshelf",
+    "tags": [
+      "travel",
+      "spices"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "travel"
+    ],
+    "triangles": 468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -61,3 +61,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Binehill | source/binehill.py, source/mesh.py | Original AI-assisted round hop kiln, trained bines and picking equipment. |
 | Sproutmalt | source/sproutmalt.py, source/mesh.py | Original AI-assisted six malt house fixtures including a rotary turner, drying bed and sieve. |
 | Hoprise | source/hoprise.py | Original AI-assisted four original farm crop growth sequences drawn on a pixel grid with a derived atlas. |
+| Shellstead | source/shellstead.py, source/mesh.py | Original AI-assisted giant tortoise with a saddle village, railings, canopy, lookout and boarding ladder. |
+| Hearthstrap | source/hearthstrap.py, source/mesh.py | Original AI-assisted six domestic caravan fixtures including a striped hammock and rain funnel. |
