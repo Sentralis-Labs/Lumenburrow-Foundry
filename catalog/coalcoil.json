@@ -1,0 +1,389 @@
+{
+  "coalcoil.desk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.188,
+        0.0,
+        -0.5805
+      ],
+      [
+        1.188,
+        1.2745,
+        0.5565
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.459,
+          0
+        ],
+        "size": [
+          2.313,
+          0.918,
+          1.063
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wrapping desk from Coalcoil   /   Incense workshop",
+    "dimensions_m": [
+      2.376,
+      1.2745,
+      1.137
+    ],
+    "file": "portable/coalcoil/desk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wrapping desk",
+    "pivot": "ground",
+    "preview": "previews/coalcoil/desk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cceb85266c39d6c6542efa31cf212c604e131465678db0f2955f93d6b807e46e",
+    "sockets_m": {},
+    "source": "source/coalcoil.py#desk",
+    "style": "stylized-low-poly",
+    "subcategory": "desk",
+    "tags": [
+      "paper",
+      "spindle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "market"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coalcoil.dryer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5385,
+        0.0,
+        -0.351
+      ],
+      [
+        0.5385,
+        1.538,
+        0.351
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.741,
+          0
+        ],
+        "size": [
+          1.024,
+          1.482,
+          0.527
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Vented dryer from Coalcoil   /   Incense workshop",
+    "dimensions_m": [
+      1.077,
+      1.538,
+      0.702
+    ],
+    "file": "portable/coalcoil/dryer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Vented dryer",
+    "pivot": "ground",
+    "preview": "previews/coalcoil/dryer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "45cba732c86bb18061024083821dcb2177b4544e56c2071de7afa6511d5c593a",
+    "sockets_m": {},
+    "source": "source/coalcoil.py#dryer",
+    "style": "stylized-low-poly",
+    "subcategory": "dryer",
+    "tags": [
+      "stick",
+      "slats"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "market"
+    ],
+    "triangles": 880,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coalcoil.form": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.32,
+        0,
+        -0.32
+      ],
+      [
+        0.32,
+        0.179,
+        0.32
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Spiral die from Coalcoil   /   Incense workshop",
+    "dimensions_m": [
+      0.64,
+      0.179,
+      0.64
+    ],
+    "file": "portable/coalcoil/form.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spiral die",
+    "pivot": "ground",
+    "preview": "previews/coalcoil/form.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c468711fe1bc0443b030702d34c3ee4425cf413d4c4421f47132760436cb05a0",
+    "sockets_m": {},
+    "source": "source/coalcoil.py#form",
+    "style": "stylized-low-poly",
+    "subcategory": "form",
+    "tags": [
+      "coil",
+      "plate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "market"
+    ],
+    "triangles": 1200,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coalcoil.horse": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.889,
+        0.0,
+        -0.374
+      ],
+      [
+        0.889,
+        1.17298,
+        0.374
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.321,
+          0
+        ],
+        "size": [
+          1.706,
+          0.642,
+          0.449
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shaving horse from Coalcoil   /   Incense workshop",
+    "dimensions_m": [
+      1.778,
+      1.17298,
+      0.748
+    ],
+    "file": "portable/coalcoil/horse.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shaving horse",
+    "pivot": "ground",
+    "preview": "previews/coalcoil/horse.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0d477057583272fa4540c06c478b22b3802c8e5e320c58cf8a5172c197f35be2",
+    "sockets_m": {},
+    "source": "source/coalcoil.py#horse",
+    "style": "stylized-low-poly",
+    "subcategory": "horse",
+    "tags": [
+      "foot",
+      "treadle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "market"
+    ],
+    "triangles": 148,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coalcoil.mold": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.367,
+        0.0,
+        -0.1905
+      ],
+      [
+        0.367,
+        0.29,
+        0.1905
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Cone former from Coalcoil   /   Incense workshop",
+    "dimensions_m": [
+      0.734,
+      0.29,
+      0.381
+    ],
+    "file": "portable/coalcoil/mold.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cone former",
+    "pivot": "ground",
+    "preview": "previews/coalcoil/mold.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d916a061a6c130e0c42c60b45e9a5b151e2b95561cf4900850e9d13dc34ba762",
+    "sockets_m": {},
+    "source": "source/coalcoil.py#mold",
+    "style": "stylized-low-poly",
+    "subcategory": "mold",
+    "tags": [
+      "brass",
+      "points"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "market"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coalcoil.roller": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.457,
+        0.0,
+        -0.2295
+      ],
+      [
+        0.555,
+        0.32926,
+        0.2295
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Paste mill from Coalcoil   /   Incense workshop",
+    "dimensions_m": [
+      1.012,
+      0.32926,
+      0.459
+    ],
+    "file": "portable/coalcoil/roller.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paste mill",
+    "pivot": "ground",
+    "preview": "previews/coalcoil/roller.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3eeb466bf4f081dc398e0a5c8540ee86b4368d0f602fe95b90ff3a22d984542d",
+    "sockets_m": {},
+    "source": "source/coalcoil.py#roller",
+    "style": "stylized-low-poly",
+    "subcategory": "roller",
+    "tags": [
+      "hand",
+      "crank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "market"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Coalcoil](showcase/coalcoil-v0.1.0-contact-sheet.png) · [Models](portable/coalcoil) · [Demo](previews/coalcoil/coalcoil-v0.1.0-preview.png) · [Guide](docs/COALCOIL.md)
+
+[Resinrow](showcase/resinrow-v0.1.0-contact-sheet.png) · [Models](portable/resinrow) · [Demo](previews/resinrow/resinrow-v0.1.0-preview.png) · [Guide](docs/RESINROW.md)
+
 [Galeperch](showcase/galeperch-v0.1.0-contact-sheet.png) · [Models](portable/galeperch) · [Demo](previews/galeperch/galeperch-v0.1.0-preview.png) · [Guide](docs/GALEPERCH.md)
 
 [Crownclaw](showcase/crownclaw-v0.1.0-contact-sheet.png) · [Models](portable/crownclaw) · [Demo](previews/crownclaw/crownclaw-v0.1.0-preview.png) · [Guide](docs/CROWNCLAW.md)
