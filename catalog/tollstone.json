@@ -1,0 +1,524 @@
+{
+  "tollstone.boundary": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3875,
+        0.0,
+        -0.3725
+      ],
+      [
+        0.3875,
+        1.924,
+        0.3725
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8355,
+          0
+        ],
+        "size": [
+          0.539,
+          1.671,
+          0.536
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Boundary stone from Tollstone   /   Customs road",
+    "dimensions_m": [
+      0.775,
+      1.924,
+      0.745
+    ],
+    "file": "portable/tollstone/boundary.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Boundary stone",
+    "pivot": "ground",
+    "preview": "previews/tollstone/boundary.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ff8c2381a632a343011d526083f504c89c20b67dc5f5c426c33d458456596678",
+    "sockets_m": {},
+    "source": "source/tollstone.py#boundary",
+    "style": "stylized-low-poly",
+    "subcategory": "boundary",
+    "tags": [
+      "carved",
+      "tally"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 92,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tollstone.crown": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        0.408,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.204,
+          0
+        ],
+        "size": [
+          4,
+          0.408,
+          4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crown paving from Tollstone   /   Customs road",
+    "dimensions_m": [
+      4.0,
+      0.408,
+      4.0
+    ],
+    "file": "portable/tollstone/crown.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crown paving",
+    "pivot": "ground",
+    "preview": "previews/tollstone/crown.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "711125950d9ef3433f2efbb3b32b0ce58015acf087c71a0bf00e3322d6e3a8c0",
+    "sockets_m": {},
+    "source": "source/tollstone.py#crown",
+    "style": "stylized-low-poly",
+    "subcategory": "crown",
+    "tags": [
+      "cambered",
+      "road"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1116,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tollstone.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.858,
+        0.0,
+        -0.5825
+      ],
+      [
+        2.858,
+        6.39766,
+        0.63
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -2.433,
+          1.83,
+          0
+        ],
+        "size": [
+          0.759,
+          3.66,
+          1.011
+        ]
+      },
+      {
+        "center": [
+          2.433,
+          1.83,
+          0
+        ],
+        "size": [
+          0.759,
+          3.66,
+          1.011
+        ]
+      },
+      {
+        "center": [
+          0,
+          5.624,
+          0
+        ],
+        "size": [
+          2.584,
+          1.533,
+          0.863
+        ]
+      },
+      {
+        "center": [
+          -1.679,
+          4.897,
+          0
+        ],
+        "size": [
+          0.759,
+          1.781,
+          0.871
+        ]
+      },
+      {
+        "center": [
+          1.679,
+          4.897,
+          0
+        ],
+        "size": [
+          0.759,
+          1.781,
+          0.871
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Customs arch from Tollstone   /   Customs road",
+    "dimensions_m": [
+      5.716,
+      6.39766,
+      1.2125
+    ],
+    "file": "portable/tollstone/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Customs arch",
+    "pivot": "ground",
+    "preview": "previews/tollstone/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8eef0bf8c68ee0735d4d0964df341d5b9fe8e029f1da136fa67f264914583612",
+    "sockets_m": {},
+    "source": "source/tollstone.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "wedge",
+      "stones"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 508,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tollstone.refuge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.0015,
+        0.0,
+        -2.0
+      ],
+      [
+        1.256,
+        1.286,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0.628,
+          0.185,
+          0
+        ],
+        "size": [
+          1.256,
+          0.37,
+          4
+        ]
+      },
+      {
+        "center": [
+          1.077,
+          0.837,
+          0
+        ],
+        "size": [
+          0.358,
+          0.929,
+          3.27
+        ]
+      },
+      {
+        "center": [
+          0.686,
+          0.546,
+          0
+        ],
+        "size": [
+          0.393,
+          0.342,
+          2.26
+        ]
+      },
+      {
+        "center": [
+          0.627,
+          0.825,
+          -1.819
+        ],
+        "size": [
+          1.252,
+          0.907,
+          0.362
+        ]
+      },
+      {
+        "center": [
+          0.627,
+          0.825,
+          1.819
+        ],
+        "size": [
+          1.252,
+          0.907,
+          0.362
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Refuge bay from Tollstone   /   Customs road",
+    "dimensions_m": [
+      1.2575,
+      1.286,
+      4.0
+    ],
+    "file": "portable/tollstone/refuge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Refuge bay",
+    "pivot": "ground",
+    "preview": "previews/tollstone/refuge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9f63821139bbb0c79c761be5b603ca3587b7c348695bed26df342d35466f90a4",
+    "sockets_m": {},
+    "source": "source/tollstone.py#refuge",
+    "style": "stylized-low-poly",
+    "subcategory": "refuge",
+    "tags": [
+      "sheltered",
+      "seat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tollstone.rut": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        0.408,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.204,
+          0
+        ],
+        "size": [
+          4,
+          0.408,
+          4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wheel ruts from Tollstone   /   Customs road",
+    "dimensions_m": [
+      4.0,
+      0.408,
+      4.0
+    ],
+    "file": "portable/tollstone/rut.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wheel ruts",
+    "pivot": "ground",
+    "preview": "previews/tollstone/rut.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2b47f62b285dff1025035da009d86ec78817f1fddb4cba54d80bc6a8a87614fc",
+    "sockets_m": {},
+    "source": "source/tollstone.py#rut",
+    "style": "stylized-low-poly",
+    "subcategory": "rut",
+    "tags": [
+      "worn",
+      "paving"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1092,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tollstone.wall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.268,
+        0.0,
+        -2.0
+      ],
+      [
+        0.268,
+        1.274,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.467,
+          0
+        ],
+        "size": [
+          0.434,
+          0.934,
+          4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Capped parapet from Tollstone   /   Customs road",
+    "dimensions_m": [
+      0.536,
+      1.274,
+      4.0
+    ],
+    "file": "portable/tollstone/wall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Capped parapet",
+    "pivot": "ground",
+    "preview": "previews/tollstone/wall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0db920be30711d98c5260af8214b7d5a24f04af6437e01e0b121430c21ccf801",
+    "sockets_m": {},
+    "source": "source/tollstone.py#wall",
+    "style": "stylized-low-poly",
+    "subcategory": "wall",
+    "tags": [
+      "stone",
+      "guard"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
