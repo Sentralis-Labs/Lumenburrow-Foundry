@@ -1,0 +1,569 @@
+{
+  "gillsong.balcony": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.49609,
+        0,
+        -1.63949
+      ],
+      [
+        0.84469,
+        0.992,
+        1.63949
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Spore balcony from Gillsong   /   Fungus hamlet",
+    "dimensions_m": [
+      1.34078,
+      0.992,
+      3.27898
+    ],
+    "file": "portable/gillsong/balcony.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spore balcony",
+    "pivot": "ground",
+    "preview": "previews/gillsong/balcony.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "496020402515588b77319deaaa72ffd19523f19de95d7550e035cf9832c38655",
+    "sockets_m": {},
+    "source": "source/gillsong.py#balcony",
+    "style": "stylized-low-poly",
+    "subcategory": "balcony",
+    "tags": [
+      "outer",
+      "gallery"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 488,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gillsong.cap": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.383,
+        0,
+        -2.383
+      ],
+      [
+        2.383,
+        1.839,
+        2.383
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Bell cap from Gillsong   /   Fungus hamlet",
+    "dimensions_m": [
+      4.766,
+      1.839,
+      4.766
+    ],
+    "file": "portable/gillsong/cap.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bell cap",
+    "pivot": "ground",
+    "preview": "previews/gillsong/cap.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8f078805fecc8bbdbabb015175282059e1ad79eeb60ddf0e145cb64013daa0d3",
+    "sockets_m": {},
+    "source": "source/gillsong.py#cap",
+    "style": "stylized-low-poly",
+    "subcategory": "cap",
+    "tags": [
+      "spotted",
+      "roof"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 900,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gillsong.gutter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.208,
+        0.0,
+        -1.0
+      ],
+      [
+        0.208,
+        0.408,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Rain channel from Gillsong   /   Fungus hamlet",
+    "dimensions_m": [
+      0.416,
+      0.408,
+      2.0
+    ],
+    "file": "portable/gillsong/gutter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rain channel",
+    "pivot": "ground",
+    "preview": "previews/gillsong/gutter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6eddede6a8d4382dfa5b8f31fa6537eca87f8439622a4f79ec575e67b580d41f",
+    "sockets_m": {},
+    "source": "source/gillsong.py#gutter",
+    "style": "stylized-low-poly",
+    "subcategory": "gutter",
+    "tags": [
+      "gutter",
+      "drain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 96,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gillsong.porch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.009,
+        0,
+        -0.48069
+      ],
+      [
+        1.009,
+        2.5185,
+        0.741
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.826,
+          1.043,
+          0.344
+        ],
+        "size": [
+          0.178,
+          2.086,
+          0.167
+        ]
+      },
+      {
+        "center": [
+          0.826,
+          1.043,
+          0.344
+        ],
+        "size": [
+          0.178,
+          2.086,
+          0.167
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.308,
+          0.151
+        ],
+        "size": [
+          1.99,
+          0.286,
+          1.151
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gill porch from Gillsong   /   Fungus hamlet",
+    "dimensions_m": [
+      2.018,
+      2.5185,
+      1.22169
+    ],
+    "file": "portable/gillsong/porch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gill porch",
+    "pivot": "ground",
+    "preview": "previews/gillsong/porch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "98cfe05c81543fd9e0d75ff2bed0c837f2e8f8b845eefd70a0bdbf5bc407b5c3",
+    "sockets_m": {},
+    "source": "source/gillsong.py#porch",
+    "style": "stylized-low-poly",
+    "subcategory": "porch",
+    "tags": [
+      "entry",
+      "awning"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gillsong.stairs": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.62118,
+        0,
+        -3.11558
+      ],
+      [
+        0.668,
+        1.76904,
+        -0.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.006385188278060705,
+          0.072,
+          -0.2110162163235738
+        ],
+        "size": [
+          1.252,
+          0.144,
+          0.44
+        ]
+      },
+      {
+        "center": [
+          -0.0573265944504576,
+          0.144,
+          -0.6299629281417334
+        ],
+        "size": [
+          1.252,
+          0.288,
+          0.44
+        ]
+      },
+      {
+        "center": [
+          -0.15846448320206613,
+          0.21599999999999997,
+          -1.039697600417508
+        ],
+        "size": [
+          1.252,
+          0.43199999999999994,
+          0.44
+        ]
+      },
+      {
+        "center": [
+          -0.3083199004725872,
+          0.288,
+          -1.434228623431855
+        ],
+        "size": [
+          1.252,
+          0.576,
+          0.44
+        ]
+      },
+      {
+        "center": [
+          -0.5047014886949832,
+          0.36,
+          -1.80778671264064
+        ],
+        "size": [
+          1.252,
+          0.72,
+          0.44
+        ]
+      },
+      {
+        "center": [
+          -0.7447375313359694,
+          0.43199999999999994,
+          -2.154909273761815
+        ],
+        "size": [
+          1.252,
+          0.8639999999999999,
+          0.44
+        ]
+      },
+      {
+        "center": [
+          -1.0249179464246443,
+          0.504,
+          -2.470520283086279
+        ],
+        "size": [
+          1.252,
+          1.008,
+          0.44
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Curved stair from Gillsong   /   Fungus hamlet",
+    "dimensions_m": [
+      2.28918,
+      1.76904,
+      3.11558
+    ],
+    "file": "portable/gillsong/stairs.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Curved stair",
+    "pivot": "ground",
+    "preview": "previews/gillsong/stairs.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "220d3fdb6dee02a60f3b2aa2a1b36613ee94eefe908ccd6a4409559be2f0517a",
+    "sockets_m": {},
+    "source": "source/gillsong.py#stairs",
+    "style": "stylized-low-poly",
+    "subcategory": "stairs",
+    "tags": [
+      "wedge",
+      "steps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 428,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gillsong.stem": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.175,
+        0,
+        -2.175
+      ],
+      [
+        2.175,
+        3.654,
+        2.4
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.504,
+          0
+        ],
+        "size": [
+          3.911,
+          1.008,
+          3.842
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.504,
+          2.16
+        ],
+        "size": [
+          1.987,
+          1.008,
+          0.48
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.257,
+          -1.238
+        ],
+        "size": [
+          2.08,
+          2.498,
+          0.292
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.419,
+          1.29
+        ],
+        "size": [
+          1.849,
+          0.588,
+          0.391
+        ]
+      },
+      {
+        "center": [
+          -1.323,
+          2.314,
+          0
+        ],
+        "size": [
+          0.289,
+          2.612,
+          1.862
+        ]
+      },
+      {
+        "center": [
+          1.323,
+          2.314,
+          0
+        ],
+        "size": [
+          0.289,
+          2.612,
+          1.862
+        ]
+      },
+      {
+        "center": [
+          -0.941,
+          2.073,
+          1.137
+        ],
+        "size": [
+          0.584,
+          2.13,
+          0.339
+        ]
+      },
+      {
+        "center": [
+          0.941,
+          2.073,
+          1.137
+        ],
+        "size": [
+          0.584,
+          2.13,
+          0.339
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fluted stem from Gillsong   /   Fungus hamlet",
+    "dimensions_m": [
+      4.35,
+      3.654,
+      4.575
+    ],
+    "file": "portable/gillsong/stem.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fluted stem",
+    "pivot": "ground",
+    "preview": "previews/gillsong/stem.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "de0b7a506c5d048eb67ee1eb7fd5400f8261c6ea03f7c226fd006ea2f75f61d1",
+    "sockets_m": {},
+    "source": "source/gillsong.py#stem",
+    "style": "stylized-low-poly",
+    "subcategory": "stem",
+    "tags": [
+      "dwelling",
+      "entrance"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 852,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
