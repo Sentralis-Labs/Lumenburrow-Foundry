@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Lanecrest](showcase/lanecrest-v0.1.0-contact-sheet.png) · [Models](portable/lanecrest) · [Demo](previews/lanecrest/lanecrest-v0.1.0-preview.png) · [Guide](docs/LANECREST.md)
+
 [Hillfold](showcase/hillfold-v0.1.0-contact-sheet.png) · [Models](portable/hillfold) · [Demo](previews/hillfold/hillfold-v0.1.0-preview.png) · [Guide](docs/HILLFOLD.md)
 
 [Ravenfell](showcase/ravenfell-v0.1.0-contact-sheet.png) · [Models](portable/ravenfell) · [Demo](previews/ravenfell/ravenfell-v0.1.0-preview.png) · [Guide](docs/RAVENFELL.md)
