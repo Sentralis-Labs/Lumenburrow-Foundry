@@ -1,0 +1,428 @@
+{
+  "petalcourt.canopy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.46089,
+        0.0,
+        -2.46089
+      ],
+      [
+        2.46089,
+        1.607,
+        2.46089
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.162,
+          0
+        ],
+        "size": [
+          4.46,
+          0.324,
+          4.46
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Swept roof from Petalcourt   /   Tea pavilion",
+    "dimensions_m": [
+      4.92178,
+      1.607,
+      4.92178
+    ],
+    "file": "portable/petalcourt/canopy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Swept roof",
+    "pivot": "ground",
+    "preview": "previews/petalcourt/canopy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "345dfd3d740966082600a183e169c89bd42e96107628d9104fc397bf73d276c2",
+    "sockets_m": {},
+    "source": "source/petalcourt.py#canopy",
+    "style": "stylized-low-poly",
+    "subcategory": "canopy",
+    "tags": [
+      "canopy",
+      "tile"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "spring",
+      "garden"
+    ],
+    "triangles": 668,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "petalcourt.plinth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        0.192,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.096,
+          0
+        ],
+        "size": [
+          4,
+          0.192,
+          4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paved plinth from Petalcourt   /   Tea pavilion",
+    "dimensions_m": [
+      4.0,
+      0.192,
+      4.0
+    ],
+    "file": "portable/petalcourt/plinth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paved plinth",
+    "pivot": "ground",
+    "preview": "previews/petalcourt/plinth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "db1daa438baba6c0515c597a0a981a81d7523be83e700abfbbcb1460f3cd18f4",
+    "sockets_m": {},
+    "source": "source/petalcourt.py#plinth",
+    "style": "stylized-low-poly",
+    "subcategory": "plinth",
+    "tags": [
+      "garden",
+      "footing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "spring",
+      "garden"
+    ],
+    "triangles": 612,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "petalcourt.post": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.214,
+        0.0,
+        -0.214
+      ],
+      [
+        0.214,
+        2.45,
+        0.214
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.225,
+          0
+        ],
+        "size": [
+          0.277,
+          2.45,
+          0.277
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Vermilion post from Petalcourt   /   Tea pavilion",
+    "dimensions_m": [
+      0.428,
+      2.45,
+      0.428
+    ],
+    "file": "portable/petalcourt/post.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Vermilion post",
+    "pivot": "ground",
+    "preview": "previews/petalcourt/post.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0a1f09624d8946aae99bddc5821c920a9581a6a3357252ace39f4049efc15aa1",
+    "sockets_m": {},
+    "source": "source/petalcourt.py#post",
+    "style": "stylized-low-poly",
+    "subcategory": "post",
+    "tags": [
+      "column",
+      "pavilion"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "spring",
+      "garden"
+    ],
+    "triangles": 152,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "petalcourt.screen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.792,
+        0.0,
+        -0.166
+      ],
+      [
+        0.792,
+        2.06,
+        0.166
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.025,
+          0
+        ],
+        "size": [
+          1.504,
+          2.05,
+          0.112
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Diamond screen from Petalcourt   /   Tea pavilion",
+    "dimensions_m": [
+      1.584,
+      2.06,
+      0.332
+    ],
+    "file": "portable/petalcourt/screen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Diamond screen",
+    "pivot": "ground",
+    "preview": "previews/petalcourt/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2c4b0f77a7fe4426d158a7c6795233b7bb74f1bbae4603900de8e9cb6d5f0abd",
+    "sockets_m": {},
+    "source": "source/petalcourt.py#screen",
+    "style": "stylized-low-poly",
+    "subcategory": "screen",
+    "tags": [
+      "lattice",
+      "panel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "spring",
+      "garden"
+    ],
+    "triangles": 576,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "petalcourt.seat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.842,
+        0.0,
+        -0.299
+      ],
+      [
+        0.842,
+        0.955,
+        0.299
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4185,
+          0
+        ],
+        "size": [
+          1.647,
+          0.837,
+          0.522
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cushion seat from Petalcourt   /   Tea pavilion",
+    "dimensions_m": [
+      1.684,
+      0.955,
+      0.598
+    ],
+    "file": "portable/petalcourt/seat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cushion seat",
+    "pivot": "ground",
+    "preview": "previews/petalcourt/seat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ec790b5ee16501f3f825a070e0ebfb9d76be10a6f9a62d4e904fd021342e90e0",
+    "sockets_m": {},
+    "source": "source/petalcourt.py#seat",
+    "style": "stylized-low-poly",
+    "subcategory": "seat",
+    "tags": [
+      "garden",
+      "bench"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "spring",
+      "garden"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "petalcourt.tea": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.596,
+        0,
+        -0.596
+      ],
+      [
+        0.596,
+        1.023,
+        0.596
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3755,
+          0
+        ],
+        "size": [
+          0.975,
+          0.751,
+          0.975
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tea service from Petalcourt   /   Tea pavilion",
+    "dimensions_m": [
+      1.192,
+      1.023,
+      1.192
+    ],
+    "file": "portable/petalcourt/tea.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tea service",
+    "pivot": "ground",
+    "preview": "previews/petalcourt/tea.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "65a8440c0382234953e30579e1b5062ade687dc41d9b7fe20d50ef152dd94798",
+    "sockets_m": {},
+    "source": "source/petalcourt.py#tea",
+    "style": "stylized-low-poly",
+    "subcategory": "tea",
+    "tags": [
+      "garden",
+      "table"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "spring",
+      "garden"
+    ],
+    "triangles": 400,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
