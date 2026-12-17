@@ -1,0 +1,416 @@
+{
+  "weftwood.bolts": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7435,
+        0.0,
+        -0.286
+      ],
+      [
+        0.7435,
+        1.458,
+        0.286
+      ]
+    ],
+    "category": "workshop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.718,
+          0
+        ],
+        "size": [
+          1.421,
+          1.436,
+          0.431
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bolt rack from Weftwood   /   Textile room",
+    "dimensions_m": [
+      1.487,
+      1.458,
+      0.572
+    ],
+    "file": "portable/weftwood/bolts.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bolt rack",
+    "pivot": "ground",
+    "preview": "previews/weftwood/bolts.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5a800a401fe4a3d48ec43b74bca59a02da3c87eeb38e8c9e9b4c8c86db490ae5",
+    "sockets_m": {},
+    "source": "source/weftwood.py#bolts",
+    "style": "stylized-low-poly",
+    "subcategory": "bolts",
+    "tags": [
+      "fabric",
+      "stock",
+      "cloth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "weftwood.loom": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.972,
+        0.0,
+        -0.626
+      ],
+      [
+        0.972,
+        1.658,
+        0.626
+      ]
+    ],
+    "category": "workshop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7765,
+          0
+        ],
+        "size": [
+          1.662,
+          1.553,
+          1.051
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Treadle loom from Weftwood   /   Textile room",
+    "dimensions_m": [
+      1.944,
+      1.658,
+      1.252
+    ],
+    "file": "portable/weftwood/loom.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Treadle loom",
+    "pivot": "ground",
+    "preview": "previews/weftwood/loom.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b9c99844f6f2e9e17465fcd2f2d268f58f4fcfe2b1e9aa519a2401c7ccb8fd09",
+    "sockets_m": {},
+    "source": "source/weftwood.py#loom",
+    "style": "stylized-low-poly",
+    "subcategory": "loom",
+    "tags": [
+      "warp",
+      "weaving"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "weftwood.tray": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.324,
+        0.0,
+        -0.244
+      ],
+      [
+        0.324,
+        0.21098,
+        0.244
+      ]
+    ],
+    "category": "workshop",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Shuttle tray from Weftwood   /   Textile room",
+    "dimensions_m": [
+      0.648,
+      0.21098,
+      0.488
+    ],
+    "file": "portable/weftwood/tray.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shuttle tray",
+    "pivot": "ground",
+    "preview": "previews/weftwood/tray.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "838ea67dfd317d7bdfa48648aa9d2cfeb99c9dee2d9b14c4caf7cb4b24521665",
+    "sockets_m": {},
+    "source": "source/weftwood.py#tray",
+    "style": "stylized-low-poly",
+    "subcategory": "tray",
+    "tags": [
+      "thread",
+      "tools"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "weftwood.vat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.55416,
+        0,
+        -0.55416
+      ],
+      [
+        0.62072,
+        1.331,
+        0.55416
+      ]
+    ],
+    "category": "workshop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3945,
+          0
+        ],
+        "size": [
+          0.981,
+          0.789,
+          0.981
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Indigo vat from Weftwood   /   Textile room",
+    "dimensions_m": [
+      1.17488,
+      1.331,
+      1.10832
+    ],
+    "file": "portable/weftwood/vat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Indigo vat",
+    "pivot": "ground",
+    "preview": "previews/weftwood/vat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fdc9b9e73a327c5a96cbd4d3d5452b0c2cf28b0994e0ea254ded8a6bf3eadefd",
+    "sockets_m": {},
+    "source": "source/weftwood.py#vat",
+    "style": "stylized-low-poly",
+    "subcategory": "vat",
+    "tags": [
+      "dyebath",
+      "paddle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "weftwood.wheel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.561,
+        0.0,
+        -0.1515
+      ],
+      [
+        0.72637,
+        1.58337,
+        0.206
+      ]
+    ],
+    "category": "workshop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6875,
+          0
+        ],
+        "size": [
+          1.16,
+          1.375,
+          0.31
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spinning wheel from Weftwood   /   Textile room",
+    "dimensions_m": [
+      1.28737,
+      1.58337,
+      0.3575
+    ],
+    "file": "portable/weftwood/wheel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spinning wheel",
+    "pivot": "ground",
+    "preview": "previews/weftwood/wheel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eb1add32e18e11099e428f70d301a2c341f492ef381318a3df6947951a7c2d9c",
+    "sockets_m": {},
+    "source": "source/weftwood.py#wheel",
+    "style": "stylized-low-poly",
+    "subcategory": "wheel",
+    "tags": [
+      "distaff",
+      "wool"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "weftwood.winder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4987,
+        0,
+        -0.44479
+      ],
+      [
+        0.4987,
+        1.252,
+        0.44479
+      ]
+    ],
+    "category": "workshop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.555,
+          0
+        ],
+        "size": [
+          0.83,
+          1.11,
+          0.766
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Skein winder from Weftwood   /   Textile room",
+    "dimensions_m": [
+      0.9974,
+      1.252,
+      0.88958
+    ],
+    "file": "portable/weftwood/winder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Skein winder",
+    "pivot": "ground",
+    "preview": "previews/weftwood/winder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e25863e6ee1ab62072c02b0593ab051043b6da49782316efd2309f0680773a4f",
+    "sockets_m": {},
+    "source": "source/weftwood.py#winder",
+    "style": "stylized-low-poly",
+    "subcategory": "winder",
+    "tags": [
+      "yarn",
+      "swift"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
