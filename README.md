@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Garbrow](showcase/garbrow-v0.1.0-contact-sheet.png) · [Models](portable/garbrow) · [Demo](previews/garbrow/garbrow-v0.1.0-preview.png) · [Guide](docs/GARBROW.md)
+
+[Hemshop](showcase/hemshop-v0.1.0-contact-sheet.png) · [Models](portable/hemshop) · [Demo](previews/hemshop/hemshop-v0.1.0-preview.png) · [Guide](docs/HEMSHOP.md)
+
 [Tideclaw](showcase/tideclaw-v0.1.0-contact-sheet.png) · [Models](portable/tideclaw) · [Demo](previews/tideclaw/tideclaw-v0.1.0-preview.png) · [Guide](docs/TIDECLAW.md)
 
 [Mooncreel](showcase/mooncreel-v0.1.0-contact-sheet.png) · [Models](portable/mooncreel) · [Demo](previews/mooncreel/mooncreel-v0.1.0-preview.png) · [Guide](docs/MOONCREEL.md)
