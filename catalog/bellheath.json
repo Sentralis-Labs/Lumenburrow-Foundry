@@ -1,0 +1,376 @@
+{
+  "bellheath.bank": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1165,
+        0.0,
+        -0.51807
+      ],
+      [
+        1.1165,
+        0.9035,
+        0.49784
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.388,
+          0
+        ],
+        "size": [
+          2.217,
+          0.776,
+          0.797
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Peat face from Bellheath   /   Peat and bloom",
+    "dimensions_m": [
+      2.233,
+      0.9035,
+      1.01591
+    ],
+    "file": "portable/bellheath/bank.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Peat face",
+    "pivot": "ground",
+    "preview": "previews/bellheath/bank.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "43cccaa463168dc6a3ef82e64f40bded53b5f04d2fb3b02b8f35e782e1413a86",
+    "sockets_m": {},
+    "source": "source/bellheath.py#bank",
+    "style": "stylized-low-poly",
+    "subcategory": "bank",
+    "tags": [
+      "cut",
+      "bank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "heath",
+      "rural"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellheath.gorse": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.50404,
+        0,
+        -0.53015
+      ],
+      [
+        0.539,
+        0.656,
+        0.53015
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Gorse bush from Bellheath   /   Peat and bloom",
+    "dimensions_m": [
+      1.04304,
+      0.656,
+      1.0603
+    ],
+    "file": "portable/bellheath/gorse.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gorse bush",
+    "pivot": "ground",
+    "preview": "previews/bellheath/gorse.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0ced4bd2ef7c81abfc029124add2997c203ed90023fbeefb6a573cec7bd0a56c",
+    "sockets_m": {},
+    "source": "source/bellheath.py#gorse",
+    "style": "stylized-low-poly",
+    "subcategory": "gorse",
+    "tags": [
+      "yellow",
+      "flowers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "heath",
+      "rural"
+    ],
+    "triangles": 262,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellheath.heather": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.439,
+        0,
+        -0.45334
+      ],
+      [
+        0.465,
+        0.711,
+        0.45334
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Bell heather from Bellheath   /   Peat and bloom",
+    "dimensions_m": [
+      0.904,
+      0.711,
+      0.90668
+    ],
+    "file": "portable/bellheath/heather.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bell heather",
+    "pivot": "ground",
+    "preview": "previews/bellheath/heather.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "097f86b265a25cb62a929cfeb571b907421131c4c92230b1d42fe2c4fd311d7e",
+    "sockets_m": {},
+    "source": "source/bellheath.py#heather",
+    "style": "stylized-low-poly",
+    "subcategory": "heather",
+    "tags": [
+      "pink",
+      "spikes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "heath",
+      "rural"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellheath.peat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.83352,
+        0,
+        -0.84663
+      ],
+      [
+        0.897,
+        0.301,
+        0.84663
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Moor pool from Bellheath   /   Peat and bloom",
+    "dimensions_m": [
+      1.73052,
+      0.301,
+      1.69326
+    ],
+    "file": "portable/bellheath/peat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Moor pool",
+    "pivot": "ground",
+    "preview": "previews/bellheath/peat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "603f3bc6450a26b9f17220667ed84487277dfa6fcfc4b16eb32aad3645cb1628",
+    "sockets_m": {},
+    "source": "source/bellheath.py#peat",
+    "style": "stylized-low-poly",
+    "subcategory": "peat",
+    "tags": [
+      "wet",
+      "hollow"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "heath",
+      "rural"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellheath.tor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.86313,
+        0,
+        -0.93398
+      ],
+      [
+        0.958,
+        1.183,
+        0.93398
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.464,
+          0
+        ],
+        "size": [
+          1.321,
+          0.928,
+          1.195
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Granite tor from Bellheath   /   Peat and bloom",
+    "dimensions_m": [
+      1.82113,
+      1.183,
+      1.86796
+    ],
+    "file": "portable/bellheath/tor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Granite tor",
+    "pivot": "ground",
+    "preview": "previews/bellheath/tor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9b23982d33d369f010b023f8f5f0734a46bbec37bb6d9acbf66400d69fe557c1",
+    "sockets_m": {},
+    "source": "source/bellheath.py#tor",
+    "style": "stylized-low-poly",
+    "subcategory": "tor",
+    "tags": [
+      "weathered",
+      "rock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "heath",
+      "rural"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellheath.tuft": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.314,
+        0,
+        -0.27718
+      ],
+      [
+        0.36383,
+        1.0,
+        0.27718
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Cotton grass from Bellheath   /   Peat and bloom",
+    "dimensions_m": [
+      0.67783,
+      1.0,
+      0.55436
+    ],
+    "file": "portable/bellheath/tuft.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cotton grass",
+    "pivot": "ground",
+    "preview": "previews/bellheath/tuft.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7d0a786f02b0cd88708c8abd740e903eaf5eba612fdcf260c86fdff79c8be971",
+    "sockets_m": {},
+    "source": "source/bellheath.py#tuft",
+    "style": "stylized-low-poly",
+    "subcategory": "tuft",
+    "tags": [
+      "windblown",
+      "seed"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "heath",
+      "rural"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
