@@ -112,6 +112,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+leafroad
 towild
 hoprise
 prizepin
@@ -150,6 +151,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "leafroad": ("leafroad.json", "0.1.0"),
     "towild": ("towild.json", "0.1.0"),
     "nutglean": ("nutglean.json", "0.1.0"),
     "burrwood": ("burrwood.json", "0.1.0"),
@@ -1025,6 +1027,9 @@ def audit(base):
     towild = "portable/towild/atlas.png"
     png(towild, (512,32))
     claim(files, towild, "towild atlas")
+    leafroad = "portable/leafroad/atlas.png"
+    png(leafroad, (512,32))
+    claim(files, leafroad, "leafroad atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")

@@ -1,0 +1,738 @@
+{
+  "leafroad.crossing": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art crossing",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leafroad/crossing.png",
+    "license": "CC0-1.0",
+    "name": "Crossing",
+    "preview": "portable/leafroad/crossing.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "bc1e8815ded51edc6b5ca1370e37f1f1b59e1a7459642aff5547fe959190d19c",
+    "source": "source/leafroad.py",
+    "style": "pixel-art",
+    "subcategory": "crossing",
+    "tags": [
+      "moss",
+      "tile",
+      "terrain",
+      "crossing"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "woodland",
+      "autumn"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "leafroad.east": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art east",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leafroad/east.png",
+    "license": "CC0-1.0",
+    "name": "East",
+    "preview": "portable/leafroad/east.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "5ce609e3e18b9d4c0ff27666abf4e647dd9d986ee94c0af490bcb9b9340348f1",
+    "source": "source/leafroad.py",
+    "style": "pixel-art",
+    "subcategory": "east",
+    "tags": [
+      "moss",
+      "tile",
+      "terrain",
+      "east"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "woodland",
+      "autumn"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "leafroad.eastless": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art eastless",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leafroad/eastless.png",
+    "license": "CC0-1.0",
+    "name": "Eastless",
+    "preview": "portable/leafroad/eastless.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d3206b3cd100fef878f41e5d002bd6602c1ac0c14a390a7f17b8a2fe3e128912",
+    "source": "source/leafroad.py",
+    "style": "pixel-art",
+    "subcategory": "eastless",
+    "tags": [
+      "moss",
+      "tile",
+      "terrain",
+      "eastless"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "woodland",
+      "autumn"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "leafroad.horizontal": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art horizontal",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leafroad/horizontal.png",
+    "license": "CC0-1.0",
+    "name": "Horizontal",
+    "preview": "portable/leafroad/horizontal.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "532222bde8f03ce6b8b74ea7ca381d38541c6081c4d028fb3886151e4478a34f",
+    "source": "source/leafroad.py",
+    "style": "pixel-art",
+    "subcategory": "horizontal",
+    "tags": [
+      "moss",
+      "tile",
+      "terrain",
+      "horizontal"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "woodland",
+      "autumn"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "leafroad.moss": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art moss",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leafroad/moss.png",
+    "license": "CC0-1.0",
+    "name": "Moss",
+    "preview": "portable/leafroad/moss.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b2b496d89c0473ca23ec81d1d2fe752e13383e330e4008d39c4e97c4c80aa4ca",
+    "source": "source/leafroad.py",
+    "style": "pixel-art",
+    "subcategory": "moss",
+    "tags": [
+      "moss",
+      "tile",
+      "terrain",
+      "moss"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "woodland",
+      "autumn"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "leafroad.ne": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art ne",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leafroad/ne.png",
+    "license": "CC0-1.0",
+    "name": "Ne",
+    "preview": "portable/leafroad/ne.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a9f59c944d5276d537651e47ed602316e04f03553c01f3ee99744537f9cf6dc0",
+    "source": "source/leafroad.py",
+    "style": "pixel-art",
+    "subcategory": "ne",
+    "tags": [
+      "moss",
+      "tile",
+      "terrain",
+      "ne"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "woodland",
+      "autumn"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "leafroad.north": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art north",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leafroad/north.png",
+    "license": "CC0-1.0",
+    "name": "North",
+    "preview": "portable/leafroad/north.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "429f77bcc9956ed90226b5ea620bcaae69301a2c0225bc0e3dee66e736d07239",
+    "source": "source/leafroad.py",
+    "style": "pixel-art",
+    "subcategory": "north",
+    "tags": [
+      "moss",
+      "tile",
+      "terrain",
+      "north"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "woodland",
+      "autumn"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "leafroad.northless": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art northless",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leafroad/northless.png",
+    "license": "CC0-1.0",
+    "name": "Northless",
+    "preview": "portable/leafroad/northless.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "289a5067970fa53665e5834bb866b9fac3e87f323653904f938c2514b5e235bc",
+    "source": "source/leafroad.py",
+    "style": "pixel-art",
+    "subcategory": "northless",
+    "tags": [
+      "moss",
+      "tile",
+      "terrain",
+      "northless"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "woodland",
+      "autumn"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "leafroad.nw": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art nw",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leafroad/nw.png",
+    "license": "CC0-1.0",
+    "name": "Nw",
+    "preview": "portable/leafroad/nw.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a5c7f3931d4266d61e61bf82e53f9df34a8495cb20d5a2e296bdd87bf2fc9714",
+    "source": "source/leafroad.py",
+    "style": "pixel-art",
+    "subcategory": "nw",
+    "tags": [
+      "moss",
+      "tile",
+      "terrain",
+      "nw"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "woodland",
+      "autumn"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "leafroad.se": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art se",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leafroad/se.png",
+    "license": "CC0-1.0",
+    "name": "Se",
+    "preview": "portable/leafroad/se.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "744d6c98cca7a7eadd2155cf1c93f66ab3f40b1cb207a6db6f8c160fb7c3b5e4",
+    "source": "source/leafroad.py",
+    "style": "pixel-art",
+    "subcategory": "se",
+    "tags": [
+      "moss",
+      "tile",
+      "terrain",
+      "se"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "woodland",
+      "autumn"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "leafroad.south": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art south",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leafroad/south.png",
+    "license": "CC0-1.0",
+    "name": "South",
+    "preview": "portable/leafroad/south.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6cc95febd6ae90b79e1d5748580702fda06e91c136dc2633b2345d1ed98d27c5",
+    "source": "source/leafroad.py",
+    "style": "pixel-art",
+    "subcategory": "south",
+    "tags": [
+      "moss",
+      "tile",
+      "terrain",
+      "south"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "woodland",
+      "autumn"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "leafroad.southless": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art southless",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leafroad/southless.png",
+    "license": "CC0-1.0",
+    "name": "Southless",
+    "preview": "portable/leafroad/southless.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f73658ba045004d7c49e848d76c7ee00568682d112f10bc22cabd008c1afb4ee",
+    "source": "source/leafroad.py",
+    "style": "pixel-art",
+    "subcategory": "southless",
+    "tags": [
+      "moss",
+      "tile",
+      "terrain",
+      "southless"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "woodland",
+      "autumn"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "leafroad.sw": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art sw",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leafroad/sw.png",
+    "license": "CC0-1.0",
+    "name": "Sw",
+    "preview": "portable/leafroad/sw.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a5c5cfea61402143b0c0498e64429fd9da33026ddd4eb10ed534d6ef2b5cabc3",
+    "source": "source/leafroad.py",
+    "style": "pixel-art",
+    "subcategory": "sw",
+    "tags": [
+      "moss",
+      "tile",
+      "terrain",
+      "sw"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "woodland",
+      "autumn"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "leafroad.vertical": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art vertical",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leafroad/vertical.png",
+    "license": "CC0-1.0",
+    "name": "Vertical",
+    "preview": "portable/leafroad/vertical.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "93ae423db3bcd39d65cfbf389f925a8c5a96418aa69599a01074d1bd8d4dcd0e",
+    "source": "source/leafroad.py",
+    "style": "pixel-art",
+    "subcategory": "vertical",
+    "tags": [
+      "moss",
+      "tile",
+      "terrain",
+      "vertical"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "woodland",
+      "autumn"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "leafroad.west": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art west",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leafroad/west.png",
+    "license": "CC0-1.0",
+    "name": "West",
+    "preview": "portable/leafroad/west.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "0fbef2bdb2208fd3fa31a91fb0bd29fb0ac16564460764743a59dff8e40a1e8e",
+    "source": "source/leafroad.py",
+    "style": "pixel-art",
+    "subcategory": "west",
+    "tags": [
+      "moss",
+      "tile",
+      "terrain",
+      "west"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "woodland",
+      "autumn"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "leafroad.westless": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art westless",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leafroad/westless.png",
+    "license": "CC0-1.0",
+    "name": "Westless",
+    "preview": "portable/leafroad/westless.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f724d8f1d9c764756e88c17d5ffa512120ad6ee31d0bedd48c9f98e9c7344f82",
+    "source": "source/leafroad.py",
+    "style": "pixel-art",
+    "subcategory": "westless",
+    "tags": [
+      "moss",
+      "tile",
+      "terrain",
+      "westless"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "woodland",
+      "autumn"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  }
+}
