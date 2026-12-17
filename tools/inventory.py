@@ -118,6 +118,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+gatecrowd
 chiselcut
 hearthvale
 leafroad
@@ -159,6 +160,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "gatecrowd": ("gatecrowd.json", "0.1.0"),
     "chiselcut": ("chiselcut.json", "0.1.0"),
     "hearthvale": ("hearthvale.json", "0.1.0"),
     "loopport": ("loopport.json", "0.1.0"),
@@ -1052,6 +1054,9 @@ def audit(base):
     chiselcut = "portable/chiselcut/atlas.png"
     png(chiselcut, (512,32))
     claim(files, chiselcut, "chiselcut atlas")
+    gatecrowd = "portable/gatecrowd/atlas.png"
+    png(gatecrowd, (512,32))
+    claim(files, gatecrowd, "gatecrowd atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")

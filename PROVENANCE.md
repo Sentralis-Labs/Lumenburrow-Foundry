@@ -75,3 +75,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Loopport | source/loopport.py, source/mesh.py | Original AI-assisted tow tractor, baggage cart, cargo pod, claim belt and roller suitcase. |
 | Hearthvale | source/hearthvale.py | Original AI-assisted sixteen arched home interior and furnishing sprites drawn on a pixel grid with a derived atlas. |
 | Chiselcut | source/chiselcut.py | Original AI-assisted sixteen marble quarry hand tools and carving studies drawn on a pixel grid with a derived atlas. |
+| Gatecrowd | source/gatecrowd.py | Original AI-assisted sixteen airport passenger and staff sprites drawn on a pixel grid with a derived atlas. |
