@@ -1,0 +1,428 @@
+{
+  "vitrelle.cooler": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.724,
+        0.0,
+        -0.473
+      ],
+      [
+        0.724,
+        1.705,
+        0.5775
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.808,
+          0
+        ],
+        "size": [
+          1.331,
+          1.616,
+          0.858
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cooling drawers from Vitrelle   /   Glassworks",
+    "dimensions_m": [
+      1.448,
+      1.705,
+      1.0505
+    ],
+    "file": "portable/vitrelle/cooler.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cooling drawers",
+    "pivot": "ground",
+    "preview": "previews/vitrelle/cooler.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4974f588604d0b5c749e072247041b6a3d5fb01c8c86d9b5ecff3b600fe7c291",
+    "sockets_m": {},
+    "source": "source/vitrelle.py#cooler",
+    "style": "stylized-low-poly",
+    "subcategory": "cooler",
+    "tags": [
+      "cabinet",
+      "annealer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "craft"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vitrelle.cullet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4745,
+        0.0,
+        -0.357
+      ],
+      [
+        0.4745,
+        0.34794,
+        0.357
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1315,
+          0
+        ],
+        "size": [
+          0.902,
+          0.263,
+          0.668
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cullet box from Vitrelle   /   Glassworks",
+    "dimensions_m": [
+      0.949,
+      0.34794,
+      0.714
+    ],
+    "file": "portable/vitrelle/cullet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cullet box",
+    "pivot": "ground",
+    "preview": "previews/vitrelle/cullet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "60a6acd6b73422c56bc464e6ac570dfdaae862c28fab28676f393aebf5c38504",
+    "sockets_m": {},
+    "source": "source/vitrelle.py#cullet",
+    "style": "stylized-low-poly",
+    "subcategory": "cullet",
+    "tags": [
+      "chips",
+      "glass"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "craft"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vitrelle.furnace": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.944,
+        0,
+        -0.8978
+      ],
+      [
+        0.944,
+        2.994,
+        1.0605
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.064,
+          0
+        ],
+        "size": [
+          1.651,
+          2.128,
+          1.67
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Glass furnace from Vitrelle   /   Glassworks",
+    "dimensions_m": [
+      1.888,
+      2.994,
+      1.9583
+    ],
+    "file": "portable/vitrelle/furnace.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Glass furnace",
+    "pivot": "ground",
+    "preview": "previews/vitrelle/furnace.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1a8582b7660bd8d8c8d0c572d65f1034fcf959238ffbe36f460bec00b035d378",
+    "sockets_m": {},
+    "source": "source/vitrelle.py#furnace",
+    "style": "stylized-low-poly",
+    "subcategory": "furnace",
+    "tags": [
+      "kiln",
+      "firebox"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "craft"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vitrelle.goblets": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6685,
+        0.0,
+        -0.2655
+      ],
+      [
+        0.6685,
+        1.731,
+        0.2655
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.771,
+          0
+        ],
+        "size": [
+          1.247,
+          1.542,
+          0.444
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Goblet shelf from Vitrelle   /   Glassworks",
+    "dimensions_m": [
+      1.337,
+      1.731,
+      0.531
+    ],
+    "file": "portable/vitrelle/goblets.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Goblet shelf",
+    "pivot": "ground",
+    "preview": "previews/vitrelle/goblets.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0643742d0d919def84a4033126d94e52fce6b50dd11ebb38327c775b216ce2cc",
+    "sockets_m": {},
+    "source": "source/vitrelle.py#goblets",
+    "style": "stylized-low-poly",
+    "subcategory": "goblets",
+    "tags": [
+      "stemware",
+      "chalices"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "craft"
+    ],
+    "triangles": 1380,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vitrelle.irons": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4955,
+        0.0,
+        -0.218
+      ],
+      [
+        0.4955,
+        2.064,
+        0.218
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8595,
+          0
+        ],
+        "size": [
+          0.934,
+          1.719,
+          0.391
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pontil stand from Vitrelle   /   Glassworks",
+    "dimensions_m": [
+      0.991,
+      2.064,
+      0.436
+    ],
+    "file": "portable/vitrelle/irons.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pontil stand",
+    "pivot": "ground",
+    "preview": "previews/vitrelle/irons.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "18ee9a6de86132e4ebba6497c6e86c4fd7007ab0ceace6f0e98e28c353844f61",
+    "sockets_m": {},
+    "source": "source/vitrelle.py#irons",
+    "style": "stylized-low-poly",
+    "subcategory": "irons",
+    "tags": [
+      "irons",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "craft"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vitrelle.seat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.817,
+        0.0,
+        -0.479
+      ],
+      [
+        1.038,
+        0.92209,
+        0.509
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4355,
+          0
+        ],
+        "size": [
+          1.798,
+          0.871,
+          0.842
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Blower bench from Vitrelle   /   Glassworks",
+    "dimensions_m": [
+      1.855,
+      0.92209,
+      0.988
+    ],
+    "file": "portable/vitrelle/seat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Blower bench",
+    "pivot": "ground",
+    "preview": "previews/vitrelle/seat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "baedb619033c38085a041192ce6bd7d63c3f05754ecbdccc512f0432852d406d",
+    "sockets_m": {},
+    "source": "source/vitrelle.py#seat",
+    "style": "stylized-low-poly",
+    "subcategory": "seat",
+    "tags": [
+      "rails",
+      "gob"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "craft"
+    ],
+    "triangles": 232,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

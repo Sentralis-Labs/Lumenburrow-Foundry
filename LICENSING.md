@@ -116,6 +116,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Spokehill | source/spokehill.py, source/mesh.py | Original AI-assisted urban bicycles and public repair station. |
 | Bellreach | source/bellreach.py, source/mesh.py | Original AI-assisted sheltered ferry landing and deck equipment. |
 | Leaflight | source/leaflight.py, source/mesh.py | Original AI-assisted kitchen garden with a glazed house and furnishings. |
+| Vitrelle | source/vitrelle.py, source/mesh.py | Original AI-assisted village glassworks, iron tools and stemware. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
