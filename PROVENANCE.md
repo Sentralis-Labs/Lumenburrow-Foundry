@@ -40,3 +40,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Cragbleat | source/cragbleat.py, source/mesh.py | Original AI-assisted six original goat models with distinct poses, proportions and equipment. |
 | Potglen | source/potglen.py | Original AI-assisted sixteen balcony garden plants and containers drawn on a pixel grid with a derived atlas. |
 | Trekcrest | source/trekcrest.py | Original AI-assisted sixteen mountain caravan travelers and pack animals drawn on a pixel grid with a derived atlas. |
+| Larkmaze | source/larkmaze.py, source/mesh.py | Original AI-assisted six modular palace hedges with a recessed seat, secret cut and bud arch. |
+| Leafcourt | source/leafcourt.py, source/mesh.py | Original AI-assisted six clipped palace garden plants including a swan and dragon. |

@@ -1,0 +1,476 @@
+{
+  "larkmaze.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.536
+      ],
+      [
+        1.5,
+        3.417,
+        0.61656
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.126,
+          1.284,
+          0
+        ],
+        "size": [
+          0.748,
+          2.568,
+          1.032
+        ]
+      },
+      {
+        "center": [
+          1.126,
+          1.284,
+          0
+        ],
+        "size": [
+          0.748,
+          2.568,
+          1.032
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.774,
+          0
+        ],
+        "size": [
+          1.501,
+          0.537,
+          0.91
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bud arch from Larkmaze   /   Royal hedges",
+    "dimensions_m": [
+      3.0,
+      3.417,
+      1.15256
+    ],
+    "file": "portable/larkmaze/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bud arch",
+    "pivot": "ground",
+    "preview": "previews/larkmaze/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5d99e69cf6f4dcbce1e853260988b9a111186a5abea5e5f8a6a2c0c883861721",
+    "sockets_m": {},
+    "source": "source/larkmaze.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "entrance",
+      "opening"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "garden",
+      "fantasy"
+    ],
+    "triangles": 672,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "larkmaze.rose": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.4835
+      ],
+      [
+        1.5,
+        2.733,
+        0.4835
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.642,
+          0
+        ],
+        "size": [
+          3,
+          1.284,
+          0.974
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rose lattice from Larkmaze   /   Royal hedges",
+    "dimensions_m": [
+      3.0,
+      2.733,
+      0.967
+    ],
+    "file": "portable/larkmaze/rose.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rose lattice",
+    "pivot": "ground",
+    "preview": "previews/larkmaze/rose.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1e24717acafe8fa4fa390eded289edd77b5143d6137bbc3e4acad37856a62b05",
+    "sockets_m": {},
+    "source": "source/larkmaze.py#rose",
+    "style": "stylized-low-poly",
+    "subcategory": "rose",
+    "tags": [
+      "low",
+      "hedge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "garden",
+      "fantasy"
+    ],
+    "triangles": 884,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "larkmaze.seat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.695
+      ],
+      [
+        1.5,
+        2.149,
+        0.76356
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.07,
+          0
+        ],
+        "size": [
+          3,
+          2.14,
+          1.369
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Garden recess from Larkmaze   /   Royal hedges",
+    "dimensions_m": [
+      3.0,
+      2.149,
+      1.45856
+    ],
+    "file": "portable/larkmaze/seat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Garden recess",
+    "pivot": "ground",
+    "preview": "previews/larkmaze/seat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9e144506bd27bd9602a20d784458c29e746c3751676ea26218e468e09cf094d6",
+    "sockets_m": {},
+    "source": "source/larkmaze.py#seat",
+    "style": "stylized-low-poly",
+    "subcategory": "seat",
+    "tags": [
+      "built",
+      "bench"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "garden",
+      "fantasy"
+    ],
+    "triangles": 564,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "larkmaze.split": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.466
+      ],
+      [
+        1.5,
+        2.423,
+        0.466
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.99,
+          0.921,
+          0
+        ],
+        "size": [
+          1.024,
+          1.842,
+          0.876
+        ]
+      },
+      {
+        "center": [
+          0.99,
+          0.921,
+          0
+        ],
+        "size": [
+          1.024,
+          1.842,
+          0.876
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hidden cut from Larkmaze   /   Royal hedges",
+    "dimensions_m": [
+      3.0,
+      2.423,
+      0.932
+    ],
+    "file": "portable/larkmaze/split.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hidden cut",
+    "pivot": "ground",
+    "preview": "previews/larkmaze/split.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6695d189b3e3c4464fbae604cb7cbaadf4f84be4c87482fd4716e4ccbb337dfe",
+    "sockets_m": {},
+    "source": "source/larkmaze.py#split",
+    "style": "stylized-low-poly",
+    "subcategory": "split",
+    "tags": [
+      "secret",
+      "passage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "garden",
+      "fantasy"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "larkmaze.straight": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.4775
+      ],
+      [
+        1.5,
+        2.149,
+        0.5535
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0705,
+          0
+        ],
+        "size": [
+          3,
+          2.141,
+          0.908
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Clipped wall from Larkmaze   /   Royal hedges",
+    "dimensions_m": [
+      3.0,
+      2.149,
+      1.031
+    ],
+    "file": "portable/larkmaze/straight.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Clipped wall",
+    "pivot": "ground",
+    "preview": "previews/larkmaze/straight.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c446ac60b5c96b0c077f7694867944de6d17fa3ff2472c58c0fd6c63ece887c6",
+    "sockets_m": {},
+    "source": "source/larkmaze.py#straight",
+    "style": "stylized-low-poly",
+    "subcategory": "straight",
+    "tags": [
+      "box",
+      "hedge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "garden",
+      "fantasy"
+    ],
+    "triangles": 496,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "larkmaze.turn": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.465
+      ],
+      [
+        1.5,
+        3.138,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.055,
+          -0.994
+        ],
+        "size": [
+          3,
+          2.11,
+          0.91
+        ]
+      },
+      {
+        "center": [
+          -1.045,
+          1.055,
+          0.479
+        ],
+        "size": [
+          0.91,
+          2.11,
+          2.042
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crowned elbow from Larkmaze   /   Royal hedges",
+    "dimensions_m": [
+      3.0,
+      3.138,
+      2.965
+    ],
+    "file": "portable/larkmaze/turn.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crowned elbow",
+    "pivot": "ground",
+    "preview": "previews/larkmaze/turn.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5c43df7226dfdb92e4950c933fe239a2e3666c18cefaedfb0c255d4cffad2c11",
+    "sockets_m": {},
+    "source": "source/larkmaze.py#turn",
+    "style": "stylized-low-poly",
+    "subcategory": "turn",
+    "tags": [
+      "return",
+      "bend"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "garden",
+      "fantasy"
+    ],
+    "triangles": 536,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
