@@ -142,6 +142,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+knotmart
 slurprow
 mudrun
 goldleaf
@@ -193,6 +194,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "knotmart": ("knotmart.json", "0.1.0"),
     "loamrest": ("loamrest.json", "0.1.0"),
     "mosscradle": ("mosscradle.json", "0.1.0"),
     "pivotreed": ("pivotreed.json", "0.1.0"),
@@ -1150,6 +1152,9 @@ def audit(base):
     slurprow = "portable/slurprow/atlas.png"
     png(slurprow, (512,32))
     claim(files, slurprow, "slurprow atlas")
+    knotmart = "portable/knotmart/atlas.png"
+    png(knotmart, (512,32))
+    claim(files, knotmart, "knotmart atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
