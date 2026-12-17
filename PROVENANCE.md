@@ -25,3 +25,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Hearthblue | source/hearthblue.py, source/mesh.py | Original AI-assisted cobalt tiled stove room with a heated settle, oven and warming drawers. |
 | Delfbloom | source/delfbloom.py, source/mesh.py | Original AI-assisted six cobalt and cream serving vessels with geometric trim. |
 | Woodmark | source/woodmark.py | Original AI-assisted sixteen original forest trail markers drawn on a pixel grid with a derived atlas. |
+| Vinespan | source/vinespan.py, source/mesh.py | Original AI-assisted rainforest rope crossing with lookout, ladder and sloping landing. |
+| Rainfold | source/rainfold.py, source/mesh.py | Original AI-assisted six rainforest understory plants including pitcher vine, ginger and pleated fan. |

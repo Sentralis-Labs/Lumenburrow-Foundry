@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Rainfold](showcase/rainfold-v0.1.0-contact-sheet.png) · [Models](portable/rainfold) · [Demo](previews/rainfold/rainfold-v0.1.0-preview.png) · [Guide](docs/RAINFOLD.md)
+
+[Vinespan](showcase/vinespan-v0.1.0-contact-sheet.png) · [Models](portable/vinespan) · [Demo](previews/vinespan/vinespan-v0.1.0-preview.png) · [Guide](docs/VINESPAN.md)
+
 [Delfbloom](showcase/delfbloom-v0.1.0-contact-sheet.png) · [Models](portable/delfbloom) · [Demo](previews/delfbloom/delfbloom-v0.1.0-preview.png) · [Guide](docs/DELFBLOOM.md)
 
 [Hearthblue](showcase/hearthblue-v0.1.0-contact-sheet.png) · [Models](portable/hearthblue) · [Demo](previews/hearthblue/hearthblue-v0.1.0-preview.png) · [Guide](docs/HEARTHBLUE.md)
