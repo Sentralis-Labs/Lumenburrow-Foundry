@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Peakrest](showcase/peakrest-v0.1.0-contact-sheet.png) · [Models](portable/peakrest) · [Demo](previews/peakrest/peakrest-v0.1.0-preview.png) · [Guide](docs/PEAKREST.md)
+
 [Vesperhall](showcase/vesperhall-v0.1.0-contact-sheet.png) · [Models](portable/vesperhall) · [Demo](previews/vesperhall/vesperhall-v0.1.0-preview.png) · [Guide](docs/VESPERHALL.md)
 
 [Skyrail](showcase/skyrail-v0.1.0-contact-sheet.png) · [Models](portable/skyrail) · [Demo](previews/skyrail/skyrail-v0.1.0-preview.png) · [Guide](docs/SKYRAIL.md)
