@@ -1,0 +1,452 @@
+{
+  "cragline.bay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.955,
+        0.0,
+        -1.007
+      ],
+      [
+        0.955,
+        1.476,
+        1.007
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.204,
+          0
+        ],
+        "size": [
+          1.891,
+          0.408,
+          1.974
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Loading bay from Cragline   /   Freight station",
+    "dimensions_m": [
+      1.91,
+      1.476,
+      2.014
+    ],
+    "file": "portable/cragline/bay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Loading bay",
+    "pivot": "ground",
+    "preview": "previews/cragline/bay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f7c0042c9bd8b8577e182dad80d706cd6244dbdc5f91cb5d7d6960e94460060a",
+    "sockets_m": {},
+    "source": "source/cragline.py#bay",
+    "style": "stylized-low-poly",
+    "subcategory": "bay",
+    "tags": [
+      "cargo",
+      "platform"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "industrial"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cragline.cradle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.723,
+        0.0,
+        -0.55
+      ],
+      [
+        0.723,
+        2.217,
+        0.55
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.564,
+          0
+        ],
+        "size": [
+          1.342,
+          1.128,
+          0.982
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ore cradle from Cragline   /   Freight station",
+    "dimensions_m": [
+      1.446,
+      2.217,
+      1.1
+    ],
+    "file": "portable/cragline/cradle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ore cradle",
+    "pivot": "ground",
+    "preview": "previews/cragline/cradle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f77d0dfb1a56ef81c641c4457d2fa85b0419de34a53752a6db3d827fae2dc1e7",
+    "sockets_m": {},
+    "source": "source/cragline.py#cradle",
+    "style": "stylized-low-poly",
+    "subcategory": "cradle",
+    "tags": [
+      "skip",
+      "trolley"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "industrial"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cragline.drum": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.862,
+        0.0,
+        -0.5705
+      ],
+      [
+        1.228,
+        1.16947,
+        0.5705
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5155,
+          0
+        ],
+        "size": [
+          1.521,
+          1.031,
+          0.891
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Freight winding drum from Cragline   /   Freight station",
+    "dimensions_m": [
+      2.09,
+      1.16947,
+      1.141
+    ],
+    "file": "portable/cragline/drum.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Freight winding drum",
+    "pivot": "ground",
+    "preview": "previews/cragline/drum.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "db47fa1734680bd50b5b58d3a55f9b360ab1cdd3f1a6846ab49900faf18acb34",
+    "sockets_m": {},
+    "source": "source/cragline.py#drum",
+    "style": "stylized-low-poly",
+    "subcategory": "drum",
+    "tags": [
+      "winch",
+      "crank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "industrial"
+    ],
+    "triangles": 756,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cragline.guide": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3845,
+        0.0,
+        -0.289
+      ],
+      [
+        0.3845,
+        1.284,
+        0.289
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.598,
+          0
+        ],
+        "size": [
+          0.722,
+          1.196,
+          0.438
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fairlead from Cragline   /   Freight station",
+    "dimensions_m": [
+      0.769,
+      1.284,
+      0.578
+    ],
+    "file": "portable/cragline/guide.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fairlead",
+    "pivot": "ground",
+    "preview": "previews/cragline/guide.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c4536255db4089f2668464dcaa42bbbd54ec5b345d80cb4392979a762c9881bc",
+    "sockets_m": {},
+    "source": "source/cragline.py#guide",
+    "style": "stylized-low-poly",
+    "subcategory": "guide",
+    "tags": [
+      "guide",
+      "roller"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "industrial"
+    ],
+    "triangles": 236,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cragline.saddle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.462,
+        0.0,
+        -0.5665
+      ],
+      [
+        0.462,
+        0.762,
+        0.5665
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3445,
+          0
+        ],
+        "size": [
+          0.828,
+          0.689,
+          1.104
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cable saddle from Cragline   /   Freight station",
+    "dimensions_m": [
+      0.924,
+      0.762,
+      1.133
+    ],
+    "file": "portable/cragline/saddle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cable saddle",
+    "pivot": "ground",
+    "preview": "previews/cragline/saddle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "17b4d6f36587f671a29b0759191bb387afb470eef2a9fe9968505c76485861b3",
+    "sockets_m": {},
+    "source": "source/cragline.py#saddle",
+    "style": "stylized-low-poly",
+    "subcategory": "saddle",
+    "tags": [
+      "sheaves",
+      "rollers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "industrial"
+    ],
+    "triangles": 468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cragline.trestle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.064,
+        0.0,
+        -0.671
+      ],
+      [
+        2.064,
+        3.7525,
+        0.671
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.636,
+          1.713,
+          0
+        ],
+        "size": [
+          0.424,
+          3.426,
+          1.288
+        ]
+      },
+      {
+        "center": [
+          1.636,
+          1.713,
+          0
+        ],
+        "size": [
+          0.424,
+          3.426,
+          1.288
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.534,
+          0
+        ],
+        "size": [
+          3.047,
+          0.433,
+          1.141
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cable trestle from Cragline   /   Freight station",
+    "dimensions_m": [
+      4.128,
+      3.7525,
+      1.342
+    ],
+    "file": "portable/cragline/trestle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cable trestle",
+    "pivot": "ground",
+    "preview": "previews/cragline/trestle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e5cb0ac87fa5b11f730a8039100ec2d2ee52c28a1c53694bee43f82e23a8f2ce",
+    "sockets_m": {},
+    "source": "source/cragline.py#trestle",
+    "style": "stylized-low-poly",
+    "subcategory": "trestle",
+    "tags": [
+      "braces",
+      "tower"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "industrial"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

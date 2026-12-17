@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Cragline](showcase/cragline-v0.1.0-contact-sheet.png) · [Models](portable/cragline) · [Demo](previews/cragline/cragline-v0.1.0-preview.png) · [Guide](docs/CRAGLINE.md)
+
 [Pipwell](showcase/pipwell-v0.1.0-contact-sheet.png) · [Models](portable/pipwell) · [Demo](previews/pipwell/pipwell-v0.1.0-preview.png) · [Guide](docs/PIPWELL.md)
 
 [Hubway](showcase/hubway-v0.1.0-contact-sheet.png) · [Models](portable/hubway) · [Demo](previews/hubway/hubway-v0.1.0-preview.png) · [Guide](docs/HUBWAY.md)
