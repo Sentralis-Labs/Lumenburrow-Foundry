@@ -1,0 +1,499 @@
+{
+  "bankroot.aisle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.832,
+        0.0,
+        -1.5
+      ],
+      [
+        1.832,
+        2.72,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.131,
+          0
+        ],
+        "size": [
+          3.6,
+          0.262,
+          3
+        ]
+      },
+      {
+        "center": [
+          -1.569,
+          1.426,
+          0
+        ],
+        "size": [
+          0.443,
+          2.499,
+          3
+        ]
+      },
+      {
+        "center": [
+          1.569,
+          1.426,
+          0
+        ],
+        "size": [
+          0.443,
+          2.499,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Braced aisle from Bankroot   /   Earthen stores",
+    "dimensions_m": [
+      3.664,
+      2.72,
+      3.0
+    ],
+    "file": "portable/bankroot/aisle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Braced aisle",
+    "pivot": "ground",
+    "preview": "previews/bankroot/aisle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9456173df513489204855ed1bb2b7bc5b6b0e16f3b5816879b7d609bcf8adc80",
+    "sockets_m": {},
+    "source": "source/bankroot.py#aisle",
+    "style": "stylized-low-poly",
+    "subcategory": "aisle",
+    "tags": [
+      "lined",
+      "gallery"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 540,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bankroot.clamp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.745,
+        0.0,
+        -0.5055
+      ],
+      [
+        0.745,
+        1.586,
+        0.54
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.726,
+          0
+        ],
+        "size": [
+          1.424,
+          1.452,
+          0.954
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wall clamp from Bankroot   /   Earthen stores",
+    "dimensions_m": [
+      1.49,
+      1.586,
+      1.0455
+    ],
+    "file": "portable/bankroot/clamp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wall clamp",
+    "pivot": "ground",
+    "preview": "previews/bankroot/clamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3af779d7ae933d6487bae4814bf9f166f6bd624aba29ae4317249e3b467c0c66",
+    "sockets_m": {},
+    "source": "source/bankroot.py#clamp",
+    "style": "stylized-low-poly",
+    "subcategory": "clamp",
+    "tags": [
+      "insulated",
+      "sides"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bankroot.entry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.67982,
+        0.0,
+        -1.5
+      ],
+      [
+        3.67982,
+        3.33755,
+        1.53638
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.131,
+          0
+        ],
+        "size": [
+          3.6,
+          0.262,
+          3
+        ]
+      },
+      {
+        "center": [
+          -1.569,
+          1.426,
+          0
+        ],
+        "size": [
+          0.443,
+          2.499,
+          3
+        ]
+      },
+      {
+        "center": [
+          1.569,
+          1.426,
+          0
+        ],
+        "size": [
+          0.443,
+          2.499,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.761,
+          0
+        ],
+        "size": [
+          3.577,
+          0.465,
+          3
+        ]
+      },
+      {
+        "center": [
+          -2.326,
+          0.91,
+          0
+        ],
+        "size": [
+          1.052,
+          1.82,
+          3
+        ]
+      },
+      {
+        "center": [
+          2.326,
+          0.91,
+          0
+        ],
+        "size": [
+          1.052,
+          1.82,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Turf entrance from Bankroot   /   Earthen stores",
+    "dimensions_m": [
+      7.35964,
+      3.33755,
+      3.03638
+    ],
+    "file": "portable/bankroot/entry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Turf entrance",
+    "pivot": "ground",
+    "preview": "previews/bankroot/entry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b29d4f76e2be28965c898a69760a49d6591b62899c0b9b080a08c7b85331dab6",
+    "sockets_m": {},
+    "source": "source/bankroot.py#entry",
+    "style": "stylized-low-poly",
+    "subcategory": "entry",
+    "tags": [
+      "grass",
+      "bank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 896,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bankroot.hanging": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.88716,
+        0.0,
+        -0.341
+      ],
+      [
+        0.88716,
+        1.35865,
+        0.341
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Suspended shelf from Bankroot   /   Earthen stores",
+    "dimensions_m": [
+      1.77432,
+      1.35865,
+      0.682
+    ],
+    "file": "portable/bankroot/hanging.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Suspended shelf",
+    "pivot": "ground",
+    "preview": "previews/bankroot/hanging.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cec94412f00b512847c79c5d07b16bdd9bddfa23d75a205a11b536f9e83607e6",
+    "sockets_m": {},
+    "source": "source/bankroot.py#hanging",
+    "style": "stylized-low-poly",
+    "subcategory": "hanging",
+    "tags": [
+      "garlic",
+      "bunches"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 792,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bankroot.hatch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.876,
+        0.0,
+        -0.6455
+      ],
+      [
+        0.876,
+        0.511,
+        0.6455
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1745,
+          0
+        ],
+        "size": [
+          1.738,
+          0.349,
+          1.276
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Insulated hatch from Bankroot   /   Earthen stores",
+    "dimensions_m": [
+      1.752,
+      0.511,
+      1.291
+    ],
+    "file": "portable/bankroot/hatch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Insulated hatch",
+    "pivot": "ground",
+    "preview": "previews/bankroot/hatch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "99f8233f3c2ed690e12035dff29f93c04a5596a32335cd529632ab51db7b95be",
+    "sockets_m": {},
+    "source": "source/bankroot.py#hatch",
+    "style": "stylized-low-poly",
+    "subcategory": "hatch",
+    "tags": [
+      "iron",
+      "hinges"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 224,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bankroot.rootbin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7175,
+        0.0,
+        -0.427
+      ],
+      [
+        0.7175,
+        1.108,
+        0.427
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.534,
+          0
+        ],
+        "size": [
+          1.376,
+          1.068,
+          0.791
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Root bin from Bankroot   /   Earthen stores",
+    "dimensions_m": [
+      1.435,
+      1.108,
+      0.854
+    ],
+    "file": "portable/bankroot/rootbin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Root bin",
+    "pivot": "ground",
+    "preview": "previews/bankroot/rootbin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "07f4f29cec6c4e32261cefb825c999c3e7c285fdfc3ff50e6181f313bccf6171",
+    "sockets_m": {},
+    "source": "source/bankroot.py#rootbin",
+    "style": "stylized-low-poly",
+    "subcategory": "rootbin",
+    "tags": [
+      "air",
+      "slats"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 870,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
