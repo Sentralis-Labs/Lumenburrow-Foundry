@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Charterbay](showcase/charterbay-v0.1.0-contact-sheet.png) · [Models](portable/charterbay) · [Demo](previews/charterbay/charterbay-v0.1.0-preview.png) · [Guide](docs/CHARTERBAY.md)
+
+[Pikehall](showcase/pikehall-v0.1.0-contact-sheet.png) · [Models](portable/pikehall) · [Demo](previews/pikehall/pikehall-v0.1.0-preview.png) · [Guide](docs/PIKEHALL.md)
+
 [Vinecross](showcase/vinecross-v0.1.0-contact-sheet.png) · [Models](portable/vinecross) · [Demo](previews/vinecross/vinecross-v0.1.0-preview.png) · [Guide](docs/VINECROSS.md)
 
 [Bromelvale](showcase/bromelvale-v0.1.0-contact-sheet.png) · [Models](portable/bromelvale) · [Demo](previews/bromelvale/bromelvale-v0.1.0-preview.png) · [Guide](docs/BROMELVALE.md)

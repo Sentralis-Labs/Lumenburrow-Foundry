@@ -305,6 +305,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Fleecebay | source/fleecebay.py, source/mesh.py | Original AI-assisted rural wool processing equipment, sorting table and shearing deck. |
 | Bromelvale | source/bromelvale.py, source/mesh.py | Original AI-assisted rainforest understory, buttress tree and cup fungi. |
 | Vinecross | source/vinecross.py, source/mesh.py | Original AI-assisted rainforest survey platforms, curved decking and observation furniture. |
+| Pikehall | source/pikehall.py, source/mesh.py | Original AI-assisted jettied guildhall frontage, gallery and roof modules. |
+| Charterbay | source/charterbay.py, source/mesh.py | Original AI-assisted guild council voting furniture, lectern and dais. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
