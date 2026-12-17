@@ -538,6 +538,7 @@
 [Innbet](showcase/innbet-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/innbet) · [Godot render](previews/innbet/innbet-v0.1.0-showcase.png) · [Setup](docs/INNBET.md)
 [Verdelark](showcase/verdelark-v0.1.0-contact-sheet.png) · [Sprites](portable/verdelark) · [Godot render](previews/verdelark/verdelark-v0.1.0-showcase.png) · [Setup](docs/VERDELARK.md)
 [Pasturetide](showcase/pasturetide-v0.1.0-contact-sheet.png) · [Sprites](portable/pasturetide) · [Godot render](previews/pasturetide/pasturetide-v0.1.0-showcase.png) · [Setup](docs/PASTURETIDE.md)
+[Mossremedy](showcase/mossremedy-v0.1.0-contact-sheet.png) · [Sprites](portable/mossremedy) · [Godot render](previews/mossremedy/mossremedy-v0.1.0-showcase.png) · [Setup](docs/MOSSREMEDY.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)

@@ -90,6 +90,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Innbet | source/innbet.py | Original AI-assisted tavern tableware, music and tabletop game icons drawn on a pixel grid with a derived atlas. |
 | Verdelark | source/verdelark.py | Original AI-assisted rainforest wildlife on a 32 px grid drawn on a pixel grid with a derived atlas. |
 | Pasturetide | source/pasturetide.py | Original AI-assisted four farm animal feeding cycles drawn on a pixel grid with a derived atlas. |
+| Mossremedy | source/mossremedy.py | Original AI-assisted forest apothecary fixtures and equipment drawn on a pixel grid with a derived atlas. |
 | Pantry Row | source/pantry.py | Original AI-assisted provisions drawn on a pixel grid with a derived atlas. |
 | Bookhaven | source/bookhaven.py, source/mesh.py | Original AI-assisted library furnishings in walnut and brass. |
 | Gilden | source/gilden.py, source/mesh.py | Original AI-assisted modular shop facades. |
