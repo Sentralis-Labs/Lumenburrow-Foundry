@@ -654,6 +654,7 @@
 [Mintpool](showcase/mintpool-v0.1.0-contact-sheet.png) · [Mosaic baths](portable/mintpool) · [Godot render](previews/mintpool/mintpool-v0.1.0-showcase.png) · [Setup](docs/MINTPOOL.md)
 [Harborfive](showcase/harborfive-v0.1.0-contact-sheet.png) · [Sprites](portable/harborfive) · [Godot render](previews/harborfive/harborfive-v0.1.0-showcase.png) · [Setup](docs/HARBORFIVE.md)
 [Rootspell](showcase/rootspell-v0.1.0-contact-sheet.png) · [Sprites](portable/rootspell) · [Godot render](previews/rootspell/rootspell-v0.1.0-showcase.png) · [Setup](docs/ROOTSPELL.md)
+[Charterward](showcase/charterward-v0.1.0-contact-sheet.png) · [Sprites](portable/charterward) · [Godot render](previews/charterward/charterward-v0.1.0-showcase.png) · [Setup](docs/CHARTERWARD.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
