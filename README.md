@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Deepbore](showcase/deepbore-v0.1.0-contact-sheet.png) · [Models](portable/deepbore) · [Demo](previews/deepbore/deepbore-v0.1.0-preview.png) · [Guide](docs/DEEPBORE.md)
+
+[Looprail](showcase/looprail-v0.1.0-contact-sheet.png) · [Models](portable/looprail) · [Demo](previews/looprail/looprail-v0.1.0-preview.png) · [Guide](docs/LOOPRAIL.md)
+
 [Needleway](showcase/needleway-v0.1.0-contact-sheet.png) · [Models](portable/needleway) · [Demo](previews/needleway/needleway-v0.1.0-preview.png) · [Guide](docs/NEEDLEWAY.md)
 
 [Emberwood](showcase/emberwood-v0.1.0-contact-sheet.png) · [Models](portable/emberwood) · [Demo](previews/emberwood/emberwood-v0.1.0-preview.png) · [Guide](docs/EMBERWOOD.md)

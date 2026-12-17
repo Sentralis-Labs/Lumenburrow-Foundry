@@ -460,6 +460,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Tickwatch | source/tickwatch.py, source/mesh.py | Original AI-assisted six mechanical guardians with brass gears and teal enamel. |
 | Emberwood | source/emberwood.py, source/mesh.py | Original AI-assisted coastal redwood stand, broken timber and understory. |
 | Needleway | source/needleway.py, source/mesh.py | Original AI-assisted redwood spiral stair, platform and forest lookout. |
+| Looprail | source/looprail.py, source/mesh.py | Original AI-assisted metro car with open doorway, rider fittings and tactile edge. |
+| Deepbore | source/deepbore.py, source/mesh.py | Original AI-assisted segmented rail tunnel, signals and trackside service fixtures. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
