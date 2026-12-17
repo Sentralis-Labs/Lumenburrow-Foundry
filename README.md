@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Puffwhirl](showcase/puffwhirl-v0.1.0-contact-sheet.png) · [Models](portable/puffwhirl) · [Demo](previews/puffwhirl/puffwhirl-v0.1.0-preview.png) · [Guide](docs/PUFFWHIRL.md)
+
+[Hushfruit](showcase/hushfruit-v0.1.0-contact-sheet.png) · [Models](portable/hushfruit) · [Demo](previews/hushfruit/hushfruit-v0.1.0-preview.png) · [Guide](docs/HUSHFRUIT.md)
+
 [Eelward](showcase/eelward-v0.1.0-contact-sheet.png) · [Models](portable/eelward) · [Demo](previews/eelward/eelward-v0.1.0-preview.png) · [Guide](docs/EELWARD.md)
 
 [Underflow](showcase/underflow-v0.1.0-contact-sheet.png) · [Models](portable/underflow) · [Demo](previews/underflow/underflow-v0.1.0-preview.png) · [Guide](docs/UNDERFLOW.md)
