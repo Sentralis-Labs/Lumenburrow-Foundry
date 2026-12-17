@@ -47,3 +47,10 @@ for start in range(0,len(points),3):
                 max(zs) <= low[2]-.02 or min(zs) >= high[2]+.02), start
 assert any(abs(y-.53)<.001 and abs(x)<.1 for x,y,z in points)
 print("Verified trader selection, wheel contacts, axle centers, cargo clearance and twin pans")
+
+# Preserve clear space between the tray rim and left pan in the market demo.
+from source.market import layout
+tray = json.loads(Path("catalog/assets.json").read_text())["cinderfair.apples"]
+right_edge = layout["apples"][0][0] + tray["bounds_m"][1][0]
+left_pan = layout["balance"][0][0] + scale["bounds_m"][0][0]
+assert left_pan - right_edge >= .05

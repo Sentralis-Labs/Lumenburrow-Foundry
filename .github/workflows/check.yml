@@ -100,11 +100,8 @@ jobs:
           from pathlib import Path
           from tools.review_png import compact
           review = Path("build/review")
-          paths = [Path("portable/handcart.glb"), Path("portable/balance.glb"),
-                   Path("catalog/assets.json"), Path("catalog/tested.json")]
-          for original in [*map(Path, ["previews/handcart.png","previews/balance.png","previews/market.png"]),
-                           review/"candidates/cinderfair-v0.2.0-contact-sheet.png",
-                           *review.glob("godot-*.png")]:
+          paths = []
+          for original in [Path("previews/market.png"), review/"godot-detail.png"]:
               dest = Path("build") / original.name
               dest.write_bytes(compact(original.read_bytes()))
               paths.append(dest)
