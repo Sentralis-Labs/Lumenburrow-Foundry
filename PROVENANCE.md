@@ -93,3 +93,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Cutglow | source/cutglow.py, source/mesh.py | Original AI-assisted lapidary workshop, polishing and inspection equipment. |
 | Ashhoist | source/ashhoist.py | Original AI-assisted sixteen medieval masonry repair sprites drawn on a pixel grid with a derived atlas. |
 | Setclub | source/setclub.py | Original AI-assisted sixteen tennis club characters and practice props drawn on a pixel grid with a derived atlas. |
+| Dopgem | source/dopgem.py | Original AI-assisted sixteen mineral and lapidary inventory icons drawn on a pixel grid with a derived atlas. |

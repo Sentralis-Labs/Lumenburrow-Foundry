@@ -130,6 +130,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+dopgem
 setclub
 ashhoist
 oilmark
@@ -177,6 +178,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "dopgem": ("dopgem.json", "0.1.0"),
     "setclub": ("setclub.json", "0.1.0"),
     "ashhoist": ("ashhoist.json", "0.1.0"),
     "cutglow": ("cutglow.json", "0.1.0"),
@@ -1106,6 +1108,9 @@ def audit(base):
     setclub = "portable/setclub/atlas.png"
     png(setclub, (512,32))
     claim(files, setclub, "setclub atlas")
+    dopgem = "portable/dopgem/atlas.png"
+    png(dopgem, (512,32))
+    claim(files, dopgem, "dopgem atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
