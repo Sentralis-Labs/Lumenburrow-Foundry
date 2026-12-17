@@ -1,0 +1,560 @@
+{
+  "rainline.dispatch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.042,
+        0.0,
+        -0.9895
+      ],
+      [
+        1.042,
+        2.5325,
+        1.0985
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.229,
+          0
+        ],
+        "size": [
+          1.767,
+          2.458,
+          1.524
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dispatch booth from Rainline   /   Bus terminal",
+    "dimensions_m": [
+      2.084,
+      2.5325,
+      2.088
+    ],
+    "file": "portable/rainline/dispatch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dispatch booth",
+    "pivot": "ground",
+    "preview": "previews/rainline/dispatch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "de1c3a1129c979c3489671c0389837e8e498fb014462655001f39198f993965e",
+    "sockets_m": {},
+    "source": "source/rainline.py#dispatch",
+    "style": "stylized-low-poly",
+    "subcategory": "dispatch",
+    "tags": [
+      "window",
+      "terminal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rainline.fare": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4755,
+        0.0,
+        -0.341
+      ],
+      [
+        0.4755,
+        1.8725,
+        0.4675
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.921,
+          0
+        ],
+        "size": [
+          0.964,
+          1.842,
+          0.712
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fare machine from Rainline   /   Bus terminal",
+    "dimensions_m": [
+      0.951,
+      1.8725,
+      0.8085
+    ],
+    "file": "portable/rainline/fare.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fare machine",
+    "pivot": "ground",
+    "preview": "previews/rainline/fare.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7523ba4b5e770febc71c9df6a3f6f1760beb0dac86c31e2bc5d7873d35c48dc1",
+    "sockets_m": {},
+    "source": "source/rainline.py#fare",
+    "style": "stylized-low-poly",
+    "subcategory": "fare",
+    "tags": [
+      "tickets",
+      "keypad"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rainline.pylon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.315,
+        0,
+        -0.286
+      ],
+      [
+        0.315,
+        2.65933,
+        0.286
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2405,
+          0
+        ],
+        "size": [
+          0.397,
+          2.481,
+          0.303
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Timetable pylon from Rainline   /   Bus terminal",
+    "dimensions_m": [
+      0.63,
+      2.65933,
+      0.572
+    ],
+    "file": "portable/rainline/pylon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Timetable pylon",
+    "pivot": "ground",
+    "preview": "previews/rainline/pylon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "475c63608d9a95b0b6dd82fb400dfd5edb74c9a69ab14d721c1cd44e4f446528",
+    "sockets_m": {},
+    "source": "source/rainline.py#pylon",
+    "style": "stylized-low-poly",
+    "subcategory": "pylon",
+    "tags": [
+      "route",
+      "post"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rainline.ramp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.314,
+        0,
+        -0.893
+      ],
+      [
+        1.314,
+        0.24,
+        0.893
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.016,
+          0.781375
+        ],
+        "size": [
+          2.628,
+          0.032,
+          0.22325
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.027299999999999998,
+          0.558125
+        ],
+        "size": [
+          2.628,
+          0.054599999999999996,
+          0.22325
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.038599999999999995,
+          0.33487500000000003
+        ],
+        "size": [
+          2.628,
+          0.07719999999999999,
+          0.22325
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.0499,
+          0.11162499999999997
+        ],
+        "size": [
+          2.628,
+          0.0998,
+          0.22325
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.0612,
+          -0.11162499999999997
+        ],
+        "size": [
+          2.628,
+          0.1224,
+          0.22325
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.0725,
+          -0.3348749999999999
+        ],
+        "size": [
+          2.628,
+          0.145,
+          0.22325
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.0838,
+          -0.5581250000000001
+        ],
+        "size": [
+          2.628,
+          0.1676,
+          0.22325
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.09509999999999999,
+          -0.781375
+        ],
+        "size": [
+          2.628,
+          0.19019999999999998,
+          0.22325
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Curb ramp from Rainline   /   Bus terminal",
+    "dimensions_m": [
+      2.628,
+      0.24,
+      1.786
+    ],
+    "file": "portable/rainline/ramp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Curb ramp",
+    "pivot": "ground",
+    "preview": "previews/rainline/ramp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9159f95da6322d00d9e5192dfebe548bdb112d515b551399bf72f2589d4365bf",
+    "sockets_m": {},
+    "source": "source/rainline.py#ramp",
+    "style": "stylized-low-poly",
+    "subcategory": "ramp",
+    "tags": [
+      "tactile",
+      "strip"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 424,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rainline.scale": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.497,
+        0.0,
+        -0.466
+      ],
+      [
+        0.497,
+        1.5685,
+        0.4205
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1735,
+          0
+        ],
+        "size": [
+          0.941,
+          0.347,
+          0.77
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Luggage scale from Rainline   /   Bus terminal",
+    "dimensions_m": [
+      0.994,
+      1.5685,
+      0.8865
+    ],
+    "file": "portable/rainline/scale.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Luggage scale",
+    "pivot": "ground",
+    "preview": "previews/rainline/scale.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5b08e04c4c5d8729bfc20c7874d1a29c6ee71848d899107db260f1aa752fda21",
+    "sockets_m": {},
+    "source": "source/rainline.py#scale",
+    "style": "stylized-low-poly",
+    "subcategory": "scale",
+    "tags": [
+      "platform",
+      "readout"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rainline.shelter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.061,
+        0.0,
+        -0.9965
+      ],
+      [
+        2.061,
+        2.449,
+        1.031
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.151,
+          -0.713
+        ],
+        "size": [
+          3.619,
+          2.302,
+          0.1
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.326,
+          -0.318
+        ],
+        "size": [
+          2.938,
+          0.652,
+          0.489
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.361,
+          0
+        ],
+        "size": [
+          4.122,
+          0.176,
+          1.993
+        ]
+      },
+      {
+        "center": [
+          -1.832,
+          1.18,
+          0.716
+        ],
+        "size": [
+          0.111,
+          2.36,
+          0.109
+        ]
+      },
+      {
+        "center": [
+          1.832,
+          1.18,
+          0.716
+        ],
+        "size": [
+          0.111,
+          2.36,
+          0.109
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shelter bench from Rainline   /   Bus terminal",
+    "dimensions_m": [
+      4.122,
+      2.449,
+      2.0275
+    ],
+    "file": "portable/rainline/shelter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shelter bench",
+    "pivot": "ground",
+    "preview": "previews/rainline/shelter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3ff8d07f87cf9f61fe889f38495d4b5836380eddb4cf145b102a45a9e3d847ca",
+    "sockets_m": {},
+    "source": "source/rainline.py#shelter",
+    "style": "stylized-low-poly",
+    "subcategory": "shelter",
+    "tags": [
+      "covered",
+      "bay"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
