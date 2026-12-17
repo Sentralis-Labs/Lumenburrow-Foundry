@@ -196,6 +196,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+brinetrace
 sparglow
 twistfloor
 nutpost
@@ -271,6 +272,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "brinetrace": ("brinetrace.json", "0.1.0"),
     "garbrow": ("garbrow.json", "0.1.0"),
     "hemshop": ("hemshop.json", "0.1.0"),
     "tideclaw": ("tideclaw.json", "0.1.0"),
@@ -1378,6 +1380,9 @@ def audit(base):
     sparglow = "portable/sparglow/atlas.png"
     png(sparglow, (512,32))
     claim(files, sparglow, "sparglow atlas")
+    brinetrace = "portable/brinetrace/atlas.png"
+    png(brinetrace, (512,32))
+    claim(files, brinetrace, "brinetrace atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
