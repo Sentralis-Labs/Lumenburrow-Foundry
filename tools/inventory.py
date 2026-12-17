@@ -178,6 +178,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+clayvista
 ridespur
 briarbell
 pocketlane
@@ -244,6 +245,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "clayvista": ("clayvista.json", "0.1.0"),
     "crownwhirl": ("crownwhirl.json", "0.1.0"),
     "giltstride": ("giltstride.json", "0.1.0"),
     "crimsoncrate": ("crimsoncrate.json", "0.1.0"),
@@ -1297,6 +1299,9 @@ def audit(base):
     ridespur = "portable/ridespur/atlas.png"
     png(ridespur, (512,32))
     claim(files, ridespur, "ridespur atlas")
+    clayvista = "portable/clayvista/atlas.png"
+    png(clayvista, (512,32))
+    claim(files, clayvista, "clayvista atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
