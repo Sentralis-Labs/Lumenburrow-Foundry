@@ -1,0 +1,52 @@
+name: Meadowflight
+on:
+  push:
+    branches: ['batch/meadowflight']
+  pull_request:
+    paths: ['source/meadowflight.py', 'engines/godot2d/**', 'portable/meadowflight/**', 'catalog/meadowflight.json', 'tools/review_bundle.py', 'tools/review_png.py', 'tools/pack_flight.py', 'tools/rights.py', 'foundry.py', 'LICENSING.md', '.github/workflows/meadowflight.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  atlas:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Draw transparent cells and a comparison sheet
+        run: |
+          python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 source/meadowflight.py
+          cp engines/godot2d/{flight.gd,project.godot} build/meadowflight/
+      - name: Verify animation strips, atlas playback and rendered frames
+        env:
+          LIBGL_ALWAYS_SOFTWARE: '1'
+        run: |
+          engine=Godot_v4.8-stable_linux.x86_64
+          curl -fsSL --retry 3 "https://github.com/godotengine/godot/releases/download/4.8-stable/$engine.zip" -o "$RUNNER_TEMP/engine.zip"
+          echo "3b56f9fe8f0ea24c9af9ed820d6f7897664aef4aa0fba5fa8cfc2ed6022782bba1a7a1ca69b940e680b0e942b3e154c651db1609c9eb9c96f31f2fad8352193b  $RUNNER_TEMP/engine.zip" | sha512sum -c -
+          unzip -q "$RUNNER_TEMP/engine.zip" -d "$RUNNER_TEMP"
+          "$RUNNER_TEMP/$engine" --headless --path build/meadowflight --import
+          timeout 90 xvfb-run -a "$RUNNER_TEMP/$engine" --path build/meadowflight --audio-driver Dummy --resolution 768x768 --script flight.gd
+          test -s build/meadowflight/meadowflight-v0.1.0-showcase.png
+          "$RUNNER_TEMP/$engine" --headless --version | grep -Fx '4.8.stable.official.6b1d9928d'
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 -m tools.pack_flight
+          (cd build/meadowflight && sha256sum -c *.sha256)
+          if [[ "$GITHUB_EVENT_NAME" == pull_request ]]; then
+            python3 foundry.py pack meadowflight.bee meadowflight.swallow --out build/selected-flight
+            cmp build/meadowflight/meadowflight.json catalog/meadowflight.json
+            diff -qr build/meadowflight/package/portable/meadowflight portable/meadowflight
+          fi
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: meadowflight-v0.1.0-${{ github.run_id }}
+          retention-days: 3
+          if-no-files-found: error
+          path: |
+            build/meadowflight/showcase/*.png
+            build/meadowflight/*.png
+            build/meadowflight/meadowflight.json
+            build/meadowflight/*.zip
+            build/meadowflight/*.sha256
