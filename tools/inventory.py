@@ -236,6 +236,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+reedgable
 clayhive
 cloverow
 pawpost
@@ -336,6 +337,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "reedgable": ("reedgable.json", "0.1.0"),
     "clayhive": ("clayhive.json", "0.1.0"),
     "hazelbend": ("hazelbend.json", "0.1.0"),
     "bowhall": ("bowhall.json", "0.1.0"),
@@ -1583,6 +1585,9 @@ def audit(base):
     clayhive = "portable/clayhive/atlas.png"
     png(clayhive, (512,32))
     claim(files, clayhive, "clayhive atlas")
+    reedgable = "portable/reedgable/atlas.png"
+    png(reedgable, (512,32))
+    claim(files, reedgable, "reedgable atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
