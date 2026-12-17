@@ -9,6 +9,8 @@ from tools.rights import check_record
 from tools.validate import png
 
 COLLECTIONS = {
+    "braidvale": ("braidvale.json", "0.1.0"),
+    "cloudculm": ("cloudculm.json", "0.1.0"),
     "harborfive": ("harborfive.json", "0.1.0"),
     "propbank": ("propbank.json", "0.1.0"),
     "brackroot": ("brackroot.json", "0.1.0"),
