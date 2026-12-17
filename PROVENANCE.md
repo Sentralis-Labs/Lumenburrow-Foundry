@@ -111,3 +111,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Loamrest | source/loamrest.py, source/mesh.py | Original AI-assisted bonsai nursery fixtures and miniature garden tools. |
 | Knotmart | source/knotmart.py | Original AI-assisted sixteen woven textile, carpet seller and craft sprites drawn on a pixel grid with a derived atlas. |
 | Tickspin | source/tickspin.py | Original AI-assisted four animated clock mechanisms drawn on a pixel grid with a derived atlas. |
+| Pinetray | source/pinetray.py | Original AI-assisted sixteen miniature garden and bonsai sprites drawn on a pixel grid with a derived atlas. |
