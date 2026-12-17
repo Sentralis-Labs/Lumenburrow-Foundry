@@ -86,6 +86,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Fishyard | source/fishyard.py | Original AI-assisted fish market stalls, seafood and auction equipment sprites drawn on a pixel grid with a derived atlas. |
 | Quaybeat | source/quaybeat.py | Original AI-assisted four animated fish market workers drawn on a pixel grid with a derived atlas. |
 | Towbank | source/towbank.py | Original AI-assisted canal towpath tiles with golden edge blocks and grassy verges drawn on a pixel grid with a derived atlas. |
+| Railholt | source/railholt.py | Original AI-assisted rural railway stop, cargo and track maintenance sprites drawn on a pixel grid with a derived atlas. |
 | Pantry Row | source/pantry.py | Original AI-assisted provisions drawn on a pixel grid with a derived atlas. |
 | Bookhaven | source/bookhaven.py, source/mesh.py | Original AI-assisted library furnishings in walnut and brass. |
 | Gilden | source/gilden.py, source/mesh.py | Original AI-assisted modular shop facades. |
