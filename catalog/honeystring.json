@@ -1,0 +1,440 @@
+{
+  "honeystring.drum": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.34754,
+        0.0,
+        -0.34754
+      ],
+      [
+        0.34754,
+        0.75802,
+        0.34754
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3615,
+          0
+        ],
+        "size": [
+          0.601,
+          0.723,
+          0.604
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rope drum from Honeystring   /   Tavern music",
+    "dimensions_m": [
+      0.69508,
+      0.75802,
+      0.69508
+    ],
+    "file": "portable/honeystring/drum.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rope drum",
+    "pivot": "ground",
+    "preview": "previews/honeystring/drum.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3526e89ba680404ad94f6ada671d08fa18a4ad3d132f1b72bc7425cef86e5a1b",
+    "sockets_m": {},
+    "source": "source/honeystring.py#drum",
+    "style": "stylized-low-poly",
+    "subcategory": "drum",
+    "tags": [
+      "percussion",
+      "skin"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 380,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "honeystring.harp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4465,
+        0.0,
+        -0.164
+      ],
+      [
+        0.483,
+        1.628,
+        0.164
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6935,
+          0
+        ],
+        "size": [
+          0.798,
+          1.387,
+          0.282
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Golden harp from Honeystring   /   Tavern music",
+    "dimensions_m": [
+      0.9295,
+      1.628,
+      0.328
+    ],
+    "file": "portable/honeystring/harp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Golden harp",
+    "pivot": "ground",
+    "preview": "previews/honeystring/harp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3695e0f301df7afb7e52d9cabbd342b04ac846a51de0405345061ea7a09000b6",
+    "sockets_m": {},
+    "source": "source/honeystring.py#harp",
+    "style": "stylized-low-poly",
+    "subcategory": "harp",
+    "tags": [
+      "concert",
+      "strings"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 342,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "honeystring.lute": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.25887,
+        0.0,
+        -0.1415
+      ],
+      [
+        0.25887,
+        1.2995,
+        0.16724
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.516,
+          0
+        ],
+        "size": [
+          0.376,
+          1.032,
+          0.241
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lute on stand from Honeystring   /   Tavern music",
+    "dimensions_m": [
+      0.51774,
+      1.2995,
+      0.30874
+    ],
+    "file": "portable/honeystring/lute.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lute on stand",
+    "pivot": "ground",
+    "preview": "previews/honeystring/lute.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "09e095b1fc5c3eafc41f5955dc6cfd4c6f6e1782e3d335e302ddb67c67cdaf0d",
+    "sockets_m": {},
+    "source": "source/honeystring.py#lute",
+    "style": "stylized-low-poly",
+    "subcategory": "lute",
+    "tags": [
+      "soundboard",
+      "frets"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "honeystring.music": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.371,
+        0,
+        -0.27
+      ],
+      [
+        0.371,
+        1.4455,
+        0.27
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6255,
+          0
+        ],
+        "size": [
+          0.506,
+          1.251,
+          0.334
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Score stand from Honeystring   /   Tavern music",
+    "dimensions_m": [
+      0.742,
+      1.4455,
+      0.54
+    ],
+    "file": "portable/honeystring/music.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Score stand",
+    "pivot": "ground",
+    "preview": "previews/honeystring/music.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "25be9466d2c0dbf9c0bade075000f68b675b614bd476aae640bf26ebbfda6b68",
+    "sockets_m": {},
+    "source": "source/honeystring.py#music",
+    "style": "stylized-low-poly",
+    "subcategory": "music",
+    "tags": [
+      "music",
+      "notation"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "honeystring.organ": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6385,
+        0.0,
+        -0.277
+      ],
+      [
+        0.6385,
+        1.747,
+        0.4705
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.588,
+          0
+        ],
+        "size": [
+          1.221,
+          1.176,
+          0.591
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pipe organ from Honeystring   /   Tavern music",
+    "dimensions_m": [
+      1.277,
+      1.747,
+      0.7475
+    ],
+    "file": "portable/honeystring/organ.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pipe organ",
+    "pivot": "ground",
+    "preview": "previews/honeystring/organ.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "05d1cb10e9fe2f6b2d529613fdd4036973f4724f6541d8ebba46e5cee636ddf0",
+    "sockets_m": {},
+    "source": "source/honeystring.py#organ",
+    "style": "stylized-low-poly",
+    "subcategory": "organ",
+    "tags": [
+      "keyboard",
+      "pipes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 472,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "honeystring.stage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0055,
+        0.0,
+        -1.271
+      ],
+      [
+        2.0055,
+        0.32,
+        1.695
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.16,
+          0
+        ],
+        "size": [
+          4,
+          0.32,
+          2.5
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.08,
+          1.47
+        ],
+        "size": [
+          1.34,
+          0.16,
+          0.44
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stage dais from Honeystring   /   Tavern music",
+    "dimensions_m": [
+      4.011,
+      0.32,
+      2.966
+    ],
+    "file": "portable/honeystring/stage.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stage dais",
+    "pivot": "ground",
+    "preview": "previews/honeystring/stage.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "edfae98c2428c3ce8391aef9d04d64a5924b217b53d6fc0a55a7b275f372a2bc",
+    "sockets_m": {},
+    "source": "source/honeystring.py#stage",
+    "style": "stylized-low-poly",
+    "subcategory": "stage",
+    "tags": [
+      "planks",
+      "riser"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

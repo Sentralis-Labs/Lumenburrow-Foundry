@@ -56,6 +56,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Westmere | source/westmere.py, source/mesh.py | Original AI-assisted windmill tower, sail cross and milling machinery. |
 | Asterhall | source/asterhall.py, source/mesh.py | Original AI-assisted fantasy apothecary furniture and ornamental vessels. |
 | Frosthearth | source/frosthearth.py, source/mesh.py | Original AI-assisted winter lodge furniture and outdoor equipment. |
+| Honeystring | source/honeystring.py, source/mesh.py | Original AI-assisted tavern instruments and a performance platform. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
