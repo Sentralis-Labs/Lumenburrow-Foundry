@@ -1,0 +1,428 @@
+{
+  "coppersnout.bellows": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.609,
+        0.0,
+        -1.01762
+      ],
+      [
+        0.609,
+        1.2025,
+        0.8785
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4445,
+          0
+        ],
+        "size": [
+          1.126,
+          0.889,
+          1.051
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Foot bellows from Coppersnout   /   Kiln chamber",
+    "dimensions_m": [
+      1.218,
+      1.2025,
+      1.89612
+    ],
+    "file": "portable/coppersnout/bellows.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Foot bellows",
+    "pivot": "ground",
+    "preview": "previews/coppersnout/bellows.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f605d35686b1ff4dca1a98a7405a4ea0c7e9fb99e28788bedd6fed19fe997ebc",
+    "sockets_m": {},
+    "source": "source/coppersnout.py#bellows",
+    "style": "stylized-low-poly",
+    "subcategory": "bellows",
+    "tags": [
+      "leather",
+      "forge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 196,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coppersnout.bench": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9935,
+        0,
+        -0.4255
+      ],
+      [
+        0.9935,
+        1.29999,
+        0.4255
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.432,
+          0
+        ],
+        "size": [
+          1.898,
+          0.864,
+          0.833
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Anvil slab from Coppersnout   /   Kiln chamber",
+    "dimensions_m": [
+      1.987,
+      1.29999,
+      0.851
+    ],
+    "file": "portable/coppersnout/bench.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Anvil slab",
+    "pivot": "ground",
+    "preview": "previews/coppersnout/bench.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "92142d5db8a31f286488261e011a752c9042ab327b59bad430fd1e6b40878dc9",
+    "sockets_m": {},
+    "source": "source/coppersnout.py#bench",
+    "style": "stylized-low-poly",
+    "subcategory": "bench",
+    "tags": [
+      "work",
+      "stone"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 200,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coppersnout.chute": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.614,
+        0.0,
+        -1.201
+      ],
+      [
+        0.614,
+        2.46,
+        0.879
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8455,
+          0
+        ],
+        "size": [
+          1.122,
+          1.691,
+          1.673
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ore hopper from Coppersnout   /   Kiln chamber",
+    "dimensions_m": [
+      1.228,
+      2.46,
+      2.08
+    ],
+    "file": "portable/coppersnout/chute.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ore hopper",
+    "pivot": "ground",
+    "preview": "previews/coppersnout/chute.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "287a0a0d139b3fb5cc9fc3d0124f64aeb5f250b7f0f0466f6bd3889df04819be",
+    "sockets_m": {},
+    "source": "source/coppersnout.py#chute",
+    "style": "stylized-low-poly",
+    "subcategory": "chute",
+    "tags": [
+      "slide",
+      "ore"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 268,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coppersnout.kiln": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.08958,
+        0,
+        -0.899
+      ],
+      [
+        1.08958,
+        2.234,
+        0.986
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.002,
+          0
+        ],
+        "size": [
+          1.646,
+          2.004,
+          1.549
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flank kiln from Coppersnout   /   Kiln chamber",
+    "dimensions_m": [
+      2.17916,
+      2.234,
+      1.885
+    ],
+    "file": "portable/coppersnout/kiln.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flank kiln",
+    "pivot": "ground",
+    "preview": "previews/coppersnout/kiln.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b4a814c9719adf5ddc4f2b3f6935f657da926c7af246ee73ce2407598563defd",
+    "sockets_m": {},
+    "source": "source/coppersnout.py#kiln",
+    "style": "stylized-low-poly",
+    "subcategory": "kiln",
+    "tags": [
+      "furnace",
+      "coals"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 460,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coppersnout.light": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.43119,
+        0,
+        -0.31956
+      ],
+      [
+        0.369,
+        1.98778,
+        0.4205
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8075,
+          0
+        ],
+        "size": [
+          0.416,
+          1.615,
+          0.479
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Articulated light from Coppersnout   /   Kiln chamber",
+    "dimensions_m": [
+      0.80019,
+      1.98778,
+      0.74006
+    ],
+    "file": "portable/coppersnout/light.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Articulated light",
+    "pivot": "ground",
+    "preview": "previews/coppersnout/light.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cc272cc05e989a6b60fecef08c8c868305ab404ca0a8c97197f9be9a477b7c86",
+    "sockets_m": {},
+    "source": "source/coppersnout.py#light",
+    "style": "stylized-low-poly",
+    "subcategory": "light",
+    "tags": [
+      "lamp",
+      "guard"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 184,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coppersnout.scrap": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.47121,
+        0,
+        -0.50989
+      ],
+      [
+        0.52632,
+        0.69631,
+        0.50989
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2595,
+          0
+        ],
+        "size": [
+          0.873,
+          0.519,
+          0.809
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Scrap heap from Coppersnout   /   Kiln chamber",
+    "dimensions_m": [
+      0.99753,
+      0.69631,
+      1.01978
+    ],
+    "file": "portable/coppersnout/scrap.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Scrap heap",
+    "pivot": "ground",
+    "preview": "previews/coppersnout/scrap.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a0888639d4b947b589c1f9725435f648cf49214e5c99db839a5c998dadb5efa0",
+    "sockets_m": {},
+    "source": "source/coppersnout.py#scrap",
+    "style": "stylized-low-poly",
+    "subcategory": "scrap",
+    "tags": [
+      "metal",
+      "salvage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 254,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Coppersnout](showcase/coppersnout-v0.1.0-contact-sheet.png) · [Models](portable/coppersnout) · [Demo](previews/coppersnout/coppersnout-v0.1.0-preview.png) · [Guide](docs/COPPERSNOUT.md)
+
 [Slatecut](showcase/slatecut-v0.1.0-contact-sheet.png) · [Models](portable/slatecut) · [Demo](previews/slatecut/slatecut-v0.1.0-preview.png) · [Guide](docs/SLATECUT.md)
 
 [Peakrest](showcase/peakrest-v0.1.0-contact-sheet.png) · [Models](portable/peakrest) · [Demo](previews/peakrest/peakrest-v0.1.0-preview.png) · [Guide](docs/PEAKREST.md)
