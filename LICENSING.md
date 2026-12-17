@@ -352,6 +352,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Pawlkeep | source/pawlkeep.py, source/mesh.py | Original AI-assisted counterweight door, chain mechanism and balance instruments. |
 | Mintwell | source/mintwell.py, source/mesh.py | Original AI-assisted medieval bathhouse with a plunge pool and steam alcove. |
 | Embermint | source/embermint.py, source/mesh.py | Original AI-assisted copper boiler, bath oils, sandals and scrubbing tools. |
+| Wrenbrake | source/wrenbrake.py, source/mesh.py | Original AI-assisted temperate hedgerow species, coppiced trees and wild garlic. |
+| Bunlane | source/bunlane.py, source/mesh.py | Original AI-assisted sunken track, kissing gate, stile and wildlife crossings. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
