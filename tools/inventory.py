@@ -96,6 +96,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+mazeglen
 trekcrest
 potglen
 humkey
@@ -126,6 +127,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "mazeglen": ("mazeglen.json", "0.1.0"),
     "leafcourt": ("leafcourt.json", "0.1.0"),
     "larkmaze": ("larkmaze.json", "0.1.0"),
     "trekcrest": ("trekcrest.json", "0.1.0"),
@@ -953,6 +955,9 @@ def audit(base):
     trekcrest = "portable/trekcrest/atlas.png"
     png(trekcrest, (512,32))
     claim(files, trekcrest, "trekcrest atlas")
+    mazeglen = "portable/mazeglen/atlas.png"
+    png(mazeglen, (512,32))
+    claim(files, mazeglen, "mazeglen atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
