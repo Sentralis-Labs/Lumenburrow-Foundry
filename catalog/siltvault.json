@@ -1,0 +1,534 @@
+{
+  "siltvault.access": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.497,
+        0.0,
+        -0.627
+      ],
+      [
+        0.497,
+        3.2045,
+        0.16467
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Sewer ladder from Siltvault   /   Undercity",
+    "dimensions_m": [
+      0.994,
+      3.2045,
+      0.79167
+    ],
+    "file": "portable/siltvault/access.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sewer ladder",
+    "pivot": "ground",
+    "preview": "previews/siltvault/access.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b51ebd2f90dfeb39c6446e872363be1edd2347b9b77eafdaa8b0e16a914818b8",
+    "sockets_m": {},
+    "source": "source/siltvault.py#access",
+    "style": "stylized-low-poly",
+    "subcategory": "access",
+    "tags": [
+      "access",
+      "cover"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "siltvault.grate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0085,
+        0.0,
+        -0.263
+      ],
+      [
+        2.0085,
+        3.029,
+        0.263
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.494,
+          0
+        ],
+        "size": [
+          3.818,
+          2.988,
+          0.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Outfall gate from Siltvault   /   Undercity",
+    "dimensions_m": [
+      4.017,
+      3.029,
+      0.526
+    ],
+    "file": "portable/siltvault/grate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Outfall gate",
+    "pivot": "ground",
+    "preview": "previews/siltvault/grate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1ffa069ad4f423e9c8e2e468457b30ace6e5f69937741f7e2a8e882049fa26c1",
+    "sockets_m": {},
+    "source": "source/siltvault.py#grate",
+    "style": "stylized-low-poly",
+    "subcategory": "grate",
+    "tags": [
+      "iron",
+      "grille"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 660,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "siltvault.lantern": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.273,
+        0,
+        -0.273
+      ],
+      [
+        0.273,
+        1.757,
+        0.273
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7825,
+          0
+        ],
+        "size": [
+          0.246,
+          1.565,
+          0.239
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gas marker from Siltvault   /   Undercity",
+    "dimensions_m": [
+      0.546,
+      1.757,
+      0.546
+    ],
+    "file": "portable/siltvault/lantern.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gas marker",
+    "pivot": "ground",
+    "preview": "previews/siltvault/lantern.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c54b27e0e40145625ccea871b5e6c897c54b2f923d92dfcca099818409ec2ea1",
+    "sockets_m": {},
+    "source": "source/siltvault.py#lantern",
+    "style": "stylized-low-poly",
+    "subcategory": "lantern",
+    "tags": [
+      "hazard",
+      "light"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 244,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "siltvault.overflow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.582,
+        0.0,
+        -1.5
+      ],
+      [
+        2.3785,
+        3.106,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.531,
+          0.27,
+          0
+        ],
+        "size": [
+          1.464,
+          0.54,
+          3
+        ]
+      },
+      {
+        "center": [
+          1.531,
+          0.27,
+          0
+        ],
+        "size": [
+          1.464,
+          0.54,
+          3
+        ]
+      },
+      {
+        "center": [
+          -2.081,
+          1.315,
+          0
+        ],
+        "size": [
+          0.312,
+          1.532,
+          3
+        ]
+      },
+      {
+        "center": [
+          2.081,
+          1.315,
+          0
+        ],
+        "size": [
+          0.312,
+          1.532,
+          3
+        ]
+      },
+      {
+        "center": [
+          -1.551,
+          1.724,
+          0
+        ],
+        "size": [
+          0.726,
+          1.254,
+          1.278
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spill chamber from Siltvault   /   Undercity",
+    "dimensions_m": [
+      4.9605,
+      3.106,
+      3.0
+    ],
+    "file": "portable/siltvault/overflow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spill chamber",
+    "pivot": "ground",
+    "preview": "previews/siltvault/overflow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9e1da2686ec3c97d58840311ffb3e93296545366166d876b498b3fbc4c73cc6f",
+    "sockets_m": {},
+    "source": "source/siltvault.py#overflow",
+    "style": "stylized-low-poly",
+    "subcategory": "overflow",
+    "tags": [
+      "pipe",
+      "runoff"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 1396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "siltvault.plank": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.81,
+        0.0,
+        -0.5535
+      ],
+      [
+        0.81,
+        1.062,
+        0.5535
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.106,
+          0
+        ],
+        "size": [
+          1.6,
+          0.212,
+          1.056
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.654,
+          -0.478
+        ],
+        "size": [
+          1.497,
+          0.829,
+          0.082
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.654,
+          0.478
+        ],
+        "size": [
+          1.497,
+          0.829,
+          0.082
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Service crossing from Siltvault   /   Undercity",
+    "dimensions_m": [
+      1.62,
+      1.062,
+      1.107
+    ],
+    "file": "portable/siltvault/plank.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Service crossing",
+    "pivot": "ground",
+    "preview": "previews/siltvault/plank.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6e2b62da351ad1478cf362ee30013e71372beeece006a5133b04d1400a153585",
+    "sockets_m": {},
+    "source": "source/siltvault.py#plank",
+    "style": "stylized-low-poly",
+    "subcategory": "plank",
+    "tags": [
+      "footbridge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "siltvault.tunnel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.2635,
+        0.0,
+        -1.5
+      ],
+      [
+        2.2635,
+        4.169,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.531,
+          0.27,
+          0
+        ],
+        "size": [
+          1.464,
+          0.54,
+          3
+        ]
+      },
+      {
+        "center": [
+          1.531,
+          0.27,
+          0
+        ],
+        "size": [
+          1.464,
+          0.54,
+          3
+        ]
+      },
+      {
+        "center": [
+          -2.081,
+          1.315,
+          0
+        ],
+        "size": [
+          0.312,
+          1.532,
+          3
+        ]
+      },
+      {
+        "center": [
+          2.081,
+          1.315,
+          0
+        ],
+        "size": [
+          0.312,
+          1.532,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.466,
+          0
+        ],
+        "size": [
+          3.949,
+          0.768,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Brick barrel vault from Siltvault   /   Undercity",
+    "dimensions_m": [
+      4.527,
+      4.169,
+      3.0
+    ],
+    "file": "portable/siltvault/tunnel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Brick barrel vault",
+    "pivot": "ground",
+    "preview": "previews/siltvault/tunnel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "27ae66b2735a0576e64f1583e9853404975bfac8ccfd5f8e6ac617b12f4c3859",
+    "sockets_m": {},
+    "source": "source/siltvault.py#tunnel",
+    "style": "stylized-low-poly",
+    "subcategory": "tunnel",
+    "tags": [
+      "arched",
+      "channel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 1368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
