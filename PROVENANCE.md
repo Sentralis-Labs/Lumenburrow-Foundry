@@ -178,3 +178,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Rainsill | source/rainsill.py, source/mesh.py | Original AI-assisted urban rain garden inlets, planting, drainage and seating. |
 | Beambay | source/beambay.py, source/mesh.py | Original AI-assisted medieval garret roof, truss, chimney, boards and access hatch. |
 | Eaveroom | source/eaveroom.py, source/mesh.py | Original AI-assisted six pieces of low household furniture for a converted attic. |
+| Nutpost | source/nutpost.py | Original AI-assisted sixteen pixel woodland courier and hanging cabin sprites drawn on a pixel grid with a derived atlas. |
