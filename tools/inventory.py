@@ -118,6 +118,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+hearthvale
 leafroad
 towild
 hoprise
@@ -157,6 +158,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "hearthvale": ("hearthvale.json", "0.1.0"),
     "loopport": ("loopport.json", "0.1.0"),
     "apronlight": ("apronlight.json", "0.1.0"),
     "griffstone": ("griffstone.json", "0.1.0"),
@@ -1042,6 +1044,9 @@ def audit(base):
     leafroad = "portable/leafroad/atlas.png"
     png(leafroad, (512,32))
     claim(files, leafroad, "leafroad atlas")
+    hearthvale = "portable/hearthvale/atlas.png"
+    png(hearthvale, (512,32))
+    claim(files, hearthvale, "hearthvale atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
