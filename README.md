@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Surveyorn](showcase/surveyorn-v0.1.0-contact-sheet.png) · [Models](portable/surveyorn) · [Demo](previews/surveyorn/surveyorn-v0.1.0-preview.png) · [Guide](docs/SURVEYORN.md)
+
+[Gypslight](showcase/gypslight-v0.1.0-contact-sheet.png) · [Models](portable/gypslight) · [Demo](previews/gypslight/gypslight-v0.1.0-preview.png) · [Guide](docs/GYPSLIGHT.md)
+
 [Matyard](showcase/matyard-v0.1.0-contact-sheet.png) · [Models](portable/matyard) · [Demo](previews/matyard/matyard-v0.1.0-preview.png) · [Guide](docs/MATYARD.md)
 
 [Vaultline](showcase/vaultline-v0.1.0-contact-sheet.png) · [Models](portable/vaultline) · [Demo](previews/vaultline/vaultline-v0.1.0-preview.png) · [Guide](docs/VAULTLINE.md)

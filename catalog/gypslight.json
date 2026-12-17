@@ -1,0 +1,389 @@
+{
+  "gypslight.crust": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.14303,
+        0,
+        -0.3874
+      ],
+      [
+        1.177,
+        0.88487,
+        0.35109
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Fibrous crust from Gypslight   /   Flower caves",
+    "dimensions_m": [
+      2.32003,
+      0.88487,
+      0.73849
+    ],
+    "file": "portable/gypslight/crust.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fibrous crust",
+    "pivot": "ground",
+    "preview": "previews/gypslight/crust.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aca914142fa77ea157b2d8a74a9059dce86d67d9cdb67d3a7b63039ca6dc3809",
+    "sockets_m": {},
+    "source": "source/gypslight.py#crust",
+    "style": "stylized-low-poly",
+    "subcategory": "crust",
+    "tags": [
+      "shale",
+      "seam"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 1050,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gypslight.fan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.98778,
+        0,
+        -0.8606
+      ],
+      [
+        0.764,
+        2.259,
+        0.86202
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.836,
+          0
+        ],
+        "size": [
+          0.961,
+          1.672,
+          0.881
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ivory fan from Gypslight   /   Flower caves",
+    "dimensions_m": [
+      1.75178,
+      2.259,
+      1.72262
+    ],
+    "file": "portable/gypslight/fan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ivory fan",
+    "pivot": "ground",
+    "preview": "previews/gypslight/fan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8a99e8e6d677b7a6b9b5ccb288696f195f9a3fdf7e5764f0a0b7ef8c359215dd",
+    "sockets_m": {},
+    "source": "source/gypslight.py#fan",
+    "style": "stylized-low-poly",
+    "subcategory": "fan",
+    "tags": [
+      "bladed",
+      "growth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 358,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gypslight.flower": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.97789,
+        0,
+        -1.05537
+      ],
+      [
+        1.08155,
+        1.48,
+        1.05537
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Cave blossom from Gypslight   /   Flower caves",
+    "dimensions_m": [
+      2.05944,
+      1.48,
+      2.11074
+    ],
+    "file": "portable/gypslight/flower.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cave blossom",
+    "pivot": "ground",
+    "preview": "previews/gypslight/flower.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b7cd141f4c698c557097b2844cd90d4b37c97a9c835669aa786d0436e5b7ee04",
+    "sockets_m": {},
+    "source": "source/gypslight.py#flower",
+    "style": "stylized-low-poly",
+    "subcategory": "flower",
+    "tags": [
+      "curling",
+      "petals"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 786,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gypslight.ledge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.42736,
+        0,
+        -0.59941
+      ],
+      [
+        1.485,
+        1.12404,
+        0.56193
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.482,
+          0
+        ],
+        "size": [
+          2.554,
+          0.964,
+          0.823
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Satin ledge from Gypslight   /   Flower caves",
+    "dimensions_m": [
+      2.91236,
+      1.12404,
+      1.16134
+    ],
+    "file": "portable/gypslight/ledge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Satin ledge",
+    "pivot": "ground",
+    "preview": "previews/gypslight/ledge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fe200b2d7fe8d78ea162f97035351d1e0d984ca6971a1997466350f78aa1df0f",
+    "sockets_m": {},
+    "source": "source/gypslight.py#ledge",
+    "style": "stylized-low-poly",
+    "subcategory": "ledge",
+    "tags": [
+      "spar",
+      "band"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 912,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gypslight.needles": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.41271,
+        0,
+        -0.55842
+      ],
+      [
+        1.4545,
+        1.283,
+        0.55842
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Crystal garden from Gypslight   /   Flower caves",
+    "dimensions_m": [
+      2.86721,
+      1.283,
+      1.11684
+    ],
+    "file": "portable/gypslight/needles.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crystal garden",
+    "pivot": "ground",
+    "preview": "previews/gypslight/needles.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5d127192d56c15c6d9bfd75c8cd3d4d5d38479d6779809cbeebf09cad37cd1b3",
+    "sockets_m": {},
+    "source": "source/gypslight.py#needles",
+    "style": "stylized-low-poly",
+    "subcategory": "needles",
+    "tags": [
+      "slender",
+      "needles"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 1380,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gypslight.twin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.88048,
+        0,
+        -0.739
+      ],
+      [
+        0.88051,
+        3.462,
+        0.739
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.47,
+          0
+        ],
+        "size": [
+          0.885,
+          2.94,
+          0.707
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Split spire from Gypslight   /   Flower caves",
+    "dimensions_m": [
+      1.76099,
+      3.462,
+      1.478
+    ],
+    "file": "portable/gypslight/twin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Split spire",
+    "pivot": "ground",
+    "preview": "previews/gypslight/twin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b134e5c427f6796288095a004dd3fa43168ee63d305608d276b9a21cad569c25",
+    "sockets_m": {},
+    "source": "source/gypslight.py#twin",
+    "style": "stylized-low-poly",
+    "subcategory": "twin",
+    "tags": [
+      "paired",
+      "crystal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 294,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
