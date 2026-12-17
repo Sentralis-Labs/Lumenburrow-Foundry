@@ -1,0 +1,452 @@
+{
+  "miststep.chimney": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.91021,
+        0,
+        -0.93322
+      ],
+      [
+        0.941,
+        2.091,
+        0.92455
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.825,
+          0
+        ],
+        "size": [
+          1.152,
+          1.65,
+          1.172
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Branching vent from Miststep   /   Travertine hall",
+    "dimensions_m": [
+      1.85121,
+      2.091,
+      1.85777
+    ],
+    "file": "portable/miststep/chimney.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Branching vent",
+    "pivot": "ground",
+    "preview": "previews/miststep/chimney.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2702a0441b4ee1c011618582e6fa85d8bb4b33b476e2e996a1433e3d79d35885",
+    "sockets_m": {},
+    "source": "source/miststep.py#chimney",
+    "style": "stylized-low-poly",
+    "subcategory": "chimney",
+    "tags": [
+      "steam",
+      "chimney"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 662,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "miststep.crossing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.004,
+        0.0,
+        -1.499
+      ],
+      [
+        1.004,
+        0.975,
+        1.499
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1635,
+          0
+        ],
+        "size": [
+          1.818,
+          0.327,
+          3
+        ]
+      },
+      {
+        "center": [
+          -0.838,
+          0.408,
+          0
+        ],
+        "size": [
+          0.146,
+          0.141,
+          3
+        ]
+      },
+      {
+        "center": [
+          0.838,
+          0.408,
+          0
+        ],
+        "size": [
+          0.146,
+          0.141,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mineral causeway from Miststep   /   Travertine hall",
+    "dimensions_m": [
+      2.008,
+      0.975,
+      2.998
+    ],
+    "file": "portable/miststep/crossing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mineral causeway",
+    "pivot": "ground",
+    "preview": "previews/miststep/crossing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c0048b15afbce6cae50f50281171d278fa1c9d830c1b6f27f5099d6ee00d922e",
+    "sockets_m": {},
+    "source": "source/miststep.py#crossing",
+    "style": "stylized-low-poly",
+    "subcategory": "crossing",
+    "tags": [
+      "pool",
+      "passage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 600,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "miststep.curtain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.7075,
+        0,
+        -0.64533
+      ],
+      [
+        1.69333,
+        3.38319,
+        0.80545
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.256,
+          0
+        ],
+        "size": [
+          3.092,
+          2.512,
+          0.708
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Silica folds from Miststep   /   Travertine hall",
+    "dimensions_m": [
+      3.40083,
+      3.38319,
+      1.45078
+    ],
+    "file": "portable/miststep/curtain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Silica folds",
+    "pivot": "ground",
+    "preview": "previews/miststep/curtain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3488c8cd2ab803256087b359bcf7c435df2248f886015ba757a6e459031efadf",
+    "sockets_m": {},
+    "source": "source/miststep.py#curtain",
+    "style": "stylized-low-poly",
+    "subcategory": "curtain",
+    "tags": [
+      "stone",
+      "drape"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 1152,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "miststep.lip": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.587,
+        0,
+        -0.4652
+      ],
+      [
+        1.6,
+        1.082,
+        0.85253
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4435,
+          0
+        ],
+        "size": [
+          2.977,
+          0.887,
+          0.541
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cascade rim from Miststep   /   Travertine hall",
+    "dimensions_m": [
+      3.187,
+      1.082,
+      1.31773
+    ],
+    "file": "portable/miststep/lip.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cascade rim",
+    "pivot": "ground",
+    "preview": "previews/miststep/lip.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5726f182a04821579ca1054be5e5e8c379ab00d698a76e8fce6ae4bcecfb6474",
+    "sockets_m": {},
+    "source": "source/miststep.py#lip",
+    "style": "stylized-low-poly",
+    "subcategory": "lip",
+    "tags": [
+      "water",
+      "spill"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 608,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "miststep.pearls": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.889,
+        0,
+        -0.889
+      ],
+      [
+        0.889,
+        0.447,
+        0.889
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1705,
+          0
+        ],
+        "size": [
+          1.351,
+          0.341,
+          1.357
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cave pearls from Miststep   /   Travertine hall",
+    "dimensions_m": [
+      1.778,
+      0.447,
+      1.778
+    ],
+    "file": "portable/miststep/pearls.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cave pearls",
+    "pivot": "ground",
+    "preview": "previews/miststep/pearls.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8a03beec0aea375c650090d16151712b266f1815d6849df28c28364715d53676",
+    "sockets_m": {},
+    "source": "source/miststep.py#pearls",
+    "style": "stylized-low-poly",
+    "subcategory": "pearls",
+    "tags": [
+      "shallow",
+      "nest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 540,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "miststep.pools": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.53985,
+        0,
+        -1.72329
+      ],
+      [
+        1.50736,
+        1.277,
+        1.7208
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.372,
+          0
+        ],
+        "size": [
+          2.391,
+          0.744,
+          2.27
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Warm terraces from Miststep   /   Travertine hall",
+    "dimensions_m": [
+      3.04721,
+      1.277,
+      3.44409
+    ],
+    "file": "portable/miststep/pools.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Warm terraces",
+    "pivot": "ground",
+    "preview": "previews/miststep/pools.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1986d83b74d54f82fa5d30f4d50a26dcef57644e0b279d38d0713cb83f14abec",
+    "sockets_m": {},
+    "source": "source/miststep.py#pools",
+    "style": "stylized-low-poly",
+    "subcategory": "pools",
+    "tags": [
+      "travertine",
+      "pools"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 1318,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
