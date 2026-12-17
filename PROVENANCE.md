@@ -249,3 +249,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Surfwalk | source/surfwalk.py | Original AI-assisted sixteen promenade, seafront rental and surfer sprites drawn on a pixel grid with a derived atlas. |
 | Pawpost | source/pawpost.py | Original AI-assisted sixteen alpine dog mail sprites drawn on a pixel grid with a derived atlas. |
 | Cloverow | source/cloverow.py | Original AI-assisted sixteen spice quarter sprites drawn on a pixel grid with a derived atlas. |
+| Bowhall | source/bowhall.py, source/mesh.py | Original AI-assisted medieval cruck frame, pegged ridge, thatched roof sections and entry bays. |
+| Hazelbend | source/hazelbend.py, source/mesh.py | Original AI-assisted wattle and daub panels, bound rods and plastering yard props. |

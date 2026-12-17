@@ -1,0 +1,415 @@
+{
+  "hazelbend.fork": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.21073,
+        0,
+        -0.17854
+      ],
+      [
+        0.214,
+        1.77593,
+        0.03217
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Straw fork from Hazelbend   /   Hazel hamlet",
+    "dimensions_m": [
+      0.42473,
+      1.77593,
+      0.21071
+    ],
+    "file": "portable/hazelbend/fork.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Straw fork",
+    "pivot": "ground",
+    "preview": "previews/hazelbend/fork.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1bf53f8b50215ae90602bede59ee543c2f4dec662d19d82d052f97e3edccf601",
+    "sockets_m": {},
+    "source": "source/hazelbend.py#fork",
+    "style": "stylized-low-poly",
+    "subcategory": "fork",
+    "tags": [
+      "three",
+      "tines"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 188,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hazelbend.hazel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.31499,
+        0,
+        -0.2201
+      ],
+      [
+        0.36618,
+        1.699,
+        0.34289
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.645,
+          0
+        ],
+        "size": [
+          0.338,
+          1.29,
+          0.338
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hazel rods from Hazelbend   /   Hazel hamlet",
+    "dimensions_m": [
+      0.68117,
+      1.699,
+      0.56299
+    ],
+    "file": "portable/hazelbend/hazel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hazel rods",
+    "pivot": "ground",
+    "preview": "previews/hazelbend/hazel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ecee0223cc6302e02a26f7465e508c1a379489f20af93081122be29b75b52a04",
+    "sockets_m": {},
+    "source": "source/hazelbend.py#hazel",
+    "style": "stylized-low-poly",
+    "subcategory": "hazel",
+    "tags": [
+      "bound",
+      "bundle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 704,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hazelbend.hurdle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.09354
+      ],
+      [
+        1.0,
+        1.454,
+        0.09354
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.691,
+          0
+        ],
+        "size": [
+          2,
+          1.382,
+          0.127
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hazel hurdle from Hazelbend   /   Hazel hamlet",
+    "dimensions_m": [
+      2.0,
+      1.454,
+      0.18708
+    ],
+    "file": "portable/hazelbend/hurdle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hazel hurdle",
+    "pivot": "ground",
+    "preview": "previews/hazelbend/hurdle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "adedab846fd1b7acf8a69783c8d8257e9d13d06e0490a7592fdd201da83758e5",
+    "sockets_m": {},
+    "source": "source/hazelbend.py#hurdle",
+    "style": "stylized-low-poly",
+    "subcategory": "hurdle",
+    "tags": [
+      "woven",
+      "rods"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 828,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hazelbend.pit": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.968,
+        0,
+        -0.92062
+      ],
+      [
+        0.968,
+        0.384,
+        0.92062
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.177,
+          0
+        ],
+        "size": [
+          1.712,
+          0.354,
+          1.704
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Daub pit from Hazelbend   /   Hazel hamlet",
+    "dimensions_m": [
+      1.936,
+      0.384,
+      1.84124
+    ],
+    "file": "portable/hazelbend/pit.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Daub pit",
+    "pivot": "ground",
+    "preview": "previews/hazelbend/pit.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fe08ae5c6b09017c67f3a64b388b7d45626ac816e67e8eb1aa266e23e1b93093",
+    "sockets_m": {},
+    "source": "source/hazelbend.py#pit",
+    "style": "stylized-low-poly",
+    "subcategory": "pit",
+    "tags": [
+      "straw",
+      "mix"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 544,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hazelbend.shutter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.149
+      ],
+      [
+        1.0,
+        2.348,
+        0.149
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.174,
+          0
+        ],
+        "size": [
+          2,
+          2.348,
+          0.243
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shutter bay from Hazelbend   /   Hazel hamlet",
+    "dimensions_m": [
+      2.0,
+      2.348,
+      0.298
+    ],
+    "file": "portable/hazelbend/shutter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shutter bay",
+    "pivot": "ground",
+    "preview": "previews/hazelbend/shutter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "43a14af59ddedf95ceb996871384931c5f0a5ac18fbfb466f4301f537c59c4d7",
+    "sockets_m": {},
+    "source": "source/hazelbend.py#shutter",
+    "style": "stylized-low-poly",
+    "subcategory": "shutter",
+    "tags": [
+      "lime",
+      "wash"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hazelbend.unfinished": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.1355
+      ],
+      [
+        1.0,
+        2.348,
+        0.1355
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.174,
+          0
+        ],
+        "size": [
+          2,
+          2.348,
+          0.237
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Daub wall from Hazelbend   /   Hazel hamlet",
+    "dimensions_m": [
+      2.0,
+      2.348,
+      0.271
+    ],
+    "file": "portable/hazelbend/unfinished.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Daub wall",
+    "pivot": "ground",
+    "preview": "previews/hazelbend/unfinished.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cb81b94dcb0ff6c5a654d52b086d044b23d226e8e5e035a22d021ddc0056dea0",
+    "sockets_m": {},
+    "source": "source/hazelbend.py#unfinished",
+    "style": "stylized-low-poly",
+    "subcategory": "unfinished",
+    "tags": [
+      "part",
+      "plastered"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 1284,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
