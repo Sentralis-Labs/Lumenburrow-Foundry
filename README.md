@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Knotshore](showcase/knotshore-v0.1.0-contact-sheet.png) · [Models](portable/knotshore) · [Demo](previews/knotshore/knotshore-v0.1.0-preview.png) · [Guide](docs/KNOTSHORE.md)
+
+[Tallowquay](showcase/tallowquay-v0.1.0-contact-sheet.png) · [Models](portable/tallowquay) · [Demo](previews/tallowquay/tallowquay-v0.1.0-preview.png) · [Guide](docs/TALLOWQUAY.md)
+
 [Routebell](showcase/routebell-v0.1.0-contact-sheet.png) · [Models](portable/routebell) · [Demo](previews/routebell/routebell-v0.1.0-preview.png) · [Guide](docs/ROUTEBELL.md)
 
 [Limebar](showcase/limebar-v0.1.0-contact-sheet.png) · [Models](portable/limebar) · [Demo](previews/limebar/limebar-v0.1.0-preview.png) · [Guide](docs/LIMEBAR.md)
