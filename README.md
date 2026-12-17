@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Barkmill](showcase/barkmill-v0.1.0-contact-sheet.png) · [Models](portable/barkmill) · [Demo](previews/barkmill/barkmill-v0.1.0-preview.png) · [Guide](docs/BARKMILL.md)
+
+[Emberseed](showcase/emberseed-v0.1.0-contact-sheet.png) · [Models](portable/emberseed) · [Demo](previews/emberseed/emberseed-v0.1.0-preview.png) · [Guide](docs/EMBERSEED.md)
+
 [Pawstation](showcase/pawstation-v0.1.0-contact-sheet.png) · [Models](portable/pawstation) · [Demo](previews/pawstation/pawstation-v0.1.0-preview.png) · [Guide](docs/PAWSTATION.md)
 
 [Froststride](showcase/froststride-v0.1.0-contact-sheet.png) · [Models](portable/froststride) · [Demo](previews/froststride/froststride-v0.1.0-preview.png) · [Guide](docs/FROSTSTRIDE.md)
