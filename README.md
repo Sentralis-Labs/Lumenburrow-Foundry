@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Honeyturn](showcase/honeyturn-v0.1.0-contact-sheet.png) · [Models](portable/honeyturn) · [Demo](previews/honeyturn/honeyturn-v0.1.0-preview.png) · [Guide](docs/HONEYTURN.md)
+
+[Caneshade](showcase/caneshade-v0.1.0-contact-sheet.png) · [Models](portable/caneshade) · [Demo](previews/caneshade/caneshade-v0.1.0-preview.png) · [Guide](docs/CANESHADE.md)
+
 [Rainfold](showcase/rainfold-v0.1.0-contact-sheet.png) · [Models](portable/rainfold) · [Demo](previews/rainfold/rainfold-v0.1.0-preview.png) · [Guide](docs/RAINFOLD.md)
 
 [Vinespan](showcase/vinespan-v0.1.0-contact-sheet.png) · [Models](portable/vinespan) · [Demo](previews/vinespan/vinespan-v0.1.0-preview.png) · [Guide](docs/VINESPAN.md)

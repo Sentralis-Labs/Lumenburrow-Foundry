@@ -27,3 +27,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Woodmark | source/woodmark.py | Original AI-assisted sixteen original forest trail markers drawn on a pixel grid with a derived atlas. |
 | Vinespan | source/vinespan.py, source/mesh.py | Original AI-assisted rainforest rope crossing with lookout, ladder and sloping landing. |
 | Rainfold | source/rainfold.py, source/mesh.py | Original AI-assisted six rainforest understory plants including pitcher vine, ginger and pleated fan. |
+| Caneshade | source/caneshade.py, source/mesh.py | Original AI-assisted tropical cane field, windbreak, irrigation and harvest modules. |
+| Honeyturn | source/honeyturn.py, source/mesh.py | Original AI-assisted sugar works with a triple roller press, syrup chute and draining molds. |
