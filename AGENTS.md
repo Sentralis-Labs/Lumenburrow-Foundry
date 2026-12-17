@@ -10,7 +10,7 @@ Use standard GitHub-hosted runners exclusively for all possible asset generation
 
 Roblox Studio on the owner's PC requires explicit approval for the specific session and scope before launch. Limit it to small representative batches, new categories or significant pipeline changes. Never iterate through the whole library. No background Studio automation. Keep uploads off. Report manual observations separately from automated preflight checks and never extrapolate to untested IDs.
 
-For Cinderfair batches needing generated files, use stage/<batch> for hosted generation before submitting the reviewed outputs on a development PR. Only successful pull_request checks qualify for merge. Never count a push or manual generation run as PR validation.
+For Cinderfair, Wayside Rest and Wayfinding batches needing generated files, use stage/<batch> for hosted generation before submitting the reviewed outputs on a development PR. Only successful pull_request checks qualify for merge. Never count a push or manual generation run as PR validation.
 
 Merge reviewed, non-draft PRs only after checking the exact head, intended base, successful required checks and absence of unresolved issues. Keep changes needing owner decisions open. Obtain owner approval before publishing releases, destructive operations, changing the licensing policy or incurring costs.
 
