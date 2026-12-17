@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Bellowsrest](showcase/bellowsrest-v0.1.0-contact-sheet.png) · [Models](portable/bellowsrest) · [Demo](previews/bellowsrest/bellowsrest-v0.1.0-preview.png) · [Guide](docs/BELLOWSREST.md)
+
 [Hopgarth](showcase/hopgarth-v0.1.0-contact-sheet.png) · [Models](portable/hopgarth) · [Demo](previews/hopgarth/hopgarth-v0.1.0-preview.png) · [Guide](docs/HOPGARTH.md)
 
 [Pearwain](showcase/pearwain-v0.1.0-contact-sheet.png) · [Models](portable/pearwain) · [Demo](previews/pearwain/pearwain-v0.1.0-preview.png) · [Guide](docs/PEARWAIN.md)
