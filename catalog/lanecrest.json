@@ -1,0 +1,431 @@
+{
+  "lanecrest.barrier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.06,
+        0,
+        -0.299
+      ],
+      [
+        1.06,
+        0.963,
+        0.299
+      ]
+    ],
+    "category": "street",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4485,
+          0
+        ],
+        "size": [
+          1.919,
+          0.897,
+          0.546
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Link barrier from Lanecrest   /   Road repairs",
+    "dimensions_m": [
+      2.12,
+      0.963,
+      0.598
+    ],
+    "file": "portable/lanecrest/barrier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Link barrier",
+    "pivot": "ground",
+    "preview": "previews/lanecrest/barrier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ea6f10046d6bca5564d7b1a146a55f91d9968b283749d839c5982577e8d2993a",
+    "sockets_m": {},
+    "source": "source/lanecrest.py#barrier",
+    "style": "stylized-low-poly",
+    "subcategory": "barrier",
+    "tags": [
+      "traffic",
+      "divider"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lanecrest.light": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.67,
+        0.0,
+        -0.49795
+      ],
+      [
+        0.67,
+        2.4995,
+        0.49795
+      ]
+    ],
+    "category": "street",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.972,
+          0
+        ],
+        "size": [
+          0.612,
+          1.944,
+          0.649
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Floodlight pair from Lanecrest   /   Road repairs",
+    "dimensions_m": [
+      1.34,
+      2.4995,
+      0.9959
+    ],
+    "file": "portable/lanecrest/light.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Floodlight pair",
+    "pivot": "ground",
+    "preview": "previews/lanecrest/light.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4de3977c2c6ef79c5a67e333c2e7a52e3276d7db26f10e41d753f24ac0411383",
+    "sockets_m": {},
+    "source": "source/lanecrest.py#light",
+    "style": "stylized-low-poly",
+    "subcategory": "light",
+    "tags": [
+      "tripod",
+      "work",
+      "lamp"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 256,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lanecrest.mixer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.46,
+        0.0,
+        -0.46525
+      ],
+      [
+        0.489,
+        1.382,
+        0.64487
+      ]
+    ],
+    "category": "street",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.575,
+          0
+        ],
+        "size": [
+          0.812,
+          1.15,
+          0.935
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Concrete mixer from Lanecrest   /   Road repairs",
+    "dimensions_m": [
+      0.949,
+      1.382,
+      1.11012
+    ],
+    "file": "portable/lanecrest/mixer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Concrete mixer",
+    "pivot": "ground",
+    "preview": "previews/lanecrest/mixer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4bb8791232142f630b2b4def5f4160ec6baf9dab7ead5c3526898b74877abfa6",
+    "sockets_m": {},
+    "source": "source/lanecrest.py#mixer",
+    "style": "stylized-low-poly",
+    "subcategory": "mixer",
+    "tags": [
+      "drum",
+      "cement"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 412,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lanecrest.plate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.981,
+        0.0,
+        -0.592
+      ],
+      [
+        0.981,
+        0.0779,
+        0.592
+      ]
+    ],
+    "category": "street",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.0425,
+          0
+        ],
+        "size": [
+          1.96,
+          0.085,
+          1.184
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Trench cover from Lanecrest   /   Road repairs",
+    "dimensions_m": [
+      1.962,
+      0.0779,
+      1.184
+    ],
+    "file": "portable/lanecrest/plate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Trench cover",
+    "pivot": "ground",
+    "preview": "previews/lanecrest/plate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "945c38de9436a9b034f51f40d2de5d65e6f6964ec353edc58202c8f44e77db9c",
+    "sockets_m": {},
+    "source": "source/lanecrest.py#plate",
+    "style": "stylized-low-poly",
+    "subcategory": "plate",
+    "tags": [
+      "metal",
+      "grip",
+      "plate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lanecrest.reel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.449,
+        0.0,
+        -0.48551
+      ],
+      [
+        0.449,
+        0.996,
+        0.677
+      ]
+    ],
+    "category": "street",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4785,
+          0
+        ],
+        "size": [
+          0.836,
+          0.957,
+          0.956
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cable drum from Lanecrest   /   Road repairs",
+    "dimensions_m": [
+      0.898,
+      0.996,
+      1.16251
+    ],
+    "file": "portable/lanecrest/reel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cable drum",
+    "pivot": "ground",
+    "preview": "previews/lanecrest/reel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5a89f1ed7e529b6d8b1cea1768081effbf31aa81237eaf30707e5edec5bd2829",
+    "sockets_m": {},
+    "source": "source/lanecrest.py#reel",
+    "style": "stylized-low-poly",
+    "subcategory": "reel",
+    "tags": [
+      "spool",
+      "power"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 464,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lanecrest.warning": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8545,
+        0.0,
+        -0.3815
+      ],
+      [
+        0.8545,
+        1.784,
+        0.3815
+      ]
+    ],
+    "category": "street",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.729,
+          0
+        ],
+        "size": [
+          1.621,
+          1.458,
+          0.451
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Detour board from Lanecrest   /   Road repairs",
+    "dimensions_m": [
+      1.709,
+      1.784,
+      0.763
+    ],
+    "file": "portable/lanecrest/warning.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Detour board",
+    "pivot": "ground",
+    "preview": "previews/lanecrest/warning.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6e7fd8e1bdc58193640e1c58dd54eca95e830a30a00ea00e6845ca422a1531a2",
+    "sockets_m": {},
+    "source": "source/lanecrest.py#warning",
+    "style": "stylized-low-poly",
+    "subcategory": "warning",
+    "tags": [
+      "arrow",
+      "sign",
+      "works"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 304,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
