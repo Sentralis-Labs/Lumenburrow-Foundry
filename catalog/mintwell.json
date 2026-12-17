@@ -1,0 +1,560 @@
+{
+  "mintwell.alcove": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.664,
+        0.0,
+        -0.453
+      ],
+      [
+        0.664,
+        2.2615,
+        0.453
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1205,
+          0
+        ],
+        "size": [
+          1.22,
+          2.241,
+          0.82
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Steam alcove from Mintwell   /   Town baths",
+    "dimensions_m": [
+      1.328,
+      2.2615,
+      0.906
+    ],
+    "file": "portable/mintwell/alcove.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Steam alcove",
+    "pivot": "ground",
+    "preview": "previews/mintwell/alcove.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3d26ef56fb2234472bac289353ebd1912a05979af472c4261d37c5ae4debd7ed",
+    "sockets_m": {},
+    "source": "source/mintwell.py#alcove",
+    "style": "stylized-low-poly",
+    "subcategory": "alcove",
+    "tags": [
+      "hot",
+      "stones"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 626,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mintwell.carving": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9335,
+        0.0,
+        -0.324
+      ],
+      [
+        0.942,
+        2.184,
+        0.324
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.968,
+          0
+        ],
+        "size": [
+          1.696,
+          1.936,
+          0.181
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Carved divider from Mintwell   /   Town baths",
+    "dimensions_m": [
+      1.8755,
+      2.184,
+      0.648
+    ],
+    "file": "portable/mintwell/carving.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Carved divider",
+    "pivot": "ground",
+    "preview": "previews/mintwell/carving.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0eb693fc9f3b501c7034a36908636557bec24b473d5685ffc8512f083626eec6",
+    "sockets_m": {},
+    "source": "source/mintwell.py#carving",
+    "style": "stylized-low-poly",
+    "subcategory": "carving",
+    "tags": [
+      "lattice",
+      "screen"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 928,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mintwell.change": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8085,
+        0.0,
+        -0.6635
+      ],
+      [
+        0.8085,
+        2.166,
+        0.7235
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.737,
+          1.08,
+          0
+        ],
+        "size": [
+          0.097,
+          2.16,
+          1.33
+        ]
+      },
+      {
+        "center": [
+          0.737,
+          1.08,
+          0
+        ],
+        "size": [
+          0.097,
+          2.16,
+          1.33
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.041,
+          -0.61
+        ],
+        "size": [
+          1.39,
+          2.082,
+          0.099
+        ]
+      },
+      {
+        "center": [
+          -0.38,
+          1.134,
+          0.58
+        ],
+        "size": [
+          0.626,
+          1.78,
+          0.107
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Curtain cubicle from Mintwell   /   Town baths",
+    "dimensions_m": [
+      1.617,
+      2.166,
+      1.387
+    ],
+    "file": "portable/mintwell/change.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Curtain cubicle",
+    "pivot": "ground",
+    "preview": "previews/mintwell/change.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8d919ff11e50e30626fb563254aff5d313cbb70435043bb051bd790201d8e0bb",
+    "sockets_m": {},
+    "source": "source/mintwell.py#change",
+    "style": "stylized-low-poly",
+    "subcategory": "change",
+    "tags": [
+      "changing",
+      "stall"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 256,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mintwell.gutter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.303,
+        0.0,
+        -1.0
+      ],
+      [
+        0.303,
+        1.2355,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5955,
+          0
+        ],
+        "size": [
+          0.581,
+          1.191,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Raised channel from Mintwell   /   Town baths",
+    "dimensions_m": [
+      0.606,
+      1.2355,
+      2.0
+    ],
+    "file": "portable/mintwell/gutter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Raised channel",
+    "pivot": "ground",
+    "preview": "previews/mintwell/gutter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1feed90c4211892f76ebd34f7c4e6c95c21b47db3c88e48d2904d87e24282dd7",
+    "sockets_m": {},
+    "source": "source/mintwell.py#gutter",
+    "style": "stylized-low-poly",
+    "subcategory": "gutter",
+    "tags": [
+      "water",
+      "feeder"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mintwell.linen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6135,
+        0.0,
+        -0.2345
+      ],
+      [
+        0.6135,
+        1.664,
+        0.237
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8035,
+          0
+        ],
+        "size": [
+          1.209,
+          1.607,
+          0.47
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Linen shelf from Mintwell   /   Town baths",
+    "dimensions_m": [
+      1.227,
+      1.664,
+      0.4715
+    ],
+    "file": "portable/mintwell/linen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Linen shelf",
+    "pivot": "ground",
+    "preview": "previews/mintwell/linen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "07c92d0963f0edfc943ca9c7c35db87c524fb63df32b750057e067ade70b9000",
+    "sockets_m": {},
+    "source": "source/mintwell.py#linen",
+    "style": "stylized-low-poly",
+    "subcategory": "linen",
+    "tags": [
+      "rolled",
+      "towels"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 684,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mintwell.plunge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.504,
+        0.0,
+        -1.503
+      ],
+      [
+        1.504,
+        0.726,
+        1.577
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.36,
+          0.36,
+          0
+        ],
+        "size": [
+          0.28,
+          0.72,
+          3
+        ]
+      },
+      {
+        "center": [
+          1.36,
+          0.36,
+          0
+        ],
+        "size": [
+          0.28,
+          0.72,
+          3
+        ]
+      },
+      {
+        "center": [
+          -0.85,
+          0.34,
+          1.095
+        ],
+        "size": [
+          0.732,
+          0.68,
+          0.81
+        ]
+      },
+      {
+        "center": [
+          0.85,
+          0.34,
+          1.095
+        ],
+        "size": [
+          0.732,
+          0.68,
+          0.81
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.36,
+          -1.36
+        ],
+        "size": [
+          2.44,
+          0.72,
+          0.28
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.069,
+          -0.265
+        ],
+        "size": [
+          2.44,
+          0.138,
+          1.92
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.094,
+          0.82
+        ],
+        "size": [
+          0.96,
+          0.188,
+          0.27
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.163,
+          1.0899999999999999
+        ],
+        "size": [
+          0.96,
+          0.326,
+          0.27
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.232,
+          1.3599999999999999
+        ],
+        "size": [
+          0.96,
+          0.464,
+          0.27
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stepped plunge from Mintwell   /   Town baths",
+    "dimensions_m": [
+      3.008,
+      0.726,
+      3.08
+    ],
+    "file": "portable/mintwell/plunge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stepped plunge",
+    "pivot": "ground",
+    "preview": "previews/mintwell/plunge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a6a846200f2155122d0ccd2944c61953a7357eb2ac3c26c5b632ec41427e05fe",
+    "sockets_m": {},
+    "source": "source/mintwell.py#plunge",
+    "style": "stylized-low-poly",
+    "subcategory": "plunge",
+    "tags": [
+      "pool",
+      "entry"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 876,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

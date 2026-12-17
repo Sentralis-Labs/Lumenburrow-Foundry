@@ -1,0 +1,403 @@
+{
+  "embermint.brush": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.434,
+        0.0,
+        -0.2485
+      ],
+      [
+        0.434,
+        0.26874,
+        0.2485
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Paired scrubbers from Embermint   /   Bath service",
+    "dimensions_m": [
+      0.868,
+      0.26874,
+      0.497
+    ],
+    "file": "portable/embermint/brush.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paired scrubbers",
+    "pivot": "ground",
+    "preview": "previews/embermint/brush.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "27a9048e8957a9018f00eae269052538a0e5e92274d10fa1cc6b49f122829ea9",
+    "sockets_m": {},
+    "source": "source/embermint.py#brush",
+    "style": "stylized-low-poly",
+    "subcategory": "brush",
+    "tags": [
+      "brush",
+      "tray"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "embermint.heater": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.624,
+        0,
+        -0.624
+      ],
+      [
+        0.624,
+        2.299,
+        0.88906
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.108,
+          0
+        ],
+        "size": [
+          1.082,
+          2.216,
+          1.094
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Copper boiler from Embermint   /   Bath service",
+    "dimensions_m": [
+      1.248,
+      2.299,
+      1.51306
+    ],
+    "file": "portable/embermint/heater.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Copper boiler",
+    "pivot": "ground",
+    "preview": "previews/embermint/heater.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8ef482e477d4a7a8d9a4b981b1be1472fa1fc6a8fab0ba780b2b6266879e27f2",
+    "sockets_m": {},
+    "source": "source/embermint.py#heater",
+    "style": "stylized-low-poly",
+    "subcategory": "heater",
+    "tags": [
+      "hot",
+      "water",
+      "furnace"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "embermint.herbs": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.62278,
+        0,
+        -0.464
+      ],
+      [
+        0.62278,
+        0.74364,
+        0.464
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2315,
+          0
+        ],
+        "size": [
+          0.761,
+          0.463,
+          0.76
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Herbal infusion from Embermint   /   Bath service",
+    "dimensions_m": [
+      1.24556,
+      0.74364,
+      0.928
+    ],
+    "file": "portable/embermint/herbs.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Herbal infusion",
+    "pivot": "ground",
+    "preview": "previews/embermint/herbs.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "61a7365579f5757a86e7225b1ffd9e408e43b5ddf64cd47fbcebbb58a2bc38c2",
+    "sockets_m": {},
+    "source": "source/embermint.py#herbs",
+    "style": "stylized-low-poly",
+    "subcategory": "herbs",
+    "tags": [
+      "bath",
+      "basket"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 600,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "embermint.oils": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6685,
+        0.0,
+        -0.328
+      ],
+      [
+        0.6685,
+        1.44771,
+        0.328
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6005,
+          0
+        ],
+        "size": [
+          1.254,
+          1.201,
+          0.557
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Oil console from Embermint   /   Bath service",
+    "dimensions_m": [
+      1.337,
+      1.44771,
+      0.656
+    ],
+    "file": "portable/embermint/oils.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Oil console",
+    "pivot": "ground",
+    "preview": "previews/embermint/oils.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d54df0e7e214d567524424eb580cecba540192ba0a722bdc7ced43e94b7fb384",
+    "sockets_m": {},
+    "source": "source/embermint.py#oils",
+    "style": "stylized-low-poly",
+    "subcategory": "oils",
+    "tags": [
+      "mixing",
+      "bottles"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "embermint.scoop": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2095,
+        0.0,
+        -0.97063
+      ],
+      [
+        0.2095,
+        0.53101,
+        0.5235
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Coal shovel from Embermint   /   Bath service",
+    "dimensions_m": [
+      0.419,
+      0.53101,
+      1.49413
+    ],
+    "file": "portable/embermint/scoop.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Coal shovel",
+    "pivot": "ground",
+    "preview": "previews/embermint/scoop.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4274bbeb9882a18512cbbe71c7ba02bd9085d9d55d0a097571224fdb9caa2297",
+    "sockets_m": {},
+    "source": "source/embermint.py#scoop",
+    "style": "stylized-low-poly",
+    "subcategory": "scoop",
+    "tags": [
+      "fuel",
+      "scoop"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 274,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "embermint.slippers": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6885,
+        0.0,
+        -0.26
+      ],
+      [
+        0.6885,
+        0.928,
+        0.26
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.465,
+          0
+        ],
+        "size": [
+          1.29,
+          0.93,
+          0.405
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sandal shelves from Embermint   /   Bath service",
+    "dimensions_m": [
+      1.377,
+      0.928,
+      0.52
+    ],
+    "file": "portable/embermint/slippers.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sandal shelves",
+    "pivot": "ground",
+    "preview": "previews/embermint/slippers.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "511b356f1cc3b4f5fb82cb32aca3f0a24dfffc393b80e3ddc546308c60df65be",
+    "sockets_m": {},
+    "source": "source/embermint.py#slippers",
+    "style": "stylized-low-poly",
+    "subcategory": "slippers",
+    "tags": [
+      "slippers",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 804,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
