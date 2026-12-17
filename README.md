@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Nileplume](showcase/nileplume-v0.1.0-contact-sheet.png) · [Models](portable/nileplume) · [Demo](previews/nileplume/nileplume-v0.1.0-preview.png) · [Guide](docs/NILEPLUME.md)
+
+[Rushwing](showcase/rushwing-v0.1.0-contact-sheet.png) · [Models](portable/rushwing) · [Demo](previews/rushwing/rushwing-v0.1.0-preview.png) · [Guide](docs/RUSHWING.md)
+
 [Loafkeep](showcase/loafkeep-v0.1.0-contact-sheet.png) · [Models](portable/loafkeep) · [Demo](previews/loafkeep/loafkeep-v0.1.0-preview.png) · [Guide](docs/LOAFKEEP.md)
 
 [Rimewatch](showcase/rimewatch-v0.1.0-contact-sheet.png) · [Models](portable/rimewatch) · [Demo](previews/rimewatch/rimewatch-v0.1.0-preview.png) · [Guide](docs/RIMEWATCH.md)

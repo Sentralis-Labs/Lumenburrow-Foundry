@@ -49,3 +49,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Loafkeep | source/loafkeep.py, source/mesh.py | Original AI-assisted six winter pantry fittings from a bread safe to a lever slicer. |
 | Skymark | source/skymark.py | Original AI-assisted sixteen illustrated airmail and navigation items drawn on a pixel grid with a derived atlas. |
 | Rimepuff | source/rimepuff.py | Original AI-assisted four animated winter weather effects drawn on a pixel grid with a derived atlas. |
+| Rushwing | source/rushwing.py, source/mesh.py | Original AI-assisted reed skiff, woven sail, ferry landing and boatbuilding equipment. |
+| Nileplume | source/nileplume.py, source/mesh.py | Original AI-assisted papyrus, reedmace, lotus, floating rosette, heron and nesting islet. |
