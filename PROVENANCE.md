@@ -122,3 +122,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Dillcroft | source/dillcroft.py, source/mesh.py | Original AI-assisted six pickling cellar fixtures and food stores. |
 | Oxbend | source/oxbend.py, source/mesh.py | Original AI-assisted freshwater bank trees, root formations and flowering water plants. |
 | Peepbank | source/peepbank.py, source/mesh.py | Original AI-assisted fantasy amphibians from eggs to adult pond life. |
+| Emberling | source/emberling.py | Original AI-assisted six ceramic helpers and ten kiln room sprites drawn on a pixel grid with a derived atlas. |

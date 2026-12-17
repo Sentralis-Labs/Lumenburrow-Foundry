@@ -152,6 +152,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+emberling
 pinetray
 tickspin
 knotmart
@@ -206,6 +207,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "emberling": ("emberling.json", "0.1.0"),
     "peepbank": ("peepbank.json", "0.1.0"),
     "oxbend": ("oxbend.json", "0.1.0"),
     "dillcroft": ("dillcroft.json", "0.1.0"),
@@ -1185,6 +1187,9 @@ def audit(base):
     pinetray = "portable/pinetray/atlas.png"
     png(pinetray, (512,32))
     claim(files, pinetray, "pinetray atlas")
+    emberling = "portable/emberling/atlas.png"
+    png(emberling, (512,32))
+    claim(files, emberling, "emberling atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
