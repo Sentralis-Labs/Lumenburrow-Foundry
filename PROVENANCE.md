@@ -241,3 +241,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Pawstation | source/pawstation.py, source/mesh.py | Original AI-assisted two sleds and four winter dog camp fixtures. |
 | Tessera | source/tessera.py | Original AI-assisted sixteen mosaic workshop and courtyard sprites drawn on a pixel grid with a derived atlas. |
 | Fangroom | source/fangroom.py | Original AI-assisted sixteen haunted suite sprites drawn on a pixel grid with a derived atlas. |
+| Datewell | source/datewell.py | Original AI-assisted sixteen palm grove and irrigation sprites drawn on a pixel grid with a derived atlas. |
