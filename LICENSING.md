@@ -292,6 +292,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Ochrestep | source/ochrestep.py, source/mesh.py | Original AI-assisted mineral color works, settling bowls and pigment tools. |
 | Tarhaven | source/tarhaven.py, source/mesh.py | Original AI-assisted ship cable finishing gear and pitch dipping equipment. |
 | Boltloft | source/boltloft.py, source/mesh.py | Original AI-assisted sail loft cutting boards and fabrication equipment. |
+| Splitwake | source/splitwake.py, source/mesh.py | Original AI-assisted competition swim deck equipment and race timer. |
+| Lanehouse | source/lanehouse.py, source/mesh.py | Original AI-assisted pool changing room storage, dispensers and drying stations. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |

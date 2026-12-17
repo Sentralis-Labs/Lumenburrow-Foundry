@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Lanehouse](showcase/lanehouse-v0.1.0-contact-sheet.png) · [Models](portable/lanehouse) · [Demo](previews/lanehouse/lanehouse-v0.1.0-preview.png) · [Guide](docs/LANEHOUSE.md)
+
+[Splitwake](showcase/splitwake-v0.1.0-contact-sheet.png) · [Models](portable/splitwake) · [Demo](previews/splitwake/splitwake-v0.1.0-preview.png) · [Guide](docs/SPLITWAKE.md)
+
 [Boltloft](showcase/boltloft-v0.1.0-contact-sheet.png) · [Models](portable/boltloft) · [Demo](previews/boltloft/boltloft-v0.1.0-preview.png) · [Guide](docs/BOLTLOFT.md)
 
 [Tarhaven](showcase/tarhaven-v0.1.0-contact-sheet.png) · [Models](portable/tarhaven) · [Demo](previews/tarhaven/tarhaven-v0.1.0-preview.png) · [Guide](docs/TARHAVEN.md)
