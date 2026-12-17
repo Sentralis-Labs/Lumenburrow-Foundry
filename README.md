@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Weftwood](showcase/weftwood-v0.1.0-contact-sheet.png) · [Models](portable/weftwood) · [Demo](previews/weftwood/weftwood-v0.1.0-preview.png) · [Guide](docs/WEFTWOOD.md)
+
 [Northline](showcase/northline-v0.1.0-contact-sheet.png) · [Models](portable/northline) · [Demo](previews/northline/northline-v0.1.0-preview.png) · [Guide](docs/NORTHLINE.md)
 
 [Lanecrest](showcase/lanecrest-v0.1.0-contact-sheet.png) · [Models](portable/lanecrest) · [Demo](previews/lanecrest/lanecrest-v0.1.0-preview.png) · [Guide](docs/LANECREST.md)
