@@ -368,6 +368,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Wickglass | source/wickglass.py, source/mesh.py | Original AI-assisted lighthouse keeper workshop and fog signaling equipment. |
 | Relicshale | source/relicshale.py, source/mesh.py | Original AI-assisted fossil beds, amber, petrified timber and shell reliefs. |
 | Stratacamp | source/stratacamp.py, source/mesh.py | Original AI-assisted fossil camp, specimen transport and plaster casting equipment. |
+| Violetacre | source/violetacre.py, source/mesh.py | Original AI-assisted terraced lavender plants, drying wheel and harvesting tools. |
+| Stillpetal | source/stillpetal.py, source/mesh.py | Original AI-assisted lavender workshop with joined copper equipment, vials and soap cutting tools. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
