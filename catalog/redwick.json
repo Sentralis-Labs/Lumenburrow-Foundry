@@ -1,0 +1,428 @@
+{
+  "redwick.butcher": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5425,
+        0.0,
+        -0.365
+      ],
+      [
+        0.486,
+        1.154,
+        0.365
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5055,
+          0
+        ],
+        "size": [
+          0.963,
+          1.011,
+          0.728
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Butcher block from Redwick   /   Castle kitchen",
+    "dimensions_m": [
+      1.0285,
+      1.154,
+      0.73
+    ],
+    "file": "portable/redwick/butcher.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Butcher block",
+    "pivot": "ground",
+    "preview": "previews/redwick/butcher.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f69a1b9df182b89db8d4ce4f5fb7f8ac3a890481795b17efb0c2d916e86c00dd",
+    "sockets_m": {},
+    "source": "source/redwick.py#butcher",
+    "style": "stylized-low-poly",
+    "subcategory": "butcher",
+    "tags": [
+      "cleaver",
+      "chopping"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 244,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "redwick.dryer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6565,
+        0.0,
+        -0.3855
+      ],
+      [
+        0.6565,
+        1.72841,
+        0.3855
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.841,
+          0
+        ],
+        "size": [
+          1.129,
+          1.682,
+          0.588
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Herb dryer from Redwick   /   Castle kitchen",
+    "dimensions_m": [
+      1.313,
+      1.72841,
+      0.771
+    ],
+    "file": "portable/redwick/dryer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Herb dryer",
+    "pivot": "ground",
+    "preview": "previews/redwick/dryer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c9ca9fe77aa18888310625f4d2290488fe6f12339f462f3e64ca869fc3ccab4e",
+    "sockets_m": {},
+    "source": "source/redwick.py#dryer",
+    "style": "stylized-low-poly",
+    "subcategory": "dryer",
+    "tags": [
+      "sage",
+      "herbs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 760,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "redwick.hearth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0405,
+        0.0,
+        -0.5645
+      ],
+      [
+        1.0405,
+        2.3425,
+        0.5645
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1635,
+          0
+        ],
+        "size": [
+          1.983,
+          2.327,
+          1.074
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cauldron hearth from Redwick   /   Castle kitchen",
+    "dimensions_m": [
+      2.081,
+      2.3425,
+      1.129
+    ],
+    "file": "portable/redwick/hearth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cauldron hearth",
+    "pivot": "ground",
+    "preview": "previews/redwick/hearth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e94a097552deaba217f0bdbd829676eec106369c0da2e2cac64b47daf09e60ef",
+    "sockets_m": {},
+    "source": "source/redwick.py#hearth",
+    "style": "stylized-low-poly",
+    "subcategory": "hearth",
+    "tags": [
+      "fire",
+      "stew"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 894,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "redwick.rail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.972,
+        0.0,
+        -0.3265
+      ],
+      [
+        0.972,
+        1.762,
+        0.3265
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.873,
+          0
+        ],
+        "size": [
+          1.813,
+          1.746,
+          0.46
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pot rail from Redwick   /   Castle kitchen",
+    "dimensions_m": [
+      1.944,
+      1.762,
+      0.653
+    ],
+    "file": "portable/redwick/rail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pot rail",
+    "pivot": "ground",
+    "preview": "previews/redwick/rail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "04bb3d3125a73a31c3eea9c3b06329d77cc826631e42e516e8ea65bcc07692df",
+    "sockets_m": {},
+    "source": "source/redwick.py#rail",
+    "style": "stylized-low-poly",
+    "subcategory": "rail",
+    "tags": [
+      "kettle",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 668,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "redwick.salt": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4215,
+        0.0,
+        -0.3115
+      ],
+      [
+        0.4215,
+        1.2915,
+        0.3115
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5545,
+          0
+        ],
+        "size": [
+          0.751,
+          1.109,
+          0.531
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Salt bin from Redwick   /   Castle kitchen",
+    "dimensions_m": [
+      0.843,
+      1.2915,
+      0.623
+    ],
+    "file": "portable/redwick/salt.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Salt bin",
+    "pivot": "ground",
+    "preview": "previews/redwick/salt.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "31202d87748476b024e5c9741fa637dc0b9959e0733416d9f56ad0cbc0515f68",
+    "sockets_m": {},
+    "source": "source/redwick.py#salt",
+    "style": "stylized-low-poly",
+    "subcategory": "salt",
+    "tags": [
+      "pantry",
+      "seasoning"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "redwick.spit": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.998,
+        0.0,
+        -0.3435
+      ],
+      [
+        1.273,
+        1.201,
+        0.3435
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.543,
+          0
+        ],
+        "size": [
+          1.998,
+          1.086,
+          0.699
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Turning spit from Redwick   /   Castle kitchen",
+    "dimensions_m": [
+      2.271,
+      1.201,
+      0.687
+    ],
+    "file": "portable/redwick/spit.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Turning spit",
+    "pivot": "ground",
+    "preview": "previews/redwick/spit.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bb3a55fa5585a3b29f62a4146ba23c18a108db69644175e1d2b31f0852e42948",
+    "sockets_m": {},
+    "source": "source/redwick.py#spit",
+    "style": "stylized-low-poly",
+    "subcategory": "spit",
+    "tags": [
+      "roast",
+      "crank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 710,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

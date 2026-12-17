@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Redwick](showcase/redwick-v0.1.0-contact-sheet.png) · [Models](portable/redwick) · [Demo](previews/redwick/redwick-v0.1.0-preview.png) · [Guide](docs/REDWICK.md)
+
 [Reedbend](showcase/reedbend-v0.1.0-contact-sheet.png) · [Models](portable/reedbend) · [Demo](previews/reedbend/reedbend-v0.1.0-preview.png) · [Guide](docs/REEDBEND.md)
 
 [Kestrel](showcase/kestrel-v0.1.0-contact-sheet.png) · [Models](portable/kestrel) · [Demo](previews/kestrel/kestrel-v0.1.0-preview.png) · [Guide](docs/KESTREL.md)
