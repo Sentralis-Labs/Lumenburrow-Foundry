@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Waxwelt](showcase/waxwelt-v0.1.0-contact-sheet.png) · [Models](portable/waxwelt) · [Demo](previews/waxwelt/waxwelt-v0.1.0-preview.png) · [Guide](docs/WAXWELT.md)
+
+[Quillcap](showcase/quillcap-v0.1.0-contact-sheet.png) · [Models](portable/quillcap) · [Demo](previews/quillcap/quillcap-v0.1.0-preview.png) · [Guide](docs/QUILLCAP.md)
+
 [Pealcast](showcase/pealcast-v0.1.0-contact-sheet.png) · [Models](portable/pealcast) · [Demo](previews/pealcast/pealcast-v0.1.0-preview.png) · [Guide](docs/PEALCAST.md)
 
 [Rainmaw](showcase/rainmaw-v0.1.0-contact-sheet.png) · [Models](portable/rainmaw) · [Demo](previews/rainmaw/rainmaw-v0.1.0-preview.png) · [Guide](docs/RAINMAW.md)

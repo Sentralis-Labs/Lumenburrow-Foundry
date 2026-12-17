@@ -1,0 +1,415 @@
+{
+  "waxwelt.block": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.309,
+        0,
+        -0.313
+      ],
+      [
+        0.309,
+        1.4155,
+        0.29388
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5815,
+          0
+        ],
+        "size": [
+          0.571,
+          1.163,
+          0.561
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Buckle stake from Waxwelt   /   Sole finishing",
+    "dimensions_m": [
+      0.618,
+      1.4155,
+      0.60688
+    ],
+    "file": "portable/waxwelt/block.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Buckle stake",
+    "pivot": "ground",
+    "preview": "previews/waxwelt/block.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "370b8f857850131a4c7232bbea8120196048e7dc1691510c3dfbe527fa14f03b",
+    "sockets_m": {},
+    "source": "source/waxwelt.py#block",
+    "style": "stylized-low-poly",
+    "subcategory": "block",
+    "tags": [
+      "rivet",
+      "punch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "waxwelt.dryer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.558,
+        0.0,
+        -0.3325
+      ],
+      [
+        0.558,
+        1.846,
+        0.3325
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8975,
+          0
+        ],
+        "size": [
+          1.088,
+          1.795,
+          0.266
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sole drying tree from Waxwelt   /   Sole finishing",
+    "dimensions_m": [
+      1.116,
+      1.846,
+      0.665
+    ],
+    "file": "portable/waxwelt/dryer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sole drying tree",
+    "pivot": "ground",
+    "preview": "previews/waxwelt/dryer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "50b1ca8acfe2da8f6e3f7044bbb06e2790166e380af9dd5d904b81212258dde0",
+    "sockets_m": {},
+    "source": "source/waxwelt.py#dryer",
+    "style": "stylized-low-poly",
+    "subcategory": "dryer",
+    "tags": [
+      "pegged",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "waxwelt.irons": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.392,
+        0.0,
+        -0.27
+      ],
+      [
+        0.392,
+        0.50721,
+        0.56821
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.184,
+          0
+        ],
+        "size": [
+          0.726,
+          0.368,
+          0.513
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Welt iron brazier from Waxwelt   /   Sole finishing",
+    "dimensions_m": [
+      0.784,
+      0.50721,
+      0.83821
+    ],
+    "file": "portable/waxwelt/irons.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Welt iron brazier",
+    "pivot": "ground",
+    "preview": "previews/waxwelt/irons.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "595ce9bf320b585610f60e17c939c4172389a051c79822fe0a5eb19a17dedcce",
+    "sockets_m": {},
+    "source": "source/waxwelt.py#irons",
+    "style": "stylized-low-poly",
+    "subcategory": "irons",
+    "tags": [
+      "edge",
+      "heating"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "waxwelt.pony": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.604,
+        0.0,
+        -0.2155
+      ],
+      [
+        0.604,
+        1.0855,
+        0.2155
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.47,
+          0
+        ],
+        "size": [
+          1.079,
+          0.94,
+          0.335
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stitch pony from Waxwelt   /   Sole finishing",
+    "dimensions_m": [
+      1.208,
+      1.0855,
+      0.431
+    ],
+    "file": "portable/waxwelt/pony.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stitch pony",
+    "pivot": "ground",
+    "preview": "previews/waxwelt/pony.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "91454a20f151f1deef67cb7c17a8fe47a9619363e3a519a24c5bcfe89cadf443",
+    "sockets_m": {},
+    "source": "source/waxwelt.py#pony",
+    "style": "stylized-low-poly",
+    "subcategory": "pony",
+    "tags": [
+      "leather",
+      "clamp"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 160,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "waxwelt.reel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.527,
+        0.0,
+        -0.4155
+      ],
+      [
+        0.522,
+        0.91289,
+        0.4155
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.418,
+          0
+        ],
+        "size": [
+          0.912,
+          0.836,
+          0.781
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Binding reel from Waxwelt   /   Sole finishing",
+    "dimensions_m": [
+      1.049,
+      0.91289,
+      0.831
+    ],
+    "file": "portable/waxwelt/reel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Binding reel",
+    "pivot": "ground",
+    "preview": "previews/waxwelt/reel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "464de2659acad1f45b4dd4c43bcf130e418cc8a8c5da6e403ebcd05c85946e96",
+    "sockets_m": {},
+    "source": "source/waxwelt.py#reel",
+    "style": "stylized-low-poly",
+    "subcategory": "reel",
+    "tags": [
+      "leather",
+      "strip"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "waxwelt.winder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.426,
+        0.0,
+        -0.2565
+      ],
+      [
+        0.426,
+        0.663,
+        0.2565
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Thread winder from Waxwelt   /   Sole finishing",
+    "dimensions_m": [
+      0.852,
+      0.663,
+      0.513
+    ],
+    "file": "portable/waxwelt/winder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Thread winder",
+    "pivot": "ground",
+    "preview": "previews/waxwelt/winder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a89f842be375f7db5f1975bf0713062d2cb5cf38ff5935e647fa9605ba02462c",
+    "sockets_m": {},
+    "source": "source/waxwelt.py#winder",
+    "style": "stylized-low-poly",
+    "subcategory": "winder",
+    "tags": [
+      "waxed",
+      "spools"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1150,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

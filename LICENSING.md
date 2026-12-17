@@ -429,6 +429,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Groovefold | source/groovefold.py, source/mesh.py | Original AI-assisted record store bins, listening booth, abstract album covers and playback equipment. |
 | Rainmaw | source/rainmaw.py, source/mesh.py | Original AI-assisted Gothic stone drainage channels, bat and carp spouts. |
 | Pealcast | source/pealcast.py, source/mesh.py | Original AI-assisted bell casting and tuning shop, bronze bell and separate stock. |
+| Quillcap | source/quillcap.py, source/mesh.py | Original AI-assisted felt shaping and hat making fixtures, feather display and hat case. |
+| Waxwelt | source/waxwelt.py, source/mesh.py | Original AI-assisted leather finishing equipment, thread spools, heated irons and drying rack. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
