@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Fleecebay](showcase/fleecebay-v0.1.0-contact-sheet.png) · [Models](portable/fleecebay) · [Demo](previews/fleecebay/fleecebay-v0.1.0-preview.png) · [Guide](docs/FLEECEBAY.md)
+
+[Gritfold](showcase/gritfold-v0.1.0-contact-sheet.png) · [Models](portable/gritfold) · [Demo](previews/gritfold/gritfold-v0.1.0-preview.png) · [Guide](docs/GRITFOLD.md)
+
 [Voltpetal](showcase/voltpetal-v0.1.0-contact-sheet.png) · [Models](portable/voltpetal) · [Demo](previews/voltpetal/voltpetal-v0.1.0-preview.png) · [Guide](docs/VOLTPETAL.md)
 
 [Thunderward](showcase/thunderward-v0.1.0-contact-sheet.png) · [Models](portable/thunderward) · [Demo](previews/thunderward/thunderward-v0.1.0-preview.png) · [Guide](docs/THUNDERWARD.md)
