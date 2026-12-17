@@ -125,3 +125,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Emberling | source/emberling.py | Original AI-assisted six ceramic helpers and ten kiln room sprites drawn on a pixel grid with a derived atlas. |
 | Cordpine | source/cordpine.py | Original AI-assisted forest course sprites, a guide and equipment drawn on a pixel grid with a derived atlas. |
 | Writdesk | source/writdesk.py | Original AI-assisted fictional courtroom staff, furnishings and record sprites drawn on a pixel grid with a derived atlas. |
+| Goldcurrent | source/goldcurrent.py, source/mesh.py | Original AI-assisted cold water kelp fronds and seabed organisms. |
+| Brassdeep | source/brassdeep.py, source/mesh.py | Original AI-assisted brass diving station scenery and sample vessels. |

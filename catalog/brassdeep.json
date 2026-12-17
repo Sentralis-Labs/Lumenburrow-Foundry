@@ -1,0 +1,428 @@
+{
+  "brassdeep.bell": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.947,
+        0,
+        -0.954
+      ],
+      [
+        0.947,
+        2.693,
+        0.954
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1715,
+          0
+        ],
+        "size": [
+          1.681,
+          2.343,
+          1.701
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Survey bell from Brassdeep   /   Kelp survey",
+    "dimensions_m": [
+      1.894,
+      2.693,
+      1.908
+    ],
+    "file": "portable/brassdeep/bell.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Survey bell",
+    "pivot": "ground",
+    "preview": "previews/brassdeep/bell.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7b6db1b0a7054d042cb74afa6b0ac0da29c00c20a59ed880d67c4d73305c9e2e",
+    "sockets_m": {},
+    "source": "source/brassdeep.py#bell",
+    "style": "stylized-low-poly",
+    "subcategory": "bell",
+    "tags": [
+      "brass",
+      "port"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "marine"
+    ],
+    "triangles": 840,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brassdeep.gauges": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.774,
+        0.0,
+        -0.3275
+      ],
+      [
+        0.774,
+        1.91879,
+        0.3275
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7225,
+          0
+        ],
+        "size": [
+          1.477,
+          1.445,
+          0.447
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pressure tree from Brassdeep   /   Kelp survey",
+    "dimensions_m": [
+      1.548,
+      1.91879,
+      0.655
+    ],
+    "file": "portable/brassdeep/gauges.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pressure tree",
+    "pivot": "ground",
+    "preview": "previews/brassdeep/gauges.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "56e5b9ed11c1bfad7e433b476b5379e0d2383eb85e9487e87d3821c547426e9b",
+    "sockets_m": {},
+    "source": "source/brassdeep.py#gauges",
+    "style": "stylized-low-poly",
+    "subcategory": "gauges",
+    "tags": [
+      "dial",
+      "gauge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "marine"
+    ],
+    "triangles": 552,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brassdeep.helmets": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8325,
+        0.0,
+        -0.338
+      ],
+      [
+        0.8325,
+        1.451,
+        0.3895
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6635,
+          0
+        ],
+        "size": [
+          1.577,
+          1.327,
+          0.646
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Helmet pair from Brassdeep   /   Kelp survey",
+    "dimensions_m": [
+      1.665,
+      1.451,
+      0.7275
+    ],
+    "file": "portable/brassdeep/helmets.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Helmet pair",
+    "pivot": "ground",
+    "preview": "previews/brassdeep/helmets.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8d928bfdd818c8f68aa580b8f6f0bc412a99c6aa07090fb3c971c0f3172a5e5a",
+    "sockets_m": {},
+    "source": "source/brassdeep.py#helmets",
+    "style": "stylized-low-poly",
+    "subcategory": "helmets",
+    "tags": [
+      "diving",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "marine"
+    ],
+    "triangles": 664,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brassdeep.hose": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.759,
+        0.0,
+        -0.50808
+      ],
+      [
+        1.023,
+        1.27308,
+        0.50808
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5775,
+          0
+        ],
+        "size": [
+          1.441,
+          1.155,
+          0.877
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hose drum from Brassdeep   /   Kelp survey",
+    "dimensions_m": [
+      1.782,
+      1.27308,
+      1.01616
+    ],
+    "file": "portable/brassdeep/hose.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hose drum",
+    "pivot": "ground",
+    "preview": "previews/brassdeep/hose.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fa5fc79fdabeed3a28e80ca52ffaca7f682c628df978eaf5ed150b21c7f9cffe",
+    "sockets_m": {},
+    "source": "source/brassdeep.py#hose",
+    "style": "stylized-low-poly",
+    "subcategory": "hose",
+    "tags": [
+      "winch",
+      "reel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "marine"
+    ],
+    "triangles": 588,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brassdeep.salvage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.66667,
+        0,
+        -0.67134
+      ],
+      [
+        0.67403,
+        1.112,
+        0.67134
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4345,
+          0
+        ],
+        "size": [
+          1.017,
+          0.869,
+          1.044
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Salvage cage from Brassdeep   /   Kelp survey",
+    "dimensions_m": [
+      1.3407,
+      1.112,
+      1.34268
+    ],
+    "file": "portable/brassdeep/salvage.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Salvage cage",
+    "pivot": "ground",
+    "preview": "previews/brassdeep/salvage.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "94d8370743bcb4ac5780c482d124283b0647a00682d5a4e9b8ace49f275e3db5",
+    "sockets_m": {},
+    "source": "source/brassdeep.py#salvage",
+    "style": "stylized-low-poly",
+    "subcategory": "salvage",
+    "tags": [
+      "bottle",
+      "basket"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "marine"
+    ],
+    "triangles": 656,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brassdeep.tank": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.656,
+        0,
+        -0.656
+      ],
+      [
+        0.656,
+        1.665,
+        0.656
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4745,
+          0
+        ],
+        "size": [
+          1.096,
+          0.949,
+          1.096
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sample tank from Brassdeep   /   Kelp survey",
+    "dimensions_m": [
+      1.312,
+      1.665,
+      1.312
+    ],
+    "file": "portable/brassdeep/tank.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sample tank",
+    "pivot": "ground",
+    "preview": "previews/brassdeep/tank.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9a7ec9d60e49910b421ebb7ad2d2d240fd17e6deaa8ae26988394be79f231424",
+    "sockets_m": {},
+    "source": "source/brassdeep.py#tank",
+    "style": "stylized-low-poly",
+    "subcategory": "tank",
+    "tags": [
+      "seaweed",
+      "basin"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "marine"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
