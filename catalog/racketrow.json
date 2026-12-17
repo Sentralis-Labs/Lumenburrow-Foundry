@@ -1,0 +1,415 @@
+{
+  "racketrow.cubbies": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9165,
+        0.0,
+        -0.2475
+      ],
+      [
+        0.9165,
+        1.04,
+        0.2475
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.517,
+          0
+        ],
+        "size": [
+          1.822,
+          1.034,
+          0.49
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shoe storage from Racketrow   /   Racquet hall",
+    "dimensions_m": [
+      1.833,
+      1.04,
+      0.495
+    ],
+    "file": "portable/racketrow/cubbies.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shoe storage",
+    "pivot": "ground",
+    "preview": "previews/racketrow/cubbies.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2abe8c00e594af7707bfa56df274c0cadf481a6866630a2e6db302d2237764d3",
+    "sockets_m": {},
+    "source": "source/racketrow.py#cubbies",
+    "style": "stylized-low-poly",
+    "subcategory": "cubbies",
+    "tags": [
+      "team",
+      "cubbies"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "racketrow.grips": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5845,
+        0.0,
+        -0.2595
+      ],
+      [
+        0.5845,
+        1.244,
+        0.2595
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.605,
+          0
+        ],
+        "size": [
+          1.168,
+          1.21,
+          0.503
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grip shelf from Racketrow   /   Racquet hall",
+    "dimensions_m": [
+      1.169,
+      1.244,
+      0.519
+    ],
+    "file": "portable/racketrow/grips.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grip shelf",
+    "pivot": "ground",
+    "preview": "previews/racketrow/grips.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e0ea103d9b6fff8125910afbb08d1c6c98c0426f85504c8738b9ba00d6342f43",
+    "sockets_m": {},
+    "source": "source/racketrow.py#grips",
+    "style": "stylized-low-poly",
+    "subcategory": "grips",
+    "tags": [
+      "overgrip",
+      "rolls"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 780,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "racketrow.marker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.595,
+        0.0,
+        -0.2655
+      ],
+      [
+        0.595,
+        1.60152,
+        0.2655
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.744,
+          0
+        ],
+        "size": [
+          1.069,
+          1.488,
+          0.162
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Score marker from Racketrow   /   Racquet hall",
+    "dimensions_m": [
+      1.19,
+      1.60152,
+      0.531
+    ],
+    "file": "portable/racketrow/marker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Score marker",
+    "pivot": "ground",
+    "preview": "previews/racketrow/marker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "10a12853c5ffbe0995e7bde382c97edafb36c5497be4388c303bc67cb6bb873f",
+    "sockets_m": {},
+    "source": "source/racketrow.py#marker",
+    "style": "stylized-low-poly",
+    "subcategory": "marker",
+    "tags": [
+      "flip",
+      "cards"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "racketrow.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.916,
+        0.0,
+        -0.2905
+      ],
+      [
+        0.916,
+        1.03867,
+        0.2905
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.438,
+          0
+        ],
+        "size": [
+          1.722,
+          0.876,
+          0.214
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Racquet rack from Racketrow   /   Racquet hall",
+    "dimensions_m": [
+      1.832,
+      1.03867,
+      0.581
+    ],
+    "file": "portable/racketrow/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Racquet rack",
+    "pivot": "ground",
+    "preview": "previews/racketrow/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a0b00407e76a00893bd1019503d0b790c56902e784be0809b8314bb32bc2e234",
+    "sockets_m": {},
+    "source": "source/racketrow.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "five",
+      "frames"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 1252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "racketrow.stringer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.553,
+        0.0,
+        -0.3175
+      ],
+      [
+        0.553,
+        1.60673,
+        0.3175
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.557,
+          0
+        ],
+        "size": [
+          1.053,
+          1.114,
+          0.598
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stringing machine from Racketrow   /   Racquet hall",
+    "dimensions_m": [
+      1.106,
+      1.60673,
+      0.635
+    ],
+    "file": "portable/racketrow/stringer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stringing machine",
+    "pivot": "ground",
+    "preview": "previews/racketrow/stringer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ca9c12e301ea52b58a05d3b6a9c6a5ad0c1f903f64b7931e2701d5419c531eda",
+    "sockets_m": {},
+    "source": "source/racketrow.py#stringer",
+    "style": "stylized-low-poly",
+    "subcategory": "stringer",
+    "tags": [
+      "tension",
+      "crank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "racketrow.warmer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3085,
+        0.0,
+        -0.222
+      ],
+      [
+        0.3085,
+        0.635,
+        0.2225
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Ball warmer from Racketrow   /   Racquet hall",
+    "dimensions_m": [
+      0.617,
+      0.635,
+      0.4445
+    ],
+    "file": "portable/racketrow/warmer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ball warmer",
+    "pivot": "ground",
+    "preview": "previews/racketrow/warmer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a1a62aa20edd53e8ec5bd870ad28d207aac3a018273aeb291c86d49181ba2000",
+    "sockets_m": {},
+    "source": "source/racketrow.py#warmer",
+    "style": "stylized-low-poly",
+    "subcategory": "warmer",
+    "tags": [
+      "heated",
+      "tray"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
