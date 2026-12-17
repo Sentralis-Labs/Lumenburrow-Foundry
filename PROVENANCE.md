@@ -89,3 +89,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Mortarcamp | source/mortarcamp.py, source/mesh.py | Original AI-assisted masonry supplies, hoisting tongs and camp workstations. |
 | Bluebreak | source/bluebreak.py, source/mesh.py | Original AI-assisted six modern tennis surface, barrier and net modules. |
 | Limecourt | source/limecourt.py, source/mesh.py | Original AI-assisted six court furnishings and practice items including a strung racket. |
+| Violetfault | source/violetfault.py, source/mesh.py | Original AI-assisted six amethyst cave formations and a walkable arch. |
+| Cutglow | source/cutglow.py, source/mesh.py | Original AI-assisted lapidary workshop, polishing and inspection equipment. |
