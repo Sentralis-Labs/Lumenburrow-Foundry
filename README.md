@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Reedspire](showcase/reedspire-v0.1.0-contact-sheet.png) · [Models](portable/reedspire) · [Demo](previews/reedspire/reedspire-v0.1.0-preview.png) · [Guide](docs/REEDSPIRE.md)
+
+[Cinnapool](showcase/cinnapool-v0.1.0-contact-sheet.png) · [Models](portable/cinnapool) · [Demo](previews/cinnapool/cinnapool-v0.1.0-preview.png) · [Guide](docs/CINNAPOOL.md)
+
 [Ditchward](showcase/ditchward-v0.1.0-contact-sheet.png) · [Models](portable/ditchward) · [Demo](previews/ditchward/ditchward-v0.1.0-preview.png) · [Guide](docs/DITCHWARD.md)
 
 [Latchspan](showcase/latchspan-v0.1.0-contact-sheet.png) · [Models](portable/latchspan) · [Demo](previews/latchspan/latchspan-v0.1.0-preview.png) · [Guide](docs/LATCHSPAN.md)

@@ -1,0 +1,413 @@
+{
+  "cinnapool.deck": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.902,
+        0,
+        -0.717
+      ],
+      [
+        0.902,
+        0.988,
+        0.717
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.33375,
+          0
+        ],
+        "size": [
+          1.671,
+          0.6675,
+          1.387
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pellet deck from Cinnapool   /   Koi island",
+    "dimensions_m": [
+      1.804,
+      0.988,
+      1.434
+    ],
+    "file": "portable/cinnapool/deck.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pellet deck",
+    "pivot": "ground",
+    "preview": "previews/cinnapool/deck.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "580f468ac6a96df1c079b2cee06ee6ae6ce33554d5419373c1f0d65e40243241",
+    "sockets_m": {},
+    "source": "source/cinnapool.py#deck",
+    "style": "stylized-low-poly",
+    "subcategory": "deck",
+    "tags": [
+      "feeding",
+      "platform"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 552,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cinnapool.fish": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.90444,
+        0.0,
+        -0.54639
+      ],
+      [
+        0.98147,
+        0.22817,
+        0.42724
+      ]
+    ],
+    "category": "animal",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Vermilion shoal from Cinnapool   /   Koi island",
+    "dimensions_m": [
+      1.88591,
+      0.22817,
+      0.97363
+    ],
+    "file": "portable/cinnapool/fish.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Vermilion shoal",
+    "pivot": "ground",
+    "preview": "previews/cinnapool/fish.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fce9a6538a582186155239691379f0553941e1ace924dc598bb5dc3ae290a45c",
+    "sockets_m": {},
+    "source": "source/cinnapool.py#fish",
+    "style": "stylized-low-poly",
+    "subcategory": "fish",
+    "tags": [
+      "koi",
+      "fish"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 732,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cinnapool.irises": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.59302,
+        0,
+        -0.58005
+      ],
+      [
+        0.59421,
+        1.06283,
+        0.58005
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Iris rosette from Cinnapool   /   Koi island",
+    "dimensions_m": [
+      1.18723,
+      1.06283,
+      1.1601
+    ],
+    "file": "portable/cinnapool/irises.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Iris rosette",
+    "pivot": "ground",
+    "preview": "previews/cinnapool/irises.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "80532ce0ce89b333bf447154a87a6a775d6f1b98e1a8754597ec8f5563679a63",
+    "sockets_m": {},
+    "source": "source/cinnapool.py#irises",
+    "style": "stylized-low-poly",
+    "subcategory": "irises",
+    "tags": [
+      "aquatic",
+      "bloom"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 872,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cinnapool.island": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.00171,
+        0,
+        -1.04981
+      ],
+      [
+        1.066,
+        1.727,
+        1.04981
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6125,
+          0
+        ],
+        "size": [
+          1.362,
+          1.225,
+          1.138
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Three peaks from Cinnapool   /   Koi island",
+    "dimensions_m": [
+      2.06771,
+      1.727,
+      2.09962
+    ],
+    "file": "portable/cinnapool/island.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Three peaks",
+    "pivot": "ground",
+    "preview": "previews/cinnapool/island.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "56598bca7dd1b6184296e09578f8195690f0903915342ce9d7043f1b7b039088",
+    "sockets_m": {},
+    "source": "source/cinnapool.py#island",
+    "style": "stylized-low-poly",
+    "subcategory": "island",
+    "tags": [
+      "rock",
+      "island"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 450,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cinnapool.pads": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.13572,
+        0,
+        -0.48414
+      ],
+      [
+        1.159,
+        0.558,
+        0.4831
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.773,
+          0.279,
+          -0.104
+        ],
+        "size": [
+          0.562,
+          0.558,
+          0.562
+        ]
+      },
+      {
+        "center": [
+          0.0,
+          0.279,
+          0.10295921964644632
+        ],
+        "size": [
+          0.562,
+          0.558,
+          0.562
+        ]
+      },
+      {
+        "center": [
+          0.773,
+          0.279,
+          -0.09985770981163805
+        ],
+        "size": [
+          0.562,
+          0.558,
+          0.562
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "River stones from Cinnapool   /   Koi island",
+    "dimensions_m": [
+      2.29472,
+      0.558,
+      0.96724
+    ],
+    "file": "portable/cinnapool/pads.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "River stones",
+    "pivot": "ground",
+    "preview": "previews/cinnapool/pads.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "08f3da23d0d38f43d971e5cb802291e774ca3fa5156c5d0c20408d3273f7c4f8",
+    "sockets_m": {},
+    "source": "source/cinnapool.py#pads",
+    "style": "stylized-low-poly",
+    "subcategory": "pads",
+    "tags": [
+      "stepping",
+      "disks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cinnapool.pool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.59826,
+        0,
+        -3.6257
+      ],
+      [
+        3.635,
+        0.662,
+        3.6257
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Moon pond from Cinnapool   /   Koi island",
+    "dimensions_m": [
+      7.23326,
+      0.662,
+      7.2514
+    ],
+    "file": "portable/cinnapool/pool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Moon pond",
+    "pivot": "ground",
+    "preview": "previews/cinnapool/pool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6da0e40f92054f7683a5686685eb6434a6b5b70a568c12b250c27669c81f6fba",
+    "sockets_m": {},
+    "source": "source/cinnapool.py#pool",
+    "style": "stylized-low-poly",
+    "subcategory": "pool",
+    "tags": [
+      "ornamental",
+      "water"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1472,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
