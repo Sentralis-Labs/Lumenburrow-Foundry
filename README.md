@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Mycelune](showcase/mycelune-v0.1.0-contact-sheet.png) · [Models](portable/mycelune) · [Demo](previews/mycelune/mycelune-v0.1.0-preview.png) · [Guide](docs/MYCELUNE.md)
+
 [Fluxhill](showcase/fluxhill-v0.1.0-contact-sheet.png) · [Models](portable/fluxhill) · [Demo](previews/fluxhill/fluxhill-v0.1.0-preview.png) · [Guide](docs/FLUXHILL.md)
 
 [Brasswick](showcase/brasswick-v0.1.0-contact-sheet.png) · [Models](portable/brasswick) · [Demo](previews/brasswick/brasswick-v0.1.0-preview.png) · [Guide](docs/BRASSWICK.md)
