@@ -65,7 +65,8 @@ def main():
         "\n".join(sorted(selected)).encode()).hexdigest()[:12]
     out = ROOT / "candidates"
     out.mkdir()
-    archive(folder, out / f"{PREFIX}{suffix}.zip")
+    package_name = PREFIX if complete else "foundry"
+    archive(folder, out / f"{package_name}{suffix}.zip")
     sheet(models, out / f"{PREFIX}-contact-sheet.png")
     for name, source, size in [
         ("preview", Path("previews/market.png"), (1440, 960)),
@@ -75,7 +76,7 @@ def main():
         shutil.copyfile(source, target)
         png(target, size)
     sums = [f"{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.name}\n" for p in sorted(out.iterdir())]
-    (out / f"{PREFIX}{suffix}-SHA256SUMS.txt").write_text("".join(sums))
+    (out / f"{package_name}{suffix}-SHA256SUMS.txt").write_text("".join(sums))
     print("Review only. No publishing or Discord delivery.", *sums, sep="\n")
 
 

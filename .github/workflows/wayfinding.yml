@@ -31,14 +31,13 @@ jobs:
           test -s build/wayfinding/wayfinding-v0.1.0-showcase.png
           "$RUNNER_TEMP/$engine" --headless --version | grep -Fx '4.8.stable.official.6b1d9928d'
           python3 -m tools.pack_icons
-          python3 - <<'PY'
-          import base64
-          from pathlib import Path
-          for path in [ *Path("build/wayfinding").glob("*.png"), Path("build/wayfinding/wayfinding.json")]:
-              encoded = base64.b64encode(path.read_bytes()).decode()
-              for i in range(0,len(encoded),2048):
-                  print(f"PUBLIC_ASSET:{path.name}:{i}:{encoded[i:i+2048]}")
-          PY
+          cmp build/wayfinding/wayfinding.json catalog/wayfinding.json
+          for icon in atlas inn market water stable; do
+            cmp "build/wayfinding/$icon.png" "portable/wayfinding/$icon.png"
+          done
+          python3 foundry.py pack wayfinding.inn wayfinding.water --out build/icon-sample
+          test -f build/icon-sample/portable/wayfinding/water.png
+          test ! -e build/icon-sample/portable/wayfinding/market.png
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
         with:
           name: wayfinding-v0.1.0-${{ github.run_id }}
