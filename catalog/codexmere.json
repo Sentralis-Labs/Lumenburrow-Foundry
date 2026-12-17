@@ -1,0 +1,548 @@
+{
+  "codexmere.gallery": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.9
+      ],
+      [
+        1.5,
+        1.5,
+        0.904
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.75,
+          0
+        ],
+        "size": [
+          3,
+          1.5,
+          1.8
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gallery bay from Codexmere   /   Library gallery",
+    "dimensions_m": [
+      3.0,
+      1.5,
+      1.804
+    ],
+    "file": "portable/codexmere/gallery.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gallery bay",
+    "pivot": "ground",
+    "preview": "previews/codexmere/gallery.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "305afaa36feb4978173def6010a77f08ce7a0524bd4f2331620070efbee00459",
+    "sockets_m": {},
+    "source": "source/codexmere.py#gallery",
+    "style": "stylized-low-poly",
+    "subcategory": "gallery",
+    "tags": [
+      "straight",
+      "platform"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "codexmere.lectern": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4385,
+        0,
+        -0.411
+      ],
+      [
+        0.4385,
+        1.1815,
+        0.411
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.577,
+          0
+        ],
+        "size": [
+          0.781,
+          1.154,
+          0.561
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open folio from Codexmere   /   Library gallery",
+    "dimensions_m": [
+      0.877,
+      1.1815,
+      0.822
+    ],
+    "file": "portable/codexmere/lectern.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open folio",
+    "pivot": "ground",
+    "preview": "previews/codexmere/lectern.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8a89cc2adeaf0065115ce9dbb045efac7ce461d5bd5285deb77d920a19a936ed",
+    "sockets_m": {},
+    "source": "source/codexmere.py#lectern",
+    "style": "stylized-low-poly",
+    "subcategory": "lectern",
+    "tags": [
+      "reading",
+      "stand"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 220,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "codexmere.rail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.0855
+      ],
+      [
+        1.5,
+        0.948,
+        0.0855
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.461,
+          0
+        ],
+        "size": [
+          3,
+          0.922,
+          0.145
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Turned railing from Codexmere   /   Library gallery",
+    "dimensions_m": [
+      3.0,
+      0.948,
+      0.171
+    ],
+    "file": "portable/codexmere/rail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Turned railing",
+    "pivot": "ground",
+    "preview": "previews/codexmere/rail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "68fa4af98cf4d75d4f526798fb1f747132a4548945a1911a843db1249c19c802",
+    "sockets_m": {},
+    "source": "source/codexmere.py#rail",
+    "style": "stylized-low-poly",
+    "subcategory": "rail",
+    "tags": [
+      "gallery",
+      "balusters"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 542,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "codexmere.shelf": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.062,
+        0.0,
+        -0.231
+      ],
+      [
+        1.062,
+        1.946,
+        0.231
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.966,
+          0
+        ],
+        "size": [
+          2.086,
+          1.932,
+          0.419
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Folio bay from Codexmere   /   Library gallery",
+    "dimensions_m": [
+      2.124,
+      1.946,
+      0.462
+    ],
+    "file": "portable/codexmere/shelf.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Folio bay",
+    "pivot": "ground",
+    "preview": "previews/codexmere/shelf.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "59c2c5d442a8d151eacee3901097ad17f9e27f4e3a523fb450d97450820a9317",
+    "sockets_m": {},
+    "source": "source/codexmere.py#shelf",
+    "style": "stylized-low-poly",
+    "subcategory": "shelf",
+    "tags": [
+      "library",
+      "books"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1140,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "codexmere.stair": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9,
+        0.0,
+        -1.475
+      ],
+      [
+        0.9,
+        2.49451,
+        1.4805
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.075,
+          1.3275
+        ],
+        "size": [
+          1.8,
+          0.15,
+          0.295
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.15,
+          1.0325
+        ],
+        "size": [
+          1.8,
+          0.3,
+          0.295
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.22499999999999998,
+          0.7374999999999999
+        ],
+        "size": [
+          1.8,
+          0.44999999999999996,
+          0.295
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.3,
+          0.4425
+        ],
+        "size": [
+          1.8,
+          0.6,
+          0.295
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.375,
+          0.1475
+        ],
+        "size": [
+          1.8,
+          0.75,
+          0.295
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.44999999999999996,
+          -0.1475
+        ],
+        "size": [
+          1.8,
+          0.8999999999999999,
+          0.295
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.525,
+          -0.4425
+        ],
+        "size": [
+          1.8,
+          1.05,
+          0.295
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.6,
+          -0.7374999999999999
+        ],
+        "size": [
+          1.8,
+          1.2,
+          0.295
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.6749999999999999,
+          -1.0325
+        ],
+        "size": [
+          1.8,
+          1.3499999999999999,
+          0.295
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.75,
+          -1.3275
+        ],
+        "size": [
+          1.8,
+          1.5,
+          0.295
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Carpet stair from Codexmere   /   Library gallery",
+    "dimensions_m": [
+      1.8,
+      2.49451,
+      2.9555
+    ],
+    "file": "portable/codexmere/stair.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Carpet stair",
+    "pivot": "ground",
+    "preview": "previews/codexmere/stair.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a0cce3497aa58874e8d2bda4f173fd12c88cbe19d168791d56df2317f098b281",
+    "sockets_m": {},
+    "source": "source/codexmere.py#stair",
+    "style": "stylized-low-poly",
+    "subcategory": "stair",
+    "tags": [
+      "ten",
+      "treads"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 960,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "codexmere.turn": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9,
+        0.0,
+        -0.9
+      ],
+      [
+        0.9,
+        2.513,
+        0.9
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.75,
+          0
+        ],
+        "size": [
+          1.8,
+          1.5,
+          1.8
+        ]
+      },
+      {
+        "center": [
+          -0.774,
+          1.956,
+          0
+        ],
+        "size": [
+          0.151,
+          0.912,
+          1.743
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Corner landing from Codexmere   /   Library gallery",
+    "dimensions_m": [
+      1.8,
+      2.513,
+      1.8
+    ],
+    "file": "portable/codexmere/turn.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Corner landing",
+    "pivot": "ground",
+    "preview": "previews/codexmere/turn.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e8819e0fb73f668fea3c3c1962dd68235ac4f94cef16123331cdbe63196087b1",
+    "sockets_m": {},
+    "source": "source/codexmere.py#turn",
+    "style": "stylized-low-poly",
+    "subcategory": "turn",
+    "tags": [
+      "left",
+      "balusters"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 340,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Codexmere](showcase/codexmere-v0.1.0-contact-sheet.png) · [Models](portable/codexmere) · [Demo](previews/codexmere/codexmere-v0.1.0-preview.png) · [Guide](docs/CODEXMERE.md)
+
 [Curdwell](showcase/curdwell-v0.1.0-contact-sheet.png) · [Models](portable/curdwell) · [Demo](previews/curdwell/curdwell-v0.1.0-preview.png) · [Guide](docs/CURDWELL.md)
 
 [Luxrow](showcase/luxrow-v0.1.0-contact-sheet.png) · [Models](portable/luxrow) · [Demo](previews/luxrow/luxrow-v0.1.0-preview.png) · [Guide](docs/LUXROW.md)
