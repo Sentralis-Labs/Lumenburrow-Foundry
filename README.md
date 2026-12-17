@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Cherryplate](showcase/cherryplate-v0.1.0-contact-sheet.png) · [Models](portable/cherryplate) · [Demo](previews/cherryplate/cherryplate-v0.1.0-preview.png) · [Guide](docs/CHERRYPLATE.md)
+
+[Jetmalt](showcase/jetmalt-v0.1.0-contact-sheet.png) · [Models](portable/jetmalt) · [Demo](previews/jetmalt/jetmalt-v0.1.0-preview.png) · [Guide](docs/JETMALT.md)
+
 [Vaultsilk](showcase/vaultsilk-v0.1.0-contact-sheet.png) · [Models](portable/vaultsilk) · [Demo](previews/vaultsilk/vaultsilk-v0.1.0-preview.png) · [Guide](docs/VAULTSILK.md)
 
 [Giltstripe](showcase/giltstripe-v0.1.0-contact-sheet.png) · [Models](portable/giltstripe) · [Demo](previews/giltstripe/giltstripe-v0.1.0-preview.png) · [Guide](docs/GILTSTRIPE.md)
