@@ -174,3 +174,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Coronetfair | source/coronetfair.py | Original AI-assisted sixteen carnival sprites with carousel mounts, prizes, performers and brass instruments drawn on a pixel grid with a derived atlas. |
 | Haliteway | source/haliteway.py, source/mesh.py | Original AI-assisted six salt road modules with two continuous wheel tracks and split crust. |
 | Sunvane | source/sunvane.py, source/mesh.py | Original AI-assisted optical desert waymarkers with lenses, shade and signal discs. |
+| Ginkgowalk | source/ginkgowalk.py, source/mesh.py | Original AI-assisted ginkgo trees, fan leaves, fruiting sprig and leaf litter. |
+| Rainsill | source/rainsill.py, source/mesh.py | Original AI-assisted urban rain garden inlets, planting, drainage and seating. |
