@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Foamline](showcase/foamline-v0.1.0-contact-sheet.png) · [Models](portable/foamline) · [Demo](previews/foamline/foamline-v0.1.0-preview.png) · [Guide](docs/FOAMLINE.md)
+
 [Coalrest](showcase/coalrest-v0.1.0-contact-sheet.png) · [Models](portable/coalrest) · [Demo](previews/coalrest/coalrest-v0.1.0-preview.png) · [Guide](docs/COALREST.md)
 
 [Pomerill](showcase/pomerill-v0.1.0-contact-sheet.png) · [Models](portable/pomerill) · [Demo](previews/pomerill/pomerill-v0.1.0-preview.png) · [Guide](docs/POMERILL.md)
