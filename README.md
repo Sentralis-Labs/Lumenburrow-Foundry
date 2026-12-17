@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Mistfern](showcase/mistfern-v0.1.0-contact-sheet.png) · [Models](portable/mistfern) · [Demo](previews/mistfern/mistfern-v0.1.0-preview.png) · [Guide](docs/MISTFERN.md)
+
+[Bladeclub](showcase/bladeclub-v0.1.0-contact-sheet.png) · [Models](portable/bladeclub) · [Demo](previews/bladeclub/bladeclub-v0.1.0-preview.png) · [Guide](docs/BLADECLUB.md)
+
 [Plumepaint](showcase/plumepaint-v0.1.0-contact-sheet.png) · [Models](portable/plumepaint) · [Demo](previews/plumepaint/plumepaint-v0.1.0-preview.png) · [Guide](docs/PLUMEPAINT.md)
 
 [Moontroupe](showcase/moontroupe-v0.1.0-contact-sheet.png) · [Models](portable/moontroupe) · [Demo](previews/moontroupe/moontroupe-v0.1.0-preview.png) · [Guide](docs/MOONTROUPE.md)
