@@ -69,3 +69,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Leafroad | source/leafroad.py | Original AI-assisted sixteen connections between autumn leaf trails and a mossy forest floor drawn on a pixel grid with a derived atlas. |
 | Rootbank | source/rootbank.py, source/mesh.py | Original AI-assisted turf-roofed home exterior, cellar and garden passage with terrace fixtures. |
 | Nookettle | source/nookettle.py, source/mesh.py | Original AI-assisted rounded kitchen fixtures and seating designed for earth-sheltered homes. |
+| Veinrise | source/veinrise.py, source/mesh.py | Original AI-assisted stepped marble quarry, plug bench, lifting shears and haul gear. |
+| Griffstone | source/griffstone.py, source/mesh.py | Original AI-assisted marble carving courtyard with griffin, leaf relief and lotus fountain. |
