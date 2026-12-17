@@ -52,6 +52,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Lanecrest | source/lanecrest.py, source/mesh.py | Original AI-assisted temporary roadworks in traffic orange and enamel. |
 | Northline | source/northline.py, source/mesh.py | Original AI-assisted metro equipment and transit hall furniture. |
 | Weftwood | source/weftwood.py, source/mesh.py | Original AI-assisted weaving room fixtures and textile tools. |
+| Saffron | source/saffron.py, source/mesh.py | Original AI-assisted market canopy, trade goods and weighing equipment. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |

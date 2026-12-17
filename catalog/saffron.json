@@ -1,0 +1,520 @@
+{
+  "saffron.booth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.509,
+        0.0,
+        -1.04
+      ],
+      [
+        1.509,
+        2.615,
+        1.048
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.34,
+          1.14,
+          -0.782
+        ],
+        "size": [
+          0.1,
+          2.28,
+          0.1
+        ]
+      },
+      {
+        "center": [
+          -1.34,
+          1.14,
+          0.782
+        ],
+        "size": [
+          0.1,
+          2.28,
+          0.1
+        ]
+      },
+      {
+        "center": [
+          1.34,
+          1.14,
+          -0.782
+        ],
+        "size": [
+          0.1,
+          2.28,
+          0.1
+        ]
+      },
+      {
+        "center": [
+          1.34,
+          1.14,
+          0.782
+        ],
+        "size": [
+          0.1,
+          2.28,
+          0.1
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.449,
+          0.513
+        ],
+        "size": [
+          2.574,
+          0.898,
+          0.72
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.31,
+          0
+        ],
+        "size": [
+          3,
+          0.416,
+          2.04
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Canvas stall from Saffron Square   /   Market",
+    "dimensions_m": [
+      3.018,
+      2.615,
+      2.088
+    ],
+    "file": "portable/saffron/booth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Canvas stall",
+    "pivot": "ground",
+    "preview": "previews/saffron/booth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "345ddc534b2cc988c0c7265097b6a867defccd6f7798a3cda9354217c8ee1d33",
+    "sockets_m": {},
+    "source": "source/saffron.py#booth",
+    "style": "stylized-low-poly",
+    "subcategory": "booth",
+    "tags": [
+      "awning",
+      "counter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 684,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "saffron.cashbox": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.264,
+        0.0,
+        -0.1965
+      ],
+      [
+        0.264,
+        0.3425,
+        0.229
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Merchant coffer from Saffron Square   /   Market",
+    "dimensions_m": [
+      0.528,
+      0.3425,
+      0.4255
+    ],
+    "file": "portable/saffron/cashbox.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Merchant coffer",
+    "pivot": "ground",
+    "preview": "previews/saffron/cashbox.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "abd2df122bcd6a444dbe1864f05dcb3fa56d953d55a1bb9719017d52af881a6a",
+    "sockets_m": {},
+    "source": "source/saffron.py#cashbox",
+    "style": "stylized-low-poly",
+    "subcategory": "cashbox",
+    "tags": [
+      "coin",
+      "lockbox"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "saffron.oranges": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3495,
+        0.0,
+        -0.306
+      ],
+      [
+        0.3495,
+        0.6295,
+        0.306
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Fruit pyramid from Saffron Square   /   Market",
+    "dimensions_m": [
+      0.699,
+      0.6295,
+      0.612
+    ],
+    "file": "portable/saffron/oranges.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fruit pyramid",
+    "pivot": "ground",
+    "preview": "previews/saffron/oranges.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "545308259506e73f2b4d435e65a02c56713e155c6c02bb21ac9df3761bfebd52",
+    "sockets_m": {},
+    "source": "source/saffron.py#oranges",
+    "style": "stylized-low-poly",
+    "subcategory": "oranges",
+    "tags": [
+      "citrus",
+      "crate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 412,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "saffron.pottery": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6075,
+        0.0,
+        -0.278
+      ],
+      [
+        0.6075,
+        1.258,
+        0.278
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4845,
+          0
+        ],
+        "size": [
+          1.17,
+          0.969,
+          0.516
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pottery stand from Saffron Square   /   Market",
+    "dimensions_m": [
+      1.215,
+      1.258,
+      0.556
+    ],
+    "file": "portable/saffron/pottery.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pottery stand",
+    "pivot": "ground",
+    "preview": "previews/saffron/pottery.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "48c15e2eae7f14fa300bcca3c777e48c827f8925304f85cad458b003b97e0522",
+    "sockets_m": {},
+    "source": "source/saffron.py#pottery",
+    "style": "stylized-low-poly",
+    "subcategory": "pottery",
+    "tags": [
+      "glaze",
+      "ceramics"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 474,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "saffron.scales": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.549,
+        0,
+        -0.222
+      ],
+      [
+        0.549,
+        1.167,
+        0.222
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4465,
+          0
+        ],
+        "size": [
+          0.526,
+          0.893,
+          0.352
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hanging scales from Saffron Square   /   Market",
+    "dimensions_m": [
+      1.098,
+      1.167,
+      0.444
+    ],
+    "file": "portable/saffron/scales.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hanging scales",
+    "pivot": "ground",
+    "preview": "previews/saffron/scales.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "532fb89fce16bd496a6e2da61ea5c1219c44ce15b57605273b9d3813a9305f98",
+    "sockets_m": {},
+    "source": "source/saffron.py#scales",
+    "style": "stylized-low-poly",
+    "subcategory": "scales",
+    "tags": [
+      "balance",
+      "pans"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 224,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "saffron.spices": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4465,
+        0.0,
+        -0.2665
+      ],
+      [
+        0.4465,
+        0.41334,
+        0.2665
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Spice bins from Saffron Square   /   Market",
+    "dimensions_m": [
+      0.893,
+      0.41334,
+      0.533
+    ],
+    "file": "portable/saffron/spices.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spice bins",
+    "pivot": "ground",
+    "preview": "previews/saffron/spices.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "04297cc0dc35ab9afefd8a10f28cf8ab5e9e3df92987811c130ffc26923307bd",
+    "sockets_m": {},
+    "source": "source/saffron.py#spices",
+    "style": "stylized-low-poly",
+    "subcategory": "spices",
+    "tags": [
+      "scoop",
+      "merchant"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "saffron.textiles": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4855,
+        0.0,
+        -0.2475
+      ],
+      [
+        0.4855,
+        1.533,
+        0.2475
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.655,
+          0
+        ],
+        "size": [
+          0.962,
+          1.31,
+          0.442
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cloth rolls from Saffron Square   /   Market",
+    "dimensions_m": [
+      0.971,
+      1.533,
+      0.495
+    ],
+    "file": "portable/saffron/textiles.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cloth rolls",
+    "pivot": "ground",
+    "preview": "previews/saffron/textiles.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aca79292f44a49112e862d2eedf0351e2fb2691d18ec286cd0e20d8c9d672a63",
+    "sockets_m": {},
+    "source": "source/saffron.py#textiles",
+    "style": "stylized-low-poly",
+    "subcategory": "textiles",
+    "tags": [
+      "fabric",
+      "vendor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 364,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
