@@ -1,0 +1,464 @@
+{
+  "cragvow.lintel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.194,
+        0,
+        -0.2955
+      ],
+      [
+        1.182,
+        0.55199,
+        0.2955
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.264,
+          0
+        ],
+        "size": [
+          2.363,
+          0.528,
+          0.576
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fallen lintel from Cragvow   /   Shrine ruins",
+    "dimensions_m": [
+      2.376,
+      0.55199,
+      0.591
+    ],
+    "file": "portable/cragvow/lintel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fallen lintel",
+    "pivot": "ground",
+    "preview": "previews/cragvow/lintel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "021640503f3e6186eb1a921a5876ba60ed34c0f46b86a88dc609049b4d0a6370",
+    "sockets_m": {},
+    "source": "source/cragvow.py#lintel",
+    "style": "stylized-low-poly",
+    "subcategory": "lintel",
+    "tags": [
+      "carved",
+      "chevrons"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "mountain"
+    ],
+    "triangles": 172,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cragvow.offering": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.752,
+        0,
+        -0.76126
+      ],
+      [
+        0.773,
+        1.095,
+        0.76126
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.543,
+          0
+        ],
+        "size": [
+          1.362,
+          1.086,
+          1.362
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Offering stone from Cragvow   /   Shrine ruins",
+    "dimensions_m": [
+      1.525,
+      1.095,
+      1.52252
+    ],
+    "file": "portable/cragvow/offering.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Offering stone",
+    "pivot": "ground",
+    "preview": "previews/cragvow/offering.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8ff6addd743f484c1299915f4f40c65e6a824bea95872751b9b3dd181620a13a",
+    "sockets_m": {},
+    "source": "source/cragvow.py#offering",
+    "style": "stylized-low-poly",
+    "subcategory": "offering",
+    "tags": [
+      "fruit",
+      "bowl"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "mountain"
+    ],
+    "triangles": 428,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cragvow.plinth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7355,
+        0.0,
+        -0.584
+      ],
+      [
+        0.7355,
+        0.818,
+        0.584
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3415,
+          0
+        ],
+        "size": [
+          1.452,
+          0.683,
+          1.167
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Split plinth from Cragvow   /   Shrine ruins",
+    "dimensions_m": [
+      1.471,
+      0.818,
+      1.168
+    ],
+    "file": "portable/cragvow/plinth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Split plinth",
+    "pivot": "ground",
+    "preview": "previews/cragvow/plinth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "53922ab439a6ebb6e744dbbe55774544f4a8c4b3ad23a05100bf7c4ac3f49302",
+    "sockets_m": {},
+    "source": "source/cragvow.py#plinth",
+    "style": "stylized-low-poly",
+    "subcategory": "plinth",
+    "tags": [
+      "cracked",
+      "pedestal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "mountain"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cragvow.portal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.075,
+        0.0,
+        -0.5635
+      ],
+      [
+        2.075,
+        4.16497,
+        0.5635
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.534,
+          1.259,
+          0
+        ],
+        "size": [
+          1.056,
+          2.518,
+          1.127
+        ]
+      },
+      {
+        "center": [
+          1.534,
+          1.259,
+          0
+        ],
+        "size": [
+          1.056,
+          2.518,
+          1.127
+        ]
+      },
+      {
+        "center": [
+          1.24,
+          3.315,
+          0
+        ],
+        "size": [
+          1.365,
+          1.59,
+          0.969
+        ]
+      },
+      {
+        "center": [
+          -1.478,
+          2.963,
+          0
+        ],
+        "size": [
+          0.931,
+          0.881,
+          0.969
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Broken arch from Cragvow   /   Shrine ruins",
+    "dimensions_m": [
+      4.15,
+      4.16497,
+      1.127
+    ],
+    "file": "portable/cragvow/portal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Broken arch",
+    "pivot": "ground",
+    "preview": "previews/cragvow/portal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "84dacba4974f024507470741740a9a45dbc9b0a502e1d22ff20b0fdad5d65175",
+    "sockets_m": {},
+    "source": "source/cragvow.py#portal",
+    "style": "stylized-low-poly",
+    "subcategory": "portal",
+    "tags": [
+      "shrine",
+      "passage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "mountain"
+    ],
+    "triangles": 616,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cragvow.roof": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9115,
+        0.0,
+        -0.60941
+      ],
+      [
+        0.9115,
+        0.811,
+        0.604
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2355,
+          0
+        ],
+        "size": [
+          1.86,
+          0.471,
+          1.138
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Roof fragment from Cragvow   /   Shrine ruins",
+    "dimensions_m": [
+      1.823,
+      0.811,
+      1.21341
+    ],
+    "file": "portable/cragvow/roof.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Roof fragment",
+    "pivot": "ground",
+    "preview": "previews/cragvow/roof.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "78c73f67115950b28abf8e60cd82c06475eee39c65db94d5e48d2183b7b3745e",
+    "sockets_m": {},
+    "source": "source/cragvow.py#roof",
+    "style": "stylized-low-poly",
+    "subcategory": "roof",
+    "tags": [
+      "tiles",
+      "finial"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "mountain"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cragvow.stump": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.561,
+        0.0,
+        -0.5465
+      ],
+      [
+        0.561,
+        1.662,
+        0.5465
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.694,
+          0
+        ],
+        "size": [
+          1.047,
+          1.388,
+          1.047
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fluted stump from Cragvow   /   Shrine ruins",
+    "dimensions_m": [
+      1.122,
+      1.662,
+      1.093
+    ],
+    "file": "portable/cragvow/stump.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fluted stump",
+    "pivot": "ground",
+    "preview": "previews/cragvow/stump.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9731f25e2a20c35b312626079644cf7cdd5827a67b11bf52a416db904686f470",
+    "sockets_m": {},
+    "source": "source/cragvow.py#stump",
+    "style": "stylized-low-poly",
+    "subcategory": "stump",
+    "tags": [
+      "broken",
+      "column"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "mountain"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
