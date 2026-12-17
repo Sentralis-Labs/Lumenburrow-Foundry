@@ -1,0 +1,451 @@
+{
+  "mintcourt.bench": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.82,
+        0.0,
+        -0.296
+      ],
+      [
+        0.82,
+        1.458,
+        0.296
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.572,
+          0
+        ],
+        "size": [
+          1.61,
+          1.144,
+          0.573
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Staging shelf from Mintcourt   /   Conservatory",
+    "dimensions_m": [
+      1.64,
+      1.458,
+      0.592
+    ],
+    "file": "portable/mintcourt/bench.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Staging shelf",
+    "pivot": "ground",
+    "preview": "previews/mintcourt/bench.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "17df26d0e3454dcc9f6b55ebbc7099dab61f2c2c0eccb96b65618627592c29fb",
+    "sockets_m": {},
+    "source": "source/mintcourt.py#bench",
+    "style": "stylized-low-poly",
+    "subcategory": "bench",
+    "tags": [
+      "plant",
+      "pots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "garden"
+    ],
+    "triangles": 364,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mintcourt.door": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.008,
+        0.0,
+        -0.181
+      ],
+      [
+        2.008,
+        3.24409,
+        0.181
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.518,
+          1.098,
+          0
+        ],
+        "size": [
+          0.96,
+          2.196,
+          0.162
+        ]
+      },
+      {
+        "center": [
+          1.518,
+          1.098,
+          0
+        ],
+        "size": [
+          0.96,
+          2.196,
+          0.162
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.612,
+          0
+        ],
+        "size": [
+          2.053,
+          0.826,
+          0.162
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open entrance from Mintcourt   /   Conservatory",
+    "dimensions_m": [
+      4.016,
+      3.24409,
+      0.362
+    ],
+    "file": "portable/mintcourt/door.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open entrance",
+    "pivot": "ground",
+    "preview": "previews/mintcourt/door.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ca92196903e6325fc8029653fb20d2b12061584ca2dba75546627c5bda8c5ba0",
+    "sockets_m": {},
+    "source": "source/mintcourt.py#door",
+    "style": "stylized-low-poly",
+    "subcategory": "door",
+    "tags": [
+      "gable",
+      "doorway"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "garden"
+    ],
+    "triangles": 200,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mintcourt.peak": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.008,
+        0.0,
+        -0.097
+      ],
+      [
+        2.008,
+        3.2441,
+        0.097
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.4765,
+          0
+        ],
+        "size": [
+          3.993,
+          2.953,
+          0.147
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gable end from Mintcourt   /   Conservatory",
+    "dimensions_m": [
+      4.016,
+      3.2441,
+      0.194
+    ],
+    "file": "portable/mintcourt/peak.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gable end",
+    "pivot": "ground",
+    "preview": "previews/mintcourt/peak.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0cf5e35a40e9431e99dbb28ae04d0fd8c74baf85204ae3abbefd301ac4756eec",
+    "sockets_m": {},
+    "source": "source/mintcourt.py#peak",
+    "style": "stylized-low-poly",
+    "subcategory": "peak",
+    "tags": [
+      "medallion"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "garden"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mintcourt.roof": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1
+      ],
+      [
+        2.0,
+        0.935,
+        1
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4415,
+          0
+        ],
+        "size": [
+          3.991,
+          0.883,
+          1.992
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Roof span from Mintcourt   /   Conservatory",
+    "dimensions_m": [
+      4.0,
+      0.935,
+      2
+    ],
+    "file": "portable/mintcourt/roof.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Roof span",
+    "pivot": "ground",
+    "preview": "previews/mintcourt/roof.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "877526ab03e8279a0078fe4f1c844d76f5023551b93f8cab245b830e8de53d16",
+    "sockets_m": {},
+    "source": "source/mintcourt.py#roof",
+    "style": "stylized-low-poly",
+    "subcategory": "roof",
+    "tags": [
+      "ridge",
+      "battens"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "garden"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mintcourt.vent": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.0985
+      ],
+      [
+        1.0,
+        2.4,
+        0.124
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2,
+          0
+        ],
+        "size": [
+          2,
+          2.4,
+          0.174
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Louver bay from Mintcourt   /   Conservatory",
+    "dimensions_m": [
+      2.0,
+      2.4,
+      0.2225
+    ],
+    "file": "portable/mintcourt/vent.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Louver bay",
+    "pivot": "ground",
+    "preview": "previews/mintcourt/vent.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c5e1ce288153e07d9606f3ba5c7f12cc22cb2d036312086f740b888ab23b1452",
+    "sockets_m": {},
+    "source": "source/mintcourt.py#vent",
+    "style": "stylized-low-poly",
+    "subcategory": "vent",
+    "tags": [
+      "vent",
+      "slots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "garden"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mintcourt.wall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.0985
+      ],
+      [
+        1.0,
+        2.4,
+        0.0985
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2,
+          0
+        ],
+        "size": [
+          2,
+          2.4,
+          0.174
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Glass bay from Mintcourt   /   Conservatory",
+    "dimensions_m": [
+      2.0,
+      2.4,
+      0.197
+    ],
+    "file": "portable/mintcourt/wall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Glass bay",
+    "pivot": "ground",
+    "preview": "previews/mintcourt/wall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ca10ec9f2457c9824635e3a198eebb12d65e6319dd7187c1ba8d53817bc8ec2d",
+    "sockets_m": {},
+    "source": "source/mintcourt.py#wall",
+    "style": "stylized-low-poly",
+    "subcategory": "wall",
+    "tags": [
+      "fixed",
+      "panel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "garden"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

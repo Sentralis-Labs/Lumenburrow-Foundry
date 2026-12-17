@@ -1,0 +1,55 @@
+name: Mintcourt
+on:
+  push:
+    branches: ['batch/mintcourt']
+  pull_request:
+    paths: ['source/mintcourt.py','source/mesh.py','source/collision.py','portable/mintcourt/**','catalog/mintcourt.json','previews/mintcourt/**','tools/check_mintcourt.py','tools/collection.py','tools/render*.py','engines/godot/collection.gd','.github/workflows/mintcourt.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  collection:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 16
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Export and test original models in Godot 4.8 stable
+        run: |
+          python3 -m tools.check_mintcourt
+          python3 -m tools.collection mintcourt build
+          engine=Godot_v4.8-stable_linux.x86_64
+          curl -fsSL --retry 3 "https://github.com/godotengine/godot/releases/download/4.8-stable/$engine.zip" -o "$RUNNER_TEMP/engine.zip"
+          echo "3b56f9fe8f0ea24c9af9ed820d6f7897664aef4aa0fba5fa8cfc2ed6022782bba1a7a1ca69b940e680b0e942b3e154c651db1609c9eb9c96f31f2fad8352193b  $RUNNER_TEMP/engine.zip" | sha512sum -c -
+          unzip -q "$RUNNER_TEMP/engine.zip" -d "$RUNNER_TEMP"
+          "$RUNNER_TEMP/$engine" --headless --version | grep -Fx '4.8.stable.official.6b1d9928d'
+          "$RUNNER_TEMP/$engine" --headless --path engines/godot --script collection.gd -- "$GITHUB_WORKSPACE/build/mintcourt" 2>&1 | tee build/engine.log
+          grep -q 'boxes and approach clearance' build/engine.log
+          if grep -q 'ERROR:' build/engine.log; then exit 1; fi
+      - name: Render models and furnished cutaway in Blender 5.3.0
+        run: |
+          archive=blender-5.3.0-linux-x64
+          for server in https://download.blender.org/release https://mirrors.dotsrc.org/blender/release; do
+            if curl -fsSL --retry 1 --connect-timeout 15 --max-time 115 --retry-max-time 110 "$server/Blender5.3/$archive.tar.xz" -o "$RUNNER_TEMP/blender.tar.xz" &&
+               echo "dacb8264197a3f7fda6001285a5a506fc97ee943881261c2c3bd63c882f22e05  $RUNNER_TEMP/blender.tar.xz" | sha256sum -c -; then
+              tar xJf "$RUNNER_TEMP/blender.tar.xz" -C "$RUNNER_TEMP"
+              break
+            fi
+          done
+          "$RUNNER_TEMP/$archive/blender" -b --factory-startup --python-exit-code 1 -P tools/render_collection.py -- mintcourt
+          python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 -m tools.collection mintcourt finish
+          (cd build/mintcourt && sha256sum -c SHA256SUMS)
+      - name: Compare committed catalog and GLBs
+        if: github.event_name == 'pull_request'
+        run: |
+          python3 foundry.py pack mintcourt.door mintcourt.vent --out build/selected-mintcourt
+          cmp build/mintcourt/mintcourt.json catalog/mintcourt.json
+          diff -qr build/mintcourt/package/portable/mintcourt portable/mintcourt
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: mintcourt-v0.1.0-${{ github.run_id }}
+          path: build/mintcourt/
+          retention-days: 3
+          if-no-files-found: error
