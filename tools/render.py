@@ -36,11 +36,12 @@ ground.data.materials.append(mat)
 ground.location.z=-.003
 
 
-def render(name, recipe):
+def render(name, recipe, directory=Path("previews"), sources=None):
     objects=[]
     for key,placements in recipe.items():
         for x,y,z,angle in placements:
-            bpy.ops.import_scene.gltf(filepath=str(Path('portable',key+'.glb').resolve()))
+            folder = directory if sources and key in sources else Path("portable")
+            bpy.ops.import_scene.gltf(filepath=str((folder / (key + ".glb")).resolve()))
             ob=bpy.context.selected_objects[0]
             ob.location=(x,y,z)
             ob.rotation_euler.z=radians(angle)
@@ -51,11 +52,11 @@ def render(name, recipe):
     points=[rot.inverted()@(o.matrix_world@v.co) for o in objects for v in o.data.vertices]
     low,high=[Vector([f(axis) for axis in zip(*points)]) for f in (min,max)]
     cam.location=rot@((low+high)/2+Vector((0,0,24)))
-    demo=name=='market'
+    demo=name in ('market', 'wayside-v0.1.0-rc1-preview')
     s.render.resolution_x=1440 if demo else 448
     s.render.resolution_y=960 if demo else 448
     cam.data.ortho_scale=max(high.x-low.x,(high.y-low.y)*s.render.resolution_x/s.render.resolution_y)*1.2
-    s.render.filepath=str(Path('previews',name+'.png').resolve())
+    s.render.filepath=str((directory / (name+'.png')).resolve())
     bpy.ops.render.render(write_still=True)
     for ob in objects:
         bpy.data.objects.remove(ob,do_unlink=True)
@@ -65,3 +66,11 @@ keys=sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else layout
 for key in keys:
     render(key,{key:[(0,0,0,0)]})
 render('market',layout)
+
+
+draft = Path("build/review/wayside")
+if (draft / "review.json").exists():
+    from source import wayside
+    for slug in wayside.recipes:
+        render(slug, {slug: [(0,0,0,0)]}, draft, wayside.recipes)
+    render("wayside-v0.1.0-rc1-preview", wayside.layout, draft, wayside.recipes)
