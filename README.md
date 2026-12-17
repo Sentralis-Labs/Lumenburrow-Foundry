@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Leaflight](showcase/leaflight-v0.1.0-contact-sheet.png) · [Models](portable/leaflight) · [Demo](previews/leaflight/leaflight-v0.1.0-preview.png) · [Guide](docs/LEAFLIGHT.md)
+
 [Bellreach](showcase/bellreach-v0.1.0-contact-sheet.png) · [Models](portable/bellreach) · [Demo](previews/bellreach/bellreach-v0.1.0-preview.png) · [Guide](docs/BELLREACH.md)
 
 [Spokehill](showcase/spokehill-v0.1.0-contact-sheet.png) · [Models](portable/spokehill) · [Demo](previews/spokehill/spokehill-v0.1.0-preview.png) · [Guide](docs/SPOKEHILL.md)
