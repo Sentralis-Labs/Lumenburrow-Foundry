@@ -1,0 +1,523 @@
+{
+  "spindrift.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.268,
+        0.0,
+        -0.81114
+      ],
+      [
+        3.268,
+        3.31229,
+        0.81114
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.879,
+          1.074,
+          0
+        ],
+        "size": [
+          1.299,
+          2.148,
+          1.215
+        ]
+      },
+      {
+        "center": [
+          1.879,
+          1.074,
+          0
+        ],
+        "size": [
+          1.299,
+          2.148,
+          1.215
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.716,
+          0
+        ],
+        "size": [
+          3.497,
+          0.871,
+          1.159
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Surf arch from Spindrift   /   Headland path",
+    "dimensions_m": [
+      6.536,
+      3.31229,
+      1.62228
+    ],
+    "file": "portable/spindrift/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Surf arch",
+    "pivot": "ground",
+    "preview": "previews/spindrift/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "df79c224ddc73e781cd367aef18e8cb84150865b83e21989c905ee72276a725c",
+    "sockets_m": {},
+    "source": "source/spindrift.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "rock",
+      "passage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "nature"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "spindrift.bentgrass": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.40461,
+        0,
+        -0.354
+      ],
+      [
+        0.60353,
+        0.553,
+        0.35374
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Wind bent grass from Spindrift   /   Headland path",
+    "dimensions_m": [
+      1.00814,
+      0.553,
+      0.70774
+    ],
+    "file": "portable/spindrift/bentgrass.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wind bent grass",
+    "pivot": "ground",
+    "preview": "previews/spindrift/bentgrass.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "31c32cadb21823dafd4984dc2fc3fd7ffe25ed9b6ea006d745894ae8addde155",
+    "sockets_m": {},
+    "source": "source/spindrift.py#bentgrass",
+    "style": "stylized-low-poly",
+    "subcategory": "bentgrass",
+    "tags": [
+      "dune",
+      "vegetation"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "nature"
+    ],
+    "triangles": 266,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "spindrift.landing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7735,
+        0.0,
+        -0.8
+      ],
+      [
+        0.7735,
+        1.328,
+        0.8
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.664,
+          0
+        ],
+        "size": [
+          1.546,
+          1.328,
+          1.6
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Braced landing from Spindrift   /   Headland path",
+    "dimensions_m": [
+      1.547,
+      1.328,
+      1.6
+    ],
+    "file": "portable/spindrift/landing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Braced landing",
+    "pivot": "ground",
+    "preview": "previews/spindrift/landing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b2be65b953519908786b29ede804a4be39b57723e1b1fcb484855f6623be0b4b",
+    "sockets_m": {},
+    "source": "source/spindrift.py#landing",
+    "style": "stylized-low-poly",
+    "subcategory": "landing",
+    "tags": [
+      "viewing",
+      "platform"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "nature"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "spindrift.lookout": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.251,
+        0,
+        -0.308
+      ],
+      [
+        0.251,
+        1.50769,
+        0.411
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.732,
+          0
+        ],
+        "size": [
+          0.312,
+          1.464,
+          0.329
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Coin binoculars from Spindrift   /   Headland path",
+    "dimensions_m": [
+      0.502,
+      1.50769,
+      0.719
+    ],
+    "file": "portable/spindrift/lookout.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Coin binoculars",
+    "pivot": "ground",
+    "preview": "previews/spindrift/lookout.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6bdb02b5091aa22144bedb34d1e646fb39656583a6954cf1d9e81a405288fc9a",
+    "sockets_m": {},
+    "source": "source/spindrift.py#lookout",
+    "style": "stylized-low-poly",
+    "subcategory": "lookout",
+    "tags": [
+      "lookout",
+      "scope"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "nature"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "spindrift.rail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.089,
+        0.0,
+        -0.12
+      ],
+      [
+        1.089,
+        1.165,
+        0.12
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.561,
+          0
+        ],
+        "size": [
+          2.062,
+          1.122,
+          0.135
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rope barrier from Spindrift   /   Headland path",
+    "dimensions_m": [
+      2.178,
+      1.165,
+      0.24
+    ],
+    "file": "portable/spindrift/rail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rope barrier",
+    "pivot": "ground",
+    "preview": "previews/spindrift/rail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f8c833a395ed937c812c6c77a27cb96a2bab51e85222a030accec22e56d526ef",
+    "sockets_m": {},
+    "source": "source/spindrift.py#rail",
+    "style": "stylized-low-poly",
+    "subcategory": "rail",
+    "tags": [
+      "salt",
+      "bollards"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "nature"
+    ],
+    "triangles": 704,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "spindrift.steps": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.78401,
+        0.0,
+        -1.376
+      ],
+      [
+        0.7735,
+        2.44585,
+        1.376
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.083,
+          1.204
+        ],
+        "size": [
+          1.547,
+          0.166,
+          0.344
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.166,
+          0.8599999999999999
+        ],
+        "size": [
+          1.547,
+          0.332,
+          0.344
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.249,
+          0.516
+        ],
+        "size": [
+          1.547,
+          0.498,
+          0.344
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.332,
+          0.172
+        ],
+        "size": [
+          1.547,
+          0.664,
+          0.344
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.41500000000000004,
+          -0.172
+        ],
+        "size": [
+          1.547,
+          0.8300000000000001,
+          0.344
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.498,
+          -0.516
+        ],
+        "size": [
+          1.547,
+          0.996,
+          0.344
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.5810000000000001,
+          -0.8599999999999999
+        ],
+        "size": [
+          1.547,
+          1.1620000000000001,
+          0.344
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.664,
+          -1.204
+        ],
+        "size": [
+          1.547,
+          1.328,
+          0.344
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Headland stair from Spindrift   /   Headland path",
+    "dimensions_m": [
+      1.55751,
+      2.44585,
+      2.752
+    ],
+    "file": "portable/spindrift/steps.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Headland stair",
+    "pivot": "ground",
+    "preview": "previews/spindrift/steps.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3a7129df89622d7f733855d057dcbb9b9054a1a75184a0ba979d727dd3693359",
+    "sockets_m": {},
+    "source": "source/spindrift.py#steps",
+    "style": "stylized-low-poly",
+    "subcategory": "steps",
+    "tags": [
+      "planks",
+      "ascent"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "nature"
+    ],
+    "triangles": 1080,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
