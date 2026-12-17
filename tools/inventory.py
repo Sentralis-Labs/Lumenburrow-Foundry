@@ -9,6 +9,7 @@ from tools.rights import check_record
 from tools.validate import png
 
 COLLECTIONS = {
+    "bitgarden": ("bitgarden.json", "0.1.0"),
     "hillfold": ("hillfold.json", "0.1.0"),
     "castleward": ("castleward.json", "0.1.0"),
     "deepvault": ("deepvault.json", "0.1.0"),
@@ -106,6 +107,9 @@ def audit(base):
     castleward = "portable/castleward/atlas.png"
     png(castleward, (512,32))
     claim(files, castleward, "castleward atlas")
+    bitgarden = "portable/bitgarden/atlas.png"
+    png(bitgarden, (512,32))
+    claim(files, bitgarden, "bitgarden atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
