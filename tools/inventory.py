@@ -214,6 +214,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+foxwake
 burrgold
 slagrow
 kickline
@@ -298,6 +299,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "foxwake": ("foxwake.json", "0.1.0"),
     "mossrein": ("mossrein.json", "0.1.0"),
     "trailhorn": ("trailhorn.json", "0.1.0"),
     "dutywick": ("dutywick.json", "0.1.0"),
@@ -1459,6 +1461,9 @@ def audit(base):
     burrgold = "portable/burrgold/atlas.png"
     png(burrgold, (512,32))
     claim(files, burrgold, "burrgold atlas")
+    foxwake = "portable/foxwake/atlas.png"
+    png(foxwake, (512,32))
+    claim(files, foxwake, "foxwake atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
