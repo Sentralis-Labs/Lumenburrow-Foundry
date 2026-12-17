@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Needleway](showcase/needleway-v0.1.0-contact-sheet.png) · [Models](portable/needleway) · [Demo](previews/needleway/needleway-v0.1.0-preview.png) · [Guide](docs/NEEDLEWAY.md)
+
+[Emberwood](showcase/emberwood-v0.1.0-contact-sheet.png) · [Models](portable/emberwood) · [Demo](previews/emberwood/emberwood-v0.1.0-preview.png) · [Guide](docs/EMBERWOOD.md)
+
 [Tickwatch](showcase/tickwatch-v0.1.0-contact-sheet.png) · [Models](portable/tickwatch) · [Demo](previews/tickwatch/tickwatch-v0.1.0-preview.png) · [Guide](docs/TICKWATCH.md)
 
 [Hourspire](showcase/hourspire-v0.1.0-contact-sheet.png) · [Models](portable/hourspire) · [Demo](previews/hourspire/hourspire-v0.1.0-preview.png) · [Guide](docs/HOURSPIRE.md)
