@@ -941,6 +941,7 @@
 [Hearthvale](showcase/hearthvale-v0.1.0-contact-sheet.png) · [Sprites](portable/hearthvale) · [Godot render](previews/hearthvale/hearthvale-v0.1.0-showcase.png) · [Setup](docs/HEARTHVALE.md)
 [Chiselcut](showcase/chiselcut-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/chiselcut) · [Godot render](previews/chiselcut/chiselcut-v0.1.0-showcase.png) · [Setup](docs/CHISELCUT.md)
 [Gatecrowd](showcase/gatecrowd-v0.1.0-contact-sheet.png) · [Sprites](portable/gatecrowd) · [Godot render](previews/gatecrowd/gatecrowd-v0.1.0-showcase.png) · [Setup](docs/GATECROWD.md)
+[Poolhiss](showcase/poolhiss-v0.1.0-contact-sheet.png) · [Sprites](portable/poolhiss) · [Godot render](previews/poolhiss/poolhiss-v0.1.0-showcase.png) · [Setup](docs/POOLHISS.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
