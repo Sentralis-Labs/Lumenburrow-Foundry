@@ -1,0 +1,428 @@
+{
+  "pivotreed.cutter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4605,
+        0.0,
+        -0.242
+      ],
+      [
+        0.4605,
+        0.639,
+        0.242
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.254,
+          0
+        ],
+        "size": [
+          0.912,
+          0.508,
+          0.469
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gear cutter from Pivotreed   /   Watchmaker",
+    "dimensions_m": [
+      0.921,
+      0.639,
+      0.484
+    ],
+    "file": "portable/pivotreed/cutter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gear cutter",
+    "pivot": "ground",
+    "preview": "previews/pivotreed/cutter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "92ff333c56622af8ddde5b27e5284ca43eafef1c9850272a7c57c45d50d48d73",
+    "sockets_m": {},
+    "source": "source/pivotreed.py#cutter",
+    "style": "stylized-low-poly",
+    "subcategory": "cutter",
+    "tags": [
+      "toothed",
+      "arbor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "period",
+      "interior"
+    ],
+    "triangles": 600,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pivotreed.escapement": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.478,
+        0.0,
+        -0.3345
+      ],
+      [
+        0.478,
+        0.289,
+        0.3345
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.0955,
+          0
+        ],
+        "size": [
+          0.922,
+          0.191,
+          0.623
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lever study from Pivotreed   /   Watchmaker",
+    "dimensions_m": [
+      0.956,
+      0.289,
+      0.669
+    ],
+    "file": "portable/pivotreed/escapement.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lever study",
+    "pivot": "ground",
+    "preview": "previews/pivotreed/escapement.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "32832b1c961db0be353a3c7c88d2ce692e9009d55e29097d98cc1c2153c0d5b1",
+    "sockets_m": {},
+    "source": "source/pivotreed.py#escapement",
+    "style": "stylized-low-poly",
+    "subcategory": "escapement",
+    "tags": [
+      "escapement",
+      "display"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "period",
+      "interior"
+    ],
+    "triangles": 644,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pivotreed.jewels": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4315,
+        0.0,
+        -0.2465
+      ],
+      [
+        0.4315,
+        0.687,
+        0.56
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3345,
+          0
+        ],
+        "size": [
+          0.783,
+          0.669,
+          0.491
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Jewel chest from Pivotreed   /   Watchmaker",
+    "dimensions_m": [
+      0.863,
+      0.687,
+      0.8065
+    ],
+    "file": "portable/pivotreed/jewels.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Jewel chest",
+    "pivot": "ground",
+    "preview": "previews/pivotreed/jewels.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7e2adfc6fc1512ba8f8fa7a0553bcd4b429c81dff57e49da7c64fad4ec088459",
+    "sockets_m": {},
+    "source": "source/pivotreed.py#jewels",
+    "style": "stylized-low-poly",
+    "subcategory": "jewels",
+    "tags": [
+      "parts",
+      "drawers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "period",
+      "interior"
+    ],
+    "triangles": 1068,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pivotreed.stake": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.291,
+        0,
+        -0.291
+      ],
+      [
+        0.291,
+        0.814,
+        0.291
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.312,
+          0
+        ],
+        "size": [
+          0.49,
+          0.624,
+          0.484
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Staking set from Pivotreed   /   Watchmaker",
+    "dimensions_m": [
+      0.582,
+      0.814,
+      0.582
+    ],
+    "file": "portable/pivotreed/stake.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Staking set",
+    "pivot": "ground",
+    "preview": "previews/pivotreed/stake.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3e98a1647aa47b52fe2027e16325650c37fd81e66aeb5e3f3bf8d58da74a2c2d",
+    "sockets_m": {},
+    "source": "source/pivotreed.py#stake",
+    "style": "stylized-low-poly",
+    "subcategory": "stake",
+    "tags": [
+      "punch",
+      "anvil"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "period",
+      "interior"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pivotreed.vise": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2905,
+        0,
+        -0.21764
+      ],
+      [
+        0.336,
+        0.3055,
+        0.21764
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.142,
+          0
+        ],
+        "size": [
+          0.514,
+          0.284,
+          0.319
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Movement holder from Pivotreed   /   Watchmaker",
+    "dimensions_m": [
+      0.6265,
+      0.3055,
+      0.43528
+    ],
+    "file": "portable/pivotreed/vise.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Movement holder",
+    "pivot": "ground",
+    "preview": "previews/pivotreed/vise.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2120872468bb6b2f2af22d5add4ca28d781125c1e202a31cf886dcb7a150d966",
+    "sockets_m": {},
+    "source": "source/pivotreed.py#vise",
+    "style": "stylized-low-poly",
+    "subcategory": "vise",
+    "tags": [
+      "watch",
+      "vise"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "period",
+      "interior"
+    ],
+    "triangles": 406,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pivotreed.wind": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.312,
+        0.0,
+        -0.1895
+      ],
+      [
+        0.312,
+        0.496,
+        0.1895
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1705,
+          0
+        ],
+        "size": [
+          0.608,
+          0.341,
+          0.373
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spring winder from Pivotreed   /   Watchmaker",
+    "dimensions_m": [
+      0.624,
+      0.496,
+      0.379
+    ],
+    "file": "portable/pivotreed/wind.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spring winder",
+    "pivot": "ground",
+    "preview": "previews/pivotreed/wind.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cd1e43dc81a93e648151460ea3fdf13cad99ce20acfe765ae00d80ef5daa76a9",
+    "sockets_m": {},
+    "source": "source/pivotreed.py#wind",
+    "style": "stylized-low-poly",
+    "subcategory": "wind",
+    "tags": [
+      "barrel",
+      "crank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "period",
+      "interior"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

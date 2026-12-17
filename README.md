@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Pivotreed](showcase/pivotreed-v0.1.0-contact-sheet.png) · [Models](portable/pivotreed) · [Demo](previews/pivotreed/pivotreed-v0.1.0-preview.png) · [Guide](docs/PIVOTREED.md)
+
+[Tickmantel](showcase/tickmantel-v0.1.0-contact-sheet.png) · [Models](portable/tickmantel) · [Demo](previews/tickmantel/tickmantel-v0.1.0-preview.png) · [Guide](docs/TICKMANTEL.md)
+
 [Madderweft](showcase/madderweft-v0.1.0-contact-sheet.png) · [Models](portable/madderweft) · [Demo](previews/madderweft/madderweft-v0.1.0-preview.png) · [Guide](docs/MADDERWEFT.md)
 
 [Fringegate](showcase/fringegate-v0.1.0-contact-sheet.png) · [Models](portable/fringegate) · [Demo](previews/fringegate/fringegate-v0.1.0-preview.png) · [Guide](docs/FRINGEGATE.md)
