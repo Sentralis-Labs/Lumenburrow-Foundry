@@ -808,6 +808,7 @@
 [Sunward](showcase/sunward-v0.1.0-contact-sheet.png) · [Sprites](portable/sunward) · [Godot render](previews/sunward/sunward-v0.1.0-showcase.png) · [Setup](docs/SUNWARD.md)
 [Rushbell](showcase/rushbell-v0.1.0-contact-sheet.png) · [Sprites](portable/rushbell) · [Godot render](previews/rushbell/rushbell-v0.1.0-showcase.png) · [Setup](docs/RUSHBELL.md)
 [Feastboard](showcase/feastboard-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/feastboard) · [Godot render](previews/feastboard/feastboard-v0.1.0-showcase.png) · [Setup](docs/FEASTBOARD.md)
+[Cloudbean](showcase/cloudbean-v0.1.0-contact-sheet.png) · [Sprites](portable/cloudbean) · [Godot render](previews/cloudbean/cloudbean-v0.1.0-showcase.png) · [Setup](docs/CLOUDBEAN.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)

@@ -70,6 +70,7 @@ def model_path(path):
 
 
 COLLECTIONS = {
+    "cloudbean": ("cloudbean.json", "0.1.0"),
     "feastboard": ("feastboard.json", "0.1.0"),
     "brothbarrel": ("brothbarrel.json", "0.1.0"),
     "mossheel": ("mossheel.json", "0.1.0"),
@@ -819,6 +820,9 @@ def audit(base):
     feastboard = "portable/feastboard/atlas.png"
     png(feastboard, (512,32))
     claim(files, feastboard, "feastboard atlas")
+    cloudbean = "portable/cloudbean/atlas.png"
+    png(cloudbean, (512,32))
+    claim(files, cloudbean, "cloudbean atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
