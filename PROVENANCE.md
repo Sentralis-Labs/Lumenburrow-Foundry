@@ -18,3 +18,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Waxmark | source/waxmark.py, source/mesh.py | Original AI-assisted six schoolroom writing and drafting tools. |
 | Zincroft | source/zincroft.py, source/mesh.py | Original AI-assisted mansard roof bays with copper fittings, catwalk and skylight. |
 | Eavesfolk | source/eavesfolk.py, source/mesh.py | Original AI-assisted six small rooftop animals in static poses. |
+| Sunbull | source/sunbull.py, source/mesh.py | Original AI-assisted imagined palace hall with painted lilies, horn lintel and ring hearth. |
+| Reinwake | source/reinwake.py, source/mesh.py | Original AI-assisted spoked chariot, wheel jig and court equipment. |
