@@ -168,6 +168,7 @@
 [Seedplot](showcase/seedplot-v0.1.0-contact-sheet.png) · [Garden sprites](portable/seedplot) · [Godot render](previews/seedplot/seedplot-v0.1.0-showcase.png) · [Setup](docs/SEEDPLOT.md)
 [Craftfolk](showcase/craftfolk-v0.1.0-contact-sheet.png) · [Sprites](portable/craftfolk) · [Godot render](previews/craftfolk/craftfolk-v0.1.0-showcase.png) · [Setup](docs/CRAFTFOLK.md)
 [Boughbell](showcase/boughbell-v0.1.0-contact-sheet.png) · [Sprites](portable/boughbell) · [Godot render](previews/boughbell/boughbell-v0.1.0-showcase.png) · [Setup](docs/BOUGHBELL.md)
+[Brookcast](showcase/brookcast-v0.1.0-contact-sheet.png) · [Sprites](portable/brookcast) · [Godot render](previews/brookcast/brookcast-v0.1.0-showcase.png) · [Setup](docs/BROOKCAST.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
