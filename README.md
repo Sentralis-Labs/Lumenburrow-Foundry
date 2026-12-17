@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Groovefold](showcase/groovefold-v0.1.0-contact-sheet.png) · [Models](portable/groovefold) · [Demo](previews/groovefold/groovefold-v0.1.0-preview.png) · [Guide](docs/GROOVEFOLD.md)
+
+[Velvetake](showcase/velvetake-v0.1.0-contact-sheet.png) · [Models](portable/velvetake) · [Demo](previews/velvetake/velvetake-v0.1.0-preview.png) · [Guide](docs/VELVETAKE.md)
+
 [Opalrime](showcase/opalrime-v0.1.0-contact-sheet.png) · [Models](portable/opalrime) · [Demo](previews/opalrime/opalrime-v0.1.0-preview.png) · [Guide](docs/OPALRIME.md)
 
 [Emberbirch](showcase/emberbirch-v0.1.0-contact-sheet.png) · [Models](portable/emberbirch) · [Demo](previews/emberbirch/emberbirch-v0.1.0-preview.png) · [Guide](docs/EMBERBIRCH.md)

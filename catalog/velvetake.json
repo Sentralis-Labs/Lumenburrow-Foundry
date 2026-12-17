@@ -1,0 +1,475 @@
+{
+  "velvetake.booth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1545,
+        0.0,
+        -1.074
+      ],
+      [
+        1.1545,
+        2.642,
+        1.084
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.038,
+          1.26,
+          0
+        ],
+        "size": [
+          0.15,
+          2.52,
+          2.057
+        ]
+      },
+      {
+        "center": [
+          1.038,
+          1.26,
+          0
+        ],
+        "size": [
+          0.15,
+          2.52,
+          2.057
+        ]
+      },
+      {
+        "center": [
+          -0.854,
+          1.13,
+          0.962
+        ],
+        "size": [
+          0.521,
+          2.26,
+          0.154
+        ]
+      },
+      {
+        "center": [
+          0.854,
+          1.13,
+          0.962
+        ],
+        "size": [
+          0.521,
+          2.26,
+          0.154
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.25,
+          -0.854
+        ],
+        "size": [
+          2.17,
+          2.5,
+          0.245
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.412,
+          0.962
+        ],
+        "size": [
+          2.173,
+          0.314,
+          0.165
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Foam isolation room from Velvetake   /   Studio",
+    "dimensions_m": [
+      2.309,
+      2.642,
+      2.158
+    ],
+    "file": "portable/velvetake/booth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Foam isolation room",
+    "pivot": "ground",
+    "preview": "previews/velvetake/booth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5487082e7055ce1f0489bf9735a8ab36f4ea3970c74bd8e34598d80dea361e87",
+    "sockets_m": {},
+    "source": "source/velvetake.py#booth",
+    "style": "stylized-low-poly",
+    "subcategory": "booth",
+    "tags": [
+      "vocal",
+      "booth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 816,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "velvetake.deck": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.506,
+        0.0,
+        -0.2335
+      ],
+      [
+        0.506,
+        0.946,
+        0.358
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.225,
+          0
+        ],
+        "size": [
+          1.014,
+          0.45,
+          0.941
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reel recorder from Velvetake   /   Studio",
+    "dimensions_m": [
+      1.012,
+      0.946,
+      0.5915
+    ],
+    "file": "portable/velvetake/deck.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reel recorder",
+    "pivot": "ground",
+    "preview": "previews/velvetake/deck.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2e4f840fc5d5352d6311b6dd398d3a3352a0cc480934e2e39679502322e3b1f0",
+    "sockets_m": {},
+    "source": "source/velvetake.py#deck",
+    "style": "stylized-low-poly",
+    "subcategory": "deck",
+    "tags": [
+      "tape",
+      "machine"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 588,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "velvetake.desk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1485,
+        0.0,
+        -0.738
+      ],
+      [
+        1.1485,
+        1.1345,
+        0.557
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.496,
+          0
+        ],
+        "size": [
+          2.162,
+          0.992,
+          1.075
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mixing console from Velvetake   /   Studio",
+    "dimensions_m": [
+      2.297,
+      1.1345,
+      1.295
+    ],
+    "file": "portable/velvetake/desk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mixing console",
+    "pivot": "ground",
+    "preview": "previews/velvetake/desk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c03c7aee010ecbf5594c58233e13da95977a8357d2e006ac0417774a856e3cac",
+    "sockets_m": {},
+    "source": "source/velvetake.py#desk",
+    "style": "stylized-low-poly",
+    "subcategory": "desk",
+    "tags": [
+      "studio",
+      "faders"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 1308,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "velvetake.mic": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.267,
+        0,
+        -0.25393
+      ],
+      [
+        0.267,
+        1.707,
+        0.25393
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Filter microphone from Velvetake   /   Studio",
+    "dimensions_m": [
+      0.534,
+      1.707,
+      0.50786
+    ],
+    "file": "portable/velvetake/mic.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Filter microphone",
+    "pivot": "ground",
+    "preview": "previews/velvetake/mic.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "be8a5fafd5f9c99e32efbc43845ff51da53dd1922e372e43e4ff3e6672a3ee72",
+    "sockets_m": {},
+    "source": "source/velvetake.py#mic",
+    "style": "stylized-low-poly",
+    "subcategory": "mic",
+    "tags": [
+      "pop",
+      "screen"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 508,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "velvetake.monitors": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.613,
+        0.0,
+        -0.1965
+      ],
+      [
+        0.613,
+        0.8235,
+        0.264
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.168,
+          0
+        ],
+        "size": [
+          1.189,
+          0.336,
+          0.818
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin nearfields from Velvetake   /   Studio",
+    "dimensions_m": [
+      1.226,
+      0.8235,
+      0.4605
+    ],
+    "file": "portable/velvetake/monitors.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin nearfields",
+    "pivot": "ground",
+    "preview": "previews/velvetake/monitors.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6ad39dacaf4cdb0e0e35fb233da3ffa63fb1e54a2f895f11c8f5778dfae79405",
+    "sockets_m": {},
+    "source": "source/velvetake.py#monitors",
+    "style": "stylized-low-poly",
+    "subcategory": "monitors",
+    "tags": [
+      "monitor",
+      "speakers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 476,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "velvetake.stand": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.28057,
+        0.0,
+        -0.323
+      ],
+      [
+        0.28057,
+        1.21898,
+        0.323
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5365,
+          0
+        ],
+        "size": [
+          0.489,
+          1.073,
+          0.482
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Padded guitar cradle from Velvetake   /   Studio",
+    "dimensions_m": [
+      0.56114,
+      1.21898,
+      0.646
+    ],
+    "file": "portable/velvetake/stand.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Padded guitar cradle",
+    "pivot": "ground",
+    "preview": "previews/velvetake/stand.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "692e3fedd7c467bd31d59c7f575f17b5643724f7949bc9f0c6852b082750b5bd",
+    "sockets_m": {},
+    "source": "source/velvetake.py#stand",
+    "style": "stylized-low-poly",
+    "subcategory": "stand",
+    "tags": [
+      "instrument",
+      "stand"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 208,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

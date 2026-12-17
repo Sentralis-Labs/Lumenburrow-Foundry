@@ -1,0 +1,415 @@
+{
+  "groovefold.bins": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.652,
+        0.0,
+        -0.3825
+      ],
+      [
+        0.652,
+        1.3665,
+        0.3825
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.523,
+          0
+        ],
+        "size": [
+          1.263,
+          1.046,
+          0.693
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Three channel bins from Groovefold   /   Vinyl",
+    "dimensions_m": [
+      1.304,
+      1.3665,
+      0.765
+    ],
+    "file": "portable/groovefold/bins.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Three channel bins",
+    "pivot": "ground",
+    "preview": "previews/groovefold/bins.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "618def6b2e7cf71bd34febfed656a9c96c6bebde6f1cf2dc16ca5642d653b3c6",
+    "sockets_m": {},
+    "source": "source/groovefold.py#bins",
+    "style": "stylized-low-poly",
+    "subcategory": "bins",
+    "tags": [
+      "sleeve",
+      "browsing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 660,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "groovefold.board": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.347,
+        0.0,
+        -0.264
+      ],
+      [
+        0.347,
+        1.3555,
+        0.264
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.643,
+          0
+        ],
+        "size": [
+          0.68,
+          1.286,
+          0.186
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Price legend from Groovefold   /   Vinyl",
+    "dimensions_m": [
+      0.694,
+      1.3555,
+      0.528
+    ],
+    "file": "portable/groovefold/board.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Price legend",
+    "pivot": "ground",
+    "preview": "previews/groovefold/board.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "55c1773f62d44991cb4a5bf7db07124e6ef4ca0d6e8523de3ff10dac8ceb615c",
+    "sockets_m": {},
+    "source": "source/groovefold.py#board",
+    "style": "stylized-low-poly",
+    "subcategory": "board",
+    "tags": [
+      "colour",
+      "key"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 340,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "groovefold.player": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3855,
+        0.0,
+        -0.282
+      ],
+      [
+        0.3855,
+        0.3,
+        0.282
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Direct drive from Groovefold   /   Vinyl",
+    "dimensions_m": [
+      0.771,
+      0.3,
+      0.564
+    ],
+    "file": "portable/groovefold/player.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Direct drive",
+    "pivot": "ground",
+    "preview": "previews/groovefold/player.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "23425c4514bd7bf08b9d9e4a20074251cc33c832b4a84d430ea5aa402f5f5a69",
+    "sockets_m": {},
+    "source": "source/groovefold.py#player",
+    "style": "stylized-low-poly",
+    "subcategory": "player",
+    "tags": [
+      "record",
+      "player"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "groovefold.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9085,
+        0.0,
+        -0.053
+      ],
+      [
+        0.9085,
+        1.804,
+        0.18
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.893,
+          0
+        ],
+        "size": [
+          1.736,
+          1.786,
+          0.141
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cover gallery from Groovefold   /   Vinyl",
+    "dimensions_m": [
+      1.817,
+      1.804,
+      0.233
+    ],
+    "file": "portable/groovefold/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cover gallery",
+    "pivot": "ground",
+    "preview": "previews/groovefold/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e85ac9fda49d91bbd69477b4eb32da85d158f120283f6ee25c72a73f03268d00",
+    "sockets_m": {},
+    "source": "source/groovefold.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "record",
+      "display"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 768,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "groovefold.spindle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.413,
+        0,
+        -0.39279
+      ],
+      [
+        0.413,
+        1.8195,
+        0.39279
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.87,
+          0
+        ],
+        "size": [
+          0.677,
+          1.74,
+          0.673
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Release tower from Groovefold   /   Vinyl",
+    "dimensions_m": [
+      0.826,
+      1.8195,
+      0.78558
+    ],
+    "file": "portable/groovefold/spindle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Release tower",
+    "pivot": "ground",
+    "preview": "previews/groovefold/spindle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "595b28ffa8d95f2667cc3ef9c3db223eac78c187e57c7ff816997b4e2e127f4d",
+    "sockets_m": {},
+    "source": "source/groovefold.py#spindle",
+    "style": "stylized-low-poly",
+    "subcategory": "spindle",
+    "tags": [
+      "album",
+      "spindle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 424,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "groovefold.station": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5965,
+        0.0,
+        -0.4585
+      ],
+      [
+        0.5965,
+        2.056,
+        0.4435
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0055,
+          0
+        ],
+        "size": [
+          1.166,
+          2.011,
+          0.858
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Headphone nook from Groovefold   /   Vinyl",
+    "dimensions_m": [
+      1.193,
+      2.056,
+      0.902
+    ],
+    "file": "portable/groovefold/station.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Headphone nook",
+    "pivot": "ground",
+    "preview": "previews/groovefold/station.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2b864418f04a52af7403d98c0c522ccef7fe00084edca8d21202e9b0e6711cb9",
+    "sockets_m": {},
+    "source": "source/groovefold.py#station",
+    "style": "stylized-low-poly",
+    "subcategory": "station",
+    "tags": [
+      "listening",
+      "booth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 452,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
