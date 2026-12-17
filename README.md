@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Spinrow](showcase/spinrow-v0.1.0-contact-sheet.png) · [Models](portable/spinrow) · [Demo](previews/spinrow/spinrow-v0.1.0-preview.png) · [Guide](docs/SPINROW.md)
+
 [Crustmere](showcase/crustmere-v0.1.0-contact-sheet.png) · [Models](portable/crustmere) · [Demo](previews/crustmere/crustmere-v0.1.0-preview.png) · [Guide](docs/CRUSTMERE.md)
 
 [Lowstrand](showcase/lowstrand-v0.1.0-contact-sheet.png) · [Models](portable/lowstrand) · [Demo](previews/lowstrand/lowstrand-v0.1.0-preview.png) · [Guide](docs/LOWSTRAND.md)

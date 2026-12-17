@@ -1,0 +1,428 @@
+{
+  "spinrow.cart": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4695,
+        0.0,
+        -0.2885
+      ],
+      [
+        0.4595,
+        1.086,
+        0.2885
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4205,
+          0
+        ],
+        "size": [
+          0.892,
+          0.841,
+          0.532
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wire cart from Spinrow   /   Wash house",
+    "dimensions_m": [
+      0.929,
+      1.086,
+      0.577
+    ],
+    "file": "portable/spinrow/cart.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wire cart",
+    "pivot": "ground",
+    "preview": "previews/spinrow/cart.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e863511221542e6c91d3e9296fe4409ee05d0399f5d61aee762d4fa92bbc5e6a",
+    "sockets_m": {},
+    "source": "source/spinrow.py#cart",
+    "style": "stylized-low-poly",
+    "subcategory": "cart",
+    "tags": [
+      "wheeled",
+      "hamper"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 592,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "spinrow.change": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3255,
+        0.0,
+        -0.297
+      ],
+      [
+        0.3255,
+        1.602,
+        0.4475
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.794,
+          0
+        ],
+        "size": [
+          0.612,
+          1.588,
+          0.565
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Change kiosk from Spinrow   /   Wash house",
+    "dimensions_m": [
+      0.651,
+      1.602,
+      0.7445
+    ],
+    "file": "portable/spinrow/change.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Change kiosk",
+    "pivot": "ground",
+    "preview": "previews/spinrow/change.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c7c02f03ca25e043e84163bd80ea77b502e0b867334f23f1212c8cf899bfd1b0",
+    "sockets_m": {},
+    "source": "source/spinrow.py#change",
+    "style": "stylized-low-poly",
+    "subcategory": "change",
+    "tags": [
+      "coins",
+      "bills"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "spinrow.dry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.504,
+        0.0,
+        -0.4435
+      ],
+      [
+        0.504,
+        1.5435,
+        0.5825
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7645,
+          0
+        ],
+        "size": [
+          0.996,
+          1.529,
+          0.941
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drum dryer from Spinrow   /   Wash house",
+    "dimensions_m": [
+      1.008,
+      1.5435,
+      1.026
+    ],
+    "file": "portable/spinrow/dry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drum dryer",
+    "pivot": "ground",
+    "preview": "previews/spinrow/dry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "21f7ddf8d42c8104452c976669b11043da4e6e6a83f1a7b8da32d6b7cc6df5ad",
+    "sockets_m": {},
+    "source": "source/spinrow.py#dry",
+    "style": "stylized-low-poly",
+    "subcategory": "dry",
+    "tags": [
+      "tumble",
+      "vent"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "spinrow.fold": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9655,
+        0.0,
+        -0.4505
+      ],
+      [
+        0.9655,
+        1.3145,
+        0.4505
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4915,
+          0
+        ],
+        "size": [
+          1.903,
+          0.983,
+          0.857
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Folding counter from Spinrow   /   Wash house",
+    "dimensions_m": [
+      1.931,
+      1.3145,
+      0.901
+    ],
+    "file": "portable/spinrow/fold.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Folding counter",
+    "pivot": "ground",
+    "preview": "previews/spinrow/fold.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "61579c55ca60a1837249f0e30ade56b4b2c826877827a6c740941e3ddd82bb0a",
+    "sockets_m": {},
+    "source": "source/spinrow.py#fold",
+    "style": "stylized-low-poly",
+    "subcategory": "fold",
+    "tags": [
+      "linens",
+      "towels"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "spinrow.soap": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3955,
+        0.0,
+        -0.2315
+      ],
+      [
+        0.3955,
+        1.4275,
+        0.371
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7045,
+          0
+        ],
+        "size": [
+          0.773,
+          1.409,
+          0.481
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Detergent vendor from Spinrow   /   Wash house",
+    "dimensions_m": [
+      0.791,
+      1.4275,
+      0.6025
+    ],
+    "file": "portable/spinrow/soap.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Detergent vendor",
+    "pivot": "ground",
+    "preview": "previews/spinrow/soap.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "04969b71b3262a6f28394c9a6ea618ab1f1529d0b41d67611bccf197561bc677",
+    "sockets_m": {},
+    "source": "source/spinrow.py#soap",
+    "style": "stylized-low-poly",
+    "subcategory": "soap",
+    "tags": [
+      "powder",
+      "boxes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "spinrow.wash": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4465,
+        0.0,
+        -0.4205
+      ],
+      [
+        0.4465,
+        1.1255,
+        0.526
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.555,
+          0
+        ],
+        "size": [
+          0.849,
+          1.11,
+          0.847
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Front loader from Spinrow   /   Wash house",
+    "dimensions_m": [
+      0.893,
+      1.1255,
+      0.9465
+    ],
+    "file": "portable/spinrow/wash.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Front loader",
+    "pivot": "ground",
+    "preview": "previews/spinrow/wash.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2ed7c515172693a8969f019f1ad333c5861b14a2a4cc3bda3b9bcb35a13a4047",
+    "sockets_m": {},
+    "source": "source/spinrow.py#wash",
+    "style": "stylized-low-poly",
+    "subcategory": "wash",
+    "tags": [
+      "washer",
+      "glass"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
