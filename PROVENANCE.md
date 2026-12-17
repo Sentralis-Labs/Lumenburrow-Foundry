@@ -38,3 +38,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Airfold | source/airfold.py, source/mesh.py | Original AI-assisted compact drying racks, sock carousel, ironing trestle and apartment laundry. |
 | Droverbell | source/droverbell.py, source/mesh.py | Original AI-assisted red rock drove route, water gauge ford and herd fixtures. |
 | Cragbleat | source/cragbleat.py, source/mesh.py | Original AI-assisted six original goat models with distinct poses, proportions and equipment. |
+| Potglen | source/potglen.py | Original AI-assisted sixteen balcony garden plants and containers drawn on a pixel grid with a derived atlas. |
