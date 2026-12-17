@@ -14,3 +14,5 @@ This continues the [provenance register](LICENSING.md) for new 3D collections. O
 | Bellrun | source/bellrun.py, source/mesh.py | Original AI-assisted municipal ladder truck and detachable rescue equipment. |
 | Mistpipe | source/mistpipe.py, source/mesh.py | Original AI-assisted geothermal cave vents, paired hot wells and natural limestone formations. |
 | Wellveil | source/wellveil.py, source/mesh.py | Original AI-assisted mineral sanctuary with a halo shrine and aqueduct-fed round bath. |
+| Chimehall | source/chimehall.py, source/mesh.py | Original AI-assisted medieval village choir school with a bell roof and stepped stalls. |
+| Waxmark | source/waxmark.py, source/mesh.py | Original AI-assisted six schoolroom writing and drafting tools. |

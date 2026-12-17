@@ -1,0 +1,363 @@
+{
+  "waxmark.chalk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.191,
+        0.0,
+        -0.0765
+      ],
+      [
+        0.191,
+        0.1135,
+        0.0765
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Chalk trough from Waxmark   /   Schoolroom",
+    "dimensions_m": [
+      0.382,
+      0.1135,
+      0.153
+    ],
+    "file": "portable/waxmark/chalk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chalk trough",
+    "pivot": "ground",
+    "preview": "previews/waxmark/chalk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "126ea8df24f4c513472c7215e75361754df358e53632410d227b5dd3bf1d4905",
+    "sockets_m": {},
+    "source": "source/waxmark.py#chalk",
+    "style": "stylized-low-poly",
+    "subcategory": "chalk",
+    "tags": [
+      "felt",
+      "eraser"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "village"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "waxmark.dividers": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.17946,
+        0,
+        -0.16071
+      ],
+      [
+        0.17946,
+        0.074,
+        0.21339
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Brass dividers from Waxmark   /   Schoolroom",
+    "dimensions_m": [
+      0.35892,
+      0.074,
+      0.3741
+    ],
+    "file": "portable/waxmark/dividers.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Brass dividers",
+    "pivot": "ground",
+    "preview": "previews/waxmark/dividers.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1754e41dfc152f22392d55d2a8dc9c2b258c446f843fe3de68a5f1cda3f2fe0c",
+    "sockets_m": {},
+    "source": "source/waxmark.py#dividers",
+    "style": "stylized-low-poly",
+    "subcategory": "dividers",
+    "tags": [
+      "compass",
+      "drawing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "village"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "waxmark.hornbook": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.116,
+        0.0,
+        -0.193
+      ],
+      [
+        0.116,
+        0.048,
+        0.244
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Primer paddle from Waxmark   /   Schoolroom",
+    "dimensions_m": [
+      0.232,
+      0.048,
+      0.437
+    ],
+    "file": "portable/waxmark/hornbook.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Primer paddle",
+    "pivot": "ground",
+    "preview": "previews/waxmark/hornbook.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "346cae5eb618164245e8c5ac74e84433304377b622273a5c72f52e6999d63264",
+    "sockets_m": {},
+    "source": "source/waxmark.py#hornbook",
+    "style": "stylized-low-poly",
+    "subcategory": "hornbook",
+    "tags": [
+      "horn",
+      "book"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "village"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "waxmark.ledger": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.18742,
+        0.0,
+        -0.206
+      ],
+      [
+        0.1675,
+        0.11,
+        0.2625
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.052,
+          0
+        ],
+        "size": [
+          0.299,
+          0.104,
+          0.386
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Class ledger from Waxmark   /   Schoolroom",
+    "dimensions_m": [
+      0.35492,
+      0.11,
+      0.4685
+    ],
+    "file": "portable/waxmark/ledger.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Class ledger",
+    "pivot": "ground",
+    "preview": "previews/waxmark/ledger.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "206398b044089becfbcd66d158f331a15be70c0dddb5fa3d7b1a56057b76cafb",
+    "sockets_m": {},
+    "source": "source/waxmark.py#ledger",
+    "style": "stylized-low-poly",
+    "subcategory": "ledger",
+    "tags": [
+      "clasp",
+      "book"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "village"
+    ],
+    "triangles": 208,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "waxmark.sandbox": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.259,
+        0.0,
+        -0.155
+      ],
+      [
+        0.259,
+        0.1255,
+        0.155
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Sand tray from Waxmark   /   Schoolroom",
+    "dimensions_m": [
+      0.518,
+      0.1255,
+      0.31
+    ],
+    "file": "portable/waxmark/sandbox.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sand tray",
+    "pivot": "ground",
+    "preview": "previews/waxmark/sandbox.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2893bb0abada0ea28fe76d89df7d566c17f56db6d833897e4339dbb902461f34",
+    "sockets_m": {},
+    "source": "source/waxmark.py#sandbox",
+    "style": "stylized-low-poly",
+    "subcategory": "sandbox",
+    "tags": [
+      "writing",
+      "practice"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "village"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "waxmark.wax": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.242,
+        0.0,
+        -0.174
+      ],
+      [
+        0.242,
+        0.055,
+        0.174
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Wax diptych from Waxmark   /   Schoolroom",
+    "dimensions_m": [
+      0.484,
+      0.055,
+      0.348
+    ],
+    "file": "portable/waxmark/wax.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wax diptych",
+    "pivot": "ground",
+    "preview": "previews/waxmark/wax.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2cd309a1de4d180899768e6357f9b7c32d670b40c6cfa7dbd4539043b562be38",
+    "sockets_m": {},
+    "source": "source/waxmark.py#wax",
+    "style": "stylized-low-poly",
+    "subcategory": "wax",
+    "tags": [
+      "tablet",
+      "stylus"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "village"
+    ],
+    "triangles": 244,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
