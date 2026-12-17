@@ -133,6 +133,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Cragwatch | source/cragwatch.py, source/mesh.py | Original AI-assisted mountain rescue equipment and hut entrance. |
 | Reedmere | source/reedmere.py, source/mesh.py | Original AI-assisted low-poly river birds. |
 | Butterfold | source/butterfold.py, source/mesh.py | Original AI-assisted dairy shed furnishings. |
+| Kitepark | source/kitepark.py, source/mesh.py | Original AI-assisted city playground fixtures. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
