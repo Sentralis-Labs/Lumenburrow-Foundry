@@ -111,6 +111,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Flintbend | source/flintbend.py, source/mesh.py | Original AI-assisted hillside flagstones, stair and landings. |
 | Capcellar | source/capcellar.py, source/mesh.py | Original AI-assisted fantasy mushroom cellar furnishings. |
 | Oatwatch | source/oatwatch.py, source/mesh.py | Original AI-assisted four-sail windmill and grain handling equipment. |
+| Rushfen | source/rushfen.py, source/mesh.py | Original AI-assisted modular stilt house and porch. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |

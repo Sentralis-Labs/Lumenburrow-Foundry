@@ -1,0 +1,536 @@
+{
+  "rushfen.floor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        0.2,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1,
+          0
+        ],
+        "size": [
+          4,
+          0.2,
+          4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Raised planks from Rushfen   /   Marsh house",
+    "dimensions_m": [
+      4.0,
+      0.2,
+      4.0
+    ],
+    "file": "portable/rushfen/floor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Raised planks",
+    "pivot": "ground",
+    "preview": "previews/rushfen/floor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8fd31d3ee388eee9f87c4b6883843df2b495dbb7b095a25e90db0eb411918b63",
+    "sockets_m": {},
+    "source": "source/rushfen.py#floor",
+    "style": "stylized-low-poly",
+    "subcategory": "floor",
+    "tags": [
+      "deck",
+      "square"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "wetland"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rushfen.lookout": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.0915
+      ],
+      [
+        1.0,
+        2.4,
+        0.0915
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2,
+          0
+        ],
+        "size": [
+          2,
+          2.4,
+          0.171
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Slatted lookout from Rushfen   /   Marsh house",
+    "dimensions_m": [
+      2.0,
+      2.4,
+      0.183
+    ],
+    "file": "portable/rushfen/lookout.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Slatted lookout",
+    "pivot": "ground",
+    "preview": "previews/rushfen/lookout.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2ff5d0ef2d2ade6a6ed1f45ecb6d8224aaccbedc739e05e6dd9b857f824b540f",
+    "sockets_m": {},
+    "source": "source/rushfen.py#lookout",
+    "style": "stylized-low-poly",
+    "subcategory": "lookout",
+    "tags": [
+      "shutter",
+      "screen"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "wetland"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rushfen.piles": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.823,
+        0,
+        -2.0
+      ],
+      [
+        1.823,
+        1.0,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.67,
+          0.5,
+          0
+        ],
+        "size": [
+          0.228,
+          1,
+          4
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.5,
+          0
+        ],
+        "size": [
+          0.228,
+          1,
+          4
+        ]
+      },
+      {
+        "center": [
+          1.67,
+          0.5,
+          0
+        ],
+        "size": [
+          0.228,
+          1,
+          4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stilt foundation from Rushfen   /   Marsh house",
+    "dimensions_m": [
+      3.646,
+      1.0,
+      4.0
+    ],
+    "file": "portable/rushfen/piles.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stilt foundation",
+    "pivot": "ground",
+    "preview": "previews/rushfen/piles.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c6d5773cb1bc53c30bff9f55d198917d23a17ac868f71c7cb3acdbe8b8a30f82",
+    "sockets_m": {},
+    "source": "source/rushfen.py#piles",
+    "style": "stylized-low-poly",
+    "subcategory": "piles",
+    "tags": [
+      "piles",
+      "braces"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "wetland"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rushfen.reeds": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.108
+      ],
+      [
+        1.0,
+        2.4,
+        0.108
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2,
+          0
+        ],
+        "size": [
+          2,
+          2.4,
+          0.184
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reed panel from Rushfen   /   Marsh house",
+    "dimensions_m": [
+      2.0,
+      2.4,
+      0.216
+    ],
+    "file": "portable/rushfen/reeds.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reed panel",
+    "pivot": "ground",
+    "preview": "previews/rushfen/reeds.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "003982bfc89329d1bd568938fc7e5091ad5e5fca6aeccb9829d148c5717114a5",
+    "sockets_m": {},
+    "source": "source/rushfen.py#reeds",
+    "style": "stylized-low-poly",
+    "subcategory": "reeds",
+    "tags": [
+      "wall",
+      "binding"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "wetland"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rushfen.stairs": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.824,
+        0.0,
+        -1.208
+      ],
+      [
+        0.824,
+        1.2,
+        1.208
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.075,
+          1.057
+        ],
+        "size": [
+          1.648,
+          0.15,
+          0.302
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.15,
+          0.755
+        ],
+        "size": [
+          1.648,
+          0.3,
+          0.302
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.22499999999999998,
+          0.45299999999999996
+        ],
+        "size": [
+          1.648,
+          0.44999999999999996,
+          0.302
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.3,
+          0.151
+        ],
+        "size": [
+          1.648,
+          0.6,
+          0.302
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.375,
+          -0.151
+        ],
+        "size": [
+          1.648,
+          0.75,
+          0.302
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.44999999999999996,
+          -0.45299999999999996
+        ],
+        "size": [
+          1.648,
+          0.8999999999999999,
+          0.302
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.525,
+          -0.755
+        ],
+        "size": [
+          1.648,
+          1.05,
+          0.302
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.6,
+          -1.057
+        ],
+        "size": [
+          1.648,
+          1.2,
+          0.302
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open steps from Rushfen   /   Marsh house",
+    "dimensions_m": [
+      1.648,
+      1.2,
+      2.416
+    ],
+    "file": "portable/rushfen/stairs.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open steps",
+    "pivot": "ground",
+    "preview": "previews/rushfen/stairs.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "557b7ce0fb7207007e6b7e649306799a85a308b6bc416994232559b57927bc51",
+    "sockets_m": {},
+    "source": "source/rushfen.py#stairs",
+    "style": "stylized-low-poly",
+    "subcategory": "stairs",
+    "tags": [
+      "porch",
+      "stairs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "wetland"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rushfen.thatch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.398,
+        0.0,
+        -2.328
+      ],
+      [
+        2.398,
+        1.1675,
+        2.328
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.535,
+          0
+        ],
+        "size": [
+          4.723,
+          1.07,
+          4.607
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reed hip roof from Rushfen   /   Marsh house",
+    "dimensions_m": [
+      4.796,
+      1.1675,
+      4.656
+    ],
+    "file": "portable/rushfen/thatch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reed hip roof",
+    "pivot": "ground",
+    "preview": "previews/rushfen/thatch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2cccab514785620148ba89f1082773a57f3d799aedd9cd562f80c22dab9fb44d",
+    "sockets_m": {},
+    "source": "source/rushfen.py#thatch",
+    "style": "stylized-low-poly",
+    "subcategory": "thatch",
+    "tags": [
+      "thatch",
+      "cap"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "wetland"
+    ],
+    "triangles": 172,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
