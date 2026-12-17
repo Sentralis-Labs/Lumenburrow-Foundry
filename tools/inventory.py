@@ -240,6 +240,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+jarvine
 brassguest
 reedgable
 clayhive
@@ -342,6 +343,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "jarvine": ("jarvine.json", "0.1.0"),
     "brassguest": ("brassguest.json", "0.1.0"),
     "dillhouse": ("dillhouse.json", "0.1.0"),
     "tendrilrow": ("tendrilrow.json", "0.1.0"),
@@ -1601,6 +1603,9 @@ def audit(base):
     brassguest = "portable/brassguest/atlas.png"
     png(brassguest, (512,32))
     claim(files, brassguest, "brassguest atlas")
+    jarvine = "portable/jarvine/atlas.png"
+    png(jarvine, (512,32))
+    claim(files, jarvine, "jarvine atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
