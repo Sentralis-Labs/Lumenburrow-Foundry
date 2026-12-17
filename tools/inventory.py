@@ -94,6 +94,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+trekcrest
 potglen
 humkey
 syruprow
@@ -123,6 +124,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "trekcrest": ("trekcrest.json", "0.1.0"),
     "potglen": ("potglen.json", "0.1.0"),
     "cragbleat": ("cragbleat.json", "0.1.0"),
     "droverbell": ("droverbell.json", "0.1.0"),
@@ -944,6 +946,9 @@ def audit(base):
     potglen = "portable/potglen/atlas.png"
     png(potglen, (512,32))
     claim(files, potglen, "potglen atlas")
+    trekcrest = "portable/trekcrest/atlas.png"
+    png(trekcrest, (512,32))
+    claim(files, trekcrest, "trekcrest atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
