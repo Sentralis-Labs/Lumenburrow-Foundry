@@ -1,0 +1,415 @@
+{
+  "violetacre.apron": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5515,
+        0.0,
+        -0.2305
+      ],
+      [
+        0.5515,
+        1.466,
+        0.24466
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7155,
+          0
+        ],
+        "size": [
+          0.994,
+          1.431,
+          0.272
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gathering apron from Violetacre   /   Flower harvest",
+    "dimensions_m": [
+      1.103,
+      1.466,
+      0.47516
+    ],
+    "file": "portable/violetacre/apron.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gathering apron",
+    "pivot": "ground",
+    "preview": "previews/violetacre/apron.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c91c1d4f52985473c85472b83167353e0119235236f264d3a9b388ab59e4c795",
+    "sockets_m": {},
+    "source": "source/violetacre.py#apron",
+    "style": "stylized-low-poly",
+    "subcategory": "apron",
+    "tags": [
+      "flower",
+      "pockets"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "violetacre.bed": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.72,
+        0.0,
+        -1.5
+      ],
+      [
+        0.72,
+        0.388,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.189,
+          0
+        ],
+        "size": [
+          1.242,
+          0.378,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lavender ridge from Violetacre   /   Flower harvest",
+    "dimensions_m": [
+      1.44,
+      0.388,
+      3.0
+    ],
+    "file": "portable/violetacre/bed.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lavender ridge",
+    "pivot": "ground",
+    "preview": "previews/violetacre/bed.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a33e35b935194f3298a213894c0807d0785b65de221b8ab7282d1f2a99ad9ac4",
+    "sockets_m": {},
+    "source": "source/violetacre.py#bed",
+    "style": "stylized-low-poly",
+    "subcategory": "bed",
+    "tags": [
+      "planting",
+      "row"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 440,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "violetacre.bush": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.41248,
+        0,
+        -0.37699
+      ],
+      [
+        0.42226,
+        0.93,
+        0.39565
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Lavender bush from Violetacre   /   Flower harvest",
+    "dimensions_m": [
+      0.83474,
+      0.93,
+      0.77264
+    ],
+    "file": "portable/violetacre/bush.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lavender bush",
+    "pivot": "ground",
+    "preview": "previews/violetacre/bush.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7e2f437c7ef148c987e6605be6a9e851816b1b91199ba139aed6392c24d74124",
+    "sockets_m": {},
+    "source": "source/violetacre.py#bush",
+    "style": "stylized-low-poly",
+    "subcategory": "bush",
+    "tags": [
+      "blooming",
+      "herb"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 282,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "violetacre.horse": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7685,
+        0.0,
+        -0.4615
+      ],
+      [
+        0.7685,
+        1.18121,
+        0.4615
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.504,
+          0
+        ],
+        "size": [
+          1.389,
+          1.008,
+          0.748
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Binding horse from Violetacre   /   Flower harvest",
+    "dimensions_m": [
+      1.537,
+      1.18121,
+      0.923
+    ],
+    "file": "portable/violetacre/horse.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Binding horse",
+    "pivot": "ground",
+    "preview": "previews/violetacre/horse.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c18f0bba05e97b5f8a24a837dc36f7ff3daf39d98571b785bd128ca0a3d964c5",
+    "sockets_m": {},
+    "source": "source/violetacre.py#horse",
+    "style": "stylized-low-poly",
+    "subcategory": "horse",
+    "tags": [
+      "stem",
+      "ties"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 292,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "violetacre.sledge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.569,
+        0.0,
+        -0.8615
+      ],
+      [
+        0.568,
+        1.22564,
+        1.25465
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4895,
+          0
+        ],
+        "size": [
+          1.063,
+          0.979,
+          1.666
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hillside sledge from Violetacre   /   Flower harvest",
+    "dimensions_m": [
+      1.137,
+      1.22564,
+      2.11615
+    ],
+    "file": "portable/violetacre/sledge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hillside sledge",
+    "pivot": "ground",
+    "preview": "previews/violetacre/sledge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "01620bb545a746aa47d7f1856ed3d1abe952fd13d07542c4df73f5b3fe9f364e",
+    "sockets_m": {},
+    "source": "source/violetacre.py#sledge",
+    "style": "stylized-low-poly",
+    "subcategory": "sledge",
+    "tags": [
+      "lavender",
+      "haul"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 1192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "violetacre.wheel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.93884,
+        0,
+        -0.93884
+      ],
+      [
+        0.93884,
+        1.969,
+        0.93884
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9395,
+          0
+        ],
+        "size": [
+          0.547,
+          1.879,
+          0.543
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drying wheel from Violetacre   /   Flower harvest",
+    "dimensions_m": [
+      1.87768,
+      1.969,
+      1.87768
+    ],
+    "file": "portable/violetacre/wheel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drying wheel",
+    "pivot": "ground",
+    "preview": "previews/violetacre/wheel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4f2bee86fbf707509ecd4d3206ccb5052545ed902195ce9c3bf36251c8cb714c",
+    "sockets_m": {},
+    "source": "source/violetacre.py#wheel",
+    "style": "stylized-low-poly",
+    "subcategory": "wheel",
+    "tags": [
+      "hanging",
+      "blooms"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 1044,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

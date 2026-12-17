@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Stillpetal](showcase/stillpetal-v0.1.0-contact-sheet.png) · [Models](portable/stillpetal) · [Demo](previews/stillpetal/stillpetal-v0.1.0-preview.png) · [Guide](docs/STILLPETAL.md)
+
+[Violetacre](showcase/violetacre-v0.1.0-contact-sheet.png) · [Models](portable/violetacre) · [Demo](previews/violetacre/violetacre-v0.1.0-preview.png) · [Guide](docs/VIOLETACRE.md)
+
 [Stratacamp](showcase/stratacamp-v0.1.0-contact-sheet.png) · [Models](portable/stratacamp) · [Demo](previews/stratacamp/stratacamp-v0.1.0-preview.png) · [Guide](docs/STRATACAMP.md)
 
 [Relicshale](showcase/relicshale-v0.1.0-contact-sheet.png) · [Models](portable/relicshale) · [Demo](previews/relicshale/relicshale-v0.1.0-preview.png) · [Guide](docs/RELICSHALE.md)

@@ -1,0 +1,414 @@
+{
+  "stillpetal.cooler": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.799,
+        0,
+        -0.64937
+      ],
+      [
+        0.854,
+        1.83491,
+        0.64937
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8195,
+          0
+        ],
+        "size": [
+          1.22,
+          1.639,
+          1.214
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Coil vat from Stillpetal   /   Flower oils",
+    "dimensions_m": [
+      1.653,
+      1.83491,
+      1.29874
+    ],
+    "file": "portable/stillpetal/cooler.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Coil vat",
+    "pivot": "ground",
+    "preview": "previews/stillpetal/cooler.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "173e0867d116242b517fa6cc7feb6cfa9ba809448fa52b8badfb83bf6dff7673",
+    "sockets_m": {},
+    "source": "source/stillpetal.py#cooler",
+    "style": "stylized-low-poly",
+    "subcategory": "cooler",
+    "tags": [
+      "condenser"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 1068,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stillpetal.cutter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.758,
+        0.0,
+        -0.384
+      ],
+      [
+        0.758,
+        1.08722,
+        0.384
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.298,
+          0
+        ],
+        "size": [
+          1.447,
+          0.596,
+          0.746
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Soap frame from Stillpetal   /   Flower oils",
+    "dimensions_m": [
+      1.516,
+      1.08722,
+      0.768
+    ],
+    "file": "portable/stillpetal/cutter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Soap frame",
+    "pivot": "ground",
+    "preview": "previews/stillpetal/cutter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "68c4a516a48c1a773725ea80be2518cb854acb557e306675eddc2e9538ed1aa7",
+    "sockets_m": {},
+    "source": "source/stillpetal.py#cutter",
+    "style": "stylized-low-poly",
+    "subcategory": "cutter",
+    "tags": [
+      "wire",
+      "cutter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stillpetal.fill": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7385,
+        0.0,
+        -0.371
+      ],
+      [
+        0.7385,
+        1.576,
+        0.371
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.739,
+          0
+        ],
+        "size": [
+          1.404,
+          1.478,
+          0.606
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bottle filler from Stillpetal   /   Flower oils",
+    "dimensions_m": [
+      1.477,
+      1.576,
+      0.742
+    ],
+    "file": "portable/stillpetal/fill.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bottle filler",
+    "pivot": "ground",
+    "preview": "previews/stillpetal/fill.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e620972287614bc6a0a2d203d7d9bc0cb89cf49348aec84ad7bf838183f7da59",
+    "sockets_m": {},
+    "source": "source/stillpetal.py#fill",
+    "style": "stylized-low-poly",
+    "subcategory": "fill",
+    "tags": [
+      "perfume",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 632,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stillpetal.oils": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.518,
+        0,
+        -0.518
+      ],
+      [
+        0.518,
+        0.397,
+        0.518
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Fragrance tray from Stillpetal   /   Flower oils",
+    "dimensions_m": [
+      1.036,
+      0.397,
+      1.036
+    ],
+    "file": "portable/stillpetal/oils.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fragrance tray",
+    "pivot": "ground",
+    "preview": "previews/stillpetal/oils.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "46e0538ff3695c72f90426804795fbf7157e0a4e56099ac40935f28ac290f27a",
+    "sockets_m": {},
+    "source": "source/stillpetal.py#oils",
+    "style": "stylized-low-poly",
+    "subcategory": "oils",
+    "tags": [
+      "stoppered",
+      "vials"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 856,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stillpetal.separator": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.496,
+        0,
+        -0.342
+      ],
+      [
+        0.348,
+        1.291,
+        0.59927
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.613,
+          0
+        ],
+        "size": [
+          0.637,
+          1.226,
+          0.683
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Essence flask from Stillpetal   /   Flower oils",
+    "dimensions_m": [
+      0.844,
+      1.291,
+      0.94127
+    ],
+    "file": "portable/stillpetal/separator.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Essence flask",
+    "pivot": "ground",
+    "preview": "previews/stillpetal/separator.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d9d6a76d184b3626f6d4a2de04d8b022b2099d68d224cdffc88c1019bebcd5c4",
+    "sockets_m": {},
+    "source": "source/stillpetal.py#separator",
+    "style": "stylized-low-poly",
+    "subcategory": "separator",
+    "tags": [
+      "oil",
+      "separator"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stillpetal.still": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.755,
+        0,
+        -0.735
+      ],
+      [
+        1.551,
+        2.20454,
+        0.7985
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.037,
+          0
+        ],
+        "size": [
+          1.367,
+          2.074,
+          1.334
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Copper alembic from Stillpetal   /   Flower oils",
+    "dimensions_m": [
+      2.306,
+      2.20454,
+      1.5335
+    ],
+    "file": "portable/stillpetal/still.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Copper alembic",
+    "pivot": "ground",
+    "preview": "previews/stillpetal/still.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b04a452e8351ba50d7734c403320d62950488367192750339f055466f2fe82c5",
+    "sockets_m": {},
+    "source": "source/stillpetal.py#still",
+    "style": "stylized-low-poly",
+    "subcategory": "still",
+    "tags": [
+      "stone",
+      "furnace"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "rural"
+    ],
+    "triangles": 792,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
