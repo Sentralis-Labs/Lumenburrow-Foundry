@@ -1,0 +1,402 @@
+{
+  "cutgalley.berth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0165,
+        0.0,
+        -0.3605
+      ],
+      [
+        1.0165,
+        1.0175,
+        0.4115
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4655,
+          0
+        ],
+        "size": [
+          1.98,
+          0.931,
+          0.716
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Storage berth from Cutgalley   /   Cabin interior",
+    "dimensions_m": [
+      2.033,
+      1.0175,
+      0.772
+    ],
+    "file": "portable/cutgalley/berth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Storage berth",
+    "pivot": "ground",
+    "preview": "previews/cutgalley/berth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8f48f7651a86e1588dab72bf54d133919772c6fe1be5efc7736785a5f15834de",
+    "sockets_m": {},
+    "source": "source/cutgalley.py#berth",
+    "style": "stylized-low-poly",
+    "subcategory": "berth",
+    "tags": [
+      "convertible",
+      "seat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cutgalley.galley": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7235,
+        0.0,
+        -0.281
+      ],
+      [
+        0.7235,
+        1.25022,
+        0.358
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4825,
+          0
+        ],
+        "size": [
+          1.387,
+          0.965,
+          0.552
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Compact sink from Cutgalley   /   Cabin interior",
+    "dimensions_m": [
+      1.447,
+      1.25022,
+      0.639
+    ],
+    "file": "portable/cutgalley/galley.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Compact sink",
+    "pivot": "ground",
+    "preview": "previews/cutgalley/galley.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "640dd7564585ae1d7cb90038e4196e3727a0de277c9cf8965845c994e328bd06",
+    "sockets_m": {},
+    "source": "source/cutgalley.py#galley",
+    "style": "stylized-low-poly",
+    "subcategory": "galley",
+    "tags": [
+      "galley",
+      "cabinet"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cutgalley.navigation": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5915,
+        0.0,
+        -0.185
+      ],
+      [
+        0.5915,
+        0.878,
+        0.185
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Chart shelf from Cutgalley   /   Cabin interior",
+    "dimensions_m": [
+      1.183,
+      0.878,
+      0.37
+    ],
+    "file": "portable/cutgalley/navigation.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chart shelf",
+    "pivot": "ground",
+    "preview": "previews/cutgalley/navigation.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "226aa25092cff8a137b1f61a0252f8af5c5eee4a481a76d913bda8a1131e2d08",
+    "sockets_m": {},
+    "source": "source/cutgalley.py#navigation",
+    "style": "stylized-low-poly",
+    "subcategory": "navigation",
+    "tags": [
+      "navigation",
+      "tools"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cutgalley.porthole": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.518,
+        0.0,
+        -0.042
+      ],
+      [
+        0.518,
+        0.928,
+        0.17
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Brass port from Cutgalley   /   Cabin interior",
+    "dimensions_m": [
+      1.036,
+      0.928,
+      0.212
+    ],
+    "file": "portable/cutgalley/porthole.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Brass port",
+    "pivot": "ground",
+    "preview": "previews/cutgalley/porthole.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7935e16e1f74640a31a33714f6ef589112626f742aa9e5060c2d467f293788b6",
+    "sockets_m": {},
+    "source": "source/cutgalley.py#porthole",
+    "style": "stylized-low-poly",
+    "subcategory": "porthole",
+    "tags": [
+      "cabin",
+      "window"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 356,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cutgalley.stove": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.346,
+        0,
+        -0.32907
+      ],
+      [
+        0.346,
+        2.08,
+        0.351
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8895,
+          0
+        ],
+        "size": [
+          0.538,
+          1.779,
+          0.576
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cabin heater from Cutgalley   /   Cabin interior",
+    "dimensions_m": [
+      0.692,
+      2.08,
+      0.68007
+    ],
+    "file": "portable/cutgalley/stove.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cabin heater",
+    "pivot": "ground",
+    "preview": "previews/cutgalley/stove.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7b544c0fdffb3a6ff4e22f8df7e33aa57820e0ffaffad431fe3ef54c05974694",
+    "sockets_m": {},
+    "source": "source/cutgalley.py#stove",
+    "style": "stylized-low-poly",
+    "subcategory": "stove",
+    "tags": [
+      "slim",
+      "flue"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 304,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cutgalley.table": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.599,
+        0.0,
+        -0.298
+      ],
+      [
+        0.599,
+        0.908,
+        0.353
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4065,
+          0
+        ],
+        "size": [
+          1.181,
+          0.813,
+          0.585
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drop leaf from Cutgalley   /   Cabin interior",
+    "dimensions_m": [
+      1.198,
+      0.908,
+      0.651
+    ],
+    "file": "portable/cutgalley/table.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drop leaf",
+    "pivot": "ground",
+    "preview": "previews/cutgalley/table.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7e3dd149e553e068d5a56f86c6ef2648936ba57ea87d4dfc1c2087867bef3bf1",
+    "sockets_m": {},
+    "source": "source/cutgalley.py#table",
+    "style": "stylized-low-poly",
+    "subcategory": "table",
+    "tags": [
+      "folding",
+      "table"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
