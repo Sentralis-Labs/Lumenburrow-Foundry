@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Hyssopgate](showcase/hyssopgate-v0.1.0-contact-sheet.png) · [Models](portable/hyssopgate) · [Demo](previews/hyssopgate/hyssopgate-v0.1.0-preview.png) · [Guide](docs/HYSSOPGATE.md)
+
+[Crustwick](showcase/crustwick-v0.1.0-contact-sheet.png) · [Models](portable/crustwick) · [Demo](previews/crustwick/crustwick-v0.1.0-preview.png) · [Guide](docs/CRUSTWICK.md)
+
 [Vespervine](showcase/vespervine-v0.1.0-contact-sheet.png) · [Models](portable/vespervine) · [Demo](previews/vespervine/vespervine-v0.1.0-preview.png) · [Guide](docs/VESPERVINE.md)
 
 [Briarbank](showcase/briarbank-v0.1.0-contact-sheet.png) · [Models](portable/briarbank) · [Demo](previews/briarbank/briarbank-v0.1.0-preview.png) · [Guide](docs/BRIARBANK.md)

@@ -1,0 +1,426 @@
+{
+  "crustwick.blind": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.963,
+        0.0,
+        -0.014
+      ],
+      [
+        0.963,
+        0.642,
+        0.9225
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Striped blind from Crustwick   /   Village bakery",
+    "dimensions_m": [
+      1.926,
+      0.642,
+      0.9365
+    ],
+    "file": "portable/crustwick/blind.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Striped blind",
+    "pivot": "ground",
+    "preview": "previews/crustwick/blind.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a70e2828cfd5cc698c64db8784329b69d96a6d0ba1374b7e24a9ccc61250294f",
+    "sockets_m": {},
+    "source": "source/crustwick.py#blind",
+    "style": "stylized-low-poly",
+    "subcategory": "blind",
+    "tags": [
+      "linen",
+      "awning"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "village"
+    ],
+    "triangles": 256,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crustwick.door": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9,
+        0.0,
+        -0.2135
+      ],
+      [
+        0.9,
+        3.0155,
+        0.2145
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.743,
+          1.5,
+          0
+        ],
+        "size": [
+          0.314,
+          3,
+          0.317
+        ]
+      },
+      {
+        "center": [
+          0.743,
+          1.5,
+          0
+        ],
+        "size": [
+          0.314,
+          3,
+          0.317
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.556,
+          0
+        ],
+        "size": [
+          1.172,
+          0.888,
+          0.33
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Door surround from Crustwick   /   Village bakery",
+    "dimensions_m": [
+      1.8,
+      3.0155,
+      0.428
+    ],
+    "file": "portable/crustwick/door.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Door surround",
+    "pivot": "ground",
+    "preview": "previews/crustwick/door.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0189de034a869529fda647cf0c1638dca7110dbc89301e1cec52f5f4c7973023",
+    "sockets_m": {},
+    "source": "source/crustwick.py#door",
+    "style": "stylized-low-poly",
+    "subcategory": "door",
+    "tags": [
+      "open",
+      "entrance"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "village"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crustwick.hatch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.1545
+      ],
+      [
+        0.75,
+        3.0,
+        0.243
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          1.5,
+          3,
+          0.259
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flour hatch from Crustwick   /   Village bakery",
+    "dimensions_m": [
+      1.5,
+      3.0,
+      0.3975
+    ],
+    "file": "portable/crustwick/hatch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flour hatch",
+    "pivot": "ground",
+    "preview": "previews/crustwick/hatch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "13c652cdd4f51ac188af4e94f2b9d88583f292bbea87dac68cd6087b0960eba4",
+    "sockets_m": {},
+    "source": "source/crustwick.py#hatch",
+    "style": "stylized-low-poly",
+    "subcategory": "hatch",
+    "tags": [
+      "delivery",
+      "shutter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "village"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crustwick.shelf": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7615,
+        0.0,
+        -0.2105
+      ],
+      [
+        0.7615,
+        0.966,
+        0.2335
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4315,
+          0
+        ],
+        "size": [
+          1.492,
+          0.863,
+          0.43
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bread shelf from Crustwick   /   Village bakery",
+    "dimensions_m": [
+      1.523,
+      0.966,
+      0.444
+    ],
+    "file": "portable/crustwick/shelf.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bread shelf",
+    "pivot": "ground",
+    "preview": "previews/crustwick/shelf.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0034ac47d45961ae09328ea286491c8649b81541480e0ffeb004abde06635846",
+    "sockets_m": {},
+    "source": "source/crustwick.py#shelf",
+    "style": "stylized-low-poly",
+    "subcategory": "shelf",
+    "tags": [
+      "loaf",
+      "stand"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "village"
+    ],
+    "triangles": 936,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crustwick.sign": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.592,
+        0.0,
+        -0.084
+      ],
+      [
+        0.592,
+        0.8815,
+        0.14699
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Pretzel sign from Crustwick   /   Village bakery",
+    "dimensions_m": [
+      1.184,
+      0.8815,
+      0.23099
+    ],
+    "file": "portable/crustwick/sign.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pretzel sign",
+    "pivot": "ground",
+    "preview": "previews/crustwick/sign.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2795567d48fbf6e4e8bfb7a86c7ca393bbe9417c2722659b22ebf819f0b51197",
+    "sockets_m": {},
+    "source": "source/crustwick.py#sign",
+    "style": "stylized-low-poly",
+    "subcategory": "sign",
+    "tags": [
+      "hanging",
+      "bread"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "village"
+    ],
+    "triangles": 1028,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crustwick.window": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.146
+      ],
+      [
+        1.0,
+        3.0,
+        0.4755
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          2,
+          3,
+          0.259
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bakery window from Crustwick   /   Village bakery",
+    "dimensions_m": [
+      2.0,
+      3.0,
+      0.6215
+    ],
+    "file": "portable/crustwick/window.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bakery window",
+    "pivot": "ground",
+    "preview": "previews/crustwick/window.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c9df88f6a688a211e6c0acdb4988753c6a65ffcb30db9c166b5914db7d2b3e94",
+    "sockets_m": {},
+    "source": "source/crustwick.py#window",
+    "style": "stylized-low-poly",
+    "subcategory": "window",
+    "tags": [
+      "shop",
+      "display"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "village"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
