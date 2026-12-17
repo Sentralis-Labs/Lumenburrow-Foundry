@@ -1,0 +1,500 @@
+{
+  "saffronway.awning": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.925,
+        0.0,
+        -1.3635
+      ],
+      [
+        1.925,
+        2.922,
+        1.3635
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.69,
+          1.149,
+          -1.15
+        ],
+        "size": [
+          0.17,
+          2.298,
+          0.174
+        ]
+      },
+      {
+        "center": [
+          -1.69,
+          1.149,
+          0
+        ],
+        "size": [
+          0.17,
+          2.298,
+          0.174
+        ]
+      },
+      {
+        "center": [
+          -1.69,
+          1.149,
+          1.15
+        ],
+        "size": [
+          0.17,
+          2.298,
+          0.174
+        ]
+      },
+      {
+        "center": [
+          1.69,
+          1.149,
+          -1.15
+        ],
+        "size": [
+          0.17,
+          2.298,
+          0.174
+        ]
+      },
+      {
+        "center": [
+          1.69,
+          1.149,
+          0
+        ],
+        "size": [
+          0.17,
+          2.298,
+          0.174
+        ]
+      },
+      {
+        "center": [
+          1.69,
+          1.149,
+          1.15
+        ],
+        "size": [
+          0.17,
+          2.298,
+          0.174
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.473,
+          0
+        ],
+        "size": [
+          3.817,
+          0.627,
+          2.643
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Striped awning from Saffronway   /   Caravan halt",
+    "dimensions_m": [
+      3.85,
+      2.922,
+      2.727
+    ],
+    "file": "portable/saffronway/awning.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Striped awning",
+    "pivot": "ground",
+    "preview": "previews/saffronway/awning.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e66385988e9d8c3025ae3fb7f5a74cf5e7e0c7063492601b21329527c0a27f0e",
+    "sockets_m": {},
+    "source": "source/saffronway.py#awning",
+    "style": "stylized-low-poly",
+    "subcategory": "awning",
+    "tags": [
+      "shelter",
+      "shade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "saffronway.feed": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.411,
+        0,
+        -0.39088
+      ],
+      [
+        0.411,
+        0.88,
+        0.39088
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.388,
+          0
+        ],
+        "size": [
+          0.739,
+          0.776,
+          0.721
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Feed pannier from Saffronway   /   Caravan halt",
+    "dimensions_m": [
+      0.822,
+      0.88,
+      0.78176
+    ],
+    "file": "portable/saffronway/feed.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Feed pannier",
+    "pivot": "ground",
+    "preview": "previews/saffronway/feed.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f84cbab578ccc06a86943916c4a193de4bca39b664afdef3a2cf56eb81beb8d8",
+    "sockets_m": {},
+    "source": "source/saffronway.py#feed",
+    "style": "stylized-low-poly",
+    "subcategory": "feed",
+    "tags": [
+      "grain",
+      "basket"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 352,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "saffronway.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.466,
+        0.0,
+        -0.1335
+      ],
+      [
+        0.466,
+        1.292,
+        0.4215
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5985,
+          0
+        ],
+        "size": [
+          0.813,
+          1.197,
+          0.354
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cargo frame from Saffronway   /   Caravan halt",
+    "dimensions_m": [
+      0.932,
+      1.292,
+      0.555
+    ],
+    "file": "portable/saffronway/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cargo frame",
+    "pivot": "ground",
+    "preview": "previews/saffronway/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c5ceb57b7dba443708557c6084811e4c0c3f3190b901b188ae9983b79715d420",
+    "sockets_m": {},
+    "source": "source/saffronway.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "pack",
+      "saddle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "saffronway.rugs": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.752,
+        -0.0,
+        -0.33421
+      ],
+      [
+        0.752,
+        0.62361,
+        0.33421
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.279,
+          0
+        ],
+        "size": [
+          1.478,
+          0.558,
+          0.609
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rolled carpets from Saffronway   /   Caravan halt",
+    "dimensions_m": [
+      1.504,
+      0.62361,
+      0.66842
+    ],
+    "file": "portable/saffronway/rugs.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rolled carpets",
+    "pivot": "ground",
+    "preview": "previews/saffronway/rugs.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "098c8e5e31f2973d6c1dbdf1c3c015281dcf85d56db069df26bc4c526a0563bc",
+    "sockets_m": {},
+    "source": "source/saffronway.py#rugs",
+    "style": "stylized-low-poly",
+    "subcategory": "rugs",
+    "tags": [
+      "woven",
+      "rugs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 828,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "saffronway.skins": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.767,
+        0.0,
+        -0.348
+      ],
+      [
+        0.767,
+        1.378,
+        0.348
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.678,
+          0
+        ],
+        "size": [
+          1.431,
+          1.356,
+          0.449
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Waterskin rail from Saffronway   /   Caravan halt",
+    "dimensions_m": [
+      1.534,
+      1.378,
+      0.696
+    ],
+    "file": "portable/saffronway/skins.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Waterskin rail",
+    "pivot": "ground",
+    "preview": "previews/saffronway/skins.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2549a55ff09ac48d79dd37d1ecb3b9317dcc6f977c82b7b762e90a8a33204a01",
+    "sockets_m": {},
+    "source": "source/saffronway.py#skins",
+    "style": "stylized-low-poly",
+    "subcategory": "skins",
+    "tags": [
+      "ration",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "saffronway.tea": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.517,
+        0,
+        -0.517
+      ],
+      [
+        0.517,
+        0.869,
+        0.517
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3085,
+          0
+        ],
+        "size": [
+          0.926,
+          0.617,
+          0.926
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Brass tea table from Saffronway   /   Caravan halt",
+    "dimensions_m": [
+      1.034,
+      0.869,
+      1.034
+    ],
+    "file": "portable/saffronway/tea.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Brass tea table",
+    "pivot": "ground",
+    "preview": "previews/saffronway/tea.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bf9644fbf3c263c7501c7a1bd1dd21d305b0cc2ce35c9dd893284bb5693d6604",
+    "sockets_m": {},
+    "source": "source/saffronway.py#tea",
+    "style": "stylized-low-poly",
+    "subcategory": "tea",
+    "tags": [
+      "teapot",
+      "cups"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 464,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
