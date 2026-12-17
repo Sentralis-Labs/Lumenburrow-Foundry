@@ -1,0 +1,389 @@
+{
+  "caneshade.bundle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.811,
+        0.0,
+        -0.26767
+      ],
+      [
+        0.811,
+        0.38155,
+        0.26767
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Bound cane from Caneshade   /   Cane harvest",
+    "dimensions_m": [
+      1.622,
+      0.38155,
+      0.53534
+    ],
+    "file": "portable/caneshade/bundle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bound cane",
+    "pivot": "ground",
+    "preview": "previews/caneshade/bundle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b9e4a9ae67b57eeeb4c0832e2f088ac1acbecac8a0974c8b707523decb93920c",
+    "sockets_m": {},
+    "source": "source/caneshade.py#bundle",
+    "style": "stylized-low-poly",
+    "subcategory": "bundle",
+    "tags": [
+      "cut",
+      "stalks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "tropical"
+    ],
+    "triangles": 636,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "caneshade.cane": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.86577,
+        0,
+        -0.87798
+      ],
+      [
+        1.04,
+        2.747,
+        0.9106
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Cane stool from Caneshade   /   Cane harvest",
+    "dimensions_m": [
+      1.90577,
+      2.747,
+      1.78858
+    ],
+    "file": "portable/caneshade/cane.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cane stool",
+    "pivot": "ground",
+    "preview": "previews/caneshade/cane.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9c271f398f2d5db834fcd89ce477d4b76e19e26d5797714623573d71fe5cd45c",
+    "sockets_m": {},
+    "source": "source/caneshade.py#cane",
+    "style": "stylized-low-poly",
+    "subcategory": "cane",
+    "tags": [
+      "standing",
+      "crop"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "tropical"
+    ],
+    "triangles": 246,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "caneshade.drain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.23,
+        0.0,
+        -0.9755
+      ],
+      [
+        1.23,
+        0.942,
+        0.9755
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.404,
+          0
+        ],
+        "size": [
+          2.457,
+          0.808,
+          1.773
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ditch culvert from Caneshade   /   Cane harvest",
+    "dimensions_m": [
+      2.46,
+      0.942,
+      1.951
+    ],
+    "file": "portable/caneshade/drain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ditch culvert",
+    "pivot": "ground",
+    "preview": "previews/caneshade/drain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5d0b89676aef2d45b6a4b79cdea62c3f7fd5e34d0af4f9122f8cf4fb6f4d6df3",
+    "sockets_m": {},
+    "source": "source/caneshade.py#drain",
+    "style": "stylized-low-poly",
+    "subcategory": "drain",
+    "tags": [
+      "water",
+      "channel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "tropical"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "caneshade.ridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.64
+      ],
+      [
+        1.5,
+        0.314,
+        0.64
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1245,
+          0
+        ],
+        "size": [
+          3,
+          0.249,
+          1.075
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Furrow bed from Caneshade   /   Cane harvest",
+    "dimensions_m": [
+      3.0,
+      0.314,
+      1.28
+    ],
+    "file": "portable/caneshade/ridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Furrow bed",
+    "pivot": "ground",
+    "preview": "previews/caneshade/ridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5714249868df4f184a2ae280a583ba17ccec705e6d1e15c4f719588e69afd0de",
+    "sockets_m": {},
+    "source": "source/caneshade.py#ridge",
+    "style": "stylized-low-poly",
+    "subcategory": "ridge",
+    "tags": [
+      "earth",
+      "bank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "tropical"
+    ],
+    "triangles": 320,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "caneshade.screen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -0.1401
+      ],
+      [
+        1.5,
+        2.25,
+        0.1401
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0385,
+          0
+        ],
+        "size": [
+          3,
+          2.077,
+          0.173
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Woven windbreak from Caneshade   /   Cane harvest",
+    "dimensions_m": [
+      3.0,
+      2.25,
+      0.2802
+    ],
+    "file": "portable/caneshade/screen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Woven windbreak",
+    "pivot": "ground",
+    "preview": "previews/caneshade/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "58872459903a7de92bb8a1b4b8e7a8377330d1d1d5a78fb59899dd27af545961",
+    "sockets_m": {},
+    "source": "source/caneshade.py#screen",
+    "style": "stylized-low-poly",
+    "subcategory": "screen",
+    "tags": [
+      "field",
+      "fence"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "tropical"
+    ],
+    "triangles": 900,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "caneshade.stubble": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.364,
+        0,
+        -0.581
+      ],
+      [
+        0.61,
+        0.28,
+        0.39299
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Cut shoots from Caneshade   /   Cane harvest",
+    "dimensions_m": [
+      0.974,
+      0.28,
+      0.97399
+    ],
+    "file": "portable/caneshade/stubble.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cut shoots",
+    "pivot": "ground",
+    "preview": "previews/caneshade/stubble.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3b59ba9d0fe5e61621128bb291dd8979f9f932dbcfcd2a268486711168d11c75",
+    "sockets_m": {},
+    "source": "source/caneshade.py#stubble",
+    "style": "stylized-low-poly",
+    "subcategory": "stubble",
+    "tags": [
+      "harvest",
+      "stumps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "tropical"
+    ],
+    "triangles": 344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
