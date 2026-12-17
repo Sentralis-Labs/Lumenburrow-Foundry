@@ -1,0 +1,401 @@
+{
+  "barkmill.block": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.541,
+        0,
+        -0.44414
+      ],
+      [
+        0.538,
+        0.9985,
+        0.44414
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.386,
+          0
+        ],
+        "size": [
+          0.722,
+          0.772,
+          0.72
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bark block from Barkmill   /   Spice quarter",
+    "dimensions_m": [
+      1.079,
+      0.9985,
+      0.88828
+    ],
+    "file": "portable/barkmill/block.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bark block",
+    "pivot": "ground",
+    "preview": "previews/barkmill/block.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fee1eacfd4f9a37d4bae9e71e5766079fdb6660a65dc0387e309557fd5e0cdaa",
+    "sockets_m": {},
+    "source": "source/barkmill.py#block",
+    "style": "stylized-low-poly",
+    "subcategory": "block",
+    "tags": [
+      "peeling",
+      "knife"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "market"
+    ],
+    "triangles": 232,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "barkmill.grinder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.94,
+        0.0,
+        -0.4665
+      ],
+      [
+        0.94,
+        1.234,
+        0.4665
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.437,
+          0
+        ],
+        "size": [
+          1.814,
+          0.874,
+          0.906
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grinding bench from Barkmill   /   Spice quarter",
+    "dimensions_m": [
+      1.88,
+      1.234,
+      0.933
+    ],
+    "file": "portable/barkmill/grinder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grinding bench",
+    "pivot": "ground",
+    "preview": "previews/barkmill/grinder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bcc356739d58bfb7a918f22a3d4e07be9b1691c1c272451b0383dee57fba1934",
+    "sockets_m": {},
+    "source": "source/barkmill.py#grinder",
+    "style": "stylized-low-poly",
+    "subcategory": "grinder",
+    "tags": [
+      "stone",
+      "roller"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "market"
+    ],
+    "triangles": 208,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "barkmill.hammer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.276,
+        0.0,
+        -0.688
+      ],
+      [
+        0.276,
+        0.212,
+        0.3535
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Spice hammer from Barkmill   /   Spice quarter",
+    "dimensions_m": [
+      0.552,
+      0.212,
+      1.0415
+    ],
+    "file": "portable/barkmill/hammer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spice hammer",
+    "pivot": "ground",
+    "preview": "previews/barkmill/hammer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7f4a5ebb5d67196e0f3c289b506f5aaf3c97f0c3a8509def4a7168df01d49e81",
+    "sockets_m": {},
+    "source": "source/barkmill.py#hammer",
+    "style": "stylized-low-poly",
+    "subcategory": "hammer",
+    "tags": [
+      "iron",
+      "caps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "market"
+    ],
+    "triangles": 92,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "barkmill.mill": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.436,
+        0.0,
+        -0.436
+      ],
+      [
+        0.531,
+        1.256,
+        0.436
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4395,
+          0
+        ],
+        "size": [
+          0.716,
+          0.879,
+          0.716
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crank mill from Barkmill   /   Spice quarter",
+    "dimensions_m": [
+      0.967,
+      1.256,
+      0.872
+    ],
+    "file": "portable/barkmill/mill.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crank mill",
+    "pivot": "ground",
+    "preview": "previews/barkmill/mill.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4234a1fb9fca78ab4d9f57c09bde76a5551557f336c314f4bd5613fbcb989cbd",
+    "sockets_m": {},
+    "source": "source/barkmill.py#mill",
+    "style": "stylized-low-poly",
+    "subcategory": "mill",
+    "tags": [
+      "tapered",
+      "hopper"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "market"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "barkmill.screen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.758,
+        0.0,
+        -0.5095
+      ],
+      [
+        0.758,
+        0.603,
+        0.5095
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.293,
+          0
+        ],
+        "size": [
+          1.478,
+          0.586,
+          0.925
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drying screen from Barkmill   /   Spice quarter",
+    "dimensions_m": [
+      1.516,
+      0.603,
+      1.019
+    ],
+    "file": "portable/barkmill/screen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drying screen",
+    "pivot": "ground",
+    "preview": "previews/barkmill/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c3c3a6ba23b870795a9af3acdcbbb8b204c8f9843e91bead869793aec81a72b3",
+    "sockets_m": {},
+    "source": "source/barkmill.py#screen",
+    "style": "stylized-low-poly",
+    "subcategory": "screen",
+    "tags": [
+      "chillies"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "market"
+    ],
+    "triangles": 1112,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "barkmill.sort": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4495,
+        0.0,
+        -0.291
+      ],
+      [
+        0.4495,
+        0.1665,
+        0.291
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Sorting tray from Barkmill   /   Spice quarter",
+    "dimensions_m": [
+      0.899,
+      0.1665,
+      0.582
+    ],
+    "file": "portable/barkmill/sort.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sorting tray",
+    "pivot": "ground",
+    "preview": "previews/barkmill/sort.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dddb613ac006367729e03bb8b30e050724d88c2a52065379f6dc8b60b07c1cd7",
+    "sockets_m": {},
+    "source": "source/barkmill.py#sort",
+    "style": "stylized-low-poly",
+    "subcategory": "sort",
+    "tags": [
+      "seed",
+      "divider"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "market"
+    ],
+    "triangles": 800,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
