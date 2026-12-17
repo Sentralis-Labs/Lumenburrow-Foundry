@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Galeperch](showcase/galeperch-v0.1.0-contact-sheet.png) · [Models](portable/galeperch) · [Demo](previews/galeperch/galeperch-v0.1.0-preview.png) · [Guide](docs/GALEPERCH.md)
+
+[Crownclaw](showcase/crownclaw-v0.1.0-contact-sheet.png) · [Models](portable/crownclaw) · [Demo](previews/crownclaw/crownclaw-v0.1.0-preview.png) · [Guide](docs/CROWNCLAW.md)
+
 [Loopliner](showcase/loopliner-v0.1.0-contact-sheet.png) · [Models](portable/loopliner) · [Demo](previews/loopliner/loopliner-v0.1.0-preview.png) · [Guide](docs/LOOPLINER.md)
 
 [Skygirder](showcase/skygirder-v0.1.0-contact-sheet.png) · [Models](portable/skygirder) · [Demo](previews/skygirder/skygirder-v0.1.0-preview.png) · [Guide](docs/SKYGIRDER.md)
