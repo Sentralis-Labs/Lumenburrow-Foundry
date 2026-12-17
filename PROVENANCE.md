@@ -169,3 +169,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Matyard | source/matyard.py, source/mesh.py | Original AI-assisted gym support equipment, springboard and awards podium. |
 | Gypslight | source/gypslight.py, source/mesh.py | Original AI-assisted warm ivory gypsum fans, needles, curling flowers and split spires. |
 | Surveyorn | source/surveyorn.py, source/mesh.py | Original AI-assisted underground survey gear, mineral samples and chart table. |
+| Prismveil | source/prismveil.py | Original AI-assisted sixteen mirror puzzle sprites, beam optics and vault locks drawn on a pixel grid with a derived atlas. |
