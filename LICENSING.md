@@ -43,6 +43,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Ridgefold | source/ridgefold.py | Original AI-assisted terrain map symbols drawn on a pixel grid with a derived atlas. |
 | Posthorn | source/posthorn.py | Original AI-assisted medieval courier and letter desk icons drawn on a pixel grid with a derived atlas. |
 | Orbitglass | source/orbitglass.py | Original AI-assisted astronomical instruments and celestial charts drawn on a pixel grid with a derived atlas. |
+| Cairnview | source/cairnview.py | Original AI-assisted underground exploration and hazard markers drawn on a pixel grid with a derived atlas. |
 | Pantry Row | source/pantry.py | Original AI-assisted provisions drawn on a pixel grid with a derived atlas. |
 | Bookhaven | source/bookhaven.py, source/mesh.py | Original AI-assisted library furnishings in walnut and brass. |
 | Gilden | source/gilden.py, source/mesh.py | Original AI-assisted modular shop facades. |
