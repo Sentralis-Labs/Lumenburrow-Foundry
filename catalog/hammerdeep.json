@@ -1,0 +1,476 @@
+{
+  "hammerdeep.channel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.3815,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.112,
+          0
+        ],
+        "size": [
+          3,
+          0.224,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.301,
+          -0.607
+        ],
+        "size": [
+          3,
+          0.153,
+          0.351
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.301,
+          0.607
+        ],
+        "size": [
+          3,
+          0.153,
+          0.351
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tap channel from Hammerdeep   /   The red vault",
+    "dimensions_m": [
+      3.0,
+      0.3815,
+      3.0
+    ],
+    "file": "portable/hammerdeep/channel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tap channel",
+    "pivot": "ground",
+    "preview": "previews/hammerdeep/channel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "db04b7bc5c6c1e9f9254c282784d16a5087e0bba6506dbffecccd9a70fc7b3a8",
+    "sockets_m": {},
+    "source": "source/hammerdeep.py#channel",
+    "style": "stylized-low-poly",
+    "subcategory": "channel",
+    "tags": [
+      "hot",
+      "metal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hammerdeep.door": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.3395
+      ],
+      [
+        1.5,
+        3.0925,
+        0.527
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.518,
+          0
+        ],
+        "size": [
+          3,
+          3.036,
+          0.669
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ingot door from Hammerdeep   /   The red vault",
+    "dimensions_m": [
+      3.0,
+      3.0925,
+      0.8665
+    ],
+    "file": "portable/hammerdeep/door.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ingot door",
+    "pivot": "ground",
+    "preview": "previews/hammerdeep/door.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "49d675015bf446e0558d2b34b860c667b64e0faee907bb14ad057929bc2f9bbc",
+    "sockets_m": {},
+    "source": "source/hammerdeep.py#door",
+    "style": "stylized-low-poly",
+    "subcategory": "door",
+    "tags": [
+      "sealed",
+      "lock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hammerdeep.furnace": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.725,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5355,
+          0
+        ],
+        "size": [
+          2.913,
+          3.071,
+          2.623
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Furnace mouth from Hammerdeep   /   The red vault",
+    "dimensions_m": [
+      3.0,
+      3.725,
+      3.0
+    ],
+    "file": "portable/hammerdeep/furnace.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Furnace mouth",
+    "pivot": "ground",
+    "preview": "previews/hammerdeep/furnace.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6636c4700590d213f74cbab231a6ae2dd7e74993990eddc15e487ea7dc3c7622",
+    "sockets_m": {},
+    "source": "source/hammerdeep.py#furnace",
+    "style": "stylized-low-poly",
+    "subcategory": "furnace",
+    "tags": [
+      "slatted",
+      "fire"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 724,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hammerdeep.line": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.308,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.154,
+          0
+        ],
+        "size": [
+          3,
+          0.308,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crucible track from Hammerdeep   /   The red vault",
+    "dimensions_m": [
+      3.0,
+      0.308,
+      3.0
+    ],
+    "file": "portable/hammerdeep/line.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crucible track",
+    "pivot": "ground",
+    "preview": "previews/hammerdeep/line.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b70cdb32b5a71e1576127f750040a202b549d6b72d3b149787d34150d2c3f604",
+    "sockets_m": {},
+    "source": "source/hammerdeep.py#line",
+    "style": "stylized-low-poly",
+    "subcategory": "line",
+    "tags": [
+      "paired",
+      "rails"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 476,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hammerdeep.support": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.3715
+      ],
+      [
+        1.5,
+        3.2885,
+        0.381
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.293,
+          1.421,
+          0
+        ],
+        "size": [
+          0.411,
+          2.842,
+          0.59
+        ]
+      },
+      {
+        "center": [
+          1.293,
+          1.421,
+          0
+        ],
+        "size": [
+          0.411,
+          2.842,
+          0.59
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.126,
+          0
+        ],
+        "size": [
+          3,
+          0.325,
+          0.663
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gallery brace from Hammerdeep   /   The red vault",
+    "dimensions_m": [
+      3.0,
+      3.2885,
+      0.7525
+    ],
+    "file": "portable/hammerdeep/support.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gallery brace",
+    "pivot": "ground",
+    "preview": "previews/hammerdeep/support.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e44bd4d0f2014b0ecf7072b9e0e7ffc979684b445c38fa9d978956350bec44e5",
+    "sockets_m": {},
+    "source": "source/hammerdeep.py#support",
+    "style": "stylized-low-poly",
+    "subcategory": "support",
+    "tags": [
+      "brass",
+      "arch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 440,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hammerdeep.vent": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.671,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.7055,
+          0
+        ],
+        "size": [
+          2.011,
+          3.411,
+          2.021
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Exhaust stack from Hammerdeep   /   The red vault",
+    "dimensions_m": [
+      3.0,
+      3.671,
+      3.0
+    ],
+    "file": "portable/hammerdeep/vent.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Exhaust stack",
+    "pivot": "ground",
+    "preview": "previews/hammerdeep/vent.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "da2de5f0c593076aec090bbf030d0568ced44d2a1031ed26934037f54902dc1b",
+    "sockets_m": {},
+    "source": "source/hammerdeep.py#vent",
+    "style": "stylized-low-poly",
+    "subcategory": "vent",
+    "tags": [
+      "octagonal",
+      "shaft"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

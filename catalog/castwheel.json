@@ -1,0 +1,428 @@
+{
+  "castwheel.bowl": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.087,
+        0.0,
+        -0.866
+      ],
+      [
+        1.11828,
+        1.369,
+        1.16
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6465,
+          0
+        ],
+        "size": [
+          1.883,
+          1.293,
+          1.556
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tipping crucible from Castwheel   /   The casting floor",
+    "dimensions_m": [
+      2.20528,
+      1.369,
+      2.026
+    ],
+    "file": "portable/castwheel/bowl.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tipping crucible",
+    "pivot": "ground",
+    "preview": "previews/castwheel/bowl.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5bbd88ec1702a081920b09d3c221067c14520e8444a4f669de46b3091551a89c",
+    "sockets_m": {},
+    "source": "source/castwheel.py#bowl",
+    "style": "stylized-low-poly",
+    "subcategory": "bowl",
+    "tags": [
+      "pour",
+      "spout"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 440,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "castwheel.ladles": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0705,
+        0.0,
+        -0.3605
+      ],
+      [
+        1.0705,
+        1.70139,
+        0.3605
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7895,
+          0
+        ],
+        "size": [
+          2.062,
+          1.579,
+          0.632
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ladle stand from Castwheel   /   The casting floor",
+    "dimensions_m": [
+      2.141,
+      1.70139,
+      0.721
+    ],
+    "file": "portable/castwheel/ladles.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ladle stand",
+    "pivot": "ground",
+    "preview": "previews/castwheel/ladles.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "73eb2c529755364b2d43a550223b8bccc8cf6e82a2f6b36f1e3f8c6af85dd170",
+    "sockets_m": {},
+    "source": "source/castwheel.py#ladles",
+    "style": "stylized-low-poly",
+    "subcategory": "ladles",
+    "tags": [
+      "tool",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 528,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "castwheel.mould": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7485,
+        0.0,
+        -1.114
+      ],
+      [
+        0.7485,
+        0.2815,
+        1.114
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1305,
+          0
+        ],
+        "size": [
+          1.497,
+          0.261,
+          2.228
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Branch mould from Castwheel   /   The casting floor",
+    "dimensions_m": [
+      1.497,
+      0.2815,
+      2.228
+    ],
+    "file": "portable/castwheel/mould.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Branch mould",
+    "pivot": "ground",
+    "preview": "previews/castwheel/mould.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "64cc42d9c1d49e35886314f0071e0eb56657f7c6bedf27a7c4a93a80cd4ef5b0",
+    "sockets_m": {},
+    "source": "source/castwheel.py#mould",
+    "style": "stylized-low-poly",
+    "subcategory": "mould",
+    "tags": [
+      "ten",
+      "bars"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "castwheel.shield": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.823,
+        0.0,
+        -0.4255
+      ],
+      [
+        0.823,
+        1.96,
+        0.4255
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.964,
+          0
+        ],
+        "size": [
+          1.556,
+          1.928,
+          0.277
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Heat shield from Castwheel   /   The casting floor",
+    "dimensions_m": [
+      1.646,
+      1.96,
+      0.851
+    ],
+    "file": "portable/castwheel/shield.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Heat shield",
+    "pivot": "ground",
+    "preview": "previews/castwheel/shield.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e0bd0167948470951e9437dc0363f87d5ec181cbface5d19a38847a47c2c9b1e",
+    "sockets_m": {},
+    "source": "source/castwheel.py#shield",
+    "style": "stylized-low-poly",
+    "subcategory": "shield",
+    "tags": [
+      "copper",
+      "plates"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "castwheel.stack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7325,
+        0.0,
+        -0.637
+      ],
+      [
+        0.7325,
+        0.791,
+        0.637
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.368,
+          0
+        ],
+        "size": [
+          1.424,
+          0.736,
+          1.167
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ingot stack from Castwheel   /   The casting floor",
+    "dimensions_m": [
+      1.465,
+      0.791,
+      1.274
+    ],
+    "file": "portable/castwheel/stack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ingot stack",
+    "pivot": "ground",
+    "preview": "previews/castwheel/stack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4080e263bcb9d20e63fee22e883d32c0ea58898e32dae5ee3be5b053acd0b62a",
+    "sockets_m": {},
+    "source": "source/castwheel.py#stack",
+    "style": "stylized-low-poly",
+    "subcategory": "stack",
+    "tags": [
+      "marked",
+      "bars"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 768,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "castwheel.wheel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9745,
+        0.0,
+        -0.557
+      ],
+      [
+        0.9745,
+        1.874,
+        0.557
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.817,
+          0
+        ],
+        "size": [
+          1.782,
+          1.634,
+          0.886
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cooling wheel from Castwheel   /   The casting floor",
+    "dimensions_m": [
+      1.949,
+      1.874,
+      1.114
+    ],
+    "file": "portable/castwheel/wheel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cooling wheel",
+    "pivot": "ground",
+    "preview": "previews/castwheel/wheel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "53240c73bba2faa4ec48743bf924e2573de1a4c01277a4bb0524ebe85fc522ef",
+    "sockets_m": {},
+    "source": "source/castwheel.py#wheel",
+    "style": "stylized-low-poly",
+    "subcategory": "wheel",
+    "tags": [
+      "dipping",
+      "drum"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 804,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -192,3 +192,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Garretglow | source/garretglow.py | Original AI-assisted sixteen pixel garret details, timber framing and furniture drawn on a pixel grid with a derived atlas. |
 | Skatebolt | source/skatebolt.py, source/mesh.py | Original AI-assisted six modern skatepark obstacles and transition profiles. |
 | Deckfix | source/deckfix.py, source/mesh.py | Original AI-assisted skateboard shop displays, roller skates and repair stations. |
+| Hammerdeep | source/hammerdeep.py, source/mesh.py | Original AI-assisted modular dwarven furnace gallery and track fittings. |
+| Castwheel | source/castwheel.py, source/mesh.py | Original AI-assisted fantasy ingot casting and finishing stations. |
