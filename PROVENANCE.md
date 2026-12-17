@@ -248,3 +248,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Sapburrow | source/sapburrow.py, source/mesh.py | Original AI-assisted clay ant galleries, entrance and nursery furnishings. |
 | Surfwalk | source/surfwalk.py | Original AI-assisted sixteen promenade, seafront rental and surfer sprites drawn on a pixel grid with a derived atlas. |
 | Pawpost | source/pawpost.py | Original AI-assisted sixteen alpine dog mail sprites drawn on a pixel grid with a derived atlas. |
+| Cloverow | source/cloverow.py | Original AI-assisted sixteen spice quarter sprites drawn on a pixel grid with a derived atlas. |
