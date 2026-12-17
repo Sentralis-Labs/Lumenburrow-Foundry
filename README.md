@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Heatworn](showcase/heatworn-v0.1.0-contact-sheet.png) · [Models](portable/heatworn) · [Demo](previews/heatworn/heatworn-v0.1.0-preview.png) · [Guide](docs/HEATWORN.md)
+
+[Cinderthroat](showcase/cinderthroat-v0.1.0-contact-sheet.png) · [Models](portable/cinderthroat) · [Demo](previews/cinderthroat/cinderthroat-v0.1.0-preview.png) · [Guide](docs/CINDERTHROAT.md)
+
 [Canterpost](showcase/canterpost-v0.1.0-contact-sheet.png) · [Models](portable/canterpost) · [Demo](previews/canterpost/canterpost-v0.1.0-preview.png) · [Guide](docs/CANTERPOST.md)
 
 [Reinwright](showcase/reinwright-v0.1.0-contact-sheet.png) · [Models](portable/reinwright) · [Demo](previews/reinwright/reinwright-v0.1.0-preview.png) · [Guide](docs/REINWRIGHT.md)
