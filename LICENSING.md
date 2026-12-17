@@ -238,6 +238,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Packridge | source/packridge.py, source/mesh.py | Original AI-assisted mountain caravan shelter, feed and pack animal fittings. |
 | Snowiron | source/snowiron.py, source/mesh.py | Original AI-assisted winter farrier tools and a hooded hearth. |
 | Pinehalter | source/pinehalter.py, source/mesh.py | Original AI-assisted winter stable with sliding panel and horse care supplies. |
+| Kettleacre | source/kettleacre.py, source/mesh.py | Original AI-assisted open kitchen yard props with hearth, tripod and worktable. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |

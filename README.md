@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Kettleacre](showcase/kettleacre-v0.1.0-contact-sheet.png) · [Models](portable/kettleacre) · [Demo](previews/kettleacre/kettleacre-v0.1.0-preview.png) · [Guide](docs/KETTLEACRE.md)
+
 [Pinehalter](showcase/pinehalter-v0.1.0-contact-sheet.png) · [Models](portable/pinehalter) · [Demo](previews/pinehalter/pinehalter-v0.1.0-preview.png) · [Guide](docs/PINEHALTER.md)
 
 [Snowiron](showcase/snowiron-v0.1.0-contact-sheet.png) · [Models](portable/snowiron) · [Demo](previews/snowiron/snowiron-v0.1.0-preview.png) · [Guide](docs/SNOWIRON.md)
