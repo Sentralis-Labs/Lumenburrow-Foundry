@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Riftmouth](showcase/riftmouth-v0.1.0-contact-sheet.png) · [Models](portable/riftmouth) · [Demo](previews/riftmouth/riftmouth-v0.1.0-preview.png) · [Guide](docs/RIFTMOUTH.md)
+
+[Nightspan](showcase/nightspan-v0.1.0-contact-sheet.png) · [Models](portable/nightspan) · [Demo](previews/nightspan/nightspan-v0.1.0-preview.png) · [Guide](docs/NIGHTSPAN.md)
+
 [Campquill](showcase/campquill-v0.1.0-contact-sheet.png) · [Models](portable/campquill) · [Demo](previews/campquill/campquill-v0.1.0-preview.png) · [Guide](docs/CAMPQUILL.md)
 
 [Rookfield](showcase/rookfield-v0.1.0-contact-sheet.png) · [Models](portable/rookfield) · [Demo](previews/rookfield/rookfield-v0.1.0-preview.png) · [Guide](docs/ROOKFIELD.md)
