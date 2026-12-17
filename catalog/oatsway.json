@@ -1,0 +1,428 @@
+{
+  "oatsway.basket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.80937,
+        0,
+        -0.698
+      ],
+      [
+        0.80937,
+        0.425,
+        0.698
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.164,
+          0
+        ],
+        "size": [
+          1.307,
+          0.328,
+          1.293
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Winnowing basket from Oatsway   /   Threshing yard",
+    "dimensions_m": [
+      1.61874,
+      0.425,
+      1.396
+    ],
+    "file": "portable/oatsway/basket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Winnowing basket",
+    "pivot": "ground",
+    "preview": "previews/oatsway/basket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "340f5ec8de026e89a7cfe0ef41ac8d42cbb39601a09e1d958c28aa11a1efeff8",
+    "sockets_m": {},
+    "source": "source/oatsway.py#basket",
+    "style": "stylized-low-poly",
+    "subcategory": "basket",
+    "tags": [
+      "grain",
+      "tray"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm"
+    ],
+    "triangles": 864,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oatsway.cart": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6955,
+        0.0,
+        -0.602
+      ],
+      [
+        1.55832,
+        1.049,
+        0.602
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4845,
+          0
+        ],
+        "size": [
+          1.369,
+          0.969,
+          1.084
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chaff cart from Oatsway   /   Threshing yard",
+    "dimensions_m": [
+      2.25382,
+      1.049,
+      1.204
+    ],
+    "file": "portable/oatsway/cart.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chaff cart",
+    "pivot": "ground",
+    "preview": "previews/oatsway/cart.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fd7b2a64487a6f0db0daa989d8aed1442de3578e6c9e80af9cee84cca03fa1bb",
+    "sockets_m": {},
+    "source": "source/oatsway.py#cart",
+    "style": "stylized-low-poly",
+    "subcategory": "cart",
+    "tags": [
+      "field",
+      "waste"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm"
+    ],
+    "triangles": 720,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oatsway.fan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.698,
+        0.0,
+        -0.437
+      ],
+      [
+        0.689,
+        1.653,
+        0.828
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7855,
+          0
+        ],
+        "size": [
+          1.337,
+          1.571,
+          0.929
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grain fan from Oatsway   /   Threshing yard",
+    "dimensions_m": [
+      1.387,
+      1.653,
+      1.265
+    ],
+    "file": "portable/oatsway/fan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grain fan",
+    "pivot": "ground",
+    "preview": "previews/oatsway/fan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0207a5c307d2a8d4ae43fc25e3f1c4de24f9e02fd288c79470257bd7189d9881",
+    "sockets_m": {},
+    "source": "source/oatsway.py#fan",
+    "style": "stylized-low-poly",
+    "subcategory": "fan",
+    "tags": [
+      "hopper",
+      "wheel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oatsway.press": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.787,
+        0.0,
+        -0.472
+      ],
+      [
+        0.787,
+        1.943,
+        0.472
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7645,
+          0
+        ],
+        "size": [
+          1.479,
+          1.529,
+          0.884
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sheaf press from Oatsway   /   Threshing yard",
+    "dimensions_m": [
+      1.574,
+      1.943,
+      0.944
+    ],
+    "file": "portable/oatsway/press.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sheaf press",
+    "pivot": "ground",
+    "preview": "previews/oatsway/press.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a841d22e2d11bf300930e7f0e7610236d404378ab491f6d6045b074bdc6981d4",
+    "sockets_m": {},
+    "source": "source/oatsway.py#press",
+    "style": "stylized-low-poly",
+    "subcategory": "press",
+    "tags": [
+      "wood",
+      "screw"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oatsway.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9785,
+        0.0,
+        -0.476
+      ],
+      [
+        0.9785,
+        1.412,
+        0.55917
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6855,
+          0
+        ],
+        "size": [
+          1.811,
+          1.371,
+          0.964
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Straw rack from Oatsway   /   Threshing yard",
+    "dimensions_m": [
+      1.957,
+      1.412,
+      1.03517
+    ],
+    "file": "portable/oatsway/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Straw rack",
+    "pivot": "ground",
+    "preview": "previews/oatsway/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "73f3ccb36657195a02a070f059aa6e5a9844b3253cedb5790049eaec7c54184d",
+    "sockets_m": {},
+    "source": "source/oatsway.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "bound",
+      "straw"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm"
+    ],
+    "triangles": 1128,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oatsway.stand": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7905,
+        0.0,
+        -0.371
+      ],
+      [
+        0.7905,
+        1.61931,
+        0.371
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.759,
+          0
+        ],
+        "size": [
+          1.421,
+          1.518,
+          0.407
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flail stand from Oatsway   /   Threshing yard",
+    "dimensions_m": [
+      1.581,
+      1.61931,
+      0.742
+    ],
+    "file": "portable/oatsway/stand.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flail stand",
+    "pivot": "ground",
+    "preview": "previews/oatsway/stand.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5d2199d9451339dea196ceb50b3302bd3f151e2d2a347ffc847a1865b76dbfd9",
+    "sockets_m": {},
+    "source": "source/oatsway.py#stand",
+    "style": "stylized-low-poly",
+    "subcategory": "stand",
+    "tags": [
+      "threshing",
+      "tools"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "farm"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

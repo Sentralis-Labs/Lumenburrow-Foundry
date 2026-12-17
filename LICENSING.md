@@ -213,6 +213,9 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Presswalk | source/presswalk.py, source/mesh.py | Original AI-assisted urban newspaper kiosk, magazine stands and parcel lockers. |
 | Parkbend | source/parkbend.py, source/mesh.py | Original AI-assisted street parking and scooter plaza props. |
 | Sleetstar | source/sleetstar.py, source/mesh.py | Original AI-assisted winter observatory fittings and mechanical sky instruments. |
+| Bronzechime | source/bronzechime.py, source/mesh.py | Original AI-assisted bell cradle, casting molds and tuning equipment. |
+| Rushmere | source/rushmere.py, source/mesh.py | Original AI-assisted wetland herb harvest tools and small watercraft. |
+| Oatsway | source/oatsway.py, source/mesh.py | Original AI-assisted threshing yard tools and grain processing equipment. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
