@@ -267,6 +267,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Rosechapel | source/rosechapel.py, source/mesh.py | Original AI-assisted abbey herb beds and flower walk fixtures. |
 | Brinecot | source/brinecot.py, source/mesh.py | Original AI-assisted coastal net maker’s cottage and bait supplies. |
 | Warpcrest | source/warpcrest.py, source/mesh.py | Original AI-assisted upright weighted loom and wool preparation tools. |
+| Chordstead | source/chordstead.py, source/mesh.py | Original AI-assisted rehearsal furniture and musical instruments. |
+| Bowhollow | source/bowhollow.py, source/mesh.py | Original AI-assisted fiddle maker’s display and workshop fixtures. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |

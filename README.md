@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Bowhollow](showcase/bowhollow-v0.1.0-contact-sheet.png) · [Models](portable/bowhollow) · [Demo](previews/bowhollow/bowhollow-v0.1.0-preview.png) · [Guide](docs/BOWHOLLOW.md)
+
+[Chordstead](showcase/chordstead-v0.1.0-contact-sheet.png) · [Models](portable/chordstead) · [Demo](previews/chordstead/chordstead-v0.1.0-preview.png) · [Guide](docs/CHORDSTEAD.md)
+
 [Warpcrest](showcase/warpcrest-v0.1.0-contact-sheet.png) · [Models](portable/warpcrest) · [Demo](previews/warpcrest/warpcrest-v0.1.0-preview.png) · [Guide](docs/WARPCREST.md)
 
 [Brinecot](showcase/brinecot-v0.1.0-contact-sheet.png) · [Models](portable/brinecot) · [Demo](previews/brinecot/brinecot-v0.1.0-preview.png) · [Guide](docs/BRINECOT.md)
