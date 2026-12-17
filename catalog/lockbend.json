@@ -1,0 +1,428 @@
+{
+  "lockbend.bay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.8,
+        0.0,
+        -1.6
+      ],
+      [
+        1.8,
+        0.452,
+        1.6
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          0
+        ],
+        "size": [
+          3.6,
+          0.36,
+          3.2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Passing bay from Lockbend   /   Canal towpath",
+    "dimensions_m": [
+      3.6,
+      0.452,
+      3.2
+    ],
+    "file": "portable/lockbend/bay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Passing bay",
+    "pivot": "ground",
+    "preview": "previews/lockbend/bay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1b527316e03c367594f6d4c890578832b9baa6da4391afe015739078f382ec07",
+    "sockets_m": {},
+    "source": "source/lockbend.py#bay",
+    "style": "stylized-low-poly",
+    "subcategory": "bay",
+    "tags": [
+      "grates",
+      "walkway"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1020,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lockbend.footing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.692,
+        0.0,
+        -0.604
+      ],
+      [
+        0.692,
+        2.22,
+        0.604
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0,
+          0
+        ],
+        "size": [
+          1.16,
+          2,
+          0.962
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bridge footing from Lockbend   /   Canal towpath",
+    "dimensions_m": [
+      1.384,
+      2.22,
+      1.208
+    ],
+    "file": "portable/lockbend/footing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bridge footing",
+    "pivot": "ground",
+    "preview": "previews/lockbend/footing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6bf979235d52eb0db741285e4939caf6bed86b573a8c11eb5f1952e0d1118332",
+    "sockets_m": {},
+    "source": "source/lockbend.py#footing",
+    "style": "stylized-low-poly",
+    "subcategory": "footing",
+    "tags": [
+      "stone",
+      "bearing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lockbend.ring": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.265,
+        0.0,
+        -0.163
+      ],
+      [
+        0.265,
+        0.52831,
+        0.163
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2125,
+          0
+        ],
+        "size": [
+          0.501,
+          0.425,
+          0.239
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tie ring from Lockbend   /   Canal towpath",
+    "dimensions_m": [
+      0.53,
+      0.52831,
+      0.326
+    ],
+    "file": "portable/lockbend/ring.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tie ring",
+    "pivot": "ground",
+    "preview": "previews/lockbend/ring.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "be6dd3015922b7aa180e052c648e1c27e850e95e5bc2399b2bf5d9434728c443",
+    "sockets_m": {},
+    "source": "source/lockbend.py#ring",
+    "style": "stylized-low-poly",
+    "subcategory": "ring",
+    "tags": [
+      "bronze",
+      "cleat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 352,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lockbend.roller": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.27,
+        0.0,
+        -0.256
+      ],
+      [
+        0.27,
+        0.934,
+        0.256
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.462,
+          0
+        ],
+        "size": [
+          0.53,
+          0.924,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Line roller from Lockbend   /   Canal towpath",
+    "dimensions_m": [
+      0.54,
+      0.934,
+      0.512
+    ],
+    "file": "portable/lockbend/roller.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Line roller",
+    "pivot": "ground",
+    "preview": "previews/lockbend/roller.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0216308ca05d3758eb62c0d71a598b235ede0e5220f1592829a3af60418c9436",
+    "sockets_m": {},
+    "source": "source/lockbend.py#roller",
+    "style": "stylized-low-poly",
+    "subcategory": "roller",
+    "tags": [
+      "canal",
+      "guide"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 224,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lockbend.timber": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.17008,
+        0,
+        -0.17825
+      ],
+      [
+        0.181,
+        0.887,
+        0.17825
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.443,
+          0
+        ],
+        "size": [
+          0.287,
+          0.886,
+          0.29
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tow post from Lockbend   /   Canal towpath",
+    "dimensions_m": [
+      0.35108,
+      0.887,
+      0.3565
+    ],
+    "file": "portable/lockbend/timber.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tow post",
+    "pivot": "ground",
+    "preview": "previews/lockbend/timber.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d24384babdb023b20cd887d13826b9393c94a046a1bc6d131699bc6edc53d238",
+    "sockets_m": {},
+    "source": "source/lockbend.py#timber",
+    "style": "stylized-low-poly",
+    "subcategory": "timber",
+    "tags": [
+      "rope",
+      "wood"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 346,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lockbend.turn": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2,
+        0.0,
+        -1.2
+      ],
+      [
+        1.20238,
+        0.455,
+        1.20238
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          0
+        ],
+        "size": [
+          2.4,
+          0.36,
+          2.4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bank elbow from Lockbend   /   Canal towpath",
+    "dimensions_m": [
+      2.40238,
+      0.455,
+      2.40238
+    ],
+    "file": "portable/lockbend/turn.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bank elbow",
+    "pivot": "ground",
+    "preview": "previews/lockbend/turn.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e49b1de027dd69d3988979d3767284d2cb75ab4a971f0cca5b41b32f3b369e1f",
+    "sockets_m": {},
+    "source": "source/lockbend.py#turn",
+    "style": "stylized-low-poly",
+    "subcategory": "turn",
+    "tags": [
+      "cobbles",
+      "stripe"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 776,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
