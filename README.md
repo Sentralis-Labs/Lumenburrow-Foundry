@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Redladle](showcase/redladle-v0.1.0-contact-sheet.png) · [Models](portable/redladle) · [Demo](previews/redladle/redladle-v0.1.0-preview.png) · [Guide](docs/REDLADLE.md)
+
+[Stockrail](showcase/stockrail-v0.1.0-contact-sheet.png) · [Models](portable/stockrail) · [Demo](previews/stockrail/stockrail-v0.1.0-preview.png) · [Guide](docs/STOCKRAIL.md)
+
 [Oysterline](showcase/oysterline-v0.1.0-contact-sheet.png) · [Models](portable/oysterline) · [Demo](previews/oysterline/oysterline-v0.1.0-preview.png) · [Guide](docs/OYSTERLINE.md)
 
 [Ebbcut](showcase/ebbcut-v0.1.0-contact-sheet.png) · [Models](portable/ebbcut) · [Demo](previews/ebbcut/ebbcut-v0.1.0-preview.png) · [Guide](docs/EBBCUT.md)

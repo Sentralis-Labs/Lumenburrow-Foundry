@@ -98,3 +98,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Shellgold | source/shellgold.py, source/mesh.py | Original AI-assisted six manuscript illumination workstations and supplies. |
 | Ebbcut | source/ebbcut.py, source/mesh.py | Original AI-assisted six tidal channel sections with stepped landing, branches and eroded banks. |
 | Oysterline | source/oysterline.py, source/mesh.py | Original AI-assisted oyster farming gear, mesh bag and shell grading station. |
+| Stockrail | source/stockrail.py, source/mesh.py | Original AI-assisted six commercial kitchen stations for a noodle shop. |
+| Redladle | source/redladle.py, source/mesh.py | Original AI-assisted six counter dining and ticket service modules. |
