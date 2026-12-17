@@ -158,3 +158,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Vesperkey | source/vesperkey.py, source/mesh.py | Original AI-assisted celestial puzzle ornaments, key and altar. |
 | Rubyfen | source/rubyfen.py, source/mesh.py | Original AI-assisted cranberry beds and flooded harvest scenery. |
 | Crimsoncrate | source/crimsoncrate.py, source/mesh.py | Original AI-assisted cranberry packing shed fixtures and loads. |
+| Giltstride | source/giltstride.py, source/mesh.py | Original AI-assisted six hand-shaped carousel creatures on brass poles. |
+| Crownwhirl | source/crownwhirl.py, source/mesh.py | Original AI-assisted striped carousel pavilion with queue and ticket fixtures. |

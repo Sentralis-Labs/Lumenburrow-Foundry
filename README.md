@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Crownwhirl](showcase/crownwhirl-v0.1.0-contact-sheet.png) · [Models](portable/crownwhirl) · [Demo](previews/crownwhirl/crownwhirl-v0.1.0-preview.png) · [Guide](docs/CROWNWHIRL.md)
+
+[Giltstride](showcase/giltstride-v0.1.0-contact-sheet.png) · [Models](portable/giltstride) · [Demo](previews/giltstride/giltstride-v0.1.0-preview.png) · [Guide](docs/GILTSTRIDE.md)
+
 [Crimsoncrate](showcase/crimsoncrate-v0.1.0-contact-sheet.png) · [Models](portable/crimsoncrate) · [Demo](previews/crimsoncrate/crimsoncrate-v0.1.0-preview.png) · [Guide](docs/CRIMSONCRATE.md)
 
 [Rubyfen](showcase/rubyfen-v0.1.0-contact-sheet.png) · [Models](portable/rubyfen) · [Demo](previews/rubyfen/rubyfen-v0.1.0-preview.png) · [Guide](docs/RUBYFEN.md)

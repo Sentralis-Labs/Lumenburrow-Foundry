@@ -10,6 +10,8 @@ from tools.rights import check_record
 from tools.validate import png
 
 MODEL_FOLDERS = frozenset("""
+crownwhirl
+giltstride
 crimsoncrate
 rubyfen
 vesperkey
@@ -242,6 +244,8 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "crownwhirl": ("crownwhirl.json", "0.1.0"),
+    "giltstride": ("giltstride.json", "0.1.0"),
     "crimsoncrate": ("crimsoncrate.json", "0.1.0"),
     "rubyfen": ("rubyfen.json", "0.1.0"),
     "vesperkey": ("vesperkey.json", "0.1.0"),
