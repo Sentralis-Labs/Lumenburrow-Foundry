@@ -394,6 +394,7 @@
 [Grovebag](showcase/grovebag-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/grovebag) · [Godot render](previews/grovebag/grovebag-v0.1.0-showcase.png) · [Setup](docs/GROVEBAG.md)
 [Tidebrim](showcase/tidebrim-v0.1.0-contact-sheet.png) · [Sprites](portable/tidebrim) · [Godot render](previews/tidebrim/tidebrim-v0.1.0-showcase.png) · [Setup](docs/TIDEBRIM.md)
 [Rivetkit](showcase/rivetkit-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/rivetkit) · [Godot render](previews/rivetkit/rivetkit-v0.1.0-showcase.png) · [Setup](docs/RIVETKIT.md)
+[Leafscurry](showcase/leafscurry-v0.1.0-contact-sheet.png) · [Sprites](portable/leafscurry) · [Godot render](previews/leafscurry/leafscurry-v0.1.0-showcase.png) · [Setup](docs/LEAFSCURRY.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
