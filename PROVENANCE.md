@@ -251,3 +251,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Cloverow | source/cloverow.py | Original AI-assisted sixteen spice quarter sprites drawn on a pixel grid with a derived atlas. |
 | Bowhall | source/bowhall.py, source/mesh.py | Original AI-assisted medieval cruck frame, pegged ridge, thatched roof sections and entry bays. |
 | Hazelbend | source/hazelbend.py, source/mesh.py | Original AI-assisted wattle and daub panels, bound rods and plastering yard props. |
+| Clayhive | source/clayhive.py | Original AI-assisted sixteen ant dungeon sprites drawn on a pixel grid with a derived atlas. |

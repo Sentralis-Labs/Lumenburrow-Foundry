@@ -236,6 +236,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+clayhive
 cloverow
 pawpost
 surfwalk
@@ -335,6 +336,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "clayhive": ("clayhive.json", "0.1.0"),
     "hazelbend": ("hazelbend.json", "0.1.0"),
     "bowhall": ("bowhall.json", "0.1.0"),
     "cloverow": ("cloverow.json", "0.1.0"),
@@ -1578,6 +1580,9 @@ def audit(base):
     cloverow = "portable/cloverow/atlas.png"
     png(cloverow, (512,32))
     claim(files, cloverow, "cloverow atlas")
+    clayhive = "portable/clayhive/atlas.png"
+    png(clayhive, (512,32))
+    claim(files, clayhive, "clayhive atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
