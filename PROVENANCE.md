@@ -185,3 +185,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Nectarglen | source/nectarglen.py, source/mesh.py | Original AI-assisted four nectar plants, a mineral pool and a twig with hanging chrysalises. |
 | Mooncreel | source/mooncreel.py, source/mesh.py | Original AI-assisted cold water lobster fishing equipment and tide pen. |
 | Tideclaw | source/tideclaw.py, source/mesh.py | Original AI-assisted six rocky shore animals including a chiton, a fan-tailed lobster and a rock colony of limpets. |
+| Hemshop | source/hemshop.py, source/mesh.py | Original AI-assisted tailoring workstations, skirt hoop and fitting room fixtures. |
+| Garbrow | source/garbrow.py, source/mesh.py | Original AI-assisted six period outfit studies on wooden stands. |
