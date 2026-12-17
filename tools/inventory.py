@@ -208,6 +208,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+slagrow
 kickline
 thimbleway
 shoretin
@@ -290,6 +291,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "slagrow": ("slagrow.json", "0.1.0"),
     "kickline": ("kickline.json", "0.1.0"),
     "vacrow": ("vacrow.json", "0.1.0"),
     "jetlane": ("jetlane.json", "0.1.0"),
@@ -1437,6 +1439,9 @@ def audit(base):
     kickline = "portable/kickline/atlas.png"
     png(kickline, (512,32))
     claim(files, kickline, "kickline atlas")
+    slagrow = "portable/slagrow/atlas.png"
+    png(slagrow, (512,32))
+    claim(files, slagrow, "slagrow atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
