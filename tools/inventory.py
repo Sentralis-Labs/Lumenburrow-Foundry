@@ -90,6 +90,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+humkey
 syruprow
 limbcrest
 woodmark
@@ -117,6 +118,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "humkey": ("humkey.json", "0.1.0"),
     "pingkin": ("pingkin.json", "0.1.0"),
     "chordsink": ("chordsink.json", "0.1.0"),
     "syruprow": ("syruprow.json", "0.1.0"),
@@ -926,6 +928,9 @@ def audit(base):
     syruprow = "portable/syruprow/atlas.png"
     png(syruprow, (512,32))
     claim(files, syruprow, "syruprow atlas")
+    humkey = "portable/humkey/atlas.png"
+    png(humkey, (512,32))
+    claim(files, humkey, "humkey atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
