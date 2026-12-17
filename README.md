@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Gemwright](showcase/gemwright-v0.1.0-contact-sheet.png) · [Models](portable/gemwright) · [Demo](previews/gemwright/gemwright-v0.1.0-preview.png) · [Guide](docs/GEMWRIGHT.md)
+
+[Verdantcourt](showcase/verdantcourt-v0.1.0-contact-sheet.png) · [Models](portable/verdantcourt) · [Demo](previews/verdantcourt/verdantcourt-v0.1.0-preview.png) · [Guide](docs/VERDANTCOURT.md)
+
 [Amberveil](showcase/amberveil-v0.1.0-contact-sheet.png) · [Models](portable/amberveil) · [Demo](previews/amberveil/amberveil-v0.1.0-preview.png) · [Guide](docs/AMBERVEIL.md)
 
 [Siroccourt](showcase/siroccourt-v0.1.0-contact-sheet.png) · [Models](portable/siroccourt) · [Demo](previews/siroccourt/siroccourt-v0.1.0-preview.png) · [Guide](docs/SIROCCOURT.md)

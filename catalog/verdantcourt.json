@@ -1,0 +1,402 @@
+{
+  "verdantcourt.ceiling": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.833,
+        0,
+        -1.339
+      ],
+      [
+        1.833,
+        0.676,
+        1.381
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Baldachin from Verdantcourt   /   Hall of petitions",
+    "dimensions_m": [
+      3.666,
+      0.676,
+      2.72
+    ],
+    "file": "portable/verdantcourt/ceiling.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Baldachin",
+    "pivot": "ground",
+    "preview": "previews/verdantcourt/ceiling.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c651bec23f011d865189b80feb646402db9ae77b8cb065937fb856ee3ade3ad2",
+    "sockets_m": {},
+    "source": "source/verdantcourt.py#ceiling",
+    "style": "stylized-low-poly",
+    "subcategory": "ceiling",
+    "tags": [
+      "ceiling",
+      "canopy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "verdantcourt.petitions": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.433,
+        0,
+        -0.421
+      ],
+      [
+        0.433,
+        1.16074,
+        0.421
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.538,
+          0
+        ],
+        "size": [
+          0.822,
+          1.076,
+          0.69
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sealed petitions from Verdantcourt   /   Hall of petitions",
+    "dimensions_m": [
+      0.866,
+      1.16074,
+      0.842
+    ],
+    "file": "portable/verdantcourt/petitions.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sealed petitions",
+    "pivot": "ground",
+    "preview": "previews/verdantcourt/petitions.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e1ef029d4726057663bba1f40ca57ec5e3272fe72058eb32ce892d22e42b5480",
+    "sockets_m": {},
+    "source": "source/verdantcourt.py#petitions",
+    "style": "stylized-low-poly",
+    "subcategory": "petitions",
+    "tags": [
+      "document",
+      "pedestal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 236,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "verdantcourt.rail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.258,
+        0,
+        -0.193
+      ],
+      [
+        1.258,
+        1.253,
+        0.193
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.465,
+          0
+        ],
+        "size": [
+          2.294,
+          0.93,
+          0.184
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Petition rail from Verdantcourt   /   Hall of petitions",
+    "dimensions_m": [
+      2.516,
+      1.253,
+      0.386
+    ],
+    "file": "portable/verdantcourt/rail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Petition rail",
+    "pivot": "ground",
+    "preview": "previews/verdantcourt/rail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3aaa4f7e0ea26bd8926b96646db5e875f432e9b006c55dce887d7562c52f0710",
+    "sockets_m": {},
+    "source": "source/verdantcourt.py#rail",
+    "style": "stylized-low-poly",
+    "subcategory": "rail",
+    "tags": [
+      "gilt",
+      "balusters"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 772,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "verdantcourt.runner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9005,
+        0.0,
+        -2.8465
+      ],
+      [
+        0.9005,
+        0.05638,
+        2.8465
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Court carpet from Verdantcourt   /   Hall of petitions",
+    "dimensions_m": [
+      1.801,
+      0.05638,
+      5.693
+    ],
+    "file": "portable/verdantcourt/runner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Court carpet",
+    "pivot": "ground",
+    "preview": "previews/verdantcourt/runner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bc6aaae71d510fae062101f6afd28239c20eb632b34982a5002aa4faa83a0d49",
+    "sockets_m": {},
+    "source": "source/verdantcourt.py#runner",
+    "style": "stylized-low-poly",
+    "subcategory": "runner",
+    "tags": [
+      "tassel",
+      "diamond"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 944,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "verdantcourt.standard": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7085,
+        0,
+        -0.367
+      ],
+      [
+        0.7085,
+        3.075,
+        0.367
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3335,
+          0
+        ],
+        "size": [
+          0.477,
+          2.667,
+          0.434
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Winged standard from Verdantcourt   /   Hall of petitions",
+    "dimensions_m": [
+      1.417,
+      3.075,
+      0.734
+    ],
+    "file": "portable/verdantcourt/standard.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Winged standard",
+    "pivot": "ground",
+    "preview": "previews/verdantcourt/standard.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fde61273ce5f5203816ef3be188f5e87cdb36737c5efbb3a3290930f922285e2",
+    "sockets_m": {},
+    "source": "source/verdantcourt.py#standard",
+    "style": "stylized-low-poly",
+    "subcategory": "standard",
+    "tags": [
+      "embroidered",
+      "pennon"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 572,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "verdantcourt.throne": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.116,
+        0.0,
+        -0.918
+      ],
+      [
+        1.116,
+        2.984,
+        0.918
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1295,
+          0
+        ],
+        "size": [
+          1.72,
+          2.259,
+          1.263
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Malachite seat from Verdantcourt   /   Hall of petitions",
+    "dimensions_m": [
+      2.232,
+      2.984,
+      1.836
+    ],
+    "file": "portable/verdantcourt/throne.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Malachite seat",
+    "pivot": "ground",
+    "preview": "previews/verdantcourt/throne.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1d840f88713d7095ff91c7c24e37ff0a27f0b48f31296e144911f3adc93f0cfa",
+    "sockets_m": {},
+    "source": "source/verdantcourt.py#throne",
+    "style": "stylized-low-poly",
+    "subcategory": "throne",
+    "tags": [
+      "dais",
+      "throne"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 916,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
