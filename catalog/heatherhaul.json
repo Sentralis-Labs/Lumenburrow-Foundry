@@ -1,0 +1,429 @@
+{
+  "heatherhaul.carriers": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.761,
+        0.0,
+        -0.3915
+      ],
+      [
+        0.761,
+        0.691,
+        0.3985
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2415,
+          0
+        ],
+        "size": [
+          1.503,
+          0.483,
+          0.742
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Transit cases from Heatherhaul   /   Moorland honey",
+    "dimensions_m": [
+      1.522,
+      0.691,
+      0.79
+    ],
+    "file": "portable/heatherhaul/carriers.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Transit cases",
+    "pivot": "ground",
+    "preview": "previews/heatherhaul/carriers.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bfad4929361ea7aaf18d4548359eda75924bb35beae77226ebb9070160d3746e",
+    "sockets_m": {},
+    "source": "source/heatherhaul.py#carriers",
+    "style": "stylized-low-poly",
+    "subcategory": "carriers",
+    "tags": [
+      "ventilation",
+      "slots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "heath"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "heatherhaul.convoy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.142,
+        0.0,
+        -1.146
+      ],
+      [
+        1.142,
+        1.3895,
+        1.90503
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6375,
+          0
+        ],
+        "size": [
+          2.036,
+          1.275,
+          2.193
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hive dray from Heatherhaul   /   Moorland honey",
+    "dimensions_m": [
+      2.284,
+      1.3895,
+      3.05103
+    ],
+    "file": "portable/heatherhaul/convoy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hive dray",
+    "pivot": "ground",
+    "preview": "previews/heatherhaul/convoy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "88cc3f8810084089eef456bcbf4bff74d78eb2de8b1c0473813053abf509e33d",
+    "sockets_m": {},
+    "source": "source/heatherhaul.py#convoy",
+    "style": "stylized-low-poly",
+    "subcategory": "convoy",
+    "tags": [
+      "migration",
+      "wagon"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "heath"
+    ],
+    "triangles": 1076,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "heatherhaul.lift": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.404,
+        0.0,
+        -0.4377
+      ],
+      [
+        0.404,
+        1.51578,
+        0.738
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.564,
+          0
+        ],
+        "size": [
+          0.688,
+          1.128,
+          0.799
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Super dolly from Heatherhaul   /   Moorland honey",
+    "dimensions_m": [
+      0.808,
+      1.51578,
+      1.1757
+    ],
+    "file": "portable/heatherhaul/lift.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Super dolly",
+    "pivot": "ground",
+    "preview": "previews/heatherhaul/lift.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a28c2895ae4f8768942aaf3234f6f99f3b9f132cfa34cad5f34937cd83d26205",
+    "sockets_m": {},
+    "source": "source/heatherhaul.py#lift",
+    "style": "stylized-low-poly",
+    "subcategory": "lift",
+    "tags": [
+      "hive",
+      "mover"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "heath"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "heatherhaul.screens": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.851,
+        0.0,
+        -0.3815
+      ],
+      [
+        0.851,
+        1.6875,
+        0.3815
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8215,
+          0
+        ],
+        "size": [
+          1.531,
+          1.643,
+          0.286
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wind screen from Heatherhaul   /   Moorland honey",
+    "dimensions_m": [
+      1.702,
+      1.6875,
+      0.763
+    ],
+    "file": "portable/heatherhaul/screens.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wind screen",
+    "pivot": "ground",
+    "preview": "previews/heatherhaul/screens.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "afa1f32cd16b4c53078f16e85f3b6b3021be2576c424c6a888709a0673ab50d2",
+    "sockets_m": {},
+    "source": "source/heatherhaul.py#screens",
+    "style": "stylized-low-poly",
+    "subcategory": "screens",
+    "tags": [
+      "slatted",
+      "barrier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "heath"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "heatherhaul.shelter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.233,
+        0.0,
+        -0.7705
+      ],
+      [
+        1.233,
+        2.3295,
+        0.7705
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9955,
+          0
+        ],
+        "size": [
+          2.042,
+          1.991,
+          1.066
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bee lodge from Heatherhaul   /   Moorland honey",
+    "dimensions_m": [
+      2.466,
+      2.3295,
+      1.541
+    ],
+    "file": "portable/heatherhaul/shelter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bee lodge",
+    "pivot": "ground",
+    "preview": "previews/heatherhaul/shelter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c499a3f93f7a93616f41d9f7b4c5ff466bc88129d593c27a1cfa354185b39dc4",
+    "sockets_m": {},
+    "source": "source/heatherhaul.py#shelter",
+    "style": "stylized-low-poly",
+    "subcategory": "shelter",
+    "tags": [
+      "covered",
+      "stands"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "heath"
+    ],
+    "triangles": 320,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "heatherhaul.straps": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.538,
+        0.0,
+        -0.256
+      ],
+      [
+        0.538,
+        1.431,
+        0.256
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.643,
+          0
+        ],
+        "size": [
+          0.916,
+          1.286,
+          0.406
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Webbing spindle from Heatherhaul   /   Moorland honey",
+    "dimensions_m": [
+      1.076,
+      1.431,
+      0.512
+    ],
+    "file": "portable/heatherhaul/straps.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Webbing spindle",
+    "pivot": "ground",
+    "preview": "previews/heatherhaul/straps.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6f0fc66c78bf4e8c9f5bbbcf12bdd83e86d757036a2649d13f94b74fc16b332b",
+    "sockets_m": {},
+    "source": "source/heatherhaul.py#straps",
+    "style": "stylized-low-poly",
+    "subcategory": "straps",
+    "tags": [
+      "tie",
+      "down",
+      "reels"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "heath"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

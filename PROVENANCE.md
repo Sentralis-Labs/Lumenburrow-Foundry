@@ -138,3 +138,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Rosehall | source/rosehall.py, source/mesh.py | Original AI-assisted six manor seats with embroidered backs, brass trim and red bolsters. |
 | Strikebay | source/strikebay.py, source/mesh.py | Original AI-assisted modular bowling lane, ten-pin deck and house ball fixtures. |
 | Cueclub | source/cueclub.py, source/mesh.py | Original AI-assisted billiard table and lounge furniture with cues and scoring beads. |
+| Heatherhaul | source/heatherhaul.py, source/mesh.py | Original AI-assisted traveling apiary loads and mobile hive equipment. |
+| Bellheath | source/bellheath.py, source/mesh.py | Original AI-assisted heath flowers, cotton grass, exposed peat and granite. |
