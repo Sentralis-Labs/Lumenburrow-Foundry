@@ -48,6 +48,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Seedplot | source/seedplot.py | Original AI-assisted garden prop sprites drawn on a pixel grid with a derived atlas. |
 | Craftfolk | source/craftfolk.py | Original AI-assisted village worker sprites drawn on a pixel grid with a derived atlas. |
 | Boughbell | source/boughbell.py | Original AI-assisted orchard trees, pollinators and harvest sprites drawn on a pixel grid with a derived atlas. |
+| Brookcast | source/brookcast.py | Original AI-assisted river fishing and freshwater wildlife sprites drawn on a pixel grid with a derived atlas. |
 | Pantry Row | source/pantry.py | Original AI-assisted provisions drawn on a pixel grid with a derived atlas. |
 | Bookhaven | source/bookhaven.py, source/mesh.py | Original AI-assisted library furnishings in walnut and brass. |
 | Gilden | source/gilden.py, source/mesh.py | Original AI-assisted modular shop facades. |
