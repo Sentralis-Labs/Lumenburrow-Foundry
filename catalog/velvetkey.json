@@ -1,0 +1,439 @@
+{
+  "velvetkey.bar": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5835,
+        0.0,
+        -0.375
+      ],
+      [
+        0.5835,
+        1.2475,
+        0.426
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.43,
+          0
+        ],
+        "size": [
+          1.108,
+          0.86,
+          0.706
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Minibar from Velvetkey   /   Boulevard hotel",
+    "dimensions_m": [
+      1.167,
+      1.2475,
+      0.801
+    ],
+    "file": "portable/velvetkey/bar.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Minibar",
+    "pivot": "ground",
+    "preview": "previews/velvetkey/bar.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "db3b4bf2ea2a09e5b5a6991bde8458280ff6465858c5a19122811a1691963757",
+    "sockets_m": {},
+    "source": "source/velvetkey.py#bar",
+    "style": "stylized-low-poly",
+    "subcategory": "bar",
+    "tags": [
+      "fluted",
+      "doors"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 416,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "velvetkey.bed": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.039,
+        0.0,
+        -1.1535
+      ],
+      [
+        1.039,
+        1.4885,
+        1.1175
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.34,
+          0.061
+        ],
+        "size": [
+          1.977,
+          0.68,
+          2.123
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.724,
+          -1.062
+        ],
+        "size": [
+          2.079,
+          1.448,
+          0.169
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Channel bed from Velvetkey   /   Boulevard hotel",
+    "dimensions_m": [
+      2.078,
+      1.4885,
+      2.271
+    ],
+    "file": "portable/velvetkey/bed.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Channel bed",
+    "pivot": "ground",
+    "preview": "previews/velvetkey/bed.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cf9d5f35b949079ab6fe557aee3d20f88c4fd702f703c1c9dfc6020fcf6bf5a2",
+    "sockets_m": {},
+    "source": "source/velvetkey.py#bed",
+    "style": "stylized-low-poly",
+    "subcategory": "bed",
+    "tags": [
+      "fluted",
+      "headboard"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "velvetkey.call": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.336,
+        0,
+        -0.336
+      ],
+      [
+        0.336,
+        0.93349,
+        0.336
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3545,
+          0
+        ],
+        "size": [
+          0.583,
+          0.709,
+          0.588
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Telephone table from Velvetkey   /   Boulevard hotel",
+    "dimensions_m": [
+      0.672,
+      0.93349,
+      0.672
+    ],
+    "file": "portable/velvetkey/call.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Telephone table",
+    "pivot": "ground",
+    "preview": "previews/velvetkey/call.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "166886c8e0a4ac52d7580ca55822b2fd3dae0f70dc0ee4947530ea6a922bc7fb",
+    "sockets_m": {},
+    "source": "source/velvetkey.py#call",
+    "style": "stylized-low-poly",
+    "subcategory": "call",
+    "tags": [
+      "rotary",
+      "phone"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 332,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "velvetkey.nook": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.794,
+        0.0,
+        -0.404
+      ],
+      [
+        0.797,
+        1.46,
+        0.404
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.397,
+          0
+        ],
+        "size": [
+          1.543,
+          0.794,
+          0.8
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Writing nook from Velvetkey   /   Boulevard hotel",
+    "dimensions_m": [
+      1.591,
+      1.46,
+      0.808
+    ],
+    "file": "portable/velvetkey/nook.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Writing nook",
+    "pivot": "ground",
+    "preview": "previews/velvetkey/nook.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1490ddb6911018565110d6d40ef8e8502e5a936dd9e195c6e55380990b97005f",
+    "sockets_m": {},
+    "source": "source/velvetkey.py#nook",
+    "style": "stylized-low-poly",
+    "subcategory": "nook",
+    "tags": [
+      "stationery"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 236,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "velvetkey.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.447,
+        0.0,
+        -0.345
+      ],
+      [
+        0.447,
+        0.6375,
+        0.345
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3155,
+          0
+        ],
+        "size": [
+          0.856,
+          0.631,
+          0.578
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Luggage stand from Velvetkey   /   Boulevard hotel",
+    "dimensions_m": [
+      0.894,
+      0.6375,
+      0.69
+    ],
+    "file": "portable/velvetkey/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Luggage stand",
+    "pivot": "ground",
+    "preview": "previews/velvetkey/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7b6abf40235849c0d4fabcd8f44e4fc791b0b518d1d73ae4324b7d052155e1b0",
+    "sockets_m": {},
+    "source": "source/velvetkey.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "web",
+      "straps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "velvetkey.trolley": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.423,
+        0.0,
+        -0.32831
+      ],
+      [
+        0.423,
+        1.113,
+        0.32831
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.453,
+          0
+        ],
+        "size": [
+          0.829,
+          0.906,
+          0.604
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Service trolley from Velvetkey   /   Boulevard hotel",
+    "dimensions_m": [
+      0.846,
+      1.113,
+      0.65662
+    ],
+    "file": "portable/velvetkey/trolley.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Service trolley",
+    "pivot": "ground",
+    "preview": "previews/velvetkey/trolley.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0b837b182d8d257de2c7169d977346d7bc47dec853dbf3c89f0f708b37736c58",
+    "sockets_m": {},
+    "source": "source/velvetkey.py#trolley",
+    "style": "stylized-low-poly",
+    "subcategory": "trolley",
+    "tags": [
+      "covered",
+      "dish"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 660,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

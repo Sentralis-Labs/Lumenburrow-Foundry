@@ -1,0 +1,415 @@
+{
+  "fancrest.bell": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.106,
+        0,
+        -0.106
+      ],
+      [
+        0.106,
+        0.136,
+        0.106
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Counter bell from Fancrest   /   Boulevard hotel",
+    "dimensions_m": [
+      0.212,
+      0.136,
+      0.212
+    ],
+    "file": "portable/fancrest/bell.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Counter bell",
+    "pivot": "ground",
+    "preview": "previews/fancrest/bell.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fa19749216d3f743d340553b8277f4d386247f382ef932ab9ad8492b8824a65b",
+    "sockets_m": {},
+    "source": "source/fancrest.py#bell",
+    "style": "stylized-low-poly",
+    "subcategory": "bell",
+    "tags": [
+      "domed",
+      "brass"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 340,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fancrest.cart": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.631,
+        0.0,
+        -0.4135
+      ],
+      [
+        0.631,
+        2.046,
+        0.4135
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7615,
+          0
+        ],
+        "size": [
+          1.219,
+          1.523,
+          0.777
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bellhop trolley from Fancrest   /   Boulevard hotel",
+    "dimensions_m": [
+      1.262,
+      2.046,
+      0.827
+    ],
+    "file": "portable/fancrest/cart.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bellhop trolley",
+    "pivot": "ground",
+    "preview": "previews/fancrest/cart.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "770eeb0e861943c8e80d80c28103140a8e7eda0fd88dc090e898d6ca43ce141f",
+    "sockets_m": {},
+    "source": "source/fancrest.py#cart",
+    "style": "stylized-low-poly",
+    "subcategory": "cart",
+    "tags": [
+      "arched",
+      "rail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 636,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fancrest.desk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.579,
+        0.0,
+        -0.468
+      ],
+      [
+        1.579,
+        1.1715,
+        0.468
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5035,
+          0
+        ],
+        "size": [
+          3.144,
+          1.007,
+          0.86
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reception desk from Fancrest   /   Boulevard hotel",
+    "dimensions_m": [
+      3.158,
+      1.1715,
+      0.936
+    ],
+    "file": "portable/fancrest/desk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reception desk",
+    "pivot": "ground",
+    "preview": "previews/fancrest/desk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3a0bb3010af9a8b1e73b35ede9259c23cf4e977098c3948224254c1a55ad4c43",
+    "sockets_m": {},
+    "source": "source/fancrest.py#desk",
+    "style": "stylized-low-poly",
+    "subcategory": "desk",
+    "tags": [
+      "sunburst",
+      "panels"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 876,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fancrest.divider": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1285,
+        0.0,
+        -0.1705
+      ],
+      [
+        1.1285,
+        2.31087,
+        0.1705
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9835,
+          0
+        ],
+        "size": [
+          2.214,
+          1.967,
+          0.161
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Scallop screen from Fancrest   /   Boulevard hotel",
+    "dimensions_m": [
+      2.257,
+      2.31087,
+      0.341
+    ],
+    "file": "portable/fancrest/divider.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Scallop screen",
+    "pivot": "ground",
+    "preview": "previews/fancrest/divider.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f7ebf3f824e79dd0e0f6d9bad1f9c2da12108dc1894e9e6c2623fcd9c49055c9",
+    "sockets_m": {},
+    "source": "source/fancrest.py#divider",
+    "style": "stylized-low-poly",
+    "subcategory": "divider",
+    "tags": [
+      "fluted",
+      "brass"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 1104,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fancrest.guide": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5155,
+        0.0,
+        -0.3075
+      ],
+      [
+        0.5155,
+        2.025,
+        0.3075
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.876,
+          0
+        ],
+        "size": [
+          0.921,
+          1.752,
+          0.269
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lobby directory from Fancrest   /   Boulevard hotel",
+    "dimensions_m": [
+      1.031,
+      2.025,
+      0.615
+    ],
+    "file": "portable/fancrest/guide.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lobby directory",
+    "pivot": "ground",
+    "preview": "previews/fancrest/guide.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "63f34ef1713ea9f973cae1324d72b0b116a35f77184fc78a20d3cf0a4f3c798d",
+    "sockets_m": {},
+    "source": "source/fancrest.py#guide",
+    "style": "stylized-low-poly",
+    "subcategory": "guide",
+    "tags": [
+      "floor",
+      "arrows"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fancrest.mail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9725,
+        0.0,
+        -0.192
+      ],
+      [
+        0.9725,
+        2.219,
+        0.192
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.081,
+          0
+        ],
+        "size": [
+          1.941,
+          2.162,
+          0.338
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mail slots from Fancrest   /   Boulevard hotel",
+    "dimensions_m": [
+      1.945,
+      2.219,
+      0.384
+    ],
+    "file": "portable/fancrest/mail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mail slots",
+    "pivot": "ground",
+    "preview": "previews/fancrest/mail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c5e09d3df3daed33dd0d8cd417382dc035097001d98a42fc810bf228c276be71",
+    "sockets_m": {},
+    "source": "source/fancrest.py#mail",
+    "style": "stylized-low-poly",
+    "subcategory": "mail",
+    "tags": [
+      "brass",
+      "tags"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 948,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

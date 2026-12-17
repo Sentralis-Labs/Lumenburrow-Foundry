@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Velvetkey](showcase/velvetkey-v0.1.0-contact-sheet.png) · [Models](portable/velvetkey) · [Demo](previews/velvetkey/velvetkey-v0.1.0-preview.png) · [Guide](docs/VELVETKEY.md)
+
+[Fancrest](showcase/fancrest-v0.1.0-contact-sheet.png) · [Models](portable/fancrest) · [Demo](previews/fancrest/fancrest-v0.1.0-preview.png) · [Guide](docs/FANCREST.md)
+
 [Hazelbend](showcase/hazelbend-v0.1.0-contact-sheet.png) · [Models](portable/hazelbend) · [Demo](previews/hazelbend/hazelbend-v0.1.0-preview.png) · [Guide](docs/HAZELBEND.md)
 
 [Bowhall](showcase/bowhall-v0.1.0-contact-sheet.png) · [Models](portable/bowhall) · [Demo](previews/bowhall/bowhall-v0.1.0-preview.png) · [Guide](docs/BOWHALL.md)

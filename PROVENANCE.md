@@ -253,3 +253,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Hazelbend | source/hazelbend.py, source/mesh.py | Original AI-assisted wattle and daub panels, bound rods and plastering yard props. |
 | Clayhive | source/clayhive.py | Original AI-assisted sixteen ant dungeon sprites drawn on a pixel grid with a derived atlas. |
 | Reedgable | source/reedgable.py | Original AI-assisted sixteen cruck cottage and plastering yard sprites drawn on a pixel grid with a derived atlas. |
+| Fancrest | source/fancrest.py, source/mesh.py | Original AI-assisted teal and brass Art Deco hotel lobby furniture. |
+| Velvetkey | source/velvetkey.py, source/mesh.py | Original AI-assisted matching hotel guest suite furniture and service props. |
