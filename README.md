@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Oarholt](showcase/oarholt-v0.1.0-contact-sheet.png) · [Models](portable/oarholt) · [Demo](previews/oarholt/oarholt-v0.1.0-preview.png) · [Guide](docs/OARHOLT.md)
+
 [Goldskein](showcase/goldskein-v0.1.0-contact-sheet.png) · [Models](portable/goldskein) · [Demo](previews/goldskein/goldskein-v0.1.0-preview.png) · [Guide](docs/GOLDSKEIN.md)
 
 [Stagfold](showcase/stagfold-v0.1.0-contact-sheet.png) · [Models](portable/stagfold) · [Demo](previews/stagfold/stagfold-v0.1.0-preview.png) · [Guide](docs/STAGFOLD.md)
