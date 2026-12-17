@@ -1,0 +1,608 @@
+{
+  "vaultstep.bank": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0335,
+        0.0,
+        -0.736
+      ],
+      [
+        1.0335,
+        2.1435,
+        0.739
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          0.648
+        ],
+        "size": [
+          1.959,
+          0.359,
+          0.403
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.54,
+          0.591
+        ],
+        "size": [
+          1.959,
+          0.359,
+          0.403
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.8999999999999999,
+          0.419
+        ],
+        "size": [
+          1.959,
+          0.359,
+          0.403
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.26,
+          0.19
+        ],
+        "size": [
+          1.959,
+          0.359,
+          0.403
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.6199999999999999,
+          -0.121
+        ],
+        "size": [
+          1.959,
+          0.359,
+          0.403
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.9799999999999998,
+          -0.436
+        ],
+        "size": [
+          1.959,
+          0.359,
+          0.403
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Launch bank from Vaultstep   /   Parkour yard",
+    "dimensions_m": [
+      2.067,
+      2.1435,
+      1.475
+    ],
+    "file": "portable/vaultstep/bank.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Launch bank",
+    "pivot": "ground",
+    "preview": "previews/vaultstep/bank.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2b3a0991cceb95b77b079941eadb1290c86d76b5c9b96ddf17e836f4f4a0aed5",
+    "sockets_m": {},
+    "source": "source/vaultstep.py#bank",
+    "style": "stylized-low-poly",
+    "subcategory": "bank",
+    "tags": [
+      "wall",
+      "run"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 136,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultstep.bars": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.886,
+        0.0,
+        -1.501
+      ],
+      [
+        0.886,
+        2.46207,
+        1.501
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.702,
+          1.192,
+          -1.317
+        ],
+        "size": [
+          0.184,
+          2.384,
+          0.184
+        ]
+      },
+      {
+        "center": [
+          -0.702,
+          1.192,
+          1.317
+        ],
+        "size": [
+          0.184,
+          2.384,
+          0.184
+        ]
+      },
+      {
+        "center": [
+          0.702,
+          1.192,
+          -1.317
+        ],
+        "size": [
+          0.184,
+          2.384,
+          0.184
+        ]
+      },
+      {
+        "center": [
+          0.702,
+          1.192,
+          1.317
+        ],
+        "size": [
+          0.184,
+          2.384,
+          0.184
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.382,
+          0
+        ],
+        "size": [
+          1.594,
+          0.163,
+          2.799
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Traverse bars from Vaultstep   /   Parkour yard",
+    "dimensions_m": [
+      1.772,
+      2.46207,
+      3.002
+    ],
+    "file": "portable/vaultstep/bars.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Traverse bars",
+    "pivot": "ground",
+    "preview": "previews/vaultstep/bars.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d4de4114517b4f8eee97f38732446509b1e6ea508396f3d6b20d1f3623236aae",
+    "sockets_m": {},
+    "source": "source/vaultstep.py#bars",
+    "style": "stylized-low-poly",
+    "subcategory": "bars",
+    "tags": [
+      "overhead",
+      "rungs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultstep.beam": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.425,
+        0.0,
+        -0.346
+      ],
+      [
+        1.425,
+        0.6745,
+        0.346
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3255,
+          0
+        ],
+        "size": [
+          2.842,
+          0.651,
+          0.183
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Precision beam from Vaultstep   /   Parkour yard",
+    "dimensions_m": [
+      2.85,
+      0.6745,
+      0.692
+    ],
+    "file": "portable/vaultstep/beam.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Precision beam",
+    "pivot": "ground",
+    "preview": "previews/vaultstep/beam.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e0a655b439f4469abba301da1812048f3d8c64ce2802ab29e77b3faa81c9a5bb",
+    "sockets_m": {},
+    "source": "source/vaultstep.py#beam",
+    "style": "stylized-low-poly",
+    "subcategory": "beam",
+    "tags": [
+      "balance",
+      "strip"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultstep.stride": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.808,
+        0,
+        -0.563
+      ],
+      [
+        1.808,
+        0.576,
+        0.563
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.504,
+          0.177,
+          -0.259
+        ],
+        "size": [
+          0.477,
+          0.354,
+          0.477
+        ]
+      },
+      {
+        "center": [
+          -0.752,
+          0.23249999999999998,
+          0.259
+        ],
+        "size": [
+          0.477,
+          0.46499999999999997,
+          0.477
+        ]
+      },
+      {
+        "center": [
+          0.0,
+          0.288,
+          -0.259
+        ],
+        "size": [
+          0.477,
+          0.576,
+          0.477
+        ]
+      },
+      {
+        "center": [
+          0.752,
+          0.177,
+          0.259
+        ],
+        "size": [
+          0.477,
+          0.354,
+          0.477
+        ]
+      },
+      {
+        "center": [
+          1.504,
+          0.23249999999999998,
+          -0.259
+        ],
+        "size": [
+          0.477,
+          0.46499999999999997,
+          0.477
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stride posts from Vaultstep   /   Parkour yard",
+    "dimensions_m": [
+      3.616,
+      0.576,
+      1.126
+    ],
+    "file": "portable/vaultstep/stride.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stride posts",
+    "pivot": "ground",
+    "preview": "previews/vaultstep/stride.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "272ca9d0cbc3b59025e09c68a1ee76e8eff24da21beedede9aff78ce999a422c",
+    "sockets_m": {},
+    "source": "source/vaultstep.py#stride",
+    "style": "stylized-low-poly",
+    "subcategory": "stride",
+    "tags": [
+      "stepping",
+      "pads"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 760,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultstep.tunnel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9145,
+        0.0,
+        -1.1545
+      ],
+      [
+        0.9145,
+        1.262,
+        1.1545
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.814,
+          0.539,
+          0
+        ],
+        "size": [
+          0.173,
+          1.078,
+          2.194
+        ]
+      },
+      {
+        "center": [
+          0.814,
+          0.539,
+          0
+        ],
+        "size": [
+          0.173,
+          1.078,
+          2.194
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.155,
+          0
+        ],
+        "size": [
+          1.766,
+          0.15,
+          2.187
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crawl tunnel from Vaultstep   /   Parkour yard",
+    "dimensions_m": [
+      1.829,
+      1.262,
+      2.309
+    ],
+    "file": "portable/vaultstep/tunnel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crawl tunnel",
+    "pivot": "ground",
+    "preview": "previews/vaultstep/tunnel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ad01b5e598796fa2119feecc17ba2c651079a3472b864d2fac498a963243fdc2",
+    "sockets_m": {},
+    "source": "source/vaultstep.py#tunnel",
+    "style": "stylized-low-poly",
+    "subcategory": "tunnel",
+    "tags": [
+      "low",
+      "passage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultstep.vault": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.874,
+        0.0,
+        -0.474
+      ],
+      [
+        0.874,
+        1.106,
+        0.48726
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.552,
+          0
+        ],
+        "size": [
+          1.64,
+          1.104,
+          0.864
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Vault box from Vaultstep   /   Parkour yard",
+    "dimensions_m": [
+      1.748,
+      1.106,
+      0.96126
+    ],
+    "file": "portable/vaultstep/vault.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Vault box",
+    "pivot": "ground",
+    "preview": "previews/vaultstep/vault.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8da7cce2bda3413f72c02b517ca78e1bc57cd21137bdf6955e0c6098f6c48af9",
+    "sockets_m": {},
+    "source": "source/vaultstep.py#vault",
+    "style": "stylized-low-poly",
+    "subcategory": "vault",
+    "tags": [
+      "stacked",
+      "horse"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

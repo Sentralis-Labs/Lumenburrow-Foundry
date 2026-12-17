@@ -1,0 +1,425 @@
+{
+  "gripstone.belay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.507,
+        0.0,
+        -0.4845
+      ],
+      [
+        0.507,
+        3.8855,
+        0.64333
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.934,
+          0
+        ],
+        "size": [
+          0.744,
+          3.868,
+          0.769
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Auto belay from Gripstone   /   Boulder gym",
+    "dimensions_m": [
+      1.014,
+      3.8855,
+      1.12783
+    ],
+    "file": "portable/gripstone/belay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Auto belay",
+    "pivot": "ground",
+    "preview": "previews/gripstone/belay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5607a4a1ffe6cd2ddc791e1bc1892fcc33ab4969c9f46732117ef2247b321e5b",
+    "sockets_m": {},
+    "source": "source/gripstone.py#belay",
+    "style": "stylized-low-poly",
+    "subcategory": "belay",
+    "tags": [
+      "retractor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gripstone.board": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6345,
+        0.0,
+        -0.3005
+      ],
+      [
+        0.6345,
+        2.0485,
+        0.3005
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.014,
+          0
+        ],
+        "size": [
+          1.246,
+          2.028,
+          0.24
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Route grades from Gripstone   /   Boulder gym",
+    "dimensions_m": [
+      1.269,
+      2.0485,
+      0.601
+    ],
+    "file": "portable/gripstone/board.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Route grades",
+    "pivot": "ground",
+    "preview": "previews/gripstone/board.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b491d5e24bacf9d7ae3e52a37c6b753af151e36985f4cc23be371d2828736f0e",
+    "sockets_m": {},
+    "source": "source/gripstone.py#board",
+    "style": "stylized-low-poly",
+    "subcategory": "board",
+    "tags": [
+      "difficulty",
+      "board"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gripstone.chalkpot": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.56303,
+        0,
+        -0.37662
+      ],
+      [
+        0.56303,
+        1.56633,
+        0.37662
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.531,
+          0
+        ],
+        "size": [
+          0.597,
+          1.062,
+          0.592
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chalk bucket from Gripstone   /   Boulder gym",
+    "dimensions_m": [
+      1.12606,
+      1.56633,
+      0.75324
+    ],
+    "file": "portable/gripstone/chalkpot.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chalk bucket",
+    "pivot": "ground",
+    "preview": "previews/gripstone/chalkpot.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8e5d74a4143c638d8a72cb96e51726e81c8beb4924c1028dfe4071648d4a8164",
+    "sockets_m": {},
+    "source": "source/gripstone.py#chalkpot",
+    "style": "stylized-low-poly",
+    "subcategory": "chalkpot",
+    "tags": [
+      "brushes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gripstone.kiosk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.696,
+        0.0,
+        -0.297
+      ],
+      [
+        0.696,
+        1.8315,
+        0.297
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.895,
+          0
+        ],
+        "size": [
+          1.33,
+          1.79,
+          0.583
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shoe rental from Gripstone   /   Boulder gym",
+    "dimensions_m": [
+      1.392,
+      1.8315,
+      0.594
+    ],
+    "file": "portable/gripstone/kiosk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shoe rental",
+    "pivot": "ground",
+    "preview": "previews/gripstone/kiosk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c3609d3da0f118a01aa001ac5a3546959583bda15282ab1339f1366464eb5d36",
+    "sockets_m": {},
+    "source": "source/gripstone.py#kiosk",
+    "style": "stylized-low-poly",
+    "subcategory": "kiosk",
+    "tags": [
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 972,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gripstone.pads": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.654,
+        0.0,
+        -0.906
+      ],
+      [
+        1.654,
+        0.26,
+        0.9385
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1235,
+          0
+        ],
+        "size": [
+          3.308,
+          0.247,
+          1.811
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Landing mats from Gripstone   /   Boulder gym",
+    "dimensions_m": [
+      3.308,
+      0.26,
+      1.8445
+    ],
+    "file": "portable/gripstone/pads.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Landing mats",
+    "pivot": "ground",
+    "preview": "previews/gripstone/pads.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d4a4a914d564f5b469eb35c84a2ed9bf0066b818e9a7fa00bcbe0aa7dc630fd2",
+    "sockets_m": {},
+    "source": "source/gripstone.py#pads",
+    "style": "stylized-low-poly",
+    "subcategory": "pads",
+    "tags": [
+      "crash",
+      "pads"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gripstone.wall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.638,
+        0,
+        -0.497
+      ],
+      [
+        1.638,
+        3.408,
+        1.04853
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.702,
+          0
+        ],
+        "size": [
+          3.273,
+          3.404,
+          0.872
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Boulder overhang from Gripstone   /   Boulder gym",
+    "dimensions_m": [
+      3.276,
+      3.408,
+      1.54553
+    ],
+    "file": "portable/gripstone/wall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Boulder overhang",
+    "pivot": "ground",
+    "preview": "previews/gripstone/wall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "16904de6e6d0175d57cf1c36f57de4ee61a604337dc9e44e0e1316b6ae9de280",
+    "sockets_m": {},
+    "source": "source/gripstone.py#wall",
+    "style": "stylized-low-poly",
+    "subcategory": "wall",
+    "tags": [
+      "holds",
+      "routes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

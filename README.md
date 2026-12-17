@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Vaultstep](showcase/vaultstep-v0.1.0-contact-sheet.png) · [Models](portable/vaultstep) · [Demo](previews/vaultstep/vaultstep-v0.1.0-preview.png) · [Guide](docs/VAULTSTEP.md)
+
+[Gripstone](showcase/gripstone-v0.1.0-contact-sheet.png) · [Models](portable/gripstone) · [Demo](previews/gripstone/gripstone-v0.1.0-preview.png) · [Guide](docs/GRIPSTONE.md)
+
 [Dustbloom](showcase/dustbloom-v0.1.0-contact-sheet.png) · [Models](portable/dustbloom) · [Demo](previews/dustbloom/dustbloom-v0.1.0-preview.png) · [Guide](docs/DUSTBLOOM.md)
 
 [Ochregap](showcase/ochregap-v0.1.0-contact-sheet.png) · [Models](portable/ochregap) · [Demo](previews/ochregap/ochregap-v0.1.0-preview.png) · [Guide](docs/OCHREGAP.md)

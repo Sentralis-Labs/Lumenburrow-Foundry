@@ -336,6 +336,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Hidefair | source/hidefair.py, source/mesh.py | Original AI-assisted sandal stall, boot displays and leather goods. |
 | Ochregap | source/ochregap.py, source/mesh.py | Original AI-assisted stratified sandstone canyon, arch, overlook and steps. |
 | Dustbloom | source/dustbloom.py, source/mesh.py | Original AI-assisted desert shrubs, flowering plants and mesquite. |
+| Gripstone | source/gripstone.py, source/mesh.py | Original AI-assisted indoor climbing fixtures, wall and landing mats. |
+| Vaultstep | source/vaultstep.py, source/mesh.py | Original AI-assisted urban parkour obstacles and traverse bars. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
