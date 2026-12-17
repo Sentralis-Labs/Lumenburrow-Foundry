@@ -126,6 +126,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Alderpad | source/alderpad.py, source/mesh.py | Original AI-assisted six statically posed woodland animals. |
 | Vaultwater | source/vaultwater.py, source/mesh.py | Original AI-assisted ruined aqueduct with inspection walkway. |
 | Embercopse | source/embercopse.py, source/mesh.py | Original AI-assisted charcoal clearing and timber processing tools. |
+| Irisrun | source/irisrun.py, source/mesh.py | Original AI-assisted canal garden with a curved timber crossing. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
