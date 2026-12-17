@@ -10,6 +10,8 @@ from tools.rights import check_record
 from tools.validate import png
 
 MODEL_FOLDERS = frozenset("""
+pingkin
+chordsink
 honeyturn
 caneshade
 rainfold
@@ -115,6 +117,8 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "pingkin": ("pingkin.json", "0.1.0"),
+    "chordsink": ("chordsink.json", "0.1.0"),
     "syruprow": ("syruprow.json", "0.1.0"),
     "limbcrest": ("limbcrest.json", "0.1.0"),
     "honeyturn": ("honeyturn.json", "0.1.0"),
