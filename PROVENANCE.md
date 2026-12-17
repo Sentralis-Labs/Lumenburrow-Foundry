@@ -83,3 +83,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Olivefold | source/olivefold.py, source/mesh.py | Original AI-assisted olive orchard trees, dry terrace steps and harvest tools. |
 | Matstone | source/matstone.py, source/mesh.py | Original AI-assisted stone olive mill, screw press, filling and settling fixtures. |
 | Poolhiss | source/poolhiss.py | Original AI-assisted four thermal cavern animation loops drawn on a pixel grid with a derived atlas. |
+| Peatwalk | source/peatwalk.py | Original AI-assisted sixteen peat and corduroy road tiles drawn on a pixel grid with a derived atlas. |
