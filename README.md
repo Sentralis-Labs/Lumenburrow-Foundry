@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Kitespur](showcase/kitespur-v0.1.0-contact-sheet.png) · [Models](portable/kitespur) · [Demo](previews/kitespur/kitespur-v0.1.0-preview.png) · [Guide](docs/KITESPUR.md)
+
 [Cragvow](showcase/cragvow-v0.1.0-contact-sheet.png) · [Models](portable/cragvow) · [Demo](previews/cragvow/cragvow-v0.1.0-preview.png) · [Guide](docs/CRAGVOW.md)
 
 [Underspill](showcase/underspill-v0.1.0-contact-sheet.png) · [Models](portable/underspill) · [Demo](previews/underspill/underspill-v0.1.0-preview.png) · [Guide](docs/UNDERSPILL.md)
