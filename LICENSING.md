@@ -165,6 +165,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Seedfoot | source/seedfoot.py, source/mesh.py | Original AI-assisted orchard wildlife models. |
 | Barterhall | source/barterhall.py, source/mesh.py | Original AI-assisted covered timber market bays and stall furnishings. |
 | Sedgehide | source/sedgehide.py, source/mesh.py | Original AI-assisted birdwatching shelter and marsh decking. |
+| Hoofwell | source/hoofwell.py, source/mesh.py | Original AI-assisted farrier tools and wheeled forge. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
