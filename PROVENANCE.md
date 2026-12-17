@@ -162,3 +162,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Crownwhirl | source/crownwhirl.py, source/mesh.py | Original AI-assisted striped carousel pavilion with queue and ticket fixtures. |
 | Clayvista | source/clayvista.py | Original AI-assisted sixteen dryland village structures, plantings, keeper and court furnishings drawn on a pixel grid with a derived atlas. |
 | Hearthcap | source/hearthcap.py | Original AI-assisted sixteen mushroom inn and woodland pantry sprites drawn on a pixel grid with a derived atlas. |
+| Loomvale | source/loomvale.py | Original AI-assisted sixteen mulberry orchard and silk workshop sprites drawn on a pixel grid with a derived atlas. |

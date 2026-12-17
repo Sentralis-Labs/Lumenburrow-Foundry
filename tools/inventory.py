@@ -178,6 +178,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+loomvale
 hearthcap
 clayvista
 ridespur
@@ -246,6 +247,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "loomvale": ("loomvale.json", "0.1.0"),
     "hearthcap": ("hearthcap.json", "0.1.0"),
     "clayvista": ("clayvista.json", "0.1.0"),
     "crownwhirl": ("crownwhirl.json", "0.1.0"),
@@ -1307,6 +1309,9 @@ def audit(base):
     hearthcap = "portable/hearthcap/atlas.png"
     png(hearthcap, (512,32))
     claim(files, hearthcap, "hearthcap atlas")
+    loomvale = "portable/loomvale/atlas.png"
+    png(loomvale, (512,32))
+    claim(files, loomvale, "loomvale atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
