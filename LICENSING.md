@@ -324,6 +324,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Sapstitch | source/sapstitch.py, source/mesh.py | Original AI-assisted canopy workshop tools and beetle tack. |
 | Deepfare | source/deepfare.py, source/mesh.py | Original AI-assisted cable-hauled passenger tram and cliff station. |
 | Prismhush | source/prismhush.py, source/mesh.py | Original AI-assisted crystal formations, mineral shelf and root colony. |
+| Pressbay | source/pressbay.py, source/mesh.py | Original AI-assisted commercial dry cleaning equipment and garment handling fixtures. |
+| Pinlane | source/pinlane.py, source/mesh.py | Original AI-assisted alterations studio equipment and fitting accessories. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
