@@ -1,0 +1,427 @@
+{
+  "rosechapel.bed": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0695,
+        0.0,
+        -0.507
+      ],
+      [
+        1.0695,
+        0.69309,
+        0.507
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3005,
+          0
+        ],
+        "size": [
+          2.095,
+          0.601,
+          0.977
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Physic bed from Rosechapel   /   Abbey garden",
+    "dimensions_m": [
+      2.139,
+      0.69309,
+      1.014
+    ],
+    "file": "portable/rosechapel/bed.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Physic bed",
+    "pivot": "ground",
+    "preview": "previews/rosechapel/bed.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "58164168073b9585cedaf25ec76384589ceb8dbf35b759e447dba9d51f6b16f1",
+    "sockets_m": {},
+    "source": "source/rosechapel.py#bed",
+    "style": "stylized-low-poly",
+    "subcategory": "bed",
+    "tags": [
+      "garden",
+      "herbs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "garden"
+    ],
+    "triangles": 924,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rosechapel.fountain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.94,
+        0,
+        -0.94
+      ],
+      [
+        0.94,
+        1.589,
+        0.94
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.365,
+          0
+        ],
+        "size": [
+          1.502,
+          0.73,
+          1.512
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cloister fountain from Rosechapel   /   Abbey garden",
+    "dimensions_m": [
+      1.88,
+      1.589,
+      1.88
+    ],
+    "file": "portable/rosechapel/fountain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cloister fountain",
+    "pivot": "ground",
+    "preview": "previews/rosechapel/fountain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ab6f1794fc5ebb2eb00729a8e33845c5792ec921863c5312de4823a11d0ffeb9",
+    "sockets_m": {},
+    "source": "source/rosechapel.py#fountain",
+    "style": "stylized-low-poly",
+    "subcategory": "fountain",
+    "tags": [
+      "water",
+      "tiers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "garden"
+    ],
+    "triangles": 524,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rosechapel.lavender": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.32673,
+        0,
+        -0.35013
+      ],
+      [
+        0.30437,
+        0.894,
+        0.32151
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Lavender bush from Rosechapel   /   Abbey garden",
+    "dimensions_m": [
+      0.6311,
+      0.894,
+      0.67164
+    ],
+    "file": "portable/rosechapel/lavender.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lavender bush",
+    "pivot": "ground",
+    "preview": "previews/rosechapel/lavender.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "29d8c21e0fa7fcaa2b5ab1523b01c1297ad9c973a2ef7fac00347a1f9b289055",
+    "sockets_m": {},
+    "source": "source/rosechapel.py#lavender",
+    "style": "stylized-low-poly",
+    "subcategory": "lavender",
+    "tags": [
+      "purple",
+      "flowers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "garden"
+    ],
+    "triangles": 584,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rosechapel.roses": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.22061,
+        0.0,
+        -0.2275
+      ],
+      [
+        1.20531,
+        2.87704,
+        0.279
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.976,
+          1.171,
+          0
+        ],
+        "size": [
+          0.376,
+          2.342,
+          0.454
+        ]
+      },
+      {
+        "center": [
+          0.976,
+          1.171,
+          0
+        ],
+        "size": [
+          0.376,
+          2.342,
+          0.454
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rose arch from Rosechapel   /   Abbey garden",
+    "dimensions_m": [
+      2.42592,
+      2.87704,
+      0.5065
+    ],
+    "file": "portable/rosechapel/roses.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rose arch",
+    "pivot": "ground",
+    "preview": "previews/rosechapel/roses.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a134031d4085c6e71f5bf1b0bc5c4f2198efbe7297ad5d181113f682e23b4b7b",
+    "sockets_m": {},
+    "source": "source/rosechapel.py#roses",
+    "style": "stylized-low-poly",
+    "subcategory": "roses",
+    "tags": [
+      "flower",
+      "gate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "garden"
+    ],
+    "triangles": 1128,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rosechapel.seedlings": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5445,
+        0.0,
+        -0.3465
+      ],
+      [
+        0.5445,
+        0.61109,
+        0.3465
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2475,
+          0
+        ],
+        "size": [
+          1.065,
+          0.495,
+          0.643
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Seedling flat from Rosechapel   /   Abbey garden",
+    "dimensions_m": [
+      1.089,
+      0.61109,
+      0.693
+    ],
+    "file": "portable/rosechapel/seedlings.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Seedling flat",
+    "pivot": "ground",
+    "preview": "previews/rosechapel/seedlings.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "89924d63a7297daffc2466ac9176908a805e7d206b65d61f862835ebed01135f",
+    "sockets_m": {},
+    "source": "source/rosechapel.py#seedlings",
+    "style": "stylized-low-poly",
+    "subcategory": "seedlings",
+    "tags": [
+      "pots",
+      "tray"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "garden"
+    ],
+    "triangles": 924,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rosechapel.trough": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9075,
+        0.0,
+        -0.3465
+      ],
+      [
+        0.9075,
+        0.553,
+        0.3465
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2745,
+          0
+        ],
+        "size": [
+          1.798,
+          0.549,
+          0.685
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Water trough from Rosechapel   /   Abbey garden",
+    "dimensions_m": [
+      1.815,
+      0.553,
+      0.693
+    ],
+    "file": "portable/rosechapel/trough.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Water trough",
+    "pivot": "ground",
+    "preview": "previews/rosechapel/trough.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "19d964ab5ee15fb11f08db174e0293dc4e013cc618539e191e6d819478a908a0",
+    "sockets_m": {},
+    "source": "source/rosechapel.py#trough",
+    "style": "stylized-low-poly",
+    "subcategory": "trough",
+    "tags": [
+      "stone",
+      "basin"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "garden"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Rosechapel](showcase/rosechapel-v0.1.0-contact-sheet.png) · [Models](portable/rosechapel) · [Demo](previews/rosechapel/rosechapel-v0.1.0-preview.png) · [Guide](docs/ROSECHAPEL.md)
+
+[Vesperbay](showcase/vesperbay-v0.1.0-contact-sheet.png) · [Models](portable/vesperbay) · [Demo](previews/vesperbay/vesperbay-v0.1.0-preview.png) · [Guide](docs/VESPERBAY.md)
+
 [Loanbridge](showcase/loanbridge-v0.1.0-contact-sheet.png) · [Models](portable/loanbridge) · [Demo](previews/loanbridge/loanbridge-v0.1.0-preview.png) · [Guide](docs/LOANBRIDGE.md)
 
 [Stackmere](showcase/stackmere-v0.1.0-contact-sheet.png) · [Models](portable/stackmere) · [Demo](previews/stackmere/stackmere-v0.1.0-preview.png) · [Guide](docs/STACKMERE.md)
