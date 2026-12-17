@@ -296,6 +296,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Lanehouse | source/lanehouse.py, source/mesh.py | Original AI-assisted pool changing room storage, dispensers and drying stations. |
 | Blindwater | source/blindwater.py, source/mesh.py | Original AI-assisted underground river fishery and net lifting equipment. |
 | Nacregill | source/nacregill.py, source/mesh.py | Original AI-assisted blind cave fish, olm, crustaceans, diving beetle and limpet. |
+| Roadwright | source/roadwright.py, source/mesh.py | Original AI-assisted rural roadway maintenance implements and water cart. |
+| Runstone | source/runstone.py, source/mesh.py | Original AI-assisted rural spillway, culvert, bridge and drainage pieces. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
