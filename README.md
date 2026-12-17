@@ -739,6 +739,7 @@
 [Kerbline](showcase/kerbline-v0.1.0-contact-sheet.png) · [City sidewalks](portable/kerbline) · [Godot render](previews/kerbline/kerbline-v0.1.0-showcase.png) · [Setup](docs/KERBLINE.md)
 [Duskflare](showcase/duskflare-v0.1.0-contact-sheet.png) · [Sprites](portable/duskflare) · [Godot render](previews/duskflare/duskflare-v0.1.0-showcase.png) · [Setup](docs/DUSKFLARE.md)
 [Gearfield](showcase/gearfield-v0.1.0-contact-sheet.png) · [Sprites](portable/gearfield) · [Godot render](previews/gearfield/gearfield-v0.1.0-showcase.png) · [Setup](docs/GEARFIELD.md)
+[Glintbug](showcase/glintbug-v0.1.0-contact-sheet.png) · [Sprites](portable/glintbug) · [Godot render](previews/glintbug/glintbug-v0.1.0-showcase.png) · [Setup](docs/GLINTBUG.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
