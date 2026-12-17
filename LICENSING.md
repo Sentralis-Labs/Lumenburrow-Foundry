@@ -258,6 +258,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Pearwain | source/pearwain.py, source/mesh.py | Original AI-assisted cider orchard and harvest equipment. |
 | Hopgarth | source/hopgarth.py, source/mesh.py | Original AI-assisted hop drying racks, trellis and barn equipment. |
 | Bellowsrest | source/bellowsrest.py, source/mesh.py | Original AI-assisted smith’s compact sleeping loft and living quarters. |
+| Veinspan | source/veinspan.py, source/mesh.py | Original AI-assisted rope walkway and mineral cave landings. |
+| Underhaul | source/underhaul.py, source/mesh.py | Original AI-assisted cave lift cage, chain and suspension hardware. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |

@@ -1,0 +1,463 @@
+{
+  "veinspan.anchor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.357,
+        0,
+        -0.34512
+      ],
+      [
+        0.357,
+        0.76368,
+        0.34512
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3495,
+          0
+        ],
+        "size": [
+          0.432,
+          0.699,
+          0.431
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tie anchor from Veinspan   /   Crystal chasm",
+    "dimensions_m": [
+      0.714,
+      0.76368,
+      0.69024
+    ],
+    "file": "portable/veinspan/anchor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tie anchor",
+    "pivot": "ground",
+    "preview": "previews/veinspan/anchor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a41f2cbfc74ab1ea241933f278577950be35039075cdecd66807edfa1354ca3a",
+    "sockets_m": {},
+    "source": "source/veinspan.py#anchor",
+    "style": "stylized-low-poly",
+    "subcategory": "anchor",
+    "tags": [
+      "rope",
+      "hitch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 270,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "veinspan.buttress": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.25796,
+        0.0,
+        -0.73
+      ],
+      [
+        1.295,
+        2.484,
+        0.73
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.16025,
+          0
+        ],
+        "size": [
+          2.177,
+          0.3205,
+          1.46
+        ]
+      },
+      {
+        "center": [
+          -0.921,
+          1.175,
+          0
+        ],
+        "size": [
+          0.567,
+          1.707,
+          0.629
+        ]
+      },
+      {
+        "center": [
+          0.921,
+          1.175,
+          0
+        ],
+        "size": [
+          0.567,
+          1.707,
+          0.629
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Geode landing from Veinspan   /   Crystal chasm",
+    "dimensions_m": [
+      2.55296,
+      2.484,
+      1.46
+    ],
+    "file": "portable/veinspan/buttress.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Geode landing",
+    "pivot": "ground",
+    "preview": "previews/veinspan/buttress.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "66663a60e05e446e87b89c52f02986619fe6ae921516033fe9482d8b71ccac3e",
+    "sockets_m": {},
+    "source": "source/veinspan.py#buttress",
+    "style": "stylized-low-poly",
+    "subcategory": "buttress",
+    "tags": [
+      "stone",
+      "buttress"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 304,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "veinspan.fan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.78253,
+        0,
+        -0.623
+      ],
+      [
+        0.8037,
+        1.871,
+        0.623
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.563,
+          0
+        ],
+        "size": [
+          0.824,
+          1.126,
+          0.697
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mineral fan from Veinspan   /   Crystal chasm",
+    "dimensions_m": [
+      1.58623,
+      1.871,
+      1.246
+    ],
+    "file": "portable/veinspan/fan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mineral fan",
+    "pivot": "ground",
+    "preview": "previews/veinspan/fan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "696e5096523114f4b10fe4f82b066d3e5dfe9678af79f5f927169a544bf402e3",
+    "sockets_m": {},
+    "source": "source/veinspan.py#fan",
+    "style": "stylized-low-poly",
+    "subcategory": "fan",
+    "tags": [
+      "crystal",
+      "seam"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 268,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "veinspan.lanterns": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.661,
+        0.0,
+        -0.2535
+      ],
+      [
+        0.661,
+        1.528,
+        0.15502
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Lantern trio from Veinspan   /   Crystal chasm",
+    "dimensions_m": [
+      1.322,
+      1.528,
+      0.40852
+    ],
+    "file": "portable/veinspan/lanterns.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lantern trio",
+    "pivot": "ground",
+    "preview": "previews/veinspan/lanterns.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e04fedc1b7997332f5c7706824b13c7a3c74a716bcec8b31806d7d6c6d4096a9",
+    "sockets_m": {},
+    "source": "source/veinspan.py#lanterns",
+    "style": "stylized-low-poly",
+    "subcategory": "lanterns",
+    "tags": [
+      "wall",
+      "lights"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "veinspan.saddle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2945,
+        0.0,
+        -0.3205
+      ],
+      [
+        0.2945,
+        0.75,
+        0.3205
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.337,
+          0
+        ],
+        "size": [
+          0.541,
+          0.674,
+          0.469
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cable saddle from Veinspan   /   Crystal chasm",
+    "dimensions_m": [
+      0.589,
+      0.75,
+      0.641
+    ],
+    "file": "portable/veinspan/saddle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cable saddle",
+    "pivot": "ground",
+    "preview": "previews/veinspan/saddle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "492c22596c8c2ecacc2cd01c2085fa0c17b0bbd1a1e768bc9dd0b3804ccb924d",
+    "sockets_m": {},
+    "source": "source/veinspan.py#saddle",
+    "style": "stylized-low-poly",
+    "subcategory": "saddle",
+    "tags": [
+      "rope",
+      "pulley"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 184,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "veinspan.walk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.941,
+        0.0,
+        -1.82
+      ],
+      [
+        0.941,
+        1.4,
+        1.82
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.16025,
+          0
+        ],
+        "size": [
+          1.748,
+          0.3205,
+          3.64
+        ]
+      },
+      {
+        "center": [
+          -0.837,
+          0.853,
+          0
+        ],
+        "size": [
+          0.134,
+          1.064,
+          3.389
+        ]
+      },
+      {
+        "center": [
+          0.837,
+          0.853,
+          0
+        ],
+        "size": [
+          0.134,
+          1.064,
+          3.389
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cable walk from Veinspan   /   Crystal chasm",
+    "dimensions_m": [
+      1.882,
+      1.4,
+      3.64
+    ],
+    "file": "portable/veinspan/walk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cable walk",
+    "pivot": "ground",
+    "preview": "previews/veinspan/walk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3b79bf2bdc7df5a688a03770b90187a5935be71c55946f451e260bf53414429b",
+    "sockets_m": {},
+    "source": "source/veinspan.py#walk",
+    "style": "stylized-low-poly",
+    "subcategory": "walk",
+    "tags": [
+      "planks",
+      "crossing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 1300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

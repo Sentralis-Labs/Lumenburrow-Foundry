@@ -1,0 +1,451 @@
+{
+  "underhaul.beam": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.847,
+        0.0,
+        -0.2235
+      ],
+      [
+        1.847,
+        0.681,
+        0.2235
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.173,
+          0
+        ],
+        "size": [
+          3.635,
+          0.346,
+          0.416
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Suspension beam from Underhaul   /   Shaft lift",
+    "dimensions_m": [
+      3.694,
+      0.681,
+      0.447
+    ],
+    "file": "portable/underhaul/beam.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Suspension beam",
+    "pivot": "ground",
+    "preview": "previews/underhaul/beam.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4bc528653512ccce4828cb05ff2ea84c5e6377f856a5a7bdf74bc5113a420356",
+    "sockets_m": {},
+    "source": "source/underhaul.py#beam",
+    "style": "stylized-low-poly",
+    "subcategory": "beam",
+    "tags": [
+      "head",
+      "pulley"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "underhaul.bell": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.246,
+        0.0,
+        -0.2405
+      ],
+      [
+        0.246,
+        1.782,
+        0.49696
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8545,
+          0
+        ],
+        "size": [
+          0.401,
+          1.709,
+          0.492
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Signal bell from Underhaul   /   Shaft lift",
+    "dimensions_m": [
+      0.492,
+      1.782,
+      0.73746
+    ],
+    "file": "portable/underhaul/bell.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Signal bell",
+    "pivot": "ground",
+    "preview": "previews/underhaul/bell.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9384bbc557d001dc7d9fc26f81d6530f2c0ca0a20b73b9c6bc6d565e04758836",
+    "sockets_m": {},
+    "source": "source/underhaul.py#bell",
+    "style": "stylized-low-poly",
+    "subcategory": "bell",
+    "tags": [
+      "lift",
+      "chime"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 196,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "underhaul.brake": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.218,
+        0.0,
+        -0.263
+      ],
+      [
+        0.25614,
+        1.46643,
+        0.44979
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6315,
+          0
+        ],
+        "size": [
+          0.419,
+          1.263,
+          0.398
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Brake handle from Underhaul   /   Shaft lift",
+    "dimensions_m": [
+      0.47414,
+      1.46643,
+      0.71279
+    ],
+    "file": "portable/underhaul/brake.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Brake handle",
+    "pivot": "ground",
+    "preview": "previews/underhaul/brake.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "838574a5f2c4325a80658c3c0372c6ba35d6fea6ccbe591c3fa5ccd36f4ee8ed",
+    "sockets_m": {},
+    "source": "source/underhaul.py#brake",
+    "style": "stylized-low-poly",
+    "subcategory": "brake",
+    "tags": [
+      "lever",
+      "lift"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "underhaul.cage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.16,
+        0.0,
+        -1.1095
+      ],
+      [
+        1.16,
+        2.606,
+        1.1095
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.072,
+          1.2,
+          0
+        ],
+        "size": [
+          0.136,
+          2.4,
+          2.064
+        ]
+      },
+      {
+        "center": [
+          1.072,
+          1.2,
+          0
+        ],
+        "size": [
+          0.136,
+          2.4,
+          2.064
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.2,
+          -0.989
+        ],
+        "size": [
+          2.026,
+          2.4,
+          0.118
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.503,
+          0
+        ],
+        "size": [
+          2.292,
+          0.206,
+          2.219
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open lift cage from Underhaul   /   Shaft lift",
+    "dimensions_m": [
+      2.32,
+      2.606,
+      2.219
+    ],
+    "file": "portable/underhaul/cage.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open lift cage",
+    "pivot": "ground",
+    "preview": "previews/underhaul/cage.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1f44cddd30c6f4765cd61348a0de4307a6aa38615d65e331c09f1bf7d60f851d",
+    "sockets_m": {},
+    "source": "source/underhaul.py#cage",
+    "style": "stylized-low-poly",
+    "subcategory": "cage",
+    "tags": [
+      "iron",
+      "bars"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 576,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "underhaul.chain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.1405,
+        0.0,
+        -0.139
+      ],
+      [
+        0.1405,
+        2.248,
+        0.139
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Shaft chain from Underhaul   /   Shaft lift",
+    "dimensions_m": [
+      0.281,
+      2.248,
+      0.278
+    ],
+    "file": "portable/underhaul/chain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shaft chain",
+    "pivot": "ground",
+    "preview": "previews/underhaul/chain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "431d85d451948fe7d835bf619b9eb1fac81561c6431325fa5f00872199cac595",
+    "sockets_m": {},
+    "source": "source/underhaul.py#chain",
+    "style": "stylized-low-poly",
+    "subcategory": "chain",
+    "tags": [
+      "iron",
+      "links"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 812,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "underhaul.deck": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2985,
+        0.0,
+        -1.2495
+      ],
+      [
+        1.2985,
+        0.39,
+        1.2495
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.152,
+          0
+        ],
+        "size": [
+          2.598,
+          0.304,
+          2.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lift platform from Underhaul   /   Shaft lift",
+    "dimensions_m": [
+      2.597,
+      0.39,
+      2.499
+    ],
+    "file": "portable/underhaul/deck.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lift platform",
+    "pivot": "ground",
+    "preview": "previews/underhaul/deck.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c4b01083c7c8b73a44544227c81a9538be70e11cac17cfdf28251bdbdad7f0ec",
+    "sockets_m": {},
+    "source": "source/underhaul.py#deck",
+    "style": "stylized-low-poly",
+    "subcategory": "deck",
+    "tags": [
+      "timber",
+      "freight"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 460,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
