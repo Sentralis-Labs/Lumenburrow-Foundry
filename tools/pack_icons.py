@@ -6,6 +6,7 @@ from pathlib import Path
 from foundry import digest
 from tools.showcase import archive
 from tools.validate import png
+from tools.rights import write_pack
 
 root = Path("build/wayfinding")
 folder = root / "package"
@@ -30,6 +31,7 @@ shutil.copyfile("LICENSING.md", folder / "LICENSING.md")
 catalog.write_text(json.dumps(icons,indent=2,sort_keys=True)+"\n")
 shutil.copyfile(catalog, folder / "manifest.json")
 target = root / "wayfinding-v0.1.0.zip"
+write_pack(folder, "wayfinding", "0.1.0", icons, {"portable/wayfinding/atlas.png": list(icons)})
 archive(folder, target)
 target.with_suffix(".zip.sha256").write_text(f"{digest(target.read_bytes())}  {target.name}\n")
 print("Verified four icons and the atlas in", target)

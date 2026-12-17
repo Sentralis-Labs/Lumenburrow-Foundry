@@ -4,6 +4,7 @@ import shutil
 from pathlib import Path
 from foundry import digest
 from tools.showcase import archive
+from tools.rights import write_pack
 from tools.review_png import compact
 
 root = Path("build/review/wayside")
@@ -25,15 +26,7 @@ catalog.write_text(json.dumps(records,indent=2,sort_keys=True)+"\n")
 shutil.copyfile(catalog, package / "manifest.json")
 shutil.copyfile("LICENSING.md", package / "LICENSING.md")
 target = root / "wayside-v0.1.0.zip"
+write_pack(package, "wayside", "0.1.0", records, {r["preview"]: [k] for k,r in records.items()})
 archive(package, target)
 target.with_suffix(".zip.sha256").write_text(f"{digest(target.read_bytes())}  {target.name}\n")
 print("Verified Wayside package:", len(records), "assets")
-
-import base64
-for path in [catalog, *package.rglob("*.png"), *package.rglob("*.glb"), *root.glob("*-contact-sheet.png"), *root.glob("*-preview.png")]:
-    data = path.read_bytes()
-    if path.name.startswith("wayside-") and path.suffix == ".png":
-        data = compact(data)
-    encoded = base64.b64encode(data).decode()
-    for i in range(0,len(encoded),2048):
-        print(f"PUBLIC_ASSET:{path.name}:{i}:{encoded[i:i+2048]}")

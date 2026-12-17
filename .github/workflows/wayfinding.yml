@@ -1,7 +1,7 @@
 name: Wayfinding
 on:
   pull_request:
-    paths: ['source/wayfinding.py', 'engines/godot2d/**', 'portable/wayfinding/**', 'catalog/wayfinding.json', 'tools/pack_icons.py', 'LICENSING.md', '.github/workflows/wayfinding.yml']
+    paths: ['source/wayfinding.py', 'engines/godot2d/**', 'portable/wayfinding/**', 'catalog/wayfinding.json', 'tools/pack_icons.py', 'tools/rights.py', 'foundry.py', 'LICENSING.md', '.github/workflows/wayfinding.yml']
   workflow_dispatch:
 permissions:
   contents: read

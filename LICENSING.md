@@ -1,11 +1,27 @@
 # Foundry licenses
 
-Sentralis Labs dedicates its rights in the original Cinderfair models in portable/, their rendered previews in previews/, and the artistic designs embodied in the recipes and demo layout under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/legalcode). This applies equally to those assets copied into selection packages. Credit is appreciated and optional.
+## Original game assets
 
-Sentralis Labs also dedicates its rights in the four original Wayfinding icons, their atlas, preview art and original designs under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/legalcode). These AI-assisted pixel designs come from source/wayfinding.py and use no external artwork. The dedication applies to copies in selection packages.
+Sentralis Labs dedicates its rights in all original Lumenburrow Foundry game assets, existing and future, under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/legalcode). The SPDX identifier is `CC0-1.0`. This includes original models, sprites, atlases, textures, sounds, animation data, artistic designs and rendered asset previews, whether distributed individually or in packs. Credit is welcome and optional.
 
-Sentralis Labs dedicates its rights in the original Wayside Rest GLBs, previews and designs under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/legalcode), including copies in selection packages. The three AI-assisted models are generated from source/wayside.py with the original Foundry palette. The roadside demonstration reuses Cinderfair models by reference.
+Sentralis Labs branding, logos, mascots, trademarks and proprietary Lumenburrow application assets are excluded. These materials do not belong in the library or its packages.
 
-The repository LICENSE (MIT) applies to software including source/, tools/, engine scripts and configuration, and to documentation and catalog structure. Keep the MIT notice with copies of the software. Sentralis Labs names and marks remain separately controlled.
+## Software
 
-Provenance register for 0.1.0 — original AI-assisted procedural geometry and palette authored for this project. Blender renders use that geometry and procedural lighting. No third-party art, textures, fonts, engine executables or branding assets are included. Record author, origin, permission, license and modifications before adding any outside work.
+The repository [MIT license](LICENSE) covers code, production tooling, engine scripts, configuration, documentation and catalog structure. Preserve the MIT notice when distributing software. An editable recipe is code. Its original artistic output falls under the asset dedication above.
+
+## Provenance register
+
+| Collection | Original sources | Production notes |
+| --- | --- | --- |
+| Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
+| Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
+| Wayfinding | source/wayfinding.py | AI-assisted pixel drawings and atlas from original recipes. |
+
+The models and sprites use no third-party artwork. Preview captions use the runner's DejaVu Sans typeface. Font binaries and engine executables are not distributed in the asset packs.
+
+Record each asset's permanent ID, source, provenance, version, content hash and license in its catalog record and filtered manifest. Each bundle also includes pack.json with license and asset references, and this notice. Record the origin of additional derived files such as atlases in the pack manifest.
+
+## Third-party contributions
+
+Never infer a right to relicense third-party work. Before inclusion document the creator, source URL, original terms, modifications, redistribution permissions and any required notices. Preserve applicable terms and attribution. Keep unresolved or incompatible material out of builds. Escalate genuine rights conflicts to Cam. The current original-art packaging path accepts only documented CC0 collections.

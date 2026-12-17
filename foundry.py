@@ -7,6 +7,7 @@ import re
 from pathlib import Path
 from source import market, mesh
 from source.collision import profiles
+from tools.rights import write_pack, check_record
 
 index = Path('catalog/assets.json')
 prefix = 'cinderfair.'
@@ -60,7 +61,7 @@ def generate(check):
 def catalog():
     """Load the market and collection indexes once, never individual files."""
     db = json.loads(index.read_text())
-    for path in [index.with_name("wayfinding.json")]:
+    for path in [index.with_name("wayfinding.json"), index.with_name("wayside.json")]:
         if not path.exists():
             continue
         records = json.loads(path.read_text())
@@ -106,6 +107,7 @@ if __name__=='__main__':
             list(resolve(db,db))
             validate(json.loads(index.read_text()),a.base)
             for key, record in db.items():
+                check_record(key, record)
                 if key.startswith(prefix):
                     continue
                 data = Path(record['file']).read_bytes()
@@ -125,7 +127,7 @@ if __name__=='__main__':
                 p.error('supply IDs and a new output directory')
             for v in selection.values():
                 path=Path(v['file'])
-                if not re.fullmatch(r'portable/(?:[a-z0-9_-]+[.]glb|wayfinding/[a-z]+[.]png)',v['file']):
+                if not re.fullmatch(r'portable/(?:[a-z0-9_-]+[.]glb|wayfinding/[a-z]+[.]png|wayside/[a-z-]+[.]glb)',v['file']):
                     raise ValueError(path)
                 # Partial clones lazily fetch only selected Git blobs.
                 data = path.read_bytes() if path.exists() else subprocess.check_output(
@@ -136,3 +138,8 @@ if __name__=='__main__':
                 (a.out/path).write_bytes(data)
             shutil.copyfile('LICENSING.md',a.out/'LICENSING.md')
             (a.out/'manifest.json').write_text(json.dumps(selection,indent=2))
+            name, version = "selection", "1.0"
+            market_ids = {k for k in db if k.startswith(prefix)}
+            if set(selection) == market_ids:
+                name, version = "cinderfair", "0.1.1"
+            write_pack(a.out, name, version, selection)

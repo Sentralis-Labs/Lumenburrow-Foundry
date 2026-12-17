@@ -10,7 +10,14 @@ Use standard GitHub-hosted runners exclusively for all possible asset generation
 
 Roblox Studio on the owner's PC requires explicit approval for the specific session and scope before launch. Limit it to small representative batches, new categories or significant pipeline changes. Never iterate through the whole library. No background Studio automation. Keep uploads off. Report manual observations separately from automated preflight checks and never extrapolate to untested IDs.
 
-Merge reviewed, non-draft PRs only after checking the exact head, intended base, successful required checks and absence of unresolved issues. Keep changes needing owner decisions open. Obtain owner approval before publishing releases, destructive operations, changing licensing or incurring costs.
+Merge reviewed, non-draft PRs only after checking the exact head, intended base, successful required checks and absence of unresolved issues. Keep changes needing owner decisions open. Obtain owner approval before publishing releases, destructive operations, changing the licensing policy or incurring costs.
 
 
-Use owner-action only for specific decisions or actions pending from Cam. State the ask on the issue. Remove the label promptly after the decision, even if routine production continues. Keep routine work unlabeled. Commit one reviewed compressed contact-sheet or showcase PNG per collection under showcase/ on its development branch before requesting visual review. The existing Worker handles delivery.
+Use owner-action only for specific decisions or actions pending from Cam. State the ask on the issue. Remove the label promptly after the decision, even if routine production continues. Keep routine work unlabeled. Commit one reviewed compressed contact-sheet or showcase PNG per collection under showcase/ on its development branch when ready for visual review. The existing Worker handles delivery.
+
+
+## Standing asset authorization
+
+All existing and future original Foundry game assets are preapproved under CC0 1.0 Universal (CC0-1.0). Apply it without individual approval. Keep code, scripts and production tools under MIT. Exclude Sentralis Labs branding, logos, mascots and proprietary Lumenburrow application assets. Record provenance, source, license and version for every asset and pack. Never relicense third-party material by assumption. Verify rights and retain original terms. Hold ambiguous material and escalate genuine licensing conflicts to Cam.
+
+Review visuals and technical results autonomously. Check hosted renders, metadata, licensing and exact-head CI, then merge clean work through the existing PR lane. Routine review, original CC0 art and passing merges do not need owner-action. Keep personal PC access, Studio sessions, paid services and release publication behind their existing approval gates.
