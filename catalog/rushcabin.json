@@ -1,0 +1,449 @@
+{
+  "rushcabin.cabin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -4.0985,
+        0.0,
+        -1.0565
+      ],
+      [
+        4.0985,
+        2.3015,
+        1.07
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.099,
+          -0.914
+        ],
+        "size": [
+          7.959,
+          2.198,
+          0.127
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.099,
+          0.914
+        ],
+        "size": [
+          7.959,
+          2.198,
+          0.127
+        ]
+      },
+      {
+        "center": [
+          3.922,
+          1.106,
+          0
+        ],
+        "size": [
+          0.153,
+          2.212,
+          1.719
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.218,
+          0
+        ],
+        "size": [
+          8.169,
+          0.167,
+          2.098
+        ]
+      },
+      {
+        "center": [
+          -3.922,
+          1.089,
+          -0.683
+        ],
+        "size": [
+          0.148,
+          2.178,
+          0.331
+        ]
+      },
+      {
+        "center": [
+          -3.922,
+          1.089,
+          0.683
+        ],
+        "size": [
+          0.148,
+          2.178,
+          0.331
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rose cabin from Rushcabin   /   Canal life",
+    "dimensions_m": [
+      8.197,
+      2.3015,
+      2.1265
+    ],
+    "file": "portable/rushcabin/cabin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rose cabin",
+    "pivot": "ground",
+    "preview": "previews/rushcabin/cabin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "33e33e16afd28c87a6fcbf9fc68aa29331c99c1c4883794f5a59ab0eea2f9518",
+    "sockets_m": {},
+    "source": "source/rushcabin.py#cabin",
+    "style": "stylized-low-poly",
+    "subcategory": "cabin",
+    "tags": [
+      "entry",
+      "shell"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 640,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rushcabin.fender": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.21707,
+        0,
+        -0.27531
+      ],
+      [
+        0.231,
+        1.01118,
+        0.22749
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Knotted bumper from Rushcabin   /   Canal life",
+    "dimensions_m": [
+      0.44807,
+      1.01118,
+      0.5028
+    ],
+    "file": "portable/rushcabin/fender.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Knotted bumper",
+    "pivot": "ground",
+    "preview": "previews/rushcabin/fender.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "118d259df2e8bf55a713423ea573f07de25e838b326cc53fc7c85517051ae1c6",
+    "sockets_m": {},
+    "source": "source/rushcabin.py#fender",
+    "style": "stylized-low-poly",
+    "subcategory": "fender",
+    "tags": [
+      "rope",
+      "fender"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 466,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rushcabin.gangway": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.623,
+        0.0,
+        -1.614
+      ],
+      [
+        0.623,
+        0.3945,
+        1.614
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.095,
+          0
+        ],
+        "size": [
+          1.141,
+          0.19,
+          3.228
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Folding plank from Rushcabin   /   Canal life",
+    "dimensions_m": [
+      1.246,
+      0.3945,
+      3.228
+    ],
+    "file": "portable/rushcabin/gangway.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Folding plank",
+    "pivot": "ground",
+    "preview": "previews/rushcabin/gangway.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "138aa5bb8af66148bc16e6116a9791a201ebae047aea8347edc5249681b3a12d",
+    "sockets_m": {},
+    "source": "source/rushcabin.py#gangway",
+    "style": "stylized-low-poly",
+    "subcategory": "gangway",
+    "tags": [
+      "boarding",
+      "span"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rushcabin.hatch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.739,
+        0.0,
+        -0.768
+      ],
+      [
+        0.739,
+        0.5605,
+        0.768
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Skylight from Rushcabin   /   Canal life",
+    "dimensions_m": [
+      1.478,
+      0.5605,
+      1.536
+    ],
+    "file": "portable/rushcabin/hatch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Skylight",
+    "pivot": "ground",
+    "preview": "previews/rushcabin/hatch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "124eab6930152b1bac1b5dda55e952fa33fb5232aa4f6ace98f4b8144b9c1fb4",
+    "sockets_m": {},
+    "source": "source/rushcabin.py#hatch",
+    "style": "stylized-low-poly",
+    "subcategory": "hatch",
+    "tags": [
+      "roof",
+      "hatch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 96,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rushcabin.hull": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -6.012,
+        0,
+        -1.168
+      ],
+      [
+        6.29356,
+        1.48,
+        1.168
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.65,
+          0
+        ],
+        "size": [
+          11.832,
+          1.3,
+          2.221
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cutwater from Rushcabin   /   Canal life",
+    "dimensions_m": [
+      12.30556,
+      1.48,
+      2.336
+    ],
+    "file": "portable/rushcabin/hull.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cutwater",
+    "pivot": "ground",
+    "preview": "previews/rushcabin/hull.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "af1747a740d8ccd0ed06b5d2f27a4de449b90b07a06ca11c1aa173b4ee0e089e",
+    "sockets_m": {},
+    "source": "source/rushcabin.py#hull",
+    "style": "stylized-low-poly",
+    "subcategory": "hull",
+    "tags": [
+      "narrowboat",
+      "hull"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 608,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rushcabin.tiller": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.212,
+        0,
+        -0.20162
+      ],
+      [
+        1.15616,
+        1.22347,
+        0.20162
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Helm lever from Rushcabin   /   Canal life",
+    "dimensions_m": [
+      1.36816,
+      1.22347,
+      0.40324
+    ],
+    "file": "portable/rushcabin/tiller.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Helm lever",
+    "pivot": "ground",
+    "preview": "previews/rushcabin/tiller.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ced41eeb509ab37638ac9eb40e06a6850fb00197c7585a9a9e82b14e72ec8694",
+    "sockets_m": {},
+    "source": "source/rushcabin.py#tiller",
+    "style": "stylized-low-poly",
+    "subcategory": "tiller",
+    "tags": [
+      "tiller",
+      "grip"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 184,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
