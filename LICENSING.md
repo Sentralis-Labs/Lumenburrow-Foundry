@@ -26,6 +26,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Sunvale | source/sunvale.py, source/mesh.py | Original AI-assisted orchard props, grapevine clusters and equipment. |
 | Frostpass | source/frostpass.py | AI-assisted original alpine terrain, corner masks and pixel landmarks. |
 | Lockwater | source/lockwater.py, source/mesh.py | Original AI-assisted waterside engineering models and timber assemblies. |
+| Guild kit | source/guild.py | Original AI-assisted crafting tools drawn on a pixel grid with a derived atlas. |
 | Pantry Row | source/pantry.py | Original AI-assisted provisions drawn on a pixel grid with a derived atlas. |
 | Bookhaven | source/bookhaven.py, source/mesh.py | Original AI-assisted library furnishings in walnut and brass. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
