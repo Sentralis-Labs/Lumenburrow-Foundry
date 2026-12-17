@@ -1,0 +1,52 @@
+name: Miredawn
+on:
+  push:
+    branches: ['batch/miredawn']
+  pull_request:
+    paths: ['source/miredawn.py', 'engines/godot2d/**', 'portable/miredawn/**', 'catalog/miredawn.json', 'tools/review_bundle.py', 'tools/review_png.py', 'tools/pack_miredawn.py', 'tools/rights.py', 'foundry.py', 'LICENSING.md', '.github/workflows/miredawn.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  atlas:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Draw transparent cells and a comparison sheet
+        run: |
+          python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 source/miredawn.py
+          cp engines/godot2d/{miredawn.gd,project.godot} build/miredawn/
+      - name: Compare imported atlas regions and render both scales
+        env:
+          LIBGL_ALWAYS_SOFTWARE: '1'
+        run: |
+          engine=Godot_v4.8-stable_linux.x86_64
+          curl -fsSL --retry 3 "https://github.com/godotengine/godot/releases/download/4.8-stable/$engine.zip" -o "$RUNNER_TEMP/engine.zip"
+          echo "3b56f9fe8f0ea24c9af9ed820d6f7897664aef4aa0fba5fa8cfc2ed6022782bba1a7a1ca69b940e680b0e942b3e154c651db1609c9eb9c96f31f2fad8352193b  $RUNNER_TEMP/engine.zip" | sha512sum -c -
+          unzip -q "$RUNNER_TEMP/engine.zip" -d "$RUNNER_TEMP"
+          "$RUNNER_TEMP/$engine" --headless --path build/miredawn --import
+          timeout 90 xvfb-run -a "$RUNNER_TEMP/$engine" --path build/miredawn --audio-driver Dummy --resolution 1600x800 --script miredawn.gd
+          test -s build/miredawn/miredawn-v0.1.0-showcase.png
+          "$RUNNER_TEMP/$engine" --headless --version | grep -Fx '4.8.stable.official.6b1d9928d'
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 -m tools.pack_miredawn
+          (cd build/miredawn && sha256sum -c *.sha256)
+          if [[ "$GITHUB_EVENT_NAME" == pull_request ]]; then
+            python3 foundry.py pack miredawn.rail miredawn.egret --out build/selected-miredawn
+            cmp build/miredawn/miredawn.json catalog/miredawn.json
+            diff -qr build/miredawn/package/portable/miredawn portable/miredawn
+          fi
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: miredawn-v0.1.0-${{ github.run_id }}
+          retention-days: 3
+          if-no-files-found: error
+          path: |
+            build/miredawn/showcase/*.png
+            build/miredawn/*.png
+            build/miredawn/miredawn.json
+            build/miredawn/*.zip
+            build/miredawn/*.sha256
