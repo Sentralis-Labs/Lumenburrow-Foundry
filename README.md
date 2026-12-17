@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Salttrace](showcase/salttrace-v0.1.0-contact-sheet.png) · [Models](portable/salttrace) · [Demo](previews/salttrace/salttrace-v0.1.0-preview.png) · [Guide](docs/SALTTRACE.md)
+
+[Brinefold](showcase/brinefold-v0.1.0-contact-sheet.png) · [Models](portable/brinefold) · [Demo](previews/brinefold/brinefold-v0.1.0-preview.png) · [Guide](docs/BRINEFOLD.md)
+
 [Crownrow](showcase/crownrow-v0.1.0-contact-sheet.png) · [Models](portable/crownrow) · [Demo](previews/crownrow/crownrow-v0.1.0-preview.png) · [Guide](docs/CROWNROW.md)
 
 [Tiltvale](showcase/tiltvale-v0.1.0-contact-sheet.png) · [Models](portable/tiltvale) · [Demo](previews/tiltvale/tiltvale-v0.1.0-preview.png) · [Guide](docs/TILTVALE.md)
