@@ -1,0 +1,559 @@
+{
+  "rimeswitch.cairn": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.596,
+        0.0,
+        -0.51615
+      ],
+      [
+        0.596,
+        1.668,
+        0.51615
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6605,
+          0
+        ],
+        "size": [
+          0.782,
+          1.321,
+          0.831
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Summit cairn from Rimeswitch   /   Alpine pass",
+    "dimensions_m": [
+      1.192,
+      1.668,
+      1.0323
+    ],
+    "file": "portable/rimeswitch/cairn.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Summit cairn",
+    "pivot": "ground",
+    "preview": "previews/rimeswitch/cairn.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1d9d8131e8a83bec3858bfd43ad6ffa75255814ba219d7701a17c86ffda97abb",
+    "sockets_m": {},
+    "source": "source/rimeswitch.py#cairn",
+    "style": "stylized-low-poly",
+    "subcategory": "cairn",
+    "tags": [
+      "snow",
+      "marker"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "winter",
+      "mountain"
+    ],
+    "triangles": 374,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rimeswitch.channel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6645,
+        0.0,
+        -1.256
+      ],
+      [
+        0.6645,
+        0.4405,
+        1.256
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2055,
+          0
+        ],
+        "size": [
+          1.208,
+          0.411,
+          2.512
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Melt channel from Rimeswitch   /   Alpine pass",
+    "dimensions_m": [
+      1.329,
+      0.4405,
+      2.512
+    ],
+    "file": "portable/rimeswitch/channel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Melt channel",
+    "pivot": "ground",
+    "preview": "previews/rimeswitch/channel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0225d0f725f7e3f2a2d7bdb60d27e02e6f4a52ef29ef5bc985b298853a78c3de",
+    "sockets_m": {},
+    "source": "source/rimeswitch.py#channel",
+    "style": "stylized-low-poly",
+    "subcategory": "channel",
+    "tags": [
+      "runoff",
+      "stone"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "winter",
+      "mountain"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rimeswitch.fence": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1945,
+        0.0,
+        -0.3555
+      ],
+      [
+        1.1945,
+        1.342,
+        0.3555
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.656,
+          0
+        ],
+        "size": [
+          2.368,
+          1.312,
+          0.241
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Snow fence from Rimeswitch   /   Alpine pass",
+    "dimensions_m": [
+      2.389,
+      1.342,
+      0.711
+    ],
+    "file": "portable/rimeswitch/fence.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Snow fence",
+    "pivot": "ground",
+    "preview": "previews/rimeswitch/fence.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "17aaa2d55100b1cbe7d162a7175fd5ab70ca5b681bd6a737243ff2c22a334b64",
+    "sockets_m": {},
+    "source": "source/rimeswitch.py#fence",
+    "style": "stylized-low-poly",
+    "subcategory": "fence",
+    "tags": [
+      "slats",
+      "drift"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "winter",
+      "mountain"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rimeswitch.ice": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0665,
+        0,
+        -0.39158
+      ],
+      [
+        1.0665,
+        1.63,
+        0.3135
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Ice fringe from Rimeswitch   /   Alpine pass",
+    "dimensions_m": [
+      2.133,
+      1.63,
+      0.70508
+    ],
+    "file": "portable/rimeswitch/ice.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ice fringe",
+    "pivot": "ground",
+    "preview": "previews/rimeswitch/ice.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f4c9b7f23792ff3dbfa9f6ccb3c93ee7f2034ba008a1faf724d767f6da3ce971",
+    "sockets_m": {},
+    "source": "source/rimeswitch.py#ice",
+    "style": "stylized-low-poly",
+    "subcategory": "ice",
+    "tags": [
+      "icicle",
+      "curtain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "winter",
+      "mountain"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rimeswitch.marker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2715,
+        0,
+        -0.24958
+      ],
+      [
+        0.2715,
+        2.19,
+        0.24958
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.052,
+          0
+        ],
+        "size": [
+          0.281,
+          2.104,
+          0.279
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Avalanche marker from Rimeswitch   /   Alpine pass",
+    "dimensions_m": [
+      0.543,
+      2.19,
+      0.49916
+    ],
+    "file": "portable/rimeswitch/marker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Avalanche marker",
+    "pivot": "ground",
+    "preview": "previews/rimeswitch/marker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3ca5be4eef6e22cad68c6131958ddf9209a1ddc5e959458bbc63d784094c200e",
+    "sockets_m": {},
+    "source": "source/rimeswitch.py#marker",
+    "style": "stylized-low-poly",
+    "subcategory": "marker",
+    "tags": [
+      "warning",
+      "pole"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "winter",
+      "mountain"
+    ],
+    "triangles": 308,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rimeswitch.stairs": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.503,
+        0.0,
+        -1.716
+      ],
+      [
+        1.503,
+        2.37717,
+        1.7165
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.751,
+          0.0785,
+          1.5495
+        ],
+        "size": [
+          1.502,
+          0.157,
+          0.333
+        ]
+      },
+      {
+        "center": [
+          -0.751,
+          0.157,
+          1.2165
+        ],
+        "size": [
+          1.502,
+          0.314,
+          0.333
+        ]
+      },
+      {
+        "center": [
+          -0.751,
+          0.2355,
+          0.8835
+        ],
+        "size": [
+          1.502,
+          0.471,
+          0.333
+        ]
+      },
+      {
+        "center": [
+          -0.751,
+          0.314,
+          0.5505
+        ],
+        "size": [
+          1.502,
+          0.628,
+          0.333
+        ]
+      },
+      {
+        "center": [
+          -0.751,
+          0.3925,
+          0.21749999999999992
+        ],
+        "size": [
+          1.502,
+          0.785,
+          0.333
+        ]
+      },
+      {
+        "center": [
+          -0.751,
+          0.471,
+          -0.11550000000000005
+        ],
+        "size": [
+          1.502,
+          0.942,
+          0.333
+        ]
+      },
+      {
+        "center": [
+          0.751,
+          0.5495,
+          -0.11550000000000005
+        ],
+        "size": [
+          1.502,
+          1.099,
+          0.333
+        ]
+      },
+      {
+        "center": [
+          0.751,
+          0.628,
+          0.21749999999999992
+        ],
+        "size": [
+          1.502,
+          1.256,
+          0.333
+        ]
+      },
+      {
+        "center": [
+          0.751,
+          0.7065,
+          0.5505
+        ],
+        "size": [
+          1.502,
+          1.413,
+          0.333
+        ]
+      },
+      {
+        "center": [
+          0.751,
+          0.785,
+          0.8835
+        ],
+        "size": [
+          1.502,
+          1.57,
+          0.333
+        ]
+      },
+      {
+        "center": [
+          0.751,
+          0.8635,
+          1.2165
+        ],
+        "size": [
+          1.502,
+          1.727,
+          0.333
+        ]
+      },
+      {
+        "center": [
+          0.751,
+          0.942,
+          1.5495
+        ],
+        "size": [
+          1.502,
+          1.884,
+          0.333
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.471,
+          -0.999
+        ],
+        "size": [
+          3.004,
+          0.942,
+          1.434
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Switchback stairs from Rimeswitch   /   Alpine pass",
+    "dimensions_m": [
+      3.006,
+      2.37717,
+      3.4325
+    ],
+    "file": "portable/rimeswitch/stairs.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Switchback stairs",
+    "pivot": "ground",
+    "preview": "previews/rimeswitch/stairs.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2988c0771e64c8328b887c051b040c69d17bc455a55b280ed74ed80b18942dde",
+    "sockets_m": {},
+    "source": "source/rimeswitch.py#stairs",
+    "style": "stylized-low-poly",
+    "subcategory": "stairs",
+    "tags": [
+      "stair",
+      "alpine"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "winter",
+      "mountain"
+    ],
+    "triangles": 1016,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

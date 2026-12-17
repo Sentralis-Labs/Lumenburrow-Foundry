@@ -273,6 +273,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Scaldbeck | source/scaldbeck.py, source/mesh.py | Original AI-assisted dairy washroom furniture and barrel churn. |
 | Hartmere | source/hartmere.py, source/mesh.py | Original AI-assisted root arch and stag memorial with a rune pool. |
 | Twistfen | source/twistfen.py, source/mesh.py | Original AI-assisted braided forest tree and mossy crossing. |
+| Rimeswitch | source/rimeswitch.py, source/mesh.py | Original AI-assisted alpine switchback and snowbound trail fixtures. |
+| Driftward | source/driftward.py, source/mesh.py | Original AI-assisted snowbound mountain shelter and rescue equipment. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
