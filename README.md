@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Violetcut](showcase/violetcut-v0.1.0-contact-sheet.png) · [Models](portable/violetcut) · [Demo](previews/violetcut/violetcut-v0.1.0-preview.png) · [Guide](docs/VIOLETCUT.md)
+
+[Hushvault](showcase/hushvault-v0.1.0-contact-sheet.png) · [Models](portable/hushvault) · [Demo](previews/hushvault/hushvault-v0.1.0-preview.png) · [Guide](docs/HUSHVAULT.md)
+
 [Oatsway](showcase/oatsway-v0.1.0-contact-sheet.png) · [Models](portable/oatsway) · [Demo](previews/oatsway/oatsway-v0.1.0-preview.png) · [Guide](docs/OATSWAY.md)
 
 [Rushmere](showcase/rushmere-v0.1.0-contact-sheet.png) · [Models](portable/rushmere) · [Demo](previews/rushmere/rushmere-v0.1.0-preview.png) · [Guide](docs/RUSHMERE.md)
