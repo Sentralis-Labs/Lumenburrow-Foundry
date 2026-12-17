@@ -50,6 +50,12 @@ Routine production uses standard GitHub-hosted runners only. Foundry Build indep
 
 No webhook, Worker change or Discord credential belongs here. Route any new notification requirement to the independent reviewer. A release, license change, destructive action, paid service or desktop access requires prior owner approval.
 
+## Milestone verification and continued production
+
+Use the [committed inventory run](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/actions/workflows/inventory.yml) to verify the 500-design baseline after Fernwick lands. The job compares GLB triangles across the library without vertex colors, translation, triangle order or quarter turns around the vertical axis. It checks cropped PNG patterns independently of palette values and quarter turns. Similar silhouettes, rescaling, arbitrary rotations and remeshed variants still require visual and functional review.
+
+After the baseline, keep working through the [open briefs](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues?q=is%3Aissue+is%3Aopen) in priority order. Interleave the Stonecourt tiles (#131) and rooftop utilities (#144) with the burial hall (#146), alpine interiors (#148) and quarry (#149). Keep representative Studio evidence separate in #6.
+
 ## Longer term
 
 Add complementary modular buildings and terrain with snap tests. Track Git growth. Keep small masters in Git and plan checksum-addressed, selectively downloadable large bundles on approved storage before adding heavy textures or audio. Require explicit release approval.

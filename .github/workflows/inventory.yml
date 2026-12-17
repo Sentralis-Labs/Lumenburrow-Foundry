@@ -28,6 +28,10 @@ jobs:
         run: |
           python3 -m unittest test_inventory
           python3 -m tools.inventory
+      - name: Compare geometry and palette-independent pixel patterns
+        run: |
+          python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 -m tools.unique_assets
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
         with:
           name: inventory-${{ github.run_id }}-${{ github.run_attempt }}
