@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Seedfoot](showcase/seedfoot-v0.1.0-contact-sheet.png) · [Models](portable/seedfoot) · [Demo](previews/seedfoot/seedfoot-v0.1.0-preview.png) · [Guide](docs/SEEDFOOT.md)
+
 [Wolfbar](showcase/wolfbar-v0.1.0-contact-sheet.png) · [Models](portable/wolfbar) · [Demo](previews/wolfbar/wolfbar-v0.1.0-preview.png) · [Guide](docs/WOLFBAR.md)
 
 [Walnutrise](showcase/walnutrise-v0.1.0-contact-sheet.png) · [Models](portable/walnutrise) · [Demo](previews/walnutrise/walnutrise-v0.1.0-preview.png) · [Guide](docs/WALNUTRISE.md)
