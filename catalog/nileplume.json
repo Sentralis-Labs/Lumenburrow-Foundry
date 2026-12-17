@@ -1,0 +1,363 @@
+{
+  "nileplume.floatleaf": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.36845,
+        0,
+        -0.34627
+      ],
+      [
+        0.456,
+        0.325,
+        0.41254
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Floating rosette from Nileplume   /   Reed islands",
+    "dimensions_m": [
+      0.82445,
+      0.325,
+      0.75881
+    ],
+    "file": "portable/nileplume/floatleaf.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Floating rosette",
+    "pivot": "ground",
+    "preview": "previews/nileplume/floatleaf.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eed913c8c3c0129b137405f5f793c1c3ad28200537b81aaa087717c69ed9e28f",
+    "sockets_m": {},
+    "source": "source/nileplume.py#floatleaf",
+    "style": "stylized-low-poly",
+    "subcategory": "floatleaf",
+    "tags": [
+      "water",
+      "greens"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "river",
+      "ancient"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nileplume.heron": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.23474,
+        0.0,
+        -0.55818
+      ],
+      [
+        0.23474,
+        1.65371,
+        0.812
+      ]
+    ],
+    "category": "animal",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Delta heron from Nileplume   /   Reed islands",
+    "dimensions_m": [
+      0.46948,
+      1.65371,
+      1.37018
+    ],
+    "file": "portable/nileplume/heron.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Delta heron",
+    "pivot": "ground",
+    "preview": "previews/nileplume/heron.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a10a8924282db6fa519b1a1a2b2ab9e5b948a0c2291ba04e1d87b7ebd63a166d",
+    "sockets_m": {},
+    "source": "source/nileplume.py#heron",
+    "style": "stylized-low-poly",
+    "subcategory": "heron",
+    "tags": [
+      "wader",
+      "bird"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "river",
+      "ancient"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nileplume.island": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.83351,
+        0,
+        -0.87352
+      ],
+      [
+        0.887,
+        0.684,
+        0.87352
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.187,
+          0
+        ],
+        "size": [
+          1.218,
+          0.374,
+          1.196
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Nest islet from Nileplume   /   Reed islands",
+    "dimensions_m": [
+      1.72051,
+      0.684,
+      1.74704
+    ],
+    "file": "portable/nileplume/island.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Nest islet",
+    "pivot": "ground",
+    "preview": "previews/nileplume/island.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c2334ef6571f9d07c3ac3bd8a8dd886143f40d6249bd476f1634ceca8501e5b4",
+    "sockets_m": {},
+    "source": "source/nileplume.py#island",
+    "style": "stylized-low-poly",
+    "subcategory": "island",
+    "tags": [
+      "reed",
+      "eggs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "river",
+      "ancient"
+    ],
+    "triangles": 284,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nileplume.lotus": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.463,
+        0,
+        -0.463
+      ],
+      [
+        0.463,
+        0.346,
+        0.463
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Dawn lotus from Nileplume   /   Reed islands",
+    "dimensions_m": [
+      0.926,
+      0.346,
+      0.926
+    ],
+    "file": "portable/nileplume/lotus.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dawn lotus",
+    "pivot": "ground",
+    "preview": "previews/nileplume/lotus.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8fe8e3c7a476d75c856e9e4cf8d89fb0735fd4185c03854cbe2eed2727f2cebc",
+    "sockets_m": {},
+    "source": "source/nileplume.py#lotus",
+    "style": "stylized-low-poly",
+    "subcategory": "lotus",
+    "tags": [
+      "water",
+      "blossom"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "river",
+      "ancient"
+    ],
+    "triangles": 226,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nileplume.papyrus": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.61539,
+        0,
+        -0.54639
+      ],
+      [
+        0.61532,
+        2.38308,
+        0.54486
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Sun papyrus from Nileplume   /   Reed islands",
+    "dimensions_m": [
+      1.23071,
+      2.38308,
+      1.09125
+    ],
+    "file": "portable/nileplume/papyrus.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sun papyrus",
+    "pivot": "ground",
+    "preview": "previews/nileplume/papyrus.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4985133958271bffb47cb39a5a9c003e05846274e1a692be75348e0be500a7bd",
+    "sockets_m": {},
+    "source": "source/nileplume.py#papyrus",
+    "style": "stylized-low-poly",
+    "subcategory": "papyrus",
+    "tags": [
+      "reed",
+      "fans"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "river",
+      "ancient"
+    ],
+    "triangles": 248,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nileplume.rush": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.51995,
+        0,
+        -0.50811
+      ],
+      [
+        0.52315,
+        1.768,
+        0.5289
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Reedmace from Nileplume   /   Reed islands",
+    "dimensions_m": [
+      1.0431,
+      1.768,
+      1.03701
+    ],
+    "file": "portable/nileplume/rush.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reedmace",
+    "pivot": "ground",
+    "preview": "previews/nileplume/rush.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cc7bcdb1e0f3aeab4221d5e810d923163e16fd9c53e4b90175a05ca46e830550",
+    "sockets_m": {},
+    "source": "source/nileplume.py#rush",
+    "style": "stylized-low-poly",
+    "subcategory": "rush",
+    "tags": [
+      "marsh",
+      "tails"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "river",
+      "ancient"
+    ],
+    "triangles": 246,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

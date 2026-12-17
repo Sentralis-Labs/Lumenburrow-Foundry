@@ -1,0 +1,450 @@
+{
+  "rushwing.jig": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.259,
+        0.0,
+        -0.686
+      ],
+      [
+        1.273,
+        1.157,
+        0.686
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.37,
+          0
+        ],
+        "size": [
+          1.812,
+          0.74,
+          0.853
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bundle cradle from Rushwing   /   Delta landing",
+    "dimensions_m": [
+      2.532,
+      1.157,
+      1.372
+    ],
+    "file": "portable/rushwing/jig.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bundle cradle",
+    "pivot": "ground",
+    "preview": "previews/rushwing/jig.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "686197e3e94e6454ce0f85c38995cb5575772118a73564873c1c78bed919a08a",
+    "sockets_m": {},
+    "source": "source/rushwing.py#jig",
+    "style": "stylized-low-poly",
+    "subcategory": "jig",
+    "tags": [
+      "reed",
+      "binding"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "ancient",
+      "river"
+    ],
+    "triangles": 380,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rushwing.paddle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.212,
+        0,
+        -0.05979
+      ],
+      [
+        0.212,
+        2.23262,
+        0.05979
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Chevron paddle from Rushwing   /   Delta landing",
+    "dimensions_m": [
+      0.424,
+      2.23262,
+      0.11958
+    ],
+    "file": "portable/rushwing/paddle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chevron paddle",
+    "pivot": "ground",
+    "preview": "previews/rushwing/paddle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7b7d7c210f91bfa9c44e99ab21a651f2d96371414d2b6ec718f19f32466ac12a",
+    "sockets_m": {},
+    "source": "source/rushwing.py#paddle",
+    "style": "stylized-low-poly",
+    "subcategory": "paddle",
+    "tags": [
+      "steering",
+      "blade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "ancient",
+      "river"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rushwing.sail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.27319,
+        0,
+        -1.357
+      ],
+      [
+        0.177,
+        3.95066,
+        1.357
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Woven square sail from Rushwing   /   Delta landing",
+    "dimensions_m": [
+      0.45019,
+      3.95066,
+      2.714
+    ],
+    "file": "portable/rushwing/sail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Woven square sail",
+    "pivot": "ground",
+    "preview": "previews/rushwing/sail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5ef26e535152fb2d3e047e334a689281943445323d8eceaba35ba5866aa6412e",
+    "sockets_m": {},
+    "source": "source/rushwing.py#sail",
+    "style": "stylized-low-poly",
+    "subcategory": "sail",
+    "tags": [
+      "mast",
+      "cloth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "ancient",
+      "river"
+    ],
+    "triangles": 296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rushwing.skiff": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.05592,
+        0.0,
+        -0.796
+      ],
+      [
+        2.957,
+        1.61904,
+        0.796
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.234,
+          0
+        ],
+        "size": [
+          3.38,
+          0.468,
+          1.602
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Delta reed skiff from Rushwing   /   Delta landing",
+    "dimensions_m": [
+      6.01292,
+      1.61904,
+      1.592
+    ],
+    "file": "portable/rushwing/skiff.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Delta reed skiff",
+    "pivot": "ground",
+    "preview": "previews/rushwing/skiff.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b8432152eab24829db55b47157b54073d33c5884221d4fa80f8337b29a6d311f",
+    "sockets_m": {},
+    "source": "source/rushwing.py#skiff",
+    "style": "stylized-low-poly",
+    "subcategory": "skiff",
+    "tags": [
+      "river",
+      "boat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "ancient",
+      "river"
+    ],
+    "triangles": 1048,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rushwing.slip": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.951,
+        0,
+        -0.905
+      ],
+      [
+        1.951,
+        0.902,
+        0.905
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.234,
+          0
+        ],
+        "size": [
+          3.902,
+          0.468,
+          1.78
+        ]
+      },
+      {
+        "center": [
+          -1.817,
+          0.69,
+          -0.771
+        ],
+        "size": [
+          0.218,
+          0.417,
+          0.218
+        ]
+      },
+      {
+        "center": [
+          -1.817,
+          0.69,
+          0.771
+        ],
+        "size": [
+          0.218,
+          0.417,
+          0.218
+        ]
+      },
+      {
+        "center": [
+          1.817,
+          0.69,
+          -0.771
+        ],
+        "size": [
+          0.218,
+          0.417,
+          0.218
+        ]
+      },
+      {
+        "center": [
+          1.817,
+          0.69,
+          0.771
+        ],
+        "size": [
+          0.218,
+          0.417,
+          0.218
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ferry landing from Rushwing   /   Delta landing",
+    "dimensions_m": [
+      3.902,
+      0.902,
+      1.81
+    ],
+    "file": "portable/rushwing/slip.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ferry landing",
+    "pivot": "ground",
+    "preview": "previews/rushwing/slip.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "00cbc950bd546ed61bb23d9c73a279d4d232fff0243a6f04c3c71ae51e898341",
+    "sockets_m": {},
+    "source": "source/rushwing.py#slip",
+    "style": "stylized-low-poly",
+    "subcategory": "slip",
+    "tags": [
+      "tie",
+      "pier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "ancient",
+      "river"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rushwing.spool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.457,
+        0.0,
+        -0.412
+      ],
+      [
+        0.719,
+        0.92,
+        0.412
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3695,
+          0
+        ],
+        "size": [
+          0.773,
+          0.739,
+          0.656
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lashing reel from Rushwing   /   Delta landing",
+    "dimensions_m": [
+      1.176,
+      0.92,
+      0.824
+    ],
+    "file": "portable/rushwing/spool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lashing reel",
+    "pivot": "ground",
+    "preview": "previews/rushwing/spool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "13cd81a2a54c72c51b6dc70edf7f7ef6913487b74135a22e86ec04c9049adfca",
+    "sockets_m": {},
+    "source": "source/rushwing.py#spool",
+    "style": "stylized-low-poly",
+    "subcategory": "spool",
+    "tags": [
+      "twine",
+      "crank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "ancient",
+      "river"
+    ],
+    "triangles": 404,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
