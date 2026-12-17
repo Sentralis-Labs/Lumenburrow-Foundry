@@ -164,6 +164,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+duskvein
 marchtent
 driftbit
 willripple
@@ -225,6 +226,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "duskvein": ("duskvein.json", "0.1.0"),
     "marchtent": ("marchtent.json", "0.1.0"),
     "bellheath": ("bellheath.json", "0.1.0"),
     "heatherhaul": ("heatherhaul.json", "0.1.0"),
@@ -1244,6 +1246,9 @@ def audit(base):
     marchtent = "portable/marchtent/atlas.png"
     png(marchtent, (512,32))
     claim(files, marchtent, "marchtent atlas")
+    duskvein = "portable/duskvein/atlas.png"
+    png(duskvein, (512,32))
+    claim(files, duskvein, "duskvein atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")

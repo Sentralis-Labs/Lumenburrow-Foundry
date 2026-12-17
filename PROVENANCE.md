@@ -141,3 +141,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Heatherhaul | source/heatherhaul.py, source/mesh.py | Original AI-assisted traveling apiary loads and mobile hive equipment. |
 | Bellheath | source/bellheath.py, source/mesh.py | Original AI-assisted heath flowers, cotton grass, exposed peat and granite. |
 | Marchtent | source/marchtent.py | Original AI-assisted field camp scouts, stores and static scenery sprites drawn on a pixel grid with a derived atlas. |
+| Duskvein | source/duskvein.py | Original AI-assisted crystal cave deposits, route markers and spelunking gear drawn on a pixel grid with a derived atlas. |
