@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Silkfold](showcase/silkfold-v0.1.0-contact-sheet.png) · [Models](portable/silkfold) · [Demo](previews/silkfold/silkfold-v0.1.0-preview.png) · [Guide](docs/SILKFOLD.md)
+
 [Lockbend](showcase/lockbend-v0.1.0-contact-sheet.png) · [Models](portable/lockbend) · [Demo](previews/lockbend/lockbend-v0.1.0-preview.png) · [Guide](docs/LOCKBEND.md)
 
 [Kettleacre](showcase/kettleacre-v0.1.0-contact-sheet.png) · [Models](portable/kettleacre) · [Demo](previews/kettleacre/kettleacre-v0.1.0-preview.png) · [Guide](docs/KETTLEACRE.md)
