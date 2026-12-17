@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Ashvault](showcase/ashvault-v0.1.0-contact-sheet.png) · [Models](portable/ashvault) · [Demo](previews/ashvault/ashvault-v0.1.0-preview.png) · [Guide](docs/ASHVAULT.md)
+
+[Claykin](showcase/claykin-v0.1.0-contact-sheet.png) · [Models](portable/claykin) · [Demo](previews/claykin/claykin-v0.1.0-preview.png) · [Guide](docs/CLAYKIN.md)
+
 [Loamrest](showcase/loamrest-v0.1.0-contact-sheet.png) · [Models](portable/loamrest) · [Demo](previews/loamrest/loamrest-v0.1.0-preview.png) · [Guide](docs/LOAMREST.md)
 
 [Mosscradle](showcase/mosscradle-v0.1.0-contact-sheet.png) · [Models](portable/mosscradle) · [Demo](previews/mosscradle/mosscradle-v0.1.0-preview.png) · [Guide](docs/MOSSCRADLE.md)

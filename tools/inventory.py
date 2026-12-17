@@ -10,6 +10,8 @@ from tools.rights import check_record
 from tools.validate import png
 
 MODEL_FOLDERS = frozenset("""
+ashvault
+claykin
 loamrest
 mosscradle
 pivotreed
@@ -196,6 +198,8 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "ashvault": ("ashvault.json", "0.1.0"),
+    "claykin": ("claykin.json", "0.1.0"),
     "pinetray": ("pinetray.json", "0.1.0"),
     "tickspin": ("tickspin.json", "0.1.0"),
     "knotmart": ("knotmart.json", "0.1.0"),
