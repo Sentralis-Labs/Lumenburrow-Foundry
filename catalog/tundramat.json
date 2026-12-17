@@ -1,0 +1,363 @@
+{
+  "tundramat.berry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.53488,
+        0,
+        -0.52114
+      ],
+      [
+        0.579,
+        0.255,
+        0.52124
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Bearberry mat from Tundramat   /   Dwarf flora",
+    "dimensions_m": [
+      1.11388,
+      0.255,
+      1.04238
+    ],
+    "file": "portable/tundramat/berry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bearberry mat",
+    "pivot": "ground",
+    "preview": "previews/tundramat/berry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d961208dd1bf29c74db0002679f25e7cd8c64b3adc4151630e35b3c73bcfb305",
+    "sockets_m": {},
+    "source": "source/tundramat.py#berry",
+    "style": "stylized-low-poly",
+    "subcategory": "berry",
+    "tags": [
+      "red",
+      "fruit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "arctic"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tundramat.bloom": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.25392,
+        0,
+        -0.25836
+      ],
+      [
+        0.265,
+        0.39964,
+        0.25836
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Saxifrage from Tundramat   /   Dwarf flora",
+    "dimensions_m": [
+      0.51892,
+      0.39964,
+      0.51672
+    ],
+    "file": "portable/tundramat/bloom.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Saxifrage",
+    "pivot": "ground",
+    "preview": "previews/tundramat/bloom.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5c40d4445d0a615c02a81a4a38dcb866b7224f3cc91b1d0889b5d6939c2f13f4",
+    "sockets_m": {},
+    "source": "source/tundramat.py#bloom",
+    "style": "stylized-low-poly",
+    "subcategory": "bloom",
+    "tags": [
+      "alpine",
+      "flower"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "arctic"
+    ],
+    "triangles": 222,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tundramat.cotton": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.31996,
+        0,
+        -0.29818
+      ],
+      [
+        0.336,
+        0.73984,
+        0.29825
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Cotton grass from Tundramat   /   Dwarf flora",
+    "dimensions_m": [
+      0.65596,
+      0.73984,
+      0.59643
+    ],
+    "file": "portable/tundramat/cotton.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cotton grass",
+    "pivot": "ground",
+    "preview": "previews/tundramat/cotton.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "05c113a91bea950cab340fb1d9591f1cbac97cc997bc92cace0929803a731e38",
+    "sockets_m": {},
+    "source": "source/tundramat.py#cotton",
+    "style": "stylized-low-poly",
+    "subcategory": "cotton",
+    "tags": [
+      "white",
+      "tufts"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "arctic"
+    ],
+    "triangles": 248,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tundramat.lichen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.45679,
+        0,
+        -0.49429
+      ],
+      [
+        0.507,
+        0.608,
+        0.49429
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2425,
+          0
+        ],
+        "size": [
+          0.779,
+          0.485,
+          0.766
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ochre lichen from Tundramat   /   Dwarf flora",
+    "dimensions_m": [
+      0.96379,
+      0.608,
+      0.98858
+    ],
+    "file": "portable/tundramat/lichen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ochre lichen",
+    "pivot": "ground",
+    "preview": "previews/tundramat/lichen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "11240ec1136562bf28d629a55a77c52a6c5cd1bdb48579f43027f5ff1070e2f6",
+    "sockets_m": {},
+    "source": "source/tundramat.py#lichen",
+    "style": "stylized-low-poly",
+    "subcategory": "lichen",
+    "tags": [
+      "frost",
+      "rock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "arctic"
+    ],
+    "triangles": 208,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tundramat.moss": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.42607,
+        0,
+        -0.51469
+      ],
+      [
+        0.4469,
+        0.247,
+        0.51636
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Cushion moss from Tundramat   /   Dwarf flora",
+    "dimensions_m": [
+      0.87297,
+      0.247,
+      1.03105
+    ],
+    "file": "portable/tundramat/moss.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cushion moss",
+    "pivot": "ground",
+    "preview": "previews/tundramat/moss.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6257887fbd3a0c13675d478b78efa879368d2fa82a4ff27f23cfe6248c5b3e44",
+    "sockets_m": {},
+    "source": "source/tundramat.py#moss",
+    "style": "stylized-low-poly",
+    "subcategory": "moss",
+    "tags": [
+      "tundra",
+      "patch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "arctic"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tundramat.willow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.217,
+        0,
+        -0.56867
+      ],
+      [
+        1.16495,
+        0.5395,
+        0.56867
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Wind willow from Tundramat   /   Dwarf flora",
+    "dimensions_m": [
+      1.38195,
+      0.5395,
+      1.13734
+    ],
+    "file": "portable/tundramat/willow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wind willow",
+    "pivot": "ground",
+    "preview": "previews/tundramat/willow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "772ed65d3e325b7ae5c7621a40d7da94f026f37689abc2a2706650647221de32",
+    "sockets_m": {},
+    "source": "source/tundramat.py#willow",
+    "style": "stylized-low-poly",
+    "subcategory": "willow",
+    "tags": [
+      "dwarf",
+      "shrub"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "arctic"
+    ],
+    "triangles": 270,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
