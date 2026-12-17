@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Chalkwick](showcase/chalkwick-v0.1.0-contact-sheet.png) · [Models](portable/chalkwick) · [Demo](previews/chalkwick/chalkwick-v0.1.0-preview.png) · [Guide](docs/CHALKWICK.md)
+
 [Pinekerf](showcase/pinekerf-v0.1.0-contact-sheet.png) · [Models](portable/pinekerf) · [Demo](previews/pinekerf/pinekerf-v0.1.0-preview.png) · [Guide](docs/PINEKERF.md)
 
 [Driftice](showcase/driftice-v0.1.0-contact-sheet.png) · [Models](portable/driftice) · [Demo](previews/driftice/driftice-v0.1.0-preview.png) · [Guide](docs/DRIFTICE.md)
