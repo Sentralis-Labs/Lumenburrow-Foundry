@@ -104,6 +104,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Brinebell | source/brinebell.py, source/mesh.py | Original AI-assisted market fish displays and wrapping equipment. |
 | Combwell | source/combwell.py, source/mesh.py | Original AI-assisted orchard hives and beekeeping equipment. |
 | Lowstrand | source/lowstrand.py, source/mesh.py | Original AI-assisted basalt tide pools and intertidal life. |
+| Crustmere | source/crustmere.py, source/mesh.py | Original AI-assisted bakehouse hearth and tools. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |

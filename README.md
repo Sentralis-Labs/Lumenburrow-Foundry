@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Crustmere](showcase/crustmere-v0.1.0-contact-sheet.png) · [Models](portable/crustmere) · [Demo](previews/crustmere/crustmere-v0.1.0-preview.png) · [Guide](docs/CRUSTMERE.md)
+
 [Lowstrand](showcase/lowstrand-v0.1.0-contact-sheet.png) · [Models](portable/lowstrand) · [Demo](previews/lowstrand/lowstrand-v0.1.0-preview.png) · [Guide](docs/LOWSTRAND.md)
 
 [Combwell](showcase/combwell-v0.1.0-contact-sheet.png) · [Models](portable/combwell) · [Demo](previews/combwell/combwell-v0.1.0-preview.png) · [Guide](docs/COMBWELL.md)
@@ -134,7 +136,7 @@
 [Posthorn](showcase/posthorn-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/posthorn) · [Godot render](previews/posthorn/posthorn-v0.1.0-showcase.png) · [Setup](docs/POSTHORN.md)
 [Orbitglass](showcase/orbitglass-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/orbitglass) · [Godot render](previews/orbitglass/orbitglass-v0.1.0-showcase.png) · [Setup](docs/ORBITGLASS.md)
 [Cairnview](showcase/cairnview-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/cairnview) · [Godot render](previews/cairnview/cairnview-v0.1.0-showcase.png) · [Setup](docs/CAIRNVIEW.md)
-[Shellbay](showcase/shellbay-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/shellbay) · [Godot render](previews/shellbay/shellbay-v0.1.0-showcase.png) · [Setup](docs/SHELLBAY.md)
+[Shellbay](showcase/shellbay-v0.1.0-contact-sheet.png) · [Terrain tiles](portable/shellbay) · [Godot render](previews/shellbay/shellbay-v0.1.0-showcase.png) · [Setup](docs/SHELLBAY.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
