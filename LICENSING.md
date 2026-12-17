@@ -341,6 +341,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Vaultstep | source/vaultstep.py, source/mesh.py | Original AI-assisted urban parkour obstacles and traverse bars. |
 | Gillsong | source/gillsong.py, source/mesh.py | Original AI-assisted fantasy mushroom house modules and curving porch steps. |
 | Sporevale | source/sporevale.py, source/mesh.py | Original AI-assisted mushroom garden tools, cap planters and hollow log barrow. |
+| Tidemark | source/tidemark.py, source/mesh.py | Original AI-assisted canal masonry, radial stairs and water gauge. |
+| Chainford | source/chainford.py, source/mesh.py | Original AI-assisted chain ferry, hand crank, gate and deck equipment. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |

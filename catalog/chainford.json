@@ -1,0 +1,451 @@
+{
+  "chainford.cabin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.598,
+        0.0,
+        -0.8715
+      ],
+      [
+        0.598,
+        2.1405,
+        0.8715
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0545,
+          0
+        ],
+        "size": [
+          0.907,
+          2.109,
+          1.424
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lamp cabin from Chainford   /   Ferry deck",
+    "dimensions_m": [
+      1.196,
+      2.1405,
+      1.743
+    ],
+    "file": "portable/chainford/cabin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lamp cabin",
+    "pivot": "ground",
+    "preview": "previews/chainford/cabin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b543cdf43e85b172e4c3d02373774c2109ef8df1eae580cf2a741e441e7e38bf",
+    "sockets_m": {},
+    "source": "source/chainford.py#cabin",
+    "style": "stylized-low-poly",
+    "subcategory": "cabin",
+    "tags": [
+      "sheltered",
+      "lamps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chainford.crank": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.36,
+        0.0,
+        -0.4713
+      ],
+      [
+        0.661,
+        1.3743,
+        0.47674
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6185,
+          0
+        ],
+        "size": [
+          0.831,
+          1.237,
+          0.724
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ferry crank from Chainford   /   Ferry deck",
+    "dimensions_m": [
+      1.021,
+      1.3743,
+      0.94804
+    ],
+    "file": "portable/chainford/crank.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ferry crank",
+    "pivot": "ground",
+    "preview": "previews/chainford/crank.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6fc952dd38b89f62e0fc4c07ddcccd753d925e4405a53581e841d171cc209993",
+    "sockets_m": {},
+    "source": "source/chainford.py#crank",
+    "style": "stylized-low-poly",
+    "subcategory": "crank",
+    "tags": [
+      "handwheel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 472,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chainford.ferry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.06126,
+        0,
+        -2.71
+      ],
+      [
+        2.06126,
+        1.479,
+        2.71
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.31,
+          0
+        ],
+        "size": [
+          3.802,
+          0.62,
+          5.4
+        ]
+      },
+      {
+        "center": [
+          -1.827,
+          1.04,
+          0
+        ],
+        "size": [
+          0.157,
+          0.841,
+          5.362
+        ]
+      },
+      {
+        "center": [
+          1.827,
+          1.04,
+          0
+        ],
+        "size": [
+          0.157,
+          0.841,
+          5.362
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chain ferry from Chainford   /   Ferry deck",
+    "dimensions_m": [
+      4.12252,
+      1.479,
+      5.42
+    ],
+    "file": "portable/chainford/ferry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chain ferry",
+    "pivot": "ground",
+    "preview": "previews/chainford/ferry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ee83365b53d3cfa241dc2fede0d57f0971c23f5cb760de0165028926f6f64b62",
+    "sockets_m": {},
+    "source": "source/chainford.py#ferry",
+    "style": "stylized-low-poly",
+    "subcategory": "ferry",
+    "tags": [
+      "crossing",
+      "deck"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 588,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chainford.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.106,
+        0.0,
+        -0.095
+      ],
+      [
+        1.106,
+        0.919,
+        0.1005
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4545,
+          0
+        ],
+        "size": [
+          2.034,
+          0.909,
+          0.161
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bow gate from Chainford   /   Ferry deck",
+    "dimensions_m": [
+      2.212,
+      0.919,
+      0.1955
+    ],
+    "file": "portable/chainford/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bow gate",
+    "pivot": "ground",
+    "preview": "previews/chainford/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e6bbc135256991d627b7e13a93a767e26b95c9d3daf392141bacb27f24be0727",
+    "sockets_m": {},
+    "source": "source/chainford.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "closed",
+      "hinge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chainford.guide": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.331,
+        0.0,
+        -0.62
+      ],
+      [
+        0.331,
+        0.9525,
+        0.62
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4465,
+          0
+        ],
+        "size": [
+          0.564,
+          0.893,
+          0.924
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chain guide from Chainford   /   Ferry deck",
+    "dimensions_m": [
+      0.662,
+      0.9525,
+      1.24
+    ],
+    "file": "portable/chainford/guide.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chain guide",
+    "pivot": "ground",
+    "preview": "previews/chainford/guide.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "34c8c88aa2f3bbb31613897dfdf4c4f28fb847c6ae9e51a43b56eb2d73a7b4c7",
+    "sockets_m": {},
+    "source": "source/chainford.py#guide",
+    "style": "stylized-low-poly",
+    "subcategory": "guide",
+    "tags": [
+      "twin",
+      "wheels"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 284,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chainford.toll": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.386,
+        0,
+        -0.386
+      ],
+      [
+        0.386,
+        1.127,
+        0.386
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.541,
+          0
+        ],
+        "size": [
+          0.568,
+          1.082,
+          0.557
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fare basket from Chainford   /   Ferry deck",
+    "dimensions_m": [
+      0.772,
+      1.127,
+      0.772
+    ],
+    "file": "portable/chainford/toll.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fare basket",
+    "pivot": "ground",
+    "preview": "previews/chainford/toll.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b1e1df9fcf56a7780a15d3b2f0b0cbc6622dc58ea377a3ac52a9cf43a141b856",
+    "sockets_m": {},
+    "source": "source/chainford.py#toll",
+    "style": "stylized-low-poly",
+    "subcategory": "toll",
+    "tags": [
+      "ticket",
+      "coins"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 394,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
