@@ -58,6 +58,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Grottofen | source/grottofen.py | Original AI-assisted mineral cave pool edge tiles drawn on a pixel grid with a derived atlas. |
 | Civicdesk | source/civicdesk.py | Original AI-assisted civic office icons drawn on a pixel grid with a derived atlas. |
 | Taluspass | source/taluspass.py | Original AI-assisted mountain trail sprites drawn on a pixel grid with a derived atlas. |
+| Atollight | source/atollight.py | Original AI-assisted reef and marine life sprites drawn on a pixel grid with a derived atlas. |
 | Pantry Row | source/pantry.py | Original AI-assisted provisions drawn on a pixel grid with a derived atlas. |
 | Bookhaven | source/bookhaven.py, source/mesh.py | Original AI-assisted library furnishings in walnut and brass. |
 | Gilden | source/gilden.py, source/mesh.py | Original AI-assisted modular shop facades. |
