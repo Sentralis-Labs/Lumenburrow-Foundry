@@ -265,3 +265,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Loopliner | source/loopliner.py, source/mesh.py | Original AI-assisted urban straddle monorail rolling stock and passenger gangway. |
 | Mawfen | source/mawfen.py | Original AI-assisted sixteen carnivorous wetland sprites drawn on a pixel grid with a derived atlas. |
 | Metrojet | source/metrojet.py | Original AI-assisted sixteen elevated transit sprites drawn on a pixel grid with a derived atlas. |
+| Crownclaw | source/crownclaw.py, source/mesh.py | Original AI-assisted six fantasy cliff griffins at the courier roost. |
+| Galeperch | source/galeperch.py, source/mesh.py | Original AI-assisted griffin landing terraces, nest, screen and courier fittings. |
