@@ -2,6 +2,7 @@
 
 [Bookhaven](showcase/bookhaven-v0.1.0-contact-sheet.png) · [Models](portable/bookhaven) · [Demo](previews/bookhaven/bookhaven-v0.1.0-preview.png) · [Guide](docs/BOOKHAVEN.md)
 
+[Guild kit](showcase/guild-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/guild) · [Godot render](previews/guild/guild-v0.1.0-showcase.png) · [Setup](docs/GUILD.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
