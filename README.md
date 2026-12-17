@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Hearthmarks](showcase/hearthmarks-v0.1.0-contact-sheet.png) · [Eight village trade icons and atlas](portable/hearthmarks) · [Godot demo](previews/hearthmarks/hearthmarks-v0.1.0-showcase.png) · [Atlas guide](docs/HEARTHMARKS.md)
+
 [Oakrest cottage](showcase/oakrest-v0.1.0-contact-sheet.png) · [Six models](portable/oakrest) · [Interior demo](previews/oakrest/oakrest-v0.1.0-preview.png) · [Placement guide](docs/OAKREST.md)
 
 Reusable game art from Sentralis Labs. **Cinderfair** is a fourteen-piece medieval market kit with editable procedural sources and standalone glTF 2.0 files. The pilot targets Godot 4.8 stable in 3D. Roblox Studio evidence covers only the canopy. [Wayfinding](showcase/wayfinding-v0.1.0-contact-sheet.png) adds four CC0 pixel-art icons for Godot 2D.

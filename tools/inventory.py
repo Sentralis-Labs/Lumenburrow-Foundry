@@ -9,6 +9,7 @@ from tools.rights import check_record
 from tools.validate import png
 
 COLLECTIONS = {
+    "hearthmarks": ("hearthmarks.json", "0.1.0"),
     "oakrest": ("oakrest.json", "0.1.0"),
     "cinderfair": ("assets.json", "0.2.0"),
     "wayside": ("wayside.json", "0.1.0"),
@@ -45,6 +46,9 @@ def same(label, expected, actual):
 def audit(base):
     files, previews, tested, assets, collections = {ATLAS: "atlas"}, {}, {}, {}, {}
     png(ATLAS, (128, 32))
+    trades = "portable/hearthmarks/atlas.png"
+    png(trades, (256,32))
+    claim(files, trades, "hearthmarks atlas")
     for name, (index, version) in COLLECTIONS.items():
         records = read(Path("catalog") / index)
         if not records:
@@ -69,7 +73,7 @@ def audit(base):
             digest = sha256(data).hexdigest()
             if digest != record["sha256"]:
                 raise ValueError(f"Stale digest for {key}")
-            png(preview, (32, 32) if name == "wayfinding" else (448, 448))
+            png(preview, (32, 32) if name in ("wayfinding", "hearthmarks") else (448, 448))
             if name == "cinderfair":
                 tested[digest] = record["tested"]
             assets[key] = dict(file=base+quote(path), preview=base+quote(preview),
