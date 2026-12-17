@@ -127,3 +127,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Writdesk | source/writdesk.py | Original AI-assisted fictional courtroom staff, furnishings and record sprites drawn on a pixel grid with a derived atlas. |
 | Goldcurrent | source/goldcurrent.py, source/mesh.py | Original AI-assisted cold water kelp fronds and seabed organisms. |
 | Brassdeep | source/brassdeep.py, source/mesh.py | Original AI-assisted brass diving station scenery and sample vessels. |
+| Rookfield | source/rookfield.py, source/mesh.py | Original AI-assisted static medieval siege camp props and stone loads. |
+| Campquill | source/campquill.py, source/mesh.py | Original AI-assisted field furniture, supply loads and canvas shelters. |
