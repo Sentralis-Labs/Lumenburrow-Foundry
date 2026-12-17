@@ -1,0 +1,452 @@
+{
+  "presswalk.canopy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.305,
+        0.0,
+        -0.479
+      ],
+      [
+        1.305,
+        2.373,
+        0.715
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.151,
+          1.114,
+          0
+        ],
+        "size": [
+          0.105,
+          2.228,
+          0.126
+        ]
+      },
+      {
+        "center": [
+          1.151,
+          1.114,
+          0
+        ],
+        "size": [
+          0.105,
+          2.228,
+          0.126
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.111,
+          0.106
+        ],
+        "size": [
+          2.61,
+          0.469,
+          1.19
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Striped awning from Presswalk   /   City newsstand",
+    "dimensions_m": [
+      2.61,
+      2.373,
+      1.194
+    ],
+    "file": "portable/presswalk/canopy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Striped awning",
+    "pivot": "ground",
+    "preview": "previews/presswalk/canopy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "22299387dfb782ea34cca96b539eb3acba7c7b95fef1e7797e8fb37fc3c8f99a",
+    "sockets_m": {},
+    "source": "source/presswalk.py#canopy",
+    "style": "stylized-low-poly",
+    "subcategory": "canopy",
+    "tags": [
+      "rain",
+      "canopy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "presswalk.folding": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.418,
+        0.0,
+        -0.4125
+      ],
+      [
+        0.418,
+        1.2695,
+        0.4125
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6205,
+          0
+        ],
+        "size": [
+          0.787,
+          1.241,
+          0.699
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Folding rack from Presswalk   /   City newsstand",
+    "dimensions_m": [
+      0.836,
+      1.2695,
+      0.825
+    ],
+    "file": "portable/presswalk/folding.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Folding rack",
+    "pivot": "ground",
+    "preview": "previews/presswalk/folding.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e406587c5f6b690d00d2e6a8eba78e7f9d86a53200d3e635586ff19ceecea6c9",
+    "sockets_m": {},
+    "source": "source/presswalk.py#folding",
+    "style": "stylized-low-poly",
+    "subcategory": "folding",
+    "tags": [
+      "paper",
+      "display"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "presswalk.parcel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.417,
+        0.0,
+        -0.311
+      ],
+      [
+        0.417,
+        1.6635,
+        0.3495
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.828,
+          0
+        ],
+        "size": [
+          0.764,
+          1.656,
+          0.566
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Parcel box from Presswalk   /   City newsstand",
+    "dimensions_m": [
+      0.834,
+      1.6635,
+      0.6605
+    ],
+    "file": "portable/presswalk/parcel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Parcel box",
+    "pivot": "ground",
+    "preview": "previews/presswalk/parcel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "53241a8292014bd061de3e439402b1c5c6d84a7ab4bf5acfac18d784ebe739c9",
+    "sockets_m": {},
+    "source": "source/presswalk.py#parcel",
+    "style": "stylized-low-poly",
+    "subcategory": "parcel",
+    "tags": [
+      "locker",
+      "column"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "presswalk.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4205,
+        0.0,
+        -0.2695
+      ],
+      [
+        0.4205,
+        1.475,
+        0.2605
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.734,
+          0
+        ],
+        "size": [
+          0.781,
+          1.468,
+          0.516
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Periodical rack from Presswalk   /   City newsstand",
+    "dimensions_m": [
+      0.841,
+      1.475,
+      0.53
+    ],
+    "file": "portable/presswalk/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Periodical rack",
+    "pivot": "ground",
+    "preview": "previews/presswalk/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1c1b684e7271c8b06facd1f97c2f3874f242f443a1a4ebc3e04af5b694603abd",
+    "sockets_m": {},
+    "source": "source/presswalk.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "daily",
+      "papers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 612,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "presswalk.returns": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.446,
+        0.0,
+        -0.3285
+      ],
+      [
+        0.446,
+        1.1825,
+        0.331
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.577,
+          0
+        ],
+        "size": [
+          0.813,
+          1.154,
+          0.61
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Return bin from Presswalk   /   City newsstand",
+    "dimensions_m": [
+      0.892,
+      1.1825,
+      0.6595
+    ],
+    "file": "portable/presswalk/returns.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Return bin",
+    "pivot": "ground",
+    "preview": "previews/presswalk/returns.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "13f63f96b74b965ee94126fad4df7409d3ecd152112a16acd190b605b6e1d550",
+    "sockets_m": {},
+    "source": "source/presswalk.py#returns",
+    "style": "stylized-low-poly",
+    "subcategory": "returns",
+    "tags": [
+      "paper",
+      "recycling"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "presswalk.window": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.018,
+        0.0,
+        -0.4195
+      ],
+      [
+        1.018,
+        2.1725,
+        0.6535
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5195,
+          0
+        ],
+        "size": [
+          1.912,
+          1.039,
+          0.829
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sales window from Presswalk   /   City newsstand",
+    "dimensions_m": [
+      2.036,
+      2.1725,
+      1.073
+    ],
+    "file": "portable/presswalk/window.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sales window",
+    "pivot": "ground",
+    "preview": "previews/presswalk/window.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "467837a95372c68caed026196f89d44cac1a2378b1d367c350e4d696922ef9b0",
+    "sockets_m": {},
+    "source": "source/presswalk.py#window",
+    "style": "stylized-low-poly",
+    "subcategory": "window",
+    "tags": [
+      "street",
+      "counter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
