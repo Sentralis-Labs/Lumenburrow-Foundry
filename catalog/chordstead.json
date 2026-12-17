@@ -1,0 +1,428 @@
+{
+  "chordstead.bells": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.223,
+        0.0,
+        -0.334
+      ],
+      [
+        1.223,
+        1.926,
+        0.334
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9335,
+          0
+        ],
+        "size": [
+          2.238,
+          1.867,
+          0.319
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bell chimes from Chordstead   /   Rehearsal room",
+    "dimensions_m": [
+      2.446,
+      1.926,
+      0.668
+    ],
+    "file": "portable/chordstead/bells.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bell chimes",
+    "pivot": "ground",
+    "preview": "previews/chordstead/bells.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "23ca567520d8bb92854c2b9d58274998d37d536b478854925a4c579d2bf11cd9",
+    "sockets_m": {},
+    "source": "source/chordstead.py#bells",
+    "style": "stylized-low-poly",
+    "subcategory": "bells",
+    "tags": [
+      "percussion",
+      "frame"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 966,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chordstead.bows": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6055,
+        0.0,
+        -0.1955
+      ],
+      [
+        0.6055,
+        1.3045,
+        0.2045
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6295,
+          0
+        ],
+        "size": [
+          1.167,
+          1.259,
+          0.306
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bow storage from Chordstead   /   Rehearsal room",
+    "dimensions_m": [
+      1.211,
+      1.3045,
+      0.4
+    ],
+    "file": "portable/chordstead/bows.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bow storage",
+    "pivot": "ground",
+    "preview": "previews/chordstead/bows.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bcdce40fb23cf437d35943d0a7a4e46216b587e249bdcbd7a5e43347e0175bf8",
+    "sockets_m": {},
+    "source": "source/chordstead.py#bows",
+    "style": "stylized-low-poly",
+    "subcategory": "bows",
+    "tags": [
+      "rosin",
+      "bows"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 388,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chordstead.cabinet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.789,
+        0.0,
+        -0.273
+      ],
+      [
+        0.789,
+        1.5385,
+        0.4435
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7625,
+          0
+        ],
+        "size": [
+          1.473,
+          1.525,
+          0.582
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Songbook cabinet from Chordstead   /   Rehearsal room",
+    "dimensions_m": [
+      1.578,
+      1.5385,
+      0.7165
+    ],
+    "file": "portable/chordstead/cabinet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Songbook cabinet",
+    "pivot": "ground",
+    "preview": "previews/chordstead/cabinet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8845c93fcf45802a41535e9de1cda7c6691b308b6430d629ba2ca8adecae4958",
+    "sockets_m": {},
+    "source": "source/chordstead.py#cabinet",
+    "style": "stylized-low-poly",
+    "subcategory": "cabinet",
+    "tags": [
+      "music",
+      "scores"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 648,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chordstead.harmonium": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8195,
+        0.0,
+        -0.406
+      ],
+      [
+        0.8195,
+        1.1965,
+        0.4085
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.586,
+          0
+        ],
+        "size": [
+          1.491,
+          1.172,
+          0.652
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pedal harmonium from Chordstead   /   Rehearsal room",
+    "dimensions_m": [
+      1.639,
+      1.1965,
+      0.8145
+    ],
+    "file": "portable/chordstead/harmonium.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pedal harmonium",
+    "pivot": "ground",
+    "preview": "previews/chordstead/harmonium.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5a50cb8ec53f14a186b37b428a0b2c63dc96149e37bd03bbba27b91f282e8e46",
+    "sockets_m": {},
+    "source": "source/chordstead.py#harmonium",
+    "style": "stylized-low-poly",
+    "subcategory": "harmonium",
+    "tags": [
+      "keyboard",
+      "bellows"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 784,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chordstead.stool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.359,
+        0,
+        -0.34143
+      ],
+      [
+        0.359,
+        0.684,
+        0.34143
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3355,
+          0
+        ],
+        "size": [
+          0.593,
+          0.671,
+          0.594
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drum stool from Chordstead   /   Rehearsal room",
+    "dimensions_m": [
+      0.718,
+      0.684,
+      0.68286
+    ],
+    "file": "portable/chordstead/stool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drum stool",
+    "pivot": "ground",
+    "preview": "previews/chordstead/stool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a605884aea52c28ee1a0bae92649501e1ffa86c40f8d965e4ffdf843dd1cdc4b",
+    "sockets_m": {},
+    "source": "source/chordstead.py#stool",
+    "style": "stylized-low-poly",
+    "subcategory": "stool",
+    "tags": [
+      "seat",
+      "padded"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chordstead.strings": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.92,
+        0.0,
+        -0.44
+      ],
+      [
+        0.92,
+        0.979,
+        0.44
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.475,
+          0
+        ],
+        "size": [
+          1.537,
+          0.95,
+          0.878
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hammered dulcimer from Chordstead   /   Rehearsal room",
+    "dimensions_m": [
+      1.84,
+      0.979,
+      0.88
+    ],
+    "file": "portable/chordstead/strings.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hammered dulcimer",
+    "pivot": "ground",
+    "preview": "previews/chordstead/strings.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fcd9e941d006d48d2bdc260352fd97e0dee761c38a2716f71cdce2d978e166f7",
+    "sockets_m": {},
+    "source": "source/chordstead.py#strings",
+    "style": "stylized-low-poly",
+    "subcategory": "strings",
+    "tags": [
+      "strings",
+      "bridges"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 772,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
