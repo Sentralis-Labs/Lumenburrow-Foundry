@@ -1,0 +1,429 @@
+{
+  "coalrest.bunk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.041,
+        0.0,
+        -0.517
+      ],
+      [
+        1.041,
+        1.99,
+        0.585
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.987,
+          0
+        ],
+        "size": [
+          2.033,
+          1.974,
+          1.028
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shift bunk from Coalrest   /   Shift quarters",
+    "dimensions_m": [
+      2.082,
+      1.99,
+      1.102
+    ],
+    "file": "portable/coalrest/bunk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shift bunk",
+    "pivot": "ground",
+    "preview": "previews/coalrest/bunk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3418f40b8b38d6e924b5e512ce373dcaed173f2d0f6713b993672680a12fb85a",
+    "sockets_m": {},
+    "source": "source/coalrest.py#bunk",
+    "style": "stylized-low-poly",
+    "subcategory": "bunk",
+    "tags": [
+      "double",
+      "bed",
+      "ladder"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "industrial",
+      "mountain"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coalrest.cubby": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.681,
+        0.0,
+        -0.2805
+      ],
+      [
+        0.681,
+        1.288,
+        0.2805
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6405,
+          0
+        ],
+        "size": [
+          1.34,
+          1.281,
+          0.532
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lamp cubby from Coalrest   /   Shift quarters",
+    "dimensions_m": [
+      1.362,
+      1.288,
+      0.561
+    ],
+    "file": "portable/coalrest/cubby.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lamp cubby",
+    "pivot": "ground",
+    "preview": "previews/coalrest/cubby.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "952d32c8b462da15ffbe89a0092dda8e15d8fa1751bc3d7afd7f969af7588d7d",
+    "sockets_m": {},
+    "source": "source/coalrest.py#cubby",
+    "style": "stylized-low-poly",
+    "subcategory": "cubby",
+    "tags": [
+      "mining",
+      "lamps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "industrial",
+      "mountain"
+    ],
+    "triangles": 472,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coalrest.dryer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.736,
+        0.0,
+        -0.3415
+      ],
+      [
+        0.736,
+        0.912,
+        0.407
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.452,
+          0
+        ],
+        "size": [
+          1.454,
+          0.904,
+          0.655
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Boot dryer from Coalrest   /   Shift quarters",
+    "dimensions_m": [
+      1.472,
+      0.912,
+      0.7485
+    ],
+    "file": "portable/coalrest/dryer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Boot dryer",
+    "pivot": "ground",
+    "preview": "previews/coalrest/dryer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6cb882659631f3d83cd5e6a7313ed6ba245a701c064e8f3915fab782d9dd3006",
+    "sockets_m": {},
+    "source": "source/coalrest.py#dryer",
+    "style": "stylized-low-poly",
+    "subcategory": "dryer",
+    "tags": [
+      "inverted",
+      "boots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "industrial",
+      "mountain"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coalrest.sink": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8055,
+        0.0,
+        -0.4105
+      ],
+      [
+        0.8055,
+        1.42804,
+        0.4105
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.593,
+          0
+        ],
+        "size": [
+          1.554,
+          1.186,
+          0.779
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Steel sink from Coalrest   /   Shift quarters",
+    "dimensions_m": [
+      1.611,
+      1.42804,
+      0.821
+    ],
+    "file": "portable/coalrest/sink.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Steel sink",
+    "pivot": "ground",
+    "preview": "previews/coalrest/sink.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5d11514b9470d359ef4c769babef2eae62300a9c54571ea4f6ab0034ee650866",
+    "sockets_m": {},
+    "source": "source/coalrest.py#sink",
+    "style": "stylized-low-poly",
+    "subcategory": "sink",
+    "tags": [
+      "mixer",
+      "taps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "industrial",
+      "mountain"
+    ],
+    "triangles": 308,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coalrest.table": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9715,
+        0.0,
+        -0.9225
+      ],
+      [
+        0.9715,
+        1.048,
+        0.9225
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4355,
+          0
+        ],
+        "size": [
+          1.891,
+          0.871,
+          1.816
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mess table from Coalrest   /   Shift quarters",
+    "dimensions_m": [
+      1.943,
+      1.048,
+      1.845
+    ],
+    "file": "portable/coalrest/table.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mess table",
+    "pivot": "ground",
+    "preview": "previews/coalrest/table.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3d61f1cbda62e44dc726361dedb82f8fef0834079c6019425f82f0803c9978b2",
+    "sockets_m": {},
+    "source": "source/coalrest.py#table",
+    "style": "stylized-low-poly",
+    "subcategory": "table",
+    "tags": [
+      "attached",
+      "benches"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "industrial",
+      "mountain"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coalrest.trunk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.618,
+        0.0,
+        -0.397
+      ],
+      [
+        0.618,
+        0.726,
+        0.4515
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3575,
+          0
+        ],
+        "size": [
+          1.202,
+          0.715,
+          0.753
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shift trunk from Coalrest   /   Shift quarters",
+    "dimensions_m": [
+      1.236,
+      0.726,
+      0.8485
+    ],
+    "file": "portable/coalrest/trunk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shift trunk",
+    "pivot": "ground",
+    "preview": "previews/coalrest/trunk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "df0006d925087d22a1867bd8f3819207e0324ade7ceb5d2e14a453445b1c849f",
+    "sockets_m": {},
+    "source": "source/coalrest.py#trunk",
+    "style": "stylized-low-poly",
+    "subcategory": "trunk",
+    "tags": [
+      "steel",
+      "corners"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "industrial",
+      "mountain"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
