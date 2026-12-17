@@ -1,0 +1,488 @@
+{
+  "vaultline.bars": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.355,
+        0.0,
+        -1.401
+      ],
+      [
+        1.355,
+        2.559,
+        1.401
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.876,
+          0.797
+        ],
+        "size": [
+          2.56,
+          1.752,
+          0.229
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.276,
+          -0.797
+        ],
+        "size": [
+          2.56,
+          2.552,
+          0.229
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Uneven bars from Vaultline   /   Training hall",
+    "dimensions_m": [
+      2.71,
+      2.559,
+      2.802
+    ],
+    "file": "portable/vaultline/bars.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Uneven bars",
+    "pivot": "ground",
+    "preview": "previews/vaultline/bars.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c5b58cb704202b8775a1e8af68465b4ab2d3f15d4d4b99381116ac76daa24b92",
+    "sockets_m": {},
+    "source": "source/vaultline.py#bars",
+    "style": "stylized-low-poly",
+    "subcategory": "bars",
+    "tags": [
+      "asymmetric",
+      "rails"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 712,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultline.beam": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.5025,
+        0.0,
+        -0.5805
+      ],
+      [
+        2.5025,
+        1.2565,
+        0.5805
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.151,
+          0
+        ],
+        "size": [
+          5,
+          0.207,
+          0.135
+        ]
+      },
+      {
+        "center": [
+          -1.754,
+          0.513,
+          0
+        ],
+        "size": [
+          0.221,
+          1.026,
+          0.999
+        ]
+      },
+      {
+        "center": [
+          1.754,
+          0.513,
+          0
+        ],
+        "size": [
+          0.221,
+          1.026,
+          0.999
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Balance beam from Vaultline   /   Training hall",
+    "dimensions_m": [
+      5.005,
+      1.2565,
+      1.161
+    ],
+    "file": "portable/vaultline/beam.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Balance beam",
+    "pivot": "ground",
+    "preview": "previews/vaultline/beam.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "46f821322621d0c39da66e881ed3006e09fdbe9364b1d5814b7f74547eb0efd6",
+    "sockets_m": {},
+    "source": "source/vaultline.py#beam",
+    "style": "stylized-low-poly",
+    "subcategory": "beam",
+    "tags": [
+      "padded",
+      "suede"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultline.floor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.376,
+        0.0,
+        -1.6205
+      ],
+      [
+        2.376,
+        0.128,
+        1.6205
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          4.752,
+          0.12,
+          3.241
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Practice mat from Vaultline   /   Training hall",
+    "dimensions_m": [
+      4.752,
+      0.128,
+      3.241
+    ],
+    "file": "portable/vaultline/floor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Practice mat",
+    "pivot": "ground",
+    "preview": "previews/vaultline/floor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8359761879dac1b64bb7100f58cf336e630691eaf245b5f4de1dd4c932520268",
+    "sockets_m": {},
+    "source": "source/vaultline.py#floor",
+    "style": "stylized-low-poly",
+    "subcategory": "floor",
+    "tags": [
+      "boundary",
+      "lines"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultline.horse": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8045,
+        0.0,
+        -0.517
+      ],
+      [
+        0.8045,
+        1.27241,
+        0.517
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.615,
+          0
+        ],
+        "size": [
+          1.609,
+          1.23,
+          0.599
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pommel horse from Vaultline   /   Training hall",
+    "dimensions_m": [
+      1.609,
+      1.27241,
+      1.034
+    ],
+    "file": "portable/vaultline/horse.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pommel horse",
+    "pivot": "ground",
+    "preview": "previews/vaultline/horse.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "450af2979c426d369c069639afac6a823d3206b491752c50c7e08aba00303bc0",
+    "sockets_m": {},
+    "source": "source/vaultline.py#horse",
+    "style": "stylized-low-poly",
+    "subcategory": "horse",
+    "tags": [
+      "double",
+      "grips"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultline.rings": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.244,
+        0.0,
+        -1.018
+      ],
+      [
+        1.244,
+        3.89,
+        1.018
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.134,
+          1.907,
+          0
+        ],
+        "size": [
+          0.136,
+          3.814,
+          1.821
+        ]
+      },
+      {
+        "center": [
+          1.134,
+          1.907,
+          0
+        ],
+        "size": [
+          0.136,
+          3.814,
+          1.821
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.831,
+          0
+        ],
+        "size": [
+          2.383,
+          0.118,
+          0.128
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Still rings from Vaultline   /   Training hall",
+    "dimensions_m": [
+      2.488,
+      3.89,
+      2.036
+    ],
+    "file": "portable/vaultline/rings.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Still rings",
+    "pivot": "ground",
+    "preview": "previews/vaultline/rings.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e3a6cef90f1fcc54f40ebe4585d4f31e48c833cd687aade657f3b69284ccafa2",
+    "sockets_m": {},
+    "source": "source/vaultline.py#rings",
+    "style": "stylized-low-poly",
+    "subcategory": "rings",
+    "tags": [
+      "suspended",
+      "straps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 764,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultline.vault": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.72,
+        0.0,
+        -0.45432
+      ],
+      [
+        0.72,
+        1.253,
+        0.45432
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.625,
+          0
+        ],
+        "size": [
+          1.41,
+          1.25,
+          0.874
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Vaulting table from Vaultline   /   Training hall",
+    "dimensions_m": [
+      1.44,
+      1.253,
+      0.90864
+    ],
+    "file": "portable/vaultline/vault.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Vaulting table",
+    "pivot": "ground",
+    "preview": "previews/vaultline/vault.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f46cfc45b9f478c0896685965d0fb41f5c15117d0158381e7859a334a2a0297d",
+    "sockets_m": {},
+    "source": "source/vaultline.py#vault",
+    "style": "stylized-low-poly",
+    "subcategory": "vault",
+    "tags": [
+      "curved",
+      "pad"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

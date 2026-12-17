@@ -1,0 +1,452 @@
+{
+  "matyard.board": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.697,
+        0.0,
+        -0.3345
+      ],
+      [
+        0.697,
+        0.279,
+        0.3345
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.111,
+          0
+        ],
+        "size": [
+          1.39,
+          0.222,
+          0.665
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Springboard from Matyard   /   Hall fittings",
+    "dimensions_m": [
+      1.394,
+      0.279,
+      0.669
+    ],
+    "file": "portable/matyard/board.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Springboard",
+    "pivot": "ground",
+    "preview": "previews/matyard/board.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c782b5633234bf8c830a7640d126eef375c7c9469af80819de5c8bdd8479e054",
+    "sockets_m": {},
+    "source": "source/matyard.py#board",
+    "style": "stylized-low-poly",
+    "subcategory": "board",
+    "tags": [
+      "vault",
+      "approach"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "matyard.chalk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.352,
+        0,
+        -0.352
+      ],
+      [
+        0.352,
+        1.0975,
+        0.352
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5315,
+          0
+        ],
+        "size": [
+          0.623,
+          1.063,
+          0.623
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chalk basin from Matyard   /   Hall fittings",
+    "dimensions_m": [
+      0.704,
+      1.0975,
+      0.704
+    ],
+    "file": "portable/matyard/chalk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chalk basin",
+    "pivot": "ground",
+    "preview": "previews/matyard/chalk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "45da55d97438e232c865001c8421925b52e7232ffcc41d5f01b5b2062cc9efe7",
+    "sockets_m": {},
+    "source": "source/matyard.py#chalk",
+    "style": "stylized-low-poly",
+    "subcategory": "chalk",
+    "tags": [
+      "powder",
+      "stand"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "matyard.ladder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.626,
+        0.0,
+        -0.1695
+      ],
+      [
+        0.626,
+        2.472,
+        0.334
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.235,
+          0
+        ],
+        "size": [
+          1.212,
+          2.47,
+          0.249
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wall bars from Matyard   /   Hall fittings",
+    "dimensions_m": [
+      1.252,
+      2.472,
+      0.5035
+    ],
+    "file": "portable/matyard/ladder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wall bars",
+    "pivot": "ground",
+    "preview": "previews/matyard/ladder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c4af57ff308d94a8c3022cd8392e0822e30059cbf7802c78e91744cb52a02a02",
+    "sockets_m": {},
+    "source": "source/matyard.py#ladder",
+    "style": "stylized-low-poly",
+    "subcategory": "ladder",
+    "tags": [
+      "training",
+      "rungs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "matyard.landing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.926,
+        0.0,
+        -0.636
+      ],
+      [
+        0.926,
+        0.888,
+        0.636
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.442,
+          0
+        ],
+        "size": [
+          1.835,
+          0.884,
+          1.212
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Landing block from Matyard   /   Hall fittings",
+    "dimensions_m": [
+      1.852,
+      0.888,
+      1.272
+    ],
+    "file": "portable/matyard/landing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Landing block",
+    "pivot": "ground",
+    "preview": "previews/matyard/landing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0bb8528fc81040b94938d8ae58374193d413e52af479c1032ad7395805bbdeb4",
+    "sockets_m": {},
+    "source": "source/matyard.py#landing",
+    "style": "stylized-low-poly",
+    "subcategory": "landing",
+    "tags": [
+      "foam",
+      "riser"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "matyard.podium": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.44,
+        0.0,
+        -0.428
+      ],
+      [
+        1.44,
+        0.704,
+        0.4445
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.962,
+          0.237,
+          0
+        ],
+        "size": [
+          0.956,
+          0.474,
+          0.856
+        ]
+      },
+      {
+        "center": [
+          0.0,
+          0.352,
+          0
+        ],
+        "size": [
+          0.956,
+          0.704,
+          0.856
+        ]
+      },
+      {
+        "center": [
+          0.962,
+          0.1765,
+          0
+        ],
+        "size": [
+          0.956,
+          0.353,
+          0.856
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Awards podium from Matyard   /   Hall fittings",
+    "dimensions_m": [
+      2.88,
+      0.704,
+      0.8725
+    ],
+    "file": "portable/matyard/podium.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Awards podium",
+    "pivot": "ground",
+    "preview": "previews/matyard/podium.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "611c694b7c2f7d713ce8729f07a6a3adb30051281f3250f7a0d42e7755e5c644",
+    "sockets_m": {},
+    "source": "source/matyard.py#podium",
+    "style": "stylized-low-poly",
+    "subcategory": "podium",
+    "tags": [
+      "three",
+      "ranks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "matyard.trolley": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1272,
+        0.0,
+        -0.561
+      ],
+      [
+        1.122,
+        1.2992,
+        0.561
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5165,
+          0
+        ],
+        "size": [
+          2.214,
+          1.033,
+          1.13
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mat trolley from Matyard   /   Hall fittings",
+    "dimensions_m": [
+      2.2492,
+      1.2992,
+      1.122
+    ],
+    "file": "portable/matyard/trolley.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mat trolley",
+    "pivot": "ground",
+    "preview": "previews/matyard/trolley.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b028a361826a03187fca29d63337808981b56807e56726737e56935a5c716c8c",
+    "sockets_m": {},
+    "source": "source/matyard.py#trolley",
+    "style": "stylized-low-poly",
+    "subcategory": "trolley",
+    "tags": [
+      "stacked",
+      "pads"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 596,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
