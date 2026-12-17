@@ -1,0 +1,363 @@
+{
+  "hourspire.dial": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.44,
+        0.0,
+        -0.064
+      ],
+      [
+        1.44,
+        2.88,
+        0.459
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Gilded clock face from Hourspire   /   Bell tower",
+    "dimensions_m": [
+      2.88,
+      2.88,
+      0.523
+    ],
+    "file": "portable/hourspire/dial.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gilded clock face",
+    "pivot": "ground",
+    "preview": "previews/hourspire/dial.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "18a41af059ca07a3a9e9433639f8bcc4446b0906a5677544894ff94ec533acc7",
+    "sockets_m": {},
+    "source": "source/hourspire.py#dial",
+    "style": "stylized-low-poly",
+    "subcategory": "dial",
+    "tags": [
+      "gold",
+      "hands"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 572,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hourspire.drum": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        4.0,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.0,
+          0
+        ],
+        "size": [
+          3.65,
+          4,
+          3.65
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Clock drum from Hourspire   /   Bell tower",
+    "dimensions_m": [
+      4.0,
+      4.0,
+      4.0
+    ],
+    "file": "portable/hourspire/drum.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Clock drum",
+    "pivot": "ground",
+    "preview": "previews/hourspire/drum.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f5c8a14dc8b3490c1106b6a28c1ffa5fb75c5c65d9302aa94537e2f7ed641c73",
+    "sockets_m": {},
+    "source": "source/hourspire.py#drum",
+    "style": "stylized-low-poly",
+    "subcategory": "drum",
+    "tags": [
+      "masonry",
+      "shaft"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hourspire.gallery": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.417,
+        0.0,
+        -2.417
+      ],
+      [
+        2.417,
+        1.17,
+        2.417
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Quarter gallery from Hourspire   /   Bell tower",
+    "dimensions_m": [
+      4.834,
+      1.17,
+      4.834
+    ],
+    "file": "portable/hourspire/gallery.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Quarter gallery",
+    "pivot": "ground",
+    "preview": "previews/hourspire/gallery.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6649efde403bc2b7e43894acecb94b75493ceea28a3027bf7253d970d4691abe",
+    "sockets_m": {},
+    "source": "source/hourspire.py#gallery",
+    "style": "stylized-low-poly",
+    "subcategory": "gallery",
+    "tags": [
+      "rail",
+      "balcony"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hourspire.posts": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.7445,
+        0.0,
+        -1.743
+      ],
+      [
+        1.7445,
+        2.946,
+        1.743
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Belfry frame from Hourspire   /   Bell tower",
+    "dimensions_m": [
+      3.489,
+      2.946,
+      3.486
+    ],
+    "file": "portable/hourspire/posts.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Belfry frame",
+    "pivot": "ground",
+    "preview": "previews/hourspire/posts.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3fc7d9c8ba235aeeb2390683c4b3556e6e452f913fd8cf6d50f04a7393fce23d",
+    "sockets_m": {},
+    "source": "source/hourspire.py#posts",
+    "style": "stylized-low-poly",
+    "subcategory": "posts",
+    "tags": [
+      "bell",
+      "timbers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 596,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hourspire.roof": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.16,
+        0,
+        -3.16
+      ],
+      [
+        3.16,
+        4.019,
+        3.16
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Copper spire from Hourspire   /   Bell tower",
+    "dimensions_m": [
+      6.32,
+      4.019,
+      6.32
+    ],
+    "file": "portable/hourspire/roof.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Copper spire",
+    "pivot": "ground",
+    "preview": "previews/hourspire/roof.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "269e19bbcbbd64d944cd33ad7b67f1f02e7ff08c163fecdfd1bf2fdec0947ffe",
+    "sockets_m": {},
+    "source": "source/hourspire.py#roof",
+    "style": "stylized-low-poly",
+    "subcategory": "roof",
+    "tags": [
+      "patina",
+      "roof"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 208,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hourspire.vane": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.92732,
+        0,
+        -0.193
+      ],
+      [
+        1.05459,
+        1.681,
+        0.193
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Arrow vane from Hourspire   /   Bell tower",
+    "dimensions_m": [
+      1.98191,
+      1.681,
+      0.386
+    ],
+    "file": "portable/hourspire/vane.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Arrow vane",
+    "pivot": "ground",
+    "preview": "previews/hourspire/vane.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "85c7c3f75a6543981ad0d955f7d91f9616025dd38f9442aae75056923cf454cd",
+    "sockets_m": {},
+    "source": "source/hourspire.py#vane",
+    "style": "stylized-low-poly",
+    "subcategory": "vane",
+    "tags": [
+      "wind",
+      "direction"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 200,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
