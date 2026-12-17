@@ -1,0 +1,428 @@
+{
+  "surveyorn.cairn": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.528,
+        0.0,
+        -0.50229
+      ],
+      [
+        0.632,
+        1.311,
+        0.50229
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.463,
+          0
+        ],
+        "size": [
+          0.791,
+          0.926,
+          0.736
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Counted cairn from Surveyorn   /   Lower galleries",
+    "dimensions_m": [
+      1.16,
+      1.311,
+      1.00458
+    ],
+    "file": "portable/surveyorn/cairn.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Counted cairn",
+    "pivot": "ground",
+    "preview": "previews/surveyorn/cairn.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e756abb236f6dec263bc42ce851fd6767bea3d46d860661bb7887aff3d923929",
+    "sockets_m": {},
+    "source": "source/surveyorn.py#cairn",
+    "style": "stylized-low-poly",
+    "subcategory": "cairn",
+    "tags": [
+      "path",
+      "marker"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "surveyorn.desk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8815,
+        0.0,
+        -0.4525
+      ],
+      [
+        0.8815,
+        1.42218,
+        0.4525
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4675,
+          0
+        ],
+        "size": [
+          1.734,
+          0.935,
+          0.901
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Survey desk from Surveyorn   /   Lower galleries",
+    "dimensions_m": [
+      1.763,
+      1.42218,
+      0.905
+    ],
+    "file": "portable/surveyorn/desk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Survey desk",
+    "pivot": "ground",
+    "preview": "previews/surveyorn/desk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fd038b28b76a0880b9de2d213539d1e219bfdb64e3d00098afce1c42a8bac35f",
+    "sockets_m": {},
+    "source": "source/surveyorn.py#desk",
+    "style": "stylized-low-poly",
+    "subcategory": "desk",
+    "tags": [
+      "mapped",
+      "route"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "surveyorn.reel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.474,
+        0.0,
+        -0.436
+      ],
+      [
+        0.474,
+        1.001,
+        0.688
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.49,
+          0
+        ],
+        "size": [
+          0.878,
+          0.98,
+          0.828
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Distance reel from Surveyorn   /   Lower galleries",
+    "dimensions_m": [
+      0.948,
+      1.001,
+      1.124
+    ],
+    "file": "portable/surveyorn/reel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Distance reel",
+    "pivot": "ground",
+    "preview": "previews/surveyorn/reel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9013155308316046b84505c1bdecd7c7087f84900810fea4d35fe5ae7b74faf3",
+    "sockets_m": {},
+    "source": "source/surveyorn.py#reel",
+    "style": "stylized-low-poly",
+    "subcategory": "reel",
+    "tags": [
+      "survey",
+      "chain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 596,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "surveyorn.samples": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.635,
+        0.0,
+        -0.4655
+      ],
+      [
+        0.635,
+        0.8955,
+        0.4365
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1645,
+          0
+        ],
+        "size": [
+          1.256,
+          0.329,
+          0.852
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Specimen chest from Surveyorn   /   Lower galleries",
+    "dimensions_m": [
+      1.27,
+      0.8955,
+      0.902
+    ],
+    "file": "portable/surveyorn/samples.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Specimen chest",
+    "pivot": "ground",
+    "preview": "previews/surveyorn/samples.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4faf5033e9e0f866dcaa2151879a77012d9a88cfbf2ca28e4d4adf1cbf42e623",
+    "sockets_m": {},
+    "source": "source/surveyorn.py#samples",
+    "style": "stylized-low-poly",
+    "subcategory": "samples",
+    "tags": [
+      "mineral",
+      "tray"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "surveyorn.sight": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.396,
+        0,
+        -0.61748
+      ],
+      [
+        0.713,
+        1.69203,
+        0.61748
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7805,
+          0
+        ],
+        "size": [
+          0.72,
+          1.561,
+          0.751
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gallery sight from Surveyorn   /   Lower galleries",
+    "dimensions_m": [
+      1.109,
+      1.69203,
+      1.23496
+    ],
+    "file": "portable/surveyorn/sight.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gallery sight",
+    "pivot": "ground",
+    "preview": "previews/surveyorn/sight.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e372ff732b000e331bccac718b9edeb7163b73b3678c036676dfbba5a1872a5c",
+    "sockets_m": {},
+    "source": "source/surveyorn.py#sight",
+    "style": "stylized-low-poly",
+    "subcategory": "sight",
+    "tags": [
+      "optical",
+      "tripod"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 484,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "surveyorn.vane": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75861,
+        0,
+        -0.50169
+      ],
+      [
+        0.75047,
+        2.005,
+        0.50169
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8655,
+          0
+        ],
+        "size": [
+          0.513,
+          1.731,
+          0.472
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Draft vane from Surveyorn   /   Lower galleries",
+    "dimensions_m": [
+      1.50908,
+      2.005,
+      1.00338
+    ],
+    "file": "portable/surveyorn/vane.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Draft vane",
+    "pivot": "ground",
+    "preview": "previews/surveyorn/vane.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "65b5d1c1bc3ac75c1e2a7b8a011b8d4c94ad04fc88cc29b0721ecbc7bbe256ee",
+    "sockets_m": {},
+    "source": "source/surveyorn.py#vane",
+    "style": "stylized-low-poly",
+    "subcategory": "vane",
+    "tags": [
+      "cave",
+      "breeze"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "cave"
+    ],
+    "triangles": 508,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
