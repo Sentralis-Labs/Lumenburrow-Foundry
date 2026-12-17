@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Swimwick](showcase/swimwick-v0.1.0-contact-sheet.png) · [Models](portable/swimwick) · [Demo](previews/swimwick/swimwick-v0.1.0-preview.png) · [Guide](docs/SWIMWICK.md)
+
 [Vellumstar](showcase/vellumstar-v0.1.0-contact-sheet.png) · [Models](portable/vellumstar) · [Demo](previews/vellumstar/vellumstar-v0.1.0-preview.png) · [Guide](docs/VELLUMSTAR.md)
 
 [Cairnwatch](showcase/cairnwatch-v0.1.0-contact-sheet.png) · [Models](portable/cairnwatch) · [Demo](previews/cairnwatch/cairnwatch-v0.1.0-preview.png) · [Guide](docs/CAIRNWATCH.md)
