@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Brassdeep](showcase/brassdeep-v0.1.0-contact-sheet.png) · [Models](portable/brassdeep) · [Demo](previews/brassdeep/brassdeep-v0.1.0-preview.png) · [Guide](docs/BRASSDEEP.md)
+
+[Goldcurrent](showcase/goldcurrent-v0.1.0-contact-sheet.png) · [Models](portable/goldcurrent) · [Demo](previews/goldcurrent/goldcurrent-v0.1.0-preview.png) · [Guide](docs/GOLDCURRENT.md)
+
 [Peepbank](showcase/peepbank-v0.1.0-contact-sheet.png) · [Models](portable/peepbank) · [Demo](previews/peepbank/peepbank-v0.1.0-preview.png) · [Guide](docs/PEEPBANK.md)
 
 [Oxbend](showcase/oxbend-v0.1.0-contact-sheet.png) · [Models](portable/oxbend) · [Demo](previews/oxbend/oxbend-v0.1.0-preview.png) · [Guide](docs/OXBEND.md)
