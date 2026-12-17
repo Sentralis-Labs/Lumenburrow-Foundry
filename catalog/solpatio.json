@@ -1,0 +1,476 @@
+{
+  "solpatio.bench": {
+    "animation": null,
+    "bounds_m": [
+      [
+        0.27349,
+        0,
+        -1.07846
+      ],
+      [
+        1.197,
+        0.978,
+        1.08258
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0.913,
+          0.481,
+          0
+        ],
+        "size": [
+          0.541,
+          0.962,
+          0.954
+        ]
+      },
+      {
+        "center": [
+          0.629,
+          0.481,
+          -0.746
+        ],
+        "size": [
+          0.614,
+          0.962,
+          0.539
+        ]
+      },
+      {
+        "center": [
+          0.629,
+          0.481,
+          0.746
+        ],
+        "size": [
+          0.614,
+          0.962,
+          0.539
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Curved banquette from Solpatio   /   Citrus terrace",
+    "dimensions_m": [
+      0.92351,
+      0.978,
+      2.16104
+    ],
+    "file": "portable/solpatio/bench.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Curved banquette",
+    "pivot": "ground",
+    "preview": "previews/solpatio/bench.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7aadf8ce9e58287082f799bc39d55594de994bf2739967a016f49a7298c168b5",
+    "sockets_m": {},
+    "source": "source/solpatio.py#bench",
+    "style": "stylized-low-poly",
+    "subcategory": "bench",
+    "tags": [
+      "padded",
+      "terrace"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "solpatio.citrus": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.58879,
+        -0.0,
+        -0.58688
+      ],
+      [
+        0.60534,
+        2.13,
+        0.60117
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9285,
+          0
+        ],
+        "size": [
+          0.743,
+          1.857,
+          0.743
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mobile citrus tub from Solpatio   /   Citrus terrace",
+    "dimensions_m": [
+      1.19413,
+      2.13,
+      1.18805
+    ],
+    "file": "portable/solpatio/citrus.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mobile citrus tub",
+    "pivot": "ground",
+    "preview": "previews/solpatio/citrus.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6804f3930e9d526a545e71b0d90b793c80ea8ebf0ddad772e7912077b520c6db",
+    "sockets_m": {},
+    "source": "source/solpatio.py#citrus",
+    "style": "stylized-low-poly",
+    "subcategory": "citrus",
+    "tags": [
+      "orange",
+      "tree"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 1086,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "solpatio.heater": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.459,
+        0,
+        -0.459
+      ],
+      [
+        0.459,
+        2.176,
+        0.459
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0205,
+          0
+        ],
+        "size": [
+          0.487,
+          2.041,
+          0.487
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Radiant heater from Solpatio   /   Citrus terrace",
+    "dimensions_m": [
+      0.918,
+      2.176,
+      0.918
+    ],
+    "file": "portable/solpatio/heater.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Radiant heater",
+    "pivot": "ground",
+    "preview": "previews/solpatio/heater.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9499a35a5fd2b94d84066a22db667cc923655d8640ddcb3fb2ec8d9aa2f90c7a",
+    "sockets_m": {},
+    "source": "source/solpatio.py#heater",
+    "style": "stylized-low-poly",
+    "subcategory": "heater",
+    "tags": [
+      "outdoor",
+      "radiant"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 640,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "solpatio.pedestal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.493,
+        0,
+        -0.493
+      ],
+      [
+        0.493,
+        1.109,
+        0.493
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3775,
+          0
+        ],
+        "size": [
+          0.761,
+          0.755,
+          0.761
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bistro pedestal from Solpatio   /   Citrus terrace",
+    "dimensions_m": [
+      0.986,
+      1.109,
+      0.986
+    ],
+    "file": "portable/solpatio/pedestal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bistro pedestal",
+    "pivot": "ground",
+    "preview": "previews/solpatio/pedestal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5202368b8f14618cf5985eabece7bb76f7c9065b7c4bffb70338a0b15c9764e2",
+    "sockets_m": {},
+    "source": "source/solpatio.py#pedestal",
+    "style": "stylized-low-poly",
+    "subcategory": "pedestal",
+    "tags": [
+      "flowers",
+      "table"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 430,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "solpatio.screen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8885,
+        0.0,
+        -0.233
+      ],
+      [
+        0.8885,
+        1.7985,
+        0.233
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.887,
+          0
+        ],
+        "size": [
+          1.662,
+          1.774,
+          0.083
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Louvered windbreak from Solpatio   /   Citrus terrace",
+    "dimensions_m": [
+      1.777,
+      1.7985,
+      0.466
+    ],
+    "file": "portable/solpatio/screen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Louvered windbreak",
+    "pivot": "ground",
+    "preview": "previews/solpatio/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8e09a09ed52eb32ededd4e0322c194733464a9e302e6ffa44c7992f41efe4240",
+    "sockets_m": {},
+    "source": "source/solpatio.py#screen",
+    "style": "stylized-low-poly",
+    "subcategory": "screen",
+    "tags": [
+      "privacy",
+      "panel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "solpatio.shade": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.366,
+        0.0,
+        -1.154
+      ],
+      [
+        2.495,
+        2.92051,
+        1.154
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.074,
+          0
+        ],
+        "size": [
+          0.732,
+          0.148,
+          0.724
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.492,
+          0
+        ],
+        "size": [
+          0.133,
+          2.688,
+          0.133
+        ]
+      },
+      {
+        "center": [
+          1.341,
+          2.527,
+          0
+        ],
+        "size": [
+          2.271,
+          0.459,
+          2.273
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cantilever shade from Solpatio   /   Citrus terrace",
+    "dimensions_m": [
+      2.861,
+      2.92051,
+      2.308
+    ],
+    "file": "portable/solpatio/shade.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cantilever shade",
+    "pivot": "ground",
+    "preview": "previews/solpatio/shade.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "402bb14ca08210de83f16744284378bfd5adf268a1c6e3629ffee09de0b20161",
+    "sockets_m": {},
+    "source": "source/solpatio.py#shade",
+    "style": "stylized-low-poly",
+    "subcategory": "shade",
+    "tags": [
+      "striped",
+      "canopy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 472,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
