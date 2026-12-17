@@ -100,6 +100,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Saffronway | source/saffronway.py, source/mesh.py | Original AI-assisted desert awning and traveling equipment. |
 | Mossveil | source/mossveil.py, source/mesh.py | Original AI-assisted woodland shrine and fox carving. |
 | Brinebell | source/brinebell.py, source/mesh.py | Original AI-assisted market fish displays and wrapping equipment. |
+| Combwell | source/combwell.py, source/mesh.py | Original AI-assisted orchard hives and beekeeping equipment. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |

@@ -1,0 +1,428 @@
+{
+  "combwell.carrier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5145,
+        0.0,
+        -0.2795
+      ],
+      [
+        0.5145,
+        0.581,
+        0.2795
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.284,
+          0
+        ],
+        "size": [
+          0.947,
+          0.568,
+          0.539
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Frame carrier from Combwell   /   Apiary",
+    "dimensions_m": [
+      1.029,
+      0.581,
+      0.559
+    ],
+    "file": "portable/combwell/carrier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Frame carrier",
+    "pivot": "ground",
+    "preview": "previews/combwell/carrier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "68e6fa5fbadd9210254bc56f3e1b8fa025034de28180c48e9e2271693193322b",
+    "sockets_m": {},
+    "source": "source/combwell.py#carrier",
+    "style": "stylized-low-poly",
+    "subcategory": "carrier",
+    "tags": [
+      "honey",
+      "frames"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "combwell.extractor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4395,
+        0.0,
+        -0.381
+      ],
+      [
+        0.4395,
+        1.716,
+        0.5205
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6735,
+          0
+        ],
+        "size": [
+          0.715,
+          1.347,
+          0.717
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Honey extractor from Combwell   /   Apiary",
+    "dimensions_m": [
+      0.879,
+      1.716,
+      0.9015
+    ],
+    "file": "portable/combwell/extractor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Honey extractor",
+    "pivot": "ground",
+    "preview": "previews/combwell/extractor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b98fd3888b9737dfa37f000ef0868e19b15e091161d52b0fc37ec3e4d1d97cbc",
+    "sockets_m": {},
+    "source": "source/combwell.py#extractor",
+    "style": "stylized-low-poly",
+    "subcategory": "extractor",
+    "tags": [
+      "drum",
+      "crank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "combwell.skep": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.449,
+        0,
+        -0.42702
+      ],
+      [
+        0.449,
+        0.96944,
+        0.452
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3855,
+          0
+        ],
+        "size": [
+          0.817,
+          0.771,
+          0.813
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Straw skep from Combwell   /   Apiary",
+    "dimensions_m": [
+      0.898,
+      0.96944,
+      0.87902
+    ],
+    "file": "portable/combwell/skep.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Straw skep",
+    "pivot": "ground",
+    "preview": "previews/combwell/skep.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "992a13cbaffa7816df03b31fd10bf4ee5d13e0fd155707ae5378ab3ef51632eb",
+    "sockets_m": {},
+    "source": "source/combwell.py#skep",
+    "style": "stylized-low-poly",
+    "subcategory": "skep",
+    "tags": [
+      "woven",
+      "hive"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 672,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "combwell.smoker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.16283,
+        0,
+        -0.14932
+      ],
+      [
+        0.3755,
+        0.70647,
+        0.14932
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.252,
+          0
+        ],
+        "size": [
+          0.402,
+          0.504,
+          0.231
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hand smoker from Combwell   /   Apiary",
+    "dimensions_m": [
+      0.53833,
+      0.70647,
+      0.29864
+    ],
+    "file": "portable/combwell/smoker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hand smoker",
+    "pivot": "ground",
+    "preview": "previews/combwell/smoker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dd6ee69ed6da597b84b1153d513dce5e34b80ebeef15fdae96ff236c35ed99c6",
+    "sockets_m": {},
+    "source": "source/combwell.py#smoker",
+    "style": "stylized-low-poly",
+    "subcategory": "smoker",
+    "tags": [
+      "bellows",
+      "nozzle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 248,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "combwell.water": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.452,
+        0,
+        -0.452
+      ],
+      [
+        0.452,
+        0.778,
+        0.452
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3595,
+          0
+        ],
+        "size": [
+          0.763,
+          0.719,
+          0.749
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bee waterer from Combwell   /   Apiary",
+    "dimensions_m": [
+      0.904,
+      0.778,
+      0.904
+    ],
+    "file": "portable/combwell/water.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bee waterer",
+    "pivot": "ground",
+    "preview": "previews/combwell/water.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "05d6e3fe1e2234a2ee5c3d5ac84517efc13ee2cece5ed3a6606b147e9af38bea",
+    "sockets_m": {},
+    "source": "source/combwell.py#water",
+    "style": "stylized-low-poly",
+    "subcategory": "water",
+    "tags": [
+      "stones",
+      "basin"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 488,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "combwell.window": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5925,
+        0.0,
+        -0.2635
+      ],
+      [
+        0.5925,
+        1.503,
+        0.2635
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7295,
+          0
+        ],
+        "size": [
+          0.957,
+          1.459,
+          0.396
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Observation hive from Combwell   /   Apiary",
+    "dimensions_m": [
+      1.185,
+      1.503,
+      0.527
+    ],
+    "file": "portable/combwell/window.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Observation hive",
+    "pivot": "ground",
+    "preview": "previews/combwell/window.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "12b5966e10dadc884cb49c2c32dd0763d1d9dec81ab30ab0e9d8040d5800cb31",
+    "sockets_m": {},
+    "source": "source/combwell.py#window",
+    "style": "stylized-low-poly",
+    "subcategory": "window",
+    "tags": [
+      "honeycomb",
+      "shutters"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 984,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
