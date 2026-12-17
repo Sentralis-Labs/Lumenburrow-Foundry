@@ -102,3 +102,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Redladle | source/redladle.py, source/mesh.py | Original AI-assisted six counter dining and ticket service modules. |
 | Goldleaf | source/goldleaf.py | Original AI-assisted sixteen manuscript illumination tools and motifs drawn on a pixel grid with a derived atlas. |
 | Mudrun | source/mudrun.py | Original AI-assisted sixteen shallow tidal connections and silt banks drawn on a pixel grid with a derived atlas. |
+| Slurprow | source/slurprow.py | Original AI-assisted sixteen noodle bar characters, food and kitchen props drawn on a pixel grid with a derived atlas. |
