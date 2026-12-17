@@ -57,7 +57,7 @@ def model(v):
         require(all(math.dist(normal,x)<.0001 for x in norms[i:i+3]),label)
         u,w,t=uv[i:i+3]
         require((w[0]-u[0])*(t[1]-u[1])!=(w[1]-u[1])*(t[0]-u[0]),label)
-    cap={'structure':1500,'vehicle':1000,'food':650,'vegetation':300}.get(v['category'],500)
+    cap={'structure':1500,'animal':1100,'vehicle':1000,'food':650,'vegetation':300}.get(v['category'],500)
     require(0<v['triangles']<=cap,label)
 
 

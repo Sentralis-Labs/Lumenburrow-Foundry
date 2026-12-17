@@ -1,0 +1,464 @@
+{
+  "fellbeck.byre": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.285,
+        0.0,
+        -1.01
+      ],
+      [
+        1.285,
+        2.241,
+        1.01
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.083,
+          0.769,
+          0
+        ],
+        "size": [
+          0.177,
+          1.538,
+          1.668
+        ]
+      },
+      {
+        "center": [
+          1.083,
+          0.769,
+          0
+        ],
+        "size": [
+          0.177,
+          1.538,
+          1.668
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.784,
+          -0.76
+        ],
+        "size": [
+          2.039,
+          1.568,
+          0.146
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.842,
+          0
+        ],
+        "size": [
+          2.53,
+          0.671,
+          1.952
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Field shelter from Fellbeck   /   Hill pasture",
+    "dimensions_m": [
+      2.57,
+      2.241,
+      2.02
+    ],
+    "file": "portable/fellbeck/byre.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Field shelter",
+    "pivot": "ground",
+    "preview": "previews/fellbeck/byre.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "015e13a5c0905a4fe34f15321769881c3a8598e576acb4c4920226d1b460ff2a",
+    "sockets_m": {},
+    "source": "source/fellbeck.py#byre",
+    "style": "stylized-low-poly",
+    "subcategory": "byre",
+    "tags": [
+      "stone",
+      "thatch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "pasture"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fellbeck.collie": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.188,
+        0.0,
+        -0.79978
+      ],
+      [
+        0.188,
+        0.933,
+        0.61137
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.356,
+          0
+        ],
+        "size": [
+          0.338,
+          0.712,
+          0.974
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sheepdog from Fellbeck   /   Hill pasture",
+    "dimensions_m": [
+      0.376,
+      0.933,
+      1.41115
+    ],
+    "file": "portable/fellbeck/collie.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sheepdog",
+    "pivot": "ground",
+    "preview": "previews/fellbeck/collie.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1a4187c36a7d2e460d332c3e89a5f6590a7b533d8da710ce8c4394db41549a19",
+    "sockets_m": {},
+    "source": "source/fellbeck.py#collie",
+    "style": "stylized-low-poly",
+    "subcategory": "collie",
+    "tags": [
+      "collie",
+      "dog"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "pasture"
+    ],
+    "triangles": 700,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fellbeck.drinker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6235,
+        0.0,
+        -0.3115
+      ],
+      [
+        0.6235,
+        0.6515,
+        0.3115
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2305,
+          0
+        ],
+        "size": [
+          1.218,
+          0.461,
+          0.605
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stone trough from Fellbeck   /   Hill pasture",
+    "dimensions_m": [
+      1.247,
+      0.6515,
+      0.623
+    ],
+    "file": "portable/fellbeck/drinker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stone trough",
+    "pivot": "ground",
+    "preview": "previews/fellbeck/drinker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "949db7a6a52e38321541dca37df5259f11ae058b499bd0be0ee87a9c1f4a4bf7",
+    "sockets_m": {},
+    "source": "source/fellbeck.py#drinker",
+    "style": "stylized-low-poly",
+    "subcategory": "drinker",
+    "tags": [
+      "livestock",
+      "water"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "pasture"
+    ],
+    "triangles": 104,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fellbeck.ewe": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3016,
+        0.0,
+        -0.661
+      ],
+      [
+        0.3016,
+        0.796,
+        0.749
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.367,
+          0
+        ],
+        "size": [
+          0.539,
+          0.734,
+          1.221
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grazing ewe from Fellbeck   /   Hill pasture",
+    "dimensions_m": [
+      0.6032,
+      0.796,
+      1.41
+    ],
+    "file": "portable/fellbeck/ewe.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grazing ewe",
+    "pivot": "ground",
+    "preview": "previews/fellbeck/ewe.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1bd5c515418e3c02a86a4537c85215d6d09e2202ced5385523c740db8b09b26a",
+    "sockets_m": {},
+    "source": "source/fellbeck.py#ewe",
+    "style": "stylized-low-poly",
+    "subcategory": "ewe",
+    "tags": [
+      "sheep",
+      "wool"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "pasture"
+    ],
+    "triangles": 936,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fellbeck.hurdle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6635,
+        0.0,
+        -0.3245
+      ],
+      [
+        0.6635,
+        0.836,
+        0.3245
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.366,
+          0
+        ],
+        "size": [
+          1.284,
+          0.732,
+          0.587
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hay hurdle from Fellbeck   /   Hill pasture",
+    "dimensions_m": [
+      1.327,
+      0.836,
+      0.649
+    ],
+    "file": "portable/fellbeck/hurdle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hay hurdle",
+    "pivot": "ground",
+    "preview": "previews/fellbeck/hurdle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "22ca1aa44e19ce89997c68ce4b86bccb5a3b302aba08383f37654efcdd133826",
+    "sockets_m": {},
+    "source": "source/fellbeck.py#hurdle",
+    "style": "stylized-low-poly",
+    "subcategory": "hurdle",
+    "tags": [
+      "fodder",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "pasture"
+    ],
+    "triangles": 484,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fellbeck.ram": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.35902,
+        0.0,
+        -0.6538
+      ],
+      [
+        0.361,
+        1.10013,
+        0.837
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4785,
+          0
+        ],
+        "size": [
+          0.692,
+          0.957,
+          1.342
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hill ram from Fellbeck   /   Hill pasture",
+    "dimensions_m": [
+      0.72002,
+      1.10013,
+      1.4908
+    ],
+    "file": "portable/fellbeck/ram.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hill ram",
+    "pivot": "ground",
+    "preview": "previews/fellbeck/ram.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0dfbcb957cd1f7b82a8764f021bc14029da1952dccb130f9f144b6d62b062294",
+    "sockets_m": {},
+    "source": "source/fellbeck.py#ram",
+    "style": "stylized-low-poly",
+    "subcategory": "ram",
+    "tags": [
+      "sheep",
+      "horn"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "pasture"
+    ],
+    "triangles": 964,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

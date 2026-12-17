@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Fellbeck](showcase/fellbeck-v0.1.0-contact-sheet.png) · [Models](portable/fellbeck) · [Demo](previews/fellbeck/fellbeck-v0.1.0-preview.png) · [Guide](docs/FELLBECK.md)
+
 [Brooklinen](showcase/brooklinen-v0.1.0-contact-sheet.png) · [Models](portable/brooklinen) · [Demo](previews/brooklinen/brooklinen-v0.1.0-preview.png) · [Guide](docs/BROOKLINEN.md)
 
 [Rowanstep](showcase/rowanstep-v0.1.0-contact-sheet.png) · [Models](portable/rowanstep) · [Demo](previews/rowanstep/rowanstep-v0.1.0-preview.png) · [Guide](docs/ROWANSTEP.md)
