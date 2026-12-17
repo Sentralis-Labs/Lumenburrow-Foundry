@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Nutglean](showcase/nutglean-v0.1.0-contact-sheet.png) · [Models](portable/nutglean) · [Demo](previews/nutglean/nutglean-v0.1.0-preview.png) · [Guide](docs/NUTGLEAN.md)
+
+[Burrwood](showcase/burrwood-v0.1.0-contact-sheet.png) · [Models](portable/burrwood) · [Demo](previews/burrwood/burrwood-v0.1.0-preview.png) · [Guide](docs/BURRWOOD.md)
+
 [Hearthstrap](showcase/hearthstrap-v0.1.0-contact-sheet.png) · [Models](portable/hearthstrap) · [Demo](previews/hearthstrap/hearthstrap-v0.1.0-preview.png) · [Guide](docs/HEARTHSTRAP.md)
 
 [Shellstead](showcase/shellstead-v0.1.0-contact-sheet.png) · [Models](portable/shellstead) · [Demo](previews/shellstead/shellstead-v0.1.0-preview.png) · [Guide](docs/SHELLSTEAD.md)

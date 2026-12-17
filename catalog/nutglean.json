@@ -1,0 +1,363 @@
+{
+  "nutglean.badger": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.207,
+        0.0,
+        -0.48996
+      ],
+      [
+        0.207,
+        0.406,
+        0.58383
+      ]
+    ],
+    "category": "animal",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Snuffling badger from Nutglean   /   Woodland visitors",
+    "dimensions_m": [
+      0.414,
+      0.406,
+      1.07379
+    ],
+    "file": "portable/nutglean/badger.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Snuffling badger",
+    "pivot": "ground",
+    "preview": "previews/nutglean/badger.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "54cfdd4a6e09f3cf6cec71744a31b934c67da0565c02ed27ef7079de7734614d",
+    "sockets_m": {},
+    "source": "source/nutglean.py#badger",
+    "style": "stylized-low-poly",
+    "subcategory": "badger",
+    "tags": [
+      "striped",
+      "muzzle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "forest"
+    ],
+    "triangles": 340,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nutglean.boar": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.30416,
+        0.0,
+        -0.65274
+      ],
+      [
+        0.31049,
+        0.79202,
+        0.91625
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3215,
+          0
+        ],
+        "size": [
+          0.421,
+          0.643,
+          0.88
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rooting boar from Nutglean   /   Woodland visitors",
+    "dimensions_m": [
+      0.61465,
+      0.79202,
+      1.56899
+    ],
+    "file": "portable/nutglean/boar.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rooting boar",
+    "pivot": "ground",
+    "preview": "previews/nutglean/boar.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "136ed80da2b4710cb373920bbc19f92869d9c04020347d5ee5c072fec99804ad",
+    "sockets_m": {},
+    "source": "source/nutglean.py#boar",
+    "style": "stylized-low-poly",
+    "subcategory": "boar",
+    "tags": [
+      "tusks",
+      "digging"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "forest"
+    ],
+    "triangles": 392,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nutglean.dormouse": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.1289,
+        0.0,
+        -0.20912
+      ],
+      [
+        0.24039,
+        0.43612,
+        0.208
+      ]
+    ],
+    "category": "animal",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Climbing dormouse from Nutglean   /   Woodland visitors",
+    "dimensions_m": [
+      0.36929,
+      0.43612,
+      0.41712
+    ],
+    "file": "portable/nutglean/dormouse.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Climbing dormouse",
+    "pivot": "ground",
+    "preview": "previews/nutglean/dormouse.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1d5489acc6d01a027e1ab80b22326e121cb5266fc2039cc49c635228220ee76c",
+    "sockets_m": {},
+    "source": "source/nutglean.py#dormouse",
+    "style": "stylized-low-poly",
+    "subcategory": "dormouse",
+    "tags": [
+      "mouse",
+      "reaching"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "forest"
+    ],
+    "triangles": 284,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nutglean.jay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.14473,
+        0.0,
+        -0.42759
+      ],
+      [
+        0.14473,
+        0.454,
+        0.33044
+      ]
+    ],
+    "category": "animal",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Foraging jay from Nutglean   /   Woodland visitors",
+    "dimensions_m": [
+      0.28946,
+      0.454,
+      0.75803
+    ],
+    "file": "portable/nutglean/jay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Foraging jay",
+    "pivot": "ground",
+    "preview": "previews/nutglean/jay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e0b817e8f0d719486014f872d50ce2fb1e2f4379d9a150b400a573f47829a35d",
+    "sockets_m": {},
+    "source": "source/nutglean.py#jay",
+    "style": "stylized-low-poly",
+    "subcategory": "jay",
+    "tags": [
+      "beak",
+      "seed"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "forest"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nutglean.pecker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.11213,
+        0.0,
+        -0.17093
+      ],
+      [
+        0.11213,
+        0.515,
+        0.25934
+      ]
+    ],
+    "category": "animal",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Spotted woodpecker from Nutglean   /   Woodland visitors",
+    "dimensions_m": [
+      0.22426,
+      0.515,
+      0.43027
+    ],
+    "file": "portable/nutglean/pecker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spotted woodpecker",
+    "pivot": "ground",
+    "preview": "previews/nutglean/pecker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0e5378b161b23a359e76d1caddbe17ae598330d2aea79e4ea3509bb5158456b1",
+    "sockets_m": {},
+    "source": "source/nutglean.py#pecker",
+    "style": "stylized-low-poly",
+    "subcategory": "pecker",
+    "tags": [
+      "bird",
+      "tapping"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "forest"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nutglean.squirrel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.114,
+        0.0,
+        -0.33053
+      ],
+      [
+        0.143,
+        0.558,
+        0.24277
+      ]
+    ],
+    "category": "animal",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Chestnut squirrel from Nutglean   /   Woodland visitors",
+    "dimensions_m": [
+      0.257,
+      0.558,
+      0.5733
+    ],
+    "file": "portable/nutglean/squirrel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chestnut squirrel",
+    "pivot": "ground",
+    "preview": "previews/nutglean/squirrel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "296a071a5bcacf822187528997ac9561764a46e90b28b4285ea4d72a4255b126",
+    "sockets_m": {},
+    "source": "source/nutglean.py#squirrel",
+    "style": "stylized-low-poly",
+    "subcategory": "squirrel",
+    "tags": [
+      "nut",
+      "feeding"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "forest"
+    ],
+    "triangles": 340,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

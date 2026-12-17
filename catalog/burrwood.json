@@ -1,0 +1,389 @@
+{
+  "burrwood.berm": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.61627,
+        0,
+        -0.64288
+      ],
+      [
+        1.711,
+        0.437,
+        0.60265
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Leaf berm from Burrwood   /   Chestnut fall",
+    "dimensions_m": [
+      3.32727,
+      0.437,
+      1.24553
+    ],
+    "file": "portable/burrwood/berm.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Leaf berm",
+    "pivot": "ground",
+    "preview": "previews/burrwood/berm.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0af5d4ed43b04e9c44f58e75a418b6fddd8252dc528f9e8bf2056c0634b1e66e",
+    "sockets_m": {},
+    "source": "source/burrwood.py#berm",
+    "style": "stylized-low-poly",
+    "subcategory": "berm",
+    "tags": [
+      "wind",
+      "pile"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "forest"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "burrwood.burs": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.47622,
+        0,
+        -0.41741
+      ],
+      [
+        0.509,
+        0.411,
+        0.48341
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Split burs from Burrwood   /   Chestnut fall",
+    "dimensions_m": [
+      0.98522,
+      0.411,
+      0.90082
+    ],
+    "file": "portable/burrwood/burs.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Split burs",
+    "pivot": "ground",
+    "preview": "previews/burrwood/burs.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d09cdea990981722a4bdd85e58d2b2e98d8ac0eb9e8c88bdfcba4937e1eec0b1",
+    "sockets_m": {},
+    "source": "source/burrwood.py#burs",
+    "style": "stylized-low-poly",
+    "subcategory": "burs",
+    "tags": [
+      "chestnut",
+      "fruit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "forest"
+    ],
+    "triangles": 294,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "burrwood.chestnut": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.67552,
+        0,
+        -2.40084
+      ],
+      [
+        2.85152,
+        5.36737,
+        2.27037
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.206,
+          0
+        ],
+        "size": [
+          0.761,
+          2.412,
+          0.711
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spreading chestnut from Burrwood   /   Chestnut fall",
+    "dimensions_m": [
+      5.52704,
+      5.36737,
+      4.67121
+    ],
+    "file": "portable/burrwood/chestnut.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spreading chestnut",
+    "pivot": "ground",
+    "preview": "previews/burrwood/chestnut.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "81fc355640174945a293a68cdddba6696ac03c26876dc8c7235e836d9206ba1f",
+    "sockets_m": {},
+    "source": "source/burrwood.py#chestnut",
+    "style": "stylized-low-poly",
+    "subcategory": "chestnut",
+    "tags": [
+      "autumn",
+      "canopy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "forest"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "burrwood.seedling": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4972,
+        0,
+        -0.57962
+      ],
+      [
+        0.62626,
+        1.2361,
+        0.59576
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Copper sapling from Burrwood   /   Chestnut fall",
+    "dimensions_m": [
+      1.12346,
+      1.2361,
+      1.17538
+    ],
+    "file": "portable/burrwood/seedling.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Copper sapling",
+    "pivot": "ground",
+    "preview": "previews/burrwood/seedling.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "523a89eb4d69e3358b03e760047c6eb8bea0820ef94278eebb54881a0fba1a6b",
+    "sockets_m": {},
+    "source": "source/burrwood.py#seedling",
+    "style": "stylized-low-poly",
+    "subcategory": "seedling",
+    "tags": [
+      "young",
+      "shoot"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "forest"
+    ],
+    "triangles": 232,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "burrwood.snag": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.00775,
+        0,
+        -0.67522
+      ],
+      [
+        1.33045,
+        2.59146,
+        0.67522
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.095,
+          0
+        ],
+        "size": [
+          0.881,
+          2.19,
+          0.874
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hollow snag from Burrwood   /   Chestnut fall",
+    "dimensions_m": [
+      2.3382,
+      2.59146,
+      1.35044
+    ],
+    "file": "portable/burrwood/snag.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hollow snag",
+    "pivot": "ground",
+    "preview": "previews/burrwood/snag.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1e69ab3177716b322efe68ebabfb9023182dc3b125e7d3f447eb890da0082cbf",
+    "sockets_m": {},
+    "source": "source/burrwood.py#snag",
+    "style": "stylized-low-poly",
+    "subcategory": "snag",
+    "tags": [
+      "bracket",
+      "rot"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "forest"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "burrwood.stool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.46587,
+        0,
+        -1.40883
+      ],
+      [
+        1.641,
+        2.87178,
+        1.40883
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.431,
+          0
+        ],
+        "size": [
+          0.937,
+          0.862,
+          0.866
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Coppice stool from Burrwood   /   Chestnut fall",
+    "dimensions_m": [
+      3.10687,
+      2.87178,
+      2.81766
+    ],
+    "file": "portable/burrwood/stool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Coppice stool",
+    "pivot": "ground",
+    "preview": "previews/burrwood/stool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4c105afdece749339a2df60eb2e1a4005aaa18f98208f8b36d9ff374e8a29e0d",
+    "sockets_m": {},
+    "source": "source/burrwood.py#stool",
+    "style": "stylized-low-poly",
+    "subcategory": "stool",
+    "tags": [
+      "regrowing",
+      "shoots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "forest"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
