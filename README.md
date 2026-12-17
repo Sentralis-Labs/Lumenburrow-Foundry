@@ -291,6 +291,7 @@
 [Finknot](showcase/finknot-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/finknot) · [Godot render](previews/finknot/finknot-v0.1.0-showcase.png) · [Setup](docs/FINKNOT.md)
 [Pennquay](showcase/pennquay-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pennquay) · [Godot render](previews/pennquay/pennquay-v0.1.0-showcase.png) · [Setup](docs/PENNQUAY.md)
 [Duskcap](showcase/duskcap-v0.1.0-contact-sheet.png) · [Sprites](portable/duskcap) · [Godot render](previews/duskcap/duskcap-v0.1.0-showcase.png) · [Setup](docs/DUSKCAP.md)
+[Pawamble](showcase/pawamble-v0.1.0-contact-sheet.png) · [Sprites](portable/pawamble) · [Godot render](previews/pawamble/pawamble-v0.1.0-showcase.png) · [Setup](docs/PAWAMBLE.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
