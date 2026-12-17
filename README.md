@@ -1119,6 +1119,7 @@
 [Twistfloor](showcase/twistfloor-v0.1.0-contact-sheet.png) · [Sprites](portable/twistfloor) · [Godot render](previews/twistfloor/twistfloor-v0.1.0-showcase.png) · [Setup](docs/TWISTFLOOR.md)
 [Sparglow](showcase/sparglow-v0.1.0-contact-sheet.png) · [Sprites](portable/sparglow) · [Godot render](previews/sparglow/sparglow-v0.1.0-showcase.png) · [Setup](docs/SPARGLOW.md)
 [Brinetrace](showcase/brinetrace-v0.1.0-contact-sheet.png) · [Terrain tiles](portable/brinetrace) · [Godot render](previews/brinetrace/brinetrace-v0.1.0-showcase.png) · [Setup](docs/BRINETRACE.md)
+[Autumngate](showcase/autumngate-v0.1.0-contact-sheet.png) · [Sprites](portable/autumngate) · [Godot render](previews/autumngate/autumngate-v0.1.0-showcase.png) · [Setup](docs/AUTUMNGATE.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)

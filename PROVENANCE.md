@@ -188,3 +188,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Hemshop | source/hemshop.py, source/mesh.py | Original AI-assisted tailoring workstations, skirt hoop and fitting room fixtures. |
 | Garbrow | source/garbrow.py, source/mesh.py | Original AI-assisted six period outfit studies on wooden stands. |
 | Brinetrace | source/brinetrace.py | Original AI-assisted sixteen salt pan road tiles with ruts, corners and fork junctions drawn on a pixel grid with a derived atlas. |
+| Autumngate | source/autumngate.py | Original AI-assisted sixteen pixel autumn street sprites, ginkgo trees and rain fixtures drawn on a pixel grid with a derived atlas. |
