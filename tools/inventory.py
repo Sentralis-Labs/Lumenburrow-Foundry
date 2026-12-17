@@ -10,6 +10,8 @@ from tools.rights import check_record
 from tools.validate import png
 
 MODEL_FOLDERS = frozenset("""
+loopport
+apronlight
 griffstone
 veinrise
 nookettle
@@ -155,6 +157,8 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "loopport": ("loopport.json", "0.1.0"),
+    "apronlight": ("apronlight.json", "0.1.0"),
     "griffstone": ("griffstone.json", "0.1.0"),
     "veinrise": ("veinrise.json", "0.1.0"),
     "nookettle": ("nookettle.json", "0.1.0"),

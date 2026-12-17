@@ -71,3 +71,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Nookettle | source/nookettle.py, source/mesh.py | Original AI-assisted rounded kitchen fixtures and seating designed for earth-sheltered homes. |
 | Veinrise | source/veinrise.py, source/mesh.py | Original AI-assisted stepped marble quarry, plug bench, lifting shears and haul gear. |
 | Griffstone | source/griffstone.py, source/mesh.py | Original AI-assisted marble carving courtyard with griffin, leaf relief and lotus fountain. |
+| Apronlight | source/apronlight.py, source/mesh.py | Original AI-assisted modern passenger terminal with seating, gates, outline display and baggage gauge. |
+| Loopport | source/loopport.py, source/mesh.py | Original AI-assisted tow tractor, baggage cart, cargo pod, claim belt and roller suitcase. |
