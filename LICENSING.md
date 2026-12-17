@@ -59,6 +59,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Frosthearth | source/frosthearth.py, source/mesh.py | Original AI-assisted winter lodge furniture and outdoor equipment. |
 | Honeystring | source/honeystring.py, source/mesh.py | Original AI-assisted tavern instruments and a performance platform. |
 | Rowanstep | source/rowanstep.py, source/mesh.py | Original AI-assisted porch, door leaves and outdoor fittings. |
+| Brooklinen | source/brooklinen.py, source/mesh.py | Original AI-assisted washhouse, laundry and soap equipment. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
