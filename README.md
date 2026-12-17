@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Gilden](showcase/gilden-v0.1.0-contact-sheet.png) · [Models](portable/gilden) · [Demo](previews/gilden/gilden-v0.1.0-preview.png) · [Guide](docs/GILDEN.md)
+
 [Bookhaven](showcase/bookhaven-v0.1.0-contact-sheet.png) · [Models](portable/bookhaven) · [Demo](previews/bookhaven/bookhaven-v0.1.0-preview.png) · [Guide](docs/BOOKHAVEN.md)
 
 [Guild kit](showcase/guild-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/guild) · [Godot render](previews/guild/guild-v0.1.0-showcase.png) · [Setup](docs/GUILD.md)
