@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Quireford](showcase/quireford-v0.1.0-contact-sheet.png) · [Models](portable/quireford) · [Demo](previews/quireford/quireford-v0.1.0-preview.png) · [Guide](docs/QUIREFORD.md)
+
 [Shalewind](showcase/shalewind-v0.1.0-contact-sheet.png) · [Models](portable/shalewind) · [Demo](previews/shalewind/shalewind-v0.1.0-preview.png) · [Guide](docs/SHALEWIND.md)
 
 [Cragline](showcase/cragline-v0.1.0-contact-sheet.png) · [Models](portable/cragline) · [Demo](previews/cragline/cragline-v0.1.0-preview.png) · [Guide](docs/CRAGLINE.md)
