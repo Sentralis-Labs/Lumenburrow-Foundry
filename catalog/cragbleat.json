@@ -1,0 +1,415 @@
+{
+  "cragbleat.buck": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.33426,
+        0.0,
+        -0.54891
+      ],
+      [
+        0.33426,
+        1.91286,
+        0.53268
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7395,
+          0
+        ],
+        "size": [
+          0.473,
+          1.479,
+          0.631
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rearing buck from Cragbleat   /   Pack herd",
+    "dimensions_m": [
+      0.66852,
+      1.91286,
+      1.08159
+    ],
+    "file": "portable/cragbleat/buck.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rearing buck",
+    "pivot": "ground",
+    "preview": "previews/cragbleat/buck.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "705c73909660a9b5d8f96d2d7459e9ad2f6f9aa3563c847773a9537b671d29fe",
+    "sockets_m": {},
+    "source": "source/cragbleat.py#buck",
+    "style": "stylized-low-poly",
+    "subcategory": "buck",
+    "tags": [
+      "swept",
+      "horns"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "mountain"
+    ],
+    "triangles": 692,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cragbleat.doe": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.21553,
+        0.0,
+        -0.54941
+      ],
+      [
+        0.21679,
+        1.40478,
+        0.74311
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.423,
+          0
+        ],
+        "size": [
+          0.397,
+          0.846,
+          0.859
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Walking doe from Cragbleat   /   Pack herd",
+    "dimensions_m": [
+      0.43232,
+      1.40478,
+      1.29252
+    ],
+    "file": "portable/cragbleat/doe.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Walking doe",
+    "pivot": "ground",
+    "preview": "previews/cragbleat/doe.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d419b8311a95e336c15c88d03ac002a30b849b88e6037f633e556016c4ff9318",
+    "sockets_m": {},
+    "source": "source/cragbleat.py#doe",
+    "style": "stylized-low-poly",
+    "subcategory": "doe",
+    "tags": [
+      "bell",
+      "collar"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "mountain"
+    ],
+    "triangles": 704,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cragbleat.graze": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.264,
+        0.0,
+        -0.59966
+      ],
+      [
+        0.264,
+        0.848,
+        0.88016
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3655,
+          0
+        ],
+        "size": [
+          0.44,
+          0.731,
+          0.893
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shaggy grazer from Cragbleat   /   Pack herd",
+    "dimensions_m": [
+      0.528,
+      0.848,
+      1.47982
+    ],
+    "file": "portable/cragbleat/graze.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shaggy grazer",
+    "pivot": "ground",
+    "preview": "previews/cragbleat/graze.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "85dbf47a7df32b4b4216c7114ccc819ee07511b5f16089d08034fe765dceb678",
+    "sockets_m": {},
+    "source": "source/cragbleat.py#graze",
+    "style": "stylized-low-poly",
+    "subcategory": "graze",
+    "tags": [
+      "long",
+      "coat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "mountain"
+    ],
+    "triangles": 892,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cragbleat.kid": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.1925,
+        0.0,
+        -0.32306
+      ],
+      [
+        0.19362,
+        0.56355,
+        0.57755
+      ]
+    ],
+    "category": "animal",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Feeding kid from Cragbleat   /   Pack herd",
+    "dimensions_m": [
+      0.38612,
+      0.56355,
+      0.90061
+    ],
+    "file": "portable/cragbleat/kid.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Feeding kid",
+    "pivot": "ground",
+    "preview": "previews/cragbleat/kid.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "32ee96721899a9defcd42adf995e5b532c10dfdc7d7743539f3d083e2174c9c6",
+    "sockets_m": {},
+    "source": "source/cragbleat.py#kid",
+    "style": "stylized-low-poly",
+    "subcategory": "kid",
+    "tags": [
+      "short",
+      "muzzle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "mountain"
+    ],
+    "triangles": 516,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cragbleat.pack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4045,
+        0.0,
+        -0.64136
+      ],
+      [
+        0.4045,
+        1.45531,
+        0.88717
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.491,
+          0
+        ],
+        "size": [
+          0.721,
+          0.982,
+          1.089
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pannier goat from Cragbleat   /   Pack herd",
+    "dimensions_m": [
+      0.809,
+      1.45531,
+      1.52853
+    ],
+    "file": "portable/cragbleat/pack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pannier goat",
+    "pivot": "ground",
+    "preview": "previews/cragbleat/pack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bc1b2c3ba08e364c240a5d38b06e2cdbc3d4ef276194abe98085ec7ebf0a29dc",
+    "sockets_m": {},
+    "source": "source/cragbleat.py#pack",
+    "style": "stylized-low-poly",
+    "subcategory": "pack",
+    "tags": [
+      "blanket",
+      "roll"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "mountain"
+    ],
+    "triangles": 732,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cragbleat.rest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.301,
+        0.0,
+        -0.544
+      ],
+      [
+        0.301,
+        0.85677,
+        0.65889
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.212,
+          0
+        ],
+        "size": [
+          0.454,
+          0.424,
+          0.936
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Resting goat from Cragbleat   /   Pack herd",
+    "dimensions_m": [
+      0.602,
+      0.85677,
+      1.20289
+    ],
+    "file": "portable/cragbleat/rest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Resting goat",
+    "pivot": "ground",
+    "preview": "previews/cragbleat/rest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "632487800882444ed61158e78d12968c8a70ef5ee250fc2a7b60c34099c31b0f",
+    "sockets_m": {},
+    "source": "source/cragbleat.py#rest",
+    "style": "stylized-low-poly",
+    "subcategory": "rest",
+    "tags": [
+      "folded",
+      "legs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "mountain"
+    ],
+    "triangles": 568,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
