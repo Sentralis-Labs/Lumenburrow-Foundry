@@ -271,6 +271,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Bowhollow | source/bowhollow.py, source/mesh.py | Original AI-assisted fiddle maker’s display and workshop fixtures. |
 | Cloverpail | source/cloverpail.py, source/mesh.py | Original AI-assisted calf nursery and dairy pasture equipment. |
 | Scaldbeck | source/scaldbeck.py, source/mesh.py | Original AI-assisted dairy washroom furniture and barrel churn. |
+| Hartmere | source/hartmere.py, source/mesh.py | Original AI-assisted root arch and stag memorial with a rune pool. |
+| Twistfen | source/twistfen.py, source/mesh.py | Original AI-assisted braided forest tree and mossy crossing. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |

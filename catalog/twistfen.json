@@ -1,0 +1,452 @@
+{
+  "twistfen.berries": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.859,
+        0,
+        -0.25266
+      ],
+      [
+        0.97,
+        1.35706,
+        0.19948
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4365,
+          0
+        ],
+        "size": [
+          1.491,
+          0.873,
+          0.353
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Berry tangle from Twistfen   /   Thorn trail",
+    "dimensions_m": [
+      1.829,
+      1.35706,
+      0.45214
+    ],
+    "file": "portable/twistfen/berries.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Berry tangle",
+    "pivot": "ground",
+    "preview": "previews/twistfen/berries.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ae0dd0d56d3b96368e77633997f2c19ee895019b78144d549871b0482c06bdef",
+    "sockets_m": {},
+    "source": "source/twistfen.py#berries",
+    "style": "stylized-low-poly",
+    "subcategory": "berries",
+    "tags": [
+      "fruit",
+      "vine"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "fantasy"
+    ],
+    "triangles": 972,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "twistfen.bridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.20556,
+        0,
+        -2.096
+      ],
+      [
+        1.20556,
+        0.81973,
+        2.096
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.273,
+          0
+        ],
+        "size": [
+          1.403,
+          0.546,
+          4.192
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Trunk crossing from Twistfen   /   Thorn trail",
+    "dimensions_m": [
+      2.41112,
+      0.81973,
+      4.192
+    ],
+    "file": "portable/twistfen/bridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Trunk crossing",
+    "pivot": "ground",
+    "preview": "previews/twistfen/bridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c9b435ffddd47f9c6235e2c2b50d82258f7935e2e4cd7107e5fda4a85f5b1baa",
+    "sockets_m": {},
+    "source": "source/twistfen.py#bridge",
+    "style": "stylized-low-poly",
+    "subcategory": "bridge",
+    "tags": [
+      "bark",
+      "moss"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "fantasy"
+    ],
+    "triangles": 832,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "twistfen.roots": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.78092,
+        0.0,
+        -0.63308
+      ],
+      [
+        0.78092,
+        0.61323,
+        0.609
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.091,
+          0.406
+        ],
+        "size": [
+          1.392,
+          0.182,
+          0.406
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.182,
+          0.0
+        ],
+        "size": [
+          1.392,
+          0.364,
+          0.406
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.273,
+          -0.406
+        ],
+        "size": [
+          1.392,
+          0.546,
+          0.406
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Root risers from Twistfen   /   Thorn trail",
+    "dimensions_m": [
+      1.56184,
+      0.61323,
+      1.24208
+    ],
+    "file": "portable/twistfen/roots.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Root risers",
+    "pivot": "ground",
+    "preview": "previews/twistfen/roots.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7b0eda1c465738ab884271baf9ecfad189f1767370c78d17f0b9b02cf8419811",
+    "sockets_m": {},
+    "source": "source/twistfen.py#roots",
+    "style": "stylized-low-poly",
+    "subcategory": "roots",
+    "tags": [
+      "stairs",
+      "wood"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "fantasy"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "twistfen.spiral": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.30963,
+        0.0,
+        -1.54887
+      ],
+      [
+        1.70445,
+        5.137,
+        1.61689
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.65,
+          0
+        ],
+        "size": [
+          0.853,
+          3.3,
+          0.861
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spiral tree from Twistfen   /   Thorn trail",
+    "dimensions_m": [
+      3.01408,
+      5.137,
+      3.16576
+    ],
+    "file": "portable/twistfen/spiral.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spiral tree",
+    "pivot": "ground",
+    "preview": "previews/twistfen/spiral.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8cf78e2dc6066ae46004eff4b410ee366521cf21d4df3f38742add382c36cc3b",
+    "sockets_m": {},
+    "source": "source/twistfen.py#spiral",
+    "style": "stylized-low-poly",
+    "subcategory": "spiral",
+    "tags": [
+      "braided",
+      "trunk"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "fantasy"
+    ],
+    "triangles": 662,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "twistfen.split": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.58887,
+        0,
+        -0.35195
+      ],
+      [
+        0.624,
+        1.0626,
+        0.35195
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3465,
+          0
+        ],
+        "size": [
+          0.922,
+          0.693,
+          0.583
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cleft stump from Twistfen   /   Thorn trail",
+    "dimensions_m": [
+      1.21287,
+      1.0626,
+      0.7039
+    ],
+    "file": "portable/twistfen/split.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cleft stump",
+    "pivot": "ground",
+    "preview": "previews/twistfen/split.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bec9fe3dd03a6aea9f627e3e9a39faf93d10fc9e31a354fd1ceb5e2d5a9b9be6",
+    "sockets_m": {},
+    "source": "source/twistfen.py#split",
+    "style": "stylized-low-poly",
+    "subcategory": "split",
+    "tags": [
+      "split",
+      "tree"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "fantasy"
+    ],
+    "triangles": 188,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "twistfen.thorns": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.28265,
+        0,
+        -0.24682
+      ],
+      [
+        1.28265,
+        1.427,
+        0.24682
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6195,
+          0
+        ],
+        "size": [
+          2.149,
+          1.239,
+          0.434
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Thorn barrier from Twistfen   /   Thorn trail",
+    "dimensions_m": [
+      2.5653,
+      1.427,
+      0.49364
+    ],
+    "file": "portable/twistfen/thorns.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Thorn barrier",
+    "pivot": "ground",
+    "preview": "previews/twistfen/thorns.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b5b0224a0706ec9d26983533de41668e71a97b9e209a1b29a1365c574570b875",
+    "sockets_m": {},
+    "source": "source/twistfen.py#thorns",
+    "style": "stylized-low-poly",
+    "subcategory": "thorns",
+    "tags": [
+      "briar",
+      "hedge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "fantasy"
+    ],
+    "triangles": 1316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
