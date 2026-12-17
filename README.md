@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Skerry](showcase/skerry-v0.1.0-contact-sheet.png) · [Models](portable/skerry) · [Demo](previews/skerry/skerry-v0.1.0-preview.png) · [Guide](docs/SKERRY.md)
+
 [Pennypop](showcase/pennypop-v0.1.0-contact-sheet.png) · [Models](portable/pennypop) · [Demo](previews/pennypop/pennypop-v0.1.0-preview.png) · [Guide](docs/PENNYPOP.md)
 
 [Greywold](showcase/greywold-v0.1.0-contact-sheet.png) · [Models](portable/greywold) · [Demo](previews/greywold/greywold-v0.1.0-preview.png) · [Guide](docs/GREYWOLD.md)

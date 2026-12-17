@@ -1,0 +1,402 @@
+{
+  "skerry.colony": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.389,
+        0.0,
+        -0.27807
+      ],
+      [
+        0.389,
+        0.26315,
+        0.299
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Barnacle colony from Skerry   /   Tide line",
+    "dimensions_m": [
+      0.778,
+      0.26315,
+      0.57707
+    ],
+    "file": "portable/skerry/colony.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Barnacle colony",
+    "pivot": "ground",
+    "preview": "previews/skerry/colony.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f16b823132a74b31f7bcd7ccafdd42935be1f4528f6d3e34d7810f895b3ee7fd",
+    "sockets_m": {},
+    "source": "source/skerry.py#colony",
+    "style": "stylized-low-poly",
+    "subcategory": "colony",
+    "tags": [
+      "shell",
+      "shore"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "nature"
+    ],
+    "triangles": 410,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skerry.kelp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.36476,
+        0.0,
+        -0.20553
+      ],
+      [
+        0.39825,
+        1.111,
+        0.221
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Wrack fronds from Skerry   /   Tide line",
+    "dimensions_m": [
+      0.76301,
+      1.111,
+      0.42653
+    ],
+    "file": "portable/skerry/kelp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wrack fronds",
+    "pivot": "ground",
+    "preview": "previews/skerry/kelp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0a1c75b406af6fc41f912b09353492b8ad506775c749db356638944b31bfd043",
+    "sockets_m": {},
+    "source": "source/skerry.py#kelp",
+    "style": "stylized-low-poly",
+    "subcategory": "kelp",
+    "tags": [
+      "seaweed",
+      "kelp"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "nature"
+    ],
+    "triangles": 254,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skerry.nest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.892,
+        0.0,
+        -0.60357
+      ],
+      [
+        1.084,
+        1.611,
+        0.742
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.673,
+          0
+        ],
+        "size": [
+          1.571,
+          1.346,
+          1.191
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Nesting ledge from Skerry   /   Tide line",
+    "dimensions_m": [
+      1.976,
+      1.611,
+      1.34557
+    ],
+    "file": "portable/skerry/nest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Nesting ledge",
+    "pivot": "ground",
+    "preview": "previews/skerry/nest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f39a9f69e49a1ff8af7bf04a3c60dd6b41089eed4887ec677a195ccf892cc2af",
+    "sockets_m": {},
+    "source": "source/skerry.py#nest",
+    "style": "stylized-low-poly",
+    "subcategory": "nest",
+    "tags": [
+      "eggs",
+      "seabird"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "nature"
+    ],
+    "triangles": 388,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skerry.pine": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.54106,
+        0.0,
+        -0.47898
+      ],
+      [
+        1.05794,
+        2.333,
+        0.71722
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7015,
+          0
+        ],
+        "size": [
+          0.299,
+          1.403,
+          0.287
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Windswept pine from Skerry   /   Tide line",
+    "dimensions_m": [
+      2.599,
+      2.333,
+      1.1962
+    ],
+    "file": "portable/skerry/pine.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Windswept pine",
+    "pivot": "ground",
+    "preview": "previews/skerry/pine.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0c8ef6d76071d1eea75f419324f3a793dc79b97ab2eb68a2c2e5913eea408bd9",
+    "sockets_m": {},
+    "source": "source/skerry.py#pine",
+    "style": "stylized-low-poly",
+    "subcategory": "pine",
+    "tags": [
+      "coastal",
+      "tree"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "nature"
+    ],
+    "triangles": 246,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skerry.pool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.28394,
+        0.0,
+        -1.01374
+      ],
+      [
+        1.313,
+        0.419,
+        1.03348
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1315,
+          0
+        ],
+        "size": [
+          2.213,
+          0.263,
+          1.579
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tidal pool from Skerry   /   Tide line",
+    "dimensions_m": [
+      2.59694,
+      0.419,
+      2.04722
+    ],
+    "file": "portable/skerry/pool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tidal pool",
+    "pivot": "ground",
+    "preview": "previews/skerry/pool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c49159eb6c4a18d4ee34520f0a1c30593eadfb258897e406c7f3cb50883da6ae",
+    "sockets_m": {},
+    "source": "source/skerry.py#pool",
+    "style": "stylized-low-poly",
+    "subcategory": "pool",
+    "tags": [
+      "starfish",
+      "water"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "nature"
+    ],
+    "triangles": 718,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skerry.stack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.07118,
+        0.0,
+        -0.71907
+      ],
+      [
+        0.91957,
+        3.28062,
+        0.76513
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.499,
+          0
+        ],
+        "size": [
+          1.689,
+          2.998,
+          1.408
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sea stack from Skerry   /   Tide line",
+    "dimensions_m": [
+      1.99075,
+      3.28062,
+      1.4842
+    ],
+    "file": "portable/skerry/stack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sea stack",
+    "pivot": "ground",
+    "preview": "previews/skerry/stack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "55a2d24d449ab078cb563602169acacb648d2a2fe1f496ebe63a26be8fd1cef0",
+    "sockets_m": {},
+    "source": "source/skerry.py#stack",
+    "style": "stylized-low-poly",
+    "subcategory": "stack",
+    "tags": [
+      "crag",
+      "cliff"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coastal",
+      "nature"
+    ],
+    "triangles": 608,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

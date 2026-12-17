@@ -65,6 +65,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Fellbeck | source/fellbeck.py, source/mesh.py | Original AI-assisted static livestock, field shelter and feeding equipment. |
 | Greywold | source/greywold.py, source/mesh.py | Original AI-assisted moor stone carvings, megaliths and brass fittings. |
 | Pennypop | source/pennypop.py, source/mesh.py | Original AI-assisted puppet stage, games and festival entry. |
+| Skerry | source/skerry.py, source/mesh.py | Original AI-assisted coastal vegetation, tide pool and cliff habitats. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
