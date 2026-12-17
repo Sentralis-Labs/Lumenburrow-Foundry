@@ -1,0 +1,415 @@
+{
+  "chalkwick.board": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.047,
+        0.0,
+        -0.3405
+      ],
+      [
+        1.047,
+        2.062,
+        0.3405
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.961,
+          0
+        ],
+        "size": [
+          1.934,
+          1.922,
+          0.197
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Slate board from Chalkwick   /   First lessons",
+    "dimensions_m": [
+      2.094,
+      2.062,
+      0.681
+    ],
+    "file": "portable/chalkwick/board.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Slate board",
+    "pivot": "ground",
+    "preview": "previews/chalkwick/board.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "54f09fe84a02b9bfd9a3a4da95f4ddcc21c3373f5f03752c2912a4833d477726",
+    "sockets_m": {},
+    "source": "source/chalkwick.py#board",
+    "style": "stylized-low-poly",
+    "subcategory": "board",
+    "tags": [
+      "chalk",
+      "lessons"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chalkwick.cubbies": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6445,
+        0.0,
+        -0.214
+      ],
+      [
+        0.6445,
+        1.3865,
+        0.214
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6815,
+          0
+        ],
+        "size": [
+          1.246,
+          1.363,
+          0.409
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Book cubbies from Chalkwick   /   First lessons",
+    "dimensions_m": [
+      1.289,
+      1.3865,
+      0.428
+    ],
+    "file": "portable/chalkwick/cubbies.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Book cubbies",
+    "pivot": "ground",
+    "preview": "previews/chalkwick/cubbies.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ff836f486d5e81637d523304de23413109f27a11052ac7f6b950c3668b9c8f62",
+    "sockets_m": {},
+    "source": "source/chalkwick.py#cubbies",
+    "style": "stylized-low-poly",
+    "subcategory": "cubbies",
+    "tags": [
+      "storage",
+      "books"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chalkwick.desk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.823,
+        0.0,
+        -0.6175
+      ],
+      [
+        0.823,
+        0.8525,
+        0.598
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.413,
+          0
+        ],
+        "size": [
+          1.586,
+          0.826,
+          1.116
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Double desk from Chalkwick   /   First lessons",
+    "dimensions_m": [
+      1.646,
+      0.8525,
+      1.2155
+    ],
+    "file": "portable/chalkwick/desk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Double desk",
+    "pivot": "ground",
+    "preview": "previews/chalkwick/desk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "15a18f8039de166db9719b36d7e7439e5fae27d3906acc6e633ab2213e53b3c4",
+    "sockets_m": {},
+    "source": "source/chalkwick.py#desk",
+    "style": "stylized-low-poly",
+    "subcategory": "desk",
+    "tags": [
+      "school",
+      "seating"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chalkwick.frame": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4655,
+        0.0,
+        -0.1695
+      ],
+      [
+        0.4655,
+        0.883,
+        0.1695
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4295,
+          0
+        ],
+        "size": [
+          0.921,
+          0.859,
+          0.328
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Counting frame from Chalkwick   /   First lessons",
+    "dimensions_m": [
+      0.931,
+      0.883,
+      0.339
+    ],
+    "file": "portable/chalkwick/frame.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Counting frame",
+    "pivot": "ground",
+    "preview": "previews/chalkwick/frame.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ba10a3aeb5482b47f14720167c8d128847586a5a851c2ef7a563c409372d8bec",
+    "sockets_m": {},
+    "source": "source/chalkwick.py#frame",
+    "style": "stylized-low-poly",
+    "subcategory": "frame",
+    "tags": [
+      "abacus",
+      "math"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 352,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chalkwick.ink": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2485,
+        0.0,
+        -0.149
+      ],
+      [
+        0.29717,
+        0.74803,
+        0.149
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Ink stand from Chalkwick   /   First lessons",
+    "dimensions_m": [
+      0.54567,
+      0.74803,
+      0.298
+    ],
+    "file": "portable/chalkwick/ink.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ink stand",
+    "pivot": "ground",
+    "preview": "previews/chalkwick/ink.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "926b3955f3e54be072945105b6c783e5e7d527728cc7e4da769971619ec6b07c",
+    "sockets_m": {},
+    "source": "source/chalkwick.py#ink",
+    "style": "stylized-low-poly",
+    "subcategory": "ink",
+    "tags": [
+      "quill",
+      "writing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chalkwick.mapstand": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.719,
+        0.0,
+        -0.817
+      ],
+      [
+        0.719,
+        1.93205,
+        0.293
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8865,
+          0
+        ],
+        "size": [
+          1.182,
+          1.773,
+          0.367
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Map easel from Chalkwick   /   First lessons",
+    "dimensions_m": [
+      1.438,
+      1.93205,
+      1.11
+    ],
+    "file": "portable/chalkwick/mapstand.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Map easel",
+    "pivot": "ground",
+    "preview": "previews/chalkwick/mapstand.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "035c92d15a97a1a21e6fdbdeb2ba630d72d64db27bdcd8cb9ea65e46d853efd5",
+    "sockets_m": {},
+    "source": "source/chalkwick.py#mapstand",
+    "style": "stylized-low-poly",
+    "subcategory": "mapstand",
+    "tags": [
+      "geography",
+      "teaching"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 200,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
