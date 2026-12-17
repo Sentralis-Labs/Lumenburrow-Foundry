@@ -415,6 +415,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Eelward | source/eelward.py, source/mesh.py | Original AI-assisted flooded shrine puzzle scenery, pearl gate and carved river guardian. |
 | Hushfruit | source/hushfruit.py, source/mesh.py | Original AI-assisted spiral fruit trees, hovering rocks and cloud orchard accessories. |
 | Puffwhirl | source/puffwhirl.py, source/mesh.py | Original AI-assisted cloud orchard confectionery machinery and striped shop counter. |
+| Beamcroft | source/beamcroft.py, source/mesh.py | Original AI-assisted medieval townhouse loft and timber roof framing. |
+| Eaveskeep | source/eaveskeep.py, source/mesh.py | Original AI-assisted townhouse heirlooms, covered portrait and patchwork textile furniture. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
