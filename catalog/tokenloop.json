@@ -1,0 +1,428 @@
+{
+  "tokenloop.capsule": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.364,
+        0,
+        -0.34618
+      ],
+      [
+        0.364,
+        1.73,
+        0.469
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.783,
+          0
+        ],
+        "size": [
+          0.597,
+          1.566,
+          0.631
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Capsule tower from Tokenloop   /   Prize desk",
+    "dimensions_m": [
+      0.728,
+      1.73,
+      0.81518
+    ],
+    "file": "portable/tokenloop/capsule.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Capsule tower",
+    "pivot": "ground",
+    "preview": "previews/tokenloop/capsule.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f4b8f135a9a5f4320f76e89a4adc1852c37e24f8a553e88df9c79895f82f3ca3",
+    "sockets_m": {},
+    "source": "source/tokenloop.py#capsule",
+    "style": "stylized-low-poly",
+    "subcategory": "capsule",
+    "tags": [
+      "toy",
+      "dispenser"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 844,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tokenloop.claw": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6055,
+        0.0,
+        -0.484
+      ],
+      [
+        0.6055,
+        2.018,
+        0.722
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.994,
+          0
+        ],
+        "size": [
+          1.153,
+          1.988,
+          0.958
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Parcel claw from Tokenloop   /   Prize desk",
+    "dimensions_m": [
+      1.211,
+      2.018,
+      1.206
+    ],
+    "file": "portable/tokenloop/claw.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Parcel claw",
+    "pivot": "ground",
+    "preview": "previews/tokenloop/claw.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c34a818fa33342ba9b7ab24381c967c3014da388dd48ee15b2a405ddbc682ae7",
+    "sockets_m": {},
+    "source": "source/tokenloop.py#claw",
+    "style": "stylized-low-poly",
+    "subcategory": "claw",
+    "tags": [
+      "grabber",
+      "prizes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 516,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tokenloop.desk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.256,
+        0.0,
+        -0.462
+      ],
+      [
+        1.256,
+        1.758,
+        0.462
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.492,
+          0
+        ],
+        "size": [
+          2.372,
+          0.984,
+          0.817
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Redemption counter from Tokenloop   /   Prize desk",
+    "dimensions_m": [
+      2.512,
+      1.758,
+      0.924
+    ],
+    "file": "portable/tokenloop/desk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Redemption counter",
+    "pivot": "ground",
+    "preview": "previews/tokenloop/desk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1cab1d38caabddf6ef040f8c23e9305ce884fc0f347bc1e26b96a82dc71b40b6",
+    "sockets_m": {},
+    "source": "source/tokenloop.py#desk",
+    "style": "stylized-low-poly",
+    "subcategory": "desk",
+    "tags": [
+      "till",
+      "service"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tokenloop.plush": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.953,
+        0.0,
+        -0.329
+      ],
+      [
+        0.953,
+        1.9145,
+        0.3565
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9455,
+          0
+        ],
+        "size": [
+          1.792,
+          1.891,
+          0.58
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Plush shelf from Tokenloop   /   Prize desk",
+    "dimensions_m": [
+      1.906,
+      1.9145,
+      0.6855
+    ],
+    "file": "portable/tokenloop/plush.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Plush shelf",
+    "pivot": "ground",
+    "preview": "previews/tokenloop/plush.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "69d9bb7918ea2101933c8dcbfb070435d6724812b84c2c123287bfd332fbad6d",
+    "sockets_m": {},
+    "source": "source/tokenloop.py#plush",
+    "style": "stylized-low-poly",
+    "subcategory": "plush",
+    "tags": [
+      "horned",
+      "dumplings"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 1332,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tokenloop.scale": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3845,
+        0.0,
+        -0.3555
+      ],
+      [
+        0.3845,
+        1.703,
+        0.4705
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7415,
+          0
+        ],
+        "size": [
+          0.68,
+          1.483,
+          0.698
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ticket reader from Tokenloop   /   Prize desk",
+    "dimensions_m": [
+      0.769,
+      1.703,
+      0.826
+    ],
+    "file": "portable/tokenloop/scale.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ticket reader",
+    "pivot": "ground",
+    "preview": "previews/tokenloop/scale.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "600960f27c8c0a63c8b814a35dbd46872199116852d3f1438f4fe2326aee15e9",
+    "sockets_m": {},
+    "source": "source/tokenloop.py#scale",
+    "style": "stylized-low-poly",
+    "subcategory": "scale",
+    "tags": [
+      "counting",
+      "kiosk"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tokenloop.wheel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.82484,
+        0.0,
+        -0.351
+      ],
+      [
+        0.82484,
+        2.24,
+        0.456
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.992,
+          0
+        ],
+        "size": [
+          1.438,
+          1.984,
+          0.424
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Token wheel from Tokenloop   /   Prize desk",
+    "dimensions_m": [
+      1.64968,
+      2.24,
+      0.807
+    ],
+    "file": "portable/tokenloop/wheel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Token wheel",
+    "pivot": "ground",
+    "preview": "previews/tokenloop/wheel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "358c3f0f30a9acf6b7d81b4917af6cdb186a0eceacfd543abc98784941529e32",
+    "sockets_m": {},
+    "source": "source/tokenloop.py#wheel",
+    "style": "stylized-low-poly",
+    "subcategory": "wheel",
+    "tags": [
+      "spin",
+      "reward"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 912,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Tokenloop](showcase/tokenloop-v0.1.0-contact-sheet.png) · [Models](portable/tokenloop) · [Demo](previews/tokenloop/tokenloop-v0.1.0-preview.png) · [Guide](docs/TOKENLOOP.md)
+
+[Pulsehall](showcase/pulsehall-v0.1.0-contact-sheet.png) · [Models](portable/pulsehall) · [Demo](previews/pulsehall/pulsehall-v0.1.0-preview.png) · [Guide](docs/PULSEHALL.md)
+
 [Latchtail](showcase/latchtail-v0.1.0-contact-sheet.png) · [Models](portable/latchtail) · [Demo](previews/latchtail/latchtail-v0.1.0-preview.png) · [Guide](docs/LATCHTAIL.md)
 
 [Siltvault](showcase/siltvault-v0.1.0-contact-sheet.png) · [Models](portable/siltvault) · [Demo](previews/siltvault/siltvault-v0.1.0-preview.png) · [Guide](docs/SILTVAULT.md)
