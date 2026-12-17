@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Lowstrand](showcase/lowstrand-v0.1.0-contact-sheet.png) · [Models](portable/lowstrand) · [Demo](previews/lowstrand/lowstrand-v0.1.0-preview.png) · [Guide](docs/LOWSTRAND.md)
+
 [Combwell](showcase/combwell-v0.1.0-contact-sheet.png) · [Models](portable/combwell) · [Demo](previews/combwell/combwell-v0.1.0-preview.png) · [Guide](docs/COMBWELL.md)
 
 [Brinebell](showcase/brinebell-v0.1.0-contact-sheet.png) · [Models](portable/brinebell) · [Demo](previews/brinebell/brinebell-v0.1.0-preview.png) · [Guide](docs/BRINEBELL.md)
