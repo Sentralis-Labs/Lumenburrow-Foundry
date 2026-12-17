@@ -255,3 +255,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Reedgable | source/reedgable.py | Original AI-assisted sixteen cruck cottage and plastering yard sprites drawn on a pixel grid with a derived atlas. |
 | Fancrest | source/fancrest.py, source/mesh.py | Original AI-assisted teal and brass Art Deco hotel lobby furniture. |
 | Velvetkey | source/velvetkey.py, source/mesh.py | Original AI-assisted matching hotel guest suite furniture and service props. |
+| Tendrilrow | source/tendrilrow.py, source/mesh.py | Original AI-assisted summer vegetable plantings with a walk-through gourd arbor. |
+| Dillhouse | source/dillhouse.py, source/mesh.py | Original AI-assisted farmhouse brining vessels, herbs, preserves and cleaning equipment. |

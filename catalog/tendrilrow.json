@@ -1,0 +1,424 @@
+{
+  "tendrilrow.arbor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.48235,
+        0.0,
+        -0.662
+      ],
+      [
+        1.50629,
+        2.8258,
+        0.80831
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.14,
+          1.298,
+          -0.474
+        ],
+        "size": [
+          0.126,
+          2.596,
+          0.126
+        ]
+      },
+      {
+        "center": [
+          -1.14,
+          1.298,
+          0.474
+        ],
+        "size": [
+          0.126,
+          2.596,
+          0.126
+        ]
+      },
+      {
+        "center": [
+          1.14,
+          1.298,
+          -0.474
+        ],
+        "size": [
+          0.126,
+          2.596,
+          0.126
+        ]
+      },
+      {
+        "center": [
+          1.14,
+          1.298,
+          0.474
+        ],
+        "size": [
+          0.126,
+          2.596,
+          0.126
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.666,
+          0
+        ],
+        "size": [
+          2.747,
+          0.181,
+          1.243
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gourd arbor from Tendrilrow   /   Pickle farm",
+    "dimensions_m": [
+      2.98864,
+      2.8258,
+      1.47031
+    ],
+    "file": "portable/tendrilrow/arbor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gourd arbor",
+    "pivot": "ground",
+    "preview": "previews/tendrilrow/arbor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a3481052c2923c6ef20f06f3b451dd19fc0aeb5a45890bacf37303814129eae9",
+    "sockets_m": {},
+    "source": "source/tendrilrow.py#arbor",
+    "style": "stylized-low-poly",
+    "subcategory": "arbor",
+    "tags": [
+      "bottle",
+      "gourds"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "garden"
+    ],
+    "triangles": 1038,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tendrilrow.blossom": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.53698,
+        0,
+        -0.58106
+      ],
+      [
+        0.596,
+        0.382,
+        0.58106
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Courgette from Tendrilrow   /   Pickle farm",
+    "dimensions_m": [
+      1.13298,
+      0.382,
+      1.16212
+    ],
+    "file": "portable/tendrilrow/blossom.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Courgette",
+    "pivot": "ground",
+    "preview": "previews/tendrilrow/blossom.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ffe423ac16e8bafd597bcde7bc2a1305e392656b562972a304da00f83f1105ce",
+    "sockets_m": {},
+    "source": "source/tendrilrow.py#blossom",
+    "style": "stylized-low-poly",
+    "subcategory": "blossom",
+    "tags": [
+      "gold",
+      "flowers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "garden"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tendrilrow.cucumber": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8195,
+        0.0,
+        -0.0465
+      ],
+      [
+        0.8195,
+        1.79,
+        0.33085
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.858,
+          0
+        ],
+        "size": [
+          1.533,
+          1.716,
+          0.142
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cucumber trellis from Tendrilrow   /   Pickle farm",
+    "dimensions_m": [
+      1.639,
+      1.79,
+      0.37735
+    ],
+    "file": "portable/tendrilrow/cucumber.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cucumber trellis",
+    "pivot": "ground",
+    "preview": "previews/tendrilrow/cucumber.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6f6701e14d5ff6604e9512c3a5cf4906e8a27a99507789b9a2f456a781df1175",
+    "sockets_m": {},
+    "source": "source/tendrilrow.py#cucumber",
+    "style": "stylized-low-poly",
+    "subcategory": "cucumber",
+    "tags": [
+      "hanging",
+      "fruit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "garden"
+    ],
+    "triangles": 552,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tendrilrow.melon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.329,
+        0,
+        -0.50657
+      ],
+      [
+        0.95217,
+        0.538,
+        0.329
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Melon runner from Tendrilrow   /   Pickle farm",
+    "dimensions_m": [
+      1.28117,
+      0.538,
+      0.83557
+    ],
+    "file": "portable/tendrilrow/melon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Melon runner",
+    "pivot": "ground",
+    "preview": "previews/tendrilrow/melon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "01957bb1168f37ecca2ac9e62dea7749bbc2ca85eed949f3116bf8485e81b159",
+    "sockets_m": {},
+    "source": "source/tendrilrow.py#melon",
+    "style": "stylized-low-poly",
+    "subcategory": "melon",
+    "tags": [
+      "striped",
+      "rind"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "garden"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tendrilrow.pumpkin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3189,
+        0,
+        -0.45823
+      ],
+      [
+        0.79435,
+        0.58135,
+        0.32351
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Pumpkin from Tendrilrow   /   Pickle farm",
+    "dimensions_m": [
+      1.11325,
+      0.58135,
+      0.78174
+    ],
+    "file": "portable/tendrilrow/pumpkin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pumpkin",
+    "pivot": "ground",
+    "preview": "previews/tendrilrow/pumpkin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "36f0006facaec82fa9e22f165d9ba5db6315a9b777559cd2a74fa2d351c6eb5a",
+    "sockets_m": {},
+    "source": "source/tendrilrow.py#pumpkin",
+    "style": "stylized-low-poly",
+    "subcategory": "pumpkin",
+    "tags": [
+      "lobed",
+      "fruit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "garden"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tendrilrow.tomato": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.48385,
+        0.0,
+        -0.03145
+      ],
+      [
+        0.48385,
+        1.498,
+        0.28345
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Staked tomato from Tendrilrow   /   Pickle farm",
+    "dimensions_m": [
+      0.9677,
+      1.498,
+      0.3149
+    ],
+    "file": "portable/tendrilrow/tomato.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Staked tomato",
+    "pivot": "ground",
+    "preview": "previews/tendrilrow/tomato.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "10acc7c79e6515d0a0702f1b764ccb3e47a83360e23d0b06155e8a4ec949cec3",
+    "sockets_m": {},
+    "source": "source/tendrilrow.py#tomato",
+    "style": "stylized-low-poly",
+    "subcategory": "tomato",
+    "tags": [
+      "ripening",
+      "truss"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "garden"
+    ],
+    "triangles": 274,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
