@@ -1,0 +1,119 @@
+import argparse
+import hashlib
+import json
+import shutil
+import subprocess
+import re
+from pathlib import Path
+from source import market, mesh
+from source.collision import profiles
+
+index = Path('catalog/assets.json')
+prefix = 'cinderfair.'
+
+
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def generate(check):
+    records = {}
+    verified = json.loads(Path('catalog/tested.json').read_text()) if Path('catalog/tested.json').exists() else {}
+    for fn,(category,title,tags) in market.items.items():
+        name = fn.__name__
+        fn()
+        data,(lo,hi),count = mesh.export(name)
+        path = Path('portable',name+'.glb')
+        if check:
+            if path.read_bytes()!=data:
+                raise ValueError(f'stale file {path}')
+        elif not path.exists() or path.read_bytes()!=data:
+            path.write_bytes(data)
+        points = {'counter':{'surface':[0,.94,0]},'crate':{'surface':[0,.70,0]},
+                  'fence':{'left':[-1,0,0],'right':[1,0,0]},
+                  'lantern':{'handle':[0,.71,0]}}.get(name,{})
+        sha = digest(data)
+        records[prefix+name] = dict(name=title,description=title+' for a medieval market.',
+            category=category,subcategory=name,tags=tags.split(),style='stylized-low-poly',
+            theme=['medieval','fantasy'],version='0.1.1' if name=='fence' else '0.1.0',license='CC0-1.0',
+            provenance='Sentralis Labs / original procedural pilot, AI-assisted',
+            source='source/market.py#'+name,file=path.as_posix(),preview='previews/'+name+'.png',
+            sha256=sha,dimensions_m=[round(b-a,5) for a,b in zip(lo,hi)],bounds_m=[lo,hi],
+            scale_m=1,pivot='ground',triangles=count,texture=None,material='matte vertex RGB',
+            collision='static-boxes' if profiles[name] else 'none',
+            collision_boxes_m=profiles[name],
+            animation=None,rig=None,sockets_m=points,dependencies=[],targets=['godot-3d','roblox'],
+            tested=verified.get(sha,[]),validation='geometry')
+        if not check:
+            from tools.validate import model
+            model(records[prefix+name])
+    output = json.dumps(records,indent=2,sort_keys=True)+'\n'
+    if check:
+        if index.read_text()!=output:
+            raise ValueError('stale catalog')
+        if set(Path('portable').glob('*.glb'))!={Path(v['file']) for v in records.values()}:
+            raise ValueError('unregistered GLB')
+    else:
+        index.write_text(output,encoding='utf8')
+
+
+def resolve(db, ids):
+    done,active=set(),set()
+    def visit(key):
+        if key in active or key not in db:
+            raise ValueError('cycle or missing ID '+key)
+        if key not in done:
+            active.add(key)
+            for dep in db[key]['dependencies']:
+                yield from visit(dep)
+            active.remove(key)
+            done.add(key)
+            yield key
+    for key in ids:
+        yield from visit(key)
+
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser()
+    p.add_argument('action',choices=['build','check','search','pack'])
+    p.add_argument('terms',nargs='*')
+    p.add_argument('--category')
+    p.add_argument('--tested')
+    p.add_argument('--limit',type=int,default=8)
+    p.add_argument('--out',type=Path,default=Path('build/selection'))
+    p.add_argument('--base',help='trusted Git revision for incremental checks')
+    a=p.parse_args()
+    if a.action=='build':
+        generate(False)
+    else:
+        db=json.loads(index.read_text())
+        if a.action=='check':
+            from tools.validate import validate
+            generate(True)
+            list(resolve(db,db))
+            validate(db,a.base)
+        elif a.action=='search':
+            for key,v in db.items():
+                if a.limit<=0:
+                    break
+                words=' '.join([key,v['name'],v['category'],v['style'],*v['tags'],*v['theme']]).lower()
+                if (not a.category or a.category==v['category']) and (not a.tested or a.tested in v['tested']) and all(t.lower() in words for t in a.terms):
+                    print(key,v['triangles'],v['name'])
+                    a.limit-=1
+        else:
+            selection={k:db[k] for k in resolve(db,a.terms)}
+            if not selection or a.out.exists():
+                p.error('supply IDs and a new output directory')
+            for v in selection.values():
+                path=Path(v['file'])
+                if not re.fullmatch(r'portable/[a-z0-9_-]+[.]glb',v['file']):
+                    raise ValueError(path)
+                # Partial clones lazily fetch only selected Git blobs.
+                data = path.read_bytes() if path.exists() else subprocess.check_output(
+                    ['git','show','HEAD:'+v['file']])
+                if digest(data)!=v['sha256']:
+                    raise ValueError(path)
+                (a.out/path.parent).mkdir(parents=True,exist_ok=True)
+                (a.out/path).write_bytes(data)
+            shutil.copyfile('LICENSING.md',a.out/'LICENSING.md')
+            (a.out/'manifest.json').write_text(json.dumps(selection,indent=2))
