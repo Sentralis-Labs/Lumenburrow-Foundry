@@ -58,3 +58,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Tokenloop | source/tokenloop.py, source/mesh.py | Original AI-assisted ticket counter, toy display, dispensers and prize wheel for an urban arcade. |
 | Sluicedrop | source/sluicedrop.py | Original AI-assisted four animated sewer effects including a foraging rat drawn on a pixel grid with a derived atlas. |
 | Prizepin | source/prizepin.py | Original AI-assisted sixteen original arcade prizes including toys and musical instruments drawn on a pixel grid with a derived atlas. |
+| Binehill | source/binehill.py, source/mesh.py | Original AI-assisted round hop kiln, trained bines and picking equipment. |
+| Sproutmalt | source/sproutmalt.py, source/mesh.py | Original AI-assisted six malt house fixtures including a rotary turner, drying bed and sieve. |

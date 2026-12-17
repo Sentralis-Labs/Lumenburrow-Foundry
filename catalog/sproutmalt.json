@@ -1,0 +1,415 @@
+{
+  "sproutmalt.bed": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.228,
+        0.0,
+        -0.695
+      ],
+      [
+        1.228,
+        0.7265,
+        0.695
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3495,
+          0
+        ],
+        "size": [
+          2.39,
+          0.699,
+          1.362
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Perforated bed from Sproutmalt   /   Malt house",
+    "dimensions_m": [
+      2.456,
+      0.7265,
+      1.39
+    ],
+    "file": "portable/sproutmalt/bed.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Perforated bed",
+    "pivot": "ground",
+    "preview": "previews/sproutmalt/bed.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a005a55353b0b04f3ae415e643258d6b755559928a137044f3ee8c9e2ded1faf",
+    "sockets_m": {},
+    "source": "source/sproutmalt.py#bed",
+    "style": "stylized-low-poly",
+    "subcategory": "bed",
+    "tags": [
+      "grain",
+      "drying"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 904,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sproutmalt.scoop": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4515,
+        0.0,
+        -0.386
+      ],
+      [
+        0.56416,
+        1.12078,
+        0.386
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.31,
+          0
+        ],
+        "size": [
+          0.811,
+          0.62,
+          0.661
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Measure box from Sproutmalt   /   Malt house",
+    "dimensions_m": [
+      1.01566,
+      1.12078,
+      0.772
+    ],
+    "file": "portable/sproutmalt/scoop.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Measure box",
+    "pivot": "ground",
+    "preview": "previews/sproutmalt/scoop.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2e82b247af0572b66be7e5206271bc2a9ab9a11b4f9a84d8c3728fd5bf913758",
+    "sockets_m": {},
+    "source": "source/sproutmalt.py#scoop",
+    "style": "stylized-low-poly",
+    "subcategory": "scoop",
+    "tags": [
+      "barley",
+      "scoop"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sproutmalt.screen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7835,
+        0.0,
+        -0.452
+      ],
+      [
+        0.7835,
+        1.904,
+        0.452
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.902,
+          0
+        ],
+        "size": [
+          1.388,
+          1.804,
+          0.788
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Suspended screen from Sproutmalt   /   Malt house",
+    "dimensions_m": [
+      1.567,
+      1.904,
+      0.904
+    ],
+    "file": "portable/sproutmalt/screen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Suspended screen",
+    "pivot": "ground",
+    "preview": "previews/sproutmalt/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4edd6c398b17254b253a0ffc48b329e5a3e27f8a10344828290e6cb84bd32972",
+    "sockets_m": {},
+    "source": "source/sproutmalt.py#screen",
+    "style": "stylized-low-poly",
+    "subcategory": "screen",
+    "tags": [
+      "rootlet",
+      "sieve"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sproutmalt.shovel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.28019,
+        0.0,
+        -0.1104
+      ],
+      [
+        0.28019,
+        1.919,
+        0.237
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Floor shovel from Sproutmalt   /   Malt house",
+    "dimensions_m": [
+      0.56038,
+      1.919,
+      0.3474
+    ],
+    "file": "portable/sproutmalt/shovel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Floor shovel",
+    "pivot": "ground",
+    "preview": "previews/sproutmalt/shovel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "741b32d3a82b1edc7aeeadde91ca756d1da6e029439ef64c74833862451b8594",
+    "sockets_m": {},
+    "source": "source/sproutmalt.py#shovel",
+    "style": "stylized-low-poly",
+    "subcategory": "shovel",
+    "tags": [
+      "malt",
+      "blade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sproutmalt.steep": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.92256,
+        0,
+        -0.90111
+      ],
+      [
+        0.92256,
+        1.268,
+        1.073
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6065,
+          0
+        ],
+        "size": [
+          1.517,
+          1.213,
+          1.528
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Steeping vat from Sproutmalt   /   Malt house",
+    "dimensions_m": [
+      1.84512,
+      1.268,
+      1.97411
+    ],
+    "file": "portable/sproutmalt/steep.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Steeping vat",
+    "pivot": "ground",
+    "preview": "previews/sproutmalt/steep.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a0aba2a14fcfaa754278c103cfd9761fb31f3bd74653efaa01fc30a8b9755202",
+    "sockets_m": {},
+    "source": "source/sproutmalt.py#steep",
+    "style": "stylized-low-poly",
+    "subcategory": "steep",
+    "tags": [
+      "barley",
+      "rinse"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 1012,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sproutmalt.turner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.12,
+        0.0,
+        -0.59747
+      ],
+      [
+        1.392,
+        1.31047,
+        0.59747
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.54,
+          0
+        ],
+        "size": [
+          2.079,
+          1.08,
+          1.047
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rotary turner from Sproutmalt   /   Malt house",
+    "dimensions_m": [
+      2.512,
+      1.31047,
+      1.19494
+    ],
+    "file": "portable/sproutmalt/turner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rotary turner",
+    "pivot": "ground",
+    "preview": "previews/sproutmalt/turner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "34081cd7fecd3242b74748710f09c7a4419084632ebdd41a2aa9d9eefac62819",
+    "sockets_m": {},
+    "source": "source/sproutmalt.py#turner",
+    "style": "stylized-low-poly",
+    "subcategory": "turner",
+    "tags": [
+      "grain",
+      "paddles"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 328,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
