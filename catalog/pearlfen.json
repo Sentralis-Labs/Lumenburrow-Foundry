@@ -1,0 +1,439 @@
+{
+  "pearlfen.chimney": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.84514,
+        0,
+        -0.87254
+      ],
+      [
+        0.886,
+        2.56,
+        0.87254
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.197,
+          0
+        ],
+        "size": [
+          1.334,
+          2.394,
+          1.327
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stone vents from Pearlfen   /   Subterranean life",
+    "dimensions_m": [
+      1.73114,
+      2.56,
+      1.74508
+    ],
+    "file": "portable/pearlfen/chimney.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stone vents",
+    "pivot": "ground",
+    "preview": "previews/pearlfen/chimney.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6315cfe8a41d871cde8d12bfe059aeb5875994b335213bcc5512129f578dc24f",
+    "sockets_m": {},
+    "source": "source/pearlfen.py#chimney",
+    "style": "stylized-low-poly",
+    "subcategory": "chimney",
+    "tags": [
+      "geothermal",
+      "chimney"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 628,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pearlfen.cups": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.38471,
+        0,
+        -0.41629
+      ],
+      [
+        0.427,
+        0.9,
+        0.41629
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Lantern cups from Pearlfen   /   Subterranean life",
+    "dimensions_m": [
+      0.81171,
+      0.9,
+      0.83258
+    ],
+    "file": "portable/pearlfen/cups.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lantern cups",
+    "pivot": "ground",
+    "preview": "previews/pearlfen/cups.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5c4a34eb52561ac4f3c9586f4bc81d8d13437760281cccc28d1331c3bd0660b5",
+    "sockets_m": {},
+    "source": "source/pearlfen.py#cups",
+    "style": "stylized-low-poly",
+    "subcategory": "cups",
+    "tags": [
+      "fungi",
+      "cave"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 568,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pearlfen.fan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.93375,
+        0,
+        -0.571
+      ],
+      [
+        0.937,
+        1.729,
+        0.571
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6535,
+          0
+        ],
+        "size": [
+          0.941,
+          1.307,
+          0.526
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mineral fan from Pearlfen   /   Subterranean life",
+    "dimensions_m": [
+      1.87075,
+      1.729,
+      1.142
+    ],
+    "file": "portable/pearlfen/fan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mineral fan",
+    "pivot": "ground",
+    "preview": "previews/pearlfen/fan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "66cdd85dc03688d46c5eabe1b0aa064b6d840c3b89a2c63f6b50be289b5ecc71",
+    "sockets_m": {},
+    "source": "source/pearlfen.py#fan",
+    "style": "stylized-low-poly",
+    "subcategory": "fan",
+    "tags": [
+      "crystal",
+      "spray"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 278,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pearlfen.pool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.23525,
+        0,
+        -1.21783
+      ],
+      [
+        1.273,
+        0.455,
+        1.21783
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.159,
+          0
+        ],
+        "size": [
+          2.031,
+          0.318,
+          2.031
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Blind fish pool from Pearlfen   /   Subterranean life",
+    "dimensions_m": [
+      2.50825,
+      0.455,
+      2.43566
+    ],
+    "file": "portable/pearlfen/pool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Blind fish pool",
+    "pivot": "ground",
+    "preview": "previews/pearlfen/pool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "de16666d010cad8c702824ccdc83fd08f585487ccfe794bd8b7e6418131ccf89",
+    "sockets_m": {},
+    "source": "source/pearlfen.py#pool",
+    "style": "stylized-low-poly",
+    "subcategory": "pool",
+    "tags": [
+      "fish",
+      "spring"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 500,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pearlfen.shelf": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8,
+        0,
+        -0.78745
+      ],
+      [
+        0.8,
+        1.568,
+        0.736
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7825,
+          0
+        ],
+        "size": [
+          1.193,
+          1.565,
+          0.832
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Calcite shelf from Pearlfen   /   Subterranean life",
+    "dimensions_m": [
+      1.6,
+      1.568,
+      1.52345
+    ],
+    "file": "portable/pearlfen/shelf.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Calcite shelf",
+    "pivot": "ground",
+    "preview": "previews/pearlfen/shelf.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "55965a40376776b10f6bb56805795a28738fafd4923bfb810afe7953ccf6a11c",
+    "sockets_m": {},
+    "source": "source/pearlfen.py#shelf",
+    "style": "stylized-low-poly",
+    "subcategory": "shelf",
+    "tags": [
+      "crust",
+      "pools"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 406,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pearlfen.tangle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.53331,
+        0,
+        -0.41044
+      ],
+      [
+        1.575,
+        2.7265,
+        0.41044
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.161,
+          1.148,
+          0
+        ],
+        "size": [
+          0.732,
+          2.296,
+          0.703
+        ]
+      },
+      {
+        "center": [
+          1.161,
+          1.148,
+          0
+        ],
+        "size": [
+          0.732,
+          2.296,
+          0.703
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.334,
+          0
+        ],
+        "size": [
+          1.888,
+          0.717,
+          0.641
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Root curtain from Pearlfen   /   Subterranean life",
+    "dimensions_m": [
+      3.10831,
+      2.7265,
+      0.82088
+    ],
+    "file": "portable/pearlfen/tangle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Root curtain",
+    "pivot": "ground",
+    "preview": "previews/pearlfen/tangle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "51d5519e73c0c373093b5f66f639da2394ceb85aaeeb2df0f383c42136bf8269",
+    "sockets_m": {},
+    "source": "source/pearlfen.py#tangle",
+    "style": "stylized-low-poly",
+    "subcategory": "tangle",
+    "tags": [
+      "hanging",
+      "roots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 650,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
