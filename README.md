@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Cragwatch](showcase/cragwatch-v0.1.0-contact-sheet.png) · [Models](portable/cragwatch) · [Demo](previews/cragwatch/cragwatch-v0.1.0-preview.png) · [Guide](docs/CRAGWATCH.md)
+
 [Oakstain](showcase/oakstain-v0.1.0-contact-sheet.png) · [Models](portable/oakstain) · [Demo](previews/oakstain/oakstain-v0.1.0-preview.png) · [Guide](docs/OAKSTAIN.md)
 
 [Velvetpin](showcase/velvetpin-v0.1.0-contact-sheet.png) · [Models](portable/velvetpin) · [Demo](previews/velvetpin/velvetpin-v0.1.0-preview.png) · [Guide](docs/VELVETPIN.md)

@@ -129,6 +129,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Irisrun | source/irisrun.py, source/mesh.py | Original AI-assisted canal garden with a curved timber crossing. |
 | Velvetpin | source/velvetpin.py, source/mesh.py | Original AI-assisted Victorian sewing room fixtures. |
 | Oakstain | source/oakstain.py, source/mesh.py | Original AI-assisted tannery and leatherworking fixtures. |
+| Cragwatch | source/cragwatch.py, source/mesh.py | Original AI-assisted mountain rescue equipment and hut entrance. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
