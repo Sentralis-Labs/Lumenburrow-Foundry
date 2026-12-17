@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Stratacamp](showcase/stratacamp-v0.1.0-contact-sheet.png) · [Models](portable/stratacamp) · [Demo](previews/stratacamp/stratacamp-v0.1.0-preview.png) · [Guide](docs/STRATACAMP.md)
+
+[Relicshale](showcase/relicshale-v0.1.0-contact-sheet.png) · [Models](portable/relicshale) · [Demo](previews/relicshale/relicshale-v0.1.0-preview.png) · [Guide](docs/RELICSHALE.md)
+
 [Wickglass](showcase/wickglass-v0.1.0-contact-sheet.png) · [Models](portable/wickglass) · [Demo](previews/wickglass/wickglass-v0.1.0-preview.png) · [Guide](docs/WICKGLASS.md)
 
 [Gullflare](showcase/gullflare-v0.1.0-contact-sheet.png) · [Models](portable/gullflare) · [Demo](previews/gullflare/gullflare-v0.1.0-preview.png) · [Guide](docs/GULLFLARE.md)

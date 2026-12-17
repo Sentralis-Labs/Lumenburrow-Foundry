@@ -366,6 +366,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Doorbell | source/doorbell.py, source/mesh.py | Original AI-assisted shared apartment entry and service area furniture. |
 | Gullflare | source/gullflare.py, source/mesh.py | Original AI-assisted modular lighthouse, railed balcony, beacon enclosure and coastal stair. |
 | Wickglass | source/wickglass.py, source/mesh.py | Original AI-assisted lighthouse keeper workshop and fog signaling equipment. |
+| Relicshale | source/relicshale.py, source/mesh.py | Original AI-assisted fossil beds, amber, petrified timber and shell reliefs. |
+| Stratacamp | source/stratacamp.py, source/mesh.py | Original AI-assisted fossil camp, specimen transport and plaster casting equipment. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
