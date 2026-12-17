@@ -1,0 +1,428 @@
+{
+  "ditchward.boom": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.193,
+        0,
+        -0.296
+      ],
+      [
+        2.193,
+        1.247,
+        0.296
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.413,
+          0
+        ],
+        "size": [
+          4.066,
+          0.826,
+          0.393
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Timber floats from Ditchward   /   Moat",
+    "dimensions_m": [
+      4.386,
+      1.247,
+      0.592
+    ],
+    "file": "portable/ditchward/boom.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Timber floats",
+    "pivot": "ground",
+    "preview": "previews/ditchward/boom.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cfb8a75e9c9e6d0b4f096c7cdad6c3521aec07ea76ca7152a228720b0dafc78a",
+    "sockets_m": {},
+    "source": "source/ditchward.py#boom",
+    "style": "stylized-low-poly",
+    "subcategory": "boom",
+    "tags": [
+      "moat",
+      "chain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 572,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ditchward.flap": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.086,
+        0.0,
+        -0.10532
+      ],
+      [
+        1.086,
+        1.65132,
+        0.1911
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.732,
+          0
+        ],
+        "size": [
+          1.703,
+          1.464,
+          0.212
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drain shutter from Ditchward   /   Moat",
+    "dimensions_m": [
+      2.172,
+      1.65132,
+      0.29642
+    ],
+    "file": "portable/ditchward/flap.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drain shutter",
+    "pivot": "ground",
+    "preview": "previews/ditchward/flap.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9f9ec65f8bf13d56665b1ca8ec60d94be0a3ec15a048a89e85097df003400c72",
+    "sockets_m": {},
+    "source": "source/ditchward.py#flap",
+    "style": "stylized-low-poly",
+    "subcategory": "flap",
+    "tags": [
+      "sluice",
+      "gate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 184,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ditchward.outfall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.318,
+        0.0,
+        -0.6445
+      ],
+      [
+        1.318,
+        2.21,
+        0.74502
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.105,
+          0
+        ],
+        "size": [
+          2.63,
+          2.21,
+          1.1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Arched drain from Ditchward   /   Moat",
+    "dimensions_m": [
+      2.636,
+      2.21,
+      1.38952
+    ],
+    "file": "portable/ditchward/outfall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Arched drain",
+    "pivot": "ground",
+    "preview": "previews/ditchward/outfall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e86ef4f2975562f19313323e1b576c3a107ca149a541016fd4e524ffeaf7c70a",
+    "sockets_m": {},
+    "source": "source/ditchward.py#outfall",
+    "style": "stylized-low-poly",
+    "subcategory": "outfall",
+    "tags": [
+      "outfall",
+      "grate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ditchward.stakes": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.381,
+        0.0,
+        -0.2615
+      ],
+      [
+        1.381,
+        1.55419,
+        0.9915
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5825,
+          0
+        ],
+        "size": [
+          2.639,
+          1.165,
+          0.749
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pointed fence from Ditchward   /   Moat",
+    "dimensions_m": [
+      2.762,
+      1.55419,
+      1.253
+    ],
+    "file": "portable/ditchward/stakes.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pointed fence",
+    "pivot": "ground",
+    "preview": "previews/ditchward/stakes.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5e91ff508cc98c4fc2211e38f93de141f57280db18606add5e1a2ed31b43ac46",
+    "sockets_m": {},
+    "source": "source/ditchward.py#stakes",
+    "style": "stylized-low-poly",
+    "subcategory": "stakes",
+    "tags": [
+      "moat",
+      "stakes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ditchward.turret": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.377,
+        0,
+        -1.33828
+      ],
+      [
+        1.377,
+        4.437,
+        1.33828
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.066,
+          0
+        ],
+        "size": [
+          2.05,
+          4.132,
+          2.05
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Watch round from Ditchward   /   Moat",
+    "dimensions_m": [
+      2.754,
+      4.437,
+      2.67656
+    ],
+    "file": "portable/ditchward/turret.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Watch round",
+    "pivot": "ground",
+    "preview": "previews/ditchward/turret.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0ac48d2c74a05161fb97c4b4851de280d716a5dcdfa06dc20db7a7e9a3d518af",
+    "sockets_m": {},
+    "source": "source/ditchward.py#turret",
+    "style": "stylized-low-poly",
+    "subcategory": "turret",
+    "tags": [
+      "sentry",
+      "turret"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 760,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ditchward.wall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -0.6635
+      ],
+      [
+        1.5,
+        2.21,
+        1.158
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.105,
+          0
+        ],
+        "size": [
+          3,
+          2.21,
+          1.08
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Battered bank from Ditchward   /   Moat",
+    "dimensions_m": [
+      3.0,
+      2.21,
+      1.8215
+    ],
+    "file": "portable/ditchward/wall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Battered bank",
+    "pivot": "ground",
+    "preview": "previews/ditchward/wall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aedd825c61a47a6909707d13a1e9a681f55cdd960bf3cc28ae02d99572ef3166",
+    "sockets_m": {},
+    "source": "source/ditchward.py#wall",
+    "style": "stylized-low-poly",
+    "subcategory": "wall",
+    "tags": [
+      "slope",
+      "stone"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

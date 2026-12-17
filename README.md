@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Ditchward](showcase/ditchward-v0.1.0-contact-sheet.png) · [Models](portable/ditchward) · [Demo](previews/ditchward/ditchward-v0.1.0-preview.png) · [Guide](docs/DITCHWARD.md)
+
+[Latchspan](showcase/latchspan-v0.1.0-contact-sheet.png) · [Models](portable/latchspan) · [Demo](previews/latchspan/latchspan-v0.1.0-preview.png) · [Guide](docs/LATCHSPAN.md)
+
 [Rotturn](showcase/rotturn-v0.1.0-contact-sheet.png) · [Models](portable/rotturn) · [Demo](previews/rotturn/rotturn-v0.1.0-preview.png) · [Guide](docs/ROTTURN.md)
 
 [Shareleaf](showcase/shareleaf-v0.1.0-contact-sheet.png) · [Models](portable/shareleaf) · [Demo](previews/shareleaf/shareleaf-v0.1.0-preview.png) · [Guide](docs/SHARELEAF.md)
