@@ -1,0 +1,388 @@
+{
+  "zincroft.bay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -2.92
+      ],
+      [
+        1.5,
+        2.762,
+        0.083
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Mansard bay from Zincroft   /   Roof district",
+    "dimensions_m": [
+      3.0,
+      2.762,
+      3.003
+    ],
+    "file": "portable/zincroft/bay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mansard bay",
+    "pivot": "ground",
+    "preview": "previews/zincroft/bay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f5b357ceb855f20e2d1531dd14699a0c8401a82fcf9d127d663372d5cac84bb5",
+    "sockets_m": {},
+    "source": "source/zincroft.py#bay",
+    "style": "stylized-low-poly",
+    "subcategory": "bay",
+    "tags": [
+      "steep",
+      "pitch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "historic"
+    ],
+    "triangles": 804,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "zincroft.dormer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.79897,
+        0.0,
+        -1.062
+      ],
+      [
+        0.79897,
+        2.0109,
+        0.17552
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Gable dormer from Zincroft   /   Roof district",
+    "dimensions_m": [
+      1.59794,
+      2.0109,
+      1.23752
+    ],
+    "file": "portable/zincroft/dormer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gable dormer",
+    "pivot": "ground",
+    "preview": "previews/zincroft/dormer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bc09b7b25264a1752aa05f772caf18a4fc82b908faccfdd8ad5f2c6ba79d4849",
+    "sockets_m": {},
+    "source": "source/zincroft.py#dormer",
+    "style": "stylized-low-poly",
+    "subcategory": "dormer",
+    "tags": [
+      "attic",
+      "window"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "historic"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "zincroft.flues": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7505,
+        0.0,
+        -0.402
+      ],
+      [
+        0.7505,
+        2.056,
+        0.402
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.712,
+          0
+        ],
+        "size": [
+          1.344,
+          1.424,
+          0.679
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stacked pots from Zincroft   /   Roof district",
+    "dimensions_m": [
+      1.501,
+      2.056,
+      0.804
+    ],
+    "file": "portable/zincroft/flues.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stacked pots",
+    "pivot": "ground",
+    "preview": "previews/zincroft/flues.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "558dd2199c4c58ef9b750df486bbf04524446890ba916c48a66d9d7ae59b364c",
+    "sockets_m": {},
+    "source": "source/zincroft.py#flues",
+    "style": "stylized-low-poly",
+    "subcategory": "flues",
+    "tags": [
+      "chimney",
+      "brick"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "historic"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "zincroft.hopper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.391,
+        0,
+        -0.391
+      ],
+      [
+        0.391,
+        1.84,
+        0.391
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Rain hopper from Zincroft   /   Roof district",
+    "dimensions_m": [
+      0.782,
+      1.84,
+      0.782
+    ],
+    "file": "portable/zincroft/hopper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rain hopper",
+    "pivot": "ground",
+    "preview": "previews/zincroft/hopper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ee849cafc3e15ca4846dd04677a96bb4cde3b40a61aa44f106374809b4818242",
+    "sockets_m": {},
+    "source": "source/zincroft.py#hopper",
+    "style": "stylized-low-poly",
+    "subcategory": "hopper",
+    "tags": [
+      "downpipe",
+      "copper"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "historic"
+    ],
+    "triangles": 308,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "zincroft.light": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.69,
+        0,
+        -1.3895
+      ],
+      [
+        0.69,
+        0.608,
+        0.0195
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Zinc skylight from Zincroft   /   Roof district",
+    "dimensions_m": [
+      1.38,
+      0.608,
+      1.409
+    ],
+    "file": "portable/zincroft/light.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Zinc skylight",
+    "pivot": "ground",
+    "preview": "previews/zincroft/light.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eb66d2d4cf8bf7b55e659524020ec704d51dd6f35f80e124e10cf015254b40a6",
+    "sockets_m": {},
+    "source": "source/zincroft.py#light",
+    "style": "stylized-low-poly",
+    "subcategory": "light",
+    "tags": [
+      "glazed",
+      "slope"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "historic"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "zincroft.walk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.55627
+      ],
+      [
+        1.5,
+        1.253,
+        0.521
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.09,
+          0
+        ],
+        "size": [
+          3,
+          0.18,
+          0.99
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.622,
+          -0.482
+        ],
+        "size": [
+          3,
+          0.876,
+          0.079
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ridge catwalk from Zincroft   /   Roof district",
+    "dimensions_m": [
+      3.0,
+      1.253,
+      1.07727
+    ],
+    "file": "portable/zincroft/walk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ridge catwalk",
+    "pivot": "ground",
+    "preview": "previews/zincroft/walk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "19cdb12a2a393da99887c6988d587816eb9712ac4df2260a81ca60421a15d6fc",
+    "sockets_m": {},
+    "source": "source/zincroft.py#walk",
+    "style": "stylized-low-poly",
+    "subcategory": "walk",
+    "tags": [
+      "rail",
+      "deck"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "historic"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

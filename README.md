@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Eavesfolk](showcase/eavesfolk-v0.1.0-contact-sheet.png) · [Models](portable/eavesfolk) · [Demo](previews/eavesfolk/eavesfolk-v0.1.0-preview.png) · [Guide](docs/EAVESFOLK.md)
+
+[Zincroft](showcase/zincroft-v0.1.0-contact-sheet.png) · [Models](portable/zincroft) · [Demo](previews/zincroft/zincroft-v0.1.0-preview.png) · [Guide](docs/ZINCROFT.md)
+
 [Waxmark](showcase/waxmark-v0.1.0-contact-sheet.png) · [Models](portable/waxmark) · [Demo](previews/waxmark/waxmark-v0.1.0-preview.png) · [Guide](docs/WAXMARK.md)
 
 [Chimehall](showcase/chimehall-v0.1.0-contact-sheet.png) · [Models](portable/chimehall) · [Demo](previews/chimehall/chimehall-v0.1.0-preview.png) · [Guide](docs/CHIMEHALL.md)

@@ -16,3 +16,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Wellveil | source/wellveil.py, source/mesh.py | Original AI-assisted mineral sanctuary with a halo shrine and aqueduct-fed round bath. |
 | Chimehall | source/chimehall.py, source/mesh.py | Original AI-assisted medieval village choir school with a bell roof and stepped stalls. |
 | Waxmark | source/waxmark.py, source/mesh.py | Original AI-assisted six schoolroom writing and drafting tools. |
+| Zincroft | source/zincroft.py, source/mesh.py | Original AI-assisted mansard roof bays with copper fittings, catwalk and skylight. |
+| Eavesfolk | source/eavesfolk.py, source/mesh.py | Original AI-assisted six small rooftop animals in static poses. |
