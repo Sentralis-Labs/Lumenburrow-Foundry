@@ -196,6 +196,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+garretglow
 autumngate
 brinetrace
 sparglow
@@ -273,6 +274,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "garretglow": ("garretglow.json", "0.1.0"),
     "autumngate": ("autumngate.json", "0.1.0"),
     "brinetrace": ("brinetrace.json", "0.1.0"),
     "garbrow": ("garbrow.json", "0.1.0"),
@@ -1388,6 +1390,9 @@ def audit(base):
     autumngate = "portable/autumngate/atlas.png"
     png(autumngate, (512,32))
     claim(files, autumngate, "autumngate atlas")
+    garretglow = "portable/garretglow/atlas.png"
+    png(garretglow, (512,32))
+    claim(files, garretglow, "garretglow atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
