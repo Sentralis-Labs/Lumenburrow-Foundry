@@ -1,0 +1,439 @@
+{
+  "eelward.counter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.437,
+        0,
+        -0.437
+      ],
+      [
+        0.437,
+        2.835,
+        0.496
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.338,
+          0
+        ],
+        "size": [
+          0.671,
+          2.676,
+          0.651
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tide counter from Eelward   /   Tidal shrine",
+    "dimensions_m": [
+      0.874,
+      2.835,
+      0.933
+    ],
+    "file": "portable/eelward/counter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tide counter",
+    "pivot": "ground",
+    "preview": "previews/eelward/counter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1247dfd89f0169cdb4a279cd78525403c1ebcc77f31fc985cfae24c5a5eba4f9",
+    "sockets_m": {},
+    "source": "source/eelward.py#counter",
+    "style": "stylized-low-poly",
+    "subcategory": "counter",
+    "tags": [
+      "water",
+      "gauge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "eelward.eel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.796,
+        0,
+        -0.796
+      ],
+      [
+        0.796,
+        2.61761,
+        0.86573
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.17,
+          0
+        ],
+        "size": [
+          1.063,
+          2.34,
+          1.027
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Coiling eel from Eelward   /   Tidal shrine",
+    "dimensions_m": [
+      1.592,
+      2.61761,
+      1.66173
+    ],
+    "file": "portable/eelward/eel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Coiling eel",
+    "pivot": "ground",
+    "preview": "previews/eelward/eel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c6cc42fb916d26ea1c52195bd7341248ad09fc8a4492bfac046ffacf45efc370",
+    "sockets_m": {},
+    "source": "source/eelward.py#eel",
+    "style": "stylized-low-poly",
+    "subcategory": "eel",
+    "tags": [
+      "shrine",
+      "carving"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 818,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "eelward.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.22,
+        0,
+        -0.773
+      ],
+      [
+        2.22,
+        3.973,
+        0.773
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.574,
+          1.611,
+          0
+        ],
+        "size": [
+          1.043,
+          3.222,
+          0.961
+        ]
+      },
+      {
+        "center": [
+          1.574,
+          1.611,
+          0
+        ],
+        "size": [
+          1.043,
+          3.222,
+          0.961
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.171,
+          0
+        ],
+        "size": [
+          2.097,
+          1.071,
+          0.715
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pearl lintel from Eelward   /   Tidal shrine",
+    "dimensions_m": [
+      4.44,
+      3.973,
+      1.546
+    ],
+    "file": "portable/eelward/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pearl lintel",
+    "pivot": "ground",
+    "preview": "previews/eelward/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6aba0b556f1c08400b2a3c05ee2e3a14342e7f566fbed6144d80092a1488908d",
+    "sockets_m": {},
+    "source": "source/eelward.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "open",
+      "gate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1112,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "eelward.handle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.586,
+        0.0,
+        -0.4435
+      ],
+      [
+        0.586,
+        1.75817,
+        0.63817
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.435,
+          0
+        ],
+        "size": [
+          1.076,
+          0.87,
+          0.762
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sluice handle from Eelward   /   Tidal shrine",
+    "dimensions_m": [
+      1.172,
+      1.75817,
+      1.08167
+    ],
+    "file": "portable/eelward/handle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sluice handle",
+    "pivot": "ground",
+    "preview": "previews/eelward/handle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ee2cc03225c93c36ec45e74ff2e12e6663abea843614051579e1c394f4079d5c",
+    "sockets_m": {},
+    "source": "source/eelward.py#handle",
+    "style": "stylized-low-poly",
+    "subcategory": "handle",
+    "tags": [
+      "lever",
+      "forward"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 172,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "eelward.marker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.51,
+        0,
+        -0.51
+      ],
+      [
+        0.51,
+        1.099,
+        0.51
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Pearl beacon from Eelward   /   Tidal shrine",
+    "dimensions_m": [
+      1.02,
+      1.099,
+      1.02
+    ],
+    "file": "portable/eelward/marker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pearl beacon",
+    "pivot": "ground",
+    "preview": "previews/eelward/marker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2f0ec178f03eb30ba6fa407644c009e1720c200c0acf23fdcc8beb27e79b02da",
+    "sockets_m": {},
+    "source": "source/eelward.py#marker",
+    "style": "stylized-low-poly",
+    "subcategory": "marker",
+    "tags": [
+      "float",
+      "marker"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 332,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "eelward.socket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.611,
+        0,
+        -0.611
+      ],
+      [
+        0.611,
+        1.41624,
+        0.611
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.608,
+          0
+        ],
+        "size": [
+          0.924,
+          1.216,
+          0.861
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shell cup from Eelward   /   Tidal shrine",
+    "dimensions_m": [
+      1.222,
+      1.41624,
+      1.222
+    ],
+    "file": "portable/eelward/socket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shell cup",
+    "pivot": "ground",
+    "preview": "previews/eelward/socket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d76d33a12df6796baabc5655a4b9e5b50c4065a1341ea49a0219255c9d9de113",
+    "sockets_m": {},
+    "source": "source/eelward.py#socket",
+    "style": "stylized-low-poly",
+    "subcategory": "socket",
+    "tags": [
+      "empty",
+      "socket"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 332,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

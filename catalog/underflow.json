@@ -1,0 +1,512 @@
+{
+  "underflow.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.734,
+        0.0,
+        -0.488
+      ],
+      [
+        1.734,
+        4.19281,
+        0.534
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.217,
+          1.278,
+          0
+        ],
+        "size": [
+          0.631,
+          2.556,
+          0.768
+        ]
+      },
+      {
+        "center": [
+          1.217,
+          1.278,
+          0
+        ],
+        "size": [
+          0.631,
+          2.556,
+          0.768
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.631,
+          0
+        ],
+        "size": [
+          2.131,
+          1.11,
+          0.747
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flood arch from Underflow   /   Drowned passages",
+    "dimensions_m": [
+      3.468,
+      4.19281,
+      1.022
+    ],
+    "file": "portable/underflow/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flood arch",
+    "pivot": "ground",
+    "preview": "previews/underflow/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5de5eb54eb02484e17d52daeed121b496e2d14625e1dbeeed0bb4289dc507dba",
+    "sockets_m": {},
+    "source": "source/underflow.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "submerged",
+      "opening"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "underflow.passage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.4763,
+        0.0,
+        -2.0
+      ],
+      [
+        2.4763,
+        1.541,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.774,
+          0.431,
+          0
+        ],
+        "size": [
+          0.449,
+          0.862,
+          3.996
+        ]
+      },
+      {
+        "center": [
+          1.774,
+          0.431,
+          0
+        ],
+        "size": [
+          0.449,
+          0.862,
+          3.996
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cavern channel from Underflow   /   Drowned passages",
+    "dimensions_m": [
+      4.9526,
+      1.541,
+      4.0
+    ],
+    "file": "portable/underflow/passage.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cavern channel",
+    "pivot": "ground",
+    "preview": "previews/underflow/passage.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9ab4f38508aba3591341628f43a318f23de208562408dd4f384f2293a6eb5265",
+    "sockets_m": {},
+    "source": "source/underflow.py#passage",
+    "style": "stylized-low-poly",
+    "subcategory": "passage",
+    "tags": [
+      "waterway",
+      "straight"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 772,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "underflow.pier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9445,
+        0,
+        -1.012
+      ],
+      [
+        0.9445,
+        1.3895,
+        1.012
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6615,
+          0
+        ],
+        "size": [
+          1.791,
+          1.323,
+          1.914
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Landing pier from Underflow   /   Drowned passages",
+    "dimensions_m": [
+      1.889,
+      1.3895,
+      2.024
+    ],
+    "file": "portable/underflow/pier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Landing pier",
+    "pivot": "ground",
+    "preview": "previews/underflow/pier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0c3ae594a51cc84f5e32cb7ce97195b9bfdd397af6d5937c859803073f37eb60",
+    "sockets_m": {},
+    "source": "source/underflow.py#pier",
+    "style": "stylized-low-poly",
+    "subcategory": "pier",
+    "tags": [
+      "stone",
+      "dock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 460,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "underflow.rapids": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        1.084,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.774,
+          0.431,
+          0
+        ],
+        "size": [
+          0.449,
+          0.862,
+          3.996
+        ]
+      },
+      {
+        "center": [
+          1.774,
+          0.431,
+          0
+        ],
+        "size": [
+          0.449,
+          0.862,
+          3.996
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rocky current from Underflow   /   Drowned passages",
+    "dimensions_m": [
+      4.0,
+      1.084,
+      4.0
+    ],
+    "file": "portable/underflow/rapids.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rocky current",
+    "pivot": "ground",
+    "preview": "previews/underflow/rapids.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b5046b5a7286068b79220fb973dc1faa0140fbe8dc407cfb150a64a57208f5ac",
+    "sockets_m": {},
+    "source": "source/underflow.py#rapids",
+    "style": "stylized-low-poly",
+    "subcategory": "rapids",
+    "tags": [
+      "water",
+      "rush"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1080,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "underflow.shelf": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.7807,
+        0,
+        -0.67827
+      ],
+      [
+        1.832,
+        0.81685,
+        0.66957
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.314,
+          0.402,
+          -0.0
+        ],
+        "size": [
+          0.744,
+          0.804,
+          0.659
+        ]
+      },
+      {
+        "center": [
+          -0.438,
+          0.402,
+          0.10952256247874669
+        ],
+        "size": [
+          0.744,
+          0.804,
+          0.659
+        ]
+      },
+      {
+        "center": [
+          0.438,
+          0.402,
+          -0.17325762129363603
+        ],
+        "size": [
+          0.744,
+          0.804,
+          0.659
+        ]
+      },
+      {
+        "center": [
+          1.314,
+          0.402,
+          0.16455980609397705
+        ],
+        "size": [
+          0.744,
+          0.804,
+          0.659
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crossing shelf from Underflow   /   Drowned passages",
+    "dimensions_m": [
+      3.6127,
+      0.81685,
+      1.34784
+    ],
+    "file": "portable/underflow/shelf.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crossing shelf",
+    "pivot": "ground",
+    "preview": "previews/underflow/shelf.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3b092e572670f0d458eb387e7e25b26bbb3fbcbb76570804b7c75dac886dce15",
+    "sockets_m": {},
+    "source": "source/underflow.py#shelf",
+    "style": "stylized-low-poly",
+    "subcategory": "shelf",
+    "tags": [
+      "stepping",
+      "stones"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 352,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "underflow.weir": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5385,
+        0.0,
+        -0.359
+      ],
+      [
+        1.5385,
+        1.174,
+        0.66566
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.563,
+          0
+        ],
+        "size": [
+          3.017,
+          1.126,
+          0.643
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Overflow sill from Underflow   /   Drowned passages",
+    "dimensions_m": [
+      3.077,
+      1.174,
+      1.02466
+    ],
+    "file": "portable/underflow/weir.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Overflow sill",
+    "pivot": "ground",
+    "preview": "previews/underflow/weir.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0784693c2174023e7d992eb59c00e1a5c93781849827f2b0c04083869573d5dd",
+    "sockets_m": {},
+    "source": "source/underflow.py#weir",
+    "style": "stylized-low-poly",
+    "subcategory": "weir",
+    "tags": [
+      "cascade",
+      "wall"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

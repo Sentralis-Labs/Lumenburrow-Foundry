@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Eelward](showcase/eelward-v0.1.0-contact-sheet.png) · [Models](portable/eelward) · [Demo](previews/eelward/eelward-v0.1.0-preview.png) · [Guide](docs/EELWARD.md)
+
+[Underflow](showcase/underflow-v0.1.0-contact-sheet.png) · [Models](portable/underflow) · [Demo](previews/underflow/underflow-v0.1.0-preview.png) · [Guide](docs/UNDERFLOW.md)
+
 [Dayward](showcase/dayward-v0.1.0-contact-sheet.png) · [Models](portable/dayward) · [Demo](previews/dayward/dayward-v0.1.0-preview.png) · [Guide](docs/DAYWARD.md)
 
 [Bluewing](showcase/bluewing-v0.1.0-contact-sheet.png) · [Models](portable/bluewing) · [Demo](previews/bluewing/bluewing-v0.1.0-preview.png) · [Guide](docs/BLUEWING.md)
