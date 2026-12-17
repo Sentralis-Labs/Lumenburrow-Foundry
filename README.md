@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Racketrow](showcase/racketrow-v0.1.0-contact-sheet.png) · [Models](portable/racketrow) · [Demo](previews/racketrow/racketrow-v0.1.0-preview.png) · [Guide](docs/RACKETROW.md)
+
+[Squashway](showcase/squashway-v0.1.0-contact-sheet.png) · [Models](portable/squashway) · [Demo](previews/squashway/squashway-v0.1.0-preview.png) · [Guide](docs/SQUASHWAY.md)
+
 [Bankroot](showcase/bankroot-v0.1.0-contact-sheet.png) · [Models](portable/bankroot) · [Demo](previews/bankroot/bankroot-v0.1.0-preview.png) · [Guide](docs/BANKROOT.md)
 
 [Ridgecrop](showcase/ridgecrop-v0.1.0-contact-sheet.png) · [Models](portable/ridgecrop) · [Demo](previews/ridgecrop/ridgecrop-v0.1.0-preview.png) · [Guide](docs/RIDGECROP.md)

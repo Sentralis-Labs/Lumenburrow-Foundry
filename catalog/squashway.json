@@ -1,0 +1,488 @@
+{
+  "squashway.back": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.354,
+        0.0,
+        -0.079
+      ],
+      [
+        3.354,
+        2.327,
+        0.079
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.86,
+          1.146,
+          0
+        ],
+        "size": [
+          2.685,
+          2.292,
+          0.151
+        ]
+      },
+      {
+        "center": [
+          1.86,
+          1.146,
+          0
+        ],
+        "size": [
+          2.685,
+          2.292,
+          0.151
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.259,
+          0
+        ],
+        "size": [
+          1.039,
+          0.127,
+          0.148
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rear entry from Squashway   /   Racquet hall",
+    "dimensions_m": [
+      6.708,
+      2.327,
+      0.158
+    ],
+    "file": "portable/squashway/back.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rear entry",
+    "pivot": "ground",
+    "preview": "previews/squashway/back.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "57232c929bf081fc49269e3e62f46bb3332dc66faef3235ea1084d54a1fbcdc4",
+    "sockets_m": {},
+    "source": "source/squashway.py#back",
+    "style": "stylized-low-poly",
+    "subcategory": "back",
+    "tags": [
+      "open",
+      "doorway"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "squashway.barrier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.202,
+        0.0,
+        -0.2365
+      ],
+      [
+        1.202,
+        1.22742,
+        0.2365
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5895,
+          0
+        ],
+        "size": [
+          2.336,
+          1.179,
+          0.08
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spectator rail from Squashway   /   Racquet hall",
+    "dimensions_m": [
+      2.404,
+      1.22742,
+      0.473
+    ],
+    "file": "portable/squashway/barrier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spectator rail",
+    "pivot": "ground",
+    "preview": "previews/squashway/barrier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9d10b56cd1a705cc8892702ce27d2810f99ed33a06a2ecf3aa90f48c0d602c4a",
+    "sockets_m": {},
+    "source": "source/squashway.py#barrier",
+    "style": "stylized-low-poly",
+    "subcategory": "barrier",
+    "tags": [
+      "twin",
+      "bars"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "squashway.floor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.2,
+        0.0,
+        -4.875
+      ],
+      [
+        3.2,
+        0.176,
+        4.875
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.088,
+          0
+        ],
+        "size": [
+          6.4,
+          0.176,
+          9.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Squash floor from Squashway   /   Racquet hall",
+    "dimensions_m": [
+      6.4,
+      0.176,
+      9.75
+    ],
+    "file": "portable/squashway/floor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Squash floor",
+    "pivot": "ground",
+    "preview": "previews/squashway/floor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1cff00b7659589c4b0a09e6e05c967487bd44726fe92d8a7a8c9ffac28e6ada7",
+    "sockets_m": {},
+    "source": "source/squashway.py#floor",
+    "style": "stylized-low-poly",
+    "subcategory": "floor",
+    "tags": [
+      "service",
+      "boxes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "squashway.front": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.354,
+        0.0,
+        -0.077
+      ],
+      [
+        3.354,
+        4.767,
+        0.124
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.3725,
+          0
+        ],
+        "size": [
+          6.4,
+          4.745,
+          0.154
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tin wall from Squashway   /   Racquet hall",
+    "dimensions_m": [
+      6.708,
+      4.767,
+      0.201
+    ],
+    "file": "portable/squashway/front.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tin wall",
+    "pivot": "ground",
+    "preview": "previews/squashway/front.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7065590f9461859744731e1570a67e8ebc4f749e36e73bdc896139b301e2aa55",
+    "sockets_m": {},
+    "source": "source/squashway.py#front",
+    "style": "stylized-low-poly",
+    "subcategory": "front",
+    "tags": [
+      "service",
+      "line"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "squashway.perch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5235,
+        0.0,
+        -0.6345
+      ],
+      [
+        0.5235,
+        2.191,
+        0.6345
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.887,
+          0
+        ],
+        "size": [
+          0.938,
+          1.774,
+          0.898
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Marker chair from Squashway   /   Racquet hall",
+    "dimensions_m": [
+      1.047,
+      2.191,
+      1.269
+    ],
+    "file": "portable/squashway/perch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Marker chair",
+    "pivot": "ground",
+    "preview": "previews/squashway/perch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "da3d339dd171fea8e6cdedc656b6206df5c01351c1242ef55396b1593c58f2bd",
+    "sockets_m": {},
+    "source": "source/squashway.py#perch",
+    "style": "stylized-low-poly",
+    "subcategory": "perch",
+    "tags": [
+      "ladder",
+      "seat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "squashway.side": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.086,
+        0,
+        -4.875
+      ],
+      [
+        0.086,
+        4.767,
+        4.875
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.164,
+          3.65625
+        ],
+        "size": [
+          0.158,
+          2.328,
+          2.4375
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.4689999999999999,
+          1.21875
+        ],
+        "size": [
+          0.158,
+          2.9379999999999997,
+          2.4375
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.774,
+          -1.21875
+        ],
+        "size": [
+          0.158,
+          3.548,
+          2.4375
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.0789999999999997,
+          -3.65625
+        ],
+        "size": [
+          0.158,
+          4.1579999999999995,
+          2.4375
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Side panel from Squashway   /   Racquet hall",
+    "dimensions_m": [
+      0.172,
+      4.767,
+      9.75
+    ],
+    "file": "portable/squashway/side.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Side panel",
+    "pivot": "ground",
+    "preview": "previews/squashway/side.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "22d3c594475322f711225b36ca2dd21c7bdd33ec79932930b565c1c8a2354403",
+    "sockets_m": {},
+    "source": "source/squashway.py#side",
+    "style": "stylized-low-poly",
+    "subcategory": "side",
+    "tags": [
+      "raked",
+      "line"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 48,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
