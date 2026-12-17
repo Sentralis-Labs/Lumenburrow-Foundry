@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Finwax](showcase/finwax-v0.1.0-contact-sheet.png) · [Models](portable/finwax) · [Demo](previews/finwax/finwax-v0.1.0-preview.png) · [Guide](docs/FINWAX.md)
+
+[Tidestrip](showcase/tidestrip-v0.1.0-contact-sheet.png) · [Models](portable/tidestrip) · [Demo](previews/tidestrip/tidestrip-v0.1.0-preview.png) · [Guide](docs/TIDESTRIP.md)
+
 [Ringrill](showcase/ringrill-v0.1.0-contact-sheet.png) · [Models](portable/ringrill) · [Demo](previews/ringrill/ringrill-v0.1.0-preview.png) · [Guide](docs/RINGRILL.md)
 
 [Dateloom](showcase/dateloom-v0.1.0-contact-sheet.png) · [Models](portable/dateloom) · [Demo](previews/dateloom/dateloom-v0.1.0-preview.png) · [Guide](docs/DATELOOM.md)
