@@ -1,0 +1,467 @@
+{
+  "ravenfell.beacon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.182,
+        0,
+        -1.182
+      ],
+      [
+        1.182,
+        6.048,
+        1.182
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.1615,
+          0
+        ],
+        "size": [
+          1.958,
+          4.323,
+          1.958
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Signal turret from Ravenfell   /   Fortress",
+    "dimensions_m": [
+      2.364,
+      6.048,
+      2.364
+    ],
+    "file": "portable/ravenfell/beacon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Signal turret",
+    "pivot": "ground",
+    "preview": "previews/ravenfell/beacon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "df4c3ca26c1fc7b4c5c3d57920e513117d682ccbbace470b1fd19b6f27cf1a27",
+    "sockets_m": {},
+    "source": "source/ravenfell.py#beacon",
+    "style": "stylized-low-poly",
+    "subcategory": "beacon",
+    "tags": [
+      "fire",
+      "tower"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 840,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ravenfell.gatehouse": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.0
+      ],
+      [
+        2.0,
+        4.0,
+        1.11
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.564,
+          1.44,
+          0
+        ],
+        "size": [
+          0.869,
+          2.88,
+          1.861
+        ]
+      },
+      {
+        "center": [
+          1.564,
+          1.44,
+          0
+        ],
+        "size": [
+          0.869,
+          2.88,
+          1.861
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.465,
+          -0.285
+        ],
+        "size": [
+          4,
+          1.07,
+          1.349
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.465,
+          0.817
+        ],
+        "size": [
+          4,
+          1.07,
+          0.327
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Banner gatehouse from Ravenfell   /   Fortress",
+    "dimensions_m": [
+      4.0,
+      4.0,
+      2.11
+    ],
+    "file": "portable/ravenfell/gatehouse.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Banner gatehouse",
+    "pivot": "ground",
+    "preview": "previews/ravenfell/gatehouse.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b751b6d79d127df25c653597e9cfb69682f81669b51089d233fb5ccf256a35ff",
+    "sockets_m": {},
+    "source": "source/ravenfell.py#gatehouse",
+    "style": "stylized-low-poly",
+    "subcategory": "gatehouse",
+    "tags": [
+      "arch",
+      "stone",
+      "entry"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 756,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ravenfell.parapet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.2855
+      ],
+      [
+        1.0,
+        1.1995,
+        0.2855
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.595,
+          0
+        ],
+        "size": [
+          2,
+          1.19,
+          0.541
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crenellations from Ravenfell   /   Fortress",
+    "dimensions_m": [
+      2.0,
+      1.1995,
+      0.571
+    ],
+    "file": "portable/ravenfell/parapet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crenellations",
+    "pivot": "ground",
+    "preview": "previews/ravenfell/parapet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ef6b6161330eeb360bcbbc84d87acbd73651f8e63de6463f37e17eb4e8733644",
+    "sockets_m": {},
+    "source": "source/ravenfell.py#parapet",
+    "style": "stylized-low-poly",
+    "subcategory": "parapet",
+    "tags": [
+      "merlons",
+      "battlement"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ravenfell.portcullis": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1055,
+        0,
+        -0.0735
+      ],
+      [
+        1.1055,
+        2.759,
+        0.0955
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3675,
+          0
+        ],
+        "size": [
+          2.165,
+          2.735,
+          0.143
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Iron portcullis from Ravenfell   /   Fortress",
+    "dimensions_m": [
+      2.211,
+      2.759,
+      0.169
+    ],
+    "file": "portable/ravenfell/portcullis.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Iron portcullis",
+    "pivot": "ground",
+    "preview": "previews/ravenfell/portcullis.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d181a8e704e251d6dc5f51c5781b21be784e569551b022501ca0615b32f0d696",
+    "sockets_m": {},
+    "source": "source/ravenfell.py#portcullis",
+    "style": "stylized-low-poly",
+    "subcategory": "portcullis",
+    "tags": [
+      "teeth",
+      "bars",
+      "gate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ravenfell.slit": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.421
+      ],
+      [
+        1.0,
+        3.0,
+        0.403
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.485,
+          0
+        ],
+        "size": [
+          2,
+          2.97,
+          0.597
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Arrow loop from Ravenfell   /   Fortress",
+    "dimensions_m": [
+      2.0,
+      3.0,
+      0.824
+    ],
+    "file": "portable/ravenfell/slit.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Arrow loop",
+    "pivot": "ground",
+    "preview": "previews/ravenfell/slit.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d939a3b2be3d6552298c6b9b50920ae67ebadf6daa98d9e6119d0a8c8270a384",
+    "sockets_m": {},
+    "source": "source/ravenfell.py#slit",
+    "style": "stylized-low-poly",
+    "subcategory": "slit",
+    "tags": [
+      "defense",
+      "wall"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ravenfell.winch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.98,
+        0.0,
+        -0.33953
+      ],
+      [
+        0.705,
+        0.858,
+        0.33953
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.402,
+          0
+        ],
+        "size": [
+          1.159,
+          0.804,
+          0.47
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gate winch from Ravenfell   /   Fortress",
+    "dimensions_m": [
+      1.685,
+      0.858,
+      0.67906
+    ],
+    "file": "portable/ravenfell/winch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gate winch",
+    "pivot": "ground",
+    "preview": "previews/ravenfell/winch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b6620d9e35893fa71edf6de0177d6fb0e087fb8bcb8e76ddbd0ac305ee37b4b5",
+    "sockets_m": {},
+    "source": "source/ravenfell.py#winch",
+    "style": "stylized-low-poly",
+    "subcategory": "winch",
+    "tags": [
+      "rope",
+      "drum",
+      "crank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
