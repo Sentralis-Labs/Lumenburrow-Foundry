@@ -1,0 +1,526 @@
+{
+  "cutstone.cutting": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8,
+        0.0,
+        -0.39
+      ],
+      [
+        0.8,
+        1.225,
+        0.39
+      ]
+    ],
+    "category": "workshop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.465,
+          0
+        ],
+        "size": [
+          1.56,
+          0.93,
+          0.77
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Splitting bench from Cutstone   /   Quarry works",
+    "dimensions_m": [
+      1.6,
+      1.225,
+      0.78
+    ],
+    "file": "portable/cutstone/cutting.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Splitting bench",
+    "pivot": "ground",
+    "preview": "previews/cutstone/cutting.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "38743767d7306a8098aa2b0e9ed93d641bb986c01a250afc22335b9f2e139ac6",
+    "sockets_m": {},
+    "source": "source/cutstone.py#cutting",
+    "style": "stylized-low-poly",
+    "subcategory": "cutting",
+    "tags": [
+      "mallet",
+      "wedge",
+      "masonry"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 196,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cutstone.pulley": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.22216,
+        0.0,
+        -0.207
+      ],
+      [
+        0.22216,
+        0.88,
+        0.207
+      ]
+    ],
+    "category": "workshop",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Pulley assembly from Cutstone   /   Quarry works",
+    "dimensions_m": [
+      0.44432,
+      0.88,
+      0.414
+    ],
+    "file": "portable/cutstone/pulley.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pulley assembly",
+    "pivot": "ground",
+    "preview": "previews/cutstone/pulley.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8a1334c7e9a324567f9e737d614d7c43219a7bc8ddbf20e07f46f8f87b25b2ee",
+    "sockets_m": {},
+    "source": "source/cutstone.py#pulley",
+    "style": "stylized-low-poly",
+    "subcategory": "pulley",
+    "tags": [
+      "sheave",
+      "axle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 220,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cutstone.rail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.67,
+        0.0,
+        -1.2
+      ],
+      [
+        0.67,
+        0.271,
+        1.2
+      ]
+    ],
+    "category": "workshop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.453,
+          0.135,
+          0
+        ],
+        "size": [
+          0.115,
+          0.27,
+          2.4
+        ]
+      },
+      {
+        "center": [
+          0.453,
+          0.135,
+          0
+        ],
+        "size": [
+          0.115,
+          0.27,
+          2.4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cart track from Cutstone   /   Quarry works",
+    "dimensions_m": [
+      1.34,
+      0.271,
+      2.4
+    ],
+    "file": "portable/cutstone/rail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cart track",
+    "pivot": "ground",
+    "preview": "previews/cutstone/rail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a9454ca51917fee0aa906e642c2a289cd0c77d8e9b3cd9de68a9bf63e7e94c84",
+    "sockets_m": {},
+    "source": "source/cutstone.py#rail",
+    "style": "stylized-low-poly",
+    "subcategory": "rail",
+    "tags": [
+      "iron",
+      "rails",
+      "sleepers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cutstone.sling": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.52,
+        0,
+        -0.3695
+      ],
+      [
+        0.52,
+        1.2015,
+        0.3695
+      ]
+    ],
+    "category": "workshop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.23,
+          0
+        ],
+        "size": [
+          0.99,
+          0.46,
+          0.58
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chain sling from Cutstone   /   Quarry works",
+    "dimensions_m": [
+      1.04,
+      1.2015,
+      0.739
+    ],
+    "file": "portable/cutstone/sling.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chain sling",
+    "pivot": "ground",
+    "preview": "previews/cutstone/sling.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "55edfa1145d23d43561f835f921c240a8b071b0175530524ecefb99e62121ba9",
+    "sockets_m": {},
+    "source": "source/cutstone.py#sling",
+    "style": "stylized-low-poly",
+    "subcategory": "sling",
+    "tags": [
+      "suspended",
+      "stone"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cutstone.stock": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.766,
+        0.0,
+        -0.49
+      ],
+      [
+        0.766,
+        1.2555,
+        0.49
+      ]
+    ],
+    "category": "workshop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.62,
+          0
+        ],
+        "size": [
+          1.54,
+          1.24,
+          0.9
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ashlar stock from Cutstone   /   Quarry works",
+    "dimensions_m": [
+      1.532,
+      1.2555,
+      0.98
+    ],
+    "file": "portable/cutstone/stock.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ashlar stock",
+    "pivot": "ground",
+    "preview": "previews/cutstone/stock.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "761822311c8c6752d285b13215c5e6cc870cd8d34a37e8c75f5b48f0f187deba",
+    "sockets_m": {},
+    "source": "source/cutstone.py#stock",
+    "style": "stylized-low-poly",
+    "subcategory": "stock",
+    "tags": [
+      "stone",
+      "pallet",
+      "straps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cutstone.tripod": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.153,
+        0.0,
+        -1.243
+      ],
+      [
+        1.153,
+        3.059,
+        0.733
+      ]
+    ],
+    "category": "workshop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.937,
+          0.34,
+          0.5434599999999999
+        ],
+        "size": [
+          0.4,
+          0.68,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          -0.715,
+          1.02,
+          0.41469999999999996
+        ],
+        "size": [
+          0.4,
+          0.68,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          -0.48,
+          1.7,
+          0.2784
+        ],
+        "size": [
+          0.4,
+          0.68,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          0.937,
+          0.34,
+          0.5434599999999999
+        ],
+        "size": [
+          0.4,
+          0.68,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          0.715,
+          1.02,
+          0.41469999999999996
+        ],
+        "size": [
+          0.4,
+          0.68,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          0.48,
+          1.7,
+          0.2784
+        ],
+        "size": [
+          0.4,
+          0.68,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          0.0,
+          0.34,
+          -1.02133
+        ],
+        "size": [
+          0.4,
+          0.68,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          0.0,
+          1.02,
+          -0.77935
+        ],
+        "size": [
+          0.4,
+          0.68,
+          0.4
+        ]
+      },
+      {
+        "center": [
+          0.0,
+          1.7,
+          -0.5232
+        ],
+        "size": [
+          0.4,
+          0.68,
+          0.4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lifting tripod from Cutstone   /   Quarry works",
+    "dimensions_m": [
+      2.306,
+      3.059,
+      1.976
+    ],
+    "file": "portable/cutstone/tripod.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lifting tripod",
+    "pivot": "ground",
+    "preview": "previews/cutstone/tripod.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3137ad2541cc05ecbca7959a66137974e8787c96172f7d2c47c89523c93d9ceb",
+    "sockets_m": {},
+    "source": "source/cutstone.py#tripod",
+    "style": "stylized-low-poly",
+    "subcategory": "tripod",
+    "tags": [
+      "timber",
+      "hoist"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 332,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
