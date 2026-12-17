@@ -149,3 +149,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Sunpalm | source/sunpalm.py, source/mesh.py | Original AI-assisted dryland terrace shade, domestic pottery, herb and fruit fixtures. |
 | Mottlecap | source/mottlecap.py, source/mesh.py | Original AI-assisted woodland inn fixtures with cap awnings and bracket shelves. |
 | Burloak | source/burloak.py, source/mesh.py | Original AI-assisted woodland pantry furniture with acorns and mushroom stores. |
+| Pocketlane | source/pocketlane.py | Original AI-assisted bowling and billiard hall sprites and clerk drawn on a pixel grid with a derived atlas. |

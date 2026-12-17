@@ -170,6 +170,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+pocketlane
 silkstitch
 duskvein
 marchtent
@@ -233,6 +234,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "pocketlane": ("pocketlane.json", "0.1.0"),
     "burloak": ("burloak.json", "0.1.0"),
     "mottlecap": ("mottlecap.json", "0.1.0"),
     "sunpalm": ("sunpalm.json", "0.1.0"),
@@ -1266,6 +1268,9 @@ def audit(base):
     silkstitch = "portable/silkstitch/atlas.png"
     png(silkstitch, (512,32))
     claim(files, silkstitch, "silkstitch atlas")
+    pocketlane = "portable/pocketlane/atlas.png"
+    png(pocketlane, (512,32))
+    claim(files, pocketlane, "pocketlane atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
