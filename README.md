@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Packridge](showcase/packridge-v0.1.0-contact-sheet.png) · [Models](portable/packridge) · [Demo](previews/packridge/packridge-v0.1.0-preview.png) · [Guide](docs/PACKRIDGE.md)
+
+[Spanrock](showcase/spanrock-v0.1.0-contact-sheet.png) · [Models](portable/spanrock) · [Demo](previews/spanrock/spanrock-v0.1.0-preview.png) · [Guide](docs/SPANROCK.md)
+
 [Dunepalm](showcase/dunepalm-v0.1.0-contact-sheet.png) · [Models](portable/dunepalm) · [Demo](previews/dunepalm/dunepalm-v0.1.0-preview.png) · [Guide](docs/DUNEPALM.md)
 
 [Knotshore](showcase/knotshore-v0.1.0-contact-sheet.png) · [Models](portable/knotshore) · [Demo](previews/knotshore/knotshore-v0.1.0-preview.png) · [Guide](docs/KNOTSHORE.md)

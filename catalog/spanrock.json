@@ -1,0 +1,428 @@
+{
+  "spanrock.anchor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.581,
+        0.0,
+        -0.533
+      ],
+      [
+        1.991,
+        3.2,
+        1.9745
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.24,
+          0
+        ],
+        "size": [
+          1.154,
+          2.48,
+          1.054
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cliff anchor from Spanrock   /   Canyon ropeway",
+    "dimensions_m": [
+      2.572,
+      3.2,
+      2.5075
+    ],
+    "file": "portable/spanrock/anchor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cliff anchor",
+    "pivot": "ground",
+    "preview": "previews/spanrock/anchor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7dcadc7945bb92dbcad31c26d22ec9d3b7a5c63a2471fb840ff62106c13c948f",
+    "sockets_m": {},
+    "source": "source/spanrock.py#anchor",
+    "style": "stylized-low-poly",
+    "subcategory": "anchor",
+    "tags": [
+      "cable",
+      "rollers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "industrial"
+    ],
+    "triangles": 344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "spanrock.brake": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8405,
+        0.0,
+        -0.50404
+      ],
+      [
+        1.041,
+        1.47898,
+        0.52398
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6445,
+          0
+        ],
+        "size": [
+          1.648,
+          1.289,
+          0.974
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Brake drum from Spanrock   /   Canyon ropeway",
+    "dimensions_m": [
+      1.8815,
+      1.47898,
+      1.02802
+    ],
+    "file": "portable/spanrock/brake.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Brake drum",
+    "pivot": "ground",
+    "preview": "previews/spanrock/brake.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2b4d5a076ad02c51f3ffefaed5a5540cdca74043b1daf3319ee92b4bb2906f5e",
+    "sockets_m": {},
+    "source": "source/spanrock.py#brake",
+    "style": "stylized-low-poly",
+    "subcategory": "brake",
+    "tags": [
+      "brake",
+      "handle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "industrial"
+    ],
+    "triangles": 584,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "spanrock.bucket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.603,
+        0.0,
+        -0.506
+      ],
+      [
+        0.603,
+        1.96309,
+        0.506
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8945,
+          0
+        ],
+        "size": [
+          1.196,
+          1.789,
+          0.936
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tram bucket from Spanrock   /   Canyon ropeway",
+    "dimensions_m": [
+      1.206,
+      1.96309,
+      1.012
+    ],
+    "file": "portable/spanrock/bucket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tram bucket",
+    "pivot": "ground",
+    "preview": "previews/spanrock/bucket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c7f30c35d0507aa39c86ba1884088a7022e4a8970b4e3024ba9a600ebe901329",
+    "sockets_m": {},
+    "source": "source/spanrock.py#bucket",
+    "style": "stylized-low-poly",
+    "subcategory": "bucket",
+    "tags": [
+      "ore",
+      "bucket"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "industrial"
+    ],
+    "triangles": 400,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "spanrock.deck": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1975,
+        0.0,
+        -0.9005
+      ],
+      [
+        1.1975,
+        0.508,
+        0.9005
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.254,
+          0
+        ],
+        "size": [
+          2.4,
+          0.508,
+          1.776
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Loading deck from Spanrock   /   Canyon ropeway",
+    "dimensions_m": [
+      2.395,
+      0.508,
+      1.801
+    ],
+    "file": "portable/spanrock/deck.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Loading deck",
+    "pivot": "ground",
+    "preview": "previews/spanrock/deck.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "646486062034d1e7caaf4e82090f8b56b00a88ec1c9c29dc370473d766e158c3",
+    "sockets_m": {},
+    "source": "source/spanrock.py#deck",
+    "style": "stylized-low-poly",
+    "subcategory": "deck",
+    "tags": [
+      "freight",
+      "platform"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "industrial"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "spanrock.desk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.677,
+        0.0,
+        -0.386
+      ],
+      [
+        0.677,
+        1.486,
+        0.386
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5225,
+          0
+        ],
+        "size": [
+          1.343,
+          1.045,
+          0.753
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dispatch table from Spanrock   /   Canyon ropeway",
+    "dimensions_m": [
+      1.354,
+      1.486,
+      0.772
+    ],
+    "file": "portable/spanrock/desk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dispatch table",
+    "pivot": "ground",
+    "preview": "previews/spanrock/desk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e1837da2cf464e4a4f2b54d6c85783f95d68951eb39be755371c860619dcbab8",
+    "sockets_m": {},
+    "source": "source/spanrock.py#desk",
+    "style": "stylized-low-poly",
+    "subcategory": "desk",
+    "tags": [
+      "lever",
+      "bank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "industrial"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "spanrock.rail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0755,
+        0.0,
+        -0.124
+      ],
+      [
+        1.0755,
+        1.164,
+        0.124
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5785,
+          0
+        ],
+        "size": [
+          2.107,
+          1.157,
+          0.173
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Safety rail from Spanrock   /   Canyon ropeway",
+    "dimensions_m": [
+      2.151,
+      1.164,
+      0.248
+    ],
+    "file": "portable/spanrock/rail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Safety rail",
+    "pivot": "ground",
+    "preview": "previews/spanrock/rail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eb0d6340da9e2f34b42f76d3e733ff6475ca2e45b13da85737e7ece38a20a463",
+    "sockets_m": {},
+    "source": "source/spanrock.py#rail",
+    "style": "stylized-low-poly",
+    "subcategory": "rail",
+    "tags": [
+      "hazard",
+      "stripe"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "mountain",
+      "industrial"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

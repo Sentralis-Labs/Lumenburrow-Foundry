@@ -234,6 +234,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Tallowquay | source/tallowquay.py, source/mesh.py | Original AI-assisted harbor chandlery stock and cordage displays. |
 | Knotshore | source/knotshore.py, source/mesh.py | Original AI-assisted dockside net workshop, weighted tackle and repair skiff. |
 | Dunepalm | source/dunepalm.py, source/mesh.py | Original AI-assisted desert market shelter, well sweep and oasis supplies. |
+| Spanrock | source/spanrock.py, source/mesh.py | Original AI-assisted canyon freight loading berth and mechanical controls. |
+| Packridge | source/packridge.py, source/mesh.py | Original AI-assisted mountain caravan shelter, feed and pack animal fittings. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
