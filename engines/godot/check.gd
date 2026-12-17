@@ -20,7 +20,7 @@ func _initialize():
             return
         seen[node.mesh] = true
     print("Unique market meshes loaded: ", seen.size())
-    if seen.size() != 12:
+    if seen.size() != 14:
         quit(4)
         return
     await physics_frame
@@ -37,11 +37,11 @@ func _initialize():
             return
         count += 1
     print("Verified collision shapes: ", count)
-    if count != 19:
+    if count != 22:
         quit(6)
         return
     for sample in [[0, .38, .94], [1.96, .68, .70], [-1.93, .28, .95],
-                   [-2.6, 1.6, .495], [4, 3, 0.0], [2.28, -1.39, 1.04]]:
+                   [-2.6, 1.6, .495], [4, 3, 0.0], [3.1, 1.47, 1.23], [3.41, 2.75, .47], [2.28, -1.39, 1.04]]:
         var point = Vector3(sample[0], 0, sample[1])
         var ray = PhysicsRayQueryParameters3D.create(point + Vector3.UP * 1.9, point + Vector3.DOWN)
         var hit = space.intersect_ray(ray)
@@ -54,7 +54,7 @@ func _initialize():
     capsule.radius = .3
     var body = PhysicsShapeQueryParameters3D.new()
     body.shape = capsule
-    for sample in [[0, -.6, false], [0, .38, true], [1.28, -.62, true],
+    for sample in [[3.1, 1.47, true], [4.3, 1.47, false], [0, -.6, false], [0, .38, true], [1.28, -.62, true],
                    [2.28, -1.39, true], [2.57, -2.66, true], [3.22, -2.66, false]]:
         body.transform = Transform3D(Basis.IDENTITY, Vector3(sample[0], .91, sample[1]))
         if (not space.intersect_shape(body).is_empty()) != sample[2]:

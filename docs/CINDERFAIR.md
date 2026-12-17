@@ -4,7 +4,7 @@ Medieval fantasy market, stylized low poly. Use broad silhouettes, planar facets
 
 One rough nonmetallic vertex-color material per mesh, no texture maps. Light from upper front left with warm sun and cool fill. Design around a 1.8 m person and 0.94 m sales surface. Use a 0.1 m planning grid and connect fence sockets every 2 m. Static scenery only. No character or animation standard yet.
 
-Triangle ceilings are 1,500 for structures, 650 for food clusters, 300 for vegetation and 500 for other props.
+Triangle ceilings are 1,500 for structures, 1,000 for vehicles with spoked wheels, 650 for food clusters, 300 for vegetation and 500 for other props.
 
 | Preview | Download GLB | ID | XYZ meters | Tris |
 | --- | --- | --- | --- | ---: |

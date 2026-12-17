@@ -30,7 +30,7 @@ def generate(check):
                 raise ValueError(f'stale file {path}')
         elif not path.exists() or path.read_bytes()!=data:
             path.write_bytes(data)
-        points = {'counter':{'surface':[0,.94,0]},'crate':{'surface':[0,.70,0]},
+        points = {'handcart':{'cargo':[0,.53,0]},'counter':{'surface':[0,.94,0]},'crate':{'surface':[0,.70,0]},
                   'fence':{'left':[-1,0,0],'right':[1,0,0]},
                   'lantern':{'handle':[0,.71,0]}}.get(name,{})
         sha = digest(data)
@@ -141,5 +141,5 @@ if __name__=='__main__':
             name, version = "selection", "1.0"
             market_ids = {k for k in db if k.startswith(prefix)}
             if set(selection) == market_ids:
-                name, version = "cinderfair", "0.1.1"
+                name, version = "cinderfair", "0.2.0"
             write_pack(a.out, name, version, selection)
