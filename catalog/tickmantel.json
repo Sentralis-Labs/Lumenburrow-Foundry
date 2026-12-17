@@ -1,0 +1,363 @@
+{
+  "tickmantel.alarm": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.14132,
+        0.0,
+        -0.061
+      ],
+      [
+        0.145,
+        0.3385,
+        0.08794
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Twin bells from Tickmantel   /   Timepieces",
+    "dimensions_m": [
+      0.28632,
+      0.3385,
+      0.14894
+    ],
+    "file": "portable/tickmantel/alarm.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin bells",
+    "pivot": "ground",
+    "preview": "previews/tickmantel/alarm.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e218da7f0c6a2291bc80d9a3fc344137c1ee5a7406589bc20a72f158985b005c",
+    "sockets_m": {},
+    "source": "source/tickmantel.py#alarm",
+    "style": "stylized-low-poly",
+    "subcategory": "alarm",
+    "tags": [
+      "alarm",
+      "feet"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "period",
+      "interior"
+    ],
+    "triangles": 700,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tickmantel.carriage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.147,
+        0.0,
+        -0.095
+      ],
+      [
+        0.147,
+        0.5125,
+        0.11375
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Carriage clock from Tickmantel   /   Timepieces",
+    "dimensions_m": [
+      0.294,
+      0.5125,
+      0.20875
+    ],
+    "file": "portable/tickmantel/carriage.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Carriage clock",
+    "pivot": "ground",
+    "preview": "previews/tickmantel/carriage.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "83ae57f9ffb8d779cfdb39fcac556ad599680829836134b9c43fb742233c2e89",
+    "sockets_m": {},
+    "source": "source/tickmantel.py#carriage",
+    "style": "stylized-low-poly",
+    "subcategory": "carriage",
+    "tags": [
+      "handle",
+      "travel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "period",
+      "interior"
+    ],
+    "triangles": 564,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tickmantel.cuckoo": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.46181,
+        0,
+        -0.1255
+      ],
+      [
+        0.46181,
+        1.183,
+        0.31128
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Cuckoo house from Tickmantel   /   Timepieces",
+    "dimensions_m": [
+      0.92362,
+      1.183,
+      0.43678
+    ],
+    "file": "portable/tickmantel/cuckoo.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cuckoo house",
+    "pivot": "ground",
+    "preview": "previews/tickmantel/cuckoo.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "555c692850cbda795dff1f093dee6a09331210a7dcdf64895474ac69fb94b601",
+    "sockets_m": {},
+    "source": "source/tickmantel.py#cuckoo",
+    "style": "stylized-low-poly",
+    "subcategory": "cuckoo",
+    "tags": [
+      "bird",
+      "hatch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "period",
+      "interior"
+    ],
+    "triangles": 686,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tickmantel.longcase": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.402,
+        0.0,
+        -0.267
+      ],
+      [
+        0.402,
+        2.375,
+        0.28914
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0985,
+          0
+        ],
+        "size": [
+          0.61,
+          2.197,
+          0.424
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Longcase from Tickmantel   /   Timepieces",
+    "dimensions_m": [
+      0.804,
+      2.375,
+      0.55614
+    ],
+    "file": "portable/tickmantel/longcase.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Longcase",
+    "pivot": "ground",
+    "preview": "previews/tickmantel/longcase.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6d8b960544f67c2d0ff750048df6901c55eedb0ce6ebc29199ba2e497c643817",
+    "sockets_m": {},
+    "source": "source/tickmantel.py#longcase",
+    "style": "stylized-low-poly",
+    "subcategory": "longcase",
+    "tags": [
+      "pendulum",
+      "clock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "period",
+      "interior"
+    ],
+    "triangles": 644,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tickmantel.sun": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.461,
+        0.0,
+        -0.025
+      ],
+      [
+        0.461,
+        0.922,
+        0.07152
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Sunburst clock from Tickmantel   /   Timepieces",
+    "dimensions_m": [
+      0.922,
+      0.922,
+      0.09652
+    ],
+    "file": "portable/tickmantel/sun.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sunburst clock",
+    "pivot": "ground",
+    "preview": "previews/tickmantel/sun.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6826805d94764895732caf1b6c3199609962bf3dc0a612797a2a9e85ed27e606",
+    "sockets_m": {},
+    "source": "source/tickmantel.py#sun",
+    "style": "stylized-low-poly",
+    "subcategory": "sun",
+    "tags": [
+      "rays",
+      "wall"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "period",
+      "interior"
+    ],
+    "triangles": 764,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tickmantel.torsion": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.216,
+        0,
+        -0.21058
+      ],
+      [
+        0.216,
+        0.51896,
+        0.21058
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Anniversary from Tickmantel   /   Timepieces",
+    "dimensions_m": [
+      0.432,
+      0.51896,
+      0.42116
+    ],
+    "file": "portable/tickmantel/torsion.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Anniversary",
+    "pivot": "ground",
+    "preview": "previews/tickmantel/torsion.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5bcb36e289daf72e28f8fa343140f664646d3b7c1a77f3e424b3d10dcf3b21fd",
+    "sockets_m": {},
+    "source": "source/tickmantel.py#torsion",
+    "style": "stylized-low-poly",
+    "subcategory": "torsion",
+    "tags": [
+      "open",
+      "weights"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "period",
+      "interior"
+    ],
+    "triangles": 856,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

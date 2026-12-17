@@ -105,3 +105,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Slurprow | source/slurprow.py | Original AI-assisted sixteen noodle bar characters, food and kitchen props drawn on a pixel grid with a derived atlas. |
 | Fringegate | source/fringegate.py, source/mesh.py | Original AI-assisted six woven goods and carpet merchant stations. |
 | Madderweft | source/madderweft.py, source/mesh.py | Original AI-assisted six relief floor coverings with distinct woven borders. |
+| Tickmantel | source/tickmantel.py, source/mesh.py | Original AI-assisted six period clocks with fixed hands. |
+| Pivotreed | source/pivotreed.py, source/mesh.py | Original AI-assisted watch repair fixtures and an exposed escapement study. |
