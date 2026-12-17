@@ -1,0 +1,439 @@
+{
+  "splitwake.flags": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.209,
+        0,
+        -0.209
+      ],
+      [
+        2.209,
+        2.926,
+        0.209
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -2,
+          1.393,
+          0
+        ],
+        "size": [
+          0.146,
+          2.786,
+          0.149
+        ]
+      },
+      {
+        "center": [
+          2,
+          1.393,
+          0
+        ],
+        "size": [
+          0.146,
+          2.786,
+          0.149
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.527,
+          0
+        ],
+        "size": [
+          4,
+          0.74,
+          0.046
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Backstroke flags from Splitwake   /   Swim meet",
+    "dimensions_m": [
+      4.418,
+      2.926,
+      0.418
+    ],
+    "file": "portable/splitwake/flags.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Backstroke flags",
+    "pivot": "ground",
+    "preview": "previews/splitwake/flags.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d0218b3712d5052b85543cc310134ee1ba915a9d2512085bcb5d72aad1136e29",
+    "sockets_m": {},
+    "source": "source/splitwake.py#flags",
+    "style": "stylized-low-poly",
+    "subcategory": "flags",
+    "tags": [
+      "swim",
+      "pennant"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 488,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "splitwake.highchair": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3965,
+        0.0,
+        -0.585
+      ],
+      [
+        0.3965,
+        2.099,
+        0.585
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.981,
+          0
+        ],
+        "size": [
+          0.753,
+          1.962,
+          0.884
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lifeguard chair from Splitwake   /   Swim meet",
+    "dimensions_m": [
+      0.793,
+      2.099,
+      1.17
+    ],
+    "file": "portable/splitwake/highchair.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lifeguard chair",
+    "pivot": "ground",
+    "preview": "previews/splitwake/highchair.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b755aeb7726ff918db6442f16383707a170ac237713b8242ba6bdebb00826c38",
+    "sockets_m": {},
+    "source": "source/splitwake.py#highchair",
+    "style": "stylized-low-poly",
+    "subcategory": "highchair",
+    "tags": [
+      "rescue",
+      "ladder"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "splitwake.lane": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.6,
+        0.0,
+        -0.088
+      ],
+      [
+        1.6,
+        0.176,
+        0.088
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Lane floats from Splitwake   /   Swim meet",
+    "dimensions_m": [
+      3.2,
+      0.176,
+      0.176
+    ],
+    "file": "portable/splitwake/lane.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lane floats",
+    "pivot": "ground",
+    "preview": "previews/splitwake/lane.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dca086803ddb78c247c18b9b430bdfd4f4a1e8eda0c8c204a694f2c0e38a2840",
+    "sockets_m": {},
+    "source": "source/splitwake.py#lane",
+    "style": "stylized-low-poly",
+    "subcategory": "lane",
+    "tags": [
+      "water",
+      "marker"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 1148,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "splitwake.starter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.339,
+        0.0,
+        -0.382
+      ],
+      [
+        0.339,
+        0.7085,
+        0.46225
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.342,
+          0
+        ],
+        "size": [
+          0.619,
+          0.684,
+          0.691
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Race start block from Splitwake   /   Swim meet",
+    "dimensions_m": [
+      0.678,
+      0.7085,
+      0.84425
+    ],
+    "file": "portable/splitwake/starter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Race start block",
+    "pivot": "ground",
+    "preview": "previews/splitwake/starter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b2345ce7dcdedd5007e5189ca08a16c9c4267a7090375e3ccf7c0c07e3fa3e8c",
+    "sockets_m": {},
+    "source": "source/splitwake.py#starter",
+    "style": "stylized-low-poly",
+    "subcategory": "starter",
+    "tags": [
+      "grip",
+      "platform"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "splitwake.timer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.064,
+        0.0,
+        -0.3665
+      ],
+      [
+        1.064,
+        1.9525,
+        0.3665
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.977,
+          0
+        ],
+        "size": [
+          2.048,
+          1.954,
+          0.183
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pool timer from Splitwake   /   Swim meet",
+    "dimensions_m": [
+      2.128,
+      1.9525,
+      0.733
+    ],
+    "file": "portable/splitwake/timer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pool timer",
+    "pivot": "ground",
+    "preview": "previews/splitwake/timer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8936aab1edb9ed11a4d8934989d31f3d395d647d982bb5330bcbdf6abfd0b0fa",
+    "sockets_m": {},
+    "source": "source/splitwake.py#timer",
+    "style": "stylized-low-poly",
+    "subcategory": "timer",
+    "tags": [
+      "digital",
+      "display"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "splitwake.trolley": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5735,
+        -0.0,
+        -0.30591
+      ],
+      [
+        0.5735,
+        0.963,
+        0.30591
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.438,
+          0
+        ],
+        "size": [
+          1.112,
+          0.876,
+          0.534
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Kickboard cart from Splitwake   /   Swim meet",
+    "dimensions_m": [
+      1.147,
+      0.963,
+      0.61182
+    ],
+    "file": "portable/splitwake/trolley.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Kickboard cart",
+    "pivot": "ground",
+    "preview": "previews/splitwake/trolley.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ddc8b48fd81c828345648ba8476a7e7c98121e02608073a00589126847f91a8c",
+    "sockets_m": {},
+    "source": "source/splitwake.py#trolley",
+    "style": "stylized-low-poly",
+    "subcategory": "trolley",
+    "tags": [
+      "training",
+      "trolley"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 940,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
