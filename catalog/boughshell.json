@@ -1,0 +1,608 @@
+{
+  "boughshell.collar": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.49087,
+        0,
+        -1.4179
+      ],
+      [
+        1.49087,
+        1.11915,
+        1.4179
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.52,
+          0
+        ],
+        "size": [
+          1.208,
+          1.04,
+          1.208
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Split trunk collar from Boughshell   /   Treetop home",
+    "dimensions_m": [
+      2.98174,
+      1.11915,
+      2.8358
+    ],
+    "file": "portable/boughshell/collar.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Split trunk collar",
+    "pivot": "ground",
+    "preview": "previews/boughshell/collar.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a2d544fd10ac2e52f8f868ddf1140f4d3c78911051467fc5800378c6f13ec402",
+    "sockets_m": {},
+    "source": "source/boughshell.py#collar",
+    "style": "stylized-low-poly",
+    "subcategory": "collar",
+    "tags": [
+      "brace",
+      "tree"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 576,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boughshell.deck": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.10645,
+        0,
+        -2.10645
+      ],
+      [
+        2.10645,
+        0.16,
+        2.10645
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          3.991,
+          0.16,
+          3.991
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Octagonal deck from Boughshell   /   Treetop home",
+    "dimensions_m": [
+      4.2129,
+      0.16,
+      4.2129
+    ],
+    "file": "portable/boughshell/deck.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Octagonal deck",
+    "pivot": "ground",
+    "preview": "previews/boughshell/deck.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a36074e8837633c2897807c9e3d9c17a8b3d3fa9305ca76559379864b6cf261e",
+    "sockets_m": {},
+    "source": "source/boughshell.py#deck",
+    "style": "stylized-low-poly",
+    "subcategory": "deck",
+    "tags": [
+      "house",
+      "base"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 284,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boughshell.gallery": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.05489,
+        0.0,
+        -0.79769
+      ],
+      [
+        1.064,
+        1.131,
+        0.79769
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          2.03,
+          0.16,
+          1.51
+        ]
+      },
+      {
+        "center": [
+          0.977,
+          0.581,
+          0
+        ],
+        "size": [
+          0.131,
+          0.844,
+          1.488
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.585,
+          -0.708
+        ],
+        "size": [
+          2.029,
+          0.85,
+          0.108
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.585,
+          0.708
+        ],
+        "size": [
+          2.029,
+          0.85,
+          0.108
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Branch gallery from Boughshell   /   Treetop home",
+    "dimensions_m": [
+      2.11889,
+      1.131,
+      1.59538
+    ],
+    "file": "portable/boughshell/gallery.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Branch gallery",
+    "pivot": "ground",
+    "preview": "previews/boughshell/gallery.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "141f3e5ab8239e018b8738e78f810c6dbd3cc093fbed82e9ef55c49decd37a0a",
+    "sockets_m": {},
+    "source": "source/boughshell.py#gallery",
+    "style": "stylized-low-poly",
+    "subcategory": "gallery",
+    "tags": [
+      "lookout",
+      "platform"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 428,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boughshell.leaf": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.02964,
+        0,
+        -2.02964
+      ],
+      [
+        2.02964,
+        1.483,
+        2.02964
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.56,
+          0
+        ],
+        "size": [
+          2.993,
+          0.943,
+          2.993
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Leaf crown from Boughshell   /   Treetop home",
+    "dimensions_m": [
+      4.05928,
+      1.483,
+      4.05928
+    ],
+    "file": "portable/boughshell/leaf.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Leaf crown",
+    "pivot": "ground",
+    "preview": "previews/boughshell/leaf.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "887f1c39a9de0c2dcc16be9e1f198b96ea68b5af9c2a8223e6136d616afe5bf1",
+    "sockets_m": {},
+    "source": "source/boughshell.py#leaf",
+    "style": "stylized-low-poly",
+    "subcategory": "leaf",
+    "tags": [
+      "roof",
+      "canopy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 994,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boughshell.pod": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.66188,
+        0,
+        -1.6699
+      ],
+      [
+        1.66188,
+        2.29351,
+        1.45448
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.138,
+          -1.342
+        ],
+        "size": [
+          2.111,
+          2.276,
+          0.266
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.19,
+          1.212
+        ],
+        "size": [
+          1.601,
+          0.207,
+          0.204
+        ]
+      },
+      {
+        "center": [
+          -1.321,
+          1.13,
+          0
+        ],
+        "size": [
+          0.368,
+          2.26,
+          1.896
+        ]
+      },
+      {
+        "center": [
+          1.321,
+          1.13,
+          0
+        ],
+        "size": [
+          0.368,
+          2.26,
+          1.896
+        ]
+      },
+      {
+        "center": [
+          -0.912,
+          1.128,
+          1.131
+        ],
+        "size": [
+          0.583,
+          2.256,
+          0.284
+        ]
+      },
+      {
+        "center": [
+          0.912,
+          1.128,
+          1.131
+        ],
+        "size": [
+          0.583,
+          2.256,
+          0.284
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bark pod from Boughshell   /   Treetop home",
+    "dimensions_m": [
+      3.32376,
+      2.29351,
+      3.12438
+    ],
+    "file": "portable/boughshell/pod.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bark pod",
+    "pivot": "ground",
+    "preview": "previews/boughshell/pod.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e6f4fa8b235aadfb3e0135e0a8552132ccb58bc2eb91f4746c96cd6a29a355e7",
+    "sockets_m": {},
+    "source": "source/boughshell.py#pod",
+    "style": "stylized-low-poly",
+    "subcategory": "pod",
+    "tags": [
+      "roundhouse",
+      "doorway"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 828,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "boughshell.stair": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.72635,
+        0.0,
+        -1.208
+      ],
+      [
+        0.72635,
+        2.0746,
+        1.208
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.075,
+          1.057
+        ],
+        "size": [
+          1.447,
+          0.15,
+          0.302
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.15,
+          0.755
+        ],
+        "size": [
+          1.447,
+          0.3,
+          0.302
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.22499999999999998,
+          0.45299999999999996
+        ],
+        "size": [
+          1.447,
+          0.44999999999999996,
+          0.302
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.3,
+          0.151
+        ],
+        "size": [
+          1.447,
+          0.6,
+          0.302
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.375,
+          -0.151
+        ],
+        "size": [
+          1.447,
+          0.75,
+          0.302
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.44999999999999996,
+          -0.45299999999999996
+        ],
+        "size": [
+          1.447,
+          0.8999999999999999,
+          0.302
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.525,
+          -0.755
+        ],
+        "size": [
+          1.447,
+          1.05,
+          0.302
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.6,
+          -1.057
+        ],
+        "size": [
+          1.447,
+          1.2,
+          0.302
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Branch stair from Boughshell   /   Treetop home",
+    "dimensions_m": [
+      1.4527,
+      2.0746,
+      2.416
+    ],
+    "file": "portable/boughshell/stair.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Branch stair",
+    "pivot": "ground",
+    "preview": "previews/boughshell/stair.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6e7ce94c3875b83354c20e9429793bd023e9ce63679d46c5e04d51fbff883ba7",
+    "sockets_m": {},
+    "source": "source/boughshell.py#stair",
+    "style": "stylized-low-poly",
+    "subcategory": "stair",
+    "tags": [
+      "tree",
+      "steps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

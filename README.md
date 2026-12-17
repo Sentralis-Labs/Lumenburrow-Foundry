@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Sapstitch](showcase/sapstitch-v0.1.0-contact-sheet.png) · [Models](portable/sapstitch) · [Demo](previews/sapstitch/sapstitch-v0.1.0-preview.png) · [Guide](docs/SAPSTITCH.md)
+
+[Boughshell](showcase/boughshell-v0.1.0-contact-sheet.png) · [Models](portable/boughshell) · [Demo](previews/boughshell/boughshell-v0.1.0-preview.png) · [Guide](docs/BOUGHSHELL.md)
+
 [Salttrace](showcase/salttrace-v0.1.0-contact-sheet.png) · [Models](portable/salttrace) · [Demo](previews/salttrace/salttrace-v0.1.0-preview.png) · [Guide](docs/SALTTRACE.md)
 
 [Brinefold](showcase/brinefold-v0.1.0-contact-sheet.png) · [Models](portable/brinefold) · [Demo](previews/brinefold/brinefold-v0.1.0-preview.png) · [Guide](docs/BRINEFOLD.md)
