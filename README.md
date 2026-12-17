@@ -903,6 +903,7 @@
 [Weircatch](showcase/weircatch-v0.1.0-contact-sheet.png) · [Sprites](portable/weircatch) · [Godot render](previews/weircatch/weircatch-v0.1.0-showcase.png) · [Setup](docs/WEIRCATCH.md)
 [Sluicedrop](showcase/sluicedrop-v0.1.0-contact-sheet.png) · [Sprites](portable/sluicedrop) · [Godot render](previews/sluicedrop/sluicedrop-v0.1.0-showcase.png) · [Setup](docs/SLUICEDROP.md)
 [Prizepin](showcase/prizepin-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/prizepin) · [Godot render](previews/prizepin/prizepin-v0.1.0-showcase.png) · [Setup](docs/PRIZEPIN.md)
+[Hoprise](showcase/hoprise-v0.1.0-contact-sheet.png) · [Sprites](portable/hoprise) · [Godot render](previews/hoprise/hoprise-v0.1.0-showcase.png) · [Setup](docs/HOPRISE.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
