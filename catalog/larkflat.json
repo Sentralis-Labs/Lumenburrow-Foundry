@@ -1,0 +1,415 @@
+{
+  "larkflat.bed": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.827,
+        0.0,
+        -1.06
+      ],
+      [
+        0.827,
+        1.33306,
+        1.0595
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5115,
+          0
+        ],
+        "size": [
+          1.624,
+          1.023,
+          2.043
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lift storage bed from Larkflat   /   Compact bedroom",
+    "dimensions_m": [
+      1.654,
+      1.33306,
+      2.1195
+    ],
+    "file": "portable/larkflat/bed.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lift storage bed",
+    "pivot": "ground",
+    "preview": "previews/larkflat/bed.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5ddfba3e0df3443a1a55a4ac49254ae662d19dcb3f16e0960b189e8a97e05216",
+    "sockets_m": {},
+    "source": "source/larkflat.py#bed",
+    "style": "stylized-low-poly",
+    "subcategory": "bed",
+    "tags": [
+      "open",
+      "mattress"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "larkflat.lamp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.117,
+        0.0,
+        -0.16465
+      ],
+      [
+        0.117,
+        0.578,
+        0.28727
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Clamp reading light from Larkflat   /   Compact bedroom",
+    "dimensions_m": [
+      0.234,
+      0.578,
+      0.45192
+    ],
+    "file": "portable/larkflat/lamp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Clamp reading light",
+    "pivot": "ground",
+    "preview": "previews/larkflat/lamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c7b6568fc85a0e55d9042b1c7328391b98070daa7b07e3467295d7a9a491b39d",
+    "sockets_m": {},
+    "source": "source/larkflat.py#lamp",
+    "style": "stylized-low-poly",
+    "subcategory": "lamp",
+    "tags": [
+      "task",
+      "light"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 212,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "larkflat.luggage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.406,
+        0.0,
+        -0.2995
+      ],
+      [
+        0.406,
+        1.0745,
+        0.3405
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5105,
+          0
+        ],
+        "size": [
+          0.768,
+          1.021,
+          0.501
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Luggage stand from Larkflat   /   Compact bedroom",
+    "dimensions_m": [
+      0.812,
+      1.0745,
+      0.64
+    ],
+    "file": "portable/larkflat/luggage.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Luggage stand",
+    "pivot": "ground",
+    "preview": "previews/larkflat/luggage.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aa4eeff2a62cf8177c0fda9b04d349c524b8d0e87fe194b5ca3086f88888d98d",
+    "sockets_m": {},
+    "source": "source/larkflat.py#luggage",
+    "style": "stylized-low-poly",
+    "subcategory": "luggage",
+    "tags": [
+      "cases",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "larkflat.nightstand": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2435,
+        0.0,
+        -0.236
+      ],
+      [
+        0.2435,
+        0.64,
+        0.236
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.312,
+          0
+        ],
+        "size": [
+          0.432,
+          0.624,
+          0.419
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Book nightstand from Larkflat   /   Compact bedroom",
+    "dimensions_m": [
+      0.487,
+      0.64,
+      0.472
+    ],
+    "file": "portable/larkflat/nightstand.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Book nightstand",
+    "pivot": "ground",
+    "preview": "previews/larkflat/nightstand.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "94552759ecdfbafe0ad492af22b56f76d42419c0dfeda644a56546085d94d76c",
+    "sockets_m": {},
+    "source": "source/larkflat.py#nightstand",
+    "style": "stylized-low-poly",
+    "subcategory": "nightstand",
+    "tags": [
+      "bedside",
+      "drawer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 160,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "larkflat.screen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.84,
+        0.0,
+        -0.112
+      ],
+      [
+        0.84,
+        1.78309,
+        0.112
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8835,
+          0
+        ],
+        "size": [
+          1.682,
+          1.767,
+          0.211
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Folding screen from Larkflat   /   Compact bedroom",
+    "dimensions_m": [
+      1.68,
+      1.78309,
+      0.224
+    ],
+    "file": "portable/larkflat/screen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Folding screen",
+    "pivot": "ground",
+    "preview": "previews/larkflat/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e2d1099367108305a0da22c59f51af50ab79eccf7c076f26f6e24ade38a3bf9a",
+    "sockets_m": {},
+    "source": "source/larkflat.py#screen",
+    "style": "stylized-low-poly",
+    "subcategory": "screen",
+    "tags": [
+      "privacy",
+      "changing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 1200,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "larkflat.wardrobe": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9365,
+        0.0,
+        -0.319
+      ],
+      [
+        0.9365,
+        2.298,
+        0.549
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.132,
+          0
+        ],
+        "size": [
+          1.828,
+          2.264,
+          0.693
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sliding mirror wardrobe from Larkflat   /   Compact bedroom",
+    "dimensions_m": [
+      1.873,
+      2.298,
+      0.868
+    ],
+    "file": "portable/larkflat/wardrobe.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sliding mirror wardrobe",
+    "pivot": "ground",
+    "preview": "previews/larkflat/wardrobe.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c645f43a7a2e611e39a33aaec593633eeae69c5f13b835a15c2c1695937b4177",
+    "sockets_m": {},
+    "source": "source/larkflat.py#wardrobe",
+    "style": "stylized-low-poly",
+    "subcategory": "wardrobe",
+    "tags": [
+      "ash",
+      "slats"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

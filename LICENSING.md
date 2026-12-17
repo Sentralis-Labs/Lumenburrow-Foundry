@@ -310,6 +310,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Charterbay | source/charterbay.py, source/mesh.py | Original AI-assisted guild council voting furniture, lectern and dais. |
 | Staraisle | source/staraisle.py, source/mesh.py | Original AI-assisted neighborhood cinema auditorium and folding seats. |
 | Framegate | source/framegate.py, source/mesh.py | Original AI-assisted projection booth equipment, film reels and viewing ports. |
+| Larkflat | source/larkflat.py, source/mesh.py | Original AI-assisted storage bed and space saving apartment bedroom furniture. |
+| Larkden | source/larkden.py, source/mesh.py | Original AI-assisted compact lounge furniture and pet accessories. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
