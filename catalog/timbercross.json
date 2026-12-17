@@ -1,0 +1,476 @@
+{
+  "timbercross.doorway": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.14
+      ],
+      [
+        1.0,
+        2.5,
+        0.16
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.8,
+          1.06,
+          0
+        ],
+        "size": [
+          0.4,
+          2.12,
+          0.2
+        ]
+      },
+      {
+        "center": [
+          0.8,
+          1.06,
+          0
+        ],
+        "size": [
+          0.4,
+          2.12,
+          0.2
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.31,
+          0
+        ],
+        "size": [
+          2,
+          0.38,
+          0.2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open lintel bay from Timbercross   /   Village house",
+    "dimensions_m": [
+      2.0,
+      2.5,
+      0.3
+    ],
+    "file": "portable/timbercross/doorway.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open lintel bay",
+    "pivot": "ground",
+    "preview": "previews/timbercross/doorway.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "53d52cdbbec10273241bb0b64006c4aea3914a1e732097a191b590c7e968afbb",
+    "sockets_m": {
+      "left": [
+        -1,
+        0,
+        0
+      ],
+      "right": [
+        1,
+        0,
+        0
+      ]
+    },
+    "source": "source/timbercross.py#doorway",
+    "style": "stylized-low-poly",
+    "subcategory": "doorway",
+    "tags": [
+      "door",
+      "gate",
+      "entry"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 220,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "timbercross.floor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.12,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          2,
+          0.12,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pegged oak floor from Timbercross   /   Village house",
+    "dimensions_m": [
+      2.0,
+      0.12,
+      2.0
+    ],
+    "file": "portable/timbercross/floor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pegged oak floor",
+    "pivot": "ground",
+    "preview": "previews/timbercross/floor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7ff32cbac6b31c65f9ec18bb9908f890391e8d3d75671ead59098f4520d604b4",
+    "sockets_m": {
+      "left": [
+        -1,
+        0,
+        0
+      ],
+      "right": [
+        1,
+        0,
+        0
+      ]
+    },
+    "source": "source/timbercross.py#floor",
+    "style": "stylized-low-poly",
+    "subcategory": "floor",
+    "tags": [
+      "floor",
+      "planks",
+      "interior"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "timbercross.gable": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2,
+        0,
+        -0.105
+      ],
+      [
+        2,
+        1.06042,
+        0.105
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Half timber gable from Timbercross   /   Village house",
+    "dimensions_m": [
+      4,
+      1.06042,
+      0.21
+    ],
+    "file": "portable/timbercross/gable.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Half timber gable",
+    "pivot": "ground",
+    "preview": "previews/timbercross/gable.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c69d0ec7c4bb5752f94a14e9d549caee481880a71d1e6d7ecac0dafdd78a50cd",
+    "sockets_m": {},
+    "source": "source/timbercross.py#gable",
+    "style": "stylized-low-poly",
+    "subcategory": "gable",
+    "tags": [
+      "gable",
+      "attic",
+      "truss"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 80,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "timbercross.roof": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.117,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Clay roof pitch from Timbercross   /   Village house",
+    "dimensions_m": [
+      2.0,
+      1.117,
+      2.0
+    ],
+    "file": "portable/timbercross/roof.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Clay roof pitch",
+    "pivot": "ground",
+    "preview": "previews/timbercross/roof.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "60273872fab705d0325c8b141dfb365284fce3ddd57209ccd0373b998ddcbb28",
+    "sockets_m": {},
+    "source": "source/timbercross.py#roof",
+    "style": "stylized-low-poly",
+    "subcategory": "roof",
+    "tags": [
+      "roof",
+      "tile",
+      "slope"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "timbercross.wall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.1
+      ],
+      [
+        1.0,
+        2.5,
+        0.1
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.25,
+          0
+        ],
+        "size": [
+          2,
+          2.5,
+          0.18
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Braced plaster wall from Timbercross   /   Village house",
+    "dimensions_m": [
+      2.0,
+      2.5,
+      0.2
+    ],
+    "file": "portable/timbercross/wall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Braced plaster wall",
+    "pivot": "ground",
+    "preview": "previews/timbercross/wall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d768b01d7cc7c15f2768c467ff58acf1ee90287df48c802ab3ca02c1feca8f02",
+    "sockets_m": {
+      "left": [
+        -1,
+        0,
+        0
+      ],
+      "right": [
+        1,
+        0,
+        0
+      ]
+    },
+    "source": "source/timbercross.py#wall",
+    "style": "stylized-low-poly",
+    "subcategory": "wall",
+    "tags": [
+      "wall",
+      "plaster",
+      "bracing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "timbercross.window": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.155
+      ],
+      [
+        1.0,
+        2.5,
+        0.19
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.25,
+          0
+        ],
+        "size": [
+          2,
+          2.5,
+          0.18
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mullioned casement from Timbercross   /   Village house",
+    "dimensions_m": [
+      2.0,
+      2.5,
+      0.345
+    ],
+    "file": "portable/timbercross/window.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mullioned casement",
+    "pivot": "ground",
+    "preview": "previews/timbercross/window.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c78c12d69a69348d0d55c49e01656f7a4c943958d640bd2611976e8687172603",
+    "sockets_m": {
+      "left": [
+        -1,
+        0,
+        0
+      ],
+      "right": [
+        1,
+        0,
+        0
+      ]
+    },
+    "source": "source/timbercross.py#window",
+    "style": "stylized-low-poly",
+    "subcategory": "window",
+    "tags": [
+      "window",
+      "glass",
+      "sill"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

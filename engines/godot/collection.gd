@@ -11,6 +11,7 @@ func verify():
     var collection = folder.get_file()
     var records = JSON.parse_string(FileAccess.get_file_as_string(folder.path_join(collection + ".json")))
     var layout = JSON.parse_string(FileAccess.get_file_as_string(folder.path_join("layout.json")))
+    var height = layout.height
     var route = layout.route
     layout = layout.objects
     var proxies = []
@@ -67,8 +68,8 @@ func verify():
     body.shape = CapsuleShape3D.new()
     body.shape.radius = .30
     body.shape.height = 1.8
-    body.transform = Transform3D(Basis.IDENTITY,Vector3(route[0][0],.91,route[0][1]))
-    body.motion = Vector3(route[1][0],.91,route[1][1]) - body.transform.origin
+    body.transform = Transform3D(Basis.IDENTITY,Vector3(route[0][0],height,route[0][1]))
+    body.motion = Vector3(route[1][0],height,route[1][1]) - body.transform.origin
     if not space.intersect_shape(body).is_empty() or space.cast_motion(body)[0] < .999:
         quit(7)
         return

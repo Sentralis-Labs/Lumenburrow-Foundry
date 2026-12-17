@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Timbercross](showcase/timbercross-v0.1.0-contact-sheet.png) · [Models](portable/timbercross) · [Demo](previews/timbercross/timbercross-v0.1.0-preview.png) · [Guide](docs/TIMBERCROSS.md)
+
 [Hearthmarks](showcase/hearthmarks-v0.1.0-contact-sheet.png) · [Eight village trade icons and atlas](portable/hearthmarks) · [Godot demo](previews/hearthmarks/hearthmarks-v0.1.0-showcase.png) · [Atlas guide](docs/HEARTHMARKS.md)
 
 [Oakrest cottage](showcase/oakrest-v0.1.0-contact-sheet.png) · [Six models](portable/oakrest) · [Interior demo](previews/oakrest/oakrest-v0.1.0-preview.png) · [Placement guide](docs/OAKREST.md)

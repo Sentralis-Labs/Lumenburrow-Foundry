@@ -32,18 +32,19 @@ if step == "build":
         seen.add(geometry)
         dims = [round(b-a,5) for a,b in zip(*bounds)]
         proxy = [box(0,size[1]/2,0,*size)] if size else []
-        record = dict(name=title, description=title+" from "+recipe.title.strip(), category="structure" if slug=="hearth" else "furniture",
+        proxy = getattr(recipe,"proxies",{}).get(slug,proxy)
+        record = dict(name=title, description=title+" from "+recipe.title.strip(), category="structure" if name=="timbercross" or slug=="hearth" else "furniture",
             subcategory=slug, tags=tags.split(), style="stylized-low-poly", theme=["medieval","fantasy"],
             version="0.1.0", license="CC0-1.0", provenance="Original AI-assisted Sentralis Labs procedural geometry",
             source=f"source/{name}.py#{slug}", file=f"portable/{name}/{slug}.glb", preview=f"previews/{name}/{slug}.png",
             sha256=digest(data), dimensions_m=dims, bounds_m=bounds, scale_m=1, pivot="ground", triangles=tris,
             texture=None, material="matte vertex RGB", collision="static-boxes" if proxy else "none",
-            collision_boxes_m=proxy, animation=None, rig=None, sockets_m={}, dependencies=[],
+            collision_boxes_m=proxy, animation=None, rig=None, sockets_m=({"left":[-1,0,0],"right":[1,0,0]} if name=="timbercross" and slug in ("wall","doorway","window","floor") else {}), dependencies=[],
             targets=["godot-3d","roblox"], tested=[], validation="geometry")
         model(record | {"file":str(path)})
         records[name+"."+slug] = record
-        scene[slug] = [place]
-    layout.write_text(json.dumps(dict(objects=scene, route=recipe.route),indent=2)+"\n")
+        scene[slug] = place if isinstance(place,list) else [place]
+    layout.write_text(json.dumps(dict(objects=scene, route=recipe.route, height=getattr(recipe,"route_height",.91)),indent=2)+"\n")
     catalog.write_text(json.dumps(records))
 elif step == "finish":
     from tools.review_png import compact, check
