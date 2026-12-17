@@ -18,6 +18,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Timbercross | source/timbercross.py, source/mesh.py | Original AI-assisted modular architecture and timber framing. |
 | Greenhollow | source/greenhollow.py, source/mesh.py | Original AI-assisted woodland geometry and custom foliage swatches. |
 | Oldroad | source/oldroad.py | AI-assisted original pixel terrain, procedural path masks, rotation layout and atlas. |
+| Millbank | source/millbank.py, source/mesh.py | Original AI-assisted farm equipment and buildings. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
