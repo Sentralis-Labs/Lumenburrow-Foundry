@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Oakrest cottage](showcase/oakrest-v0.1.0-contact-sheet.png) · [Six models](portable/oakrest) · [Interior demo](previews/oakrest/oakrest-v0.1.0-preview.png) · [Placement guide](docs/OAKREST.md)
+
 Reusable game art from Sentralis Labs. **Cinderfair** is a fourteen-piece medieval market kit with editable procedural sources and standalone glTF 2.0 files. The pilot targets Godot 4.8 stable in 3D. Roblox Studio evidence covers only the canopy. [Wayfinding](showcase/wayfinding-v0.1.0-contact-sheet.png) adds four CC0 pixel-art icons for Godot 2D.
 
 [Wayside Rest](showcase/wayside-v0.1.0-contact-sheet.png) adds a signpost, two-meter hitching rail and covered water trough. [Get the models](portable/wayside) or view the [demo](previews/wayside/wayside-v0.1.0-preview.png). The [catalog](catalog/wayside.json) includes ground pivots, collision boxes and rail sockets.

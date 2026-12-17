@@ -1,0 +1,434 @@
+{
+  "oakrest.bed": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.67,
+        0.0,
+        -1.10794
+      ],
+      [
+        0.67,
+        1.08,
+        1.10794
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.31,
+          0
+        ],
+        "size": [
+          1.24,
+          0.62,
+          2.17
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Berry quilt bed from Oakrest   /   Cottage interior",
+    "dimensions_m": [
+      1.34,
+      1.08,
+      2.21588
+    ],
+    "file": "portable/oakrest/bed.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Berry quilt bed",
+    "pivot": "ground",
+    "preview": "previews/oakrest/bed.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "871004d91f0282042fd30f2a00c03dcbba1e9cf392ecea1fd037b433b97836a4",
+    "sockets_m": {},
+    "source": "source/oakrest.py#bed",
+    "style": "stylized-low-poly",
+    "subcategory": "bed",
+    "tags": [
+      "linen",
+      "sleep",
+      "bedroom"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 392,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oakrest.bookcase": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.655,
+        0.0,
+        -0.24
+      ],
+      [
+        0.655,
+        1.91,
+        0.24
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.955,
+          0
+        ],
+        "size": [
+          1.21,
+          1.91,
+          0.44
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Scribe\u2019s bookcase from Oakrest   /   Cottage interior",
+    "dimensions_m": [
+      1.31,
+      1.91,
+      0.48
+    ],
+    "file": "portable/oakrest/bookcase.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Scribe\u2019s bookcase",
+    "pivot": "ground",
+    "preview": "previews/oakrest/bookcase.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "07908d99d7956e79467b94567c7b6b987a869bd3c690bca81e66ff807b710e0b",
+    "sockets_m": {},
+    "source": "source/oakrest.py#bookcase",
+    "style": "stylized-low-poly",
+    "subcategory": "bookcase",
+    "tags": [
+      "library",
+      "shelf",
+      "books"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oakrest.chair": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.275,
+        0.0,
+        -0.255
+      ],
+      [
+        0.275,
+        1.18,
+        0.255
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.245,
+          0
+        ],
+        "size": [
+          0.53,
+          0.49,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spindle chair from Oakrest   /   Cottage interior",
+    "dimensions_m": [
+      0.55,
+      1.18,
+      0.51
+    ],
+    "file": "portable/oakrest/chair.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spindle chair",
+    "pivot": "ground",
+    "preview": "previews/oakrest/chair.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7a016a1cf1b845b0658f291074e434efbff596ed8ab417610cd81afb8c740ed7",
+    "sockets_m": {},
+    "source": "source/oakrest.py#chair",
+    "style": "stylized-low-poly",
+    "subcategory": "chair",
+    "tags": [
+      "seat",
+      "dining",
+      "backrest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 196,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oakrest.chest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.585,
+        0.0,
+        -0.356
+      ],
+      [
+        0.585,
+        0.635,
+        0.385
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3175,
+          0
+        ],
+        "size": [
+          1.17,
+          0.635,
+          0.68
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ironbound coffer from Oakrest   /   Cottage interior",
+    "dimensions_m": [
+      1.17,
+      0.635,
+      0.741
+    ],
+    "file": "portable/oakrest/chest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ironbound coffer",
+    "pivot": "ground",
+    "preview": "previews/oakrest/chest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "13ad77f4dec332a4928b165e0fe78a3df93b2aefc81f6185caf4cc5dd2a56555",
+    "sockets_m": {},
+    "source": "source/oakrest.py#chest",
+    "style": "stylized-low-poly",
+    "subcategory": "chest",
+    "tags": [
+      "storage",
+      "lock",
+      "valuables"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oakrest.hearth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.965,
+        0.0,
+        -0.445
+      ],
+      [
+        0.965,
+        2.14,
+        0.445
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.07,
+          0
+        ],
+        "size": [
+          1.86,
+          2.14,
+          0.81
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Candlelit hearth from Oakrest   /   Cottage interior",
+    "dimensions_m": [
+      1.93,
+      2.14,
+      0.89
+    ],
+    "file": "portable/oakrest/hearth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Candlelit hearth",
+    "pivot": "ground",
+    "preview": "previews/oakrest/hearth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4b0a5674ea5d6bc5fcf4525ad01df5164dedd6a76adb2b9d2bf20d189e8e40ec",
+    "sockets_m": {},
+    "source": "source/oakrest.py#hearth",
+    "style": "stylized-low-poly",
+    "subcategory": "hearth",
+    "tags": [
+      "fireplace",
+      "chimney",
+      "stone"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 410,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oakrest.table": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.93,
+        0.0,
+        -0.448
+      ],
+      [
+        0.93,
+        0.831,
+        0.448
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4125,
+          0
+        ],
+        "size": [
+          1.86,
+          0.825,
+          0.9
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Trestle dining table from Oakrest   /   Cottage interior",
+    "dimensions_m": [
+      1.86,
+      0.831,
+      0.896
+    ],
+    "file": "portable/oakrest/table.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Trestle dining table",
+    "pivot": "ground",
+    "preview": "previews/oakrest/table.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0eba5dbed91f69f0c53fa89c71322425c8a9f9951cae5a5768e6154c68d0b0cc",
+    "sockets_m": {},
+    "source": "source/oakrest.py#table",
+    "style": "stylized-low-poly",
+    "subcategory": "table",
+    "tags": [
+      "oak",
+      "dining",
+      "surface"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
