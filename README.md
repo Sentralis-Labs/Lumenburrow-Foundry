@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Velvetpin](showcase/velvetpin-v0.1.0-contact-sheet.png) · [Models](portable/velvetpin) · [Demo](previews/velvetpin/velvetpin-v0.1.0-preview.png) · [Guide](docs/VELVETPIN.md)
+
 [Irisrun](showcase/irisrun-v0.1.0-contact-sheet.png) · [Models](portable/irisrun) · [Demo](previews/irisrun/irisrun-v0.1.0-preview.png) · [Guide](docs/IRISRUN.md)
 
 [Embercopse](showcase/embercopse-v0.1.0-contact-sheet.png) · [Models](portable/embercopse) · [Demo](previews/embercopse/embercopse-v0.1.0-preview.png) · [Guide](docs/EMBERCOPSE.md)
