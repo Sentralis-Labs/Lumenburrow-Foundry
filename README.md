@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Summergold](showcase/summergold-v0.1.0-contact-sheet.png) · [Models](portable/summergold) · [Demo](previews/summergold/summergold-v0.1.0-preview.png) · [Guide](docs/SUMMERGOLD.md)
+
 [Rainford](showcase/rainford-v0.1.0-contact-sheet.png) · [Models](portable/rainford) · [Demo](previews/rainford/rainford-v0.1.0-preview.png) · [Guide](docs/RAINFORD.md)
 
 [Pearlfen](showcase/pearlfen-v0.1.0-contact-sheet.png) · [Models](portable/pearlfen) · [Demo](previews/pearlfen/pearlfen-v0.1.0-preview.png) · [Guide](docs/PEARLFEN.md)

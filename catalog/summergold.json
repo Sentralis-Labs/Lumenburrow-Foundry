@@ -1,0 +1,415 @@
+{
+  "summergold.drops": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.50858,
+        0,
+        -0.34496
+      ],
+      [
+        0.432,
+        0.21221,
+        0.322
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Windfalls from Summergold   /   Orchard harvest",
+    "dimensions_m": [
+      0.94058,
+      0.21221,
+      0.66696
+    ],
+    "file": "portable/summergold/drops.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Windfalls",
+    "pivot": "ground",
+    "preview": "previews/summergold/drops.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aadd5cc40f27f6f1d7fba8717d7b449adce449802457298cde2d082d7cfbcb79",
+    "sockets_m": {},
+    "source": "source/summergold.py#drops",
+    "style": "stylized-low-poly",
+    "subcategory": "drops",
+    "tags": [
+      "fruit",
+      "drops"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 220,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "summergold.ladder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6125,
+        0.0,
+        -1.0265
+      ],
+      [
+        0.6125,
+        2.5665,
+        0.4995
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.062,
+          0
+        ],
+        "size": [
+          0.873,
+          2.124,
+          0.718
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tripod ladder from Summergold   /   Orchard harvest",
+    "dimensions_m": [
+      1.225,
+      2.5665,
+      1.526
+    ],
+    "file": "portable/summergold/ladder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tripod ladder",
+    "pivot": "ground",
+    "preview": "previews/summergold/ladder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cfb2307c2a591ae3bc0b2e4db5fd6d6b88f2bd5c9b8696f725e973c8d39fa61f",
+    "sockets_m": {},
+    "source": "source/summergold.py#ladder",
+    "style": "stylized-low-poly",
+    "subcategory": "ladder",
+    "tags": [
+      "harvest",
+      "steps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "summergold.mill": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.864,
+        0,
+        -0.864
+      ],
+      [
+        1.234,
+        1.367,
+        0.864
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5905,
+          0
+        ],
+        "size": [
+          1.631,
+          1.181,
+          1.613
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cider mill from Summergold   /   Orchard harvest",
+    "dimensions_m": [
+      2.098,
+      1.367,
+      1.728
+    ],
+    "file": "portable/summergold/mill.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cider mill",
+    "pivot": "ground",
+    "preview": "previews/summergold/mill.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "27227bffa082ece8ec9ebf92dd1510f1265e8bfd7b3110874e5a6fde4c083da5",
+    "sockets_m": {},
+    "source": "source/summergold.py#mill",
+    "style": "stylized-low-poly",
+    "subcategory": "mill",
+    "tags": [
+      "crush",
+      "stone"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "summergold.panniers": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.751,
+        0,
+        -0.33667
+      ],
+      [
+        0.751,
+        0.806,
+        0.33667
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3245,
+          0
+        ],
+        "size": [
+          1.323,
+          0.649,
+          0.65
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pannier baskets from Summergold   /   Orchard harvest",
+    "dimensions_m": [
+      1.502,
+      0.806,
+      0.67334
+    ],
+    "file": "portable/summergold/panniers.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pannier baskets",
+    "pivot": "ground",
+    "preview": "previews/summergold/panniers.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "85e72b60d47ff14c68f62da9938b27345e3b5e9aed128719f67c0227057c0d24",
+    "sockets_m": {},
+    "source": "source/summergold.py#panniers",
+    "style": "stylized-low-poly",
+    "subcategory": "panniers",
+    "tags": [
+      "fruit",
+      "carrier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 652,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "summergold.sort": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.912,
+        0.0,
+        -0.44
+      ],
+      [
+        0.912,
+        1.122,
+        0.44
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.533,
+          0
+        ],
+        "size": [
+          1.798,
+          1.066,
+          0.813
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sorting bench from Summergold   /   Orchard harvest",
+    "dimensions_m": [
+      1.824,
+      1.122,
+      0.88
+    ],
+    "file": "portable/summergold/sort.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sorting bench",
+    "pivot": "ground",
+    "preview": "previews/summergold/sort.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "866c01778efb4ed56ebe26a3a0c0af1dbfce43e75413f5b46bc52bdbe6fc83fe",
+    "sockets_m": {},
+    "source": "source/summergold.py#sort",
+    "style": "stylized-low-poly",
+    "subcategory": "sort",
+    "tags": [
+      "orchard",
+      "grades"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "summergold.tree": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2423,
+        0,
+        -0.90554
+      ],
+      [
+        1.314,
+        3.219,
+        0.869
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9655,
+          0
+        ],
+        "size": [
+          0.308,
+          1.931,
+          0.311
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pear tree from Summergold   /   Orchard harvest",
+    "dimensions_m": [
+      2.5563,
+      3.219,
+      1.77454
+    ],
+    "file": "portable/summergold/tree.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pear tree",
+    "pivot": "ground",
+    "preview": "previews/summergold/tree.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "642eb3d93ffd19a81d6e030782ada33e6e9b2e902cd8eadadc665ed8f82de70a",
+    "sockets_m": {},
+    "source": "source/summergold.py#tree",
+    "style": "stylized-low-poly",
+    "subcategory": "tree",
+    "tags": [
+      "pear",
+      "fruit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 290,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
