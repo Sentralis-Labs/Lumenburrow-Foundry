@@ -201,3 +201,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Thimbleway | source/thimbleway.py | Original AI-assisted sixteen village tailoring, clothing display and dress fitting sprites drawn on a pixel grid with a derived atlas. |
 | Finwake | source/finwake.py, source/mesh.py | Original AI-assisted lantern parade gate, cart, lamps and canopies. |
 | Maskfire | source/maskfire.py, source/mesh.py | Original AI-assisted festival mask workshop and drum fixtures. |
+| Vinebell | source/vinebell.py, source/mesh.py | Original AI-assisted flowering wisteria trees, trellis and hanging racemes. |
+| Arborbend | source/arborbend.py, source/mesh.py | Original AI-assisted modular garden walk, gate and planter furniture. |
