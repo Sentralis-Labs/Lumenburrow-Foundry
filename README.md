@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Leafcourt](showcase/leafcourt-v0.1.0-contact-sheet.png) · [Models](portable/leafcourt) · [Demo](previews/leafcourt/leafcourt-v0.1.0-preview.png) · [Guide](docs/LEAFCOURT.md)
+
+[Larkmaze](showcase/larkmaze-v0.1.0-contact-sheet.png) · [Models](portable/larkmaze) · [Demo](previews/larkmaze/larkmaze-v0.1.0-preview.png) · [Guide](docs/LARKMAZE.md)
+
 [Cragbleat](showcase/cragbleat-v0.1.0-contact-sheet.png) · [Models](portable/cragbleat) · [Demo](previews/cragbleat/cragbleat-v0.1.0-preview.png) · [Guide](docs/CRAGBLEAT.md)
 
 [Droverbell](showcase/droverbell-v0.1.0-contact-sheet.png) · [Models](portable/droverbell) · [Demo](previews/droverbell/droverbell-v0.1.0-preview.png) · [Guide](docs/DROVERBELL.md)
