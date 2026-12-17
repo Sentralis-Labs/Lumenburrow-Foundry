@@ -1,0 +1,463 @@
+{
+  "ogeefall.flying": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4835,
+        0.0,
+        -1.49849
+      ],
+      [
+        0.4835,
+        4.75288,
+        1.648
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.691,
+          1.189
+        ],
+        "size": [
+          0.81,
+          3.382,
+          0.777
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.683,
+          -0.354
+        ],
+        "size": [
+          0.527,
+          1.383,
+          2.275
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flying buttress from Ogeefall   /   Cathedral",
+    "dimensions_m": [
+      0.967,
+      4.75288,
+      3.14649
+    ],
+    "file": "portable/ogeefall/flying.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flying buttress",
+    "pivot": "ground",
+    "preview": "previews/ogeefall/flying.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0122143efa83bac043c43db946ef2cf1477f5c5d5c23d7d6d199f29651068261",
+    "sockets_m": {},
+    "source": "source/ogeefall.py#flying",
+    "style": "stylized-low-poly",
+    "subcategory": "flying",
+    "tags": [
+      "arch",
+      "support"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 196,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ogeefall.gargoyle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.55195,
+        0.0,
+        -0.647
+      ],
+      [
+        0.55556,
+        1.51442,
+        1.0255
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.514,
+          0
+        ],
+        "size": [
+          0.581,
+          1.028,
+          1.305
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stone spout from Ogeefall   /   Cathedral",
+    "dimensions_m": [
+      1.10751,
+      1.51442,
+      1.6725
+    ],
+    "file": "portable/ogeefall/gargoyle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stone spout",
+    "pivot": "ground",
+    "preview": "previews/ogeefall/gargoyle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8ba45966367aaa9723e435f095ccbd4f9503e7f72a4e8dcb780c38ed01b69cbd",
+    "sockets_m": {},
+    "source": "source/ogeefall.py#gargoyle",
+    "style": "stylized-low-poly",
+    "subcategory": "gargoyle",
+    "tags": [
+      "gargoyle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 266,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ogeefall.lancet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.26
+      ],
+      [
+        2.0,
+        5.0,
+        0.3985
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.5,
+          0
+        ],
+        "size": [
+          4,
+          5,
+          0.52
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lancet trio from Ogeefall   /   Cathedral",
+    "dimensions_m": [
+      4.0,
+      5.0,
+      0.6585
+    ],
+    "file": "portable/ogeefall/lancet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lancet trio",
+    "pivot": "ground",
+    "preview": "previews/ogeefall/lancet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cbf07acf9ff8cfdfc95d8bf6c76b847c57be67a800fbff934af95e3189b1b4b4",
+    "sockets_m": {},
+    "source": "source/ogeefall.py#lancet",
+    "style": "stylized-low-poly",
+    "subcategory": "lancet",
+    "tags": [
+      "lead",
+      "glass"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 672,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ogeefall.portal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.342
+      ],
+      [
+        2.0,
+        5.0,
+        0.546
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.516,
+          2.5,
+          0
+        ],
+        "size": [
+          0.968,
+          5,
+          0.818
+        ]
+      },
+      {
+        "center": [
+          1.516,
+          2.5,
+          0
+        ],
+        "size": [
+          0.968,
+          5,
+          0.818
+        ]
+      },
+      {
+        "center": [
+          0,
+          4.238,
+          0
+        ],
+        "size": [
+          2.066,
+          1.524,
+          0.822
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ogee entry from Ogeefall   /   Cathedral",
+    "dimensions_m": [
+      4.0,
+      5.0,
+      0.888
+    ],
+    "file": "portable/ogeefall/portal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ogee entry",
+    "pivot": "ground",
+    "preview": "previews/ogeefall/portal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cbe4638a3220d8b70e2899b09c6bce196225b8d5760b2568ca41cee35ecfd5fd",
+    "sockets_m": {},
+    "source": "source/ogeefall.py#portal",
+    "style": "stylized-low-poly",
+    "subcategory": "portal",
+    "tags": [
+      "cathedral",
+      "door"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ogeefall.rose": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.2685
+      ],
+      [
+        2.0,
+        5.0,
+        0.517
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.5,
+          0
+        ],
+        "size": [
+          4,
+          5,
+          0.547
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rose facade from Ogeefall   /   Cathedral",
+    "dimensions_m": [
+      4.0,
+      5.0,
+      0.7855
+    ],
+    "file": "portable/ogeefall/rose.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rose facade",
+    "pivot": "ground",
+    "preview": "previews/ogeefall/rose.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "efaac2b367b48a9cda3064c4f7706d550d756d6ef7d6f8eeabd9d28d1bcf00eb",
+    "sockets_m": {},
+    "source": "source/ogeefall.py#rose",
+    "style": "stylized-low-poly",
+    "subcategory": "rose",
+    "tags": [
+      "wheel",
+      "window"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ogeefall.spire": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.74158,
+        0,
+        -0.74158
+      ],
+      [
+        0.74158,
+        3.91,
+        0.74158
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.311,
+          0
+        ],
+        "size": [
+          0.977,
+          2.622,
+          0.977
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crocketed pinnacle from Ogeefall   /   Cathedral",
+    "dimensions_m": [
+      1.48316,
+      3.91,
+      1.48316
+    ],
+    "file": "portable/ogeefall/spire.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crocketed pinnacle",
+    "pivot": "ground",
+    "preview": "previews/ogeefall/spire.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "15299a75f81b7e0a1b2c6283e2adc03ea5a445c23887a6e619d0a8387efcfba8",
+    "sockets_m": {},
+    "source": "source/ogeefall.py#spire",
+    "style": "stylized-low-poly",
+    "subcategory": "spire",
+    "tags": [
+      "turret",
+      "finial"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 546,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
