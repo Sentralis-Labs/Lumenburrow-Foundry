@@ -20,3 +20,5 @@ After approval use only the agreed sample from the hosted package in an isolated
 The Committed inventory job uses its own clean checkout for relevant PRs, updates to main and manual runs. Use the post-merge artifact for links pinned to the permanent main commit. It reads the files before any regeneration. Its three-day inventory.json includes commit-specific links, SHA-256 hashes, file sizes, provenance and previously recorded tests. Open the summary to find the collection sheets. Run-specific engine results come from the production jobs. Studio evidence stays separate.
 
 When adding a collection or bumping a pack version, update COLLECTIONS in tools/inventory.py alongside the pack metadata and reviewed sheet. Register derived portable outputs such as the icon atlas separately from standalone asset IDs. Missing or unclaimed portable files fail review.
+
+For new 3D packs, register the folder in MODEL_FOLDERS alongside COLLECTIONS and add a source and production note to PROVENANCE.md. Keep individual catalog and pack provenance complete. A new model collection alone requires no changes to the pack command or shared license notice.
