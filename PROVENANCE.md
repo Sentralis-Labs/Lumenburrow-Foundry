@@ -165,3 +165,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Loomvale | source/loomvale.py | Original AI-assisted sixteen mulberry orchard and silk workshop sprites drawn on a pixel grid with a derived atlas. |
 | Catkinrail | source/catkinrail.py, source/mesh.py | Original AI-assisted treetop line cars and terminal equipment. |
 | Nutletter | source/nutletter.py, source/mesh.py | Original AI-assisted woodland mail sorting room with squirrel carving and leaf signals. |
+| Vaultline | source/vaultline.py, source/mesh.py | Original AI-assisted gymnastics apparatus and a boundary-marked exercise floor. |
+| Matyard | source/matyard.py, source/mesh.py | Original AI-assisted gym support equipment, springboard and awards podium. |
