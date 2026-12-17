@@ -1206,6 +1206,7 @@
 [Fenlit](showcase/fenlit-v0.1.0-contact-sheet.png) · [Sprites](portable/fenlit) · [Godot render](previews/fenlit/fenlit-v0.1.0-showcase.png) · [Setup](docs/FENLIT.md)
 [Tessera](showcase/tessera-v0.1.0-contact-sheet.png) · [Sprites](portable/tessera) · [Godot render](previews/tessera/tessera-v0.1.0-showcase.png) · [Setup](docs/TESSERA.md)
 [Fangroom](showcase/fangroom-v0.1.0-contact-sheet.png) · [Sprites](portable/fangroom) · [Godot render](previews/fangroom/fangroom-v0.1.0-showcase.png) · [Setup](docs/FANGROOM.md)
+[Datewell](showcase/datewell-v0.1.0-contact-sheet.png) · [Sprites](portable/datewell) · [Godot render](previews/datewell/datewell-v0.1.0-showcase.png) · [Setup](docs/DATEWELL.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
