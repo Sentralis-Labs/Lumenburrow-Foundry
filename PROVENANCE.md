@@ -257,3 +257,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Velvetkey | source/velvetkey.py, source/mesh.py | Original AI-assisted matching hotel guest suite furniture and service props. |
 | Tendrilrow | source/tendrilrow.py, source/mesh.py | Original AI-assisted summer vegetable plantings with a walk-through gourd arbor. |
 | Dillhouse | source/dillhouse.py, source/mesh.py | Original AI-assisted farmhouse brining vessels, herbs, preserves and cleaning equipment. |
+| Brassguest | source/brassguest.py | Original AI-assisted sixteen Art Deco city hotel sprites drawn on a pixel grid with a derived atlas. |
