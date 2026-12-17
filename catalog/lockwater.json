@@ -1,0 +1,513 @@
+{
+  "lockwater.bitt": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.305,
+        0.0,
+        -0.285
+      ],
+      [
+        0.305,
+        0.71,
+        0.285
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.355,
+          0
+        ],
+        "size": [
+          0.51,
+          0.71,
+          0.51
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mooring bitt from Lockwater   /   Towpath crossing",
+    "dimensions_m": [
+      0.61,
+      0.71,
+      0.57
+    ],
+    "file": "portable/lockwater/bitt.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mooring bitt",
+    "pivot": "ground",
+    "preview": "previews/lockwater/bitt.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "773e097443cd7a886adaf6ac8f2d761e2cdf47ab5240c8376a703f91261da3b2",
+    "sockets_m": {},
+    "source": "source/lockwater.py#bitt",
+    "style": "stylized-low-poly",
+    "subcategory": "bitt",
+    "tags": [
+      "dock",
+      "rope"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lockwater.bridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.78462
+      ],
+      [
+        2.0,
+        2.12,
+        0.78462
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.96,
+          0
+        ],
+        "size": [
+          4,
+          0.16,
+          1.46
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.5,
+          -0.68
+        ],
+        "size": [
+          3.78,
+          0.93,
+          0.14
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.5,
+          0.68
+        ],
+        "size": [
+          3.78,
+          0.93,
+          0.14
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lock footbridge from Lockwater   /   Towpath crossing",
+    "dimensions_m": [
+      4.0,
+      2.12,
+      1.56924
+    ],
+    "file": "portable/lockwater/bridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lock footbridge",
+    "pivot": "ground",
+    "preview": "previews/lockwater/bridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f4cb523761028263803cfc8a48a0c052cfe5c936f8d307909c147aa8271e8bd8",
+    "sockets_m": {},
+    "source": "source/lockwater.py#bridge",
+    "style": "stylized-low-poly",
+    "subcategory": "bridge",
+    "tags": [
+      "deck",
+      "bridge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 520,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lockwater.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.53,
+        0.0,
+        -0.215
+      ],
+      [
+        2.53,
+        2.345,
+        0.215
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.915,
+          0
+        ],
+        "size": [
+          3,
+          1.83,
+          0.4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paired lock gate from Lockwater   /   Towpath crossing",
+    "dimensions_m": [
+      5.06,
+      2.345,
+      0.43
+    ],
+    "file": "portable/lockwater/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paired lock gate",
+    "pivot": "ground",
+    "preview": "previews/lockwater/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "97b1e10885fb70f1bd8467b065be3168598b6ef898c77813462fae941a25ea6c",
+    "sockets_m": {},
+    "source": "source/lockwater.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "canal",
+      "gate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lockwater.quay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.5
+      ],
+      [
+        1.0,
+        1.04,
+        0.55
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.52,
+          0
+        ],
+        "size": [
+          2,
+          1.04,
+          1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Towpath coping from Lockwater   /   Towpath crossing",
+    "dimensions_m": [
+      2.0,
+      1.04,
+      1.05
+    ],
+    "file": "portable/lockwater/quay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Towpath coping",
+    "pivot": "ground",
+    "preview": "previews/lockwater/quay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "48818265d7e3132a53babce1bbddb9dded25e1c15a5a46e2a04858be835e3192",
+    "sockets_m": {},
+    "source": "source/lockwater.py#quay",
+    "style": "stylized-low-poly",
+    "subcategory": "quay",
+    "tags": [
+      "quay",
+      "wall",
+      "canal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lockwater.steps": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7,
+        0.0,
+        -0.9395
+      ],
+      [
+        0.7,
+        1.86327,
+        0.9395
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08666666666666667,
+          0.775
+        ],
+        "size": [
+          1.36,
+          0.17333333333333334,
+          0.31
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.17333333333333334,
+          0.46499999999999997
+        ],
+        "size": [
+          1.36,
+          0.3466666666666667,
+          0.31
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.26,
+          0.155
+        ],
+        "size": [
+          1.36,
+          0.52,
+          0.31
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.3466666666666667,
+          -0.155
+        ],
+        "size": [
+          1.36,
+          0.6933333333333334,
+          0.31
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.43333333333333335,
+          -0.46499999999999997
+        ],
+        "size": [
+          1.36,
+          0.8666666666666667,
+          0.31
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.52,
+          -0.775
+        ],
+        "size": [
+          1.36,
+          1.04,
+          0.31
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Canal stair from Lockwater   /   Towpath crossing",
+    "dimensions_m": [
+      1.4,
+      1.86327,
+      1.879
+    ],
+    "file": "portable/lockwater/steps.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Canal stair",
+    "pivot": "ground",
+    "preview": "previews/lockwater/steps.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2c3017944897b4bc24f31cc17d4842bc7e3caad6de9939a69c7698820d154bfc",
+    "sockets_m": {},
+    "source": "source/lockwater.py#steps",
+    "style": "stylized-low-poly",
+    "subcategory": "steps",
+    "tags": [
+      "stairs",
+      "access"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lockwater.wheel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.18,
+        0.0,
+        -0.77
+      ],
+      [
+        1.18,
+        2.41,
+        0.77
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.155,
+          0
+        ],
+        "size": [
+          2.32,
+          2.31,
+          0.86
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Overshot wheel from Lockwater   /   Towpath crossing",
+    "dimensions_m": [
+      2.36,
+      2.41,
+      1.54
+    ],
+    "file": "portable/lockwater/wheel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Overshot wheel",
+    "pivot": "ground",
+    "preview": "previews/lockwater/wheel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "07f95fe3d641a4629a43ce33fe29e71ed13da22b87e52d656da7762f0e7f52e0",
+    "sockets_m": {},
+    "source": "source/lockwater.py#wheel",
+    "style": "stylized-low-poly",
+    "subcategory": "wheel",
+    "tags": [
+      "water",
+      "mill"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 660,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
