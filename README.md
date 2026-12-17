@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Pawstation](showcase/pawstation-v0.1.0-contact-sheet.png) · [Models](portable/pawstation) · [Demo](previews/pawstation/pawstation-v0.1.0-preview.png) · [Guide](docs/PAWSTATION.md)
+
+[Froststride](showcase/froststride-v0.1.0-contact-sheet.png) · [Models](portable/froststride) · [Demo](previews/froststride/froststride-v0.1.0-preview.png) · [Guide](docs/FROSTSTRIDE.md)
+
 [Finwax](showcase/finwax-v0.1.0-contact-sheet.png) · [Models](portable/finwax) · [Demo](previews/finwax/finwax-v0.1.0-preview.png) · [Guide](docs/FINWAX.md)
 
 [Tidestrip](showcase/tidestrip-v0.1.0-contact-sheet.png) · [Models](portable/tidestrip) · [Demo](previews/tidestrip/tidestrip-v0.1.0-preview.png) · [Guide](docs/TIDESTRIP.md)
