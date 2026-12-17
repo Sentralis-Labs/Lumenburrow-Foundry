@@ -1,0 +1,427 @@
+{
+  "rayvault.focus": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.621,
+        0,
+        -0.621
+      ],
+      [
+        0.621,
+        1.74,
+        0.621
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7645,
+          0
+        ],
+        "size": [
+          0.912,
+          1.529,
+          0.901
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crystal focus from Rayvault   /   Solar puzzle",
+    "dimensions_m": [
+      1.242,
+      1.74,
+      1.242
+    ],
+    "file": "portable/rayvault/focus.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crystal focus",
+    "pivot": "ground",
+    "preview": "previews/rayvault/focus.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dbc433f6ae90b2dc9492728f0b5922f555bcdeeb7548d71fb7a533c1fafa55d6",
+    "sockets_m": {},
+    "source": "source/rayvault.py#focus",
+    "style": "stylized-low-poly",
+    "subcategory": "focus",
+    "tags": [
+      "light",
+      "source"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 308,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rayvault.prism": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.578,
+        0,
+        -0.578
+      ],
+      [
+        0.578,
+        1.659,
+        0.578
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7865,
+          0
+        ],
+        "size": [
+          0.837,
+          1.573,
+          0.747
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Turning prism from Rayvault   /   Solar puzzle",
+    "dimensions_m": [
+      1.156,
+      1.659,
+      1.156
+    ],
+    "file": "portable/rayvault/prism.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Turning prism",
+    "pivot": "ground",
+    "preview": "previews/rayvault/prism.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "38ecc043a723f8ce8c2e98a5b669e6819a723ef4eda478bb5538f142877658ec",
+    "sockets_m": {},
+    "source": "source/rayvault.py#prism",
+    "style": "stylized-low-poly",
+    "subcategory": "prism",
+    "tags": [
+      "beam",
+      "pivot"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 284,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rayvault.ring": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.886,
+        0,
+        -0.886
+      ],
+      [
+        0.886,
+        0.336,
+        0.886
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.0965,
+          0
+        ],
+        "size": [
+          1.516,
+          0.193,
+          1.513
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rune dial from Rayvault   /   Solar puzzle",
+    "dimensions_m": [
+      1.772,
+      0.336,
+      1.772
+    ],
+    "file": "portable/rayvault/ring.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rune dial",
+    "pivot": "ground",
+    "preview": "previews/rayvault/ring.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9284ccd4acafc2fbeac337aaaf30a81845313b578f3d2940e8d6ba162a55471e",
+    "sockets_m": {},
+    "source": "source/rayvault.py#ring",
+    "style": "stylized-low-poly",
+    "subcategory": "ring",
+    "tags": [
+      "floor",
+      "selector"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 352,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rayvault.shutter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7585,
+        0.0,
+        -0.289
+      ],
+      [
+        0.7585,
+        1.987,
+        0.289
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9355,
+          0
+        ],
+        "size": [
+          1.334,
+          1.871,
+          0.324
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mirror shutter from Rayvault   /   Solar puzzle",
+    "dimensions_m": [
+      1.517,
+      1.987,
+      0.578
+    ],
+    "file": "portable/rayvault/shutter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mirror shutter",
+    "pivot": "ground",
+    "preview": "previews/rayvault/shutter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2c20fe872c28af02235c9feeba5a3ae1087c95de0f8ee50abfe1e5d62491618d",
+    "sockets_m": {},
+    "source": "source/rayvault.py#shutter",
+    "style": "stylized-low-poly",
+    "subcategory": "shutter",
+    "tags": [
+      "reflector"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rayvault.splitter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.489,
+        0,
+        -0.56027
+      ],
+      [
+        0.584,
+        1.636,
+        0.56027
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7355,
+          0
+        ],
+        "size": [
+          0.758,
+          1.471,
+          0.748
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Three way splitter from Rayvault   /   Solar puzzle",
+    "dimensions_m": [
+      1.073,
+      1.636,
+      1.12054
+    ],
+    "file": "portable/rayvault/splitter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Three way splitter",
+    "pivot": "ground",
+    "preview": "previews/rayvault/splitter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5ca6fbeedcc10c8190da79176242450ccc104548f5612359b2c59dc494575f28",
+    "sockets_m": {},
+    "source": "source/rayvault.py#splitter",
+    "style": "stylized-low-poly",
+    "subcategory": "splitter",
+    "tags": [
+      "optical",
+      "hub"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rayvault.sun": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.864,
+        0.0,
+        -0.3855
+      ],
+      [
+        0.864,
+        2.112,
+        0.3855
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9685,
+          0
+        ],
+        "size": [
+          1.291,
+          1.937,
+          0.449
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Solar receiver from Rayvault   /   Solar puzzle",
+    "dimensions_m": [
+      1.728,
+      2.112,
+      0.771
+    ],
+    "file": "portable/rayvault/sun.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Solar receiver",
+    "pivot": "ground",
+    "preview": "previews/rayvault/sun.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ccf2159c646f023ea9de72300649efacffc18073c47bc2fc992656bcc27b498b",
+    "sockets_m": {},
+    "source": "source/rayvault.py#sun",
+    "style": "stylized-low-poly",
+    "subcategory": "sun",
+    "tags": [
+      "sun",
+      "disc"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

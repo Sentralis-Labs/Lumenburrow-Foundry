@@ -1,0 +1,451 @@
+{
+  "pawlkeep.channel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2885,
+        0.0,
+        -1.04101
+      ],
+      [
+        0.2885,
+        0.3396,
+        1.04503
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1295,
+          0
+        ],
+        "size": [
+          0.553,
+          0.259,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chain channel from Pawlkeep   /   Counterweights",
+    "dimensions_m": [
+      0.577,
+      0.3396,
+      2.08604
+    ],
+    "file": "portable/pawlkeep/channel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chain channel",
+    "pivot": "ground",
+    "preview": "previews/pawlkeep/channel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b126f68c31e25cacb2fd5568bc732d52eba08d364df73761cc8305378138f4e3",
+    "sockets_m": {},
+    "source": "source/pawlkeep.py#channel",
+    "style": "stylized-low-poly",
+    "subcategory": "channel",
+    "tags": [
+      "linked",
+      "trench"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 1236,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pawlkeep.door": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.6325,
+        0.0,
+        -0.4745
+      ],
+      [
+        1.6325,
+        4.392,
+        0.70567
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.287,
+          1.671,
+          0
+        ],
+        "size": [
+          0.656,
+          3.342,
+          0.931
+        ]
+      },
+      {
+        "center": [
+          1.287,
+          1.671,
+          0
+        ],
+        "size": [
+          0.656,
+          3.342,
+          0.931
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.31,
+          0
+        ],
+        "size": [
+          2.028,
+          2.16,
+          0.661
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Balance gate from Pawlkeep   /   Counterweights",
+    "dimensions_m": [
+      3.265,
+      4.392,
+      1.18017
+    ],
+    "file": "portable/pawlkeep/door.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Balance gate",
+    "pivot": "ground",
+    "preview": "previews/pawlkeep/door.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0f707b2676c2a2b95e7635ae68554cb17478305fd0849f02227b1d9e3306515d",
+    "sockets_m": {},
+    "source": "source/pawlkeep.py#door",
+    "style": "stylized-low-poly",
+    "subcategory": "door",
+    "tags": [
+      "open",
+      "counterweight"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 532,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pawlkeep.handle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.347,
+        0.0,
+        -0.4405
+      ],
+      [
+        0.336,
+        1.31133,
+        0.58833
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4955,
+          0
+        ],
+        "size": [
+          0.513,
+          0.991,
+          0.744
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reset handle from Pawlkeep   /   Counterweights",
+    "dimensions_m": [
+      0.683,
+      1.31133,
+      1.02883
+    ],
+    "file": "portable/pawlkeep/handle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reset handle",
+    "pivot": "ground",
+    "preview": "previews/pawlkeep/handle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9b81dd942c8a305e938c239b25c53b1dbf21b57be39eba6fe47997da320fc51b",
+    "sockets_m": {},
+    "source": "source/pawlkeep.py#handle",
+    "style": "stylized-low-poly",
+    "subcategory": "handle",
+    "tags": [
+      "lever"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pawlkeep.latch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.56689,
+        0.0,
+        -0.3125
+      ],
+      [
+        0.56689,
+        1.93089,
+        0.35653
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8295,
+          0
+        ],
+        "size": [
+          0.934,
+          1.659,
+          0.559
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pawl stand from Pawlkeep   /   Counterweights",
+    "dimensions_m": [
+      1.13378,
+      1.93089,
+      0.66903
+    ],
+    "file": "portable/pawlkeep/latch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pawl stand",
+    "pivot": "ground",
+    "preview": "previews/pawlkeep/latch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a4cc0949bd795e1660515a3221a2d846e59755ec9ce072cf189e2d20ade60f3c",
+    "sockets_m": {},
+    "source": "source/pawlkeep.py#latch",
+    "style": "stylized-low-poly",
+    "subcategory": "latch",
+    "tags": [
+      "locking",
+      "wheel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 340,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pawlkeep.scales": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.229,
+        0,
+        -0.571
+      ],
+      [
+        1.229,
+        1.69664,
+        0.571
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7115,
+          0
+        ],
+        "size": [
+          2.225,
+          1.423,
+          0.577
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin scales from Pawlkeep   /   Counterweights",
+    "dimensions_m": [
+      2.458,
+      1.69664,
+      1.142
+    ],
+    "file": "portable/pawlkeep/scales.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin scales",
+    "pivot": "ground",
+    "preview": "previews/pawlkeep/scales.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "464269d3d48129c6525da98e8621e99a47789c0778843616bfea64db4a6d406a",
+    "sockets_m": {},
+    "source": "source/pawlkeep.py#scales",
+    "style": "stylized-low-poly",
+    "subcategory": "scales",
+    "tags": [
+      "weigh",
+      "pans"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 428,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pawlkeep.weight": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.263,
+        0,
+        -0.22776
+      ],
+      [
+        0.263,
+        0.62661,
+        0.2615
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2145,
+          0
+        ],
+        "size": [
+          0.377,
+          0.429,
+          0.402
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Keyed mass from Pawlkeep   /   Counterweights",
+    "dimensions_m": [
+      0.526,
+      0.62661,
+      0.48926
+    ],
+    "file": "portable/pawlkeep/weight.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Keyed mass",
+    "pivot": "ground",
+    "preview": "previews/pawlkeep/weight.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "20e5c5d83dc1649a703bb3a321cdc55b3acee301fe2bde0f372ac26f475635a3",
+    "sockets_m": {},
+    "source": "source/pawlkeep.py#weight",
+    "style": "stylized-low-poly",
+    "subcategory": "weight",
+    "tags": [
+      "load",
+      "weight"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "dungeon"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

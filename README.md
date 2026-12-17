@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Pawlkeep](showcase/pawlkeep-v0.1.0-contact-sheet.png) · [Models](portable/pawlkeep) · [Demo](previews/pawlkeep/pawlkeep-v0.1.0-preview.png) · [Guide](docs/PAWLKEEP.md)
+
+[Rayvault](showcase/rayvault-v0.1.0-contact-sheet.png) · [Models](portable/rayvault) · [Demo](previews/rayvault/rayvault-v0.1.0-preview.png) · [Guide](docs/RAYVAULT.md)
+
 [Cocoonhill](showcase/cocoonhill-v0.1.0-contact-sheet.png) · [Models](portable/cocoonhill) · [Demo](previews/cocoonhill/cocoonhill-v0.1.0-preview.png) · [Guide](docs/COCOONHILL.md)
 
 [Paddygold](showcase/paddygold-v0.1.0-contact-sheet.png) · [Models](portable/paddygold) · [Demo](previews/paddygold/paddygold-v0.1.0-preview.png) · [Guide](docs/PADDYGOLD.md)
