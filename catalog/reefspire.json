@@ -1,0 +1,478 @@
+{
+  "reefspire.anemone": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.52541,
+        0,
+        -1.47707
+      ],
+      [
+        1.52541,
+        3.14671,
+        1.49488
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0915,
+          0
+        ],
+        "size": [
+          0.663,
+          2.183,
+          0.681
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Anemone parasol from Reefspire   /   Living streets",
+    "dimensions_m": [
+      3.05082,
+      3.14671,
+      2.97195
+    ],
+    "file": "portable/reefspire/anemone.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Anemone parasol",
+    "pivot": "ground",
+    "preview": "previews/reefspire/anemone.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e9e6898c411f0c7d31344600394f8b55d658666984d0c78a1822809deccd68fa",
+    "sockets_m": {},
+    "source": "source/reefspire.py#anemone",
+    "style": "stylized-low-poly",
+    "subcategory": "anemone",
+    "tags": [
+      "tentacle",
+      "shade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "coastal"
+    ],
+    "triangles": 752,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reefspire.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.994,
+        0,
+        -0.562
+      ],
+      [
+        1.994,
+        3.378,
+        0.698
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.468,
+          1.106,
+          0
+        ],
+        "size": [
+          0.801,
+          2.212,
+          0.811
+        ]
+      },
+      {
+        "center": [
+          1.468,
+          1.106,
+          0
+        ],
+        "size": [
+          0.801,
+          2.212,
+          0.811
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.989,
+          0
+        ],
+        "size": [
+          2.147,
+          0.632,
+          0.655
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Oyster portal from Reefspire   /   Living streets",
+    "dimensions_m": [
+      3.988,
+      3.378,
+      1.26
+    ],
+    "file": "portable/reefspire/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Oyster portal",
+    "pivot": "ground",
+    "preview": "previews/reefspire/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0013d8bff501c4dca072172875dbb639cc024755c0670f83528553a2399a3981",
+    "sockets_m": {},
+    "source": "source/reefspire.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "pearl",
+      "arch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "coastal"
+    ],
+    "triangles": 612,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reefspire.nursery": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.923,
+        0,
+        -0.923
+      ],
+      [
+        0.923,
+        1.385,
+        0.923
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4715,
+          0
+        ],
+        "size": [
+          1.641,
+          0.943,
+          1.636
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pearl nursery from Reefspire   /   Living streets",
+    "dimensions_m": [
+      1.846,
+      1.385,
+      1.846
+    ],
+    "file": "portable/reefspire/nursery.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pearl nursery",
+    "pivot": "ground",
+    "preview": "previews/reefspire/nursery.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5fbd4c572e0072a7d54cdbf7d97c884a72c55a5bf3430999304c21b1996c5a69",
+    "sockets_m": {},
+    "source": "source/reefspire.py#nursery",
+    "style": "stylized-low-poly",
+    "subcategory": "nursery",
+    "tags": [
+      "cultivation",
+      "cups"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "coastal"
+    ],
+    "triangles": 908,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reefspire.shelter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.14133,
+        0,
+        -1.965
+      ],
+      [
+        2.14639,
+        3.56396,
+        1.965
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.213,
+          1.175,
+          0
+        ],
+        "size": [
+          0.624,
+          2.35,
+          0.622
+        ]
+      },
+      {
+        "center": [
+          1.213,
+          1.175,
+          0
+        ],
+        "size": [
+          0.624,
+          2.35,
+          0.622
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.699,
+          0
+        ],
+        "size": [
+          3.509,
+          0.713,
+          2.989
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Coral pavilion from Reefspire   /   Living streets",
+    "dimensions_m": [
+      4.28772,
+      3.56396,
+      3.93
+    ],
+    "file": "portable/reefspire/shelter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Coral pavilion",
+    "pivot": "ground",
+    "preview": "previews/reefspire/shelter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f131c3069b2016b4d14182f9182b9a1f49f7aba0c86071a4cebdeb44d7f13d9f",
+    "sockets_m": {},
+    "source": "source/reefspire.py#shelter",
+    "style": "stylized-low-poly",
+    "subcategory": "shelter",
+    "tags": [
+      "branch",
+      "shelter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "coastal"
+    ],
+    "triangles": 1096,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reefspire.snail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.429,
+        0,
+        -1.45738
+      ],
+      [
+        1.57391,
+        4.06059,
+        1.547
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.4415,
+          0
+        ],
+        "size": [
+          2.552,
+          2.883,
+          2.692
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spiral cottage from Reefspire   /   Living streets",
+    "dimensions_m": [
+      3.00291,
+      4.06059,
+      3.00438
+    ],
+    "file": "portable/reefspire/snail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spiral cottage",
+    "pivot": "ground",
+    "preview": "previews/reefspire/snail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "05ee2970a513fbe2b564e2ad3694c9026d0ffe28ca0858ff5c0aba7e26505eb8",
+    "sockets_m": {},
+    "source": "source/reefspire.py#snail",
+    "style": "stylized-low-poly",
+    "subcategory": "snail",
+    "tags": [
+      "closed",
+      "shell",
+      "house"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "coastal"
+    ],
+    "triangles": 1372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reefspire.walk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.11688,
+        0,
+        -1.0
+      ],
+      [
+        1.1208,
+        1.36652,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4,
+          0
+        ],
+        "size": [
+          2,
+          0.8,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lagoon walk from Reefspire   /   Living streets",
+    "dimensions_m": [
+      2.23768,
+      1.36652,
+      2.0
+    ],
+    "file": "portable/reefspire/walk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lagoon walk",
+    "pivot": "ground",
+    "preview": "previews/reefspire/walk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "361ff9a06aa8a1351974f27d0ebc1a4fff98f8a4fe0447b5225a2c5739fa4d1a",
+    "sockets_m": {},
+    "source": "source/reefspire.py#walk",
+    "style": "stylized-low-poly",
+    "subcategory": "walk",
+    "tags": [
+      "raised",
+      "reef",
+      "path"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "coastal"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

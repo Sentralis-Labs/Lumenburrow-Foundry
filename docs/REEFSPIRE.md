@@ -1,0 +1,7 @@
+# Reefspire · 0.1.0
+
+[Contact sheet](../showcase/reefspire-v0.1.0-contact-sheet.png) · [Demo](../previews/reefspire/reefspire-v0.1.0-preview.png) · [Catalog](../catalog/reefspire.json) · [Recipe](../source/reefspire.py)
+
+Repeat walk sections at 2 m spacing for a 0.8 m deck. Center the portal over the lane. The cottage door is a closed facade.
+
+Import the CC0 GLBs in meters, with +Y up, ground pivots and vertex colors. Add the catalog proxy boxes separately using local centers and full sizes. Layout tuples give author X, depth, elevation and yaw in degrees. In Godot use (X, elevation, −depth). Hosted Blender 5.3.0 renders the collection. Godot 4.8 stable checks geometry, proxy centers and a capsule route. No Studio session or release.

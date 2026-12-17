@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Shellbarter](showcase/shellbarter-v0.1.0-contact-sheet.png) · [Models](portable/shellbarter) · [Demo](previews/shellbarter/shellbarter-v0.1.0-preview.png) · [Guide](docs/SHELLBARTER.md)
+
+[Reefspire](showcase/reefspire-v0.1.0-contact-sheet.png) · [Models](portable/reefspire) · [Demo](previews/reefspire/reefspire-v0.1.0-preview.png) · [Guide](docs/REEFSPIRE.md)
+
 [Bunlane](showcase/bunlane-v0.1.0-contact-sheet.png) · [Models](portable/bunlane) · [Demo](previews/bunlane/bunlane-v0.1.0-preview.png) · [Guide](docs/BUNLANE.md)
 
 [Wrenbrake](showcase/wrenbrake-v0.1.0-contact-sheet.png) · [Models](portable/wrenbrake) · [Demo](previews/wrenbrake/wrenbrake-v0.1.0-preview.png) · [Guide](docs/WRENBRAKE.md)
