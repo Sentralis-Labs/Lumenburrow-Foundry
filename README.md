@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Sedgehide](showcase/sedgehide-v0.1.0-contact-sheet.png) · [Models](portable/sedgehide) · [Demo](previews/sedgehide/sedgehide-v0.1.0-preview.png) · [Guide](docs/SEDGEHIDE.md)
+
 [Barterhall](showcase/barterhall-v0.1.0-contact-sheet.png) · [Models](portable/barterhall) · [Demo](previews/barterhall/barterhall-v0.1.0-preview.png) · [Guide](docs/BARTERHALL.md)
 
 [Seedfoot](showcase/seedfoot-v0.1.0-contact-sheet.png) · [Models](portable/seedfoot) · [Demo](previews/seedfoot/seedfoot-v0.1.0-preview.png) · [Guide](docs/SEEDFOOT.md)
