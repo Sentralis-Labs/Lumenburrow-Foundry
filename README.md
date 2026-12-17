@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Stagfold](showcase/stagfold-v0.1.0-contact-sheet.png) · [Models](portable/stagfold) · [Demo](previews/stagfold/stagfold-v0.1.0-preview.png) · [Guide](docs/STAGFOLD.md)
+
 [Voltrow](showcase/voltrow-v0.1.0-contact-sheet.png) · [Models](portable/voltrow) · [Demo](previews/voltrow/voltrow-v0.1.0-preview.png) · [Guide](docs/VOLTROW.md)
 
 [Winterhaul](showcase/winterhaul-v0.1.0-contact-sheet.png) · [Models](portable/winterhaul) · [Demo](previews/winterhaul/winterhaul-v0.1.0-preview.png) · [Guide](docs/WINTERHAUL.md)
