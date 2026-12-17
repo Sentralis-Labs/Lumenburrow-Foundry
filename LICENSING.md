@@ -332,6 +332,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Bastwood | source/bastwood.py, source/mesh.py | Original AI-assisted linen fiber preparation and finishing tools. |
 | Dovespire | source/dovespire.py, source/mesh.py | Original AI-assisted dovecote tower and pigeon housing equipment. |
 | Quillrun | source/quillrun.py, source/mesh.py | Original AI-assisted pigeon post equipment and coded signals. |
+| Solewick | source/solewick.py, source/mesh.py | Original AI-assisted shoemaking tools, fitting stool and leather stretching frame. |
+| Hidefair | source/hidefair.py, source/mesh.py | Original AI-assisted sandal stall, boot displays and leather goods. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
