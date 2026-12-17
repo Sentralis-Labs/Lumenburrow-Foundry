@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Sunvale](showcase/sunvale-v0.1.0-contact-sheet.png) · [Models](portable/sunvale) · [Demo](previews/sunvale/sunvale-v0.1.0-preview.png) · [Guide](docs/SUNVALE.md)
+
 [Claywick](showcase/claywick-v0.1.0-contact-sheet.png) · [Models](portable/claywick) · [Demo](previews/claywick/claywick-v0.1.0-preview.png) · [Guide](docs/CLAYWICK.md)
 
 [Meadowflight](showcase/meadowflight-v0.1.0-contact-sheet.png) · [Sprite strips](portable/meadowflight) · [Godot frame capture](previews/meadowflight/meadowflight-v0.1.0-showcase.png) · [Animation guide](docs/MEADOWFLIGHT.md)
