@@ -87,3 +87,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Oilmark | source/oilmark.py | Original AI-assisted sixteen orchard and olive oil workshop sprites drawn on a pixel grid with a derived atlas. |
 | Ashmend | source/ashmend.py, source/mesh.py | Original AI-assisted six curtain wall repairs with an elevated path. |
 | Mortarcamp | source/mortarcamp.py, source/mesh.py | Original AI-assisted masonry supplies, hoisting tongs and camp workstations. |
+| Bluebreak | source/bluebreak.py, source/mesh.py | Original AI-assisted six modern tennis surface, barrier and net modules. |
+| Limecourt | source/limecourt.py, source/mesh.py | Original AI-assisted six court furnishings and practice items including a strung racket. |

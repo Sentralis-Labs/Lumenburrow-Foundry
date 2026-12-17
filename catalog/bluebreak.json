@@ -1,0 +1,428 @@
+{
+  "bluebreak.apron": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.75,
+        0.0,
+        -2.97125
+      ],
+      [
+        1.75,
+        0.107,
+        2.97125
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.052,
+          0
+        ],
+        "size": [
+          3.5,
+          0.104,
+          5.9425
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drain strip from Bluebreak   /   Park tennis",
+    "dimensions_m": [
+      3.5,
+      0.107,
+      5.9425
+    ],
+    "file": "portable/bluebreak/apron.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drain strip",
+    "pivot": "ground",
+    "preview": "previews/bluebreak/apron.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5ff78731034dc37362f9fea6304e84653536cd9615038fbca5086fbceef08e00",
+    "sockets_m": {},
+    "source": "source/bluebreak.py#apron",
+    "style": "stylized-low-poly",
+    "subcategory": "apron",
+    "tags": [
+      "sideline",
+      "run"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 588,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bluebreak.back": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -5.5,
+        0.0,
+        -2.7425
+      ],
+      [
+        5.5,
+        0.104,
+        2.7425
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.052,
+          0
+        ],
+        "size": [
+          11,
+          0.104,
+          5.485
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Baseline court from Bluebreak   /   Park tennis",
+    "dimensions_m": [
+      11.0,
+      0.104,
+      5.485
+    ],
+    "file": "portable/bluebreak/back.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Baseline court",
+    "pivot": "ground",
+    "preview": "previews/bluebreak/back.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "90145cd056802def00dee7d9f71de5f430b22b19a3d042ba4bfaf30fce106686",
+    "sockets_m": {},
+    "source": "source/bluebreak.py#back",
+    "style": "stylized-low-poly",
+    "subcategory": "back",
+    "tags": [
+      "rear",
+      "line"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 84,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bluebreak.net": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -6.527,
+        0,
+        -0.127
+      ],
+      [
+        6.527,
+        1.245,
+        0.127
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.555,
+          0
+        ],
+        "size": [
+          12.93,
+          1.11,
+          0.114
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tensioned net from Bluebreak   /   Park tennis",
+    "dimensions_m": [
+      13.054,
+      1.245,
+      0.254
+    ],
+    "file": "portable/bluebreak/net.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tensioned net",
+    "pivot": "ground",
+    "preview": "previews/bluebreak/net.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d65c4c323ee5b818538bcd8dce06bfa6549defe6b8f6ccd67aebf80fb44a701d",
+    "sockets_m": {},
+    "source": "source/bluebreak.py#net",
+    "style": "stylized-low-poly",
+    "subcategory": "net",
+    "tags": [
+      "center",
+      "strap"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 1160,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bluebreak.runout": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -9.0,
+        0.0,
+        -3.0575
+      ],
+      [
+        9.0,
+        0.1035,
+        3.0575
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.052,
+          0
+        ],
+        "size": [
+          18,
+          0.104,
+          6.115
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Runback mat from Bluebreak   /   Park tennis",
+    "dimensions_m": [
+      18.0,
+      0.1035,
+      6.115
+    ],
+    "file": "portable/bluebreak/runout.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Runback mat",
+    "pivot": "ground",
+    "preview": "previews/bluebreak/runout.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "373f1ffd7703a648f4349a8197ee16b100f6a20ae9c80afb468cb0ea6ee1d9e4",
+    "sockets_m": {},
+    "source": "source/bluebreak.py#runout",
+    "style": "stylized-low-poly",
+    "subcategory": "runout",
+    "tags": [
+      "safety",
+      "zone"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bluebreak.screen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.054
+      ],
+      [
+        1.5,
+        3.22,
+        0.054
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.61,
+          0
+        ],
+        "size": [
+          2.998,
+          3.22,
+          0.107
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ball stop from Bluebreak   /   Park tennis",
+    "dimensions_m": [
+      3.0,
+      3.22,
+      0.108
+    ],
+    "file": "portable/bluebreak/screen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ball stop",
+    "pivot": "ground",
+    "preview": "previews/bluebreak/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cbc2f84734b742294b1d25b21fc73c2f72068f49944d982a06241289149a4d72",
+    "sockets_m": {},
+    "source": "source/bluebreak.py#screen",
+    "style": "stylized-low-poly",
+    "subcategory": "screen",
+    "tags": [
+      "wind",
+      "fence"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bluebreak.service": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -5.5,
+        0.0,
+        -3.2
+      ],
+      [
+        5.5,
+        0.104,
+        3.2
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.052,
+          0
+        ],
+        "size": [
+          11,
+          0.104,
+          6.4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Service boxes from Bluebreak   /   Park tennis",
+    "dimensions_m": [
+      11.0,
+      0.104,
+      6.4
+    ],
+    "file": "portable/bluebreak/service.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Service boxes",
+    "pivot": "ground",
+    "preview": "previews/bluebreak/service.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "450197d4b1ed144cc931a308fdd50e75b2db39cf6e15dd63d28f6917bed8ce17",
+    "sockets_m": {},
+    "source": "source/bluebreak.py#service",
+    "style": "stylized-low-poly",
+    "subcategory": "service",
+    "tags": [
+      "forecourt",
+      "line"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 84,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
