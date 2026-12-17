@@ -10,6 +10,8 @@ from tools.rights import check_record
 from tools.validate import png
 
 MODEL_FOLDERS = frozenset("""
+loafkeep
+rimewatch
 postloft
 sealwind
 leafcourt
@@ -129,6 +131,8 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "loafkeep": ("loafkeep.json", "0.1.0"),
+    "rimewatch": ("rimewatch.json", "0.1.0"),
     "postloft": ("postloft.json", "0.1.0"),
     "sealwind": ("sealwind.json", "0.1.0"),
     "mazeglen": ("mazeglen.json", "0.1.0"),
