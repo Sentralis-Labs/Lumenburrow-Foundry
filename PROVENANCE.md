@@ -84,3 +84,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Matstone | source/matstone.py, source/mesh.py | Original AI-assisted stone olive mill, screw press, filling and settling fixtures. |
 | Poolhiss | source/poolhiss.py | Original AI-assisted four thermal cavern animation loops drawn on a pixel grid with a derived atlas. |
 | Peatwalk | source/peatwalk.py | Original AI-assisted sixteen peat and corduroy road tiles drawn on a pixel grid with a derived atlas. |
+| Oilmark | source/oilmark.py | Original AI-assisted sixteen orchard and olive oil workshop sprites drawn on a pixel grid with a derived atlas. |

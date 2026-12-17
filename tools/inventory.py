@@ -124,6 +124,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+oilmark
 peatwalk
 poolhiss
 gatecrowd
@@ -168,6 +169,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "oilmark": ("oilmark.json", "0.1.0"),
     "peatwalk": ("peatwalk.json", "0.1.0"),
     "poolhiss": ("poolhiss.json", "0.1.0"),
     "matstone": ("matstone.json", "0.1.0"),
@@ -1079,6 +1081,9 @@ def audit(base):
     peatwalk = "portable/peatwalk/atlas.png"
     png(peatwalk, (512,32))
     claim(files, peatwalk, "peatwalk atlas")
+    oilmark = "portable/oilmark/atlas.png"
+    png(oilmark, (512,32))
+    claim(files, oilmark, "oilmark atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
