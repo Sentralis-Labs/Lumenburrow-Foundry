@@ -1,0 +1,428 @@
+{
+  "brasswick.belfry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1865,
+        0.0,
+        -0.771
+      ],
+      [
+        1.1865,
+        2.781,
+        0.771
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.309,
+          0
+        ],
+        "size": [
+          2.007,
+          2.618,
+          0.781
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Yard bell from Brasswick   /   Bell casting",
+    "dimensions_m": [
+      2.373,
+      2.781,
+      1.542
+    ],
+    "file": "portable/brasswick/belfry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Yard bell",
+    "pivot": "ground",
+    "preview": "previews/brasswick/belfry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "158fc9e121ad91c1aebc523a6974c16f61ec038ff304b4b18578fc83bb43890f",
+    "sockets_m": {},
+    "source": "source/brasswick.py#belfry",
+    "style": "stylized-low-poly",
+    "subcategory": "belfry",
+    "tags": [
+      "bronze",
+      "clapper"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 600,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brasswick.carriage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.789,
+        0.0,
+        -0.96314
+      ],
+      [
+        0.789,
+        1.1535,
+        0.96314
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.386,
+          0
+        ],
+        "size": [
+          1.452,
+          0.772,
+          1.744
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bell carriage from Brasswick   /   Bell casting",
+    "dimensions_m": [
+      1.578,
+      1.1535,
+      1.92628
+    ],
+    "file": "portable/brasswick/carriage.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bell carriage",
+    "pivot": "ground",
+    "preview": "previews/brasswick/carriage.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "abecf6d820db478226452b891b6f2f4f0cf338980a6a51507a529f07118da352",
+    "sockets_m": {},
+    "source": "source/brasswick.py#carriage",
+    "style": "stylized-low-poly",
+    "subcategory": "carriage",
+    "tags": [
+      "timber",
+      "wheels"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 624,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brasswick.case": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.532,
+        0.0,
+        -0.261
+      ],
+      [
+        0.532,
+        0.711,
+        0.2785
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.312,
+          0
+        ],
+        "size": [
+          1.04,
+          0.624,
+          0.492
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Handbell case from Brasswick   /   Bell casting",
+    "dimensions_m": [
+      1.064,
+      0.711,
+      0.5395
+    ],
+    "file": "portable/brasswick/case.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Handbell case",
+    "pivot": "ground",
+    "preview": "previews/brasswick/case.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d9bec36f51316bc8783c811789a8631d3b9df20c47c1fb2e88af2ddb3eb1ead0",
+    "sockets_m": {},
+    "source": "source/brasswick.py#case",
+    "style": "stylized-low-poly",
+    "subcategory": "case",
+    "tags": [
+      "tuned",
+      "set"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1182,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brasswick.mold": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75303,
+        0,
+        -0.747
+      ],
+      [
+        0.75303,
+        1.398,
+        0.747
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.621,
+          0
+        ],
+        "size": [
+          1.281,
+          1.242,
+          1.288
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Clay casting mold from Brasswick   /   Bell casting",
+    "dimensions_m": [
+      1.50606,
+      1.398,
+      1.494
+    ],
+    "file": "portable/brasswick/mold.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Clay casting mold",
+    "pivot": "ground",
+    "preview": "previews/brasswick/mold.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9a9ce83f6e76ffee9d98979bf5f77b9eca96c47d3976a357aaf4c05723558f4e",
+    "sockets_m": {},
+    "source": "source/brasswick.py#mold",
+    "style": "stylized-low-poly",
+    "subcategory": "mold",
+    "tags": [
+      "bell",
+      "casing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brasswick.tackle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6855,
+        0.0,
+        -0.4445
+      ],
+      [
+        0.6855,
+        1.9665,
+        0.4445
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9505,
+          0
+        ],
+        "size": [
+          1.031,
+          1.901,
+          0.494
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lifting tackle from Brasswick   /   Bell casting",
+    "dimensions_m": [
+      1.371,
+      1.9665,
+      0.889
+    ],
+    "file": "portable/brasswick/tackle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lifting tackle",
+    "pivot": "ground",
+    "preview": "previews/brasswick/tackle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3c1fb9ff02083cb58fcae6161d8bb28a86c45c278e77178b68b3c4d6cd56b280",
+    "sockets_m": {},
+    "source": "source/brasswick.py#tackle",
+    "style": "stylized-low-poly",
+    "subcategory": "tackle",
+    "tags": [
+      "pulley",
+      "hook"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brasswick.tuning": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.727,
+        0.0,
+        -0.312
+      ],
+      [
+        0.727,
+        1.504,
+        0.312
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.712,
+          0
+        ],
+        "size": [
+          1.348,
+          1.424,
+          0.263
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tuning frame from Brasswick   /   Bell casting",
+    "dimensions_m": [
+      1.454,
+      1.504,
+      0.624
+    ],
+    "file": "portable/brasswick/tuning.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tuning frame",
+    "pivot": "ground",
+    "preview": "previews/brasswick/tuning.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fed41acdc376a82d8aa90d3b52b2ba77820b1c8ea9dd5f8ad22902766bce76d0",
+    "sockets_m": {},
+    "source": "source/brasswick.py#tuning",
+    "style": "stylized-low-poly",
+    "subcategory": "tuning",
+    "tags": [
+      "chime",
+      "tubes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 464,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

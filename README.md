@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Brasswick](showcase/brasswick-v0.1.0-contact-sheet.png) · [Models](portable/brasswick) · [Demo](previews/brasswick/brasswick-v0.1.0-preview.png) · [Guide](docs/BRASSWICK.md)
+
 [Kitepark](showcase/kitepark-v0.1.0-contact-sheet.png) · [Models](portable/kitepark) · [Demo](previews/kitepark/kitepark-v0.1.0-preview.png) · [Guide](docs/KITEPARK.md)
 
 [Butterfold](showcase/butterfold-v0.1.0-contact-sheet.png) · [Models](portable/butterfold) · [Demo](previews/butterfold/butterfold-v0.1.0-preview.png) · [Guide](docs/BUTTERFOLD.md)
