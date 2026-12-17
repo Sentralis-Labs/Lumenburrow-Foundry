@@ -1,0 +1,452 @@
+{
+  "fernwick.beanwalk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.15133,
+        0.0,
+        -1.16176
+      ],
+      [
+        1.15133,
+        2.66235,
+        1.1595
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.894,
+          1.041,
+          0
+        ],
+        "size": [
+          0.482,
+          2.082,
+          2.129
+        ]
+      },
+      {
+        "center": [
+          0.894,
+          1.041,
+          0
+        ],
+        "size": [
+          0.482,
+          2.082,
+          2.129
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.349,
+          0
+        ],
+        "size": [
+          1.579,
+          0.567,
+          2.061
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Runner bean tunnel from Fernwick   /   Kitchen garden",
+    "dimensions_m": [
+      2.30266,
+      2.66235,
+      2.32126
+    ],
+    "file": "portable/fernwick/beanwalk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Runner bean tunnel",
+    "pivot": "ground",
+    "preview": "previews/fernwick/beanwalk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3a738de7f66529231029a53f7fa139ef752be94313a79ce88c93e51249d7af04",
+    "sockets_m": {},
+    "source": "source/fernwick.py#beanwalk",
+    "style": "stylized-low-poly",
+    "subcategory": "beanwalk",
+    "tags": [
+      "trellis",
+      "vines"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1412,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fernwick.cloche": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.433,
+        0,
+        -0.433
+      ],
+      [
+        0.433,
+        0.9005,
+        0.433
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.347,
+          0
+        ],
+        "size": [
+          0.731,
+          0.694,
+          0.732
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Seedling cloche from Fernwick   /   Kitchen garden",
+    "dimensions_m": [
+      0.866,
+      0.9005,
+      0.866
+    ],
+    "file": "portable/fernwick/cloche.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Seedling cloche",
+    "pivot": "ground",
+    "preview": "previews/fernwick/cloche.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4d18778e0170f25d4636874873526aaea65260f0a777f011be230281c1abe253",
+    "sockets_m": {},
+    "source": "source/fernwick.py#cloche",
+    "style": "stylized-low-poly",
+    "subcategory": "cloche",
+    "tags": [
+      "glass",
+      "bell"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fernwick.compost": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.658,
+        0.0,
+        -0.5125
+      ],
+      [
+        0.658,
+        1.034,
+        0.5125
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.48,
+          0
+        ],
+        "size": [
+          1.299,
+          0.96,
+          0.988
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Compost screen from Fernwick   /   Kitchen garden",
+    "dimensions_m": [
+      1.316,
+      1.034,
+      1.025
+    ],
+    "file": "portable/fernwick/compost.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Compost screen",
+    "pivot": "ground",
+    "preview": "previews/fernwick/compost.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ea18c2c701135688919b2e872de057f6bb426c78b0107da58a4603708c25af98",
+    "sockets_m": {},
+    "source": "source/fernwick.py#compost",
+    "style": "stylized-low-poly",
+    "subcategory": "compost",
+    "tags": [
+      "slat",
+      "bin"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 440,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fernwick.terrace": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8755,
+        0.0,
+        -0.7685
+      ],
+      [
+        0.8755,
+        0.89321,
+        0.808
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2595,
+          0
+        ],
+        "size": [
+          1.761,
+          0.519,
+          1.529
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Vegetable terraces from Fernwick   /   Kitchen garden",
+    "dimensions_m": [
+      1.751,
+      0.89321,
+      1.5765
+    ],
+    "file": "portable/fernwick/terrace.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Vegetable terraces",
+    "pivot": "ground",
+    "preview": "previews/fernwick/terrace.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "72a61a54e95f171e8e168228f787130b9d9c18fe88a56a03ca313861d5e46e6a",
+    "sockets_m": {},
+    "source": "source/fernwick.py#terrace",
+    "style": "stylized-low-poly",
+    "subcategory": "terrace",
+    "tags": [
+      "carrots",
+      "tomato"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 984,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fernwick.tools": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.901,
+        0.0,
+        -0.3705
+      ],
+      [
+        0.901,
+        2.25446,
+        0.448
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0355,
+          0
+        ],
+        "size": [
+          1.528,
+          2.071,
+          0.366
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tool lean-to from Fernwick   /   Kitchen garden",
+    "dimensions_m": [
+      1.802,
+      2.25446,
+      0.8185
+    ],
+    "file": "portable/fernwick/tools.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tool lean-to",
+    "pivot": "ground",
+    "preview": "previews/fernwick/tools.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1a944f1d67d5ca799be6c8108ef6a836294d66a2b4e0409df7aeb048bc8fbf70",
+    "sockets_m": {},
+    "source": "source/fernwick.py#tools",
+    "style": "stylized-low-poly",
+    "subcategory": "tools",
+    "tags": [
+      "fork",
+      "spade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fernwick.watercart": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3808,
+        0.0,
+        -0.8601
+      ],
+      [
+        0.3808,
+        1.17,
+        0.764
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5535,
+          0
+        ],
+        "size": [
+          0.747,
+          1.107,
+          1.139
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Watering barrow from Fernwick   /   Kitchen garden",
+    "dimensions_m": [
+      0.7616,
+      1.17,
+      1.6241
+    ],
+    "file": "portable/fernwick/watercart.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Watering barrow",
+    "pivot": "ground",
+    "preview": "previews/fernwick/watercart.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8e5a83ac8b43675c75a972cee693f828ba29649decfc282f321205c3f37f6cf4",
+    "sockets_m": {},
+    "source": "source/fernwick.py#watercart",
+    "style": "stylized-low-poly",
+    "subcategory": "watercart",
+    "tags": [
+      "cistern",
+      "cart"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
