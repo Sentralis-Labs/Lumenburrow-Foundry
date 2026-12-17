@@ -1,0 +1,428 @@
+{
+  "leafpress.display": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.921,
+        0.0,
+        -0.3445
+      ],
+      [
+        0.921,
+        1.856,
+        0.3445
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8925,
+          0
+        ],
+        "size": [
+          1.621,
+          1.785,
+          0.153
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Broadside board from Leafpress   /   Printing stall",
+    "dimensions_m": [
+      1.842,
+      1.856,
+      0.689
+    ],
+    "file": "portable/leafpress/display.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Broadside board",
+    "pivot": "ground",
+    "preview": "previews/leafpress/display.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "211aaec0602d6ebf332379e3a5ecd230dd9a20ef3297adbdb4d766f980dc3961",
+    "sockets_m": {},
+    "source": "source/leafpress.py#display",
+    "style": "stylized-low-poly",
+    "subcategory": "display",
+    "tags": [
+      "printed",
+      "signs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "leafpress.drying": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3425,
+        0.0,
+        -0.2445
+      ],
+      [
+        1.3425,
+        1.778,
+        0.2445
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8325,
+          0
+        ],
+        "size": [
+          2.461,
+          1.665,
+          0.083
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drying line from Leafpress   /   Printing stall",
+    "dimensions_m": [
+      2.685,
+      1.778,
+      0.489
+    ],
+    "file": "portable/leafpress/drying.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drying line",
+    "pivot": "ground",
+    "preview": "previews/leafpress/drying.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1be695c5620c09bf488768f301c7bd7214acbc11f7d6d66393d475738d75e292",
+    "sockets_m": {},
+    "source": "source/leafpress.py#drying",
+    "style": "stylized-low-poly",
+    "subcategory": "drying",
+    "tags": [
+      "hung",
+      "sheets"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 304,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "leafpress.press": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.888,
+        0.0,
+        -0.5575
+      ],
+      [
+        0.888,
+        2.128,
+        0.5575
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9425,
+          0
+        ],
+        "size": [
+          1.317,
+          1.885,
+          0.979
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Screw press from Leafpress   /   Printing stall",
+    "dimensions_m": [
+      1.776,
+      2.128,
+      1.115
+    ],
+    "file": "portable/leafpress/press.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Screw press",
+    "pivot": "ground",
+    "preview": "previews/leafpress/press.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "adc390bb80117a32c19f33296157c3d515a8dae0bfd487cc53b40f54d764902a",
+    "sockets_m": {},
+    "source": "source/leafpress.py#press",
+    "style": "stylized-low-poly",
+    "subcategory": "press",
+    "tags": [
+      "printing",
+      "platen"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "leafpress.pulp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4725,
+        0.0,
+        -0.3495
+      ],
+      [
+        0.4735,
+        0.712,
+        0.3385
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.347,
+          0
+        ],
+        "size": [
+          0.932,
+          0.694,
+          0.661
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fiber bundles from Leafpress   /   Printing stall",
+    "dimensions_m": [
+      0.946,
+      0.712,
+      0.688
+    ],
+    "file": "portable/leafpress/pulp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fiber bundles",
+    "pivot": "ground",
+    "preview": "previews/leafpress/pulp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fb3ffbe1fe0ac52e21c91ce59343d6f9a32e47cdc5d95ca8e15d3be4caa0bb23",
+    "sockets_m": {},
+    "source": "source/leafpress.py#pulp",
+    "style": "stylized-low-poly",
+    "subcategory": "pulp",
+    "tags": [
+      "pulp",
+      "bales"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "leafpress.table": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.942,
+        0.0,
+        -0.449
+      ],
+      [
+        0.942,
+        1.0095,
+        0.449
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4585,
+          0
+        ],
+        "size": [
+          1.852,
+          0.917,
+          0.875
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pamphlet table from Leafpress   /   Printing stall",
+    "dimensions_m": [
+      1.884,
+      1.0095,
+      0.898
+    ],
+    "file": "portable/leafpress/table.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pamphlet table",
+    "pivot": "ground",
+    "preview": "previews/leafpress/table.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c157b20060c272b3df3d0618b0f1b59f616251a4e60872e626a232aa70ef53c5",
+    "sockets_m": {},
+    "source": "source/leafpress.py#table",
+    "style": "stylized-low-poly",
+    "subcategory": "table",
+    "tags": [
+      "books",
+      "stall"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "leafpress.vat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7315,
+        0.0,
+        -0.4425
+      ],
+      [
+        0.7315,
+        1.19644,
+        0.4425
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.282,
+          0
+        ],
+        "size": [
+          1.413,
+          0.564,
+          0.839
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pulp vat from Leafpress   /   Printing stall",
+    "dimensions_m": [
+      1.463,
+      1.19644,
+      0.885
+    ],
+    "file": "portable/leafpress/vat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pulp vat",
+    "pivot": "ground",
+    "preview": "previews/leafpress/vat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2d5c09337a1e6600cd970d9ff3c5d69b38f5eed7c9e6031dd6d62e125b20328f",
+    "sockets_m": {},
+    "source": "source/leafpress.py#vat",
+    "style": "stylized-low-poly",
+    "subcategory": "vat",
+    "tags": [
+      "paper",
+      "mould"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 152,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
