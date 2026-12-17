@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Shellfair](showcase/shellfair-v0.1.0-contact-sheet.png) · [Models](portable/shellfair) · [Demo](previews/shellfair/shellfair-v0.1.0-preview.png) · [Guide](docs/SHELLFAIR.md)
+
+[Reednest](showcase/reednest-v0.1.0-contact-sheet.png) · [Models](portable/reednest) · [Demo](previews/reednest/reednest-v0.1.0-preview.png) · [Guide](docs/REEDNEST.md)
+
 [Cutgalley](showcase/cutgalley-v0.1.0-contact-sheet.png) · [Models](portable/cutgalley) · [Demo](previews/cutgalley/cutgalley-v0.1.0-preview.png) · [Guide](docs/CUTGALLEY.md)
 
 [Rushcabin](showcase/rushcabin-v0.1.0-contact-sheet.png) · [Models](portable/rushcabin) · [Demo](previews/rushcabin/rushcabin-v0.1.0-preview.png) · [Guide](docs/RUSHCABIN.md)
