@@ -1,0 +1,630 @@
+{
+  "reedspire.base": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.72544,
+        0,
+        -2.72544
+      ],
+      [
+        2.72544,
+        0.813,
+        2.72544
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4065,
+          0
+        ],
+        "size": [
+          5.381,
+          0.813,
+          2.191
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.4065,
+          -1.298
+        ],
+        "size": [
+          4.94,
+          0.813,
+          0.405
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.4065,
+          -1.703
+        ],
+        "size": [
+          4.130000000000001,
+          0.813,
+          0.405
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.4065,
+          -2.108
+        ],
+        "size": [
+          3.3200000000000003,
+          0.813,
+          0.405
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.4065,
+          -2.513
+        ],
+        "size": [
+          2.5100000000000002,
+          0.813,
+          0.405
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.4065,
+          1.298
+        ],
+        "size": [
+          4.94,
+          0.813,
+          0.405
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.4065,
+          1.703
+        ],
+        "size": [
+          4.130000000000001,
+          0.813,
+          0.405
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.4065,
+          2.108
+        ],
+        "size": [
+          3.3200000000000003,
+          0.813,
+          0.405
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.4065,
+          2.513
+        ],
+        "size": [
+          2.5100000000000002,
+          0.813,
+          0.405
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Island podium from Reedspire   /   Pagoda",
+    "dimensions_m": [
+      5.45088,
+      0.813,
+      5.45088
+    ],
+    "file": "portable/reedspire/base.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Island podium",
+    "pivot": "ground",
+    "preview": "previews/reedspire/base.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d9112de5f37451b7fe9c14c66cf357b37f47ccac5c94a4c311ecf068d96b9fdb",
+    "sockets_m": {},
+    "source": "source/reedspire.py#base",
+    "style": "stylized-low-poly",
+    "subcategory": "base",
+    "tags": [
+      "octagon",
+      "platform"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedspire.eaves": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.5898,
+        0,
+        -3.59705
+      ],
+      [
+        3.5995,
+        1.44095,
+        3.59705
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Swept tier from Reedspire   /   Pagoda",
+    "dimensions_m": [
+      7.1893,
+      1.44095,
+      7.1941
+    ],
+    "file": "portable/reedspire/eaves.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Swept tier",
+    "pivot": "ground",
+    "preview": "previews/reedspire/eaves.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3fcd2050d06dd1f366049098e6901484dd64bcb59d8399ba6318eab32fa78eee",
+    "sockets_m": {},
+    "source": "source/reedspire.py#eaves",
+    "style": "stylized-low-poly",
+    "subcategory": "eaves",
+    "tags": [
+      "pagoda",
+      "roof"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1148,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedspire.finial": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.411,
+        0,
+        -0.39088
+      ],
+      [
+        0.411,
+        1.256,
+        0.39088
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Tiered spire from Reedspire   /   Pagoda",
+    "dimensions_m": [
+      0.822,
+      1.256,
+      0.78176
+    ],
+    "file": "portable/reedspire/finial.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tiered spire",
+    "pivot": "ground",
+    "preview": "previews/reedspire/finial.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "182106ac3db23307f529692e15889daff9f7b407629c5cee40c335116cfbefcc",
+    "sockets_m": {},
+    "source": "source/reedspire.py#finial",
+    "style": "stylized-low-poly",
+    "subcategory": "finial",
+    "tags": [
+      "roof",
+      "crown"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 376,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedspire.frame": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.48928,
+        0,
+        -2.49628
+      ],
+      [
+        2.48928,
+        3.018,
+        2.49628
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          2.2662764932501864,
+          1.416,
+          -0.9387224595915652
+        ],
+        "size": [
+          0.28,
+          2.832,
+          0.28
+        ]
+      },
+      {
+        "center": [
+          0.9387224595915653,
+          1.416,
+          -2.2662764932501864
+        ],
+        "size": [
+          0.28,
+          2.832,
+          0.28
+        ]
+      },
+      {
+        "center": [
+          -0.9387224595915651,
+          1.416,
+          -2.2662764932501864
+        ],
+        "size": [
+          0.28,
+          2.832,
+          0.28
+        ]
+      },
+      {
+        "center": [
+          -2.2662764932501864,
+          1.416,
+          -0.9387224595915654
+        ],
+        "size": [
+          0.28,
+          2.832,
+          0.28
+        ]
+      },
+      {
+        "center": [
+          -2.2662764932501864,
+          1.416,
+          0.9387224595915649
+        ],
+        "size": [
+          0.28,
+          2.832,
+          0.28
+        ]
+      },
+      {
+        "center": [
+          -0.9387224595915665,
+          1.416,
+          2.2662764932501855
+        ],
+        "size": [
+          0.28,
+          2.832,
+          0.28
+        ]
+      },
+      {
+        "center": [
+          0.9387224595915657,
+          1.416,
+          2.266276493250186
+        ],
+        "size": [
+          0.28,
+          2.832,
+          0.28
+        ]
+      },
+      {
+        "center": [
+          2.2662764932501855,
+          1.416,
+          0.9387224595915666
+        ],
+        "size": [
+          0.28,
+          2.832,
+          0.28
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Vermilion posts from Reedspire   /   Pagoda",
+    "dimensions_m": [
+      4.97856,
+      3.018,
+      4.99256
+    ],
+    "file": "portable/reedspire/frame.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Vermilion posts",
+    "pivot": "ground",
+    "preview": "previews/reedspire/frame.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "49a052b270032c36c8fe2982a0e0ab080c808910f0cb3d51cceff80658c36318",
+    "sockets_m": {},
+    "source": "source/reedspire.py#frame",
+    "style": "stylized-low-poly",
+    "subcategory": "frame",
+    "tags": [
+      "pillar",
+      "ring"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1308,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedspire.rail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.869,
+        0.0,
+        -0.08677
+      ],
+      [
+        0.869,
+        0.993,
+        0.08677
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.436,
+          0
+        ],
+        "size": [
+          1.731,
+          0.872,
+          0.113
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cross lattice from Reedspire   /   Pagoda",
+    "dimensions_m": [
+      1.738,
+      0.993,
+      0.17354
+    ],
+    "file": "portable/reedspire/rail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cross lattice",
+    "pivot": "ground",
+    "preview": "previews/reedspire/rail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9bc6eada4c78c652121d1c17628d3e9d795e700e32cc993d398bd3572fa4fbfe",
+    "sockets_m": {},
+    "source": "source/reedspire.py#rail",
+    "style": "stylized-low-poly",
+    "subcategory": "rail",
+    "tags": [
+      "lacquer",
+      "rail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 222,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedspire.steps": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8865,
+        0.0,
+        -0.8425
+      ],
+      [
+        0.8865,
+        0.895,
+        0.8425
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.0813,
+          0.674
+        ],
+        "size": [
+          1.622,
+          0.1626,
+          0.337
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.1626,
+          0.337
+        ],
+        "size": [
+          1.622,
+          0.3252,
+          0.337
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.2439,
+          0.0
+        ],
+        "size": [
+          1.622,
+          0.4878,
+          0.337
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.3252,
+          -0.337
+        ],
+        "size": [
+          1.622,
+          0.6504,
+          0.337
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.4065,
+          -0.674
+        ],
+        "size": [
+          1.622,
+          0.813,
+          0.337
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Entry flight from Reedspire   /   Pagoda",
+    "dimensions_m": [
+      1.773,
+      0.895,
+      1.685
+    ],
+    "file": "portable/reedspire/steps.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Entry flight",
+    "pivot": "ground",
+    "preview": "previews/reedspire/steps.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3edb75b7532db47f82492e8af6c970e600127f45287acd56ef43509dbf6c46e9",
+    "sockets_m": {},
+    "source": "source/reedspire.py#steps",
+    "style": "stylized-low-poly",
+    "subcategory": "steps",
+    "tags": [
+      "stone",
+      "stair"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
