@@ -1,0 +1,415 @@
+{
+  "foxrelay.board": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7935,
+        0.0,
+        -0.306
+      ],
+      [
+        0.7935,
+        1.917,
+        0.306
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.933,
+          0
+        ],
+        "size": [
+          1.372,
+          1.866,
+          0.187
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dispatch board from Foxrelay   /   Coach station",
+    "dimensions_m": [
+      1.587,
+      1.917,
+      0.612
+    ],
+    "file": "portable/foxrelay/board.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dispatch board",
+    "pivot": "ground",
+    "preview": "previews/foxrelay/board.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9d6be939d890c7a4ff5efeff1d6d7d596e68ef8f4feb33a40bf6f071ce4b7383",
+    "sockets_m": {},
+    "source": "source/foxrelay.py#board",
+    "style": "stylized-low-poly",
+    "subcategory": "board",
+    "tags": [
+      "schedule",
+      "notices"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "foxrelay.harness": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.516,
+        0.0,
+        -0.274
+      ],
+      [
+        0.516,
+        1.61,
+        0.274
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7395,
+          0
+        ],
+        "size": [
+          0.923,
+          1.479,
+          0.343
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Harness stand from Foxrelay   /   Coach station",
+    "dimensions_m": [
+      1.032,
+      1.61,
+      0.548
+    ],
+    "file": "portable/foxrelay/harness.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Harness stand",
+    "pivot": "ground",
+    "preview": "previews/foxrelay/harness.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "934625baea1334b9c622e205979e95184206239bb4cd6e053c294a064f98e477",
+    "sockets_m": {},
+    "source": "source/foxrelay.py#harness",
+    "style": "stylized-low-poly",
+    "subcategory": "harness",
+    "tags": [
+      "tack",
+      "leather"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "foxrelay.hitch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1335,
+        0.0,
+        -0.1325
+      ],
+      [
+        1.1335,
+        1.445,
+        0.1325
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.588,
+          0
+        ],
+        "size": [
+          2.16,
+          1.176,
+          0.241
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hitch rail from Foxrelay   /   Coach station",
+    "dimensions_m": [
+      2.267,
+      1.445,
+      0.265
+    ],
+    "file": "portable/foxrelay/hitch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hitch rail",
+    "pivot": "ground",
+    "preview": "previews/foxrelay/hitch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b59b2df21fedaade9de2c0454945c7d86a99cd1cb20974813c5e791d7a6064bd",
+    "sockets_m": {},
+    "source": "source/foxrelay.py#hitch",
+    "style": "stylized-low-poly",
+    "subcategory": "hitch",
+    "tags": [
+      "horse",
+      "tether"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 556,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "foxrelay.lamp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.216,
+        0,
+        -0.242
+      ],
+      [
+        0.216,
+        0.755,
+        0.216
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Carriage lamp from Foxrelay   /   Coach station",
+    "dimensions_m": [
+      0.432,
+      0.755,
+      0.458
+    ],
+    "file": "portable/foxrelay/lamp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Carriage lamp",
+    "pivot": "ground",
+    "preview": "previews/foxrelay/lamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "67df8e3227540aad0e1d36ee54ad843d86992cac3bbaf3662c8062d289c9ec2d",
+    "sockets_m": {},
+    "source": "source/foxrelay.py#lamp",
+    "style": "stylized-low-poly",
+    "subcategory": "lamp",
+    "tags": [
+      "lantern",
+      "bracket"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 196,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "foxrelay.toll": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.141,
+        0.0,
+        -1.069
+      ],
+      [
+        1.141,
+        3.395,
+        1.069
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.468,
+          0
+        ],
+        "size": [
+          1.786,
+          2.936,
+          1.642
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Road tollhouse from Foxrelay   /   Coach station",
+    "dimensions_m": [
+      2.282,
+      3.395,
+      2.138
+    ],
+    "file": "portable/foxrelay/toll.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Road tollhouse",
+    "pivot": "ground",
+    "preview": "previews/foxrelay/toll.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "de3395cdcafad81972732cdcd5fb4ba555738e62b6bb420e82954d3e3e8fad17",
+    "sockets_m": {},
+    "source": "source/foxrelay.py#toll",
+    "style": "stylized-low-poly",
+    "subcategory": "toll",
+    "tags": [
+      "counter",
+      "shelter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "foxrelay.trolley": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.605,
+        0.0,
+        -1.10418
+      ],
+      [
+        0.605,
+        1.08,
+        0.6395
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4975,
+          0
+        ],
+        "size": [
+          1.061,
+          0.995,
+          1.268
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Luggage trolley from Foxrelay   /   Coach station",
+    "dimensions_m": [
+      1.21,
+      1.08,
+      1.74368
+    ],
+    "file": "portable/foxrelay/trolley.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Luggage trolley",
+    "pivot": "ground",
+    "preview": "previews/foxrelay/trolley.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1659a0cdad373e14ad0d53c4277476f8a36a901e883365b1431ea988ef1e34b8",
+    "sockets_m": {},
+    "source": "source/foxrelay.py#trolley",
+    "style": "stylized-low-poly",
+    "subcategory": "trolley",
+    "tags": [
+      "bags",
+      "handtruck"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
