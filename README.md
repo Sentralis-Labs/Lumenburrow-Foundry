@@ -773,6 +773,7 @@
 [Gearfield](showcase/gearfield-v0.1.0-contact-sheet.png) · [Sprites](portable/gearfield) · [Godot render](previews/gearfield/gearfield-v0.1.0-showcase.png) · [Setup](docs/GEARFIELD.md)
 [Glintbug](showcase/glintbug-v0.1.0-contact-sheet.png) · [Sprites](portable/glintbug) · [Godot render](previews/glintbug/glintbug-v0.1.0-showcase.png) · [Setup](docs/GLINTBUG.md)
 [Cacheglow](showcase/cacheglow-v0.1.0-contact-sheet.png) · [Sprites](portable/cacheglow) · [Godot render](previews/cacheglow/cacheglow-v0.1.0-showcase.png) · [Setup](docs/CACHEGLOW.md)
+[Sunward](showcase/sunward-v0.1.0-contact-sheet.png) · [Sprites](portable/sunward) · [Godot render](previews/sunward/sunward-v0.1.0-showcase.png) · [Setup](docs/SUNWARD.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)

@@ -105,6 +105,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Gearfield | source/gearfield.py | Original AI-assisted four animated farm machines drawn on a pixel grid with a derived atlas. |
 | Glintbug | source/glintbug.py | Original AI-assisted stylized forest beetles, moths and other insects drawn on a pixel grid with a derived atlas. |
 | Cacheglow | source/cacheglow.py | Original AI-assisted four original treasure reveal sequences drawn on a pixel grid with a derived atlas. |
+| Sunward | source/sunward.py | Original AI-assisted sixteen original ancient tomb guardian sprites drawn on a pixel grid with a derived atlas. |
 | Pantry Row | source/pantry.py | Original AI-assisted provisions drawn on a pixel grid with a derived atlas. |
 | Bookhaven | source/bookhaven.py, source/mesh.py | Original AI-assisted library furnishings in walnut and brass. |
 | Gilden | source/gilden.py, source/mesh.py | Original AI-assisted modular shop facades. |
