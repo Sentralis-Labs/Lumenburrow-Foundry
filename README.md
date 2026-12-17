@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Bellmoor](showcase/bellmoor-v0.1.0-contact-sheet.png) · [Models](portable/bellmoor) · [Demo](previews/bellmoor/bellmoor-v0.1.0-preview.png) · [Guide](docs/BELLMOOR.md)
+
+[Cloudmedusa](showcase/cloudmedusa-v0.1.0-contact-sheet.png) · [Models](portable/cloudmedusa) · [Demo](previews/cloudmedusa/cloudmedusa-v0.1.0-preview.png) · [Guide](docs/CLOUDMEDUSA.md)
+
 [Teaweald](showcase/teaweald-v0.1.0-contact-sheet.png) · [Models](portable/teaweald) · [Demo](previews/teaweald/teaweald-v0.1.0-preview.png) · [Guide](docs/TEAWEALD.md)
 
 [Leafstep](showcase/leafstep-v0.1.0-contact-sheet.png) · [Models](portable/leafstep) · [Demo](previews/leafstep/leafstep-v0.1.0-preview.png) · [Guide](docs/LEAFSTEP.md)
