@@ -424,6 +424,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Shellfair | source/shellfair.py, source/mesh.py | Original AI-assisted farm egg seller stand, grading and candling equipment. |
 | Emberbirch | source/emberbirch.py, source/mesh.py | Original AI-assisted snow roof sauna and sauna room equipment. |
 | Opalrime | source/opalrime.py, source/mesh.py | Original AI-assisted travertine spring terraces and ice formations. |
+| Velvetake | source/velvetake.py, source/mesh.py | Original AI-assisted recording booth, condenser microphone and mixing room hardware. |
+| Groovefold | source/groovefold.py, source/mesh.py | Original AI-assisted record store bins, listening booth, abstract album covers and playback equipment. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
