@@ -1,0 +1,464 @@
+{
+  "jessvale.blind": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.256,
+        0.0,
+        -0.909
+      ],
+      [
+        1.256,
+        2.60708,
+        0.909
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.991,
+          1.074,
+          0
+        ],
+        "size": [
+          0.138,
+          2.148,
+          1.413
+        ]
+      },
+      {
+        "center": [
+          0.991,
+          1.074,
+          0
+        ],
+        "size": [
+          0.138,
+          2.148,
+          1.413
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.116,
+          -0.669
+        ],
+        "size": [
+          1.911,
+          2.232,
+          0.117
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.317,
+          0
+        ],
+        "size": [
+          2.498,
+          0.434,
+          1.817
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Weather shelter from Jessvale   /   Falconry yard",
+    "dimensions_m": [
+      2.512,
+      2.60708,
+      1.818
+    ],
+    "file": "portable/jessvale/blind.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Weather shelter",
+    "pivot": "ground",
+    "preview": "previews/jessvale/blind.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1d2cf51d3e0bb8857144266fc195bd7cc6a43013d25ea65807d36cd9db75a87a",
+    "sockets_m": {},
+    "source": "source/jessvale.py#blind",
+    "style": "stylized-low-poly",
+    "subcategory": "blind",
+    "tags": [
+      "slatted",
+      "blind"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "jessvale.block": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.399,
+        0,
+        -0.37947
+      ],
+      [
+        0.399,
+        1.026,
+        0.37947
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4535,
+          0
+        ],
+        "size": [
+          0.551,
+          0.907,
+          0.558
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Block perch from Jessvale   /   Falconry yard",
+    "dimensions_m": [
+      0.798,
+      1.026,
+      0.75894
+    ],
+    "file": "portable/jessvale/block.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Block perch",
+    "pivot": "ground",
+    "preview": "previews/jessvale/block.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "08ca22b21cd627bdc42f5fa0796c7e6dcdf3466eeb029174c861f08e8192a1ed",
+    "sockets_m": {},
+    "source": "source/jessvale.py#block",
+    "style": "stylized-low-poly",
+    "subcategory": "block",
+    "tags": [
+      "post",
+      "turf"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "jessvale.bow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.68,
+        0.0,
+        -0.2635
+      ],
+      [
+        0.68,
+        0.78354,
+        0.2635
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3365,
+          0
+        ],
+        "size": [
+          1.146,
+          0.673,
+          0.362
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bow perch from Jessvale   /   Falconry yard",
+    "dimensions_m": [
+      1.36,
+      0.78354,
+      0.527
+    ],
+    "file": "portable/jessvale/bow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bow perch",
+    "pivot": "ground",
+    "preview": "previews/jessvale/bow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9b4162b7a8df8f2bdda29b91ba9a600e6ff92b55dabeac56d83b4bf25abc6d91",
+    "sockets_m": {},
+    "source": "source/jessvale.py#bow",
+    "style": "stylized-low-poly",
+    "subcategory": "bow",
+    "tags": [
+      "arch",
+      "rest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "jessvale.gloves": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.594,
+        0.0,
+        -0.2375
+      ],
+      [
+        0.594,
+        1.448,
+        0.2375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6925,
+          0
+        ],
+        "size": [
+          1.066,
+          1.385,
+          0.253
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Glove rack from Jessvale   /   Falconry yard",
+    "dimensions_m": [
+      1.188,
+      1.448,
+      0.475
+    ],
+    "file": "portable/jessvale/gloves.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Glove rack",
+    "pivot": "ground",
+    "preview": "previews/jessvale/gloves.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "83926a0ac544c8c55dec887af69a3315211e3b8a7ad089c2188252ebc725f372",
+    "sockets_m": {},
+    "source": "source/jessvale.py#gloves",
+    "style": "stylized-low-poly",
+    "subcategory": "gloves",
+    "tags": [
+      "leather",
+      "gauntlets"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 268,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "jessvale.hoods": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5605,
+        0.0,
+        -0.23
+      ],
+      [
+        0.5605,
+        1.178,
+        0.23
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4535,
+          0
+        ],
+        "size": [
+          1.076,
+          0.907,
+          0.431
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hood display from Jessvale   /   Falconry yard",
+    "dimensions_m": [
+      1.121,
+      1.178,
+      0.46
+    ],
+    "file": "portable/jessvale/hoods.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hood display",
+    "pivot": "ground",
+    "preview": "previews/jessvale/hoods.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6881a667f52fb590581aa8e1f8707281a56bc848115d02f9ce1eed83e9051ec3",
+    "sockets_m": {},
+    "source": "source/jessvale.py#hoods",
+    "style": "stylized-low-poly",
+    "subcategory": "hoods",
+    "tags": [
+      "headgear",
+      "stands"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 546,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "jessvale.scales": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.588,
+        0.0,
+        -0.357
+      ],
+      [
+        0.588,
+        1.45059,
+        0.357
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6485,
+          0
+        ],
+        "size": [
+          1.093,
+          1.297,
+          0.673
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Perch scale from Jessvale   /   Falconry yard",
+    "dimensions_m": [
+      1.176,
+      1.45059,
+      0.714
+    ],
+    "file": "portable/jessvale/scales.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Perch scale",
+    "pivot": "ground",
+    "preview": "previews/jessvale/scales.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "15712548c4c78dbbe06b5834ac0276e63abfe3d4ab0250cec9cadda03dfa407b",
+    "sockets_m": {},
+    "source": "source/jessvale.py#scales",
+    "style": "stylized-low-poly",
+    "subcategory": "scales",
+    "tags": [
+      "weighing",
+      "table"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "rural"
+    ],
+    "triangles": 256,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

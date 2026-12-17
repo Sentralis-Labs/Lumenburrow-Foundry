@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Jessvale](showcase/jessvale-v0.1.0-contact-sheet.png) · [Models](portable/jessvale) · [Demo](previews/jessvale/jessvale-v0.1.0-preview.png) · [Guide](docs/JESSVALE.md)
+
 [Veinfall](showcase/veinfall-v0.1.0-contact-sheet.png) · [Models](portable/veinfall) · [Demo](previews/veinfall/veinfall-v0.1.0-preview.png) · [Guide](docs/VEINFALL.md)
 
 [Vitrelle](showcase/vitrelle-v0.1.0-contact-sheet.png) · [Models](portable/vitrelle) · [Demo](previews/vitrelle/vitrelle-v0.1.0-preview.png) · [Guide](docs/VITRELLE.md)
