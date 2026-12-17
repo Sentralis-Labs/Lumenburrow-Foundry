@@ -221,3 +221,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Washwheel | source/washwheel.py | Original AI-assisted sixteen car wash tunnel, detailing and forecourt sprites drawn on a pixel grid with a derived atlas. |
 | Squashway | source/squashway.py, source/mesh.py | Original AI-assisted squash court wall panels, marked floor and spectator fittings. |
 | Racketrow | source/racketrow.py, source/mesh.py | Original AI-assisted racquet maintenance, equipment storage and scoring fixtures. |
+| Kneewater | source/kneewater.py, source/mesh.py | Original AI-assisted cypress wetland trees, hanging moss and floating plants. |
+| Glimmerfen | source/glimmerfen.py, source/mesh.py | Original AI-assisted fantasy firefly keeper equipment, observation tent and lantern skiff. |
