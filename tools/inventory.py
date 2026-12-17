@@ -100,6 +100,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+skymark
 mazeglen
 trekcrest
 potglen
@@ -131,6 +132,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "skymark": ("skymark.json", "0.1.0"),
     "loafkeep": ("loafkeep.json", "0.1.0"),
     "rimewatch": ("rimewatch.json", "0.1.0"),
     "postloft": ("postloft.json", "0.1.0"),
@@ -966,6 +968,9 @@ def audit(base):
     mazeglen = "portable/mazeglen/atlas.png"
     png(mazeglen, (512,32))
     claim(files, mazeglen, "mazeglen atlas")
+    skymark = "portable/skymark/atlas.png"
+    png(skymark, (512,32))
+    claim(files, skymark, "skymark atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")

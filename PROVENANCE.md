@@ -47,3 +47,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Postloft | source/postloft.py, source/mesh.py | Original AI-assisted six cabin fixtures for a flying mail carrier. |
 | Rimewatch | source/rimewatch.py, source/mesh.py | Original AI-assisted covered alpine checkpoint with timber braces, snow guards and a drift fence. |
 | Loafkeep | source/loafkeep.py, source/mesh.py | Original AI-assisted six winter pantry fittings from a bread safe to a lever slicer. |
+| Skymark | source/skymark.py | Original AI-assisted sixteen illustrated airmail and navigation items drawn on a pixel grid with a derived atlas. |
