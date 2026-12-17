@@ -386,6 +386,8 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Plumepaint | source/plumepaint.py, source/mesh.py | Original AI-assisted fantasy theater costume furniture and dressing supplies. |
 | Bladeclub | source/bladeclub.py, source/mesh.py | Original AI-assisted modern barber shop fixtures and shaving equipment. |
 | Mistfern | source/mistfern.py, source/mesh.py | Original AI-assisted porcelain bathroom fittings, shower and towel radiator. |
+| Siroccourt | source/siroccourt.py, source/mesh.py | Original AI-assisted modular desert windcatcher architecture and lattice shades. |
+| Amberveil | source/amberveil.py, source/mesh.py | Original AI-assisted desert salon seating, refreshments and striped pavilion. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
