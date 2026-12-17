@@ -87,6 +87,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Maltfield | source/maltfield.py, source/mesh.py | Original AI-assisted bakery oven, tools and bread workstations. |
 | Fernline | source/fernline.py, source/mesh.py | Original AI-assisted grocery shop fixtures, checkout and produce. |
 | Pearlfen | source/pearlfen.py, source/mesh.py | Original AI-assisted cave habitats and calcite formations. |
+| Rainford | source/rainford.py, source/mesh.py | Original AI-assisted street furniture, taxi sign and shelter. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
