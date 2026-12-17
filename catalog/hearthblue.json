@@ -1,0 +1,440 @@
+{
+  "hearthblue.firebox": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.63,
+        0.0,
+        -0.459
+      ],
+      [
+        0.63,
+        0.926,
+        0.617
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          1.253,
+          0.9,
+          0.914
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ring hob from Hearthblue   /   Winter kitchen",
+    "dimensions_m": [
+      1.26,
+      0.926,
+      1.076
+    ],
+    "file": "portable/hearthblue/firebox.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ring hob",
+    "pivot": "ground",
+    "preview": "previews/hearthblue/firebox.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fd8619a895d2c79a4a25552dd968226a29a618a54abe7a4976beca2acd2ad6cf",
+    "sockets_m": {},
+    "source": "source/hearthblue.py#firebox",
+    "style": "stylized-low-poly",
+    "subcategory": "firebox",
+    "tags": [
+      "iron",
+      "fire"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 1340,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearthblue.flue": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.256,
+        0.0,
+        -0.2545
+      ],
+      [
+        0.256,
+        1.793,
+        0.31405
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8965,
+          0
+        ],
+        "size": [
+          0.416,
+          1.793,
+          0.416
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Damper shaft from Hearthblue   /   Winter kitchen",
+    "dimensions_m": [
+      0.512,
+      1.793,
+      0.56855
+    ],
+    "file": "portable/hearthblue/flue.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Damper shaft",
+    "pivot": "ground",
+    "preview": "previews/hearthblue/flue.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ae0b25f8cd44fa105aa93514a57e851ba9e45ce2072f80dcddeaa0974ee29f7e",
+    "sockets_m": {},
+    "source": "source/hearthblue.py#flue",
+    "style": "stylized-low-poly",
+    "subcategory": "flue",
+    "tags": [
+      "stove",
+      "flue"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 736,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearthblue.hood": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.63,
+        0.0,
+        -0.43
+      ],
+      [
+        0.63,
+        1.8095,
+        0.458
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.195,
+          0
+        ],
+        "size": [
+          1.133,
+          0.569,
+          0.79
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.453,
+          -0.358
+        ],
+        "size": [
+          1.192,
+          0.906,
+          0.115
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stepped hood from Hearthblue   /   Winter kitchen",
+    "dimensions_m": [
+      1.26,
+      1.8095,
+      0.888
+    ],
+    "file": "portable/hearthblue/hood.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stepped hood",
+    "pivot": "ground",
+    "preview": "previews/hearthblue/hood.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a98d5e249379d3c238c790bf1d68618bbeb97ac78e55e41c1cb9697541906d25",
+    "sockets_m": {},
+    "source": "source/hearthblue.py#hood",
+    "style": "stylized-low-poly",
+    "subcategory": "hood",
+    "tags": [
+      "range",
+      "canopy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 1224,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearthblue.oven": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4895,
+        0.0,
+        -0.433
+      ],
+      [
+        0.4895,
+        1.202,
+        0.55871
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5975,
+          0
+        ],
+        "size": [
+          0.831,
+          1.195,
+          0.743
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Baking tower from Hearthblue   /   Winter kitchen",
+    "dimensions_m": [
+      0.979,
+      1.202,
+      0.99171
+    ],
+    "file": "portable/hearthblue/oven.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Baking tower",
+    "pivot": "ground",
+    "preview": "previews/hearthblue/oven.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "29003d87a0f0e27c4437ba7a588dbfaab4b5988e5f907127de320e14a0e5bb88",
+    "sockets_m": {},
+    "source": "source/hearthblue.py#oven",
+    "style": "stylized-low-poly",
+    "subcategory": "oven",
+    "tags": [
+      "iron",
+      "door"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 980,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearthblue.seat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.84,
+        0.0,
+        -0.342
+      ],
+      [
+        0.84,
+        0.9415,
+        0.357
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.281,
+          0
+        ],
+        "size": [
+          1.661,
+          0.562,
+          0.631
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Heated settle from Hearthblue   /   Winter kitchen",
+    "dimensions_m": [
+      1.68,
+      0.9415,
+      0.699
+    ],
+    "file": "portable/hearthblue/seat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Heated settle",
+    "pivot": "ground",
+    "preview": "previews/hearthblue/seat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f98ab9bab74162fa96a531c6ee1ba74c2c37bbabcaa2fe4838836569f1d7152a",
+    "sockets_m": {},
+    "source": "source/hearthblue.py#seat",
+    "style": "stylized-low-poly",
+    "subcategory": "seat",
+    "tags": [
+      "warm",
+      "bench"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 748,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearthblue.warmer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.42,
+        0.0,
+        -0.3965
+      ],
+      [
+        0.42,
+        0.907,
+        0.532
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4465,
+          0
+        ],
+        "size": [
+          0.824,
+          0.893,
+          0.731
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Warming drawers from Hearthblue   /   Winter kitchen",
+    "dimensions_m": [
+      0.84,
+      0.907,
+      0.9285
+    ],
+    "file": "portable/hearthblue/warmer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Warming drawers",
+    "pivot": "ground",
+    "preview": "previews/hearthblue/warmer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e0af602e6633cb821ef9730b45a4122af92d3274c08b1ec04331b1b54dbc5bc7",
+    "sockets_m": {},
+    "source": "source/hearthblue.py#warmer",
+    "style": "stylized-low-poly",
+    "subcategory": "warmer",
+    "tags": [
+      "food",
+      "warmer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

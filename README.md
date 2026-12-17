@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Delfbloom](showcase/delfbloom-v0.1.0-contact-sheet.png) · [Models](portable/delfbloom) · [Demo](previews/delfbloom/delfbloom-v0.1.0-preview.png) · [Guide](docs/DELFBLOOM.md)
+
+[Hearthblue](showcase/hearthblue-v0.1.0-contact-sheet.png) · [Models](portable/hearthblue) · [Demo](previews/hearthblue/hearthblue-v0.1.0-preview.png) · [Guide](docs/HEARTHBLUE.md)
+
 [Reinwake](showcase/reinwake-v0.1.0-contact-sheet.png) · [Models](portable/reinwake) · [Demo](previews/reinwake/reinwake-v0.1.0-preview.png) · [Guide](docs/REINWAKE.md)
 
 [Sunbull](showcase/sunbull-v0.1.0-contact-sheet.png) · [Models](portable/sunbull) · [Demo](previews/sunbull/sunbull-v0.1.0-preview.png) · [Guide](docs/SUNBULL.md)
