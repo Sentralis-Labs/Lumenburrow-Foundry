@@ -1,7 +1,9 @@
 name: Wayfinding
 on:
+  push:
+    branches: ['stage/**']
   pull_request:
-    paths: ['source/wayfinding.py', 'engines/godot2d/**', 'portable/wayfinding/**', 'catalog/wayfinding.json', 'tools/pack_icons.py', 'tools/rights.py', 'foundry.py', 'LICENSING.md', '.github/workflows/wayfinding.yml']
+    paths: ['source/wayfinding.py', 'engines/godot2d/**', 'portable/wayfinding/**', 'catalog/wayfinding.json', 'tools/review_bundle.py', 'tools/review_png.py', 'tools/pack_icons.py', 'tools/rights.py', 'foundry.py', 'LICENSING.md', '.github/workflows/wayfinding.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -27,14 +29,20 @@ jobs:
           echo "3b56f9fe8f0ea24c9af9ed820d6f7897664aef4aa0fba5fa8cfc2ed6022782bba1a7a1ca69b940e680b0e942b3e154c651db1609c9eb9c96f31f2fad8352193b  $RUNNER_TEMP/engine.zip" | sha512sum -c -
           unzip -q "$RUNNER_TEMP/engine.zip" -d "$RUNNER_TEMP"
           "$RUNNER_TEMP/$engine" --headless --path build/wayfinding --import
-          timeout 90 xvfb-run -a "$RUNNER_TEMP/$engine" --path build/wayfinding --resolution 800x400 --script check.gd
+          timeout 90 xvfb-run -a "$RUNNER_TEMP/$engine" --path build/wayfinding --audio-driver Dummy --resolution 800x400 --script check.gd
           test -s build/wayfinding/wayfinding-v0.1.0-showcase.png
           "$RUNNER_TEMP/$engine" --headless --version | grep -Fx '4.8.stable.official.6b1d9928d'
           python3 -m tools.pack_icons
-          cmp build/wayfinding/wayfinding.json catalog/wayfinding.json
-          for icon in atlas inn market water stable; do
-            cmp "build/wayfinding/$icon.png" "portable/wayfinding/$icon.png"
-          done
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 -m tools.review_bundle icons
+          if [[ "$GITHUB_EVENT_NAME" == push ]]; then
+            cp build/wayfinding/wayfinding.json catalog/wayfinding.json
+            cp build/wayfinding/package/portable/wayfinding/*.png portable/wayfinding/
+            echo 'Generation only. Review outputs before opening a development PR.' >> "$GITHUB_STEP_SUMMARY"
+            git status --short -- catalog/wayfinding.json portable/wayfinding
+          else
+            cmp build/wayfinding/wayfinding.json catalog/wayfinding.json
+            diff -qr build/wayfinding/package/portable/wayfinding portable/wayfinding
+          fi
           python3 foundry.py pack wayfinding.inn wayfinding.water --out build/icon-sample
           test -f build/icon-sample/portable/wayfinding/water.png
           test ! -e build/icon-sample/portable/wayfinding/market.png
@@ -44,6 +52,8 @@ jobs:
           retention-days: 3
           if-no-files-found: error
           path: |
+            build/wayfinding/showcase/*.png
+            build/wayfinding/review-images.json
             build/wayfinding/*.png
             build/wayfinding/wayfinding.json
             build/wayfinding/*.zip
