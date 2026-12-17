@@ -1,0 +1,449 @@
+{
+  "pikehall.banner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.12974,
+        0.0,
+        -0.1445
+      ],
+      [
+        0.144,
+        1.928,
+        1.52639
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Pike banner from Pikehall   /   River guild",
+    "dimensions_m": [
+      0.27374,
+      1.928,
+      1.67089
+    ],
+    "file": "portable/pikehall/banner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pike banner",
+    "pivot": "ground",
+    "preview": "previews/pikehall/banner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8e7f4b0da182e315ce49cba67f8d2241e7b2c8e6fd12a68e9233edb871c5a56f",
+    "sockets_m": {},
+    "source": "source/pikehall.py#banner",
+    "style": "stylized-low-poly",
+    "subcategory": "banner",
+    "tags": [
+      "bracket",
+      "guild"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "village"
+    ],
+    "triangles": 186,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pikehall.entry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.193
+      ],
+      [
+        1.5,
+        5.3,
+        0.8845
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.165,
+          1.3,
+          0
+        ],
+        "size": [
+          0.67,
+          2.6,
+          0.321
+        ]
+      },
+      {
+        "center": [
+          1.165,
+          1.3,
+          0
+        ],
+        "size": [
+          0.67,
+          2.6,
+          0.321
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.823,
+          0.263
+        ],
+        "size": [
+          3,
+          2.954,
+          0.921
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Jettied entry from Pikehall   /   River guild",
+    "dimensions_m": [
+      3.0,
+      5.3,
+      1.0775
+    ],
+    "file": "portable/pikehall/entry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Jettied entry",
+    "pivot": "ground",
+    "preview": "previews/pikehall/entry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b35b95a3b8022e4b9e6a1c464bf661de16e5c15085ce4b2f68307b628cf50604",
+    "sockets_m": {},
+    "source": "source/pikehall.py#entry",
+    "style": "stylized-low-poly",
+    "subcategory": "entry",
+    "tags": [
+      "open",
+      "hall"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "village"
+    ],
+    "triangles": 788,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pikehall.gable": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -0.129
+      ],
+      [
+        1.5,
+        1.71568,
+        0.2545
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Ribbed gable from Pikehall   /   River guild",
+    "dimensions_m": [
+      3.0,
+      1.71568,
+      0.3835
+    ],
+    "file": "portable/pikehall/gable.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ribbed gable",
+    "pivot": "ground",
+    "preview": "previews/pikehall/gable.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "975bd6041f6b7a7b38f70996554e03fb7d8524cd0b18d75cff8e0ca3fc46b908",
+    "sockets_m": {},
+    "source": "source/pikehall.py#gable",
+    "style": "stylized-low-poly",
+    "subcategory": "gable",
+    "tags": [
+      "gable",
+      "medallion"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "village"
+    ],
+    "triangles": 184,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pikehall.gallery": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.701
+      ],
+      [
+        1.5,
+        3.7835,
+        0.73316
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.241,
+          1.31,
+          0
+        ],
+        "size": [
+          0.186,
+          2.62,
+          0.211
+        ]
+      },
+      {
+        "center": [
+          1.241,
+          1.31,
+          0
+        ],
+        "size": [
+          0.186,
+          2.62,
+          0.211
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.737,
+          0
+        ],
+        "size": [
+          3,
+          0.21,
+          1.397
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Musicians gallery from Pikehall   /   River guild",
+    "dimensions_m": [
+      3.0,
+      3.7835,
+      1.43416
+    ],
+    "file": "portable/pikehall/gallery.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Musicians gallery",
+    "pivot": "ground",
+    "preview": "previews/pikehall/gallery.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ecd2c95f8bc191a7bf583750c6ee0711e7518d522dd18c7bd6faf276111f1ead",
+    "sockets_m": {},
+    "source": "source/pikehall.py#gallery",
+    "style": "stylized-low-poly",
+    "subcategory": "gallery",
+    "tags": [
+      "balcony",
+      "hall"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "village"
+    ],
+    "triangles": 388,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pikehall.roof": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        -0.0,
+        -1.9245
+      ],
+      [
+        1.5,
+        1.906,
+        1.9245
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Tile roof bay from Pikehall   /   River guild",
+    "dimensions_m": [
+      3.0,
+      1.906,
+      3.849
+    ],
+    "file": "portable/pikehall/roof.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tile roof bay",
+    "pivot": "ground",
+    "preview": "previews/pikehall/roof.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "679ef93d7f5260160315dcb0ddbdc01c98adaf546c1233210e5cb269a4156849",
+    "sockets_m": {},
+    "source": "source/pikehall.py#roof",
+    "style": "stylized-low-poly",
+    "subcategory": "roof",
+    "tags": [
+      "ridge",
+      "roof"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "village"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pikehall.shutters": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.193
+      ],
+      [
+        1.5,
+        5.3,
+        0.8845
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3,
+          0.077
+        ],
+        "size": [
+          3,
+          2.6,
+          0.511
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.95,
+          0.42
+        ],
+        "size": [
+          3,
+          2.7,
+          0.824
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shutter bay from Pikehall   /   River guild",
+    "dimensions_m": [
+      3.0,
+      5.3,
+      1.0775
+    ],
+    "file": "portable/pikehall/shutters.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shutter bay",
+    "pivot": "ground",
+    "preview": "previews/pikehall/shutters.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "970ba33923f4074681d47fe23456d4de7c7de3bc3c9a30b44cda01f92efc3306",
+    "sockets_m": {},
+    "source": "source/pikehall.py#shutters",
+    "style": "stylized-low-poly",
+    "subcategory": "shutters",
+    "tags": [
+      "wall",
+      "timber"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "village"
+    ],
+    "triangles": 636,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
