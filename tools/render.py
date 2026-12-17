@@ -12,6 +12,7 @@ if bpy.app.version != (5,3,0):
 bpy.ops.wm.read_factory_settings(use_empty=True)
 s=bpy.context.scene
 s.render.engine='CYCLES'
+s.cycles.device='CPU'
 s.cycles.samples=8
 s.cycles.use_denoising=True
 s.cycles.max_bounces=3

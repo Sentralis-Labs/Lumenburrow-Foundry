@@ -15,6 +15,7 @@
     ],
     "category": "food",
     "collision": "none",
+    "collision_boxes_m": [],
     "dependencies": [],
     "description": "Orchard fruit tray for a medieval market.",
     "dimensions_m": [
@@ -72,7 +73,33 @@
       ]
     ],
     "category": "signage",
-    "collision": "suggested AABB",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.125,
+          0
+        ],
+        "size": [
+          0.48,
+          0.25,
+          0.48
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.25,
+          0
+        ],
+        "size": [
+          0.1,
+          2,
+          0.1
+        ]
+      }
+    ],
     "dependencies": [],
     "description": "Diamond pennant for a medieval market.",
     "dimensions_m": [
@@ -130,7 +157,21 @@
       ]
     ],
     "category": "storage",
-    "collision": "suggested AABB",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.475,
+          0
+        ],
+        "size": [
+          0.67,
+          0.95,
+          0.67
+        ]
+      }
+    ],
     "dependencies": [],
     "description": "Iron-bound cask for a medieval market.",
     "dimensions_m": [
@@ -188,7 +229,21 @@
       ]
     ],
     "category": "furniture",
-    "collision": "suggested AABB",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2475,
+          0
+        ],
+        "size": [
+          1.65,
+          0.495,
+          0.43
+        ]
+      }
+    ],
     "dependencies": [],
     "description": "Trestle bench for a medieval market.",
     "dimensions_m": [
@@ -247,6 +302,7 @@
     ],
     "category": "food",
     "collision": "none",
+    "collision_boxes_m": [],
     "dependencies": [],
     "description": "Baker\u2019s loaf basket for a medieval market.",
     "dimensions_m": [
@@ -303,7 +359,69 @@
       ]
     ],
     "category": "structure",
-    "collision": "none",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.28,
+          1.1,
+          -0.62
+        ],
+        "size": [
+          0.18,
+          2.2,
+          0.18
+        ]
+      },
+      {
+        "center": [
+          -1.28,
+          1.1,
+          0.62
+        ],
+        "size": [
+          0.18,
+          2.2,
+          0.18
+        ]
+      },
+      {
+        "center": [
+          1.28,
+          1.1,
+          -0.62
+        ],
+        "size": [
+          0.18,
+          2.2,
+          0.18
+        ]
+      },
+      {
+        "center": [
+          1.28,
+          1.1,
+          0.62
+        ],
+        "size": [
+          0.18,
+          2.2,
+          0.18
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.3,
+          0
+        ],
+        "size": [
+          3.06,
+          0.44,
+          1.88
+        ]
+      }
+    ],
     "dependencies": [],
     "description": "Striped festival shelter for a medieval market.",
     "dimensions_m": [
@@ -361,7 +479,21 @@
       ]
     ],
     "category": "furniture",
-    "collision": "suggested AABB",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.47,
+          0
+        ],
+        "size": [
+          2.34,
+          0.94,
+          0.84
+        ]
+      }
+    ],
     "dependencies": [],
     "description": "Plank sales counter for a medieval market.",
     "dimensions_m": [
@@ -425,7 +557,21 @@
       ]
     ],
     "category": "storage",
-    "collision": "suggested AABB",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.35,
+          0
+        ],
+        "size": [
+          0.76,
+          0.7,
+          0.76
+        ]
+      }
+    ],
     "dependencies": [],
     "description": "Braced shipping crate for a medieval market.",
     "dimensions_m": [
@@ -478,22 +624,36 @@
     "animation": null,
     "bounds_m": [
       [
-        -1.025,
+        -1.0,
         0.0,
         -0.085
       ],
       [
-        1.025,
+        1.0,
         1.18,
         0.085
       ]
     ],
     "category": "structure",
-    "collision": "suggested AABB",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.52,
+          0
+        ],
+        "size": [
+          2,
+          1.04,
+          0.15
+        ]
+      }
+    ],
     "dependencies": [],
     "description": "Pasture rail for a medieval market.",
     "dimensions_m": [
-      2.05,
+      2.0,
       1.18,
       0.17
     ],
@@ -506,7 +666,7 @@
     "provenance": "Sentralis Labs / original procedural pilot, AI-assisted",
     "rig": null,
     "scale_m": 1,
-    "sha256": "61f33192793ee085ab0980b61fb9dba11674b9e52c9ab17f4db2a214704581e4",
+    "sha256": "9b138be2a345d505b7ca59dba701ecb2c0133f7052eab74a663fe302e300a05c",
     "sockets_m": {
       "left": [
         -1,
@@ -541,7 +701,7 @@
     ],
     "triangles": 108,
     "validation": "geometry",
-    "version": "0.1.0"
+    "version": "0.1.1"
   },
   "cinderfair.fir": {
     "animation": null,
@@ -558,7 +718,21 @@
       ]
     ],
     "category": "vegetation",
-    "collision": "suggested AABB",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1,
+          0
+        ],
+        "size": [
+          0.4,
+          2,
+          0.4
+        ]
+      }
+    ],
     "dependencies": [],
     "description": "Tiered evergreen for a medieval market.",
     "dimensions_m": [
@@ -617,6 +791,7 @@
     ],
     "category": "pottery",
     "collision": "none",
+    "collision_boxes_m": [],
     "dependencies": [],
     "description": "Glazed cider pitcher for a medieval market.",
     "dimensions_m": [
@@ -675,6 +850,7 @@
     ],
     "category": "lighting",
     "collision": "none",
+    "collision_boxes_m": [],
     "dependencies": [],
     "description": "Amber travel lantern for a medieval market.",
     "dimensions_m": [

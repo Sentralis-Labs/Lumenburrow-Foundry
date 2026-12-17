@@ -3,6 +3,11 @@ on:
   pull_request:
     paths-ignore: ['**.md']
   workflow_dispatch:
+    inputs:
+      assets:
+        description: Space-separated IDs to package (blank for the Cinderfair pilot)
+        required: false
+        type: string
 permissions:
   contents: read
 concurrency:
@@ -11,24 +16,69 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-24.04
-    timeout-minutes: 8
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           fetch-depth: 2
           persist-credentials: false
-      - run: |
+      - name: Generate portable models and catalog
+        run: |
           python3 -m unittest
+          python3 foundry.py build
+      - name: Plan changed previews
+        id: plan
+        run: |
           if [[ "$GITHUB_EVENT_NAME" == pull_request ]]; then
-            python3 foundry.py check --base HEAD^1
+            python3 -m tools.plan HEAD^1
           else
-            python3 foundry.py check
+            python3 -m tools.plan
           fi
-      - name: Verify official Godot 4.8 stable and load market
+      - name: Render on CPU with Blender 5.3.0
+        if: steps.plan.outputs.render == 'true'
+        run: |
+          archive=blender-5.3.0-linux-x64
+          for server in https://download.blender.org/release https://mirrors.dotsrc.org/blender/release; do
+            if curl -fsSL --retry 2 --max-time 180 "$server/Blender5.3/$archive.tar.xz" -o "$RUNNER_TEMP/blender.tar.xz" &&
+               echo "dacb8264197a3f7fda6001285a5a506fc97ee943881261c2c3bd63c882f22e05  $RUNNER_TEMP/blender.tar.xz" | sha256sum -c -; then
+              tar xJf "$RUNNER_TEMP/blender.tar.xz" -C "$RUNNER_TEMP"
+              break
+            fi
+          done
+          mapfile -t models < build/render-list
+          "$RUNNER_TEMP/$archive/blender" -b --factory-startup --python-exit-code 1 -P tools/render.py -- "${models[@]}"
+      - name: Verify official Godot 4.8 stable, imports and physics
         run: |
           engine=Godot_v4.8-stable_linux.x86_64
           curl -fsSL --retry 3 "https://github.com/godotengine/godot/releases/download/4.8-stable/$engine.zip" -o "$RUNNER_TEMP/engine.zip"
           echo "3b56f9fe8f0ea24c9af9ed820d6f7897664aef4aa0fba5fa8cfc2ed6022782bba1a7a1ca69b940e680b0e942b3e154c651db1609c9eb9c96f31f2fad8352193b  $RUNNER_TEMP/engine.zip" | sha512sum -c -
           unzip -q "$RUNNER_TEMP/engine.zip" -d "$RUNNER_TEMP"
           python3 godot_test.py "$RUNNER_TEMP/$engine" --record
-          git diff --exit-code -- catalog
+      - name: Capture Godot review views with software OpenGL
+        env:
+          LIBGL_ALWAYS_SOFTWARE: '1'
+        run: |
+          timeout 120 xvfb-run -a "$RUNNER_TEMP/Godot_v4.8-stable_linux.x86_64" \
+            --path build/godot --resolution 960x540 --rendering-method gl_compatibility --script capture.gd
+          for view in front back detail; do
+            test -s "build/godot/$view.png"
+          done
+      - name: Validate, package selected assets and stage review files
+        env:
+          SELECTION: ${{ inputs.assets }}
+        run: |
+          python3 foundry.py check
+          python3 -m tools.package
+      - name: Keep review bundle for three days
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: cinderfair-${{ github.run_id }}-${{ github.run_attempt }}
+          path: build/review/
+          if-no-files-found: error
+          retention-days: 3
+          compression-level: 1
+      - name: Require current tracked models and catalog on pull requests
+        if: github.event_name == 'pull_request'
+        run: |
+          git diff --exit-code -- catalog portable
+          test -z "$(git ls-files --others --exclude-standard -- catalog portable previews)"

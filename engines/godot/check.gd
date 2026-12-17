@@ -20,4 +20,46 @@ func _initialize():
             return
         seen[node.mesh] = true
     print("Unique market meshes loaded: ", seen.size())
-    quit(0 if seen.size() == 12 else 4)
+    if seen.size() != 12:
+        quit(4)
+        return
+    await physics_frame
+    await physics_frame
+    var space = demo.get_world_3d().direct_space_state
+    var count = 0
+    for shape in demo.find_children("*", "CollisionShape3D", true, false):
+        var query = PhysicsPointQueryParameters3D.new()
+        query.position = shape.global_position
+        var hits = space.intersect_point(query)
+        if hits.size() != 1 or hits[0].collider != shape.get_parent():
+            push_error("Missing or overlapping collision at " + str(shape.get_path()))
+            quit(5)
+            return
+        count += 1
+    print("Verified collision shapes: ", count)
+    if count != 19:
+        quit(6)
+        return
+    for sample in [[0, .38, .94], [1.96, .68, .70], [-1.93, .28, .95],
+                   [-2.6, 1.6, .495], [4, 3, 0.0], [2.28, -1.39, 1.04]]:
+        var point = Vector3(sample[0], 0, sample[1])
+        var ray = PhysicsRayQueryParameters3D.create(point + Vector3.UP * 1.9, point + Vector3.DOWN)
+        var hit = space.intersect_ray(ray)
+        if hit.is_empty() or abs(hit.position.y - sample[2]) > .002:
+            push_error("Wrong surface height at " + str(point))
+            quit(7)
+            return
+    var capsule = CapsuleShape3D.new()
+    capsule.height = 1.8
+    capsule.radius = .3
+    var body = PhysicsShapeQueryParameters3D.new()
+    body.shape = capsule
+    for sample in [[0, -.6, false], [0, .38, true], [1.28, -.62, true],
+                   [2.28, -1.39, true], [2.57, -2.66, true], [3.22, -2.66, false]]:
+        body.transform = Transform3D(Basis.IDENTITY, Vector3(sample[0], .91, sample[1]))
+        if (not space.intersect_shape(body).is_empty()) != sample[2]:
+            push_error("Wrong capsule clearance at " + str(sample))
+            quit(8)
+            return
+    print("Surface and player clearance probes passed")
+    quit()

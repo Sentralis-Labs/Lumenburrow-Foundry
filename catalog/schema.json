@@ -37,7 +37,8 @@
       "theme",
       "triangles",
       "validation",
-      "version"
+      "version",
+      "collision_boxes_m"
     ],
     "properties": {
       "animation": {
@@ -187,6 +188,36 @@
       "version": {
         "type": "string",
         "minLength": 1
+      },
+      "collision_boxes_m": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "center",
+            "size"
+          ],
+          "properties": {
+            "center": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 3,
+              "maxItems": 3
+            },
+            "size": {
+              "type": "array",
+              "items": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "minItems": 3,
+              "maxItems": 3
+            }
+          },
+          "additionalProperties": false
+        }
       }
     },
     "additionalProperties": false

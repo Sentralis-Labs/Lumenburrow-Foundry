@@ -6,6 +6,7 @@ import subprocess
 import re
 from pathlib import Path
 from source import market, mesh
+from source.collision import profiles
 
 index = Path('catalog/assets.json')
 prefix = 'cinderfair.'
@@ -34,12 +35,13 @@ def generate(check):
         sha = digest(data)
         records[prefix+name] = dict(name=title,description=title+' for a medieval market.',
             category=category,subcategory=name,tags=tags.split(),style='stylized-low-poly',
-            theme=['medieval','fantasy'],version='0.1.0',license='CC0-1.0',
+            theme=['medieval','fantasy'],version='0.1.1' if name=='fence' else '0.1.0',license='CC0-1.0',
             provenance='Sentralis Labs / original procedural pilot, AI-assisted',
             source='source/market.py#'+name,file=path.as_posix(),preview='previews/'+name+'.png',
             sha256=sha,dimensions_m=[round(b-a,5) for a,b in zip(lo,hi)],bounds_m=[lo,hi],
             scale_m=1,pivot='ground',triangles=count,texture=None,material='matte vertex RGB',
-            collision='none' if category in ['pottery','lighting','food','structure'] and name!='fence' else 'suggested AABB',
+            collision='static-boxes' if profiles[name] else 'none',
+            collision_boxes_m=profiles[name],
             animation=None,rig=None,sockets_m=points,dependencies=[],targets=['godot-3d','roblox'],
             tested=verified.get(sha,[]),validation='geometry')
         if not check:

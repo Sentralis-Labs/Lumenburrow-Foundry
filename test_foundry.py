@@ -1,5 +1,16 @@
 import unittest
 from foundry import resolve
+from tools.plan import plan
+
+
+class RenderPlan(unittest.TestCase):
+    db = {'a': dict(subcategory='a', file='portable/a.glb', preview='README.md')}
+
+    def test_render_scope(self):
+        self.assertEqual(plan(self.db, None), (['a'], True))
+        self.assertEqual(plan(self.db, {'source/market.py'}), ([], True))
+        self.assertEqual(plan(self.db, {'portable/a.glb'}), (['a'], True))
+        self.assertEqual(plan(self.db, {'godot_test.py'}), ([], False))
 
 
 class Dependencies(unittest.TestCase):
