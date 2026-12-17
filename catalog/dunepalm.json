@@ -1,0 +1,475 @@
+{
+  "dunepalm.dates": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.439,
+        0,
+        -0.41751
+      ],
+      [
+        0.439,
+        0.684,
+        0.41751
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2475,
+          0
+        ],
+        "size": [
+          0.816,
+          0.495,
+          0.826
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Date basket from Dunepalm   /   Oasis shade",
+    "dimensions_m": [
+      0.878,
+      0.684,
+      0.83502
+    ],
+    "file": "portable/dunepalm/dates.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Date basket",
+    "pivot": "ground",
+    "preview": "previews/dunepalm/dates.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d3d4cccd138a0350ab0d7052f512b53630652fdc3ed2822a40128dd8d02826e7",
+    "sockets_m": {},
+    "source": "source/dunepalm.py#dates",
+    "style": "stylized-low-poly",
+    "subcategory": "dates",
+    "tags": [
+      "fruit",
+      "hamper"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "desert",
+      "rural"
+    ],
+    "triangles": 684,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dunepalm.mat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0005,
+        0.0,
+        -0.552
+      ],
+      [
+        1.0005,
+        0.06102,
+        0.552
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Reed mat from Dunepalm   /   Oasis shade",
+    "dimensions_m": [
+      2.001,
+      0.06102,
+      1.104
+    ],
+    "file": "portable/dunepalm/mat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reed mat",
+    "pivot": "ground",
+    "preview": "previews/dunepalm/mat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0df0690df565b33630ea02ca16c2440e83bc8dd53515babde86874edd017a56d",
+    "sockets_m": {},
+    "source": "source/dunepalm.py#mat",
+    "style": "stylized-low-poly",
+    "subcategory": "mat",
+    "tags": [
+      "woven",
+      "diamond"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "desert",
+      "rural"
+    ],
+    "triangles": 924,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dunepalm.shade": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.843,
+        0,
+        -1.466
+      ],
+      [
+        1.843,
+        2.77406,
+        1.466
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.414,
+          1.16,
+          -1.058
+        ],
+        "size": [
+          0.222,
+          2.32,
+          0.222
+        ]
+      },
+      {
+        "center": [
+          -1.414,
+          1.16,
+          1.058
+        ],
+        "size": [
+          0.222,
+          2.32,
+          0.222
+        ]
+      },
+      {
+        "center": [
+          1.414,
+          1.16,
+          -1.058
+        ],
+        "size": [
+          0.222,
+          2.32,
+          0.222
+        ]
+      },
+      {
+        "center": [
+          1.414,
+          1.16,
+          1.058
+        ],
+        "size": [
+          0.222,
+          2.32,
+          0.222
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.435,
+          0
+        ],
+        "size": [
+          3.432,
+          0.549,
+          2.876
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Palm shelter from Dunepalm   /   Oasis shade",
+    "dimensions_m": [
+      3.686,
+      2.77406,
+      2.932
+    ],
+    "file": "portable/dunepalm/shade.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Palm shelter",
+    "pivot": "ground",
+    "preview": "previews/dunepalm/shade.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ca4d244a780965843f187d3932806240052f64851ef263147daa2392301facc4",
+    "sockets_m": {},
+    "source": "source/dunepalm.py#shade",
+    "style": "stylized-low-poly",
+    "subcategory": "shade",
+    "tags": [
+      "palm",
+      "thatch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "desert",
+      "rural"
+    ],
+    "triangles": 1276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dunepalm.skins": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7485,
+        0.0,
+        -0.283
+      ],
+      [
+        0.7485,
+        1.272,
+        0.283
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.62,
+          0
+        ],
+        "size": [
+          1.281,
+          1.24,
+          0.296
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Water skins from Dunepalm   /   Oasis shade",
+    "dimensions_m": [
+      1.497,
+      1.272,
+      0.566
+    ],
+    "file": "portable/dunepalm/skins.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Water skins",
+    "pivot": "ground",
+    "preview": "previews/dunepalm/skins.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e1cfa67edde86f0e38bb9bc9984f2c808b632e200c9fbac533020ce3c3fa00d5",
+    "sockets_m": {},
+    "source": "source/dunepalm.py#skins",
+    "style": "stylized-low-poly",
+    "subcategory": "skins",
+    "tags": [
+      "leather",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "desert",
+      "rural"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dunepalm.spice": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.702,
+        0,
+        -0.76369
+      ],
+      [
+        0.702,
+        0.264,
+        0.22445
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1065,
+          0
+        ],
+        "size": [
+          1.392,
+          0.213,
+          0.873
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spice trays from Dunepalm   /   Oasis shade",
+    "dimensions_m": [
+      1.404,
+      0.264,
+      0.98814
+    ],
+    "file": "portable/dunepalm/spice.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spice trays",
+    "pivot": "ground",
+    "preview": "previews/dunepalm/spice.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ddc3d9d6cc13b651050c87e6234d83f0430bedeab7d8ab1b9c6d56d4ea17053e",
+    "sockets_m": {},
+    "source": "source/dunepalm.py#spice",
+    "style": "stylized-low-poly",
+    "subcategory": "spice",
+    "tags": [
+      "woven",
+      "lids"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "desert",
+      "rural"
+    ],
+    "triangles": 516,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dunepalm.sweep": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.609,
+        0,
+        -0.57919
+      ],
+      [
+        1.68,
+        2.56403,
+        0.57919
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.342,
+          0
+        ],
+        "size": [
+          1.116,
+          0.684,
+          1.116
+        ]
+      },
+      {
+        "center": [
+          0.797,
+          1.023,
+          0
+        ],
+        "size": [
+          0.18,
+          2.046,
+          0.186
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Well sweep from Dunepalm   /   Oasis shade",
+    "dimensions_m": [
+      2.289,
+      2.56403,
+      1.15838
+    ],
+    "file": "portable/dunepalm/sweep.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Well sweep",
+    "pivot": "ground",
+    "preview": "previews/dunepalm/sweep.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f4b67c21895fdba432bcbcee50f3ce37bd817decfedf4deeed7b1cbc2f0b6def",
+    "sockets_m": {},
+    "source": "source/dunepalm.py#sweep",
+    "style": "stylized-low-poly",
+    "subcategory": "sweep",
+    "tags": [
+      "lifting",
+      "beam"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "desert",
+      "rural"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
