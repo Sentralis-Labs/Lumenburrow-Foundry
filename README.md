@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Stringbright](showcase/stringbright-v0.1.0-contact-sheet.png) · [Models](portable/stringbright) · [Demo](previews/stringbright/stringbright-v0.1.0-preview.png) · [Guide](docs/STRINGBRIGHT.md)
+
+[Toybriar](showcase/toybriar-v0.1.0-contact-sheet.png) · [Models](portable/toybriar) · [Demo](previews/toybriar/toybriar-v0.1.0-preview.png) · [Guide](docs/TOYBRIAR.md)
+
 [Highswath](showcase/highswath-v0.1.0-contact-sheet.png) · [Models](portable/highswath) · [Demo](previews/highswath/highswath-v0.1.0-preview.png) · [Guide](docs/HIGHSWATH.md)
 
 [Cragkid](showcase/cragkid-v0.1.0-contact-sheet.png) · [Models](portable/cragkid) · [Demo](previews/cragkid/cragkid-v0.1.0-preview.png) · [Guide](docs/CRAGKID.md)

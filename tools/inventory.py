@@ -9,6 +9,8 @@ from tools.rights import check_record
 from tools.validate import png
 
 COLLECTIONS = {
+    "stringbright": ("stringbright.json", "0.1.0"),
+    "toybriar": ("toybriar.json", "0.1.0"),
     "highswath": ("highswath.json", "0.1.0"),
     "cragkid": ("cragkid.json", "0.1.0"),
     "keywatch": ("keywatch.json", "0.1.0"),
