@@ -10,6 +10,8 @@ from tools.rights import check_record
 from tools.validate import png
 
 MODEL_FOLDERS = frozenset("""
+reedholm
+stepwater
 brothbarrel
 mossheel
 ivorycamp
@@ -70,6 +72,8 @@ def model_path(path):
 
 
 COLLECTIONS = {
+    "reedholm": ("reedholm.json", "0.1.0"),
+    "stepwater": ("stepwater.json", "0.1.0"),
     "cloudbean": ("cloudbean.json", "0.1.0"),
     "feastboard": ("feastboard.json", "0.1.0"),
     "brothbarrel": ("brothbarrel.json", "0.1.0"),
