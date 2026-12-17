@@ -1,0 +1,433 @@
+{
+  "millbank.coop": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.82,
+        0.0,
+        -0.7
+      ],
+      [
+        0.82,
+        1.97,
+        1.535
+      ]
+    ],
+    "category": "rural",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.74,
+          0
+        ],
+        "size": [
+          1.37,
+          1.48,
+          1.06
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ramped henhouse from Millbank   /   Farmyard",
+    "dimensions_m": [
+      1.64,
+      1.97,
+      2.235
+    ],
+    "file": "portable/millbank/coop.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ramped henhouse",
+    "pivot": "ground",
+    "preview": "previews/millbank/coop.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3305956cf9007f16aa22482fbf554768b902e08be0559b2a01616a0b1da47d73",
+    "sockets_m": {},
+    "source": "source/millbank.py#coop",
+    "style": "stylized-low-poly",
+    "subcategory": "coop",
+    "tags": [
+      "chicken",
+      "coop",
+      "nest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 364,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "millbank.feeder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5375,
+        0.0,
+        -0.425
+      ],
+      [
+        0.5375,
+        0.7,
+        0.425
+      ]
+    ],
+    "category": "rural",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.35,
+          0
+        ],
+        "size": [
+          1.05,
+          0.7,
+          0.81
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grain bin from Millbank   /   Farmyard",
+    "dimensions_m": [
+      1.075,
+      0.7,
+      0.85
+    ],
+    "file": "portable/millbank/feeder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grain bin",
+    "pivot": "ground",
+    "preview": "previews/millbank/feeder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "21d4a5d77f52d63e861d2f89c360f641dddaae66c311a437886c84fd9defa293",
+    "sockets_m": {},
+    "source": "source/millbank.py#feeder",
+    "style": "stylized-low-poly",
+    "subcategory": "feeder",
+    "tags": [
+      "grain",
+      "animal",
+      "feed"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "millbank.millstone": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.68,
+        0,
+        -0.68
+      ],
+      [
+        0.68,
+        0.24649,
+        0.68
+      ]
+    ],
+    "category": "rural",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.12,
+          0
+        ],
+        "size": [
+          1.34,
+          0.24,
+          1.34
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Furrowed millstone from Millbank   /   Farmyard",
+    "dimensions_m": [
+      1.36,
+      0.24649,
+      1.36
+    ],
+    "file": "portable/millbank/millstone.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Furrowed millstone",
+    "pivot": "ground",
+    "preview": "previews/millbank/millstone.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "306c4bd74f5c8464e3c9625a5cc828a82dc7eea3dd1f74fb676def91ec29c546",
+    "sockets_m": {},
+    "source": "source/millbank.py#millstone",
+    "style": "stylized-low-poly",
+    "subcategory": "millstone",
+    "tags": [
+      "grain",
+      "mill",
+      "stone"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "millbank.plough": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7,
+        0.0,
+        -1.255
+      ],
+      [
+        0.7,
+        1.07889,
+        1.24
+      ]
+    ],
+    "category": "rural",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.245,
+          0
+        ],
+        "size": [
+          1.31,
+          0.49,
+          1.59
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wheel plough from Millbank   /   Farmyard",
+    "dimensions_m": [
+      1.4,
+      1.07889,
+      2.495
+    ],
+    "file": "portable/millbank/plough.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wheel plough",
+    "pivot": "ground",
+    "preview": "previews/millbank/plough.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e95b33c4c49ed6373da91a501175448d8f15ecf87948b8569d3ea57a04c6efd0",
+    "sockets_m": {},
+    "source": "source/millbank.py#plough",
+    "style": "stylized-low-poly",
+    "subcategory": "plough",
+    "tags": [
+      "farm",
+      "field",
+      "tilling"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "millbank.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.88,
+        0.0,
+        -0.46
+      ],
+      [
+        0.88,
+        1.3866,
+        0.46
+      ]
+    ],
+    "category": "rural",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.575,
+          0
+        ],
+        "size": [
+          1.72,
+          1.15,
+          0.85
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Straw manger from Millbank   /   Farmyard",
+    "dimensions_m": [
+      1.76,
+      1.3866,
+      0.92
+    ],
+    "file": "portable/millbank/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Straw manger",
+    "pivot": "ground",
+    "preview": "previews/millbank/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5fc13a0a84e01b21dc8c0fdf2ba925c98f42ac6eceafee55a18463b53c3bfe8d",
+    "sockets_m": {},
+    "source": "source/millbank.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "hay",
+      "livestock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 380,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "millbank.well": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.78,
+        0,
+        -0.68476
+      ],
+      [
+        1.03,
+        2.11,
+        0.68476
+      ]
+    ],
+    "category": "rural",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.36,
+          0
+        ],
+        "size": [
+          1.41,
+          0.72,
+          1.41
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Windlass well from Millbank   /   Farmyard",
+    "dimensions_m": [
+      1.81,
+      2.11,
+      1.36952
+    ],
+    "file": "portable/millbank/well.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Windlass well",
+    "pivot": "ground",
+    "preview": "previews/millbank/well.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b8520f55965aec12ddcd6889afa8196ca73155cbf4eec86c6609cda3b15d5e88",
+    "sockets_m": {},
+    "source": "source/millbank.py#well",
+    "style": "stylized-low-poly",
+    "subcategory": "well",
+    "tags": [
+      "stone",
+      "bucket",
+      "water"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
