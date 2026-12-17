@@ -1,0 +1,428 @@
+{
+  "roadwright.cart": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.74,
+        0.0,
+        -0.7465
+      ],
+      [
+        0.74,
+        1.5,
+        1.2235
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7305,
+          0
+        ],
+        "size": [
+          1.306,
+          1.461,
+          1.404
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Water cart from Roadwright   /   Stone road works",
+    "dimensions_m": [
+      1.48,
+      1.5,
+      1.97
+    ],
+    "file": "portable/roadwright/cart.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Water cart",
+    "pivot": "ground",
+    "preview": "previews/roadwright/cart.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "76daaf801259e27166107f8513559a72f3e31b8a1c282d5f9093c6cdda3a1463",
+    "sockets_m": {},
+    "source": "source/roadwright.py#cart",
+    "style": "stylized-low-poly",
+    "subcategory": "cart",
+    "tags": [
+      "barrel",
+      "wheels"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 1196,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roadwright.chute": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5275,
+        0.0,
+        -0.97625
+      ],
+      [
+        0.5275,
+        1.748,
+        0.97623
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.529,
+          0
+        ],
+        "size": [
+          1.029,
+          1.058,
+          1.799
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Aggregate chute from Roadwright   /   Stone road works",
+    "dimensions_m": [
+      1.055,
+      1.748,
+      1.95248
+    ],
+    "file": "portable/roadwright/chute.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Aggregate chute",
+    "pivot": "ground",
+    "preview": "previews/roadwright/chute.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6bf215c872546a2b081ff5e3f61fdcda6d220a235bfaece81f5948fc53c55e5b",
+    "sockets_m": {},
+    "source": "source/roadwright.py#chute",
+    "style": "stylized-low-poly",
+    "subcategory": "chute",
+    "tags": [
+      "gravel",
+      "loader"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 864,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roadwright.gauge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.059,
+        0.0,
+        -0.1645
+      ],
+      [
+        1.059,
+        1.0715,
+        0.1645
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2885,
+          0
+        ],
+        "size": [
+          2.027,
+          0.577,
+          0.168
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Camber gauge from Roadwright   /   Stone road works",
+    "dimensions_m": [
+      2.118,
+      1.0715,
+      0.329
+    ],
+    "file": "portable/roadwright/gauge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Camber gauge",
+    "pivot": "ground",
+    "preview": "previews/roadwright/gauge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6a678ec297f70dd4e44f5ebe47938c4a601dd95a79fc4d3adf7a8d18b6ad10ee",
+    "sockets_m": {},
+    "source": "source/roadwright.py#gauge",
+    "style": "stylized-low-poly",
+    "subcategory": "gauge",
+    "tags": [
+      "crown",
+      "plumb"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 214,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roadwright.rammer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.414,
+        0,
+        -0.279
+      ],
+      [
+        0.414,
+        1.306,
+        0.279
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6495,
+          0
+        ],
+        "size": [
+          0.428,
+          1.299,
+          0.437
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin grip rammer from Roadwright   /   Stone road works",
+    "dimensions_m": [
+      0.828,
+      1.306,
+      0.558
+    ],
+    "file": "portable/roadwright/rammer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin grip rammer",
+    "pivot": "ground",
+    "preview": "previews/roadwright/rammer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d692614e6ea363f0b2463e342c09bd2c5a6ea6db408d67ebc11828da5f6fe32d",
+    "sockets_m": {},
+    "source": "source/roadwright.py#rammer",
+    "style": "stylized-low-poly",
+    "subcategory": "rammer",
+    "tags": [
+      "tamper",
+      "hand"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 328,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roadwright.roller": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.947,
+        0.0,
+        -0.45205
+      ],
+      [
+        0.947,
+        0.94128,
+        1.24828
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.444,
+          0
+        ],
+        "size": [
+          1.638,
+          0.888,
+          0.896
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Segment roller from Roadwright   /   Stone road works",
+    "dimensions_m": [
+      1.894,
+      0.94128,
+      1.70033
+    ],
+    "file": "portable/roadwright/roller.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Segment roller",
+    "pivot": "ground",
+    "preview": "previews/roadwright/roller.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "623ed3b9ce629cdf605571f77dfcde2f700e28f7d959e335ed9089d2cf7c94ad",
+    "sockets_m": {},
+    "source": "source/roadwright.py#roller",
+    "style": "stylized-low-poly",
+    "subcategory": "roller",
+    "tags": [
+      "stone",
+      "drums"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "roadwright.sled": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.12713,
+        0.0,
+        -0.95069
+      ],
+      [
+        1.12013,
+        1.111,
+        1.31623
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3115,
+          0
+        ],
+        "size": [
+          2.192,
+          0.623,
+          1.76
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grading sled from Roadwright   /   Stone road works",
+    "dimensions_m": [
+      2.24726,
+      1.111,
+      2.26692
+    ],
+    "file": "portable/roadwright/sled.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grading sled",
+    "pivot": "ground",
+    "preview": "previews/roadwright/sled.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9857888f2ee93246e3a5649ddcf6c2da2be067649728e1bbbfe504425fe981a2",
+    "sockets_m": {},
+    "source": "source/roadwright.py#sled",
+    "style": "stylized-low-poly",
+    "subcategory": "sled",
+    "tags": [
+      "skids",
+      "blade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
