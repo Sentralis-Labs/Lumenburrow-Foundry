@@ -1,0 +1,433 @@
+{
+  "bookhaven.desk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.86,
+        0.0,
+        -0.445
+      ],
+      [
+        0.86,
+        1.25333,
+        0.445
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.42,
+          0
+        ],
+        "size": [
+          1.62,
+          0.84,
+          0.83
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Writing desk from Bookhaven   /   Reading room",
+    "dimensions_m": [
+      1.72,
+      1.25333,
+      0.89
+    ],
+    "file": "portable/bookhaven/desk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Writing desk",
+    "pivot": "ground",
+    "preview": "previews/bookhaven/desk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a255979ac6bed75251510f5b54018bb975c2468c53b7beccfda4739b3f3a0594",
+    "sockets_m": {},
+    "source": "source/bookhaven.py#desk",
+    "style": "stylized-low-poly",
+    "subcategory": "desk",
+    "tags": [
+      "quill",
+      "scroll",
+      "ink"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 292,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bookhaven.folios": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6,
+        0.0,
+        -0.405
+      ],
+      [
+        0.6,
+        1.294,
+        0.469
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.645,
+          0
+        ],
+        "size": [
+          1.08,
+          1.29,
+          0.76
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Folio cabinet from Bookhaven   /   Reading room",
+    "dimensions_m": [
+      1.2,
+      1.294,
+      0.874
+    ],
+    "file": "portable/bookhaven/folios.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Folio cabinet",
+    "pivot": "ground",
+    "preview": "previews/bookhaven/folios.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d125b79035b17310840df7f21ed8b7a697be523e2a2260e0e1d71fc0d44e15f3",
+    "sockets_m": {},
+    "source": "source/bookhaven.py#folios",
+    "style": "stylized-low-poly",
+    "subcategory": "folios",
+    "tags": [
+      "drawers",
+      "map",
+      "archive"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bookhaven.globe": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.27325,
+        0,
+        -0.21304
+      ],
+      [
+        0.27325,
+        0.67325,
+        0.227
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.31,
+          0
+        ],
+        "size": [
+          0.4,
+          0.62,
+          0.4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tabletop globe from Bookhaven   /   Reading room",
+    "dimensions_m": [
+      0.5465,
+      0.67325,
+      0.44004
+    ],
+    "file": "portable/bookhaven/globe.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tabletop globe",
+    "pivot": "ground",
+    "preview": "previews/bookhaven/globe.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e6943e54bca5056ce5bd664e3135137998e533e7ea1b841ef6e48de5d4c6af90",
+    "sockets_m": {},
+    "source": "source/bookhaven.py#globe",
+    "style": "stylized-low-poly",
+    "subcategory": "globe",
+    "tags": [
+      "cartography",
+      "atlas"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bookhaven.ladder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.54,
+        0.0,
+        -0.37853
+      ],
+      [
+        0.54,
+        2.52853,
+        0.39986
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.23,
+          0
+        ],
+        "size": [
+          0.71,
+          2.46,
+          0.61
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rolling ladder from Bookhaven   /   Reading room",
+    "dimensions_m": [
+      1.08,
+      2.52853,
+      0.77839
+    ],
+    "file": "portable/bookhaven/ladder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rolling ladder",
+    "pivot": "ground",
+    "preview": "previews/bookhaven/ladder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "adc0c52f986bc78c027cb003c969fb104e84d841f1d6a10d850041dcfc0d4a58",
+    "sockets_m": {},
+    "source": "source/bookhaven.py#ladder",
+    "style": "stylized-low-poly",
+    "subcategory": "ladder",
+    "tags": [
+      "shelf",
+      "rail",
+      "rungs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bookhaven.lectern": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.415,
+        0.0,
+        -0.29
+      ],
+      [
+        0.415,
+        1.0975,
+        0.2925
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.51,
+          0
+        ],
+        "size": [
+          0.67,
+          1.02,
+          0.54
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reading lectern from Bookhaven   /   Reading room",
+    "dimensions_m": [
+      0.83,
+      1.0975,
+      0.5825
+    ],
+    "file": "portable/bookhaven/lectern.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reading lectern",
+    "pivot": "ground",
+    "preview": "previews/bookhaven/lectern.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7f19223cb47c3b1e1db1b00394f3085ff10b0266e97430355d42d294cf9992c9",
+    "sockets_m": {},
+    "source": "source/bookhaven.py#lectern",
+    "style": "stylized-low-poly",
+    "subcategory": "lectern",
+    "tags": [
+      "open",
+      "book",
+      "manuscript"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 332,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bookhaven.trolley": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.51,
+        0.0,
+        -0.27608
+      ],
+      [
+        0.51,
+        0.965,
+        0.27608
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.47,
+          0
+        ],
+        "size": [
+          0.97,
+          0.94,
+          0.46
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Book trolley from Bookhaven   /   Reading room",
+    "dimensions_m": [
+      1.02,
+      0.965,
+      0.55216
+    ],
+    "file": "portable/bookhaven/trolley.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Book trolley",
+    "pivot": "ground",
+    "preview": "previews/bookhaven/trolley.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b4f5e2d6aabbbafe9def92eb9454c6cdc08de8ed4309dd7613ef8ff48df27ccf",
+    "sockets_m": {},
+    "source": "source/bookhaven.py#trolley",
+    "style": "stylized-low-poly",
+    "subcategory": "trolley",
+    "tags": [
+      "cart",
+      "wheels",
+      "volumes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
