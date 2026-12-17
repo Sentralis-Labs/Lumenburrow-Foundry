@@ -6,12 +6,12 @@ import subprocess
 import sys
 from pathlib import Path
 
-from foundry import digest, index, resolve
+from foundry import catalog, digest, index, resolve
 from tools.validate import png
 
 
 def package():
-    db = json.loads(index.read_text())
+    db = catalog()
     ids = os.environ.get('SELECTION', '').split() or [
         key for key in db if key.startswith('cinderfair.')]
     if not ids or any(key not in db for key in ids):

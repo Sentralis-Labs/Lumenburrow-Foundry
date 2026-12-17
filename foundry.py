@@ -57,6 +57,19 @@ def generate(check):
         index.write_text(output,encoding='utf8')
 
 
+def catalog():
+    """Load the market and collection indexes once, never individual files."""
+    db = json.loads(index.read_text())
+    for path in [index.with_name("wayfinding.json")]:
+        if not path.exists():
+            continue
+        records = json.loads(path.read_text())
+        if db.keys() & records.keys():
+            raise ValueError(f"Duplicate asset ID in {path}")
+        db.update(records)
+    return db
+
+
 def resolve(db, ids):
     done,active=set(),set()
     def visit(key):
@@ -86,19 +99,25 @@ if __name__=='__main__':
     if a.action=='build':
         generate(False)
     else:
-        db=json.loads(index.read_text())
+        db=catalog()
         if a.action=='check':
             from tools.validate import validate
             generate(True)
             list(resolve(db,db))
-            validate(db,a.base)
+            validate(json.loads(index.read_text()),a.base)
+            for key, record in db.items():
+                if key.startswith(prefix):
+                    continue
+                data = Path(record['file']).read_bytes()
+                if digest(data) != record['sha256'] or record['license'] != 'CC0-1.0':
+                    raise ValueError(key)
         elif a.action=='search':
             for key,v in db.items():
                 if a.limit<=0:
                     break
                 words=' '.join([key,v['name'],v['category'],v['style'],*v['tags'],*v['theme']]).lower()
                 if (not a.category or a.category==v['category']) and (not a.tested or a.tested in v['tested']) and all(t.lower() in words for t in a.terms):
-                    print(key,v['triangles'],v['name'])
+                    print(key,v.get('triangles','32px'),v['name'])
                     a.limit-=1
         else:
             selection={k:db[k] for k in resolve(db,a.terms)}
@@ -106,7 +125,7 @@ if __name__=='__main__':
                 p.error('supply IDs and a new output directory')
             for v in selection.values():
                 path=Path(v['file'])
-                if not re.fullmatch(r'portable/[a-z0-9_-]+[.]glb',v['file']):
+                if not re.fullmatch(r'portable/(?:[a-z0-9_-]+[.]glb|wayfinding/[a-z]+[.]png)',v['file']):
                     raise ValueError(path)
                 # Partial clones lazily fetch only selected Git blobs.
                 data = path.read_bytes() if path.exists() else subprocess.check_output(
