@@ -27,3 +27,9 @@ The Foundry workflow uses a fresh standard GitHub-hosted Ubuntu 24.04 runner. Al
 3. Check the complete pilot, verify selected package hashes and dependency closure, then retain a review bundle for three days. The final drift check compares tracked GLBs and catalog files. Review images visually because different CPU builds can produce different PNG bytes.
 
 Only Godot evidence is written by the hosted engine test. Separate manual Studio observations belong in RESULTS.md. No hosted step launches Studio, writes back to the repository or publishes a release.
+
+## Selective bundles
+
+On hosted runners, include catalog, source and tools in a cone-mode sparse checkout. Root files include the CLI and license notice. The source directory supplies the provenance checks. For example, run `python3 foundry.py pack wayside.direction-post wayfinding.inn cinderfair.crate`. Missing portable files are read from Git at HEAD. A sparse checkout limits working tree size. Actual network savings depend on partial clone support.
+
+Verify the selected IDs in manifest.json and the exact file set in pack.json. Derived files must point back to known IDs. CI tests this path against a fresh sparse working tree with no portable directory.

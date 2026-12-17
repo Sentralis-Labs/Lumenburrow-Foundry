@@ -1,5 +1,7 @@
 name: Foundry
 on:
+  push:
+    branches: ['stage/**']
   pull_request:
     paths-ignore: ['**.md']
   workflow_dispatch:
@@ -11,7 +13,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: foundry-${{ github.ref }}
+  group: foundry-${{ github.event_name }}-${{ github.ref }}
   cancel-in-progress: true
 jobs:
   check:
@@ -26,6 +28,22 @@ jobs:
         run: |
           python3 -m unittest
           python3 foundry.py build
+      - name: Exercise selective packaging without checked-out art
+        run: |
+          git clone --no-hardlinks --sparse . "$RUNNER_TEMP/sparse"
+          cd "$RUNNER_TEMP/sparse"
+          git sparse-checkout set catalog source tools
+          test ! -d portable
+          python3 foundry.py pack wayside.direction-post wayfinding.inn cinderfair.crate
+          test ! -d portable
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          root = Path("build/selection")
+          expected = {"portable/wayside/direction-post.glb","portable/wayfinding/inn.png","portable/crate.glb"}
+          assert set(json.loads((root / "pack.json").read_text())["files"]) == expected
+          assert {p.relative_to(root).as_posix() for p in root.glob("portable/**/*") if p.is_file()} == expected
+          PY
       - name: Plan changed previews
         id: plan
         run: |
@@ -105,6 +123,16 @@ jobs:
           if-no-files-found: error
           retention-days: 3
           compression-level: 1
+      - name: Report staged changes for review
+        if: github.event_name == 'push'
+        run: |
+          {
+            echo '## Generation only'
+            echo 'Review hosted outputs before creating the development PR. This run cannot qualify a merge.'
+            echo '~~~'
+            git status --short -- catalog portable previews
+            echo '~~~'
+          } >> "$GITHUB_STEP_SUMMARY"
       - name: Require current tracked models and catalog on pull requests
         if: github.event_name == 'pull_request'
         run: |
