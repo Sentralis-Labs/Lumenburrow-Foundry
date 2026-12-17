@@ -43,7 +43,10 @@ for slug, (recipe, limit, title) in wayside.recipes.items():
         rgb = bytes.fromhex(mesh.palette[12])
         water = struct.pack("<fff", *(round((v/255/1.055+.055/1.055)**2.4,6) for v in rgb))
         heights = [struct.unpack_from("<f", binary, i+4)[0] for i in range(0,tris*36,12)
-                   if binary[start+i:start+i+12] == water]
+                   if binary[start+i:start+i+12] == water
+                   # The roof shares this swatch. Only sample the basin footprint.
+                   and abs(struct.unpack_from("<f", binary, i+8)[0]) < .36
+                   and abs(struct.unpack_from("<f", binary, i+8)[0]) > .34]
         if not heights or not .47 < max(heights) < .59:
             raise ValueError("Water must sit below the stone rim")
     record = dict(name=title, description=title+" for a medieval roadside stop", tags=tags[slug],
