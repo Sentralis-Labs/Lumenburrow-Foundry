@@ -1,0 +1,376 @@
+{
+  "burrvale.burr": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.38881,
+        0,
+        -0.26698
+      ],
+      [
+        0.36635,
+        0.42319,
+        0.33127
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Green burrs from Burrvale   /   Split burrs",
+    "dimensions_m": [
+      0.75516,
+      0.42319,
+      0.59825
+    ],
+    "file": "portable/burrvale/burr.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Green burrs",
+    "pivot": "ground",
+    "preview": "previews/burrvale/burr.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "be5aee34430eaf5ec02fc3c1f1c017df3e56da96253042f082f6258917c9e015",
+    "sockets_m": {},
+    "source": "source/burrvale.py#burr",
+    "style": "stylized-low-poly",
+    "subcategory": "burr",
+    "tags": [
+      "three",
+      "husks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "rural"
+    ],
+    "triangles": 1078,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "burrvale.leaves": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.60657,
+        0,
+        -0.59485
+      ],
+      [
+        0.616,
+        0.14198,
+        0.61364
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Chestnut litter from Burrvale   /   Split burrs",
+    "dimensions_m": [
+      1.22257,
+      0.14198,
+      1.20849
+    ],
+    "file": "portable/burrvale/leaves.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chestnut litter",
+    "pivot": "ground",
+    "preview": "previews/burrvale/leaves.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "216d3c4bcf0a8f1632e9f60c7e9709862f312aafc725cdae5cc5d5480b29515c",
+    "sockets_m": {},
+    "source": "source/burrvale.py#leaves",
+    "style": "stylized-low-poly",
+    "subcategory": "leaves",
+    "tags": [
+      "long",
+      "blades"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "rural"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "burrvale.mature": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.348,
+        0,
+        -2.33895
+      ],
+      [
+        2.581,
+        4.522,
+        2.33895
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0355,
+          0
+        ],
+        "size": [
+          0.829,
+          2.071,
+          0.829
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chestnut tree from Burrvale   /   Split burrs",
+    "dimensions_m": [
+      4.929,
+      4.522,
+      4.6779
+    ],
+    "file": "portable/burrvale/mature.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chestnut tree",
+    "pivot": "ground",
+    "preview": "previews/burrvale/mature.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8a872d63299080ecf9febff239ae9ec2c3900e4bc1d7643eda6bb500d907b78f",
+    "sockets_m": {},
+    "source": "source/burrvale.py#mature",
+    "style": "stylized-low-poly",
+    "subcategory": "mature",
+    "tags": [
+      "broad",
+      "canopy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "rural"
+    ],
+    "triangles": 296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "burrvale.rake": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.406,
+        0.0,
+        -0.45746
+      ],
+      [
+        0.406,
+        1.578,
+        0.265
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Gathering rake from Burrvale   /   Split burrs",
+    "dimensions_m": [
+      0.812,
+      1.578,
+      0.72246
+    ],
+    "file": "portable/burrvale/rake.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gathering rake",
+    "pivot": "ground",
+    "preview": "previews/burrvale/rake.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "541541f0ba126421c0bb41991bb3e6ff8448b50695efd976b88706ecbd53ee72",
+    "sockets_m": {},
+    "source": "source/burrvale.py#rake",
+    "style": "stylized-low-poly",
+    "subcategory": "rake",
+    "tags": [
+      "curved",
+      "teeth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "rural"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "burrvale.sapling": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7663,
+        0,
+        -0.748
+      ],
+      [
+        0.856,
+        2.313,
+        0.83305
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8805,
+          0
+        ],
+        "size": [
+          0.148,
+          1.761,
+          0.154
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spring stem from Burrvale   /   Split burrs",
+    "dimensions_m": [
+      1.6223,
+      2.313,
+      1.58105
+    ],
+    "file": "portable/burrvale/sapling.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spring stem",
+    "pivot": "ground",
+    "preview": "previews/burrvale/sapling.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ac7289580990b6f913aa5c569729bea5b3a97784b5b3bd33077f96d732d2af87",
+    "sockets_m": {},
+    "source": "source/burrvale.py#sapling",
+    "style": "stylized-low-poly",
+    "subcategory": "sapling",
+    "tags": [
+      "young",
+      "chestnut"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "rural"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "burrvale.split": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.45187,
+        0,
+        -0.45187
+      ],
+      [
+        0.45187,
+        0.3246,
+        0.45187
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Open case from Burrvale   /   Split burrs",
+    "dimensions_m": [
+      0.90374,
+      0.3246,
+      0.90374
+    ],
+    "file": "portable/burrvale/split.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open case",
+    "pivot": "ground",
+    "preview": "previews/burrvale/split.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d70ec91d4680d8e26bd9fb9df5d35c0027975a682173ae611b06fe995be552fc",
+    "sockets_m": {},
+    "source": "source/burrvale.py#split",
+    "style": "stylized-low-poly",
+    "subcategory": "split",
+    "tags": [
+      "paired",
+      "nuts"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "rural"
+    ],
+    "triangles": 692,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
