@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Fluxhill](showcase/fluxhill-v0.1.0-contact-sheet.png) · [Models](portable/fluxhill) · [Demo](previews/fluxhill/fluxhill-v0.1.0-preview.png) · [Guide](docs/FLUXHILL.md)
+
 [Brasswick](showcase/brasswick-v0.1.0-contact-sheet.png) · [Models](portable/brasswick) · [Demo](previews/brasswick/brasswick-v0.1.0-preview.png) · [Guide](docs/BRASSWICK.md)
 
 [Kitepark](showcase/kitepark-v0.1.0-contact-sheet.png) · [Models](portable/kitepark) · [Demo](previews/kitepark/kitepark-v0.1.0-preview.png) · [Guide](docs/KITEPARK.md)
