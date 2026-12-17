@@ -246,3 +246,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Barkmill | source/barkmill.py, source/mesh.py | Original AI-assisted spice grinding, drying and sorting equipment. |
 | Leafraid | source/leafraid.py, source/mesh.py | Original AI-assisted giant ants, winged scout and segmented grub. |
 | Sapburrow | source/sapburrow.py, source/mesh.py | Original AI-assisted clay ant galleries, entrance and nursery furnishings. |
+| Surfwalk | source/surfwalk.py | Original AI-assisted sixteen promenade, seafront rental and surfer sprites drawn on a pixel grid with a derived atlas. |
