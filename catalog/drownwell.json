@@ -1,0 +1,428 @@
+{
+  "drownwell.conduit": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.216,
+        0.0,
+        -0.442
+      ],
+      [
+        1.216,
+        1.448,
+        0.442
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4655,
+          0
+        ],
+        "size": [
+          2.378,
+          0.931,
+          0.773
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Valve conduit from Drownwell   /   Lower sluice",
+    "dimensions_m": [
+      2.432,
+      1.448,
+      0.884
+    ],
+    "file": "portable/drownwell/conduit.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Valve conduit",
+    "pivot": "ground",
+    "preview": "previews/drownwell/conduit.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f9e07c7b38d5cf3313b824ee6b96fefeee8409471852e461b69cb83776f0a020",
+    "sockets_m": {},
+    "source": "source/drownwell.py#conduit",
+    "style": "stylized-low-poly",
+    "subcategory": "conduit",
+    "tags": [
+      "pipe",
+      "brass"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 524,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "drownwell.gauge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2815,
+        0.0,
+        -0.2955
+      ],
+      [
+        0.2815,
+        2.516,
+        0.2955
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1905,
+          0
+        ],
+        "size": [
+          0.337,
+          2.381,
+          0.328
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flood staff from Drownwell   /   Lower sluice",
+    "dimensions_m": [
+      0.563,
+      2.516,
+      0.591
+    ],
+    "file": "portable/drownwell/gauge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flood staff",
+    "pivot": "ground",
+    "preview": "previews/drownwell/gauge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6a8f7b1212ba3e44e52261f4ea623e94a913d929548b5d945089ed9f34e0b160",
+    "sockets_m": {},
+    "source": "source/drownwell.py#gauge",
+    "style": "stylized-low-poly",
+    "subcategory": "gauge",
+    "tags": [
+      "water",
+      "gauge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 308,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "drownwell.ladder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4725,
+        0.0,
+        -0.336
+      ],
+      [
+        0.4725,
+        2.83245,
+        0.057
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3115,
+          0
+        ],
+        "size": [
+          0.783,
+          2.623,
+          0.288
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drain ladder from Drownwell   /   Lower sluice",
+    "dimensions_m": [
+      0.945,
+      2.83245,
+      0.393
+    ],
+    "file": "portable/drownwell/ladder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drain ladder",
+    "pivot": "ground",
+    "preview": "previews/drownwell/ladder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a599440b0a132ef974cec7d50398d22294a5ab93ec639afd29b2cb860f63defb",
+    "sockets_m": {},
+    "source": "source/drownwell.py#ladder",
+    "style": "stylized-low-poly",
+    "subcategory": "ladder",
+    "tags": [
+      "rungs",
+      "brackets"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 544,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "drownwell.lever": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4435,
+        0.0,
+        -0.465
+      ],
+      [
+        0.4435,
+        1.47045,
+        0.46845
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.579,
+          0
+        ],
+        "size": [
+          0.821,
+          1.158,
+          0.848
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lever housing from Drownwell   /   Lower sluice",
+    "dimensions_m": [
+      0.887,
+      1.47045,
+      0.93345
+    ],
+    "file": "portable/drownwell/lever.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lever housing",
+    "pivot": "ground",
+    "preview": "previews/drownwell/lever.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2c18092340ba6589b55219e0b4dfe77fa82f46c6aaf36aa271d0261d97b0ec08",
+    "sockets_m": {},
+    "source": "source/drownwell.py#lever",
+    "style": "stylized-low-poly",
+    "subcategory": "lever",
+    "tags": [
+      "control",
+      "switch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "drownwell.sluice": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.276,
+        0.0,
+        -0.407
+      ],
+      [
+        1.276,
+        2.658,
+        0.52
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.274,
+          0
+        ],
+        "size": [
+          2.378,
+          2.548,
+          0.746
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grated sluice from Drownwell   /   Lower sluice",
+    "dimensions_m": [
+      2.552,
+      2.658,
+      0.927
+    ],
+    "file": "portable/drownwell/sluice.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grated sluice",
+    "pivot": "ground",
+    "preview": "previews/drownwell/sluice.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7667518c2195296c5d4c98d9eda892c4b95a136e5b27d54725957a6b36b29184",
+    "sockets_m": {},
+    "source": "source/drownwell.py#sluice",
+    "style": "stylized-low-poly",
+    "subcategory": "sluice",
+    "tags": [
+      "barred",
+      "gate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 628,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "drownwell.spill": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8515,
+        0.0,
+        -0.9285
+      ],
+      [
+        0.8515,
+        1.131,
+        0.9285
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4235,
+          0
+        ],
+        "size": [
+          1.683,
+          0.847,
+          1.847
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spillway from Drownwell   /   Lower sluice",
+    "dimensions_m": [
+      1.703,
+      1.131,
+      1.857
+    ],
+    "file": "portable/drownwell/spill.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spillway",
+    "pivot": "ground",
+    "preview": "previews/drownwell/spill.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "392c46ad6c12e49cf0f1c6b2a5de27361d847a7c52d6e3bceebd4cde1ac48eea",
+    "sockets_m": {},
+    "source": "source/drownwell.py#spill",
+    "style": "stylized-low-poly",
+    "subcategory": "spill",
+    "tags": [
+      "water",
+      "cascade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
