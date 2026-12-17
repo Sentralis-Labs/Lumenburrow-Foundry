@@ -1,0 +1,440 @@
+{
+  "blindwater.bait": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6995,
+        0.0,
+        -0.3425
+      ],
+      [
+        0.6995,
+        0.995,
+        0.3425
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4555,
+          0
+        ],
+        "size": [
+          1.383,
+          0.911,
+          0.641
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lure trough from Blindwater   /   River landing",
+    "dimensions_m": [
+      1.399,
+      0.995,
+      0.685
+    ],
+    "file": "portable/blindwater/bait.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lure trough",
+    "pivot": "ground",
+    "preview": "previews/blindwater/bait.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e5f9652c27de37526c70b06f12a05137a030329fd4acdbd40b209b79fa7d6da8",
+    "sockets_m": {},
+    "source": "source/blindwater.py#bait",
+    "style": "stylized-low-poly",
+    "subcategory": "bait",
+    "tags": [
+      "phosphor",
+      "bait"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blindwater.gauge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.21713,
+        0,
+        -0.23496
+      ],
+      [
+        0.241,
+        2.73,
+        0.23496
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.169,
+          0
+        ],
+        "size": [
+          0.228,
+          2.338,
+          0.176
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "River staff from Blindwater   /   River landing",
+    "dimensions_m": [
+      0.45813,
+      2.73,
+      0.46992
+    ],
+    "file": "portable/blindwater/gauge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "River staff",
+    "pivot": "ground",
+    "preview": "previews/blindwater/gauge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c75b2d98e1933ed4e21123bfcd3785a77d86228ef89b5812b9e2c73737583126",
+    "sockets_m": {},
+    "source": "source/blindwater.py#gauge",
+    "style": "stylized-low-poly",
+    "subcategory": "gauge",
+    "tags": [
+      "water",
+      "depth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 334,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blindwater.lift": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.51798,
+        0.0,
+        -0.788
+      ],
+      [
+        0.51798,
+        2.303,
+        1.073
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.115,
+          -0.551
+        ],
+        "size": [
+          0.249,
+          2.23,
+          0.213
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.576,
+          0.574
+        ],
+        "size": [
+          0.981,
+          0.459,
+          0.939
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Square net from Blindwater   /   River landing",
+    "dimensions_m": [
+      1.03596,
+      2.303,
+      1.861
+    ],
+    "file": "portable/blindwater/lift.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Square net",
+    "pivot": "ground",
+    "preview": "previews/blindwater/lift.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f152e5bd5f1671b2a1e7b4303c8d58cb19ae77307b90151851a671916d46e8fb",
+    "sockets_m": {},
+    "source": "source/blindwater.py#lift",
+    "style": "stylized-low-poly",
+    "subcategory": "lift",
+    "tags": [
+      "haul",
+      "pulley"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 604,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blindwater.punt": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.71165,
+        0.0,
+        -0.61585
+      ],
+      [
+        1.71165,
+        0.944,
+        0.61585
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.22,
+          0
+        ],
+        "size": [
+          3.319,
+          0.44,
+          1.021
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lightboat from Blindwater   /   River landing",
+    "dimensions_m": [
+      3.4233,
+      0.944,
+      1.2317
+    ],
+    "file": "portable/blindwater/punt.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lightboat",
+    "pivot": "ground",
+    "preview": "previews/blindwater/punt.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ad4fa7355aa601ce42cfce254ed9178ab43250a23f28d973fe54ea027611e91d",
+    "sockets_m": {},
+    "source": "source/blindwater.py#punt",
+    "style": "stylized-low-poly",
+    "subcategory": "punt",
+    "tags": [
+      "cavern",
+      "punt"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 564,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blindwater.trap": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6635,
+        0.0,
+        -0.39147
+      ],
+      [
+        0.6635,
+        1.026,
+        0.39147
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3605,
+          0
+        ],
+        "size": [
+          1.311,
+          0.721,
+          0.684
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Glow trap from Blindwater   /   River landing",
+    "dimensions_m": [
+      1.327,
+      1.026,
+      0.78294
+    ],
+    "file": "portable/blindwater/trap.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Glow trap",
+    "pivot": "ground",
+    "preview": "previews/blindwater/trap.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ff07438b552d43e9cb50914058effd0e482b1666c9fe16802f95748b3ccabfe6",
+    "sockets_m": {},
+    "source": "source/blindwater.py#trap",
+    "style": "stylized-low-poly",
+    "subcategory": "trap",
+    "tags": [
+      "funnel",
+      "creel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 920,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blindwater.well": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.638,
+        0,
+        -0.5805
+      ],
+      [
+        0.638,
+        1.6755,
+        0.5805
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7415,
+          0
+        ],
+        "size": [
+          1.059,
+          1.483,
+          1.037
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Catch well from Blindwater   /   River landing",
+    "dimensions_m": [
+      1.276,
+      1.6755,
+      1.161
+    ],
+    "file": "portable/blindwater/well.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Catch well",
+    "pivot": "ground",
+    "preview": "previews/blindwater/well.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2d6227e3e6e08ac4e17d549b488147e58daa56e034dfc2cbf9b84c27d92e66e7",
+    "sockets_m": {},
+    "source": "source/blindwater.py#well",
+    "style": "stylized-low-poly",
+    "subcategory": "well",
+    "tags": [
+      "sheltered",
+      "fish"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cave",
+      "fantasy"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
