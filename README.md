@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Mintlock](showcase/mintlock-v0.1.0-contact-sheet.png) · [Models](portable/mintlock) · [Demo](previews/mintlock/mintlock-v0.1.0-preview.png) · [Guide](docs/MINTLOCK.md)
+
+[Mintway](showcase/mintway-v0.1.0-contact-sheet.png) · [Models](portable/mintway) · [Demo](previews/mintway/mintway-v0.1.0-preview.png) · [Guide](docs/MINTWAY.md)
+
 [Bellheath](showcase/bellheath-v0.1.0-contact-sheet.png) · [Models](portable/bellheath) · [Demo](previews/bellheath/bellheath-v0.1.0-preview.png) · [Guide](docs/BELLHEATH.md)
 
 [Heatherhaul](showcase/heatherhaul-v0.1.0-contact-sheet.png) · [Models](portable/heatherhaul) · [Demo](previews/heatherhaul/heatherhaul-v0.1.0-preview.png) · [Guide](docs/HEATHERHAUL.md)

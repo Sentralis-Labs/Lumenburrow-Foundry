@@ -1,0 +1,608 @@
+{
+  "mintway.bridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.4
+      ],
+      [
+        2.0,
+        1.4195,
+        1.4
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1,
+          0
+        ],
+        "size": [
+          4,
+          0.2,
+          2.8
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.8049999999999999,
+          -1.247
+        ],
+        "size": [
+          4,
+          1.21,
+          0.288
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.8049999999999999,
+          1.247
+        ],
+        "size": [
+          4,
+          1.21,
+          0.288
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Canal span from Mintway   /   Urban connector",
+    "dimensions_m": [
+      4.0,
+      1.4195,
+      2.8
+    ],
+    "file": "portable/mintway/bridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Canal span",
+    "pivot": "ground",
+    "preview": "previews/mintway/bridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b1868e0f4f6f605570e6531f11a3d3c32c5b93a39d7e87f6a4e23899733bd85c",
+    "sockets_m": {},
+    "source": "source/mintway.py#bridge",
+    "style": "stylized-low-poly",
+    "subcategory": "bridge",
+    "tags": [
+      "railed",
+      "link"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mintway.divide": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.4
+      ],
+      [
+        2.0,
+        1.037,
+        1.4
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1,
+          0
+        ],
+        "size": [
+          4,
+          0.2,
+          2.8
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.585,
+          -1.247
+        ],
+        "size": [
+          4,
+          0.77,
+          0.288
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.585,
+          1.247
+        ],
+        "size": [
+          4,
+          0.77,
+          0.288
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flex posts from Mintway   /   Urban connector",
+    "dimensions_m": [
+      4.0,
+      1.037,
+      2.8
+    ],
+    "file": "portable/mintway/divide.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flex posts",
+    "pivot": "ground",
+    "preview": "previews/mintway/divide.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "93b789ed3c102419722faaf0ae39d8fb55daa8950f295f673fb20e3d5606d0b6",
+    "sockets_m": {},
+    "source": "source/mintway.py#divide",
+    "style": "stylized-low-poly",
+    "subcategory": "divide",
+    "tags": [
+      "protected",
+      "lane"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mintway.drive": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.4
+      ],
+      [
+        2.0,
+        0.24023,
+        1.4
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1,
+          0
+        ],
+        "size": [
+          4,
+          0.2,
+          2.8
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drive crossing from Mintway   /   Urban connector",
+    "dimensions_m": [
+      4.0,
+      0.24023,
+      2.8
+    ],
+    "file": "portable/mintway/drive.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drive crossing",
+    "pivot": "ground",
+    "preview": "previews/mintway/drive.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "20b1e233fd69daf947a8cde5d0fc776c77f4e0c87f1df614ffcd8b18c7f6a51b",
+    "sockets_m": {},
+    "source": "source/mintway.py#drive",
+    "style": "stylized-low-poly",
+    "subcategory": "drive",
+    "tags": [
+      "white",
+      "checkers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mintway.island": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.4
+      ],
+      [
+        2.0,
+        1.072,
+        1.4
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1,
+          0
+        ],
+        "size": [
+          4,
+          0.2,
+          2.8
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.601,
+          -1.247
+        ],
+        "size": [
+          4,
+          0.802,
+          0.288
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.601,
+          1.247
+        ],
+        "size": [
+          4,
+          0.802,
+          0.288
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Planter island from Mintway   /   Urban connector",
+    "dimensions_m": [
+      4.0,
+      1.072,
+      2.8
+    ],
+    "file": "portable/mintway/island.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Planter island",
+    "pivot": "ground",
+    "preview": "previews/mintway/island.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f57ba74f527b95982974e6706eb791039303974decb02f3e46ce3e7a6dc2e664",
+    "sockets_m": {},
+    "source": "source/mintway.py#island",
+    "style": "stylized-low-poly",
+    "subcategory": "island",
+    "tags": [
+      "green",
+      "verge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 708,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mintway.junction": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        1.228,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1,
+          0
+        ],
+        "size": [
+          4,
+          0.2,
+          4
+        ]
+      },
+      {
+        "center": [
+          -1.572,
+          0.714,
+          -1.572
+        ],
+        "size": [
+          0.816,
+          1.028,
+          0.816
+        ]
+      },
+      {
+        "center": [
+          -1.572,
+          0.714,
+          1.572
+        ],
+        "size": [
+          0.816,
+          1.028,
+          0.816
+        ]
+      },
+      {
+        "center": [
+          1.572,
+          0.714,
+          -1.572
+        ],
+        "size": [
+          0.816,
+          1.028,
+          0.816
+        ]
+      },
+      {
+        "center": [
+          1.572,
+          0.714,
+          1.572
+        ],
+        "size": [
+          0.816,
+          1.028,
+          0.816
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cycle junction from Mintway   /   Urban connector",
+    "dimensions_m": [
+      4.0,
+      1.228,
+      4.0
+    ],
+    "file": "portable/mintway/junction.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cycle junction",
+    "pivot": "ground",
+    "preview": "previews/mintway/junction.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "69a35194a173ab3ca91e1664bac320176e48d479b465ff4e9478cc256284e8b0",
+    "sockets_m": {},
+    "source": "source/mintway.py#junction",
+    "style": "stylized-low-poly",
+    "subcategory": "junction",
+    "tags": [
+      "four",
+      "way"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 608,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mintway.table": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.4
+      ],
+      [
+        2.0,
+        0.2945,
+        1.4
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1,
+          0
+        ],
+        "size": [
+          4,
+          0.2,
+          2.8
+        ]
+      },
+      {
+        "center": [
+          -1.094,
+          0.21400000000000002,
+          0
+        ],
+        "size": [
+          0.547,
+          0.028000000000000004,
+          2.8
+        ]
+      },
+      {
+        "center": [
+          -0.547,
+          0.228,
+          0
+        ],
+        "size": [
+          0.547,
+          0.05600000000000001,
+          2.8
+        ]
+      },
+      {
+        "center": [
+          0.0,
+          0.24200000000000002,
+          0
+        ],
+        "size": [
+          0.547,
+          0.084,
+          2.8
+        ]
+      },
+      {
+        "center": [
+          0.547,
+          0.228,
+          0
+        ],
+        "size": [
+          0.547,
+          0.05600000000000001,
+          2.8
+        ]
+      },
+      {
+        "center": [
+          1.094,
+          0.21400000000000002,
+          0
+        ],
+        "size": [
+          0.547,
+          0.028000000000000004,
+          2.8
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Raised crossing from Mintway   /   Urban connector",
+    "dimensions_m": [
+      4.0,
+      0.2945,
+      2.8
+    ],
+    "file": "portable/mintway/table.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Raised crossing",
+    "pivot": "ground",
+    "preview": "previews/mintway/table.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8c5eef5d5a6c70ba569cbcab23b724b1611fbae1de349c453f94ea3817712ccc",
+    "sockets_m": {},
+    "source": "source/mintway.py#table",
+    "style": "stylized-low-poly",
+    "subcategory": "table",
+    "tags": [
+      "zebra",
+      "table"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
