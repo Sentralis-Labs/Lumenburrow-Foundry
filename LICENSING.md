@@ -151,6 +151,7 @@ The repository [MIT license](LICENSE) covers code, production tooling, engine sc
 | Hearthcourt | source/hearthcourt.py, source/mesh.py | Original AI-assisted guildhall cooking and serving furniture. |
 | Violetwell | source/violetwell.py, source/mesh.py | Original AI-assisted fantasy herb garden plants. |
 | Wispbank | source/wispbank.py, source/mesh.py | Original AI-assisted riverbank plants and trees. |
+| Rainline | source/rainline.py, source/mesh.py | Original AI-assisted urban bus terminal props. |
 | Oakrest | source/oakrest.py, source/mesh.py | Original AI-assisted furniture and hearth recipes. Shared Foundry palette. |
 | Cinderfair | source/market.py, source/mesh.py | AI-assisted procedural geometry and original palette. Blender renders and Godot demo. |
 | Wayside Rest | source/wayside.py, source/mesh.py | AI-assisted procedural models sharing the Cinderfair palette. Demo references existing Cinderfair assets. |
