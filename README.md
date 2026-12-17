@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Spoutlane](showcase/spoutlane-v0.1.0-contact-sheet.png) · [Models](portable/spoutlane) · [Demo](previews/spoutlane/spoutlane-v0.1.0-preview.png) · [Guide](docs/SPOUTLANE.md)
+
 [Rainline](showcase/rainline-v0.1.0-contact-sheet.png) · [Models](portable/rainline) · [Demo](previews/rainline/rainline-v0.1.0-preview.png) · [Guide](docs/RAINLINE.md)
 
 [Wispbank](showcase/wispbank-v0.1.0-contact-sheet.png) · [Models](portable/wispbank) · [Demo](previews/wispbank/wispbank-v0.1.0-preview.png) · [Guide](docs/WISPBANK.md)
