@@ -1,0 +1,485 @@
+{
+  "astralock.base": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.561,
+        0,
+        -2.561
+      ],
+      [
+        2.561,
+        0.307,
+        2.561
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Azimuth ring from Astralock   /   Star dome",
+    "dimensions_m": [
+      5.122,
+      0.307,
+      5.122
+    ],
+    "file": "portable/astralock/base.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Azimuth ring",
+    "pivot": "ground",
+    "preview": "previews/astralock/base.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8933599772ccbc0ec5d8392b7a7a7cf5e32c9b596e7480b47185089c542c25ef",
+    "sockets_m": {},
+    "source": "source/astralock.py#base",
+    "style": "stylized-low-poly",
+    "subcategory": "base",
+    "tags": [
+      "rotation",
+      "base"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "town"
+    ],
+    "triangles": 576,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "astralock.chart": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.841,
+        0,
+        -0.841
+      ],
+      [
+        0.841,
+        1.012,
+        0.841
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.482,
+          0
+        ],
+        "size": [
+          1.483,
+          0.964,
+          1.488
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spiral chart from Astralock   /   Star dome",
+    "dimensions_m": [
+      1.682,
+      1.012,
+      1.682
+    ],
+    "file": "portable/astralock/chart.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spiral chart",
+    "pivot": "ground",
+    "preview": "previews/astralock/chart.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "08e006529f09f74ea82f5588cfa24c3237594a64e1dc53832d94108a90984129",
+    "sockets_m": {},
+    "source": "source/astralock.py#chart",
+    "style": "stylized-low-poly",
+    "subcategory": "chart",
+    "tags": [
+      "star",
+      "table"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "town"
+    ],
+    "triangles": 1064,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "astralock.dome": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.52599,
+        0,
+        -2.53249
+      ],
+      [
+        2.53472,
+        2.34269,
+        1.76706
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Ribbed dome from Astralock   /   Star dome",
+    "dimensions_m": [
+      5.06071,
+      2.34269,
+      4.29955
+    ],
+    "file": "portable/astralock/dome.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ribbed dome",
+    "pivot": "ground",
+    "preview": "previews/astralock/dome.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "960b5bb3b1b20e6ace6ec14027c848d4bc404c554576ed70575aa09c420f5217",
+    "sockets_m": {},
+    "source": "source/astralock.py#dome",
+    "style": "stylized-low-poly",
+    "subcategory": "dome",
+    "tags": [
+      "roof",
+      "shell"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "town"
+    ],
+    "triangles": 680,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "astralock.platform": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.674,
+        0,
+        -2.674
+      ],
+      [
+        2.674,
+        2.386,
+        2.674
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1125,
+          0
+        ],
+        "size": [
+          4.311,
+          0.225,
+          4.311
+        ]
+      },
+      {
+        "center": [
+          2.1997571669093734,
+          1.301,
+          -0.9111692524612787
+        ],
+        "size": [
+          0.256,
+          2.154,
+          0.256
+        ]
+      },
+      {
+        "center": [
+          0.9111692524612788,
+          1.301,
+          -2.1997571669093734
+        ],
+        "size": [
+          0.256,
+          2.154,
+          0.256
+        ]
+      },
+      {
+        "center": [
+          -0.9111692524612786,
+          1.301,
+          -2.1997571669093734
+        ],
+        "size": [
+          0.256,
+          2.154,
+          0.256
+        ]
+      },
+      {
+        "center": [
+          -2.1997571669093734,
+          1.301,
+          -0.911169252461279
+        ],
+        "size": [
+          0.256,
+          2.154,
+          0.256
+        ]
+      },
+      {
+        "center": [
+          -2.199757166909374,
+          1.301,
+          0.9111692524612784
+        ],
+        "size": [
+          0.256,
+          2.154,
+          0.256
+        ]
+      },
+      {
+        "center": [
+          -0.91116925246128,
+          1.301,
+          2.199757166909373
+        ],
+        "size": [
+          0.256,
+          2.154,
+          0.256
+        ]
+      },
+      {
+        "center": [
+          0.9111692524612792,
+          1.301,
+          2.1997571669093734
+        ],
+        "size": [
+          0.256,
+          2.154,
+          0.256
+        ]
+      },
+      {
+        "center": [
+          2.199757166909373,
+          1.301,
+          0.9111692524612801
+        ],
+        "size": [
+          0.256,
+          2.154,
+          0.256
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open rotunda from Astralock   /   Star dome",
+    "dimensions_m": [
+      5.348,
+      2.386,
+      5.348
+    ],
+    "file": "portable/astralock/platform.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open rotunda",
+    "pivot": "ground",
+    "preview": "previews/astralock/platform.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a76199dcd0efcac76022f17dc03471bffdabf2c3767fe97d630e3dc0888fb9e6",
+    "sockets_m": {},
+    "source": "source/astralock.py#platform",
+    "style": "stylized-low-poly",
+    "subcategory": "platform",
+    "tags": [
+      "floor",
+      "posts"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "town"
+    ],
+    "triangles": 1052,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "astralock.slit": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.76706,
+        0,
+        -0.519
+      ],
+      [
+        2.499,
+        2.43,
+        2.50794
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Viewing slit from Astralock   /   Star dome",
+    "dimensions_m": [
+      4.26606,
+      2.43,
+      3.02694
+    ],
+    "file": "portable/astralock/slit.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Viewing slit",
+    "pivot": "ground",
+    "preview": "previews/astralock/slit.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "623becdeeb2501a5d87c06d2b62c0124359f56c5abc7b145d758b3930f6a6bfa",
+    "sockets_m": {},
+    "source": "source/astralock.py#slit",
+    "style": "stylized-low-poly",
+    "subcategory": "slit",
+    "tags": [
+      "roof",
+      "aperture"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "town"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "astralock.telescope": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.488,
+        0,
+        -0.88028
+      ],
+      [
+        0.488,
+        2.05357,
+        1.08267
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.749,
+          0
+        ],
+        "size": [
+          0.689,
+          1.498,
+          0.722
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Telescope pier from Astralock   /   Star dome",
+    "dimensions_m": [
+      0.976,
+      2.05357,
+      1.96295
+    ],
+    "file": "portable/astralock/telescope.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Telescope pier",
+    "pivot": "ground",
+    "preview": "previews/astralock/telescope.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7a3799875f61a56fdcfe6cca0ffd16b3fe79db16c500b87dd46f66b0d89cc7ab",
+    "sockets_m": {},
+    "source": "source/astralock.py#telescope",
+    "style": "stylized-low-poly",
+    "subcategory": "telescope",
+    "tags": [
+      "lens",
+      "barrel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "town"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
