@@ -1,0 +1,451 @@
+{
+  "hearthstride.bedding": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.538,
+        0.0,
+        -0.9785
+      ],
+      [
+        0.538,
+        0.498,
+        0.9785
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1495,
+          0
+        ],
+        "size": [
+          1.061,
+          0.299,
+          1.925
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Camp bed from Hearthstride   /   Caravan camp",
+    "dimensions_m": [
+      1.076,
+      0.498,
+      1.957
+    ],
+    "file": "portable/hearthstride/bedding.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Camp bed",
+    "pivot": "ground",
+    "preview": "previews/hearthstride/bedding.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c1889655cc991a26e7619829b13753b1ff12f0863083a58cd753e3244f203a18",
+    "sockets_m": {},
+    "source": "source/hearthstride.py#bedding",
+    "style": "stylized-low-poly",
+    "subcategory": "bedding",
+    "tags": [
+      "blanket",
+      "bolster"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearthstride.hitch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3115,
+        0.0,
+        -0.2445
+      ],
+      [
+        1.3115,
+        1.323,
+        0.2445
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6225,
+          0
+        ],
+        "size": [
+          2.36,
+          1.245,
+          0.224
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tether rail from Hearthstride   /   Caravan camp",
+    "dimensions_m": [
+      2.623,
+      1.323,
+      0.489
+    ],
+    "file": "portable/hearthstride/hitch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tether rail",
+    "pivot": "ground",
+    "preview": "previews/hearthstride/hitch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "52ff8b959f66cf4614d09bd6573a50e87b508c24bfcee56ee30016271f189d37",
+    "sockets_m": {},
+    "source": "source/hearthstride.py#hitch",
+    "style": "stylized-low-poly",
+    "subcategory": "hitch",
+    "tags": [
+      "rope",
+      "hitch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearthstride.pile": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.992,
+        0.0,
+        -0.5935
+      ],
+      [
+        0.992,
+        0.92573,
+        0.5935
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4285,
+          0
+        ],
+        "size": [
+          1.844,
+          0.857,
+          1.116
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cut wood from Hearthstride   /   Caravan camp",
+    "dimensions_m": [
+      1.984,
+      0.92573,
+      1.187
+    ],
+    "file": "portable/hearthstride/pile.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cut wood",
+    "pivot": "ground",
+    "preview": "previews/hearthstride/pile.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "56083c18cf56b89cffca6766feeade76fe76cf00e5b8754906928c55a91d826b",
+    "sockets_m": {},
+    "source": "source/hearthstride.py#pile",
+    "style": "stylized-low-poly",
+    "subcategory": "pile",
+    "tags": [
+      "log",
+      "stack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 780,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearthstride.saddle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.52007,
+        0.0,
+        -0.4965
+      ],
+      [
+        0.52007,
+        1.17421,
+        0.4965
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5845,
+          0
+        ],
+        "size": [
+          0.978,
+          1.169,
+          0.869
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pack saddle from Hearthstride   /   Caravan camp",
+    "dimensions_m": [
+      1.04014,
+      1.17421,
+      0.993
+    ],
+    "file": "portable/hearthstride/saddle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pack saddle",
+    "pivot": "ground",
+    "preview": "previews/hearthstride/saddle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "213aa749f8318b8cc14169ff5a5a5d2952752a6b17ee119d24f86fe5bc51f6f8",
+    "sockets_m": {},
+    "source": "source/hearthstride.py#saddle",
+    "style": "stylized-low-poly",
+    "subcategory": "saddle",
+    "tags": [
+      "twin",
+      "panniers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearthstride.table": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.648,
+        0.0,
+        -0.4765
+      ],
+      [
+        0.648,
+        1.495,
+        0.4765
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.555,
+          0
+        ],
+        "size": [
+          1.244,
+          1.11,
+          0.932
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Brazier table from Hearthstride   /   Caravan camp",
+    "dimensions_m": [
+      1.296,
+      1.495,
+      0.953
+    ],
+    "file": "portable/hearthstride/table.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Brazier table",
+    "pivot": "ground",
+    "preview": "previews/hearthstride/table.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "19ba576728e6894bc5d2824bf7ff32468af48a4213e20fac3f269052bbe966b6",
+    "sockets_m": {},
+    "source": "source/hearthstride.py#table",
+    "style": "stylized-low-poly",
+    "subcategory": "table",
+    "tags": [
+      "campfire"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearthstride.tent": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.6135,
+        0.0,
+        -1.456
+      ],
+      [
+        1.6135,
+        2.695,
+        1.456
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.187,
+          0.664,
+          0
+        ],
+        "size": [
+          0.711,
+          1.328,
+          2.397
+        ]
+      },
+      {
+        "center": [
+          1.187,
+          0.664,
+          0
+        ],
+        "size": [
+          0.711,
+          1.328,
+          2.397
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.301,
+          0
+        ],
+        "size": [
+          1.653,
+          0.735,
+          2.592
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open tent from Hearthstride   /   Caravan camp",
+    "dimensions_m": [
+      3.227,
+      2.695,
+      2.912
+    ],
+    "file": "portable/hearthstride/tent.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open tent",
+    "pivot": "ground",
+    "preview": "previews/hearthstride/tent.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3f3d06a8398919e089645a2398c7c6bf0b17344632a2f3172ff49eedf0444696",
+    "sockets_m": {},
+    "source": "source/hearthstride.py#tent",
+    "style": "stylized-low-poly",
+    "subcategory": "tent",
+    "tags": [
+      "cloth",
+      "rafters"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "medieval"
+    ],
+    "triangles": 356,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

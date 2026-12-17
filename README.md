@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Hearthstride](showcase/hearthstride-v0.1.0-contact-sheet.png) · [Models](portable/hearthstride) · [Demo](previews/hearthstride/hearthstride-v0.1.0-preview.png) · [Guide](docs/HEARTHSTRIDE.md)
+
 [Ashlaunder](showcase/ashlaunder-v0.1.0-contact-sheet.png) · [Models](portable/ashlaunder) · [Demo](previews/ashlaunder/ashlaunder-v0.1.0-preview.png) · [Guide](docs/ASHLAUNDER.md)
 
 [Rushford](showcase/rushford-v0.1.0-contact-sheet.png) · [Models](portable/rushford) · [Demo](previews/rushford/rushford-v0.1.0-preview.png) · [Guide](docs/RUSHFORD.md)
