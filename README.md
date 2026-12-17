@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Dillhouse](showcase/dillhouse-v0.1.0-contact-sheet.png) · [Models](portable/dillhouse) · [Demo](previews/dillhouse/dillhouse-v0.1.0-preview.png) · [Guide](docs/DILLHOUSE.md)
+
+[Tendrilrow](showcase/tendrilrow-v0.1.0-contact-sheet.png) · [Models](portable/tendrilrow) · [Demo](previews/tendrilrow/tendrilrow-v0.1.0-preview.png) · [Guide](docs/TENDRILROW.md)
+
 [Velvetkey](showcase/velvetkey-v0.1.0-contact-sheet.png) · [Models](portable/velvetkey) · [Demo](previews/velvetkey/velvetkey-v0.1.0-preview.png) · [Guide](docs/VELVETKEY.md)
 
 [Fancrest](showcase/fancrest-v0.1.0-contact-sheet.png) · [Models](portable/fancrest) · [Demo](previews/fancrest/fancrest-v0.1.0-preview.png) · [Guide](docs/FANCREST.md)
