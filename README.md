@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Wolfbar](showcase/wolfbar-v0.1.0-contact-sheet.png) · [Models](portable/wolfbar) · [Demo](previews/wolfbar/wolfbar-v0.1.0-preview.png) · [Guide](docs/WOLFBAR.md)
+
 [Walnutrise](showcase/walnutrise-v0.1.0-contact-sheet.png) · [Models](portable/walnutrise) · [Demo](previews/walnutrise/walnutrise-v0.1.0-preview.png) · [Guide](docs/WALNUTRISE.md)
 
 [Twinegate](showcase/twinegate-v0.1.0-contact-sheet.png) · [Models](portable/twinegate) · [Demo](previews/twinegate/twinegate-v0.1.0-preview.png) · [Guide](docs/TWINEGATE.md)
