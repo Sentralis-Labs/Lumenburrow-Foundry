@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Crusthaven](showcase/crusthaven-v0.1.0-contact-sheet.png) · [Models](portable/crusthaven) · [Demo](previews/crusthaven/crusthaven-v0.1.0-preview.png) · [Guide](docs/CRUSTHAVEN.md)
+
 [Swimwick](showcase/swimwick-v0.1.0-contact-sheet.png) · [Models](portable/swimwick) · [Demo](previews/swimwick/swimwick-v0.1.0-preview.png) · [Guide](docs/SWIMWICK.md)
 
 [Vellumstar](showcase/vellumstar-v0.1.0-contact-sheet.png) · [Models](portable/vellumstar) · [Demo](previews/vellumstar/vellumstar-v0.1.0-preview.png) · [Guide](docs/VELLUMSTAR.md)
