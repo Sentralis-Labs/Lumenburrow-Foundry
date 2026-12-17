@@ -988,6 +988,7 @@
 [Slurprow](showcase/slurprow-v0.1.0-contact-sheet.png) · [Sprites](portable/slurprow) · [Godot render](previews/slurprow/slurprow-v0.1.0-showcase.png) · [Setup](docs/SLURPROW.md)
 [Knotmart](showcase/knotmart-v0.1.0-contact-sheet.png) · [Sprites](portable/knotmart) · [Godot render](previews/knotmart/knotmart-v0.1.0-showcase.png) · [Setup](docs/KNOTMART.md)
 [Tickspin](showcase/tickspin-v0.1.0-contact-sheet.png) · [Sprites](portable/tickspin) · [Godot render](previews/tickspin/tickspin-v0.1.0-showcase.png) · [Setup](docs/TICKSPIN.md)
+[Pinetray](showcase/pinetray-v0.1.0-contact-sheet.png) · [Sprites](portable/pinetray) · [Godot render](previews/pinetray/pinetray-v0.1.0-showcase.png) · [Setup](docs/PINETRAY.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
