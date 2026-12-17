@@ -160,3 +160,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Crimsoncrate | source/crimsoncrate.py, source/mesh.py | Original AI-assisted cranberry packing shed fixtures and loads. |
 | Giltstride | source/giltstride.py, source/mesh.py | Original AI-assisted six hand-shaped carousel creatures on brass poles. |
 | Crownwhirl | source/crownwhirl.py, source/mesh.py | Original AI-assisted striped carousel pavilion with queue and ticket fixtures. |
+| Clayvista | source/clayvista.py | Original AI-assisted sixteen dryland village structures, plantings, keeper and court furnishings drawn on a pixel grid with a derived atlas. |
