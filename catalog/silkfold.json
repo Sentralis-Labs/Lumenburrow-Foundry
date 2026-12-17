@@ -1,0 +1,440 @@
+{
+  "silkfold.awning": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.6715,
+        0.0,
+        -0.142
+      ],
+      [
+        1.6715,
+        2.6805,
+        0.777
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.523,
+          1.314,
+          0
+        ],
+        "size": [
+          0.129,
+          2.628,
+          0.129
+        ]
+      },
+      {
+        "center": [
+          1.523,
+          1.314,
+          0
+        ],
+        "size": [
+          0.129,
+          2.628,
+          0.129
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Silk awning from Silkfold   /   Draper's shop",
+    "dimensions_m": [
+      3.343,
+      2.6805,
+      0.919
+    ],
+    "file": "portable/silkfold/awning.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Silk awning",
+    "pivot": "ground",
+    "preview": "previews/silkfold/awning.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "07371cb29cdc4276de03c44d6106a871153c7954fb178a960d1cd80da4e430d2",
+    "sockets_m": {},
+    "source": "source/silkfold.py#awning",
+    "style": "stylized-low-poly",
+    "subcategory": "awning",
+    "tags": [
+      "canopy",
+      "entrance"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1392,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "silkfold.carousel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.42,
+        0,
+        -0.42
+      ],
+      [
+        0.42,
+        1.084,
+        0.42
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4905,
+          0
+        ],
+        "size": [
+          0.636,
+          0.981,
+          0.636
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Thread carousel from Silkfold   /   Draper's shop",
+    "dimensions_m": [
+      0.84,
+      1.084,
+      0.84
+    ],
+    "file": "portable/silkfold/carousel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Thread carousel",
+    "pivot": "ground",
+    "preview": "previews/silkfold/carousel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fe92b98ff2a2cccd2e640b0df0f7949b026cce54bcd4a483bb7eab3e0373e1e7",
+    "sockets_m": {},
+    "source": "source/silkfold.py#carousel",
+    "style": "stylized-low-poly",
+    "subcategory": "carousel",
+    "tags": [
+      "spools",
+      "stand"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "silkfold.counter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9085,
+        0.0,
+        -0.4415
+      ],
+      [
+        0.9085,
+        0.968,
+        0.4645
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.472,
+          0
+        ],
+        "size": [
+          1.787,
+          0.944,
+          0.823
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Swatch counter from Silkfold   /   Draper's shop",
+    "dimensions_m": [
+      1.817,
+      0.968,
+      0.906
+    ],
+    "file": "portable/silkfold/counter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Swatch counter",
+    "pivot": "ground",
+    "preview": "previews/silkfold/counter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1d19f164d439e4f5f512f0f49043ed9126c3b6d41f2491eda187897c6a58fb49",
+    "sockets_m": {},
+    "source": "source/silkfold.py#counter",
+    "style": "stylized-low-poly",
+    "subcategory": "counter",
+    "tags": [
+      "striped",
+      "cloth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "silkfold.cubby": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.945,
+        0.0,
+        -0.2795
+      ],
+      [
+        0.945,
+        1.89,
+        0.329
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.945,
+          0
+        ],
+        "size": [
+          1.89,
+          1.89,
+          0.56
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bolt cubby from Silkfold   /   Draper's shop",
+    "dimensions_m": [
+      1.89,
+      1.89,
+      0.6085
+    ],
+    "file": "portable/silkfold/cubby.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bolt cubby",
+    "pivot": "ground",
+    "preview": "previews/silkfold/cubby.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9ebe91727e20a14f8c15215afdc9acf33478580bfc12db2984bf95700957c132",
+    "sockets_m": {},
+    "source": "source/silkfold.py#cubby",
+    "style": "stylized-low-poly",
+    "subcategory": "cubby",
+    "tags": [
+      "rolls",
+      "shelves"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 1404,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "silkfold.measure": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.062,
+        0.0,
+        -0.335
+      ],
+      [
+        1.062,
+        1.121,
+        0.335
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4485,
+          0
+        ],
+        "size": [
+          2.119,
+          0.897,
+          0.658
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Measuring bench from Silkfold   /   Draper's shop",
+    "dimensions_m": [
+      2.124,
+      1.121,
+      0.67
+    ],
+    "file": "portable/silkfold/measure.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Measuring bench",
+    "pivot": "ground",
+    "preview": "previews/silkfold/measure.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d1bbc6164ff595c6583de265574d001be2d5b26e31b888ed604ee3eb9f1f6f1d",
+    "sockets_m": {},
+    "source": "source/silkfold.py#measure",
+    "style": "stylized-low-poly",
+    "subcategory": "measure",
+    "tags": [
+      "ruler",
+      "fabric"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 684,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "silkfold.panel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.662,
+        0.0,
+        -0.284
+      ],
+      [
+        0.662,
+        1.79,
+        0.284
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.861,
+          0
+        ],
+        "size": [
+          1.173,
+          1.722,
+          0.157
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pattern panel from Silkfold   /   Draper's shop",
+    "dimensions_m": [
+      1.324,
+      1.79,
+      0.568
+    ],
+    "file": "portable/silkfold/panel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pattern panel",
+    "pivot": "ground",
+    "preview": "previews/silkfold/panel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "755c7cde6cc37cefb50dae6fbd9f0a4e16b88241053f2ebcb325d42ed6ae986b",
+    "sockets_m": {},
+    "source": "source/silkfold.py#panel",
+    "style": "stylized-low-poly",
+    "subcategory": "panel",
+    "tags": [
+      "sample",
+      "diamond"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 612,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
