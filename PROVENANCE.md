@@ -270,3 +270,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Skyplume | source/skyplume.py | Original AI-assisted sixteen griffin courier and roost sprites drawn on a pixel grid with a derived atlas. |
 | Resinrow | source/resinrow.py, source/mesh.py | Original AI-assisted incense stall with a spiral cabinet, resin display and brass censers. |
 | Coalcoil | source/coalcoil.py, source/mesh.py | Original AI-assisted medieval incense workshop and forming tools. |
+| Scentstall | source/scentstall.py | Original AI-assisted sixteen incense merchant and workshop sprites drawn on a pixel grid with a derived atlas. |
