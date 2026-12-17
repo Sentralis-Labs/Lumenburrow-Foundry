@@ -1,0 +1,400 @@
+{
+  "brinebreak.bow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.945,
+        0.0,
+        -1.52523
+      ],
+      [
+        3.99176,
+        2.67409,
+        1.52523
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.664,
+          0
+        ],
+        "size": [
+          3.723,
+          1.328,
+          1.781
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Broken prow from Brinebreak   /   Wreck",
+    "dimensions_m": [
+      5.93676,
+      2.67409,
+      3.05046
+    ],
+    "file": "portable/brinebreak/bow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Broken prow",
+    "pivot": "ground",
+    "preview": "previews/brinebreak/bow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "08aaa4ddd82e9411065f49f115445e9316781eb15aef2c4826f29edc61f8d1d6",
+    "sockets_m": {},
+    "source": "source/brinebreak.py#bow",
+    "style": "stylized-low-poly",
+    "subcategory": "bow",
+    "tags": [
+      "bowsprit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "coastal"
+    ],
+    "triangles": 656,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinebreak.hatch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8445,
+        0.0,
+        -0.804
+      ],
+      [
+        0.8445,
+        0.194,
+        0.804
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Split hatch from Brinebreak   /   Wreck",
+    "dimensions_m": [
+      1.689,
+      0.194,
+      1.608
+    ],
+    "file": "portable/brinebreak/hatch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Split hatch",
+    "pivot": "ground",
+    "preview": "previews/brinebreak/hatch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "037533940a5d2c0af3c8939765a2ea7a8af3393d804c8a5ae800a3f6de1fa21d",
+    "sockets_m": {},
+    "source": "source/brinebreak.py#hatch",
+    "style": "stylized-low-poly",
+    "subcategory": "hatch",
+    "tags": [
+      "cargo",
+      "lid"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "coastal"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinebreak.mast": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.345,
+        0.0,
+        -1.158
+      ],
+      [
+        2.78469,
+        0.508,
+        1.342
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Snapped spar from Brinebreak   /   Wreck",
+    "dimensions_m": [
+      5.12969,
+      0.508,
+      2.5
+    ],
+    "file": "portable/brinebreak/mast.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Snapped spar",
+    "pivot": "ground",
+    "preview": "previews/brinebreak/mast.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3ee3edb1f4396b8abb590894d9d8f4c24abf1935bef954854d530050af0d9d46",
+    "sockets_m": {},
+    "source": "source/brinebreak.py#mast",
+    "style": "stylized-low-poly",
+    "subcategory": "mast",
+    "tags": [
+      "crossarm"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "coastal"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinebreak.sail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.609,
+        0.0,
+        -0.13201
+      ],
+      [
+        1.431,
+        2.27751,
+        0.605
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.985,
+          0
+        ],
+        "size": [
+          2.724,
+          1.97,
+          0.384
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rag canvas from Brinebreak   /   Wreck",
+    "dimensions_m": [
+      3.04,
+      2.27751,
+      0.73701
+    ],
+    "file": "portable/brinebreak/sail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rag canvas",
+    "pivot": "ground",
+    "preview": "previews/brinebreak/sail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5c6331834920814db1d8c717d08ceca965a3af11488862dd138a008f7ac4c0bd",
+    "sockets_m": {},
+    "source": "source/brinebreak.py#sail",
+    "style": "stylized-low-poly",
+    "subcategory": "sail",
+    "tags": [
+      "sail",
+      "fragments"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "coastal"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinebreak.stern": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.91692,
+        0.0,
+        -1.234
+      ],
+      [
+        1.688,
+        2.143,
+        1.24381
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9985,
+          0
+        ],
+        "size": [
+          2.955,
+          1.997,
+          2.156
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gallery wreck from Brinebreak   /   Wreck",
+    "dimensions_m": [
+      3.60492,
+      2.143,
+      2.47781
+    ],
+    "file": "portable/brinebreak/stern.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gallery wreck",
+    "pivot": "ground",
+    "preview": "previews/brinebreak/stern.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "599d75ec123cab8e4b3efb4073a28d23a02abbae704899c18e5d942026fdaef1",
+    "sockets_m": {},
+    "source": "source/brinebreak.py#stern",
+    "style": "stylized-low-poly",
+    "subcategory": "stern",
+    "tags": [
+      "stern",
+      "windows"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "coastal"
+    ],
+    "triangles": 512,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinebreak.wheel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.897,
+        0.0,
+        -0.374
+      ],
+      [
+        0.897,
+        1.93213,
+        0.458
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.818,
+          0
+        ],
+        "size": [
+          0.842,
+          1.636,
+          0.685
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reclaimed helm from Brinebreak   /   Wreck",
+    "dimensions_m": [
+      1.794,
+      1.93213,
+      0.832
+    ],
+    "file": "portable/brinebreak/wheel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reclaimed helm",
+    "pivot": "ground",
+    "preview": "previews/brinebreak/wheel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "36845e4fd9f6726c9199d5761f6f969491bc598a3d4cf581323b3089fa3ffeee",
+    "sockets_m": {},
+    "source": "source/brinebreak.py#wheel",
+    "style": "stylized-low-poly",
+    "subcategory": "wheel",
+    "tags": [
+      "broken",
+      "wheel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "coastal"
+    ],
+    "triangles": 604,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
