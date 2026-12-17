@@ -10,3 +10,5 @@ This continues the [provenance register](LICENSING.md) for new 3D collections. O
 | Brothbarrel | source/brothbarrel.py, source/mesh.py | Original AI-assisted oversized hill giant kitchen and cookware. |
 | Stepwater | source/stepwater.py, source/mesh.py | Original AI-assisted raised stone paddy foundations, flume, gate and tied transplants. |
 | Reedholm | source/reedholm.py, source/mesh.py | Original AI-assisted upland rice hamlet, covered stair and harvesting machinery. |
+| Turncall | source/turncall.py, source/mesh.py | Original AI-assisted two-bay engine house and station furnishings. |
+| Bellrun | source/bellrun.py, source/mesh.py | Original AI-assisted municipal ladder truck and detachable rescue equipment. |

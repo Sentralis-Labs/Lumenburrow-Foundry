@@ -1,0 +1,511 @@
+{
+  "turncall.alarm": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.324,
+        0.0,
+        -0.0845
+      ],
+      [
+        0.324,
+        0.92,
+        0.241
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Station alarm from Turncall   /   Fire station",
+    "dimensions_m": [
+      0.648,
+      0.92,
+      0.3255
+    ],
+    "file": "portable/turncall/alarm.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Station alarm",
+    "pivot": "ground",
+    "preview": "previews/turncall/alarm.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "53df96a3f64fbde18d88019daf0c18118d6bae9bd152b07915edb2a735ab0a6b",
+    "sockets_m": {},
+    "source": "source/turncall.py#alarm",
+    "style": "stylized-low-poly",
+    "subcategory": "alarm",
+    "tags": [
+      "signal",
+      "bell"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 116,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "turncall.desk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.109,
+        0.0,
+        -0.472
+      ],
+      [
+        1.109,
+        1.5615,
+        0.472
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.649,
+          0
+        ],
+        "size": [
+          2.191,
+          1.298,
+          0.903
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Radio console from Turncall   /   Fire station",
+    "dimensions_m": [
+      2.218,
+      1.5615,
+      0.944
+    ],
+    "file": "portable/turncall/desk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Radio console",
+    "pivot": "ground",
+    "preview": "previews/turncall/desk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d951bfa789d74820352bd8506a555d54beda485c8953d36a860e95abb98dcad5",
+    "sockets_m": {},
+    "source": "source/turncall.py#desk",
+    "style": "stylized-low-poly",
+    "subcategory": "desk",
+    "tags": [
+      "dispatch",
+      "screens"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "turncall.locker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.455,
+        0.0,
+        -0.335
+      ],
+      [
+        0.455,
+        2.148,
+        0.33574
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0615,
+          0
+        ],
+        "size": [
+          0.883,
+          2.123,
+          0.611
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Turnout gear from Turncall   /   Fire station",
+    "dimensions_m": [
+      0.91,
+      2.148,
+      0.67074
+    ],
+    "file": "portable/turncall/locker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Turnout gear",
+    "pivot": "ground",
+    "preview": "previews/turncall/locker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bcaeeb4e1cfaa20157fb4464a41d69ef21bef9c33ae828cc56b1e8b091b8a5fe",
+    "sockets_m": {},
+    "source": "source/turncall.py#locker",
+    "style": "stylized-low-poly",
+    "subcategory": "locker",
+    "tags": [
+      "helmet",
+      "coat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "turncall.pole": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.706,
+        0,
+        -0.706
+      ],
+      [
+        0.706,
+        5.488,
+        0.706
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.7305,
+          0
+        ],
+        "size": [
+          0.224,
+          5.461,
+          0.217
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Brass slide from Turncall   /   Fire station",
+    "dimensions_m": [
+      1.412,
+      5.488,
+      1.412
+    ],
+    "file": "portable/turncall/pole.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Brass slide",
+    "pivot": "ground",
+    "preview": "previews/turncall/pole.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a7f798aa6549bc453ec7ae461456bd5912451c94b7a99e0b914930d62002a5de",
+    "sockets_m": {},
+    "source": "source/turncall.py#pole",
+    "style": "stylized-low-poly",
+    "subcategory": "pole",
+    "tags": [
+      "station",
+      "pole"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "turncall.shutter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.245,
+        0.0,
+        -0.0735
+      ],
+      [
+        2.245,
+        4.496,
+        0.2185
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.2485,
+          0
+        ],
+        "size": [
+          4.49,
+          4.497,
+          0.151
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Roll up door from Turncall   /   Fire station",
+    "dimensions_m": [
+      4.49,
+      4.496,
+      0.292
+    ],
+    "file": "portable/turncall/shutter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Roll up door",
+    "pivot": "ground",
+    "preview": "previews/turncall/shutter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d35aba14f4ea41d86dfb32cb5db16e47a374b710036a9445b8363d4d05736b3d",
+    "sockets_m": {},
+    "source": "source/turncall.py#shutter",
+    "style": "stylized-low-poly",
+    "subcategory": "shutter",
+    "tags": [
+      "segmented",
+      "shutter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "turncall.station": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -6.1205,
+        0.0,
+        -7.1305
+      ],
+      [
+        6.1205,
+        6.262,
+        7.3015
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.809,
+          -6.856
+        ],
+        "size": [
+          11.624,
+          5.618,
+          0.288
+        ]
+      },
+      {
+        "center": [
+          0,
+          5.624,
+          0
+        ],
+        "size": [
+          12.151,
+          0.254,
+          14.26
+        ]
+      },
+      {
+        "center": [
+          -5.634,
+          2.242,
+          6.789
+        ],
+        "size": [
+          0.732,
+          4.48,
+          0.426
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.242,
+          6.789
+        ],
+        "size": [
+          1.464,
+          4.48,
+          0.426
+        ]
+      },
+      {
+        "center": [
+          5.634,
+          2.242,
+          6.789
+        ],
+        "size": [
+          0.732,
+          4.48,
+          0.426
+        ]
+      },
+      {
+        "center": [
+          -5.827,
+          2.81,
+          0
+        ],
+        "size": [
+          0.346,
+          5.62,
+          13.994
+        ]
+      },
+      {
+        "center": [
+          5.827,
+          2.81,
+          0
+        ],
+        "size": [
+          0.346,
+          5.62,
+          13.994
+        ]
+      },
+      {
+        "center": [
+          -3,
+          5.002,
+          6.814
+        ],
+        "size": [
+          4.536,
+          1.004,
+          0.373
+        ]
+      },
+      {
+        "center": [
+          3,
+          5.002,
+          6.814
+        ],
+        "size": [
+          4.536,
+          1.004,
+          0.373
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Engine hall from Turncall   /   Fire station",
+    "dimensions_m": [
+      12.241,
+      6.262,
+      14.432
+    ],
+    "file": "portable/turncall/station.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Engine hall",
+    "pivot": "ground",
+    "preview": "previews/turncall/station.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "93a42fde65326ef7e686cca8f14d553cb392d1b90be57f3f6504706592b7ef15",
+    "sockets_m": {},
+    "source": "source/turncall.py#station",
+    "style": "stylized-low-poly",
+    "subcategory": "station",
+    "tags": [
+      "two",
+      "bays"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 1416,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

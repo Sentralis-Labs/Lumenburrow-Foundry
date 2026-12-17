@@ -1,0 +1,389 @@
+{
+  "bellrun.basket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7105,
+        0.0,
+        -0.5825
+      ],
+      [
+        0.7105,
+        1.164,
+        0.5425
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5705,
+          0
+        ],
+        "size": [
+          1.401,
+          1.141,
+          1.021
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rescue basket from Bellrun   /   Ladder unit",
+    "dimensions_m": [
+      1.421,
+      1.164,
+      1.125
+    ],
+    "file": "portable/bellrun/basket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rescue basket",
+    "pivot": "ground",
+    "preview": "previews/bellrun/basket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4ceb699ca2d4862ea9243bb5eed4ef659888a0d5febd8a455c010542a82abd3c",
+    "sockets_m": {},
+    "source": "source/bellrun.py#basket",
+    "style": "stylized-low-poly",
+    "subcategory": "basket",
+    "tags": [
+      "safety",
+      "cage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellrun.engine": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.296,
+        0.0,
+        -4.663
+      ],
+      [
+        1.296,
+        3.1285,
+        4.744
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.4045,
+          0
+        ],
+        "size": [
+          2.482,
+          2.809,
+          9.162
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Aerial engine from Bellrun   /   Ladder unit",
+    "dimensions_m": [
+      2.592,
+      3.1285,
+      9.407
+    ],
+    "file": "portable/bellrun/engine.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Aerial engine",
+    "pivot": "ground",
+    "preview": "previews/bellrun/engine.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "18b987cd9faf932ca7674ba6f505c41717bbf8b14aa8177494c978421b3e3ad3",
+    "sockets_m": {},
+    "source": "source/bellrun.py#engine",
+    "style": "stylized-low-poly",
+    "subcategory": "engine",
+    "tags": [
+      "rescue",
+      "truck"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 872,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellrun.foot": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3435,
+        0.0,
+        -0.3145
+      ],
+      [
+        1.531,
+        1.113,
+        0.3145
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Jack beam from Bellrun   /   Ladder unit",
+    "dimensions_m": [
+      1.8745,
+      1.113,
+      0.629
+    ],
+    "file": "portable/bellrun/foot.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Jack beam",
+    "pivot": "ground",
+    "preview": "previews/bellrun/foot.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "25cfb7e88cc97af216cd348d765b919c6410d04c451dd823557467d0947582b7",
+    "sockets_m": {},
+    "source": "source/bellrun.py#foot",
+    "style": "stylized-low-poly",
+    "subcategory": "foot",
+    "tags": [
+      "outrigger",
+      "pad"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 208,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellrun.ladder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5395,
+        0.0,
+        -4.337
+      ],
+      [
+        0.5395,
+        0.5195,
+        4.337
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Telescoping truss from Bellrun   /   Ladder unit",
+    "dimensions_m": [
+      1.079,
+      0.5195,
+      8.674
+    ],
+    "file": "portable/bellrun/ladder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Telescoping truss",
+    "pivot": "ground",
+    "preview": "previews/bellrun/ladder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c4adff7c7711318bff3628d919a2fe343f02f6f680d12b14bcd4b5b994c33eb2",
+    "sockets_m": {},
+    "source": "source/bellrun.py#ladder",
+    "style": "stylized-low-poly",
+    "subcategory": "ladder",
+    "tags": [
+      "extension",
+      "ladder"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 792,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellrun.monitor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.50209,
+        0.0,
+        -0.5897
+      ],
+      [
+        0.50209,
+        0.99607,
+        0.78137
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Portable monitor from Bellrun   /   Ladder unit",
+    "dimensions_m": [
+      1.00418,
+      0.99607,
+      1.37107
+    ],
+    "file": "portable/bellrun/monitor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Portable monitor",
+    "pivot": "ground",
+    "preview": "previews/bellrun/monitor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2d76040d6a299b570cf4e3ad23fcdc5bd6f56a3d1c9e13074c126d027d146f46",
+    "sockets_m": {},
+    "source": "source/bellrun.py#monitor",
+    "style": "stylized-low-poly",
+    "subcategory": "monitor",
+    "tags": [
+      "water",
+      "cannon"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 232,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bellrun.reel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.589,
+        0.0,
+        -0.85627
+      ],
+      [
+        0.589,
+        1.47,
+        0.61128
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.638,
+          0
+        ],
+        "size": [
+          0.961,
+          1.276,
+          0.942
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hose trolley from Bellrun   /   Ladder unit",
+    "dimensions_m": [
+      1.178,
+      1.47,
+      1.46755
+    ],
+    "file": "portable/bellrun/reel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hose trolley",
+    "pivot": "ground",
+    "preview": "previews/bellrun/reel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9d37212f3b001f0a942afeb89ec922f8e972d2652cd29c12ffb903a127802e4c",
+    "sockets_m": {},
+    "source": "source/bellrun.py#reel",
+    "style": "stylized-low-poly",
+    "subcategory": "reel",
+    "tags": [
+      "rolled",
+      "hose"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban"
+    ],
+    "triangles": 672,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
