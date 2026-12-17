@@ -1,0 +1,464 @@
+{
+  "ashvault.cool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.421,
+        0.0,
+        -1.235
+      ],
+      [
+        1.421,
+        2.745,
+        1.235
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.104,
+          1.192,
+          0
+        ],
+        "size": [
+          0.491,
+          2.384,
+          2.326
+        ]
+      },
+      {
+        "center": [
+          1.104,
+          1.192,
+          0
+        ],
+        "size": [
+          0.491,
+          2.384,
+          2.326
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.192,
+          -1.02
+        ],
+        "size": [
+          1.849,
+          2.384,
+          0.239
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.497,
+          0
+        ],
+        "size": [
+          2.811,
+          0.226,
+          2.453
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cold alcove from Ashvault   /   Refit hall",
+    "dimensions_m": [
+      2.842,
+      2.745,
+      2.47
+    ],
+    "file": "portable/ashvault/cool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cold alcove",
+    "pivot": "ground",
+    "preview": "previews/ashvault/cool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "63dbee955e143663dee6959a024f5f2903f81335af3084180449459531defb2a",
+    "sockets_m": {},
+    "source": "source/ashvault.py#cool",
+    "style": "stylized-low-poly",
+    "subcategory": "cool",
+    "tags": [
+      "cooling",
+      "vents"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "workshop"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ashvault.cradle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.56663,
+        0,
+        -0.59384
+      ],
+      [
+        0.603,
+        1.401,
+        0.59384
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.643,
+          0
+        ],
+        "size": [
+          1.057,
+          1.286,
+          1.014
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Core cradle from Ashvault   /   Refit hall",
+    "dimensions_m": [
+      1.16963,
+      1.401,
+      1.18768
+    ],
+    "file": "portable/ashvault/cradle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Core cradle",
+    "pivot": "ground",
+    "preview": "previews/ashvault/cradle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b83475553a7dbf2d84a1fbfad092656a9b7303c24f21a4ac5cb7452ad7a902f3",
+    "sockets_m": {},
+    "source": "source/ashvault.py#cradle",
+    "style": "stylized-low-poly",
+    "subcategory": "cradle",
+    "tags": [
+      "ember",
+      "stone"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "workshop"
+    ],
+    "triangles": 370,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ashvault.hoist": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1685,
+        0.0,
+        -0.598
+      ],
+      [
+        1.1685,
+        2.506,
+        0.598
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1905,
+          0
+        ],
+        "size": [
+          2.139,
+          2.381,
+          0.674
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Harness gantry from Ashvault   /   Refit hall",
+    "dimensions_m": [
+      2.337,
+      2.506,
+      1.196
+    ],
+    "file": "portable/ashvault/hoist.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Harness gantry",
+    "pivot": "ground",
+    "preview": "previews/ashvault/hoist.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "edc3f50ec2783b30224440fd0ab9b76c29b41871e895d87f97f21bfde94950f3",
+    "sockets_m": {},
+    "source": "source/ashvault.py#hoist",
+    "style": "stylized-low-poly",
+    "subcategory": "hoist",
+    "tags": [
+      "strap",
+      "hoist"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "workshop"
+    ],
+    "triangles": 236,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ashvault.parts": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.841,
+        0.0,
+        -0.372
+      ],
+      [
+        0.841,
+        0.62,
+        0.372
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.283,
+          0
+        ],
+        "size": [
+          1.651,
+          0.566,
+          0.68
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Joint box from Ashvault   /   Refit hall",
+    "dimensions_m": [
+      1.682,
+      0.62,
+      0.744
+    ],
+    "file": "portable/ashvault/parts.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Joint box",
+    "pivot": "ground",
+    "preview": "previews/ashvault/parts.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1efdecd2fa2963897606c7d6ae2a8c0b511be87ee10ad99f05ea52d24be058bf",
+    "sockets_m": {},
+    "source": "source/ashvault.py#parts",
+    "style": "stylized-low-poly",
+    "subcategory": "parts",
+    "tags": [
+      "spare",
+      "sockets"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "workshop"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ashvault.perch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.694,
+        0,
+        -0.57611
+      ],
+      [
+        0.694,
+        1.7345,
+        0.9025
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7655,
+          0
+        ],
+        "size": [
+          1.131,
+          1.531,
+          0.986
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Repair perch from Ashvault   /   Refit hall",
+    "dimensions_m": [
+      1.388,
+      1.7345,
+      1.47861
+    ],
+    "file": "portable/ashvault/perch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Repair perch",
+    "pivot": "ground",
+    "preview": "previews/ashvault/perch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1bdeceb63cb724ba8130a33f1f6cf55c3947b272551a7ae1babd85b3faee276a",
+    "sockets_m": {},
+    "source": "source/ashvault.py#perch",
+    "style": "stylized-low-poly",
+    "subcategory": "perch",
+    "tags": [
+      "joint",
+      "seat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "workshop"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ashvault.rune": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.779,
+        0,
+        -0.779
+      ],
+      [
+        0.779,
+        1.74791,
+        0.8085
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6685,
+          0
+        ],
+        "size": [
+          1.386,
+          1.337,
+          1.346
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rune kiln from Ashvault   /   Refit hall",
+    "dimensions_m": [
+      1.558,
+      1.74791,
+      1.5875
+    ],
+    "file": "portable/ashvault/rune.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rune kiln",
+    "pivot": "ground",
+    "preview": "previews/ashvault/rune.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ccf6a65f547955251f49d675339b2b682e24e13ace5b8aace94b8670dd617c00",
+    "sockets_m": {},
+    "source": "source/ashvault.py#rune",
+    "style": "stylized-low-poly",
+    "subcategory": "rune",
+    "tags": [
+      "firing",
+      "brazier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "fantasy",
+      "workshop"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
