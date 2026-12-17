@@ -1,0 +1,376 @@
+{
+  "dateloom.hammock": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.4545,
+        0.0,
+        -0.5755
+      ],
+      [
+        1.4545,
+        1.4405,
+        0.5755
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3045,
+          0
+        ],
+        "size": [
+          2.749,
+          0.609,
+          0.923
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fruit hammock from Dateloom   /   Palm gardens",
+    "dimensions_m": [
+      2.909,
+      1.4405,
+      1.151
+    ],
+    "file": "portable/dateloom/hammock.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fruit hammock",
+    "pivot": "ground",
+    "preview": "previews/dateloom/hammock.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6dc2735973205b3eb1a4b7b2b00c0b494d1bd1f03b1c8a92d514847eb0cd958d",
+    "sockets_m": {},
+    "source": "source/dateloom.py#hammock",
+    "style": "stylized-low-poly",
+    "subcategory": "hammock",
+    "tags": [
+      "woven",
+      "catch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "desert",
+      "rural"
+    ],
+    "triangles": 1394,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dateloom.hook": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.068,
+        0,
+        -0.068
+      ],
+      [
+        0.52467,
+        2.61302,
+        0.068
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Palm hook from Dateloom   /   Palm gardens",
+    "dimensions_m": [
+      0.59267,
+      2.61302,
+      0.136
+    ],
+    "file": "portable/dateloom/hook.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Palm hook",
+    "pivot": "ground",
+    "preview": "previews/dateloom/hook.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9b62589c11b490639dfc121a612c8e320159196ed58db16822af516dd1742f09",
+    "sockets_m": {},
+    "source": "source/dateloom.py#hook",
+    "style": "stylized-low-poly",
+    "subcategory": "hook",
+    "tags": [
+      "curved",
+      "blade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "desert",
+      "rural"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dateloom.offshoot": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.46474,
+        0,
+        -0.99385
+      ],
+      [
+        1.06596,
+        1.29806,
+        0.99385
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Palm shoots from Dateloom   /   Palm gardens",
+    "dimensions_m": [
+      2.5307,
+      1.29806,
+      1.9877
+    ],
+    "file": "portable/dateloom/offshoot.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Palm shoots",
+    "pivot": "ground",
+    "preview": "previews/dateloom/offshoot.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "70cded276cef7c2a2ae035e01f749b08881efd771013c1151386f70b3f454843",
+    "sockets_m": {},
+    "source": "source/dateloom.py#offshoot",
+    "style": "stylized-low-poly",
+    "subcategory": "offshoot",
+    "tags": [
+      "new",
+      "crowns"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "desert",
+      "rural"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dateloom.palm": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.06969,
+        0,
+        -2.06969
+      ],
+      [
+        2.06969,
+        4.96624,
+        2.06969
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.949,
+          0
+        ],
+        "size": [
+          0.511,
+          3.898,
+          0.514
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Date palm from Dateloom   /   Palm gardens",
+    "dimensions_m": [
+      4.13938,
+      4.96624,
+      4.13938
+    ],
+    "file": "portable/dateloom/palm.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Date palm",
+    "pivot": "ground",
+    "preview": "previews/dateloom/palm.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3a5ea808ecb2bfbde980c43368f625cb9a1228dfb3e2c4effd0df1bb4ace7a65",
+    "sockets_m": {},
+    "source": "source/dateloom.py#palm",
+    "style": "stylized-low-poly",
+    "subcategory": "palm",
+    "tags": [
+      "laden",
+      "crown"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "desert",
+      "rural"
+    ],
+    "triangles": 290,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dateloom.tray": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.512,
+        0.0,
+        -0.344
+      ],
+      [
+        0.512,
+        0.1915,
+        0.344
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Date cakes from Dateloom   /   Palm gardens",
+    "dimensions_m": [
+      1.024,
+      0.1915,
+      0.688
+    ],
+    "file": "portable/dateloom/tray.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Date cakes",
+    "pivot": "ground",
+    "preview": "previews/dateloom/tray.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "330ad9dcb6b4d3bdfdd3a2356e5907f89cacab15478f40597188b758f7e96cca",
+    "sockets_m": {},
+    "source": "source/dateloom.py#tray",
+    "style": "stylized-low-poly",
+    "subcategory": "tray",
+    "tags": [
+      "pressed",
+      "fruit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "desert",
+      "rural"
+    ],
+    "triangles": 900,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dateloom.truss": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.26875,
+        0.0,
+        -0.28166
+      ],
+      [
+        0.286,
+        1.221,
+        0.28166
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Fruit truss from Dateloom   /   Palm gardens",
+    "dimensions_m": [
+      0.55475,
+      1.221,
+      0.56332
+    ],
+    "file": "portable/dateloom/truss.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fruit truss",
+    "pivot": "ground",
+    "preview": "previews/dateloom/truss.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "461cad5426eefa62c838d2fabb308db48c20c72d907b120ec88f8c0ded21be44",
+    "sockets_m": {},
+    "source": "source/dateloom.py#truss",
+    "style": "stylized-low-poly",
+    "subcategory": "truss",
+    "tags": [
+      "bound",
+      "dates"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "desert",
+      "rural"
+    ],
+    "triangles": 1006,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

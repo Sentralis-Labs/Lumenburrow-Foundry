@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Ringrill](showcase/ringrill-v0.1.0-contact-sheet.png) · [Models](portable/ringrill) · [Demo](previews/ringrill/ringrill-v0.1.0-preview.png) · [Guide](docs/RINGRILL.md)
+
+[Dateloom](showcase/dateloom-v0.1.0-contact-sheet.png) · [Models](portable/dateloom) · [Demo](previews/dateloom/dateloom-v0.1.0-preview.png) · [Guide](docs/DATELOOM.md)
+
 [Crookguest](showcase/crookguest-v0.1.0-contact-sheet.png) · [Models](portable/crookguest) · [Demo](previews/crookguest/crookguest-v0.1.0-preview.png) · [Guide](docs/CROOKGUEST.md)
 
 [Bitewood](showcase/bitewood-v0.1.0-contact-sheet.png) · [Models](portable/bitewood) · [Demo](previews/bitewood/bitewood-v0.1.0-preview.png) · [Guide](docs/BITEWOOD.md)
