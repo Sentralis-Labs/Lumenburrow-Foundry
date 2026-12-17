@@ -1,0 +1,428 @@
+{
+  "goldskein.chest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8435,
+        0.0,
+        -0.5235
+      ],
+      [
+        0.8435,
+        0.9795,
+        0.526
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4785,
+          0
+        ],
+        "size": [
+          1.522,
+          0.957,
+          0.939
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Frame chest from Goldskein   /   Apiary",
+    "dimensions_m": [
+      1.687,
+      0.9795,
+      1.0495
+    ],
+    "file": "portable/goldskein/chest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Frame chest",
+    "pivot": "ground",
+    "preview": "previews/goldskein/chest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "26e19c37844489fea24836f7e45258bc8d2f2d9acc82db73dae4f8b300707980",
+    "sockets_m": {},
+    "source": "source/goldskein.py#chest",
+    "style": "stylized-low-poly",
+    "subcategory": "chest",
+    "tags": [
+      "hive",
+      "frames"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "medieval"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "goldskein.hive": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.728,
+        0.0,
+        -0.436
+      ],
+      [
+        0.728,
+        2.069,
+        0.502
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9165,
+          0
+        ],
+        "size": [
+          1.162,
+          1.833,
+          0.647
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Observation hive from Goldskein   /   Apiary",
+    "dimensions_m": [
+      1.456,
+      2.069,
+      0.938
+    ],
+    "file": "portable/goldskein/hive.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Observation hive",
+    "pivot": "ground",
+    "preview": "previews/goldskein/hive.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c2b7199d724a3072e1a5ca08616b10bb709de31d6645eed1e39af6faa1831b3f",
+    "sockets_m": {},
+    "source": "source/goldskein.py#hive",
+    "style": "stylized-low-poly",
+    "subcategory": "hive",
+    "tags": [
+      "comb",
+      "cells"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "medieval"
+    ],
+    "triangles": 612,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "goldskein.pail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.42858,
+        0,
+        -0.417
+      ],
+      [
+        0.42858,
+        0.99404,
+        0.417
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.342,
+          0
+        ],
+        "size": [
+          0.736,
+          0.684,
+          0.76
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Honey pail from Goldskein   /   Apiary",
+    "dimensions_m": [
+      0.85716,
+      0.99404,
+      0.834
+    ],
+    "file": "portable/goldskein/pail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Honey pail",
+    "pivot": "ground",
+    "preview": "previews/goldskein/pail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4cc73d26dacb43995d96ebc1bda35af00f9732991aafeb1d38048c8e443e3056",
+    "sockets_m": {},
+    "source": "source/goldskein.py#pail",
+    "style": "stylized-low-poly",
+    "subcategory": "pail",
+    "tags": [
+      "wire",
+      "handle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "medieval"
+    ],
+    "triangles": 368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "goldskein.smoker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.441,
+        0.0,
+        -0.331
+      ],
+      [
+        0.441,
+        1.59293,
+        0.331
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6765,
+          0
+        ],
+        "size": [
+          0.852,
+          1.353,
+          0.618
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Smoker stand from Goldskein   /   Apiary",
+    "dimensions_m": [
+      0.882,
+      1.59293,
+      0.662
+    ],
+    "file": "portable/goldskein/smoker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Smoker stand",
+    "pivot": "ground",
+    "preview": "previews/goldskein/smoker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dc634c9e1901e9ab627833a2efa939aba7b7b6a20f2cda6cc0976b54d82b4527",
+    "sockets_m": {},
+    "source": "source/goldskein.py#smoker",
+    "style": "stylized-low-poly",
+    "subcategory": "smoker",
+    "tags": [
+      "bellows",
+      "cone"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "medieval"
+    ],
+    "triangles": 380,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "goldskein.station": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.988,
+        0.0,
+        -0.499
+      ],
+      [
+        0.988,
+        1.566,
+        0.499
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5885,
+          0
+        ],
+        "size": [
+          1.933,
+          1.177,
+          0.926
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Uncapping bench from Goldskein   /   Apiary",
+    "dimensions_m": [
+      1.976,
+      1.566,
+      0.998
+    ],
+    "file": "portable/goldskein/station.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Uncapping bench",
+    "pivot": "ground",
+    "preview": "previews/goldskein/station.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "36dd4a206dad4025234391cb8c036f0bd4fa5b64979429e678a1ba0e0c11ee61",
+    "sockets_m": {},
+    "source": "source/goldskein.py#station",
+    "style": "stylized-low-poly",
+    "subcategory": "station",
+    "tags": [
+      "drain",
+      "comb"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "medieval"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "goldskein.veil": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.571,
+        0,
+        -0.571
+      ],
+      [
+        0.571,
+        1.977,
+        0.571
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.932,
+          0
+        ],
+        "size": [
+          0.691,
+          1.864,
+          0.68
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Veil stand from Goldskein   /   Apiary",
+    "dimensions_m": [
+      1.142,
+      1.977,
+      1.142
+    ],
+    "file": "portable/goldskein/veil.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Veil stand",
+    "pivot": "ground",
+    "preview": "previews/goldskein/veil.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e51c8d6c7005654e95b1091d84498cdcee36f3ad5d86eb8ad04e309c4cd2f08c",
+    "sockets_m": {},
+    "source": "source/goldskein.py#veil",
+    "style": "stylized-low-poly",
+    "subcategory": "veil",
+    "tags": [
+      "mesh",
+      "hood"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "farm",
+      "medieval"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
