@@ -852,6 +852,7 @@
 [Rowrise](showcase/rowrise-v0.1.0-contact-sheet.png) · [Sprites](portable/rowrise) · [Godot render](previews/rowrise/rowrise-v0.1.0-showcase.png) · [Setup](docs/ROWRISE.md)
 [Friezegold](showcase/friezegold-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/friezegold) · [Godot render](previews/friezegold/friezegold-v0.1.0-showcase.png) · [Setup](docs/FRIEZEGOLD.md)
 [Woodmark](showcase/woodmark-v0.1.0-contact-sheet.png) · [Sprites](portable/woodmark) · [Godot render](previews/woodmark/woodmark-v0.1.0-showcase.png) · [Setup](docs/WOODMARK.md)
+[Limbcrest](showcase/limbcrest-v0.1.0-contact-sheet.png) · [Sprites](portable/limbcrest) · [Godot render](previews/limbcrest/limbcrest-v0.1.0-showcase.png) · [Setup](docs/LIMBCREST.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
