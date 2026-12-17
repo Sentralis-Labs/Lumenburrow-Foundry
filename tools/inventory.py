@@ -190,6 +190,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+sparglow
 twistfloor
 nutpost
 coronetfair
@@ -264,6 +265,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "sparglow": ("sparglow.json", "0.1.0"),
     "twistfloor": ("twistfloor.json", "0.1.0"),
     "nutpost": ("nutpost.json", "0.1.0"),
     "eaveroom": ("eaveroom.json", "0.1.0"),
@@ -1361,6 +1363,9 @@ def audit(base):
     twistfloor = "portable/twistfloor/atlas.png"
     png(twistfloor, (512,32))
     claim(files, twistfloor, "twistfloor atlas")
+    sparglow = "portable/sparglow/atlas.png"
+    png(sparglow, (512,32))
+    claim(files, sparglow, "sparglow atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
