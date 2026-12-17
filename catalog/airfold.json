@@ -1,0 +1,389 @@
+{
+  "airfold.basin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4145,
+        0,
+        -0.362
+      ],
+      [
+        0.4145,
+        0.462,
+        0.362
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1635,
+          0
+        ],
+        "size": [
+          0.561,
+          0.327,
+          0.552
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rinse tub from Airfold   /   Laundry day",
+    "dimensions_m": [
+      0.829,
+      0.462,
+      0.724
+    ],
+    "file": "portable/airfold/basin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rinse tub",
+    "pivot": "ground",
+    "preview": "previews/airfold/basin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "46611c114dc27e1a9aabdd7a8dfe057f603e48bc63ff625d8b7b5992addcd815",
+    "sockets_m": {},
+    "source": "source/airfold.py#basin",
+    "style": "stylized-low-poly",
+    "subcategory": "basin",
+    "tags": [
+      "linen",
+      "bowl"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "airfold.board": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.923,
+        0.0,
+        -0.269
+      ],
+      [
+        0.792,
+        1.0405,
+        0.269
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.448,
+          0
+        ],
+        "size": [
+          1.402,
+          0.896,
+          0.374
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ironing trestle from Airfold   /   Laundry day",
+    "dimensions_m": [
+      1.715,
+      1.0405,
+      0.538
+    ],
+    "file": "portable/airfold/board.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ironing trestle",
+    "pivot": "ground",
+    "preview": "previews/airfold/board.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b7e3bb9249e17f4c2b9d3fdd80be8906285ea6cdaa8fdeb9861b1ba8977cdabd",
+    "sockets_m": {},
+    "source": "source/airfold.py#board",
+    "style": "stylized-low-poly",
+    "subcategory": "board",
+    "tags": [
+      "ironing",
+      "board"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 172,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "airfold.fan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.68977,
+        0.0,
+        -0.0535
+      ],
+      [
+        0.68977,
+        0.594,
+        0.90347
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Pivot dryer from Airfold   /   Laundry day",
+    "dimensions_m": [
+      1.37954,
+      0.594,
+      0.95697
+    ],
+    "file": "portable/airfold/fan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pivot dryer",
+    "pivot": "ground",
+    "preview": "previews/airfold/fan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d7e959b658abde5f19745321621dd61a5e728260f0a2e4592f461ea74533edcd",
+    "sockets_m": {},
+    "source": "source/airfold.py#fan",
+    "style": "stylized-low-poly",
+    "subcategory": "fan",
+    "tags": [
+      "swing",
+      "rods"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "airfold.folding": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6705,
+        0.0,
+        -0.68784
+      ],
+      [
+        0.6705,
+        1.153,
+        0.68784
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5505,
+          0
+        ],
+        "size": [
+          1.259,
+          1.101,
+          0.722
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wing airer from Airfold   /   Laundry day",
+    "dimensions_m": [
+      1.341,
+      1.153,
+      1.37568
+    ],
+    "file": "portable/airfold/folding.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wing airer",
+    "pivot": "ground",
+    "preview": "previews/airfold/folding.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3ea71127fe2a2a7009b611b782acd59f9a957b175fdc3e85641a1355fe3a3553",
+    "sockets_m": {},
+    "source": "source/airfold.py#folding",
+    "style": "stylized-low-poly",
+    "subcategory": "folding",
+    "tags": [
+      "folding",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 356,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "airfold.pegs": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.347,
+        0.0,
+        -0.29833
+      ],
+      [
+        0.3995,
+        0.58745,
+        0.29833
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Sock carousel from Airfold   /   Laundry day",
+    "dimensions_m": [
+      0.7465,
+      0.58745,
+      0.59666
+    ],
+    "file": "portable/airfold/pegs.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sock carousel",
+    "pivot": "ground",
+    "preview": "previews/airfold/pegs.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eba9c00d9f4044dc455af6318d16b8e5960e69847556a01e83097d8cc337434b",
+    "sockets_m": {},
+    "source": "source/airfold.py#pegs",
+    "style": "stylized-low-poly",
+    "subcategory": "pegs",
+    "tags": [
+      "clip",
+      "hanger"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 376,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "airfold.retract": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2595,
+        0.0,
+        -0.071
+      ],
+      [
+        1.2595,
+        0.862,
+        0.184
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Retractor from Airfold   /   Laundry day",
+    "dimensions_m": [
+      2.519,
+      0.862,
+      0.255
+    ],
+    "file": "portable/airfold/retract.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Retractor",
+    "pivot": "ground",
+    "preview": "previews/airfold/retract.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "82d71dc9da35b0e5de8a8d32bac7b0cd29db7b2e5b316454a98d35b709cd6a64",
+    "sockets_m": {},
+    "source": "source/airfold.py#retract",
+    "style": "stylized-low-poly",
+    "subcategory": "retract",
+    "tags": [
+      "balcony",
+      "washline"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 244,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

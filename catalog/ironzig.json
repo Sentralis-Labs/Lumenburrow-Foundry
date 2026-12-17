@@ -1,0 +1,559 @@
+{
+  "ironzig.barrier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.688,
+        0.0,
+        -0.1785
+      ],
+      [
+        0.688,
+        1.276,
+        0.1785
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.595,
+          0
+        ],
+        "size": [
+          1.307,
+          1.19,
+          0.135
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Maintenance bar from Ironzig   /   Apartment stairs",
+    "dimensions_m": [
+      1.376,
+      1.276,
+      0.357
+    ],
+    "file": "portable/ironzig/barrier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Maintenance bar",
+    "pivot": "ground",
+    "preview": "previews/ironzig/barrier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c5e7bdeb566c401ca10be375e1c66795ffd78e5496c3cca81a270094411540cc",
+    "sockets_m": {},
+    "source": "source/ironzig.py#barrier",
+    "style": "stylized-low-poly",
+    "subcategory": "barrier",
+    "tags": [
+      "swing",
+      "closure"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ironzig.brace": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.71,
+        0.0,
+        -0.704
+      ],
+      [
+        0.71,
+        1.494,
+        0.6435
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Wall brackets from Ironzig   /   Apartment stairs",
+    "dimensions_m": [
+      1.42,
+      1.494,
+      1.3475
+    ],
+    "file": "portable/ironzig/brace.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wall brackets",
+    "pivot": "ground",
+    "preview": "previews/ironzig/brace.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "44bf764fa38577c0fdbee666cfc41636e1ac2f365b35d02915234b37492a3808",
+    "sockets_m": {},
+    "source": "source/ironzig.py#brace",
+    "style": "stylized-low-poly",
+    "subcategory": "brace",
+    "tags": [
+      "triangular",
+      "hanger"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 256,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ironzig.flight": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.44246,
+        0.0,
+        -0.63166
+      ],
+      [
+        1.44446,
+        2.76069,
+        0.63166
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.12,
+          0.3265,
+          0
+        ],
+        "size": [
+          0.32,
+          0.082,
+          1.16
+        ]
+      },
+      {
+        "center": [
+          -0.8,
+          0.514,
+          0
+        ],
+        "size": [
+          0.32,
+          0.082,
+          1.16
+        ]
+      },
+      {
+        "center": [
+          -0.4800000000000001,
+          0.7015,
+          0
+        ],
+        "size": [
+          0.32,
+          0.082,
+          1.16
+        ]
+      },
+      {
+        "center": [
+          -0.16000000000000014,
+          0.889,
+          0
+        ],
+        "size": [
+          0.32,
+          0.082,
+          1.16
+        ]
+      },
+      {
+        "center": [
+          0.15999999999999992,
+          1.0765,
+          0
+        ],
+        "size": [
+          0.32,
+          0.082,
+          1.16
+        ]
+      },
+      {
+        "center": [
+          0.48,
+          1.264,
+          0
+        ],
+        "size": [
+          0.32,
+          0.082,
+          1.16
+        ]
+      },
+      {
+        "center": [
+          0.7999999999999998,
+          1.4515,
+          0
+        ],
+        "size": [
+          0.32,
+          0.082,
+          1.16
+        ]
+      },
+      {
+        "center": [
+          1.12,
+          1.639,
+          0
+        ],
+        "size": [
+          0.32,
+          0.082,
+          1.16
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Steel flight from Ironzig   /   Apartment stairs",
+    "dimensions_m": [
+      2.88692,
+      2.76069,
+      1.26332
+    ],
+    "file": "portable/ironzig/flight.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Steel flight",
+    "pivot": "ground",
+    "preview": "previews/ironzig/flight.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4195fe27f9d5c13dcc213c48515b07e2f17be2d6a3de0b19f6da7702dc3cef2e",
+    "sockets_m": {},
+    "source": "source/ironzig.py#flight",
+    "style": "stylized-low-poly",
+    "subcategory": "flight",
+    "tags": [
+      "open",
+      "risers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 728,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ironzig.floor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.74,
+        0.0,
+        -1.28
+      ],
+      [
+        0.74,
+        1.2825,
+        1.28
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.09,
+          0
+        ],
+        "size": [
+          1.48,
+          0.18,
+          2.56
+        ]
+      },
+      {
+        "center": [
+          -0.685,
+          0.692,
+          0.584
+        ],
+        "size": [
+          0.056,
+          1,
+          1.153
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.692,
+          1.206
+        ],
+        "size": [
+          1.297,
+          1,
+          0.051
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Access landing from Ironzig   /   Apartment stairs",
+    "dimensions_m": [
+      1.48,
+      1.2825,
+      2.56
+    ],
+    "file": "portable/ironzig/floor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Access landing",
+    "pivot": "ground",
+    "preview": "previews/ironzig/floor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ba10c3b902eadf53a6ff76001d7847064191fd856c414831fa9ba50c2ece6c8d",
+    "sockets_m": {},
+    "source": "source/ironzig.py#floor",
+    "style": "stylized-low-poly",
+    "subcategory": "floor",
+    "tags": [
+      "building",
+      "platform"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 464,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ironzig.pier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.1645,
+        0.0,
+        -1.2955
+      ],
+      [
+        0.1645,
+        1.5,
+        1.2955
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.743,
+          0
+        ],
+        "size": [
+          0.161,
+          1.486,
+          2.429
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "X trestle from Ironzig   /   Apartment stairs",
+    "dimensions_m": [
+      0.329,
+      1.5,
+      2.591
+    ],
+    "file": "portable/ironzig/pier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "X trestle",
+    "pivot": "ground",
+    "preview": "previews/ironzig/pier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "662590fcb385af8cfb94dc0b8380926f4aa63f148667f5144382f332f6ac20b4",
+    "sockets_m": {},
+    "source": "source/ironzig.py#pier",
+    "style": "stylized-low-poly",
+    "subcategory": "pier",
+    "tags": [
+      "load",
+      "post"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 164,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ironzig.turn": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.74,
+        0.0,
+        -1.28
+      ],
+      [
+        0.74,
+        1.265,
+        1.28
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.09,
+          0
+        ],
+        "size": [
+          1.48,
+          0.18,
+          2.56
+        ]
+      },
+      {
+        "center": [
+          0.654,
+          0.692,
+          0
+        ],
+        "size": [
+          0.061,
+          1,
+          2.41
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.692,
+          -1.204
+        ],
+        "size": [
+          1.361,
+          1,
+          0.064
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.692,
+          1.204
+        ],
+        "size": [
+          1.361,
+          1,
+          0.064
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Return deck from Ironzig   /   Apartment stairs",
+    "dimensions_m": [
+      1.48,
+      1.265,
+      2.56
+    ],
+    "file": "portable/ironzig/turn.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Return deck",
+    "pivot": "ground",
+    "preview": "previews/ironzig/turn.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aee407af7868243f97360a7906dc371639fff138f1fcaf56f4f9ab5b043a8529",
+    "sockets_m": {},
+    "source": "source/ironzig.py#turn",
+    "style": "stylized-low-poly",
+    "subcategory": "turn",
+    "tags": [
+      "half",
+      "landing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
