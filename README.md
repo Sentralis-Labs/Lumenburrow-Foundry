@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Vinecross](showcase/vinecross-v0.1.0-contact-sheet.png) · [Models](portable/vinecross) · [Demo](previews/vinecross/vinecross-v0.1.0-preview.png) · [Guide](docs/VINECROSS.md)
+
+[Bromelvale](showcase/bromelvale-v0.1.0-contact-sheet.png) · [Models](portable/bromelvale) · [Demo](previews/bromelvale/bromelvale-v0.1.0-preview.png) · [Guide](docs/BROMELVALE.md)
+
 [Fleecebay](showcase/fleecebay-v0.1.0-contact-sheet.png) · [Models](portable/fleecebay) · [Demo](previews/fleecebay/fleecebay-v0.1.0-preview.png) · [Guide](docs/FLEECEBAY.md)
 
 [Gritfold](showcase/gritfold-v0.1.0-contact-sheet.png) · [Models](portable/gritfold) · [Demo](previews/gritfold/gritfold-v0.1.0-preview.png) · [Guide](docs/GRITFOLD.md)

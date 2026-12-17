@@ -1,0 +1,692 @@
+{
+  "vinecross.awning": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0725,
+        0.0,
+        -1.0265
+      ],
+      [
+        1.0725,
+        2.8275,
+        1.09979
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.673,
+          1.108,
+          -0.653
+        ],
+        "size": [
+          0.094,
+          2.216,
+          0.105
+        ]
+      },
+      {
+        "center": [
+          -0.673,
+          1.108,
+          0.653
+        ],
+        "size": [
+          0.094,
+          2.216,
+          0.105
+        ]
+      },
+      {
+        "center": [
+          0.673,
+          1.108,
+          -0.653
+        ],
+        "size": [
+          0.094,
+          2.216,
+          0.105
+        ]
+      },
+      {
+        "center": [
+          0.673,
+          1.108,
+          0.653
+        ],
+        "size": [
+          0.094,
+          2.216,
+          0.105
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.427,
+          0
+        ],
+        "size": [
+          1.973,
+          0.574,
+          1.942
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rain awning from Vinecross   /   Understory walk",
+    "dimensions_m": [
+      2.145,
+      2.8275,
+      2.12629
+    ],
+    "file": "portable/vinecross/awning.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rain awning",
+    "pivot": "ground",
+    "preview": "previews/vinecross/awning.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aa9b87d94c8ba4960679d794bd572467137cd9dc5a47bae9aa0404de4ffc70f0",
+    "sockets_m": {},
+    "source": "source/vinecross.py#awning",
+    "style": "stylized-low-poly",
+    "subcategory": "awning",
+    "tags": [
+      "thatch",
+      "rest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tropical",
+      "nature"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vinecross.bypass": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2369,
+        0,
+        -1.451
+      ],
+      [
+        1.2369,
+        0.88,
+        0.8
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.1,
+          0.44,
+          -0.08497255113525358
+        ],
+        "size": [
+          0.2,
+          0.88,
+          1.6
+        ]
+      },
+      {
+        "center": [
+          -0.9,
+          0.44,
+          -0.24912691446967344
+        ],
+        "size": [
+          0.2,
+          0.88,
+          1.6
+        ]
+      },
+      {
+        "center": [
+          -0.7000000000000001,
+          0.44,
+          -0.39630369028467716
+        ],
+        "size": [
+          0.2,
+          0.88,
+          1.6
+        ]
+      },
+      {
+        "center": [
+          -0.5,
+          0.44,
+          -0.5164730245295941
+        ],
+        "size": [
+          0.2,
+          0.88,
+          1.6
+        ]
+      },
+      {
+        "center": [
+          -0.30000000000000004,
+          0.44,
+          -0.6014455756648477
+        ],
+        "size": [
+          0.2,
+          0.88,
+          1.6
+        ]
+      },
+      {
+        "center": [
+          -0.1,
+          0.44,
+          -0.6454306047543505
+        ],
+        "size": [
+          0.2,
+          0.88,
+          1.6
+        ]
+      },
+      {
+        "center": [
+          0.1,
+          0.44,
+          -0.6454306047543505
+        ],
+        "size": [
+          0.2,
+          0.88,
+          1.6
+        ]
+      },
+      {
+        "center": [
+          0.30000000000000004,
+          0.44,
+          -0.6014455756648478
+        ],
+        "size": [
+          0.2,
+          0.88,
+          1.6
+        ]
+      },
+      {
+        "center": [
+          0.5,
+          0.44,
+          -0.5164730245295941
+        ],
+        "size": [
+          0.2,
+          0.88,
+          1.6
+        ]
+      },
+      {
+        "center": [
+          0.7000000000000001,
+          0.44,
+          -0.3963036902846773
+        ],
+        "size": [
+          0.2,
+          0.88,
+          1.6
+        ]
+      },
+      {
+        "center": [
+          0.9,
+          0.44,
+          -0.24912691446967353
+        ],
+        "size": [
+          0.2,
+          0.88,
+          1.6
+        ]
+      },
+      {
+        "center": [
+          1.1,
+          0.44,
+          -0.08497255113525384
+        ],
+        "size": [
+          0.2,
+          0.88,
+          1.6
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Root bypass from Vinecross   /   Understory walk",
+    "dimensions_m": [
+      2.4738,
+      0.88,
+      2.251
+    ],
+    "file": "portable/vinecross/bypass.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Root bypass",
+    "pivot": "ground",
+    "preview": "previews/vinecross/bypass.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "290c1473b6dac329f55ad1732b6e986eb553f5b62bd8a03833889de9352db124",
+    "sockets_m": {},
+    "source": "source/vinecross.py#bypass",
+    "style": "stylized-low-poly",
+    "subcategory": "bypass",
+    "tags": [
+      "bent",
+      "walkway"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tropical",
+      "nature"
+    ],
+    "triangles": 592,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vinecross.flag": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.204,
+        0,
+        -0.204
+      ],
+      [
+        0.716,
+        2.151,
+        0.204
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0105,
+          0
+        ],
+        "size": [
+          0.138,
+          2.021,
+          0.132
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Transect flag from Vinecross   /   Understory walk",
+    "dimensions_m": [
+      0.92,
+      2.151,
+      0.408
+    ],
+    "file": "portable/vinecross/flag.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Transect flag",
+    "pivot": "ground",
+    "preview": "previews/vinecross/flag.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d8c1daf63df56873fb418895031f3838d405207b9a64684581a6f0baadebf7d7",
+    "sockets_m": {},
+    "source": "source/vinecross.py#flag",
+    "style": "stylized-low-poly",
+    "subcategory": "flag",
+    "tags": [
+      "survey",
+      "marker"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tropical",
+      "nature"
+    ],
+    "triangles": 268,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vinecross.hide": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1895,
+        0.0,
+        -0.9255
+      ],
+      [
+        1.1895,
+        2.4875,
+        0.9255
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.093,
+          0
+        ],
+        "size": [
+          2.158,
+          0.186,
+          1.488
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.25,
+          -0.671
+        ],
+        "size": [
+          1.94,
+          2.121,
+          0.127
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.421,
+          0
+        ],
+        "size": [
+          2.376,
+          0.133,
+          1.851
+        ]
+      },
+      {
+        "center": [
+          -1.024,
+          1.202,
+          0
+        ],
+        "size": [
+          0.115,
+          2.031,
+          1.411
+        ]
+      },
+      {
+        "center": [
+          1.024,
+          1.202,
+          0
+        ],
+        "size": [
+          0.115,
+          2.031,
+          1.411
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Observation hide from Vinecross   /   Understory walk",
+    "dimensions_m": [
+      2.379,
+      2.4875,
+      1.851
+    ],
+    "file": "portable/vinecross/hide.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Observation hide",
+    "pivot": "ground",
+    "preview": "previews/vinecross/hide.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f4c74e08e51d9f29382174c67bc46da621e5341130b823314b8ac464cdc1c64c",
+    "sockets_m": {},
+    "source": "source/vinecross.py#hide",
+    "style": "stylized-low-poly",
+    "subcategory": "hide",
+    "tags": [
+      "slotted",
+      "blind"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tropical",
+      "nature"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vinecross.platform": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.4,
+        0,
+        -1.6
+      ],
+      [
+        2.4,
+        1.8655,
+        1.6
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.8,
+          0.44,
+          0.8
+        ],
+        "size": [
+          3.2,
+          0.88,
+          1.6
+        ]
+      },
+      {
+        "center": [
+          0.8,
+          0.44,
+          -0.8
+        ],
+        "size": [
+          3.2,
+          0.88,
+          1.6
+        ]
+      },
+      {
+        "center": [
+          1.61,
+          1.341,
+          -0.062
+        ],
+        "size": [
+          1.49,
+          0.925,
+          0.1
+        ]
+      },
+      {
+        "center": [
+          -1.61,
+          1.341,
+          0.062
+        ],
+        "size": [
+          1.49,
+          0.925,
+          0.1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dogleg platform from Vinecross   /   Understory walk",
+    "dimensions_m": [
+      4.8,
+      1.8655,
+      3.2
+    ],
+    "file": "portable/vinecross/platform.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dogleg platform",
+    "pivot": "ground",
+    "preview": "previews/vinecross/platform.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "13aa9c908c33c8f15ccf8eb2c58115b00437e771ecb1e34b6e47f80005eae0f9",
+    "sockets_m": {},
+    "source": "source/vinecross.py#platform",
+    "style": "stylized-low-poly",
+    "subcategory": "platform",
+    "tags": [
+      "turn",
+      "deck"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tropical",
+      "nature"
+    ],
+    "triangles": 872,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vinecross.scope": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.31484,
+        0,
+        -0.70113
+      ],
+      [
+        0.56,
+        1.77559,
+        0.60668
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7455,
+          0
+        ],
+        "size": [
+          0.36,
+          1.491,
+          0.426
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Canopy scope from Vinecross   /   Understory walk",
+    "dimensions_m": [
+      0.87484,
+      1.77559,
+      1.30781
+    ],
+    "file": "portable/vinecross/scope.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Canopy scope",
+    "pivot": "ground",
+    "preview": "previews/vinecross/scope.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ca8ceca67c3bee237fa7e80075e0e6e782e8011d15abe7a0c5649d74be03d39d",
+    "sockets_m": {},
+    "source": "source/vinecross.py#scope",
+    "style": "stylized-low-poly",
+    "subcategory": "scope",
+    "tags": [
+      "birding",
+      "tripod"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "tropical",
+      "nature"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
