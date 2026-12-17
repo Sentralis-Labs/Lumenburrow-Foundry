@@ -1,5 +1,7 @@
 # Lumenburrow Foundry
 
+[Dunepalm](showcase/dunepalm-v0.1.0-contact-sheet.png) · [Models](portable/dunepalm) · [Demo](previews/dunepalm/dunepalm-v0.1.0-preview.png) · [Guide](docs/DUNEPALM.md)
+
 [Knotshore](showcase/knotshore-v0.1.0-contact-sheet.png) · [Models](portable/knotshore) · [Demo](previews/knotshore/knotshore-v0.1.0-preview.png) · [Guide](docs/KNOTSHORE.md)
 
 [Tallowquay](showcase/tallowquay-v0.1.0-contact-sheet.png) · [Models](portable/tallowquay) · [Demo](previews/tallowquay/tallowquay-v0.1.0-preview.png) · [Guide](docs/TALLOWQUAY.md)
