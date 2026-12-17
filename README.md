@@ -1242,6 +1242,7 @@
 [Reedgable](showcase/reedgable-v0.1.0-contact-sheet.png) · [Sprites](portable/reedgable) · [Godot render](previews/reedgable/reedgable-v0.1.0-showcase.png) · [Setup](docs/REEDGABLE.md)
 [Brassguest](showcase/brassguest-v0.1.0-contact-sheet.png) · [Sprites](portable/brassguest) · [Godot render](previews/brassguest/brassguest-v0.1.0-showcase.png) · [Setup](docs/BRASSGUEST.md)
 [Jarvine](showcase/jarvine-v0.1.0-contact-sheet.png) · [Sprites](portable/jarvine) · [Godot render](previews/jarvine/jarvine-v0.1.0-showcase.png) · [Setup](docs/JARVINE.md)
+[Mawfen](showcase/mawfen-v0.1.0-contact-sheet.png) · [Sprites](portable/mawfen) · [Godot render](previews/mawfen/mawfen-v0.1.0-showcase.png) · [Setup](docs/MAWFEN.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
