@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Tideclaw](showcase/tideclaw-v0.1.0-contact-sheet.png) · [Models](portable/tideclaw) · [Demo](previews/tideclaw/tideclaw-v0.1.0-preview.png) · [Guide](docs/TIDECLAW.md)
+
+[Mooncreel](showcase/mooncreel-v0.1.0-contact-sheet.png) · [Models](portable/mooncreel) · [Demo](previews/mooncreel/mooncreel-v0.1.0-preview.png) · [Guide](docs/MOONCREEL.md)
+
 [Nectarglen](showcase/nectarglen-v0.1.0-contact-sheet.png) · [Models](portable/nectarglen) · [Demo](previews/nectarglen/nectarglen-v0.1.0-preview.png) · [Guide](docs/NECTARGLEN.md)
 
 [Flutterrest](showcase/flutterrest-v0.1.0-contact-sheet.png) · [Models](portable/flutterrest) · [Demo](previews/flutterrest/flutterrest-v0.1.0-preview.png) · [Guide](docs/FLUTTERREST.md)

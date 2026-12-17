@@ -10,6 +10,8 @@ from tools.rights import check_record
 from tools.validate import png
 
 MODEL_FOLDERS = frozenset("""
+tideclaw
+mooncreel
 nectarglen
 flutterrest
 eaveroom
@@ -267,6 +269,8 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "tideclaw": ("tideclaw.json", "0.1.0"),
+    "mooncreel": ("mooncreel.json", "0.1.0"),
     "nectarglen": ("nectarglen.json", "0.1.0"),
     "flutterrest": ("flutterrest.json", "0.1.0"),
     "sparglow": ("sparglow.json", "0.1.0"),
