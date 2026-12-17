@@ -1,0 +1,476 @@
+{
+  "briarjaw.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.308,
+        0,
+        -0.482
+      ],
+      [
+        2.308,
+        3.50642,
+        0.482
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.572,
+          1.381,
+          0
+        ],
+        "size": [
+          0.642,
+          2.762,
+          0.484
+        ]
+      },
+      {
+        "center": [
+          1.572,
+          1.381,
+          0
+        ],
+        "size": [
+          0.642,
+          2.762,
+          0.484
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.825,
+          0
+        ],
+        "size": [
+          2.677,
+          1.117,
+          0.422
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Resin arch from Briarjaw   /   Amber bog",
+    "dimensions_m": [
+      4.616,
+      3.50642,
+      0.964
+    ],
+    "file": "portable/briarjaw/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Resin arch",
+    "pivot": "ground",
+    "preview": "previews/briarjaw/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "272297243983254b214e4c7d3fa71e86b27ce381c4fa77861694b3620c25a409",
+    "sockets_m": {},
+    "source": "source/briarjaw.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "sticky",
+      "drops"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "fantasy"
+    ],
+    "triangles": 744,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "briarjaw.bridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.336,
+        0.0,
+        -2.0
+      ],
+      [
+        2.336,
+        1.43815,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.181,
+          0
+        ],
+        "size": [
+          2.647,
+          0.362,
+          4
+        ]
+      },
+      {
+        "center": [
+          -1.177,
+          0.701,
+          0
+        ],
+        "size": [
+          0.242,
+          0.678,
+          4
+        ]
+      },
+      {
+        "center": [
+          1.177,
+          0.701,
+          0
+        ],
+        "size": [
+          0.242,
+          0.678,
+          4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Throat bridge from Briarjaw   /   Amber bog",
+    "dimensions_m": [
+      4.672,
+      1.43815,
+      4.0
+    ],
+    "file": "portable/briarjaw/bridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Throat bridge",
+    "pivot": "ground",
+    "preview": "previews/briarjaw/bridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7f32376c5db81ec7a11a6fd4419aa501921a9fef4fbfd37bedd7b5b22c5f9572",
+    "sockets_m": {},
+    "source": "source/briarjaw.py#bridge",
+    "style": "stylized-low-poly",
+    "subcategory": "bridge",
+    "tags": [
+      "raised",
+      "ribs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "fantasy"
+    ],
+    "triangles": 1188,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "briarjaw.lamp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5635,
+        0,
+        -0.79739
+      ],
+      [
+        0.883,
+        2.41769,
+        0.79739
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6605,
+          0
+        ],
+        "size": [
+          0.42,
+          1.321,
+          0.42
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lure cluster from Briarjaw   /   Amber bog",
+    "dimensions_m": [
+      1.4465,
+      2.41769,
+      1.59478
+    ],
+    "file": "portable/briarjaw/lamp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lure cluster",
+    "pivot": "ground",
+    "preview": "previews/briarjaw/lamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e8b10121873f1529b2c808ca530f49ffeb1bca439d7572596e79c34e40eac4b4",
+    "sockets_m": {},
+    "source": "source/briarjaw.py#lamp",
+    "style": "stylized-low-poly",
+    "subcategory": "lamp",
+    "tags": [
+      "three",
+      "bells"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "fantasy"
+    ],
+    "triangles": 446,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "briarjaw.pod": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.55016,
+        0,
+        -0.58393
+      ],
+      [
+        0.59434,
+        1.15,
+        0.58393
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4105,
+          0
+        ],
+        "size": [
+          0.826,
+          0.821,
+          0.849
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bait pod from Briarjaw   /   Amber bog",
+    "dimensions_m": [
+      1.1445,
+      1.15,
+      1.16786
+    ],
+    "file": "portable/briarjaw/pod.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bait pod",
+    "pivot": "ground",
+    "preview": "previews/briarjaw/pod.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5636311761be4d329d414cd6285d17a8e3243c7ca3612c4e263a3d8bbea4b861",
+    "sockets_m": {},
+    "source": "source/briarjaw.py#pod",
+    "style": "stylized-low-poly",
+    "subcategory": "pod",
+    "tags": [
+      "amber",
+      "heart"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "fantasy"
+    ],
+    "triangles": 340,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "briarjaw.teeth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3816,
+        0,
+        -0.87647
+      ],
+      [
+        1.3816,
+        2.741,
+        0.87647
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.68,
+          0
+        ],
+        "size": [
+          1.441,
+          1.36,
+          0.983
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Snap maw from Briarjaw   /   Amber bog",
+    "dimensions_m": [
+      2.7632,
+      2.741,
+      1.75294
+    ],
+    "file": "portable/briarjaw/teeth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Snap maw",
+    "pivot": "ground",
+    "preview": "previews/briarjaw/teeth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ffa3962e80877dd88c0a315853cf570b9cb54c84ef61d322f58f38a9e4c1969a",
+    "sockets_m": {},
+    "source": "source/briarjaw.py#teeth",
+    "style": "stylized-low-poly",
+    "subcategory": "teeth",
+    "tags": [
+      "toothed",
+      "trap"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "fantasy"
+    ],
+    "triangles": 572,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "briarjaw.thorns": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.35342,
+        0,
+        -0.2702
+      ],
+      [
+        1.35342,
+        1.39813,
+        0.2702
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.507,
+          0
+        ],
+        "size": [
+          2.394,
+          1.014,
+          0.327
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Broken hedge from Briarjaw   /   Amber bog",
+    "dimensions_m": [
+      2.70684,
+      1.39813,
+      0.5404
+    ],
+    "file": "portable/briarjaw/thorns.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Broken hedge",
+    "pivot": "ground",
+    "preview": "previews/briarjaw/thorns.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bd6377291d156a56aeb62f676b5366468b01b3394141a2929b75fc02d2d2875b",
+    "sockets_m": {},
+    "source": "source/briarjaw.py#thorns",
+    "style": "stylized-low-poly",
+    "subcategory": "thorns",
+    "tags": [
+      "vine",
+      "spikes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "nature",
+      "fantasy"
+    ],
+    "triangles": 544,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
