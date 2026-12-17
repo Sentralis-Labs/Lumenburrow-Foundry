@@ -1149,6 +1149,7 @@
 [Shoretin](showcase/shoretin-v0.1.0-contact-sheet.png) · [Sprites](portable/shoretin) · [Godot render](previews/shoretin/shoretin-v0.1.0-showcase.png) · [Setup](docs/SHORETIN.md)
 [Thimbleway](showcase/thimbleway-v0.1.0-contact-sheet.png) · [Sprites](portable/thimbleway) · [Godot render](previews/thimbleway/thimbleway-v0.1.0-showcase.png) · [Setup](docs/THIMBLEWAY.md)
 [Kickline](showcase/kickline-v0.1.0-contact-sheet.png) · [Sprites](portable/kickline) · [Godot render](previews/kickline/kickline-v0.1.0-showcase.png) · [Setup](docs/KICKLINE.md)
+[Slagrow](showcase/slagrow-v0.1.0-contact-sheet.png) · [Sprites](portable/slagrow) · [Godot render](previews/slagrow/slagrow-v0.1.0-showcase.png) · [Setup](docs/SLAGROW.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
