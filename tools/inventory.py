@@ -9,6 +9,7 @@ from tools.rights import check_record
 from tools.validate import png
 
 COLLECTIONS = {
+    "capcellar": ("capcellar.json", "0.1.0"),
     "seedplot": ("seedplot.json", "0.1.0"),
     "flintbend": ("flintbend.json", "0.1.0"),
     "gloamleaf": ("gloamleaf.json", "0.1.0"),
