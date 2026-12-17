@@ -1,0 +1,428 @@
+{
+  "fluxhill.anneal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9055,
+        0.0,
+        -0.718
+      ],
+      [
+        0.9055,
+        1.3515,
+        0.87
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5635,
+          0
+        ],
+        "size": [
+          1.684,
+          1.127,
+          1.392
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cooling oven from Fluxhill   /   Glassmakers",
+    "dimensions_m": [
+      1.811,
+      1.3515,
+      1.588
+    ],
+    "file": "portable/fluxhill/anneal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cooling oven",
+    "pivot": "ground",
+    "preview": "previews/fluxhill/anneal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ecdd6979472ec74ad4b6bc3e62a202b4275efd218c12379d2d53008de3c18afe",
+    "sockets_m": {},
+    "source": "source/fluxhill.py#anneal",
+    "style": "stylized-low-poly",
+    "subcategory": "anneal",
+    "tags": [
+      "annealing",
+      "trays"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fluxhill.bench": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.826,
+        0.0,
+        -0.3625
+      ],
+      [
+        1.007,
+        1.10201,
+        0.877
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.448,
+          0
+        ],
+        "size": [
+          1.203,
+          0.896,
+          0.761
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Working bench from Fluxhill   /   Glassmakers",
+    "dimensions_m": [
+      1.833,
+      1.10201,
+      1.2395
+    ],
+    "file": "portable/fluxhill/bench.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Working bench",
+    "pivot": "ground",
+    "preview": "previews/fluxhill/bench.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "49fcfa9273362cd6ae8782161fe1c47ab9155f55b25e299cce5ff8b798f7fe05",
+    "sockets_m": {},
+    "source": "source/fluxhill.py#bench",
+    "style": "stylized-low-poly",
+    "subcategory": "bench",
+    "tags": [
+      "glassmaker",
+      "irons"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fluxhill.cullet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6195,
+        0.0,
+        -0.4225
+      ],
+      [
+        0.6195,
+        0.325,
+        0.4225
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.127,
+          0
+        ],
+        "size": [
+          1.179,
+          0.254,
+          0.788
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cullet tray from Fluxhill   /   Glassmakers",
+    "dimensions_m": [
+      1.239,
+      0.325,
+      0.845
+    ],
+    "file": "portable/fluxhill/cullet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cullet tray",
+    "pivot": "ground",
+    "preview": "previews/fluxhill/cullet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "587545fc979949ca053c8d52578c80d4f3c3c8add0e40ea0cc31169366807d7b",
+    "sockets_m": {},
+    "source": "source/fluxhill.py#cullet",
+    "style": "stylized-low-poly",
+    "subcategory": "cullet",
+    "tags": [
+      "sorted",
+      "shards"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 864,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fluxhill.glory": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.12,
+        0,
+        -1.12
+      ],
+      [
+        1.12,
+        2.759,
+        1.5245
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.007,
+          0
+        ],
+        "size": [
+          2.097,
+          2.014,
+          2.216
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Glass furnace from Fluxhill   /   Glassmakers",
+    "dimensions_m": [
+      2.24,
+      2.759,
+      2.6445
+    ],
+    "file": "portable/fluxhill/glory.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Glass furnace",
+    "pivot": "ground",
+    "preview": "previews/fluxhill/glory.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ba3e7c4197249dc07195cb7876714ab7aba3df4799c14657cea1004328dda7fd",
+    "sockets_m": {},
+    "source": "source/fluxhill.py#glory",
+    "style": "stylized-low-poly",
+    "subcategory": "glory",
+    "tags": [
+      "fire",
+      "kiln"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 724,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fluxhill.pipes": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.621,
+        0.0,
+        -0.2815
+      ],
+      [
+        0.621,
+        2.086,
+        0.2815
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.792,
+          0
+        ],
+        "size": [
+          1.185,
+          1.584,
+          0.344
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Blowpipe rack from Fluxhill   /   Glassmakers",
+    "dimensions_m": [
+      1.242,
+      2.086,
+      0.563
+    ],
+    "file": "portable/fluxhill/pipes.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Blowpipe rack",
+    "pivot": "ground",
+    "preview": "previews/fluxhill/pipes.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5bc4e2fcf2ac3d7264f2a481b795856ed27f41c4923603df4885ea7b99f9f8d5",
+    "sockets_m": {},
+    "source": "source/fluxhill.py#pipes",
+    "style": "stylized-low-poly",
+    "subcategory": "pipes",
+    "tags": [
+      "pipes",
+      "tools"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 664,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fluxhill.vessels": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.987,
+        0.0,
+        -0.322
+      ],
+      [
+        0.987,
+        1.573,
+        0.322
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.659,
+          0
+        ],
+        "size": [
+          1.914,
+          1.318,
+          0.578
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Vessel display from Fluxhill   /   Glassmakers",
+    "dimensions_m": [
+      1.974,
+      1.573,
+      0.644
+    ],
+    "file": "portable/fluxhill/vessels.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Vessel display",
+    "pivot": "ground",
+    "preview": "previews/fluxhill/vessels.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eeb791e36631e69fea9fdbb23776790c66de38f9b261065af54b5c576888eafe",
+    "sockets_m": {},
+    "source": "source/fluxhill.py#vessels",
+    "style": "stylized-low-poly",
+    "subcategory": "vessels",
+    "tags": [
+      "blown",
+      "glass"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "fantasy"
+    ],
+    "triangles": 908,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
