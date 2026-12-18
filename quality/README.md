@@ -77,3 +77,11 @@ The alternate barrel experiment retains the twelve-sided body and all four hoops
 Check each card against the asset identity, profile, applicable rules and current validator inputs. Detect missing and duplicate checks. A Godot pass must agree with the engine evidence, measured version and scope. Automated results cannot establish a Studio pass. Use unrun.json to identify gaps by rule.
 
 The checksum rehearsal restores a disposable SHA256SUMS line for the Oakrest chair only after comparing the underlying file against the recorded digest and checking provenance fields. Missing or damaged lines get one attempt, and a second pass must leave a valid result untouched. Changed models or unknown licenses stop recovery. No committed file is repaired automatically.
+
+## Authored pose and wheel checks
+
+Regenerate Burrowfolk and Craftfolk in separate temporary directories. Check the exact 32 px RGBA cells, atlas slot, membership and documented ground anchors (16,30 and 16,28 respectively). Both collections have static poses. A one-pixel translation, swapped region, changed ground point or animation declaration requires review.
+
+The Cinderfair handcart alignment check uses the same lateral bands and 1 mm tolerance as the trader fixture. Inspect both wheel extrema, ground contact and hub centers on the exported positions. This does not establish rotation clearance.
+
+Bellrun's six wheel rings and projecting hubs must match all three authored centerlines on both sides within 1 mm. For the six documented Claykin poses, require null rig and animation declarations and absence of skinning, animation and morph data in the GLB. Only these six IDs can report the two checks as inapplicable under this rule.

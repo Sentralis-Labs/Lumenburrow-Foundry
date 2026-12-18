@@ -105,6 +105,10 @@ def evidence(key, r, selected, engine, configuration):
     source = file_hash(r["source"].partition("#")[0])
     pixel = "pixels" in PROFILES[selected]
     paths = ["quality/report.py", "quality/visual.py", "quality/joins.py", "quality/tiles.py", "tools/validate.py", "tools/rights.py"]
+    if key in ("cinderfair.handcart","bellrun.engine") or key.startswith("claykin."):
+        paths += ["quality/alignment.py"]
+    if key.partition(".")[0] in ("craftfolk","burrowfolk"):
+        paths += ["quality/poses.py"]
     if not pixel:
         paths += ["quality/shadow-reviews.json", "source/mesh.py", "source/collision.py"]
     else:
@@ -189,12 +193,31 @@ def assess(key, r, extra=None):
 def main():
     from quality.visual import visual_rules
     from quality.tiles import groups
+    from quality.poses import static_poses
+    from quality.alignment import positions, handcart, engine, static_actor
+    poses = static_poses()
+    print("QUALITY authored static poses",len(poses))
     tile_checks = groups(rows())
     edges = {}
     findings, totals, profiles = [], Counter(), Counter()
     counts = Counter()
     for _, key, record in rows():
         extra = visual_rules(key, record, record.get("category"), edges)
+        if key in poses:
+            extra["authored_pose"] = lambda: compare("authored_pose",record["anchor"],poses[key],
+                                                     "Restore the documented ground anchor")
+        if key=="cinderfair.handcart":
+            extra["alignment"] = lambda: compare("alignment",handcart(positions(record)),True,
+                                                "Check rim contact, lateral centers and axle height")
+        if key=="bellrun.engine":
+            extra["alignment"] = lambda: compare("alignment",engine(positions(record)),True,
+                                                "Check six tire rings, ground contact and hubs")
+        if key in {f"claykin.{name}" for name in ("bellows","carrier","glaze","knead","sweep","watch")}:
+            def static_rule(name):
+                return finding(name,"not_applicable" if static_actor(record) else "failed",
+                               message="Claykin requires static geometry without skinning or animation")
+            extra["animation"] = lambda: static_rule("animation")
+            extra["rig"] = lambda: static_rule("rig")
         if key in tile_checks:
             extra["seams"] = lambda: compare("seams", tile_checks[key]["mismatches"], [],
                                             "Inspect neighboring tile RGBA borders")
