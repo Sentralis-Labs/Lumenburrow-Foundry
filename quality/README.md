@@ -99,3 +99,7 @@ Use latest-checks.md and the Actions summary for the latest per-rule counts, inc
 ## Checkpoint failure evidence
 
 Record elapsed time per attempt, output bytes for completed or reused stages and the failure category for every stopped attempt. Preserve errors on source, geometry, collision, licensing, missing files, space exhaustion, non-render termination and watchdog events. Test each path with disposable partial outputs, then start a fresh session and verify no partial file survived. A two-item fixture separately compares predicted rebuilds against actual reuse and cold output hashes after changes to one input, a shared helper or a camera setting. Removing a required helper must fail even with warm checkpoints. This is a regression test for the stage planner, not permission to omit full catalog checks.
+
+## Cinderfair named attachments
+
+Trace the handcart hubs and caps, barrel lid and bung, jug handle chain and fence rails, finials and brace. Each declared pair uses a 1 mm separating-axis tolerance even when another piece provides an indirect connection. See components.json for the signed gap lower bounds, pair names and limits. Keep the broader 5 mm connectivity audit separate. Require the expected part count and byte-identical re-export. Moving a required part 4 m away must trigger its named attachment finding. These convex-part checks do not certify movement or structural load.

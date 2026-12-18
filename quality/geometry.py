@@ -124,6 +124,39 @@ def capture(recipe):
     return parts
 
 
+# Explicit recipe order is part of each fixture. Require review on a part-count change.
+CONTRACTS = {
+    "barrel": (7, {0:"body",5:"lid",6:"bung"},
+               [("body","lid"),("lid","bung")]),
+    "fence": (9, {0:"left",2:"left_cap",3:"right",5:"right_cap",6:"low",7:"high",8:"brace"},
+              [("left","left_cap"),("right","right_cap"),("low","left"),("low","right"),
+               ("high","left"),("high","right"),("brace","high"),("brace","low")]),
+    "jug": (8, {0:"clay",5:"grip_top",6:"elbow",7:"grip_bottom"},
+            [("clay","grip_top"),("grip_top","elbow"),("elbow","grip_bottom"),("grip_bottom","clay")]),
+    "handcart": (67, {6:"axle",25:"left_hub",26:"left_cap",55:"right_hub",56:"right_cap"},
+                 [("axle","left_hub"),("axle","right_hub"),("left_hub","left_cap"),
+                  ("right_hub","right_cap")]),
+}
+
+
+def contract(slug,parts):
+    count,names,pairs = CONTRACTS[slug]
+    if len(parts)!=count:
+        raise ValueError(f"Review {slug} part order")
+    for i,name in names.items():
+        parts[i].name = name
+    return [(a,b,.001) for a,b in pairs]
+
+
+def contact_report(slug,parts):
+    pairs = contract(slug,parts)
+    index = {p.name:p for p in parts}
+    measured = [dict(component=a,target=b,limit_m=t,
+                     gap_lower_bound_m=separation(index[a],index[b],t)) for a,b,t in pairs]
+    return dict(parts=len(parts),contacts=measured,
+                advisory=audit(parts,parts[0].name,attachments=pairs))
+
+
 def main():
     from pathlib import Path
     from quality.baseline import write
@@ -139,6 +172,14 @@ def main():
                 raise ValueError(f"Capture changed {name}.{slug}")
             findings = audit(parts, parts[0].name)
             reports[name+"."+slug] = dict(parts=len(parts), advisory=findings)
+    from source import market
+    for slug in CONTRACTS:
+        parts = capture(getattr(market,slug))
+        data, _, _ = mesh.export(slug)
+        if data!=Path(f"portable/{slug}.glb").read_bytes():
+            raise ValueError(f"Capture changed cinderfair.{slug}")
+        reports["cinderfair."+slug] = contact_report(slug,parts)
+    print("QUALITY Cinderfair named contacts",sum(len(r.get("contacts",[])) for r in reports.values()))
     write("components.json", reports)
     print("QUALITY component advisories", {k:len(v["advisory"]) for k,v in reports.items()})
 
