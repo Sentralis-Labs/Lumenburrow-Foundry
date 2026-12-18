@@ -103,7 +103,7 @@ def evidence(key, r, selected, engine, configuration):
     asset = file_hash(r["file"])
     source = file_hash(r["source"].partition("#")[0])
     pixel = "pixels" in PROFILES[selected]
-    paths = ["quality/report.py", "tools/validate.py", "tools/rights.py"]
+    paths = ["quality/report.py", "quality/visual.py", "tools/validate.py", "tools/rights.py"]
     if not pixel:
         paths += ["source/mesh.py", "source/collision.py"]
     else:
@@ -152,7 +152,7 @@ def rules(key, r):
         "pixels": lambda: verify("pixels", lambda: png(r["file"], tuple(size)),
                                  "Restore the exact dimensions"),
         "anchor": lambda: compare("anchor", len(r["anchor"]) == 2 and all(
-            0 <= a <= b for a, b in zip(r["anchor"], r.get("frame_px", size))),
+            0 <= a <= b for a, b in zip(r["anchor"], r.get("frame_px", (r.get("animation") or {}).get("frame_size", size)))),
             True, "Place the anchor inside one frame"),
     }
 
@@ -185,20 +185,25 @@ def assess(key, r, extra=None):
 
 
 def main():
+    from quality.visual import visual_rules
+    edges = {}
     findings, totals, profiles = [], Counter(), Counter()
+    counts = Counter()
     for _, key, record in rows():
-        report = assess(key, record)
+        report = assess(key, record, visual_rules(key, record, record.get("category"), edges))
         profiles[report.get("profile", "unassigned")] += 1
         totals[report["status"]] += 1
         for check in report["checks"]:
             if check["status"] in ("failed", "error", "warning"):
-                findings.append(f"{key} {check['id']} {check['message']}")
+                counts[(check["status"], check["id"])] += 1
+                findings.append(f"{check['status']} {key} {check['id']} {check['message']} {check['measured']}")
         if "/" in key or "\\" in key:
             raise ValueError("Invalid ID")
         write("assets/" + key + ".json", report)
     print("PROFILE", dict(profiles))
     print("QUALITY", dict(totals))
-    print("ISSUE", findings[:4])
+    print("QUALITY", dict(counts))
+    print("ISSUE", sorted(findings)[:3])
     summary = ["# Asset quality", "", str(dict(totals)), str(dict(profiles)), "",
                "See assets/<id>.json for checks and inputs. Recorded engines are historical.", ""]
     (OUT / "quality.md").write_text("\n".join(summary + sorted(findings))+"\n")
