@@ -53,3 +53,7 @@ Use the registered pack layout, never infer compatibility from matching colors. 
 The full set of 67 edge advisories from #1301 was visually reviewed against the original images on the hosted inspection sheets. Each subject is inside the frame. Only cast shadows reach the edge. Retain the raw issue and measurement in the card. Require a matching ID, exact reviewed PNG SHA-256 and an isolated boundary signal for this decision. Any changed image or additional finding needs fresh review. Never generate new approvals from the warning list automatically.
 
 Oakrest's brass stud has a dedicated regression requiring physical overlap with the upper rail. The exposed tip remains at author Y 0.130 m.
+
+## Oakrest checkpoint rehearsal
+
+On hosted manual runs and changes to the selected production path, start a new job-local session after each stage, verify a warm pass, truncate a disposable ZIP and recover it, then compare every stage against an independent cold build. The six preview comparisons use the existing visual thresholds. Normalize PNG metadata before checkpointing. The ZIP must match byte for byte, including its manifest and license notice. See oakrest-replay.json for input and output hashes, attempts and elapsed seconds. No cache crosses a job boundary. This exercises Oakrest only and publishes nothing.
