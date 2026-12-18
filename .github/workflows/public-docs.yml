@@ -1,7 +1,7 @@
 name: Public documentation
 on:
   pull_request:
-    paths: ['README.md', 'CONTRIBUTING.md', 'docs/STUDIO_SAMPLE.md', '.github/workflows/public-docs.yml']
+    paths: ['README.md', 'COLLECTIONS.md', 'CONTRIBUTING.md', 'docs/STUDIO_SAMPLE.md', '.github/workflows/public-docs.yml']
 permissions:
   contents: read
 jobs:
@@ -21,7 +21,7 @@ jobs:
 
           root = Path.cwd()
           missing = []
-          for path in map(Path, ["README.md", "CONTRIBUTING.md", "docs/STUDIO_SAMPLE.md"]):
+          for path in map(Path, ["README.md", "COLLECTIONS.md", "CONTRIBUTING.md", "docs/STUDIO_SAMPLE.md"]):
               for link in re.findall(r'\]\(([^)\s]+)\)', path.read_text()):
                   url = urlsplit(link)
                   if url.scheme or url.netloc or not url.path:
