@@ -65,3 +65,20 @@ class Geometry(TestCase):
                            for face in stud.faces])
         self.assertAlmostEqual(separation(rail,old,.005), .01)
         self.assertTrue(audit(parts[:-1]+[old], parts[0].name))
+
+    def test_named_contacts(self):
+        from source import market
+        from quality.geometry import CONTRACTS, contact_report
+        self.addCleanup(mesh.faces.clear)
+        for slug in CONTRACTS:
+            with self.subTest(slug=slug):
+                parts = capture(getattr(market,slug))
+                mesh.faces.clear()
+                report = contact_report(slug,parts)
+                self.assertEqual(report["advisory"],[])
+                self.assertRaises(ValueError,contact_report,slug,parts[:-1])
+                name = report["contacts"][0]["target"]
+                i = next(i for i,p in enumerate(parts) if p.name==name)
+                parts[i] = Part(name,[[(x+4,y,z) for x,y,z in face] for face in parts[i].faces])
+                warnings = contact_report(slug,parts)["advisory"]
+                self.assertTrue(any(w["issue"]=="detached" and w["target"]==name for w in warnings))
