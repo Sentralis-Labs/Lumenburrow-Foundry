@@ -19,6 +19,11 @@ def main():
                             OUT / ("difference-"+name))
         results[path] = dict(result, reference_changed=changed)
     write("regression.json", results)
+    lod = OUT/"lod"
+    comparison = {str(i): regression(open_image(lod/"barrel-0.png"),
+                     open_image(lod/f"barrel-{i}.png"),lod/f"difference-{i}.png") for i in (1,2)}
+    write("lod-visual.json", comparison)
+    print("QUALITY experimental silhouette",comparison)
     print("SUMMARY_VISUAL", results)
     if any(r["reference_changed"] or r["issue"] for r in results.values()):
         raise SystemExit("Review the render or deliberate reference change")

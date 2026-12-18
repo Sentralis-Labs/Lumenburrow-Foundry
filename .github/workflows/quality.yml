@@ -42,6 +42,8 @@ jobs:
           for file in portable/dunemouth/*.glb; do cmp "$file" "build/dunemouth/${file##*/}"; done
       - name: Replay a deterministic three-stage checkpoint pilot
         run: /usr/bin/time -f 'METRIC replay seconds %e peak KiB %M' python3 -m quality.stages
+      - name: Estimate scene costs and exercise recipe levels
+        run: python3 -m quality.performance
       - name: Check delivered bytes with official Godot 4.8 stable
         run: |
           engine=Godot_v4.8-stable_linux.x86_64
