@@ -40,6 +40,8 @@ jobs:
           /usr/bin/time -f 'METRIC Dunemouth generation seconds %e peak KiB %M' -o build/reports/runtime.txt python3 -m tools.collection dunemouth build
           cat build/reports/runtime.txt
           for file in portable/dunemouth/*.glb; do cmp "$file" "build/dunemouth/${file##*/}"; done
+      - name: Replay a deterministic three-stage checkpoint pilot
+        run: /usr/bin/time -f 'METRIC replay seconds %e peak KiB %M' python3 -m quality.stages
       - name: Compare CPU renders against approved references
         if: ${{ !cancelled() }}
         run: |
