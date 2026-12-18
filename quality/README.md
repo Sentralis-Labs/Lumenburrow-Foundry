@@ -11,3 +11,9 @@ Every registered ID has an offline JSON card with the measured checks and an inp
 Errors and mandatory failures fail the job. Missing measurements stay not_run even when recorded_only lists an older Godot result. Run-specific findings apply only to the fingerprint in that card. Recompute on every audit. Do not promote old catalog strings to fresh engine results. The existing model, PNG and licensing validators remain independent gates. No new dependencies.
 
 [Initial baseline](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/actions/runs/50381798475) covered 733 collections and 5,958 assets. Of 3,330 models, 563 explicitly excluded collision. Total geometry was 1,633,018 triangles, mean 490.4 and maximum 1,484. The census took 0.55 s and under 23 MiB peak RSS on this runner. Six-model generation took 0.09 s. These samples do not predict rendering or engine costs.
+
+## Visual checks
+
+Use the existing Pillow 11.3.0 and Blender 5.3.0 CPU pins. Framing, brightness and color signals on individual 3D previews are advisory while calibrated. Shadows can touch the frame. For pixels compare the decoded RGBA image against its exact atlas rectangle and inspect each declared frame. Test matching port edges only when explicitly declared.
+
+The handcart and beetle use reviewed PNG blob IDs and the production camera. Their fresh renders are compared for mask overlap, visible changes and color shifts. The artifact contains regression.json and difference images on mismatches. Changing a reference requires an intentional review of both new art and its pin. No tool writes into previews.

@@ -103,7 +103,7 @@ def evidence(key, r, selected, engine, configuration):
     asset = file_hash(r["file"])
     source = file_hash(r["source"].partition("#")[0])
     pixel = "pixels" in PROFILES[selected]
-    paths = ["quality/report.py", "tools/validate.py", "tools/rights.py"]
+    paths = ["quality/report.py", "quality/visual.py", "tools/validate.py", "tools/rights.py"]
     if not pixel:
         paths += ["source/mesh.py", "source/collision.py"]
     else:
@@ -185,9 +185,11 @@ def assess(key, r, extra=None):
 
 
 def main():
+    from quality.visual import visual_rules
+    edges = {}
     findings, totals, profiles = [], Counter(), Counter()
     for _, key, record in rows():
-        report = assess(key, record)
+        report = assess(key, record, visual_rules(key, record, record.get("category"), edges))
         profiles[report.get("profile", "unassigned")] += 1
         totals[report["status"]] += 1
         for check in report["checks"]:

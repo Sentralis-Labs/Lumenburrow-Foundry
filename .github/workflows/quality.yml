@@ -13,6 +13,10 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
+      - name: Use the existing Foundry imaging pin
+        run: |
+          python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
+          echo "PYTHONPATH=$RUNNER_TEMP/imaging" >> "$GITHUB_ENV"
       - name: Focused fixtures
         run: |
           test -z "$(git status --porcelain)"
@@ -34,6 +38,18 @@ jobs:
           /usr/bin/time -f 'METRIC Dunemouth generation seconds %e peak KiB %M' -o build/reports/runtime.txt python3 -m tools.collection dunemouth build
           cat build/reports/runtime.txt
           for file in portable/dunemouth/*.glb; do cmp "$file" "build/dunemouth/${file##*/}"; done
+      - name: Compare CPU renders against approved references
+        run: |
+          archive=blender-5.3.0-linux-x64
+          for server in https://download.blender.org/release https://mirrors.dotsrc.org/blender/release; do
+            if curl -fsSL --retry 2 --max-time 180 "$server/Blender5.3/$archive.tar.xz" -o "$RUNNER_TEMP/blender.tar.xz" &&
+               echo "dacb8264197a3f7fda6001285a5a506fc97ee943881261c2c3bd63c882f22e05  $RUNNER_TEMP/blender.tar.xz" | sha256sum -c -; then
+              tar xJf "$RUNNER_TEMP/blender.tar.xz" -C "$RUNNER_TEMP"
+              break
+            fi
+          done
+          "$RUNNER_TEMP/$archive/blender" -b --factory-startup --python-exit-code 1 -P quality/render_samples.py
+          python3 -m quality.references
       - name: Protect tracked assets
         if: always()
         run: |
