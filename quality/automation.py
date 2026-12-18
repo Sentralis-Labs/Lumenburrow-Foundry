@@ -109,6 +109,8 @@ def card_text(key, r, card):
     required = set(COMMON + PROFILES[profile(r)]) | {"godot","roblox"}
     if r["file"].endswith(".glb"):
         required.add("appearance")
+    if key.partition(".")[0] in ("burrowfolk","craftfolk"):
+        required.add("authored_pose")
     if (card.get("asset_id")!=key or card.get("profile")!=profile(r)
             or card.get("binding")!=fresh["binding"] or len(checks)!=len(rules)
             or not required.issubset(rules) or card.get("status")!=status(checks)):
