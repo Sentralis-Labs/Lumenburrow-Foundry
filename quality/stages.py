@@ -28,15 +28,26 @@ class Stage:
     version: str = "1"
 
 
-def classify(error):
+class WatchdogStop(RuntimeError):
+    """Explicit operator/watchdog stop. Never retry this stage."""
+
+
+def classify(error, stage=None):
+    if isinstance(error, (WatchdogStop, subprocess.TimeoutExpired)):
+        return "watchdog"
     if isinstance(error, (TimeoutError, ConnectionError)):
         return "transient"
-    if isinstance(error, subprocess.CalledProcessError) and error.returncode in (-15, 143):
-        return "interrupted"
+    if isinstance(error, subprocess.CalledProcessError):
+        if error.returncode in (-15,143):
+            return "interrupted" if stage=="render" else "external stop"
+        return "subprocess failure"
     if isinstance(error, FileNotFoundError):
         return "missing input"
     if isinstance(error, OSError) and error.errno == 28:
         return "disk full"
+    if isinstance(error, (ValueError, AssertionError)):
+        return {"discover":"provenance", "geometry":"geometry", "collision":"collision",
+                "visual":"visual", "distribution":"distribution", "engine":"engine"}.get(stage,"validation")
     return "permanent"
 
 
@@ -66,8 +77,8 @@ class Session:
         data = destination/"files"
         ticket = destination/"record.json"
         record = {"stage":stage.name, "version":stage.version, "config":self.configuration}
-        start = monotonic()
         for attempt in (1, 2):
+            start = monotonic()
             try:
                 record["inputs"] = {p:hash_file(Path(p)) for p in stage.inputs}
                 record["upstream"] = {n:self.completed[n] for n in stage.parents}
@@ -94,12 +105,14 @@ class Session:
                     temp.write_text(json.dumps(dict(key=key, outputs=outputs), sort_keys=True))
                     temp.replace(ticket)
                     state = "generated"
+                output_bytes = sum((data/name).stat().st_size for name in outputs)
                 self.completed[stage.name] = dict(key=key, outputs=outputs)
                 self.events.append(dict(record, status=state, outputs=outputs, attempt=attempt,
+                                        output_bytes=output_bytes,
                                         seconds=monotonic()-start))
                 return data
             except Exception as error:
-                reason = classify(error)
+                reason = classify(error, stage.name)
                 self.events.append(dict(record, status="failed", category=reason,
                                         detail=str(error), attempt=attempt, seconds=monotonic()-start))
                 if attempt==2 or reason not in ("transient","interrupted"):

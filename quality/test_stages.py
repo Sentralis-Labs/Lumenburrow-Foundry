@@ -66,3 +66,67 @@ class Checkpoints(unittest.TestCase):
                 (p/"complete").touch()
             session.run(Stage("test",()),once)
             self.assertEqual([e["status"] for e in session.events],["failed","generated"])
+
+    def test_failure_scope(self):
+        import subprocess
+        from quality.stages import WatchdogStop
+        for name,error,category,attempts in (
+            ("discover",ValueError("license"),"provenance",1),
+            ("geometry",ValueError("normals"),"geometry",1),
+            ("collision",ValueError("chair"),"collision",1),
+            ("generate",FileNotFoundError("recipe"),"missing input",1),
+            ("generate",OSError(28,"disk"),"disk full",1),
+            ("engine",subprocess.CalledProcessError(-15,["godot"]),"external stop",1),
+            ("render",subprocess.CalledProcessError(-15,["blender"]),"interrupted",2),
+            ("render",subprocess.CalledProcessError(1,["blender"]),"subprocess failure",1),
+            ("render",WatchdogStop("shutdown"),"watchdog",1),
+            ("render",subprocess.TimeoutExpired(["blender"],300),"watchdog",1),
+            ("fetch",ConnectionError("runner"),"transient",2),
+        ):
+            with self.subTest(category=category), tempfile.TemporaryDirectory() as tmp:
+                session = Session(tmp,{})
+                def fail(out):
+                    (out/"partial").write_bytes(b"never reusable")
+                    raise error
+                stage = Stage(name,())
+                self.assertRaises(type(error),session.run,stage,fail)
+                self.assertEqual([e["category"] for e in session.events],[category]*attempts)
+                self.assertNotIn(name,session.completed)
+                self.assertFalse((Path(tmp)/name/"record.json").exists())
+                new = Session(tmp,{})
+                restored = new.run(stage,lambda p:(p/"good").write_bytes(b"ok"))
+                self.assertEqual(new.events[0]["output_bytes"],2)
+                self.assertFalse((restored/"partial").exists())
+
+    def test_incremental_matches_clean_after_shared_and_missing_inputs(self):
+        from quality.stages import manifest
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            helper, chair, table, camera = (root/n for n in ("helper","chair","table","camera"))
+            for file in (helper,chair,table,camera):
+                file.write_bytes(file.name.encode())
+            graph = (Stage("chair",(str(helper),str(chair))),
+                     Stage("table",(str(helper),str(table))),
+                     Stage("preview",(str(camera),),("chair","table")),
+                     Stage("archive",(),("chair","table","preview")))
+
+            def run(folder):
+                session = Session(root/folder,{})
+                outputs = {}
+                for task in graph:
+                    def produce(out):
+                        pieces = [Path(i).read_bytes() for i in task.inputs]
+                        pieces += [(outputs[n]/"data").read_bytes() for n in task.parents]
+                        (out/"data").write_bytes(b"|".join(pieces))
+                    outputs[task.name] = session.run(task,produce)
+                changed = {e["stage"] for e in session.events if e["status"]=="generated"}
+                return changed,{k:manifest(v) for k,v in outputs.items()}
+
+            run("incremental")
+            for i,file in enumerate((camera,chair,helper)):
+                file.write_bytes(b"revision")
+                actual,outputs = run("incremental")
+                self.assertEqual(actual,impact(graph,{str(file)}))
+                self.assertEqual(outputs,run(f"cold{i}")[1])
+            helper.unlink()
+            self.assertRaises(FileNotFoundError,run,"incremental")
