@@ -25,6 +25,10 @@ jobs:
           diff -ru "$RUNNER_TEMP/first" build/reports
           cat build/reports/baseline.md >> "$GITHUB_STEP_SUMMARY"
           python3 -m tools.inventory > build/inventory.log
+      - name: Asset findings and coverage
+        if: always()
+        run: |
+          /usr/bin/time -f 'METRIC validation seconds %e peak KiB %M' python3 -m quality.report
       - name: Measure representative generation in build only
         run: |
           /usr/bin/time -f 'METRIC Dunemouth generation seconds %e peak KiB %M' -o build/reports/runtime.txt python3 -m tools.collection dunemouth build

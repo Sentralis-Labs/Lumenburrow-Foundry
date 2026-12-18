@@ -3,3 +3,11 @@
 Run Catalog quality on standard hosted Ubuntu. No desktop checkout, GPU, new dependencies or write token is required. The isolated checkout inventories source, catalog, previews and portable bytes before generating anything. The existing inventory checks derived files and review sheets separately.
 
 The four census files in the seven-day artifact are deterministic for a given tree. Timing and peak RSS live separately. Dunemouth generation measures the six-model recipe and export only. It does not estimate the cost of rendering or the whole library. Recorded engines reflect matching file digests, not a new test run. All test defects are in-memory copies outside production folders.
+
+## Reading evidence
+
+Every registered ID has an offline JSON card with the measured checks and an input fingerprint. The profile is explicit in the card. Asset category and format supply defaults. A recipe can declare quality_profile for specialized behavior. Unknown or incompatible profiles are errors. A static architectural prop does not imply a walkable route. Decorative exclusions do not excuse a declared traversable object.
+
+Errors and mandatory failures fail the job. Missing measurements stay not_run even when recorded_only lists an older Godot result. Run-specific findings apply only to the fingerprint in that card. Recompute on every audit. Do not promote old catalog strings to fresh engine results. The existing model, PNG and licensing validators remain independent gates. No new dependencies.
+
+[Initial baseline](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/actions/runs/50381798475) covered 733 collections and 5,958 assets. Of 3,330 models, 563 explicitly excluded collision. Total geometry was 1,633,018 triangles, mean 490.4 and maximum 1,484. The census took 0.55 s and under 23 MiB peak RSS on this runner. Six-model generation took 0.09 s. These samples do not predict rendering or engine costs.
