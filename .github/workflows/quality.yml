@@ -1,0 +1,44 @@
+name: Catalog quality
+on:
+  pull_request:
+    paths: ['quality/**', 'catalog/**', 'source/**', 'portable/**', 'previews/**', 'showcase/**', 'tools/**', 'engines/**', '.github/workflows/quality.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  report:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Focused fixtures
+        run: |
+          test -z "$(git status --porcelain)"
+          python3 -m unittest discover -s quality -p 'test_*.py'
+      - name: Reproduce catalog census
+        run: |
+          python3 -m quality.baseline
+          cp -r build/reports "$RUNNER_TEMP/first"
+          python3 -m quality.baseline
+          diff -ru "$RUNNER_TEMP/first" build/reports
+          cat build/reports/baseline.md >> "$GITHUB_STEP_SUMMARY"
+          python3 -m tools.inventory > build/inventory.log
+      - name: Measure representative generation in build only
+        run: |
+          /usr/bin/time -f 'METRIC Dunemouth generation seconds %e peak KiB %M' -o build/reports/runtime.txt python3 -m tools.collection dunemouth build
+          cat build/reports/runtime.txt
+          for file in portable/dunemouth/*.glb; do cmp "$file" "build/dunemouth/${file##*/}"; done
+      - name: Protect tracked assets
+        if: always()
+        run: |
+          git diff --exit-code HEAD
+          test -z "$(git ls-files --others --exclude-standard -- source catalog portable previews showcase)"
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        if: always()
+        with:
+          name: quality-${{ github.sha }}
+          path: build/reports
+          retention-days: 7
+          if-no-files-found: warn
