@@ -1,5 +1,9 @@
 # Lumenburrow Foundry
 
+[Dunetrace](showcase/dunetrace-v0.1.0-contact-sheet.png) · [Models](portable/dunetrace) · [Demo](previews/dunetrace/dunetrace-v0.1.0-preview.png) · [Guide](docs/DUNETRACE.md)
+
+[Dunemouth](showcase/dunemouth-v0.1.0-contact-sheet.png) · [Models](portable/dunemouth) · [Demo](previews/dunemouth/dunemouth-v0.1.0-preview.png) · [Guide](docs/DUNEMOUTH.md)
+
 [Coalcoil](showcase/coalcoil-v0.1.0-contact-sheet.png) · [Models](portable/coalcoil) · [Demo](previews/coalcoil/coalcoil-v0.1.0-preview.png) · [Guide](docs/COALCOIL.md)
 
 [Resinrow](showcase/resinrow-v0.1.0-contact-sheet.png) · [Models](portable/resinrow) · [Demo](previews/resinrow/resinrow-v0.1.0-preview.png) · [Guide](docs/RESINROW.md)
