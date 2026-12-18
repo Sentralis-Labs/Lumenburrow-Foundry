@@ -4,6 +4,7 @@ from hashlib import sha256
 import json
 from pathlib import Path
 
+from quality.joins import connectors
 from quality.baseline import OUT, rows, write
 from tools.rights import check_record
 from tools.validate import model, png
@@ -103,7 +104,7 @@ def evidence(key, r, selected, engine, configuration):
     asset = file_hash(r["file"])
     source = file_hash(r["source"].partition("#")[0])
     pixel = "pixels" in PROFILES[selected]
-    paths = ["quality/report.py", "quality/visual.py", "tools/validate.py", "tools/rights.py"]
+    paths = ["quality/report.py", "quality/visual.py", "quality/joins.py", "tools/validate.py", "tools/rights.py"]
     if not pixel:
         paths += ["source/mesh.py", "source/collision.py"]
     else:
@@ -149,6 +150,7 @@ def rules(key, r):
         "budget": lambda: finding("budget", "passed" if 0 < r["triangles"] <= cap else "failed",
                                   r["triangles"], cap, "Triangle ceiling"),
         "collision": lambda: collision(r),
+        "connectors": lambda: compare("connectors", connectors(r), True, "Check local socket bounds"),
         "pixels": lambda: verify("pixels", lambda: png(r["file"], tuple(size)),
                                  "Restore the exact dimensions"),
         "anchor": lambda: compare("anchor", len(r["anchor"]) == 2 and all(

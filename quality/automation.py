@@ -86,6 +86,9 @@ def card_text(key, r, card):
     if key == "timbercross.doorway":
         from quality.report import signature
         config = dict(config, wall=signature(read("catalog/timbercross.json")["timbercross.wall"]))
+    if key == "wayside.hitching-rail":
+        from quality.report import signature
+        config = dict(config, fence=signature(read("catalog/assets.json")["cinderfair.fence"]))
     expected = evidence(key,r,profile(r),PIN,config)
     if (engine.get("result") != "passed" or engine.get("fingerprint")!=expected["fingerprint"] or
             config.get("script")!=file_hash("quality/engine.gd") or

@@ -66,6 +66,8 @@ jobs:
           python3 -m quality.references
       - name: Test bounded derived repair and write offline cards
         run: python3 -m quality.automation
+      - name: Summarize individual rules and advisory images
+        run: python3 -m quality.coverage
       - name: Protect tracked assets
         if: always()
         run: |
