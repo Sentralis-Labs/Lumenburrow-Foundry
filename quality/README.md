@@ -85,3 +85,9 @@ Regenerate Burrowfolk and Craftfolk in separate temporary directories. Check the
 The Cinderfair handcart alignment check uses the same lateral bands and 1 mm tolerance as the trader fixture. Inspect both wheel extrema, ground contact and hub centers on the exported positions. This does not establish rotation clearance.
 
 Bellrun's six wheel rings and projecting hubs must match all three authored centerlines on both sides within 1 mm. For the six documented Claykin poses, require null rig and animation declarations and absence of skinning, animation and morph data in the GLB. Only these six IDs can report the two checks as inapplicable under this rule.
+
+## Playback and multi-view regression
+
+Replay registered animated pixel recipes in isolated temporary folders. Check exact sequence membership, timing, loop flags, dimensions, anchor and atlas placement, then compare each cell at its playback position. Test a swapped pair of otherwise valid frames, changed speed, loop and count. These checks establish agreement with source recipes. They do not assess artistic intent or run a gameplay animation.
+
+Compare the experimental barrel levels with level zero at matching 0, 90, 180 and 270 degree rotations about the vertical axis. Keep camera and lighting fixed and report each level and angle separately. Distribution remains disabled.

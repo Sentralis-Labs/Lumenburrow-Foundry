@@ -111,6 +111,8 @@ def card_text(key, r, card):
         required.add("appearance")
     if key.partition(".")[0] in ("burrowfolk","craftfolk"):
         required.add("authored_pose")
+    if r["file"].endswith(".png") and r.get("animation"):
+        required.add("playback")
     if (card.get("asset_id")!=key or card.get("profile")!=profile(r)
             or card.get("binding")!=fresh["binding"] or len(checks)!=len(rules)
             or not required.issubset(rules) or card.get("status")!=status(checks)):
