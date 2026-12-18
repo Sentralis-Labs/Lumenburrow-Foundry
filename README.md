@@ -1291,7 +1291,7 @@ Reusable game art from Sentralis Labs. **Cinderfair** is a fourteen-piece mediev
 
 [Wayside Rest](showcase/wayside-v0.1.0-contact-sheet.png) adds a signpost, two-meter hitching rail and covered water trough. [Get the models](portable/wayside) or view the [demo](previews/wayside/wayside-v0.1.0-preview.png). The [catalog](catalog/wayside.json) includes ground pivots, collision boxes and rail sockets.
 
-Download the [128 × 32 atlas](portable/wayfinding/atlas.png) or [individual PNGs](portable/wayfinding). Read the [frame metadata](catalog/wayfinding.json) for 32 × 32 regions and center anchors. Use lossless import and nearest filtering. The Wayfinding workflow verifies native and 4× views on two backgrounds before assembling the versioned ZIP.
+Download the [128 × 32 atlas](portable/wayfinding/atlas.png) or [individual PNGs](portable/wayfinding). Read the [frame metadata](catalog/wayfinding.json) for 32 × 32 regions and center anchors. Use lossless import and nearest filtering. View the icons at native size or at 4× scale.
 
 ![Cinderfair market rendered in Blender](previews/market.png)
 
@@ -1299,10 +1299,10 @@ Download the [128 × 32 atlas](portable/wayfinding/atlas.png) or [individual PNG
 
 Open the [illustrated inventory](docs/CINDERFAIR.md) for direct GLBs. Drop one into a Godot project and instantiate its imported scene. Use a material that reads vertex colors in other viewers.
 
-Search the combined catalog or use `python foundry.py search medieval --category food --limit 3` in a checkout. For a custom bundle, maintainers can select IDs in the [hosted workflow](.github/workflows/check.yml). The package includes dependencies, a filtered manifest, a pack license and hash inventory, and the license notice.
+Search the combined catalog or use `python foundry.py search medieval --category food --limit 3` in a checkout.
 
-## Hosted production
+## Using the assets
 
-Standard GitHub-hosted runners generate GLBs, render Blender previews, import the demo in Godot, check collisions, capture three views and package the results. A qualifying PR starts the workflow. Review bundles expire after three days. No personal computer needs to remain online. Roblox Studio is a separate, explicitly approved sample test.
+See the [test results](docs/RESULTS.md) for engine versions and known limitations. Godot results do not establish Roblox Studio compatibility.
 
-[Production guide](CONTRIBUTING.md) · [Asset contract](docs/ARCHITECTURE.md) · [Tests and known issues](docs/RESULTS.md) · [Roadmap](ROADMAP.md) · [MIT and CC0 terms](LICENSING.md)
+[Contributing](CONTRIBUTING.md) · [Asset contract](docs/ARCHITECTURE.md) · [Roadmap](ROADMAP.md) · [MIT and CC0 terms](LICENSING.md)
