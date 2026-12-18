@@ -27,3 +27,7 @@ Trace loft boundaries in an isolated interpreter on Oakrest and Timbercross. Com
 ## Checkpoint pilot
 
 Dunemouth exercises source generation, catalog validation and an internal comparison ZIP twice. Inputs, tool configuration, upstream digests and output checksums control reuse in a single isolated job. Never share cache contents across PRs. Checkpoints are disposable build outputs, not release artifacts. Inspect checkpoints.json for duration, status, outputs and failed attempts. Only transient timeouts, connection errors and interrupted child processes can retry once. Watchdog, licensing, validation, storage and missing input failures stop immediately. Unknown changed paths invalidate the plan. Existing tools.plan and public pack jobs are unchanged.
+
+## Engine scope
+
+Godot 4.8 stable runs in an isolated, headless empty project. Each godot_audit entry records the scope and content binding independently from historical claims. GLBs exercise instantiation and local bounds. PNGs exercise decoding and exact atlas rectangles, not editor reimport. Timbercross additionally joins doorway and wall sockets, sweeps small, standard, tall and near-edge capsules in both directions and injects a temporary blockage. These cases do not prove other routes, engine performance or Studio behavior.
