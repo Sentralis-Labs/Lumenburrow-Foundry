@@ -1258,6 +1258,7 @@
 [Metrojet](showcase/metrojet-v0.1.0-contact-sheet.png) · [Sprites](portable/metrojet) · [Godot render](previews/metrojet/metrojet-v0.1.0-showcase.png) · [Setup](docs/METROJET.md)
 [Skyplume](showcase/skyplume-v0.1.0-contact-sheet.png) · [Sprites](portable/skyplume) · [Godot render](previews/skyplume/skyplume-v0.1.0-showcase.png) · [Setup](docs/SKYPLUME.md)
 [Scentstall](showcase/scentstall-v0.1.0-contact-sheet.png) · [Sprites](portable/scentstall) · [Godot render](previews/scentstall/scentstall-v0.1.0-showcase.png) · [Setup](docs/SCENTSTALL.md)
+[Saltspur](showcase/saltspur-v0.1.0-contact-sheet.png) · [Sprites](portable/saltspur) · [Godot render](previews/saltspur/saltspur-v0.1.0-showcase.png) · [Setup](docs/SALTSPUR.md)
 [Pantry Row](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Lockwater](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)

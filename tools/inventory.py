@@ -250,6 +250,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+saltspur
 scentstall
 skyplume
 metrojet
@@ -357,6 +358,7 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
@@ -1646,6 +1648,9 @@ def audit(base):
     scentstall = "portable/scentstall/atlas.png"
     png(scentstall, (512,32))
     claim(files, scentstall, "scentstall atlas")
+    saltspur = "portable/saltspur/atlas.png"
+    png(saltspur, (512,32))
+    claim(files, saltspur, "saltspur atlas")
     food = "portable/pantry/atlas.png"
     png(food, (512,32))
     claim(files, food, "pantry atlas")
