@@ -14,7 +14,7 @@ OUT = Path("build/reports")
 
 
 def write(name, data):
-    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / name).parent.mkdir(parents=True, exist_ok=True)
     (OUT / name).write_text(json.dumps(data, sort_keys=True, indent=2) + "\n")
 
 
