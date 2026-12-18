@@ -34,14 +34,17 @@ def main(engine):
         raise ValueError("Incomplete Godot coverage")
     if "ERROR:" in completed.stdout or (completed.returncode and not any(results.values())):
         raise ValueError("Unattributed runtime error. No passing cards issued.")
-    config = dict(script=file_hash(path), driver=file_hash("quality/engine.py"),
+    config = dict(script=file_hash('quality/engine.gd'), driver=file_hash("quality/engine.py"),
                   python=python_version(), headless=True,
-                  doorway=[signature(records["timbercross."+s]) for s in ("wall","doorway")])
+                  renderer="headless")
     for key, r in records.items():
         card = read(OUT/"assets"/(key+".json"))
         if r["sha256"] != file_hash(r["file"]):
             raise ValueError(f"Changed input {key}")
-        test = evidence(key,r,profile(r),version,config)
+        settings = dict(config)
+        if key == "timbercross.doorway":
+            settings["wall"] = signature(records["timbercross.wall"])
+        test = evidence(key,r,profile(r),version,settings)
         test["result"] = "failed" if results[key] else "passed"
         test["scope"] = ("GLB import, instantiation, material, transform, bounds and shape sizes"
                          if r["file"].endswith(".glb") else "PNG decode and atlas region bytes")
