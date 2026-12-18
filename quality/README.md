@@ -23,3 +23,7 @@ The baseline flagged 3,083 previews, primarily because the production light cast
 ## Component contact
 
 Trace loft boundaries in an isolated interpreter on Oakrest and Timbercross. Compare measured exports to committed bytes. Use a bounding-box rejection followed by convex separating axes for close pairs. The 5 mm tolerance applies per axis. The contact graph starts at a declared root and permits independent roots. Explicit parent contacts are checked even when a different path connects the part. A gap is a lower bound, not a physical simulation. Concave lofts and decorative groups need review. The components.json findings remain advisory.
+
+## Checkpoint pilot
+
+Dunemouth exercises source generation, catalog validation and an internal comparison ZIP twice. Inputs, tool configuration, upstream digests and output checksums control reuse in a single isolated job. Never share cache contents across PRs. Checkpoints are disposable build outputs, not release artifacts. Inspect checkpoints.json for duration, status, outputs and failed attempts. Only transient timeouts, connection errors and interrupted child processes can retry once. Watchdog, licensing, validation, storage and missing input failures stop immediately. Unknown changed paths invalidate the plan. Existing tools.plan and public pack jobs are unchanged.
