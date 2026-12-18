@@ -17,11 +17,11 @@ jobs:
           python3 - <<'PY'
           from pathlib import Path
           import re
+          import subprocess
           from urllib.parse import unquote, urlsplit
 
           root = Path.cwd()
           missing = []
-          import subprocess
           paths = subprocess.check_output(["git", "ls-files", "-z", "--", "*.md"]).decode().split("\0")
           checked = 0
           for path in map(Path, filter(None, paths)):
@@ -39,6 +39,3 @@ jobs:
           if missing:
               raise SystemExit("\n".join(missing))
           PY
-      - name: Inventory test entry points for the layout review
-        run: |
-          git grep -nE 'godot_test|test_(inventory|candidates|rights|foundry)|python3? -m unittest' -- '*.py' '*.md' '.github/workflows/*.yml' | cut -c1-180

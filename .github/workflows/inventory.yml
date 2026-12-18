@@ -11,7 +11,8 @@ on:
       - 'showcase/**'
       - 'source/**'
       - 'tools/**'
-      - 'test_inventory.py'
+      - 'tests/test_inventory.py'
+      - 'tests/__init__.py'
       - '.github/workflows/inventory.yml'
   workflow_dispatch:
 permissions:
@@ -26,7 +27,7 @@ jobs:
           persist-credentials: false
       - name: Check files as committed, without regenerating assets
         run: |
-          python3 -m unittest test_inventory
+          python3 -m unittest tests.test_inventory
           python3 -m tools.inventory
       - name: Compare geometry and palette-independent pixel patterns
         run: |

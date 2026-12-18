@@ -10,7 +10,7 @@ class RenderPlan(unittest.TestCase):
         self.assertEqual(plan(self.db, None), (['a'], True))
         self.assertEqual(plan(self.db, {'source/market.py'}), ([], True))
         self.assertEqual(plan(self.db, {'portable/a.glb'}), (['a'], True))
-        self.assertEqual(plan(self.db, {'godot_test.py'}), ([], False))
+        self.assertEqual(plan(self.db, {'tests/godot_test.py'}), ([], False))
 
 
 class Dependencies(unittest.TestCase):
