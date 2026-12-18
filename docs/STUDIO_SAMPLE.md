@@ -6,6 +6,6 @@ The [hosted workflow](../.github/workflows/studio-sample.yml) runs on relevant P
 
 The file checks confirm bytes, geometry, ground pivots, dimensions in meters and the number of catalog proxy boxes. Fence sockets must be one meter to either side of the origin. The GLBs do not install collision boxes in Studio. A green result provides no Studio measurements. Keep the earlier canopy observation in [the pilot report](RESULTS.md) separate.
 
-## Manual session
+## Recording Studio results
 
-[Issue #6](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/6) tracks separate owner approval. Only after explicit session approval, use the [sampling procedure](../CONTRIBUTING.md#roblox-studio-exception) in an isolated place with uploads off. Use only the canopy, fence and jug. Record source hashes, settings, build, UTC date, observed dimensions in studs, pivot, orientation, vertex colors and collisions. Preserve untested fields. Never apply a result to other models or revisions.
+For the canopy, fence and jug, record the Studio build, date, import settings and file hashes with each observation. Use meters for import, anchor static scenery and set the pivot to the scene origin. Record dimensions in studs, orientation, vertex colors, pivot placement, collision and clearance. Mark untested behavior explicitly. Results apply only to the files and versions tested.
