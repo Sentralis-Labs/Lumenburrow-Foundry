@@ -17,3 +17,5 @@ Errors and mandatory failures fail the job. Missing measurements stay not_run ev
 Use the existing Pillow 11.3.0 and Blender 5.3.0 CPU pins. Framing, brightness and color signals on individual 3D previews are advisory while calibrated. Shadows can touch the frame. For pixels compare the decoded RGBA image against its exact atlas rectangle and inspect each declared frame. Test matching port edges only when explicitly declared.
 
 The handcart and beetle use reviewed PNG blob IDs and the production camera. Their fresh renders are compared for mask overlap, visible changes and color shifts. The artifact contains regression.json and difference images on mismatches. Changing a reference requires an intentional review of both new art and its pin. No tool writes into previews.
+
+The baseline flagged 3,083 previews, primarily because the production light casts shadows off the sand plane. Retain raw edge contact separately. Only on opaque sand-floor renders, discount darker near-neutral border pixels for the advisory crop signal. Gray objects at that edge may be ambiguous. Use the pinned comparisons and human review for confirmation.

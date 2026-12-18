@@ -22,6 +22,15 @@ class Visual(unittest.TestCase):
         self.assertFalse(inspect(solid, monochrome=True)["issue"])
         self.assertTrue(inspect(solid)["issue"])
 
+    def test_cast_shadow(self):
+        ground = Image.new("RGBA",(32,32),(185,172,158,255))
+        ground.paste(self.icon,mask=self.icon)
+        ground.paste((65,62,65,255),(23,16,32,18))
+        self.assertIn("boundary", inspect(ground)["issue"])
+        self.assertFalse(inspect(ground,sand_floor=True)["issue"])
+        ground.paste("red",(22,16,32,18))
+        self.assertIn("boundary",inspect(ground,sand_floor=True)["issue"])
+
     def test_regression(self):
         with tempfile.TemporaryDirectory() as folder:
             out = Path(folder)/"diff.png"

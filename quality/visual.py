@@ -22,7 +22,30 @@ def mask(image):
         lambda v: 255 if v > 24 else 0)
 
 
-def inspect(image, monochrome=False):
+def visible_edge(view, subject, sand_floor):
+    # The production key light throws soft shadows onto the edge of the sand plane.
+    # Preserve the raw mask. Only discount neutral, darker floor pixels for cropping.
+    bg = view.getpixel((0, 0))[:3]
+    floor = (sand_floor and view.getchannel("A").getextrema() == (255,255)
+             and 150 < bg[0] < 215 and bg[0] > bg[1] > bg[2])
+    for x in range(view.width):
+        for y in (0, view.height-1):
+            if subject.getpixel((x,y)) and not shadow(view.getpixel((x,y)), floor, bg):
+                return True
+    for y in range(view.height):
+        for x in (0, view.width-1):
+            if subject.getpixel((x,y)) and not shadow(view.getpixel((x,y)), floor, bg):
+                return True
+    return False
+
+
+def shadow(pixel, floor, bg):
+    r,g,b = pixel[:3]
+    return (floor and 22 <= min(r,g,b) and max(r,g,b) <= max(bg)
+            and -12 <= r-g <= 18 and -14 <= g-b <= 20)
+
+
+def inspect(image, monochrome=False, sand_floor=False):
     view = image.copy()
     view.thumbnail((112, 112), Image.Resampling.NEAREST)
     w, h = view.size
@@ -38,7 +61,8 @@ def inspect(image, monochrome=False):
     problems = []
     if coverage < .005:
         problems.append("distant")
-    if min(x, y, w-right, h-bottom) == 0:
+    touches = min(x, y, w-right, h-bottom) == 0
+    if touches and visible_edge(view, subject, sand_floor):
         problems.append("boundary")
     if max(abs(v-.5) for v in center) > .3:
         problems.append("off center")
@@ -47,7 +71,7 @@ def inspect(image, monochrome=False):
     if not 5 < gray.mean[0] < 250:
         problems.append("lighting")
     return dict(issue=", ".join(problems), coverage=coverage, colors=colors,
-                bounds=bounds, center=center, brightness=gray.mean[0],
+                raw_edge=touches, bounds=bounds, center=center, brightness=gray.mean[0],
                 deviation=gray.stddev[0], alpha=view.getchannel("A").getextrema())
 
 
@@ -116,7 +140,7 @@ def visual_rules(key, record, selected, edge_sets):
     from quality.report import finding, compare
     if record["file"].endswith(".glb"):
         def appearance():
-            result = inspect(open_image(record["preview"]), record.get("monochrome", False))
+            result = inspect(open_image(record["preview"]), record.get("monochrome", False), sand_floor=True)
             return finding("appearance", "warning" if result["issue"] else "passed",
                            result, message=result["issue"])
         return {"appearance": appearance}
