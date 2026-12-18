@@ -53,7 +53,6 @@ jobs:
           unzip -q "$RUNNER_TEMP/engine.zip" -d "$RUNNER_TEMP"
           /usr/bin/time -f 'METRIC Godot seconds %e peak KiB %M' python3 -m quality.engine "$RUNNER_TEMP/$engine"
       - name: Compare CPU renders against approved references
-        if: ${{ !cancelled() }}
         run: |
           archive=blender-5.3.0-linux-x64
           for server in https://download.blender.org/release https://mirrors.dotsrc.org/blender/release; do

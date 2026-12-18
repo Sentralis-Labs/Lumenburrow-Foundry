@@ -40,7 +40,11 @@ def compare_sequence(record, expected, actual, original):
     if (not spec or spec["fps"]<=0 or type(spec["loop"]) is not bool or
             any(record.get(k)!=expected[k] for k in ("anchor","region","animation","dimensions_px"))):
         raise ValueError("Playback metadata differs from the recipe")
-    w,h = spec["frame_size"]
+    frame_size = expected.get("frame_px",spec.get("frame_size"))
+    if (not frame_size or record.get("frame_px")!=expected.get("frame_px")
+            or spec.get("frame_size",frame_size)!=frame_size):
+        raise ValueError("Ambiguous or changed cell dimensions")
+    w,h = frame_size
     if original.size!=actual.size or actual.size!=(spec["frames"]*w,h):
         raise ValueError("Strip layout differs")
     for i in range(spec["frames"]):
