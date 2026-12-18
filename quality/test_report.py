@@ -12,6 +12,14 @@ class Report(unittest.TestCase):
         _, cls.key, cls.model = next(x for x in rows() if x[2]["file"].endswith(".glb"))
         _, _, cls.pixel = next(x for x in rows() if x[2]["file"].endswith(".png"))
 
+    def test_nested_output(self):
+        import tempfile
+        from pathlib import Path
+        from quality.baseline import write
+        with tempfile.TemporaryDirectory() as tmp, patch("quality.baseline.OUT", Path(tmp)):
+            write("assets/example.json", {})
+            self.assertTrue((Path(tmp)/"assets/example.json").is_file())
+
     def test_defects(self):
         bad = dict(self.model, license="unknown", sha256="0"*64, dimensions_m=[0]*3)
         report = assess(self.key, bad)
