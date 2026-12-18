@@ -104,7 +104,7 @@ def evidence(key, r, selected, engine, configuration):
     asset = file_hash(r["file"])
     source = file_hash(r["source"].partition("#")[0])
     pixel = "pixels" in PROFILES[selected]
-    paths = ["quality/report.py", "quality/visual.py", "quality/joins.py", "tools/validate.py", "tools/rights.py"]
+    paths = ["quality/report.py", "quality/visual.py", "quality/joins.py", "quality/tiles.py", "tools/validate.py", "tools/rights.py"]
     if not pixel:
         paths += ["source/mesh.py", "source/collision.py"]
     else:
@@ -188,11 +188,17 @@ def assess(key, r, extra=None):
 
 def main():
     from quality.visual import visual_rules
+    from quality.tiles import groups
+    tile_checks = groups(rows())
     edges = {}
     findings, totals, profiles = [], Counter(), Counter()
     counts = Counter()
     for _, key, record in rows():
-        report = assess(key, record, visual_rules(key, record, record.get("category"), edges))
+        extra = visual_rules(key, record, record.get("category"), edges)
+        if key in tile_checks:
+            extra["seams"] = lambda: compare("seams", tile_checks[key]["mismatches"], [],
+                                            "Inspect neighboring tile RGBA borders")
+        report = assess(key, record, extra)
         profiles[report.get("profile", "unassigned")] += 1
         totals[report["status"]] += 1
         for check in report["checks"]:

@@ -43,3 +43,7 @@ A deliberately damaged copy of the Saltspur atlas is reconstructed from verified
 ## Declared assembly fixtures and triage
 
 The Wayside hitching rail and Cinderfair fence are paired here as a test fixture only. Place the unrotated fence 2 m along X and test the shared barrier at and beside the seam and at the open ends. Check the Dunetrace road slabs 3 m apart along Z, including offset defects. Neither test implies compatibility for unrelated packs. check-coverage.json separates performed checks from missing evidence. advisory-previews.png groups preview warnings for review without changing references.
+
+## Tile contracts
+
+Use the registered pack layout, never infer compatibility from matching colors. Cardinal bits are N, E, S and W. Corner bits are NW, NE, SE and SW. Compare east to west and south to north in screen order. Russetrow excludes outer roof ends. Loomfloor can connect its exposed floor edges. Stonecourt uses uniform grout. Frostpass supplies its own corners and Oldroad uses named ports. Unsupported new layouts stay unrun until a contract is registered.
