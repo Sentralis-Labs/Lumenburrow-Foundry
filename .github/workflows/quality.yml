@@ -39,6 +39,7 @@ jobs:
           cat build/reports/runtime.txt
           for file in portable/dunemouth/*.glb; do cmp "$file" "build/dunemouth/${file##*/}"; done
       - name: Compare CPU renders against approved references
+        if: ${{ !cancelled() }}
         run: |
           archive=blender-5.3.0-linux-x64
           for server in https://download.blender.org/release https://mirrors.dotsrc.org/blender/release; do

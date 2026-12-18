@@ -82,7 +82,7 @@ def region_matches(image, sheet, region):
 
 
 def frame_issues(image, record):
-    w, h = record.get("frame_px", image.size)
+    w, h = record.get("frame_px", (record.get("animation") or {}).get("frame_size", image.size))
     frames = (record.get("animation") or {}).get("frames", 1)
     if w <= 0 or h <= 0 or frames <= 0 or (w*frames, h) != image.size:
         return ["frame layout"]

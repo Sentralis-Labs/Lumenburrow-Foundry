@@ -42,6 +42,8 @@ class Visual(unittest.TestCase):
         self.assertTrue(frame_issues(sheet, spec))
         self.assertFalse(frame_issues(sheet, dict(spec, empty_frames=[1])))
         self.assertTrue(frame_issues(self.icon, spec))
+        sheet.paste(self.icon, (32,0))
+        self.assertFalse(frame_issues(sheet, {"animation":{"frames":2,"frame_size":[32,32]}}))
         self.assertTrue(frame_issues(self.icon, dict(palette_rgba=[[1,1,1,255]])))
         edges = {}
         self.assertTrue(seams(self.icon, "", edges))
