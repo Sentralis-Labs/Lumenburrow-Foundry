@@ -30,6 +30,27 @@ def recover(kind, damaged, trusted_hash, generate, validate):
                        "attempts":1, "before":original, "after":trusted_hash}
 
 
+def restore_checksum(key, record, damaged):
+    """Recover a disposable single-file SHA256SUMS from a verified catalog row."""
+    check_record(key,record)
+    path = record["file"]
+    if "\n" in path or "\r" in path or "\\" in path:
+        raise ValueError("Unsupported digest filename")
+    digest = file_hash(path)
+    if digest != record["sha256"]:
+        raise ValueError("Refuse to bless changed asset bytes")
+    trusted = (record["sha256"]+"  "+path+"\n").encode()
+
+    def generate():
+        return (sha(Path(path).read_bytes())+"  "+path+"\n").encode()
+
+    def validate(data):
+        if data!=trusted or file_hash(path)!=record["sha256"]:
+            raise ValueError("Checksum failed independent verification")
+
+    return recover("checksum",damaged,sha(trusted),generate,validate)
+
+
 def restore_atlas(records, damaged, trusted_hash):
     def generate():
         w = max(r["region"][0]+r["region"][2] for r in records.values())
@@ -83,6 +104,20 @@ def card_text(key, r, card):
     if card.get("fingerprint")!=fresh["fingerprint"]:
         return "stale", "Changed inputs require a new audit."
     checks = [dict(c) for c in card["checks"]]
+    from quality.report import COMMON, PROFILES
+    rules = {check["id"]:check for check in checks}
+    required = set(COMMON + PROFILES[profile(r)]) | {"godot","roblox"}
+    if r["file"].endswith(".glb"):
+        required.add("appearance")
+    if (card.get("asset_id")!=key or card.get("profile")!=profile(r)
+            or card.get("binding")!=fresh["binding"] or len(checks)!=len(rules)
+            or not required.issubset(rules) or card.get("status")!=status(checks)):
+        return "stale", "Incomplete or contradictory evidence."
+    expected_studio = "not_run" if "roblox" in r.get("targets",[]) else "not_applicable"
+    if rules["roblox"]["status"]!=expected_studio:
+        return "stale", "Studio results require separate session evidence."
+    if "component_contact" in rules and rules["component_contact"].get("validator")!=file_hash("quality/geometry.py"):
+        return "stale", "Component evidence expired."
     if key == "timbercross.doorway":
         from quality.report import signature
         config = dict(config, wall=signature(read("catalog/timbercross.json")["timbercross.wall"]))
@@ -93,12 +128,17 @@ def card_text(key, r, card):
         from quality.report import signature
         config = dict(config, landing=signature(read("catalog/galeperch.json")["galeperch.landing"]))
     expected = evidence(key,r,profile(r),PIN,config)
-    if (engine.get("result") != "passed" or engine.get("fingerprint")!=expected["fingerprint"] or
-            config.get("script")!=file_hash("quality/engine.gd") or
-            config.get("driver")!=file_hash("quality/engine.py")):
-        for check in checks:
-            if check["id"]=="godot" and check["status"]=="passed":
-                return "stale", "Godot evidence expired."
+    check = rules["godot"]
+    if check["status"]=="passed" or engine.get("result")=="passed":
+        if (check["status"]!="passed" or engine.get("result")!="passed" or engine.get("error")
+                or engine.get("binding")!=expected["binding"]
+                or engine.get("fingerprint")!=expected["fingerprint"]
+                or check.get("evidence")!=expected["fingerprint"]
+                or check.get("measured")!=PIN or check.get("limit")!=PIN
+                or not engine.get("scope") or check.get("message")!=engine["scope"]
+                or config.get("script")!=file_hash("quality/engine.gd")
+                or config.get("driver")!=file_hash("quality/engine.py")):
+            return "stale", "Godot evidence expired."
     overall = status(checks)
     lines = [f"# {key}", "", f"Overall {overall} · {r['license']} · {card['profile']}",
              "", f"Source {r['source']}", "", "| Rule | Status | Detail |", "| --- | --- | --- |"]
@@ -106,6 +146,7 @@ def card_text(key, r, card):
         detail = item["message"] or str(item.get("measured") or "")
         if item["id"]=="budget":
             detail = f"{item['measured']} / {item['limit']} triangles"
+        detail = detail.replace("|", "&#124;").replace("\n"," ")
         lines.append(f"| {item['id']} | {item['status']} | {detail[:180]} |")
     return overall, "\n".join(lines)
 
@@ -127,6 +168,13 @@ def main():
     if restored!=original or before!=b"truncated":
         raise ValueError("Incorrect repair")
     write("repair-pilot.json",audit)
+    key = "oakrest.chair"
+    record = read("catalog/oakrest.json")[key]
+    checksum, receipt = restore_checksum(key,record,b"truncated")
+    same, retry = restore_checksum(key,record,checksum)
+    if checksum!=same or retry["attempts"] or receipt["attempts"]!=1:
+        raise ValueError("Unexpected checksum retry")
+    write("checksum-recovery.json",dict(asset_id=key,repair=receipt,recheck=retry))
     costs = read(OUT/"estimated-cost.json")["assets"]
     component_results = read(OUT/"components.json")
     index = {}
