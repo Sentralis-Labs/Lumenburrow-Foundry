@@ -46,6 +46,8 @@ def main(engine):
             settings["wall"] = signature(records["timbercross.wall"])
         if key == "wayside.hitching-rail":
             settings["fence"] = signature(records["cinderfair.fence"])
+        if key == "galeperch.stairs":
+            settings["landing"] = signature(records["galeperch.landing"])
         test = evidence(key,r,profile(r),version,settings)
         test["result"] = "failed" if results[key] else "passed"
         test["scope"] = ("GLB import, instantiation, material, transform, bounds and shape sizes"
@@ -55,6 +57,8 @@ def main(engine):
             test["scope"] += ", joined wall and doorway sweeps"
         if key == "wayside.hitching-rail":
             test["scope"] += ", joined fence barrier sweeps"
+        if key == "galeperch.stairs":
+            test["scope"] += ", six tread supports, edge drops and stepped capsule sweeps against landing"
         card["godot_audit"] = test
         check = next(c for c in card["checks"] if c["id"]=="godot")
         check.update(status=test["result"], message=test["error"] or test["scope"],
