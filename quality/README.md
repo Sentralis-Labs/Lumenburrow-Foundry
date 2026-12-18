@@ -35,3 +35,7 @@ Godot 4.8 stable runs in an isolated, headless empty project. Each godot_audit e
 ## Performance experiments
 
 The estimated-cost report assumes no batching and uncompressed RGBA sprites. These are work estimates, not FPS or a GPU benchmark. Compare the experimental barrel renders in lod/ and the silhouette report to decide whether reduced geometry justifies extra bytes. Passing placement, geometry and Godot mesh-switch checks does not approve a level for distribution. LOD0 must match portable/barrel.glb exactly. No new inventory items. The planar motion helper envelopes each chord with a sagitta margin and flags possible contacts for review. No automatic repairs or advanced mesh dependencies.
+
+## Derived-copy recovery and placement
+
+A deliberately damaged copy of the Saltspur atlas is reconstructed from verified PNGs in memory. Accept it only if the prior trusted digest matches, each region is identical and licensing is valid. There is one attempt. Never rewrite a recipe, artistic reference or catalog. This is a pilot, not a production auto-fix. Offline cards and placement.json keep unmeasured traits null. Read the exact Godot scope in the evidence file. No Lumenburrow client changes.
