@@ -106,7 +106,7 @@ def evidence(key, r, selected, engine, configuration):
     pixel = "pixels" in PROFILES[selected]
     paths = ["quality/report.py", "quality/visual.py", "quality/joins.py", "quality/tiles.py", "tools/validate.py", "tools/rights.py"]
     if not pixel:
-        paths += ["source/mesh.py", "source/collision.py"]
+        paths += ["quality/shadow-reviews.json", "source/mesh.py", "source/collision.py"]
     else:
         paths += [str(Path(r["file"]).with_name("atlas.png"))]
     dependencies = {p: file_hash(p) for p in paths}
