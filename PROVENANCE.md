@@ -273,3 +273,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Scentstall | source/scentstall.py | Original AI-assisted sixteen incense merchant and workshop sprites drawn on a pixel grid with a derived atlas. |
 | Dunemouth | source/dunemouth.py, source/mesh.py | Original AI-assisted six burrowing creatures and sand ray poses. |
 | Dunetrace | source/dunetrace.py, source/mesh.py | Original AI-assisted desert crossing with a worm trail, buried road and route landmarks. |
+| Saltspur | source/saltspur.py | Original AI-assisted sixteen desert trail sprites with burrowers, terrain and an explorer drawn on a pixel grid with a derived atlas. |
