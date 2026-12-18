@@ -64,6 +64,8 @@ jobs:
           done
           "$RUNNER_TEMP/$archive/blender" -b --factory-startup --python-exit-code 1 -P quality/render_samples.py
           python3 -m quality.references
+      - name: Test bounded derived repair and write offline cards
+        run: python3 -m quality.automation
       - name: Protect tracked assets
         if: always()
         run: |
