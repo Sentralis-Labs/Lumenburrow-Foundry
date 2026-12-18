@@ -173,6 +173,70 @@ func barrier(records):
     body.free()
     return ok
 
+# Check physical support under a step controller, separately from continuous ramps.
+func supported(space, x, z, height):
+    var ray = PhysicsRayQueryParameters3D.create(Vector3(x,2,z),Vector3(x,-1,z))
+    var hit = space.intersect_ray(ray)
+    if height < 0:
+        return hit.is_empty()
+    return not hit.is_empty() and abs(hit.position.y-height) < .002 and hit.normal.y > .999
+
+func stair_route(space, reverse):
+    var stations = []
+    for i in range(6):
+        stations.append(Vector2(3.947-i*.354,(i+1)*.136))
+    stations.append(Vector2(1.823,.816))
+    stations.append(Vector2(-1.569,.816))
+    if reverse:
+        stations.reverse()
+    for x in [-.88,0,.88]:
+        var previous = null
+        for station in stations:
+            for offset in [-.15,0,.15]:
+                if not supported(space,x,station.x+offset,station.y):
+                    return false
+            if previous != null:
+                if abs(previous.y-station.y) > .137:
+                    return false
+                var query = PhysicsShapeQueryParameters3D.new()
+                query.shape = CapsuleShape3D.new()
+                query.shape.radius = .16
+                query.shape.height = 1.8
+                # Lift to the higher support before moving across each joint.
+                var y = max(previous.y,station.y)+.92
+                query.transform = Transform3D(Basis.IDENTITY,Vector3(x,y,previous.x))
+                query.motion = Vector3(0,0,station.x-previous.x)
+                if not space.intersect_shape(query).is_empty() or space.cast_motion(query)[0] < .999:
+                    return false
+            previous = station
+    return true
+
+func staircase(records, omit):
+    var body = StaticBody3D.new()
+    root.add_child(body)
+    var stairs = records["galeperch.stairs"].collision_boxes_m
+    var landing = records["galeperch.landing"].collision_boxes_m
+    for i in range(stairs.size()+landing.size()):
+        if i == omit:
+            continue
+        var box = stairs[i] if i < stairs.size() else landing[i-stairs.size()]
+        var node = CollisionShape3D.new()
+        node.shape = BoxShape3D.new()
+        node.shape.size = vec(box["size"])
+        node.position = vec(box.center)
+        if i < stairs.size():
+            node.position.z += 3.062
+        body.add_child(node)
+    await physics_frame
+    await physics_frame
+    var space = root.world_3d.direct_space_state
+    var ok = stair_route(space,false) and stair_route(space,true)
+    for x in [-1.25,1.25]:
+        ok = ok and supported(space,x,3,-1)
+    ok = ok and supported(space,0,4.18,-1) and supported(space,0,-2.06,-1)
+    body.free()
+    return ok
+
 func verify():
     var base = OS.get_cmdline_user_args()[0]
     var records = JSON.parse_string(FileAccess.get_file_as_string(base.path_join("build/reports/engine-input.json")))
@@ -211,6 +275,11 @@ func verify():
         failures += 1
     else:
         print("QUALITY rail and fence center, seam and outer approaches passed")
+    if not (await staircase(records,-1)) or (await staircase(records,2)):
+        results["galeperch.stairs"] += " tread support or negative control failed"
+        failures += 1
+    else:
+        print("QUALITY six risers, landing, side drops, forward and reverse sweeps and missing tread passed")
     var file = FileAccess.open(base.path_join("build/engine-results.json"),FileAccess.WRITE)
     file.store_string(JSON.stringify(results))
     file.close()

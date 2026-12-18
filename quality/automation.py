@@ -89,6 +89,9 @@ def card_text(key, r, card):
     if key == "wayside.hitching-rail":
         from quality.report import signature
         config = dict(config, fence=signature(read("catalog/assets.json")["cinderfair.fence"]))
+    if key == "galeperch.stairs":
+        from quality.report import signature
+        config = dict(config, landing=signature(read("catalog/galeperch.json")["galeperch.landing"]))
     expected = evidence(key,r,profile(r),PIN,config)
     if (engine.get("result") != "passed" or engine.get("fingerprint")!=expected["fingerprint"] or
             config.get("script")!=file_hash("quality/engine.gd") or
@@ -152,6 +155,10 @@ def main():
     if read(OUT/"assets/timbercross.doorway.json")["godot_audit"]["result"]=="passed":
         door["verified_gameplay"] = dict(assembly="timbercross.wall", offset_m=offset,
                                           scope="paired capsule sweeps only")
+    if read(OUT/"assets/galeperch.stairs.json")["godot_audit"]["result"]=="passed":
+        index["galeperch.stairs"]["verified_gameplay"] = dict(assembly="galeperch.landing",
+            offset_m=[0,0,-3.062], rise_m=.136, run_m=.354, steps=6,
+            scope="support rays and stepped sweeps only", capsule_radius_m=.16, height_m=1.8)
     write("placement.json",index)
     from collections import Counter
     if len(index)!=len(costs):

@@ -57,3 +57,7 @@ Oakrest's brass stud has a dedicated regression requiring physical overlap with 
 ## Oakrest checkpoint rehearsal
 
 On hosted manual runs and changes to the selected production path, start a new job-local session after each stage, verify a warm pass, truncate a disposable ZIP and recover it, then compare every stage against an independent cold build. The six preview comparisons use the existing visual thresholds. Normalize PNG metadata before checkpointing. The ZIP must match byte for byte, including its manifest and license notice. See oakrest-replay.json for input and output hashes, attempts and elapsed seconds. No cache crosses a job boundary. This exercises Oakrest only and publishes nothing.
+
+## Galeperch support fixture
+
+At the documented placement, Godot samples support along three tracks over six risers and the landing. Check the drop beyond each exposed edge and sweep a narrow 0.16 m radius, 1.8 m high capsule between stations in both directions, lifting to the higher support at each joint. Omitting the third tread must fail. This measures stepped clearance only. It does not certify navigation, sliding, controller dynamics or general walkability. The placement offset describes the landing relative to the stairs.
