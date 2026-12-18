@@ -19,3 +19,7 @@ Use the existing Pillow 11.3.0 and Blender 5.3.0 CPU pins. Framing, brightness a
 The handcart and beetle use reviewed PNG blob IDs and the production camera. Their fresh renders are compared for mask overlap, visible changes and color shifts. The artifact contains regression.json and difference images on mismatches. Changing a reference requires an intentional review of both new art and its pin. No tool writes into previews.
 
 The baseline flagged 3,083 previews, primarily because the production light casts shadows off the sand plane. Retain raw edge contact separately. Only on opaque sand-floor renders, discount darker near-neutral border pixels for the advisory crop signal. Gray objects at that edge may be ambiguous. Use the pinned comparisons and human review for confirmation.
+
+## Component contact
+
+Trace loft boundaries in an isolated interpreter on Oakrest and Timbercross. Compare measured exports to committed bytes. Use a bounding-box rejection followed by convex separating axes for close pairs. The 5 mm tolerance applies per axis. The contact graph starts at a declared root and permits independent roots. Explicit parent contacts are checked even when a different path connects the part. A gap is a lower bound, not a physical simulation. Concave lofts and decorative groups need review. The components.json findings remain advisory.

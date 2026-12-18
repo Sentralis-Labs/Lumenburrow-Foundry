@@ -1,0 +1,51 @@
+from math import nan
+from unittest import TestCase
+from source import mesh
+from quality.geometry import audit, capture, Part
+
+
+def cube(name, x=0, width=1):
+    def build():
+        mesh.box(x,0,.5,width,1,1,0)
+    part, = capture(build)
+    mesh.faces.clear()
+    part.name = name
+    return part
+
+
+class Geometry(TestCase):
+    def test_defective_cube(self):
+        faces = cube("body").faces
+        self.assertFalse(Part("body", faces).defects)
+        self.assertIn("duplicate face", Part("body", faces+faces[:1]).defects)
+        self.assertIn("inward face or concavity", Part("back", [faces[0][::-1]]+faces[1:]).defects)
+        self.assertIn("zero area", Part("body", faces+[[faces[0][0]]*3]).defects)
+        self.assertRaises(ValueError, Part, "broken", faces+[[(nan,0,0)]*3])
+        self.assertRaises(ValueError, Part, "flat", faces[:1])
+        self.assertIn("short edge", cube("thin",width=.000009).defects)
+
+    def test_floating_parts_and_limits(self):
+        for gap, bad in [(.00499,False),(.005,False),(.00501,True),(.05,True)]:
+            parts = [cube("axle"),cube("wheel",1+gap)]
+            self.assertEqual(bool(audit(parts,"axle",[("wheel","axle",.005)])),bad)
+        self.assertTrue(audit([cube("seat"),cube("leg",1.05)],"seat"))
+        self.assertFalse(audit([cube("base"),cube("crystal",2)],"base",independent=["crystal"]))
+        chain = [cube("roof"),cube("chain",1),cube("lamp",2)]
+        self.assertFalse(audit(chain,"roof"))
+        self.assertTrue(audit(chain,"roof",[("lamp","roof",.005)]))
+
+    def test_diagonal_separation(self):
+        def beam():
+            mesh.rod((0,0,.1),(1,1,.1),.03,1)
+        rod, = capture(beam)
+        mesh.faces.clear()
+        def peg():
+            mesh.box(.1,.8,.1,.1,.1,.2,0)
+        peg_part, = capture(peg)
+        mesh.faces.clear()
+        peg_part.name = "peg"
+        self.assertTrue(audit([rod,peg_part],rod.name))
+
+    def test_invalid_contact_declaration(self):
+        self.assertRaises(ValueError, audit, [cube("root")], "root", tolerance=nan)
+        self.assertRaises(ValueError, audit, [cube("root")], "root", independent=["typo"])
