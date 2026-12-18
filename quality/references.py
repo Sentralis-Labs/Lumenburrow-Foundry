@@ -20,10 +20,16 @@ def main():
         results[path] = dict(result, reference_changed=changed)
     write("regression.json", results)
     lod = OUT/"lod"
-    comparison = {str(i): regression(open_image(lod/"barrel-0.png"),
-                     open_image(lod/f"barrel-{i}.png"),lod/f"difference-{i}.png") for i in (1,2)}
+    comparison = {}
+    for angle in (0,90,180,270):
+        suffix = "" if not angle else f"-yaw-{angle}"
+        base = open_image(lod/f"barrel-0{suffix}.png")
+        for i in (1,2):
+            key = f"{i}{suffix}"
+            comparison[key] = regression(base,open_image(lod/f"barrel-{key}.png"),
+                                          lod/f"difference-{key}.png")
+        print("QUALITY barrel view",angle,comparison["1"+suffix],comparison["2"+suffix])
     write("lod-visual.json", comparison)
-    print("QUALITY experimental silhouette",comparison)
     print("SUMMARY_VISUAL", results)
     if any(r["reference_changed"] or r["issue"] for r in results.values()):
         raise SystemExit("Review the render or deliberate reference change")

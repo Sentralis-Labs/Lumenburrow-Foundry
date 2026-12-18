@@ -107,7 +107,7 @@ def evidence(key, r, selected, engine, configuration):
     paths = ["quality/report.py", "quality/visual.py", "quality/joins.py", "quality/tiles.py", "tools/validate.py", "tools/rights.py"]
     if key in ("cinderfair.handcart","bellrun.engine") or key.startswith("claykin."):
         paths += ["quality/alignment.py"]
-    if key.partition(".")[0] in ("craftfolk","burrowfolk"):
+    if key.partition(".")[0] in ("craftfolk","burrowfolk") or (pixel and r.get("animation")):
         paths += ["quality/poses.py"]
     if not pixel:
         paths += ["quality/shadow-reviews.json", "source/mesh.py", "source/collision.py"]
@@ -193,7 +193,8 @@ def assess(key, r, extra=None):
 def main():
     from quality.visual import visual_rules
     from quality.tiles import groups
-    from quality.poses import static_poses
+    from quality.poses import static_poses, sequences
+    playback = sequences(rows())
     from quality.alignment import positions, handcart, engine, static_actor
     poses = static_poses()
     print("QUALITY authored static poses",len(poses))
@@ -203,6 +204,9 @@ def main():
     counts = Counter()
     for _, key, record in rows():
         extra = visual_rules(key, record, record.get("category"), edges)
+        if key in playback:
+            extra["playback"] = lambda: compare("playback",playback[key],record["animation"]["frames"],
+                                               "Review frame order, anchors, rate and loop")
         if key in poses:
             extra["authored_pose"] = lambda: compare("authored_pose",record["anchor"],poses[key],
                                                      "Restore the documented ground anchor")
