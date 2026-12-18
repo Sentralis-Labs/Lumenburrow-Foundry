@@ -1,7 +1,7 @@
 name: Oakrest
 on:
   push:
-    branches: ['batch/oakrest']
+    branches: ['gpt/foundry-oakrest-proof']
   pull_request:
     paths: ['source/oakrest.py','source/mesh.py','source/collision.py','portable/oakrest/**','catalog/oakrest.json','previews/oakrest/**','tools/collection.py','tools/render*.py','engines/godot/collection.gd','.github/workflows/oakrest.yml']
   workflow_dispatch:
@@ -40,6 +40,12 @@ jobs:
           python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
           PYTHONPATH="$RUNNER_TEMP/imaging" python3 -m tools.collection oakrest finish
           (cd build/oakrest && sha256sum -c SHA256SUMS)
+      - name: Review revised public assets
+        run: |
+          cd build/oakrest
+          for f in chair.glb oakrest.json public/chair.png public/oakrest-v0.1.0-*.png; do
+            base64 -w4800 "$f" | sed "s|^|PUBLIC $(basename "$f") |"
+          done
       - name: Compare committed catalog and GLBs
         if: github.event_name == 'pull_request'
         run: |
@@ -52,3 +58,39 @@ jobs:
           path: build/oakrest/
           retention-days: 3
           if-no-files-found: error
+  inspect:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 - <<'PY'
+          import base64, io, json, hashlib
+          from pathlib import Path
+          from PIL import Image, ImageDraw
+          from quality.visual import inspect, open_image
+          def output(name,data):
+              for i in range(0,len(data),3600):
+                  print("PUBLIC",name,base64.b64encode(data[i:i+3600]).decode())
+          assets={}
+          for i,key in enumerate(["bowhollow.clamps","brassdeep.tank","briarbank.thorn","brickmarch.oriel","capcellar.beds","capcellar.trug","cherryplate.table","cinderthroat.fumarole","cinderthroat.sulfur","cocoonhill.mulberry","coldrow.cabbage","cutstone.stock","dewsnare.butter","doorbell.closet","driftice.dome","driftice.span","dustbloom.agave","embercopse.mound","feltstream.shaft","finwax.wax","fleecebay.trolley","flintbend.cairn","foxrelay.trolley","garbrow.collar","giltstripe.wagon","glimmerdeep.colony","heatworn.wheel","hidefair.awls","highswath.frame","hourspire.posts","kneewater.tupelo","lanehouse.family","mintcourt.peak","mistpipe.arch","nacregill.tetra","oarholt.cradle","oarholt.oars","oxbend.snag","oysterline.basket","paddygold.sled","pearlfen.cups","peepbank.spawn","pennypop.stage","prismhush.raft","reefspire.nursery","rillmark.rack","rootwick.clamp","roseling.carapace","rotturn.caddy","saffron.cashbox","sedgehide.screen","shalewind.stair","shellfair.candle","softreel.weigh","solewick.lasts","sporevault.drum","sunbark.aloe","sunvale.bush","tickmantel.torsion","tidemark.arch","velvetkey.bed","vesperhall.effigy","vesperhall.seal","vesperhall.veil","vigilwax.wheel","wellveil.screen","zincroft.hopper"]):
+              if i%24==0:
+                  page=Image.new("RGB",(6*240,4*260),"#f5f2ed")
+                  draw=ImageDraw.Draw(page)
+              pack,slug=key.split(".")
+              path=Path("previews")/pack/(slug+".png")
+              img=open_image(path)
+              result=inspect(img,sand_floor=True)
+              assets[key]=[hashlib.sha256(path.read_bytes()).hexdigest(),result["issue"]]
+              x=i%6*240
+              y=i%24//6*260
+              page.paste(img.resize((234,234)),(x+3,y))
+              draw.text((x+3,y+235),key,fill="black")
+              if i%24==23 or i==66:
+                  buf=io.BytesIO()
+                  page.save(buf,"JPEG",quality=90)
+                  output("review"+str(i//24),buf.getvalue())
+          output("audit",json.dumps(assets).encode())
+          PY

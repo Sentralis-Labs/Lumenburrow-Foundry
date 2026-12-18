@@ -39,7 +39,8 @@ def chair():
     box(0,.205,.67,.44,.07,.07,2)
     for i in (-1,0,1):
         box(i*.105,.205,.81,.06,.05,.245,11)
-    rod((0,.16,.99),(0,.13,.99),.055,15,4)
+    # Seat the brass stud 10 mm into the front face of the upper rail.
+    rod((0,.18,.99),(0,.13,.99),.055,15,4)
 
 
 def table():
