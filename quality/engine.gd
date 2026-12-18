@@ -145,6 +145,34 @@ func check_lods(base, records):
     print("QUALITY barrel distance switches retained pivot, bounds and proxy")
     return true
 
+# A single explicitly paired, unrotated 2 m barrier fixture.
+func barrier(records):
+    var rail = records["wayside.hitching-rail"]
+    var fence = records["cinderfair.fence"]
+    var shift = vec(rail.sockets_m.right)-vec(fence.sockets_m.left)
+    if not shift.is_equal_approx(Vector3(2,0,0)):
+        return false
+    var body = StaticBody3D.new()
+    root.add_child(body)
+    for pair in [[rail,Vector3.ZERO],[fence,shift]]:
+        for box in pair[0].collision_boxes_m:
+            var node = CollisionShape3D.new()
+            node.shape = BoxShape3D.new()
+            node.shape.size = vec(box["size"])
+            node.position = vec(box.center)+pair[1]
+            body.add_child(node)
+    await physics_frame
+    await physics_frame
+    var ok = true
+    var space = root.world_3d.direct_space_state
+    for reverse in [false,true]:
+        for x in [0,.99,1,1.01,2]:
+            ok = ok and not sweep(space,x,.3,1.8,reverse)
+        for x in [-1.35,3.35]:
+            ok = ok and sweep(space,x,.3,1.8,reverse)
+    body.free()
+    return ok
+
 func verify():
     var base = OS.get_cmdline_user_args()[0]
     var records = JSON.parse_string(FileAccess.get_file_as_string(base.path_join("build/reports/engine-input.json")))
@@ -178,6 +206,11 @@ func verify():
         failures += 1
     else:
         print("QUALITY doorway, wall, near edges, two directions and injected blocker passed")
+    if not (await barrier(records)):
+        results["wayside.hitching-rail"] += " joined barrier failed"
+        failures += 1
+    else:
+        print("QUALITY rail and fence center, seam and outer approaches passed")
     var file = FileAccess.open(base.path_join("build/engine-results.json"),FileAccess.WRITE)
     file.store_string(JSON.stringify(results))
     file.close()

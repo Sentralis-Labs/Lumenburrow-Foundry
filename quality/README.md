@@ -39,3 +39,7 @@ The estimated-cost report assumes no batching and uncompressed RGBA sprites. The
 ## Derived-copy recovery and placement
 
 A deliberately damaged copy of the Saltspur atlas is reconstructed from verified PNGs in memory. Accept it only if the prior trusted digest matches, each region is identical and licensing is valid. There is one attempt. Never rewrite a recipe, artistic reference or catalog. This is a pilot, not a production auto-fix. Offline cards and placement.json keep unmeasured traits null. Read the exact Godot scope in the evidence file. No Lumenburrow client changes.
+
+## Declared assembly fixtures and triage
+
+The Wayside hitching rail and Cinderfair fence are paired here as a test fixture only. Place the unrotated fence 2 m along X and test the shared barrier at and beside the seam and at the open ends. Check the Dunetrace road slabs 3 m apart along Z, including offset defects. Neither test implies compatibility for unrelated packs. check-coverage.json separates performed checks from missing evidence. advisory-previews.png groups preview warnings for review without changing references.
