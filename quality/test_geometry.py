@@ -49,3 +49,19 @@ class Geometry(TestCase):
     def test_invalid_contact_declaration(self):
         self.assertRaises(ValueError, audit, [cube("root")], "root", tolerance=nan)
         self.assertRaises(ValueError, audit, [cube("root")], "root", independent=["typo"])
+
+    def test_oakrest_stud_seats_in_top_rail(self):
+        from source.oakrest import chair
+        from quality.geometry import separation
+        self.addCleanup(mesh.faces.clear)
+        parts = capture(chair)
+        rail, stud = parts[9], parts[-1]
+        self.assertAlmostEqual(rail.bounds[1][0], .170)
+        self.assertAlmostEqual(stud.bounds[1][0], .130)
+        self.assertLessEqual(separation(rail, stud, .005), -.0099)
+        self.assertEqual(audit(parts, parts[0].name), [])
+        # Reconstruct the original detached end without changing the recipe.
+        old = Part("old", [[(x,.16 if y>.17 else y,z) for x,y,z in face]
+                           for face in stud.faces])
+        self.assertAlmostEqual(separation(rail,old,.005), .01)
+        self.assertTrue(audit(parts[:-1]+[old], parts[0].name))

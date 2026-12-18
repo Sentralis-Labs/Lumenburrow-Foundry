@@ -58,3 +58,16 @@ class Visual(unittest.TestCase):
         self.assertTrue(seams(self.icon, "", edges))
         self.icon.putpixel((0,9),(255,255,255,255))
         self.assertFalse(seams(self.icon, "", edges))
+
+    def test_review_never_transfers_to_changed_art(self):
+        from quality.visual import reviewed_shadow
+        key = "bowhollow.clamps"
+        path = Path("previews/bowhollow/clamps.png")
+        issue = {"issue":"boundary"}
+        self.assertTrue(reviewed_shadow(key,path,issue))
+        self.assertFalse(reviewed_shadow("unknown",path,issue))
+        self.assertFalse(reviewed_shadow(key,path,{"issue":"boundary, lighting"}))
+        with tempfile.TemporaryDirectory() as tmp:
+            cropped = Path(tmp)/"changed.png"
+            self.icon.crop((7,0,31,32)).save(cropped)
+            self.assertFalse(reviewed_shadow(key,cropped,issue))

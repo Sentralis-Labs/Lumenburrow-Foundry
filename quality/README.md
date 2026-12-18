@@ -47,3 +47,9 @@ The Wayside hitching rail and Cinderfair fence are paired here as a test fixture
 ## Tile contracts
 
 Use the registered pack layout, never infer compatibility from matching colors. Cardinal bits are N, E, S and W. Corner bits are NW, NE, SE and SW. Compare east to west and south to north in screen order. Russetrow excludes outer roof ends. Loomfloor can connect its exposed floor edges. Stonecourt uses uniform grout. Frostpass supplies its own corners and Oldroad uses named ports. Unsupported new layouts stay unrun until a contract is registered.
+
+## Review dispositions
+
+The full set of 67 edge advisories from #1301 was visually reviewed against the original images on the hosted inspection sheets. Each subject is inside the frame. Only cast shadows reach the edge. Retain the raw issue and measurement in the card. Require a matching ID, exact reviewed PNG SHA-256 and an isolated boundary signal for this decision. Any changed image or additional finding needs fresh review. Never generate new approvals from the warning list automatically.
+
+Oakrest's brass stud has a dedicated regression requiring physical overlap with the upper rail. The exposed tip remains at author Y 0.130 m.

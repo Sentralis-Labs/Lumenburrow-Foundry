@@ -136,11 +136,30 @@ def seams(image, ports, reference):
     return True
 
 
+
+@lru_cache(maxsize=1)
+def shadow_reviews():
+    import json
+    return json.loads(Path("quality/shadow-reviews.json").read_text())
+
+
+def reviewed_shadow(key, path, result):
+    """Only the exact PNG and isolated boundary finding seen during review."""
+    from hashlib import sha256
+    if result["issue"] != "boundary":
+        return False
+    approved = shadow_reviews()["previews"].get(key)
+    return bool(approved and sha256(Path(path).read_bytes()).hexdigest() == approved)
+
+
 def visual_rules(key, record, selected, edge_sets):
     from quality.report import finding, compare
     if record["file"].endswith(".glb"):
         def appearance():
             result = inspect(open_image(record["preview"]), record.get("monochrome", False), sand_floor=True)
+            if reviewed_shadow(key,record["preview"],result):
+                return finding("appearance","passed",result,
+                               message="Reviewed cast shadow. Full subject visible, see #1301.")
             return finding("appearance", "warning" if result["issue"] else "passed",
                            result, message=result["issue"])
         return {"appearance": appearance}
