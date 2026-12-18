@@ -26,7 +26,7 @@ Trace loft boundaries in an isolated interpreter on Oakrest and Timbercross. Com
 
 ## Checkpoint pilot
 
-Dunemouth exercises source generation, catalog validation and an internal comparison ZIP twice. Inputs, tool configuration, upstream digests and output checksums control reuse in a single isolated job. Never share cache contents across PRs. Checkpoints are disposable build outputs, not release artifacts. Inspect checkpoints.json for duration, status, outputs and failed attempts. Only transient timeouts, connection errors and interrupted child processes can retry once. Watchdog, licensing, validation, storage and missing input failures stop immediately. Unknown changed paths invalidate the plan. Existing tools.plan and public pack jobs are unchanged.
+Dunemouth exercises source generation, catalog validation and an internal comparison ZIP twice. Inputs, tool configuration, upstream digests and output checksums control reuse in a single isolated job. Never share cache contents across PRs. Checkpoints are disposable build outputs, not release artifacts. Inspect checkpoints.json for duration, status, outputs and failed attempts. Only transient connection or I/O timeouts and interrupted render processes can retry once. Explicit watchdog stops and subprocess deadlines never retry. Watchdog, licensing, validation, storage and missing input failures stop immediately. Unknown changed paths invalidate the plan. Existing tools.plan and public pack jobs are unchanged.
 
 ## Engine scope
 
@@ -95,3 +95,7 @@ Compare the experimental barrel levels with level zero at matching 0, 90, 180 an
 ## Reading incomplete jobs
 
 Use latest-checks.md and the Actions summary for the latest per-rule counts, including checks without results. The earlier quality.md file captures intermediate stages. Inspect collection-results.json for pack totals and warning or failure paths. Missing, mismatched, repeated or invalid cards produce errors. An interrupted audit can have thousands of missing cards from a single upstream failure. Check the first failing workflow step before diagnosing individual assets. Counts summarize available card evidence only. Separate generation, packaging and visual comparison steps must also succeed.
+
+## Checkpoint failure evidence
+
+Record elapsed time per attempt, output bytes for completed or reused stages and the failure category for every stopped attempt. Preserve errors on source, geometry, collision, licensing, missing files, space exhaustion, non-render termination and watchdog events. Test each path with disposable partial outputs, then start a fresh session and verify no partial file survived. A two-item fixture separately compares predicted rebuilds against actual reuse and cold output hashes after changes to one input, a shared helper or a camera setting. Removing a required helper must fail even with warm checkpoints. This is a regression test for the stage planner, not permission to omit full catalog checks.
