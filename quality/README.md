@@ -31,3 +31,7 @@ Dunemouth exercises source generation, catalog validation and an internal compar
 ## Engine scope
 
 Godot 4.8 stable runs in an isolated, headless empty project. Each godot_audit entry records the scope and content binding independently from historical claims. GLBs exercise instantiation and local bounds. PNGs exercise decoding and exact atlas rectangles, not editor reimport. Timbercross additionally joins doorway and wall sockets, sweeps small, standard, tall and near-edge capsules in both directions and injects a temporary blockage. These cases do not prove other routes, engine performance or Studio behavior.
+
+## Performance experiments
+
+The estimated-cost report assumes no batching and uncompressed RGBA sprites. These are work estimates, not FPS or a GPU benchmark. Compare the experimental barrel renders in lod/ and the silhouette report to decide whether reduced geometry justifies extra bytes. Passing placement, geometry and Godot mesh-switch checks does not approve a level for distribution. LOD0 must match portable/barrel.glb exactly. No new inventory items. The planar motion helper envelopes each chord with a sagitta margin and flags possible contacts for review. No automatic repairs or advanced mesh dependencies.

@@ -103,9 +103,54 @@ func doorway(records):
     body.free()
     return ok
 
+func check_lods(base, records):
+    var instance = MeshInstance3D.new()
+    root.add_child(instance)
+    var body = StaticBody3D.new()
+    root.add_child(body)
+    var box = CollisionShape3D.new()
+    body.add_child(box)
+    box.shape = BoxShape3D.new()
+    var record = records["cinderfair.barrel"]
+    var proxy = record.collision_boxes_m[0]
+    box.shape.size = vec(proxy["size"])
+    box.position = vec(proxy.center)
+    var before = box.shape.get_rid()
+    var levels = []
+    for level in range(3):
+        var path = base.path_join("build/reports/lod/barrel-%d.glb" % level)
+        if model(path,record) != "":
+            return false
+        var doc = GLTFDocument.new()
+        var state = GLTFState.new()
+        if doc.append_from_file(path,state) != OK:
+            return false
+        var scene = doc.generate_scene(state)
+        var target = scene if scene is MeshInstance3D else scene.find_child("*",true,false)
+        var meshes = scene.find_children("*","MeshInstance3D",true,false)
+        if not meshes.is_empty():
+            target = meshes[0]
+        if not target is MeshInstance3D:
+            return false
+        levels.append(target.mesh)
+        scene.free()
+    for distance in [0,8,24,40,12,2]:
+        instance.mesh = levels[2 if distance >= 24 else (1 if distance >= 8 else 0)]
+        if not instance.transform.is_equal_approx(Transform3D.IDENTITY) or box.shape.get_rid() != before:
+            return false
+        if instance.get_aabb().size.distance_to(vec(record.dimensions_m)) > .001:
+            return false
+    instance.free()
+    body.free()
+    print("QUALITY barrel distance switches retained pivot, bounds and proxy")
+    return true
+
 func verify():
     var base = OS.get_cmdline_user_args()[0]
     var records = JSON.parse_string(FileAccess.get_file_as_string(base.path_join("build/reports/engine-input.json")))
+    if not check_lods(base,records):
+        quit(11)
+        return
     var bad = records["cinderfair.barrel"].duplicate(true)
     bad.dimensions_m[0] += .1
     if model(base.path_join(bad.file),bad) != "dimensions or origin":
