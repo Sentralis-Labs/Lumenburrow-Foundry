@@ -29,6 +29,8 @@ jobs:
           diff -ru "$RUNNER_TEMP/first" build/reports
           cat build/reports/baseline.md >> "$GITHUB_STEP_SUMMARY"
           python3 -m tools.inventory > build/inventory.log
+      - name: Trace procedural components without changing exports
+        run: python3 -m quality.geometry
       - name: Asset findings and coverage
         if: always()
         run: |
