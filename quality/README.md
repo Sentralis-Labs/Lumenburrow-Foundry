@@ -61,3 +61,13 @@ On hosted manual runs and changes to the selected production path, start a new j
 ## Galeperch support fixture
 
 At the documented placement, Godot samples support along three tracks over six risers and the landing. Check the drop beyond each exposed edge and sweep a narrow 0.16 m radius, 1.8 m high capsule between stations in both directions, lifting to the higher support at each joint. Omitting the third tread must fail. This measures stepped clearance only. It does not certify navigation, sliding, controller dynamics or general walkability. The placement offset describes the landing relative to the stairs.
+
+## Timbercross motion fixture
+
+Sweep a synthetic 1.08 m leaf through 90 degrees inside the real doorway proxies. For each degree, pad the midpoint box on both horizontal axes by the maximum corner displacement over half the interval. A 4 mm post must block the middle while leaving both ends clear. Remove it and require clearance again. This conservative fixture does not add an animated door or verify other moving parts.
+
+## Headless scene budgets
+
+Use the observed triangle counts from run 50386942260 as initial advisory baselines. Review any growth against changes in scene composition. The hosted Godot job instantiates the eight fixture lists on a grid with shared mesh resources and collision nodes. Compare actual face, surface and shape counts to estimates. Report load, spawn and two physics frame timings plus allocator deltas in headless-scenes.json. Treat timings as runner observations only. Surface counts do not measure draw calls.
+
+The alternate barrel experiment retains the twelve-sided body and all four hoops, omits two hidden caps and then simplifies the bung. Compare against the exact original using unchanged thresholds. No reduced level enters a pack.
