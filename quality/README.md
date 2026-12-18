@@ -91,3 +91,7 @@ Bellrun's six wheel rings and projecting hubs must match all three authored cent
 Replay registered animated pixel recipes in isolated temporary folders. Check exact sequence membership, timing, loop flags, dimensions, anchor and atlas placement, then compare each cell at its playback position. Test a swapped pair of otherwise valid frames, changed speed, loop and count. These checks establish agreement with source recipes. They do not assess artistic intent or run a gameplay animation.
 
 Compare the experimental barrel levels with level zero at matching 0, 90, 180 and 270 degree rotations about the vertical axis. Keep camera and lighting fixed and report each level and angle separately. Distribution remains disabled.
+
+## Reading incomplete jobs
+
+Use latest-checks.md and the Actions summary for the latest per-rule counts, including checks without results. The earlier quality.md file captures intermediate stages. Inspect collection-results.json for pack totals and warning or failure paths. Missing, mismatched, repeated or invalid cards produce errors. An interrupted audit can have thousands of missing cards from a single upstream failure. Check the first failing workflow step before diagnosing individual assets. Counts summarize available card evidence only. Separate generation, packaging and visual comparison steps must also succeed.

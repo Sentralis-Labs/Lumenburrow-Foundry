@@ -74,6 +74,15 @@ jobs:
         run: python3 -m quality.automation
       - name: Summarize individual rules and advisory images
         run: python3 -m quality.coverage
+      - name: Show latest checks even after an incomplete audit
+        if: ${{ !cancelled() }}
+        run: |
+          rc=0
+          python3 -m quality.summary || rc=$?
+          if test -f build/reports/latest-checks.md; then
+            cat build/reports/latest-checks.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+          exit "$rc"
       - name: Protect tracked assets
         if: always()
         run: |
