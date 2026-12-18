@@ -24,16 +24,16 @@ def barrel(level):
         raise ValueError("Invalid LOD or dirty generator")
     if level == 0:
         market.barrel()
-    elif level == 1:
+    else:
+        # Preserve the full hoop profile. Two underside caps face solid wood.
         def reduced(x,y,z,profile,color,n=12):
-            mesh.pot(x,y,z,profile,color,min(n,8))
+            first = len(mesh.faces)
+            sides = 6 if level==2 and color==0 else n
+            mesh.pot(x,y,z,profile,color,sides)
+            if (color,z) in ((3,.94),(0,.95)):
+                del mesh.faces[first]
         with patch.object(market,"pot",reduced):
             market.barrel()
-    else:
-        mesh.pot(0,0,0,[(0,.30),(.47,.37),(.94,.30)],2,8)
-        for z in (.18,.7):
-            mesh.pot(0,0,z,[(0,.355),(.06,.355)],6,8)
-        mesh.pot(.19,0,.94,[(0,.048),(.03,.048)],0,4)
     return mesh.export("barrel")
 
 
@@ -89,7 +89,13 @@ def main():
     if not scenes["dungeon"]:
         raise ValueError("Dungeon fixture missing")
     print("QUALITY scene estimates", {k:v["triangles"] for k,v in estimates.items()})
-    write("estimated-cost.json",dict(assets=costs, instances=scenes, estimated=estimates))
+    baseline = dict(empty=0,one=364,market=5758,village=67880,forest=35600,
+                    dungeon=33984,road=44000,props=41000)
+    growth = {name:row["triangles"]-baseline[name] for name,row in estimates.items()
+              if row["triangles"]>baseline[name]}
+    print("QUALITY scene triangle growth for review",growth)
+    write("estimated-cost.json",dict(assets=costs, instances=scenes, estimated=estimates,
+          baseline_triangles=baseline, advisory_growth=growth))
     original = records["cinderfair.barrel"]
     out = OUT/"lod"
     out.mkdir(parents=True, exist_ok=True)

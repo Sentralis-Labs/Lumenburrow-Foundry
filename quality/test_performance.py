@@ -5,7 +5,8 @@ from quality.performance import barrel, swept, cost
 class Performance(TestCase):
     def test_levels(self):
         a,b,c = [barrel(i) for i in range(3)]
-        self.assertTrue(a[2]>b[2]>c[2])
+        self.assertEqual((a[2],b[2],c[2]),(364,348,342))
+        self.assertTrue(len(a[0])>len(b[0])>len(c[0]))
         self.assertEqual(a[1],c[1])
         self.assertRaises(ValueError,barrel,3)
         self.assertEqual(cost({"file":"a.png","dimensions_px":[32,32]})["rgba_bytes"],4096)

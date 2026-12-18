@@ -71,6 +71,24 @@ func sweep(space, x, radius, height, reverse=false):
     query.motion = Vector3(0,0,-2*z)
     return space.intersect_shape(query).is_empty() and space.cast_motion(query)[0] >= .999
 
+# A synthetic leaf in the real Timbercross doorway. Inflate each midpoint
+# by the maximum chord distance of any corner over half a one-degree step.
+func leaf_clear(space, first, last):
+    var probe = PhysicsShapeQueryParameters3D.new()
+    probe.shape = BoxShape3D.new()
+    var width = 1.08
+    var depth = .04
+    var radius = Vector2(width,depth/2).length()
+    var pad = 2*radius*sin(deg_to_rad(.25))
+    probe.shape.size = Vector3(width+2*pad,2,depth+2*pad)
+    for degree in range(first,last):
+        var rotation = Basis(Vector3.UP,deg_to_rad(degree+.5))
+        var center = Vector3(-.54,1.05,0)+rotation*Vector3(width/2,0,0)
+        probe.transform = Transform3D(rotation,center)
+        if not space.intersect_shape(probe).is_empty():
+            return false
+    return true
+
 func doorway(records):
     var door = records["timbercross.doorway"]
     var wall = records["timbercross.wall"]
@@ -92,6 +110,19 @@ func doorway(records):
         ok = ok and sweep(space,0,.3,1.8,reverse) and sweep(space,.27,.3,1.8,reverse)
         ok = ok and not sweep(space,.34,.3,1.8,reverse) and not sweep(space,2,.3,1.8,reverse)
         ok = ok and sweep(space,0,.2,1.2,reverse) and not sweep(space,0,.4,2.3,reverse)
+    ok = ok and leaf_clear(space,0,90)
+    var post = CollisionShape3D.new()
+    post.shape = BoxShape3D.new()
+    post.shape.size = Vector3(.004,1,.004)
+    post.position = Vector3(-.54,1.05,0)+Basis(Vector3.UP,deg_to_rad(45))*Vector3(.96,0,0)
+    body.add_child(post)
+    await physics_frame
+    await physics_frame
+    ok = ok and leaf_clear(space,0,1) and leaf_clear(space,89,90) and not leaf_clear(space,0,90)
+    post.free()
+    await physics_frame
+    await physics_frame
+    ok = ok and leaf_clear(space,0,90)
     var blocker = CollisionShape3D.new()
     blocker.shape = BoxShape3D.new()
     blocker.shape.size = Vector3(.3,2,.1)
@@ -237,9 +268,79 @@ func staircase(records, omit):
     body.free()
     return ok
 
+# Replicate imported resources, then measure actual nodes and surfaces in a headless tree.
+# Wall times and allocator deltas are observations, never GPU estimates or gates.
+func benchmark(base, records):
+    var fixtures = JSON.parse_string(FileAccess.get_file_as_string(base.path_join("build/reports/estimated-cost.json")))
+    var reports = {}
+    for label in fixtures.instances:
+        var group = Node3D.new()
+        root.add_child(group)
+        var expected = fixtures.estimated[label]
+        var before = OS.get_static_memory_usage()
+        var start = Time.get_ticks_usec()
+        var templates = {}
+        for key in fixtures.instances[label]:
+            var record = records[key]
+            var doc = GLTFDocument.new()
+            var state = GLTFState.new()
+            if doc.append_from_file(base.path_join(record.file),state) != OK:
+                return false
+            var template = doc.generate_scene(state)
+            if not template:
+                return false
+            templates[key] = template
+            var body = StaticBody3D.new()
+            template.add_child(body)
+            for proxy in record.collision_boxes_m:
+                var node = CollisionShape3D.new()
+                node.shape = BoxShape3D.new()
+                node.shape.size = vec(proxy["size"])
+                node.position = vec(proxy.center)
+                body.add_child(node)
+        var loaded = Time.get_ticks_usec()
+        for key in templates:
+            for i in range(int(fixtures.instances[label][key])):
+                var copy = templates[key].duplicate()
+                var n = group.get_child_count()
+                copy.position = Vector3((n%16)*12,0,floor(n/16.0)*12)
+                group.add_child(copy)
+        var spawned = Time.get_ticks_usec()
+        await physics_frame
+        await physics_frame
+        var settled = Time.get_ticks_usec()
+        var delta = OS.get_static_memory_usage()-before
+        var triangles = 0
+        var surfaces = 0
+        for instance in group.find_children("*","MeshInstance3D",true,false):
+            var resource = instance.mesh
+            surfaces += resource.get_surface_count()
+            triangles += resource.get_faces().size()/3
+        var shapes = group.find_children("*","CollisionShape3D",true,false).size()
+        reports[label] = dict_scene(group.get_child_count(),triangles,surfaces,shapes)
+        reports[label].merge({"load_us":loaded-start,"spawn_us":spawned-loaded,
+            "two_physics_frames_us":settled-spawned,"static_delta_bytes":delta})
+        for item in templates.values():
+            item.free()
+        group.free()
+        if triangles != expected.triangles or shapes != expected.collision_shapes or surfaces != expected.estimated_draws:
+            print("ISSUE benchmark ",label," ",reports[label]," ",expected)
+            return false
+    var output = FileAccess.open(base.path_join("build/reports/headless-scenes.json"),FileAccess.WRITE)
+    output.store_string(JSON.stringify(reports))
+    output.close()
+    print("QUALITY headless scene counts match estimates across ",reports.size()," fixtures")
+    return true
+
+func dict_scene(count,triangles,surfaces,shapes):
+    return {"instances":count,"triangles":triangles,"surfaces":surfaces,"shapes":shapes}
+
 func verify():
     var base = OS.get_cmdline_user_args()[0]
     var records = JSON.parse_string(FileAccess.get_file_as_string(base.path_join("build/reports/engine-input.json")))
+    if not (await benchmark(base,records)):
+        quit(12)
+        return
     if not check_lods(base,records):
         quit(11)
         return
@@ -269,7 +370,7 @@ func verify():
         print("ISSUE doorway sweep")
         failures += 1
     else:
-        print("QUALITY doorway, wall, near edges, two directions and injected blocker passed")
+        print("QUALITY doorway, wall, near edges, two directions, injected blocker and synthetic hinge arc passed")
     if not (await barrier(records)):
         results["wayside.hitching-rail"] += " joined barrier failed"
         failures += 1
