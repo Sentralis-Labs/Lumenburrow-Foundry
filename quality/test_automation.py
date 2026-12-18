@@ -40,3 +40,36 @@ class Repair(TestCase):
         self.assertEqual(restore_atlas(records,None,sha(data))[0],data)
         records["saltspur.maw"]["license"] = "unknown"
         self.assertRaises(ValueError, restore_atlas,records,None,sha(data))
+
+    def test_checksum(self):
+        from quality.automation import restore_checksum
+        key = "oakrest.chair"
+        row = read("catalog/oakrest.json")[key]
+        for damaged in (None,b"bad"):
+            result, log = restore_checksum(key,row,damaged)
+            self.assertEqual(result,(row["sha256"]+"  "+row["file"]+"\n").encode())
+            self.assertEqual(log["attempts"],1)
+            self.assertEqual(restore_checksum(key,row,result)[1]["attempts"],0)
+        for change in (dict(sha256="0"*64),dict(license="unknown")):
+            self.assertRaises(ValueError,restore_checksum,key,dict(row,**change),None)
+
+    def test_card_consistency(self):
+        from copy import deepcopy
+        key = "saltspur.maw"
+        row = read("catalog/saltspur.json")[key]
+        original = assess(key,row)
+        for mode in ("missing","duplicate","engine","studio","other"):
+            card = deepcopy(original)
+            checks = card["checks"]
+            if mode=="missing":
+                checks[:] = [c for c in checks if c["id"]!="license"]
+            elif mode=="duplicate":
+                checks.append(checks[0])
+            elif mode=="other":
+                card["asset_id"] = "other"
+            else:
+                from quality.report import status
+                name = "godot" if mode=="engine" else "roblox"
+                next(c for c in checks if c["id"]==name)["status"]="passed"
+                card["status"] = status(checks)
+            self.assertEqual(card_text(key,row,card)[0],"stale",mode)

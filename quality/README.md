@@ -71,3 +71,9 @@ Sweep a synthetic 1.08 m leaf through 90 degrees inside the real doorway proxies
 Use the observed triangle counts from run 50386942260 as initial advisory baselines. Review any growth against changes in scene composition. The hosted Godot job instantiates the eight fixture lists on a grid with shared mesh resources and collision nodes. Compare actual face, surface and shape counts to estimates. Report load, spawn and two physics frame timings plus allocator deltas in headless-scenes.json. Treat timings as runner observations only. Surface counts do not measure draw calls.
 
 The alternate barrel experiment retains the twelve-sided body and all four hoops, omits two hidden caps and then simplifies the bung. Compare against the exact original using unchanged thresholds. No reduced level enters a pack.
+
+## Offline evidence and recovery limits
+
+Check each card against the asset identity, profile, applicable rules and current validator inputs. Detect missing and duplicate checks. A Godot pass must agree with the engine evidence, measured version and scope. Automated results cannot establish a Studio pass. Use unrun.json to identify gaps by rule.
+
+The checksum rehearsal restores a disposable SHA256SUMS line for the Oakrest chair only after comparing the underlying file against the recorded digest and checking provenance fields. Missing or damaged lines get one attempt, and a second pass must leave a valid result untouched. Changed models or unknown licenses stop recovery. No committed file is repaired automatically.
