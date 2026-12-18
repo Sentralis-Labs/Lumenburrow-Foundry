@@ -11,4 +11,4 @@ Free low-poly 3D models and pixel art from Sentralis Labs. Original game assets 
 - **3D** — Pick a [Cinderfair model](docs/CINDERFAIR.md), add the GLB to your project and drag the imported scene into your level.
 - **2D** — Download the [Wayfinding icons](portable/wayfinding). Use lossless import and nearest filtering for crisp pixels.
 
-[Engine test results](docs/RESULTS.md) · [Licensing](LICENSING.md) · [Contributing](CONTRIBUTING.md)
+[Guides](docs/README.md) · [Engine test results](docs/RESULTS.md) · [Licensing](LICENSING.md) · [Contributing](CONTRIBUTING.md)

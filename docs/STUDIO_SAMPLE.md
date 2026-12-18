@@ -1,10 +1,8 @@
-# Three-model file preflight
+# Roblox Studio sample
 
-The [hosted workflow](../.github/workflows/studio-sample.yml) runs on relevant PRs or manual dispatch. It uses the catalog and original recipes to verify only the three selected files. Download the three-day artifact to review the ZIP inventory, checksums and blank observations.json. The ZIP contains the original GLBs, manifests and licensing notice. The form stays outside the asset pack.
+The [file preflight](../.github/workflows/studio-sample.yml) covers the Cinderfair canopy, fence and jug. It checks file hashes, geometry, ground pivots, dimensions in meters and catalog collision counts. The fence connectors sit one meter to either side of the origin.
 
-## Scope of evidence
-
-The file checks confirm bytes, geometry, ground pivots, dimensions in meters and the number of catalog proxy boxes. Fence sockets must be one meter to either side of the origin. The GLBs do not install collision boxes in Studio. A green result provides no Studio measurements. Keep the earlier canopy observation in [the pilot report](RESULTS.md) separate.
+The GLBs do not install collision boxes in Studio. See the [canopy observation](RESULTS.md#manual-studio-observation) for the scope of the manual import.
 
 ## Recording Studio results
 

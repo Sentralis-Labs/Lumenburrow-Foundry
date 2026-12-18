@@ -1,7 +1,7 @@
 name: Public documentation
 on:
   pull_request:
-    paths: ['README.md', 'COLLECTIONS.md', 'CONTRIBUTING.md', 'docs/STUDIO_SAMPLE.md', '.github/workflows/public-docs.yml']
+    paths: ['**.md', '.github/workflows/public-docs.yml']
 permissions:
   contents: read
 jobs:
@@ -17,18 +17,25 @@ jobs:
           python3 - <<'PY'
           from pathlib import Path
           import re
+          import subprocess
           from urllib.parse import unquote, urlsplit
 
           root = Path.cwd()
           missing = []
-          for path in map(Path, ["README.md", "COLLECTIONS.md", "CONTRIBUTING.md", "docs/STUDIO_SAMPLE.md"]):
+          paths = subprocess.check_output(["git", "ls-files", "-z", "--", "*.md"]).decode().split("\0")
+          checked = 0
+          for path in map(Path, filter(None, paths)):
+              if path.is_symlink() or not path.resolve().is_relative_to(root):
+                  raise SystemExit(f"Unexpected documentation path {path}")
               for link in re.findall(r'\]\(([^)\s]+)\)', path.read_text()):
                   url = urlsplit(link)
                   if url.scheme or url.netloc or not url.path:
                       continue
+                  checked += 1
                   target = (path.parent / unquote(url.path)).resolve()
                   if not target.is_relative_to(root) or not target.exists():
                       missing.append(f"{path} -> {link}")
+          print(f"Checked {checked} local links across {len(paths)-1} Markdown files")
           if missing:
               raise SystemExit("\n".join(missing))
           PY

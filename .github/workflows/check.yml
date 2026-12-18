@@ -78,7 +78,7 @@ jobs:
           curl -fsSL --retry 3 "https://github.com/godotengine/godot/releases/download/4.8-stable/$engine.zip" -o "$RUNNER_TEMP/engine.zip"
           echo "3b56f9fe8f0ea24c9af9ed820d6f7897664aef4aa0fba5fa8cfc2ed6022782bba1a7a1ca69b940e680b0e942b3e154c651db1609c9eb9c96f31f2fad8352193b  $RUNNER_TEMP/engine.zip" | sha512sum -c -
           unzip -q "$RUNNER_TEMP/engine.zip" -d "$RUNNER_TEMP"
-          python3 godot_test.py "$RUNNER_TEMP/$engine" --record
+          python3 -m tests.godot_test "$RUNNER_TEMP/$engine" --record
       - name: Test Wayside imports, snap points and collision paths
         if: steps.wayside.outputs.render == 'true'
         run: |

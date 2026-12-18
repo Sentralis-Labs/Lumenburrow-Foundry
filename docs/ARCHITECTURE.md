@@ -1,35 +1,36 @@
-# Asset contract v1
+# Asset format and downloads
 
-The permanent key is collection.slug in lowercase ASCII kebab case. Never recycle one. File stems match slugs within this pilot. Version changes describe the asset independently of the engine. The [static model schema](../catalog/schema.json) describes [assets.json](../catalog/assets.json). The generator enforces the pilot contract through exact record regeneration. A separate reader checks the exported subset.
+Find a collection in the [index](../COLLECTIONS.md) and open its guide for scale, placement and import settings. Each asset has a permanent ID such as `cinderfair.crate`. Asset and collection versions can differ.
 
-| Location | Responsibility |
+| Folder | Contents |
 | --- | --- |
-| source/market.py | Editable recipes and demo placements in meters, Z up, front toward negative Y |
-| source/mesh.py | Convex face triangulation and single-mesh GLB export mapping (x,y,z) to (x,z,-y) |
-| portable/ | Self-contained Y-up models facing +Z, identity transforms, bottom origin |
-| previews/ and tools/render.py | Blender reference images from exported files |
-| catalog/ | ID map, schema and SHA-256 keyed engine evidence |
-| engines/godot/ and godot_test.py | Isolated import and demo assembly under build/ |
-| foundry.py and tools/validate.py | Discovery, packaging, reproducibility and geometry checks |
+| [portable](../portable/) | Individual GLBs, PNGs and texture atlases |
+| [catalog](../catalog/) | IDs, dimensions, file hashes, licenses and engine records |
+| [source](../source/) | Editable recipes |
+| [previews](../previews/) | Individual renders and example scenes |
+| [showcase](../showcase/) | Collection contact sheets |
 
-Dimensions, bounds and sockets use GLB XYZ meters in local space. Null texture, rig and animation mean absent. The catalog carries static box centers and full sizes in collision_boxes_m from source/collision.py. The Godot adapter builds physics bodies from these records. Standalone GLBs contain geometry only. Small display items have no blocking shapes. Dependencies are permanent IDs. Every pilot model is standalone. The packer visits dependencies first, rejects cycles or unresolved references and checks content hashes. Its manifest retains upstream source and preview pointers.
+## 3D models
 
-Search scans one JSON map and returns only ID, triangle count and title. Combine lowercase substring terms with --category or --tested godot-3d/4.8.stable.official.6b1d9928d. Targets express intent. Only tested lists verified builds. Regeneration drops evidence when the hash changes. Geometry status covers the local reader, independent of engine evidence.
+GLBs use meters, with +Y up and +Z forward. Bounds, sockets and collision boxes use local coordinates. Each box has a center and full dimensions. Add boxes separately when importing a scene. Small decorative items can have no collision.
 
-Graphify can be evaluated against Python imports, Markdown links and explicit ID edges. Binary interpretation and integration remain unverified. Keep visual queries in the catalog. Measure load time and memory before adding SQLite or collection shards.
+The [Cinderfair catalog](../catalog/assets.json) and [model schema](../catalog/schema.json) illustrate the format. Materials use vertex colors. A null texture, rig or animation means the feature is absent.
 
-## Execution boundary
+## 2D art
 
-The Foundry workflow uses a fresh standard GitHub-hosted Ubuntu 24.04 runner. All inputs come from the repository, workflow inputs and checksum-pinned engine downloads. There is no desktop service, Studio process or self-hosted runner dependency. Pull requests run with read-only repository access and no persisted checkout credentials. Documentation-only changes skip production.
+Use the catalog’s pixel region to extract a sprite from its atlas. The anchor sets its placement within the frame. Use nearest filtering and lossless import for pixel art. See [Wayfinding’s frame metadata](../catalog/wayfinding.json).
 
-1. Generate the small pilot in memory, skipping identical GLB writes. Compare generated files against the PR base to select preview work. A renderer edit or manual rebuild renders every pilot preview. Layout edits also refresh the shared scene.
-2. Render with Blender 5.3.0 CPU Cycles. Import the whole staged scene with Godot 4.8 stable, run headless physics probes and capture review views with Xvfb and software OpenGL.
-3. Check the complete pilot, verify selected package hashes and dependency closure, then retain a review bundle for three days. The final drift check compares tracked GLBs and catalog files. Review images visually because different CPU builds can produce different PNG bytes.
+## Search and packaging
 
-Only Godot evidence is written by the hosted engine test. Separate manual Studio observations belong in RESULTS.md. No hosted step launches Studio, writes back to the repository or publishes a release.
+From a repository checkout, search the combined catalog by name, tag or category. To make a bundle, supply asset IDs and a new output directory.
 
-## Selective bundles
+```sh
+python3 foundry.py search medieval --category food --limit 3
+python3 foundry.py pack wayside.direction-post wayfinding.inn cinderfair.crate --out build/selection
+```
 
-On hosted runners, include catalog, source and tools in a cone-mode sparse checkout. Root files include the CLI and license notice. The source directory supplies the provenance checks. For example, run `python3 foundry.py pack wayside.direction-post wayfinding.inn cinderfair.crate`. Missing portable files are read from Git at HEAD. A sparse checkout limits working tree size. Actual network savings depend on partial clone support.
+The packer includes dependencies and checks file hashes. See `manifest.json` for asset records, `pack.json` for file membership and `LICENSING.md` for reuse terms.
 
-Verify the selected IDs in manifest.json and the exact file set in pack.json. Derived files must point back to known IDs. CI tests this path against a fresh sparse working tree with no portable directory.
+## Engine records
+
+The `targets` field describes intended support. The `tested` field records builds checked against specific file hashes. See [test results](RESULTS.md) for coverage and limitations.
