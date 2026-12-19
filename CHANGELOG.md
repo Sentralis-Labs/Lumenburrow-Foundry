@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Attached the Amberveil sunbursts and arm caps, the Eastbank map pin and table planks, and the Larkmaze arch ornament and seat back.
+
 - Supported the Limebar chair seat, connected the canvas rolls to the Tallowquay chest, and seated the Bellrun cab trim and ladder steps.
 
 - Connected the Cinderfair bench stretcher to both trestles and seated the canopy roof on its support beams. The existing pivots and collision boxes are unchanged.
