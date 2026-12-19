@@ -30,6 +30,22 @@ def main():
                                           lod/f"difference-{key}.png")
         print("QUALITY barrel view",angle,comparison["1"+suffix],comparison["2"+suffix])
     write("lod-visual.json", comparison)
+    distances = {}
+    for distance,active in ((8,1),(24,2)):
+        for yaw in (0,90,180,270):
+            stem = f"perspective-{distance}-{yaw}"
+            reference = open_image(lod/f"{stem}-0.png")
+            target = open_image(lod/f"{stem}-{active}.png")
+            if not all(img.getchannel("A").getextrema()==(0,255) for img in (reference,target)):
+                raise ValueError("Missing or opaque distance fixture")
+            for previous in sorted({0,active-1}):
+                prior = open_image(lod/f"{stem}-{previous}.png")
+                key = f"{stem}-{previous}-to-{active}"
+                distances[key] = regression(prior,target,lod/f"difference-{key}.png")
+    write("lod-distance.json", distances)
+    print("QUALITY perspective",len(distances),"min overlap",min(v["overlap"] for v in distances.values()),
+          "max change",max(v["changed"] for v in distances.values()),
+          "review",[k for k,v in distances.items() if v["issue"]])
     print("SUMMARY_VISUAL", results)
     if any(r["reference_changed"] or r["issue"] for r in results.values()):
         raise SystemExit("Review the render or deliberate reference change")
