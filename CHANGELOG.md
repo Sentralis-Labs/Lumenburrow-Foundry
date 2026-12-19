@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Supported the Limebar chair seat, connected the canvas rolls to the Tallowquay chest, and seated the Bellrun cab trim and ladder steps.
+
+- Connected the Cinderfair bench stretcher to both trestles and seated the canopy roof on its support beams. The existing pivots and collision boxes are unchanged.
+
 - Browse [all collections](COLLECTIONS.md) alphabetically, with direct links to previews, downloads and setup guides.
 - Fixed the gap between the Oakrest chair’s brass stud and upper rail. [Change details](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/pull/1307)
 - Added checks for sprite playback order, vehicle wheel alignment and selected model attachments. See [validation coverage](docs/RESULTS.md).

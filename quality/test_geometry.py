@@ -122,3 +122,19 @@ class Geometry(TestCase):
         self.assertEqual(mesh.export("sample")[0],expected)
         from quality.trace_library import islands
         self.assertEqual(islands(parts),[[0,2],[1,3]])
+
+    def test_previous_support_gaps(self):
+        from source import market
+        from quality.geometry import contact_report
+        self.addCleanup(mesh.faces.clear)
+        for name,indices,shift in (("bench",[8],.08),("canopy",[8,19],.035)):
+            with self.subTest(name=name):
+                parts = capture(getattr(market,name))
+                mesh.faces.clear()
+                self.assertFalse(contact_report(name,parts)["advisory"])
+                for i in indices:
+                    faces = [[(x,y,z-shift) for x,y,z in face] for face in parts[i].faces]
+                    parts[i] = Part(parts[i].name,faces)
+                issues = contact_report(name,parts)["advisory"]
+                self.assertTrue(any(v["issue"]=="unsupported" for v in issues))
+                self.assertEqual(sum(v["issue"]=="detached" for v in issues),2)

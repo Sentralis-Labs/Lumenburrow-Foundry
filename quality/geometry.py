@@ -159,6 +159,13 @@ def capture(recipe):
 
 # Explicit recipe order is part of each fixture. Require review on a part-count change.
 CONTRACTS = {
+    "bench": (9, {3:"left_trestle",7:"right_trestle",8:"stretcher"},
+              [("left_trestle","stretcher"),("right_trestle","stretcher")]),
+    "canopy": (94, {0:"front_left",4:"rear_left",8:"front_beam",11:"front_right",
+                    15:"rear_right",19:"rear_beam",55:"front_slope",59:"rear_slope"},
+               [("front_beam","front_slope"),("rear_beam","rear_slope"),
+                ("front_left","front_beam"),("front_right","front_beam"),
+                ("rear_left","rear_beam"),("rear_right","rear_beam")]),
     "barrel": (7, {0:"body",5:"lid",6:"bung"},
                [("body","lid"),("lid","bung")]),
     "fence": (9, {0:"left",2:"left_cap",3:"right",5:"right_cap",6:"low",7:"high",8:"brace"},

@@ -56,7 +56,7 @@ Oakrest's brass stud has a dedicated regression requiring physical overlap with 
 
 ## Collection checkpoint rehearsals
 
-On hosted manual runs and changes to the selected production path, start a new job-local session after each stage, verify a warm pass, truncate a disposable ZIP and recover it, then compare every stage against an independent cold build. The six preview comparisons use the existing visual thresholds. Normalize PNG metadata before checkpointing. The ZIP must match byte for byte, including its manifest and license notice. See each collection’s replay report for input and output hashes, attempts and elapsed seconds. No cache crosses a job boundary. These rehearsals publish nothing.
+On hosted manual runs and changes to the selected production path, start a new job-local session after each stage, verify a warm pass, truncate a disposable ZIP and recover it, then compare every stage against an independent cold build. The six preview comparisons use the existing visual thresholds. Normalize PNG metadata before checkpointing. The ZIP must match byte for byte, including its manifest and license notice. See each collection’s replay report for input and output hashes, attempts and elapsed seconds. No cache crosses a job boundary. These rehearsals publish nothing. See [collection and distance experiments](EXPERIMENTS.md).
 
 ## Galeperch support fixture
 
@@ -102,7 +102,7 @@ Record elapsed time per attempt, output bytes for completed or reused stages and
 
 ## Cinderfair named attachments
 
-Trace the handcart hubs and caps, barrel lid and bung, jug handle chain and fence rails, finials and brace. Each declared pair uses a 1 mm separating-axis tolerance even when another piece provides an indirect connection. See components.json for the signed gap lower bounds, pair names and limits. Keep the broader 5 mm connectivity audit separate. Require the expected part count and byte-identical re-export. Moving a required part 4 m away must trigger its named attachment finding. These convex-part checks do not certify movement or structural load.
+Trace the bench stretcher, canopy beams and roof, handcart hubs and caps, barrel lid and bung, jug handle chain and fence rails, finials and brace. Each declared pair uses a 1 mm separating-axis tolerance even when another piece provides an indirect connection. See components.json for the signed gap lower bounds, pair names and limits. Keep the broader 5 mm connectivity audit separate. Require the expected part count and byte-identical re-export. Moving a required part 4 m away must trigger its named attachment finding. These convex-part checks do not certify movement or structural load.
 
 ## Library component trace
 
