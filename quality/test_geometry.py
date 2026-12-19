@@ -91,3 +91,16 @@ class Geometry(TestCase):
         split = result(chain+[cube("end",3.016)])
         self.assertEqual(split["groups"],[[0,1,2],[3]])
         self.assertEqual(split["state"],"review")
+
+    def test_library_matches_full_axis_test(self):
+        from quality.geometry import separation
+        from quality.trace_library import near, LIMIT
+        self.addCleanup(mesh.faces.clear)
+        def sloping():
+            mesh.rod((0,0,.1),(1,1,.1),.03,1)
+        beam, = capture(sloping)
+        mesh.faces.clear()
+        cases = [cube("ref"),beam]+[cube(str(x),x) for x in (.15,.98,1.005,1.0051,2)]
+        for a in cases:
+            for b in cases:
+                self.assertEqual(near(a,b),separation(a,b,LIMIT)<=LIMIT+1e-9)

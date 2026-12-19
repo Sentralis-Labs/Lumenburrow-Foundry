@@ -54,9 +54,9 @@ The full set of 67 edge advisories from #1301 was visually reviewed against the 
 
 Oakrest's brass stud has a dedicated regression requiring physical overlap with the upper rail. The exposed tip remains at author Y 0.130 m.
 
-## Oakrest checkpoint rehearsal
+## Collection checkpoint rehearsals
 
-On hosted manual runs and changes to the selected production path, start a new job-local session after each stage, verify a warm pass, truncate a disposable ZIP and recover it, then compare every stage against an independent cold build. The six preview comparisons use the existing visual thresholds. Normalize PNG metadata before checkpointing. The ZIP must match byte for byte, including its manifest and license notice. See oakrest-replay.json for input and output hashes, attempts and elapsed seconds. No cache crosses a job boundary. This exercises Oakrest only and publishes nothing.
+On hosted manual runs and changes to the selected production path, start a new job-local session after each stage, verify a warm pass, truncate a disposable ZIP and recover it, then compare every stage against an independent cold build. The six preview comparisons use the existing visual thresholds. Normalize PNG metadata before checkpointing. The ZIP must match byte for byte, including its manifest and license notice. See each collection’s replay report for input and output hashes, attempts and elapsed seconds. No cache crosses a job boundary. These rehearsals publish nothing.
 
 ## Galeperch support fixture
 
@@ -106,4 +106,4 @@ Trace the handcart hubs and caps, barrel lid and bung, jug handle chain and fenc
 
 ## Library component trace
 
-The separate hosted trace rebuilds each 3D recipe, checks byte identity and groups pieces by contact within 5 mm. Each collection starts with the base palette. The report lists zero-based piece groups, flagged parts and bounds for separated groups in author coordinates. Review separated groups against design intent. Independent props and nonconvex pieces need interpretation. A connected grouping alone does not verify a specific attachment. Keep the named fixtures and Studio observations separate. Any missing model, failed trace or export mismatch fails the job.
+The separate hosted trace rebuilds each 3D recipe, checks byte identity and groups pieces by contact within 5 mm. Each collection starts with the base palette. Up to four processes share the hosted runner. Stop each pair comparison on the first separating axis, using the same axes and limits as the named fixtures. The report lists zero-based piece groups, flagged parts and bounds for separated groups in author coordinates. Review separated groups against design intent. Independent props and nonconvex pieces need interpretation. A connected grouping alone does not verify a specific attachment. Keep the named fixtures and Studio observations separate. Any missing model, failed trace or export mismatch fails the job.
