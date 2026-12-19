@@ -82,3 +82,43 @@ class Geometry(TestCase):
                 parts[i] = Part(name,[[(x+4,y,z) for x,y,z in face] for face in parts[i].faces])
                 warnings = contact_report(slug,parts)["advisory"]
                 self.assertTrue(any(w["issue"]=="detached" and w["target"]==name for w in warnings))
+
+    def test_library_contact_groups(self):
+        from quality.trace_library import result
+        self.assertRaises(ValueError,result,[])
+        chain = [cube("a"),cube("c",2.01),cube("b",1.005)]
+        self.assertEqual(result(chain)["groups"],[[0,1,2]])
+        split = result(chain+[cube("end",3.016)])
+        self.assertEqual(split["groups"],[[0,1,2],[3]])
+        self.assertEqual(split["state"],"review")
+
+    def test_library_matches_full_axis_test(self):
+        from quality.geometry import separation
+        from quality.trace_library import near, LIMIT
+        self.addCleanup(mesh.faces.clear)
+        def sloping():
+            mesh.rod((0,0,.1),(1,1,.1),.03,1)
+        beam, = capture(sloping)
+        mesh.faces.clear()
+        cases = [cube("ref"),beam]+[cube(str(x),x) for x in (.15,.98,1.005,1.0051,2)]
+        for a in cases:
+            for b in cases:
+                self.assertEqual(near(a,b),separation(a,b,LIMIT)<=LIMIT+1e-9)
+
+    def test_direct_faces_interleaved_with_lofts(self):
+        self.addCleanup(mesh.faces.clear)
+        def make():
+            for x in (0,3):
+                a,b,c,d = (x,0,0),(x+1,0,0),(x,1,0),(x,0,1)
+                mesh.face([a,c,b],1)
+                mesh.box(x,0,1.5,.5,.5,1,1)
+                mesh.face([a,b,d],1)
+                mesh.face([b,c,d],1)
+                mesh.face([c,a,d],1)
+        make()
+        expected = mesh.export("sample")[0]
+        parts = capture(make)
+        self.assertEqual([len(p.faces) for p in parts],[6,6,4,4])
+        self.assertEqual(mesh.export("sample")[0],expected)
+        from quality.trace_library import islands
+        self.assertEqual(islands(parts),[[0,2],[1,3]])

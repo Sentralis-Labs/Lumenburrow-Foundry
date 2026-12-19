@@ -105,13 +105,43 @@ def audit(parts, root, attachments=(), independent=(), tolerance=.005):
     return results
 
 
+def direct_groups(faces):
+    """Group direct polygons by shared exported edges, including closed ring seams."""
+    edges = {}
+    adjacent = [set() for _ in faces]
+    for i,face in enumerate(faces):
+        points = [tuple(round(x,5) for x in p) for p in face]
+        for a,b in zip(points,points[1:]+points[:1]):
+            if a==b:
+                continue
+            other = edges.setdefault(tuple(sorted((a,b))),i)
+            adjacent[i].add(other)
+            adjacent[other].add(i)
+    seen = set()
+    for i in range(len(faces)):
+        if i in seen:
+            continue
+        group = set()
+        stack = [i]
+        while stack:
+            j = stack.pop()
+            if j in seen:
+                continue
+            seen.add(j)
+            group.add(j)
+            stack.extend(adjacent[j]-seen)
+        yield [faces[j] for j in sorted(group)]
+
+
 def capture(recipe):
+    traced = set()
     parts = []
     loft = mesh.loft
 
     def trace(rings, color):
         pos = len(mesh.faces)
         loft(rings, color)
+        traced.update(range(pos,len(mesh.faces)))
         parts.append(Part(f"part-{len(parts)}", [f for f,_ in mesh.faces[pos:]]))
 
     if mesh.faces:
@@ -119,6 +149,9 @@ def capture(recipe):
     with patch.object(mesh, "loft", trace), patch.dict(
             recipe.__globals__, {k:trace for k,v in recipe.__globals__.items() if v is loft}):
         recipe()
+    raw = [f for i,(f,_) in enumerate(mesh.faces) if i not in traced]
+    for group in direct_groups(raw):
+        parts.append(Part(f"part-{len(parts)}",group))
     if sum(len(p.faces) for p in parts)!=len(mesh.faces):
         raise ValueError("Untraced recipe faces")
     return parts

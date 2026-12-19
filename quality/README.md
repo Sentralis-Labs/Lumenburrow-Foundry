@@ -54,9 +54,9 @@ The full set of 67 edge advisories from #1301 was visually reviewed against the 
 
 Oakrest's brass stud has a dedicated regression requiring physical overlap with the upper rail. The exposed tip remains at author Y 0.130 m.
 
-## Oakrest checkpoint rehearsal
+## Collection checkpoint rehearsals
 
-On hosted manual runs and changes to the selected production path, start a new job-local session after each stage, verify a warm pass, truncate a disposable ZIP and recover it, then compare every stage against an independent cold build. The six preview comparisons use the existing visual thresholds. Normalize PNG metadata before checkpointing. The ZIP must match byte for byte, including its manifest and license notice. See oakrest-replay.json for input and output hashes, attempts and elapsed seconds. No cache crosses a job boundary. This exercises Oakrest only and publishes nothing.
+On hosted manual runs and changes to the selected production path, start a new job-local session after each stage, verify a warm pass, truncate a disposable ZIP and recover it, then compare every stage against an independent cold build. The six preview comparisons use the existing visual thresholds. Normalize PNG metadata before checkpointing. The ZIP must match byte for byte, including its manifest and license notice. See each collection’s replay report for input and output hashes, attempts and elapsed seconds. No cache crosses a job boundary. These rehearsals publish nothing.
 
 ## Galeperch support fixture
 
@@ -103,3 +103,9 @@ Record elapsed time per attempt, output bytes for completed or reused stages and
 ## Cinderfair named attachments
 
 Trace the handcart hubs and caps, barrel lid and bung, jug handle chain and fence rails, finials and brace. Each declared pair uses a 1 mm separating-axis tolerance even when another piece provides an indirect connection. See components.json for the signed gap lower bounds, pair names and limits. Keep the broader 5 mm connectivity audit separate. Require the expected part count and byte-identical re-export. Moving a required part 4 m away must trigger its named attachment finding. These convex-part checks do not certify movement or structural load.
+
+## Library component trace
+
+The separate hosted trace rebuilds each 3D recipe, checks byte identity and groups pieces by contact within 5 mm. Each collection starts with the base palette. Up to four processes share the hosted runner. Stop each pair comparison on the first separating axis, using the same axes and limits as the named fixtures. The report lists zero-based piece groups, flagged parts and bounds for separated groups in author coordinates. Review separated groups against design intent. Independent props and nonconvex pieces need interpretation. A connected grouping alone does not verify a specific attachment. Keep the named fixtures and Studio observations separate. Any missing model, failed trace or export mismatch fails the job.
+
+Direct polygons are grouped by shared edges at the exporter's five-decimal precision. Loft pieces keep their original identity. A separated group above the lowest point of the model is prioritized for inspection. This is not a gameplay or physical support guarantee. Concavity can be intentional, and the convex test can miss gaps in hollow geometry.
