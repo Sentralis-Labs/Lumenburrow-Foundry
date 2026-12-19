@@ -119,6 +119,44 @@ jobs:
           python3 -m tools.trader_checks
           cd build/review/candidates
           sha256sum --check *-SHA256SUMS.txt
+      - name: Inspect two repaired public fittings and export reviewed candidates
+        if: github.event_name == 'push'
+        run: |
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 - <<'PY'
+          import base64,io
+          from pathlib import Path
+          from PIL import Image
+          from source import market,mesh
+          from quality.geometry import capture,audit
+          from tools.review_png import compact
+          def emit(path, data):
+              encoded=base64.b64encode(data).decode()
+              print("SIZE", path,len(encoded))
+              for i in range(0,len(encoded),6000):
+                  print("PUBLIC",path,encoded[i:i+6000])
+          for slug in ("bench","canopy"):
+              parts=capture(getattr(market,slug))
+              mesh.faces.clear()
+              notes=audit(parts,parts[0].name)
+              print("CONTACT",slug,notes)
+              if any(n["issue"]=="unsupported" for n in notes):
+                  raise ValueError(slug)
+              p=Path("portable")/(slug+".glb")
+              emit(p,p.read_bytes())
+          for name in ("bench","canopy","market"):
+              p=Path("previews")/(name+".png")
+              buf=io.BytesIO()
+              Image.open(p).convert("RGB").quantize(256,method=Image.Quantize.FASTOCTREE,dither=Image.Dither.NONE).save(buf,format="PNG",optimize=True)
+              data=buf.getvalue()
+              with Image.open(io.BytesIO(data)) as view:
+                  if view.size!=Image.open(p).size:
+                      raise ValueError("preview size")
+              emit(p,data)
+          p="showcase/cinderfair-v0.2.0-contact-sheet.png"
+          emit(p,(Path("build/review")/p).read_bytes())
+          for name in ("catalog/assets.json","catalog/tested.json"):
+              emit(name,Path(name).read_bytes())
+          PY
       - name: Keep review bundle for three days
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
         with:
