@@ -1,4 +1,4 @@
-"""Read-only, job-local rehearsal of the Oakrest release-candidate path."""
+"""Read-only, job-local rehearsal of selected 3D distribution paths."""
 import json
 import os
 from pathlib import Path
@@ -18,14 +18,14 @@ from tools.inventory import read
 from tools.rights import check_record
 from tools.validate import model
 
-PACK = "oakrest"
-CATALOG = "catalog/oakrest.json"
-BUNDLE = PACK+"-v0.1.0.zip"
+PACKS = ("oakrest","dunemouth","timbercross")
 
 
-def plan(records):
+def plan(records, pack="oakrest"):
+    if pack not in PACKS:
+        raise ValueError("Unregistered rehearsal pack")
     return (
-        Stage("discover", (CATALOG,"source/oakrest.py","tools/rights.py")),
+        Stage("discover", (f"catalog/{pack}.json",f"source/{pack}.py","tools/rights.py")),
         Stage("generate", ("tools/collection.py","source/mesh.py","source/collision.py",
                            "foundry.py"), ("discover",)),
         Stage("geometry", ("tools/validate.py",*(r["file"] for r in records.values())), ("generate",)),
@@ -55,12 +55,15 @@ def verify_zip(path, records):
                 raise ValueError(record["file"])
 
 
-def rehearse(blender, godot):
-    records = read(CATALOG)
-    stages = plan(records)
+def rehearse(blender, godot, pack="oakrest"):
+    if pack not in PACKS:
+        raise ValueError("Unregistered rehearsal pack")
+    records = read(f"catalog/{pack}.json")
+    stages = plan(records,pack)
+    bundle = pack+"-v0.1.0.zip"
     paths = {}
-    cache = Path("build/replay-oakrest")
-    versions = dict(python=sys.version,pillow=PIL.__version__,runner=hash_file(Path(__file__)),
+    cache = Path(f"build/replay-{pack}")
+    versions = dict(collection=pack,python=sys.version,pillow=PIL.__version__,runner=hash_file(Path(__file__)),
                     session=hash_file(Path("quality/stages.py")))
     if subprocess.check_output([godot,"--headless","--version"],text=True).strip()!=PIN:
         raise ValueError("Godot pin")
@@ -77,21 +80,21 @@ def rehearse(blender, godot):
     def collection(out, step):
         # Give each invocation a clean workspace without exposing previous partial results.
         with TemporaryDirectory() as folder:
-            root = Path(folder)/"build"/PACK
+            root = Path(folder)/"build"/pack
             root.mkdir(parents=True)
             shutil.copy("LICENSING.md",folder)
             (Path(folder)/"source").mkdir()
-            shutil.copy("source/oakrest.py",Path(folder)/"source")
+            shutil.copy(f"source/{pack}.py",Path(folder)/"source")
             if step=="finish":
                 for stage in ("generate","render"):
                     shutil.copytree(paths[stage],root,dirs_exist_ok=True)
             env = dict(os.environ, PYTHONPATH=str(Path.cwd())+os.pathsep+os.environ.get("PYTHONPATH",""))
-            subprocess.run([sys.executable,"-m","tools.collection",PACK,step],
+            subprocess.run([sys.executable,"-m","tools.collection",pack,step],
                            env=env,cwd=folder,check=True)
             if step=="build":
                 shutil.copytree(root,out,dirs_exist_ok=True)
             else:
-                shutil.copy(root/BUNDLE,out)
+                shutil.copy(root/bundle,out)
                 shutil.copy(root/"SHA256SUMS",out)
 
     def geometry(out):
@@ -103,18 +106,20 @@ def rehearse(blender, godot):
         dump(out,manifest(paths["generate"]))
 
     def collision(out):
-        generated = read(paths["generate"]/"oakrest.json")
+        generated = read(paths["generate"]/f"{pack}.json")
+        if generated.keys()!=records.keys():
+            raise ValueError("Recipe membership changed")
         for key,r in generated.items():
             if r["collision_boxes_m"]!=records[key]["collision_boxes_m"]:
                 raise ValueError(key)
         dump(out,{k:v["collision_boxes_m"] for k,v in generated.items()})
 
     def render(out):
-        root = Path("build")/PACK
+        root = Path("build")/pack
         shutil.copytree(paths["generate"],root,dirs_exist_ok=True)
         subprocess.run([blender,"-b","--factory-startup","--python-exit-code","1",
-                        "-P","tools/render_collection.py","--",PACK],check=True,timeout=300)
-        for name in [r["subcategory"] for r in records.values()]+[PACK+"-v0.1.0-preview"]:
+                        "-P","tools/render_collection.py","--",pack],check=True,timeout=300)
+        for name in [r["subcategory"] for r in records.values()]+[pack+"-v0.1.0-preview"]:
             img = open_image(root/(name+".png"))
             img.info.clear()
             img.save(out/(name+".png"))
@@ -124,29 +129,29 @@ def rehearse(blender, godot):
         for key,r in records.items():
             actual = open_image(paths["render"]/(r["subcategory"]+".png"))
             results[key] = regression(open_image(r["preview"]),actual,Path("build/reports")/(key+".png"))
-        write("oakrest-views.json",results)
+        write(f"{pack}-views.json",results)
         if any(item["issue"] for item in results.values()):
             raise ValueError(results)
         dump(out,results)
 
     def engine(out):
         with TemporaryDirectory() as folder:
-            root = Path(folder)/PACK
+            root = Path(folder)/pack
             shutil.copytree(paths["generate"],root)
             log = subprocess.check_output([godot,"--headless","--path","engines/godot",
                 "--script","collection.gd","--",str(root)],stderr=subprocess.STDOUT,text=True,timeout=90)
             print(log)
             if "boxes and approach clearance" not in log or "ERROR:" in log:
-                raise ValueError("Incomplete Oakrest engine test")
+                raise ValueError(f"Incomplete {pack} engine test")
             dump(out,dict(version=PIN,inputs=manifest(paths["generate"])))
 
     def distribution(out):
         package = paths["package"]
-        verify_zip(package/BUNDLE,records)
-        digest = hash_file(package/BUNDLE)
-        if (package/"SHA256SUMS").read_text()!=digest+"  "+BUNDLE+"\n":
+        verify_zip(package/bundle,records)
+        digest = hash_file(package/bundle)
+        if (package/"SHA256SUMS").read_text()!=digest+"  "+bundle+"\n":
             raise ValueError("Invalid distribution checksum")
-        dump(out,dict(sha256=digest,bytes=(package/BUNDLE).stat().st_size))
+        dump(out,dict(sha256=digest,bytes=(package/bundle).stat().st_size))
 
     producers = dict(discover=discover,generate=lambda out:collection(out,"build"),
         geometry=geometry,collision=collision,render=render,visual=visual,engine=engine,
@@ -162,7 +167,7 @@ def rehearse(blender, godot):
                 paths[stage.name] = session.run(stage,producers[stage.name])
         finally:
             runs.append(session.events)
-            write("oakrest-replay.json",runs)
+            write(f"{pack}-replay.json",runs)
         generated = [e["stage"] for e in session.events if e["status"]=="generated"]
         if generated!=expected:
             raise ValueError((generated,expected))
@@ -173,13 +178,13 @@ def rehearse(blender, godot):
     size = len(stages)
     if resumed!=execute(cache,size,[]):
         raise ValueError("Warm outputs differ")
-    (paths["package"]/BUNDLE).write_bytes(b"incomplete job-local copy")
+    (paths["package"]/bundle).write_bytes(b"incomplete job-local copy")
     if resumed!=execute(cache,size,["package"]):
         raise ValueError("Package recovery differs")
-    clean = execute(Path("build/clean-oakrest"),size,[s.name for s in stages])
+    clean = execute(Path(f"build/clean-{pack}"),size,[s.name for s in stages])
     if clean!=resumed:
         raise ValueError([k for k in clean if clean[k]!=resumed[k]])
-    print("QUALITY Oakrest clean, resumed, warm and recovered",size,"stages",clean["package"][BUNDLE])
+    print(f"QUALITY {pack} clean, resumed, warm and recovered",size,"stages",clean["package"][bundle])
 
 
 if __name__=="__main__":

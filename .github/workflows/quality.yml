@@ -64,12 +64,14 @@ jobs:
           done
           "$RUNNER_TEMP/$archive/blender" -b --factory-startup --python-exit-code 1 -P quality/render_samples.py
           python3 -m quality.references
-      - name: Rehearse Oakrest checkpoints on production path changes
+      - name: Rehearse selected production paths with pinned tools
         run: |
-          if [[ "$GITHUB_EVENT_NAME" == pull_request ]] && git diff --quiet HEAD^1 HEAD -- quality/rehearsal.py quality/test_rehearsal.py quality/stages.py quality/visual.py quality/engine.py tools source/oakrest.py source/mesh.py source/collision.py source/market.py foundry.py catalog/oakrest.json previews/oakrest portable/oakrest engines/godot LICENSING.md .github/workflows/quality.yml; then
-            exit 0
-          fi
-          /usr/bin/time -f 'METRIC Oakrest seconds %e peak KiB %M' python3 -m quality.rehearsal "$RUNNER_TEMP/blender-5.3.0-linux-x64/blender" "$RUNNER_TEMP/Godot_v4.8-stable_linux.x86_64"
+          for pack in oakrest dunemouth timbercross; do
+            if [[ "$GITHUB_EVENT_NAME" == pull_request ]] && git diff --quiet HEAD^1 HEAD -- quality/rehearsal.py quality/test_rehearsal.py quality/stages.py quality/visual.py quality/engine.py tools "source/$pack.py" source/mesh.py source/collision.py source/market.py foundry.py "catalog/$pack.json" "previews/$pack" "portable/$pack" engines/godot LICENSING.md .github/workflows/quality.yml; then
+              continue
+            fi
+            /usr/bin/time -f "METRIC $pack seconds %e peak KiB %M" python3 -m quality.rehearsal "$RUNNER_TEMP/blender-5.3.0-linux-x64/blender" "$RUNNER_TEMP/Godot_v4.8-stable_linux.x86_64" "$pack"
+          done
       - name: Test bounded derived repair and write offline cards
         run: python3 -m quality.automation
       - name: Summarize individual rules and advisory images
