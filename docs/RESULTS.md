@@ -22,4 +22,4 @@ Standalone GLBs contain geometry. Use the catalog’s collision boxes to reprodu
 
 On 2026-12-16 Roblox Studio 0.751.0.7511587 inserted **cinderfair.canopy only** into a blank place with cloud upload disabled. The preview and viewport showed the striped fabric, posts and colored trim. The import used Meter, Anchored and Set Pivot to Scene Origin. The original file SHA-256 was `6c194a7518c641283be95537deb171257f8cafce4bfa8973d0864ce1fe31de1d`.
 
-The session ended before numeric scale, pivot offsets or Studio physics were measured. No other model has a confirmed Studio import. This observation does not qualify the whole collection for Roblox.
+The current canopy has revised support beams and has no Studio result. The session ended before numeric scale, pivot offsets or Studio physics were measured. No other model has a confirmed Studio import. This observation does not qualify the whole collection for Roblox.
