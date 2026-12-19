@@ -70,7 +70,10 @@ def result(parts):
     groups = islands(parts)
     flags = {p.name:sorted(p.defects) for p in parts if p.defects}
     bounds = {p.name:p.bounds for p in parts} if len(groups)>1 else {}
-    return dict(parts=len(parts),groups=groups,flags=flags,bounds_xyz_author_m=bounds,
+    # A floating group has no ground contact. This prioritizes review only.
+    floor = min(p.bounds[2][0] for p in parts)
+    elevated = [g for g in groups if min(parts[i].bounds[2][0] for i in g)>floor+LIMIT]
+    return dict(parts=len(parts),groups=groups,flags=flags,bounds_xyz_author_m=bounds,elevated=elevated,
                 state="review" if len(groups)>1 or flags else "connected")
 
 
@@ -138,8 +141,11 @@ def main():
     print("TRACE slowest",Counter(timings).most_common(5))
     print("TRACE flags",dict(flags))
     print("TRACE errors",Counter(errors.values()).most_common(10),list(errors.items())[:15])
-    for i in range(0,len(split),20):
-        print("TRACE split IDs",",".join(split[i:i+20]))
+    elevated = [k for k in split if reports[k]["elevated"]]
+    print("TRACE elevated group candidates",len(elevated))
+    for key in elevated:
+        entry = reports[key]
+        print("ELEVATED",key,[(len(g),g[0]) for g in entry["elevated"]][:8])
     print("TRACE splits",len(split),split[:45])
     if errors or not reports or len(reports)!=sum(map(len,grouped.values())):
         raise SystemExit("Incomplete component tracing")
