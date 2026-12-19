@@ -103,3 +103,7 @@ Record elapsed time per attempt, output bytes for completed or reused stages and
 ## Cinderfair named attachments
 
 Trace the handcart hubs and caps, barrel lid and bung, jug handle chain and fence rails, finials and brace. Each declared pair uses a 1 mm separating-axis tolerance even when another piece provides an indirect connection. See components.json for the signed gap lower bounds, pair names and limits. Keep the broader 5 mm connectivity audit separate. Require the expected part count and byte-identical re-export. Moving a required part 4 m away must trigger its named attachment finding. These convex-part checks do not certify movement or structural load.
+
+## Library component trace
+
+The separate hosted trace rebuilds each 3D recipe, checks byte identity and groups pieces by contact within 5 mm. Each collection starts with the base palette. The report lists zero-based piece groups, flagged parts and bounds for separated groups in author coordinates. Review separated groups against design intent. Independent props and nonconvex pieces need interpretation. A connected grouping alone does not verify a specific attachment. Keep the named fixtures and Studio observations separate. Any missing model, failed trace or export mismatch fails the job.

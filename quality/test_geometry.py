@@ -82,3 +82,12 @@ class Geometry(TestCase):
                 parts[i] = Part(name,[[(x+4,y,z) for x,y,z in face] for face in parts[i].faces])
                 warnings = contact_report(slug,parts)["advisory"]
                 self.assertTrue(any(w["issue"]=="detached" and w["target"]==name for w in warnings))
+
+    def test_library_contact_groups(self):
+        from quality.trace_library import result
+        self.assertRaises(ValueError,result,[])
+        chain = [cube("a"),cube("c",2.01),cube("b",1.005)]
+        self.assertEqual(result(chain)["groups"],[[0,1,2]])
+        split = result(chain+[cube("end",3.016)])
+        self.assertEqual(split["groups"],[[0,1,2],[3]])
+        self.assertEqual(split["state"],"review")
