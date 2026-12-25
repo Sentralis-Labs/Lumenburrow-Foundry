@@ -1,0 +1,32 @@
+name: Inspect paper mill assembly
+on:
+  push:
+    branches: [codex/inspect-cams]
+permissions:
+  contents: read
+jobs:
+  supports:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            source
+            quality
+      - run: |
+          python3 - <<'PY'
+          from source import mesh,feltstream as m
+          from quality.geometry import Part,capture,separation
+          from quality.trace_library import islands
+          def mounted(fn):
+              mesh.faces.clear()
+              x,y,z,r=m.items[fn][-1]
+              assert r==0
+              return [Part(a.name,[[(x+i,y+j,z+k) for i,j,k in face] for face in a.faces]) for a in capture(fn)]
+          p=mounted(m.beaters)
+          q=mounted(m.shaft)
+          for j in range(3):
+              print("CAM",j,separation(p[10+6*j],q[10+2*j],.15))
+          print("ASSEMBLY",len(islands(p+q)),[len(g) for g in islands(p+q)])
+          PY
