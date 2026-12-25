@@ -12,7 +12,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Caves and mining](#caves-and-mining) | [29](#caves-and-mining-3d) | [5](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [56](#crafts-and-workshops-3d) | [10](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [50](#fantasy-and-magic-3d) | [20](#fantasy-and-magic-2d) |
-| [Farms and food production](#farms-and-food-production) | [68](#farms-and-food-production-3d) | [17](#farms-and-food-production-2d) |
+| [Farms and food production](#farms-and-food-production) | [69](#farms-and-food-production-3d) | [18](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [34](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [35](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [21](#music-and-festivals-3d) | [3](#music-and-festivals-2d) |
@@ -498,6 +498,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Lavender Fields and Harvest Tools](showcase/violetacre-v0.1.0-contact-sheet.png) | [Models](portable/violetacre) | [Guide](docs/VIOLETACRE.md) |
 | [Livestock and Field Shelter](showcase/fellbeck-v0.1.0-contact-sheet.png) | [Models](portable/fellbeck) | [Guide](docs/FELLBECK.md) |
 | [Malt House Equipment](showcase/sproutmalt-v0.1.0-contact-sheet.png) | [Models](portable/sproutmalt) | [Guide](docs/SPROUTMALT.md) |
+| [Maple Sap Collection Equipment](showcase/maplesap-v0.1.0-contact-sheet.png) | [Models](portable/maplesap) | [Guide](docs/MAPLESAP.md) |
 | [Market Garden Beds and Tools](showcase/fernwick-v0.1.0-contact-sheet.png) | [Models](portable/fernwick) | [Guide](docs/FERNWICK.md) |
 | [Mountain Rice Village](showcase/reedholm-v0.1.0-contact-sheet.png) | [Models](portable/reedholm) | [Guide](docs/REEDHOLM.md) |
 | [Mulberry Orchard](showcase/berryspindle-v0.1.0-contact-sheet.png) | [Models](portable/berryspindle) | [Guide](docs/BERRYSPINDLE.md) |
@@ -547,6 +548,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Farm Worker Animations](showcase/fieldbeat-v0.1.0-contact-sheet.png) | [Sprites](portable/fieldbeat) | [Guide](docs/FIELDBEAT.md) |
 | [Farmyard Sprites](showcase/hedgefield-v0.1.0-contact-sheet.png) | [Sprites](portable/hedgefield) | [Guide](docs/HEDGEFIELD.md) |
 | [Heathland Beekeeping Sprites](showcase/briarbell-v0.1.0-contact-sheet.png) | [Sprites](portable/briarbell) | [Guide](docs/BRIARBELL.md) |
+| [Maple Syrup Making Sprites](showcase/maplesyrup-v0.1.0-contact-sheet.png) | [Sprites](portable/maplesyrup) | [Guide](docs/MAPLESYRUP.md) |
 | [Mountain Rice Paddy Tiles](showcase/floodstep-v0.1.0-contact-sheet.png) | [Rice terraces](portable/floodstep) | [Guide](docs/FLOODSTEP.md) |
 | [Olive Harvest Sprites](showcase/oilmark-v0.1.0-contact-sheet.png) | [Sprites](portable/oilmark) | [Guide](docs/OILMARK.md) |
 | [Orchard and Pollinator Sprites](showcase/boughbell-v0.1.0-contact-sheet.png) | [Sprites](portable/boughbell) | [Guide](docs/BOUGHBELL.md) |

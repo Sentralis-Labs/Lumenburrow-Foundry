@@ -762,6 +762,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Manuscript Illumination Studio](showcase/shellgold-v0.1.0-contact-sheet.png) · [Models](portable/shellgold) · [Demo](previews/shellgold/shellgold-v0.1.0-preview.png) · [Guide](docs/SHELLGOLD.md)
 
+[Maple Sap Collection Equipment](showcase/maplesap-v0.1.0-contact-sheet.png) · [Models](portable/maplesap) · [Demo](previews/maplesap/maplesap-v0.1.0-preview.png) · [Guide](docs/MAPLESAP.md)
+
+[Maple Syrup Making Sprites](showcase/maplesyrup-v0.1.0-contact-sheet.png) · [Sprites](portable/maplesyrup) · [Godot render](previews/maplesyrup/maplesyrup-v0.1.0-showcase.png) · [Setup](docs/MAPLESYRUP.md)
+
 [Marble and Sand Tiles](showcase/nacreway-v0.1.0-contact-sheet.png) · [Sunken court tiles](portable/nacreway) · [Godot render](previews/nacreway/nacreway-v0.1.0-showcase.png) · [Setup](docs/NACREWAY.md)
 
 [Marble Carving Tool Icons](showcase/chiselcut-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/chiselcut) · [Godot render](previews/chiselcut/chiselcut-v0.1.0-showcase.png) · [Setup](docs/CHISELCUT.md)

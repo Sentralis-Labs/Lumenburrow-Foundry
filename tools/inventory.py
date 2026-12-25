@@ -20,6 +20,7 @@ sedgeway
 moorcut
 turfhold
 postroom
+maplesap
 dunemouth
 coalcoil
 resinrow
@@ -262,6 +263,7 @@ PIXEL_FOLDERS = frozenset("""
 leadvine
 rainpocket
 moorwick
+maplesyrup
 saltspur
 scentstall
 skyplume
@@ -373,6 +375,7 @@ COLLECTIONS = {
     "leadvine": ("leadvine.json", "0.1.0"),
     "rainpocket": ("rainpocket.json", "0.1.0"),
     "moorwick": ("moorwick.json", "0.1.0"),
+    "maplesyrup": ("maplesyrup.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -384,6 +387,7 @@ COLLECTIONS = {
     "moorcut": ("moorcut.json", "0.1.0"),
     "turfhold": ("turfhold.json", "0.1.0"),
     "postroom": ("postroom.json", "0.1.0"),
+    "maplesap": ("maplesap.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -1684,6 +1688,10 @@ def audit(base):
     moorwick = "portable/moorwick/atlas.png"
     png(moorwick, (512,32))
     claim(files, moorwick, "moorwick atlas")
+    for filename,width in (("atlas",512),("steam",256)):
+        path = f"portable/maplesyrup/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "maple " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
