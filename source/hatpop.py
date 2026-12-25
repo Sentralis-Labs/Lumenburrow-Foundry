@@ -27,11 +27,11 @@ for index, name in enumerate(["hat","stage","moon","light","sign","cabinet","rin
         draw.ellipse((x,y,x+w-1,y+h-1),fill=c)
     night,magic,silk,star="#191736","#774fb3","#e75277","#fff29b"
     def reveal(f):
-        y=[22,18,13,10,9,11,15,20][f]
+        y=[18,16,13,10,9,11,15,17][f]
         for x in (10,18):
             rect(x,y-6,4,8,cream)
             rect(x+1,y-5,2,5,pink)
-        oval(8,y,16,12,cream)
+        oval(8,y,16,10,cream)
         for x in (11,19): rect(x,y+3,2,3,night)
         rect(15,y+6,3,2,silk)
         rect(4,17,24,3,night)
