@@ -1,0 +1,58 @@
+name: Inspect grounded groups and face orientation
+on:
+  push:
+    branches: ['codex/check-orientation']
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Distinguish curvature from winding
+        run: |
+          python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 - <<'PY'
+          from quality.visual import inspect as visual,open_image
+          import hashlib
+          from pathlib import Path
+          for key in ["amberveil.canopy","batchbay.chute","batchbay.conveyor","beamcroft.dormer","beamcroft.run","bladeclub.pole","cloudmedusa.fan","cragkid.shelter","dayward.bed","freshwalk.curb","keywatch.cell","ochrepool.cracked","reednest.hut","roseling.moth","roseling.skate","rushcabin.hatch","sealbench.balance","sealbench.bench","sealbench.witness","siroccourt.arch","spokehill.folder","spokehill.utility","sproutmalt.shovel","stringbright.booth","stringbright.drum","toybriar.rocker","veinfall.rosette","walnutrise.flight"]:
+              path=Path("previews/"+key.replace(".","/")+".png")
+              issue=visual(open_image(path),sand_floor=True)["issue"]
+              if issue: print("MARGIN",key,issue,hashlib.sha256(path.read_bytes()).hexdigest())
+          from quality import trace_library as t
+          from collections import Counter
+          import math
+          original=t.result
+          def inspect(parts):
+              entry=original(parts)
+              findings=[]
+              for i,p in enumerate(parts):
+                  if not p.defects: continue
+                  edges=Counter()
+                  volume=[]
+                  for face in p.faces:
+                      vs=list(map(tuple,face))
+                      edges.update(zip(vs,vs[1:]+vs[:1]))
+                      a=vs[0]
+                      for b,c in zip(vs[1:],vs[2:]):
+                          volume.append(sum(x*y for x,y in zip(a,t.mesh.cross(b,c))))
+                  if any(n!=1 or edges[b,a]!=1 for (a,b),n in edges.items()):
+                      findings.append((i,"edges"))
+                  elif math.fsum(volume)<=0:
+                      findings.append((i,"volume"))
+              return dict(entry,winding=findings)
+          t.result=inspect
+          write=t.write
+          def log(path,data):
+              for k,r in data["assets"].items():
+                  if r.get("winding"): print("ORIENTATION",k,r["winding"])
+                  if len(r.get("groups",[]))>1 and not r["elevated"]:
+                      print("GROUNDED",k,[len(g) for g in r["groups"]])
+              write(path,data)
+          t.write=log
+          t.main()
+          PY
