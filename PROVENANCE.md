@@ -279,3 +279,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Stained Glass Workshop | source/glazewick.py, source/mesh.py | Original AI-assisted Classic leadlight fixtures, glassworking tools and jewel panels. No external art. |
 | Guild Emblem Windows | source/prismcourt.py, source/mesh.py | Original AI-assisted Classic window panels with six original guild motifs. No external art. |
 | Stained Glass Workshop Sprites | source/leadvine.py | Original AI-assisted pixel artwork of a glazier, tools, materials and four heraldic lights. Atlas derived from the sixteen sprites. |
+| Modular Street Drainage | source/runlet.py, source/mesh.py | Original AI-assisted modular urban drainage with a shared invert. No external art. |
+| Rain Garden Walkway | source/sedgeway.py, source/mesh.py | Original AI-assisted rain garden and elevated path. No external art. |
+| Rain Garden Sprites | source/rainpocket.py | Original AI-assisted rain garden pixel drawings. The atlas is derived from the sixteen individual sprites. |
+| Peat Banks and Trench Crossing | source/moorcut.py, source/mesh.py | Original AI-assisted turf banks with a shared trench section and plank crossing. No external art. |
+| Peat Harvest Yard | source/turfhold.py, source/mesh.py | Original AI-assisted harvest yard with a fitted barrow and removable creel. No external art. |
+| Peat Harvest Sprites | source/moorwick.py | Original AI-assisted peat harvest pixel drawings. The atlas is derived from the sixteen individual sprites. |

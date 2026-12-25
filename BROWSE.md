@@ -12,12 +12,12 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Caves and mining](#caves-and-mining) | [29](#caves-and-mining-3d) | [5](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [56](#crafts-and-workshops-3d) | [10](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [50](#fantasy-and-magic-3d) | [20](#fantasy-and-magic-2d) |
-| [Farms and food production](#farms-and-food-production) | [67](#farms-and-food-production-3d) | [16](#farms-and-food-production-2d) |
-| [Landscapes and trails](#landscapes-and-trails) | [33](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
+| [Farms and food production](#farms-and-food-production) | [68](#farms-and-food-production-3d) | [17](#farms-and-food-production-2d) |
+| [Landscapes and trails](#landscapes-and-trails) | [34](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [35](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [21](#music-and-festivals-3d) | [3](#music-and-festivals-2d) |
-| [Plants and gardens](#plants-and-gardens) | [37](#plants-and-gardens-3d) | [7](#plants-and-gardens-2d) |
-| [Public services and utilities](#public-services-and-utilities) | [35](#public-services-and-utilities-3d) | [5](#public-services-and-utilities-2d) |
+| [Plants and gardens](#plants-and-gardens) | [38](#plants-and-gardens-3d) | [8](#plants-and-gardens-2d) |
+| [Public services and utilities](#public-services-and-utilities) | [36](#public-services-and-utilities-3d) | [5](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [33](#roads-and-transportation-3d) | [6](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [34](#shops-and-hospitality-3d) | [7](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [25](#sports-and-recreation-3d) | [7](#sports-and-recreation-2d) |
@@ -508,6 +508,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Orchard and Vineyard Equipment](showcase/sunvale-v0.1.0-contact-sheet.png) | [Models](portable/sunvale) | [Guide](docs/SUNVALE.md) |
 | [Orchard Beekeeping Equipment](showcase/combwell-v0.1.0-contact-sheet.png) | [Models](portable/combwell) | [Guide](docs/COMBWELL.md) |
 | [Orchard Fruit Press](showcase/pomerill-v0.1.0-contact-sheet.png) | [Models](portable/pomerill) | [Guide](docs/POMERILL.md) |
+| [Peat Harvest Yard](showcase/turfhold-v0.1.0-contact-sheet.png) | [Models](portable/turfhold) | [Guide](docs/TURFHOLD.md) |
 | [Pickling Cellar](showcase/dillcroft-v0.1.0-contact-sheet.png) | [Models](portable/dillcroft) | [Guide](docs/DILLCROFT.md) |
 | [Rice Terrace Irrigation](showcase/stepwater-v0.1.0-contact-sheet.png) | [Models](portable/stepwater) | [Guide](docs/STEPWATER.md) |
 | [Rice Terraces and Harvest Sled](showcase/paddygold-v0.1.0-contact-sheet.png) | [Models](portable/paddygold) | [Guide](docs/PADDYGOLD.md) |
@@ -550,6 +551,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Olive Harvest Sprites](showcase/oilmark-v0.1.0-contact-sheet.png) | [Sprites](portable/oilmark) | [Guide](docs/OILMARK.md) |
 | [Orchard and Pollinator Sprites](showcase/boughbell-v0.1.0-contact-sheet.png) | [Sprites](portable/boughbell) | [Guide](docs/BOUGHBELL.md) |
 | [Palm Grove Sprites](showcase/datewell-v0.1.0-contact-sheet.png) | [Sprites](portable/datewell) | [Guide](docs/DATEWELL.md) |
+| [Peat Harvest Sprites](showcase/moorwick-v0.1.0-contact-sheet.png) | [Sprites](portable/moorwick) | [Guide](docs/MOORWICK.md) |
 | [Root Cellar Sprites](showcase/croproot-v0.1.0-contact-sheet.png) | [Sprites](portable/croproot) | [Guide](docs/CROPROOT.md) |
 | [Rooted Crop Sprites](showcase/bitgarden-v0.1.0-contact-sheet.png) | [Rooted crops](portable/bitgarden) | [Guide](docs/BITGARDEN.md) |
 | [Vegetable Preserving Sprites](showcase/jarvine-v0.1.0-contact-sheet.png) | [Sprites](portable/jarvine) | [Guide](docs/JARVINE.md) |
@@ -578,6 +580,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Hillside Caravan Tents](showcase/hearthstride-v0.1.0-contact-sheet.png) | [Models](portable/hearthstride) | [Guide](docs/HEARTHSTRIDE.md) |
 | [Hillside Flagstone Stairs](showcase/flintbend-v0.1.0-contact-sheet.png) | [Models](portable/flintbend) | [Guide](docs/FLINTBEND.md) |
 | [Mountain Caravan Shelter](showcase/packridge-v0.1.0-contact-sheet.png) | [Models](portable/packridge) | [Guide](docs/PACKRIDGE.md) |
+| [Peat Banks and Trench Crossing](showcase/moorcut-v0.1.0-contact-sheet.png) | [Models](portable/moorcut) | [Guide](docs/MOORCUT.md) |
 | [Prehistoric Winter Camp](showcase/ivorycamp-v0.1.0-contact-sheet.png) | [Models](portable/ivorycamp) | [Guide](docs/IVORYCAMP.md) |
 | [Rainforest Rope Crossing](showcase/vinespan-v0.1.0-contact-sheet.png) | [Models](portable/vinespan) | [Guide](docs/VINESPAN.md) |
 | [Red Rock Livestock Trail](showcase/droverbell-v0.1.0-contact-sheet.png) | [Models](portable/droverbell) | [Guide](docs/DROVERBELL.md) |
@@ -747,6 +750,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Orchard Garden Bridge](showcase/blossomford-v0.1.0-contact-sheet.png) | [Models](portable/blossomford) | [Guide](docs/BLOSSOMFORD.md) |
 | [Palace Hedge Maze Modules](showcase/larkmaze-v0.1.0-contact-sheet.png) | [Models](portable/larkmaze) | [Guide](docs/LARKMAZE.md) |
 | [Potted Bonsai Trees](showcase/mosscradle-v0.1.0-contact-sheet.png) | [Models](portable/mosscradle) | [Guide](docs/MOSSCRADLE.md) |
+| [Rain Garden Walkway](showcase/sedgeway-v0.1.0-contact-sheet.png) | [Models](portable/sedgeway) | [Guide](docs/SEDGEWAY.md) |
 | [Rainforest Observation Platforms](showcase/vinecross-v0.1.0-contact-sheet.png) | [Models](portable/vinecross) | [Guide](docs/VINECROSS.md) |
 | [Rainforest Trees and Fungi](showcase/bromelvale-v0.1.0-contact-sheet.png) | [Models](portable/bromelvale) | [Guide](docs/BROMELVALE.md) |
 | [Rainforest Understory Plants](showcase/rainfold-v0.1.0-contact-sheet.png) | [Models](portable/rainfold) | [Guide](docs/RAINFOLD.md) |
@@ -773,6 +777,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Carnivorous Bog Sprites](showcase/mawfen-v0.1.0-contact-sheet.png) | [Sprites](portable/mawfen) | [Guide](docs/MAWFEN.md) |
 | [Formal Garden Hedge Tiles](showcase/mazeglen-v0.1.0-contact-sheet.png) | [Hedge maze tiles](portable/mazeglen) | [Guide](docs/MAZEGLEN.md) |
 | [Garden Prop Sprites](showcase/seedplot-v0.1.0-contact-sheet.png) | [Garden sprites](portable/seedplot) | [Guide](docs/SEEDPLOT.md) |
+| [Rain Garden Sprites](showcase/rainpocket-v0.1.0-contact-sheet.png) | [Sprites](portable/rainpocket) | [Guide](docs/RAINPOCKET.md) |
 | [Wisteria Garden Sprites](showcase/violetbay-v0.1.0-contact-sheet.png) | [Sprites](portable/violetbay) | [Guide](docs/VIOLETBAY.md) |
 
 [Back to subjects](#browse-by-subject)
@@ -799,6 +804,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Hospital Recovery Room](showcase/dayward-v0.1.0-contact-sheet.png) | [Models](portable/dayward) | [Guide](docs/DAYWARD.md) |
 | [Manor Court Furniture](showcase/sealbench-v0.1.0-contact-sheet.png) | [Models](portable/sealbench) | [Guide](docs/SEALBENCH.md) |
 | [Medieval Choir School](showcase/chimehall-v0.1.0-contact-sheet.png) | [Models](portable/chimehall) | [Guide](docs/CHIMEHALL.md) |
+| [Modular Street Drainage](showcase/runlet-v0.1.0-contact-sheet.png) | [Models](portable/runlet) | [Guide](docs/RUNLET.md) |
 | [Mountain Rescue Hut](showcase/cragwatch-v0.1.0-contact-sheet.png) | [Models](portable/cragwatch) | [Guide](docs/CRAGWATCH.md) |
 | [Orchard Post Office](showcase/pearbell-v0.1.0-contact-sheet.png) | [Models](portable/pearbell) | [Guide](docs/PEARBELL.md) |
 | [Pigeon Post Equipment](showcase/quillrun-v0.1.0-contact-sheet.png) | [Models](portable/quillrun) | [Guide](docs/QUILLRUN.md) |

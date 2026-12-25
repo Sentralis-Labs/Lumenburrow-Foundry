@@ -896,6 +896,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Modular Stilt House](showcase/rushfen-v0.1.0-contact-sheet.png) · [Models](portable/rushfen) · [Demo](previews/rushfen/rushfen-v0.1.0-preview.png) · [Guide](docs/RUSHFEN.md)
 
+[Modular Street Drainage](showcase/runlet-v0.1.0-contact-sheet.png) · [Models](portable/runlet) · [Demo](previews/runlet/runlet-v0.1.0-preview.png) · [Guide](docs/RUNLET.md)
+
 [Modular Tennis Courts](showcase/bluebreak-v0.1.0-contact-sheet.png) · [Models](portable/bluebreak) · [Demo](previews/bluebreak/bluebreak-v0.1.0-preview.png) · [Guide](docs/BLUEBREAK.md)
 
 [Modular Timber Buildings](showcase/timbercross-v0.1.0-contact-sheet.png) · [Models](portable/timbercross) · [Demo](previews/timbercross/timbercross-v0.1.0-preview.png) · [Guide](docs/TIMBERCROSS.md)
@@ -1044,6 +1046,12 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Peat and Log Road Tiles](showcase/peatwalk-v0.1.0-contact-sheet.png) · [Road tiles](portable/peatwalk) · [Godot render](previews/peatwalk/peatwalk-v0.1.0-showcase.png) · [Setup](docs/PEATWALK.md)
 
+[Peat Banks and Trench Crossing](showcase/moorcut-v0.1.0-contact-sheet.png) · [Models](portable/moorcut) · [Demo](previews/moorcut/moorcut-v0.1.0-preview.png) · [Guide](docs/MOORCUT.md)
+
+[Peat Harvest Sprites](showcase/moorwick-v0.1.0-contact-sheet.png) · [Sprites](portable/moorwick) · [Godot render](previews/moorwick/moorwick-v0.1.0-showcase.png) · [Setup](docs/MOORWICK.md)
+
+[Peat Harvest Yard](showcase/turfhold-v0.1.0-contact-sheet.png) · [Models](portable/turfhold) · [Demo](previews/turfhold/turfhold-v0.1.0-preview.png) · [Guide](docs/TURFHOLD.md)
+
 [Pickling Cellar](showcase/dillcroft-v0.1.0-contact-sheet.png) · [Models](portable/dillcroft) · [Demo](previews/dillcroft/dillcroft-v0.1.0-preview.png) · [Guide](docs/DILLCROFT.md)
 
 [Pigeon Post Equipment](showcase/quillrun-v0.1.0-contact-sheet.png) · [Models](portable/quillrun) · [Demo](previews/quillrun/quillrun-v0.1.0-preview.png) · [Guide](docs/QUILLRUN.md)
@@ -1083,6 +1091,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Rail Tunnel Modules](showcase/deepbore-v0.1.0-contact-sheet.png) · [Models](portable/deepbore) · [Demo](previews/deepbore/deepbore-v0.1.0-preview.png) · [Guide](docs/DEEPBORE.md)
 
 [Railway Tracks and Signals](showcase/branchpin-v0.1.0-contact-sheet.png) · [Models](portable/branchpin) · [Demo](previews/branchpin/branchpin-v0.1.0-preview.png) · [Guide](docs/BRANCHPIN.md)
+
+[Rain Garden Sprites](showcase/rainpocket-v0.1.0-contact-sheet.png) · [Sprites](portable/rainpocket) · [Godot render](previews/rainpocket/rainpocket-v0.1.0-showcase.png) · [Setup](docs/RAINPOCKET.md)
+
+[Rain Garden Walkway](showcase/sedgeway-v0.1.0-contact-sheet.png) · [Models](portable/sedgeway) · [Demo](previews/sedgeway/sedgeway-v0.1.0-preview.png) · [Guide](docs/SEDGEWAY.md)
 
 [Rainforest Canopy Animal Sprites](showcase/limbcrest-v0.1.0-contact-sheet.png) · [Sprites](portable/limbcrest) · [Godot render](previews/limbcrest/limbcrest-v0.1.0-showcase.png) · [Setup](docs/LIMBCREST.md)
 
