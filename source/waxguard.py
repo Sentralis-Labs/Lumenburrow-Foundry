@@ -52,7 +52,7 @@ def queen():
         cell(-3,y,8,6,2,2,21)
     face(-8,6,25)
     cell(-5,-6,12,10,2,2,22)
-    for x in (-5,-1,3):
+    for x in (-4,-1,2):
         cell(x,-6,14,2,2,2 if x!=-1 else 4,23)
     for x in (-6,4):
         cell(x,-3,8,2,12,5,29)
@@ -87,7 +87,7 @@ def mite():
     cell(-4,-3,7,8,7,2,30)
     cell(-2,-2,9,4,5,2,31)
     for x in (-5,-1,3):
-        cell(x,-6,4,2,1,2,22)
+        cell(x,-7,4,2,2,2,22)
     for i in range(4):
         for s in (-1,1):
             r=8 if i in (0,3) else 11
