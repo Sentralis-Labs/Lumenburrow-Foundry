@@ -288,6 +288,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Noodle Bar Sprites](../../showcase/slurprow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/slurprow) | [Guide](../../docs/SLURPROW.md) |
 | [Old City Storefront Sprites](../../showcase/rowrise-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rowrise) | [Guide](../../docs/ROWRISE.md) |
 | [Spice Market Sprites](../../showcase/cloverow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cloverow) | [Guide](../../docs/CLOVEROW.md) |
+| [Windup Toy Sprites](../../showcase/tickshop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tickshop) | [Guide](../../docs/TICKSHOP.md) |
 
 [Back to top](#pixel)
 
@@ -297,6 +298,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | --- | --- | --- |
 | [Arcade Prize Sprites](../../showcase/prizepin-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/prizepin) | [Guide](../../docs/PRIZEPIN.md) |
 | [Bowling and Billiards Sprites](../../showcase/pocketlane-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pocketlane) | [Guide](../../docs/POCKETLANE.md) |
+| [Dog Agility Sprites](../../showcase/wagloop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/wagloop) | [Guide](../../docs/WAGLOOP.md) |
 | [Forest Adventure Park Sprites](../../showcase/cordpine-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cordpine) | [Guide](../../docs/CORDPINE.md) |
 | [Gliding Club Sprites](../../showcase/liftflag-v0.1.0-contact-sheet.png) | [Sprites](../../portable/liftflag) | [Guide](../../docs/LIFTFLAG.md) |
 | [Gymnastics Competition Sprites](../../showcase/twistfloor-v0.1.0-contact-sheet.png) | [Sprites](../../portable/twistfloor) | [Guide](../../docs/TWISTFLOOR.md) |

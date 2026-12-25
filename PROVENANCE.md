@@ -358,3 +358,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Castle Prison Gallery | source/ironwrit.py, source/mesh.py | Original AI-assisted castle cell walls, grilles, stone arch and drain. No external art. |
 | Gaoler Station Furnishings | source/gaolpost.py, source/mesh.py | Original AI-assisted gaoler furnishings, key board and cell equipment. No external art. |
 | Prison Escape Sprites | source/wardkey.py | Original AI-assisted castle prison pixel art. The unlock loop extends the lock and the atlas combines individual sprites. |
+| Windup Toy Animals | source/cogpets.py, source/mesh.py | Original AI-assisted mechanical tabletop animals and winding keys. No external art. |
+| Clockmaker Toy Shop | source/springcase.py, source/mesh.py | Original AI-assisted toy displays, clock sign, cabinet and repair table. No external art. |
+| Windup Toy Sprites | source/tickshop.py | Original AI-assisted toyshop pixel art. The winding loop extends the key and the atlas combines individual sprites. |
+| Dog Agility Course | source/pupdash.py, source/mesh.py | Original AI-assisted training obstacles including slalom, tunnel and tire jump. No external art. |
+| Canine Trial Station | source/trialtent.py, source/mesh.py | Original AI-assisted field shelter, clock, marker, bowls, gate and podium. No external art. |
+| Dog Agility Sprites | source/wagloop.py | Original AI-assisted dog agility pixel art. The stride loop extends the dog and the atlas combines individual sprites. |

@@ -18,7 +18,7 @@ def steep():
             def hoop(j):
                 return (r*cos(pi*j/7),r*sin(pi*j/7),z)
             rod(hoop(i),hoop(i+1),.048,23)
-    pot(0,0,1.142,[(0,.736),(.052,.784)],25,14)
+    pot(0,0,1.142,[(0,.736),(.052,.808)],25,14)
     for j in range(14):
         a=j*2.4
         r=.183+j*.036

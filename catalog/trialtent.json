@@ -1,0 +1,529 @@
+{
+  "trialtent.finish": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.237,
+        0.0,
+        -0.4015
+      ],
+      [
+        1.237,
+        2.5635,
+        0.4015
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.041,
+          1.241,
+          0
+        ],
+        "size": [
+          0.136,
+          2.482,
+          0.136
+        ]
+      },
+      {
+        "center": [
+          1.041,
+          1.241,
+          0
+        ],
+        "size": [
+          0.136,
+          2.482,
+          0.136
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.341,
+          0
+        ],
+        "size": [
+          2.196,
+          0.445,
+          0.102
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Finish gate from Canine Trial Station",
+    "dimensions_m": [
+      2.474,
+      2.5635,
+      0.803
+    ],
+    "file": "portable/trialtent/finish.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Finish gate",
+    "pivot": "ground",
+    "preview": "previews/trialtent/finish.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a0437b769b7aa6dad85baa3700897abae6de5d0cf3c3f0372589f07ada15cc90",
+    "sockets_m": {},
+    "source": "source/trialtent.py#finish",
+    "style": "stylized-low-poly",
+    "subcategory": "finish",
+    "tags": [
+      "checks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "sport",
+      "park"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trialtent.number": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2595,
+        0.0,
+        -0.2115
+      ],
+      [
+        0.2595,
+        0.536,
+        0.2115
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.268,
+          0
+        ],
+        "size": [
+          0.519,
+          0.536,
+          0.423
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Obstacle marker from Canine Trial Station",
+    "dimensions_m": [
+      0.519,
+      0.536,
+      0.423
+    ],
+    "file": "portable/trialtent/number.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Obstacle marker",
+    "pivot": "ground",
+    "preview": "previews/trialtent/number.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e6e94a5ba15242f1685799ef14e8e2c138ed87fc4ba6f1035939acd3a2d4ff70",
+    "sockets_m": {},
+    "source": "source/trialtent.py#number",
+    "style": "stylized-low-poly",
+    "subcategory": "number",
+    "tags": [
+      "course",
+      "number"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "sport",
+      "park"
+    ],
+    "triangles": 48,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trialtent.podium": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.14,
+        0.0,
+        -0.366
+      ],
+      [
+        1.14,
+        0.501,
+        0.37656
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.76,
+          0.154,
+          0
+        ],
+        "size": [
+          0.76,
+          0.308,
+          0.728
+        ]
+      },
+      {
+        "center": [
+          0.0,
+          0.2505,
+          0
+        ],
+        "size": [
+          0.76,
+          0.501,
+          0.728
+        ]
+      },
+      {
+        "center": [
+          0.76,
+          0.1065,
+          0
+        ],
+        "size": [
+          0.76,
+          0.213,
+          0.728
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ribbon podium from Canine Trial Station",
+    "dimensions_m": [
+      2.28,
+      0.501,
+      0.74256
+    ],
+    "file": "portable/trialtent/podium.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ribbon podium",
+    "pivot": "ground",
+    "preview": "previews/trialtent/podium.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "741d4853e48c91b38f4e1827f3a1aa4cb73fa4a101353fbbd9e946aa631c4002",
+    "sockets_m": {},
+    "source": "source/trialtent.py#podium",
+    "style": "stylized-low-poly",
+    "subcategory": "podium",
+    "tags": [
+      "award",
+      "steps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "sport",
+      "park"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trialtent.shade": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.412,
+        0.0,
+        -1.069
+      ],
+      [
+        1.412,
+        2.729,
+        1.069
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.264,
+          1.115,
+          -0.922
+        ],
+        "size": [
+          0.124,
+          2.23,
+          0.13
+        ]
+      },
+      {
+        "center": [
+          -1.264,
+          1.115,
+          0.922
+        ],
+        "size": [
+          0.124,
+          2.23,
+          0.13
+        ]
+      },
+      {
+        "center": [
+          1.264,
+          1.115,
+          -0.922
+        ],
+        "size": [
+          0.124,
+          2.23,
+          0.13
+        ]
+      },
+      {
+        "center": [
+          1.264,
+          1.115,
+          0.922
+        ],
+        "size": [
+          0.124,
+          2.23,
+          0.13
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.406,
+          0
+        ],
+        "size": [
+          2.824,
+          0.578,
+          2.138
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Handler shade from Canine Trial Station",
+    "dimensions_m": [
+      2.824,
+      2.729,
+      2.138
+    ],
+    "file": "portable/trialtent/shade.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Handler shade",
+    "pivot": "ground",
+    "preview": "previews/trialtent/shade.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "43366709b66afa27c0f1ab1bf0625114bc8d45c1539e3b0aab2fe32942afd353",
+    "sockets_m": {},
+    "source": "source/trialtent.py#shade",
+    "style": "stylized-low-poly",
+    "subcategory": "shade",
+    "tags": [
+      "striped",
+      "canvas"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "sport",
+      "park"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trialtent.timer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.563,
+        0.0,
+        -0.3155
+      ],
+      [
+        0.563,
+        1.8695,
+        0.3155
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9365,
+          0
+        ],
+        "size": [
+          1.126,
+          1.873,
+          0.631
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Trial timer from Canine Trial Station",
+    "dimensions_m": [
+      1.126,
+      1.8695,
+      0.631
+    ],
+    "file": "portable/trialtent/timer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Trial timer",
+    "pivot": "ground",
+    "preview": "previews/trialtent/timer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a6e78891efee3242c7741dcd1c99d1310275977b93ef5e1cd0df57067cda68b0",
+    "sockets_m": {},
+    "source": "source/trialtent.py#timer",
+    "style": "stylized-low-poly",
+    "subcategory": "timer",
+    "tags": [
+      "three",
+      "digits"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "sport",
+      "park"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trialtent.water": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4665,
+        0.0,
+        -0.2065
+      ],
+      [
+        0.4665,
+        0.385,
+        0.2065
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1925,
+          0
+        ],
+        "size": [
+          0.933,
+          0.385,
+          0.418
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Double water bowls from Canine Trial Station",
+    "dimensions_m": [
+      0.933,
+      0.385,
+      0.413
+    ],
+    "file": "portable/trialtent/water.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Double water bowls",
+    "pivot": "ground",
+    "preview": "previews/trialtent/water.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "21a588c834396de2d4dfcca28fc0e46b9d487fba1acaa0413decf84c90a6ee6a",
+    "sockets_m": {},
+    "source": "source/trialtent.py#water",
+    "style": "stylized-low-poly",
+    "subcategory": "water",
+    "tags": [
+      "low",
+      "stand"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "sport",
+      "park"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

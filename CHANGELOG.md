@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Added a dog agility course, trial station and sprites with a running dog.
+
+- Added six Cozy windup animals, shop furniture and sprites with an animated key.
+
 - Added a castle prison gallery, gaoler furnishings and escape sprites with a turning key.
 
 - Added a dragon fruit orchard, night pollination equipment and sprites with an animated flower.

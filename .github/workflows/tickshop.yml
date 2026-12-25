@@ -1,0 +1,53 @@
+name: Windup Toy Sprites
+on:
+  push:
+    branches: ['batch/tickshop']
+  pull_request:
+    paths: ['source/tickshop.py', 'engines/godot2d/**', 'engines/pixel/tickshop/**', 'portable/tickshop/**', 'catalog/tickshop.json', 'tools/review_bundle.py', 'tools/review_png.py', 'tools/pack_tickshop.py', 'tools/rights.py', 'foundry.py', 'LICENSING.md', '.github/workflows/tickshop.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  atlas:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Draw transparent cells and a comparison sheet
+        run: |
+          python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 source/tickshop.py
+          cp engines/pixel/tickshop/*.gd engines/godot2d/project.godot build/tickshop/
+      - name: Compare imported atlas regions and render both scales
+        env:
+          LIBGL_ALWAYS_SOFTWARE: '1'
+        run: |
+          engine=Godot_v4.8-stable_linux.x86_64
+          curl -fsSL --retry 3 "https://github.com/godotengine/godot/releases/download/4.8-stable/$engine.zip" -o "$RUNNER_TEMP/engine.zip"
+          echo "3b56f9fe8f0ea24c9af9ed820d6f7897664aef4aa0fba5fa8cfc2ed6022782bba1a7a1ca69b940e680b0e942b3e154c651db1609c9eb9c96f31f2fad8352193b  $RUNNER_TEMP/engine.zip" | sha512sum -c -
+          unzip -q "$RUNNER_TEMP/engine.zip" -d "$RUNNER_TEMP"
+          "$RUNNER_TEMP/$engine" --headless --path build/tickshop --import
+          timeout 90 xvfb-run -a "$RUNNER_TEMP/$engine" --path build/tickshop --audio-driver Dummy --resolution 1600x800 --script tickshop.gd
+          timeout 90 xvfb-run -a "$RUNNER_TEMP/$engine" --path build/tickshop --audio-driver Dummy --resolution 768x384 --script winding.gd
+          test -s build/tickshop/tickshop-v0.1.0-showcase.png
+          "$RUNNER_TEMP/$engine" --headless --version | grep -Fx '4.8.stable.official.6b1d9928d'
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 -m tools.pack_tickshop
+          (cd build/tickshop && sha256sum -c *.sha256)
+          if [[ "$GITHUB_EVENT_NAME" == pull_request ]]; then
+            python3 foundry.py pack tickshop.key tickshop.bear --out build/selected-tickshop
+            cmp build/tickshop/tickshop.json catalog/tickshop.json
+            diff -qr build/tickshop/package/portable/tickshop portable/tickshop
+          fi
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: tickshop-v0.1.0-${{ github.run_id }}
+          retention-days: 3
+          if-no-files-found: error
+          path: |
+            build/tickshop/showcase/*.png
+            build/tickshop/*.png
+            build/tickshop/tickshop.json
+            build/tickshop/*.zip
+            build/tickshop/*.sha256

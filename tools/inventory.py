@@ -68,6 +68,10 @@ pitaya
 moonbrush
 ironwrit
 gaolpost
+cogpets
+springcase
+pupdash
+trialtent
 dunemouth
 coalcoil
 resinrow
@@ -334,6 +338,8 @@ liftflag
 icespell
 pitayapick
 wardkey
+tickshop
+wagloop
 saltspur
 scentstall
 skyplume
@@ -469,6 +475,8 @@ COLLECTIONS = {
     "icespell": ("icespell.json", "0.1.0"),
     "pitayapick": ("pitayapick.json", "0.1.0"),
     "wardkey": ("wardkey.json", "0.1.0"),
+    "tickshop": ("tickshop.json", "0.1.0"),
+    "wagloop": ("wagloop.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -528,6 +536,10 @@ COLLECTIONS = {
     "moonbrush": ("moonbrush.json", "0.1.0"),
     "ironwrit": ("ironwrit.json", "0.1.0"),
     "gaolpost": ("gaolpost.json", "0.1.0"),
+    "cogpets": ("cogpets.json", "0.1.0"),
+    "springcase": ("springcase.json", "0.1.0"),
+    "pupdash": ("pupdash.json", "0.1.0"),
+    "trialtent": ("trialtent.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -1924,6 +1936,14 @@ def audit(base):
         path = f"portable/wardkey/{filename}.png"
         png(path, (width,32))
         claim(files, path, "wardkey " + filename)
+    for filename,width in (("atlas",512),("winding",256)):
+        path = f"portable/tickshop/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "tickshop " + filename)
+    for filename,width in (("atlas",512),("stride",256)):
+        path = f"portable/wagloop/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "wagloop " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

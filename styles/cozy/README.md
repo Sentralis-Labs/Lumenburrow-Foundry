@@ -54,4 +54,6 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Clockmaker Toy Shop](../../showcase/springcase-v0.1.0-contact-sheet.png) | [Models](../../portable/springcase) | [Guide](../../docs/SPRINGCASE.md) |
 | [Village Florist Stall](../../showcase/petalshop-v0.1.0-contact-sheet.png) | [Models](../../portable/petalshop) | [Guide](../../docs/PETALSHOP.md) |
+| [Windup Toy Animals](../../showcase/cogpets-v0.1.0-contact-sheet.png) | [Models](../../portable/cogpets) | [Guide](../../docs/COGPETS.md) |

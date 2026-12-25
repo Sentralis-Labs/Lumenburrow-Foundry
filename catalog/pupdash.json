@@ -1,0 +1,663 @@
+{
+  "pupdash.broad": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6145,
+        0.0,
+        -0.6205
+      ],
+      [
+        0.6145,
+        0.2915,
+        0.6205
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.0755,
+          0.46199999999999997
+        ],
+        "size": [
+          1.229,
+          0.151,
+          0.202
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.0985,
+          0.154
+        ],
+        "size": [
+          1.229,
+          0.197,
+          0.202
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.1215,
+          -0.154
+        ],
+        "size": [
+          1.229,
+          0.243,
+          0.202
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.14450000000000002,
+          -0.46199999999999997
+        ],
+        "size": [
+          1.229,
+          0.28900000000000003,
+          0.202
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Broad jump from Dog Agility Course",
+    "dimensions_m": [
+      1.229,
+      0.2915,
+      1.241
+    ],
+    "file": "portable/pupdash/broad.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Broad jump",
+    "pivot": "ground",
+    "preview": "previews/pupdash/broad.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8b79c5507bb0709095c83d4251aedc6a81ae7fa36fe99a13b4db3ab263b47c6c",
+    "sockets_m": {},
+    "source": "source/pupdash.py#broad",
+    "style": "stylized-low-poly",
+    "subcategory": "broad",
+    "tags": [
+      "four",
+      "slats"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "sport",
+      "park"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pupdash.hoop": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8,
+        0.0,
+        -0.387
+      ],
+      [
+        0.8,
+        1.467,
+        0.387
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.72,
+          0.729,
+          0
+        ],
+        "size": [
+          0.083,
+          1.458,
+          0.087
+        ]
+      },
+      {
+        "center": [
+          0.72,
+          0.729,
+          0
+        ],
+        "size": [
+          0.083,
+          1.458,
+          0.087
+        ]
+      },
+      {
+        "center": [
+          -0.459,
+          0.724,
+          0
+        ],
+        "size": [
+          0.187,
+          0.691,
+          0.138
+        ]
+      },
+      {
+        "center": [
+          0.459,
+          0.724,
+          0
+        ],
+        "size": [
+          0.187,
+          0.691,
+          0.138
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.295,
+          0
+        ],
+        "size": [
+          0.712,
+          0.178,
+          0.138
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.153,
+          0
+        ],
+        "size": [
+          0.712,
+          0.178,
+          0.138
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.431,
+          0
+        ],
+        "size": [
+          1.482,
+          0.073,
+          0.083
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tire jump from Dog Agility Course",
+    "dimensions_m": [
+      1.6,
+      1.467,
+      0.774
+    ],
+    "file": "portable/pupdash/hoop.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tire jump",
+    "pivot": "ground",
+    "preview": "previews/pupdash/hoop.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "78acc2a8d605cdd417e431f77577ef3155f8b12db43e641c5fe795132023761b",
+    "sockets_m": {},
+    "source": "source/pupdash.py#hoop",
+    "style": "stylized-low-poly",
+    "subcategory": "hoop",
+    "tags": [
+      "orange",
+      "segments"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "sport",
+      "park"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pupdash.panel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7765,
+        0.0,
+        -0.3525
+      ],
+      [
+        0.7765,
+        1.0925,
+        0.3525
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.701,
+          0.54,
+          0
+        ],
+        "size": [
+          0.108,
+          1.08,
+          0.124
+        ]
+      },
+      {
+        "center": [
+          0.701,
+          0.54,
+          0
+        ],
+        "size": [
+          0.108,
+          1.08,
+          0.124
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.315,
+          0
+        ],
+        "size": [
+          1.31,
+          0.63,
+          0.073
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Panel hurdle from Dog Agility Course",
+    "dimensions_m": [
+      1.553,
+      1.0925,
+      0.705
+    ],
+    "file": "portable/pupdash/panel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Panel hurdle",
+    "pivot": "ground",
+    "preview": "previews/pupdash/panel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4742ee52268709ab91cdbe12ad3d8be3e496fd4b308ab39016f5da62f9e4b9f8",
+    "sockets_m": {},
+    "source": "source/pupdash.py#panel",
+    "style": "stylized-low-poly",
+    "subcategory": "panel",
+    "tags": [
+      "striped",
+      "wings"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "sport",
+      "park"
+    ],
+    "triangles": 232,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pupdash.table": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6235,
+        0.0,
+        -0.6235
+      ],
+      [
+        0.6235,
+        0.5095,
+        0.6235
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.254,
+          0
+        ],
+        "size": [
+          1.247,
+          0.508,
+          1.247
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pause table from Dog Agility Course",
+    "dimensions_m": [
+      1.247,
+      0.5095,
+      1.247
+    ],
+    "file": "portable/pupdash/table.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pause table",
+    "pivot": "ground",
+    "preview": "previews/pupdash/table.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9bbbde6b07f74ffe8fa2bb2e988b8e0ceabf01a1fe0f119b596ab89e3029e585",
+    "sockets_m": {},
+    "source": "source/pupdash.py#table",
+    "style": "stylized-low-poly",
+    "subcategory": "table",
+    "tags": [
+      "grip",
+      "deck"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "sport",
+      "park"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pupdash.tunnel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7635,
+        0.0,
+        -0.9325
+      ],
+      [
+        0.7635,
+        0.572,
+        0.9325
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.528,
+          0.187,
+          0
+        ],
+        "size": [
+          0.216,
+          0.374,
+          1.834
+        ]
+      },
+      {
+        "center": [
+          0.528,
+          0.187,
+          0
+        ],
+        "size": [
+          0.216,
+          0.374,
+          1.834
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.487,
+          0
+        ],
+        "size": [
+          0.876,
+          0.169,
+          1.83
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Training tunnel from Dog Agility Course",
+    "dimensions_m": [
+      1.527,
+      0.572,
+      1.865
+    ],
+    "file": "portable/pupdash/tunnel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Training tunnel",
+    "pivot": "ground",
+    "preview": "previews/pupdash/tunnel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fed7325a1740bb9feb4bf8f61a63f9e6cd1c0879a667db76ed916dba162315d4",
+    "sockets_m": {},
+    "source": "source/pupdash.py#tunnel",
+    "style": "stylized-low-poly",
+    "subcategory": "tunnel",
+    "tags": [
+      "yellow",
+      "band"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "sport",
+      "park"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pupdash.weave": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.283,
+        0.0,
+        -1.632
+      ],
+      [
+        0.283,
+        1.025,
+        1.632
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.526,
+          1.49
+        ],
+        "size": [
+          0.074,
+          1.02,
+          0.074
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.526,
+          0.8939999999999999
+        ],
+        "size": [
+          0.074,
+          1.02,
+          0.074
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.526,
+          0.298
+        ],
+        "size": [
+          0.074,
+          1.02,
+          0.074
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.526,
+          -0.298
+        ],
+        "size": [
+          0.074,
+          1.02,
+          0.074
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.526,
+          -0.8939999999999999
+        ],
+        "size": [
+          0.074,
+          1.02,
+          0.074
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.526,
+          -1.49
+        ],
+        "size": [
+          0.074,
+          1.02,
+          0.074
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.019,
+          0
+        ],
+        "size": [
+          0.181,
+          0.038,
+          3.264
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Weave poles from Dog Agility Course",
+    "dimensions_m": [
+      0.566,
+      1.025,
+      3.264
+    ],
+    "file": "portable/pupdash/weave.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Weave poles",
+    "pivot": "ground",
+    "preview": "previews/pupdash/weave.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "42430cbca6aeca95dd8c372ae873da26b178c54840e799b62558e032d20a00d4",
+    "sockets_m": {},
+    "source": "source/pupdash.py#weave",
+    "style": "stylized-low-poly",
+    "subcategory": "weave",
+    "tags": [
+      "six",
+      "slalom",
+      "posts"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "sport",
+      "park"
+    ],
+    "triangles": 564,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

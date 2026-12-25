@@ -19,8 +19,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Plants and gardens](#plants-and-gardens) | [41](#plants-and-gardens-3d) | [9](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [44](#public-services-and-utilities-3d) | [8](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [38](#roads-and-transportation-3d) | [8](#roads-and-transportation-2d) |
-| [Shops and hospitality](#shops-and-hospitality) | [35](#shops-and-hospitality-3d) | [8](#shops-and-hospitality-2d) |
-| [Sports and recreation](#sports-and-recreation) | [29](#sports-and-recreation-3d) | [9](#sports-and-recreation-2d) |
+| [Shops and hospitality](#shops-and-hospitality) | [37](#shops-and-hospitality-3d) | [9](#shops-and-hospitality-2d) |
+| [Sports and recreation](#sports-and-recreation) | [31](#sports-and-recreation-3d) | [10](#sports-and-recreation-2d) |
 | [Waterways and seafaring](#waterways-and-seafaring) | [34](#waterways-and-seafaring-3d) | [10](#waterways-and-seafaring-2d) |
 
 ## Animals and characters
@@ -979,6 +979,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Barber Shop Equipment](showcase/bladeclub-v0.1.0-contact-sheet.png) | [Models](portable/bladeclub) | [Guide](docs/BLADECLUB.md) |
 | [Carpet Merchant Stalls](showcase/fringegate-v0.1.0-contact-sheet.png) | [Models](portable/fringegate) | [Guide](docs/FRINGEGATE.md) |
 | [Citrus Terrace Furniture](showcase/solpatio-v0.1.0-contact-sheet.png) | [Models](portable/solpatio) | [Guide](docs/SOLPATIO.md) |
+| [Clockmaker Toy Shop](showcase/springcase-v0.1.0-contact-sheet.png) | [Models](portable/springcase) | [Guide](docs/SPRINGCASE.md) |
 | [Cloud Candy Shop](showcase/puffwhirl-v0.1.0-contact-sheet.png) | [Models](portable/puffwhirl) | [Guide](docs/PUFFWHIRL.md) |
 | [Coin Laundry and Linen Carts](showcase/foamline-v0.1.0-contact-sheet.png) | [Models](portable/foamline) | [Guide](docs/FOAMLINE.md) |
 | [Covered Timber Market Stalls](showcase/barterhall-v0.1.0-contact-sheet.png) | [Models](portable/barterhall) | [Guide](docs/BARTERHALL.md) |
@@ -1008,6 +1009,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Village Bakery Storefront](showcase/crustwick-v0.1.0-contact-sheet.png) | [Models](portable/crustwick) | [Guide](docs/CRUSTWICK.md) |
 | [Village Cloth Shop](showcase/silkfold-v0.1.0-contact-sheet.png) | [Models](portable/silkfold) | [Guide](docs/SILKFOLD.md) |
 | [Village Florist Stall](showcase/petalshop-v0.1.0-contact-sheet.png) | [Models](portable/petalshop) | [Guide](docs/PETALSHOP.md) |
+| [Windup Toy Animals](showcase/cogpets-v0.1.0-contact-sheet.png) | [Models](portable/cogpets) | [Guide](docs/COGPETS.md) |
 | [Woodland Pantry Furniture](showcase/burloak-v0.1.0-contact-sheet.png) | [Models](portable/burloak) | [Guide](docs/BURLOAK.md) |
 
 [Back to subjects](#browse-by-subject)
@@ -1026,6 +1028,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Noodle Bar Sprites](showcase/slurprow-v0.1.0-contact-sheet.png) | [Sprites](portable/slurprow) | [Guide](docs/SLURPROW.md) |
 | [Old City Storefront Sprites](showcase/rowrise-v0.1.0-contact-sheet.png) | [Sprites](portable/rowrise) | [Guide](docs/ROWRISE.md) |
 | [Spice Market Sprites](showcase/cloverow-v0.1.0-contact-sheet.png) | [Sprites](portable/cloverow) | [Guide](docs/CLOVEROW.md) |
+| [Windup Toy Sprites](showcase/tickshop-v0.1.0-contact-sheet.png) | [Sprites](portable/tickshop) | [Guide](docs/TICKSHOP.md) |
 
 [Back to subjects](#browse-by-subject)
 
@@ -1042,8 +1045,10 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Basketball Sideline Equipment](showcase/benchline-v0.1.0-contact-sheet.png) | [Models](portable/benchline) | [Guide](docs/BENCHLINE.md) |
 | [Billiard Lounge Furniture](showcase/cueclub-v0.1.0-contact-sheet.png) | [Models](portable/cueclub) | [Guide](docs/CUECLUB.md) |
 | [Bowling Alley Modules](showcase/strikebay-v0.1.0-contact-sheet.png) | [Models](portable/strikebay) | [Guide](docs/STRIKEBAY.md) |
+| [Canine Trial Station](showcase/trialtent-v0.1.0-contact-sheet.png) | [Models](portable/trialtent) | [Guide](docs/TRIALTENT.md) |
 | [City Playground Equipment](showcase/kitepark-v0.1.0-contact-sheet.png) | [Models](portable/kitepark) | [Guide](docs/KITEPARK.md) |
 | [Competition Pool Equipment](showcase/splitwake-v0.1.0-contact-sheet.png) | [Models](portable/splitwake) | [Guide](docs/SPLITWAKE.md) |
+| [Dog Agility Course](showcase/pupdash-v0.1.0-contact-sheet.png) | [Models](portable/pupdash) | [Guide](docs/PUPDASH.md) |
 | [Forest Adventure Park Equipment](showcase/zipwake-v0.1.0-contact-sheet.png) | [Models](portable/zipwake) | [Guide](docs/ZIPWAKE.md) |
 | [Gymnastics Apparatus](showcase/vaultline-v0.1.0-contact-sheet.png) | [Models](portable/vaultline) | [Guide](docs/VAULTLINE.md) |
 | [Gymnastics Competition Equipment](showcase/matyard-v0.1.0-contact-sheet.png) | [Models](portable/matyard) | [Guide](docs/MATYARD.md) |
@@ -1077,6 +1082,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | --- | --- | --- |
 | [Arcade Prize Sprites](showcase/prizepin-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/prizepin) | [Guide](docs/PRIZEPIN.md) |
 | [Bowling and Billiards Sprites](showcase/pocketlane-v0.1.0-contact-sheet.png) | [Sprites](portable/pocketlane) | [Guide](docs/POCKETLANE.md) |
+| [Dog Agility Sprites](showcase/wagloop-v0.1.0-contact-sheet.png) | [Sprites](portable/wagloop) | [Guide](docs/WAGLOOP.md) |
 | [Forest Adventure Park Sprites](showcase/cordpine-v0.1.0-contact-sheet.png) | [Sprites](portable/cordpine) | [Guide](docs/CORDPINE.md) |
 | [Gliding Club Sprites](showcase/liftflag-v0.1.0-contact-sheet.png) | [Sprites](portable/liftflag) | [Guide](docs/LIFTFLAG.md) |
 | [Gymnastics Competition Sprites](showcase/twistfloor-v0.1.0-contact-sheet.png) | [Sprites](portable/twistfloor) | [Guide](docs/TWISTFLOOR.md) |
