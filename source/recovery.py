@@ -1,4 +1,5 @@
 """Materials Recovery Depot. Matching bale, cage, scales and handling equipment."""
+from math import sin,cos
 from source.mesh import box,rod,pot,palette
 from source.collision import box as proxy
 
