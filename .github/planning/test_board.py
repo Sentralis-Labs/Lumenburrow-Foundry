@@ -1,5 +1,5 @@
 import unittest
-from unittest.mock import Mock
+from unittest.mock import Mock, patch, MagicMock
 import board
 
 
@@ -45,3 +45,29 @@ class Planning(unittest.TestCase):
         for body in ["", self.issue["body"] + "🌳"*2050]:
             with self.assertRaises(ValueError):
                 board.render(self.issue | {"body":body})
+
+    @patch.dict(board.os.environ, {"ROADMAP_READ_TOKEN": "fixture"})
+    @patch("board.time.sleep")
+    @patch("board.build_opener")
+    def test_read_retry_and_isolation(self, build, sleep):
+        response = MagicMock()
+        response.__enter__.return_value.read.return_value = b'{}'
+        send = build.return_value.open
+        send.side_effect = [TimeoutError(), OSError(), response, OSError(), OSError()]
+        self.assertEqual(board.request(board.ROADMAP), {})
+        self.assertEqual(sleep.call_count, 2)
+        self.assertEqual(send.call_args.args[0].get_header("Authorization"), "Bearer fixture")
+        for method in ("PATCH", "POST"):
+            with self.assertRaises(SystemExit):
+                board.request("https://discord.com/fixture", method, {})
+            self.assertFalse(send.call_args.args[0].has_header("Authorization"))
+        self.assertEqual(send.call_count, 5)
+
+    @patch("board.time.sleep")
+    @patch("board.build_opener")
+    def test_read_budget(self, build, sleep):
+        build.return_value.open.side_effect = TimeoutError()
+        with self.assertRaises(SystemExit):
+            board.request(board.ROADMAP)
+        self.assertEqual(build.return_value.open.call_count, 3)
+        self.assertEqual(sleep.call_count, 2)
