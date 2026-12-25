@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Quarry Shift Sprites and an eight-frame mining animation.
+
 - Added Voxel Quarry Terraces with a stepped haul route and a tram clearance fixture.
 
 - Reconnected the mill spindle, cane bundle, choir fittings, drying screen, entry sconces and drawer pulls. Existing IDs and placements are unchanged.

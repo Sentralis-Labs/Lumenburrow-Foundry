@@ -9,7 +9,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Animals and characters](#animals-and-characters) | [21](#animals-and-characters-3d) | [26](#animals-and-characters-2d) |
 | [Architecture and interiors](#architecture-and-interiors) | [66](#architecture-and-interiors-3d) | [8](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [18](#castles-and-military-camps-3d) | [3](#castles-and-military-camps-2d) |
-| [Caves and mining](#caves-and-mining) | [30](#caves-and-mining-3d) | [5](#caves-and-mining-2d) |
+| [Caves and mining](#caves-and-mining) | [30](#caves-and-mining-3d) | [6](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [57](#crafts-and-workshops-3d) | [11](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [50](#fantasy-and-magic-3d) | [20](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [69](#farms-and-food-production-3d) | [18](#farms-and-food-production-2d) |
@@ -276,6 +276,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cave Survey Sprites](showcase/sparglow-v0.1.0-contact-sheet.png) | [Sprites](portable/sparglow) | [Guide](docs/SPARGLOW.md) |
 | [Crystal Cave Exploration Sprites](showcase/duskvein-v0.1.0-contact-sheet.png) | [Sprites](portable/duskvein) | [Guide](docs/DUSKVEIN.md) |
 | [Glacial Cave Sprites](showcase/rimeveil-v0.1.0-contact-sheet.png) | [Sprites](portable/rimeveil) | [Guide](docs/RIMEVEIL.md) |
+| [Quarry Shift Sprites](showcase/pitshift-v0.1.0-contact-sheet.png) | [Sprites](portable/pitshift) | [Guide](docs/PITSHIFT.md) |
 | [Thermal Cave Animations](showcase/poolhiss-v0.1.0-contact-sheet.png) | [Sprites](portable/poolhiss) | [Guide](docs/POOLHISS.md) |
 
 [Back to subjects](#browse-by-subject)

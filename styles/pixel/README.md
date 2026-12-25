@@ -72,6 +72,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Cave Survey Sprites](../../showcase/sparglow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sparglow) | [Guide](../../docs/SPARGLOW.md) |
 | [Crystal Cave Exploration Sprites](../../showcase/duskvein-v0.1.0-contact-sheet.png) | [Sprites](../../portable/duskvein) | [Guide](../../docs/DUSKVEIN.md) |
 | [Glacial Cave Sprites](../../showcase/rimeveil-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rimeveil) | [Guide](../../docs/RIMEVEIL.md) |
+| [Quarry Shift Sprites](../../showcase/pitshift-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pitshift) | [Guide](../../docs/PITSHIFT.md) |
 | [Thermal Cave Animations](../../showcase/poolhiss-v0.1.0-contact-sheet.png) | [Sprites](../../portable/poolhiss) | [Guide](../../docs/POOLHISS.md) |
 
 [Back to top](#pixel)

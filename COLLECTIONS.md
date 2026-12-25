@@ -1098,6 +1098,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 ## Q
 
+[Quarry Shift Sprites](showcase/pitshift-v0.1.0-contact-sheet.png) · [Sprites](portable/pitshift) · [Godot render](previews/pitshift/pitshift-v0.1.0-showcase.png) · [Setup](docs/PITSHIFT.md)
+
 [Quay Steps and Mooring Gear](showcase/tiderise-v0.1.0-contact-sheet.png) · [Models](portable/tiderise) · [Demo](previews/tiderise/tiderise-v0.1.0-preview.png) · [Guide](docs/TIDERISE.md)
 
 ## R
