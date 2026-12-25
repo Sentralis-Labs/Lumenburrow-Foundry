@@ -92,7 +92,7 @@ def basin():
 
 items={
     sleeper:("Double berth","stacked bunks",(2.11,2.1,.804),(0,1.578,0,0)),
-    steps:("Berth ladder","brass rungs",(.482,1.746,.104),(.604,1.076,0,0)),
+    steps:("Berth ladder","brass rungs",(.482,1.746,.104),(.604,1.0785,0,0)),
     divider:("Carriage panel","marquetry",(2.44,2.35,.115),[(0,2.04,0,0),(0,-2.04,0,180)]),
     blind:("Pleated blind","pull cord",None,(.387,-1.953,.526,180)),
     rack:("Bag shelf","slatted brass",None,(0,-1.94,1.717,180)),
