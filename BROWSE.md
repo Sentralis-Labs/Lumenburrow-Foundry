@@ -10,15 +10,15 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Architecture and interiors](#architecture-and-interiors) | [66](#architecture-and-interiors-3d) | [8](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [18](#castles-and-military-camps-3d) | [3](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [29](#caves-and-mining-3d) | [5](#caves-and-mining-2d) |
-| [Crafts and workshops](#crafts-and-workshops) | [56](#crafts-and-workshops-3d) | [10](#crafts-and-workshops-2d) |
+| [Crafts and workshops](#crafts-and-workshops) | [57](#crafts-and-workshops-3d) | [11](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [50](#fantasy-and-magic-3d) | [20](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [69](#farms-and-food-production-3d) | [18](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [34](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [35](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [21](#music-and-festivals-3d) | [3](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [38](#plants-and-gardens-3d) | [8](#plants-and-gardens-2d) |
-| [Public services and utilities](#public-services-and-utilities) | [37](#public-services-and-utilities-3d) | [5](#public-services-and-utilities-2d) |
-| [Roads and transportation](#roads-and-transportation) | [33](#roads-and-transportation-3d) | [6](#roads-and-transportation-2d) |
+| [Public services and utilities](#public-services-and-utilities) | [38](#public-services-and-utilities-3d) | [5](#public-services-and-utilities-2d) |
+| [Roads and transportation](#roads-and-transportation) | [34](#roads-and-transportation-3d) | [6](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [34](#shops-and-hospitality-3d) | [7](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [25](#sports-and-recreation-3d) | [7](#sports-and-recreation-2d) |
 | [Waterways and seafaring](#waterways-and-seafaring) | [34](#waterways-and-seafaring-3d) | [9](#waterways-and-seafaring-2d) |
@@ -315,6 +315,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Medieval Incense Workshop](showcase/coalcoil-v0.1.0-contact-sheet.png) | [Models](portable/coalcoil) | [Guide](docs/COALCOIL.md) |
 | [Mineral Pigment Workshop](showcase/ochrestep-v0.1.0-contact-sheet.png) | [Models](portable/ochrestep) | [Guide](docs/OCHRESTEP.md) |
 | [Mobile Farrier Forge](showcase/hoofwell-v0.1.0-contact-sheet.png) | [Models](portable/hoofwell) | [Guide](docs/HOOFWELL.md) |
+| [Modular Voxel Forge Hall](showcase/forgehall-v0.1.0-contact-sheet.png) | [Models](portable/forgehall) | [Guide](docs/FORGEHALL.md) |
 | [Mosaic Tile Workshop](showcase/chipglaze-v0.1.0-contact-sheet.png) | [Models](portable/chipglaze) | [Guide](docs/CHIPGLAZE.md) |
 | [Pottery Workshop](showcase/claywick-v0.1.0-contact-sheet.png) | [Models](portable/claywick) | [Guide](docs/CLAYWICK.md) |
 | [Printing Press and Paper Shop](showcase/leafpress-v0.1.0-contact-sheet.png) | [Models](portable/leafpress) | [Guide](docs/LEAFPRESS.md) |
@@ -355,6 +356,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Carpet Market Sprites](showcase/knotmart-v0.1.0-contact-sheet.png) | [Sprites](portable/knotmart) | [Guide](docs/KNOTMART.md) |
 | [Clock Mechanism Animations](showcase/tickspin-v0.1.0-contact-sheet.png) | [Sprites](portable/tickspin) | [Guide](docs/TICKSPIN.md) |
 | [Embroidery Workshop Sprites](showcase/silkstitch-v0.1.0-contact-sheet.png) | [Sprites](portable/silkstitch) | [Guide](docs/SILKSTITCH.md) |
+| [Forge Shift Sprites](showcase/forgeshift-v0.1.0-contact-sheet.png) | [Sprites](portable/forgeshift) | [Guide](docs/FORGESHIFT.md) |
 | [Incense Merchant Sprites](showcase/scentstall-v0.1.0-contact-sheet.png) | [Sprites](portable/scentstall) | [Guide](docs/SCENTSTALL.md) |
 | [Manuscript Illumination Icons](showcase/goldleaf-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/goldleaf) | [Guide](docs/GOLDLEAF.md) |
 | [Marble Carving Tool Icons](showcase/chiselcut-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/chiselcut) | [Guide](docs/CHISELCUT.md) |
@@ -811,6 +813,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Mountain Rescue Hut](showcase/cragwatch-v0.1.0-contact-sheet.png) | [Models](portable/cragwatch) | [Guide](docs/CRAGWATCH.md) |
 | [Orchard Post Office](showcase/pearbell-v0.1.0-contact-sheet.png) | [Models](portable/pearbell) | [Guide](docs/PEARBELL.md) |
 | [Orchard Post Office Furniture](showcase/postroom-v0.1.0-contact-sheet.png) | [Models](portable/postroom) | [Guide](docs/POSTROOM.md) |
+| [Parcel Sorting Line](showcase/parcelmill-v0.1.0-contact-sheet.png) | [Models](portable/parcelmill) | [Guide](docs/PARCELMILL.md) |
 | [Pigeon Post Equipment](showcase/quillrun-v0.1.0-contact-sheet.png) | [Models](portable/quillrun) | [Guide](docs/QUILLRUN.md) |
 | [Pigeon Tower and Nest Boxes](showcase/dovespire-v0.1.0-contact-sheet.png) | [Models](portable/dovespire) | [Guide](docs/DOVESPIRE.md) |
 | [Public Park Furniture](showcase/eastbank-v0.1.0-contact-sheet.png) | [Models](portable/eastbank) | [Guide](docs/EASTBANK.md) |
@@ -888,6 +891,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Tram Stop and Depot](showcase/tractionhill-v0.1.0-contact-sheet.png) | [Models](portable/tractionhill) | [Guide](docs/TRACTIONHILL.md) |
 | [Treetop Cable Cars](showcase/catkinrail-v0.1.0-contact-sheet.png) | [Models](portable/catkinrail) | [Guide](docs/CATKINRAIL.md) |
 | [Urban Bus Terminal](showcase/rainline-v0.1.0-contact-sheet.png) | [Models](portable/rainline) | [Guide](docs/RAINLINE.md) |
+| [Voxel Ore Tram](showcase/oretram-v0.1.0-contact-sheet.png) | [Models](portable/oretram) | [Guide](docs/ORETRAM.md) |
 
 [Back to subjects](#browse-by-subject)
 

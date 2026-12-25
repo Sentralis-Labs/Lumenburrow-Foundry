@@ -10,4 +10,11 @@ Block shapes and stepped silhouettes built on a grid. The forge uses 6.25 cm cel
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Modular Voxel Forge Hall](../../showcase/forgehall-v0.1.0-contact-sheet.png) | [Models](../../portable/forgehall) | [Guide](../../docs/FORGEHALL.md) |
 | [Voxel Forge Equipment](../../showcase/embergrid-v0.1.0-contact-sheet.png) | [Models](../../portable/embergrid) | [Guide](../../docs/EMBERGRID.md) |
+
+## Roads and transportation
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Voxel Ore Tram](../../showcase/oretram-v0.1.0-contact-sheet.png) | [Models](../../portable/oretram) | [Guide](../../docs/ORETRAM.md) |
