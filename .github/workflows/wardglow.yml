@@ -1,0 +1,59 @@
+name: Infirmary Inventory Sprites
+on:
+  push:
+    branches: ['codex/rehearse-wardglow']
+  pull_request:
+    paths: ['source/wardglow.py', 'engines/godot2d/**', 'engines/pixel/wardglow/**', 'portable/wardglow/**', 'catalog/wardglow.json', 'tools/review_bundle.py', 'tools/review_png.py', 'tools/pack_wardglow.py', 'tools/rights.py', 'foundry.py', 'LICENSING.md', '.github/workflows/wardglow.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  atlas:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Draw transparent cells and a comparison sheet
+        run: |
+          python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 source/wardglow.py
+          cp engines/pixel/wardglow/*.gd engines/godot2d/project.godot build/wardglow/
+      - name: Compare imported atlas regions and render both scales
+        env:
+          LIBGL_ALWAYS_SOFTWARE: '1'
+        run: |
+          engine=Godot_v4.8-stable_linux.x86_64
+          curl -fsSL --retry 3 "https://github.com/godotengine/godot/releases/download/4.8-stable/$engine.zip" -o "$RUNNER_TEMP/engine.zip"
+          echo "3b56f9fe8f0ea24c9af9ed820d6f7897664aef4aa0fba5fa8cfc2ed6022782bba1a7a1ca69b940e680b0e942b3e154c651db1609c9eb9c96f31f2fad8352193b  $RUNNER_TEMP/engine.zip" | sha512sum -c -
+          unzip -q "$RUNNER_TEMP/engine.zip" -d "$RUNNER_TEMP"
+          "$RUNNER_TEMP/$engine" --headless --path build/wardglow --import
+          timeout 90 xvfb-run -a "$RUNNER_TEMP/$engine" --path build/wardglow --audio-driver Dummy --resolution 1600x800 --script wardglow.gd
+          timeout 90 xvfb-run -a "$RUNNER_TEMP/$engine" --path build/wardglow --audio-driver Dummy --resolution 768x384 --script swing.gd
+          test -s build/wardglow/wardglow-v0.1.0-showcase.png
+          "$RUNNER_TEMP/$engine" --headless --version | grep -Fx '4.8.stable.official.6b1d9928d'
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 -m tools.pack_wardglow
+          (cd build/wardglow && sha256sum -c *.sha256)
+          if [[ "$GITHUB_EVENT_NAME" == pull_request ]]; then
+            python3 foundry.py pack wardglow.lantern wardglow.roller --out build/selected-wardglow
+            cmp build/wardglow/wardglow.json catalog/wardglow.json
+            diff -qr build/wardglow/package/portable/wardglow portable/wardglow
+          fi
+          python3 - <<'PY'
+          import base64
+          from pathlib import Path
+          root=Path("build/wardglow")
+          files={"catalog/wardglow.json":root/"wardglow.json"}
+          for p in (root/"package/portable/wardglow").glob("*.png"):
+              files["portable/wardglow/"+p.name]=p
+          for p in (root/"showcase").glob("*.png"):
+              files["showcase/"+p.name]=p
+          for p in root.glob("*-showcase.png"):
+              files["previews/wardglow/"+p.name]=p
+          for path,p in files.items():
+              data=base64.b64encode(p.read_bytes()).decode()
+              print("SIZE",path,len(data))
+              for i in range(0,len(data),6000):
+                  print("PUBLIC",path,data[i:i+6000])
+          PY
