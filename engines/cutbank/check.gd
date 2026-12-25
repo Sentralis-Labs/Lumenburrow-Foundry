@@ -30,10 +30,12 @@ func verify():
         var h=minf(floor(i/4.0)+1,16)/16
         var hit=space.intersect_ray(PhysicsRayQueryParameters3D.create(Vector3(x,2,-3),Vector3(x,-0.1,-3)))
         if hit.is_empty() or abs(hit.position.y-h)>0.001:
+            print("Floor mismatch ",i," X ",x," got ",hit," expected ",h)
             quit(1)
             return
         q.transform=Transform3D(Basis.IDENTITY,Vector3(x,h+1.0,-3))
         if not space.intersect_shape(q).is_empty():
+            print("Head clearance ",i)
             quit(2)
             return
     q.shape=BoxShape3D.new()
@@ -41,11 +43,13 @@ func verify():
     q.transform=Transform3D(Basis.IDENTITY,Vector3(-7,1.375,0))
     q.motion=Vector3(4,0,0)
     if space.cast_motion(q)[0]<0.999:
+        print("Blocked standard wagon")
         quit(3)
         return
     q.shape.size.y=3.0
     q.transform=Transform3D(Basis.IDENTITY,Vector3(-7,1.75,0))
     if space.cast_motion(q)[0]>0.9:
+        print("Missed overheight wagon")
         quit(4)
         return
     print("Verified 128 haul samples, loaded wagon clearance and oversized rejection")
