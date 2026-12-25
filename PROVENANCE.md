@@ -334,3 +334,6 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Cacao Orchard | source/podgrove.py, source/mesh.py | Original AI-assisted fruiting tree, plantain, shade tree, cutback stool, seedlings and picking stage. No external art. |
 | Cacao Fermentation and Drying Yard | source/beanrise.py, source/mesh.py | Original AI-assisted fermentation bays, raised drying table and cover, hamper, sorter and rake stand. No external art. |
 | Cacao Harvest Sprites | source/podrake.py | Original AI-assisted cacao harvest pixel art. The raking loop extends the rake and the atlas combines individual sprites. |
+| Voxel Rune Archive | source/runehall.py, source/mesh.py | Original AI-assisted archive bays, glyphs, book stacks, paving and lantern. No external art. |
+| Voxel Rune Decoding Equipment | source/keyglyph.py, source/mesh.py | Original AI-assisted voxel reader, key, dial, press, crystal tray and lectern. No external art. |
+| Rune Archive Sprites | source/runespark.py | Original AI-assisted archive symbols and puzzle pixel art. The shine loop extends the Eye and the atlas combines individual sprites. |

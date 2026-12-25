@@ -1,0 +1,458 @@
+{
+  "runehall.beacon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.375,
+        0.0,
+        -0.375
+      ],
+      [
+        0.375,
+        3.25,
+        0.375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.625,
+          0
+        ],
+        "size": [
+          0.75,
+          3.25,
+          0.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Guide lantern from Voxel Rune Archive",
+    "dimensions_m": [
+      0.75,
+      3.25,
+      0.75
+    ],
+    "file": "portable/runehall/beacon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Guide lantern",
+    "pivot": "ground",
+    "preview": "previews/runehall/beacon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3bdc96aa5de2f19017c4c0a5bfdc7af1901f15e2eeb3084b12160db52b440782",
+    "sockets_m": {},
+    "source": "source/runehall.py#beacon",
+    "style": "stylized-low-poly",
+    "subcategory": "beacon",
+    "tags": [
+      "turquoise",
+      "cage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "runehall.door": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.375
+      ],
+      [
+        1.5,
+        3.125,
+        0.625
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.1875,
+          1.5,
+          0
+        ],
+        "size": [
+          0.625,
+          3,
+          0.625
+        ]
+      },
+      {
+        "center": [
+          1.1875,
+          1.5,
+          0
+        ],
+        "size": [
+          0.625,
+          3,
+          0.625
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.5,
+          0
+        ],
+        "size": [
+          1.75,
+          1,
+          0.625
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Eye gateway from Voxel Rune Archive",
+    "dimensions_m": [
+      3.0,
+      3.125,
+      1.0
+    ],
+    "file": "portable/runehall/door.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Eye gateway",
+    "pivot": "ground",
+    "preview": "previews/runehall/door.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a7209cc5cec720f68c4d72648095dfce5619e6585ace136171d1d9d448a39b5e",
+    "sockets_m": {},
+    "source": "source/runehall.py#door",
+    "style": "stylized-low-poly",
+    "subcategory": "door",
+    "tags": [
+      "stepped",
+      "portal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "runehall.index": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.375
+      ],
+      [
+        1.5,
+        3.125,
+        0.625
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          3,
+          3,
+          0.88
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Archive drawers from Voxel Rune Archive",
+    "dimensions_m": [
+      3.0,
+      3.125,
+      1.0
+    ],
+    "file": "portable/runehall/index.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Archive drawers",
+    "pivot": "ground",
+    "preview": "previews/runehall/index.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c6ef63a7c665f110d01c57b50d1c57fe5992970d1f4abb6a0e8c4d1fed9749e6",
+    "sockets_m": {},
+    "source": "source/runehall.py#index",
+    "style": "stylized-low-poly",
+    "subcategory": "index",
+    "tags": [
+      "arrow",
+      "index"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 624,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "runehall.seal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.375
+      ],
+      [
+        1.5,
+        3.0,
+        0.75
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          3,
+          3,
+          0.875
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Trident seal from Voxel Rune Archive",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      1.125
+    ],
+    "file": "portable/runehall/seal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Trident seal",
+    "pivot": "ground",
+    "preview": "previews/runehall/seal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "704764f3ae63d8ca9e5a49fd3da17c674d9c35565d3cfa480d05f87d608fcf6c",
+    "sockets_m": {},
+    "source": "source/runehall.py#seal",
+    "style": "stylized-low-poly",
+    "subcategory": "seal",
+    "tags": [
+      "concentric",
+      "ward"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 600,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "runehall.slab": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.25,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.125,
+          0
+        ],
+        "size": [
+          3,
+          0.25,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inlaid paving from Voxel Rune Archive",
+    "dimensions_m": [
+      3.0,
+      0.25,
+      3.0
+    ],
+    "file": "portable/runehall/slab.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inlaid paving",
+    "pivot": "ground",
+    "preview": "previews/runehall/slab.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4e8b7da7420f4058b14c5eb187d475fd1d47d9c817293f28e5c478ad980d3caa",
+    "sockets_m": {},
+    "source": "source/runehall.py#slab",
+    "style": "stylized-low-poly",
+    "subcategory": "slab",
+    "tags": [
+      "teal",
+      "waymarks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "runehall.stacks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.375
+      ],
+      [
+        1.5,
+        3.0,
+        0.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          3,
+          3,
+          0.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tome stacks from Voxel Rune Archive",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      0.875
+    ],
+    "file": "portable/runehall/stacks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tome stacks",
+    "pivot": "ground",
+    "preview": "previews/runehall/stacks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fbbcead667bff597b0f80c5521aba0f01850682671d4f697d981130e07364797",
+    "sockets_m": {},
+    "source": "source/runehall.py#stacks",
+    "style": "stylized-low-poly",
+    "subcategory": "stacks",
+    "tags": [
+      "gilt",
+      "volumes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "fantasy",
+      "dungeon"
+    ],
+    "triangles": 624,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

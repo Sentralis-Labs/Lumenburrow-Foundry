@@ -119,6 +119,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Kiln Workshop Sprites](../../showcase/emberling-v0.1.0-contact-sheet.png) | [Sprites](../../portable/emberling) | [Guide](../../docs/EMBERLING.md) |
 | [Mirror Puzzle Sprites](../../showcase/prismveil-v0.1.0-contact-sheet.png) | [Sprites](../../portable/prismveil) | [Guide](../../docs/PRISMVEIL.md) |
 | [Mushroom Cave Garden Sprites](../../showcase/duskcap-v0.1.0-contact-sheet.png) | [Sprites](../../portable/duskcap) | [Guide](../../docs/DUSKCAP.md) |
+| [Rune Archive Sprites](../../showcase/runespark-v0.1.0-contact-sheet.png) | [Sprites](../../portable/runespark) | [Guide](../../docs/RUNESPARK.md) |
 | [Snail Caravan Sprites](../../showcase/shellstride-v0.1.0-contact-sheet.png) | [Sprites](../../portable/shellstride) | [Guide](../../docs/SHELLSTRIDE.md) |
 | [Spider Cave Sprites](../../showcase/webglen-v0.1.0-contact-sheet.png) | [Sprites](../../portable/webglen) | [Guide](../../docs/WEBGLEN.md) |
 | [Tortoise Caravan Sprites](../../showcase/towild-v0.1.0-contact-sheet.png) | [Sprites](../../portable/towild) | [Guide](../../docs/TOWILD.md) |

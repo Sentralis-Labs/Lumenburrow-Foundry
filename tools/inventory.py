@@ -52,6 +52,8 @@ halfpark
 benchline
 podgrove
 beanrise
+runehall
+keyglyph
 dunemouth
 coalcoil
 resinrow
@@ -310,6 +312,7 @@ sunspill
 courtflow
 streetshot
 podrake
+runespark
 saltspur
 scentstall
 skyplume
@@ -437,6 +440,7 @@ COLLECTIONS = {
     "courtflow": ("courtflow.json", "0.1.0"),
     "streetshot": ("streetshot.json", "0.1.0"),
     "podrake": ("podrake.json", "0.1.0"),
+    "runespark": ("runespark.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -480,6 +484,8 @@ COLLECTIONS = {
     "benchline": ("benchline.json", "0.1.0"),
     "podgrove": ("podgrove.json", "0.1.0"),
     "beanrise": ("beanrise.json", "0.1.0"),
+    "runehall": ("runehall.json", "0.1.0"),
+    "keyglyph": ("keyglyph.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -1844,6 +1850,10 @@ def audit(base):
         path = f"portable/podrake/{filename}.png"
         png(path, (width,32))
         claim(files, path, "podrake " + filename)
+    for filename,width in (("atlas",512),("shine",256)):
+        path = f"portable/runespark/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "runespark " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
