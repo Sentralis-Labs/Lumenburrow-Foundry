@@ -47,6 +47,8 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Birch Library Study Area](../../showcase/stackmere-v0.1.0-contact-sheet.png) | [Models](../../portable/stackmere) | [Guide](../../docs/STACKMERE.md) |
 | [Blacksmith’s Sleeping Loft](../../showcase/bellowsrest-v0.1.0-contact-sheet.png) | [Models](../../portable/bellowsrest) | [Guide](../../docs/BELLOWSREST.md) |
 | [Brick Apartment Exterior](../../showcase/brickmarch-v0.1.0-contact-sheet.png) | [Models](../../portable/brickmarch) | [Guide](../../docs/BRICKMARCH.md) |
+| [Caravanserai Courtyard Modules](../../showcase/sandcourt-v0.1.0-contact-sheet.png) | [Models](../../portable/sandcourt) | [Guide](../../docs/SANDCOURT.md) |
+| [Caravanserai Guest Furnishings](../../showcase/courtguest-v0.1.0-contact-sheet.png) | [Models](../../portable/courtguest) | [Guide](../../docs/COURTGUEST.md) |
 | [Cedar Bathhouse Furniture](../../showcase/mistlinen-v0.1.0-contact-sheet.png) | [Models](../../portable/mistlinen) | [Guide](../../docs/MISTLINEN.md) |
 | [Compact Apartment Bedroom](../../showcase/larkflat-v0.1.0-contact-sheet.png) | [Models](../../portable/larkflat) | [Guide](../../docs/LARKFLAT.md) |
 | [Cottage Furniture and Hearth](../../showcase/oakrest-v0.1.0-contact-sheet.png) | [Six models](../../portable/oakrest) | [Guide](../../docs/OAKREST.md) |

@@ -46,6 +46,8 @@ hazelwood
 wattle
 highwater
 siltworks
+sandcourt
+courtguest
 dunemouth
 coalcoil
 resinrow
@@ -301,6 +303,7 @@ hillwind
 waxlight
 hurdles
 sunspill
+courtflow
 saltspur
 scentstall
 skyplume
@@ -425,6 +428,7 @@ COLLECTIONS = {
     "waxlight": ("waxlight.json", "0.1.0"),
     "hurdles": ("hurdles.json", "0.1.0"),
     "sunspill": ("sunspill.json", "0.1.0"),
+    "courtflow": ("courtflow.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -462,6 +466,8 @@ COLLECTIONS = {
     "wattle": ("wattle.json", "0.1.0"),
     "highwater": ("highwater.json", "0.1.0"),
     "siltworks": ("siltworks.json", "0.1.0"),
+    "sandcourt": ("sandcourt.json", "0.1.0"),
+    "courtguest": ("courtguest.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -1814,6 +1820,10 @@ def audit(base):
         path = f"portable/sunspill/{filename}.png"
         png(path, (width,32))
         claim(files, path, "sunspill " + filename)
+    for filename,width in (("atlas",512),):
+        path = f"portable/courtflow/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "courtflow " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

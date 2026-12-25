@@ -7,7 +7,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
 | [Animals and characters](#animals-and-characters) | [21](#animals-and-characters-3d) | [26](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [69](#architecture-and-interiors-3d) | [8](#architecture-and-interiors-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [71](#architecture-and-interiors-3d) | [9](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [18](#castles-and-military-camps-3d) | [3](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [30](#caves-and-mining-3d) | [6](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [60](#crafts-and-workshops-3d) | [13](#crafts-and-workshops-2d) |
@@ -108,6 +108,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Birch Library Study Area](showcase/stackmere-v0.1.0-contact-sheet.png) | [Models](portable/stackmere) | [Guide](docs/STACKMERE.md) |
 | [Blacksmith’s Sleeping Loft](showcase/bellowsrest-v0.1.0-contact-sheet.png) | [Models](portable/bellowsrest) | [Guide](docs/BELLOWSREST.md) |
 | [Brick Apartment Exterior](showcase/brickmarch-v0.1.0-contact-sheet.png) | [Models](portable/brickmarch) | [Guide](docs/BRICKMARCH.md) |
+| [Caravanserai Courtyard Modules](showcase/sandcourt-v0.1.0-contact-sheet.png) | [Models](portable/sandcourt) | [Guide](docs/SANDCOURT.md) |
+| [Caravanserai Guest Furnishings](showcase/courtguest-v0.1.0-contact-sheet.png) | [Models](portable/courtguest) | [Guide](docs/COURTGUEST.md) |
 | [Cedar Bathhouse Furniture](showcase/mistlinen-v0.1.0-contact-sheet.png) | [Models](portable/mistlinen) | [Guide](docs/MISTLINEN.md) |
 | [Compact Apartment Bedroom](showcase/larkflat-v0.1.0-contact-sheet.png) | [Models](portable/larkflat) | [Guide](docs/LARKFLAT.md) |
 | [Cottage Furniture and Hearth](showcase/oakrest-v0.1.0-contact-sheet.png) | [Six models](portable/oakrest) | [Guide](docs/OAKREST.md) |
@@ -177,6 +179,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Arched Cottage Interior Sprites](showcase/hearthvale-v0.1.0-contact-sheet.png) | [Sprites](portable/hearthvale) | [Guide](docs/HEARTHVALE.md) |
+| [Caravanserai Courtyard Tiles](showcase/courtflow-v0.1.0-contact-sheet.png) | [Tiles](portable/courtflow) | [Guide](docs/COURTFLOW.md) |
 | [Desert Village Sprites](showcase/clayvista-v0.1.0-contact-sheet.png) | [Sprites](portable/clayvista) | [Guide](docs/CLAYVISTA.md) |
 | [Medieval Attic Sprites](showcase/garretglow-v0.1.0-contact-sheet.png) | [Sprites](portable/garretglow) | [Guide](docs/GARRETGLOW.md) |
 | [Palace Floor Tiles](showcase/stonecourt-v0.1.0-contact-sheet.png) | [Floor tiles](portable/stonecourt) | [Guide](docs/STONECOURT.md) |

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a caravanserai courtyard, matching furnishings and channel tiles.
+
 - Added a voxel sandstone aqueduct, waterworks equipment and service sprites with an animated spout.
 - Seated lighthouse fittings, a sink control, stacked timber, hive boxes and tailoring shears.
 

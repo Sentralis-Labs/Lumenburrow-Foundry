@@ -1,0 +1,482 @@
+{
+  "sandcourt.corner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5085,
+        0.0,
+        -0.5085
+      ],
+      [
+        0.5085,
+        3.0,
+        0.5085
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          1.017,
+          3,
+          1.017
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Corner buttress from Caravanserai Courtyard Modules",
+    "dimensions_m": [
+      1.017,
+      3.0,
+      1.017
+    ],
+    "file": "portable/sandcourt/corner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Corner buttress",
+    "pivot": "ground",
+    "preview": "previews/sandcourt/corner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5a7213cc95272226c18a51d3010d26446a3267301508624b385b41c4617bad13",
+    "sockets_m": {},
+    "source": "source/sandcourt.py#corner",
+    "style": "stylized-low-poly",
+    "subcategory": "corner",
+    "tags": [
+      "blue",
+      "lozenges"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "desert",
+      "inn",
+      "travel"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sandcourt.entry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.26
+      ],
+      [
+        1.5,
+        3.0,
+        0.523
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.215,
+          1.5,
+          0
+        ],
+        "size": [
+          0.57,
+          3,
+          0.522
+        ]
+      },
+      {
+        "center": [
+          1.215,
+          1.5,
+          0
+        ],
+        "size": [
+          0.57,
+          3,
+          0.522
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.646,
+          0
+        ],
+        "size": [
+          1.86,
+          0.708,
+          0.522
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pointed gateway from Caravanserai Courtyard Modules",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      0.783
+    ],
+    "file": "portable/sandcourt/entry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pointed gateway",
+    "pivot": "ground",
+    "preview": "previews/sandcourt/entry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d86b38b082c6397c2d2f25585799a1c02cbfbfe8363e0c99e849c2d2b44c9cde",
+    "sockets_m": {},
+    "source": "source/sandcourt.py#entry",
+    "style": "stylized-low-poly",
+    "subcategory": "entry",
+    "tags": [
+      "stone",
+      "voussoirs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "desert",
+      "inn",
+      "travel"
+    ],
+    "triangles": 712,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sandcourt.lattice": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2095
+      ],
+      [
+        1.5,
+        3.0,
+        0.3995
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          3,
+          3,
+          0.421
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Carved lattice from Caravanserai Courtyard Modules",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      0.609
+    ],
+    "file": "portable/sandcourt/lattice.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Carved lattice",
+    "pivot": "ground",
+    "preview": "previews/sandcourt/lattice.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d082d22498bfd1b8c17a1c545445e1c5aa8598ccaee0eaf4cc844e988212caa6",
+    "sockets_m": {},
+    "source": "source/sandcourt.py#lattice",
+    "style": "stylized-low-poly",
+    "subcategory": "lattice",
+    "tags": [
+      "diamond",
+      "window"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "desert",
+      "inn",
+      "travel"
+    ],
+    "triangles": 912,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sandcourt.parapet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.239
+      ],
+      [
+        1.5,
+        0.79,
+        0.2525
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.395,
+          0
+        ],
+        "size": [
+          3,
+          0.79,
+          0.478
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crenellated wall from Caravanserai Courtyard Modules",
+    "dimensions_m": [
+      3.0,
+      0.79,
+      0.4915
+    ],
+    "file": "portable/sandcourt/parapet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crenellated wall",
+    "pivot": "ground",
+    "preview": "previews/sandcourt/parapet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2aac0feb20e155ba8d086ef9f87e68dd1f2e86cafb268bd6d77757bcf45adf5a",
+    "sockets_m": {},
+    "source": "source/sandcourt.py#parapet",
+    "style": "stylized-low-poly",
+    "subcategory": "parapet",
+    "tags": [
+      "stepped",
+      "parapet"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "desert",
+      "inn",
+      "travel"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sandcourt.plinth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.25,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.125,
+          0
+        ],
+        "size": [
+          3,
+          0.25,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tiled plinth from Caravanserai Courtyard Modules",
+    "dimensions_m": [
+      3.0,
+      0.25,
+      3.0
+    ],
+    "file": "portable/sandcourt/plinth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tiled plinth",
+    "pivot": "ground",
+    "preview": "previews/sandcourt/plinth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aaef6683ed9fd65547353126f9bca9bafec9fa1c27e0fc650530cef3b5b5abcd",
+    "sockets_m": {},
+    "source": "source/sandcourt.py#plinth",
+    "style": "stylized-low-poly",
+    "subcategory": "plinth",
+    "tags": [
+      "sandstone",
+      "pavers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "desert",
+      "inn",
+      "travel"
+    ],
+    "triangles": 588,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sandcourt.shade": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.236
+      ],
+      [
+        1.5,
+        3.0,
+        1.0355
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.326,
+          1.5,
+          0
+        ],
+        "size": [
+          0.348,
+          3,
+          0.402
+        ]
+      },
+      {
+        "center": [
+          1.326,
+          1.5,
+          0
+        ],
+        "size": [
+          0.348,
+          3,
+          0.402
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.753,
+          0.411
+        ],
+        "size": [
+          3,
+          0.482,
+          1.173
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Striped arcade from Caravanserai Courtyard Modules",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      1.2715
+    ],
+    "file": "portable/sandcourt/shade.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Striped arcade",
+    "pivot": "ground",
+    "preview": "previews/sandcourt/shade.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eb0480465c6f2e71d95cd348e6118c7b407f564f5ee3d2e5181c7de8ce8e15e7",
+    "sockets_m": {},
+    "source": "source/sandcourt.py#shade",
+    "style": "stylized-low-poly",
+    "subcategory": "shade",
+    "tags": [
+      "shaded",
+      "bay"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "desert",
+      "inn",
+      "travel"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

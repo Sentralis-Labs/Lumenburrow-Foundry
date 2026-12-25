@@ -325,3 +325,6 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Voxel Sandstone Aqueduct | source/highwater.py, source/mesh.py | Original AI-assisted voxel distribution channels, sandstone arcade and piers. No external art. |
 | Voxel Waterworks Equipment | source/siltworks.py, source/mesh.py | Original AI-assisted voxel settling tank, spout, reservoir and maintenance equipment. No external art. |
 | Aqueduct Service Sprites | source/sunspill.py | Original AI-assisted aqueduct pixel art. The spill loop extends the spout and the atlas combines individual sprites. |
+| Caravanserai Courtyard Modules | source/sandcourt.py, source/mesh.py | Original AI-assisted courtyard arches, shade, lattice, parapet, paving and buttress. No external art. |
+| Caravanserai Guest Furnishings | source/courtguest.py, source/mesh.py | Original AI-assisted guest seating, tea service, cupboard, writing table, screen and baggage stand. No external art. |
+| Caravanserai Courtyard Tiles | source/courtflow.py | Original AI-assisted courtyard water tiles. Atlas assembled from the individual tiles. |
