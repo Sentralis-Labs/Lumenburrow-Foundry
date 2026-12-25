@@ -6,6 +6,12 @@ Block shapes and stepped silhouettes built on a grid. The forge uses 6.25 cm cel
 
 [![Voxel Forge Equipment](../../previews/embergrid/embergrid-v0.1.0-preview.png)](../../previews/embergrid/embergrid-v0.1.0-preview.png)
 
+## Caves and mining
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Voxel Quarry Terraces](../../showcase/cutbank-v0.1.0-contact-sheet.png) | [Models](../../portable/cutbank) | [Guide](../../docs/CUTBANK.md) |
+
 ## Crafts and workshops
 
 | Preview | Files | Reference |

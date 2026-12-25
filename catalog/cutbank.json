@@ -1,0 +1,674 @@
+{
+  "cutbank.buttress": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.375,
+        0.0,
+        -1.0
+      ],
+      [
+        0.5,
+        2.0,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.875,
+          0
+        ],
+        "size": [
+          0.75,
+          1.75,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Retaining end from Voxel Quarry Terraces",
+    "dimensions_m": [
+      0.875,
+      2.0,
+      2.0
+    ],
+    "file": "portable/cutbank/buttress.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Retaining end",
+    "pivot": "ground",
+    "preview": "previews/cutbank/buttress.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8ebd4525f56fc574a906821d050da3a60480d2d86c0c03a50e19819a2f724d78",
+    "sockets_m": {},
+    "source": "source/cutbank.py#buttress",
+    "style": "stylized-low-poly",
+    "subcategory": "buttress",
+    "tags": [
+      "tiered",
+      "revetment"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "quarry",
+      "terrain"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cutbank.dock": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.90625,
+          0
+        ],
+        "size": [
+          2,
+          0.1875,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.40625,
+          -0.21875
+        ],
+        "size": [
+          2,
+          0.8125,
+          1.5625
+        ]
+      },
+      {
+        "center": [
+          -0.84375,
+          0.40625,
+          0.78125
+        ],
+        "size": [
+          0.3125,
+          0.8125,
+          0.4375
+        ]
+      },
+      {
+        "center": [
+          0.84375,
+          0.40625,
+          0.78125
+        ],
+        "size": [
+          0.3125,
+          0.8125,
+          0.4375
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Loading ledge from Voxel Quarry Terraces",
+    "dimensions_m": [
+      2.0,
+      1.0,
+      2.0
+    ],
+    "file": "portable/cutbank/dock.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Loading ledge",
+    "pivot": "ground",
+    "preview": "previews/cutbank/dock.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b27f31323fbc64e959b35598365b0622a8d08f82e27a538a914bd67734032c06",
+    "sockets_m": {},
+    "source": "source/cutbank.py#dock",
+    "style": "stylized-low-poly",
+    "subcategory": "dock",
+    "tags": [
+      "recessed",
+      "dock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "quarry",
+      "terrain"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cutbank.face": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.4375
+      ],
+      [
+        1.0,
+        3.9375,
+        0.5625
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.625,
+          0
+        ],
+        "size": [
+          2,
+          3.25,
+          0.875
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ore seam face from Voxel Quarry Terraces",
+    "dimensions_m": [
+      2.0,
+      3.9375,
+      1.0
+    ],
+    "file": "portable/cutbank/face.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ore seam face",
+    "pivot": "ground",
+    "preview": "previews/cutbank/face.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "da48407609964bb1ea027b4b6da14e10f92758dd1489d0afec3d001c3dd17028",
+    "sockets_m": {},
+    "source": "source/cutbank.py#face",
+    "style": "stylized-low-poly",
+    "subcategory": "face",
+    "tags": [
+      "exposed",
+      "strata"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "quarry",
+      "terrain"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cutbank.incline": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.0
+      ],
+      [
+        2.0,
+        1.125,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.875,
+          0.03125,
+          0
+        ],
+        "size": [
+          0.25,
+          0.0625,
+          2
+        ]
+      },
+      {
+        "center": [
+          -1.625,
+          0.0625,
+          0
+        ],
+        "size": [
+          0.25,
+          0.125,
+          2
+        ]
+      },
+      {
+        "center": [
+          -1.375,
+          0.09375,
+          0
+        ],
+        "size": [
+          0.25,
+          0.1875,
+          2
+        ]
+      },
+      {
+        "center": [
+          -1.125,
+          0.125,
+          0
+        ],
+        "size": [
+          0.25,
+          0.25,
+          2
+        ]
+      },
+      {
+        "center": [
+          -0.875,
+          0.15625,
+          0
+        ],
+        "size": [
+          0.25,
+          0.3125,
+          2
+        ]
+      },
+      {
+        "center": [
+          -0.625,
+          0.1875,
+          0
+        ],
+        "size": [
+          0.25,
+          0.375,
+          2
+        ]
+      },
+      {
+        "center": [
+          -0.375,
+          0.21875,
+          0
+        ],
+        "size": [
+          0.25,
+          0.4375,
+          2
+        ]
+      },
+      {
+        "center": [
+          -0.125,
+          0.25,
+          0
+        ],
+        "size": [
+          0.25,
+          0.5,
+          2
+        ]
+      },
+      {
+        "center": [
+          0.125,
+          0.28125,
+          0
+        ],
+        "size": [
+          0.25,
+          0.5625,
+          2
+        ]
+      },
+      {
+        "center": [
+          0.375,
+          0.3125,
+          0
+        ],
+        "size": [
+          0.25,
+          0.625,
+          2
+        ]
+      },
+      {
+        "center": [
+          0.625,
+          0.34375,
+          0
+        ],
+        "size": [
+          0.25,
+          0.6875,
+          2
+        ]
+      },
+      {
+        "center": [
+          0.875,
+          0.375,
+          0
+        ],
+        "size": [
+          0.25,
+          0.75,
+          2
+        ]
+      },
+      {
+        "center": [
+          1.125,
+          0.40625,
+          0
+        ],
+        "size": [
+          0.25,
+          0.8125,
+          2
+        ]
+      },
+      {
+        "center": [
+          1.375,
+          0.4375,
+          0
+        ],
+        "size": [
+          0.25,
+          0.875,
+          2
+        ]
+      },
+      {
+        "center": [
+          1.625,
+          0.46875,
+          0
+        ],
+        "size": [
+          0.25,
+          0.9375,
+          2
+        ]
+      },
+      {
+        "center": [
+          1.875,
+          0.5,
+          0
+        ],
+        "size": [
+          0.25,
+          1.0,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Haul incline from Voxel Quarry Terraces",
+    "dimensions_m": [
+      4.0,
+      1.125,
+      2.0
+    ],
+    "file": "portable/cutbank/incline.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Haul incline",
+    "pivot": "ground",
+    "preview": "previews/cutbank/incline.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "16f16e407aa51f6adfe2501123c02f814fb22b0d45eaf8f47fbecc45c4bbc733",
+    "sockets_m": {},
+    "source": "source/cutbank.py#incline",
+    "style": "stylized-low-poly",
+    "subcategory": "incline",
+    "tags": [
+      "stepped",
+      "ramp"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "quarry",
+      "terrain"
+    ],
+    "triangles": 576,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cutbank.portal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5,
+        0.0,
+        -2.0
+      ],
+      [
+        0.75,
+        3.75,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          -1.625
+        ],
+        "size": [
+          1,
+          3,
+          0.75
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.5,
+          1.625
+        ],
+        "size": [
+          1,
+          3,
+          0.75
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.375,
+          0
+        ],
+        "size": [
+          0.875,
+          0.75,
+          4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tram portal from Voxel Quarry Terraces",
+    "dimensions_m": [
+      1.25,
+      3.75,
+      4.0
+    ],
+    "file": "portable/cutbank/portal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tram portal",
+    "pivot": "ground",
+    "preview": "previews/cutbank/portal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "157a0474d4796dd218df9900ba28660f6107564ee7e4a43a3d365c36a86ff375",
+    "sockets_m": {},
+    "source": "source/cutbank.py#portal",
+    "style": "stylized-low-poly",
+    "subcategory": "portal",
+    "tags": [
+      "tunnel",
+      "opening"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "quarry",
+      "terrain"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cutbank.terrace": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5,
+          0
+        ],
+        "size": [
+          2,
+          1,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cut terrace from Voxel Quarry Terraces",
+    "dimensions_m": [
+      2.0,
+      1.0,
+      2.0
+    ],
+    "file": "portable/cutbank/terrace.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cut terrace",
+    "pivot": "ground",
+    "preview": "previews/cutbank/terrace.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d657d6e53bcbd9bd9436a982a638831379e7b7b24c5b554c5357a46c2fc630f8",
+    "sockets_m": {},
+    "source": "source/cutbank.py#terrace",
+    "style": "stylized-low-poly",
+    "subcategory": "terrace",
+    "tags": [
+      "quarry",
+      "platform"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "quarry",
+      "terrain"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
