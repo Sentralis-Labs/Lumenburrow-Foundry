@@ -37,6 +37,9 @@ jobs:
           print("Description units", len(body.encode("utf-16-le")) // 2)
           PY
   publish:
+    permissions:
+      contents: read
+      issues: read
     if: >-
       github.repository == 'Sentralis-Labs/Lumenburrow-Foundry' &&
       github.ref == 'refs/heads/main' &&
@@ -53,5 +56,6 @@ jobs:
       - run: python3 -I .github/planning/board.py
         env:
           MODE: ${{ inputs.mode || 'update' }}
+          ROADMAP_READ_TOKEN: ${{ github.token }}
           PLANNING_HOOK: ${{ secrets.PLANNING_HOOK }}
           PLANNING_MESSAGE: ${{ secrets.PLANNING_MESSAGE }}

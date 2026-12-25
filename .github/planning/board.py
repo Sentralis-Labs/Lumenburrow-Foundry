@@ -2,11 +2,15 @@
 import json
 import os
 import re
+import time
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 REPO = "Sentralis-Labs/Lumenburrow-Foundry"
 ISSUE = 1325
 LINK = f"https://github.com/{REPO}/issues/{ISSUE}"
+
+
+ROADMAP = f"https://api.github.com/repos/{REPO}/issues/{ISSUE}"
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -18,12 +22,20 @@ def request(url, method="GET", payload=None):
     data = None if payload is None else json.dumps(payload).encode()
     req = Request(url, data=data, method=method,
                   headers={"User-Agent": "Foundry-Planning", "Content-Type": "application/json"})
-    try:
-        with build_opener(NoRedirect).open(req, timeout=20) as response:
-            return json.load(response)
-    except Exception:
-        # URLs contain credentials. Never propagate request or response details.
-        raise SystemExit(f"{method} failed. Check configuration and delivery before retrying.") from None
+    reading = method == "GET" and url == ROADMAP
+    token = os.environ.get("ROADMAP_READ_TOKEN") if reading else None
+    if token:
+        req.add_unredirected_header("Authorization", "Bearer " + token)
+    attempts = 3 if reading else 1
+    for attempt in range(attempts):
+        try:
+            with build_opener(NoRedirect).open(req, timeout=20) as response:
+                return json.load(response)
+        except Exception:
+            # Do not log request URLs, credentials, response bodies or exceptions.
+            if attempt + 1 == attempts:
+                raise SystemExit(f"{method} failed. Check configuration and delivery before retrying.") from None
+            time.sleep(2 ** attempt)
 
 
 def render(issue):
@@ -54,7 +66,7 @@ def sync(env, send=request):
             raise SystemExit("Initialization requires a fresh manual run and no saved message")
     elif not re.fullmatch(r"\d{17,20}", message):
         raise SystemExit("Configure the existing message ID before updating")
-    payload = render(send(f"https://api.github.com/repos/{REPO}/issues/{ISSUE}"))
+    payload = render(send(ROADMAP))
     base = "https://discord.com/api/v10/webhooks/" + "/".join(match.groups())
     result = send(base + ("?wait=true" if create else "/messages/" + message),
                   "POST" if create else "PATCH", payload)
