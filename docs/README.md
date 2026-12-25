@@ -1,6 +1,6 @@
 # Foundry guides
 
-[Browse the collection index](../COLLECTIONS.md) to see each collection’s artwork, downloads and setup notes.
+Browse by [art style](../styles/) or [collection title](../COLLECTIONS.md) to see each collection’s artwork, downloads and setup notes.
 
 | I want to… | Start here |
 | --- | --- |

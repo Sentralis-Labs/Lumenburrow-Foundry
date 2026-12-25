@@ -34,6 +34,50 @@ def anchors(markdown):
     return result
 
 
+def check_styles(browse, by_title, paths):
+    home = Path("styles/README.md").read_text()
+    for image in re.findall(r'<img src="\.\./([^"]+)"', home):
+        require(image in paths, f"Missing style preview: {image}")
+
+    expected = {}
+    for line in browse.splitlines():
+        if line.startswith("## "):
+            subject = line
+        elif line.startswith("| [") and "](#" not in line:
+            expected[line] = subject
+
+    active = {}
+    for label, folder, count in re.findall(r"\*\*\[([A-Za-z]+)\]\(([a-z]+)/\)\*\* \| (\d+) \|", home):
+        require(folder == label.lower() and folder not in active, f"Check style entry: {label}")
+        active[folder] = int(count)
+    seen = set()
+    for page in sorted(Path("styles").glob("*/README.md")):
+        folder = page.parent.name
+        require(f"]({folder}/)" in home, f"Unlisted style folder: {folder}")
+        subject, count = None, 0
+        for line in page.read_text().splitlines():
+            if line.startswith("## "):
+                subject = line
+            if not line.startswith("| ["):
+                continue
+            row = line.replace("](../../", "](")
+            require(subject and expected.get(row) == subject, f"Check row and subject in {page}: {line}")
+            require(row not in seen, f"Duplicate style listing: {line}")
+            seen.add(row)
+            key = by_title[row.split("]")[0][3:]]
+            guide = Path(f"docs/{key.upper()}.md")
+            declared = re.search(r"^## Foundry (\w+) ·", guide.read_text(), re.M) if guide.exists() else None
+            if declared:
+                require(folder == declared[1].lower(), f"Style differs from guide for {key}")
+            if folder in {"classic", "pixel", "cozy", "voxel"}:
+                require((folder == "pixel") == (key in PIXEL_FOLDERS), f"Wrong format for {key}")
+            count += 1
+        require(count == active.pop(folder, 0), f"Update count for {folder}")
+    require(not active, f"Missing style pages: {active}")
+    require(seen == expected.keys(), f"Missing style listings: {sorted(expected.keys() - seen)[:5]}")
+    print(f"Verified {len(seen)} style listings against the subject browser")
+
+
 def check(base):
     titles = json.loads(Path("collection_names.json").read_text(), object_pairs_hook=unique)
     require(titles.keys() == COLLECTIONS.keys(), f"Missing or extra keys: {titles.keys() ^ COLLECTIONS.keys()}")
@@ -78,6 +122,7 @@ def check(base):
             seen.append(title)
     require(sorted(seen) == sorted(expected), "List each collection once by subject and format")
 
+    check_styles(browse, by_title, paths)
     total = 0
     for key, title in titles.items():
         require(re.fullmatch(r"[A-Z][\w’'-]*(?: [\w’'-]+)+", title)

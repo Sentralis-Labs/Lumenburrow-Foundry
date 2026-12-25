@@ -1,6 +1,6 @@
 # Browse by subject
 
-[Foundry home](README.md) · [Alphabetical index](COLLECTIONS.md)
+[Foundry home](README.md) · [Art styles](styles/) · [Alphabetical index](COLLECTIONS.md)
 
 Choose a number to jump to a format. Select a title to preview the collection, or open its files and guide.
 
