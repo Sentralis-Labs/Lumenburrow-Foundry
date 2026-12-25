@@ -1,0 +1,480 @@
+{
+  "windhaul.cradle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.648,
+        0.0,
+        -0.4305
+      ],
+      [
+        0.648,
+        0.8989,
+        0.4305
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.464,
+          0
+        ],
+        "size": [
+          1.33,
+          0.928,
+          0.861
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wing cradle from Sailplane Club Equipment",
+    "dimensions_m": [
+      1.296,
+      0.8989,
+      0.861
+    ],
+    "file": "portable/windhaul/cradle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wing cradle",
+    "pivot": "ground",
+    "preview": "previews/windhaul/cradle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e5232c9aa54902b75d15be713bf99af996f5dc4630748cc4f1fab5358dd8887c",
+    "sockets_m": {},
+    "source": "source/windhaul.py#cradle",
+    "style": "stylized-low-poly",
+    "subcategory": "cradle",
+    "tags": [
+      "padded",
+      "rest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "aviation",
+      "sport"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windhaul.dolly": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.496,
+        0.0,
+        -0.2735
+      ],
+      [
+        0.496,
+        0.773,
+        1.24865
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.386,
+          0
+        ],
+        "size": [
+          0.922,
+          0.772,
+          0.548
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.217,
+          0.733
+        ],
+        "size": [
+          0.38,
+          0.12,
+          1.047
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wing dolly from Sailplane Club Equipment",
+    "dimensions_m": [
+      0.992,
+      0.773,
+      1.52215
+    ],
+    "file": "portable/windhaul/dolly.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wing dolly",
+    "pivot": "ground",
+    "preview": "previews/windhaul/dolly.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a2eb93350599bf0d95315272eeddead9a521473dee29147b848c6215dce9bfa5",
+    "sockets_m": {},
+    "source": "source/windhaul.py#dolly",
+    "style": "stylized-low-poly",
+    "subcategory": "dolly",
+    "tags": [
+      "pull",
+      "bar"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "aviation",
+      "sport"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windhaul.glider": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -5.142,
+        0.0,
+        -2.489
+      ],
+      [
+        5.142,
+        1.922,
+        2.493
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.623,
+          0
+        ],
+        "size": [
+          0.771,
+          0.866,
+          4.957
+        ]
+      },
+      {
+        "center": [
+          -2.76,
+          0.79,
+          -0.173
+        ],
+        "size": [
+          4.76,
+          0.214,
+          0.932
+        ]
+      },
+      {
+        "center": [
+          2.76,
+          0.79,
+          -0.173
+        ],
+        "size": [
+          4.76,
+          0.214,
+          0.932
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.595,
+          -2.17
+        ],
+        "size": [
+          2.175,
+          0.61,
+          0.485
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Training glider from Sailplane Club Equipment",
+    "dimensions_m": [
+      10.284,
+      1.922,
+      4.982
+    ],
+    "file": "portable/windhaul/glider.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Training glider",
+    "pivot": "ground",
+    "preview": "previews/windhaul/glider.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a8fdf46beba22ab434a43111316cc2a03eddf2c1a4430dc4aca9b3be8f522b42",
+    "sockets_m": {},
+    "source": "source/windhaul.py#glider",
+    "style": "stylized-low-poly",
+    "subcategory": "glider",
+    "tags": [
+      "high",
+      "tail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "aviation",
+      "sport"
+    ],
+    "triangles": 424,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windhaul.reel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.416,
+        0.0,
+        -0.4635
+      ],
+      [
+        0.602,
+        0.91955,
+        0.4635
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.467,
+          0
+        ],
+        "size": [
+          1.02,
+          0.934,
+          0.927
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rope reel from Sailplane Club Equipment",
+    "dimensions_m": [
+      1.018,
+      0.91955,
+      0.927
+    ],
+    "file": "portable/windhaul/reel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rope reel",
+    "pivot": "ground",
+    "preview": "previews/windhaul/reel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b4315640da73001cf2761991ca87adad700e550530457525d9abc75e86fcaf68",
+    "sockets_m": {},
+    "source": "source/windhaul.py#reel",
+    "style": "stylized-low-poly",
+    "subcategory": "reel",
+    "tags": [
+      "hand",
+      "crank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "aviation",
+      "sport"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windhaul.trainer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.41,
+        0.0,
+        -0.836
+      ],
+      [
+        0.41,
+        1.334,
+        0.836
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.667,
+          0
+        ],
+        "size": [
+          0.82,
+          1.334,
+          1.672
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cockpit trainer from Sailplane Club Equipment",
+    "dimensions_m": [
+      0.82,
+      1.334,
+      1.672
+    ],
+    "file": "portable/windhaul/trainer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cockpit trainer",
+    "pivot": "ground",
+    "preview": "previews/windhaul/trainer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "093409cd63ea486eda2880b2fef5ad59dafb60bdf15e7987cac947f99e63dd73",
+    "sockets_m": {},
+    "source": "source/windhaul.py#trainer",
+    "style": "stylized-low-poly",
+    "subcategory": "trainer",
+    "tags": [
+      "instruments"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "aviation",
+      "sport"
+    ],
+    "triangles": 284,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windhaul.winch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.772,
+        0.0,
+        -0.7865
+      ],
+      [
+        0.772,
+        1.313,
+        0.7865
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6635,
+          0
+        ],
+        "size": [
+          1.542,
+          1.327,
+          1.573
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tow winch from Sailplane Club Equipment",
+    "dimensions_m": [
+      1.544,
+      1.313,
+      1.573
+    ],
+    "file": "portable/windhaul/winch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tow winch",
+    "pivot": "ground",
+    "preview": "previews/windhaul/winch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b097127ce810fdfaeb46a48a30e4cc5e75d3a6d886549455bed6f909794494c3",
+    "sockets_m": {},
+    "source": "source/windhaul.py#winch",
+    "style": "stylized-low-poly",
+    "subcategory": "winch",
+    "tags": [
+      "trailer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "aviation",
+      "sport"
+    ],
+    "triangles": 528,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -60,6 +60,10 @@ briarwalk
 petalshop
 balmward
 wardlinen
+skyturf
+windhaul
+rimehall
+frostseat
 dunemouth
 coalcoil
 resinrow
@@ -322,6 +326,8 @@ runespark
 cityjoin
 roseloop
 wardglow
+liftflag
+icespell
 saltspur
 scentstall
 skyplume
@@ -453,6 +459,8 @@ COLLECTIONS = {
     "cityjoin": ("cityjoin.json", "0.1.0"),
     "roseloop": ("roseloop.json", "0.1.0"),
     "wardglow": ("wardglow.json", "0.1.0"),
+    "liftflag": ("liftflag.json", "0.1.0"),
+    "icespell": ("icespell.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -504,6 +512,10 @@ COLLECTIONS = {
     "petalshop": ("petalshop.json", "0.1.0"),
     "balmward": ("balmward.json", "0.1.0"),
     "wardlinen": ("wardlinen.json", "0.1.0"),
+    "skyturf": ("skyturf.json", "0.1.0"),
+    "windhaul": ("windhaul.json", "0.1.0"),
+    "rimehall": ("rimehall.json", "0.1.0"),
+    "frostseat": ("frostseat.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -1884,6 +1896,14 @@ def audit(base):
         path = f"portable/wardglow/{filename}.png"
         png(path, (width,32))
         claim(files, path, "wardglow " + filename)
+    for filename,width in (("atlas",512),("wind",256)):
+        path = f"portable/liftflag/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "liftflag " + filename)
+    for filename,width in (("atlas",512),("pulse",256)):
+        path = f"portable/icespell/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "icespell " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
