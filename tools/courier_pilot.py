@@ -5,8 +5,6 @@ from pathlib import Path
 from struct import pack
 from source import mesh, couriers
 
-root=Path("build/couriers")
-root.mkdir(parents=True,exist_ok=True)
 rig=couriers.rig
 names=list(rig)
 
@@ -32,7 +30,7 @@ def pose(t,walking):
         pitch("boot"+side,-upper-2*bend)
     return keys
 
-def write(slug):
+def export_character(slug):
     indices=[]
     couriers.courier(slug=="runner",indices)
     raw,bounds,tris=mesh.export(slug)
@@ -84,7 +82,10 @@ def write(slug):
         doc["animations"].append(dict(name=move,channels=channels,samplers=samplers))
     doc["buffers"][0]["byteLength"]=len(data)
     body=mesh.chunk(b"JSON",json.dumps(doc,separators=(",",":")).encode())+mesh.chunk(b"BIN\0",data)
-    (root/(slug+".glb")).write_bytes(pack("<4sII",b"glTF",2,len(body)+12)+body)
-    print("Verified",slug,tris,"triangles",len(names),"weighted joints")
-for slug in ("runner","clerk"):
-    write(slug)
+    return pack("<4sII",b"glTF",2,len(body)+12)+body
+
+if __name__=="__main__":
+    root=Path("build/couriers")
+    root.mkdir(parents=True,exist_ok=True)
+    for slug in ("runner","clerk"):
+        (root/(slug+".glb")).write_bytes(export_character(slug))
