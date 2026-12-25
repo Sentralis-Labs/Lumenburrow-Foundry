@@ -10,7 +10,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Architecture and interiors](#architecture-and-interiors) | [66](#architecture-and-interiors-3d) | [8](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [18](#castles-and-military-camps-3d) | [3](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [30](#caves-and-mining-3d) | [6](#caves-and-mining-2d) |
-| [Crafts and workshops](#crafts-and-workshops) | [57](#crafts-and-workshops-3d) | [11](#crafts-and-workshops-2d) |
+| [Crafts and workshops](#crafts-and-workshops) | [59](#crafts-and-workshops-3d) | [12](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [50](#fantasy-and-magic-3d) | [20](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [70](#farms-and-food-production-3d) | [19](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [34](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
@@ -314,7 +314,9 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Magic Bookbinding Workshop](showcase/vellumstar-v0.1.0-contact-sheet.png) | [Models](portable/vellumstar) | [Guide](docs/VELLUMSTAR.md) |
 | [Manuscript Illumination Studio](showcase/shellgold-v0.1.0-contact-sheet.png) | [Models](portable/shellgold) | [Guide](docs/SHELLGOLD.md) |
 | [Marble Sculpture Courtyard](showcase/griffstone-v0.1.0-contact-sheet.png) | [Models](portable/griffstone) | [Guide](docs/GRIFFSTONE.md) |
+| [Medieval Fulling Mill](showcase/fulling-v0.1.0-contact-sheet.png) | [Models](portable/fulling) | [Guide](docs/FULLING.md) |
 | [Medieval Incense Workshop](showcase/coalcoil-v0.1.0-contact-sheet.png) | [Models](portable/coalcoil) | [Guide](docs/COALCOIL.md) |
+| [Medieval Tenter Yard](showcase/tenter-v0.1.0-contact-sheet.png) | [Models](portable/tenter) | [Guide](docs/TENTER.md) |
 | [Mineral Pigment Workshop](showcase/ochrestep-v0.1.0-contact-sheet.png) | [Models](portable/ochrestep) | [Guide](docs/OCHRESTEP.md) |
 | [Mobile Farrier Forge](showcase/hoofwell-v0.1.0-contact-sheet.png) | [Models](portable/hoofwell) | [Guide](docs/HOOFWELL.md) |
 | [Modular Voxel Forge Hall](showcase/forgehall-v0.1.0-contact-sheet.png) | [Models](portable/forgehall) | [Guide](docs/FORGEHALL.md) |
@@ -359,6 +361,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Clock Mechanism Animations](showcase/tickspin-v0.1.0-contact-sheet.png) | [Sprites](portable/tickspin) | [Guide](docs/TICKSPIN.md) |
 | [Embroidery Workshop Sprites](showcase/silkstitch-v0.1.0-contact-sheet.png) | [Sprites](portable/silkstitch) | [Guide](docs/SILKSTITCH.md) |
 | [Forge Shift Sprites](showcase/forgeshift-v0.1.0-contact-sheet.png) | [Sprites](portable/forgeshift) | [Guide](docs/FORGESHIFT.md) |
+| [Fulling Yard Sprites](showcase/clothyard-v0.1.0-contact-sheet.png) | [Sprites](portable/clothyard) | [Guide](docs/CLOTHYARD.md) |
 | [Incense Merchant Sprites](showcase/scentstall-v0.1.0-contact-sheet.png) | [Sprites](portable/scentstall) | [Guide](docs/SCENTSTALL.md) |
 | [Manuscript Illumination Icons](showcase/goldleaf-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/goldleaf) | [Guide](docs/GOLDLEAF.md) |
 | [Marble Carving Tool Icons](showcase/chiselcut-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/chiselcut) | [Guide](docs/CHISELCUT.md) |

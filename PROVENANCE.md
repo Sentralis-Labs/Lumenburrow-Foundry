@@ -298,3 +298,6 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Orchard Grafting Workshop | source/graftshop.py, source/mesh.py | Original AI-assisted Cozy grafting tools, workbench, carrier and nursery storage. No external art. |
 | Trained Orchard Trees | source/fruitforms.py, source/mesh.py | Original AI-assisted Cozy trellises, fruit arch, hedge, boughs and staked tree. No external art. |
 | Orchard Grafting Sprites | source/budcare.py | Original AI-assisted orchard grafting sequence and tools pixel art. The splice loop extends the graft and the atlas combines individual sprites. |
+| Medieval Fulling Mill | source/fulling.py, source/mesh.py | Original AI-assisted wooden fulling machinery with opposed eccentric cams. No external art. |
+| Medieval Tenter Yard | source/tenter.py, source/mesh.py | Original AI-assisted cloth finishing tools, frames and folded textiles. No external art. |
+| Fulling Yard Sprites | source/clothyard.py | Original AI-assisted cloth finishing pixel art. The beating loop extends the stocks and the atlas combines individual sprites. |
