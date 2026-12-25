@@ -1,0 +1,434 @@
+{
+  "pitaya.bloom": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.42824,
+        0,
+        -0.47473
+      ],
+      [
+        0.42824,
+        0.67541,
+        0.47473
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2755,
+          0
+        ],
+        "size": [
+          0.73,
+          0.551,
+          0.73
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Night flower from Dragon Fruit Orchard",
+    "dimensions_m": [
+      0.85648,
+      0.67541,
+      0.94946
+    ],
+    "file": "portable/pitaya/bloom.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Night flower",
+    "pivot": "ground",
+    "preview": "previews/pitaya/bloom.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bf38a32fc28a05e1289e0ffaa797545336b9d56eae076da9bd0aaf1d50c83dc4",
+    "sockets_m": {},
+    "source": "source/pitaya.py#bloom",
+    "style": "stylized-low-poly",
+    "subcategory": "bloom",
+    "tags": [
+      "open",
+      "corolla"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "tropical",
+      "farm"
+    ],
+    "triangles": 220,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pitaya.cutting": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.33191,
+        0,
+        -0.25446
+      ],
+      [
+        0.26592,
+        1.06899,
+        0.25446
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4705,
+          0
+        ],
+        "size": [
+          0.503,
+          0.941,
+          0.427
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rooting stem from Dragon Fruit Orchard",
+    "dimensions_m": [
+      0.59783,
+      1.06899,
+      0.50892
+    ],
+    "file": "portable/pitaya/cutting.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rooting stem",
+    "pivot": "ground",
+    "preview": "previews/pitaya/cutting.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "054ffb3f783af87f2599716f526fe6907c16de1a2ee0347da9122494dd8ca27a",
+    "sockets_m": {},
+    "source": "source/pitaya.py#cutting",
+    "style": "stylized-low-poly",
+    "subcategory": "cutting",
+    "tags": [
+      "aerial",
+      "roots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "tropical",
+      "farm"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pitaya.hoop": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7855,
+        0.0,
+        -0.2955
+      ],
+      [
+        0.7855,
+        2.03318,
+        0.2955
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9905,
+          0
+        ],
+        "size": [
+          1.582,
+          1.981,
+          0.591
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hoop trellis from Dragon Fruit Orchard",
+    "dimensions_m": [
+      1.571,
+      2.03318,
+      0.591
+    ],
+    "file": "portable/pitaya/hoop.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hoop trellis",
+    "pivot": "ground",
+    "preview": "previews/pitaya/hoop.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ffc6315ef6100dfb9daffe401586a400d68a469ef5379647330feea8037aa8c9",
+    "sockets_m": {},
+    "source": "source/pitaya.py#hoop",
+    "style": "stylized-low-poly",
+    "subcategory": "hoop",
+    "tags": [
+      "three",
+      "ties"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "tropical",
+      "farm"
+    ],
+    "triangles": 404,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pitaya.nursery": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.451,
+        0,
+        -0.451
+      ],
+      [
+        0.451,
+        1.4905,
+        0.451
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7455,
+          0
+        ],
+        "size": [
+          0.861,
+          1.491,
+          0.861
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Nursery tub from Dragon Fruit Orchard",
+    "dimensions_m": [
+      0.902,
+      1.4905,
+      0.902
+    ],
+    "file": "portable/pitaya/nursery.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Nursery tub",
+    "pivot": "ground",
+    "preview": "previews/pitaya/nursery.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "20bef056524171b153e1c798e4b13017c44727ea1d82dfec2c734b6859681f5c",
+    "sockets_m": {},
+    "source": "source/pitaya.py#nursery",
+    "style": "stylized-low-poly",
+    "subcategory": "nursery",
+    "tags": [
+      "staked",
+      "pair"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "tropical",
+      "farm"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pitaya.standard": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.93,
+        0.0,
+        -0.85001
+      ],
+      [
+        0.84819,
+        2.00437,
+        0.83676
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8645,
+          0
+        ],
+        "size": [
+          0.376,
+          1.729,
+          0.376
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fruit crown from Dragon Fruit Orchard",
+    "dimensions_m": [
+      1.77819,
+      2.00437,
+      1.68677
+    ],
+    "file": "portable/pitaya/standard.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fruit crown",
+    "pivot": "ground",
+    "preview": "previews/pitaya/standard.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a9d389d94828864293ebfcfe4e2f6409e557ef7e61251cf12dd69d6bce031626",
+    "sockets_m": {},
+    "source": "source/pitaya.py#standard",
+    "style": "stylized-low-poly",
+    "subcategory": "standard",
+    "tags": [
+      "draping",
+      "stems"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "tropical",
+      "farm"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pitaya.twin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.257,
+        0.0,
+        -0.081
+      ],
+      [
+        1.29841,
+        1.7468,
+        0.53334
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7965,
+          0
+        ],
+        "size": [
+          2.342,
+          1.593,
+          0.621
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin arms from Dragon Fruit Orchard",
+    "dimensions_m": [
+      2.55541,
+      1.7468,
+      0.61434
+    ],
+    "file": "portable/pitaya/twin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin arms",
+    "pivot": "ground",
+    "preview": "previews/pitaya/twin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "da6b664eb5b30aad004c3f20ed73b1503cb4e036145e085c9a48ed2b4bb368f1",
+    "sockets_m": {},
+    "source": "source/pitaya.py#twin",
+    "style": "stylized-low-poly",
+    "subcategory": "twin",
+    "tags": [
+      "braced",
+      "posts"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "tropical",
+      "farm"
+    ],
+    "triangles": 364,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -1,0 +1,458 @@
+{
+  "ironwrit.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2855
+      ],
+      [
+        1.5,
+        2.8195,
+        0.3355
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.172,
+          1.028,
+          0
+        ],
+        "size": [
+          0.656,
+          2.056,
+          0.532
+        ]
+      },
+      {
+        "center": [
+          1.172,
+          1.028,
+          0
+        ],
+        "size": [
+          0.656,
+          2.056,
+          0.532
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.421,
+          0
+        ],
+        "size": [
+          1.712,
+          0.731,
+          0.605
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Passage arch from Castle Prison Gallery",
+    "dimensions_m": [
+      3.0,
+      2.8195,
+      0.621
+    ],
+    "file": "portable/ironwrit/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Passage arch",
+    "pivot": "ground",
+    "preview": "previews/ironwrit/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b56d5772a8c86526028d8910c95fa8a7f5364ac8547d47aeb8e710eb4e089c2f",
+    "sockets_m": {},
+    "source": "source/ironwrit.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "stone",
+      "voussoirs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "castle",
+      "dungeon"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ironwrit.bars": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2855
+      ],
+      [
+        1.5,
+        2.8195,
+        0.2855
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.41,
+          0
+        ],
+        "size": [
+          3,
+          2.82,
+          0.555
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Locked grille from Castle Prison Gallery",
+    "dimensions_m": [
+      3.0,
+      2.8195,
+      0.571
+    ],
+    "file": "portable/ironwrit/bars.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Locked grille",
+    "pivot": "ground",
+    "preview": "previews/ironwrit/bars.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "51ecdabee35dd2464e56424860a3c09b6d49fbc3b90f67895e8ac58a9284cb0a",
+    "sockets_m": {},
+    "source": "source/ironwrit.py#bars",
+    "style": "stylized-low-poly",
+    "subcategory": "bars",
+    "tags": [
+      "iron",
+      "lock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "castle",
+      "dungeon"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ironwrit.chain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2855
+      ],
+      [
+        1.5,
+        2.8195,
+        0.4125
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.41,
+          0
+        ],
+        "size": [
+          3,
+          2.82,
+          0.587
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chain wall from Castle Prison Gallery",
+    "dimensions_m": [
+      3.0,
+      2.8195,
+      0.698
+    ],
+    "file": "portable/ironwrit/chain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chain wall",
+    "pivot": "ground",
+    "preview": "previews/ironwrit/chain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8d528de3edb27fbbddc45438e75ac017d8d743e2138f60cd4ea064c8d620b4ab",
+    "sockets_m": {},
+    "source": "source/ironwrit.py#chain",
+    "style": "stylized-low-poly",
+    "subcategory": "chain",
+    "tags": [
+      "iron",
+      "swags"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "castle",
+      "dungeon"
+    ],
+    "triangles": 648,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ironwrit.drain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.125,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.0625,
+          0
+        ],
+        "size": [
+          3,
+          0.125,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drain floor from Castle Prison Gallery",
+    "dimensions_m": [
+      3.0,
+      0.125,
+      3.0
+    ],
+    "file": "portable/ironwrit/drain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drain floor",
+    "pivot": "ground",
+    "preview": "previews/ironwrit/drain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "457f1cbec0f21fab319485435d61a9282b65a001af0424c1707be12827f2c08d",
+    "sockets_m": {},
+    "source": "source/ironwrit.py#drain",
+    "style": "stylized-low-poly",
+    "subcategory": "drain",
+    "tags": [
+      "grated",
+      "channel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "castle",
+      "dungeon"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ironwrit.partition": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.252
+      ],
+      [
+        1.5,
+        2.537,
+        0.252
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2685,
+          0
+        ],
+        "size": [
+          3,
+          2.537,
+          0.504
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Guard partition from Castle Prison Gallery",
+    "dimensions_m": [
+      3.0,
+      2.537,
+      0.504
+    ],
+    "file": "portable/ironwrit/partition.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Guard partition",
+    "pivot": "ground",
+    "preview": "previews/ironwrit/partition.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1e88e2fb68bec3c86cc55277cc3e29ade463dd9580902c6f69d8ddd53229fab2",
+    "sockets_m": {},
+    "source": "source/ironwrit.py#partition",
+    "style": "stylized-low-poly",
+    "subcategory": "partition",
+    "tags": [
+      "oak",
+      "pales"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "castle",
+      "dungeon"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ironwrit.window": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2855
+      ],
+      [
+        1.5,
+        2.8195,
+        0.2855
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.41,
+          0
+        ],
+        "size": [
+          3,
+          2.82,
+          0.555
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "High window from Castle Prison Gallery",
+    "dimensions_m": [
+      3.0,
+      2.8195,
+      0.571
+    ],
+    "file": "portable/ironwrit/window.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "High window",
+    "pivot": "ground",
+    "preview": "previews/ironwrit/window.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1806242c784059a7dbf1ae840ca807f02e0e12d23073f44a981c8a49a3c1ff50",
+    "sockets_m": {},
+    "source": "source/ironwrit.py#window",
+    "style": "stylized-low-poly",
+    "subcategory": "window",
+    "tags": [
+      "five",
+      "bars"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "castle",
+      "dungeon"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

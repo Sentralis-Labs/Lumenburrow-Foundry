@@ -352,3 +352,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Voxel Ice Palace | source/rimehall.py, source/mesh.py | Original AI-assisted voxel palace arches, tower, inlay and ice walls. No external art. |
 | Voxel Frost Court Furniture | source/frostseat.py, source/mesh.py | Original AI-assisted voxel ice seating, frozen fountain and ceremonial furniture. No external art. |
 | Frost Court Sprites | source/icespell.py | Original AI-assisted frost court pixel art. The pulse loop extends the spell and the atlas combines individual sprites. |
+| Dragon Fruit Orchard | source/pitaya.py, source/mesh.py | Original AI-assisted trained fruiting cacti, aerial roots, flower, tub and support. No external art. |
+| Night Pollination Equipment | source/moonbrush.py, source/mesh.py | Original AI-assisted pollen storage, platform, lighting and garden tools. No external art. |
+| Dragon Fruit Harvest Sprites | source/pitayapick.py | Original AI-assisted orchard pixel art. The night loop extends the flower and the atlas combines individual sprites. |
+| Castle Prison Gallery | source/ironwrit.py, source/mesh.py | Original AI-assisted castle cell walls, grilles, stone arch and drain. No external art. |
+| Gaoler Station Furnishings | source/gaolpost.py, source/mesh.py | Original AI-assisted gaoler furnishings, key board and cell equipment. No external art. |
+| Prison Escape Sprites | source/wardkey.py | Original AI-assisted castle prison pixel art. The unlock loop extends the lock and the atlas combines individual sprites. |
