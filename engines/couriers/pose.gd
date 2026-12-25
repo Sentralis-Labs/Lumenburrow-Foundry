@@ -35,7 +35,10 @@ func check():
                     var delta=hand.origin-parcel
                     var phase=fposmod(i/32.0 + (0.5 if s=="R" else 0.0),1.0)
                     var lift=0.095*pow(sin(TAU*phase),2) if clip=="walk" and phase>0.5 else 0.0
-                    if abs(shoe.origin.y-0.12-lift)>0.003 or shoe.basis.y.dot(Vector3.UP)<0.999 or abs(abs(delta.x)-0.257)>0.001 or abs(delta.z+0.026)>0.001 or abs(delta.y+0.005)>0.001:
+                    var stride=0.0
+                    if clip=="walk":
+                        stride=0.167-0.668*phase if phase<=0.5 else -0.167*cos(TAU*(phase-0.5))
+                    if abs(shoe.origin.z-stride)>0.003 or abs(shoe.origin.y-0.12-lift)>0.003 or shoe.basis.y.dot(Vector3.UP)<0.999 or abs(abs(delta.x)-0.257)>0.001 or abs(delta.z+0.026)>0.001 or abs(delta.y+0.005)>0.001:
                         print("Fitting mismatch ",slug,clip,i,s,shoe.origin,delta)
                         quit(5)
                         return

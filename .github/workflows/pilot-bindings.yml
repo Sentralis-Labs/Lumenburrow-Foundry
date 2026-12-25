@@ -57,7 +57,24 @@ jobs:
           assert len(seen)==8
           path=root/'couriers-v0.1.0-contact-sheet.png'
           sheet.quantize(colors=240,dither=Image.Dither.NONE).save(path,optimize=True)
+          from tools.review_png import compact
+          path.write_bytes(compact(path.read_bytes()))
           data=base64.b64encode(path.read_bytes()).decode()
           for i in range(0,len(data),6000):
               print('REVIEW',data[i:i+6000])
           PY
+      - name: Check and package the two animated models
+        run: |
+          export PYTHONPATH="$RUNNER_TEMP/imaging"
+          python3 -m tools.pack_courier_pilot
+          python3 -c 'from tools.review_png import check; check("build/couriers/couriers-v0.1.0-contact-sheet.png")'
+          (cd build/couriers && sha256sum -c *.sha256)
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: couriers-pilot-v0.1.0-${{ github.run_id }}
+          path: |
+            build/couriers/*.zip
+            build/couriers/*.sha256
+            build/couriers/*.png
+          retention-days: 3
+          if-no-files-found: error
