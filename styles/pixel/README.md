@@ -93,6 +93,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Manuscript Illumination Icons](../../showcase/goldleaf-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/goldleaf) | [Guide](../../docs/GOLDLEAF.md) |
 | [Marble Carving Tool Icons](../../showcase/chiselcut-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/chiselcut) | [Guide](../../docs/CHISELCUT.md) |
 | [Mosaic Workshop Sprites](../../showcase/tessera-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tessera) | [Guide](../../docs/TESSERA.md) |
+| [Royal Mint Sprites](../../showcase/mintmark-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mintmark) | [Guide](../../docs/MINTMARK.md) |
 | [Silk Production Sprites](../../showcase/loomvale-v0.1.0-contact-sheet.png) | [Sprites](../../portable/loomvale) | [Guide](../../docs/LOOMVALE.md) |
 | [Stained Glass Workshop Sprites](../../showcase/leadvine-v0.1.0-contact-sheet.png) | [Sprites](../../portable/leadvine) | [Guide](../../docs/LEADVINE.md) |
 | [Village Tailor Sprites](../../showcase/thimbleway-v0.1.0-contact-sheet.png) | [Sprites](../../portable/thimbleway) | [Guide](../../docs/THIMBLEWAY.md) |
@@ -135,6 +136,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | --- | --- | --- |
 | [Cacao Harvest Sprites](../../showcase/podrake-v0.1.0-contact-sheet.png) | [Sprites](../../portable/podrake) | [Guide](../../docs/PODRAKE.md) |
 | [Chestnut Harvest Sprites](../../showcase/burrgold-v0.1.0-contact-sheet.png) | [Sprites](../../portable/burrgold) | [Guide](../../docs/BURRGOLD.md) |
+| [Coffee Season Sprites](../../showcase/roastday-v0.1.0-contact-sheet.png) | [Sprites](../../portable/roastday) | [Guide](../../docs/ROASTDAY.md) |
 | [Cranberry Harvest Sprites](../../showcase/blushbog-v0.1.0-contact-sheet.png) | [Sprites](../../portable/blushbog) | [Guide](../../docs/BLUSHBOG.md) |
 | [Crop Growth Animations](../../showcase/hoprise-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hoprise) | [Guide](../../docs/HOPRISE.md) |
 | [Dragon Fruit Harvest Sprites](../../showcase/pitayapick-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pitayapick) | [Guide](../../docs/PITAYAPICK.md) |

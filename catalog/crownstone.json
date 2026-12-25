@@ -1,0 +1,458 @@
+{
+  "crownstone.corner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.416,
+        0.0,
+        -0.4065
+      ],
+      [
+        0.416,
+        3.2,
+        0.4065
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.6,
+          0
+        ],
+        "size": [
+          0.713,
+          3.2,
+          0.639
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hall pier from Medieval Royal Mint Hall",
+    "dimensions_m": [
+      0.832,
+      3.2,
+      0.813
+    ],
+    "file": "portable/crownstone/corner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hall pier",
+    "pivot": "ground",
+    "preview": "previews/crownstone/corner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "03b13c805cbbefc3f66be4f87508e79ff1d5d5675fa3bc242b0fa6e50871ad1d",
+    "sockets_m": {},
+    "source": "source/crownstone.py#corner",
+    "style": "stylized-low-poly",
+    "subcategory": "corner",
+    "tags": [
+      "coin",
+      "crest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "mint",
+      "trade"
+    ],
+    "triangles": 188,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crownstone.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2685
+      ],
+      [
+        1.5,
+        3.2,
+        0.358
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.19,
+          1.6,
+          0
+        ],
+        "size": [
+          0.62,
+          3.2,
+          0.54
+        ]
+      },
+      {
+        "center": [
+          1.19,
+          1.6,
+          0
+        ],
+        "size": [
+          0.62,
+          3.2,
+          0.54
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.763,
+          0
+        ],
+        "size": [
+          1.775,
+          0.874,
+          0.451
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Coin hall portal from Medieval Royal Mint Hall",
+    "dimensions_m": [
+      3.0,
+      3.2,
+      0.6265
+    ],
+    "file": "portable/crownstone/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Coin hall portal",
+    "pivot": "ground",
+    "preview": "previews/crownstone/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "453b13543e38a06de36893c5fa078321619e6ee67ee75c0885e8ed72f00cb3b1",
+    "sockets_m": {},
+    "source": "source/crownstone.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "oak",
+      "braces"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "mint",
+      "trade"
+    ],
+    "triangles": 364,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crownstone.pane": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.3405
+      ],
+      [
+        1.5,
+        3.2,
+        0.3405
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.6,
+          0
+        ],
+        "size": [
+          3,
+          3.2,
+          0.53
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Clerestory from Medieval Royal Mint Hall",
+    "dimensions_m": [
+      3.0,
+      3.2,
+      0.681
+    ],
+    "file": "portable/crownstone/pane.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Clerestory",
+    "pivot": "ground",
+    "preview": "previews/crownstone/pane.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "47eec97b791b165b7123a5ea81b9e758e603fa4f6fa9c1f4c98f2272b291e012",
+    "sockets_m": {},
+    "source": "source/crownstone.py#pane",
+    "style": "stylized-low-poly",
+    "subcategory": "pane",
+    "tags": [
+      "gilt",
+      "window"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "mint",
+      "trade"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crownstone.vault": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2685
+      ],
+      [
+        1.5,
+        3.2,
+        0.4405
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.6,
+          0
+        ],
+        "size": [
+          3,
+          3.2,
+          0.646
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Treasury door from Medieval Royal Mint Hall",
+    "dimensions_m": [
+      3.0,
+      3.2,
+      0.709
+    ],
+    "file": "portable/crownstone/vault.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Treasury door",
+    "pivot": "ground",
+    "preview": "previews/crownstone/vault.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4fcb4def52c8493c6b3240663ad0136b2e8ff26188633aa8d276fc370507e39b",
+    "sockets_m": {},
+    "source": "source/crownstone.py#vault",
+    "style": "stylized-low-poly",
+    "subcategory": "vault",
+    "tags": [
+      "barred",
+      "oak"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "mint",
+      "trade"
+    ],
+    "triangles": 632,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crownstone.wall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2255
+      ],
+      [
+        1.5,
+        3.2,
+        0.2715
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.6,
+          0
+        ],
+        "size": [
+          3,
+          3.2,
+          0.452
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bonded wall from Medieval Royal Mint Hall",
+    "dimensions_m": [
+      3.0,
+      3.2,
+      0.497
+    ],
+    "file": "portable/crownstone/wall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bonded wall",
+    "pivot": "ground",
+    "preview": "previews/crownstone/wall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cf91d9107c003bd704ee8174f4e5f1b9d6c5bd1c014e20fc3a1944ec3b297bab",
+    "sockets_m": {},
+    "source": "source/crownstone.py#wall",
+    "style": "stylized-low-poly",
+    "subcategory": "wall",
+    "tags": [
+      "ashlar",
+      "courses"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "mint",
+      "trade"
+    ],
+    "triangles": 468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "crownstone.wicket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.288
+      ],
+      [
+        1.5,
+        3.2,
+        0.564
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.6,
+          0
+        ],
+        "size": [
+          3,
+          3.2,
+          0.614
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cashier grille from Medieval Royal Mint Hall",
+    "dimensions_m": [
+      3.0,
+      3.2,
+      0.852
+    ],
+    "file": "portable/crownstone/wicket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cashier grille",
+    "pivot": "ground",
+    "preview": "previews/crownstone/wicket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6cb3914480f671a8ece4b868732acd042933b5d35fc4d7094d6b6b7d6fe5d171",
+    "sockets_m": {},
+    "source": "source/crownstone.py#wicket",
+    "style": "stylized-low-poly",
+    "subcategory": "wicket",
+    "tags": [
+      "payment",
+      "opening"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "mint",
+      "trade"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

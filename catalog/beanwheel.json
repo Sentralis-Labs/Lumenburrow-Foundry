@@ -1,0 +1,434 @@
+{
+  "beanwheel.bed": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3355,
+        0.0,
+        -0.687
+      ],
+      [
+        1.3355,
+        1.078,
+        0.687
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.537,
+          0
+        ],
+        "size": [
+          2.67,
+          1.074,
+          1.351
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Raised drying bed from Coffee Processing and Roasting",
+    "dimensions_m": [
+      2.671,
+      1.078,
+      1.374
+    ],
+    "file": "portable/beanwheel/bed.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Raised drying bed",
+    "pivot": "ground",
+    "preview": "previews/beanwheel/bed.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9f9b7f1bbf825f71f7184fd28e07c7fff15f1f3c2bf6ca83352c5fabc09ee04b",
+    "sockets_m": {},
+    "source": "source/beanwheel.py#bed",
+    "style": "stylized-low-poly",
+    "subcategory": "bed",
+    "tags": [
+      "parchment",
+      "coffee"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coffee",
+      "highland",
+      "farm"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "beanwheel.channel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.712,
+        0.0,
+        -0.489
+      ],
+      [
+        1.712,
+        0.6085,
+        0.489
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.297,
+          0
+        ],
+        "size": [
+          3.414,
+          0.594,
+          0.927
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wash channel from Coffee Processing and Roasting",
+    "dimensions_m": [
+      3.424,
+      0.6085,
+      0.978
+    ],
+    "file": "portable/beanwheel/channel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wash channel",
+    "pivot": "ground",
+    "preview": "previews/beanwheel/channel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "89a3b2ea59d53d1d5743c16c4e125b066a31d2787faf5b661102795b4f0d61a5",
+    "sockets_m": {},
+    "source": "source/beanwheel.py#channel",
+    "style": "stylized-low-poly",
+    "subcategory": "channel",
+    "tags": [
+      "water",
+      "baffles"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coffee",
+      "highland",
+      "farm"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "beanwheel.cooler": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.807,
+        0,
+        -0.807
+      ],
+      [
+        0.807,
+        1.224,
+        0.807
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.494,
+          0
+        ],
+        "size": [
+          1.533,
+          0.988,
+          1.544
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cooling pan from Coffee Processing and Roasting",
+    "dimensions_m": [
+      1.614,
+      1.224,
+      1.614
+    ],
+    "file": "portable/beanwheel/cooler.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cooling pan",
+    "pivot": "ground",
+    "preview": "previews/beanwheel/cooler.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "83d64b23051e1ef34b16d984a8df044e1174ebb71ed68ffaa0d554153fbda87e",
+    "sockets_m": {},
+    "source": "source/beanwheel.py#cooler",
+    "style": "stylized-low-poly",
+    "subcategory": "cooler",
+    "tags": [
+      "paddle",
+      "arms"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coffee",
+      "highland",
+      "farm"
+    ],
+    "triangles": 248,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "beanwheel.drum": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.644,
+        0.0,
+        -0.762
+      ],
+      [
+        0.644,
+        1.898,
+        0.849
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.728,
+          0
+        ],
+        "size": [
+          1.294,
+          1.456,
+          1.466
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drum roaster from Coffee Processing and Roasting",
+    "dimensions_m": [
+      1.288,
+      1.898,
+      1.611
+    ],
+    "file": "portable/beanwheel/drum.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drum roaster",
+    "pivot": "ground",
+    "preview": "previews/beanwheel/drum.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3f16cf684a2f6de0b076f55e1db6eb84665f703e9b247ac645467751cfede93f",
+    "sockets_m": {},
+    "source": "source/beanwheel.py#drum",
+    "style": "stylized-low-poly",
+    "subcategory": "drum",
+    "tags": [
+      "feed",
+      "funnel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coffee",
+      "highland",
+      "farm"
+    ],
+    "triangles": 316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "beanwheel.mill": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.359,
+        0.0,
+        -0.359
+      ],
+      [
+        0.535,
+        1.417,
+        0.441
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.527,
+          0
+        ],
+        "size": [
+          0.677,
+          1.054,
+          0.632
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Counter grinder from Coffee Processing and Roasting",
+    "dimensions_m": [
+      0.894,
+      1.417,
+      0.8
+    ],
+    "file": "portable/beanwheel/mill.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Counter grinder",
+    "pivot": "ground",
+    "preview": "previews/beanwheel/mill.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "32a2f257ded0fc119078e58351690fc606594ce0fb2fea408d0b0fdde748cdd3",
+    "sockets_m": {},
+    "source": "source/beanwheel.py#mill",
+    "style": "stylized-low-poly",
+    "subcategory": "mill",
+    "tags": [
+      "hand",
+      "crank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coffee",
+      "highland",
+      "farm"
+    ],
+    "triangles": 176,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "beanwheel.pulper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.62,
+        0.0,
+        -0.434
+      ],
+      [
+        0.858,
+        1.4915,
+        0.777
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.73,
+          0
+        ],
+        "size": [
+          1.28,
+          1.46,
+          0.814
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hand pulper from Coffee Processing and Roasting",
+    "dimensions_m": [
+      1.478,
+      1.4915,
+      1.211
+    ],
+    "file": "portable/beanwheel/pulper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hand pulper",
+    "pivot": "ground",
+    "preview": "previews/beanwheel/pulper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ddc06abcfb2b6843baeebd36c0531441ea176b3db58adf177b9421130b2f0aef",
+    "sockets_m": {},
+    "source": "source/beanwheel.py#pulper",
+    "style": "stylized-low-poly",
+    "subcategory": "pulper",
+    "tags": [
+      "cherry",
+      "hopper"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "coffee",
+      "highland",
+      "farm"
+    ],
+    "triangles": 164,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

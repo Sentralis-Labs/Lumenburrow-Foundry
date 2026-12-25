@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Added a medieval mint hall, assay equipment and sprites with an animated hammer.
+
+- Added a highland coffee garden, processing equipment and coffee sprites with a turning drum.
+
 - Added an autumn maple grove, tasting fair and sprites with a falling samara.
 
 - Added a dog agility course, trial station and sprites with a running dog.

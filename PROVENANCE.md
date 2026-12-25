@@ -367,3 +367,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Autumn Maple Sugar Bush | source/sapgrove.py, source/mesh.py | Original AI-assisted autumn forest, maple seeds, nurse log and foliage. No external art. |
 | Maple Tasting Fair | source/boilhouse.py, source/mesh.py | Original AI-assisted maple tasting pavilion, serving props and fixtures. No external art. |
 | Maple Festival Sprites | source/sapsong.py | Original AI-assisted maple fair pixel art. The fall loop extends the samara and the atlas combines individual sprites. |
+| Highland Coffee Garden | source/cherryslope.py, source/mesh.py | Original AI-assisted coffee plants, flower, nursery stock and shade frame. No external art. |
+| Coffee Processing and Roasting | source/beanwheel.py, source/mesh.py | Original AI-assisted wet mill, drying equipment, drum roaster and grinder. No external art. |
+| Coffee Season Sprites | source/roastday.py | Original AI-assisted coffee harvest pixel art. The turn loop extends the drum and the atlas combines individual sprites. |
+| Medieval Royal Mint Hall | source/crownstone.py, source/mesh.py | Original AI-assisted modular stone hall, grille, passage and vault front. No external art. |
+| Coin Striking and Assay Equipment | source/diescale.py, source/mesh.py | Original AI-assisted strike station, dies, balance and counting equipment. No external art. |
+| Royal Mint Sprites | source/mintmark.py | Original AI-assisted minting pixel art. The striking loop extends the hammer and the atlas combines individual sprites. |

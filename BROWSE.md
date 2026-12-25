@@ -7,12 +7,12 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
 | [Animals and characters](#animals-and-characters) | [21](#animals-and-characters-3d) | [26](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [71](#architecture-and-interiors-3d) | [9](#architecture-and-interiors-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [72](#architecture-and-interiors-3d) | [9](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [20](#castles-and-military-camps-3d) | [4](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [30](#caves-and-mining-3d) | [6](#caves-and-mining-2d) |
-| [Crafts and workshops](#crafts-and-workshops) | [60](#crafts-and-workshops-3d) | [13](#crafts-and-workshops-2d) |
+| [Crafts and workshops](#crafts-and-workshops) | [61](#crafts-and-workshops-3d) | [14](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [56](#fantasy-and-magic-3d) | [23](#fantasy-and-magic-2d) |
-| [Farms and food production](#farms-and-food-production) | [77](#farms-and-food-production-3d) | [22](#farms-and-food-production-2d) |
+| [Farms and food production](#farms-and-food-production) | [79](#farms-and-food-production-3d) | [23](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [34](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [35](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [23](#music-and-festivals-3d) | [4](#music-and-festivals-2d) |
@@ -133,6 +133,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Lock Keeper Furnishings](showcase/watchroom-v0.1.0-contact-sheet.png) | [Models](portable/watchroom) | [Guide](docs/WATCHROOM.md) |
 | [Marsh Hut and Walkways](showcase/reedbend-v0.1.0-contact-sheet.png) | [Models](portable/reedbend) | [Guide](docs/REEDBEND.md) |
 | [Medieval Attic Structure](showcase/beambay-v0.1.0-contact-sheet.png) | [Models](portable/beambay) | [Guide](docs/BEAMBAY.md) |
+| [Medieval Royal Mint Hall](showcase/crownstone-v0.1.0-contact-sheet.png) | [Models](portable/crownstone) | [Guide](docs/CROWNSTONE.md) |
 | [Medieval Steam Bathhouse](showcase/mintwell-v0.1.0-contact-sheet.png) | [Models](portable/mintwell) | [Guide](docs/MINTWELL.md) |
 | [Medieval Townhouse Loft](showcase/beamcroft-v0.1.0-contact-sheet.png) | [Models](portable/beamcroft) | [Guide](docs/BEAMCROFT.md) |
 | [Medieval Washhouse and Soap Equipment](showcase/brooklinen-v0.1.0-contact-sheet.png) | [Models](portable/brooklinen) | [Guide](docs/BROOKLINEN.md) |
@@ -309,6 +310,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cartography Studio](showcase/meridian-v0.1.0-contact-sheet.png) | [Models](portable/meridian) | [Guide](docs/MERIDIAN.md) |
 | [Charcoal Making Tools](showcase/embercopse-v0.1.0-contact-sheet.png) | [Models](portable/embercopse) | [Guide](docs/EMBERCOPSE.md) |
 | [Clothing Alterations Studio](showcase/pinlane-v0.1.0-contact-sheet.png) | [Models](portable/pinlane) | [Guide](docs/PINLANE.md) |
+| [Coin Striking and Assay Equipment](showcase/diescale-v0.1.0-contact-sheet.png) | [Models](portable/diescale) | [Guide](docs/DIESCALE.md) |
 | [Felt Hat Workshop](showcase/quillcap-v0.1.0-contact-sheet.png) | [Models](portable/quillcap) | [Guide](docs/QUILLCAP.md) |
 | [Gem Cutting Workshop](showcase/cutglow-v0.1.0-contact-sheet.png) | [Models](portable/cutglow) | [Guide](docs/CUTGLOW.md) |
 | [Glassblower Workshop and Displays](showcase/fluxhill-v0.1.0-contact-sheet.png) | [Models](portable/fluxhill) | [Guide](docs/FLUXHILL.md) |
@@ -377,6 +379,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Manuscript Illumination Icons](showcase/goldleaf-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/goldleaf) | [Guide](docs/GOLDLEAF.md) |
 | [Marble Carving Tool Icons](showcase/chiselcut-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/chiselcut) | [Guide](docs/CHISELCUT.md) |
 | [Mosaic Workshop Sprites](showcase/tessera-v0.1.0-contact-sheet.png) | [Sprites](portable/tessera) | [Guide](docs/TESSERA.md) |
+| [Royal Mint Sprites](showcase/mintmark-v0.1.0-contact-sheet.png) | [Sprites](portable/mintmark) | [Guide](docs/MINTMARK.md) |
 | [Silk Production Sprites](showcase/loomvale-v0.1.0-contact-sheet.png) | [Sprites](portable/loomvale) | [Guide](docs/LOOMVALE.md) |
 | [Stained Glass Workshop Sprites](showcase/leadvine-v0.1.0-contact-sheet.png) | [Sprites](portable/leadvine) | [Guide](docs/LEADVINE.md) |
 | [Village Tailor Sprites](showcase/thimbleway-v0.1.0-contact-sheet.png) | [Sprites](portable/thimbleway) | [Guide](docs/THIMBLEWAY.md) |
@@ -506,6 +509,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Citrus Orchard](showcase/goldrind-v0.1.0-contact-sheet.png) | [Models](portable/goldrind) | [Guide](docs/GOLDRIND.md) |
 | [Coastal Orchard Irrigation](showcase/brinepear-v0.1.0-contact-sheet.png) | [Models](portable/brinepear) | [Guide](docs/BRINEPEAR.md) |
 | [Coastal Salt Ponds](showcase/brinefold-v0.1.0-contact-sheet.png) | [Models](portable/brinefold) | [Guide](docs/BRINEFOLD.md) |
+| [Coffee Processing and Roasting](showcase/beanwheel-v0.1.0-contact-sheet.png) | [Models](portable/beanwheel) | [Guide](docs/BEANWHEEL.md) |
 | [Cranberry Harvest Beds](showcase/rubyfen-v0.1.0-contact-sheet.png) | [Models](portable/rubyfen) | [Guide](docs/RUBYFEN.md) |
 | [Cranberry Packing Shed](showcase/crimsoncrate-v0.1.0-contact-sheet.png) | [Models](portable/crimsoncrate) | [Guide](docs/CRIMSONCRATE.md) |
 | [Dairy Shed Furniture](showcase/butterfold-v0.1.0-contact-sheet.png) | [Models](portable/butterfold) | [Guide](docs/BUTTERFOLD.md) |
@@ -522,6 +526,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Grain Mill and Sails](showcase/oatwatch-v0.1.0-contact-sheet.png) | [Models](portable/oatwatch) | [Guide](docs/OATWATCH.md) |
 | [Grain Storage Equipment](showcase/chafford-v0.1.0-contact-sheet.png) | [Models](portable/chafford) | [Guide](docs/CHAFFORD.md) |
 | [Grain Threshing Yard](showcase/oatsway-v0.1.0-contact-sheet.png) | [Models](portable/oatsway) | [Guide](docs/OATSWAY.md) |
+| [Highland Coffee Garden](showcase/cherryslope-v0.1.0-contact-sheet.png) | [Models](portable/cherryslope) | [Guide](docs/CHERRYSLOPE.md) |
 | [Honey Harvest Equipment](showcase/goldskein-v0.1.0-contact-sheet.png) | [Models](portable/goldskein) | [Guide](docs/GOLDSKEIN.md) |
 | [Hop Drying Barn](showcase/hopgarth-v0.1.0-contact-sheet.png) | [Models](portable/hopgarth) | [Guide](docs/HOPGARTH.md) |
 | [Hop Farm and Drying Kiln](showcase/binehill-v0.1.0-contact-sheet.png) | [Models](portable/binehill) | [Guide](docs/BINEHILL.md) |
@@ -578,6 +583,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | --- | --- | --- |
 | [Cacao Harvest Sprites](showcase/podrake-v0.1.0-contact-sheet.png) | [Sprites](portable/podrake) | [Guide](docs/PODRAKE.md) |
 | [Chestnut Harvest Sprites](showcase/burrgold-v0.1.0-contact-sheet.png) | [Sprites](portable/burrgold) | [Guide](docs/BURRGOLD.md) |
+| [Coffee Season Sprites](showcase/roastday-v0.1.0-contact-sheet.png) | [Sprites](portable/roastday) | [Guide](docs/ROASTDAY.md) |
 | [Cranberry Harvest Sprites](showcase/blushbog-v0.1.0-contact-sheet.png) | [Sprites](portable/blushbog) | [Guide](docs/BLUSHBOG.md) |
 | [Crop Growth Animations](showcase/hoprise-v0.1.0-contact-sheet.png) | [Sprites](portable/hoprise) | [Guide](docs/HOPRISE.md) |
 | [Dragon Fruit Harvest Sprites](showcase/pitayapick-v0.1.0-contact-sheet.png) | [Sprites](portable/pitayapick) | [Guide](docs/PITAYAPICK.md) |

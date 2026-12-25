@@ -348,7 +348,13 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Coastal Trade Flags and Emblems](showcase/pennquay-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pennquay) · [Godot render](previews/pennquay/pennquay-v0.1.0-showcase.png) · [Setup](docs/PENNQUAY.md)
 
+[Coffee Processing and Roasting](showcase/beanwheel-v0.1.0-contact-sheet.png) · [Models](portable/beanwheel) · [Demo](previews/beanwheel/beanwheel-v0.1.0-preview.png) · [Guide](docs/BEANWHEEL.md)
+
+[Coffee Season Sprites](showcase/roastday-v0.1.0-contact-sheet.png) · [Sprites](portable/roastday) · [Godot render](previews/roastday/roastday-v0.1.0-showcase.png) · [Setup](docs/ROASTDAY.md)
+
 [Coin Laundry and Linen Carts](showcase/foamline-v0.1.0-contact-sheet.png) · [Models](portable/foamline) · [Demo](previews/foamline/foamline-v0.1.0-preview.png) · [Guide](docs/FOAMLINE.md)
+
+[Coin Striking and Assay Equipment](showcase/diescale-v0.1.0-contact-sheet.png) · [Models](portable/diescale) · [Demo](previews/diescale/diescale-v0.1.0-preview.png) · [Guide](docs/DIESCALE.md)
 
 [Cold Water Kelp Forest](showcase/goldcurrent-v0.1.0-contact-sheet.png) · [Models](portable/goldcurrent) · [Demo](previews/goldcurrent/goldcurrent-v0.1.0-preview.png) · [Guide](docs/GOLDCURRENT.md)
 
@@ -708,6 +714,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Herbalist Shopfront](showcase/hyssopgate-v0.1.0-contact-sheet.png) · [Models](portable/hyssopgate) · [Demo](previews/hyssopgate/hyssopgate-v0.1.0-preview.png) · [Guide](docs/HYSSOPGATE.md)
 
+[Highland Coffee Garden](showcase/cherryslope-v0.1.0-contact-sheet.png) · [Models](portable/cherryslope) · [Demo](previews/cherryslope/cherryslope-v0.1.0-preview.png) · [Guide](docs/CHERRYSLOPE.md)
+
 [Hillside Caravan Tents](showcase/hearthstride-v0.1.0-contact-sheet.png) · [Models](portable/hearthstride) · [Demo](previews/hearthstride/hearthstride-v0.1.0-preview.png) · [Guide](docs/HEARTHSTRIDE.md)
 
 [Hillside Cottage Kitchen](showcase/nookettle-v0.1.0-contact-sheet.png) · [Models](portable/nookettle) · [Demo](previews/nookettle/nookettle-v0.1.0-preview.png) · [Guide](docs/NOOKETTLE.md)
@@ -901,6 +909,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Medieval Market Props](previews/market.png) · [Models and guide](docs/CINDERFAIR.md) · [Catalog](catalog/assets.json)
 
 [Medieval Masonry Sprites](showcase/ashhoist-v0.1.0-contact-sheet.png) · [Sprites](portable/ashhoist) · [Godot render](previews/ashhoist/ashhoist-v0.1.0-showcase.png) · [Setup](docs/ASHHOIST.md)
+
+[Medieval Royal Mint Hall](showcase/crownstone-v0.1.0-contact-sheet.png) · [Models](portable/crownstone) · [Demo](previews/crownstone/crownstone-v0.1.0-preview.png) · [Guide](docs/CROWNSTONE.md)
 
 [Medieval Siege Camp](showcase/rookfield-v0.1.0-contact-sheet.png) · [Models](portable/rookfield) · [Demo](previews/rookfield/rookfield-v0.1.0-preview.png) · [Guide](docs/ROOKFIELD.md)
 
@@ -1295,6 +1305,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Royal Chariot Workshop](showcase/reinwake-v0.1.0-contact-sheet.png) · [Models](portable/reinwake) · [Demo](previews/reinwake/reinwake-v0.1.0-preview.png) · [Guide](docs/REINWAKE.md)
 
 [Royal Jeweler’s Workshop](showcase/gemwright-v0.1.0-contact-sheet.png) · [Models](portable/gemwright) · [Demo](previews/gemwright/gemwright-v0.1.0-preview.png) · [Guide](docs/GEMWRIGHT.md)
+
+[Royal Mint Sprites](showcase/mintmark-v0.1.0-contact-sheet.png) · [Sprites](portable/mintmark) · [Godot render](previews/mintmark/mintmark-v0.1.0-showcase.png) · [Setup](docs/MINTMARK.md)
 
 [Ruined Aqueduct](showcase/vaultwater-v0.1.0-contact-sheet.png) · [Models](portable/vaultwater) · [Demo](previews/vaultwater/vaultwater-v0.1.0-preview.png) · [Guide](docs/VAULTWATER.md)
 

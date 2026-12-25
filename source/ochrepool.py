@@ -46,7 +46,7 @@ def cracked():
             if abs(i)+abs(j)>3:continue
             x,y=.578*i+.289*(j%2),.501*j
             h=.077+.048*cos(i*3+j)
-            loft([[(x+r*sin(k*pi/3)+.063*sin((y+.334*cos(k*pi/3))*5.3),y+r*cos(k*pi/3)+.051*sin((x+.334*sin(k*pi/3))*4.5),z) for k in range(6)] for r,z in [(.317,0),(.302,h),(.278,h+.033)]],18+int((i+2*j)%4==0))
+            loft([[(x+r*sin(k*pi/3)+.063*sin((y+.334*cos(k*pi/3))*5.3),y+r*cos(k*pi/3)+.051*sin((x+.334*sin(k*pi/3))*4.5),z) for k in range(6)] for r,z in [(.317,0),(.302,h),(.278,h+.033)]][::-1],18+int((i+2*j)%4==0))
 
 
 def colony():
