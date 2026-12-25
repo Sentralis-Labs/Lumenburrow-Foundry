@@ -57,7 +57,8 @@ jobs:
               if fn in (m.paint,m.apron):
                   assert abs(max(a.bounds[2][1] for a in p)-m.deck)<.00001
           print("Verified rim height, connected geometry, level sidelines and entrance clearance")
-          PY      - name: Inspect attachments and export public review candidates
+          PY
+      - name: Inspect attachments and export public review candidates
         run: |
           PYTHONPATH="$RUNNER_TEMP/imaging" python3 - <<'PY'
           import base64
