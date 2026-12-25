@@ -27,14 +27,14 @@ for index, name in enumerate(["gate","taxi","hatch","van","pickup","roadster","w
         draw.ellipse((x,y,x+w-1,y+h-1),fill=c)
     steel,road,glass,blue,white="#8297a0","#252c46","#83dbf0","#3655a4","#fffffb"
     def lift(f):
-        rect(4,17,7,11,road)
-        rect(5,18,5,6,sun)
-        y=[19,16,10,6,4,5,9,15][f]
-        x=[27,26,24,20,13,16,22,26][f]
-        line([(7,19),(x,y)],red,4)
+        rect(4,20,7,8,road)
+        rect(5,21,5,6,sun)
+        y=[23,18,12,7,4,6,10,16][f]
+        x=[26,25,23,17,9,15,21,25][f]
+        line([(7,23),(x,y)],red,4)
         for j in (2,4,6):
-            oval(6+(x-7)*j//7,18+(y-19)*j//7,3,3,white)
-        oval(5,17,5,5,steel)
+            oval(6+(x-7)*j//7,22+(y-23)*j//7,3,3,white)
+        oval(5,21,5,5,steel)
     def car(c):
         rect(3,15,26,7,c)
         for x in (6,20):
