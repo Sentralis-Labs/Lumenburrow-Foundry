@@ -1,4 +1,6 @@
-# Emberseed · 0.1.0
+# Medieval Spice Market · 0.1.0
+
+<a name="emberseed--010"></a>
 
 [Contact sheet](../showcase/emberseed-v0.1.0-contact-sheet.png) · [Demo](../previews/emberseed/emberseed-v0.1.0-preview.png) · [Catalog](../catalog/emberseed.json) · [Recipe](../source/emberseed.py)
 

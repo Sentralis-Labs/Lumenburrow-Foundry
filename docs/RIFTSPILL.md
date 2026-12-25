@@ -1,4 +1,6 @@
-# Riftspill · 0.1.0
+# Lava Channel Tiles · 0.1.0
+
+<a name="riftspill--010"></a>
 
 [Contact sheet](../showcase/riftspill-v0.1.0-contact-sheet.png) · [Godot lava demo](../previews/riftspill/riftspill-v0.1.0-showcase.png) · [Catalog](../catalog/riftspill.json) · [Recipe](../source/riftspill.py)
 

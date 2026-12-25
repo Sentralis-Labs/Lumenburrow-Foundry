@@ -1,4 +1,6 @@
-# Bitewood · 0.1.0
+# Living Furniture Mimics · 0.1.0
+
+<a name="bitewood--010"></a>
 
 [Contact sheet](../showcase/bitewood-v0.1.0-contact-sheet.png) · [Demo](../previews/bitewood/bitewood-v0.1.0-preview.png) · [Catalog](../catalog/bitewood.json) · [Recipe](../source/bitewood.py)
 

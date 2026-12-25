@@ -1,4 +1,6 @@
-# Finwax · 0.1.0
+# Longboard Rental Shop · 0.1.0
+
+<a name="finwax--010"></a>
 
 [Contact sheet](../showcase/finwax-v0.1.0-contact-sheet.png) · [Demo](../previews/finwax/finwax-v0.1.0-preview.png) · [Catalog](../catalog/finwax.json) · [Recipe](../source/finwax.py)
 

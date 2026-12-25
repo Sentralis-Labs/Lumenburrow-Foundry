@@ -1,4 +1,6 @@
-# Cloudmedusa · 0.1.0
+# Flying Jellyfish Ferry · 0.1.0
+
+<a name="cloudmedusa--010"></a>
 
 [Contact sheet](../showcase/cloudmedusa-v0.1.0-contact-sheet.png) · [Demo](../previews/cloudmedusa/cloudmedusa-v0.1.0-preview.png) · [Catalog](../catalog/cloudmedusa.json) · [Recipe](../source/cloudmedusa.py)
 

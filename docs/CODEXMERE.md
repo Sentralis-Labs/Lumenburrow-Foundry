@@ -1,4 +1,6 @@
-# Codexmere · 0.1.0
+# Library Reading Gallery · 0.1.0
+
+<a name="codexmere--010"></a>
 
 [Contact sheet](../showcase/codexmere-v0.1.0-contact-sheet.png) · [Demo](../previews/codexmere/codexmere-v0.1.0-preview.png) · [Catalog](../catalog/codexmere.json) · [Recipe](../source/codexmere.py)
 

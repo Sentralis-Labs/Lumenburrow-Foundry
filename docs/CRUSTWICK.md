@@ -1,4 +1,6 @@
-# Crustwick · 0.1.0
+# Village Bakery Storefront · 0.1.0
+
+<a name="crustwick--010"></a>
 
 [Contact sheet](../showcase/crustwick-v0.1.0-contact-sheet.png) · [Demo](../previews/crustwick/crustwick-v0.1.0-preview.png) · [Catalog](../catalog/crustwick.json) · [Recipe](../source/crustwick.py)
 

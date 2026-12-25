@@ -1,4 +1,6 @@
-# Hearthblue · 0.1.0
+# Tiled Stove Room · 0.1.0
+
+<a name="hearthblue--010"></a>
 
 [Contact sheet](../showcase/hearthblue-v0.1.0-contact-sheet.png) · [Demo](../previews/hearthblue/hearthblue-v0.1.0-preview.png) · [Catalog](../catalog/hearthblue.json) · [Recipe](../source/hearthblue.py)
 

@@ -1,4 +1,6 @@
-# Voltpetal · 0.1.0
+# Magical Storm Plants · 0.1.0
+
+<a name="voltpetal--010"></a>
 
 [Contact sheet](../showcase/voltpetal-v0.1.0-contact-sheet.png) · [Demo](../previews/voltpetal/voltpetal-v0.1.0-preview.png) · [Catalog](../catalog/voltpetal.json) · [Recipe](../source/voltpetal.py)
 

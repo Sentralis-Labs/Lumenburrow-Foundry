@@ -1,4 +1,6 @@
-# Emberbirch · 0.1.0
+# Snowy Sauna Cabin · 0.1.0
+
+<a name="emberbirch--010"></a>
 
 [Contact sheet](../showcase/emberbirch-v0.1.0-contact-sheet.png) · [Demo](../previews/emberbirch/emberbirch-v0.1.0-preview.png) · [Catalog](../catalog/emberbirch.json) · [Recipe](../source/emberbirch.py)
 

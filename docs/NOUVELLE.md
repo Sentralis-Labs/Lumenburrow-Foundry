@@ -1,4 +1,6 @@
-# Nouvelle · 0.1.0
+# Pastry Shop Displays · 0.1.0
+
+<a name="nouvelle--010"></a>
 
 [Contact sheet](../showcase/nouvelle-v0.1.0-contact-sheet.png) · [Demo](../previews/nouvelle/nouvelle-v0.1.0-preview.png) · [Catalog](../catalog/nouvelle.json) · [Recipe](../source/nouvelle.py)
 

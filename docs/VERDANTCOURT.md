@@ -1,4 +1,6 @@
-# Verdantcourt · 0.1.0
+# Medieval Throne Room · 0.1.0
+
+<a name="verdantcourt--010"></a>
 
 [Contact sheet](../showcase/verdantcourt-v0.1.0-contact-sheet.png) · [Demo](../previews/verdantcourt/verdantcourt-v0.1.0-preview.png) · [Catalog](../catalog/verdantcourt.json) · [Recipe](../source/verdantcourt.py)
 

@@ -1,4 +1,6 @@
-# Cragwatch · 0.1.0
+# Mountain Rescue Hut · 0.1.0
+
+<a name="cragwatch--010"></a>
 
 [Contact sheet](../showcase/cragwatch-v0.1.0-contact-sheet.png) · [Demo](../previews/cragwatch/cragwatch-v0.1.0-preview.png) · [Catalog](../catalog/cragwatch.json) · [Recipe](../source/cragwatch.py)
 

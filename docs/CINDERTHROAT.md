@@ -1,4 +1,6 @@
-# Cinderthroat · 0.1.0
+# Volcanic Lava Tunnel · 0.1.0
+
+<a name="cinderthroat--010"></a>
 
 [Contact sheet](../showcase/cinderthroat-v0.1.0-contact-sheet.png) · [Demo](../previews/cinderthroat/cinderthroat-v0.1.0-preview.png) · [Catalog](../catalog/cinderthroat.json) · [Recipe](../source/cinderthroat.py)
 

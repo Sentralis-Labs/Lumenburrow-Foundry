@@ -1,4 +1,6 @@
-# Bellgear · 0.1.0
+# Firefighting Equipment Icons · 0.1.0
+
+<a name="bellgear--010"></a>
 
 [Contact sheet](../showcase/bellgear-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/bellgear/bellgear-v0.1.0-showcase.png) · [Catalog](../catalog/bellgear.json)
 

@@ -1,4 +1,6 @@
-# Coalrest · 0.1.0
+# Miner Bunkroom and Washroom · 0.1.0
+
+<a name="coalrest--010"></a>
 
 [Contact sheet](../showcase/coalrest-v0.1.0-contact-sheet.png) · [Demo](../previews/coalrest/coalrest-v0.1.0-preview.png) · [Catalog](../catalog/coalrest.json) · [Recipe](../source/coalrest.py)
 

@@ -1,4 +1,6 @@
-# Stillpetal · 0.1.0
+# Lavender Oil and Soap Workshop · 0.1.0
+
+<a name="stillpetal--010"></a>
 
 [Contact sheet](../showcase/stillpetal-v0.1.0-contact-sheet.png) · [Demo](../previews/stillpetal/stillpetal-v0.1.0-preview.png) · [Catalog](../catalog/stillpetal.json) · [Recipe](../source/stillpetal.py)
 

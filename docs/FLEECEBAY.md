@@ -1,4 +1,6 @@
-# Fleecebay · 0.1.0
+# Sheep Shearing Equipment · 0.1.0
+
+<a name="fleecebay--010"></a>
 
 [Contact sheet](../showcase/fleecebay-v0.1.0-contact-sheet.png) · [Demo](../previews/fleecebay/fleecebay-v0.1.0-preview.png) · [Catalog](../catalog/fleecebay.json) · [Recipe](../source/fleecebay.py)
 

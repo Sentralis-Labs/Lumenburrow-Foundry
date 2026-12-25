@@ -1,4 +1,6 @@
-# Pawlkeep · 0.1.0
+# Counterweight Door Puzzle · 0.1.0
+
+<a name="pawlkeep--010"></a>
 
 [Contact sheet](../showcase/pawlkeep-v0.1.0-contact-sheet.png) · [Demo](../previews/pawlkeep/pawlkeep-v0.1.0-preview.png) · [Catalog](../catalog/pawlkeep.json) · [Recipe](../source/pawlkeep.py)
 

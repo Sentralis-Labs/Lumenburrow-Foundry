@@ -1,4 +1,6 @@
-# Dayvault · 0.1.0
+# Sandstone Temple Entrance · 0.1.0
+
+<a name="dayvault--010"></a>
 
 [Contact sheet](../showcase/dayvault-v0.1.0-contact-sheet.png) · [Demo](../previews/dayvault/dayvault-v0.1.0-preview.png) · [Catalog](../catalog/dayvault.json) · [Recipe](../source/dayvault.py)
 

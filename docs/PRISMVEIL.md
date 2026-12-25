@@ -1,4 +1,6 @@
-# Prismveil · 0.1.0
+# Mirror Puzzle Sprites · 0.1.0
+
+<a name="prismveil--010"></a>
 
 [Contact sheet](../showcase/prismveil-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/prismveil/prismveil-v0.1.0-showcase.png) · [Catalog](../catalog/prismveil.json)
 

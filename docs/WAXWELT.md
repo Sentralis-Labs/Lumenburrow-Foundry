@@ -1,4 +1,6 @@
-# Waxwelt · 0.1.0
+# Leather Finishing Tools · 0.1.0
+
+<a name="waxwelt--010"></a>
 
 [Contact sheet](../showcase/waxwelt-v0.1.0-contact-sheet.png) · [Demo](../previews/waxwelt/waxwelt-v0.1.0-preview.png) · [Catalog](../catalog/waxwelt.json) · [Recipe](../source/waxwelt.py)
 

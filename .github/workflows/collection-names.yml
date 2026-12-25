@@ -1,0 +1,24 @@
+name: Collection names
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  titles:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+          sparse-checkout: |
+            docs
+            tools
+            catalog
+            source
+      - name: Check collection names, links and permanent IDs
+        run: |
+          python3 -m tools.collection_names HEAD^1
+          python3 foundry.py search "Fantasy Spell Icons" > "$RUNNER_TEMP/results"
+          grep -F "starvault." "$RUNNER_TEMP/results"

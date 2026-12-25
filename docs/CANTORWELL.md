@@ -1,4 +1,6 @@
-# Cantorwell · 0.1.0
+# Choir Stalls and Pipe Organ · 0.1.0
+
+<a name="cantorwell--010"></a>
 
 [Contact sheet](../showcase/cantorwell-v0.1.0-contact-sheet.png) · [Demo](../previews/cantorwell/cantorwell-v0.1.0-preview.png) · [Catalog](../catalog/cantorwell.json) · [Recipe](../source/cantorwell.py)
 

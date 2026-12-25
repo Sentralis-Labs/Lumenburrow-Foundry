@@ -1,4 +1,6 @@
-# Pawpost · 0.1.0
+# Sled Dog Mail Sprites · 0.1.0
+
+<a name="pawpost--010"></a>
 
 [Contact sheet](../showcase/pawpost-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/pawpost/pawpost-v0.1.0-showcase.png) · [Catalog](../catalog/pawpost.json)
 

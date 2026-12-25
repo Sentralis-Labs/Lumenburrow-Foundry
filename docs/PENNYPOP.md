@@ -1,4 +1,6 @@
-# Pennypop · 0.1.0
+# Festival Games and Puppet Stage · 0.1.0
+
+<a name="pennypop--010"></a>
 
 [Contact sheet](../showcase/pennypop-v0.1.0-contact-sheet.png) · [Demo](../previews/pennypop/pennypop-v0.1.0-preview.png) · [Catalog](../catalog/pennypop.json) · [Recipe](../source/pennypop.py)
 

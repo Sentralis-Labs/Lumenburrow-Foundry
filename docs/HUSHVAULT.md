@@ -1,4 +1,6 @@
-# Hushvault · 0.1.0
+# Modular Crypt Passages · 0.1.0
+
+<a name="hushvault--010"></a>
 
 [Contact sheet](../showcase/hushvault-v0.1.0-contact-sheet.png) · [Demo](../previews/hushvault/hushvault-v0.1.0-preview.png) · [Catalog](../catalog/hushvault.json) · [Recipe](../source/hushvault.py)
 

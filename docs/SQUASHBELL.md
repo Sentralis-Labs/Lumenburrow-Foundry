@@ -1,4 +1,6 @@
-# Squashbell · 0.1.0
+# Squash Court Sprites · 0.1.0
+
+<a name="squashbell--010"></a>
 
 [Contact sheet](../showcase/squashbell-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/squashbell/squashbell-v0.1.0-showcase.png) · [Catalog](../catalog/squashbell.json)
 

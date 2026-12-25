@@ -1,4 +1,6 @@
-# Snowiron · 0.1.0
+# Winter Farrier Workshop · 0.1.0
+
+<a name="snowiron--010"></a>
 
 [Contact sheet](../showcase/snowiron-v0.1.0-contact-sheet.png) · [Demo](../previews/snowiron/snowiron-v0.1.0-preview.png) · [Catalog](../catalog/snowiron.json) · [Recipe](../source/snowiron.py)
 

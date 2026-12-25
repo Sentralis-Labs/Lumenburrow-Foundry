@@ -1,4 +1,6 @@
-# Finwake · 0.1.0
+# Lantern Parade Decorations · 0.1.0
+
+<a name="finwake--010"></a>
 
 [Contact sheet](../showcase/finwake-v0.1.0-contact-sheet.png) · [Demo](../previews/finwake/finwake-v0.1.0-preview.png) · [Catalog](../catalog/finwake.json) · [Recipe](../source/finwake.py)
 

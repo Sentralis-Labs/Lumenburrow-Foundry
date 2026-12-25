@@ -1,4 +1,6 @@
-# Humkey · 0.1.0
+# Sound Puzzle Icons · 0.1.0
+
+<a name="humkey--010"></a>
 
 [Contact sheet](../showcase/humkey-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/humkey/humkey-v0.1.0-showcase.png) · [Catalog](../catalog/humkey.json)
 

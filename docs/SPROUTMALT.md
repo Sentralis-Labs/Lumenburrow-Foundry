@@ -1,4 +1,6 @@
-# Sproutmalt · 0.1.0
+# Malt House Equipment · 0.1.0
+
+<a name="sproutmalt--010"></a>
 
 [Contact sheet](../showcase/sproutmalt-v0.1.0-contact-sheet.png) · [Demo](../previews/sproutmalt/sproutmalt-v0.1.0-preview.png) · [Catalog](../catalog/sproutmalt.json) · [Recipe](../source/sproutmalt.py)
 

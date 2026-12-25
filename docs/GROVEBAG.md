@@ -1,4 +1,6 @@
-# Grovebag · 0.1.0
+# Forest Foraging Icons · 0.1.0
+
+<a name="grovebag--010"></a>
 
 [Contact sheet](../showcase/grovebag-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/grovebag/grovebag-v0.1.0-showcase.png) · [Catalog](../catalog/grovebag.json)
 

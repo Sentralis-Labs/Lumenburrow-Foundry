@@ -1,4 +1,6 @@
-# Croproot · 0.1.0
+# Root Cellar Sprites · 0.1.0
+
+<a name="croproot--010"></a>
 
 [Contact sheet](../showcase/croproot-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/croproot/croproot-v0.1.0-showcase.png) · [Catalog](../catalog/croproot.json)
 

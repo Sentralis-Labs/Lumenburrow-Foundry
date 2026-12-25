@@ -1,4 +1,6 @@
-# Weftwood · 0.1.0
+# Weaving Room Equipment · 0.1.0
+
+<a name="weftwood--010"></a>
 
 [Contact sheet](../showcase/weftwood-v0.1.0-contact-sheet.png) · [Demo](../previews/weftwood/weftwood-v0.1.0-preview.png) · [Catalog](../catalog/weftwood.json) · [Recipe](../source/weftwood.py)
 

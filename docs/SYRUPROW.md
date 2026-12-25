@@ -1,4 +1,6 @@
-# Syruprow · 0.1.0
+# Sugar and Candy Icons · 0.1.0
+
+<a name="syruprow--010"></a>
 
 [Contact sheet](../showcase/syruprow-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/syruprow/syruprow-v0.1.0-showcase.png) · [Catalog](../catalog/syruprow.json)
 

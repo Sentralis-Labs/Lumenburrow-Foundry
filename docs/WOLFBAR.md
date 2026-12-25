@@ -1,4 +1,6 @@
-# Wolfbar · 0.1.0
+# Castle Gatehouse Mechanisms · 0.1.0
+
+<a name="wolfbar--010"></a>
 
 [Contact sheet](../showcase/wolfbar-v0.1.0-contact-sheet.png) · [Demo](../previews/wolfbar/wolfbar-v0.1.0-preview.png) · [Catalog](../catalog/wolfbar.json) · [Recipe](../source/wolfbar.py)
 

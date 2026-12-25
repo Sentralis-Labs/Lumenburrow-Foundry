@@ -1,4 +1,6 @@
-# Stepwater · 0.1.0
+# Rice Terrace Irrigation · 0.1.0
+
+<a name="stepwater--010"></a>
 
 [Contact sheet](../showcase/stepwater-v0.1.0-contact-sheet.png) · [Demo](../previews/stepwater/stepwater-v0.1.0-preview.png) · [Catalog](../catalog/stepwater.json) · [Recipe](../source/stepwater.py)
 

@@ -1736,14 +1736,16 @@ def main():
     commit = os.environ["GITHUB_SHA"]
     base = f"https://github.com/{os.environ['GITHUB_REPOSITORY']}/blob/{commit}/"
     report = audit(base)
+    titles = json.loads(Path("collection_names.json").read_text(encoding="utf8"))
     report["commit"] = commit
     target = Path("build/inventory.json")
     target.parent.mkdir(exist_ok=True)
-    target.write_text(json.dumps(report, sort_keys=True, indent=2)+"\n")
     lines = [f"## {len(report['assets'])} committed assets verified", ""]
     for name, entry in report["collections"].items():
-        lines.append(f"- [{name} {entry['version']}]({entry['sheet']}) · {entry['count']} assets")
+        entry["title"] = titles[name]
+        lines.append(f"- [{titles[name]} {entry['version']}]({entry['sheet']}) · {entry['count']} assets")
     lines.append("\nRecorded engine evidence only. No engine or Studio session runs in this job.")
+    target.write_text(json.dumps(report, sort_keys=True, indent=2)+"\n")
     summary = "\n".join(lines)
     print(summary)
     with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as stream:

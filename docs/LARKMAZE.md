@@ -1,4 +1,6 @@
-# Larkmaze · 0.1.0
+# Palace Hedge Maze Modules · 0.1.0
+
+<a name="larkmaze--010"></a>
 
 [Contact sheet](../showcase/larkmaze-v0.1.0-contact-sheet.png) · [Demo](../previews/larkmaze/larkmaze-v0.1.0-preview.png) · [Catalog](../catalog/larkmaze.json) · [Recipe](../source/larkmaze.py)
 

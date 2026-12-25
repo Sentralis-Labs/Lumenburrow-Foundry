@@ -1,4 +1,6 @@
-# Potglen · 0.1.0
+# Balcony Garden Sprites · 0.1.0
+
+<a name="potglen--010"></a>
 
 [Contact sheet](../showcase/potglen-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/potglen/potglen-v0.1.0-showcase.png) · [Catalog](../catalog/potglen.json)
 

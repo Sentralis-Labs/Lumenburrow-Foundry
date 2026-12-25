@@ -1,4 +1,6 @@
-# Sealbench · 0.1.0
+# Manor Court Furniture · 0.1.0
+
+<a name="sealbench--010"></a>
 
 [Contact sheet](../showcase/sealbench-v0.1.0-contact-sheet.png) · [Demo](../previews/sealbench/sealbench-v0.1.0-preview.png) · [Catalog](../catalog/sealbench.json) · [Recipe](../source/sealbench.py)
 

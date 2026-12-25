@@ -123,12 +123,15 @@ if __name__=='__main__':
                 if digest(data) != record['sha256'] or record['license'] != 'CC0-1.0':
                     raise ValueError(key)
         elif a.action=='search':
+            directory = Path('collection_names.json')
+            titles = json.loads(directory.read_text(encoding='utf8')) if directory.exists() else {}
             for key,v in db.items():
                 if a.limit<=0:
                     break
-                words=' '.join([key,v['name'],v['category'],v['style'],*v['tags'],*v['theme']]).lower()
+                collection = titles.get(key.partition('.')[0], '')
+                words=' '.join([key,collection,v['name'],v['category'],v['style'],*v['tags'],*v['theme']]).lower()
                 if (not a.category or a.category==v['category']) and (not a.tested or a.tested in v['tested']) and all(t.lower() in words for t in a.terms):
-                    print(key,v.get('triangles','32px'),v['name'])
+                    print(key,v.get('triangles','32px'),v['name'],collection)
                     a.limit-=1
         else:
             selection={k:db[k] for k in resolve(db,a.terms)}

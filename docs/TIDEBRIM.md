@@ -1,4 +1,6 @@
-# Tidebrim · 0.1.0
+# Tide Pool Wildlife Sprites · 0.1.0
+
+<a name="tidebrim--010"></a>
 
 [Contact sheet](../showcase/tidebrim-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/tidebrim/tidebrim-v0.1.0-showcase.png) · [Catalog](../catalog/tidebrim.json)
 

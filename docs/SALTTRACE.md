@@ -1,4 +1,6 @@
-# Salttrace · 0.1.0
+# Salt Transport Wagon · 0.1.0
+
+<a name="salttrace--010"></a>
 
 [Contact sheet](../showcase/salttrace-v0.1.0-contact-sheet.png) · [Demo](../previews/salttrace/salttrace-v0.1.0-preview.png) · [Catalog](../catalog/salttrace.json) · [Recipe](../source/salttrace.py)
 

@@ -1,4 +1,6 @@
-# Hearthcourt · 0.1.0
+# Guildhall Dining Furniture · 0.1.0
+
+<a name="hearthcourt--010"></a>
 
 [Contact sheet](../showcase/hearthcourt-v0.1.0-contact-sheet.png) · [Demo](../previews/hearthcourt/hearthcourt-v0.1.0-preview.png) · [Catalog](../catalog/hearthcourt.json) · [Recipe](../source/hearthcourt.py)
 

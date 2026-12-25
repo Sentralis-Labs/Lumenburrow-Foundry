@@ -1,4 +1,6 @@
-# Froststride · 0.1.0
+# Mountain Sled Dogs · 0.1.0
+
+<a name="froststride--010"></a>
 
 [Contact sheet](../showcase/froststride-v0.1.0-contact-sheet.png) · [Demo](../previews/froststride/froststride-v0.1.0-preview.png) · [Catalog](../catalog/froststride.json) · [Recipe](../source/froststride.py)
 

@@ -1,4 +1,6 @@
-# Clayhive · 0.1.0
+# Ant Dungeon Sprites · 0.1.0
+
+<a name="clayhive--010"></a>
 
 [Contact sheet](../showcase/clayhive-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/clayhive/clayhive-v0.1.0-showcase.png) · [Catalog](../catalog/clayhive.json)
 

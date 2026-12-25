@@ -1,4 +1,6 @@
-# Fringegate · 0.1.0
+# Carpet Merchant Stalls · 0.1.0
+
+<a name="fringegate--010"></a>
 
 [Contact sheet](../showcase/fringegate-v0.1.0-contact-sheet.png) · [Demo](../previews/fringegate/fringegate-v0.1.0-preview.png) · [Catalog](../catalog/fringegate.json) · [Recipe](../source/fringegate.py)
 

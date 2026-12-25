@@ -1,4 +1,6 @@
-# Dopgem · 0.1.0
+# Mineral and Gem Cutting Icons · 0.1.0
+
+<a name="dopgem--010"></a>
 
 [Contact sheet](../showcase/dopgem-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/dopgem/dopgem-v0.1.0-showcase.png) · [Catalog](../catalog/dopgem.json)
 

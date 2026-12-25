@@ -4,17 +4,19 @@ The [catalog audit](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/action
 
 | Target | Evidence | Limits |
 | --- | --- | --- |
-| Godot 4.8 stable · 3D | 3,330 GLBs passed import, instantiation, material, transform, bounds and shape checks. | Gameplay tests cover selected assemblies, including the Timbercross doorway and Galeperch stairs. |
+| Godot 4.8 stable · 3D | 3,330 GLBs passed import, instantiation, material, transform, bounds and shape checks. | Gameplay tests cover selected assemblies, including the Modular Timber Buildings doorway and Griffin Courier Roost stairs. |
 | Godot 4.8 stable · 2D | 2,628 PNGs matched their atlas regions. Recipe checks covered 256 frames in 64 strips. | Frame order and playback settings were checked against the source artwork. |
 | Roblox Studio | One historical canopy import is documented below. | File checks and Godot results cannot establish Studio compatibility. |
 
 ## Practical limits
 
-Standalone GLBs contain geometry. Use the catalog’s collision boxes to reproduce the intended openings and clearance. For example, a single box around the Cinderfair canopy would block the shelter. Vertex colors require a compatible material. The pilot’s UVs need a new unwrap for texture painting or baked lightmaps.
+Standalone GLBs contain geometry. Use the catalog’s collision boxes to reproduce the intended openings and clearance. For example, a single box around the market canopy would block the shelter. Vertex colors require a compatible material. The pilot’s UVs need a new unwrap for texture painting or baked lightmaps.
 
 [Asset format](ARCHITECTURE.md) · [Studio sample](STUDIO_SAMPLE.md) · [Detailed quality checks](../quality/README.md)
 
-## Cinderfair pilot
+## Medieval Market Props pilot
+
+<a name="cinderfair-pilot"></a>
 
 [Run 49941250332](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/actions/runs/49941250332) passed on standard Ubuntu 24.04 at d545019. The runner generated the catalog and GLBs, rendered all twelve models and the market in Blender 5.3.0, imported twelve unique meshes in Godot 4.8 stable, verified 19 collision shapes and the surface and capsule checks, captured three views, validated 4,458 triangles and verified the twelve-asset package.
 

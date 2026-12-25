@@ -1,4 +1,6 @@
-# Leadvine · 0.1.0
+# Stained Glass Workshop Sprites · 0.1.0
+
+<a name="leadvine--010"></a>
 
 [Contact sheet](../showcase/leadvine-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/leadvine/leadvine-v0.1.0-showcase.png) · [Catalog](../catalog/leadvine.json)
 

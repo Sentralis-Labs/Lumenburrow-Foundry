@@ -1,4 +1,6 @@
-# Frosthearth · 0.1.0
+# Winter Lodge Furnishings · 0.1.0
+
+<a name="frosthearth--010"></a>
 
 [Contact sheet](../showcase/frosthearth-v0.1.0-contact-sheet.png) · [Demo](../previews/frosthearth/frosthearth-v0.1.0-preview.png) · [Catalog](../catalog/frosthearth.json) · [Recipe](../source/frosthearth.py)
 

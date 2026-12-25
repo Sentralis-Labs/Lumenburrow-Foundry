@@ -1,4 +1,6 @@
-# Canalwick · 0.1.0
+# Canal and Towboat Sprites · 0.1.0
+
+<a name="canalwick--010"></a>
 
 [Contact sheet](../showcase/canalwick-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/canalwick/canalwick-v0.1.0-showcase.png) · [Catalog](../catalog/canalwick.json)
 

@@ -1,4 +1,6 @@
-# Trekcrest · 0.1.0
+# Mountain Caravan Sprites · 0.1.0
+
+<a name="trekcrest--010"></a>
 
 [Contact sheet](../showcase/trekcrest-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/trekcrest/trekcrest-v0.1.0-showcase.png) · [Catalog](../catalog/trekcrest.json)
 

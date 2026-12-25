@@ -1,4 +1,6 @@
-# Knotshore · 0.1.0
+# Dockside Net Repair Shop · 0.1.0
+
+<a name="knotshore--010"></a>
 
 [Contact sheet](../showcase/knotshore-v0.1.0-contact-sheet.png) · [Demo](../previews/knotshore/knotshore-v0.1.0-preview.png) · [Catalog](../catalog/knotshore.json) · [Recipe](../source/knotshore.py)
 

@@ -1,4 +1,6 @@
-# Limebar · 0.1.0
+# Sidewalk Cafe Terrace · 0.1.0
+
+<a name="limebar--010"></a>
 
 [Contact sheet](../showcase/limebar-v0.1.0-contact-sheet.png) · [Demo](../previews/limebar/limebar-v0.1.0-preview.png) · [Catalog](../catalog/limebar.json) · [Recipe](../source/limebar.py)
 

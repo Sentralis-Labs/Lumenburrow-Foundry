@@ -1,4 +1,6 @@
-# Cutgalley · 0.1.0
+# Narrowboat Cabin and Kitchen · 0.1.0
+
+<a name="cutgalley--010"></a>
 
 [Contact sheet](../showcase/cutgalley-v0.1.0-contact-sheet.png) · [Demo](../previews/cutgalley/cutgalley-v0.1.0-preview.png) · [Catalog](../catalog/cutgalley.json) · [Recipe](../source/cutgalley.py)
 

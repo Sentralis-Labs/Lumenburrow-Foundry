@@ -1,4 +1,6 @@
-# Tideclaw · 0.1.0
+# Rocky Shore Animals · 0.1.0
+
+<a name="tideclaw--010"></a>
 
 [Contact sheet](../showcase/tideclaw-v0.1.0-contact-sheet.png) · [Demo](../previews/tideclaw/tideclaw-v0.1.0-preview.png) · [Catalog](../catalog/tideclaw.json) · [Recipe](../source/tideclaw.py)
 

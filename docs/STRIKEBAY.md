@@ -1,4 +1,6 @@
-# Strikebay · 0.1.0
+# Bowling Alley Modules · 0.1.0
+
+<a name="strikebay--010"></a>
 
 [Contact sheet](../showcase/strikebay-v0.1.0-contact-sheet.png) · [Demo](../previews/strikebay/strikebay-v0.1.0-preview.png) · [Catalog](../catalog/strikebay.json) · [Recipe](../source/strikebay.py)
 

@@ -14,17 +14,18 @@ Find a collection in the [index](../COLLECTIONS.md) and open its guide for scale
 
 GLBs use meters, with +Y up and +Z forward. Bounds, sockets and collision boxes use local coordinates. Each box has a center and full dimensions. Add boxes separately when importing a scene. Small decorative items can have no collision.
 
-The [Cinderfair catalog](../catalog/assets.json) and [model schema](../catalog/schema.json) illustrate the format. Materials use vertex colors. A null texture, rig or animation means the feature is absent.
+The [Medieval Market Props catalog](../catalog/assets.json) and [model schema](../catalog/schema.json) illustrate the format. Materials use vertex colors. A null texture, rig or animation means the feature is absent.
 
 ## 2D art
 
-Use the catalog’s pixel region to extract a sprite from its atlas. The anchor sets its placement within the frame. Use nearest filtering and lossless import for pixel art. See [Wayfinding’s frame metadata](../catalog/wayfinding.json).
+Use the catalog’s pixel region to extract a sprite from its atlas. The anchor sets its placement within the frame. Use nearest filtering and lossless import for pixel art. See [Navigation Icons frame metadata](../catalog/wayfinding.json).
 
 ## Search and packaging
 
-From a repository checkout, search the combined catalog by name, tag or category. To make a bundle, supply asset IDs and a new output directory.
+From a repository checkout, search the combined catalog by collection title, permanent key, asset name, tag or category. The [name directory](../collection_names.json) maps the part of an ID before the dot to its display title. Historical previews and recipe descriptions may show the original key. To make a bundle, supply asset IDs and a new output directory.
 
 ```sh
+python3 foundry.py search "Fantasy Spell Icons"
 python3 foundry.py search medieval --category food --limit 3
 python3 foundry.py pack wayside.direction-post wayfinding.inn cinderfair.crate --out build/selection
 ```

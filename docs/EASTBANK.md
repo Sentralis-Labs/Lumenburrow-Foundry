@@ -1,4 +1,6 @@
-# Eastbank · 0.1.0
+# Public Park Furniture · 0.1.0
+
+<a name="eastbank--010"></a>
 
 [Contact sheet](../showcase/eastbank-v0.1.0-contact-sheet.png) · [Demo](../previews/eastbank/eastbank-v0.1.0-preview.png) · [Catalog](../catalog/eastbank.json) · [Recipe](../source/eastbank.py)
 

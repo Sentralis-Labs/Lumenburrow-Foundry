@@ -1,4 +1,6 @@
-# Friezegold · 0.1.0
+# Palace Ornament Sprites · 0.1.0
+
+<a name="friezegold--010"></a>
 
 [Contact sheet](../showcase/friezegold-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/friezegold/friezegold-v0.1.0-showcase.png) · [Catalog](../catalog/friezegold.json)
 

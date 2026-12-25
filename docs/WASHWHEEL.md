@@ -1,4 +1,6 @@
-# Washwheel · 0.1.0
+# Car Wash Sprites · 0.1.0
+
+<a name="washwheel--010"></a>
 
 [Contact sheet](../showcase/washwheel-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/washwheel/washwheel-v0.1.0-showcase.png) · [Catalog](../catalog/washwheel.json)
 

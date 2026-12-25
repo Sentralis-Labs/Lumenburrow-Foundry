@@ -1,4 +1,6 @@
-# Brothbarrel · 0.1.0
+# Giant’s Kitchen and Cookware · 0.1.0
+
+<a name="brothbarrel--010"></a>
 
 [Contact sheet](../showcase/brothbarrel-v0.1.0-contact-sheet.png) · [Demo](../previews/brothbarrel/brothbarrel-v0.1.0-preview.png) · [Catalog](../catalog/brothbarrel.json) · [Recipe](../source/brothbarrel.py)
 

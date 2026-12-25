@@ -1,4 +1,6 @@
-# Pulsehall · 0.1.0
+# Arcade Machines and Game Tables · 0.1.0
+
+<a name="pulsehall--010"></a>
 
 [Contact sheet](../showcase/pulsehall-v0.1.0-contact-sheet.png) · [Demo](../previews/pulsehall/pulsehall-v0.1.0-preview.png) · [Catalog](../catalog/pulsehall.json) · [Recipe](../source/pulsehall.py)
 

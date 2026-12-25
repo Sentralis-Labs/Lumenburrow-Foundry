@@ -1,4 +1,6 @@
-# Gilden · 0.1.0
+# Modular Shop Facades · 0.1.0
+
+<a name="gilden--010"></a>
 
 [Contact sheet](../showcase/gilden-v0.1.0-contact-sheet.png) · [Demo](../previews/gilden/gilden-v0.1.0-preview.png) · [Catalog](../catalog/gilden.json) · [Recipe](../source/gilden.py)
 

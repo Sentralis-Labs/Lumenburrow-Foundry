@@ -1,4 +1,6 @@
-# Claykin · 0.1.0
+# Kiln Spirit Characters · 0.1.0
+
+<a name="claykin--010"></a>
 
 [Contact sheet](../showcase/claykin-v0.1.0-contact-sheet.png) · [Demo](../previews/claykin/claykin-v0.1.0-preview.png) · [Catalog](../catalog/claykin.json) · [Recipe](../source/claykin.py)
 

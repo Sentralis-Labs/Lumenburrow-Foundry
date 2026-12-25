@@ -1,4 +1,6 @@
-# Squashway · 0.1.0
+# Indoor Squash Court · 0.1.0
+
+<a name="squashway--010"></a>
 
 [Contact sheet](../showcase/squashway-v0.1.0-contact-sheet.png) · [Demo](../previews/squashway/squashway-v0.1.0-preview.png) · [Catalog](../catalog/squashway.json) · [Recipe](../source/squashway.py)
 

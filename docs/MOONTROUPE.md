@@ -1,4 +1,6 @@
-# Moontroupe · 0.1.0
+# Medieval Traveling Theater · 0.1.0
+
+<a name="moontroupe--010"></a>
 
 [Contact sheet](../showcase/moontroupe-v0.1.0-contact-sheet.png) · [Demo](../previews/moontroupe/moontroupe-v0.1.0-preview.png) · [Catalog](../catalog/moontroupe.json) · [Recipe](../source/moontroupe.py)
 

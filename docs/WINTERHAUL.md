@@ -1,4 +1,6 @@
-# Winterhaul · 0.1.0
+# Ice Harvest Equipment · 0.1.0
+
+<a name="winterhaul--010"></a>
 
 [Contact sheet](../showcase/winterhaul-v0.1.0-contact-sheet.png) · [Demo](../previews/winterhaul/winterhaul-v0.1.0-preview.png) · [Catalog](../catalog/winterhaul.json) · [Recipe](../source/winterhaul.py)
 

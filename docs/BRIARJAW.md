@@ -1,4 +1,6 @@
-# Briarjaw · 0.1.0
+# Giant Flytrap Bog Crossing · 0.1.0
+
+<a name="briarjaw--010"></a>
 
 [Contact sheet](../showcase/briarjaw-v0.1.0-contact-sheet.png) · [Demo](../previews/briarjaw/briarjaw-v0.1.0-preview.png) · [Catalog](../catalog/briarjaw.json) · [Recipe](../source/briarjaw.py)
 

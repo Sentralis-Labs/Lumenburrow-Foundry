@@ -1,4 +1,6 @@
-# Prizepin · 0.1.0
+# Arcade Prize Sprites · 0.1.0
+
+<a name="prizepin--010"></a>
 
 [Contact sheet](../showcase/prizepin-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/prizepin/prizepin-v0.1.0-showcase.png) · [Catalog](../catalog/prizepin.json)
 

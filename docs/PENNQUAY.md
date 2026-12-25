@@ -1,4 +1,6 @@
-# Pennquay · 0.1.0
+# Coastal Trade Flags and Emblems · 0.1.0
+
+<a name="pennquay--010"></a>
 
 [Contact sheet](../showcase/pennquay-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/pennquay/pennquay-v0.1.0-showcase.png) · [Catalog](../catalog/pennquay.json)
 

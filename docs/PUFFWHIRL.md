@@ -1,4 +1,6 @@
-# Puffwhirl · 0.1.0
+# Cloud Candy Shop · 0.1.0
+
+<a name="puffwhirl--010"></a>
 
 [Contact sheet](../showcase/puffwhirl-v0.1.0-contact-sheet.png) · [Demo](../previews/puffwhirl/puffwhirl-v0.1.0-preview.png) · [Catalog](../catalog/puffwhirl.json) · [Recipe](../source/puffwhirl.py)
 

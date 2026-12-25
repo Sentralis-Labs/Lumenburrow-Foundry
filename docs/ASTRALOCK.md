@@ -1,4 +1,6 @@
-# Astralock · 0.1.0
+# Modular Astronomical Observatory · 0.1.0
+
+<a name="astralock--010"></a>
 
 [Contact sheet](../showcase/astralock-v0.1.0-contact-sheet.png) · [Demo](../previews/astralock/astralock-v0.1.0-preview.png) · [Catalog](../catalog/astralock.json) · [Recipe](../source/astralock.py)
 

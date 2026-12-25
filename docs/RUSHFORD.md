@@ -1,4 +1,6 @@
-# Rushford · 0.1.0
+# Riverbank Stepping Stones · 0.1.0
+
+<a name="rushford--010"></a>
 
 [Contact sheet](../showcase/rushford-v0.1.0-contact-sheet.png) · [Demo](../previews/rushford/rushford-v0.1.0-preview.png) · [Catalog](../catalog/rushford.json) · [Recipe](../source/rushford.py)
 

@@ -1,4 +1,6 @@
-# Giltstride · 0.1.0
+# Carousel Animals · 0.1.0
+
+<a name="giltstride--010"></a>
 
 [Contact sheet](../showcase/giltstride-v0.1.0-contact-sheet.png) · [Demo](../previews/giltstride/giltstride-v0.1.0-preview.png) · [Catalog](../catalog/giltstride.json) · [Recipe](../source/giltstride.py)
 

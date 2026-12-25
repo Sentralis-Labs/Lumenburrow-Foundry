@@ -1,4 +1,6 @@
-# Boltloft · 0.1.0
+# Sail Making Loft · 0.1.0
+
+<a name="boltloft--010"></a>
 
 [Contact sheet](../showcase/boltloft-v0.1.0-contact-sheet.png) · [Demo](../previews/boltloft/boltloft-v0.1.0-preview.png) · [Catalog](../catalog/boltloft.json) · [Recipe](../source/boltloft.py)
 

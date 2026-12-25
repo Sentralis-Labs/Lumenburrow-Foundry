@@ -1,4 +1,6 @@
-# Giltstripe · 0.1.0
+# Circus Tent and Ticket Wagon · 0.1.0
+
+<a name="giltstripe--010"></a>
 
 [Contact sheet](../showcase/giltstripe-v0.1.0-contact-sheet.png) · [Demo](../previews/giltstripe/giltstripe-v0.1.0-preview.png) · [Catalog](../catalog/giltstripe.json) · [Recipe](../source/giltstripe.py)
 

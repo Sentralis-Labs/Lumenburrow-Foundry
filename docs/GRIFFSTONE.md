@@ -1,4 +1,6 @@
-# Griffstone · 0.1.0
+# Marble Sculpture Courtyard · 0.1.0
+
+<a name="griffstone--010"></a>
 
 [Contact sheet](../showcase/griffstone-v0.1.0-contact-sheet.png) · [Demo](../previews/griffstone/griffstone-v0.1.0-preview.png) · [Catalog](../catalog/griffstone.json) · [Recipe](../source/griffstone.py)
 

@@ -1,4 +1,6 @@
-# Hearthmarks · Village trades · 0.1.0
+# Medieval Trade Sign Icons · 0.1.0
+
+<a name="hearthmarks--village-trades--010"></a>
 
 [Sheet](../showcase/hearthmarks-v0.1.0-contact-sheet.png) · [Godot views](../previews/hearthmarks/hearthmarks-v0.1.0-showcase.png) · [Catalog](../catalog/hearthmarks.json)
 

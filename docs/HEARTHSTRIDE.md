@@ -1,4 +1,6 @@
-# Hearthstride · 0.1.0
+# Hillside Caravan Tents · 0.1.0
+
+<a name="hearthstride--010"></a>
 
 [Contact sheet](../showcase/hearthstride-v0.1.0-contact-sheet.png) · [Demo](../previews/hearthstride/hearthstride-v0.1.0-preview.png) · [Catalog](../catalog/hearthstride.json) · [Recipe](../source/hearthstride.py)
 

@@ -1,4 +1,6 @@
-# Limbcrest · 0.1.0
+# Rainforest Canopy Animal Sprites · 0.1.0
+
+<a name="limbcrest--010"></a>
 
 [Contact sheet](../showcase/limbcrest-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/limbcrest/limbcrest-v0.1.0-showcase.png) · [Catalog](../catalog/limbcrest.json)
 

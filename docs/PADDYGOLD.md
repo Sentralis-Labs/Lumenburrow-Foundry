@@ -1,4 +1,6 @@
-# Paddygold · 0.1.0
+# Rice Terraces and Harvest Sled · 0.1.0
+
+<a name="paddygold--010"></a>
 
 [Contact sheet](../showcase/paddygold-v0.1.0-contact-sheet.png) · [Demo](../previews/paddygold/paddygold-v0.1.0-preview.png) · [Catalog](../catalog/paddygold.json) · [Recipe](../source/paddygold.py)
 

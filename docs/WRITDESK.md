@@ -1,4 +1,6 @@
-# Writdesk · 0.1.0
+# Courtroom Staff and Furniture Sprites · 0.1.0
+
+<a name="writdesk--010"></a>
 
 [Contact sheet](../showcase/writdesk-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/writdesk/writdesk-v0.1.0-showcase.png) · [Catalog](../catalog/writdesk.json)
 

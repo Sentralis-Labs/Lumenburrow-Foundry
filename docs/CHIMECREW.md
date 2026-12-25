@@ -1,4 +1,6 @@
-# Chimecrew · 0.1.0
+# Choir School Character Sprites · 0.1.0
+
+<a name="chimecrew--010"></a>
 
 [Contact sheet](../showcase/chimecrew-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/chimecrew/chimecrew-v0.1.0-showcase.png) · [Catalog](../catalog/chimecrew.json)
 

@@ -1,4 +1,6 @@
-# Kestrel · 0.1.0
+# Ceremonial Armory Displays · 0.1.0
+
+<a name="kestrel--010"></a>
 
 [Contact sheet](../showcase/kestrel-v0.1.0-contact-sheet.png) · [Demo](../previews/kestrel/kestrel-v0.1.0-preview.png) · [Catalog](../catalog/kestrel.json) · [Recipe](../source/kestrel.py)
 

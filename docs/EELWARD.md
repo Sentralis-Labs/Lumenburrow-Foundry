@@ -1,4 +1,6 @@
-# Eelward · 0.1.0
+# River Shrine Puzzle · 0.1.0
+
+<a name="eelward--010"></a>
 
 [Contact sheet](../showcase/eelward-v0.1.0-contact-sheet.png) · [Demo](../previews/eelward/eelward-v0.1.0-preview.png) · [Catalog](../catalog/eelward.json) · [Recipe](../source/eelward.py)
 

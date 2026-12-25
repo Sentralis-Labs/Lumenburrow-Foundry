@@ -1,4 +1,6 @@
-# Cairnwatch · 0.1.0
+# Mountain Guard Post · 0.1.0
+
+<a name="cairnwatch--010"></a>
 
 [Contact sheet](../showcase/cairnwatch-v0.1.0-contact-sheet.png) · [Demo](../previews/cairnwatch/cairnwatch-v0.1.0-preview.png) · [Catalog](../catalog/cairnwatch.json) · [Recipe](../source/cairnwatch.py)
 

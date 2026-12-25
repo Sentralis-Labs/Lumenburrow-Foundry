@@ -1,4 +1,6 @@
-# Hoofwell · 0.1.0
+# Mobile Farrier Forge · 0.1.0
+
+<a name="hoofwell--010"></a>
 
 [Contact sheet](../showcase/hoofwell-v0.1.0-contact-sheet.png) · [Demo](../previews/hoofwell/hoofwell-v0.1.0-preview.png) · [Catalog](../catalog/hoofwell.json) · [Recipe](../source/hoofwell.py)
 

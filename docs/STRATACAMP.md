@@ -1,4 +1,6 @@
-# Stratacamp · 0.1.0
+# Fossil Excavation Camp · 0.1.0
+
+<a name="stratacamp--010"></a>
 
 [Contact sheet](../showcase/stratacamp-v0.1.0-contact-sheet.png) · [Demo](../previews/stratacamp/stratacamp-v0.1.0-preview.png) · [Catalog](../catalog/stratacamp.json) · [Recipe](../source/stratacamp.py)
 

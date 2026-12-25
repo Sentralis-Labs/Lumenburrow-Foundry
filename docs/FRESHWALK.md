@@ -1,4 +1,6 @@
-# Freshwalk · 0.1.0
+# Sidewalk Construction Modules · 0.1.0
+
+<a name="freshwalk--010"></a>
 
 [Contact sheet](../showcase/freshwalk-v0.1.0-contact-sheet.png) · [Demo](../previews/freshwalk/freshwalk-v0.1.0-preview.png) · [Catalog](../catalog/freshwalk.json) · [Recipe](../source/freshwalk.py)
 

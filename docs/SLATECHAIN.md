@@ -1,4 +1,6 @@
-# Slatechain · 0.1.0
+# Cave Mapping Tools · 0.1.0
+
+<a name="slatechain--010"></a>
 
 [Contact sheet](../showcase/slatechain-v0.1.0-contact-sheet.png) · [Demo](../previews/slatechain/slatechain-v0.1.0-preview.png) · [Catalog](../catalog/slatechain.json) · [Recipe](../source/slatechain.py)
 

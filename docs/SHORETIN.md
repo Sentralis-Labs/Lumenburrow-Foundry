@@ -1,4 +1,6 @@
-# Shoretin · 0.1.0
+# Lobster Landing and Tide Pool Sprites · 0.1.0
+
+<a name="shoretin--010"></a>
 
 [Contact sheet](../showcase/shoretin-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/shoretin/shoretin-v0.1.0-showcase.png) · [Catalog](../catalog/shoretin.json)
 

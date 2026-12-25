@@ -1,4 +1,6 @@
-# Coalcoil · 0.1.0
+# Medieval Incense Workshop · 0.1.0
+
+<a name="coalcoil--010"></a>
 
 [Contact sheet](../showcase/coalcoil-v0.1.0-contact-sheet.png) · [Demo](../previews/coalcoil/coalcoil-v0.1.0-preview.png) · [Catalog](../catalog/coalcoil.json) · [Recipe](../source/coalcoil.py)
 

@@ -1,4 +1,6 @@
-# Guild kit · 0.1.0
+# Crafting Tool Icons · 0.1.0
+
+<a name="guild-kit--010"></a>
 
 [Contact sheet](../showcase/guild-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/guild/guild-v0.1.0-showcase.png) · [Catalog](../catalog/guild.json)
 

@@ -1,4 +1,6 @@
-# Westmere · 0.1.0
+# Windmill Tower and Machinery · 0.1.0
+
+<a name="westmere--010"></a>
 
 [Contact sheet](../showcase/westmere-v0.1.0-contact-sheet.png) · [Demo](../previews/westmere/westmere-v0.1.0-preview.png) · [Catalog](../catalog/westmere.json) · [Recipe](../source/westmere.py)
 

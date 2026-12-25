@@ -1,4 +1,6 @@
-# Walnutrise · 0.1.0
+# Merchant Stairway Furnishings · 0.1.0
+
+<a name="walnutrise--010"></a>
 
 [Contact sheet](../showcase/walnutrise-v0.1.0-contact-sheet.png) · [Demo](../previews/walnutrise/walnutrise-v0.1.0-preview.png) · [Catalog](../catalog/walnutrise.json) · [Recipe](../source/walnutrise.py)
 

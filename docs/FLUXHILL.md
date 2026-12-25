@@ -1,4 +1,6 @@
-# Fluxhill · 0.1.0
+# Glassblower Workshop and Displays · 0.1.0
+
+<a name="fluxhill--010"></a>
 
 [Contact sheet](../showcase/fluxhill-v0.1.0-contact-sheet.png) · [Demo](../previews/fluxhill/fluxhill-v0.1.0-preview.png) · [Catalog](../catalog/fluxhill.json) · [Recipe](../source/fluxhill.py)
 

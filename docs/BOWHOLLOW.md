@@ -1,4 +1,6 @@
-# Bowhollow · 0.1.0
+# Fiddle Maker’s Workshop · 0.1.0
+
+<a name="bowhollow--010"></a>
 
 [Contact sheet](../showcase/bowhollow-v0.1.0-contact-sheet.png) · [Demo](../previews/bowhollow/bowhollow-v0.1.0-preview.png) · [Catalog](../catalog/bowhollow.json) · [Recipe](../source/bowhollow.py)
 

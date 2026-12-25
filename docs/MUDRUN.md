@@ -1,4 +1,6 @@
-# Mudrun · 0.1.0
+# Tidal Channel Tiles · 0.1.0
+
+<a name="mudrun--010"></a>
 
 [Contact sheet](../showcase/mudrun-v0.1.0-contact-sheet.png) · [Godot tidal channel demo](../previews/mudrun/mudrun-v0.1.0-showcase.png) · [Catalog](../catalog/mudrun.json) · [Recipe](../source/mudrun.py)
 

@@ -1,4 +1,6 @@
-# Bladeclub · 0.1.0
+# Barber Shop Equipment · 0.1.0
+
+<a name="bladeclub--010"></a>
 
 [Contact sheet](../showcase/bladeclub-v0.1.0-contact-sheet.png) · [Demo](../previews/bladeclub/bladeclub-v0.1.0-preview.png) · [Catalog](../catalog/bladeclub.json) · [Recipe](../source/bladeclub.py)
 

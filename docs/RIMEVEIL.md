@@ -1,4 +1,6 @@
-# Rimeveil · 0.1.0
+# Glacial Cave Sprites · 0.1.0
+
+<a name="rimeveil--010"></a>
 
 [Contact sheet](../showcase/rimeveil-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/rimeveil/rimeveil-v0.1.0-showcase.png) · [Catalog](../catalog/rimeveil.json)
 

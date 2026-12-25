@@ -1,4 +1,6 @@
-# Towbank · 0.1.0
+# Canal Towpath Tiles · 0.1.0
+
+<a name="towbank--010"></a>
 
 [Contact sheet](../showcase/towbank-v0.1.0-contact-sheet.png) · [Godot towpath demo](../previews/towbank/towbank-v0.1.0-showcase.png) · [Catalog](../catalog/towbank.json) · [Recipe](../source/towbank.py)
 

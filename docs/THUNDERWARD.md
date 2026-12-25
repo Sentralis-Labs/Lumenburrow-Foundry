@@ -1,4 +1,6 @@
-# Thunderward · 0.1.0
+# Fantasy Weather Instruments · 0.1.0
+
+<a name="thunderward--010"></a>
 
 [Contact sheet](../showcase/thunderward-v0.1.0-contact-sheet.png) · [Demo](../previews/thunderward/thunderward-v0.1.0-preview.png) · [Catalog](../catalog/thunderward.json) · [Recipe](../source/thunderward.py)
 

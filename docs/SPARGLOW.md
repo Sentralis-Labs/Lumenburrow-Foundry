@@ -1,4 +1,6 @@
-# Sparglow · 0.1.0
+# Cave Survey Sprites · 0.1.0
+
+<a name="sparglow--010"></a>
 
 [Contact sheet](../showcase/sparglow-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/sparglow/sparglow-v0.1.0-showcase.png) · [Catalog](../catalog/sparglow.json)
 

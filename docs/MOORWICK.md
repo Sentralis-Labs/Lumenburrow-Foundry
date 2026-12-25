@@ -1,4 +1,6 @@
-# Moorwick · 0.1.0
+# Peat Harvest Sprites · 0.1.0
+
+<a name="moorwick--010"></a>
 
 [Contact sheet](../showcase/moorwick-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/moorwick/moorwick-v0.1.0-showcase.png) · [Catalog](../catalog/moorwick.json)
 

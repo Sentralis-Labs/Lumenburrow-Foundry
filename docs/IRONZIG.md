@@ -1,4 +1,6 @@
-# Ironzig · 0.1.0
+# Steel Fire Escape Modules · 0.1.0
+
+<a name="ironzig--010"></a>
 
 [Contact sheet](../showcase/ironzig-v0.1.0-contact-sheet.png) · [Demo](../previews/ironzig/ironzig-v0.1.0-preview.png) · [Catalog](../catalog/ironzig.json) · [Recipe](../source/ironzig.py)
 

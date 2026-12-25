@@ -1,4 +1,6 @@
-# Redladle · 0.1.0
+# Noodle Bar Counter · 0.1.0
+
+<a name="redladle--010"></a>
 
 [Contact sheet](../showcase/redladle-v0.1.0-contact-sheet.png) · [Demo](../previews/redladle/redladle-v0.1.0-preview.png) · [Catalog](../catalog/redladle.json) · [Recipe](../source/redladle.py)
 

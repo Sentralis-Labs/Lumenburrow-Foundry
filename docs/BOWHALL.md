@@ -1,4 +1,6 @@
-# Bowhall · 0.1.0
+# Thatched Cottage Frame · 0.1.0
+
+<a name="bowhall--010"></a>
 
 [Contact sheet](../showcase/bowhall-v0.1.0-contact-sheet.png) · [Demo](../previews/bowhall/bowhall-v0.1.0-preview.png) · [Catalog](../catalog/bowhall.json) · [Recipe](../source/bowhall.py)
 

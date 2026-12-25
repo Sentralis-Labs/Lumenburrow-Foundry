@@ -1,4 +1,6 @@
-# Coronetfair · 0.1.0
+# Carousel and Carnival Sprites · 0.1.0
+
+<a name="coronetfair--010"></a>
 
 [Contact sheet](../showcase/coronetfair-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/coronetfair/coronetfair-v0.1.0-showcase.png) · [Catalog](../catalog/coronetfair.json)
 

@@ -1,4 +1,6 @@
-# Walnut · 0.1.0
+# Modular Stairs and Storage · 0.1.0
+
+<a name="walnut--010"></a>
 
 [Contact sheet](../showcase/walnut-v0.1.0-contact-sheet.png) · [Demo](../previews/walnut/walnut-v0.1.0-preview.png) · [Catalog](../catalog/walnut.json) · [Recipe](../source/walnut.py)
 

@@ -1,4 +1,6 @@
-# Rimewatch · 0.1.0
+# Snowy Mountain Checkpoint · 0.1.0
+
+<a name="rimewatch--010"></a>
 
 [Contact sheet](../showcase/rimewatch-v0.1.0-contact-sheet.png) · [Demo](../previews/rimewatch/rimewatch-v0.1.0-preview.png) · [Catalog](../catalog/rimewatch.json) · [Recipe](../source/rimewatch.py)
 

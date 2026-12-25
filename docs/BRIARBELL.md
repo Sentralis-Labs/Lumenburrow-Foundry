@@ -1,4 +1,6 @@
-# Briarbell · 0.1.0
+# Heathland Beekeeping Sprites · 0.1.0
+
+<a name="briarbell--010"></a>
 
 [Contact sheet](../showcase/briarbell-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/briarbell/briarbell-v0.1.0-showcase.png) · [Catalog](../catalog/briarbell.json)
 

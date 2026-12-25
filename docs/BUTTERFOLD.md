@@ -1,4 +1,6 @@
-# Butterfold · 0.1.0
+# Dairy Shed Furniture · 0.1.0
+
+<a name="butterfold--010"></a>
 
 [Contact sheet](../showcase/butterfold-v0.1.0-contact-sheet.png) · [Demo](../previews/butterfold/butterfold-v0.1.0-preview.png) · [Catalog](../catalog/butterfold.json) · [Recipe](../source/butterfold.py)
 

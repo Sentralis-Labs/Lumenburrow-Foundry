@@ -1,4 +1,6 @@
-# Chiselcut · 0.1.0
+# Marble Carving Tool Icons · 0.1.0
+
+<a name="chiselcut--010"></a>
 
 [Contact sheet](../showcase/chiselcut-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/chiselcut/chiselcut-v0.1.0-showcase.png) · [Catalog](../catalog/chiselcut.json)
 

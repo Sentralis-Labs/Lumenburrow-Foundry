@@ -1,4 +1,6 @@
-# Solewick · 0.1.0
+# Shoemaker’s Workshop · 0.1.0
+
+<a name="solewick--010"></a>
 
 [Contact sheet](../showcase/solewick-v0.1.0-contact-sheet.png) · [Demo](../previews/solewick/solewick-v0.1.0-preview.png) · [Catalog](../catalog/solewick.json) · [Recipe](../source/solewick.py)
 

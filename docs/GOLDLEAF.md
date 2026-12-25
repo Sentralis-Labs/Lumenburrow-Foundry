@@ -1,4 +1,6 @@
-# Goldleaf · 0.1.0
+# Manuscript Illumination Icons · 0.1.0
+
+<a name="goldleaf--010"></a>
 
 [Contact sheet](../showcase/goldleaf-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/goldleaf/goldleaf-v0.1.0-showcase.png) · [Catalog](../catalog/goldleaf.json)
 

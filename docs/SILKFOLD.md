@@ -1,4 +1,6 @@
-# Silkfold · 0.1.0
+# Village Cloth Shop · 0.1.0
+
+<a name="silkfold--010"></a>
 
 [Contact sheet](../showcase/silkfold-v0.1.0-contact-sheet.png) · [Demo](../previews/silkfold/silkfold-v0.1.0-preview.png) · [Catalog](../catalog/silkfold.json) · [Recipe](../source/silkfold.py)
 

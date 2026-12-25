@@ -1,4 +1,6 @@
-# Pinehalter · 0.1.0
+# Winter Horse Stable · 0.1.0
+
+<a name="pinehalter--010"></a>
 
 [Contact sheet](../showcase/pinehalter-v0.1.0-contact-sheet.png) · [Demo](../previews/pinehalter/pinehalter-v0.1.0-preview.png) · [Catalog](../catalog/pinehalter.json) · [Recipe](../source/pinehalter.py)
 

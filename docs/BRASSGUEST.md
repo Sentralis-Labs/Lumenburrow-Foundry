@@ -1,4 +1,6 @@
-# Brassguest · 0.1.0
+# Art Deco Hotel Sprites · 0.1.0
+
+<a name="brassguest--010"></a>
 
 [Contact sheet](../showcase/brassguest-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/brassguest/brassguest-v0.1.0-showcase.png) · [Catalog](../catalog/brassguest.json)
 

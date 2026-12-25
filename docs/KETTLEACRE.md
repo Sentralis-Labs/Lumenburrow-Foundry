@@ -1,4 +1,6 @@
-# Kettleacre · 0.1.0
+# Outdoor Hearth Kitchen · 0.1.0
+
+<a name="kettleacre--010"></a>
 
 [Contact sheet](../showcase/kettleacre-v0.1.0-contact-sheet.png) · [Demo](../previews/kettleacre/kettleacre-v0.1.0-preview.png) · [Catalog](../catalog/kettleacre.json) · [Recipe](../source/kettleacre.py)
 

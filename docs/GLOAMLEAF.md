@@ -1,4 +1,6 @@
-# Gloamleaf · 0.1.0
+# Dungeon Scriptorium Furniture · 0.1.0
+
+<a name="gloamleaf--010"></a>
 
 [Contact sheet](../showcase/gloamleaf-v0.1.0-contact-sheet.png) · [Demo](../previews/gloamleaf/gloamleaf-v0.1.0-preview.png) · [Catalog](../catalog/gloamleaf.json) · [Recipe](../source/gloamleaf.py)
 

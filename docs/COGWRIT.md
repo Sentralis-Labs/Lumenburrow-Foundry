@@ -1,4 +1,6 @@
-# Cogwrit · 0.1.0
+# Dungeon Trap Sprites · 0.1.0
+
+<a name="cogwrit--010"></a>
 
 [Contact sheet](../showcase/cogwrit-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/cogwrit/cogwrit-v0.1.0-showcase.png) · [Catalog](../catalog/cogwrit.json)
 

@@ -1,4 +1,6 @@
-# Burrgold · 0.1.0
+# Chestnut Harvest Sprites · 0.1.0
+
+<a name="burrgold--010"></a>
 
 [Contact sheet](../showcase/burrgold-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/burrgold/burrgold-v0.1.0-showcase.png) · [Catalog](../catalog/burrgold.json)
 

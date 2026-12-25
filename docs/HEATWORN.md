@@ -1,4 +1,6 @@
-# Heatworn · 0.1.0
+# Geothermal Power Machinery · 0.1.0
+
+<a name="heatworn--010"></a>
 
 [Contact sheet](../showcase/heatworn-v0.1.0-contact-sheet.png) · [Demo](../previews/heatworn/heatworn-v0.1.0-preview.png) · [Catalog](../catalog/heatworn.json) · [Recipe](../source/heatworn.py)
 

@@ -1,4 +1,6 @@
-# Skyplume · 0.1.0
+# Griffin Courier Sprites · 0.1.0
+
+<a name="skyplume--010"></a>
 
 [Contact sheet](../showcase/skyplume-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/skyplume/skyplume-v0.1.0-showcase.png) · [Catalog](../catalog/skyplume.json)
 

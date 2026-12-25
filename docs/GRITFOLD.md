@@ -1,4 +1,6 @@
-# Gritfold · 0.1.0
+# Stone Sheep Pens · 0.1.0
+
+<a name="gritfold--010"></a>
 
 [Contact sheet](../showcase/gritfold-v0.1.0-contact-sheet.png) · [Demo](../previews/gritfold/gritfold-v0.1.0-preview.png) · [Catalog](../catalog/gritfold.json) · [Recipe](../source/gritfold.py)
 

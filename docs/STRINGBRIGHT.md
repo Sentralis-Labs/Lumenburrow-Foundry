@@ -1,4 +1,6 @@
-# Stringbright · 0.1.0
+# Mechanical Marionette Theater · 0.1.0
+
+<a name="stringbright--010"></a>
 
 [Contact sheet](../showcase/stringbright-v0.1.0-contact-sheet.png) · [Demo](../previews/stringbright/stringbright-v0.1.0-preview.png) · [Catalog](../catalog/stringbright.json) · [Recipe](../source/stringbright.py)
 

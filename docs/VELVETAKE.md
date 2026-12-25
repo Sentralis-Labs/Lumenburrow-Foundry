@@ -1,4 +1,6 @@
-# Velvetake · 0.1.0
+# Recording Studio Equipment · 0.1.0
+
+<a name="velvetake--010"></a>
 
 [Contact sheet](../showcase/velvetake-v0.1.0-contact-sheet.png) · [Demo](../previews/velvetake/velvetake-v0.1.0-preview.png) · [Catalog](../catalog/velvetake.json) · [Recipe](../source/velvetake.py)
 

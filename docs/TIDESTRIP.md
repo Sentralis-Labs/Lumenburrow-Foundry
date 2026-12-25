@@ -1,4 +1,6 @@
-# Tidestrip · 0.1.0
+# Seaside Promenade Modules · 0.1.0
+
+<a name="tidestrip--010"></a>
 
 [Contact sheet](../showcase/tidestrip-v0.1.0-contact-sheet.png) · [Demo](../previews/tidestrip/tidestrip-v0.1.0-preview.png) · [Catalog](../catalog/tidestrip.json) · [Recipe](../source/tidestrip.py)
 

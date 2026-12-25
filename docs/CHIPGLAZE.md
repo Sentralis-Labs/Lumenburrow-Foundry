@@ -1,4 +1,6 @@
-# Chipglaze · 0.1.0
+# Mosaic Tile Workshop · 0.1.0
+
+<a name="chipglaze--010"></a>
 
 [Contact sheet](../showcase/chipglaze-v0.1.0-contact-sheet.png) · [Demo](../previews/chipglaze/chipglaze-v0.1.0-preview.png) · [Catalog](../catalog/chipglaze.json) · [Recipe](../source/chipglaze.py)
 

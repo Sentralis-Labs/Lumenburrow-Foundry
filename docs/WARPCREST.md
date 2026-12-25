@@ -1,4 +1,6 @@
-# Warpcrest · 0.1.0
+# Weighted Loom and Wool Tools · 0.1.0
+
+<a name="warpcrest--010"></a>
 
 [Contact sheet](../showcase/warpcrest-v0.1.0-contact-sheet.png) · [Demo](../previews/warpcrest/warpcrest-v0.1.0-preview.png) · [Catalog](../catalog/warpcrest.json) · [Recipe](../source/warpcrest.py)
 

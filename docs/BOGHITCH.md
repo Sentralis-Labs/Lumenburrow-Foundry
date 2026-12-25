@@ -1,4 +1,6 @@
-# Boghitch · 0.1.0
+# Roadside Timber Equipment · 0.1.0
+
+<a name="boghitch--010"></a>
 
 [Contact sheet](../showcase/boghitch-v0.1.0-contact-sheet.png) · [Demo](../previews/boghitch/boghitch-v0.1.0-preview.png) · [Catalog](../catalog/boghitch.json) · [Recipe](../source/boghitch.py)
 

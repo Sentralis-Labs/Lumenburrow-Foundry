@@ -1,4 +1,6 @@
-# Chordstead · 0.1.0
+# Music Rehearsal Room · 0.1.0
+
+<a name="chordstead--010"></a>
 
 [Contact sheet](../showcase/chordstead-v0.1.0-contact-sheet.png) · [Demo](../previews/chordstead/chordstead-v0.1.0-preview.png) · [Catalog](../catalog/chordstead.json) · [Recipe](../source/chordstead.py)
 

@@ -1,4 +1,6 @@
-# Rushmere · 0.1.0
+# Wetland Herb Harvest · 0.1.0
+
+<a name="rushmere--010"></a>
 
 [Contact sheet](../showcase/rushmere-v0.1.0-contact-sheet.png) · [Demo](../previews/rushmere/rushmere-v0.1.0-preview.png) · [Catalog](../catalog/rushmere.json) · [Recipe](../source/rushmere.py)
 

@@ -1,4 +1,6 @@
-# Glimclick · 0.1.0
+# Glowing Cave Creature Sprites · 0.1.0
+
+<a name="glimclick--010"></a>
 
 [Contact sheet](../showcase/glimclick-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/glimclick/glimclick-v0.1.0-showcase.png) · [Catalog](../catalog/glimclick.json)
 

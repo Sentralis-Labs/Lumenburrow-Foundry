@@ -1,4 +1,6 @@
-# Ivorycamp · 0.1.0
+# Prehistoric Winter Camp · 0.1.0
+
+<a name="ivorycamp--010"></a>
 
 [Contact sheet](../showcase/ivorycamp-v0.1.0-contact-sheet.png) · [Demo](../previews/ivorycamp/ivorycamp-v0.1.0-preview.png) · [Catalog](../catalog/ivorycamp.json) · [Recipe](../source/ivorycamp.py)
 

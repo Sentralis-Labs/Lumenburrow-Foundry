@@ -1,4 +1,6 @@
-# Barterhall · 0.1.0
+# Covered Timber Market Stalls · 0.1.0
+
+<a name="barterhall--010"></a>
 
 [Contact sheet](../showcase/barterhall-v0.1.0-contact-sheet.png) · [Demo](../previews/barterhall/barterhall-v0.1.0-preview.png) · [Catalog](../catalog/barterhall.json) · [Recipe](../source/barterhall.py)
 

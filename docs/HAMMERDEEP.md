@@ -1,4 +1,6 @@
-# Hammerdeep · 0.1.0
+# Dwarven Furnace Gallery · 0.1.0
+
+<a name="hammerdeep--010"></a>
 
 [Contact sheet](../showcase/hammerdeep-v0.1.0-contact-sheet.png) · [Demo](../previews/hammerdeep/hammerdeep-v0.1.0-preview.png) · [Catalog](../catalog/hammerdeep.json) · [Recipe](../source/hammerdeep.py)
 

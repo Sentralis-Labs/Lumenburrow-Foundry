@@ -1,4 +1,6 @@
-# Rosehall · 0.1.0
+# Embroidered Manor Seating · 0.1.0
+
+<a name="rosehall--010"></a>
 
 [Contact sheet](../showcase/rosehall-v0.1.0-contact-sheet.png) · [Demo](../previews/rosehall/rosehall-v0.1.0-preview.png) · [Catalog](../catalog/rosehall.json) · [Recipe](../source/rosehall.py)
 

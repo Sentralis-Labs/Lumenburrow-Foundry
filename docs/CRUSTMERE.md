@@ -1,4 +1,6 @@
-# Crustmere · 0.1.0
+# Bakehouse Hearth and Tools · 0.1.0
+
+<a name="crustmere--010"></a>
 
 [Contact sheet](../showcase/crustmere-v0.1.0-contact-sheet.png) · [Demo](../previews/crustmere/crustmere-v0.1.0-preview.png) · [Catalog](../catalog/crustmere.json) · [Recipe](../source/crustmere.py)
 

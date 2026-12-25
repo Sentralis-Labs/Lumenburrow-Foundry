@@ -1,4 +1,6 @@
-# Starvault · 0.1.0
+# Fantasy Spell Icons · 0.1.0
+
+<a name="starvault--010"></a>
 
 [Contact sheet](../showcase/starvault-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/starvault/starvault-v0.1.0-showcase.png) · [Catalog](../catalog/starvault.json)
 

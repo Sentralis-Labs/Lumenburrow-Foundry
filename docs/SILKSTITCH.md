@@ -1,4 +1,6 @@
-# Silkstitch · 0.1.0
+# Embroidery Workshop Sprites · 0.1.0
+
+<a name="silkstitch--010"></a>
 
 [Contact sheet](../showcase/silkstitch-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/silkstitch/silkstitch-v0.1.0-showcase.png) · [Catalog](../catalog/silkstitch.json)
 

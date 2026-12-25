@@ -1,4 +1,6 @@
-# Wispbank · 0.1.0
+# Riverbank Vegetation · 0.1.0
+
+<a name="wispbank--010"></a>
 
 [Contact sheet](../showcase/wispbank-v0.1.0-contact-sheet.png) · [Demo](../previews/wispbank/wispbank-v0.1.0-preview.png) · [Catalog](../catalog/wispbank.json) · [Recipe](../source/wispbank.py)
 

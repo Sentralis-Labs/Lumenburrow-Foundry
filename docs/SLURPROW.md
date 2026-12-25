@@ -1,4 +1,6 @@
-# Slurprow · 0.1.0
+# Noodle Bar Sprites · 0.1.0
+
+<a name="slurprow--010"></a>
 
 [Contact sheet](../showcase/slurprow-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/slurprow/slurprow-v0.1.0-showcase.png) · [Catalog](../catalog/slurprow.json)
 

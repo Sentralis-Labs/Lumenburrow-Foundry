@@ -1,4 +1,6 @@
-# Loafkeep · 0.1.0
+# Winter Pantry Equipment · 0.1.0
+
+<a name="loafkeep--010"></a>
 
 [Contact sheet](../showcase/loafkeep-v0.1.0-contact-sheet.png) · [Demo](../previews/loafkeep/loafkeep-v0.1.0-preview.png) · [Catalog](../catalog/loafkeep.json) · [Recipe](../source/loafkeep.py)
 

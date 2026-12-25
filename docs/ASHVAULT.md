@@ -1,4 +1,6 @@
-# Ashvault · 0.1.0
+# Kiln Spirit Workshop · 0.1.0
+
+<a name="ashvault--010"></a>
 
 [Contact sheet](../showcase/ashvault-v0.1.0-contact-sheet.png) · [Demo](../previews/ashvault/ashvault-v0.1.0-preview.png) · [Catalog](../catalog/ashvault.json) · [Recipe](../source/ashvault.py)
 

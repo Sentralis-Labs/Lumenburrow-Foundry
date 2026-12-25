@@ -1,4 +1,6 @@
-# Cinderfair - style and inventory
+# Medieval Market Props - style and inventory
+
+<a name="cinderfair---style-and-inventory"></a>
 
 Medieval fantasy market, stylized low poly. Use broad silhouettes, planar facets and chunky trim. Keep an open sight line across the counter. Set golden fruit and brass against cool teal pottery, a cream and berry canopy and warm wood. Reserve dark iron for hardware. Use the sRGB swatches in source/mesh.py, including #583133 shadow, #B76539 timber, #FFE7B4 canvas, #B52F42 berry, #146069 teal and #FFB638 gold.
 

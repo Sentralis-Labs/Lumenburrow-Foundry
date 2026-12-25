@@ -1,4 +1,6 @@
-# Embermint · 0.1.0
+# Bathhouse Supplies and Boiler · 0.1.0
+
+<a name="embermint--010"></a>
 
 [Contact sheet](../showcase/embermint-v0.1.0-contact-sheet.png) · [Demo](../previews/embermint/embermint-v0.1.0-preview.png) · [Catalog](../catalog/embermint.json) · [Recipe](../source/embermint.py)
 

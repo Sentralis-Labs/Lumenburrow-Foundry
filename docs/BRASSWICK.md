@@ -1,4 +1,6 @@
-# Brasswick · 0.1.0
+# Bell Casting Workshop · 0.1.0
+
+<a name="brasswick--010"></a>
 
 [Contact sheet](../showcase/brasswick-v0.1.0-contact-sheet.png) · [Demo](../previews/brasswick/brasswick-v0.1.0-preview.png) · [Catalog](../catalog/brasswick.json) · [Recipe](../source/brasswick.py)
 

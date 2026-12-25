@@ -1,4 +1,6 @@
-# Gripstone · 0.1.0
+# Indoor Climbing Wall · 0.1.0
+
+<a name="gripstone--010"></a>
 
 [Contact sheet](../showcase/gripstone-v0.1.0-contact-sheet.png) · [Demo](../previews/gripstone/gripstone-v0.1.0-preview.png) · [Catalog](../catalog/gripstone.json) · [Recipe](../source/gripstone.py)
 

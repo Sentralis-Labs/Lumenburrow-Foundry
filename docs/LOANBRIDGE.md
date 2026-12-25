@@ -1,4 +1,6 @@
-# Loanbridge · 0.1.0
+# Library Checkout Desk and Entrance · 0.1.0
+
+<a name="loanbridge--010"></a>
 
 [Contact sheet](../showcase/loanbridge-v0.1.0-contact-sheet.png) · [Demo](../previews/loanbridge/loanbridge-v0.1.0-preview.png) · [Catalog](../catalog/loanbridge.json) · [Recipe](../source/loanbridge.py)
 

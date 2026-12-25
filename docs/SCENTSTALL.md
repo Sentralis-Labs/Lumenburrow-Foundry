@@ -1,4 +1,6 @@
-# Scentstall · 0.1.0
+# Incense Merchant Sprites · 0.1.0
+
+<a name="scentstall--010"></a>
 
 [Contact sheet](../showcase/scentstall-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/scentstall/scentstall-v0.1.0-showcase.png) · [Catalog](../catalog/scentstall.json)
 

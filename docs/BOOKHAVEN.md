@@ -1,4 +1,6 @@
-# Bookhaven · 0.1.0
+# Library Shelves and Furniture · 0.1.0
+
+<a name="bookhaven--010"></a>
 
 [Contact sheet](../showcase/bookhaven-v0.1.0-contact-sheet.png) · [Demo](../previews/bookhaven/bookhaven-v0.1.0-preview.png) · [Catalog](../catalog/bookhaven.json) · [Recipe](../source/bookhaven.py)
 

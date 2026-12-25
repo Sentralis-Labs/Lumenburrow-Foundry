@@ -1,4 +1,6 @@
-# Lowstrand · 0.1.0
+# Basalt Tide Pools · 0.1.0
+
+<a name="lowstrand--010"></a>
 
 [Contact sheet](../showcase/lowstrand-v0.1.0-contact-sheet.png) · [Demo](../previews/lowstrand/lowstrand-v0.1.0-preview.png) · [Catalog](../catalog/lowstrand.json) · [Recipe](../source/lowstrand.py)
 

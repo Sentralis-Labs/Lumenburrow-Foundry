@@ -1,4 +1,6 @@
-# Claywick · 0.1.0
+# Pottery Workshop · 0.1.0
+
+<a name="claywick--010"></a>
 
 [Contact sheet](../showcase/claywick-v0.1.0-contact-sheet.png) · [Demo](../previews/claywick/claywick-v0.1.0-preview.png) · [Catalog](../catalog/claywick.json) · [Recipe](../source/claywick.py)
 

@@ -1,4 +1,6 @@
-# Kitepark · 0.1.0
+# City Playground Equipment · 0.1.0
+
+<a name="kitepark--010"></a>
 
 [Contact sheet](../showcase/kitepark-v0.1.0-contact-sheet.png) · [Demo](../previews/kitepark/kitepark-v0.1.0-preview.png) · [Catalog](../catalog/kitepark.json) · [Recipe](../source/kitepark.py)
 

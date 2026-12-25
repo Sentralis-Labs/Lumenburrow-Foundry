@@ -1,4 +1,6 @@
-# Groovefold · 0.1.0
+# Record Store Fixtures · 0.1.0
+
+<a name="groovefold--010"></a>
 
 [Contact sheet](../showcase/groovefold-v0.1.0-contact-sheet.png) · [Demo](../previews/groovefold/groovefold-v0.1.0-preview.png) · [Catalog](../catalog/groovefold.json) · [Recipe](../source/groovefold.py)
 

@@ -1,4 +1,6 @@
-# Feltstream · 0.1.0
+# Water Powered Paper Mill · 0.1.0
+
+<a name="feltstream--010"></a>
 
 [Contact sheet](../showcase/feltstream-v0.1.0-contact-sheet.png) · [Demo](../previews/feltstream/feltstream-v0.1.0-preview.png) · [Catalog](../catalog/feltstream.json) · [Recipe](../source/feltstream.py)
 

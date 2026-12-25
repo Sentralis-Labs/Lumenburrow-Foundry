@@ -1,4 +1,6 @@
-# Deckfix · 0.1.0
+# Skate Shop Equipment · 0.1.0
+
+<a name="deckfix--010"></a>
 
 [Contact sheet](../showcase/deckfix-v0.1.0-contact-sheet.png) · [Demo](../previews/deckfix/deckfix-v0.1.0-preview.png) · [Catalog](../catalog/deckfix.json) · [Recipe](../source/deckfix.py)
 

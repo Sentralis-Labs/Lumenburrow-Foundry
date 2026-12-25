@@ -1,4 +1,6 @@
-# Tessera · 0.1.0
+# Mosaic Workshop Sprites · 0.1.0
+
+<a name="tessera--010"></a>
 
 [Contact sheet](../showcase/tessera-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/tessera/tessera-v0.1.0-showcase.png) · [Catalog](../catalog/tessera.json)
 

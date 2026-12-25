@@ -1,4 +1,6 @@
-# Taluspass · 0.1.0
+# Mountain Trail Sprites · 0.1.0
+
+<a name="taluspass--010"></a>
 
 [Contact sheet](../showcase/taluspass-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/taluspass/taluspass-v0.1.0-showcase.png) · [Catalog](../catalog/taluspass.json)
 

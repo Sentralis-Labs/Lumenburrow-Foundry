@@ -1,4 +1,6 @@
-# Hazelbend · 0.1.0
+# Wattle and Daub Construction · 0.1.0
+
+<a name="hazelbend--010"></a>
 
 [Contact sheet](../showcase/hazelbend-v0.1.0-contact-sheet.png) · [Demo](../previews/hazelbend/hazelbend-v0.1.0-preview.png) · [Catalog](../catalog/hazelbend.json) · [Recipe](../source/hazelbend.py)
 
