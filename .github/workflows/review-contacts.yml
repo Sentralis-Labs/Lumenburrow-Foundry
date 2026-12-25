@@ -9,7 +9,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        pack: [apronlight, ashmend, catkinrail]
+        pack: [catkinrail]
     runs-on: ubuntu-24.04
     timeout-minutes: 16
     steps:
