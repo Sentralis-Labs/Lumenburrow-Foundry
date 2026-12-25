@@ -16,8 +16,8 @@ category="structure"
 
 def bough(x,y,z,r,c):
     pot(x,y,z,[(0,.429*r),(.389*r,.946*r),(.936*r,r),(1.388*r,.497*r)],c,8)
-    for i in range(5):
-        a=i*1.256637
+    for i in range(3 if r<.4 else 5):
+        a=i*2*pi/(3 if r<.4 else 5)
         lemon(x+.767*r*cos(a),y+.767*r*sin(a),z+.064*r+.169*r*(i%2),r*.155)
 
 
@@ -44,7 +44,7 @@ def terrace():
     for i in range(2):
         y=-.471+.942*i
         z=.389+.391*i
-        box(0,y,z/2,2.989,.94,z,20)
+        box(0,y,z/2,2.989,.942,z,20)
         box(0,y,z,2.711,.758,.061,17)
         for j in range(3):
             x=(j-1)*.869
