@@ -7,7 +7,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
 | [Animals and characters](#animals-and-characters) | [21](#animals-and-characters-3d) | [26](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [66](#architecture-and-interiors-3d) | [8](#architecture-and-interiors-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [68](#architecture-and-interiors-3d) | [8](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [18](#castles-and-military-camps-3d) | [3](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [30](#caves-and-mining-3d) | [6](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [59](#crafts-and-workshops-3d) | [12](#crafts-and-workshops-2d) |
@@ -21,7 +21,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Roads and transportation](#roads-and-transportation) | [34](#roads-and-transportation-3d) | [6](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [34](#shops-and-hospitality-3d) | [7](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [25](#sports-and-recreation-3d) | [7](#sports-and-recreation-2d) |
-| [Waterways and seafaring](#waterways-and-seafaring) | [34](#waterways-and-seafaring-3d) | [9](#waterways-and-seafaring-2d) |
+| [Waterways and seafaring](#waterways-and-seafaring) | [34](#waterways-and-seafaring-3d) | [10](#waterways-and-seafaring-2d) |
 
 ## Animals and characters
 
@@ -126,6 +126,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Library Checkout Desk and Entrance](showcase/loanbridge-v0.1.0-contact-sheet.png) | [Models](portable/loanbridge) | [Guide](docs/LOANBRIDGE.md) |
 | [Library Reading Gallery](showcase/codexmere-v0.1.0-contact-sheet.png) | [Models](portable/codexmere) | [Guide](docs/CODEXMERE.md) |
 | [Library Shelves and Furniture](showcase/bookhaven-v0.1.0-contact-sheet.png) | [Models](portable/bookhaven) | [Guide](docs/BOOKHAVEN.md) |
+| [Lock Keeper Cottage](showcase/lockhouse-v0.1.0-contact-sheet.png) | [Models](portable/lockhouse) | [Guide](docs/LOCKHOUSE.md) |
+| [Lock Keeper Furnishings](showcase/watchroom-v0.1.0-contact-sheet.png) | [Models](portable/watchroom) | [Guide](docs/WATCHROOM.md) |
 | [Marsh Hut and Walkways](showcase/reedbend-v0.1.0-contact-sheet.png) | [Models](portable/reedbend) | [Guide](docs/REEDBEND.md) |
 | [Medieval Attic Structure](showcase/beambay-v0.1.0-contact-sheet.png) | [Models](portable/beambay) | [Guide](docs/BEAMBAY.md) |
 | [Medieval Steam Bathhouse](showcase/mintwell-v0.1.0-contact-sheet.png) | [Models](portable/mintwell) | [Guide](docs/MINTWELL.md) |
@@ -1091,6 +1093,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Bayou Field Station Sprites](showcase/fenlit-v0.1.0-contact-sheet.png) | [Sprites](portable/fenlit) | [Guide](docs/FENLIT.md) |
 | [Canal and Towboat Sprites](showcase/canalwick-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/canalwick) | [Guide](docs/CANALWICK.md) |
 | [Canal Towpath Tiles](showcase/towbank-v0.1.0-contact-sheet.png) | [Canal towpaths](portable/towbank) | [Guide](docs/TOWBANK.md) |
+| [Canal Watch Sprites](showcase/canalwatch-v0.1.0-contact-sheet.png) | [Sprites](portable/canalwatch) | [Guide](docs/CANALWATCH.md) |
 | [Diving and Salvage Sprites](showcase/driftbit-v0.1.0-contact-sheet.png) | [Sprites](portable/driftbit) | [Guide](docs/DRIFTBIT.md) |
 | [Fishing Camp Sprites](showcase/weircatch-v0.1.0-contact-sheet.png) | [Sprites](portable/weircatch) | [Guide](docs/WEIRCATCH.md) |
 | [Harbor Vehicle Sprites](showcase/harborfive-v0.1.0-contact-sheet.png) | [Sprites](portable/harborfive) | [Guide](docs/HARBORFIVE.md) |

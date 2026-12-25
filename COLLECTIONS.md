@@ -182,6 +182,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Canal Walls and Stairs](showcase/tidemark-v0.1.0-contact-sheet.png) · [Models](portable/tidemark) · [Demo](previews/tidemark/tidemark-v0.1.0-preview.png) · [Guide](docs/TIDEMARK.md)
 
+[Canal Watch Sprites](showcase/canalwatch-v0.1.0-contact-sheet.png) · [Sprites](portable/canalwatch) · [Godot render](previews/canalwatch/canalwatch-v0.1.0-showcase.png) · [Setup](docs/CANALWATCH.md)
+
 [Canopy Workshop and Beetle Tack](showcase/sapstitch-v0.1.0-contact-sheet.png) · [Models](portable/sapstitch) · [Demo](previews/sapstitch/sapstitch-v0.1.0-preview.png) · [Guide](docs/SAPSTITCH.md)
 
 [Canyon Freight Station](showcase/spanrock-v0.1.0-contact-sheet.png) · [Models](portable/spanrock) · [Demo](previews/spanrock/spanrock-v0.1.0-preview.png) · [Guide](docs/SPANROCK.md)
@@ -743,6 +745,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Lobster Fishing Equipment](showcase/mooncreel-v0.1.0-contact-sheet.png) · [Models](portable/mooncreel) · [Demo](previews/mooncreel/mooncreel-v0.1.0-preview.png) · [Guide](docs/MOONCREEL.md)
 
 [Lobster Landing and Tide Pool Sprites](showcase/shoretin-v0.1.0-contact-sheet.png) · [Sprites](portable/shoretin) · [Godot render](previews/shoretin/shoretin-v0.1.0-showcase.png) · [Setup](docs/SHORETIN.md)
+
+[Lock Keeper Cottage](showcase/lockhouse-v0.1.0-contact-sheet.png) · [Models](portable/lockhouse) · [Demo](previews/lockhouse/lockhouse-v0.1.0-preview.png) · [Guide](docs/LOCKHOUSE.md)
+
+[Lock Keeper Furnishings](showcase/watchroom-v0.1.0-contact-sheet.png) · [Models](portable/watchroom) · [Demo](previews/watchroom/watchroom-v0.1.0-preview.png) · [Guide](docs/WATCHROOM.md)
 
 [Longboard Rental Shop](showcase/finwax-v0.1.0-contact-sheet.png) · [Models](portable/finwax) · [Demo](previews/finwax/finwax-v0.1.0-preview.png) · [Guide](docs/FINWAX.md)
 

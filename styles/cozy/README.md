@@ -12,13 +12,12 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | --- | --- | --- |
 | [Orchard Couriers](../../showcase/couriers-v0.1.0-contact-sheet.png) | [Models](../../portable/couriers) | [Guide](../../docs/COURIERS.md) |
 
-## Public services and utilities
+## Architecture and interiors
 
 | Preview | Files | Reference |
 | --- | --- | --- |
-| [Orchard Post Office](../../showcase/pearbell-v0.1.0-contact-sheet.png) | [Models](../../portable/pearbell) | [Guide](../../docs/PEARBELL.md) |
-| [Orchard Post Office Furniture](../../showcase/postroom-v0.1.0-contact-sheet.png) | [Models](../../portable/postroom) | [Guide](../../docs/POSTROOM.md) |
-| [Parcel Sorting Line](../../showcase/parcelmill-v0.1.0-contact-sheet.png) | [Models](../../portable/parcelmill) | [Guide](../../docs/PARCELMILL.md) |
+| [Lock Keeper Cottage](../../showcase/lockhouse-v0.1.0-contact-sheet.png) | [Models](../../portable/lockhouse) | [Guide](../../docs/LOCKHOUSE.md) |
+| [Lock Keeper Furnishings](../../showcase/watchroom-v0.1.0-contact-sheet.png) | [Models](../../portable/watchroom) | [Guide](../../docs/WATCHROOM.md) |
 
 ## Farms and food production
 
@@ -32,3 +31,11 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Trained Orchard Trees](../../showcase/fruitforms-v0.1.0-contact-sheet.png) | [Models](../../portable/fruitforms) | [Guide](../../docs/FRUITFORMS.md) |
+
+## Public services and utilities
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Orchard Post Office](../../showcase/pearbell-v0.1.0-contact-sheet.png) | [Models](../../portable/pearbell) | [Guide](../../docs/PEARBELL.md) |
+| [Orchard Post Office Furniture](../../showcase/postroom-v0.1.0-contact-sheet.png) | [Models](../../portable/postroom) | [Guide](../../docs/POSTROOM.md) |
+| [Parcel Sorting Line](../../showcase/parcelmill-v0.1.0-contact-sheet.png) | [Models](../../portable/parcelmill) | [Guide](../../docs/PARCELMILL.md) |
