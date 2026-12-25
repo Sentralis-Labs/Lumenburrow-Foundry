@@ -11,6 +11,12 @@ from source import mesh
 class Fittings(TestCase):
     def test_named_contacts(self):
         cases = {
+            "burloak": {"mill": (19,[(1,2),(1,3)])},
+            "caneshade": {"bundle": (35,[(15,3),(15,6),(27,0),(29,21),(31,9),(33,24)])},
+            "cantorwell": {"stalls": (52,[(0,i) for i in (25,26,38,50)])},
+            "capcellar": {"screen": (35,[(27,23),(29,21),(31,24),(33,22)])},
+            "chimehall": {"entry": (43,[(28,18),(40,30)])},
+            "chipglaze": {"drawers": (50,[(i,i-2) for i in range(3,49,3)])},
             "braidvale": {
                 "shade": (63,[(9,20+2*i) for i in range(21)]
                            + [(19,21+2*i) for i in range(21)]),
