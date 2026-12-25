@@ -22,9 +22,9 @@ title="Voxel Crypt Reliquary"
 def niche():
     cell(-24,5,0,48,3,52,16)
     for x in (-24,-9,6,21):
-        cell(x,-8,0,3,13,52,20)
+        cell(x,-7,0,3,12,48,20)
         for j in range(4):
-            cell(x,-9,j*13+4,3,1,5,21)
+            cell(x,-8,j*13+4,3,1,5,21)
     for z in (0,16,32,48):
         cell(-24,-8,z,48,13,4,18)
         cell(-24,-9,z+1,48,1,2,22)
