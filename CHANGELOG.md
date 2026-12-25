@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Connected the roller frame, navigation tool, chapter grille, station sign, intercom button and dovecote planks to their supports.
+
 - Added a modular lock keeper cottage, furnishings and canal sprites with an animated level gauge.
 
 - Added an urban recycling station, recovery depot and sorting sprites with animated bottle intake.
