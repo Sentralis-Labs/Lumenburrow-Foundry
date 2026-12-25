@@ -96,7 +96,8 @@ for index, name in enumerate(["egg","nest","flame","cradle","pool","briar","broo
         poly([(3,15),(16,4),(28,15)],gem)
         for x in (8,20): rect(x,5,4,6,sun)
     elif name=="treat":
-        line([(6,26),(18,14)],cream,4)
+        line([(6,26),(18,14)],soil,6)
+        line([(6,26),(18,14)],cream,3)
         oval(11,4,17,17,wood)
         oval(14,5,13,12,red)
         oval(17,8,7,6,cream)
