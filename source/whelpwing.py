@@ -35,8 +35,8 @@ def brood(c,h,y,z,r,length,mantle,tip):
         box(s*.281,-.103,.058,.217,.321,.116,h)
         rod((s*.211,-.133,.479),(s*.239,-.451,.147 if z<1 else .429),.081,c,6)
         if mantle:
-            pts=[(.213,.52),(.436,.812),(length,.779+mantle),(.862*length,.597),(.641*length,.432),(.288,.317)]
-            loft([[(s*x,d,a) for x,a in (pts if s==1 else reversed(pts))] for d in (.231,.161)],h)
+            pts=[(.213,.52),(.436,.812),(length,.779+mantle),(.881*length,.665),(.641*length,.432),(.288,.317)]
+            loft([[(s*x,d,a) for x,a in (pts if s==1 else reversed(pts))] for d in (.161,.231)],h)
             rod((s*.235,.203,.498),(s*.438,.203,.812),.053,c,6)
             rod((s*.438,.203,.811),(s*length,.203,.779+mantle),.049,c,5)
     rod((0,.216,.311),(.218,.698,.141),.134,c,7)
