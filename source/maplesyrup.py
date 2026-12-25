@@ -37,8 +37,10 @@ for index, name in enumerate(["tapper","guard","pail","shack","pan","skimmer","g
         rect(x+2,y+9,6,4,light)
         rect(x+4,y+10,2,2,red)
     if name=="tapper":
-        rect(8,20,5,8,ink)
+        rect(8,20,5,8,bark)
+        rect(8,26,6,2,gold)
         rect(14,20,6,8,bark)
+        rect(15,26,6,2,wood)
         rect(6,12,14,11,teal)
         rect(7,13,3,9,mint)
         rect(8,5,11,9,bark)
@@ -84,7 +86,7 @@ for index, name in enumerate(["tapper","guard","pail","shack","pan","skimmer","g
             rect(x,18,3,6,leaf)
             rect(x,21,2,3,gold)
         for x in (10,20):
-            line([(x,9),(x-2,7),(x,4)],snow)
+            line([(x,9),(x-2,7),(x,4)],mint)
     elif name=="skimmer":
         line([(9,21),(26,4)],bark,5)
         line([(9,21),(26,4)],gold,2)
@@ -135,7 +137,8 @@ for index, name in enumerate(["tapper","guard","pail","shack","pan","skimmer","g
         for x in (6,24):
             rect(x,6,3,21,bark)
         rect(5,25,23,3,wood)
-        poly([(8,9),(24,9),(16,21)],light)
+        poly([(7,9),(25,9),(16,22)],teal)
+        poly([(10,9),(22,9),(16,18)],snow)
         rect(5,7,22,3,red)
         rect(9,8,14,2,gold)
         rect(15,21,3,3,gold)
