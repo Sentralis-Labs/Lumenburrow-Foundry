@@ -77,7 +77,7 @@ for index, name in enumerate(["mallet","raft","boom","timber","hook","winch","ho
     elif name=="jig":
         for i in range(5):
             x=5+4*i
-            line([(x-3+i*2,5+i%3),(x+1,23)],wood if i%2 else soil,3)
+            line([(x-1+i,5+i%3),(x+1,23)],wood if i%2 else soil,3)
         rect(5,19,22,4,iron)
         rect(4,24,24,3,wood)
     elif name=="heat":
@@ -104,7 +104,7 @@ for index, name in enumerate(["mallet","raft","boom","timber","hook","winch","ho
         oval(4,5,24,21,soil)
         oval(8,9,16,13,wood)
         oval(11,12,10,7,iron)
-        line([(23,17),(27,24),(22,28)],oat,3)
+        line([(23,17),(27,24),(22,26)],oat,3)
     bounds = cell.getbbox()
     if not bounds or min(bounds[:2]) < 2 or max(bounds[2:]) > 30:
         raise ValueError(name)
