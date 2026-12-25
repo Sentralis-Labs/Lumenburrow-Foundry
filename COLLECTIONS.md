@@ -300,6 +300,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [City Bikes and Repair Station](showcase/spokehill-v0.1.0-contact-sheet.png) · [Models](portable/spokehill) · [Demo](previews/spokehill/spokehill-v0.1.0-preview.png) · [Guide](docs/SPOKEHILL.md)
 
+[City Crossing Tiles](showcase/cityjoin-v0.1.0-contact-sheet.png) · [Tiles](portable/cityjoin) · [Godot render](previews/cityjoin/cityjoin-v0.1.0-showcase.png) · [Setup](docs/CITYJOIN.md)
+
 [City Playground Equipment](showcase/kitepark-v0.1.0-contact-sheet.png) · [Models](portable/kitepark) · [Demo](previews/kitepark/kitepark-v0.1.0-preview.png) · [Guide](docs/KITEPARK.md)
 
 [City Sidewalk Tiles](showcase/kerbline-v0.1.0-contact-sheet.png) · [City sidewalks](portable/kerbline) · [Godot render](previews/kerbline/kerbline-v0.1.0-showcase.png) · [Setup](docs/KERBLINE.md)
@@ -924,6 +926,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Modular Citadel Walls](showcase/crownscar-v0.1.0-contact-sheet.png) · [Models](portable/crownscar) · [Demo](previews/crownscar/crownscar-v0.1.0-preview.png) · [Guide](docs/CROWNSCAR.md)
 
+[Modular City Crosswalks](showcase/curbloop-v0.1.0-contact-sheet.png) · [Models](portable/curbloop) · [Demo](previews/curbloop/curbloop-v0.1.0-preview.png) · [Guide](docs/CURBLOOP.md)
+
 [Modular Clock Tower](showcase/hourspire-v0.1.0-contact-sheet.png) · [Models](portable/hourspire) · [Demo](previews/hourspire/hourspire-v0.1.0-preview.png) · [Guide](docs/HOURSPIRE.md)
 
 [Modular Cloister Roof and Gallery](showcase/vesperbay-v0.1.0-contact-sheet.png) · [Models](portable/vesperbay) · [Demo](previews/vesperbay/vesperbay-v0.1.0-preview.png) · [Guide](docs/VESPERBAY.md)
@@ -1123,6 +1127,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Peat Harvest Sprites](showcase/moorwick-v0.1.0-contact-sheet.png) · [Sprites](portable/moorwick) · [Godot render](previews/moorwick/moorwick-v0.1.0-showcase.png) · [Setup](docs/MOORWICK.md)
 
 [Peat Harvest Yard](showcase/turfhold-v0.1.0-contact-sheet.png) · [Models](portable/turfhold) · [Demo](previews/turfhold/turfhold-v0.1.0-preview.png) · [Guide](docs/TURFHOLD.md)
+
+[Pedestrian Signal Equipment](showcase/walklight-v0.1.0-contact-sheet.png) · [Models](portable/walklight) · [Demo](previews/walklight/walklight-v0.1.0-preview.png) · [Guide](docs/WALKLIGHT.md)
 
 [Pickling Cellar](showcase/dillcroft-v0.1.0-contact-sheet.png) · [Models](portable/dillcroft) · [Demo](previews/dillcroft/dillcroft-v0.1.0-preview.png) · [Guide](docs/DILLCROFT.md)
 

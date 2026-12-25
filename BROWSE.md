@@ -18,7 +18,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Music and festivals](#music-and-festivals) | [23](#music-and-festivals-3d) | [4](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [40](#plants-and-gardens-3d) | [9](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [42](#public-services-and-utilities-3d) | [7](#public-services-and-utilities-2d) |
-| [Roads and transportation](#roads-and-transportation) | [36](#roads-and-transportation-3d) | [7](#roads-and-transportation-2d) |
+| [Roads and transportation](#roads-and-transportation) | [38](#roads-and-transportation-3d) | [8](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [34](#shops-and-hospitality-3d) | [7](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [27](#sports-and-recreation-3d) | [8](#sports-and-recreation-2d) |
 | [Waterways and seafaring](#waterways-and-seafaring) | [34](#waterways-and-seafaring-3d) | [10](#waterways-and-seafaring-2d) |
@@ -908,11 +908,13 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Elevated Monorail Track](showcase/skygirder-v0.1.0-contact-sheet.png) | [Models](portable/skygirder) | [Guide](docs/SKYGIRDER.md) |
 | [Metro Passenger Car](showcase/looprail-v0.1.0-contact-sheet.png) | [Models](portable/looprail) | [Guide](docs/LOOPRAIL.md) |
 | [Metro Station Furniture](showcase/northline-v0.1.0-contact-sheet.png) | [Models](portable/northline) | [Guide](docs/NORTHLINE.md) |
+| [Modular City Crosswalks](showcase/curbloop-v0.1.0-contact-sheet.png) | [Models](portable/curbloop) | [Guide](docs/CURBLOOP.md) |
 | [Modular Log Roads](showcase/logspan-v0.1.0-contact-sheet.png) | [Models](portable/logspan) | [Guide](docs/LOGSPAN.md) |
 | [Monorail Passenger Cars](showcase/loopliner-v0.1.0-contact-sheet.png) | [Models](portable/loopliner) | [Guide](docs/LOOPLINER.md) |
 | [Mountain Freight Cableway](showcase/cragline-v0.1.0-contact-sheet.png) | [Models](portable/cragline) | [Guide](docs/CRAGLINE.md) |
 | [Night Train Dining Car](showcase/buffetcar-v0.1.0-contact-sheet.png) | [Models](portable/buffetcar) | [Guide](docs/BUFFETCAR.md) |
 | [Night Train Sleeper Compartment](showcase/berth-v0.1.0-contact-sheet.png) | [Models](portable/berth) | [Guide](docs/BERTH.md) |
+| [Pedestrian Signal Equipment](showcase/walklight-v0.1.0-contact-sheet.png) | [Models](portable/walklight) | [Guide](docs/WALKLIGHT.md) |
 | [Protected Cycle Lane Modules](showcase/mintway-v0.1.0-contact-sheet.png) | [Models](portable/mintway) | [Guide](docs/MINTWAY.md) |
 | [Rail Tunnel Modules](showcase/deepbore-v0.1.0-contact-sheet.png) | [Models](portable/deepbore) | [Guide](docs/DEEPBORE.md) |
 | [Railway Tracks and Signals](showcase/branchpin-v0.1.0-contact-sheet.png) | [Models](portable/branchpin) | [Guide](docs/BRANCHPIN.md) |
@@ -940,6 +942,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [City Crossing Tiles](showcase/cityjoin-v0.1.0-contact-sheet.png) | [Tiles](portable/cityjoin) | [Guide](docs/CITYJOIN.md) |
 | [City Sidewalk Tiles](showcase/kerbline-v0.1.0-contact-sheet.png) | [City sidewalks](portable/kerbline) | [Guide](docs/KERBLINE.md) |
 | [Monorail Transit Sprites](showcase/metrojet-v0.1.0-contact-sheet.png) | [Sprites](portable/metrojet) | [Guide](docs/METROJET.md) |
 | [Night Train Porter Sprites](showcase/nightporter-v0.1.0-contact-sheet.png) | [Sprites](portable/nightporter) | [Guide](docs/NIGHTPORTER.md) |

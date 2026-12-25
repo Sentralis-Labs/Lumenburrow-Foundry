@@ -546,9 +546,11 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Elevated Monorail Track](../../showcase/skygirder-v0.1.0-contact-sheet.png) | [Models](../../portable/skygirder) | [Guide](../../docs/SKYGIRDER.md) |
 | [Metro Passenger Car](../../showcase/looprail-v0.1.0-contact-sheet.png) | [Models](../../portable/looprail) | [Guide](../../docs/LOOPRAIL.md) |
 | [Metro Station Furniture](../../showcase/northline-v0.1.0-contact-sheet.png) | [Models](../../portable/northline) | [Guide](../../docs/NORTHLINE.md) |
+| [Modular City Crosswalks](../../showcase/curbloop-v0.1.0-contact-sheet.png) | [Models](../../portable/curbloop) | [Guide](../../docs/CURBLOOP.md) |
 | [Modular Log Roads](../../showcase/logspan-v0.1.0-contact-sheet.png) | [Models](../../portable/logspan) | [Guide](../../docs/LOGSPAN.md) |
 | [Monorail Passenger Cars](../../showcase/loopliner-v0.1.0-contact-sheet.png) | [Models](../../portable/loopliner) | [Guide](../../docs/LOOPLINER.md) |
 | [Mountain Freight Cableway](../../showcase/cragline-v0.1.0-contact-sheet.png) | [Models](../../portable/cragline) | [Guide](../../docs/CRAGLINE.md) |
+| [Pedestrian Signal Equipment](../../showcase/walklight-v0.1.0-contact-sheet.png) | [Models](../../portable/walklight) | [Guide](../../docs/WALKLIGHT.md) |
 | [Protected Cycle Lane Modules](../../showcase/mintway-v0.1.0-contact-sheet.png) | [Models](../../portable/mintway) | [Guide](../../docs/MINTWAY.md) |
 | [Rail Tunnel Modules](../../showcase/deepbore-v0.1.0-contact-sheet.png) | [Models](../../portable/deepbore) | [Guide](../../docs/DEEPBORE.md) |
 | [Railway Tracks and Signals](../../showcase/branchpin-v0.1.0-contact-sheet.png) | [Models](../../portable/branchpin) | [Guide](../../docs/BRANCHPIN.md) |

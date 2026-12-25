@@ -1,0 +1,434 @@
+{
+  "walklight.barrier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.98514,
+        0,
+        -0.13649
+      ],
+      [
+        0.999,
+        1.079,
+        0.13649
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.535,
+          0
+        ],
+        "size": [
+          1.989,
+          1.07,
+          0.263
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Guard rail from Pedestrian Signal Equipment",
+    "dimensions_m": [
+      1.98414,
+      1.079,
+      0.27298
+    ],
+    "file": "portable/walklight/barrier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Guard rail",
+    "pivot": "ground",
+    "preview": "previews/walklight/barrier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "13a63342e4a6d6379806ed548e726329e0780453be25934c649e6347b4d48a99",
+    "sockets_m": {},
+    "source": "source/walklight.py#barrier",
+    "style": "stylized-low-poly",
+    "subcategory": "barrier",
+    "tags": [
+      "reflector",
+      "plate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern",
+      "street"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "walklight.button": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.198,
+        0,
+        -0.198
+      ],
+      [
+        0.198,
+        1.241,
+        0.226
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.622,
+          0
+        ],
+        "size": [
+          0.388,
+          1.244,
+          0.396
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Request button from Pedestrian Signal Equipment",
+    "dimensions_m": [
+      0.396,
+      1.241,
+      0.424
+    ],
+    "file": "portable/walklight/button.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Request button",
+    "pivot": "ground",
+    "preview": "previews/walklight/button.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0ce251c097fa2b503190a70d1e15de369d8ed6d2599e641fba3c064106c231f8",
+    "sockets_m": {},
+    "source": "source/walklight.py#button",
+    "style": "stylized-low-poly",
+    "subcategory": "button",
+    "tags": [
+      "raised",
+      "arrow"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern",
+      "street"
+    ],
+    "triangles": 232,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "walklight.cabinet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.431,
+        0.0,
+        -0.2785
+      ],
+      [
+        0.431,
+        1.559,
+        0.3105
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7785,
+          0
+        ],
+        "size": [
+          0.862,
+          1.557,
+          0.557
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Control cabinet from Pedestrian Signal Equipment",
+    "dimensions_m": [
+      0.862,
+      1.559,
+      0.589
+    ],
+    "file": "portable/walklight/cabinet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Control cabinet",
+    "pivot": "ground",
+    "preview": "previews/walklight/cabinet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4f0de34da97e3b98edfe92aaaeba24871214bb04605c7a2b510ddab9b045328e",
+    "sockets_m": {},
+    "source": "source/walklight.py#cabinet",
+    "style": "stylized-low-poly",
+    "subcategory": "cabinet",
+    "tags": [
+      "vented",
+      "door"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern",
+      "street"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "walklight.keep": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.33035,
+        0.0,
+        -0.256
+      ],
+      [
+        0.33035,
+        1.40235,
+        0.256
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.705,
+          0
+        ],
+        "size": [
+          0.691,
+          1.41,
+          0.512
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Keep left from Pedestrian Signal Equipment",
+    "dimensions_m": [
+      0.6607,
+      1.40235,
+      0.512
+    ],
+    "file": "portable/walklight/keep.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Keep left",
+    "pivot": "ground",
+    "preview": "previews/walklight/keep.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d5fc37d6da66518ca3effecf5e07ef839e164c46dd737a0dbb1979b3bf41aae3",
+    "sockets_m": {},
+    "source": "source/walklight.py#keep",
+    "style": "stylized-low-poly",
+    "subcategory": "keep",
+    "tags": [
+      "island",
+      "arrow"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern",
+      "street"
+    ],
+    "triangles": 172,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "walklight.timer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4125,
+        0,
+        -0.198
+      ],
+      [
+        0.4125,
+        2.555,
+        0.3865
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.268,
+          0
+        ],
+        "size": [
+          0.79,
+          2.536,
+          0.43
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Countdown from Pedestrian Signal Equipment",
+    "dimensions_m": [
+      0.825,
+      2.555,
+      0.5845
+    ],
+    "file": "portable/walklight/timer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Countdown",
+    "pivot": "ground",
+    "preview": "previews/walklight/timer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e7b7af35ffc9ce4a399bc6ef30a2b02ecd17be9039f36a1abf8762f589fbcfa4",
+    "sockets_m": {},
+    "source": "source/walklight.py#timer",
+    "style": "stylized-low-poly",
+    "subcategory": "timer",
+    "tags": [
+      "amber",
+      "digits"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern",
+      "street"
+    ],
+    "triangles": 268,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "walklight.walk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3035,
+        0,
+        -0.198
+      ],
+      [
+        0.3035,
+        2.748,
+        0.3515
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.369,
+          0
+        ],
+        "size": [
+          0.553,
+          2.738,
+          0.381
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Walk light from Pedestrian Signal Equipment",
+    "dimensions_m": [
+      0.607,
+      2.748,
+      0.5495
+    ],
+    "file": "portable/walklight/walk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Walk light",
+    "pivot": "ground",
+    "preview": "previews/walklight/walk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "da0937650f378a11cd910fa6093a294a572f79acdf3b3f794312fe0a2bcaa4ea",
+    "sockets_m": {},
+    "source": "source/walklight.py#walk",
+    "style": "stylized-low-poly",
+    "subcategory": "walk",
+    "tags": [
+      "pedestrian",
+      "outline"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern",
+      "street"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

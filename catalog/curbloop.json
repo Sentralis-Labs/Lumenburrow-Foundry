@@ -1,0 +1,567 @@
+{
+  "curbloop.approach": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        0.3595,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1,
+          0
+        ],
+        "size": [
+          4,
+          0.2,
+          4
+        ]
+      },
+      {
+        "center": [
+          -1.693,
+          0.272,
+          -1.523
+        ],
+        "size": [
+          0.614,
+          0.153,
+          0.954
+        ]
+      },
+      {
+        "center": [
+          1.693,
+          0.272,
+          -1.523
+        ],
+        "size": [
+          0.614,
+          0.153,
+          0.954
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tactile approach from Modular City Crosswalks",
+    "dimensions_m": [
+      4.0,
+      0.3595,
+      4.0
+    ],
+    "file": "portable/curbloop/approach.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tactile approach",
+    "pivot": "ground",
+    "preview": "previews/curbloop/approach.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1250af7e3d18c2f4b34cd4588952da47565951d114fc816b93393e23198867e7",
+    "sockets_m": {},
+    "source": "source/curbloop.py#approach",
+    "style": "stylized-low-poly",
+    "subcategory": "approach",
+    "tags": [
+      "flush",
+      "curb",
+      "cut"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern",
+      "street"
+    ],
+    "triangles": 852,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "curbloop.corner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0005
+      ],
+      [
+        2.0,
+        0.313,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1,
+          0
+        ],
+        "size": [
+          4,
+          0.2,
+          4
+        ]
+      },
+      {
+        "center": [
+          0.523,
+          0.254,
+          -1.707
+        ],
+        "size": [
+          0.571,
+          0.118,
+          0.587
+        ]
+      },
+      {
+        "center": [
+          1.044,
+          0.254,
+          -1.187
+        ],
+        "size": [
+          0.571,
+          0.118,
+          0.587
+        ]
+      },
+      {
+        "center": [
+          1.565,
+          0.254,
+          -0.667
+        ],
+        "size": [
+          0.571,
+          0.118,
+          0.587
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Corner paving from Modular City Crosswalks",
+    "dimensions_m": [
+      4.0,
+      0.313,
+      4.0005
+    ],
+    "file": "portable/curbloop/corner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Corner paving",
+    "pivot": "ground",
+    "preview": "previews/curbloop/corner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "280951fe972ea14a1f28d839172cc6e62ea71ff91ed1e0b630c7117c4ededa9d",
+    "sockets_m": {},
+    "source": "source/curbloop.py#corner",
+    "style": "stylized-low-poly",
+    "subcategory": "corner",
+    "tags": [
+      "diagonal",
+      "curb"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern",
+      "street"
+    ],
+    "triangles": 412,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "curbloop.cycle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        0.205,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1,
+          0
+        ],
+        "size": [
+          4,
+          0.2,
+          4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bicycle link from Modular City Crosswalks",
+    "dimensions_m": [
+      4.0,
+      0.205,
+      4.0
+    ],
+    "file": "portable/curbloop/cycle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bicycle link",
+    "pivot": "ground",
+    "preview": "previews/curbloop/cycle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5eec8c0308127898c872357394fe54e0cb3e853c7bc41c1fca5c1f7fe72fab69",
+    "sockets_m": {},
+    "source": "source/curbloop.py#cycle",
+    "style": "stylized-low-poly",
+    "subcategory": "cycle",
+    "tags": [
+      "pedestrian",
+      "priority"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern",
+      "street"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "curbloop.refuge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        0.8095,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1,
+          0
+        ],
+        "size": [
+          4,
+          0.2,
+          4
+        ]
+      },
+      {
+        "center": [
+          -1.677,
+          0.313,
+          0
+        ],
+        "size": [
+          0.646,
+          0.23,
+          3.721
+        ]
+      },
+      {
+        "center": [
+          1.677,
+          0.313,
+          0
+        ],
+        "size": [
+          0.646,
+          0.23,
+          3.721
+        ]
+      },
+      {
+        "center": [
+          -1.677,
+          0.608,
+          -1.472
+        ],
+        "size": [
+          0.18,
+          0.41,
+          0.187
+        ]
+      },
+      {
+        "center": [
+          -1.677,
+          0.608,
+          1.472
+        ],
+        "size": [
+          0.18,
+          0.41,
+          0.187
+        ]
+      },
+      {
+        "center": [
+          1.677,
+          0.608,
+          -1.472
+        ],
+        "size": [
+          0.18,
+          0.41,
+          0.187
+        ]
+      },
+      {
+        "center": [
+          1.677,
+          0.608,
+          1.472
+        ],
+        "size": [
+          0.18,
+          0.41,
+          0.187
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pedestrian refuge from Modular City Crosswalks",
+    "dimensions_m": [
+      4.0,
+      0.8095,
+      4.0
+    ],
+    "file": "portable/curbloop/refuge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pedestrian refuge",
+    "pivot": "ground",
+    "preview": "previews/curbloop/refuge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7069d55ac85ecc159c29005f8d5c0cf71f1de8c74fa8401e211397f679c02586",
+    "sockets_m": {},
+    "source": "source/curbloop.py#refuge",
+    "style": "stylized-low-poly",
+    "subcategory": "refuge",
+    "tags": [
+      "split",
+      "median"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern",
+      "street"
+    ],
+    "triangles": 1116,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "curbloop.stop": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        0.203,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1,
+          0
+        ],
+        "size": [
+          4,
+          0.2,
+          4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stop line from Modular City Crosswalks",
+    "dimensions_m": [
+      4.0,
+      0.203,
+      4.0
+    ],
+    "file": "portable/curbloop/stop.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stop line",
+    "pivot": "ground",
+    "preview": "previews/curbloop/stop.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1629151ab99b67393214ffd95bdca6c037a75f153f5c7aafa7b917c82e30a413",
+    "sockets_m": {},
+    "source": "source/curbloop.py#stop",
+    "style": "stylized-low-poly",
+    "subcategory": "stop",
+    "tags": [
+      "approach",
+      "arrow"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern",
+      "street"
+    ],
+    "triangles": 84,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "curbloop.zebra": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        0.2,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1,
+          0
+        ],
+        "size": [
+          4,
+          0.2,
+          4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Zebra lane from Modular City Crosswalks",
+    "dimensions_m": [
+      4.0,
+      0.2,
+      4.0
+    ],
+    "file": "portable/curbloop/zebra.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Zebra lane",
+    "pivot": "ground",
+    "preview": "previews/curbloop/zebra.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c652e7f6a3d8f3328e6ef8ba8331933ecb2e20c17238924643933fcd2ef128b1",
+    "sockets_m": {},
+    "source": "source/curbloop.py#zebra",
+    "style": "stylized-low-poly",
+    "subcategory": "zebra",
+    "tags": [
+      "striped",
+      "panel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "urban",
+      "modern",
+      "street"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added modular crosswalks, signal equipment and matching 2D city crossing tiles.
+
 - Added a Voxel rune archive, decoding equipment and matching Pixel puzzle symbols.
 
 - Added a cacao orchard, fermentation and drying yard, plus pixel art with a sweeping rake.
