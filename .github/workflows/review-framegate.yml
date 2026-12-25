@@ -47,6 +47,8 @@ jobs:
           from source.framegate import projector,splice
           groups=islands(capture(projector))
           assert len(groups)==1,groups
+          from source import mesh
+          mesh.faces.clear()
           assert len(islands(capture(splice)))==1
           PY
       - name: Inspect attachments and export public review candidates
