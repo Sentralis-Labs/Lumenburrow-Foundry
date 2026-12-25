@@ -191,15 +191,18 @@ for row,(actor,action,fps) in enumerate([("cutter","cut",8),("carrier","lift",8)
         x,y=10+dx,12+dip
         # Back leg, then foreground leg. One foot always touches the baseline.
         for i in (0,1):
+            leg=Image.new('RGBA',(32,32))
+            draw=ImageDraw.Draw(leg)
             phase=(t+4*i)%8
             foot=([8,10,12,15,18,15,12,9][phase] if row==2 else 9+7*i)
             lift=([0,0,0,0,0,1,2,1][phase] if row==2 else 0)
             knee=(x+3+i*4+foot)//2+lift+2
             line([(x+3+i*4,20+dip),(knee,23-lift),(foot+2,26-lift)],ink,5)
             line([(x+3+i*4,20+dip),(knee,23-lift),(foot+2,26-lift)],peat if i else wood,3)
+            draw.rectangle((0,26-lift,31,31),fill=(0,0,0,0))
             rect(foot,26-lift,6,2,clay if i else wood)
-        # Clip the diagonal leg strokes to the sole line.
-        draw.rectangle((0,28,31,31),fill=(0,0,0,0))
+            cell.alpha_composite(leg)
+        draw=ImageDraw.Draw(cell)
         if row:
             rect(x-7,y-2,10,12,wood)
             for j in (0,3,6,9):
@@ -235,6 +238,7 @@ for row,(actor,action,fps) in enumerate([("cutter","cut",8),("carrier","lift",8)
         left,top,right,bottom=cell.getbbox()
         assert left>=1 and top>=1 and right<=31 and bottom<=30
         assert cell.crop((7,27,24,28)).getbbox()
+        assert not cell.crop((0,28,32,32)).getbbox()
         seen.add(cell.tobytes())
         crew.paste(cell,(32*t,row*32))
     assert len(seen)==8,action
