@@ -26,7 +26,7 @@ for index, name in enumerate(["hat","stage","moon","light","sign","cabinet","rin
     def oval(x,y,w,h,c):
         draw.ellipse((x,y,x+w-1,y+h-1),fill=c)
     night,magic,silk,star="#191736","#774fb3","#e75277","#fff29b"
-    def reveal(f):
+    def peek(f):
         y=[18,16,13,10,9,11,15,17][f]
         for x in (10,18):
             rect(x,y-6,4,8,cream)
@@ -37,7 +37,7 @@ for index, name in enumerate(["hat","stage","moon","light","sign","cabinet","rin
         rect(4,17,24,3,night)
         rect(7,20,18,8,night)
         rect(7,21,18,3,red)
-    if name=="hat": reveal(0)
+    if name=="hat": peek(0)
     elif name=="stage":
         rect(3,6,26,4,berry)
         for x in (4,21):
@@ -131,7 +131,7 @@ unique=set()
 for frame in range(8):
     cell=Image.new("RGBA",(32,32))
     draw=ImageDraw.Draw(cell)
-    reveal(frame)
+    peek(frame)
     bounds=cell.getbbox()
     assert min(bounds[:2])>=1 and max(bounds[2:])<=31,(frame,bounds)
     if frame==0: assert cell.tobytes()==Image.open(out/'hat.png').tobytes()
@@ -139,7 +139,7 @@ for frame in range(8):
     reveal.paste(cell,(32*frame,0))
 assert len(unique)==8
 reveal.save(out/"reveal.png")
-records["hatpop.hat"]["animations"]={"reveal":dict(file="portable/hatpop/reveal.png",region=[0,0,256,32],frames=8,fps=8,loop=True,anchor=[16,28])}
+records["hatpop.hat"]["animations"]={"peek":dict(file="portable/hatpop/reveal.png",region=[0,0,256,32],frames=8,fps=8,loop=True,anchor=[16,28])}
 atlas.save(out/"atlas.png")
 (out/"hatpop.json").write_text(json.dumps(records,indent=2,sort_keys=True)+"\n")
 sheet=Image.new("RGB",(960,1030),"#38263e")

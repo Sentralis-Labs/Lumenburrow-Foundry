@@ -17,7 +17,7 @@ func verify():
     root.add_child(background)
     for row in range(1):
         var key = "hatpop.hat"
-        var rec = data[key].animations.reveal
+        var rec = data[key].animations.peek
         if rec.frames!=8 or rec.region[1]!=row*32 or rec.anchor[0]!=16 or rec.anchor[1]!=28 or not rec.loop:
             quit(6)
             return
