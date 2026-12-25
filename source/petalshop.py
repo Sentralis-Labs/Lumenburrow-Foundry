@@ -7,8 +7,8 @@ theme=["cozy","village","flowers"]
 
 
 def rose(x,y,z,r,c):
-    pot(x,y,z,[(0,r*.38),(r*.92,r),(r*1.48,r*.709)],c,6)
-    pot(x,y-r*.334,z+r*.706,[(0,r*.603),(r*.883,r*.427)],c+1,5)
+    pot(x,y,z,[(0,r*.38),(r*.92,r),(r*1.48,r*.709)],c,5)
+    pot(x,y-r*.334,z+r*.706,[(0,r*.603),(r*.883,r*.427)],c+1,4)
 
 
 def spray(x,y,z,r,c):
@@ -24,9 +24,9 @@ category="furniture"
 categories={"awning":"structure","barrow":"vehicle"}
 
 
-def posy(x,y,z,s):
-    for i in range(3):
-        u=x+s*.089*(i-1)
+def posy(x,y,z,s,n=3):
+    for i in range(n):
+        u=x+s*.098*(i-(n-1)/2)
         h=z+s*(.21+.101*(i%2))
         rod((x,y,z),(u,y,h),.017*s,27)
         rose(u,y,h-.031*s,.099*s,22+i)
@@ -67,7 +67,7 @@ def barrow():
     for j in range(4):
         x=(j-1.5)*.33
         pot(x,0,.524,[(0,.115),(.401,.164)],19+j%2,6)
-        posy(x,0,.899,1.14)
+        posy(x,0,.899,1.14,2+j%2)
 
 
 def counter():
@@ -91,14 +91,14 @@ def spool():
         for i in range(3):
             x=(i-1)*.303
             rod((x-.115,0,z),(x+.115,0,z),.18,22+i+4*j,7)
-            box(x,-.175,z-.121,.103,.033,.244,22+i+4*j)
+            box(x,-.165,z-.121,.103,.033,.244,22+i+4*j)
 
 
 def buckets():
     for x in (-.347,0,.347):
         box(x,0,.062,.347,.467,.124,17)
-        pot(x,0,.116,[(0,.131),(.319,.161),(.367,.164)],30,7)
-        posy(x,0,.469,1.083)
+        pot(x,0,.116,[(0,.131),(.319,.161),(.367,.164)],30,6)
+        posy(x,0,.469,1.083,2)
 
 
 def board():
