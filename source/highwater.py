@@ -52,10 +52,10 @@ def fork():
 
 def pier():
     cell(-5,-5,0,10,10,3,18)
-    cell(-4,-4,3,8,8,16,20)
+    cell(-4,-4,5,8,8,12,20)
     for x in (-5,4):
         for y in (-4,3):
-            cell(x,y,3,1,1,16,19)
+            cell(x,y,5,1,1,12,19)
     for z,w,c in ((3,5,21),(17,5,18),(19,5,21),(21,6,22)):
         cell(-w,-w,z,w*2,w*2,2 if z!=21 else 3,c)
     for y in (-5,4):
@@ -66,7 +66,8 @@ def pier():
 
 def arcade():
     for x in (-12,8):
-        cell(x,-5,0,4,10,20,20)
+        for z,h in ((2,3),(7,4),(13,4)):
+            cell(x,-5,z,4,10,h,20)
         for z in (0,5,11,17):
             cell(x,-6,z,4,12,2,18 if z==0 else 19)
     for j in range(3):
@@ -74,7 +75,7 @@ def arcade():
         for x in (-12,12-w):
             cell(x,-5,19+j,w,10,1,21)
     cell(-12,-6,22,24,12,2,22)
-    for y in (-6,5):
+    for y in (-7,6):
         cell(-2,y,21,4,1,3,18)
 
 
@@ -87,7 +88,7 @@ def stair():
             cell(x,y,0,1,2,i*2+3,19)
     for y in (-11,-3,5):
         for x in (-6,5):
-            cell(x,y,12-y,1,1,5,17)
+            cell(x,y,14-y,1,1,3,17)
 
 
 items={
