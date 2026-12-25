@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Reconnected the mill spindle, cane bundle, choir fittings, drying screen, entry sconces and drawer pulls. Existing IDs and placements are unchanged.
+
 - Added Voxel Ore Tram and a Godot tippler demo with two wagons.
 
 - Added a modular forge hall, animated forge shift sprites and a parcel sorting line with a playable Godot demo.
