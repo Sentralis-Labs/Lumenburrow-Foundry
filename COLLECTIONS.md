@@ -796,6 +796,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Masonry Work Camp](showcase/mortarcamp-v0.1.0-contact-sheet.png) · [Models](portable/mortarcamp) · [Demo](previews/mortarcamp/mortarcamp-v0.1.0-preview.png) · [Guide](docs/MORTARCAMP.md)
 
+[Materials Recovery Depot](showcase/recovery-v0.1.0-contact-sheet.png) · [Models](portable/recovery) · [Demo](previews/recovery/recovery-v0.1.0-preview.png) · [Guide](docs/RECOVERY.md)
+
 [Meadow Path Tiles](showcase/oldroad-v0.1.0-contact-sheet.png) · [Terrain atlas](portable/oldroad) · [Godot tile demo](previews/oldroad/oldroad-v0.1.0-showcase.png) · [Tile guide](docs/OLDROAD.md)
 
 [Mechanical Marionette Theater](showcase/stringbright-v0.1.0-contact-sheet.png) · [Models](portable/stringbright) · [Demo](previews/stringbright/stringbright-v0.1.0-preview.png) · [Guide](docs/STRINGBRIGHT.md)
@@ -1453,6 +1455,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Urban Maintenance Icons](showcase/ironworks-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/ironworks) · [Godot render](previews/ironworks/ironworks-v0.1.0-showcase.png) · [Setup](docs/IRONWORKS.md)
 
 [Urban Rain Garden](showcase/rainsill-v0.1.0-contact-sheet.png) · [Models](portable/rainsill) · [Demo](previews/rainsill/rainsill-v0.1.0-preview.png) · [Guide](docs/RAINSILL.md)
+
+[Urban Recycling Sprites](showcase/sortables-v0.1.0-contact-sheet.png) · [Sprites](portable/sortables) · [Godot render](previews/sortables/sortables-v0.1.0-showcase.png) · [Setup](docs/SORTABLES.md)
+
+[Urban Recycling Station](showcase/dropoff-v0.1.0-contact-sheet.png) · [Models](portable/dropoff) · [Demo](previews/dropoff/dropoff-v0.1.0-preview.png) · [Guide](docs/DROPOFF.md)
 
 [Urban Rooftop Utilities](showcase/skyrail-v0.1.0-contact-sheet.png) · [Models](portable/skyrail) · [Demo](previews/skyrail/skyrail-v0.1.0-preview.png) · [Guide](docs/SKYRAIL.md)
 

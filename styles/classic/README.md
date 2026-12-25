@@ -494,6 +494,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Hospital Reception Area](../../showcase/bluewing-v0.1.0-contact-sheet.png) | [Models](../../portable/bluewing) | [Guide](../../docs/BLUEWING.md) |
 | [Hospital Recovery Room](../../showcase/dayward-v0.1.0-contact-sheet.png) | [Models](../../portable/dayward) | [Guide](../../docs/DAYWARD.md) |
 | [Manor Court Furniture](../../showcase/sealbench-v0.1.0-contact-sheet.png) | [Models](../../portable/sealbench) | [Guide](../../docs/SEALBENCH.md) |
+| [Materials Recovery Depot](../../showcase/recovery-v0.1.0-contact-sheet.png) | [Models](../../portable/recovery) | [Guide](../../docs/RECOVERY.md) |
 | [Medieval Choir School](../../showcase/chimehall-v0.1.0-contact-sheet.png) | [Models](../../portable/chimehall) | [Guide](../../docs/CHIMEHALL.md) |
 | [Modular Street Drainage](../../showcase/runlet-v0.1.0-contact-sheet.png) | [Models](../../portable/runlet) | [Guide](../../docs/RUNLET.md) |
 | [Mountain Rescue Hut](../../showcase/cragwatch-v0.1.0-contact-sheet.png) | [Models](../../portable/cragwatch) | [Guide](../../docs/CRAGWATCH.md) |
@@ -508,6 +509,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Town Water and Drainage Systems](../../showcase/spoutlane-v0.1.0-contact-sheet.png) | [Models](../../portable/spoutlane) | [Guide](../../docs/SPOUTLANE.md) |
 | [Underground Flood Controls](../../showcase/drownwell-v0.1.0-contact-sheet.png) | [Models](../../portable/drownwell) | [Guide](../../docs/DROWNWELL.md) |
 | [Urban Rain Garden](../../showcase/rainsill-v0.1.0-contact-sheet.png) | [Models](../../portable/rainsill) | [Guide](../../docs/RAINSILL.md) |
+| [Urban Recycling Station](../../showcase/dropoff-v0.1.0-contact-sheet.png) | [Models](../../portable/dropoff) | [Guide](../../docs/DROPOFF.md) |
 | [Urban Rooftop Utilities](../../showcase/skyrail-v0.1.0-contact-sheet.png) | [Models](../../portable/skyrail) | [Guide](../../docs/SKYRAIL.md) |
 | [Urban Street Furniture](../../showcase/crosswalk-v0.1.0-contact-sheet.png) | [Models](../../portable/crosswalk) | [Guide](../../docs/CROSSWALK.md) |
 | [Vehicle Detailing Station](../../showcase/vacrow-v0.1.0-contact-sheet.png) | [Models](../../portable/vacrow) | [Guide](../../docs/VACROW.md) |

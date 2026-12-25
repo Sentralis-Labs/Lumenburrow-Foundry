@@ -17,7 +17,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [35](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [21](#music-and-festivals-3d) | [3](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [39](#plants-and-gardens-3d) | [8](#plants-and-gardens-2d) |
-| [Public services and utilities](#public-services-and-utilities) | [38](#public-services-and-utilities-3d) | [5](#public-services-and-utilities-2d) |
+| [Public services and utilities](#public-services-and-utilities) | [40](#public-services-and-utilities-3d) | [6](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [34](#roads-and-transportation-3d) | [6](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [34](#shops-and-hospitality-3d) | [7](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [25](#sports-and-recreation-3d) | [7](#sports-and-recreation-2d) |
@@ -819,6 +819,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Hospital Reception Area](showcase/bluewing-v0.1.0-contact-sheet.png) | [Models](portable/bluewing) | [Guide](docs/BLUEWING.md) |
 | [Hospital Recovery Room](showcase/dayward-v0.1.0-contact-sheet.png) | [Models](portable/dayward) | [Guide](docs/DAYWARD.md) |
 | [Manor Court Furniture](showcase/sealbench-v0.1.0-contact-sheet.png) | [Models](portable/sealbench) | [Guide](docs/SEALBENCH.md) |
+| [Materials Recovery Depot](showcase/recovery-v0.1.0-contact-sheet.png) | [Models](portable/recovery) | [Guide](docs/RECOVERY.md) |
 | [Medieval Choir School](showcase/chimehall-v0.1.0-contact-sheet.png) | [Models](portable/chimehall) | [Guide](docs/CHIMEHALL.md) |
 | [Modular Street Drainage](showcase/runlet-v0.1.0-contact-sheet.png) | [Models](portable/runlet) | [Guide](docs/RUNLET.md) |
 | [Mountain Rescue Hut](showcase/cragwatch-v0.1.0-contact-sheet.png) | [Models](portable/cragwatch) | [Guide](docs/CRAGWATCH.md) |
@@ -836,6 +837,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Town Water and Drainage Systems](showcase/spoutlane-v0.1.0-contact-sheet.png) | [Models](portable/spoutlane) | [Guide](docs/SPOUTLANE.md) |
 | [Underground Flood Controls](showcase/drownwell-v0.1.0-contact-sheet.png) | [Models](portable/drownwell) | [Guide](docs/DROWNWELL.md) |
 | [Urban Rain Garden](showcase/rainsill-v0.1.0-contact-sheet.png) | [Models](portable/rainsill) | [Guide](docs/RAINSILL.md) |
+| [Urban Recycling Station](showcase/dropoff-v0.1.0-contact-sheet.png) | [Models](portable/dropoff) | [Guide](docs/DROPOFF.md) |
 | [Urban Rooftop Utilities](showcase/skyrail-v0.1.0-contact-sheet.png) | [Models](portable/skyrail) | [Guide](docs/SKYRAIL.md) |
 | [Urban Street Furniture](showcase/crosswalk-v0.1.0-contact-sheet.png) | [Models](portable/crosswalk) | [Guide](docs/CROSSWALK.md) |
 | [Vehicle Detailing Station](showcase/vacrow-v0.1.0-contact-sheet.png) | [Models](portable/vacrow) | [Guide](docs/VACROW.md) |
@@ -858,6 +860,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Civic Office Icons](showcase/civicdesk-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/civicdesk) | [Guide](docs/CIVICDESK.md) |
 | [Courtroom Staff and Furniture Sprites](showcase/writdesk-v0.1.0-contact-sheet.png) | [Sprites](portable/writdesk) | [Guide](docs/WRITDESK.md) |
 | [Sewer Animations](showcase/sluicedrop-v0.1.0-contact-sheet.png) | [Sprites](portable/sluicedrop) | [Guide](docs/SLUICEDROP.md) |
+| [Urban Recycling Sprites](showcase/sortables-v0.1.0-contact-sheet.png) | [Sprites](portable/sortables) | [Guide](docs/SORTABLES.md) |
 
 [Back to subjects](#browse-by-subject)
 
