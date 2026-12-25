@@ -96,7 +96,7 @@ def filter():
 
 items={
     tap: ("Tapped maple","winter trunk spile",(.681,2.717,.656),(-1.728,1.086,0,0)),
-    pail: ("Covered sap pail","bucket handle",None,[(-1.728,.576,.841,0),(-2.284,-1.232,.3215,0)]),
+    pail: ("Covered sap pail","bucket handle",None,[(-1.728,.576,.849,0),(-2.284,-1.232,.3215,0)]),
     yoke: ("Shoulder yoke","carrier hooks",None,(-1.85,-2.064,0,0)),
     sled: ("Gathering sled","sleigh drawbar",(1.964,.477,.938),(-2.331,-1.232,0,0)),
     arch: ("Evaporator arch","syrup pans flue",(1.878,.764,.943),(1.713,1.093,0,0)),
