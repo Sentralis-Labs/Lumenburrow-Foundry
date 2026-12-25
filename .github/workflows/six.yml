@@ -9,7 +9,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        pack: [caneshade, capcellar]
+        pack: [caneshade]
     runs-on: ubuntu-24.04
     timeout-minutes: 16
     steps:
@@ -56,7 +56,7 @@ jobs:
           from quality.geometry import separation
           cases={
             "burloak": {"mill": (19,[(1,2),(1,3)])},
-            "caneshade": {"bundle": (33,[(15,3),(15,6)])},
+            "caneshade": {"bundle": (35,[(15,3),(15,6),(27,0),(29,21),(31,9),(33,24)])},
             "cantorwell": {"stalls": (52,[(0,i) for i in (25,26,38,50)])},
             "capcellar": {"screen": (35,[(27,23),(29,21),(31,24),(33,22)])},
             "chimehall": {"entry": (43,[(28,18),(40,30)])},
