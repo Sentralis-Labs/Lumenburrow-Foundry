@@ -501,9 +501,11 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Garden Compost Station](../../showcase/rotturn-v0.1.0-contact-sheet.png) | [Models](../../portable/rotturn) | [Guide](../../docs/ROTTURN.md) |
 | [Hospital Reception Area](../../showcase/bluewing-v0.1.0-contact-sheet.png) | [Models](../../portable/bluewing) | [Guide](../../docs/BLUEWING.md) |
 | [Hospital Recovery Room](../../showcase/dayward-v0.1.0-contact-sheet.png) | [Models](../../portable/dayward) | [Guide](../../docs/DAYWARD.md) |
+| [Infirmary Ward Furniture](../../showcase/wardlinen-v0.1.0-contact-sheet.png) | [Models](../../portable/wardlinen) | [Guide](../../docs/WARDLINEN.md) |
 | [Manor Court Furniture](../../showcase/sealbench-v0.1.0-contact-sheet.png) | [Models](../../portable/sealbench) | [Guide](../../docs/SEALBENCH.md) |
 | [Materials Recovery Depot](../../showcase/recovery-v0.1.0-contact-sheet.png) | [Models](../../portable/recovery) | [Guide](../../docs/RECOVERY.md) |
 | [Medieval Choir School](../../showcase/chimehall-v0.1.0-contact-sheet.png) | [Models](../../portable/chimehall) | [Guide](../../docs/CHIMEHALL.md) |
+| [Medieval Infirmary Hall](../../showcase/balmward-v0.1.0-contact-sheet.png) | [Models](../../portable/balmward) | [Guide](../../docs/BALMWARD.md) |
 | [Modular Street Drainage](../../showcase/runlet-v0.1.0-contact-sheet.png) | [Models](../../portable/runlet) | [Guide](../../docs/RUNLET.md) |
 | [Mountain Rescue Hut](../../showcase/cragwatch-v0.1.0-contact-sheet.png) | [Models](../../portable/cragwatch) | [Guide](../../docs/CRAGWATCH.md) |
 | [Pigeon Post Equipment](../../showcase/quillrun-v0.1.0-contact-sheet.png) | [Models](../../portable/quillrun) | [Guide](../../docs/QUILLRUN.md) |

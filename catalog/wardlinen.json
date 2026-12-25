@@ -1,0 +1,433 @@
+{
+  "wardlinen.basin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4435,
+        0.0,
+        -0.3085
+      ],
+      [
+        0.4435,
+        1.147,
+        0.326
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5735,
+          0
+        ],
+        "size": [
+          0.887,
+          1.147,
+          0.635
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Washstand from Infirmary Ward Furniture",
+    "dimensions_m": [
+      0.887,
+      1.147,
+      0.6345
+    ],
+    "file": "portable/wardlinen/basin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Washstand",
+    "pivot": "ground",
+    "preview": "previews/wardlinen/basin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "14cee21a8f1921caeb7b08039701eeec17712fdceb43e3eebd69b0ed96fe043f",
+    "sockets_m": {},
+    "source": "source/wardlinen.py#basin",
+    "style": "stylized-low-poly",
+    "subcategory": "basin",
+    "tags": [
+      "ewer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "village"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wardlinen.bed": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5485,
+        0.0,
+        -1.009
+      ],
+      [
+        0.5485,
+        0.758,
+        1.009
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.379,
+          0
+        ],
+        "size": [
+          1.061,
+          0.758,
+          2.019
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rope bed from Infirmary Ward Furniture",
+    "dimensions_m": [
+      1.097,
+      0.758,
+      2.018
+    ],
+    "file": "portable/wardlinen/bed.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rope bed",
+    "pivot": "ground",
+    "preview": "previews/wardlinen/bed.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "88533750bddb45d991ab70b243518ac53448dbb67239ed7d65eac25dc4c22de4",
+    "sockets_m": {},
+    "source": "source/wardlinen.py#bed",
+    "style": "stylized-low-poly",
+    "subcategory": "bed",
+    "tags": [
+      "teal",
+      "coverlet"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "village"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wardlinen.locker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3465,
+        0.0,
+        -0.2675
+      ],
+      [
+        0.3465,
+        0.762,
+        0.3335
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.381,
+          0
+        ],
+        "size": [
+          0.693,
+          0.762,
+          0.66
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bedside cupboard from Infirmary Ward Furniture",
+    "dimensions_m": [
+      0.693,
+      0.762,
+      0.601
+    ],
+    "file": "portable/wardlinen/locker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bedside cupboard",
+    "pivot": "ground",
+    "preview": "previews/wardlinen/locker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "561cce0b5e5c0f2668bf858e2284d41c2197196251b8a71f8e85f1f4cbbaaf3c",
+    "sockets_m": {},
+    "source": "source/wardlinen.py#locker",
+    "style": "stylized-low-poly",
+    "subcategory": "locker",
+    "tags": [
+      "brass",
+      "latch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "village"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wardlinen.press": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.623,
+        0.0,
+        -0.3085
+      ],
+      [
+        0.623,
+        1.9065,
+        0.3085
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9535,
+          0
+        ],
+        "size": [
+          1.246,
+          1.907,
+          0.617
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Linen press from Infirmary Ward Furniture",
+    "dimensions_m": [
+      1.246,
+      1.9065,
+      0.617
+    ],
+    "file": "portable/wardlinen/press.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Linen press",
+    "pivot": "ground",
+    "preview": "previews/wardlinen/press.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9717644044065d8578773979cb76114cfc4dd064ba6b17b46ad1cf85cfd43f4b",
+    "sockets_m": {},
+    "source": "source/wardlinen.py#press",
+    "style": "stylized-low-poly",
+    "subcategory": "press",
+    "tags": [
+      "oak",
+      "screw"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "village"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wardlinen.screen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.268,
+        0.0,
+        -0.16
+      ],
+      [
+        1.268,
+        1.824,
+        0.16
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.912,
+          0
+        ],
+        "size": [
+          2.512,
+          1.824,
+          0.32
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Privacy screen from Infirmary Ward Furniture",
+    "dimensions_m": [
+      2.536,
+      1.824,
+      0.32
+    ],
+    "file": "portable/wardlinen/screen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Privacy screen",
+    "pivot": "ground",
+    "preview": "previews/wardlinen/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bb32b5b2cdf609298b58663982015d0fc6bc4ff03dfd4500460faaaf007ecba1",
+    "sockets_m": {},
+    "source": "source/wardlinen.py#screen",
+    "style": "stylized-low-poly",
+    "subcategory": "screen",
+    "tags": [
+      "linen",
+      "pleats"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "village"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wardlinen.steps": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.344,
+        0.0,
+        -0.2555
+      ],
+      [
+        0.344,
+        0.3745,
+        0.2555
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.185,
+          0
+        ],
+        "size": [
+          0.688,
+          0.37,
+          0.506
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bed steps from Infirmary Ward Furniture",
+    "dimensions_m": [
+      0.688,
+      0.3745,
+      0.511
+    ],
+    "file": "portable/wardlinen/steps.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bed steps",
+    "pivot": "ground",
+    "preview": "previews/wardlinen/steps.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "415f33994cf20739e85e06e31b178c91ad9fbc75b2ef637b0206082f5529bb0c",
+    "sockets_m": {},
+    "source": "source/wardlinen.py#steps",
+    "style": "stylized-low-poly",
+    "subcategory": "steps",
+    "tags": [
+      "two",
+      "treads"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "village"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
