@@ -1,0 +1,57 @@
+name: Planning board
+on:
+  pull_request:
+    paths:
+      - .github/workflows/planning.yml
+      - .github/planning/**
+  issues:
+    types: [edited, reopened, closed]
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Edit the existing board or create the first post once
+        type: choice
+        options: [update, initialize]
+        default: update
+permissions:
+  contents: read
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: .github/planning
+      - run: python3 -m unittest discover -s .github/planning -v
+      - name: Preview public roadmap without Discord
+        run: |
+          cd .github/planning
+          python3 - <<'PY'
+          import board
+          issue = board.request(f"https://api.github.com/repos/{board.REPO}/issues/{board.ISSUE}")
+          body = board.render(issue)["embeds"][0]["description"]
+          print("Checklist rows", sum(line.startswith("[") for line in body.splitlines()))
+          print("Description units", len(body.encode("utf-16-le")) // 2)
+          PY
+  publish:
+    if: >-
+      github.repository == 'Sentralis-Labs/Lumenburrow-Foundry' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'issues' && github.event.issue.number == 1325))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    concurrency: foundry-planning-board
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: .github/planning
+      - run: python3 -I .github/planning/board.py
+        env:
+          MODE: ${{ inputs.mode || 'update' }}
+          PLANNING_HOOK: ${{ secrets.PLANNING_HOOK }}
+          PLANNING_MESSAGE: ${{ secrets.PLANNING_MESSAGE }}
