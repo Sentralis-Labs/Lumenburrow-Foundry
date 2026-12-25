@@ -1,4 +1,4 @@
-name: Check suspended rigging in context
+name: Check three structural repairs
 on:
   push:
     branches: [codex/review-hangers]
@@ -10,24 +10,19 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - run: |
-          python3 - <<'PY'
-          from source import cloudmedusa as m,mesh
-          from quality.geometry import capture,Part
-          from quality.trace_library import islands,near
-          def placed(fn):
-              mesh.faces.clear()
-              x,y,z,yaw=m.items[fn][-1]
-              assert yaw==0
-              return [Part(p.name,[[(u+x,v+y,w+z) for u,v,w in f] for f in p.faces]) for p in capture(fn)]
-          rig,base,top=map(placed,[m.tendrils,m.basket,m.envelope])
-          for group in islands(rig):
-              print("MOUNT",group,any(near(rig[i],b) for i in group for b in base),any(near(rig[i],b) for i in group for b in top))
-          print("GROUPS assembled",len(islands(base+rig+top)))
-          PY
-          python3 - <<'PY'
+          for unit in chordstead crosswalk crimsoncrate; do
+          python3 - "$unit" <<'PY'
+          import sys,importlib
           from quality.geometry import capture,separation
-          from source import crookguest
-          p=capture(crookguest.lights)
-          for n in range(26,42,4):
-              print("LINKS",n,min((separation(p[i],p[j],.10),i,j) for i in range(n,n+4) for j in range(n+4,n+8)))
+          from quality.trace_library import result
+          n=sys.argv[1]
+          m=importlib.import_module("source."+n)
+          fn=getattr(m,{"chordstead":"harmonium","crosswalk":"shelter","crimsoncrate":"chute"}[n])
+          parts=capture(fn)
+          g=result(parts)["groups"]
+          print("GROUPS",n,g)
+          for group in g[1:]:
+              gap,i,j=min((separation(parts[i],parts[j],.1),i,j) for i in group for j in g[0])
+              print("GAP",n,round(gap,5),i,j,[tuple(round(c,4) for c in b) for b in parts[i].bounds])
           PY
+          done

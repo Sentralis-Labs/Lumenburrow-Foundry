@@ -23,6 +23,9 @@ def chute():
             h=.926+.296*t
             box(s*.431,t*.854,h/2,.091,.103,h,17)
         rod((s*.452,-1.093,.663),(s*.452,1.078,1.389),.095,19)
+    # Cross rails seat each parallel grading rod without closing the fruit slots.
+    for y in (-.854,.854):
+        box(0,y,.849+y*.333,.937,.083,.096,19)
     for j in range(9):
         x=(j-4)*.091
         rod((x,-1.096,.557),(x,1.09,1.286),.036,22)
