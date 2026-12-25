@@ -70,7 +70,7 @@ for index, name in enumerate(["penguin","chick","gentoo","seal","petrel","orca",
         oval(12,14,7,9,ice)
         rect(14,20,3,4,night)
     elif name=="orca":
-        poly([(14,15),(20,4),(21,15),(30,21),(10,22)],night)
+        poly([(14,15),(20,4),(21,15),(28,21),(10,22)],night)
         oval(3,10,22,13,night)
         oval(6,18,17,5,snow)
         oval(10,12,6,4,ice)
