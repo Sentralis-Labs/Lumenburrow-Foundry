@@ -63,6 +63,7 @@ def screen():
             for s in sides:
                 for t in sides:
                     rod((x+s*.162,0,z),(x,0,z+t*.216),.028,23)
+            box(x,0,z,.025,.031,.443,22)
             box(x,0,z,.074,.087,.074,21)
 
 
