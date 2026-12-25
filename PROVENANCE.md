@@ -388,3 +388,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Television Newsroom Set | source/onair.py, source/mesh.py | Original AI-assisted fictional newsroom, camera, desk and audience seating. No external art. |
 | Outside Broadcast Equipment | source/uplinkvan.py, source/mesh.py | Original AI-assisted broadcast vehicle, antenna and field equipment. No external art. |
 | Television News Sprites | source/newsline.py | Original AI-assisted television field production pixel art. The level loop extends the meter and the atlas combines individual sprites. |
+| Cozy Acorn Hamlet | source/cupule.py, source/mesh.py | Original AI-assisted acorn cottages, leaf mill, spring basin, signs and lanterns. No external art. |
+| Cozy Acorn Furnishings | source/capnook.py, source/mesh.py | Original AI-assisted fern bed, leaf chair, table, stove, bench and chest. No external art. |
+| Acorn Village Sprites | source/nutwhirl.py | Original AI-assisted woodland village pixel art. The wind loop extends the mill and the atlas combines individual sprites. |
+| Emberwing Dragon Nursery | source/embernest.py, source/mesh.py | Original AI-assisted stone clutch, cradle, first flight perch, warmer, pool and roost. No external art. |
+| Emberwing Hatchlings | source/whelpwing.py, source/mesh.py | Original AI-assisted young dragons with wings, fins, shell fragments and coiled tail. No external art. |
+| Emberwing Nursery Sprites | source/shellrock.py | Original AI-assisted dragon nursery pixel art. The wobble loop extends the egg and the atlas combines individual sprites. |

@@ -256,6 +256,8 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Dungeon Scriptorium Furniture](../../showcase/gloamleaf-v0.1.0-contact-sheet.png) | [Models](../../portable/gloamleaf) | [Guide](../../docs/GLOAMLEAF.md) |
 | [Dungeon Sluice Gates](../../showcase/underspill-v0.1.0-contact-sheet.png) | [Models](../../portable/underspill) | [Guide](../../docs/UNDERSPILL.md) |
 | [Dwarven Furnace Gallery](../../showcase/hammerdeep-v0.1.0-contact-sheet.png) | [Models](../../portable/hammerdeep) | [Guide](../../docs/HAMMERDEEP.md) |
+| [Emberwing Dragon Nursery](../../showcase/embernest-v0.1.0-contact-sheet.png) | [Models](../../portable/embernest) | [Guide](../../docs/EMBERNEST.md) |
+| [Emberwing Hatchlings](../../showcase/whelpwing-v0.1.0-contact-sheet.png) | [Models](../../portable/whelpwing) | [Guide](../../docs/WHELPWING.md) |
 | [Fantasy Apothecary Furniture](../../showcase/asterhall-v0.1.0-contact-sheet.png) | [Models](../../portable/asterhall) | [Guide](../../docs/ASTERHALL.md) |
 | [Fantasy Mushroom Cellar](../../showcase/capcellar-v0.1.0-contact-sheet.png) | [Models](../../portable/capcellar) | [Guide](../../docs/CAPCELLAR.md) |
 | [Fantasy Weather Instruments](../../showcase/thunderward-v0.1.0-contact-sheet.png) | [Models](../../portable/thunderward) | [Guide](../../docs/THUNDERWARD.md) |

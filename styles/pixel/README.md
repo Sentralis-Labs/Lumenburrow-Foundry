@@ -105,6 +105,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Acorn Village Sprites](../../showcase/nutwhirl-v0.1.0-contact-sheet.png) | [Sprites](../../portable/nutwhirl) | [Guide](../../docs/NUTWHIRL.md) |
 | [Alchemy Plant Growth Animations](../../showcase/rootspell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rootspell) | [Guide](../../docs/ROOTSPELL.md) |
 | [Ant Dungeon Sprites](../../showcase/clayhive-v0.1.0-contact-sheet.png) | [Sprites](../../portable/clayhive) | [Guide](../../docs/CLAYHIVE.md) |
 | [Beanstalk Growth Animations](../../showcase/cloudbean-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cloudbean) | [Guide](../../docs/CLOUDBEAN.md) |
@@ -115,6 +116,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Dungeon Mechanism Icons](../../showcase/latchwell-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/latchwell) | [Guide](../../docs/LATCHWELL.md) |
 | [Dungeon Trap Sprites](../../showcase/cogwrit-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cogwrit) | [Guide](../../docs/COGWRIT.md) |
 | [Dwarven Foundry Sprites](../../showcase/slagrow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/slagrow) | [Guide](../../docs/SLAGROW.md) |
+| [Emberwing Nursery Sprites](../../showcase/shellrock-v0.1.0-contact-sheet.png) | [Sprites](../../portable/shellrock) | [Guide](../../docs/SHELLROCK.md) |
 | [Fantasy Spell Icons](../../showcase/starvault-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/starvault) | [Guide](../../docs/STARVAULT.md) |
 | [Forest Apothecary Sprites](../../showcase/mossremedy-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mossremedy) | [Guide](../../docs/MOSSREMEDY.md) |
 | [Frost Court Sprites](../../showcase/icespell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/icespell) | [Guide](../../docs/ICESPELL.md) |

@@ -11,7 +11,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Castles and military camps](#castles-and-military-camps) | [20](#castles-and-military-camps-3d) | [4](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [30](#caves-and-mining-3d) | [6](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [61](#crafts-and-workshops-3d) | [14](#crafts-and-workshops-2d) |
-| [Fantasy and magic](#fantasy-and-magic) | [56](#fantasy-and-magic-3d) | [23](#fantasy-and-magic-2d) |
+| [Fantasy and magic](#fantasy-and-magic) | [60](#fantasy-and-magic-3d) | [25](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [81](#farms-and-food-production-3d) | [24](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [35](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [35](#maps-and-inventory-icons-2d) |
@@ -404,10 +404,14 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Celestial Puzzle Altar](showcase/vesperkey-v0.1.0-contact-sheet.png) | [Models](portable/vesperkey) | [Guide](docs/VESPERKEY.md) |
 | [Clockwork Guardians](showcase/tickwatch-v0.1.0-contact-sheet.png) | [Models](portable/tickwatch) | [Guide](docs/TICKWATCH.md) |
 | [Counterweight Door Puzzle](showcase/pawlkeep-v0.1.0-contact-sheet.png) | [Models](portable/pawlkeep) | [Guide](docs/PAWLKEEP.md) |
+| [Cozy Acorn Furnishings](showcase/capnook-v0.1.0-contact-sheet.png) | [Models](portable/capnook) | [Guide](docs/CAPNOOK.md) |
+| [Cozy Acorn Hamlet](showcase/cupule-v0.1.0-contact-sheet.png) | [Models](portable/cupule) | [Guide](docs/CUPULE.md) |
 | [Crystal Light Puzzle](showcase/rayvault-v0.1.0-contact-sheet.png) | [Models](portable/rayvault) | [Guide](docs/RAYVAULT.md) |
 | [Dungeon Scriptorium Furniture](showcase/gloamleaf-v0.1.0-contact-sheet.png) | [Models](portable/gloamleaf) | [Guide](docs/GLOAMLEAF.md) |
 | [Dungeon Sluice Gates](showcase/underspill-v0.1.0-contact-sheet.png) | [Models](portable/underspill) | [Guide](docs/UNDERSPILL.md) |
 | [Dwarven Furnace Gallery](showcase/hammerdeep-v0.1.0-contact-sheet.png) | [Models](portable/hammerdeep) | [Guide](docs/HAMMERDEEP.md) |
+| [Emberwing Dragon Nursery](showcase/embernest-v0.1.0-contact-sheet.png) | [Models](portable/embernest) | [Guide](docs/EMBERNEST.md) |
+| [Emberwing Hatchlings](showcase/whelpwing-v0.1.0-contact-sheet.png) | [Models](portable/whelpwing) | [Guide](docs/WHELPWING.md) |
 | [Fantasy Apothecary Furniture](showcase/asterhall-v0.1.0-contact-sheet.png) | [Models](portable/asterhall) | [Guide](docs/ASTERHALL.md) |
 | [Fantasy Mushroom Cellar](showcase/capcellar-v0.1.0-contact-sheet.png) | [Models](portable/capcellar) | [Guide](docs/CAPCELLAR.md) |
 | [Fantasy Weather Instruments](showcase/thunderward-v0.1.0-contact-sheet.png) | [Models](portable/thunderward) | [Guide](docs/THUNDERWARD.md) |
@@ -461,6 +465,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Acorn Village Sprites](showcase/nutwhirl-v0.1.0-contact-sheet.png) | [Sprites](portable/nutwhirl) | [Guide](docs/NUTWHIRL.md) |
 | [Alchemy Plant Growth Animations](showcase/rootspell-v0.1.0-contact-sheet.png) | [Sprites](portable/rootspell) | [Guide](docs/ROOTSPELL.md) |
 | [Ant Dungeon Sprites](showcase/clayhive-v0.1.0-contact-sheet.png) | [Sprites](portable/clayhive) | [Guide](docs/CLAYHIVE.md) |
 | [Beanstalk Growth Animations](showcase/cloudbean-v0.1.0-contact-sheet.png) | [Sprites](portable/cloudbean) | [Guide](docs/CLOUDBEAN.md) |
@@ -471,6 +476,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Dungeon Mechanism Icons](showcase/latchwell-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/latchwell) | [Guide](docs/LATCHWELL.md) |
 | [Dungeon Trap Sprites](showcase/cogwrit-v0.1.0-contact-sheet.png) | [Sprites](portable/cogwrit) | [Guide](docs/COGWRIT.md) |
 | [Dwarven Foundry Sprites](showcase/slagrow-v0.1.0-contact-sheet.png) | [Sprites](portable/slagrow) | [Guide](docs/SLAGROW.md) |
+| [Emberwing Nursery Sprites](showcase/shellrock-v0.1.0-contact-sheet.png) | [Sprites](portable/shellrock) | [Guide](docs/SHELLROCK.md) |
 | [Fantasy Spell Icons](showcase/starvault-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/starvault) | [Guide](docs/STARVAULT.md) |
 | [Forest Apothecary Sprites](showcase/mossremedy-v0.1.0-contact-sheet.png) | [Sprites](portable/mossremedy) | [Guide](docs/MOSSREMEDY.md) |
 | [Frost Court Sprites](showcase/icespell-v0.1.0-contact-sheet.png) | [Sprites](portable/icespell) | [Guide](docs/ICESPELL.md) |
