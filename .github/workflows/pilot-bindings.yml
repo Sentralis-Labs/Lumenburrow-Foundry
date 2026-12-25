@@ -1,0 +1,27 @@
+name: Pilot orchard courier bindings
+on:
+  push:
+    branches: ['codex/rehearse-crew-rig']
+permissions:
+  contents: read
+jobs:
+  collection:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 16
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Export and test original models in Godot 4.8 stable
+        run: |
+          python3 -m tools.courier_pilot
+          cp engines/godot/project.godot engines/couriers/pose.gd build/couriers/
+          engine=Godot_v4.8-stable_linux.x86_64
+          curl -fsSL --retry 3 "https://github.com/godotengine/godot/releases/download/4.8-stable/$engine.zip" -o "$RUNNER_TEMP/engine.zip"
+          echo "3b56f9fe8f0ea24c9af9ed820d6f7897664aef4aa0fba5fa8cfc2ed6022782bba1a7a1ca69b940e680b0e942b3e154c651db1609c9eb9c96f31f2fad8352193b  $RUNNER_TEMP/engine.zip" | sha512sum -c -
+          unzip -q "$RUNNER_TEMP/engine.zip" -d "$RUNNER_TEMP"
+          "$RUNNER_TEMP/$engine" --headless --version | grep -Fx '4.8.stable.official.6b1d9928d'
+          set -o pipefail
+          timeout 60 "$RUNNER_TEMP/$engine" --headless --path build/couriers --script pose.gd 2>&1 | tee build/engine.log
+          test "$(grep -c 'grip and boot height' build/engine.log)" = 2
+          if grep -q ERROR: build/engine.log; then exit 1; fi
