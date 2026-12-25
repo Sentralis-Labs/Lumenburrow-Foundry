@@ -4,6 +4,7 @@ from source.mesh import box, palette, pot, rod
 title = "Pearbell   /   Orchard post"
 theme = ["cozy", "postal", "orchard"]
 category = "furniture"
+categories = {"kiosk":"structure", "trolley":"vehicle"}
 palette.extend("225456 479d89 98dabb fff0c7 f3b74f ce5254 913b4e 59393a b6c951 e18543".split())
 
 
