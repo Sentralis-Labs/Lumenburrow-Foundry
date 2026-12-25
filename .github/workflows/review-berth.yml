@@ -55,7 +55,7 @@ jobs:
               x,y,z,r=m.items[fn][-1]
               assert abs(y)+min(q[1] for a in p for q in a.points)>1,fn.__name__
               if r==180:
-                  assert 1.98<=abs(y)+max(a.bounds[1][1] for a in p)<=2.001
+                  assert 1.98<=abs(y)+max(a.bounds[1][1] for a in p)<=2.001,fn.__name__
           assert abs(m.items[m.steps][-1][1]+max(a.bounds[1][1] for a in parts[m.steps])-(m.items[m.sleeper][-1][1]+parts[m.sleeper][16].bounds[1][0]))<.0001
           assert parts[m.sleeper][16].bounds[2][0]-parts[m.sleeper][11].bounds[2][1]>.77
           print("Verified wall mounts, berth spacing, ladder hooks and center aisle")
