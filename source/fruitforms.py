@@ -20,7 +20,6 @@ def crown(x,y,z,r,c,fruit=False):
     if fruit:
         a=y-.745*r
         pot(x,a,z-.48*r,[(0,.048),(.071,.098),(.149,.065)],25,4)
-        rod((x,a,z-.351*r),(x+.034,a,z+.042),.013,17,5)
 
 
 def trunk(h):
@@ -117,8 +116,8 @@ def arch():
 
 
 items={
-    fan:("Fan-trained plum","radial espalier",(2.21,1.92,.32),(-3,2,0,0)),
-    tier:("Tiered pear","horizontal espalier",(2.21,2.09,.32),(0,2,0,0)),
+    fan:("Fan trellis with plum","radial espalier",(2.21,1.92,.32),(-3,2,0,0)),
+    tier:("Tiered pear trellis","horizontal espalier",(2.21,2.09,.32),(0,2,0,0)),
     pleach:("Pleached apple pair","raised hedge",(1.72,2.43,.37),(3,2,0,0)),
     bow:("Laden apple","drooping boughs",(.34,1.7,.34),(3,-1.93,0,0)),
     stake:("Staked whip","wrapped rootball",(.56,1.67,.47),(-2,-1.7,0,0)),
