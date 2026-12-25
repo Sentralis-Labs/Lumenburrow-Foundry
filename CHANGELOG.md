@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a Voxel rune archive, decoding equipment and matching Pixel puzzle symbols.
+
 - Added a cacao orchard, fermentation and drying yard, plus pixel art with a sweeping rake.
 
 - Added a street basketball court, sideline equipment and pickup game sprites with a bouncing ball.

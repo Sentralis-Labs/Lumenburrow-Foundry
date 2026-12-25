@@ -1252,6 +1252,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Ruined Fort Lookout](showcase/flintwatch-v0.1.0-contact-sheet.png) · [Models](portable/flintwatch) · [Demo](previews/flintwatch/flintwatch-v0.1.0-preview.png) · [Guide](docs/FLINTWATCH.md)
 
+[Rune Archive Sprites](showcase/runespark-v0.1.0-contact-sheet.png) · [Sprites](portable/runespark) · [Godot render](previews/runespark/runespark-v0.1.0-showcase.png) · [Setup](docs/RUNESPARK.md)
+
 [Rural Bridge and Drainage Modules](showcase/runstone-v0.1.0-contact-sheet.png) · [Models](portable/runstone) · [Demo](previews/runstone/runstone-v0.1.0-preview.png) · [Guide](docs/RUNSTONE.md)
 
 [Rural Railway Station Sprites](showcase/railholt-v0.1.0-contact-sheet.png) · [Sprites](portable/railholt) · [Godot render](previews/railholt/railholt-v0.1.0-showcase.png) · [Setup](docs/RAILHOLT.md)
@@ -1551,6 +1553,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Voxel Ore Tram](showcase/oretram-v0.1.0-contact-sheet.png) · [Models](portable/oretram) · [Demo](previews/oretram/oretram-v0.1.0-preview.png) · [Guide](docs/ORETRAM.md)
 
 [Voxel Quarry Terraces](showcase/cutbank-v0.1.0-contact-sheet.png) · [Models](portable/cutbank) · [Demo](previews/cutbank/cutbank-v0.1.0-preview.png) · [Guide](docs/CUTBANK.md)
+
+[Voxel Rune Archive](showcase/runehall-v0.1.0-contact-sheet.png) · [Models](portable/runehall) · [Demo](previews/runehall/runehall-v0.1.0-preview.png) · [Guide](docs/RUNEHALL.md)
+
+[Voxel Rune Decoding Equipment](showcase/keyglyph-v0.1.0-contact-sheet.png) · [Models](portable/keyglyph) · [Demo](previews/keyglyph/keyglyph-v0.1.0-preview.png) · [Guide](docs/KEYGLYPH.md)
 
 [Voxel Sandstone Aqueduct](showcase/highwater-v0.1.0-contact-sheet.png) · [Models](portable/highwater) · [Demo](previews/highwater/highwater-v0.1.0-preview.png) · [Guide](docs/HIGHWATER.md)
 
