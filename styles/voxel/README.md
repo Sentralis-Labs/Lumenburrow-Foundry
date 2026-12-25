@@ -41,4 +41,6 @@ Block shapes and stepped silhouettes built on a grid. The forge uses 6.25 cm cel
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Voxel Balloon Landing Field](../../showcase/skyrally-v0.1.0-contact-sheet.png) | [Models](../../portable/skyrally) | [Guide](../../docs/SKYRALLY.md) |
+| [Voxel Flight Preparation Equipment](../../showcase/windcrew-v0.1.0-contact-sheet.png) | [Models](../../portable/windcrew) | [Guide](../../docs/WINDCREW.md) |
 | [Voxel Ore Tram](../../showcase/oretram-v0.1.0-contact-sheet.png) | [Models](../../portable/oretram) | [Guide](../../docs/ORETRAM.md) |

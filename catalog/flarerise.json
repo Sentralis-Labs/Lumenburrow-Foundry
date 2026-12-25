@@ -1,0 +1,756 @@
+{
+  "flarerise.altimeter": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art altimeter",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/flarerise/altimeter.png",
+    "license": "CC0-1.0",
+    "name": "Altimeter",
+    "preview": "portable/flarerise/altimeter.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "2936f84e276ffd47ff7f5ddfd50cad7d0a5be3edaed4c39bc6904f7232fdca5d",
+    "source": "source/flarerise.py",
+    "style": "pixel-art",
+    "subcategory": "altimeter",
+    "tags": [
+      "flight",
+      "balloon",
+      "festival",
+      "altimeter"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "flight",
+      "festival"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "flarerise.balloon": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art balloon",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/flarerise/balloon.png",
+    "license": "CC0-1.0",
+    "name": "Balloon",
+    "preview": "portable/flarerise/balloon.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9223c3371cc1378bb8193ac0d5ab396ed9dccc779739a1dae66c1afbe421a198",
+    "source": "source/flarerise.py",
+    "style": "pixel-art",
+    "subcategory": "balloon",
+    "tags": [
+      "flight",
+      "balloon",
+      "festival",
+      "balloon"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "flight",
+      "festival"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "flarerise.beacon": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art beacon",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/flarerise/beacon.png",
+    "license": "CC0-1.0",
+    "name": "Beacon",
+    "preview": "portable/flarerise/beacon.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "06fe024017834c6929b5a27f7922e5341fccc451426cc74b15319b39e0596c95",
+    "source": "source/flarerise.py",
+    "style": "pixel-art",
+    "subcategory": "beacon",
+    "tags": [
+      "flight",
+      "balloon",
+      "festival",
+      "beacon"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "flight",
+      "festival"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "flarerise.burner": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "flare": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/flarerise/flame.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art burner",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/flarerise/burner.png",
+    "license": "CC0-1.0",
+    "name": "Burner",
+    "preview": "portable/flarerise/burner.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b1c5ffb3dae0bd102ffe09bb5eafe6c7d3a5a6a3c72842e0e1eee105a2cc9a78",
+    "source": "source/flarerise.py",
+    "style": "pixel-art",
+    "subcategory": "burner",
+    "tags": [
+      "flight",
+      "balloon",
+      "festival",
+      "burner"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "flight",
+      "festival"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "flarerise.cart": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art cart",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/flarerise/cart.png",
+    "license": "CC0-1.0",
+    "name": "Cart",
+    "preview": "portable/flarerise/cart.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6130b5d2119454d09fd5ccf4ccb13e642baf7861137144a48281a5d31ba71c9b",
+    "source": "source/flarerise.py",
+    "style": "pixel-art",
+    "subcategory": "cart",
+    "tags": [
+      "flight",
+      "balloon",
+      "festival",
+      "cart"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "flight",
+      "festival"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "flarerise.chart": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art chart",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/flarerise/chart.png",
+    "license": "CC0-1.0",
+    "name": "Chart",
+    "preview": "portable/flarerise/chart.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "bc4d458da7d6ad76e90517fbf4cf66103df9f3bb183bf99c530d23d3feab2bd3",
+    "source": "source/flarerise.py",
+    "style": "pixel-art",
+    "subcategory": "chart",
+    "tags": [
+      "flight",
+      "balloon",
+      "festival",
+      "chart"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "flight",
+      "festival"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "flarerise.flags": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art flags",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/flarerise/flags.png",
+    "license": "CC0-1.0",
+    "name": "Flags",
+    "preview": "portable/flarerise/flags.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "cdd29363e81f643f022d931f999bb469edb94ac64aa50f9625061e99a6c01207",
+    "source": "source/flarerise.py",
+    "style": "pixel-art",
+    "subcategory": "flags",
+    "tags": [
+      "flight",
+      "balloon",
+      "festival",
+      "flags"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "flight",
+      "festival"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "flarerise.goggles": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art goggles",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/flarerise/goggles.png",
+    "license": "CC0-1.0",
+    "name": "Goggles",
+    "preview": "portable/flarerise/goggles.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4cf69be9bf1b7b27a4ecb5b5c252debd55fd99f4ec4ca470547a8049513646df",
+    "source": "source/flarerise.py",
+    "style": "pixel-art",
+    "subcategory": "goggles",
+    "tags": [
+      "flight",
+      "balloon",
+      "festival",
+      "goggles"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "flight",
+      "festival"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "flarerise.pad": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art pad",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/flarerise/pad.png",
+    "license": "CC0-1.0",
+    "name": "Pad",
+    "preview": "portable/flarerise/pad.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "03cd9f1e1cf698a84a315f33838cbaa3cd30a2f66ce5c64a96708988daf52334",
+    "source": "source/flarerise.py",
+    "style": "pixel-art",
+    "subcategory": "pad",
+    "tags": [
+      "flight",
+      "balloon",
+      "festival",
+      "pad"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "flight",
+      "festival"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "flarerise.rope": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art rope",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/flarerise/rope.png",
+    "license": "CC0-1.0",
+    "name": "Rope",
+    "preview": "portable/flarerise/rope.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "483c32713292bdd8d59c31a33ebc8de4300bf2a9ae024239434fd1c4621626d4",
+    "source": "source/flarerise.py",
+    "style": "pixel-art",
+    "subcategory": "rope",
+    "tags": [
+      "flight",
+      "balloon",
+      "festival",
+      "rope"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "flight",
+      "festival"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "flarerise.sock": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art sock",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/flarerise/sock.png",
+    "license": "CC0-1.0",
+    "name": "Sock",
+    "preview": "portable/flarerise/sock.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "e2e05ee377d320c8b55d288a8c44df3fda8aba79bd41ebf28deb99530b26f04a",
+    "source": "source/flarerise.py",
+    "style": "pixel-art",
+    "subcategory": "sock",
+    "tags": [
+      "flight",
+      "balloon",
+      "festival",
+      "sock"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "flight",
+      "festival"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "flarerise.tank": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tank",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/flarerise/tank.png",
+    "license": "CC0-1.0",
+    "name": "Tank",
+    "preview": "portable/flarerise/tank.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f3a97671813bb840012613f6a054515ebc4f8ac9128cb5543086daf10aae73c3",
+    "source": "source/flarerise.py",
+    "style": "pixel-art",
+    "subcategory": "tank",
+    "tags": [
+      "flight",
+      "balloon",
+      "festival",
+      "tank"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "flight",
+      "festival"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "flarerise.ticket": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art ticket",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/flarerise/ticket.png",
+    "license": "CC0-1.0",
+    "name": "Ticket",
+    "preview": "portable/flarerise/ticket.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c5e4a72eb7b0ba035ded03c000c43323acf7f8f41b99e090ec39c1aa79c216e9",
+    "source": "source/flarerise.py",
+    "style": "pixel-art",
+    "subcategory": "ticket",
+    "tags": [
+      "flight",
+      "balloon",
+      "festival",
+      "ticket"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "flight",
+      "festival"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "flarerise.valve": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art valve",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/flarerise/valve.png",
+    "license": "CC0-1.0",
+    "name": "Valve",
+    "preview": "portable/flarerise/valve.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4c66b5199c8653737fbe189ed9305bc951e7d481333515f79d5bbc7b468888e5",
+    "source": "source/flarerise.py",
+    "style": "pixel-art",
+    "subcategory": "valve",
+    "tags": [
+      "flight",
+      "balloon",
+      "festival",
+      "valve"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "flight",
+      "festival"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "flarerise.winch": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art winch",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/flarerise/winch.png",
+    "license": "CC0-1.0",
+    "name": "Winch",
+    "preview": "portable/flarerise/winch.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3cc49652e46b620bff91f592d28615b8bd95206891dbaa2fe46ca61bd132dc63",
+    "source": "source/flarerise.py",
+    "style": "pixel-art",
+    "subcategory": "winch",
+    "tags": [
+      "flight",
+      "balloon",
+      "festival",
+      "winch"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "flight",
+      "festival"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "flarerise.wind": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art wind",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/flarerise/wind.png",
+    "license": "CC0-1.0",
+    "name": "Wind",
+    "preview": "portable/flarerise/wind.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7901c63ca1224edfbc85a4e7065e2d547070f8b5f9c2f0788002b9d322eba5b2",
+    "source": "source/flarerise.py",
+    "style": "pixel-art",
+    "subcategory": "wind",
+    "tags": [
+      "flight",
+      "balloon",
+      "festival",
+      "wind"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "flight",
+      "festival"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

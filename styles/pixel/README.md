@@ -268,6 +268,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Balloon Flight Sprites](../../showcase/flarerise-v0.1.0-contact-sheet.png) | [Sprites](../../portable/flarerise) | [Guide](../../docs/FLARERISE.md) |
 | [City Crossing Tiles](../../showcase/cityjoin-v0.1.0-contact-sheet.png) | [Tiles](../../portable/cityjoin) | [Guide](../../docs/CITYJOIN.md) |
 | [City Sidewalk Tiles](../../showcase/kerbline-v0.1.0-contact-sheet.png) | [City sidewalks](../../portable/kerbline) | [Guide](../../docs/KERBLINE.md) |
 | [Monorail Transit Sprites](../../showcase/metrojet-v0.1.0-contact-sheet.png) | [Sprites](../../portable/metrojet) | [Guide](../../docs/METROJET.md) |

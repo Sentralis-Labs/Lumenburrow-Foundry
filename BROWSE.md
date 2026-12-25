@@ -18,7 +18,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Music and festivals](#music-and-festivals) | [23](#music-and-festivals-3d) | [4](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [41](#plants-and-gardens-3d) | [9](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [44](#public-services-and-utilities-3d) | [8](#public-services-and-utilities-2d) |
-| [Roads and transportation](#roads-and-transportation) | [38](#roads-and-transportation-3d) | [8](#roads-and-transportation-2d) |
+| [Roads and transportation](#roads-and-transportation) | [40](#roads-and-transportation-3d) | [9](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [37](#shops-and-hospitality-3d) | [9](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [31](#sports-and-recreation-3d) | [10](#sports-and-recreation-2d) |
 | [Waterways and seafaring](#waterways-and-seafaring) | [34](#waterways-and-seafaring-3d) | [10](#waterways-and-seafaring-2d) |
@@ -954,6 +954,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Tram Stop and Depot](showcase/tractionhill-v0.1.0-contact-sheet.png) | [Models](portable/tractionhill) | [Guide](docs/TRACTIONHILL.md) |
 | [Treetop Cable Cars](showcase/catkinrail-v0.1.0-contact-sheet.png) | [Models](portable/catkinrail) | [Guide](docs/CATKINRAIL.md) |
 | [Urban Bus Terminal](showcase/rainline-v0.1.0-contact-sheet.png) | [Models](portable/rainline) | [Guide](docs/RAINLINE.md) |
+| [Voxel Balloon Landing Field](showcase/skyrally-v0.1.0-contact-sheet.png) | [Models](portable/skyrally) | [Guide](docs/SKYRALLY.md) |
+| [Voxel Flight Preparation Equipment](showcase/windcrew-v0.1.0-contact-sheet.png) | [Models](portable/windcrew) | [Guide](docs/WINDCREW.md) |
 | [Voxel Ore Tram](showcase/oretram-v0.1.0-contact-sheet.png) | [Models](portable/oretram) | [Guide](docs/ORETRAM.md) |
 
 [Back to subjects](#browse-by-subject)
@@ -964,6 +966,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Balloon Flight Sprites](showcase/flarerise-v0.1.0-contact-sheet.png) | [Sprites](portable/flarerise) | [Guide](docs/FLARERISE.md) |
 | [City Crossing Tiles](showcase/cityjoin-v0.1.0-contact-sheet.png) | [Tiles](portable/cityjoin) | [Guide](docs/CITYJOIN.md) |
 | [City Sidewalk Tiles](showcase/kerbline-v0.1.0-contact-sheet.png) | [City sidewalks](portable/kerbline) | [Guide](docs/KERBLINE.md) |
 | [Monorail Transit Sprites](showcase/metrojet-v0.1.0-contact-sheet.png) | [Sprites](portable/metrojet) | [Guide](docs/METROJET.md) |

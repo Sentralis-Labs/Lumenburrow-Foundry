@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a Voxel balloon landing field, flight equipment and Pixel sprites with an animated burner.
+
 - Added a medieval mint hall, assay equipment and sprites with an animated hammer.
 
 - Added a highland coffee garden, processing equipment and coffee sprites with a turning drum.
