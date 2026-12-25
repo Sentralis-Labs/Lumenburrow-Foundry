@@ -270,6 +270,7 @@ rainpocket
 moorwick
 maplesyrup
 forgeshift
+pitshift
 saltspur
 scentstall
 skyplume
@@ -383,6 +384,7 @@ COLLECTIONS = {
     "moorwick": ("moorwick.json", "0.1.0"),
     "maplesyrup": ("maplesyrup.json", "0.1.0"),
     "forgeshift": ("forgeshift.json", "0.1.0"),
+    "pitshift": ("pitshift.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -1708,6 +1710,10 @@ def audit(base):
         path = f"portable/forgeshift/{filename}.png"
         png(path, (width,32))
         claim(files, path, "forge " + filename)
+    for filename,width in (("atlas",512),("strike",256)):
+        path = f"portable/pitshift/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "quarry " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
