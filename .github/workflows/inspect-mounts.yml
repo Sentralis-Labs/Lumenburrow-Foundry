@@ -1,0 +1,28 @@
+name: Review six component candidates
+on:
+  push:
+    branches: [codex/inspect-mounts]
+permissions:
+  contents: read
+jobs:
+  supports:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: |
+          for unit in curbcraft cutgalley dawnclose deepfare doorbell dovespire; do
+          python3 - "$unit" <<'PY'
+          import sys,importlib
+          from quality.geometry import capture,separation
+          from quality.trace_library import result
+          n=sys.argv[1]
+          m=importlib.import_module("source."+n)
+          fn=getattr(m,{"curbcraft":"roller","cutgalley":"navigation","dawnclose":"chapter","deepfare":"station","doorbell":"intercom","dovespire":"ledge"}[n])
+          parts=capture(fn)
+          g=result(parts)["groups"]
+          print("GROUPS",n,g)
+          for group in g[1:]:
+              gap,i,j=min((separation(parts[i],parts[j],.1),i,j) for i in group for j in g[0])
+              print("GAP",n,round(gap,5),i,j,[tuple(round(c,4) for c in b) for b in parts[i].bounds])
+          PY
+          done
