@@ -54,7 +54,8 @@ jobs:
               if fn==m.runway:
                   assert max(abs(q[1]) for a in p for q in a.points)==3
           print("Verified apron seams and clear shelter entry over 10.72 m")
-          PY      - name: Inspect attachments and export public review candidates
+          PY
+      - name: Inspect attachments and export public review candidates
         run: |
           PYTHONPATH="$RUNNER_TEMP/imaging" python3 - <<'PY'
           import base64
