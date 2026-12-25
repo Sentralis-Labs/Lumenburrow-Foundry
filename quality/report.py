@@ -105,6 +105,8 @@ def evidence(key, r, selected, engine, configuration):
     source = file_hash(r["source"].partition("#")[0])
     pixel = "pixels" in PROFILES[selected]
     paths = ["quality/report.py", "quality/visual.py", "quality/joins.py", "quality/tiles.py", "tools/validate.py", "tools/rights.py"]
+    if key.startswith("couriers."):
+        paths += ["tools/courier_check.py", "tools/courier_pilot.py", "engines/couriers/pose.gd"]
     if key in ("cinderfair.handcart","bellrun.engine") or key.startswith("claykin."):
         paths += ["quality/alignment.py"]
     if key.partition(".")[0] in ("craftfolk","burrowfolk") or (pixel and r.get("animation")):
@@ -137,8 +139,18 @@ def collision(r):
 
 def rules(key, r):
     size = r.get("dimensions_px", [448, 448])
+    courier=key in ("couriers.runner","couriers.clerk")
     cap = {"structure": 1500, "animal": 1100, "vehicle": 1000,
            "food": 650, "vegetation": 300}.get(r["category"], 500)
+    if courier:
+        cap=1100
+
+    def geometry():
+        if not courier:
+            return model(r)
+        from tools.courier_check import verify as check_character
+        return check_character(Path(r["file"]).read_bytes(),r)
+
     return {
         "license": lambda: verify("license", lambda: check_record(key, r),
                                   "Review source and CC0 provenance"),
@@ -146,7 +158,7 @@ def rules(key, r):
                                   "Rebuild from the approved recipe"),
         "preview": lambda: verify("preview", lambda: png(r["preview"], tuple(size)),
                                   "Check PNG dimensions and integrity"),
-        "geometry": lambda: verify("geometry", lambda: model(r), "Check GLB streams and limits"),
+        "geometry": lambda: verify("geometry", geometry, "Check GLB streams and limits"),
         "dimensions": lambda: compare("dimensions", [round(b-a, 5) for a, b in zip(*r["bounds_m"])],
                                       r["dimensions_m"], "Recompute dimensions from bounds"),
         "origin": lambda: compare("origin", [r["pivot"], r["bounds_m"][0][1]],
@@ -216,6 +228,13 @@ def main():
         if key=="bellrun.engine":
             extra["alignment"] = lambda: compare("alignment",engine(positions(record)),True,
                                                 "Check six tire rings, ground contact and hubs")
+        if key in ("couriers.runner","couriers.clerk"):
+            from tools.courier_check import verify as check_character
+            def character_rule(rule):
+                return verify(rule,lambda: check_character(Path(record["file"]).read_bytes(),record),
+                              "Check joint streams, bind transforms, key times and loop closure")
+            extra["rig"] = lambda: character_rule("rig")
+            extra["animation"] = lambda: character_rule("animation")
         if key in {f"claykin.{name}" for name in ("bellows","carrier","glaze","knead","sweep","watch")}:
             def static_rule(name):
                 return finding(name,"not_applicable" if static_actor(record) else "failed",

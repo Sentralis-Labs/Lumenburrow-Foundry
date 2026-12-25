@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added two animated Orchard Couriers for Godot and independent checks for rigid character files.
+
 - Added maple tapping equipment and syrup making sprites with a looping pan animation.
 
 - Added the Orchard Post Office Furniture and three peat harvest character loops.

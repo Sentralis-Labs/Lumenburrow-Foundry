@@ -21,6 +21,7 @@ moorcut
 turfhold
 postroom
 maplesap
+couriers
 dunemouth
 coalcoil
 resinrow
@@ -388,6 +389,7 @@ COLLECTIONS = {
     "turfhold": ("turfhold.json", "0.1.0"),
     "postroom": ("postroom.json", "0.1.0"),
     "maplesap": ("maplesap.json", "0.1.0"),
+    "couriers": ("couriers.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),

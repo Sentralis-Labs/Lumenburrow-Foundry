@@ -87,7 +87,12 @@ def trace(pack, records):
         try:
             slug = r["subcategory"]
             parts = capture(functions[slug])
-            data,_,_ = mesh.export(slug)
+            if pack=="couriers":
+                from tools.courier_pilot import export_character
+                mesh.faces.clear()
+                data=export_character(slug)
+            else:
+                data,_,_ = mesh.export(slug)
             digest = sha256(data).hexdigest()
             if data!=Path(r["file"]).read_bytes() or digest!=r["sha256"]:
                 raise ValueError("Export differs from committed GLB")

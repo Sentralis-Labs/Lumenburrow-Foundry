@@ -93,3 +93,5 @@ def runner():
 
 def clerk():
     courier(False)
+
+items = (runner, clerk)

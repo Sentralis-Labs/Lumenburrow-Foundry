@@ -2,7 +2,7 @@ name: Orchard Couriers
 on:
   workflow_dispatch:
   pull_request:
-    paths: ['.github/workflows/pilot-bindings.yml', 'source/couriers.py', 'source/mesh.py', 'tools/courier_pilot.py', 'tools/courier_preview.py', 'tools/pack_courier_pilot.py', 'tools/rights.py', 'tools/render.py', 'tools/review_png.py', 'tools/showcase.py', 'engines/couriers/**', 'engines/godot/project.godot', 'showcase/couriers-v0.1.0-contact-sheet.png']
+    paths: ['.github/workflows/pilot-bindings.yml', 'source/couriers.py', 'source/mesh.py', 'tools/courier_pilot.py', 'tools/courier_check.py', 'tools/check_courier_cases.py', 'catalog/couriers.json', 'portable/couriers/**', 'previews/couriers/**', 'tools/courier_preview.py', 'tools/pack_courier_pilot.py', 'tools/rights.py', 'tools/render.py', 'tools/review_png.py', 'tools/showcase.py', 'engines/couriers/**', 'engines/godot/project.godot', 'showcase/couriers-v0.1.0-contact-sheet.png']
 permissions:
   contents: read
 jobs:
@@ -64,11 +64,15 @@ jobs:
         run: |
           export PYTHONPATH="$RUNNER_TEMP/imaging"
           python3 -m tools.pack_courier_pilot
+          python3 -m tools.check_courier_cases
+          cmp build/couriers/package/manifest.json catalog/couriers.json
+          diff -qr build/couriers/package/portable/couriers portable/couriers
+          python3 foundry.py pack couriers.runner couriers.clerk --out build/selected-couriers
           python3 -c 'from tools.review_png import check; check("build/couriers/couriers-v0.1.0-contact-sheet.png")'
           (cd build/couriers && sha256sum -c *.sha256)
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
         with:
-          name: couriers-pilot-v0.1.0-${{ github.run_id }}
+          name: couriers-v0.1.0-${{ github.run_id }}
           path: |
             build/couriers/*.zip
             build/couriers/*.sha256

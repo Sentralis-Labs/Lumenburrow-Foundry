@@ -288,3 +288,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Orchard Post Office Furniture | source/postroom.py, source/mesh.py | Original AI-assisted Cozy postal room fixtures and a folding counter for the Orchard Post Office. The envelope emblem uses the original source/pearbell.py recipe. No external art. |
 | Maple Sap Collection Equipment | source/maplesap.py, source/mesh.py | Original AI-assisted Cozy maple harvesting tools, bare maple, gathering sled, evaporator and filter. No external art. |
 | Maple Syrup Making Sprites | source/maplesyrup.py | Original AI-assisted pixel art of the maple harvest. The boiling loop extends the evaporator pan and the atlas combines the individual sprites. |
+| Orchard Couriers | source/couriers.py, tools/courier_pilot.py | Original AI-assisted CC0 character shapes, clothing, skeleton and movement curves for two postal workers. No external meshes or motion capture. |
