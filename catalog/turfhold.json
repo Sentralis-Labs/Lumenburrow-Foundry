@@ -1,0 +1,408 @@
+{
+  "turfhold.barrow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.82603,
+        0.0,
+        -0.336
+      ],
+      [
+        1.274,
+        0.7615,
+        0.336
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.252,
+          0
+        ],
+        "size": [
+          1.531,
+          0.504,
+          0.631
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Turf barrow from Turfhold   /   Harvest yard",
+    "dimensions_m": [
+      2.10003,
+      0.7615,
+      0.672
+    ],
+    "file": "portable/turfhold/barrow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Turf barrow",
+    "pivot": "ground",
+    "preview": "previews/turfhold/barrow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "78850f9f47f63cbdd0c05d529ac560d02191bf5c6d72fac296f71ebfcdfc4308",
+    "sockets_m": {},
+    "source": "source/turfhold.py#barrow",
+    "style": "stylized-low-poly",
+    "subcategory": "barrow",
+    "tags": [
+      "wheel",
+      "cart"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "moor",
+      "historical"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "turfhold.clamp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7405,
+        0.0,
+        -0.447
+      ],
+      [
+        0.7405,
+        0.9625,
+        0.447
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.423,
+          0
+        ],
+        "size": [
+          1.441,
+          0.846,
+          0.866
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Vented clamp from Turfhold   /   Harvest yard",
+    "dimensions_m": [
+      1.481,
+      0.9625,
+      0.894
+    ],
+    "file": "portable/turfhold/clamp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Vented clamp",
+    "pivot": "ground",
+    "preview": "previews/turfhold/clamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6687aafc6098655f64da2fa97d2d6274d2216e97b2c50df4a1c81ce92f8386d8",
+    "sockets_m": {},
+    "source": "source/turfhold.py#clamp",
+    "style": "stylized-low-poly",
+    "subcategory": "clamp",
+    "tags": [
+      "stacked",
+      "sods"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "moor",
+      "historical"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "turfhold.creel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3665,
+        0.0,
+        -0.244
+      ],
+      [
+        0.3665,
+        0.811,
+        0.244
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Bottomless creel from Turfhold   /   Harvest yard",
+    "dimensions_m": [
+      0.733,
+      0.811,
+      0.488
+    ],
+    "file": "portable/turfhold/creel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bottomless creel",
+    "pivot": "ground",
+    "preview": "previews/turfhold/creel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cb51564cd26e185ae6c9fbcaf3f8b95046bde83942177ce768684514d36e14dd",
+    "sockets_m": {},
+    "source": "source/turfhold.py#creel",
+    "style": "stylized-low-poly",
+    "subcategory": "creel",
+    "tags": [
+      "basket",
+      "carrier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "moor",
+      "historical"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "turfhold.hurdle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.964,
+        0,
+        -0.4565
+      ],
+      [
+        0.964,
+        0.972,
+        0.4565
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.459,
+          0
+        ],
+        "size": [
+          1.88,
+          0.918,
+          0.854
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drying hurdle from Turfhold   /   Harvest yard",
+    "dimensions_m": [
+      1.928,
+      0.972,
+      0.913
+    ],
+    "file": "portable/turfhold/hurdle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drying hurdle",
+    "pivot": "ground",
+    "preview": "previews/turfhold/hurdle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5ebac661f02cb4be812053b7f3ea7f40836b464ba91ea90e6748fdfb58aca834",
+    "sockets_m": {},
+    "source": "source/turfhold.py#hurdle",
+    "style": "stylized-low-poly",
+    "subcategory": "hurdle",
+    "tags": [
+      "slatted",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "moor",
+      "historical"
+    ],
+    "triangles": 296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "turfhold.shelter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.424,
+        0.0,
+        -1.1165
+      ],
+      [
+        1.424,
+        2.134,
+        1.1165
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9735,
+          0
+        ],
+        "size": [
+          2.372,
+          1.947,
+          1.943
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sod shelter from Turfhold   /   Harvest yard",
+    "dimensions_m": [
+      2.848,
+      2.134,
+      2.233
+    ],
+    "file": "portable/turfhold/shelter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sod shelter",
+    "pivot": "ground",
+    "preview": "previews/turfhold/shelter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9bf92cdf0bc4435830519ffcf4934b37cb9a40e77816bb3669f24617b62559b6",
+    "sockets_m": {},
+    "source": "source/turfhold.py#shelter",
+    "style": "stylized-low-poly",
+    "subcategory": "shelter",
+    "tags": [
+      "store",
+      "hut"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "moor",
+      "historical"
+    ],
+    "triangles": 368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "turfhold.spade": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2075,
+        0.0,
+        -0.0715
+      ],
+      [
+        0.14904,
+        1.5255,
+        0.1315
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Wing spade from Turfhold   /   Harvest yard",
+    "dimensions_m": [
+      0.35654,
+      1.5255,
+      0.203
+    ],
+    "file": "portable/turfhold/spade.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wing spade",
+    "pivot": "ground",
+    "preview": "previews/turfhold/spade.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fb78c0100816bb7327ba95f8eff11edc120504ef611d77c0742ffea866998d08",
+    "sockets_m": {},
+    "source": "source/turfhold.py#spade",
+    "style": "stylized-low-poly",
+    "subcategory": "spade",
+    "tags": [
+      "turf",
+      "iron"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "rural",
+      "moor",
+      "historical"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

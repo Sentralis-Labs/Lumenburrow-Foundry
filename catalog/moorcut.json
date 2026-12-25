@@ -1,0 +1,493 @@
+{
+  "moorcut.end": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.877,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.209,
+          0.715
+        ],
+        "size": [
+          2,
+          0.418,
+          0.57
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.216,
+          -0.715
+        ],
+        "size": [
+          2,
+          0.432,
+          0.57
+        ]
+      },
+      {
+        "center": [
+          0.491,
+          0.317,
+          0
+        ],
+        "size": [
+          1.018,
+          0.634,
+          0.86
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ditch head from Moorcut   /   Peat banks",
+    "dimensions_m": [
+      2.0,
+      0.877,
+      2.0
+    ],
+    "file": "portable/moorcut/end.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ditch head",
+    "pivot": "ground",
+    "preview": "previews/moorcut/end.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9cbd4185c1a1053559b04aef381dcfc693547815ae3bf0337753cd9281a452e3",
+    "sockets_m": {},
+    "source": "source/moorcut.py#end",
+    "style": "stylized-low-poly",
+    "subcategory": "end",
+    "tags": [
+      "step",
+      "termination"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "historical",
+      "rural",
+      "moor"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moorcut.face": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.0845,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.209,
+          0.715
+        ],
+        "size": [
+          2,
+          0.418,
+          0.57
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.5425,
+          -0.715
+        ],
+        "size": [
+          2,
+          1.085,
+          0.57
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cutting face from Moorcut   /   Peat banks",
+    "dimensions_m": [
+      2.0,
+      1.0845,
+      2.0
+    ],
+    "file": "portable/moorcut/face.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cutting face",
+    "pivot": "ground",
+    "preview": "previews/moorcut/face.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a8cbbe036266e3d36ed244a61c5a6eec906a9d0dfe2a9be41e83abf8df241f3d",
+    "sockets_m": {},
+    "source": "source/moorcut.py#face",
+    "style": "stylized-low-poly",
+    "subcategory": "face",
+    "tags": [
+      "turf",
+      "excavation"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "historical",
+      "rural",
+      "moor"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moorcut.field": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.6815,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.334,
+          0
+        ],
+        "size": [
+          2,
+          0.668,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drying field from Moorcut   /   Peat banks",
+    "dimensions_m": [
+      2.0,
+      0.6815,
+      2.0
+    ],
+    "file": "portable/moorcut/field.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drying field",
+    "pivot": "ground",
+    "preview": "previews/moorcut/field.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3ae0a67833994339f7ab2aa929905885bc546f9a87436cfd57014051792c5c1c",
+    "sockets_m": {},
+    "source": "source/moorcut.py#field",
+    "style": "stylized-low-poly",
+    "subcategory": "field",
+    "tags": [
+      "sod",
+      "rows"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "historical",
+      "rural",
+      "moor"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moorcut.planks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.56,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.277,
+          0
+        ],
+        "size": [
+          1.132,
+          0.554,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Access crossing from Moorcut   /   Peat banks",
+    "dimensions_m": [
+      2.0,
+      0.56,
+      2.0
+    ],
+    "file": "portable/moorcut/planks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Access crossing",
+    "pivot": "ground",
+    "preview": "previews/moorcut/planks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dd68a2e4fdc83497efc12543fd2e3f2a716551bef0904eded2c5ea57c06f7379",
+    "sockets_m": {},
+    "source": "source/moorcut.py#planks",
+    "style": "stylized-low-poly",
+    "subcategory": "planks",
+    "tags": [
+      "footbridge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "historical",
+      "rural",
+      "moor"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moorcut.roots": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.1785,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.209,
+          0.715
+        ],
+        "size": [
+          2,
+          0.418,
+          0.57
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.589,
+          -0.715
+        ],
+        "size": [
+          2,
+          1.178,
+          0.57
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Root exposure from Moorcut   /   Peat banks",
+    "dimensions_m": [
+      2.0,
+      1.1785,
+      2.0
+    ],
+    "file": "portable/moorcut/roots.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Root exposure",
+    "pivot": "ground",
+    "preview": "previews/moorcut/roots.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e4c3bbd730175e7d199c495b1210f34b4b9adb3fdead22cd982c769e6c73a580",
+    "sockets_m": {},
+    "source": "source/moorcut.py#roots",
+    "style": "stylized-low-poly",
+    "subcategory": "roots",
+    "tags": [
+      "soil",
+      "bank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "historical",
+      "rural",
+      "moor"
+    ],
+    "triangles": 340,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moorcut.run": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.479,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.209,
+          0.715
+        ],
+        "size": [
+          2,
+          0.418,
+          0.57
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.2405,
+          -0.715
+        ],
+        "size": [
+          2,
+          0.481,
+          0.57
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lined drain from Moorcut   /   Peat banks",
+    "dimensions_m": [
+      2.0,
+      0.479,
+      2.0
+    ],
+    "file": "portable/moorcut/run.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lined drain",
+    "pivot": "ground",
+    "preview": "previews/moorcut/run.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7792bc0c415df77eaea05fb5af075f70242d5aa7913780ff7465baccb4266782",
+    "sockets_m": {},
+    "source": "source/moorcut.py#run",
+    "style": "stylized-low-poly",
+    "subcategory": "run",
+    "tags": [
+      "ditch",
+      "sluice"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "historical",
+      "rural",
+      "moor"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
