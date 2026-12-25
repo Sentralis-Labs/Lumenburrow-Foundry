@@ -202,6 +202,12 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Caravan Market Sprites](showcase/dunewick-v0.1.0-contact-sheet.png) · [Sprites](portable/dunewick) · [Godot render](previews/dunewick/dunewick-v0.1.0-showcase.png) · [Setup](docs/DUNEWICK.md)
 
+[Caravanserai Courtyard Modules](showcase/sandcourt-v0.1.0-contact-sheet.png) · [Models](portable/sandcourt) · [Demo](previews/sandcourt/sandcourt-v0.1.0-preview.png) · [Guide](docs/SANDCOURT.md)
+
+[Caravanserai Courtyard Tiles](showcase/courtflow-v0.1.0-contact-sheet.png) · [Tiles](portable/courtflow) · [Godot render](previews/courtflow/courtflow-v0.1.0-showcase.png) · [Setup](docs/COURTFLOW.md)
+
+[Caravanserai Guest Furnishings](showcase/courtguest-v0.1.0-contact-sheet.png) · [Models](portable/courtguest) · [Demo](previews/courtguest/courtguest-v0.1.0-preview.png) · [Guide](docs/COURTGUEST.md)
+
 [Carnivorous Bog Sprites](showcase/mawfen-v0.1.0-contact-sheet.png) · [Sprites](portable/mawfen) · [Godot render](previews/mawfen/mawfen-v0.1.0-showcase.png) · [Setup](docs/MAWFEN.md)
 
 [Carnivorous Wetland Plants](showcase/dewsnare-v0.1.0-contact-sheet.png) · [Models](portable/dewsnare) · [Demo](previews/dewsnare/dewsnare-v0.1.0-preview.png) · [Guide](docs/DEWSNARE.md)

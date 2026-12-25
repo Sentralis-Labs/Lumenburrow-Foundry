@@ -44,7 +44,7 @@ def arch():
             d=.249 if j==5 else .204
             return [(r*cos(a),y,2.047+r*sin(a)) for r,y in
                     [(1,-d),(1.395,-d),(1.395,d),(1,d)]]
-        loft([joint(j+.012),joint(j+.988)],27 if j==5 else 19+j%2)
+        loft([joint(j),joint(j+1)],27 if j==5 else 19+j%2)
 
 
 def niche():
