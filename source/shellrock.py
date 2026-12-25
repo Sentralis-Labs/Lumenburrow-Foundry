@@ -101,7 +101,7 @@ for index, name in enumerate(["egg","nest","flame","cradle","pool","briar","broo
         oval(14,5,13,12,red)
         oval(17,8,7,6,cream)
     else:
-        line([(4,18),(9,26),(23,26),(28,18),(23,9),(13,9),(10,15),(17,20)],gem,5)
+        line([(6,18),(10,25),(22,25),(26,18),(23,9),(13,9),(10,15),(17,20)],gem,5)
         drake(7,7,ice)
     bounds = cell.getbbox()
     if not bounds or min(bounds[:2]) < 2 or max(bounds[2:]) > 30:
