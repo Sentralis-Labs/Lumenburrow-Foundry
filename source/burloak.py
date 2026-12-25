@@ -14,6 +14,8 @@ def nut(x,y,z):
 
 def mill():
     pot(0,0,0,[(0,.652),(.427,.469),(.526,.62)],18,9)
+    # Keep the working gap between stones around a central spindle.
+    rod((0,0,.66),(0,0,.84),.077,17,8)
     for z in [.516,.74]:
         pot(0,0,z,[(0,.533),(.191,.557),(.217,.491)],6,12)
     pot(0,0,.933,[(0,.281),(.241,.39)],19,9)
