@@ -48,6 +48,8 @@ def elbow():
 
 def fork():
     base()
+    for y in (-.973,.973):
+        box(0,y,.226,2.426,.161,.111,17)
     for j in range(10):
         x=(j-4.5)*.25
         logs((x,-1.468),(x,1.466),j)
