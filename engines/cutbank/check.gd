@@ -34,8 +34,10 @@ func verify():
             quit(1)
             return
         q.transform=Transform3D(Basis.IDENTITY,Vector3(x,h+1.0,-3))
-        if not space.intersect_shape(q).is_empty():
-            print("Head clearance ",i)
+        # The retaining end begins at X=4. The capsule reaches it before its center does.
+        var blocked=not space.intersect_shape(q).is_empty()
+        if blocked != (x+q.shape.radius>4.0):
+            print("Unexpected clearance at ",i," blocked ",blocked)
             quit(2)
             return
     q.shape=BoxShape3D.new()
