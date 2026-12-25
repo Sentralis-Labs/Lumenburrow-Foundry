@@ -301,3 +301,6 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Medieval Fulling Mill | source/fulling.py, source/mesh.py | Original AI-assisted wooden fulling machinery with opposed eccentric cams. No external art. |
 | Medieval Tenter Yard | source/tenter.py, source/mesh.py | Original AI-assisted cloth finishing tools, frames and folded textiles. No external art. |
 | Fulling Yard Sprites | source/clothyard.py | Original AI-assisted cloth finishing pixel art. The beating loop extends the stocks and the atlas combines individual sprites. |
+| Voxel Crypt Turntable | source/crossrotor.py, source/mesh.py | Original AI-assisted voxel causeway, gate, bearing, landing, lantern and lever. No external art. |
+| Voxel Crypt Reliquary | source/burial.py, source/mesh.py | Original AI-assisted voxel niches, casket, sarcophagus and ceremonial furnishings. No external art. |
+| Crypt Crossing Sprites | source/cryptsigns.py | Original AI-assisted crypt puzzle pixel art. The spin loop extends the rotor and the atlas combines individual sprites. |

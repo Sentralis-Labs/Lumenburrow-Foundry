@@ -11,7 +11,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Castles and military camps](#castles-and-military-camps) | [18](#castles-and-military-camps-3d) | [3](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [30](#caves-and-mining-3d) | [6](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [59](#crafts-and-workshops-3d) | [12](#crafts-and-workshops-2d) |
-| [Fantasy and magic](#fantasy-and-magic) | [50](#fantasy-and-magic-3d) | [20](#fantasy-and-magic-2d) |
+| [Fantasy and magic](#fantasy-and-magic) | [52](#fantasy-and-magic-3d) | [21](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [70](#farms-and-food-production-3d) | [19](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [34](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [35](#maps-and-inventory-icons-2d) |
@@ -427,6 +427,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Sun Dial Tomb Puzzle](showcase/flarelock-v0.1.0-contact-sheet.png) | [Models](portable/flarelock) | [Guide](docs/FLARELOCK.md) |
 | [Underwater Market Stalls](showcase/shellbarter-v0.1.0-contact-sheet.png) | [Models](portable/shellbarter) | [Guide](docs/SHELLBARTER.md) |
 | [Underwater Shell Cottages](showcase/reefspire-v0.1.0-contact-sheet.png) | [Models](portable/reefspire) | [Guide](docs/REEFSPIRE.md) |
+| [Voxel Crypt Reliquary](showcase/burial-v0.1.0-contact-sheet.png) | [Models](portable/burial) | [Guide](docs/BURIAL.md) |
+| [Voxel Crypt Turntable](showcase/crossrotor-v0.1.0-contact-sheet.png) | [Models](portable/crossrotor) | [Guide](docs/CROSSROTOR.md) |
 | [Webbed Cave Crossing](showcase/snareway-v0.1.0-contact-sheet.png) | [Models](portable/snareway) | [Guide](docs/SNAREWAY.md) |
 | [Wooden Nursery Toys](showcase/toybriar-v0.1.0-contact-sheet.png) | [Models](portable/toybriar) | [Guide](docs/TOYBRIAR.md) |
 | [Woodland Fox Shrine](showcase/mossveil-v0.1.0-contact-sheet.png) | [Models](portable/mossveil) | [Guide](docs/MOSSVEIL.md) |
@@ -442,6 +444,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Alchemy Plant Growth Animations](showcase/rootspell-v0.1.0-contact-sheet.png) | [Sprites](portable/rootspell) | [Guide](docs/ROOTSPELL.md) |
 | [Ant Dungeon Sprites](showcase/clayhive-v0.1.0-contact-sheet.png) | [Sprites](portable/clayhive) | [Guide](docs/CLAYHIVE.md) |
 | [Beanstalk Growth Animations](showcase/cloudbean-v0.1.0-contact-sheet.png) | [Sprites](portable/cloudbean) | [Guide](docs/CLOUDBEAN.md) |
+| [Crypt Crossing Sprites](showcase/cryptsigns-v0.1.0-contact-sheet.png) | [Sprites](portable/cryptsigns) | [Guide](docs/CRYPTSIGNS.md) |
 | [Dungeon Interaction Icons](showcase/deepvault-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/deepvault) | [Guide](docs/DEEPVAULT.md) |
 | [Dungeon Light Animations](showcase/duskflare-v0.1.0-contact-sheet.png) | [Sprites](portable/duskflare) | [Guide](docs/DUSKFLARE.md) |
 | [Dungeon Machinery Sprites](showcase/darkchain-v0.1.0-contact-sheet.png) | [Sprites](portable/darkchain) | [Guide](docs/DARKCHAIN.md) |

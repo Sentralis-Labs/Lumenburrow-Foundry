@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a rotating voxel crossing, burial hall and animated crypt sprites.
+
 - Added a working medieval fulling mill, a tenter yard and animated finishing sprites.
 
 - Added an orchard grafting workshop, trained fruit trees and companion sprites with an eight-frame grafting animation.
