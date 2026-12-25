@@ -232,6 +232,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Bonsai Garden Sprites](../../showcase/pinetray-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pinetray) | [Guide](../../docs/PINETRAY.md) |
 | [Butterfly Garden Sprites](../../showcase/petalflight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/petalflight) | [Guide](../../docs/PETALFLIGHT.md) |
 | [Carnivorous Bog Sprites](../../showcase/mawfen-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mawfen) | [Guide](../../docs/MAWFEN.md) |
+| [Coppice Craft Sprites](../../showcase/hurdles-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hurdles) | [Guide](../../docs/HURDLES.md) |
 | [Formal Garden Hedge Tiles](../../showcase/mazeglen-v0.1.0-contact-sheet.png) | [Hedge maze tiles](../../portable/mazeglen) | [Guide](../../docs/MAZEGLEN.md) |
 | [Garden Prop Sprites](../../showcase/seedplot-v0.1.0-contact-sheet.png) | [Garden sprites](../../portable/seedplot) | [Guide](../../docs/SEEDPLOT.md) |
 | [Rain Garden Sprites](../../showcase/rainpocket-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rainpocket) | [Guide](../../docs/RAINPOCKET.md) |

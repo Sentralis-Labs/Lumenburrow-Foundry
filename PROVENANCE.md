@@ -319,3 +319,6 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Medieval Chandler Workshop | source/waxworks.py, source/mesh.py | Original AI-assisted medieval candle tools, dipping frame and wax kettle. No external art. |
 | Abbey Candle Chapel | source/wickhall.py, source/mesh.py | Original AI-assisted stone altar, hanging light and votive chapel furniture. No external art. |
 | Candle Maker Sprites | source/waxlight.py | Original AI-assisted wax and candle pixel art. The flicker loop extends the votive and the atlas combines individual sprites. |
+| Hazel Coppice and Understory | source/hazelwood.py, source/mesh.py | Original AI-assisted managed hazel woodland, arch, fern and bank. No external art. |
+| Woven Hurdle Fences | source/wattle.py, source/mesh.py | Original AI-assisted woven fences, corner, stile, wicket and brake. No external art. |
+| Coppice Craft Sprites | source/hurdles.py | Original AI-assisted coppice pixel art. The sway loop extends the sapling and the atlas combines individual sprites. |

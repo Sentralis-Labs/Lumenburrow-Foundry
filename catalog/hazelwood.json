@@ -1,0 +1,445 @@
+{
+  "hazelwood.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.91581,
+        0,
+        -0.80269
+      ],
+      [
+        2.077,
+        3.67666,
+        0.80269
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.266,
+          1.233,
+          0
+        ],
+        "size": [
+          0.367,
+          2.466,
+          0.391
+        ]
+      },
+      {
+        "center": [
+          1.266,
+          1.233,
+          0
+        ],
+        "size": [
+          0.367,
+          2.466,
+          0.391
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.676,
+          0
+        ],
+        "size": [
+          2.498,
+          0.364,
+          0.328
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Coppice arch from Hazel Coppice and Understory",
+    "dimensions_m": [
+      3.99281,
+      3.67666,
+      1.60538
+    ],
+    "file": "portable/hazelwood/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Coppice arch",
+    "pivot": "ground",
+    "preview": "previews/hazelwood/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2530741cf26e6d87c33195b3819188bb571e09b26c8b20b8d1af80a1ba3e0666",
+    "sockets_m": {},
+    "source": "source/hazelwood.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "lashed",
+      "boughs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "woodland",
+      "hazel",
+      "rural"
+    ],
+    "triangles": 212,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hazelwood.bank": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1,
+        0,
+        -0.493
+      ],
+      [
+        1,
+        0.772,
+        0.49736
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2185,
+          0
+        ],
+        "size": [
+          2,
+          0.437,
+          0.821
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Coppice bank from Hazel Coppice and Understory",
+    "dimensions_m": [
+      2,
+      0.772,
+      0.99036
+    ],
+    "file": "portable/hazelwood/bank.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Coppice bank",
+    "pivot": "ground",
+    "preview": "previews/hazelwood/bank.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1d51a96719fd6e531c46d64f42b73c6f382819ffc0b57437c094eb2a25dc2f32",
+    "sockets_m": {},
+    "source": "source/hazelwood.py#bank",
+    "style": "stylized-low-poly",
+    "subcategory": "bank",
+    "tags": [
+      "earthen",
+      "boundary"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "woodland",
+      "hazel",
+      "rural"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hazelwood.fern": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.714,
+        0,
+        -0.714
+      ],
+      [
+        0.714,
+        0.57998,
+        0.714
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Shield fern from Hazel Coppice and Understory",
+    "dimensions_m": [
+      1.428,
+      0.57998,
+      1.428
+    ],
+    "file": "portable/hazelwood/fern.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shield fern",
+    "pivot": "ground",
+    "preview": "previews/hazelwood/fern.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9d4c8bce4d9abad57eea9f0c38a95cfdb273fb3124ffd485b409db6401f03f6e",
+    "sockets_m": {},
+    "source": "source/hazelwood.py#fern",
+    "style": "stylized-low-poly",
+    "subcategory": "fern",
+    "tags": [
+      "radiating",
+      "fronds"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "woodland",
+      "hazel",
+      "rural"
+    ],
+    "triangles": 244,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hazelwood.hazel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.12207,
+        0,
+        -2.40952
+      ],
+      [
+        2.34361,
+        4.54278,
+        2.40952
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6805,
+          0
+        ],
+        "size": [
+          0.668,
+          1.361,
+          0.668
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fruiting hazel from Hazel Coppice and Understory",
+    "dimensions_m": [
+      4.46568,
+      4.54278,
+      4.81904
+    ],
+    "file": "portable/hazelwood/hazel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fruiting hazel",
+    "pivot": "ground",
+    "preview": "previews/hazelwood/hazel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "436afb69f169b9bec14823da4d9fe6e689f966f6767e48e01807a4dbf0706519",
+    "sockets_m": {},
+    "source": "source/hazelwood.py#hazel",
+    "style": "stylized-low-poly",
+    "subcategory": "hazel",
+    "tags": [
+      "nuts",
+      "canopy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "woodland",
+      "hazel",
+      "rural"
+    ],
+    "triangles": 290,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hazelwood.shoots": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.12325,
+        0,
+        -1.0852
+      ],
+      [
+        1.114,
+        1.78007,
+        1.0852
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2585,
+          0
+        ],
+        "size": [
+          0.627,
+          0.517,
+          0.627
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hazel regrowth from Hazel Coppice and Understory",
+    "dimensions_m": [
+      2.23725,
+      1.78007,
+      2.1704
+    ],
+    "file": "portable/hazelwood/shoots.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hazel regrowth",
+    "pivot": "ground",
+    "preview": "previews/hazelwood/shoots.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9e518f15ba0569cb212cbf58cdddbcafaa1aee3dc8c9f7d294f59a1fd1f527f9",
+    "sockets_m": {},
+    "source": "source/hazelwood.py#shoots",
+    "style": "stylized-low-poly",
+    "subcategory": "shoots",
+    "tags": [
+      "young",
+      "shoots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "woodland",
+      "hazel",
+      "rural"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hazelwood.stool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.617,
+        0,
+        -0.617
+      ],
+      [
+        0.617,
+        0.429,
+        0.617
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1405,
+          0
+        ],
+        "size": [
+          0.781,
+          0.281,
+          0.781
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cut stool from Hazel Coppice and Understory",
+    "dimensions_m": [
+      1.234,
+      0.429,
+      1.234
+    ],
+    "file": "portable/hazelwood/stool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cut stool",
+    "pivot": "ground",
+    "preview": "previews/hazelwood/stool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fe46a4ec869b169ff630381de59ae6cfeee1af509a6db295528e5e0b63d19302",
+    "sockets_m": {},
+    "source": "source/hazelwood.py#stool",
+    "style": "stylized-low-poly",
+    "subcategory": "stool",
+    "tags": [
+      "sawn",
+      "stubs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "woodland",
+      "hazel",
+      "rural"
+    ],
+    "triangles": 268,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

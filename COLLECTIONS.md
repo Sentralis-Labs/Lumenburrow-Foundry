@@ -332,6 +332,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Concrete Mixing Plant](showcase/batchbay-v0.1.0-contact-sheet.png) · [Models](portable/batchbay) · [Demo](previews/batchbay/batchbay-v0.1.0-preview.png) · [Guide](docs/BATCHBAY.md)
 
+[Coppice Craft Sprites](showcase/hurdles-v0.1.0-contact-sheet.png) · [Sprites](portable/hurdles) · [Godot render](previews/hurdles/hurdles-v0.1.0-showcase.png) · [Setup](docs/HURDLES.md)
+
 [Coral Reef Wildlife Sprites](showcase/atollight-v0.1.0-contact-sheet.png) · [Sprites](portable/atollight) · [Godot render](previews/atollight/atollight-v0.1.0-showcase.png) · [Setup](docs/ATOLLIGHT.md)
 
 [Cottage Furniture and Hearth](showcase/oakrest-v0.1.0-contact-sheet.png) · [Six models](portable/oakrest) · [Interior demo](previews/oakrest/oakrest-v0.1.0-preview.png) · [Placement guide](docs/OAKREST.md)
@@ -653,6 +655,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Haunted Guest Suite](showcase/crookguest-v0.1.0-contact-sheet.png) · [Models](portable/crookguest) · [Demo](previews/crookguest/crookguest-v0.1.0-preview.png) · [Guide](docs/CROOKGUEST.md)
 
 [Haunted Guest Suite Sprites](showcase/fangroom-v0.1.0-contact-sheet.png) · [Sprites](portable/fangroom) · [Godot render](previews/fangroom/fangroom-v0.1.0-showcase.png) · [Setup](docs/FANGROOM.md)
+
+[Hazel Coppice and Understory](showcase/hazelwood-v0.1.0-contact-sheet.png) · [Models](portable/hazelwood) · [Demo](previews/hazelwood/hazelwood-v0.1.0-preview.png) · [Guide](docs/HAZELWOOD.md)
 
 [Heathland Beekeeping Sprites](showcase/briarbell-v0.1.0-contact-sheet.png) · [Sprites](portable/briarbell) · [Godot render](previews/briarbell/briarbell-v0.1.0-showcase.png) · [Setup](docs/BRIARBELL.md)
 
@@ -1609,5 +1613,7 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Wool Barge and Canal Dock](showcase/lockmere-v0.1.0-contact-sheet.png) · [Models](portable/lockmere) · [Demo](previews/lockmere/lockmere-v0.1.0-preview.png) · [Guide](docs/LOCKMERE.md)
 
 [Workshop Floor and Rug Tiles](showcase/loomfloor-v0.1.0-contact-sheet.png) · [Floor tiles](portable/loomfloor) · [Godot render](previews/loomfloor/loomfloor-v0.1.0-showcase.png) · [Setup](docs/LOOMFLOOR.md)
+
+[Woven Hurdle Fences](showcase/wattle-v0.1.0-contact-sheet.png) · [Models](portable/wattle) · [Demo](previews/wattle/wattle-v0.1.0-preview.png) · [Guide](docs/WATTLE.md)
 
 [Woven Rugs and Floor Coverings](showcase/madderweft-v0.1.0-contact-sheet.png) · [Models](portable/madderweft) · [Demo](previews/madderweft/madderweft-v0.1.0-preview.png) · [Guide](docs/MADDERWEFT.md)
