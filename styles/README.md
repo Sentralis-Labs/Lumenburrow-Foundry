@@ -7,9 +7,9 @@ Choose a style to see its collections by subject. Each folder links to the origi
 | Example | Style | Collections | Description |
 | --- | --- | ---: | --- |
 | [<img src="../previews/market.png" width="180" alt="Medieval Market Props">](classic/) | **[Classic](classic/)** | 560 | Low-poly 3D models with faceted shapes and vertex colors. |
-| [<img src="../previews/pearbell/pearbell-v0.1.0-preview.png" width="180" alt="Orchard Post Office">](cozy/) | **[Cozy](cozy/)** | 2 | Rounded forms, soft colors and recurring details for small, welcoming spaces. |
+| [<img src="../previews/pearbell/pearbell-v0.1.0-preview.png" width="180" alt="Orchard Post Office">](cozy/) | **[Cozy](cozy/)** | 3 | Rounded forms, soft colors and recurring details for small, welcoming spaces. |
 | [<img src="../previews/embergrid/embergrid-v0.1.0-preview.png" width="180" alt="Voxel Forge Equipment">](voxel/) | **[Voxel](voxel/)** | 1 | Block shapes and stepped silhouettes built on a grid. The forge uses 6.25 cm cells. |
-| [<img src="../showcase/leadvine-v0.1.0-contact-sheet.png" width="180" alt="Stained Glass Workshop Sprites">](pixel/) | **[Pixel](pixel/)** | 182 | Pixel art for 2D scenes, maps, inventory screens and animations. |
+| [<img src="../showcase/leadvine-v0.1.0-contact-sheet.png" width="180" alt="Stained Glass Workshop Sprites">](pixel/) | **[Pixel](pixel/)** | 183 | Pixel art for 2D scenes, maps, inventory screens and animations. |
 
 ## Planned styles
 

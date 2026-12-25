@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added maple tapping equipment and syrup making sprites with a looping pan animation.
+
 - Added the Orchard Post Office Furniture and three peat harvest character loops.
 - Seated the bamboo awning, workbench, wreck planks, net weights and wharf cords.
 
