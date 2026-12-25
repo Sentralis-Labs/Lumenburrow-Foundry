@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Connected the lean-to roof, lantern fringe, projector reels and controls, cutter, wire guides, door grille and shutters.
+
 - Added six bridled kites, a kite making workshop and festival sprites with an animated windsock.
 
 - Seated the loose date, wardrobe pulls and arrows. Bound the cradle rings and fitted the lower bellows leaf.
