@@ -20,6 +20,7 @@ for index, name in enumerate(["curb","grille","culvert","barrier","sedge","basin
         draw.polygon(points,c)
     def oval(x,y,w,h,c):
         draw.ellipse((x,y,x+w-1,y+h-1),fill=c)
+    ink = "#202337"
     green,lime,grey = "#488653","#b7db56","#8f9caa"
     def line(points,c,width=2):
         draw.line(points,c,width=width)
@@ -48,7 +49,7 @@ for index, name in enumerate(["curb","grille","culvert","barrier","sedge","basin
         rect(3,6,26,3,light)
     elif name=="barrier":
         for x in (7,21):
-            rect(x,8,4,20,ink)
+            rect(x,8,4,20,teal)
         for y in (11,16,21):
             rect(4,y,24,4,wood)
             rect(4,y,21,1,gold)
@@ -73,11 +74,12 @@ for index, name in enumerate(["curb","grille","culvert","barrier","sedge","basin
             rect(8-i*2,y,16+i*4,9,grey)
             rect(12-i,y,8+i*2,9,teal)
             rect(12-i,y,8+i*2,2,sky)
-            rect(9-i*2,y,3,4,light)
+            rect(9-i*2,y,3,4,shadow)
         oval(6,24,20,4,sky)
     elif name=="walk":
         for x in (6,22):
             rect(x,10,3,18,shadow)
+        rect(4,18,24,4,ink)
         for i in range(5):
             rect(4+i*5,15,4,7,wood)
             rect(4+i*5,15,4,4,gold)
@@ -92,8 +94,8 @@ for index, name in enumerate(["curb","grille","culvert","barrier","sedge","basin
         poly([(8,4),(23,4),(18,10),(13,10)],teal)
         rect(8,4,16,2,sky)
     elif name=="worker":
-        rect(10,21,5,7,ink)
-        rect(17,21,5,7,ink)
+        rect(10,21,5,7,grey)
+        rect(17,21,5,7,grey)
         rect(9,13,14,10,red)
         rect(10,18,12,2,light)
         rect(14,13,4,10,teal)
@@ -157,7 +159,7 @@ for index, name in enumerate(["curb","grille","culvert","barrier","sedge","basin
 
 atlas.save(out/"atlas.png")
 (out/"rainpocket.json").write_text(json.dumps(records,indent=2,sort_keys=True)+"\n")
-sheet=Image.new("RGB",(960,1030),ink)
+sheet=Image.new("RGB",(960,1030),"#38263e")
 pen=ImageDraw.Draw(sheet)
 font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",23)
 pen.text((35,22),"Rainpocket   /   Rain garden     •     32 px     •     v0.1.0     •     CC0 1.0",fill=light,font=font)
