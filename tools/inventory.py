@@ -28,6 +28,8 @@ oretram
 cutbank
 graftshop
 fruitforms
+fulling
+tenter
 dunemouth
 coalcoil
 resinrow
@@ -274,6 +276,7 @@ maplesyrup
 forgeshift
 pitshift
 budcare
+clothyard
 saltspur
 scentstall
 skyplume
@@ -389,6 +392,7 @@ COLLECTIONS = {
     "forgeshift": ("forgeshift.json", "0.1.0"),
     "pitshift": ("pitshift.json", "0.1.0"),
     "budcare": ("budcare.json", "0.1.0"),
+    "clothyard": ("clothyard.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -408,6 +412,8 @@ COLLECTIONS = {
     "cutbank": ("cutbank.json", "0.1.0"),
     "graftshop": ("graftshop.json", "0.1.0"),
     "fruitforms": ("fruitforms.json", "0.1.0"),
+    "fulling": ("fulling.json", "0.1.0"),
+    "tenter": ("tenter.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -1724,6 +1730,10 @@ def audit(base):
         path = f"portable/budcare/{filename}.png"
         png(path, (width,32))
         claim(files, path, "orchard " + filename)
+    for filename,width in (("atlas",512),("pound",256)):
+        path = f"portable/clothyard/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "fulling " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

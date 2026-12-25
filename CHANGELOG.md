@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a working medieval fulling mill, a tenter yard and animated finishing sprites.
+
 - Added an orchard grafting workshop, trained fruit trees and companion sprites with an eight-frame grafting animation.
 
 - Attached the shelter backrest to the bench, seated both harmonium bellows and added support rails under the berry grader.

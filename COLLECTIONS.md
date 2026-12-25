@@ -554,6 +554,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Frozen Hot Spring Terraces](showcase/opalrime-v0.1.0-contact-sheet.png) · [Models](portable/opalrime) · [Demo](previews/opalrime/opalrime-v0.1.0-preview.png) · [Guide](docs/OPALRIME.md)
 
+[Fulling Yard Sprites](showcase/clothyard-v0.1.0-contact-sheet.png) · [Sprites](portable/clothyard) · [Godot render](previews/clothyard/clothyard-v0.1.0-showcase.png) · [Setup](docs/CLOTHYARD.md)
+
 ## G
 
 [Garden Compost Station](showcase/rotturn-v0.1.0-contact-sheet.png) · [Models](portable/rotturn) · [Demo](previews/rotturn/rotturn-v0.1.0-preview.png) · [Guide](docs/ROTTURN.md)
@@ -810,6 +812,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Medieval Courier Icons](showcase/posthorn-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/posthorn) · [Godot render](previews/posthorn/posthorn-v0.1.0-showcase.png) · [Setup](docs/POSTHORN.md)
 
+[Medieval Fulling Mill](showcase/fulling-v0.1.0-contact-sheet.png) · [Models](portable/fulling) · [Demo](previews/fulling/fulling-v0.1.0-preview.png) · [Guide](docs/FULLING.md)
+
 [Medieval Incense Workshop](showcase/coalcoil-v0.1.0-contact-sheet.png) · [Models](portable/coalcoil) · [Demo](previews/coalcoil/coalcoil-v0.1.0-preview.png) · [Guide](docs/COALCOIL.md)
 
 [Medieval Market Props](previews/market.png) · [Models and guide](docs/CINDERFAIR.md) · [Catalog](catalog/assets.json)
@@ -821,6 +825,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Medieval Spice Market](showcase/emberseed-v0.1.0-contact-sheet.png) · [Models](portable/emberseed) · [Demo](previews/emberseed/emberseed-v0.1.0-preview.png) · [Guide](docs/EMBERSEED.md)
 
 [Medieval Steam Bathhouse](showcase/mintwell-v0.1.0-contact-sheet.png) · [Models](portable/mintwell) · [Demo](previews/mintwell/mintwell-v0.1.0-preview.png) · [Guide](docs/MINTWELL.md)
+
+[Medieval Tenter Yard](showcase/tenter-v0.1.0-contact-sheet.png) · [Models](portable/tenter) · [Demo](previews/tenter/tenter-v0.1.0-preview.png) · [Guide](docs/TENTER.md)
 
 [Medieval Throne Room](showcase/verdantcourt-v0.1.0-contact-sheet.png) · [Models](portable/verdantcourt) · [Demo](previews/verdantcourt/verdantcourt-v0.1.0-preview.png) · [Guide](docs/VERDANTCOURT.md)
 

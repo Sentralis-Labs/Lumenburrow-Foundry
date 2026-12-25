@@ -1,0 +1,434 @@
+{
+  "tenter.bath": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8155,
+        0.0,
+        -0.509
+      ],
+      [
+        0.8155,
+        0.6945,
+        0.49
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3365,
+          0
+        ],
+        "size": [
+          1.619,
+          0.673,
+          0.885
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rinsing vat from Medieval Tenter Yard",
+    "dimensions_m": [
+      1.631,
+      0.6945,
+      0.999
+    ],
+    "file": "portable/tenter/bath.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rinsing vat",
+    "pivot": "ground",
+    "preview": "previews/tenter/bath.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a172264cf13a4f9e51f66cc8681d0f2b418a684af0e105704e0a62458c31edf1",
+    "sockets_m": {},
+    "source": "source/tenter.py#bath",
+    "style": "stylized-low-poly",
+    "subcategory": "bath",
+    "tags": [
+      "wool",
+      "wash"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "textiles",
+      "rural"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tenter.frame": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.4855,
+        0.0,
+        -0.491
+      ],
+      [
+        1.4855,
+        2.11,
+        0.491
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.065,
+          0
+        ],
+        "size": [
+          2.91,
+          2.13,
+          0.193
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tenter frame from Medieval Tenter Yard",
+    "dimensions_m": [
+      2.971,
+      2.11,
+      0.982
+    ],
+    "file": "portable/tenter/frame.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tenter frame",
+    "pivot": "ground",
+    "preview": "previews/tenter/frame.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "174ad8032570e327d8b0183907e2668cd5b35808913523768b5085b5558a4cb1",
+    "sockets_m": {},
+    "source": "source/tenter.py#frame",
+    "style": "stylized-low-poly",
+    "subcategory": "frame",
+    "tags": [
+      "hooked",
+      "cloth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "textiles",
+      "rural"
+    ],
+    "triangles": 804,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tenter.horse": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.042,
+        0.0,
+        -0.532
+      ],
+      [
+        1.042,
+        1.4495,
+        0.532
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.695,
+          0
+        ],
+        "size": [
+          1.96,
+          1.39,
+          0.633
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drying horse from Medieval Tenter Yard",
+    "dimensions_m": [
+      2.084,
+      1.4495,
+      1.064
+    ],
+    "file": "portable/tenter/horse.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drying horse",
+    "pivot": "ground",
+    "preview": "previews/tenter/horse.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "af5ed922fd04a459e1cd2757678d11b71a28a700323cadf48630003764114e63",
+    "sockets_m": {},
+    "source": "source/tenter.py#horse",
+    "style": "stylized-low-poly",
+    "subcategory": "horse",
+    "tags": [
+      "draped",
+      "wool"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "textiles",
+      "rural"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tenter.roll": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.704,
+        0.0,
+        -0.4085
+      ],
+      [
+        0.704,
+        0.714,
+        0.4085
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3245,
+          0
+        ],
+        "size": [
+          1.36,
+          0.649,
+          0.631
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bolt cradle from Medieval Tenter Yard",
+    "dimensions_m": [
+      1.408,
+      0.714,
+      0.817
+    ],
+    "file": "portable/tenter/roll.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bolt cradle",
+    "pivot": "ground",
+    "preview": "previews/tenter/roll.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c68a102d576bbefe7694d1855f8f8191ef60d5ee741b3de7ddf1c739f1c494a3",
+    "sockets_m": {},
+    "source": "source/tenter.py#roll",
+    "style": "stylized-low-poly",
+    "subcategory": "roll",
+    "tags": [
+      "bound",
+      "cloth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "textiles",
+      "rural"
+    ],
+    "triangles": 468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tenter.table": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.992,
+        0.0,
+        -0.473
+      ],
+      [
+        0.992,
+        1.045,
+        0.473
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4565,
+          0
+        ],
+        "size": [
+          1.956,
+          0.913,
+          0.929
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cropping table from Medieval Tenter Yard",
+    "dimensions_m": [
+      1.984,
+      1.045,
+      0.946
+    ],
+    "file": "portable/tenter/table.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cropping table",
+    "pivot": "ground",
+    "preview": "previews/tenter/table.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a7167452365339b36363e00d750a0a53b2c15fb150d5fbeaae6a6e7b2ceaf3aa",
+    "sockets_m": {},
+    "source": "source/tenter.py#table",
+    "style": "stylized-low-poly",
+    "subcategory": "table",
+    "tags": [
+      "shearing",
+      "blades"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "textiles",
+      "rural"
+    ],
+    "triangles": 224,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tenter.teasel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.489,
+        0.0,
+        -0.156
+      ],
+      [
+        0.489,
+        1.056,
+        0.156
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4805,
+          0
+        ],
+        "size": [
+          0.927,
+          0.961,
+          0.301
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Teasel dresser from Medieval Tenter Yard",
+    "dimensions_m": [
+      0.978,
+      1.056,
+      0.312
+    ],
+    "file": "portable/tenter/teasel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Teasel dresser",
+    "pivot": "ground",
+    "preview": "previews/tenter/teasel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1d570d8211ba13742c8cb27e9e0ab685583ed1690ef31854c0a00a6c4e312245",
+    "sockets_m": {},
+    "source": "source/tenter.py#teasel",
+    "style": "stylized-low-poly",
+    "subcategory": "teasel",
+    "tags": [
+      "nap",
+      "brush"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "textiles",
+      "rural"
+    ],
+    "triangles": 344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
