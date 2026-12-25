@@ -7,10 +7,11 @@ theme=["classic","illusion","theater"]
 
 
 def sparkle(x,y,z,r):
+    rod((x,y,z),(x,y-.068,z),.263*r,27,8)
     for i in range(4):
         a=i*pi/2
         u,v=cos(a),sin(a)
-        loft([[(x+r*(d*u-s*v),k,z+r*(d*v+s*u)) for d,s in [(-.087,-.211),(1,0),(-.087,.211)]] for k in (y+.041,y-.041)],28)
+        loft([[(x+r*(d*u-s*v),k,z+r*(d*v+s*u)) for d,s in [(.147,-.143),(1,0),(.147,.143)]] for k in (y+.041,y-.041)],28)
 
 
 title="Stage Magician Props"
