@@ -12,7 +12,7 @@ func verify():
     var actors = []
     var original = Image.load_from_file("res://steam.png")
     var background = ColorRect.new()
-    background.size = Vector2(1536,192)
+    background.size = Vector2(768,384)
     background.color = Color("badabc")
     root.add_child(background)
     for row in range(1):
@@ -59,7 +59,7 @@ func verify():
         for i in range(1,8):
             var copy = AnimatedSprite2D.new()
             copy.sprite_frames = actor.sprite_frames
-            copy.position = actor.position + Vector2(i*192,0)
+            copy.position = actor.position + Vector2((i%4)*192,floori(i/4.0)*192)
             copy.scale = actor.scale
             copy.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
             root.add_child(copy)
@@ -67,7 +67,7 @@ func verify():
     await process_frame
     await RenderingServer.frame_post_draw
     var view = root.get_texture().get_image()
-    if view.get_size() != Vector2i(1536,192):
+    if view.get_size() != Vector2i(768,384):
         quit(4)
         return
     for y in range(32):
@@ -75,7 +75,7 @@ func verify():
             var a = original.get_pixel(x,y)
             if a.a==0:
                 a = Color("badabc")
-            var b = view.get_pixel(x*6+3,y*6+3)
+            var b = view.get_pixel((x%128)*6+3,y*6+3+floori(x/128.0)*192)
             if max(abs(a.r-b.r),abs(a.g-b.g),abs(a.b-b.b))>.012:
                 push_error("Frame mismatch at "+str(Vector2i(x,y))+" expected "+str(a)+" got "+str(b))
                 quit(5)

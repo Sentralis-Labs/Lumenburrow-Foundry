@@ -26,7 +26,7 @@ for record in icons.values():
         record["validation"] += ", Godot loop signals and rendered frames"
     shutil.copyfile(path, dest / path.name)
 png(root / "steam.png", (256, 32))
-png(root / "maplesyrup-steam-v0.1.0-showcase.png", (1536,192))
+png(root / "maplesyrup-steam-v0.1.0-showcase.png", (768,384))
 shutil.copyfile(root / "steam.png", dest / "steam.png")
 png(root / "atlas.png", (512, 32))
 png(root / "maplesyrup-v0.1.0-showcase.png", (1600, 800))
