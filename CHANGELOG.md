@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added six bridled kites, a kite making workshop and festival sprites with an animated windsock.
+
 - Seated the loose date, wardrobe pulls and arrows. Bound the cradle rings and fitted the lower bellows leaf.
 
 - Connected the roller frame, navigation tool, chapter grille, station sign, intercom button and dovecote planks to their supports.

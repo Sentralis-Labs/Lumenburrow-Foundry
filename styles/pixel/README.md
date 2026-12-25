@@ -218,6 +218,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | --- | --- | --- |
 | [Carousel and Carnival Sprites](../../showcase/coronetfair-v0.1.0-contact-sheet.png) | [Sprites](../../portable/coronetfair) | [Guide](../../docs/CORONETFAIR.md) |
 | [Festival Stall and Mask Sprites](../../showcase/moontide-v0.1.0-contact-sheet.png) | [Sprites](../../portable/moontide) | [Guide](../../docs/MOONTIDE.md) |
+| [Kite Festival Sprites](../../showcase/hillwind-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hillwind) | [Guide](../../docs/HILLWIND.md) |
 | [Lantern Festival Sprites](../../showcase/foxwake-v0.1.0-contact-sheet.png) | [Sprites](../../portable/foxwake) | [Guide](../../docs/FOXWAKE.md) |
 
 [Back to top](#pixel)
