@@ -47,11 +47,11 @@ for index, name in enumerate(["burner","balloon","sock","flags","beacon","pad","
         rect(13,4,6,15,sun)
         rect(11,23,10,4,wood)
     elif name=="sock":
-        rect(5,4,3,23,soil)
+        rect(5,4,3,23,cream)
         for i in range(5): rect(8+4*i,6+i*2,4,9-i,red if not i%2 else cream)
         rect(4,24,8,3,wood)
     elif name=="flags":
-        line([(3,7),(16,11),(29,7)],wood)
+        line([(3,7),(16,11),(29,7)],cream)
         for x,y,c in [(4,9,red),(13,11,sun),(22,9,moss)]:
             poly([(x,y),(x+6,y),(x+3,y+10)],c)
     elif name=="beacon":
@@ -59,7 +59,7 @@ for index, name in enumerate(["burner","balloon","sock","flags","beacon","pad","
         for i in range(3): rect(12,12+i*4,8,4,cream if i==1 else red)
         rect(9,10,14,4,soil)
         rect(11,4,10,6,sun)
-        rect(13,5,6,3,cream)
+        rect(13,5,6,3,red)
     elif name=="pad":
         rect(4,5,24,22,teal)
         rect(6,7,20,18,sage)
@@ -93,7 +93,7 @@ for index, name in enumerate(["burner","balloon","sock","flags","beacon","pad","
         rect(5,11,17,10,sun)
         for x in (8,12,16): rect(x,11,2,10,wood)
         for x in (4,19): rect(x,7,4,18,teal)
-        line([(21,16),(26,16),(26,6)],soil,3)
+        line([(21,16),(26,16),(26,6)],cream,3)
         rect(24,5,5,4,red)
     elif name=="rope":
         for x in (4,10):
