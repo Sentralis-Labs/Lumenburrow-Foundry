@@ -4,6 +4,8 @@
 
 - Added a modular lock keeper cottage, furnishings and canal sprites with an animated level gauge.
 
+- Added night train sleeper and dining interiors with an animated porter and companion sprites.
+
 - Added an urban recycling station, recovery depot and sorting sprites with animated bottle intake.
 
 - Added a rotating voxel crossing, burial hall and animated crypt sprites.

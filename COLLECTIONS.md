@@ -998,6 +998,12 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Newsstand and Parcel Lockers](showcase/presswalk-v0.1.0-contact-sheet.png) · [Models](portable/presswalk) · [Demo](previews/presswalk/presswalk-v0.1.0-preview.png) · [Guide](docs/PRESSWALK.md)
 
+[Night Train Dining Car](showcase/buffetcar-v0.1.0-contact-sheet.png) · [Models](portable/buffetcar) · [Demo](previews/buffetcar/buffetcar-v0.1.0-preview.png) · [Guide](docs/BUFFETCAR.md)
+
+[Night Train Porter Sprites](showcase/nightporter-v0.1.0-contact-sheet.png) · [Sprites](portable/nightporter) · [Godot render](previews/nightporter/nightporter-v0.1.0-showcase.png) · [Setup](docs/NIGHTPORTER.md)
+
+[Night Train Sleeper Compartment](showcase/berth-v0.1.0-contact-sheet.png) · [Models](portable/berth) · [Demo](previews/berth/berth-v0.1.0-preview.png) · [Guide](docs/BERTH.md)
+
 [Noodle Bar Counter](showcase/redladle-v0.1.0-contact-sheet.png) · [Models](portable/redladle) · [Demo](previews/redladle/redladle-v0.1.0-preview.png) · [Guide](docs/REDLADLE.md)
 
 [Noodle Bar Sprites](showcase/slurprow-v0.1.0-contact-sheet.png) · [Sprites](portable/slurprow) · [Godot render](previews/slurprow/slurprow-v0.1.0-showcase.png) · [Setup](docs/SLURPROW.md)
