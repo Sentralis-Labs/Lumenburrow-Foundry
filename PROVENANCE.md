@@ -289,3 +289,6 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Maple Sap Collection Equipment | source/maplesap.py, source/mesh.py | Original AI-assisted Cozy maple harvesting tools, bare maple, gathering sled, evaporator and filter. No external art. |
 | Maple Syrup Making Sprites | source/maplesyrup.py | Original AI-assisted pixel art of the maple harvest. The boiling loop extends the evaporator pan and the atlas combines the individual sprites. |
 | Orchard Couriers | source/couriers.py, tools/courier_pilot.py | Original AI-assisted CC0 character shapes, clothing, skeleton and movement curves for two postal workers. No external meshes or motion capture. |
+| Modular Voxel Forge Hall | source/forgehall.py, source/mesh.py | Original AI-assisted Voxel basalt forge walls, grate and vented roof. No external art. |
+| Parcel Sorting Line | source/parcelmill.py, source/mesh.py | Original AI-assisted Cozy sorting conveyors, diverter and delivery bins. No external art. |
+| Forge Shift Sprites | source/forgeshift.py | Original AI-assisted smith and workshop pixel art. The splash loop extends the tank and the atlas combines individual sprites. |

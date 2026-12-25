@@ -542,6 +542,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Forest Trail Marker Icons](showcase/woodmark-v0.1.0-contact-sheet.png) · [Sprites](portable/woodmark) · [Godot render](previews/woodmark/woodmark-v0.1.0-showcase.png) · [Setup](docs/WOODMARK.md)
 
+[Forge Shift Sprites](showcase/forgeshift-v0.1.0-contact-sheet.png) · [Sprites](portable/forgeshift) · [Godot render](previews/forgeshift/forgeshift-v0.1.0-showcase.png) · [Setup](docs/FORGESHIFT.md)
+
 [Formal Garden Hedge Tiles](showcase/mazeglen-v0.1.0-contact-sheet.png) · [Hedge maze tiles](portable/mazeglen) · [Godot render](previews/mazeglen/mazeglen-v0.1.0-showcase.png) · [Setup](docs/MAZEGLEN.md)
 
 [Fortress Gatehouse Defenses](showcase/ravenfell-v0.1.0-contact-sheet.png) · [Models](portable/ravenfell) · [Demo](previews/ravenfell/ravenfell-v0.1.0-preview.png) · [Guide](docs/RAVENFELL.md)
@@ -908,6 +910,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Modular Tree Bark House](showcase/boughshell-v0.1.0-contact-sheet.png) · [Models](portable/boughshell) · [Demo](previews/boughshell/boughshell-v0.1.0-preview.png) · [Guide](docs/BOUGHSHELL.md)
 
+[Modular Voxel Forge Hall](showcase/forgehall-v0.1.0-contact-sheet.png) · [Models](portable/forgehall) · [Demo](previews/forgehall/forgehall-v0.1.0-preview.png) · [Guide](docs/FORGEHALL.md)
+
 [Monorail Passenger Cars](showcase/loopliner-v0.1.0-contact-sheet.png) · [Models](portable/loopliner) · [Demo](previews/loopliner/loopliner-v0.1.0-preview.png) · [Guide](docs/LOOPLINER.md)
 
 [Monorail Transit Sprites](showcase/metrojet-v0.1.0-contact-sheet.png) · [Sprites](portable/metrojet) · [Godot render](previews/metrojet/metrojet-v0.1.0-showcase.png) · [Setup](docs/METROJET.md)
@@ -1045,6 +1049,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Palm Grove Sprites](showcase/datewell-v0.1.0-contact-sheet.png) · [Sprites](portable/datewell) · [Godot render](previews/datewell/datewell-v0.1.0-showcase.png) · [Setup](docs/DATEWELL.md)
 
 [Pantry Food Icons](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
+
+[Parcel Sorting Line](showcase/parcelmill-v0.1.0-contact-sheet.png) · [Models](portable/parcelmill) · [Demo](previews/parcelmill/parcelmill-v0.1.0-preview.png) · [Guide](docs/PARCELMILL.md)
 
 [Parkour Obstacles](showcase/vaultstep-v0.1.0-contact-sheet.png) · [Models](portable/vaultstep) · [Demo](previews/vaultstep/vaultstep-v0.1.0-preview.png) · [Guide](docs/VAULTSTEP.md)
 

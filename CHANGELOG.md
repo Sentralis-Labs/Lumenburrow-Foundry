@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a modular forge hall, animated forge shift sprites and a parcel sorting line with a playable Godot demo.
+
 - Added two animated Orchard Couriers for Godot and independent checks for rigid character files.
 
 - Added maple tapping equipment and syrup making sprites with a looping pan animation.

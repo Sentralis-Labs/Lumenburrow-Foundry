@@ -83,6 +83,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Carpet Market Sprites](../../showcase/knotmart-v0.1.0-contact-sheet.png) | [Sprites](../../portable/knotmart) | [Guide](../../docs/KNOTMART.md) |
 | [Clock Mechanism Animations](../../showcase/tickspin-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tickspin) | [Guide](../../docs/TICKSPIN.md) |
 | [Embroidery Workshop Sprites](../../showcase/silkstitch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/silkstitch) | [Guide](../../docs/SILKSTITCH.md) |
+| [Forge Shift Sprites](../../showcase/forgeshift-v0.1.0-contact-sheet.png) | [Sprites](../../portable/forgeshift) | [Guide](../../docs/FORGESHIFT.md) |
 | [Incense Merchant Sprites](../../showcase/scentstall-v0.1.0-contact-sheet.png) | [Sprites](../../portable/scentstall) | [Guide](../../docs/SCENTSTALL.md) |
 | [Manuscript Illumination Icons](../../showcase/goldleaf-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/goldleaf) | [Guide](../../docs/GOLDLEAF.md) |
 | [Marble Carving Tool Icons](../../showcase/chiselcut-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/chiselcut) | [Guide](../../docs/CHISELCUT.md) |

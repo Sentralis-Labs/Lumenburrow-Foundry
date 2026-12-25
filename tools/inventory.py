@@ -22,6 +22,8 @@ turfhold
 postroom
 maplesap
 couriers
+forgehall
+parcelmill
 dunemouth
 coalcoil
 resinrow
@@ -265,6 +267,7 @@ leadvine
 rainpocket
 moorwick
 maplesyrup
+forgeshift
 saltspur
 scentstall
 skyplume
@@ -377,6 +380,7 @@ COLLECTIONS = {
     "rainpocket": ("rainpocket.json", "0.1.0"),
     "moorwick": ("moorwick.json", "0.1.0"),
     "maplesyrup": ("maplesyrup.json", "0.1.0"),
+    "forgeshift": ("forgeshift.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -390,6 +394,8 @@ COLLECTIONS = {
     "postroom": ("postroom.json", "0.1.0"),
     "maplesap": ("maplesap.json", "0.1.0"),
     "couriers": ("couriers.json", "0.1.0"),
+    "forgehall": ("forgehall.json", "0.1.0"),
+    "parcelmill": ("parcelmill.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -1694,6 +1700,10 @@ def audit(base):
         path = f"portable/maplesyrup/{filename}.png"
         png(path, (width,32))
         claim(files, path, "maple " + filename)
+    for filename,width in (("atlas",512),("splash",256)):
+        path = f"portable/forgeshift/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "forge " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

@@ -1,0 +1,445 @@
+{
+  "forgehall.bay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.3125
+      ],
+      [
+        1.5,
+        3.0,
+        0.375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.1875,
+          1.09375,
+          0
+        ],
+        "size": [
+          0.625,
+          2.1875,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          1.1875,
+          1.09375,
+          0
+        ],
+        "size": [
+          0.625,
+          2.1875,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.59375,
+          0
+        ],
+        "size": [
+          3,
+          0.8125,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Arched bay from Modular Voxel Forge Hall",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      0.6875
+    ],
+    "file": "portable/forgehall/bay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Arched bay",
+    "pivot": "ground",
+    "preview": "previews/forgehall/bay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "90028c911ff4c4b8f47126c1bdb2e168b8f1768b71805f5ead054892cc0b3f20",
+    "sockets_m": {},
+    "source": "source/forgehall.py#bay",
+    "style": "stylized-low-poly",
+    "subcategory": "bay",
+    "tags": [
+      "stepped",
+      "doorway"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "forge",
+      "volcanic"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "forgehall.brace": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.25,
+        0.0,
+        -0.3125
+      ],
+      [
+        0.3125,
+        3.0,
+        1.25
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          0.5,
+          3,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Braced corner from Modular Voxel Forge Hall",
+    "dimensions_m": [
+      1.5625,
+      3.0,
+      1.5625
+    ],
+    "file": "portable/forgehall/brace.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Braced corner",
+    "pivot": "ground",
+    "preview": "previews/forgehall/brace.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6618f8e0e1db3dba6a8ccebf88ef4ac072dd1912ce7013f5dcc7ec6810fdef5a",
+    "sockets_m": {},
+    "source": "source/forgehall.py#brace",
+    "style": "stylized-low-poly",
+    "subcategory": "brace",
+    "tags": [
+      "roof",
+      "support"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "forge",
+      "volcanic"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "forgehall.grate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.1875,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.09375,
+          0
+        ],
+        "size": [
+          3,
+          0.1875,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fire grate from Modular Voxel Forge Hall",
+    "dimensions_m": [
+      3.0,
+      0.1875,
+      3.0
+    ],
+    "file": "portable/forgehall/grate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fire grate",
+    "pivot": "ground",
+    "preview": "previews/forgehall/grate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d3168d2ef99ec5ae0ac0b7bf4115e712a3216133a105842d9eb556755ada1eaf",
+    "sockets_m": {},
+    "source": "source/forgehall.py#grate",
+    "style": "stylized-low-poly",
+    "subcategory": "grate",
+    "tags": [
+      "floor",
+      "grill"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "forge",
+      "volcanic"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "forgehall.roof": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        2.0,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Smoke roof from Modular Voxel Forge Hall",
+    "dimensions_m": [
+      3.0,
+      2.0,
+      3.0
+    ],
+    "file": "portable/forgehall/roof.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Smoke roof",
+    "pivot": "ground",
+    "preview": "previews/forgehall/roof.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a25ebfeda490f3e43acd9510fc2a6054845b405b5006a4489a68cc7b3a9405e4",
+    "sockets_m": {},
+    "source": "source/forgehall.py#roof",
+    "style": "stylized-low-poly",
+    "subcategory": "roof",
+    "tags": [
+      "open",
+      "vent"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "forge",
+      "volcanic"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "forgehall.wall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.3125
+      ],
+      [
+        1.5,
+        3.0,
+        0.375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          3,
+          3,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Clinker wall from Modular Voxel Forge Hall",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      0.6875
+    ],
+    "file": "portable/forgehall/wall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Clinker wall",
+    "pivot": "ground",
+    "preview": "previews/forgehall/wall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "29b0baa048a1b531c07910534f15e40f5889190f672b71a5cc0bc6f609c5fb60",
+    "sockets_m": {},
+    "source": "source/forgehall.py#wall",
+    "style": "stylized-low-poly",
+    "subcategory": "wall",
+    "tags": [
+      "basalt",
+      "courses"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "forge",
+      "volcanic"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "forgehall.window": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.3125
+      ],
+      [
+        1.5,
+        3.0,
+        0.3125
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          3,
+          3,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Furnace window from Modular Voxel Forge Hall",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      0.625
+    ],
+    "file": "portable/forgehall/window.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Furnace window",
+    "pivot": "ground",
+    "preview": "previews/forgehall/window.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ec3c59a7aecae7329eebce8d0b243520ce5d018f28f7d22df30edf44882c8d9e",
+    "sockets_m": {},
+    "source": "source/forgehall.py#window",
+    "style": "stylized-low-poly",
+    "subcategory": "window",
+    "tags": [
+      "hot",
+      "glass"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "forge",
+      "volcanic"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
