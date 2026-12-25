@@ -868,9 +868,9 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Medieval Incense Workshop](showcase/coalcoil-v0.1.0-contact-sheet.png) · [Models](portable/coalcoil) · [Demo](previews/coalcoil/coalcoil-v0.1.0-preview.png) · [Guide](docs/COALCOIL.md)
 
-[Medieval Market Props](previews/market.png) · [Models and guide](docs/CINDERFAIR.md) · [Catalog](catalog/assets.json)
-
 [Medieval Infirmary Hall](showcase/balmward-v0.1.0-contact-sheet.png) · [Models](portable/balmward) · [Demo](previews/balmward/balmward-v0.1.0-preview.png) · [Guide](docs/BALMWARD.md)
+
+[Medieval Market Props](previews/market.png) · [Models and guide](docs/CINDERFAIR.md) · [Catalog](catalog/assets.json)
 
 [Medieval Masonry Sprites](showcase/ashhoist-v0.1.0-contact-sheet.png) · [Sprites](portable/ashhoist) · [Godot render](previews/ashhoist/ashhoist-v0.1.0-showcase.png) · [Setup](docs/ASHHOIST.md)
 
