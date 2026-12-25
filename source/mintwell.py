@@ -48,7 +48,7 @@ def alcove():
     for i in range(7):
         pot(.263*cos(i*2.68),.132*sin(i*2.68),.467,[(0,.102),(.111,.156),(.208,.062)],16+i%3,7)
     for i in range(3):
-        mosaic(.249*(i-1),.212,1.83)
+        mosaic(.249*(i-1),.225,1.83)
 
 
 def linen():

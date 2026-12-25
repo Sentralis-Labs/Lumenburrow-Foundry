@@ -337,3 +337,6 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Voxel Rune Archive | source/runehall.py, source/mesh.py | Original AI-assisted archive bays, glyphs, book stacks, paving and lantern. No external art. |
 | Voxel Rune Decoding Equipment | source/keyglyph.py, source/mesh.py | Original AI-assisted voxel reader, key, dial, press, crystal tray and lectern. No external art. |
 | Rune Archive Sprites | source/runespark.py | Original AI-assisted archive symbols and puzzle pixel art. The shine loop extends the Eye and the atlas combines individual sprites. |
+| Modular City Crosswalks | source/curbloop.py, source/mesh.py | Original AI-assisted flush curb approach, refuge, lane markings, corner paving and cycle connection. No external art. |
+| Pedestrian Signal Equipment | source/walklight.py, source/mesh.py | Original AI-assisted pedestrian lights, request button, arrow sign, cabinet and reflective barrier. No external art. |
+| City Crossing Tiles | source/cityjoin.py | Original AI-assisted city street tiles. Atlas assembled from the individual tiles. |
