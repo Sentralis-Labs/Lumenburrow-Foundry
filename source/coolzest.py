@@ -90,8 +90,8 @@ def crate():
     for i in range(4):
         for j in range(3):
             lemon((i-1.5)*.212,(j-1)*.209,.163,.111)
-    for x in (-.206,0,.206):
-        lemon(x,-.111,.347,.127)
+    for x in (-.318,-.106,.106,.318):
+        lemon(x,0,.384,.109)
 
 
 items={
