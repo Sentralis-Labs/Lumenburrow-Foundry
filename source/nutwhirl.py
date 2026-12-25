@@ -105,6 +105,7 @@ for index, name in enumerate(["mill","lodge","bell","pump","fork","lantern","qui
         oval(13,4,15,14,soil)
         oval(17,7,7,7,sun)
     elif name=="letter":
+        rect(3,7,26,19,wood)
         rect(4,8,24,17,cream)
         line([(4,9),(16,18),(27,9)],wood)
         oval(12,13,8,8,red)
