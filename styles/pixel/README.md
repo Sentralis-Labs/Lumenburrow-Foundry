@@ -252,6 +252,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Car Wash Sprites](../../showcase/washwheel-v0.1.0-contact-sheet.png) | [Sprites](../../portable/washwheel) | [Guide](../../docs/WASHWHEEL.md) |
 | [Civic Office Icons](../../showcase/civicdesk-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/civicdesk) | [Guide](../../docs/CIVICDESK.md) |
 | [Courtroom Staff and Furniture Sprites](../../showcase/writdesk-v0.1.0-contact-sheet.png) | [Sprites](../../portable/writdesk) | [Guide](../../docs/WRITDESK.md) |
+| [Infirmary Inventory Sprites](../../showcase/wardglow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/wardglow) | [Guide](../../docs/WARDGLOW.md) |
 | [Sewer Animations](../../showcase/sluicedrop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sluicedrop) | [Guide](../../docs/SLUICEDROP.md) |
 | [Urban Recycling Sprites](../../showcase/sortables-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sortables) | [Guide](../../docs/SORTABLES.md) |
 

@@ -343,3 +343,6 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Climbing Rose Garden | source/briarwalk.py, source/mesh.py | Original AI-assisted climbing rose supports, bushes, flowering urn and arch. No external art. |
 | Village Florist Stall | source/petalshop.py, source/mesh.py | Original AI-assisted flower market stall, counter, barrow, ribbon rack, buckets and board. No external art. |
 | Florist Shop Sprites | source/roseloop.py | Original AI-assisted florist pixel art. The blooming loop extends the rose and the atlas combines individual sprites. |
+| Medieval Infirmary Hall | source/balmward.py, source/mesh.py | Original AI-assisted oak and plaster infirmary bays, glazing, truss and boards. No external art. |
+| Infirmary Ward Furniture | source/wardlinen.py, source/mesh.py | Original AI-assisted rope bed, privacy screen, linen press and ward furnishings. No external art. |
+| Infirmary Inventory Sprites | source/wardglow.py | Original AI-assisted infirmary pixel art. The swing loop extends the lantern and the atlas combines individual sprites. |

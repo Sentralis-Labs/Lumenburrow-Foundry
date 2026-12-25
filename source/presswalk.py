@@ -80,7 +80,7 @@ def folding():
         box(0,y,z,.801,.183,.059,18)
         for s in sides:
             paper(.161*s,y-.016,z+.213,26 if j else 23)
-        box(0,y-.084,z+.081,.785,.043,.067,17)
+        box(0,y-.084,z+.066,.785,.043,.081,17)
 
 
 def returns():

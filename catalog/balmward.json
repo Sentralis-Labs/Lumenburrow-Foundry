@@ -1,0 +1,458 @@
+{
+  "balmward.brace": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.17037,
+        0.0,
+        -0.1295
+      ],
+      [
+        3.17037,
+        1.90125,
+        0.1295
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.102,
+          0
+        ],
+        "size": [
+          6.34,
+          0.204,
+          0.197
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "King post truss from Medieval Infirmary Hall",
+    "dimensions_m": [
+      6.34074,
+      1.90125,
+      0.259
+    ],
+    "file": "portable/balmward/brace.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "King post truss",
+    "pivot": "ground",
+    "preview": "previews/balmward/brace.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dedba72042f4ecc72a5f536eb24cebf07af2a2871cc73160befd093186e2d389",
+    "sockets_m": {},
+    "source": "source/balmward.py#brace",
+    "style": "stylized-low-poly",
+    "subcategory": "brace",
+    "tags": [
+      "oak",
+      "frame"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "village"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "balmward.door": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2195
+      ],
+      [
+        1.5,
+        2.826,
+        0.91
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.121,
+          1.413,
+          0
+        ],
+        "size": [
+          0.758,
+          2.826,
+          0.363
+        ]
+      },
+      {
+        "center": [
+          1.121,
+          1.413,
+          0
+        ],
+        "size": [
+          0.758,
+          2.826,
+          0.363
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.509,
+          0
+        ],
+        "size": [
+          1.51,
+          0.634,
+          0.397
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Porch entry from Medieval Infirmary Hall",
+    "dimensions_m": [
+      3.0,
+      2.826,
+      1.1295
+    ],
+    "file": "portable/balmward/door.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Porch entry",
+    "pivot": "ground",
+    "preview": "previews/balmward/door.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9a66a26821e6eaa3d080d13ea79cdc608eeca36925efb57c0adca98f31b81303",
+    "sockets_m": {},
+    "source": "source/balmward.py#door",
+    "style": "stylized-low-poly",
+    "subcategory": "door",
+    "tags": [
+      "slate",
+      "hood"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "village"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "balmward.flooring": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.126,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.0625,
+          0
+        ],
+        "size": [
+          3,
+          0.125,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Board floor from Medieval Infirmary Hall",
+    "dimensions_m": [
+      3.0,
+      0.126,
+      3.0
+    ],
+    "file": "portable/balmward/flooring.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Board floor",
+    "pivot": "ground",
+    "preview": "previews/balmward/flooring.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f27dcd377ca8034c7bc2eb086c99217e7d77c7648e1242bf521b12e9602f4851",
+    "sockets_m": {},
+    "source": "source/balmward.py#flooring",
+    "style": "stylized-low-poly",
+    "subcategory": "flooring",
+    "tags": [
+      "pegged",
+      "boards"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "village"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "balmward.upper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.147
+      ],
+      [
+        1.5,
+        0.892,
+        0.1645
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.446,
+          0
+        ],
+        "size": [
+          3,
+          0.892,
+          0.309
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Clerestory from Medieval Infirmary Hall",
+    "dimensions_m": [
+      3.0,
+      0.892,
+      0.3115
+    ],
+    "file": "portable/balmward/upper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Clerestory",
+    "pivot": "ground",
+    "preview": "previews/balmward/upper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "be66469cc0e71273f5ee5b7b3ce86ed2ebc2ba71f1c1dba320e470fecca08006",
+    "sockets_m": {},
+    "source": "source/balmward.py#upper",
+    "style": "stylized-low-poly",
+    "subcategory": "upper",
+    "tags": [
+      "upper",
+      "lights"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "village"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "balmward.ward": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.173
+      ],
+      [
+        1.5,
+        2.826,
+        0.19035
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.413,
+          0
+        ],
+        "size": [
+          3,
+          2.826,
+          0.28
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Braced plaster bay from Medieval Infirmary Hall",
+    "dimensions_m": [
+      3.0,
+      2.826,
+      0.36335
+    ],
+    "file": "portable/balmward/ward.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Braced plaster bay",
+    "pivot": "ground",
+    "preview": "previews/balmward/ward.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d478eb060b6d808b0f29df2bd8e42f5ee1e5777bd89590234bea63ec61035eb0",
+    "sockets_m": {},
+    "source": "source/balmward.py#ward",
+    "style": "stylized-low-poly",
+    "subcategory": "ward",
+    "tags": [
+      "oak",
+      "studs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "village"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "balmward.window": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.173
+      ],
+      [
+        1.5,
+        2.826,
+        0.276
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.413,
+          0
+        ],
+        "size": [
+          3,
+          2.826,
+          0.31
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Leaded ward light from Medieval Infirmary Hall",
+    "dimensions_m": [
+      3.0,
+      2.826,
+      0.449
+    ],
+    "file": "portable/balmward/window.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Leaded ward light",
+    "pivot": "ground",
+    "preview": "previews/balmward/window.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bfb60ecb0cb4e766576f95c7a6ae001de12faccbc0ddc7e0d29dc3a2f39daa4b",
+    "sockets_m": {},
+    "source": "source/balmward.py#window",
+    "style": "stylized-low-poly",
+    "subcategory": "window",
+    "tags": [
+      "diamond",
+      "panes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "infirmary",
+      "village"
+    ],
+    "triangles": 552,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

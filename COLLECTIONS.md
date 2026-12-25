@@ -724,6 +724,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Indoor Squash Court](showcase/squashway-v0.1.0-contact-sheet.png) · [Models](portable/squashway) · [Demo](previews/squashway/squashway-v0.1.0-preview.png) · [Guide](docs/SQUASHWAY.md)
 
+[Infirmary Inventory Sprites](showcase/wardglow-v0.1.0-contact-sheet.png) · [Sprites](portable/wardglow) · [Godot render](previews/wardglow/wardglow-v0.1.0-showcase.png) · [Setup](docs/WARDGLOW.md)
+
+[Infirmary Ward Furniture](showcase/wardlinen-v0.1.0-contact-sheet.png) · [Models](portable/wardlinen) · [Demo](previews/wardlinen/wardlinen-v0.1.0-preview.png) · [Guide](docs/WARDLINEN.md)
+
 ## J
 
 [Jousting Arena and Tents](showcase/tiltvale-v0.1.0-contact-sheet.png) · [Models](portable/tiltvale) · [Demo](previews/tiltvale/tiltvale-v0.1.0-preview.png) · [Guide](docs/TILTVALE.md)
@@ -863,6 +867,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Medieval Fulling Mill](showcase/fulling-v0.1.0-contact-sheet.png) · [Models](portable/fulling) · [Demo](previews/fulling/fulling-v0.1.0-preview.png) · [Guide](docs/FULLING.md)
 
 [Medieval Incense Workshop](showcase/coalcoil-v0.1.0-contact-sheet.png) · [Models](portable/coalcoil) · [Demo](previews/coalcoil/coalcoil-v0.1.0-preview.png) · [Guide](docs/COALCOIL.md)
+
+[Medieval Infirmary Hall](showcase/balmward-v0.1.0-contact-sheet.png) · [Models](portable/balmward) · [Demo](previews/balmward/balmward-v0.1.0-preview.png) · [Guide](docs/BALMWARD.md)
 
 [Medieval Market Props](previews/market.png) · [Models and guide](docs/CINDERFAIR.md) · [Catalog](catalog/assets.json)
 

@@ -58,6 +58,8 @@ curbloop
 walklight
 briarwalk
 petalshop
+balmward
+wardlinen
 dunemouth
 coalcoil
 resinrow
@@ -319,6 +321,7 @@ podrake
 runespark
 cityjoin
 roseloop
+wardglow
 saltspur
 scentstall
 skyplume
@@ -449,6 +452,7 @@ COLLECTIONS = {
     "runespark": ("runespark.json", "0.1.0"),
     "cityjoin": ("cityjoin.json", "0.1.0"),
     "roseloop": ("roseloop.json", "0.1.0"),
+    "wardglow": ("wardglow.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -498,6 +502,8 @@ COLLECTIONS = {
     "walklight": ("walklight.json", "0.1.0"),
     "briarwalk": ("briarwalk.json", "0.1.0"),
     "petalshop": ("petalshop.json", "0.1.0"),
+    "balmward": ("balmward.json", "0.1.0"),
+    "wardlinen": ("wardlinen.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -1874,6 +1880,10 @@ def audit(base):
         path = f"portable/roseloop/{filename}.png"
         png(path, (width,32))
         claim(files, path, "roseloop " + filename)
+    for filename,width in (("atlas",512),("swing",256)):
+        path = f"portable/wardglow/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "wardglow " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

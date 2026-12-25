@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a medieval infirmary, ward furniture and inventory sprites with a swinging lantern.
+
 - Added a climbing rose garden, village florist stall and Pixel inventory with an animated rose.
 
 - Added modular crosswalks, signal equipment and matching 2D city crossing tiles.
