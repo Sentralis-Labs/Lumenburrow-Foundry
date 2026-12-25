@@ -2,7 +2,7 @@
 from source.mesh import box, pot, rod, loft, palette
 from source.collision import box as proxy
 from math import sin,cos,pi
-palette.extend("412c34 693934 934632 bb6840 d4874b e5a869 f4cd90 f9e5b5 153e51 16686e 27908c 72bfa2 a03932 cf5833 845033 e0ae56".split())
+palette.extend("412c34 693934 934632 bb6840 d4874b e5a869 f4cd90 f9e5b5 153e51 16686e 27908c 72bfa2 a03932 cf5833 845033 c68442 e0ae56".split())
 theme=["desert","inn","travel"]
 
 
@@ -15,6 +15,10 @@ def star(x,y,z,r,c):
         a=i*pi/2
         rod((x+r*cos(a),y,z+r*sin(a)),(x+r*cos(a+pi/2),y,z+r*sin(a+pi/2)),r*.157,c,4)
 
+
+
+title="Caravanserai Guest Furnishings"
+category="furniture"
 
 
 def divan():
@@ -91,7 +95,7 @@ def screen():
 def saddle():
     for s in (-1,1):
         for t in (-1,1):
-            rod((s*.427,t*.346,.03),(s*.427,-t*.198,.892),.054,17,4)
+            rod((s*.427,t*.346,.045),(s*.427,-t*.198,.892),.054,17,4)
         box(s*.427,0,.041,.171,.851,.082,18)
         box(0,s*.311,.647,.714,.221,.416,19)
         box(0,s*.322,.841,.756,.264,.078,20)
