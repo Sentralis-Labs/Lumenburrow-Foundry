@@ -45,7 +45,7 @@ def flap(angle):
     for j in range(6):
         r=.074+.124*j
         rod(point(-.45,r),point(.45,r),.071,17 if j%2 else 18,8)
-    rod(point(-.47,.777),point(.47,.777),.044,21,8)
+    rod(point(-.47,.762),point(.47,.762),.044,21,8)
 
 
 def hatch():

@@ -15,6 +15,29 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
+      - name: Test fittings
+        run: |
+          python3 -m unittest quality.test_supports
+          python3 - <<'PY'
+          from source import pearsort, mesh
+          from quality.geometry import capture, separation
+          from quality.trace_library import islands
+          parts=capture(pearsort.hatch)
+          frame=parts[:-9]
+          assert len(islands(parts))==1
+          for angle in range(0,91,3):
+              mesh.faces.clear()
+              leaf=capture(lambda: pearsort.flap(angle))
+              assert len(leaf)==9 and len(islands(leaf))==1
+              for p in leaf:
+                  assert p.bounds[2][0]>.9565 and p.bounds[2][1]<1.873
+                  assert max(map(abs,p.bounds[0]))<.5785
+              assert separation(leaf[0],frame[-1],.001)<=.001
+              assert separation(leaf[1],frame[-1],.001)<=.001
+          mesh.faces.clear()
+          assert abs(capture(pearsort.bench)[-1].bounds[2][1]-pearsort.items[pearsort.scale][3][2])<1e-6
+          print("Verified 31 flap poses and letter scale seating")
+          PY
       - name: Export and test original models in Godot 4.8 stable
         run: |
           python3 -m tools.collection pearsort build
@@ -41,26 +64,6 @@ jobs:
           python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
           PYTHONPATH="$RUNNER_TEMP/imaging" python3 -m tools.collection pearsort finish
           (cd build/pearsort && sha256sum -c SHA256SUMS)
-          python3 - <<'PY'
-          from source import pearsort, mesh
-          from quality.geometry import capture, separation
-          from quality.trace_library import islands
-          parts=capture(pearsort.hatch)
-          frame=parts[:-9]
-          assert len(islands(parts))==1
-          for angle in range(0,91,3):
-              mesh.faces.clear()
-              leaf=capture(lambda: pearsort.flap(angle))
-              assert len(leaf)==9 and len(islands(leaf))==1
-              for p in leaf:
-                  assert p.bounds[2][0]>.9565 and p.bounds[2][1]<1.873
-                  assert max(map(abs,p.bounds[0]))<.5785
-              assert separation(leaf[0],frame[-1],.001)<=.001
-              assert separation(leaf[1],frame[-1],.001)<=.001
-          mesh.faces.clear()
-          assert abs(capture(pearsort.bench)[-1].bounds[2][1]-pearsort.items[pearsort.scale][3][2])<1e-6
-          print("Verified 31 flap poses and letter scale seating")
-          PY
       - name: Inspect attachments and export public review candidates
         run: |
           python3 - <<'PY'
