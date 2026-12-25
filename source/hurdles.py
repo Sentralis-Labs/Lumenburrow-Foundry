@@ -95,12 +95,12 @@ for index, name in enumerate(["sapling","stool","hazel","nuts","catkin","fern","
             rect(x,4,3,23,brass)
         for j in range(3):
             rect(4+j*2,22-j*5,24-j*4,3,plank)
-        rect(13,24,5,4,navy)
+        rect(13,24,5,4,cream)
     elif name=="bundle":
         for x in range(5,16,3):
             line([(x,27),(x+11,5)],brass,2)
         for y in (10,19):
-            line([(19-y//2,y),(30-y//2,y+4)],lake,4)
+            line([(16-y//2,y),(26-y//2,y+3)],lake,4)
     elif name=="hedger":
         for x in (10,18):
             rect(x,21,5,7,plank)
