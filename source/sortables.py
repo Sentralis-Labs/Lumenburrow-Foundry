@@ -34,12 +34,13 @@ for index, name in enumerate(["returner","bottle","tin","carton","paper","jar","
         rect(17,6,7,2,lime if f>=5 else amber)
         rect(17,21,7,2,coal)
         if f<6:
+            housing=cell.copy()
             x=3+f*3
             rect(x,12,8,5,foam)
             rect(x+6,13,5,3,leaf)
             rect(x+3,12,3,5,blue)
             rect(x+10,12,2,5,amber)
-            rect(21,10,5,9,leaf)
+            cell.paste(housing.crop((21,10,32,17)),(21,10))
         if f>=5:
             rect(18,22,5,f-3,paper)
             rect(19,23,3,1,gray)
@@ -173,7 +174,8 @@ for frame in range(8):
     bounds=cell.getbbox()
     assert min(bounds[:2])>=1 and max(bounds[2:])<=31,(frame,bounds)
     assert cell.crop((14,26,28,28)).tobytes()==Image.open(out/"returner.png").crop((14,26,28,28)).tobytes()
-    assert (cell.getpixel((18,23))[3]>0)
+    assert cell.crop((21,10,32,17)).tobytes()==Image.open(out/"returner.png").crop((21,10,32,17)).tobytes()
+    assert (cell.getpixel((18,23))[:3]==(244,244,227))==(frame>=5)
     unique.add(cell.tobytes())
     intake.paste(cell,(32*frame,0))
 assert len(unique)==8
