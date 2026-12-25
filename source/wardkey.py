@@ -67,6 +67,7 @@ for index, name in enumerate(["lock","file","tunnel","tally","ring","ration","bu
             rect(6,y,20,5,wood)
             rect(7,y-2,18,3,sun)
             rect(7,y-3,6,4,cream)
+            rect(7,y-3,6,1,wood)
     elif name=="chain":
         for x,y in [(5,17),(12,11),(18,5)]:
             oval(x,y,10,11,moss)
@@ -102,7 +103,7 @@ for index, name in enumerate(["lock","file","tunnel","tally","ring","ration","bu
         line([(5,19),(17,26),(27,18)],moss,2)
         rect(16,15,3,8,sage)
     elif name=="note":
-        draw.polygon([(5,9),(22,4),(27,23),(11,28)],cream)
+        draw.polygon([(5,9),(22,4),(27,23),(11,28)],cream,outline=wood)
         line([(9,13),(15,18),(20,10),(24,16)],red)
         rect(13,17,4,4,ink)
     elif name=="bucket":
@@ -114,6 +115,8 @@ for index, name in enumerate(["lock","file","tunnel","tally","ring","ration","bu
         oval(4,17,20,10,moss)
         oval(9,12,14,10,soil)
         oval(15,8,9,9,ink)
+        oval(14,6,6,6,soil)
+        rect(16,7,2,2,pink)
         rect(20,10,2,2,sun)
         line([(7,23),(4,12),(9,7)],pink)
         rect(23,12,5,3,wood)
