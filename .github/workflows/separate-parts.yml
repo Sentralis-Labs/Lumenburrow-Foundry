@@ -1,0 +1,38 @@
+name: Inspect grounded groups and face orientation
+on:
+  push:
+    branches: ['codex/separate-parts']
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Distinguish curvature from winding
+        run: |
+          python3 - <<'PY'
+          from quality import trace_library as t
+          from collections import Counter
+          import math
+          from quality.geometry import separation
+          from importlib import import_module
+          targets=["alderpad.squirrel","apronlight.gate","ashmend.scaffold","asterhall.retort","beambay.chimney","berryspindle.young","blossomford.petals","boughway.stones","bowhollow.curls","brackroot.pod","brackroot.spikes","braidvale.packs","briarbank.foxglove","briarbank.lace","brinebell.tubs","brothbarrel.loaf","bunlane.gate","bunlane.stile","burrwood.burs","campquill.command","campquill.stores","campquill.tubs","caneshade.stubble","canterpost.block","chalkwick.mapstand","chimehall.stalls","cinnapool.fish","cinnapool.pads","cloudmedusa.skids","coalrest.bunk","cragkid.milk","cragkid.yard","cragvow.portal","crosswalk.shelter","crownrow.stands","cutstone.stock","dayvault.pylon","deckfix.skates","dewsnare.pitchers","dunepalm.spice","dunepalm.sweep","dustbloom.marigold","eastbank.picnic","flaxfen.bloom","flaxfen.ripe","fleecebay.trolley","freshwalk.forms","giltstripe.seats","glimmerdeep.colony","glimmerdeep.pods","greenhollow.caps","gritfold.race","hearthcourt.spit","heatherhaul.carriers","hillfold.crest","jetlane.rails","jetlane.rollers","kneewater.duckweed","kneewater.knees","knotshore.pots","larkden.tables","larkmaze.split","latchspan.chains","latchspan.stops","limecourt.racket","loanbridge.gate","lockwater.gate","matstone.funnel","matyard.podium","millbank.coop","mortarcamp.shelter","mycelune.caps","nookettle.nook","northline.gates","nuthearth.grader","nuthearth.loftbay","nuthearth.sacks","nutletter.parcels","oatsway.cart","ochregap.slab","ochrepool.cracked","paddygold.rice","pearwain.fallen","peepbank.school","pinlane.hemmer","pinlane.mirror","pomerill.fruit","redladle.seat","reedholm.dryer","reednest.brood","roseling.fans","rubyfen.rakes","rushmere.boots","shareleaf.sacks","softreel.bolts","solpatio.bench","spindrift.bentgrass","sporevale.hopper","sporevale.nursery","stackmere.stool","stagfold.stone","summergold.drops","sunpane.roof","toybriar.blocks","trailhorn.trail","updrift.rack","updrift.wicket","vaultline.bars","vaultstep.stride","vinebell.petals","westmere.chute","wispbank.burr","wispbank.watermint","woadvale.roots","wrenbrake.garlic"]
+          for key in targets:
+              name,slug=key.split(".")
+              palette=t.mesh.palette[:]
+              mod=import_module("source."+name)
+              fn=next(fn for fn in mod.items if fn.__name__==slug)
+              t.mesh.faces.clear()
+              parts=t.capture(fn)
+              groups=t.islands(parts)
+              data=[]
+              for g in groups[1:]:
+                  close,i,j=min((separation(parts[i],parts[j],.15),i,j) for i in g for j in range(len(parts)) if j not in g)
+                  data.append((len(g),i,j,round(close,5)))
+              print("GROUP",key,str(mod.items[fn][0]).replace(" ","_"),data[:6])
+              t.mesh.palette[:]=palette
+          PY
