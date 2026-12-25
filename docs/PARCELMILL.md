@@ -4,7 +4,7 @@
 
 ## Foundry Cozy · Sorting line
 
-Extract parcelmill-v0.1.0-demo.zip from the hosted artifact and open project.godot in Godot 4.8. Left and Right choose the next bin. Hold Space to queue the next parcel at the gate. Automatic routing alternates bins. Parcels follow scripted paths. A moving query box tracks gate clearance.
+Extract parcelmill-v0.1.0-demo.zip from the hosted artifact and open project.godot in Godot 4.8. Left and Right choose the next bin. Press Space once to hold the next parcel at the gate and again to release it. Automatic routing alternates bins. Parcels follow scripted paths. A moving query box tracks gate clearance.
 
 Space modules 1.5 m apart along X from −3 to 0. Turn the two slides ±90° at depths ±1.5 and place bins at ±3. The deck drops from 0.9 m to the 0.4 m landing.
 
