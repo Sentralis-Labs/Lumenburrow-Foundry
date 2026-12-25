@@ -52,11 +52,8 @@ jobs:
                   if r.get("winding"): print("ORIENTATION",k,r["winding"])
                   if len(r.get("groups",[]))>1 and not r["elevated"]:
                       print("GROUNDED",k,[len(g) for g in r["groups"]])
+              assert all(len(data["assets"][k]["groups"])==1 for k in ["alderpad.squirrel","beambay.chimney","bunlane.stile","canterpost.block","chalkwick.mapstand","chimehall.stalls","coalrest.bunk","fleecebay.trolley","millbank.coop","nuthearth.grader","oatsway.cart","pinlane.mirror","stackmere.stool"])
               write(path,data)
           t.write=log
           t.main()
-          import json
-          from quality.baseline import write
-          
-          PY
           PY
