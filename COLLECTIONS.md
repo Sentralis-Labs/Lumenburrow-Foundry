@@ -374,6 +374,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Concrete Mixing Plant](showcase/batchbay-v0.1.0-contact-sheet.png) · [Models](portable/batchbay) · [Demo](previews/batchbay/batchbay-v0.1.0-preview.png) · [Guide](docs/BATCHBAY.md)
 
+[Cooperage Sprites](showcase/hooptap-v0.1.0-contact-sheet.png) · [Sprites](portable/hooptap) · [Godot render](previews/hooptap/hooptap-v0.1.0-showcase.png) · [Setup](docs/HOOPTAP.md)
+
 [Coppice Craft Sprites](showcase/hurdles-v0.1.0-contact-sheet.png) · [Sprites](portable/hurdles) · [Godot render](previews/hurdles/hurdles-v0.1.0-showcase.png) · [Setup](docs/HURDLES.md)
 
 [Coral Reef Wildlife Sprites](showcase/atollight-v0.1.0-contact-sheet.png) · [Sprites](portable/atollight) · [Godot render](previews/atollight/atollight-v0.1.0-showcase.png) · [Setup](docs/ATOLLIGHT.md)
@@ -818,6 +820,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Leather Finishing Tools](showcase/waxwelt-v0.1.0-contact-sheet.png) · [Models](portable/waxwelt) · [Demo](previews/waxwelt/waxwelt-v0.1.0-preview.png) · [Guide](docs/WAXWELT.md)
 
+[Lemon Fair Sprites](showcase/summerpour-v0.1.0-contact-sheet.png) · [Sprites](portable/summerpour) · [Godot render](previews/summerpour/summerpour-v0.1.0-showcase.png) · [Setup](docs/SUMMERPOUR.md)
+
+[Lemonade Kiosk](showcase/coolzest-v0.1.0-contact-sheet.png) · [Models](portable/coolzest) · [Demo](previews/coolzest/coolzest-v0.1.0-preview.png) · [Guide](docs/COOLZEST.md)
+
 [Library Checkout Desk and Entrance](showcase/loanbridge-v0.1.0-contact-sheet.png) · [Models](portable/loanbridge) · [Demo](previews/loanbridge/loanbridge-v0.1.0-preview.png) · [Guide](docs/LOANBRIDGE.md)
 
 [Library Reading Gallery](showcase/codexmere-v0.1.0-contact-sheet.png) · [Models](portable/codexmere) · [Demo](previews/codexmere/codexmere-v0.1.0-preview.png) · [Guide](docs/CODEXMERE.md)
@@ -919,6 +925,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Medieval Choir School](showcase/chimehall-v0.1.0-contact-sheet.png) · [Models](portable/chimehall) · [Demo](previews/chimehall/chimehall-v0.1.0-preview.png) · [Guide](docs/CHIMEHALL.md)
 
 [Medieval Civic Map Buildings](showcase/charterward-v0.1.0-contact-sheet.png) · [Sprites](portable/charterward) · [Godot render](previews/charterward/charterward-v0.1.0-showcase.png) · [Setup](docs/CHARTERWARD.md)
+
+[Medieval Cooperage](showcase/hoopfire-v0.1.0-contact-sheet.png) · [Models](portable/hoopfire) · [Demo](previews/hoopfire/hoopfire-v0.1.0-preview.png) · [Guide](docs/HOOPFIRE.md)
 
 [Medieval Courier Icons](showcase/posthorn-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/posthorn) · [Godot render](previews/posthorn/posthorn-v0.1.0-showcase.png) · [Setup](docs/POSTHORN.md)
 
@@ -1294,6 +1302,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [River Fishing Sprites](showcase/brookcast-v0.1.0-contact-sheet.png) · [Sprites](portable/brookcast) · [Godot render](previews/brookcast/brookcast-v0.1.0-showcase.png) · [Setup](docs/BROOKCAST.md)
 
+[River Log Drive](showcase/driftboom-v0.1.0-contact-sheet.png) · [Models](portable/driftboom) · [Demo](previews/driftboom/driftboom-v0.1.0-preview.png) · [Guide](docs/DRIFTBOOM.md)
+
 [River Shrine Puzzle](showcase/eelward-v0.1.0-contact-sheet.png) · [Models](portable/eelward) · [Demo](previews/eelward/eelward-v0.1.0-preview.png) · [Guide](docs/EELWARD.md)
 
 [Riverbank Stepping Stones](showcase/rushford-v0.1.0-contact-sheet.png) · [Models](portable/rushford) · [Demo](previews/rushford/rushford-v0.1.0-preview.png) · [Guide](docs/RUSHFORD.md)
@@ -1521,6 +1531,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Tennis Club Sprites](showcase/setclub-v0.1.0-contact-sheet.png) · [Sprites](portable/setclub) · [Godot render](previews/setclub/setclub-v0.1.0-showcase.png) · [Setup](docs/SETCLUB.md)
 
 [Tennis Court Equipment](showcase/limecourt-v0.1.0-contact-sheet.png) · [Models](portable/limecourt) · [Demo](previews/limecourt/limecourt-v0.1.0-preview.png) · [Guide](docs/LIMECOURT.md)
+
+[Terrace Lemon Grove](showcase/sunrind-v0.1.0-contact-sheet.png) · [Models](portable/sunrind) · [Demo](previews/sunrind/sunrind-v0.1.0-preview.png) · [Guide](docs/SUNRIND.md)
 
 [Terraced Hot Spring Pools](showcase/miststep-v0.1.0-contact-sheet.png) · [Models](portable/miststep) · [Demo](previews/miststep/miststep-v0.1.0-preview.png) · [Guide](docs/MISTSTEP.md)
 

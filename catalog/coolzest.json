@@ -1,0 +1,431 @@
+{
+  "coolzest.board": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4415,
+        0.0,
+        -0.319
+      ],
+      [
+        0.4415,
+        1.4355,
+        0.319
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.676,
+          0
+        ],
+        "size": [
+          0.824,
+          1.352,
+          0.191
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lemonade board from Lemonade Kiosk",
+    "dimensions_m": [
+      0.883,
+      1.4355,
+      0.638
+    ],
+    "file": "portable/coolzest/board.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lemonade board",
+    "pivot": "ground",
+    "preview": "previews/coolzest/board.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2ce596be79b80de842e0fcb954c215c53fea4e72cc0563171d0e2c6d406aaee6",
+    "sockets_m": {},
+    "source": "source/coolzest.py#board",
+    "style": "stylized-low-poly",
+    "subcategory": "board",
+    "tags": [
+      "menu"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "lemon",
+      "citrus"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coolzest.cooler": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.608,
+        0,
+        -0.608
+      ],
+      [
+        0.608,
+        0.992,
+        0.608
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3375,
+          0
+        ],
+        "size": [
+          1.067,
+          0.675,
+          1.042
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bottles on ice from Lemonade Kiosk",
+    "dimensions_m": [
+      1.216,
+      0.992,
+      1.216
+    ],
+    "file": "portable/coolzest/cooler.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bottles on ice",
+    "pivot": "ground",
+    "preview": "previews/coolzest/cooler.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "405dd2617c242f97b7f526becb63b1b76008eea4a2eb588cedbce5180afbac55",
+    "sockets_m": {},
+    "source": "source/coolzest.py#cooler",
+    "style": "stylized-low-poly",
+    "subcategory": "cooler",
+    "tags": [
+      "cooling",
+      "tub"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "lemon",
+      "citrus"
+    ],
+    "triangles": 800,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coolzest.crate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.539,
+        0.0,
+        -0.3705
+      ],
+      [
+        0.539,
+        0.62772,
+        0.3705
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2225,
+          0
+        ],
+        "size": [
+          1.056,
+          0.445,
+          0.718
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Market lemons from Lemonade Kiosk",
+    "dimensions_m": [
+      1.078,
+      0.62772,
+      0.741
+    ],
+    "file": "portable/coolzest/crate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Market lemons",
+    "pivot": "ground",
+    "preview": "previews/coolzest/crate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e735e724088c874e707f93d2bd57a6f5340b827451d886597dd362c9596657f9",
+    "sockets_m": {},
+    "source": "source/coolzest.py#crate",
+    "style": "stylized-low-poly",
+    "subcategory": "crate",
+    "tags": [
+      "fruit",
+      "crate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "lemon",
+      "citrus"
+    ],
+    "triangles": 788,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coolzest.jar": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.343,
+        0,
+        -0.341
+      ],
+      [
+        0.343,
+        1.091,
+        0.53092
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.494,
+          0
+        ],
+        "size": [
+          0.601,
+          0.988,
+          0.592
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Counter dispenser from Lemonade Kiosk",
+    "dimensions_m": [
+      0.686,
+      1.091,
+      0.87192
+    ],
+    "file": "portable/coolzest/jar.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Counter dispenser",
+    "pivot": "ground",
+    "preview": "previews/coolzest/jar.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5609a11ea41ab1a580869b289fff0ca1de0e8747c4f19640159e99720149efb8",
+    "sockets_m": {},
+    "source": "source/coolzest.py#jar",
+    "style": "stylized-low-poly",
+    "subcategory": "jar",
+    "tags": [
+      "red",
+      "tap"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "lemon",
+      "citrus"
+    ],
+    "triangles": 376,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coolzest.press": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.364,
+        0,
+        -0.34618
+      ],
+      [
+        0.364,
+        1.23039,
+        0.46289
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.491,
+          0
+        ],
+        "size": [
+          0.445,
+          0.982,
+          0.607
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Citrus lever press from Lemonade Kiosk",
+    "dimensions_m": [
+      0.728,
+      1.23039,
+      0.80907
+    ],
+    "file": "portable/coolzest/press.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Citrus lever press",
+    "pivot": "ground",
+    "preview": "previews/coolzest/press.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8c73cf9bff72b76911ac7f1d5689b3558bd5f8d0e6a787f0ea996a2d5a28ab38",
+    "sockets_m": {},
+    "source": "source/coolzest.py#press",
+    "style": "stylized-low-poly",
+    "subcategory": "press",
+    "tags": [
+      "reamer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "lemon",
+      "citrus"
+    ],
+    "triangles": 296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coolzest.stand": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.309,
+        0.0,
+        -0.659
+      ],
+      [
+        1.309,
+        2.45269,
+        0.816
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.512,
+          0
+        ],
+        "size": [
+          2.23,
+          1.024,
+          0.914
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Striped lemonade stand from Lemonade Kiosk",
+    "dimensions_m": [
+      2.618,
+      2.45269,
+      1.475
+    ],
+    "file": "portable/coolzest/stand.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Striped lemonade stand",
+    "pivot": "ground",
+    "preview": "previews/coolzest/stand.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "61987e82bfc8eaaad964c68d153b654f113fb475be67392877b2061919176487",
+    "sockets_m": {},
+    "source": "source/coolzest.py#stand",
+    "style": "stylized-low-poly",
+    "subcategory": "stand",
+    "tags": [
+      "canopy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "lemon",
+      "citrus"
+    ],
+    "triangles": 464,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

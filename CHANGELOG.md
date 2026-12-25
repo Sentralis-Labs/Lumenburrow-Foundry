@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Added a river log drive, cooperage and workshop sprites with a hammer loop.
+
+- Added a terraced lemon grove, lemonade kiosk and Pixel fair sprites with a pouring tap.
+
 - Added an Emberwing nursery, six young dragons and sprites with a rocking egg.
 
 - Added a Cozy acorn hamlet, furnishings and village sprites with turning sails.
