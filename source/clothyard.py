@@ -71,8 +71,8 @@ for index, name in enumerate(["stocks","teasel","nap","tenter","flock","scour","
     elif name=="flock":
         oval(5,16,22,10,honey)
         for x,y in [(4,13),(18,11),(9,6),(11,15)]:
-            oval(x,y,11,10,gold)
-            oval(x+1,y,9,8,chalk)
+            oval(x,y,11,10,honey)
+            oval(x+1,y+1,9,7,"#ffe096")
         rect(16,18,3,2,honey)
     elif name=="scour":
         rect(6,13,20,14,oak)
@@ -95,10 +95,10 @@ for index, name in enumerate(["stocks","teasel","nap","tenter","flock","scour","
             line([(x+2,y),(x-2,y+4),(x-2,y+14),(x+2,y+12),(x+2,y+8)],blue)
             rect(x,y-2,4,5,honey)
     elif name=="croppers":
-        oval(3,17,12,11,dark)
+        oval(3,17,12,11,honey)
         draw.ellipse((6,20,11,24),fill=(0,0,0,0))
         for j in range(2):
-            line([(5+j*8,21),(10+j*9,14)],dark,3)
+            line([(5+j*8,21),(10+j*9,14)],honey,3)
             poly([(8+j*9,15),(16+j*9,4),(19+j*9,4),(14+j*9,16)],blue)
             line([(13+j*9,15),(18+j*9,5)],glint)
     elif name=="folds":
@@ -175,7 +175,9 @@ for frame in range(8):
     bounds=cell.getbbox()
     assert min(bounds[:2])>=1 and max(bounds[2:])<=31,(frame,bounds)
     assert cell.crop((0,25,20,32)).tobytes()==Image.open(out/"stocks.png").crop((0,25,20,32)).tobytes()
-    assert cell.getpixel((10 if frame==0 else 21,19))[3]==255 if frame in (0,4) else True
+    if frame in (0,4):
+        hit,raised=(10,21) if frame==0 else (21,10)
+        assert cell.getpixel((hit,19))[3]==255 and cell.getpixel((raised,19))[3]==0
     unique.add(cell.tobytes())
     pound.paste(cell,(32*frame,0))
 assert len(unique)==8
