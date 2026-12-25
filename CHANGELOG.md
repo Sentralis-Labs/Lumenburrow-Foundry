@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Attached the shelter backrest to the bench, seated both harmonium bellows and added support rails under the berry grader.
+
 - Added Quarry Shift Sprites and an eight-frame mining animation.
 
 - Added Voxel Quarry Terraces with a stepped haul route and a tram clearance fixture.
