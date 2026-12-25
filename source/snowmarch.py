@@ -32,6 +32,7 @@ for index, name in enumerate(["penguin","chick","gentoo","seal","petrel","orca",
         for s in (-1,1):
             d=[0,1,3,2,0,-1,-3,-2][f]*s
             line([(x+s*4,y+10),(x+s*(8+d),y+15-d)],water,3)
+            line([(x+s*2,y+16),(16+s*5+d,25-min(2,max(0,d)))],wood,3)
             oval(12+5*s+d,24-min(2,max(0,d)),9,4,sun)
         oval(x-7,y+4,15,18,night)
         oval(x-5,y+8,11,13,snow)
