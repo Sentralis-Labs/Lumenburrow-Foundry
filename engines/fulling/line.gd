@@ -1,7 +1,7 @@
 extends Node3D
 
 const RISE=0.32077276
-const PIVOT=1.40077276
+const PIVOT=1.40363140
 var shaft
 var wheel
 var stocks=[]
@@ -19,7 +19,7 @@ func model(folder, slug, at, yaw=0):
     return scene
 
 func setup(folder):
-    for spec in [["stand",Vector3.ZERO],["trough",Vector3(0,0,0.697)],["sluice",Vector3(-1.82,-0.134,-0.726)]]:
+    for spec in [["stand",Vector3.ZERO],["trough",Vector3(0,0,0.829)],["sluice",Vector3(-1.82,-0.134,-0.726)]]:
         if not model(folder,spec[0],spec[1]):
             return false
     shaft=model(folder,"camshaft",Vector3.ZERO)

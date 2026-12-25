@@ -9,7 +9,7 @@ palette.extend("392437 693638 995138 cf8451 eab773 27394a 4f7680 9ababa f4dfae 2
 title="Medieval Fulling Mill"
 category="structure"
 lift=.105+.22*cos(pi/16)
-heel=.08+lift
+heel=.08+(.105**2+.22**2+2*.105*.22*cos(pi/16))**.5
 pitch=1+heel
 
 
@@ -90,7 +90,7 @@ items={
     camshaft:("Opposed camshaft","eccentric axle",None,(0,.726,1-lift,0)),
     wheel:("Race wheel","paddle drive",None,(-1.82,.726,0,0)),
     stock:("Fulling stock","tilting hammer",None,[(x,0,heel,0) for x in (-.415,.415)]),
-    trough:("Cloth bed","wet wool vat",(1.66,.52,1.174),(0,-.697,0,0)),
+    trough:("Cloth bed","wet wool vat",(1.66,.52,1.174),(0,-.829,0,0)),
     sluice:("Timber millrace","water channel",(1.09,.5,3.143),(-1.82,.726,-.134,0)),
 }
 proxies={"stand":[proxy(x,.72,0,.242,1.44,2.23) for x in (-1.012,1.012)]}

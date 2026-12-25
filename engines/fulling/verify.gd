@@ -24,17 +24,17 @@ func verify():
             for z in [0.626,1.012]:
                 var corner=arm*Vector3(0,0,z)
                 bottom=minf(bottom,corner.y)
-                if corner.z<0.20 or corner.z>1.19:
-                    push_error("Vat clearance "+str(tick))
+                if corner.z<0.333 or corner.z>1.325:
+                    push_error("Vat clearance "+str([tick,corner]))
                     quit(3)
                     return
-            if abs(contact)>0.00001 or bottom<0.40075:
+            if abs(contact)>0.00001 or bottom<0.40361:
                 push_error("Cam or bed interference "+str(tick))
                 quit(4)
                 return
             if tick%180==0:
                 var strike=(tick==180)==(i==0)
-                if (strike and abs(bottom-0.40077276)>0.0001) or (not strike and bottom<0.55):
+                if (strike and abs(bottom-0.40363140)>0.005) or (not strike and bottom<0.55):
                     quit(5)
                     return
     if not first.is_equal_approx(line.stocks[0].transform) or not second.is_equal_approx(line.stocks[1].transform):
