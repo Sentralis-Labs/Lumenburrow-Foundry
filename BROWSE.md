@@ -17,7 +17,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [35](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [21](#music-and-festivals-3d) | [3](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [38](#plants-and-gardens-3d) | [8](#plants-and-gardens-2d) |
-| [Public services and utilities](#public-services-and-utilities) | [36](#public-services-and-utilities-3d) | [5](#public-services-and-utilities-2d) |
+| [Public services and utilities](#public-services-and-utilities) | [37](#public-services-and-utilities-3d) | [5](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [33](#roads-and-transportation-3d) | [6](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [34](#shops-and-hospitality-3d) | [7](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [25](#sports-and-recreation-3d) | [7](#sports-and-recreation-2d) |
@@ -807,6 +807,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Modular Street Drainage](showcase/runlet-v0.1.0-contact-sheet.png) | [Models](portable/runlet) | [Guide](docs/RUNLET.md) |
 | [Mountain Rescue Hut](showcase/cragwatch-v0.1.0-contact-sheet.png) | [Models](portable/cragwatch) | [Guide](docs/CRAGWATCH.md) |
 | [Orchard Post Office](showcase/pearbell-v0.1.0-contact-sheet.png) | [Models](portable/pearbell) | [Guide](docs/PEARBELL.md) |
+| [Orchard Post Office Furniture](showcase/postroom-v0.1.0-contact-sheet.png) | [Models](portable/postroom) | [Guide](docs/POSTROOM.md) |
 | [Pigeon Post Equipment](showcase/quillrun-v0.1.0-contact-sheet.png) | [Models](portable/quillrun) | [Guide](docs/QUILLRUN.md) |
 | [Pigeon Tower and Nest Boxes](showcase/dovespire-v0.1.0-contact-sheet.png) | [Models](portable/dovespire) | [Guide](docs/DOVESPIRE.md) |
 | [Public Park Furniture](showcase/eastbank-v0.1.0-contact-sheet.png) | [Models](portable/eastbank) | [Guide](docs/EASTBANK.md) |

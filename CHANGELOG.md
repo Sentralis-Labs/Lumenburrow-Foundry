@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Added the Orchard Post Office Furniture and three peat harvest character loops.
+- Seated the bamboo awning, workbench, wreck planks, net weights and wharf cords.
+
 - Supported the hearth logs, shutter fittings, ferry canopy, trap float and sail battens in five existing models.
 
 - Added Runlet drainage modules, Sedgeway rain garden and Rainpocket park sprites.

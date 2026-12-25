@@ -19,7 +19,7 @@ jobs:
         run: |
           python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
           PYTHONPATH="$RUNNER_TEMP/imaging" python3 source/moorwick.py
-          cp engines/pixel/moorwick/moorwick.gd engines/godot2d/project.godot build/moorwick/
+          cp engines/pixel/moorwick/*.gd engines/godot2d/project.godot build/moorwick/
       - name: Compare imported atlas regions and render both scales
         env:
           LIBGL_ALWAYS_SOFTWARE: '1'
@@ -30,6 +30,7 @@ jobs:
           unzip -q "$RUNNER_TEMP/engine.zip" -d "$RUNNER_TEMP"
           "$RUNNER_TEMP/$engine" --headless --path build/moorwick --import
           timeout 90 xvfb-run -a "$RUNNER_TEMP/$engine" --path build/moorwick --audio-driver Dummy --resolution 1600x800 --script moorwick.gd
+          timeout 90 xvfb-run -a "$RUNNER_TEMP/$engine" --path build/moorwick --audio-driver Dummy --resolution 1536x576 --script crew.gd
           test -s build/moorwick/moorwick-v0.1.0-showcase.png
           "$RUNNER_TEMP/$engine" --headless --version | grep -Fx '4.8.stable.official.6b1d9928d'
           PYTHONPATH="$RUNNER_TEMP/imaging" python3 -m tools.pack_moorwick

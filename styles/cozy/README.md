@@ -11,3 +11,4 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Orchard Post Office](../../showcase/pearbell-v0.1.0-contact-sheet.png) | [Models](../../portable/pearbell) | [Guide](../../docs/PEARBELL.md) |
+| [Orchard Post Office Furniture](../../showcase/postroom-v0.1.0-contact-sheet.png) | [Models](../../portable/postroom) | [Guide](../../docs/POSTROOM.md) |
