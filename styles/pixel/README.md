@@ -298,6 +298,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Bayou Field Station Sprites](../../showcase/fenlit-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fenlit) | [Guide](../../docs/FENLIT.md) |
 | [Canal and Towboat Sprites](../../showcase/canalwick-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/canalwick) | [Guide](../../docs/CANALWICK.md) |
 | [Canal Towpath Tiles](../../showcase/towbank-v0.1.0-contact-sheet.png) | [Canal towpaths](../../portable/towbank) | [Guide](../../docs/TOWBANK.md) |
+| [Canal Watch Sprites](../../showcase/canalwatch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/canalwatch) | [Guide](../../docs/CANALWATCH.md) |
 | [Diving and Salvage Sprites](../../showcase/driftbit-v0.1.0-contact-sheet.png) | [Sprites](../../portable/driftbit) | [Guide](../../docs/DRIFTBIT.md) |
 | [Fishing Camp Sprites](../../showcase/weircatch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/weircatch) | [Guide](../../docs/WEIRCATCH.md) |
 | [Harbor Vehicle Sprites](../../showcase/harborfive-v0.1.0-contact-sheet.png) | [Sprites](../../portable/harborfive) | [Guide](../../docs/HARBORFIVE.md) |

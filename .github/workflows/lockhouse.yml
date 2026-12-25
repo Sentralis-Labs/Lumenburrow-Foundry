@@ -1,0 +1,76 @@
+name: Lock Keeper Cottage
+on:
+  push:
+    branches: ['batch/lockhouse']
+  pull_request:
+    paths: ['source/lockhouse.py','source/mesh.py','source/collision.py','portable/lockhouse/**','catalog/lockhouse.json','previews/lockhouse/**','tools/collection.py','tools/render*.py','engines/godot/collection.gd','.github/workflows/lockhouse.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  collection:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 16
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Export and test original models in Godot 4.8 stable
+        run: |
+          python3 -m tools.collection lockhouse build
+          engine=Godot_v4.8-stable_linux.x86_64
+          curl -fsSL --connect-timeout 15 --max-time 90 --retry 2 "https://github.com/godotengine/godot/releases/download/4.8-stable/$engine.zip" -o "$RUNNER_TEMP/engine.zip"
+          echo "3b56f9fe8f0ea24c9af9ed820d6f7897664aef4aa0fba5fa8cfc2ed6022782bba1a7a1ca69b940e680b0e942b3e154c651db1609c9eb9c96f31f2fad8352193b  $RUNNER_TEMP/engine.zip" | sha512sum -c -
+          unzip -q "$RUNNER_TEMP/engine.zip" -d "$RUNNER_TEMP"
+          "$RUNNER_TEMP/$engine" --headless --version | grep -Fx '4.8.stable.official.6b1d9928d'
+          set -o pipefail
+          timeout 90 "$RUNNER_TEMP/$engine" --headless --path engines/godot --script collection.gd -- "$GITHUB_WORKSPACE/build/lockhouse" 2>&1 | tee build/engine.log
+          grep -q 'boxes and approach clearance' build/engine.log
+          if grep -q 'ERROR:' build/engine.log; then exit 1; fi
+      - name: Render models and furnished cutaway in Blender 5.3.0
+        run: |
+          archive=blender-5.3.0-linux-x64
+          for server in https://download.blender.org/release https://mirrors.dotsrc.org/blender/release; do
+            if curl -fsSL --retry 1 --connect-timeout 15 --max-time 115 --retry-max-time 110 "$server/Blender5.3/$archive.tar.xz" -o "$RUNNER_TEMP/blender.tar.xz" &&
+               echo "dacb8264197a3f7fda6001285a5a506fc97ee943881261c2c3bd63c882f22e05  $RUNNER_TEMP/blender.tar.xz" | sha256sum -c -; then
+              tar xJf "$RUNNER_TEMP/blender.tar.xz" -C "$RUNNER_TEMP"
+              break
+            fi
+          done
+          "$RUNNER_TEMP/$archive/blender" -b --factory-startup --python-exit-code 1 -P tools/render_collection.py -- lockhouse
+          python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 -m tools.collection lockhouse finish
+          (cd build/lockhouse && sha256sum -c SHA256SUMS)
+          python3 - <<'PY'
+          import json
+          from source import mesh,lockhouse as m
+          from quality.geometry import capture
+          from quality.trace_library import islands
+          from pathlib import Path
+          layout=json.loads(Path("build/lockhouse/layout.json").read_text())["objects"]
+          assert {tuple(p[:2]) for p in layout["floor"]}=={(x,y) for x in (-2.5,0,2.5) for y in (-1.25,1.25)}
+          assert {p[0] for p in layout["roof"]}=={-2.5,0,2.5}
+          for fn in m.items:
+              mesh.faces.clear()
+              p=capture(fn)
+              assert len(islands(p))==1,fn.__name__
+              if fn in (m.floor,m.roof,m.wall,m.lookout,m.entry):
+                  assert min(a.bounds[0][0] for a in p)==-1.25 and max(a.bounds[0][1] for a in p)==1.25
+              if fn==m.entry:
+                  assert all(a.bounds[2][0]>=2.25 or a.bounds[0][0]>.65 or a.bounds[0][1]<-.65 for a in p)
+              if fn==m.gable:
+                  assert abs(max(a.bounds[2][1] for a in p[:1])+2.8-(2.62+1.8))<.00001
+          print("Verified six floor tiles, 2.5 m bays, 1.30 m doorway and roof ridge")
+          PY
+      - name: Compare committed catalog and GLBs
+        if: github.event_name == 'pull_request'
+        run: |
+          python3 foundry.py pack lockhouse.entry lockhouse.roof --out build/selected-lockhouse
+          cmp build/lockhouse/lockhouse.json catalog/lockhouse.json
+          diff -qr build/lockhouse/package/portable/lockhouse portable/lockhouse
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: lockhouse-v0.1.0-${{ github.run_id }}
+          path: build/lockhouse/
+          retention-days: 3
+          if-no-files-found: error

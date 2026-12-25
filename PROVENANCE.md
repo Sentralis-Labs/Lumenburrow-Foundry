@@ -307,3 +307,6 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Urban Recycling Station | source/dropoff.py, source/mesh.py | Original AI-assisted unbranded collection points, bottle return kiosk and sorting counter. No external art. |
 | Materials Recovery Depot | source/recovery.py, source/mesh.py | Original AI-assisted baler, cage, scale, bound cardboard and handling equipment. No external art. |
 | Urban Recycling Sprites | source/sortables.py | Original AI-assisted recycling pixel art. The intake loop extends the returner and the atlas combines individual sprites. |
+| Lock Keeper Cottage | source/lockhouse.py, source/mesh.py | Original AI-assisted Cozy canal cottage, floor, doorway, window and roof bays. No external art. |
+| Lock Keeper Furnishings | source/watchroom.py, source/mesh.py | Original AI-assisted Cozy watch desk, bed, chart drawers, gauge, stove and oilskin stand. No external art. |
+| Canal Watch Sprites | source/canalwatch.py | Original AI-assisted canal pixel art. The tide loop extends the gauge and the atlas combines individual sprites. |
