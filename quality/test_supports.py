@@ -11,6 +11,9 @@ from source import mesh
 class Fittings(TestCase):
     def test_named_contacts(self):
         cases = {
+            "chordstead": {"harmonium": (56,[(i,i+1) for j in (2,11) for i in range(j,j+6)])},
+            "crimsoncrate": {"chute": (32,[(i,j) for i in (6,7) for j in range(8,17)])},
+            "crosswalk": {"shelter": (32,[(4,19),(12,19),(19,20)])},
             "burloak": {"mill": (19,[(1,2),(1,3)])},
             "caneshade": {"bundle": (35,[(15,3),(15,6),(27,0),(29,21),(31,9),(33,24)])},
             "cantorwell": {"stalls": (52,[(0,i) for i in (25,26,38,50)])},
@@ -67,7 +70,7 @@ class Fittings(TestCase):
                         groups = islands(parts)
                         # Each pair of independent structures has two grounded groups.
                         independent = {("eastbank","picnic"):24, ("apronlight","gate"):11,
-                                       ("ashmend","scaffold"):38}
+                                       ("ashmend","scaffold"):38, ("crosswalk","shelter"):4}
                         if (name,slug) in independent:
                             second = independent[name,slug]
                             self.assertEqual(len(groups),2)
