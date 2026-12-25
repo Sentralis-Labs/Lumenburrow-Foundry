@@ -1006,6 +1006,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Orchard Post Office](showcase/pearbell-v0.1.0-contact-sheet.png) · [Models](portable/pearbell) · [Demo](previews/pearbell/pearbell-v0.1.0-preview.png) · [Guide](docs/PEARBELL.md)
 
+[Orchard Post Office Furniture](showcase/postroom-v0.1.0-contact-sheet.png) · [Models](portable/postroom) · [Demo](previews/postroom/postroom-v0.1.0-preview.png) · [Guide](docs/POSTROOM.md)
+
 [Orchard Wildlife](showcase/seedfoot-v0.1.0-contact-sheet.png) · [Models](portable/seedfoot) · [Demo](previews/seedfoot/seedfoot-v0.1.0-preview.png) · [Guide](docs/SEEDFOOT.md)
 
 [Ossuary Records Room](showcase/vigilwax-v0.1.0-contact-sheet.png) · [Models](portable/vigilwax) · [Demo](previews/vigilwax/vigilwax-v0.1.0-preview.png) · [Guide](docs/VIGILWAX.md)

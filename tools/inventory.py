@@ -19,6 +19,7 @@ runlet
 sedgeway
 moorcut
 turfhold
+postroom
 dunemouth
 coalcoil
 resinrow
@@ -382,6 +383,7 @@ COLLECTIONS = {
     "sedgeway": ("sedgeway.json", "0.1.0"),
     "moorcut": ("moorcut.json", "0.1.0"),
     "turfhold": ("turfhold.json", "0.1.0"),
+    "postroom": ("postroom.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -1676,6 +1678,9 @@ def audit(base):
     rainpocket = "portable/rainpocket/atlas.png"
     png(rainpocket, (512,32))
     claim(files, rainpocket, "rainpocket atlas")
+    crew = "portable/moorwick/crew.png"
+    png(crew, (256,96))
+    claim(files, crew, "Moorwick crew animation frames")
     moorwick = "portable/moorwick/atlas.png"
     png(moorwick, (512,32))
     claim(files, moorwick, "moorwick atlas")

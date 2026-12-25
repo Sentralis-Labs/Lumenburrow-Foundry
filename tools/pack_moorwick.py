@@ -22,7 +22,12 @@ for record in icons.values():
     if digest(path.read_bytes()) != record["sha256"]:
         raise ValueError(path)
     record.update(tested=["godot-2d/4.8.stable.official.6b1d9928d"], validation="Godot atlas and nearest scaling")
+    if "animations" in record:
+        record["validation"] += ", Godot loop signals and rendered frames"
     shutil.copyfile(path, dest / path.name)
+png(root / "crew.png", (256, 96))
+png(root / "moorwick-crew-v0.1.0-showcase.png", (1536,576))
+shutil.copyfile(root / "crew.png", dest / "crew.png")
 png(root / "atlas.png", (512, 32))
 png(root / "moorwick-v0.1.0-showcase.png", (1600, 800))
 png(root / "moorwick-v0.1.0-contact-sheet.png", (960, 1030))
@@ -31,7 +36,7 @@ shutil.copyfile("LICENSING.md", folder / "LICENSING.md")
 catalog.write_text(json.dumps(icons,indent=2,sort_keys=True)+"\n")
 shutil.copyfile(catalog, folder / "manifest.json")
 target = root / "moorwick-v0.1.0.zip"
-write_pack(folder, "moorwick", "0.1.0", icons, {"portable/moorwick/atlas.png": list(icons)})
+write_pack(folder, "moorwick", "0.1.0", icons, {"portable/moorwick/atlas.png": list(icons), "portable/moorwick/crew.png": ["moorwick.cutter", "moorwick.carrier"]})
 archive(folder, target)
 target.with_suffix(".zip.sha256").write_text(f"{digest(target.read_bytes())}  {target.name}\n")
 print("Verified sixteen items and the atlas in", target)
