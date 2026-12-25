@@ -63,6 +63,8 @@ def fork():
 
 def patch():
     base()
+    for y in (-.32,.32):
+        box(0,y,.236,2.426,.134,.111,17)
     for i in range(12):
         y=(i-5.5)*.25
         if i not in [4,5,6,7]:
