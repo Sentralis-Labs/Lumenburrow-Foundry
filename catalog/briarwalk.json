@@ -1,0 +1,458 @@
+{
+  "briarwalk.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.57095,
+        0.0,
+        -0.4715
+      ],
+      [
+        1.642,
+        3.08061,
+        0.77614
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.204,
+          1.151,
+          0
+        ],
+        "size": [
+          0.548,
+          2.302,
+          1.109
+        ]
+      },
+      {
+        "center": [
+          1.204,
+          1.151,
+          0
+        ],
+        "size": [
+          0.548,
+          2.302,
+          1.109
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.623,
+          0
+        ],
+        "size": [
+          2.46,
+          0.681,
+          1.113
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Climber arch from Climbing Rose Garden",
+    "dimensions_m": [
+      3.21295,
+      3.08061,
+      1.24764
+    ],
+    "file": "portable/briarwalk/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Climber arch",
+    "pivot": "ground",
+    "preview": "previews/briarwalk/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c9b66f21960ab584c3d08cddd9f579408a37196a073cf834b84ae38880ffd1b2",
+    "sockets_m": {},
+    "source": "source/briarwalk.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "paired",
+      "ribs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "village",
+      "flowers"
+    ],
+    "triangles": 1292,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "briarwalk.bank": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.972,
+        0,
+        -0.4001
+      ],
+      [
+        0.972,
+        0.6936,
+        0.41297
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2405,
+          0
+        ],
+        "size": [
+          1.788,
+          0.481,
+          0.816
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Trailing bank from Climbing Rose Garden",
+    "dimensions_m": [
+      1.944,
+      0.6936,
+      0.81307
+    ],
+    "file": "portable/briarwalk/bank.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Trailing bank",
+    "pivot": "ground",
+    "preview": "previews/briarwalk/bank.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f6e2a9a43d376663ccaa539e1aa82b504615327499a2ab701fd1b4477f39153a",
+    "sockets_m": {},
+    "source": "source/briarwalk.py#bank",
+    "style": "stylized-low-poly",
+    "subcategory": "bank",
+    "tags": [
+      "ground",
+      "cover"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "village",
+      "flowers"
+    ],
+    "triangles": 248,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "briarwalk.espalier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.102,
+        0.0,
+        -0.23997
+      ],
+      [
+        1.105,
+        1.784,
+        0.38681
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8285,
+          0
+        ],
+        "size": [
+          2.169,
+          1.657,
+          0.426
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rose lattice from Climbing Rose Garden",
+    "dimensions_m": [
+      2.207,
+      1.784,
+      0.62678
+    ],
+    "file": "portable/briarwalk/espalier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rose lattice",
+    "pivot": "ground",
+    "preview": "previews/briarwalk/espalier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3d811a28d6a19de010184be04c222e165b8c9f06363f31f6a5ad66b319b15a32",
+    "sockets_m": {},
+    "source": "source/briarwalk.py#espalier",
+    "style": "stylized-low-poly",
+    "subcategory": "espalier",
+    "tags": [
+      "tiered",
+      "trellis"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "village",
+      "flowers"
+    ],
+    "triangles": 826,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "briarwalk.obelisk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5845,
+        0.0,
+        -0.63843
+      ],
+      [
+        0.78,
+        2.705,
+        0.63943
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.251,
+          0
+        ],
+        "size": [
+          1.018,
+          2.502,
+          0.99
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spiral obelisk from Climbing Rose Garden",
+    "dimensions_m": [
+      1.3645,
+      2.705,
+      1.27786
+    ],
+    "file": "portable/briarwalk/obelisk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spiral obelisk",
+    "pivot": "ground",
+    "preview": "previews/briarwalk/obelisk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aba1d26b5eaf4ebddda2d463edb82cb62467ad580bce46f397a320b0f07a729e",
+    "sockets_m": {},
+    "source": "source/briarwalk.py#obelisk",
+    "style": "stylized-low-poly",
+    "subcategory": "obelisk",
+    "tags": [
+      "tapering",
+      "frame"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "village",
+      "flowers"
+    ],
+    "triangles": 742,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "briarwalk.planter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.50564,
+        0,
+        -0.59441
+      ],
+      [
+        0.625,
+        1.0174,
+        0.59441
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4565,
+          0
+        ],
+        "size": [
+          0.894,
+          0.913,
+          0.894
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Patio roses from Climbing Rose Garden",
+    "dimensions_m": [
+      1.13064,
+      1.0174,
+      1.18882
+    ],
+    "file": "portable/briarwalk/planter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Patio roses",
+    "pivot": "ground",
+    "preview": "previews/briarwalk/planter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5a6db3ff7095a26fa37b8377079ec16457fcc5f67769a94b75d4ac7d2a59df37",
+    "sockets_m": {},
+    "source": "source/briarwalk.py#planter",
+    "style": "stylized-low-poly",
+    "subcategory": "planter",
+    "tags": [
+      "terracotta",
+      "urn"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "village",
+      "flowers"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "briarwalk.standard": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.54225,
+        0,
+        -0.5868
+      ],
+      [
+        0.617,
+        1.85722,
+        0.5868
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.836,
+          0
+        ],
+        "size": [
+          0.241,
+          1.672,
+          0.241
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Standard rose from Climbing Rose Garden",
+    "dimensions_m": [
+      1.15925,
+      1.85722,
+      1.1736
+    ],
+    "file": "portable/briarwalk/standard.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Standard rose",
+    "pivot": "ground",
+    "preview": "previews/briarwalk/standard.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "54c49b2a8382d2abe1e04a016374a8746e2f6c8f56338e0e47d779f87719dd0a",
+    "sockets_m": {},
+    "source": "source/briarwalk.py#standard",
+    "style": "stylized-low-poly",
+    "subcategory": "standard",
+    "tags": [
+      "round",
+      "crown"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "village",
+      "flowers"
+    ],
+    "triangles": 210,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

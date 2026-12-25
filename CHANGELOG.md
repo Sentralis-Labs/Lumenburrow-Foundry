@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a climbing rose garden, village florist stall and Pixel inventory with an animated rose.
+
 - Added modular crosswalks, signal equipment and matching 2D city crossing tiles.
 
 - Added a Voxel rune archive, decoding equipment and matching Pixel puzzle symbols.
