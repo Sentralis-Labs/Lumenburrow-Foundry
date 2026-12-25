@@ -10,9 +10,9 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Architecture and interiors](#architecture-and-interiors) | [72](#architecture-and-interiors-3d) | [9](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [20](#castles-and-military-camps-3d) | [4](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [30](#caves-and-mining-3d) | [6](#caves-and-mining-2d) |
-| [Crafts and workshops](#crafts-and-workshops) | [61](#crafts-and-workshops-3d) | [14](#crafts-and-workshops-2d) |
+| [Crafts and workshops](#crafts-and-workshops) | [63](#crafts-and-workshops-3d) | [15](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [60](#fantasy-and-magic-3d) | [25](#fantasy-and-magic-2d) |
-| [Farms and food production](#farms-and-food-production) | [81](#farms-and-food-production-3d) | [24](#farms-and-food-production-2d) |
+| [Farms and food production](#farms-and-food-production) | [83](#farms-and-food-production-3d) | [25](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [35](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [35](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [23](#music-and-festivals-3d) | [4](#music-and-festivals-2d) |
@@ -328,6 +328,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Manuscript Illumination Studio](showcase/shellgold-v0.1.0-contact-sheet.png) | [Models](portable/shellgold) | [Guide](docs/SHELLGOLD.md) |
 | [Marble Sculpture Courtyard](showcase/griffstone-v0.1.0-contact-sheet.png) | [Models](portable/griffstone) | [Guide](docs/GRIFFSTONE.md) |
 | [Medieval Chandler Workshop](showcase/waxworks-v0.1.0-contact-sheet.png) | [Models](portable/waxworks) | [Guide](docs/WAXWORKS.md) |
+| [Medieval Cooperage](showcase/hoopfire-v0.1.0-contact-sheet.png) | [Models](portable/hoopfire) | [Guide](docs/HOOPFIRE.md) |
 | [Medieval Fulling Mill](showcase/fulling-v0.1.0-contact-sheet.png) | [Models](portable/fulling) | [Guide](docs/FULLING.md) |
 | [Medieval Incense Workshop](showcase/coalcoil-v0.1.0-contact-sheet.png) | [Models](portable/coalcoil) | [Guide](docs/COALCOIL.md) |
 | [Medieval Tenter Yard](showcase/tenter-v0.1.0-contact-sheet.png) | [Models](portable/tenter) | [Guide](docs/TENTER.md) |
@@ -337,6 +338,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Mosaic Tile Workshop](showcase/chipglaze-v0.1.0-contact-sheet.png) | [Models](portable/chipglaze) | [Guide](docs/CHIPGLAZE.md) |
 | [Pottery Workshop](showcase/claywick-v0.1.0-contact-sheet.png) | [Models](portable/claywick) | [Guide](docs/CLAYWICK.md) |
 | [Printing Press and Paper Shop](showcase/leafpress-v0.1.0-contact-sheet.png) | [Models](portable/leafpress) | [Guide](docs/LEAFPRESS.md) |
+| [River Log Drive](showcase/driftboom-v0.1.0-contact-sheet.png) | [Models](portable/driftboom) | [Guide](docs/DRIFTBOOM.md) |
 | [Rope Making Workshop](showcase/twinegate-v0.1.0-contact-sheet.png) | [Models](portable/twinegate) | [Guide](docs/TWINEGATE.md) |
 | [Rose Embroidery Workshop](showcase/rosethread-v0.1.0-contact-sheet.png) | [Models](portable/rosethread) | [Guide](docs/ROSETHREAD.md) |
 | [Royal Jeweler’s Workshop](showcase/gemwright-v0.1.0-contact-sheet.png) | [Models](portable/gemwright) | [Guide](docs/GEMWRIGHT.md) |
@@ -374,6 +376,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Candle Maker Sprites](showcase/waxlight-v0.1.0-contact-sheet.png) | [Sprites](portable/waxlight) | [Guide](docs/WAXLIGHT.md) |
 | [Carpet Market Sprites](showcase/knotmart-v0.1.0-contact-sheet.png) | [Sprites](portable/knotmart) | [Guide](docs/KNOTMART.md) |
 | [Clock Mechanism Animations](showcase/tickspin-v0.1.0-contact-sheet.png) | [Sprites](portable/tickspin) | [Guide](docs/TICKSPIN.md) |
+| [Cooperage Sprites](showcase/hooptap-v0.1.0-contact-sheet.png) | [Sprites](portable/hooptap) | [Guide](docs/HOOPTAP.md) |
 | [Embroidery Workshop Sprites](showcase/silkstitch-v0.1.0-contact-sheet.png) | [Sprites](portable/silkstitch) | [Guide](docs/SILKSTITCH.md) |
 | [Forge Shift Sprites](showcase/forgeshift-v0.1.0-contact-sheet.png) | [Sprites](portable/forgeshift) | [Guide](docs/FORGESHIFT.md) |
 | [Fulling Yard Sprites](showcase/clothyard-v0.1.0-contact-sheet.png) | [Sprites](portable/clothyard) | [Guide](docs/CLOTHYARD.md) |
@@ -543,6 +546,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Ice Harvest Equipment](showcase/winterhaul-v0.1.0-contact-sheet.png) | [Models](portable/winterhaul) | [Guide](docs/WINTERHAUL.md) |
 | [Kitchen Garden Greenhouse](showcase/leaflight-v0.1.0-contact-sheet.png) | [Models](portable/leaflight) | [Guide](docs/LEAFLIGHT.md) |
 | [Lavender Fields and Harvest Tools](showcase/violetacre-v0.1.0-contact-sheet.png) | [Models](portable/violetacre) | [Guide](docs/VIOLETACRE.md) |
+| [Lemonade Kiosk](showcase/coolzest-v0.1.0-contact-sheet.png) | [Models](portable/coolzest) | [Guide](docs/COOLZEST.md) |
 | [Livestock and Field Shelter](showcase/fellbeck-v0.1.0-contact-sheet.png) | [Models](portable/fellbeck) | [Guide](docs/FELLBECK.md) |
 | [Malt House Equipment](showcase/sproutmalt-v0.1.0-contact-sheet.png) | [Models](portable/sproutmalt) | [Guide](docs/SPROUTMALT.md) |
 | [Maple Sap Collection Equipment](showcase/maplesap-v0.1.0-contact-sheet.png) | [Models](portable/maplesap) | [Guide](docs/MAPLESAP.md) |
@@ -571,6 +575,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Summer Vegetable Garden](showcase/tendrilrow-v0.1.0-contact-sheet.png) | [Models](portable/tendrilrow) | [Guide](docs/TENDRILROW.md) |
 | [Tea Plantation Terraces](showcase/leafstep-v0.1.0-contact-sheet.png) | [Models](portable/leafstep) | [Guide](docs/LEAFSTEP.md) |
 | [Tea Processing Equipment](showcase/teaweald-v0.1.0-contact-sheet.png) | [Models](portable/teaweald) | [Guide](docs/TEAWEALD.md) |
+| [Terrace Lemon Grove](showcase/sunrind-v0.1.0-contact-sheet.png) | [Models](portable/sunrind) | [Guide](docs/SUNRIND.md) |
 | [Traveling Beekeeping Equipment](showcase/heatherhaul-v0.1.0-contact-sheet.png) | [Models](portable/heatherhaul) | [Guide](docs/HEATHERHAUL.md) |
 | [Underground Root Cellar](showcase/bankroot-v0.1.0-contact-sheet.png) | [Models](portable/bankroot) | [Guide](docs/BANKROOT.md) |
 | [Upland Sheepfold Gate and Gear](showcase/woolgate-v0.1.0-contact-sheet.png) | [Models](portable/woolgate) | [Guide](docs/WOOLGATE.md) |
@@ -602,6 +607,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Farm Worker Animations](showcase/fieldbeat-v0.1.0-contact-sheet.png) | [Sprites](portable/fieldbeat) | [Guide](docs/FIELDBEAT.md) |
 | [Farmyard Sprites](showcase/hedgefield-v0.1.0-contact-sheet.png) | [Sprites](portable/hedgefield) | [Guide](docs/HEDGEFIELD.md) |
 | [Heathland Beekeeping Sprites](showcase/briarbell-v0.1.0-contact-sheet.png) | [Sprites](portable/briarbell) | [Guide](docs/BRIARBELL.md) |
+| [Lemon Fair Sprites](showcase/summerpour-v0.1.0-contact-sheet.png) | [Sprites](portable/summerpour) | [Guide](docs/SUMMERPOUR.md) |
 | [Maple Festival Sprites](showcase/sapsong-v0.1.0-contact-sheet.png) | [Sprites](portable/sapsong) | [Guide](docs/SAPSONG.md) |
 | [Maple Syrup Making Sprites](showcase/maplesyrup-v0.1.0-contact-sheet.png) | [Sprites](portable/maplesyrup) | [Guide](docs/MAPLESYRUP.md) |
 | [Mountain Rice Paddy Tiles](showcase/floodstep-v0.1.0-contact-sheet.png) | [Rice terraces](portable/floodstep) | [Guide](docs/FLOODSTEP.md) |

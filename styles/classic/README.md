@@ -205,6 +205,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Manuscript Illumination Studio](../../showcase/shellgold-v0.1.0-contact-sheet.png) | [Models](../../portable/shellgold) | [Guide](../../docs/SHELLGOLD.md) |
 | [Marble Sculpture Courtyard](../../showcase/griffstone-v0.1.0-contact-sheet.png) | [Models](../../portable/griffstone) | [Guide](../../docs/GRIFFSTONE.md) |
 | [Medieval Chandler Workshop](../../showcase/waxworks-v0.1.0-contact-sheet.png) | [Models](../../portable/waxworks) | [Guide](../../docs/WAXWORKS.md) |
+| [Medieval Cooperage](../../showcase/hoopfire-v0.1.0-contact-sheet.png) | [Models](../../portable/hoopfire) | [Guide](../../docs/HOOPFIRE.md) |
 | [Medieval Fulling Mill](../../showcase/fulling-v0.1.0-contact-sheet.png) | [Models](../../portable/fulling) | [Guide](../../docs/FULLING.md) |
 | [Medieval Incense Workshop](../../showcase/coalcoil-v0.1.0-contact-sheet.png) | [Models](../../portable/coalcoil) | [Guide](../../docs/COALCOIL.md) |
 | [Medieval Tenter Yard](../../showcase/tenter-v0.1.0-contact-sheet.png) | [Models](../../portable/tenter) | [Guide](../../docs/TENTER.md) |
@@ -213,6 +214,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Mosaic Tile Workshop](../../showcase/chipglaze-v0.1.0-contact-sheet.png) | [Models](../../portable/chipglaze) | [Guide](../../docs/CHIPGLAZE.md) |
 | [Pottery Workshop](../../showcase/claywick-v0.1.0-contact-sheet.png) | [Models](../../portable/claywick) | [Guide](../../docs/CLAYWICK.md) |
 | [Printing Press and Paper Shop](../../showcase/leafpress-v0.1.0-contact-sheet.png) | [Models](../../portable/leafpress) | [Guide](../../docs/LEAFPRESS.md) |
+| [River Log Drive](../../showcase/driftboom-v0.1.0-contact-sheet.png) | [Models](../../portable/driftboom) | [Guide](../../docs/DRIFTBOOM.md) |
 | [Rope Making Workshop](../../showcase/twinegate-v0.1.0-contact-sheet.png) | [Models](../../portable/twinegate) | [Guide](../../docs/TWINEGATE.md) |
 | [Rose Embroidery Workshop](../../showcase/rosethread-v0.1.0-contact-sheet.png) | [Models](../../portable/rosethread) | [Guide](../../docs/ROSETHREAD.md) |
 | [Royal Jeweler’s Workshop](../../showcase/gemwright-v0.1.0-contact-sheet.png) | [Models](../../portable/gemwright) | [Guide](../../docs/GEMWRIGHT.md) |
@@ -341,6 +343,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Ice Harvest Equipment](../../showcase/winterhaul-v0.1.0-contact-sheet.png) | [Models](../../portable/winterhaul) | [Guide](../../docs/WINTERHAUL.md) |
 | [Kitchen Garden Greenhouse](../../showcase/leaflight-v0.1.0-contact-sheet.png) | [Models](../../portable/leaflight) | [Guide](../../docs/LEAFLIGHT.md) |
 | [Lavender Fields and Harvest Tools](../../showcase/violetacre-v0.1.0-contact-sheet.png) | [Models](../../portable/violetacre) | [Guide](../../docs/VIOLETACRE.md) |
+| [Lemonade Kiosk](../../showcase/coolzest-v0.1.0-contact-sheet.png) | [Models](../../portable/coolzest) | [Guide](../../docs/COOLZEST.md) |
 | [Livestock and Field Shelter](../../showcase/fellbeck-v0.1.0-contact-sheet.png) | [Models](../../portable/fellbeck) | [Guide](../../docs/FELLBECK.md) |
 | [Malt House Equipment](../../showcase/sproutmalt-v0.1.0-contact-sheet.png) | [Models](../../portable/sproutmalt) | [Guide](../../docs/SPROUTMALT.md) |
 | [Maple Tasting Fair](../../showcase/boilhouse-v0.1.0-contact-sheet.png) | [Models](../../portable/boilhouse) | [Guide](../../docs/BOILHOUSE.md) |
@@ -367,6 +370,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Summer Vegetable Garden](../../showcase/tendrilrow-v0.1.0-contact-sheet.png) | [Models](../../portable/tendrilrow) | [Guide](../../docs/TENDRILROW.md) |
 | [Tea Plantation Terraces](../../showcase/leafstep-v0.1.0-contact-sheet.png) | [Models](../../portable/leafstep) | [Guide](../../docs/LEAFSTEP.md) |
 | [Tea Processing Equipment](../../showcase/teaweald-v0.1.0-contact-sheet.png) | [Models](../../portable/teaweald) | [Guide](../../docs/TEAWEALD.md) |
+| [Terrace Lemon Grove](../../showcase/sunrind-v0.1.0-contact-sheet.png) | [Models](../../portable/sunrind) | [Guide](../../docs/SUNRIND.md) |
 | [Traveling Beekeeping Equipment](../../showcase/heatherhaul-v0.1.0-contact-sheet.png) | [Models](../../portable/heatherhaul) | [Guide](../../docs/HEATHERHAUL.md) |
 | [Underground Root Cellar](../../showcase/bankroot-v0.1.0-contact-sheet.png) | [Models](../../portable/bankroot) | [Guide](../../docs/BANKROOT.md) |
 | [Upland Sheepfold Gate and Gear](../../showcase/woolgate-v0.1.0-contact-sheet.png) | [Models](../../portable/woolgate) | [Guide](../../docs/WOOLGATE.md) |

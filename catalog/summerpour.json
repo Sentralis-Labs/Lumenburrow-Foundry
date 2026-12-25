@@ -1,0 +1,756 @@
+{
+  "summerpour.board": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art board",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/summerpour/board.png",
+    "license": "CC0-1.0",
+    "name": "Board",
+    "preview": "portable/summerpour/board.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "e7b675659bcaaf58750aa87179e3966537cc91f2a1303e5d181c50365077e90d",
+    "source": "source/summerpour.py",
+    "style": "pixel-art",
+    "subcategory": "board",
+    "tags": [
+      "lemon",
+      "fair",
+      "citrus",
+      "board"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lemon",
+      "fair"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "summerpour.bottle": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bottle",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/summerpour/bottle.png",
+    "license": "CC0-1.0",
+    "name": "Bottle",
+    "preview": "portable/summerpour/bottle.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "da9d9fbf4601ac9c2b74193e882ca20702b5090b7956681edd15273487039be6",
+    "source": "source/summerpour.py",
+    "style": "pixel-art",
+    "subcategory": "bottle",
+    "tags": [
+      "lemon",
+      "fair",
+      "citrus",
+      "bottle"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lemon",
+      "fair"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "summerpour.crate": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art crate",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/summerpour/crate.png",
+    "license": "CC0-1.0",
+    "name": "Crate",
+    "preview": "portable/summerpour/crate.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9f965521552bfdb945e2b02ea693a65907760a74254609a7917fbd00cd464ebd",
+    "source": "source/summerpour.py",
+    "style": "pixel-art",
+    "subcategory": "crate",
+    "tags": [
+      "lemon",
+      "fair",
+      "citrus",
+      "crate"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lemon",
+      "fair"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "summerpour.gate": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art gate",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/summerpour/gate.png",
+    "license": "CC0-1.0",
+    "name": "Gate",
+    "preview": "portable/summerpour/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "8ab6773798c1dd5a3ddccd74d63425b5051528437c1073903e87a5f3aa8490cd",
+    "source": "source/summerpour.py",
+    "style": "pixel-art",
+    "subcategory": "gate",
+    "tags": [
+      "lemon",
+      "fair",
+      "citrus",
+      "gate"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lemon",
+      "fair"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "summerpour.glass": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "pour": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/summerpour/fill.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art glass",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/summerpour/glass.png",
+    "license": "CC0-1.0",
+    "name": "Glass",
+    "preview": "portable/summerpour/glass.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d3e5de99d0dc777823350581cdda22159c33da5604bc59f63629a16c41920ef8",
+    "source": "source/summerpour.py",
+    "style": "pixel-art",
+    "subcategory": "glass",
+    "tags": [
+      "lemon",
+      "fair",
+      "citrus",
+      "glass"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lemon",
+      "fair"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "summerpour.grove": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art grove",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/summerpour/grove.png",
+    "license": "CC0-1.0",
+    "name": "Grove",
+    "preview": "portable/summerpour/grove.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "befb3a25231be6864789958da4faf1de3245a01e9be0b8945a5fca1533e4f0d7",
+    "source": "source/summerpour.py",
+    "style": "pixel-art",
+    "subcategory": "grove",
+    "tags": [
+      "lemon",
+      "fair",
+      "citrus",
+      "grove"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lemon",
+      "fair"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "summerpour.ice": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art ice",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/summerpour/ice.png",
+    "license": "CC0-1.0",
+    "name": "Ice",
+    "preview": "portable/summerpour/ice.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "e5fca8f14c835133e3e6a139fb52f3f28433d8ebf2e0111b37ae0763caab9640",
+    "source": "source/summerpour.py",
+    "style": "pixel-art",
+    "subcategory": "ice",
+    "tags": [
+      "lemon",
+      "fair",
+      "citrus",
+      "ice"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lemon",
+      "fair"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "summerpour.jar": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art jar",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/summerpour/jar.png",
+    "license": "CC0-1.0",
+    "name": "Jar",
+    "preview": "portable/summerpour/jar.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "468a895f4caddede48f13db54a05187e8805b5e91b819d3be3ecc968ec913aff",
+    "source": "source/summerpour.py",
+    "style": "pixel-art",
+    "subcategory": "jar",
+    "tags": [
+      "lemon",
+      "fair",
+      "citrus",
+      "jar"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lemon",
+      "fair"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "summerpour.lemon": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art lemon",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/summerpour/lemon.png",
+    "license": "CC0-1.0",
+    "name": "Lemon",
+    "preview": "portable/summerpour/lemon.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "2624ce4f8241fdf7c6692948f421564155e03b5f052d69db2e432883c8a758d9",
+    "source": "source/summerpour.py",
+    "style": "pixel-art",
+    "subcategory": "lemon",
+    "tags": [
+      "lemon",
+      "fair",
+      "citrus",
+      "lemon"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lemon",
+      "fair"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "summerpour.mint": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art mint",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/summerpour/mint.png",
+    "license": "CC0-1.0",
+    "name": "Mint",
+    "preview": "portable/summerpour/mint.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c0f56aea80aa537fc4e89645f4ad3b8cf7b0ba6394c7af4dbf6ec5aafb82d9fb",
+    "source": "source/summerpour.py",
+    "style": "pixel-art",
+    "subcategory": "mint",
+    "tags": [
+      "lemon",
+      "fair",
+      "citrus",
+      "mint"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lemon",
+      "fair"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "summerpour.press": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art press",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/summerpour/press.png",
+    "license": "CC0-1.0",
+    "name": "Press",
+    "preview": "portable/summerpour/press.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1d0b40e9c28e83fd8b4aea0f1e030f432103951bd01987e03d2dbaf822364313",
+    "source": "source/summerpour.py",
+    "style": "pixel-art",
+    "subcategory": "press",
+    "tags": [
+      "lemon",
+      "fair",
+      "citrus",
+      "press"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lemon",
+      "fair"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "summerpour.slice": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art slice",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/summerpour/slice.png",
+    "license": "CC0-1.0",
+    "name": "Slice",
+    "preview": "portable/summerpour/slice.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9f6a6027496028336d8ee6907e522ef5fd400ac46bf7f357b90721f615c6e691",
+    "source": "source/summerpour.py",
+    "style": "pixel-art",
+    "subcategory": "slice",
+    "tags": [
+      "lemon",
+      "fair",
+      "citrus",
+      "slice"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lemon",
+      "fair"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "summerpour.stand": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art stand",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/summerpour/stand.png",
+    "license": "CC0-1.0",
+    "name": "Stand",
+    "preview": "portable/summerpour/stand.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "627a9cd615636960bcdf09ebdfc72bf27a2958458674fe58a2a2eccc9252642d",
+    "source": "source/summerpour.py",
+    "style": "pixel-art",
+    "subcategory": "stand",
+    "tags": [
+      "lemon",
+      "fair",
+      "citrus",
+      "stand"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lemon",
+      "fair"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "summerpour.sugar": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art sugar",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/summerpour/sugar.png",
+    "license": "CC0-1.0",
+    "name": "Sugar",
+    "preview": "portable/summerpour/sugar.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "20c46bd1e8e81e48970e5c74d071136cdae80346b0254d6933c3381844c9007f",
+    "source": "source/summerpour.py",
+    "style": "pixel-art",
+    "subcategory": "sugar",
+    "tags": [
+      "lemon",
+      "fair",
+      "citrus",
+      "sugar"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lemon",
+      "fair"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "summerpour.tile": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tile",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/summerpour/tile.png",
+    "license": "CC0-1.0",
+    "name": "Tile",
+    "preview": "portable/summerpour/tile.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "592d8d1db41f61d9521b2e80472ad87f968a654dfa2b80043d14e9e7db73f8c5",
+    "source": "source/summerpour.py",
+    "style": "pixel-art",
+    "subcategory": "tile",
+    "tags": [
+      "lemon",
+      "fair",
+      "citrus",
+      "tile"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lemon",
+      "fair"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "summerpour.zest": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art zest",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/summerpour/zest.png",
+    "license": "CC0-1.0",
+    "name": "Zest",
+    "preview": "portable/summerpour/zest.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7643fb1e4f6a7aa040ac23b2f8a47e5ec6273d2677838ad701c7f77d6a7649d2",
+    "source": "source/summerpour.py",
+    "style": "pixel-art",
+    "subcategory": "zest",
+    "tags": [
+      "lemon",
+      "fair",
+      "citrus",
+      "zest"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lemon",
+      "fair"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

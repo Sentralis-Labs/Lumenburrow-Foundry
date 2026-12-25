@@ -394,3 +394,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Emberwing Dragon Nursery | source/embernest.py, source/mesh.py | Original AI-assisted stone clutch, cradle, first flight perch, warmer, pool and roost. No external art. |
 | Emberwing Hatchlings | source/whelpwing.py, source/mesh.py | Original AI-assisted young dragons with wings, fins, shell fragments and coiled tail. No external art. |
 | Emberwing Nursery Sprites | source/shellrock.py | Original AI-assisted dragon nursery pixel art. The wobble loop extends the egg and the atlas combines individual sprites. |
+| Terrace Lemon Grove | source/sunrind.py, source/mesh.py | Original AI-assisted citrus trees, stepped plantings, irrigation and a blue tile stair. No external art. |
+| Lemonade Kiosk | source/coolzest.py, source/mesh.py | Original AI-assisted striped stand, lever press, cooling tub, menu, tap and fruit crate. No external art. |
+| Lemon Fair Sprites | source/summerpour.py | Original AI-assisted lemon fair pixel art. The fill loop extends the glass and the atlas combines individual sprites. |
+| River Log Drive | source/driftboom.py, source/mesh.py | Original AI-assisted steered river raft, sorting boom, roller slip and bank equipment. No external art. |
+| Medieval Cooperage | source/hoopfire.py, source/mesh.py | Original AI-assisted shaving horse, roller bender, stave jig, heater, heading bench and casks. No external art. |
+| Cooperage Sprites | source/hooptap.py | Original AI-assisted river and cooperage pixel art. The hammer loop extends the mallet and the atlas combines individual sprites. |

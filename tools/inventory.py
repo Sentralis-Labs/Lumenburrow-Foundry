@@ -92,6 +92,10 @@ cupule
 capnook
 embernest
 whelpwing
+sunrind
+coolzest
+driftboom
+hoopfire
 dunemouth
 coalcoil
 resinrow
@@ -370,6 +374,8 @@ fossilview
 newsline
 nutwhirl
 shellrock
+summerpour
+hooptap
 saltspur
 scentstall
 skyplume
@@ -517,6 +523,8 @@ COLLECTIONS = {
     "newsline": ("newsline.json", "0.1.0"),
     "nutwhirl": ("nutwhirl.json", "0.1.0"),
     "shellrock": ("shellrock.json", "0.1.0"),
+    "summerpour": ("summerpour.json", "0.1.0"),
+    "hooptap": ("hooptap.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -600,6 +608,10 @@ COLLECTIONS = {
     "capnook": ("capnook.json", "0.1.0"),
     "embernest": ("embernest.json", "0.1.0"),
     "whelpwing": ("whelpwing.json", "0.1.0"),
+    "sunrind": ("sunrind.json", "0.1.0"),
+    "coolzest": ("coolzest.json", "0.1.0"),
+    "driftboom": ("driftboom.json", "0.1.0"),
+    "hoopfire": ("hoopfire.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -2044,6 +2056,14 @@ def audit(base):
         path = f"portable/shellrock/{filename}.png"
         png(path, (width,32))
         claim(files, path, "shellrock " + filename)
+    for filename,width in (("atlas",512),("fill",256)):
+        path = f"portable/summerpour/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "summerpour " + filename)
+    for filename,width in (("atlas",512),("hammer",256)):
+        path = f"portable/hooptap/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "hooptap " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
