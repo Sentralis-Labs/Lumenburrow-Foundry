@@ -662,6 +662,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Hillside Flagstone Stairs](showcase/flintbend-v0.1.0-contact-sheet.png) · [Models](portable/flintbend) · [Demo](previews/flintbend/flintbend-v0.1.0-preview.png) · [Guide](docs/FLINTBEND.md)
 
+[Hillside Kite Festival](showcase/skyfair-v0.1.0-contact-sheet.png) · [Models](portable/skyfair) · [Demo](previews/skyfair/skyfair-v0.1.0-preview.png) · [Guide](docs/SKYFAIR.md)
+
 [Historical Clothing Displays](showcase/garbrow-v0.1.0-contact-sheet.png) · [Models](portable/garbrow) · [Demo](previews/garbrow/garbrow-v0.1.0-preview.png) · [Guide](docs/GARBROW.md)
 
 [Honey Harvest Equipment](showcase/goldskein-v0.1.0-contact-sheet.png) · [Models](portable/goldskein) · [Demo](previews/goldskein/goldskein-v0.1.0-preview.png) · [Guide](docs/GOLDSKEIN.md)
@@ -705,6 +707,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Kiln Workshop Sprites](showcase/emberling-v0.1.0-contact-sheet.png) · [Sprites](portable/emberling) · [Godot render](previews/emberling/emberling-v0.1.0-showcase.png) · [Setup](docs/EMBERLING.md)
 
 [Kitchen Garden Greenhouse](showcase/leaflight-v0.1.0-contact-sheet.png) · [Models](portable/leaflight) · [Demo](previews/leaflight/leaflight-v0.1.0-preview.png) · [Guide](docs/LEAFLIGHT.md)
+
+[Kite Festival Sprites](showcase/hillwind-v0.1.0-contact-sheet.png) · [Sprites](portable/hillwind) · [Godot render](previews/hillwind/hillwind-v0.1.0-showcase.png) · [Setup](docs/HILLWIND.md)
+
+[Kite Maker Workshop](showcase/windshop-v0.1.0-contact-sheet.png) · [Models](portable/windshop) · [Demo](previews/windshop/windshop-v0.1.0-preview.png) · [Guide](docs/WINDSHOP.md)
 
 ## L
 
@@ -997,6 +1003,12 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Net Maker’s Cottage](showcase/brinecot-v0.1.0-contact-sheet.png) · [Models](portable/brinecot) · [Demo](previews/brinecot/brinecot-v0.1.0-preview.png) · [Guide](docs/BRINECOT.md)
 
 [Newsstand and Parcel Lockers](showcase/presswalk-v0.1.0-contact-sheet.png) · [Models](portable/presswalk) · [Demo](previews/presswalk/presswalk-v0.1.0-preview.png) · [Guide](docs/PRESSWALK.md)
+
+[Night Train Dining Car](showcase/buffetcar-v0.1.0-contact-sheet.png) · [Models](portable/buffetcar) · [Demo](previews/buffetcar/buffetcar-v0.1.0-preview.png) · [Guide](docs/BUFFETCAR.md)
+
+[Night Train Porter Sprites](showcase/nightporter-v0.1.0-contact-sheet.png) · [Sprites](portable/nightporter) · [Godot render](previews/nightporter/nightporter-v0.1.0-showcase.png) · [Setup](docs/NIGHTPORTER.md)
+
+[Night Train Sleeper Compartment](showcase/berth-v0.1.0-contact-sheet.png) · [Models](portable/berth) · [Demo](previews/berth/berth-v0.1.0-preview.png) · [Guide](docs/BERTH.md)
 
 [Noodle Bar Counter](showcase/redladle-v0.1.0-contact-sheet.png) · [Models](portable/redladle) · [Demo](previews/redladle/redladle-v0.1.0-preview.png) · [Guide](docs/REDLADLE.md)
 

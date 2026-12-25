@@ -1,0 +1,420 @@
+{
+  "windshop.glue": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.171,
+        0,
+        -0.16263
+      ],
+      [
+        0.31025,
+        0.69742,
+        0.16263
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Paste pot from Kite Maker Workshop",
+    "dimensions_m": [
+      0.48125,
+      0.69742,
+      0.32526
+    ],
+    "file": "portable/windshop/glue.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paste pot",
+    "pivot": "ground",
+    "preview": "previews/windshop/glue.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a63c0837cb0fc3dd1405de5013735d962c4273ed27852277ec10937eca1e0b43",
+    "sockets_m": {},
+    "source": "source/windshop.py#glue",
+    "style": "stylized-low-poly",
+    "subcategory": "glue",
+    "tags": [
+      "brush"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "festival",
+      "hillside",
+      "wind"
+    ],
+    "triangles": 208,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windshop.harness": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.377,
+        0.0,
+        -0.141
+      ],
+      [
+        0.377,
+        1.537,
+        0.2225
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.643,
+          0
+        ],
+        "size": [
+          0.756,
+          1.286,
+          0.31
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Kite carrier from Kite Maker Workshop",
+    "dimensions_m": [
+      0.754,
+      1.537,
+      0.3635
+    ],
+    "file": "portable/windshop/harness.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Kite carrier",
+    "pivot": "ground",
+    "preview": "previews/windshop/harness.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fb3a5972bd296ee332c200f3aedbdc3969f4c4d4684fdd9a177851ad1895f036",
+    "sockets_m": {},
+    "source": "source/windshop.py#harness",
+    "style": "stylized-low-poly",
+    "subcategory": "harness",
+    "tags": [
+      "bundled",
+      "rods"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "festival",
+      "hillside",
+      "wind"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windshop.jig": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.848,
+        0.0,
+        -0.526
+      ],
+      [
+        0.848,
+        0.993,
+        0.526
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.449,
+          0
+        ],
+        "size": [
+          1.702,
+          0.898,
+          1.054
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tying bench from Kite Maker Workshop",
+    "dimensions_m": [
+      1.696,
+      0.993,
+      1.052
+    ],
+    "file": "portable/windshop/jig.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tying bench",
+    "pivot": "ground",
+    "preview": "previews/windshop/jig.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b548b38d72a6ff8a68478ba93e06a9157dfbca5b2d0b033790dc9e737c34cb27",
+    "sockets_m": {},
+    "source": "source/windshop.py#jig",
+    "style": "stylized-low-poly",
+    "subcategory": "jig",
+    "tags": [
+      "spar",
+      "jig"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "festival",
+      "hillside",
+      "wind"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windshop.paper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6835,
+        0.0,
+        -0.2975
+      ],
+      [
+        0.6835,
+        1.658,
+        0.3085
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.826,
+          0
+        ],
+        "size": [
+          1.355,
+          1.652,
+          0.59
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paper shelves from Kite Maker Workshop",
+    "dimensions_m": [
+      1.367,
+      1.658,
+      0.606
+    ],
+    "file": "portable/windshop/paper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paper shelves",
+    "pivot": "ground",
+    "preview": "previews/windshop/paper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f6e46788cb4b189de8224c84f6aa41a19495e0eee4ae4bf1b92a9c59de70ef5b",
+    "sockets_m": {},
+    "source": "source/windshop.py#paper",
+    "style": "stylized-low-poly",
+    "subcategory": "paper",
+    "tags": [
+      "dyed",
+      "sheets"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "festival",
+      "hillside",
+      "wind"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windshop.reel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.48,
+        0.0,
+        -0.3745
+      ],
+      [
+        0.657,
+        1.04,
+        0.3745
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.488,
+          0
+        ],
+        "size": [
+          1.019,
+          0.976,
+          0.752
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Line winder from Kite Maker Workshop",
+    "dimensions_m": [
+      1.137,
+      1.04,
+      0.749
+    ],
+    "file": "portable/windshop/reel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Line winder",
+    "pivot": "ground",
+    "preview": "previews/windshop/reel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "219c0d2cc618ea4d21e462f324ff7d4d705e140f2976d7b544c0811bfd08c181",
+    "sockets_m": {},
+    "source": "source/windshop.py#reel",
+    "style": "stylized-low-poly",
+    "subcategory": "reel",
+    "tags": [
+      "hand",
+      "reel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "festival",
+      "hillside",
+      "wind"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windshop.split": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.299,
+        0.0,
+        -0.2705
+      ],
+      [
+        0.31827,
+        1.13525,
+        0.58622
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.442,
+          0
+        ],
+        "size": [
+          0.569,
+          0.884,
+          0.51
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bamboo splitter from Kite Maker Workshop",
+    "dimensions_m": [
+      0.61727,
+      1.13525,
+      0.85672
+    ],
+    "file": "portable/windshop/split.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bamboo splitter",
+    "pivot": "ground",
+    "preview": "previews/windshop/split.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "56ee10819cc8934803120aa9b6c13d63eb67539237b3f200cab6fcab175cc430",
+    "sockets_m": {},
+    "source": "source/windshop.py#split",
+    "style": "stylized-low-poly",
+    "subcategory": "split",
+    "tags": [
+      "radial",
+      "blade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "festival",
+      "hillside",
+      "wind"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

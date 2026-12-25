@@ -15,10 +15,10 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Farms and food production](#farms-and-food-production) | [70](#farms-and-food-production-3d) | [19](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [34](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [35](#maps-and-inventory-icons-2d) |
-| [Music and festivals](#music-and-festivals) | [21](#music-and-festivals-3d) | [3](#music-and-festivals-2d) |
+| [Music and festivals](#music-and-festivals) | [23](#music-and-festivals-3d) | [4](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [39](#plants-and-gardens-3d) | [8](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [40](#public-services-and-utilities-3d) | [6](#public-services-and-utilities-2d) |
-| [Roads and transportation](#roads-and-transportation) | [34](#roads-and-transportation-3d) | [6](#roads-and-transportation-2d) |
+| [Roads and transportation](#roads-and-transportation) | [36](#roads-and-transportation-3d) | [7](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [34](#shops-and-hospitality-3d) | [7](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [25](#sports-and-recreation-3d) | [7](#sports-and-recreation-2d) |
 | [Waterways and seafaring](#waterways-and-seafaring) | [34](#waterways-and-seafaring-3d) | [10](#waterways-and-seafaring-2d) |
@@ -707,6 +707,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Festival Mask Workshop](showcase/maskfire-v0.1.0-contact-sheet.png) | [Models](portable/maskfire) | [Guide](docs/MASKFIRE.md) |
 | [Fiddle Maker’s Workshop](showcase/bowhollow-v0.1.0-contact-sheet.png) | [Models](portable/bowhollow) | [Guide](docs/BOWHOLLOW.md) |
 | [Film Projection Booth](showcase/framegate-v0.1.0-contact-sheet.png) | [Models](portable/framegate) | [Guide](docs/FRAMEGATE.md) |
+| [Hillside Kite Festival](showcase/skyfair-v0.1.0-contact-sheet.png) | [Models](portable/skyfair) | [Guide](docs/SKYFAIR.md) |
+| [Kite Maker Workshop](showcase/windshop-v0.1.0-contact-sheet.png) | [Models](portable/windshop) | [Guide](docs/WINDSHOP.md) |
 | [Lantern Parade Decorations](showcase/finwake-v0.1.0-contact-sheet.png) | [Models](portable/finwake) | [Guide](docs/FINWAKE.md) |
 | [Mechanical Marionette Theater](showcase/stringbright-v0.1.0-contact-sheet.png) | [Models](portable/stringbright) | [Guide](docs/STRINGBRIGHT.md) |
 | [Medieval Traveling Theater](showcase/moontroupe-v0.1.0-contact-sheet.png) | [Models](portable/moontroupe) | [Guide](docs/MOONTROUPE.md) |
@@ -729,6 +731,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | --- | --- | --- |
 | [Carousel and Carnival Sprites](showcase/coronetfair-v0.1.0-contact-sheet.png) | [Sprites](portable/coronetfair) | [Guide](docs/CORONETFAIR.md) |
 | [Festival Stall and Mask Sprites](showcase/moontide-v0.1.0-contact-sheet.png) | [Sprites](portable/moontide) | [Guide](docs/MOONTIDE.md) |
+| [Kite Festival Sprites](showcase/hillwind-v0.1.0-contact-sheet.png) | [Sprites](portable/hillwind) | [Guide](docs/HILLWIND.md) |
 | [Lantern Festival Sprites](showcase/foxwake-v0.1.0-contact-sheet.png) | [Sprites](portable/foxwake) | [Guide](docs/FOXWAKE.md) |
 
 [Back to subjects](#browse-by-subject)
@@ -890,6 +893,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Modular Log Roads](showcase/logspan-v0.1.0-contact-sheet.png) | [Models](portable/logspan) | [Guide](docs/LOGSPAN.md) |
 | [Monorail Passenger Cars](showcase/loopliner-v0.1.0-contact-sheet.png) | [Models](portable/loopliner) | [Guide](docs/LOOPLINER.md) |
 | [Mountain Freight Cableway](showcase/cragline-v0.1.0-contact-sheet.png) | [Models](portable/cragline) | [Guide](docs/CRAGLINE.md) |
+| [Night Train Dining Car](showcase/buffetcar-v0.1.0-contact-sheet.png) | [Models](portable/buffetcar) | [Guide](docs/BUFFETCAR.md) |
+| [Night Train Sleeper Compartment](showcase/berth-v0.1.0-contact-sheet.png) | [Models](portable/berth) | [Guide](docs/BERTH.md) |
 | [Protected Cycle Lane Modules](showcase/mintway-v0.1.0-contact-sheet.png) | [Models](portable/mintway) | [Guide](docs/MINTWAY.md) |
 | [Rail Tunnel Modules](showcase/deepbore-v0.1.0-contact-sheet.png) | [Models](portable/deepbore) | [Guide](docs/DEEPBORE.md) |
 | [Railway Tracks and Signals](showcase/branchpin-v0.1.0-contact-sheet.png) | [Models](portable/branchpin) | [Guide](docs/BRANCHPIN.md) |
@@ -919,6 +924,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | --- | --- | --- |
 | [City Sidewalk Tiles](showcase/kerbline-v0.1.0-contact-sheet.png) | [City sidewalks](portable/kerbline) | [Guide](docs/KERBLINE.md) |
 | [Monorail Transit Sprites](showcase/metrojet-v0.1.0-contact-sheet.png) | [Sprites](portable/metrojet) | [Guide](docs/METROJET.md) |
+| [Night Train Porter Sprites](showcase/nightporter-v0.1.0-contact-sheet.png) | [Sprites](portable/nightporter) | [Guide](docs/NIGHTPORTER.md) |
 | [Road Construction Vehicle Sprites](showcase/crewfleet-v0.1.0-contact-sheet.png) | [Sprites](portable/crewfleet) | [Guide](docs/CREWFLEET.md) |
 | [Rural Railway Station Sprites](showcase/railholt-v0.1.0-contact-sheet.png) | [Sprites](portable/railholt) | [Guide](docs/RAILHOLT.md) |
 | [Urban Cycling Sprites](showcase/ridespur-v0.1.0-contact-sheet.png) | [Sprites](portable/ridespur) | [Guide](docs/RIDESPUR.md) |

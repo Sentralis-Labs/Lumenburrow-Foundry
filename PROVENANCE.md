@@ -310,3 +310,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Lock Keeper Cottage | source/lockhouse.py, source/mesh.py | Original AI-assisted Cozy canal cottage, floor, doorway, window and roof bays. No external art. |
 | Lock Keeper Furnishings | source/watchroom.py, source/mesh.py | Original AI-assisted Cozy watch desk, bed, chart drawers, gauge, stove and oilskin stand. No external art. |
 | Canal Watch Sprites | source/canalwatch.py | Original AI-assisted canal pixel art. The tide loop extends the gauge and the atlas combines individual sprites. |
+| Night Train Sleeper Compartment | source/berth.py, source/mesh.py | Original AI-assisted Cozy sleeping car furniture, carriage partition and wall fittings. No external art. |
+| Night Train Dining Car | source/buffetcar.py, source/mesh.py | Original AI-assisted Cozy dining booth, table, lamp and rail service equipment. No external art. |
+| Night Train Porter Sprites | source/nightporter.py | Original AI-assisted railway pixel art. The salute loop extends the porter and the atlas combines individual sprites. |
+| Hillside Kite Festival | source/skyfair.py, source/mesh.py | Original AI-assisted festival kite panels, spars and bridles. No external art. |
+| Kite Maker Workshop | source/windshop.py, source/mesh.py | Original AI-assisted kite making tools, dyed sheets and carrying frame. No external art. |
+| Kite Festival Sprites | source/hillwind.py | Original AI-assisted kite festival pixel art. The flutter loop extends the windsock and the atlas combines individual sprites. |

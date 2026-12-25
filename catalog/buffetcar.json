@@ -1,0 +1,421 @@
+{
+  "buffetcar.booth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.638,
+        0.0,
+        -0.3145
+      ],
+      [
+        0.638,
+        1.1365,
+        0.324
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.565,
+          0
+        ],
+        "size": [
+          1.268,
+          1.13,
+          0.63
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Banquette from Night Train Dining Car",
+    "dimensions_m": [
+      1.276,
+      1.1365,
+      0.6385
+    ],
+    "file": "portable/buffetcar/booth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Banquette",
+    "pivot": "ground",
+    "preview": "previews/buffetcar/booth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "59410ee8a51b279d193070e239f07898e2f3079d911d4f66864e0de00a3856a7",
+    "sockets_m": {},
+    "source": "source/buffetcar.py#booth",
+    "style": "stylized-low-poly",
+    "subcategory": "booth",
+    "tags": [
+      "channel",
+      "upholstery"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "railway",
+      "travel"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "buffetcar.hatch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8405,
+        0.0,
+        -0.321
+      ],
+      [
+        0.8405,
+        2.286,
+        0.321
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.143,
+          0
+        ],
+        "size": [
+          1.65,
+          2.286,
+          0.207
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pantry hatch from Night Train Dining Car",
+    "dimensions_m": [
+      1.681,
+      2.286,
+      0.642
+    ],
+    "file": "portable/buffetcar/hatch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pantry hatch",
+    "pivot": "ground",
+    "preview": "previews/buffetcar/hatch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "466a8054687a79e316b55fe2a4be1dbb2f5d993c2c29b2e2ba00b8b00cc9ab2f",
+    "sockets_m": {},
+    "source": "source/buffetcar.py#hatch",
+    "style": "stylized-low-poly",
+    "subcategory": "hatch",
+    "tags": [
+      "roller",
+      "shutter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "railway",
+      "travel"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "buffetcar.lamp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.154,
+        0,
+        -0.154
+      ],
+      [
+        0.154,
+        0.469,
+        0.154
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Buffet lamp from Night Train Dining Car",
+    "dimensions_m": [
+      0.308,
+      0.469,
+      0.308
+    ],
+    "file": "portable/buffetcar/lamp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Buffet lamp",
+    "pivot": "ground",
+    "preview": "previews/buffetcar/lamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cb988452258cb454d0f2b9e6c01418db4367cada92babfbdd5e5cdda9dcec05f",
+    "sockets_m": {},
+    "source": "source/buffetcar.py#lamp",
+    "style": "stylized-low-poly",
+    "subcategory": "lamp",
+    "tags": [
+      "green",
+      "shade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "railway",
+      "travel"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "buffetcar.linen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.63,
+        0,
+        -0.4275
+      ],
+      [
+        0.63,
+        0.8055,
+        0.4275
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4005,
+          0
+        ],
+        "size": [
+          1.256,
+          0.801,
+          0.854
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Linen table from Night Train Dining Car",
+    "dimensions_m": [
+      1.26,
+      0.8055,
+      0.855
+    ],
+    "file": "portable/buffetcar/linen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Linen table",
+    "pivot": "ground",
+    "preview": "previews/buffetcar/linen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "06049f52a633aa274e16f87faeadef284a79f547e049d7099f5f7d78ce12a4a4",
+    "sockets_m": {},
+    "source": "source/buffetcar.py#linen",
+    "style": "stylized-low-poly",
+    "subcategory": "linen",
+    "tags": [
+      "striped",
+      "cloth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "railway",
+      "travel"
+    ],
+    "triangles": 244,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "buffetcar.trolley": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.47039,
+        0.0,
+        -0.255
+      ],
+      [
+        0.54879,
+        1.104,
+        0.255
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.47,
+          0
+        ],
+        "size": [
+          0.94,
+          0.94,
+          0.491
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Supper trolley from Night Train Dining Car",
+    "dimensions_m": [
+      1.01918,
+      1.104,
+      0.51
+    ],
+    "file": "portable/buffetcar/trolley.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Supper trolley",
+    "pivot": "ground",
+    "preview": "previews/buffetcar/trolley.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "55d567b9f99d9c019f384b4fe5112a3529f5fb4fdd3406e6465f2684edb4a332",
+    "sockets_m": {},
+    "source": "source/buffetcar.py#trolley",
+    "style": "stylized-low-poly",
+    "subcategory": "trolley",
+    "tags": [
+      "twin",
+      "cloches"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "railway",
+      "travel"
+    ],
+    "triangles": 380,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "buffetcar.warmer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.424,
+        0.0,
+        -0.359
+      ],
+      [
+        0.424,
+        1.095,
+        0.416
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          0.848,
+          0.9,
+          0.718
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Plate warmer from Night Train Dining Car",
+    "dimensions_m": [
+      0.848,
+      1.095,
+      0.775
+    ],
+    "file": "portable/buffetcar/warmer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Plate warmer",
+    "pivot": "ground",
+    "preview": "previews/buffetcar/warmer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4598214a0ed04e7952d722bde590d077436fce2edb61c2924e62ee0b05e9ea94",
+    "sockets_m": {},
+    "source": "source/buffetcar.py#warmer",
+    "style": "stylized-low-poly",
+    "subcategory": "warmer",
+    "tags": [
+      "vented",
+      "cabinet"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "railway",
+      "travel"
+    ],
+    "triangles": 368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

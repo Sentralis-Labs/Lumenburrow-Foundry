@@ -1,0 +1,394 @@
+{
+  "berth.basin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.328,
+        0.0,
+        -0.0475
+      ],
+      [
+        0.328,
+        1.038,
+        0.402
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Folding basin from Night Train Sleeper Compartment",
+    "dimensions_m": [
+      0.656,
+      1.038,
+      0.4495
+    ],
+    "file": "portable/berth/basin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Folding basin",
+    "pivot": "ground",
+    "preview": "previews/berth/basin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "690985068db7a375ef58fecde01b36737059fc8aa1886330bf763ba2be0f1b37",
+    "sockets_m": {},
+    "source": "source/berth.py#basin",
+    "style": "stylized-low-poly",
+    "subcategory": "basin",
+    "tags": [
+      "wash",
+      "cabinet"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "railway",
+      "travel"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "berth.blind": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.691,
+        0.0,
+        -0.026
+      ],
+      [
+        0.691,
+        1.1855,
+        0.122
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Pleated blind from Night Train Sleeper Compartment",
+    "dimensions_m": [
+      1.382,
+      1.1855,
+      0.148
+    ],
+    "file": "portable/berth/blind.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pleated blind",
+    "pivot": "ground",
+    "preview": "previews/berth/blind.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b5cf1c660dae6c905ed8fde1976223116333b351c64273f589b2e650021ab62d",
+    "sockets_m": {},
+    "source": "source/berth.py#blind",
+    "style": "stylized-low-poly",
+    "subcategory": "blind",
+    "tags": [
+      "pull",
+      "cord"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "railway",
+      "travel"
+    ],
+    "triangles": 172,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "berth.divider": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.22,
+        0.0,
+        -0.0575
+      ],
+      [
+        1.22,
+        2.35,
+        0.066
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.175,
+          0
+        ],
+        "size": [
+          2.44,
+          2.35,
+          0.115
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Carriage panel from Night Train Sleeper Compartment",
+    "dimensions_m": [
+      2.44,
+      2.35,
+      0.1235
+    ],
+    "file": "portable/berth/divider.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Carriage panel",
+    "pivot": "ground",
+    "preview": "previews/berth/divider.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e924e8c3962ba157114d8e3b693df0f7733da8ffe3420c0266ef472d41719657",
+    "sockets_m": {},
+    "source": "source/berth.py#divider",
+    "style": "stylized-low-poly",
+    "subcategory": "divider",
+    "tags": [
+      "marquetry"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "railway",
+      "travel"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "berth.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7345,
+        0.0,
+        -0.043
+      ],
+      [
+        0.7345,
+        0.55756,
+        0.44374
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Bag shelf from Night Train Sleeper Compartment",
+    "dimensions_m": [
+      1.469,
+      0.55756,
+      0.48674
+    ],
+    "file": "portable/berth/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bag shelf",
+    "pivot": "ground",
+    "preview": "previews/berth/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "64db1a58a3ac10f2c60699e2554760227776eb33a9d837f391e7fac2bb33cd1c",
+    "sockets_m": {},
+    "source": "source/berth.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "slatted",
+      "brass"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "railway",
+      "travel"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "berth.sleeper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0685,
+        0.0,
+        -0.412
+      ],
+      [
+        1.0685,
+        2.1015,
+        0.412
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.05,
+          0
+        ],
+        "size": [
+          2.11,
+          2.1,
+          0.804
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Double berth from Night Train Sleeper Compartment",
+    "dimensions_m": [
+      2.137,
+      2.1015,
+      0.824
+    ],
+    "file": "portable/berth/sleeper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Double berth",
+    "pivot": "ground",
+    "preview": "previews/berth/sleeper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3b4e633051fa8dccfdc29f558756e56f7e500e9e8e4ce79280a8f52d9f84a18d",
+    "sockets_m": {},
+    "source": "source/berth.py#sleeper",
+    "style": "stylized-low-poly",
+    "subcategory": "sleeper",
+    "tags": [
+      "stacked",
+      "bunks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "railway",
+      "travel"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "berth.steps": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2505,
+        0.0,
+        -0.1005
+      ],
+      [
+        0.2505,
+        1.746,
+        0.0515
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.873,
+          0
+        ],
+        "size": [
+          0.482,
+          1.746,
+          0.104
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Berth ladder from Night Train Sleeper Compartment",
+    "dimensions_m": [
+      0.501,
+      1.746,
+      0.152
+    ],
+    "file": "portable/berth/steps.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Berth ladder",
+    "pivot": "ground",
+    "preview": "previews/berth/steps.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e3c2bdf598267366352dc8aa1f34f636c2d521eae8689b6dc1bf68c3dab0d0d6",
+    "sockets_m": {},
+    "source": "source/berth.py#steps",
+    "style": "stylized-low-poly",
+    "subcategory": "steps",
+    "tags": [
+      "brass",
+      "rungs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "railway",
+      "travel"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

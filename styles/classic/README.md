@@ -418,6 +418,8 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Festival Mask Workshop](../../showcase/maskfire-v0.1.0-contact-sheet.png) | [Models](../../portable/maskfire) | [Guide](../../docs/MASKFIRE.md) |
 | [Fiddle Maker’s Workshop](../../showcase/bowhollow-v0.1.0-contact-sheet.png) | [Models](../../portable/bowhollow) | [Guide](../../docs/BOWHOLLOW.md) |
 | [Film Projection Booth](../../showcase/framegate-v0.1.0-contact-sheet.png) | [Models](../../portable/framegate) | [Guide](../../docs/FRAMEGATE.md) |
+| [Hillside Kite Festival](../../showcase/skyfair-v0.1.0-contact-sheet.png) | [Models](../../portable/skyfair) | [Guide](../../docs/SKYFAIR.md) |
+| [Kite Maker Workshop](../../showcase/windshop-v0.1.0-contact-sheet.png) | [Models](../../portable/windshop) | [Guide](../../docs/WINDSHOP.md) |
 | [Lantern Parade Decorations](../../showcase/finwake-v0.1.0-contact-sheet.png) | [Models](../../portable/finwake) | [Guide](../../docs/FINWAKE.md) |
 | [Mechanical Marionette Theater](../../showcase/stringbright-v0.1.0-contact-sheet.png) | [Models](../../portable/stringbright) | [Guide](../../docs/STRINGBRIGHT.md) |
 | [Medieval Traveling Theater](../../showcase/moontroupe-v0.1.0-contact-sheet.png) | [Models](../../portable/moontroupe) | [Guide](../../docs/MOONTROUPE.md) |
