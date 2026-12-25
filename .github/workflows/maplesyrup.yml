@@ -30,7 +30,7 @@ jobs:
           unzip -q "$RUNNER_TEMP/engine.zip" -d "$RUNNER_TEMP"
           "$RUNNER_TEMP/$engine" --headless --path build/maplesyrup --import
           timeout 90 xvfb-run -a "$RUNNER_TEMP/$engine" --path build/maplesyrup --audio-driver Dummy --resolution 1600x800 --script maplesyrup.gd
-          timeout 90 xvfb-run -a "$RUNNER_TEMP/$engine" --path build/maplesyrup --audio-driver Dummy --resolution 1536x192 --script steam.gd
+          timeout 90 xvfb-run -a "$RUNNER_TEMP/$engine" --path build/maplesyrup --audio-driver Dummy --resolution 768x384 --script steam.gd
           test -s build/maplesyrup/maplesyrup-v0.1.0-showcase.png
           "$RUNNER_TEMP/$engine" --headless --version | grep -Fx '4.8.stable.official.6b1d9928d'
           PYTHONPATH="$RUNNER_TEMP/imaging" python3 -m tools.pack_maplesyrup
