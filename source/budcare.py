@@ -121,6 +121,7 @@ for index, name in enumerate(["graft","shears","knife","raffia","seal","wax","ta
     elif name=="budding":
         line([(8,26),(14,19),(16,7)],brown,5)
         line([(16,18),(24,10)],wood,3)
+        line([(14,20),(9,16)],brown,3)
         for x,y in [(15,6),(24,10),(9,16)]:
             oval(x-3,y-3,6,7,rose)
             rect(x-2,y-2,3,3,cream)
