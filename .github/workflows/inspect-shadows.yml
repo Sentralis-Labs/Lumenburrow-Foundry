@@ -1,4 +1,4 @@
-name: Inspect forge and tram borders
+name: Review quarry margins
 on:
   push:
     branches: [codex/inspect-shadows]
@@ -10,13 +10,12 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - run: |
-          sha256sum previews/{forgehall,oretram}/*.png
+          sha256sum previews/cutbank/*.png
           python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
           PYTHONPATH="$RUNNER_TEMP/imaging" python3 - <<'PY'
           from pathlib import Path
           from quality.visual import inspect,open_image
-          for n in ("forgehall","oretram"):
-              for p in Path("previews",n).glob("*.png"):
-                  if "-" not in p.name:
-                      print("BORDER",p,inspect(open_image(p),sand_floor=True)["issue"])
+          for p in Path("previews/cutbank").glob("*.png"):
+              if "-" not in p.name:
+                  print("BORDER",p,inspect(open_image(p),sand_floor=True)["issue"])
           PY
