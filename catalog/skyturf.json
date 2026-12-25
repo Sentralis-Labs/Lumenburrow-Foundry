@@ -1,0 +1,469 @@
+{
+  "skyturf.indicator": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.343,
+        0,
+        -0.418
+      ],
+      [
+        3.104,
+        4.04,
+        0.418
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2,
+          0
+        ],
+        "size": [
+          0.428,
+          4,
+          0.428
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Striped windsock from Hillside Gliding Field",
+    "dimensions_m": [
+      3.447,
+      4.04,
+      0.836
+    ],
+    "file": "portable/skyturf/indicator.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Striped windsock",
+    "pivot": "ground",
+    "preview": "previews/skyturf/indicator.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0532239d9ba1a164feea02b8d00dc37103b73ecec391c3995414668878861325",
+    "sockets_m": {},
+    "source": "source/skyturf.py#indicator",
+    "style": "stylized-low-poly",
+    "subcategory": "indicator",
+    "tags": [
+      "crosswind"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "aviation",
+      "sport"
+    ],
+    "triangles": 340,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skyturf.rail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2245
+      ],
+      [
+        1.5,
+        1.048,
+        0.2245
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.524,
+          0
+        ],
+        "size": [
+          3,
+          1.048,
+          0.449
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Viewing rail from Hillside Gliding Field",
+    "dimensions_m": [
+      3.0,
+      1.048,
+      0.449
+    ],
+    "file": "portable/skyturf/rail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Viewing rail",
+    "pivot": "ground",
+    "preview": "previews/skyturf/rail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "39d3d433e581eac701961ac14a9fe974113bffef8e728c9ed8420fb73657fe6c",
+    "sockets_m": {},
+    "source": "source/skyturf.py#rail",
+    "style": "stylized-low-poly",
+    "subcategory": "rail",
+    "tags": [
+      "steel",
+      "bars"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "aviation",
+      "sport"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skyturf.runway": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -6.0,
+        0.0,
+        -3.0
+      ],
+      [
+        6.0,
+        0.1,
+        3.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.042,
+          0
+        ],
+        "size": [
+          12,
+          0.084,
+          6
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tow apron from Hillside Gliding Field",
+    "dimensions_m": [
+      12.0,
+      0.1,
+      6.0
+    ],
+    "file": "portable/skyturf/runway.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tow apron",
+    "pivot": "ground",
+    "preview": "previews/skyturf/runway.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a40ac0dcd801958eb9500e70c8eaf6dad36c23a606b538951f9c97f5e559df35",
+    "sockets_m": {},
+    "source": "source/skyturf.py#runway",
+    "style": "stylized-low-poly",
+    "subcategory": "runway",
+    "tags": [
+      "concrete",
+      "seam"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "aviation",
+      "sport"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skyturf.shelter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -6,
+        0.0,
+        -3
+      ],
+      [
+        6,
+        4.5075,
+        3
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -5.82,
+          1.682,
+          0
+        ],
+        "size": [
+          0.33,
+          3.364,
+          5.747
+        ]
+      },
+      {
+        "center": [
+          5.82,
+          1.682,
+          0
+        ],
+        "size": [
+          0.33,
+          3.364,
+          5.747
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.677,
+          -2.8
+        ],
+        "size": [
+          11.64,
+          3.354,
+          0.151
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.53,
+          0
+        ],
+        "size": [
+          12,
+          0.54,
+          6
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Glider shelter from Hillside Gliding Field",
+    "dimensions_m": [
+      12,
+      4.5075,
+      6
+    ],
+    "file": "portable/skyturf/shelter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Glider shelter",
+    "pivot": "ground",
+    "preview": "previews/skyturf/shelter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a9e2c08eae2b1ae77b4fcc460eada9bb8625534c0e654ca8f4fc106fd4d4f02e",
+    "sockets_m": {},
+    "source": "source/skyturf.py#shelter",
+    "style": "stylized-low-poly",
+    "subcategory": "shelter",
+    "tags": [
+      "blue",
+      "roof"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "aviation",
+      "sport"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skyturf.signal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.937,
+        0.0,
+        -0.3595
+      ],
+      [
+        0.937,
+        1.7065,
+        0.3595
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8535,
+          0
+        ],
+        "size": [
+          1.874,
+          1.707,
+          0.72
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Launch board from Hillside Gliding Field",
+    "dimensions_m": [
+      1.874,
+      1.7065,
+      0.719
+    ],
+    "file": "portable/skyturf/signal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Launch board",
+    "pivot": "ground",
+    "preview": "previews/skyturf/signal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b49aad9fd48961bd7734438e16dcb8c2d184f6014e274553176337be3f38c60d",
+    "sockets_m": {},
+    "source": "source/skyturf.py#signal",
+    "style": "stylized-low-poly",
+    "subcategory": "signal",
+    "tags": [
+      "direction",
+      "arrow"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "aviation",
+      "sport"
+    ],
+    "triangles": 152,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skyturf.threshold": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -5.9955,
+        0.0,
+        -1.079
+      ],
+      [
+        5.9955,
+        0.084,
+        1.079
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.042,
+          0
+        ],
+        "size": [
+          12,
+          0.084,
+          2.158
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Launch threshold from Hillside Gliding Field",
+    "dimensions_m": [
+      11.991,
+      0.084,
+      2.158
+    ],
+    "file": "portable/skyturf/threshold.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Launch threshold",
+    "pivot": "ground",
+    "preview": "previews/skyturf/threshold.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "65646a784a84c7eb9c45d92c856f45eff06be74e1ef7ee6fd0f7c4ed39d598fb",
+    "sockets_m": {},
+    "source": "source/skyturf.py#threshold",
+    "style": "stylized-low-poly",
+    "subcategory": "threshold",
+    "tags": [
+      "piano",
+      "keys"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "aviation",
+      "sport"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

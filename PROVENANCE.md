@@ -346,3 +346,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Medieval Infirmary Hall | source/balmward.py, source/mesh.py | Original AI-assisted oak and plaster infirmary bays, glazing, truss and boards. No external art. |
 | Infirmary Ward Furniture | source/wardlinen.py, source/mesh.py | Original AI-assisted rope bed, privacy screen, linen press and ward furnishings. No external art. |
 | Infirmary Inventory Sprites | source/wardglow.py | Original AI-assisted infirmary pixel art. The swing loop extends the lantern and the atlas combines individual sprites. |
+| Hillside Gliding Field | source/skyturf.py, source/mesh.py | Original AI-assisted airfield, shelter and launch signs. No external art. |
+| Sailplane Club Equipment | source/windhaul.py, source/mesh.py | Original AI-assisted training sailplane, winch and flight club equipment. No external art. |
+| Gliding Club Sprites | source/liftflag.py | Original AI-assisted gliding club pixel art. The wind loop extends the windsock and the atlas combines individual sprites. |
+| Voxel Ice Palace | source/rimehall.py, source/mesh.py | Original AI-assisted voxel palace arches, tower, inlay and ice walls. No external art. |
+| Voxel Frost Court Furniture | source/frostseat.py, source/mesh.py | Original AI-assisted voxel ice seating, frozen fountain and ceremonial furniture. No external art. |
+| Frost Court Sprites | source/icespell.py | Original AI-assisted frost court pixel art. The pulse loop extends the spell and the atlas combines individual sprites. |

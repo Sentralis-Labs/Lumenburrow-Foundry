@@ -584,6 +584,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Fossil Excavation Camp](showcase/stratacamp-v0.1.0-contact-sheet.png) · [Models](portable/stratacamp) · [Demo](previews/stratacamp/stratacamp-v0.1.0-preview.png) · [Guide](docs/STRATACAMP.md)
 
+[Frost Court Sprites](showcase/icespell-v0.1.0-contact-sheet.png) · [Sprites](portable/icespell) · [Godot render](previews/icespell/icespell-v0.1.0-showcase.png) · [Setup](docs/ICESPELL.md)
+
 [Frozen Hot Spring Terraces](showcase/opalrime-v0.1.0-contact-sheet.png) · [Models](portable/opalrime) · [Demo](previews/opalrime/opalrime-v0.1.0-preview.png) · [Guide](docs/OPALRIME.md)
 
 [Fulling Yard Sprites](showcase/clothyard-v0.1.0-contact-sheet.png) · [Sprites](portable/clothyard) · [Godot render](previews/clothyard/clothyard-v0.1.0-showcase.png) · [Setup](docs/CLOTHYARD.md)
@@ -627,6 +629,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Glassblower Workshop and Displays](showcase/fluxhill-v0.1.0-contact-sheet.png) · [Models](portable/fluxhill) · [Demo](previews/fluxhill/fluxhill-v0.1.0-preview.png) · [Guide](docs/FLUXHILL.md)
 
 [Glassblower Workshop and Stemware](showcase/vitrelle-v0.1.0-contact-sheet.png) · [Models](portable/vitrelle) · [Demo](previews/vitrelle/vitrelle-v0.1.0-preview.png) · [Guide](docs/VITRELLE.md)
+
+[Gliding Club Sprites](showcase/liftflag-v0.1.0-contact-sheet.png) · [Sprites](portable/liftflag) · [Godot render](previews/liftflag/liftflag-v0.1.0-showcase.png) · [Setup](docs/LIFTFLAG.md)
 
 [Glowing Cave Creature Sprites](showcase/glimclick-v0.1.0-contact-sheet.png) · [Sprites](portable/glimclick) · [Godot render](previews/glimclick/glimclick-v0.1.0-showcase.png) · [Setup](docs/GLIMCLICK.md)
 
@@ -691,6 +695,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Hillside Cottage Kitchen](showcase/nookettle-v0.1.0-contact-sheet.png) · [Models](portable/nookettle) · [Demo](previews/nookettle/nookettle-v0.1.0-preview.png) · [Guide](docs/NOOKETTLE.md)
 
 [Hillside Flagstone Stairs](showcase/flintbend-v0.1.0-contact-sheet.png) · [Models](portable/flintbend) · [Demo](previews/flintbend/flintbend-v0.1.0-preview.png) · [Guide](docs/FLINTBEND.md)
+
+[Hillside Gliding Field](showcase/skyturf-v0.1.0-contact-sheet.png) · [Models](portable/skyturf) · [Demo](previews/skyturf/skyturf-v0.1.0-preview.png) · [Guide](docs/SKYTURF.md)
 
 [Hillside Kite Festival](showcase/skyfair-v0.1.0-contact-sheet.png) · [Models](portable/skyfair) · [Demo](previews/skyfair/skyfair-v0.1.0-preview.png) · [Guide](docs/SKYFAIR.md)
 
@@ -1284,6 +1290,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Sail Making Loft](showcase/boltloft-v0.1.0-contact-sheet.png) · [Models](portable/boltloft) · [Demo](previews/boltloft/boltloft-v0.1.0-preview.png) · [Guide](docs/BOLTLOFT.md)
 
+[Sailplane Club Equipment](showcase/windhaul-v0.1.0-contact-sheet.png) · [Models](portable/windhaul) · [Demo](previews/windhaul/windhaul-v0.1.0-preview.png) · [Guide](docs/WINDHAUL.md)
+
 [Salt Cave Creatures](showcase/roseling-v0.1.0-contact-sheet.png) · [Models](portable/roseling) · [Demo](previews/roseling/roseling-v0.1.0-preview.png) · [Guide](docs/ROSELING.md)
 
 [Salt Cave Mine](showcase/brinehollow-v0.1.0-contact-sheet.png) · [Models](portable/brinehollow) · [Demo](previews/brinehollow/brinehollow-v0.1.0-preview.png) · [Guide](docs/BRINEHOLLOW.md)
@@ -1567,6 +1575,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Voxel Crypt Turntable](showcase/crossrotor-v0.1.0-contact-sheet.png) · [Models](portable/crossrotor) · [Demo](previews/crossrotor/crossrotor-v0.1.0-preview.png) · [Guide](docs/CROSSROTOR.md)
 
 [Voxel Forge Equipment](showcase/embergrid-v0.1.0-contact-sheet.png) · [Models](portable/embergrid) · [Demo](previews/embergrid/embergrid-v0.1.0-preview.png) · [Guide](docs/EMBERGRID.md)
+
+[Voxel Frost Court Furniture](showcase/frostseat-v0.1.0-contact-sheet.png) · [Models](portable/frostseat) · [Demo](previews/frostseat/frostseat-v0.1.0-preview.png) · [Guide](docs/FROSTSEAT.md)
+
+[Voxel Ice Palace](showcase/rimehall-v0.1.0-contact-sheet.png) · [Models](portable/rimehall) · [Demo](previews/rimehall/rimehall-v0.1.0-preview.png) · [Guide](docs/RIMEHALL.md)
 
 [Voxel Ore Tram](showcase/oretram-v0.1.0-contact-sheet.png) · [Models](portable/oretram) · [Demo](previews/oretram/oretram-v0.1.0-preview.png) · [Guide](docs/ORETRAM.md)
 

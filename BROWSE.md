@@ -11,7 +11,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Castles and military camps](#castles-and-military-camps) | [18](#castles-and-military-camps-3d) | [3](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [30](#caves-and-mining-3d) | [6](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [60](#crafts-and-workshops-3d) | [13](#crafts-and-workshops-2d) |
-| [Fantasy and magic](#fantasy-and-magic) | [54](#fantasy-and-magic-3d) | [22](#fantasy-and-magic-2d) |
+| [Fantasy and magic](#fantasy-and-magic) | [56](#fantasy-and-magic-3d) | [23](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [73](#farms-and-food-production-3d) | [20](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [34](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [35](#maps-and-inventory-icons-2d) |
@@ -20,7 +20,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Public services and utilities](#public-services-and-utilities) | [44](#public-services-and-utilities-3d) | [8](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [38](#roads-and-transportation-3d) | [8](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [35](#shops-and-hospitality-3d) | [8](#shops-and-hospitality-2d) |
-| [Sports and recreation](#sports-and-recreation) | [27](#sports-and-recreation-3d) | [8](#sports-and-recreation-2d) |
+| [Sports and recreation](#sports-and-recreation) | [29](#sports-and-recreation-3d) | [9](#sports-and-recreation-2d) |
 | [Waterways and seafaring](#waterways-and-seafaring) | [34](#waterways-and-seafaring-3d) | [10](#waterways-and-seafaring-2d) |
 
 ## Animals and characters
@@ -437,6 +437,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Underwater Shell Cottages](showcase/reefspire-v0.1.0-contact-sheet.png) | [Models](portable/reefspire) | [Guide](docs/REEFSPIRE.md) |
 | [Voxel Crypt Reliquary](showcase/burial-v0.1.0-contact-sheet.png) | [Models](portable/burial) | [Guide](docs/BURIAL.md) |
 | [Voxel Crypt Turntable](showcase/crossrotor-v0.1.0-contact-sheet.png) | [Models](portable/crossrotor) | [Guide](docs/CROSSROTOR.md) |
+| [Voxel Frost Court Furniture](showcase/frostseat-v0.1.0-contact-sheet.png) | [Models](portable/frostseat) | [Guide](docs/FROSTSEAT.md) |
+| [Voxel Ice Palace](showcase/rimehall-v0.1.0-contact-sheet.png) | [Models](portable/rimehall) | [Guide](docs/RIMEHALL.md) |
 | [Voxel Rune Archive](showcase/runehall-v0.1.0-contact-sheet.png) | [Models](portable/runehall) | [Guide](docs/RUNEHALL.md) |
 | [Voxel Rune Decoding Equipment](showcase/keyglyph-v0.1.0-contact-sheet.png) | [Models](portable/keyglyph) | [Guide](docs/KEYGLYPH.md) |
 | [Webbed Cave Crossing](showcase/snareway-v0.1.0-contact-sheet.png) | [Models](portable/snareway) | [Guide](docs/SNAREWAY.md) |
@@ -463,6 +465,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Dwarven Foundry Sprites](showcase/slagrow-v0.1.0-contact-sheet.png) | [Sprites](portable/slagrow) | [Guide](docs/SLAGROW.md) |
 | [Fantasy Spell Icons](showcase/starvault-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/starvault) | [Guide](docs/STARVAULT.md) |
 | [Forest Apothecary Sprites](showcase/mossremedy-v0.1.0-contact-sheet.png) | [Sprites](portable/mossremedy) | [Guide](docs/MOSSREMEDY.md) |
+| [Frost Court Sprites](showcase/icespell-v0.1.0-contact-sheet.png) | [Sprites](portable/icespell) | [Guide](docs/ICESPELL.md) |
 | [Griffin Courier Sprites](showcase/skyplume-v0.1.0-contact-sheet.png) | [Sprites](portable/skyplume) | [Guide](docs/SKYPLUME.md) |
 | [Haunted Guest Suite Sprites](showcase/fangroom-v0.1.0-contact-sheet.png) | [Sprites](portable/fangroom) | [Guide](docs/FANGROOM.md) |
 | [Kiln Workshop Sprites](showcase/emberling-v0.1.0-contact-sheet.png) | [Sprites](portable/emberling) | [Guide](docs/EMBERLING.md) |
@@ -1038,6 +1041,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Forest Adventure Park Equipment](showcase/zipwake-v0.1.0-contact-sheet.png) | [Models](portable/zipwake) | [Guide](docs/ZIPWAKE.md) |
 | [Gymnastics Apparatus](showcase/vaultline-v0.1.0-contact-sheet.png) | [Models](portable/vaultline) | [Guide](docs/VAULTLINE.md) |
 | [Gymnastics Competition Equipment](showcase/matyard-v0.1.0-contact-sheet.png) | [Models](portable/matyard) | [Guide](docs/MATYARD.md) |
+| [Hillside Gliding Field](showcase/skyturf-v0.1.0-contact-sheet.png) | [Models](portable/skyturf) | [Guide](docs/SKYTURF.md) |
 | [Indoor Climbing Wall](showcase/gripstone-v0.1.0-contact-sheet.png) | [Models](portable/gripstone) | [Guide](docs/GRIPSTONE.md) |
 | [Indoor Squash Court](showcase/squashway-v0.1.0-contact-sheet.png) | [Models](portable/squashway) | [Guide](docs/SQUASHWAY.md) |
 | [Longboard Rental Shop](showcase/finwax-v0.1.0-contact-sheet.png) | [Models](portable/finwax) | [Guide](docs/FINWAX.md) |
@@ -1048,6 +1052,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Public Pool and Changing Rooms](showcase/swimwick-v0.1.0-contact-sheet.png) | [Models](portable/swimwick) | [Guide](docs/SWIMWICK.md) |
 | [Riding School Jumps](showcase/canterpost-v0.1.0-contact-sheet.png) | [Models](portable/canterpost) | [Guide](docs/CANTERPOST.md) |
 | [Riverside Skatepark Ramps](showcase/railbend-v0.1.0-contact-sheet.png) | [Models](portable/railbend) | [Guide](docs/RAILBEND.md) |
+| [Sailplane Club Equipment](showcase/windhaul-v0.1.0-contact-sheet.png) | [Models](portable/windhaul) | [Guide](docs/WINDHAUL.md) |
 | [Skate Shop Equipment](showcase/deckfix-v0.1.0-contact-sheet.png) | [Models](portable/deckfix) | [Guide](docs/DECKFIX.md) |
 | [Skatepark Ramps and Obstacles](showcase/skatebolt-v0.1.0-contact-sheet.png) | [Models](portable/skatebolt) | [Guide](docs/SKATEBOLT.md) |
 | [Skatepark Spectator Seating](showcase/scoredeck-v0.1.0-contact-sheet.png) | [Models](portable/scoredeck) | [Guide](docs/SCOREDECK.md) |
@@ -1067,6 +1072,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Arcade Prize Sprites](showcase/prizepin-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/prizepin) | [Guide](docs/PRIZEPIN.md) |
 | [Bowling and Billiards Sprites](showcase/pocketlane-v0.1.0-contact-sheet.png) | [Sprites](portable/pocketlane) | [Guide](docs/POCKETLANE.md) |
 | [Forest Adventure Park Sprites](showcase/cordpine-v0.1.0-contact-sheet.png) | [Sprites](portable/cordpine) | [Guide](docs/CORDPINE.md) |
+| [Gliding Club Sprites](showcase/liftflag-v0.1.0-contact-sheet.png) | [Sprites](portable/liftflag) | [Guide](docs/LIFTFLAG.md) |
 | [Gymnastics Competition Sprites](showcase/twistfloor-v0.1.0-contact-sheet.png) | [Sprites](portable/twistfloor) | [Guide](docs/TWISTFLOOR.md) |
 | [Skatepark Sprites](showcase/kickline-v0.1.0-contact-sheet.png) | [Sprites](portable/kickline) | [Guide](docs/KICKLINE.md) |
 | [Squash Court Sprites](showcase/squashbell-v0.1.0-contact-sheet.png) | [Sprites](portable/squashbell) | [Guide](docs/SQUASHBELL.md) |

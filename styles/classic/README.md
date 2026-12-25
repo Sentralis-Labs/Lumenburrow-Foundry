@@ -628,6 +628,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Forest Adventure Park Equipment](../../showcase/zipwake-v0.1.0-contact-sheet.png) | [Models](../../portable/zipwake) | [Guide](../../docs/ZIPWAKE.md) |
 | [Gymnastics Apparatus](../../showcase/vaultline-v0.1.0-contact-sheet.png) | [Models](../../portable/vaultline) | [Guide](../../docs/VAULTLINE.md) |
 | [Gymnastics Competition Equipment](../../showcase/matyard-v0.1.0-contact-sheet.png) | [Models](../../portable/matyard) | [Guide](../../docs/MATYARD.md) |
+| [Hillside Gliding Field](../../showcase/skyturf-v0.1.0-contact-sheet.png) | [Models](../../portable/skyturf) | [Guide](../../docs/SKYTURF.md) |
 | [Indoor Climbing Wall](../../showcase/gripstone-v0.1.0-contact-sheet.png) | [Models](../../portable/gripstone) | [Guide](../../docs/GRIPSTONE.md) |
 | [Indoor Squash Court](../../showcase/squashway-v0.1.0-contact-sheet.png) | [Models](../../portable/squashway) | [Guide](../../docs/SQUASHWAY.md) |
 | [Longboard Rental Shop](../../showcase/finwax-v0.1.0-contact-sheet.png) | [Models](../../portable/finwax) | [Guide](../../docs/FINWAX.md) |
@@ -638,6 +639,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Public Pool and Changing Rooms](../../showcase/swimwick-v0.1.0-contact-sheet.png) | [Models](../../portable/swimwick) | [Guide](../../docs/SWIMWICK.md) |
 | [Riding School Jumps](../../showcase/canterpost-v0.1.0-contact-sheet.png) | [Models](../../portable/canterpost) | [Guide](../../docs/CANTERPOST.md) |
 | [Riverside Skatepark Ramps](../../showcase/railbend-v0.1.0-contact-sheet.png) | [Models](../../portable/railbend) | [Guide](../../docs/RAILBEND.md) |
+| [Sailplane Club Equipment](../../showcase/windhaul-v0.1.0-contact-sheet.png) | [Models](../../portable/windhaul) | [Guide](../../docs/WINDHAUL.md) |
 | [Skate Shop Equipment](../../showcase/deckfix-v0.1.0-contact-sheet.png) | [Models](../../portable/deckfix) | [Guide](../../docs/DECKFIX.md) |
 | [Skatepark Ramps and Obstacles](../../showcase/skatebolt-v0.1.0-contact-sheet.png) | [Models](../../portable/skatebolt) | [Guide](../../docs/SKATEBOLT.md) |
 | [Skatepark Spectator Seating](../../showcase/scoredeck-v0.1.0-contact-sheet.png) | [Models](../../portable/scoredeck) | [Guide](../../docs/SCOREDECK.md) |

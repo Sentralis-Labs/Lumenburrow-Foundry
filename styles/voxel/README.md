@@ -25,6 +25,8 @@ Block shapes and stepped silhouettes built on a grid. The forge uses 6.25 cm cel
 | --- | --- | --- |
 | [Voxel Crypt Reliquary](../../showcase/burial-v0.1.0-contact-sheet.png) | [Models](../../portable/burial) | [Guide](../../docs/BURIAL.md) |
 | [Voxel Crypt Turntable](../../showcase/crossrotor-v0.1.0-contact-sheet.png) | [Models](../../portable/crossrotor) | [Guide](../../docs/CROSSROTOR.md) |
+| [Voxel Frost Court Furniture](../../showcase/frostseat-v0.1.0-contact-sheet.png) | [Models](../../portable/frostseat) | [Guide](../../docs/FROSTSEAT.md) |
+| [Voxel Ice Palace](../../showcase/rimehall-v0.1.0-contact-sheet.png) | [Models](../../portable/rimehall) | [Guide](../../docs/RIMEHALL.md) |
 | [Voxel Rune Archive](../../showcase/runehall-v0.1.0-contact-sheet.png) | [Models](../../portable/runehall) | [Guide](../../docs/RUNEHALL.md) |
 | [Voxel Rune Decoding Equipment](../../showcase/keyglyph-v0.1.0-contact-sheet.png) | [Models](../../portable/keyglyph) | [Guide](../../docs/KEYGLYPH.md) |
 

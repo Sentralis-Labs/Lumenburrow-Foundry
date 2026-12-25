@@ -114,6 +114,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Dwarven Foundry Sprites](../../showcase/slagrow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/slagrow) | [Guide](../../docs/SLAGROW.md) |
 | [Fantasy Spell Icons](../../showcase/starvault-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/starvault) | [Guide](../../docs/STARVAULT.md) |
 | [Forest Apothecary Sprites](../../showcase/mossremedy-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mossremedy) | [Guide](../../docs/MOSSREMEDY.md) |
+| [Frost Court Sprites](../../showcase/icespell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/icespell) | [Guide](../../docs/ICESPELL.md) |
 | [Griffin Courier Sprites](../../showcase/skyplume-v0.1.0-contact-sheet.png) | [Sprites](../../portable/skyplume) | [Guide](../../docs/SKYPLUME.md) |
 | [Haunted Guest Suite Sprites](../../showcase/fangroom-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fangroom) | [Guide](../../docs/FANGROOM.md) |
 | [Kiln Workshop Sprites](../../showcase/emberling-v0.1.0-contact-sheet.png) | [Sprites](../../portable/emberling) | [Guide](../../docs/EMBERLING.md) |
@@ -295,6 +296,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Arcade Prize Sprites](../../showcase/prizepin-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/prizepin) | [Guide](../../docs/PRIZEPIN.md) |
 | [Bowling and Billiards Sprites](../../showcase/pocketlane-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pocketlane) | [Guide](../../docs/POCKETLANE.md) |
 | [Forest Adventure Park Sprites](../../showcase/cordpine-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cordpine) | [Guide](../../docs/CORDPINE.md) |
+| [Gliding Club Sprites](../../showcase/liftflag-v0.1.0-contact-sheet.png) | [Sprites](../../portable/liftflag) | [Guide](../../docs/LIFTFLAG.md) |
 | [Gymnastics Competition Sprites](../../showcase/twistfloor-v0.1.0-contact-sheet.png) | [Sprites](../../portable/twistfloor) | [Guide](../../docs/TWISTFLOOR.md) |
 | [Skatepark Sprites](../../showcase/kickline-v0.1.0-contact-sheet.png) | [Sprites](../../portable/kickline) | [Guide](../../docs/KICKLINE.md) |
 | [Squash Court Sprites](../../showcase/squashbell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/squashbell) | [Guide](../../docs/SQUASHBELL.md) |

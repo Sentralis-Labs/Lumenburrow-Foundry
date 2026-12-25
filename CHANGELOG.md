@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Added a voxel ice palace, frost court furniture and sprites with an animated spell.
+
+- Added a gliding field, sailplane club equipment and sprites with an animated windsock.
+
 - Added a medieval infirmary, ward furniture and inventory sprites with a swinging lantern.
 
 - Added a climbing rose garden, village florist stall and Pixel inventory with an animated rose.

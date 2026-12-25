@@ -1,0 +1,482 @@
+{
+  "rimehall.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.375
+      ],
+      [
+        1.5,
+        3.625,
+        0.375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.25,
+          1.1875,
+          0
+        ],
+        "size": [
+          0.5,
+          2.375,
+          0.75
+        ]
+      },
+      {
+        "center": [
+          1.25,
+          1.1875,
+          0
+        ],
+        "size": [
+          0.5,
+          2.375,
+          0.75
+        ]
+      },
+      {
+        "center": [
+          0,
+          3,
+          0
+        ],
+        "size": [
+          3,
+          1.25,
+          0.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ice arcade from Voxel Ice Palace",
+    "dimensions_m": [
+      3.0,
+      3.625,
+      0.75
+    ],
+    "file": "portable/rimehall/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ice arcade",
+    "pivot": "ground",
+    "preview": "previews/rimehall/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ea8f3a7215bc6b22a4fae20f3035275349a7fb4cdc2645cc7a1708d1dcef8e90",
+    "sockets_m": {},
+    "source": "source/rimehall.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "open",
+      "bay"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "ice",
+      "palace"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rimehall.entry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.375
+      ],
+      [
+        1.5,
+        4.25,
+        0.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.25,
+          1.1875,
+          0
+        ],
+        "size": [
+          0.5,
+          2.375,
+          0.75
+        ]
+      },
+      {
+        "center": [
+          1.25,
+          1.1875,
+          0
+        ],
+        "size": [
+          0.5,
+          2.375,
+          0.75
+        ]
+      },
+      {
+        "center": [
+          0,
+          3,
+          0
+        ],
+        "size": [
+          3,
+          1.25,
+          0.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Jewel gate from Voxel Ice Palace",
+    "dimensions_m": [
+      3.0,
+      4.25,
+      0.875
+    ],
+    "file": "portable/rimehall/entry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Jewel gate",
+    "pivot": "ground",
+    "preview": "previews/rimehall/entry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5ed7af5a2194cbb5aad573b021641e505cac8720523da5f5376f0f8c175d4c00",
+    "sockets_m": {},
+    "source": "source/rimehall.py#entry",
+    "style": "stylized-low-poly",
+    "subcategory": "entry",
+    "tags": [
+      "stepped",
+      "crest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "ice",
+      "palace"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rimehall.mosaic": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.25,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.125,
+          0
+        ],
+        "size": [
+          3,
+          0.25,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ice medallion from Voxel Ice Palace",
+    "dimensions_m": [
+      3.0,
+      0.25,
+      3.0
+    ],
+    "file": "portable/rimehall/mosaic.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ice medallion",
+    "pivot": "ground",
+    "preview": "previews/rimehall/mosaic.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ea5970da12dbe862c1dee0efb5606be9aac0be88fdc120a9e0fcffc14ec4832c",
+    "sockets_m": {},
+    "source": "source/rimehall.py#mosaic",
+    "style": "stylized-low-poly",
+    "subcategory": "mosaic",
+    "tags": [
+      "diamond",
+      "inlay"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "ice",
+      "palace"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rimehall.spire": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.75
+      ],
+      [
+        0.75,
+        5.625,
+        0.75
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.8125,
+          0
+        ],
+        "size": [
+          1.5,
+          5.625,
+          1.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Frost spire from Voxel Ice Palace",
+    "dimensions_m": [
+      1.5,
+      5.625,
+      1.5
+    ],
+    "file": "portable/rimehall/spire.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Frost spire",
+    "pivot": "ground",
+    "preview": "previews/rimehall/spire.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "24588280ad086443b1207467f6a7316bb5a627dca070612e227c3005732613bb",
+    "sockets_m": {},
+    "source": "source/rimehall.py#spire",
+    "style": "stylized-low-poly",
+    "subcategory": "spire",
+    "tags": [
+      "stepped",
+      "finial"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "ice",
+      "palace"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rimehall.wall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.25
+      ],
+      [
+        1.5,
+        3.625,
+        0.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.8125,
+          0
+        ],
+        "size": [
+          3,
+          3.625,
+          0.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Glacier wall from Voxel Ice Palace",
+    "dimensions_m": [
+      3.0,
+      3.625,
+      0.75
+    ],
+    "file": "portable/rimehall/wall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Glacier wall",
+    "pivot": "ground",
+    "preview": "previews/rimehall/wall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "50b53c767aa00f55524e5591994c07bbf675d14ae620265d7bdc22b10785bf7c",
+    "sockets_m": {},
+    "source": "source/rimehall.py#wall",
+    "style": "stylized-low-poly",
+    "subcategory": "wall",
+    "tags": [
+      "blue",
+      "fins"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "ice",
+      "palace"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rimehall.window": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.375
+      ],
+      [
+        1.5,
+        3.625,
+        0.375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.8125,
+          0
+        ],
+        "size": [
+          3,
+          3.625,
+          0.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Violet lancet from Voxel Ice Palace",
+    "dimensions_m": [
+      3.0,
+      3.625,
+      0.75
+    ],
+    "file": "portable/rimehall/window.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Violet lancet",
+    "pivot": "ground",
+    "preview": "previews/rimehall/window.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e8e16ce6cac978bbc79e4cc20fefed4ccffbdb7605ce5a9ce131ed05249fae77",
+    "sockets_m": {},
+    "source": "source/rimehall.py#window",
+    "style": "stylized-low-poly",
+    "subcategory": "window",
+    "tags": [
+      "ice",
+      "ribs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "ice",
+      "palace"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
