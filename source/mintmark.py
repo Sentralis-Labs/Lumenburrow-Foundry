@@ -34,7 +34,7 @@ for index, name in enumerate(["hammer","token","ingot","tongs","stamps","weigh",
         rect(7,21,18,6,wood)
         rect(5,19,22,4,teal)
         rect(11,17,10,2,sun)
-        y=[4,5,8,11,11,9,7,5][f]
+        y=[4,6,8,11,11,9,7,5][f]
         rect(14,3,4,y,soil)
         rect(8,y,16,6,ink)
         rect(8,y,16,2,sage)
