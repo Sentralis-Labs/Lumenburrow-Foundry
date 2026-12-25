@@ -1,0 +1,408 @@
+{
+  "jamleaf.cooling": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0255,
+        0,
+        -0.4465
+      ],
+      [
+        1.0255,
+        1.23791,
+        0.4465
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          2.046,
+          0.9,
+          0.882
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cooling table from Cozy Jam Kitchen",
+    "dimensions_m": [
+      2.051,
+      1.23791,
+      0.893
+    ],
+    "file": "portable/jamleaf/cooling.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cooling table",
+    "pivot": "ground",
+    "preview": "previews/jamleaf/cooling.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2a5d292d0d94a007dfe5b15a7c14c34966a967c69c72806a16b5c973a67fa56e",
+    "sockets_m": {},
+    "source": "source/jamleaf.py#cooling",
+    "style": "stylized-low-poly",
+    "subcategory": "cooling",
+    "tags": [
+      "slatted",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "peach",
+      "orchard"
+    ],
+    "triangles": 436,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "jamleaf.cupboard": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.727,
+        0.0,
+        -0.3055
+      ],
+      [
+        0.727,
+        1.96349,
+        0.3055
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9865,
+          0
+        ],
+        "size": [
+          1.446,
+          1.973,
+          0.611
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Preserve cupboard from Cozy Jam Kitchen",
+    "dimensions_m": [
+      1.454,
+      1.96349,
+      0.611
+    ],
+    "file": "portable/jamleaf/cupboard.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Preserve cupboard",
+    "pivot": "ground",
+    "preview": "previews/jamleaf/cupboard.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "db0d368221e2736754bf3f24d86f14d00b511ff7357b65c81dcc04f09434fab6",
+    "sockets_m": {},
+    "source": "source/jamleaf.py#cupboard",
+    "style": "stylized-low-poly",
+    "subcategory": "cupboard",
+    "tags": [
+      "nine",
+      "jars"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "peach",
+      "orchard"
+    ],
+    "triangles": 1052,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "jamleaf.kettle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.95496,
+        0,
+        -0.746
+      ],
+      [
+        0.95496,
+        1.734,
+        0.746
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.454,
+          0
+        ],
+        "size": [
+          1.336,
+          0.908,
+          1.317
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Copper jam kettle from Cozy Jam Kitchen",
+    "dimensions_m": [
+      1.90992,
+      1.734,
+      1.492
+    ],
+    "file": "portable/jamleaf/kettle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Copper jam kettle",
+    "pivot": "ground",
+    "preview": "previews/jamleaf/kettle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bf7da0f5ce02e7011a54516ddc225b8e8ba77e7898efd73a93072e06335f52ad",
+    "sockets_m": {},
+    "source": "source/jamleaf.py#kettle",
+    "style": "stylized-low-poly",
+    "subcategory": "kettle",
+    "tags": [
+      "stirring",
+      "paddle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "peach",
+      "orchard"
+    ],
+    "triangles": 380,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "jamleaf.roller": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.371,
+        0.0,
+        -0.24749
+      ],
+      [
+        0.351,
+        0.49549,
+        0.204
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Label roller from Cozy Jam Kitchen",
+    "dimensions_m": [
+      0.722,
+      0.49549,
+      0.45149
+    ],
+    "file": "portable/jamleaf/roller.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Label roller",
+    "pivot": "ground",
+    "preview": "previews/jamleaf/roller.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "45959f9e20a5df13918857054b8d0b663efe0f00dc700498f8409f1b3a3f9acd",
+    "sockets_m": {},
+    "source": "source/jamleaf.py#roller",
+    "style": "stylized-low-poly",
+    "subcategory": "roller",
+    "tags": [
+      "leaf",
+      "stamp"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "peach",
+      "orchard"
+    ],
+    "triangles": 160,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "jamleaf.sample": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.192,
+        0,
+        -0.183
+      ],
+      [
+        0.192,
+        0.483,
+        0.183
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Peach sample pot from Cozy Jam Kitchen",
+    "dimensions_m": [
+      0.384,
+      0.483,
+      0.366
+    ],
+    "file": "portable/jamleaf/sample.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Peach sample pot",
+    "pivot": "ground",
+    "preview": "previews/jamleaf/sample.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "70f423309d150d9a0a8148e35f7630675fbccbcdb6025f42d76b19295528befa",
+    "sockets_m": {},
+    "source": "source/jamleaf.py#sample",
+    "style": "stylized-low-poly",
+    "subcategory": "sample",
+    "tags": [
+      "flower",
+      "knob"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "peach",
+      "orchard"
+    ],
+    "triangles": 248,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "jamleaf.sink": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.714,
+        0,
+        -0.714
+      ],
+      [
+        0.714,
+        1.46643,
+        0.714
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.473,
+          0
+        ],
+        "size": [
+          1.266,
+          0.946,
+          1.222
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fruit wash stand from Cozy Jam Kitchen",
+    "dimensions_m": [
+      1.428,
+      1.46643,
+      1.428
+    ],
+    "file": "portable/jamleaf/sink.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fruit wash stand",
+    "pivot": "ground",
+    "preview": "previews/jamleaf/sink.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aede66784f761d1e947ddbea877b070fc185df8a22bd6b0e076e74c7f415799f",
+    "sockets_m": {},
+    "source": "source/jamleaf.py#sink",
+    "style": "stylized-low-poly",
+    "subcategory": "sink",
+    "tags": [
+      "copper",
+      "tap"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "peach",
+      "orchard"
+    ],
+    "triangles": 392,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

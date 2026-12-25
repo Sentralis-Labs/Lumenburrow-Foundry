@@ -376,3 +376,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Voxel Balloon Landing Field | source/skyrally.py, source/mesh.py | Original AI-assisted balloon, arrival target, boarding stairs and ground signals. No external art. |
 | Voxel Flight Preparation Equipment | source/windcrew.py, source/mesh.py | Original AI-assisted ground crew trolley, instrument and rigging equipment. No external art. |
 | Balloon Flight Sprites | source/flarerise.py | Original AI-assisted balloon flight pixel art. The flame loop extends the burner and the atlas combines individual sprites. |
+| Southern Ocean Wildlife | source/australis.py, source/mesh.py | Original AI-assisted penguins, seal, orca and petrel. No external art. |
+| Antarctic Rookery Terrain | source/pebbleice.py, source/mesh.py | Original AI-assisted Antarctic ice formations, shore ramp and pebble nest. No external art. |
+| Antarctic Expedition Sprites | source/snowmarch.py | Original AI-assisted Antarctic field and wildlife pixel art. The step loop extends the penguin and the atlas combines individual sprites. |
+| Cozy Peach Orchard | source/blushrow.py, source/mesh.py | Original AI-assisted peach tree, espalier, blossoms and picking equipment. No external art. |
+| Cozy Jam Kitchen | source/jamleaf.py, source/mesh.py | Original AI-assisted jam kettle, kitchen furniture and labeling tools. No external art. |
+| Peach Preserving Sprites | source/jamdrop.py | Original AI-assisted peach harvest pixel art. The bubble loop extends the kettle and the atlas combines individual sprites. |

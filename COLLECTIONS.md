@@ -52,6 +52,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Ant Nest Tunnels and Nursery](showcase/sapburrow-v0.1.0-contact-sheet.png) · [Models](portable/sapburrow) · [Demo](previews/sapburrow/sapburrow-v0.1.0-preview.png) · [Guide](docs/SAPBURROW.md)
 
+[Antarctic Expedition Sprites](showcase/snowmarch-v0.1.0-contact-sheet.png) · [Sprites](portable/snowmarch) · [Godot render](previews/snowmarch/snowmarch-v0.1.0-showcase.png) · [Setup](docs/SNOWMARCH.md)
+
+[Antarctic Rookery Terrain](showcase/pebbleice-v0.1.0-contact-sheet.png) · [Models](portable/pebbleice) · [Demo](previews/pebbleice/pebbleice-v0.1.0-preview.png) · [Guide](docs/PEBBLEICE.md)
+
 [Antique Clocks](showcase/tickmantel-v0.1.0-contact-sheet.png) · [Models](portable/tickmantel) · [Demo](previews/tickmantel/tickmantel-v0.1.0-preview.png) · [Guide](docs/TICKMANTEL.md)
 
 [Apartment Laundry Equipment](showcase/airfold-v0.1.0-contact-sheet.png) · [Models](portable/airfold) · [Demo](previews/airfold/airfold-v0.1.0-preview.png) · [Guide](docs/AIRFOLD.md)
@@ -387,6 +391,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Covered Ferry Landing](showcase/bellreach-v0.1.0-contact-sheet.png) · [Models](portable/bellreach) · [Demo](previews/bellreach/bellreach-v0.1.0-preview.png) · [Guide](docs/BELLREACH.md)
 
 [Covered Timber Market Stalls](showcase/barterhall-v0.1.0-contact-sheet.png) · [Models](portable/barterhall) · [Demo](previews/barterhall/barterhall-v0.1.0-preview.png) · [Guide](docs/BARTERHALL.md)
+
+[Cozy Jam Kitchen](showcase/jamleaf-v0.1.0-contact-sheet.png) · [Models](portable/jamleaf) · [Demo](previews/jamleaf/jamleaf-v0.1.0-preview.png) · [Guide](docs/JAMLEAF.md)
+
+[Cozy Peach Orchard](showcase/blushrow-v0.1.0-contact-sheet.png) · [Models](portable/blushrow) · [Demo](previews/blushrow/blushrow-v0.1.0-preview.png) · [Guide](docs/BLUSHROW.md)
 
 [Crafting Tool Icons](showcase/guild-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/guild) · [Godot render](previews/guild/guild-v0.1.0-showcase.png) · [Setup](docs/GUILD.md)
 
@@ -1172,6 +1180,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Patterned Serving Dishes](showcase/delfbloom-v0.1.0-contact-sheet.png) · [Models](portable/delfbloom) · [Demo](previews/delfbloom/delfbloom-v0.1.0-preview.png) · [Guide](docs/DELFBLOOM.md)
 
+[Peach Preserving Sprites](showcase/jamdrop-v0.1.0-contact-sheet.png) · [Sprites](portable/jamdrop) · [Godot render](previews/jamdrop/jamdrop-v0.1.0-showcase.png) · [Setup](docs/JAMDROP.md)
+
 [Peat and Log Road Tiles](showcase/peatwalk-v0.1.0-contact-sheet.png) · [Road tiles](portable/peatwalk) · [Godot render](previews/peatwalk/peatwalk-v0.1.0-showcase.png) · [Setup](docs/PEATWALK.md)
 
 [Peat Banks and Trench Crossing](showcase/moorcut-v0.1.0-contact-sheet.png) · [Models](portable/moorcut) · [Demo](previews/moorcut/moorcut-v0.1.0-preview.png) · [Guide](docs/MOORCUT.md)
@@ -1413,6 +1423,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Sound Cave Creatures](showcase/pingkin-v0.1.0-contact-sheet.png) · [Models](portable/pingkin) · [Demo](previews/pingkin/pingkin-v0.1.0-preview.png) · [Guide](docs/PINGKIN.md)
 
 [Sound Puzzle Icons](showcase/humkey-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/humkey) · [Godot render](previews/humkey/humkey-v0.1.0-showcase.png) · [Setup](docs/HUMKEY.md)
+
+[Southern Ocean Wildlife](showcase/australis-v0.1.0-contact-sheet.png) · [Models](portable/australis) · [Demo](previews/australis/australis-v0.1.0-preview.png) · [Guide](docs/AUSTRALIS.md)
 
 [Spice Market Sprites](showcase/cloverow-v0.1.0-contact-sheet.png) · [Sprites](portable/cloverow) · [Godot render](previews/cloverow/cloverow-v0.1.0-showcase.png) · [Setup](docs/CLOVEROW.md)
 

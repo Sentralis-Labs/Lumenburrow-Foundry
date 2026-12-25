@@ -1,0 +1,493 @@
+{
+  "pebbleice.floe": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.76,
+        0.0,
+        -1.319
+      ],
+      [
+        1.76,
+        0.628,
+        1.319
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.314,
+          0
+        ],
+        "size": [
+          2.705,
+          0.628,
+          1.979
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drifting floe from Antarctic Rookery Terrain",
+    "dimensions_m": [
+      3.52,
+      0.628,
+      2.638
+    ],
+    "file": "portable/pebbleice/floe.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drifting floe",
+    "pivot": "ground",
+    "preview": "previews/pebbleice/floe.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6ad14fad5ced481af9e3e284b34314a4f9c18fa88aeca058575beec06726d775",
+    "sockets_m": {},
+    "source": "source/pebbleice.py#floe",
+    "style": "stylized-low-poly",
+    "subcategory": "floe",
+    "tags": [
+      "snow",
+      "crust"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "antarctic",
+      "wildlife",
+      "ocean"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pebbleice.nest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.682,
+        0.0,
+        -0.596
+      ],
+      [
+        0.682,
+        0.343,
+        0.596
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Pebble nest from Antarctic Rookery Terrain",
+    "dimensions_m": [
+      1.364,
+      0.343,
+      1.192
+    ],
+    "file": "portable/pebbleice/nest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pebble nest",
+    "pivot": "ground",
+    "preview": "previews/pebbleice/nest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8aca471a5faacb855764bdad99668e57d9c4a1094b35b2df91810c32abfa6a2c",
+    "sockets_m": {},
+    "source": "source/pebbleice.py#nest",
+    "style": "stylized-low-poly",
+    "subcategory": "nest",
+    "tags": [
+      "paired",
+      "eggs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "antarctic",
+      "wildlife",
+      "ocean"
+    ],
+    "triangles": 764,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pebbleice.pool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.867,
+        0.0,
+        -1.426
+      ],
+      [
+        1.867,
+        0.439,
+        1.426
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Brine pool from Antarctic Rookery Terrain",
+    "dimensions_m": [
+      3.734,
+      0.439,
+      2.852
+    ],
+    "file": "portable/pebbleice/pool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Brine pool",
+    "pivot": "ground",
+    "preview": "previews/pebbleice/pool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cbea22da0e61cf32c2b71031db1b2e53efc60dcf39a02b7eed659ad722f732ef",
+    "sockets_m": {},
+    "source": "source/pebbleice.py#pool",
+    "style": "stylized-low-poly",
+    "subcategory": "pool",
+    "tags": [
+      "ice",
+      "rim"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "antarctic",
+      "wildlife",
+      "ocean"
+    ],
+    "triangles": 1100,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pebbleice.ramp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.182,
+        0,
+        -1.808
+      ],
+      [
+        1.182,
+        0.616,
+        1.808
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.061906249999999996,
+          -1.582
+        ],
+        "size": [
+          2.364,
+          0.12381249999999999,
+          0.452
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.09471875,
+          -1.1300000000000001
+        ],
+        "size": [
+          2.364,
+          0.1894375,
+          0.452
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.12753124999999998,
+          -0.678
+        ],
+        "size": [
+          2.364,
+          0.25506249999999997,
+          0.452
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.16034375,
+          -0.22599999999999998
+        ],
+        "size": [
+          2.364,
+          0.3206875,
+          0.452
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.19315625000000003,
+          0.22599999999999998
+        ],
+        "size": [
+          2.364,
+          0.38631250000000006,
+          0.452
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.22596875,
+          0.6780000000000002
+        ],
+        "size": [
+          2.364,
+          0.4519375,
+          0.452
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.25878125,
+          1.1300000000000001
+        ],
+        "size": [
+          2.364,
+          0.5175625,
+          0.452
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.29159375,
+          1.582
+        ],
+        "size": [
+          2.364,
+          0.5831875,
+          0.452
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ice landing ramp from Antarctic Rookery Terrain",
+    "dimensions_m": [
+      2.364,
+      0.616,
+      3.616
+    ],
+    "file": "portable/pebbleice/ramp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ice landing ramp",
+    "pivot": "ground",
+    "preview": "previews/pebbleice/ramp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "160ffda60b1d65f14ca344697ed7c5a153bbd8f999b92f86396c27cd5ce727a6",
+    "sockets_m": {},
+    "source": "source/pebbleice.py#ramp",
+    "style": "stylized-low-poly",
+    "subcategory": "ramp",
+    "tags": [
+      "shore",
+      "slope"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "antarctic",
+      "wildlife",
+      "ocean"
+    ],
+    "triangles": 36,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pebbleice.ridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.718,
+        0.0,
+        -0.651
+      ],
+      [
+        1.718,
+        2.437,
+        0.651
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7255,
+          0
+        ],
+        "size": [
+          3.034,
+          1.451,
+          0.983
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pressure ridge from Antarctic Rookery Terrain",
+    "dimensions_m": [
+      3.436,
+      2.437,
+      1.302
+    ],
+    "file": "portable/pebbleice/ridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pressure ridge",
+    "pivot": "ground",
+    "preview": "previews/pebbleice/ridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "21a6fb199ef50c98f3419b83622dadb9a3074d37c6415edc18b5ec33502159c4",
+    "sockets_m": {},
+    "source": "source/pebbleice.py#ridge",
+    "style": "stylized-low-poly",
+    "subcategory": "ridge",
+    "tags": [
+      "sheared",
+      "blue",
+      "ice"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "antarctic",
+      "wildlife",
+      "ocean"
+    ],
+    "triangles": 364,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pebbleice.stack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.962,
+        0.0,
+        -0.871
+      ],
+      [
+        1.1,
+        1.478,
+        0.871
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.659,
+          0
+        ],
+        "size": [
+          1.439,
+          1.318,
+          1.264
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Basalt lookout from Antarctic Rookery Terrain",
+    "dimensions_m": [
+      2.062,
+      1.478,
+      1.742
+    ],
+    "file": "portable/pebbleice/stack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Basalt lookout",
+    "pivot": "ground",
+    "preview": "previews/pebbleice/stack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c4fa520e561e96a8d8850bebf4fda8081b7301574732a4c3914e26a6f3b1294b",
+    "sockets_m": {},
+    "source": "source/pebbleice.py#stack",
+    "style": "stylized-low-poly",
+    "subcategory": "stack",
+    "tags": [
+      "snow",
+      "cap"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "antarctic",
+      "wildlife",
+      "ocean"
+    ],
+    "triangles": 220,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
