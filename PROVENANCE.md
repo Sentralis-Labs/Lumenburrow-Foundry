@@ -274,3 +274,8 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Dunemouth | source/dunemouth.py, source/mesh.py | Original AI-assisted six burrowing creatures and sand ray poses. |
 | Dunetrace | source/dunetrace.py, source/mesh.py | Original AI-assisted desert crossing with a worm trail, buried road and route landmarks. |
 | Saltspur | source/saltspur.py | Original AI-assisted sixteen desert trail sprites with burrowers, terrain and an explorer drawn on a pixel grid with a derived atlas. |
+| Pearbell | source/pearbell.py, source/mesh.py | Original AI-assisted Cozy orchard postal fixtures, parcels and correspondence with rounded profiles. No external art. |
+| Embergrid | source/embergrid.py, source/mesh.py | Original AI-assisted Voxel forge equipment built on a sixteenth-meter grid. No external art. |
+| Glazewick | source/glazewick.py, source/mesh.py | Original AI-assisted Classic leadlight fixtures, glassworking tools and jewel panels. No external art. |
+| Prismcourt | source/prismcourt.py, source/mesh.py | Original AI-assisted Classic window panels with six original guild motifs. No external art. |
+| Leadvine | source/leadvine.py | Original AI-assisted pixel artwork of a glazier, tools, materials and four heraldic lights. Atlas derived from the sixteen sprites. |

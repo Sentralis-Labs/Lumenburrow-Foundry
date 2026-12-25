@@ -408,6 +408,8 @@ Select a collection name to preview its artwork. Use the links beside it to down
 
 [Embercopse](showcase/embercopse-v0.1.0-contact-sheet.png) · [Models](portable/embercopse) · [Demo](previews/embercopse/embercopse-v0.1.0-preview.png) · [Guide](docs/EMBERCOPSE.md)
 
+[Embergrid](showcase/embergrid-v0.1.0-contact-sheet.png) · [Models](portable/embergrid) · [Demo](previews/embergrid/embergrid-v0.1.0-preview.png) · [Guide](docs/EMBERGRID.md)
+
 [Emberling](showcase/emberling-v0.1.0-contact-sheet.png) · [Sprites](portable/emberling) · [Godot render](previews/emberling/emberling-v0.1.0-showcase.png) · [Setup](docs/EMBERLING.md)
 
 [Embermint](showcase/embermint-v0.1.0-contact-sheet.png) · [Models](portable/embermint) · [Demo](previews/embermint/embermint-v0.1.0-preview.png) · [Guide](docs/EMBERMINT.md)
@@ -515,6 +517,8 @@ Select a collection name to preview its artwork. Use the links beside it to down
 [Ginkgowalk](showcase/ginkgowalk-v0.1.0-contact-sheet.png) · [Models](portable/ginkgowalk) · [Demo](previews/ginkgowalk/ginkgowalk-v0.1.0-preview.png) · [Guide](docs/GINKGOWALK.md)
 
 [Glasshouse](showcase/glasshouse-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/glasshouse) · [Godot render](previews/glasshouse/glasshouse-v0.1.0-showcase.png) · [Setup](docs/GLASSHOUSE.md)
+
+[Glazewick](showcase/glazewick-v0.1.0-contact-sheet.png) · [Models](portable/glazewick) · [Demo](previews/glazewick/glazewick-v0.1.0-preview.png) · [Guide](docs/GLAZEWICK.md)
 
 [Glimclick](showcase/glimclick-v0.1.0-contact-sheet.png) · [Sprites](portable/glimclick) · [Godot render](previews/glimclick/glimclick-v0.1.0-showcase.png) · [Setup](docs/GLIMCLICK.md)
 
@@ -693,6 +697,8 @@ Select a collection name to preview its artwork. Use the links beside it to down
 [Latchtail](showcase/latchtail-v0.1.0-contact-sheet.png) · [Models](portable/latchtail) · [Demo](previews/latchtail/latchtail-v0.1.0-preview.png) · [Guide](docs/LATCHTAIL.md)
 
 [Latchwell](showcase/latchwell-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/latchwell) · [Godot render](previews/latchwell/latchwell-v0.1.0-showcase.png) · [Setup](docs/LATCHWELL.md)
+
+[Leadvine](showcase/leadvine-v0.1.0-contact-sheet.png) · [Sprites](portable/leadvine) · [Godot render](previews/leadvine/leadvine-v0.1.0-showcase.png) · [Setup](docs/LEADVINE.md)
 
 [Leafcourt](showcase/leafcourt-v0.1.0-contact-sheet.png) · [Models](portable/leafcourt) · [Demo](previews/leafcourt/leafcourt-v0.1.0-preview.png) · [Guide](docs/LEAFCOURT.md)
 
@@ -920,6 +926,8 @@ Select a collection name to preview its artwork. Use the links beside it to down
 
 [Pealcast](showcase/pealcast-v0.1.0-contact-sheet.png) · [Models](portable/pealcast) · [Demo](previews/pealcast/pealcast-v0.1.0-preview.png) · [Guide](docs/PEALCAST.md)
 
+[Pearbell](showcase/pearbell-v0.1.0-contact-sheet.png) · [Models](portable/pearbell) · [Demo](previews/pearbell/pearbell-v0.1.0-preview.png) · [Guide](docs/PEARBELL.md)
+
 [Pearlfen](showcase/pearlfen-v0.1.0-contact-sheet.png) · [Models](portable/pearlfen) · [Demo](previews/pearlfen/pearlfen-v0.1.0-preview.png) · [Guide](docs/PEARLFEN.md)
 
 [Pearwain](showcase/pearwain-v0.1.0-contact-sheet.png) · [Models](portable/pearwain) · [Demo](previews/pearwain/pearwain-v0.1.0-preview.png) · [Guide](docs/PEARWAIN.md)
@@ -975,6 +983,8 @@ Select a collection name to preview its artwork. Use the links beside it to down
 [Pressbay](showcase/pressbay-v0.1.0-contact-sheet.png) · [Models](portable/pressbay) · [Demo](previews/pressbay/pressbay-v0.1.0-preview.png) · [Guide](docs/PRESSBAY.md)
 
 [Presswalk](showcase/presswalk-v0.1.0-contact-sheet.png) · [Models](portable/presswalk) · [Demo](previews/presswalk/presswalk-v0.1.0-preview.png) · [Guide](docs/PRESSWALK.md)
+
+[Prismcourt](showcase/prismcourt-v0.1.0-contact-sheet.png) · [Models](portable/prismcourt) · [Demo](previews/prismcourt/prismcourt-v0.1.0-preview.png) · [Guide](docs/PRISMCOURT.md)
 
 [Prismhush](showcase/prismhush-v0.1.0-contact-sheet.png) · [Models](portable/prismhush) · [Demo](previews/prismhush/prismhush-v0.1.0-preview.png) · [Guide](docs/PRISMHUSH.md)
 

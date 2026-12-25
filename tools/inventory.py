@@ -11,6 +11,10 @@ from tools.validate import png
 
 MODEL_FOLDERS = frozenset("""
 dunetrace
+pearbell
+embergrid
+glazewick
+prismcourt
 dunemouth
 coalcoil
 resinrow
@@ -250,6 +254,7 @@ def model_path(path):
 
 
 PIXEL_FOLDERS = frozenset("""
+leadvine
 saltspur
 scentstall
 skyplume
@@ -358,8 +363,13 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "leadvine": ("leadvine.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
+    "pearbell": ("pearbell.json", "0.1.0"),
+    "embergrid": ("embergrid.json", "0.1.0"),
+    "glazewick": ("glazewick.json", "0.1.0"),
+    "prismcourt": ("prismcourt.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -1648,6 +1658,9 @@ def audit(base):
     scentstall = "portable/scentstall/atlas.png"
     png(scentstall, (512,32))
     claim(files, scentstall, "scentstall atlas")
+    leadvine = "portable/leadvine/atlas.png"
+    png(leadvine, (512,32))
+    claim(files, leadvine, "leadvine atlas")
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
