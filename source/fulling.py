@@ -25,7 +25,7 @@ def wheel():
                 rod((s*.283,0,1),(s*.283,.782*cos(a),1+.782*sin(a)),.054,19,6)
     for j in range(12):
         a=j*tau/12
-        loft([[(x,r*cos(a)-t*sin(a),1+r*sin(a)) for x,r in
+        loft([[(x,r*cos(a)-t*sin(a),1+r*sin(a)+t*cos(a)) for x,r in
                [(-.352,.702),(.352,.702),(.352,1),(-.352,1)]] for t in (-.046,.046)],19 if j%3 else 20)
 
 
