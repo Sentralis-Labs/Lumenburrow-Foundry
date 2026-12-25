@@ -53,7 +53,7 @@ jobs:
                   assert p[5].bounds[0][0]-p[3].bounds[0][1]>.85
                   assert p[7].bounds[2][0]-p[1].bounds[2][1]>.10
               if fn==d.textile:
-                  assert p[8].bounds[0][0]-p[7].bounds[0][1]>.80
+                  assert p[9].bounds[0][0]-p[8].bounds[0][1]>.80
               if fn==d.kiosk:
                   assert abs(sum(p[7].bounds[2])/2-1.212)<.001
           print("Verified paper and garment slot sizes, scanner height and connected fixtures")
