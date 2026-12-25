@@ -1014,6 +1014,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Orchard Garden Bridge](showcase/blossomford-v0.1.0-contact-sheet.png) · [Models](portable/blossomford) · [Demo](previews/blossomford/blossomford-v0.1.0-preview.png) · [Guide](docs/BLOSSOMFORD.md)
 
+[Orchard Grafting Sprites](showcase/budcare-v0.1.0-contact-sheet.png) · [Sprites](portable/budcare) · [Godot render](previews/budcare/budcare-v0.1.0-showcase.png) · [Setup](docs/BUDCARE.md)
+
+[Orchard Grafting Workshop](showcase/graftshop-v0.1.0-contact-sheet.png) · [Models](portable/graftshop) · [Demo](previews/graftshop/graftshop-v0.1.0-preview.png) · [Guide](docs/GRAFTSHOP.md)
+
 [Orchard Post Office](showcase/pearbell-v0.1.0-contact-sheet.png) · [Models](portable/pearbell) · [Demo](previews/pearbell/pearbell-v0.1.0-preview.png) · [Guide](docs/PEARBELL.md)
 
 [Orchard Post Office Furniture](showcase/postroom-v0.1.0-contact-sheet.png) · [Models](portable/postroom) · [Demo](previews/postroom/postroom-v0.1.0-preview.png) · [Guide](docs/POSTROOM.md)
@@ -1399,6 +1403,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Town Water and Drainage Systems](showcase/spoutlane-v0.1.0-contact-sheet.png) · [Models](portable/spoutlane) · [Demo](previews/spoutlane/spoutlane-v0.1.0-preview.png) · [Guide](docs/SPOUTLANE.md)
 
 [Townhouse Heirlooms and Furniture](showcase/eaveskeep-v0.1.0-contact-sheet.png) · [Models](portable/eaveskeep) · [Demo](previews/eaveskeep/eaveskeep-v0.1.0-preview.png) · [Guide](docs/EAVESKEEP.md)
+
+[Trained Orchard Trees](showcase/fruitforms-v0.1.0-contact-sheet.png) · [Models](portable/fruitforms) · [Demo](previews/fruitforms/fruitforms-v0.1.0-preview.png) · [Guide](docs/FRUITFORMS.md)
 
 [Tram Stop and Depot](showcase/tractionhill-v0.1.0-contact-sheet.png) · [Models](portable/tractionhill) · [Demo](previews/tractionhill/tractionhill-v0.1.0-preview.png) · [Guide](docs/TRACTIONHILL.md)
 

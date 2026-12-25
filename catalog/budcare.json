@@ -1,0 +1,756 @@
+{
+  "budcare.apron": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art apron",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/budcare/apron.png",
+    "license": "CC0-1.0",
+    "name": "Apron",
+    "preview": "portable/budcare/apron.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "01f0064bbf1695131d1eae3f84e33fcb358cbcdf0ec06940eb3141cf0ffe2de0",
+    "source": "source/budcare.py",
+    "style": "pixel-art",
+    "subcategory": "apron",
+    "tags": [
+      "orchard",
+      "tree",
+      "grafting",
+      "apron"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rural",
+      "spring"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "budcare.budding": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art budding",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/budcare/budding.png",
+    "license": "CC0-1.0",
+    "name": "Budding",
+    "preview": "portable/budcare/budding.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c1e64ba6765f85d6b635682bb210fd06d551c951e9539b1507d3dbf847266594",
+    "source": "source/budcare.py",
+    "style": "pixel-art",
+    "subcategory": "budding",
+    "tags": [
+      "orchard",
+      "tree",
+      "grafting",
+      "budding"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rural",
+      "spring"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "budcare.crate": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art crate",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/budcare/crate.png",
+    "license": "CC0-1.0",
+    "name": "Crate",
+    "preview": "portable/budcare/crate.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d0223751cc6afc58acf35e75c032b8dcb514be59df0642d2bca3525409b15d9a",
+    "source": "source/budcare.py",
+    "style": "pixel-art",
+    "subcategory": "crate",
+    "tags": [
+      "orchard",
+      "tree",
+      "grafting",
+      "crate"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rural",
+      "spring"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "budcare.dibber": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art dibber",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/budcare/dibber.png",
+    "license": "CC0-1.0",
+    "name": "Dibber",
+    "preview": "portable/budcare/dibber.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "920c7e27ffb739a48bd686470dae987e89ba2589afc079468c6a594c7bba0376",
+    "source": "source/budcare.py",
+    "style": "pixel-art",
+    "subcategory": "dibber",
+    "tags": [
+      "orchard",
+      "tree",
+      "grafting",
+      "dibber"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rural",
+      "spring"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "budcare.graft": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "join": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/budcare/splice.png",
+        "fps": 10,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art graft",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/budcare/graft.png",
+    "license": "CC0-1.0",
+    "name": "Graft",
+    "preview": "portable/budcare/graft.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7951e85a47358653f35154f1bae264b550aea288ffb09532f5ecd08e06db2687",
+    "source": "source/budcare.py",
+    "style": "pixel-art",
+    "subcategory": "graft",
+    "tags": [
+      "orchard",
+      "tree",
+      "grafting",
+      "graft"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rural",
+      "spring"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "budcare.guard": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art guard",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/budcare/guard.png",
+    "license": "CC0-1.0",
+    "name": "Guard",
+    "preview": "portable/budcare/guard.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "ec5caf6dd5c25284ad3865a549f932b21ce74314ac7746f7f3628cc444d8d235",
+    "source": "source/budcare.py",
+    "style": "pixel-art",
+    "subcategory": "guard",
+    "tags": [
+      "orchard",
+      "tree",
+      "grafting",
+      "guard"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rural",
+      "spring"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "budcare.knife": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art knife",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/budcare/knife.png",
+    "license": "CC0-1.0",
+    "name": "Knife",
+    "preview": "portable/budcare/knife.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f8c44b3a6bbcf7890293f3111ff62f1e10e168759ac841ff2112a87ddd0da00a",
+    "source": "source/budcare.py",
+    "style": "pixel-art",
+    "subcategory": "knife",
+    "tags": [
+      "orchard",
+      "tree",
+      "grafting",
+      "knife"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rural",
+      "spring"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "budcare.labels": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art labels",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/budcare/labels.png",
+    "license": "CC0-1.0",
+    "name": "Labels",
+    "preview": "portable/budcare/labels.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "656fbe068d866eb70e5ad3c77e0562ce226f6b4b6e83bd4d6e682efb4db162e9",
+    "source": "source/budcare.py",
+    "style": "pixel-art",
+    "subcategory": "labels",
+    "tags": [
+      "orchard",
+      "tree",
+      "grafting",
+      "labels"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rural",
+      "spring"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "budcare.raffia": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art raffia",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/budcare/raffia.png",
+    "license": "CC0-1.0",
+    "name": "Raffia",
+    "preview": "portable/budcare/raffia.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d660fd2f393948c964c3f470d7e39bc36fffd4b9a7b2d3d1188ef0344fa41e50",
+    "source": "source/budcare.py",
+    "style": "pixel-art",
+    "subcategory": "raffia",
+    "tags": [
+      "orchard",
+      "tree",
+      "grafting",
+      "raffia"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rural",
+      "spring"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "budcare.roots": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art roots",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/budcare/roots.png",
+    "license": "CC0-1.0",
+    "name": "Roots",
+    "preview": "portable/budcare/roots.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "40aab9364721ce306064775f6b20bb44f5d59c08ae55a9244351432b6b895d20",
+    "source": "source/budcare.py",
+    "style": "pixel-art",
+    "subcategory": "roots",
+    "tags": [
+      "orchard",
+      "tree",
+      "grafting",
+      "roots"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rural",
+      "spring"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "budcare.scions": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art scions",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/budcare/scions.png",
+    "license": "CC0-1.0",
+    "name": "Scions",
+    "preview": "portable/budcare/scions.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "8df482a808085f46ed455c744e3b5f89e559f62e6445aca99adba4f6abf5135f",
+    "source": "source/budcare.py",
+    "style": "pixel-art",
+    "subcategory": "scions",
+    "tags": [
+      "orchard",
+      "tree",
+      "grafting",
+      "scions"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rural",
+      "spring"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "budcare.seal": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art seal",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/budcare/seal.png",
+    "license": "CC0-1.0",
+    "name": "Seal",
+    "preview": "portable/budcare/seal.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a6625587094a95e5a03a343b0654b2fe2fe90c618a978a7c7084fd2e4c4a92cf",
+    "source": "source/budcare.py",
+    "style": "pixel-art",
+    "subcategory": "seal",
+    "tags": [
+      "orchard",
+      "tree",
+      "grafting",
+      "seal"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rural",
+      "spring"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "budcare.shears": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art shears",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/budcare/shears.png",
+    "license": "CC0-1.0",
+    "name": "Shears",
+    "preview": "portable/budcare/shears.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f4dc2c2960b11b2810b6057406b473d75a67c90666e9d4b52938db91163913dd",
+    "source": "source/budcare.py",
+    "style": "pixel-art",
+    "subcategory": "shears",
+    "tags": [
+      "orchard",
+      "tree",
+      "grafting",
+      "shears"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rural",
+      "spring"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "budcare.stool": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art stool",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/budcare/stool.png",
+    "license": "CC0-1.0",
+    "name": "Stool",
+    "preview": "portable/budcare/stool.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6a4d0109e77d4eec5f0680e8fee4d21bc03b1788f36153b4bf32bf768480ade8",
+    "source": "source/budcare.py",
+    "style": "pixel-art",
+    "subcategory": "stool",
+    "tags": [
+      "orchard",
+      "tree",
+      "grafting",
+      "stool"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rural",
+      "spring"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "budcare.tape": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tape",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/budcare/tape.png",
+    "license": "CC0-1.0",
+    "name": "Tape",
+    "preview": "portable/budcare/tape.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "dae7d2fac473666d2de05b08185e38764da0b7b45e1120e5ffcee48257238d92",
+    "source": "source/budcare.py",
+    "style": "pixel-art",
+    "subcategory": "tape",
+    "tags": [
+      "orchard",
+      "tree",
+      "grafting",
+      "tape"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rural",
+      "spring"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "budcare.wax": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art wax",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/budcare/wax.png",
+    "license": "CC0-1.0",
+    "name": "Wax",
+    "preview": "portable/budcare/wax.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "db24e7d6c118cecc751d93b4cf57ab4018b5f12ffa45bf44b6ef339199422c31",
+    "source": "source/budcare.py",
+    "style": "pixel-art",
+    "subcategory": "wax",
+    "tags": [
+      "orchard",
+      "tree",
+      "grafting",
+      "wax"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rural",
+      "spring"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

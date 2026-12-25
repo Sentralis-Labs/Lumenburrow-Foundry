@@ -25,3 +25,10 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Maple Sap Collection Equipment](../../showcase/maplesap-v0.1.0-contact-sheet.png) | [Models](../../portable/maplesap) | [Guide](../../docs/MAPLESAP.md) |
+| [Orchard Grafting Workshop](../../showcase/graftshop-v0.1.0-contact-sheet.png) | [Models](../../portable/graftshop) | [Guide](../../docs/GRAFTSHOP.md) |
+
+## Plants and gardens
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Trained Orchard Trees](../../showcase/fruitforms-v0.1.0-contact-sheet.png) | [Models](../../portable/fruitforms) | [Guide](../../docs/FRUITFORMS.md) |

@@ -1,0 +1,458 @@
+{
+  "fruitforms.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.42347,
+        0.0,
+        -0.40705
+      ],
+      [
+        1.48,
+        3.01568,
+        0.41686
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.184,
+          1.1,
+          0
+        ],
+        "size": [
+          0.54,
+          2.2,
+          0.43
+        ]
+      },
+      {
+        "center": [
+          1.184,
+          1.1,
+          0
+        ],
+        "size": [
+          0.54,
+          2.2,
+          0.43
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.565,
+          0
+        ],
+        "size": [
+          2.6,
+          0.53,
+          0.48
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fruit arch from Trained Orchard Trees",
+    "dimensions_m": [
+      2.90347,
+      3.01568,
+      0.82391
+    ],
+    "file": "portable/fruitforms/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fruit arch",
+    "pivot": "ground",
+    "preview": "previews/fruitforms/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eadc414e3bc5d425595f055bca95959da521d8fa538a14182c57dd773b8bad73",
+    "sockets_m": {},
+    "source": "source/fruitforms.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "orchard",
+      "passage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "orchard",
+      "rural"
+    ],
+    "triangles": 638,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fruitforms.bow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.09036,
+        0,
+        -1.03386
+      ],
+      [
+        1.34197,
+        2.61129,
+        1.37295
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.85,
+          0
+        ],
+        "size": [
+          0.34,
+          1.7,
+          0.34
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Laden apple from Trained Orchard Trees",
+    "dimensions_m": [
+      2.43233,
+      2.61129,
+      2.40681
+    ],
+    "file": "portable/fruitforms/bow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Laden apple",
+    "pivot": "ground",
+    "preview": "previews/fruitforms/bow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "165abc82654afa1d11348fd38e8c0725d2cb36bdb30a7a32e505a4193d22f147",
+    "sockets_m": {},
+    "source": "source/fruitforms.py#bow",
+    "style": "stylized-low-poly",
+    "subcategory": "bow",
+    "tags": [
+      "drooping",
+      "boughs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "orchard",
+      "rural"
+    ],
+    "triangles": 290,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fruitforms.fan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.15322,
+        0,
+        -0.33924
+      ],
+      [
+        1.196,
+        2.28044,
+        0.33924
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.96,
+          0
+        ],
+        "size": [
+          2.21,
+          1.92,
+          0.32
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fan trellis with plum from Trained Orchard Trees",
+    "dimensions_m": [
+      2.34922,
+      2.28044,
+      0.67848
+    ],
+    "file": "portable/fruitforms/fan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fan trellis with plum",
+    "pivot": "ground",
+    "preview": "previews/fruitforms/fan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ed2d9b23281553edabef536d6f627d1f4cc35c0ca323a636a84a51de1a152ed6",
+    "sockets_m": {},
+    "source": "source/fruitforms.py#fan",
+    "style": "stylized-low-poly",
+    "subcategory": "fan",
+    "tags": [
+      "radial",
+      "espalier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "orchard",
+      "rural"
+    ],
+    "triangles": 828,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fruitforms.pleach": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.18729,
+        0,
+        -0.48409
+      ],
+      [
+        1.2845,
+        2.64029,
+        0.48409
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.215,
+          0
+        ],
+        "size": [
+          1.72,
+          2.43,
+          0.37
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pleached apple pair from Trained Orchard Trees",
+    "dimensions_m": [
+      2.47179,
+      2.64029,
+      0.96818
+    ],
+    "file": "portable/fruitforms/pleach.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pleached apple pair",
+    "pivot": "ground",
+    "preview": "previews/fruitforms/pleach.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7aabdd3022b6272c9374fe856ac6044d0901ed41ec4237c8fb00752e56fce114",
+    "sockets_m": {},
+    "source": "source/fruitforms.py#pleach",
+    "style": "stylized-low-poly",
+    "subcategory": "pleach",
+    "tags": [
+      "raised",
+      "hedge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "orchard",
+      "rural"
+    ],
+    "triangles": 296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fruitforms.stake": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.37569,
+        0,
+        -0.29791
+      ],
+      [
+        0.403,
+        2.10752,
+        0.29791
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.835,
+          0
+        ],
+        "size": [
+          0.56,
+          1.67,
+          0.47
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Staked whip from Trained Orchard Trees",
+    "dimensions_m": [
+      0.77869,
+      2.10752,
+      0.59582
+    ],
+    "file": "portable/fruitforms/stake.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Staked whip",
+    "pivot": "ground",
+    "preview": "previews/fruitforms/stake.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7ca551511139f5923fb6f4f70756adb187bbbeedc9f228d0547e814fe99cb792",
+    "sockets_m": {},
+    "source": "source/fruitforms.py#stake",
+    "style": "stylized-low-poly",
+    "subcategory": "stake",
+    "tags": [
+      "wrapped",
+      "rootball"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "orchard",
+      "rural"
+    ],
+    "triangles": 254,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fruitforms.tier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1165,
+        0,
+        -0.33924
+      ],
+      [
+        1.1165,
+        2.158,
+        0.33924
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.045,
+          0
+        ],
+        "size": [
+          2.21,
+          2.09,
+          0.32
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tiered pear trellis from Trained Orchard Trees",
+    "dimensions_m": [
+      2.233,
+      2.158,
+      0.67848
+    ],
+    "file": "portable/fruitforms/tier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tiered pear trellis",
+    "pivot": "ground",
+    "preview": "previews/fruitforms/tier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f53dd5177944790b8975bf66eed1b85faf224b6709f6a55ddd6f5c68d45ab188",
+    "sockets_m": {},
+    "source": "source/fruitforms.py#tier",
+    "style": "stylized-low-poly",
+    "subcategory": "tier",
+    "tags": [
+      "horizontal",
+      "espalier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "orchard",
+      "rural"
+    ],
+    "triangles": 1328,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
