@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added hazel woodland, woven hurdles and coppice sprites with a swaying sapling.
+
 - Added a medieval chandler workshop, abbey candle chapel and candle maker sprites with an animated flame.
 - Connected the mushroom stem wall, three wagon plaques, ginkgo sprig and leaf drift, and the uncapping tool.
 

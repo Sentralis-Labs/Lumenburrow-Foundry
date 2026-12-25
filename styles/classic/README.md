@@ -362,6 +362,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Winter Pantry Equipment](../../showcase/loafkeep-v0.1.0-contact-sheet.png) | [Models](../../portable/loafkeep) | [Guide](../../docs/LOAFKEEP.md) |
 | [Winter Produce Storage](../../showcase/rootwick-v0.1.0-contact-sheet.png) | [Models](../../portable/rootwick) | [Guide](../../docs/ROOTWICK.md) |
 | [Winter Vegetable Beds](../../showcase/coldrow-v0.1.0-contact-sheet.png) | [Models](../../portable/coldrow) | [Guide](../../docs/COLDROW.md) |
+| [Woven Hurdle Fences](../../showcase/wattle-v0.1.0-contact-sheet.png) | [Models](../../portable/wattle) | [Guide](../../docs/WATTLE.md) |
 
 [Back to top](#classic)
 
@@ -458,6 +459,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Flowering Wisteria Trees](../../showcase/vinebell-v0.1.0-contact-sheet.png) | [Models](../../portable/vinebell) | [Guide](../../docs/VINEBELL.md) |
 | [Garden Topiary Sculptures](../../showcase/leafcourt-v0.1.0-contact-sheet.png) | [Models](../../portable/leafcourt) | [Guide](../../docs/LEAFCOURT.md) |
 | [Ginkgo Trees and Leaves](../../showcase/ginkgowalk-v0.1.0-contact-sheet.png) | [Models](../../portable/ginkgowalk) | [Guide](../../docs/GINKGOWALK.md) |
+| [Hazel Coppice and Understory](../../showcase/hazelwood-v0.1.0-contact-sheet.png) | [Models](../../portable/hazelwood) | [Guide](../../docs/HAZELWOOD.md) |
 | [Heathland Plants and Rocks](../../showcase/bellheath-v0.1.0-contact-sheet.png) | [Models](../../portable/bellheath) | [Guide](../../docs/BELLHEATH.md) |
 | [Mangrove Shoreline](../../showcase/brackroot-v0.1.0-contact-sheet.png) | [Models](../../portable/brackroot) | [Guide](../../docs/BRACKROOT.md) |
 | [Marsh Birdwatching Shelter](../../showcase/sedgehide-v0.1.0-contact-sheet.png) | [Models](../../portable/sedgehide) | [Guide](../../docs/SEDGEHIDE.md) |

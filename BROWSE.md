@@ -12,11 +12,11 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Caves and mining](#caves-and-mining) | [30](#caves-and-mining-3d) | [6](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [60](#crafts-and-workshops-3d) | [13](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [52](#fantasy-and-magic-3d) | [21](#fantasy-and-magic-2d) |
-| [Farms and food production](#farms-and-food-production) | [70](#farms-and-food-production-3d) | [19](#farms-and-food-production-2d) |
+| [Farms and food production](#farms-and-food-production) | [71](#farms-and-food-production-3d) | [19](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [34](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [35](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [23](#music-and-festivals-3d) | [4](#music-and-festivals-2d) |
-| [Plants and gardens](#plants-and-gardens) | [39](#plants-and-gardens-3d) | [8](#plants-and-gardens-2d) |
+| [Plants and gardens](#plants-and-gardens) | [40](#plants-and-gardens-3d) | [9](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [40](#public-services-and-utilities-3d) | [6](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [36](#roads-and-transportation-3d) | [7](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [34](#shops-and-hospitality-3d) | [7](#shops-and-hospitality-2d) |
@@ -548,6 +548,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Winter Pantry Equipment](showcase/loafkeep-v0.1.0-contact-sheet.png) | [Models](portable/loafkeep) | [Guide](docs/LOAFKEEP.md) |
 | [Winter Produce Storage](showcase/rootwick-v0.1.0-contact-sheet.png) | [Models](portable/rootwick) | [Guide](docs/ROOTWICK.md) |
 | [Winter Vegetable Beds](showcase/coldrow-v0.1.0-contact-sheet.png) | [Models](portable/coldrow) | [Guide](docs/COLDROW.md) |
+| [Woven Hurdle Fences](showcase/wattle-v0.1.0-contact-sheet.png) | [Models](portable/wattle) | [Guide](docs/WATTLE.md) |
 
 [Back to subjects](#browse-by-subject)
 
@@ -765,6 +766,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Flowering Wisteria Trees](showcase/vinebell-v0.1.0-contact-sheet.png) | [Models](portable/vinebell) | [Guide](docs/VINEBELL.md) |
 | [Garden Topiary Sculptures](showcase/leafcourt-v0.1.0-contact-sheet.png) | [Models](portable/leafcourt) | [Guide](docs/LEAFCOURT.md) |
 | [Ginkgo Trees and Leaves](showcase/ginkgowalk-v0.1.0-contact-sheet.png) | [Models](portable/ginkgowalk) | [Guide](docs/GINKGOWALK.md) |
+| [Hazel Coppice and Understory](showcase/hazelwood-v0.1.0-contact-sheet.png) | [Models](portable/hazelwood) | [Guide](docs/HAZELWOOD.md) |
 | [Heathland Plants and Rocks](showcase/bellheath-v0.1.0-contact-sheet.png) | [Models](portable/bellheath) | [Guide](docs/BELLHEATH.md) |
 | [Mangrove Shoreline](showcase/brackroot-v0.1.0-contact-sheet.png) | [Models](portable/brackroot) | [Guide](docs/BRACKROOT.md) |
 | [Marsh Birdwatching Shelter](showcase/sedgehide-v0.1.0-contact-sheet.png) | [Models](portable/sedgehide) | [Guide](docs/SEDGEHIDE.md) |
@@ -799,6 +801,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Bonsai Garden Sprites](showcase/pinetray-v0.1.0-contact-sheet.png) | [Sprites](portable/pinetray) | [Guide](docs/PINETRAY.md) |
 | [Butterfly Garden Sprites](showcase/petalflight-v0.1.0-contact-sheet.png) | [Sprites](portable/petalflight) | [Guide](docs/PETALFLIGHT.md) |
 | [Carnivorous Bog Sprites](showcase/mawfen-v0.1.0-contact-sheet.png) | [Sprites](portable/mawfen) | [Guide](docs/MAWFEN.md) |
+| [Coppice Craft Sprites](showcase/hurdles-v0.1.0-contact-sheet.png) | [Sprites](portable/hurdles) | [Guide](docs/HURDLES.md) |
 | [Formal Garden Hedge Tiles](showcase/mazeglen-v0.1.0-contact-sheet.png) | [Hedge maze tiles](portable/mazeglen) | [Guide](docs/MAZEGLEN.md) |
 | [Garden Prop Sprites](showcase/seedplot-v0.1.0-contact-sheet.png) | [Garden sprites](portable/seedplot) | [Guide](docs/SEEDPLOT.md) |
 | [Rain Garden Sprites](showcase/rainpocket-v0.1.0-contact-sheet.png) | [Sprites](portable/rainpocket) | [Guide](docs/RAINPOCKET.md) |

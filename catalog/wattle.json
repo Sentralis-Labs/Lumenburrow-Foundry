@@ -1,0 +1,469 @@
+{
+  "wattle.brake": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.906,
+        0.0,
+        -0.329
+      ],
+      [
+        0.906,
+        1.421,
+        0.329
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.636,
+          0
+        ],
+        "size": [
+          1.793,
+          1.272,
+          0.431
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Weaving brake from Woven Hurdle Fences",
+    "dimensions_m": [
+      1.812,
+      1.421,
+      0.658
+    ],
+    "file": "portable/wattle/brake.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Weaving brake",
+    "pivot": "ground",
+    "preview": "previews/wattle/brake.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "be1b600239a386e9a93fc9fa931e86a34f452869678f5517cd595b9399a12249",
+    "sockets_m": {},
+    "source": "source/wattle.py#brake",
+    "style": "stylized-low-poly",
+    "subcategory": "brake",
+    "tags": [
+      "work",
+      "stand"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "woodland",
+      "hazel",
+      "rural"
+    ],
+    "triangles": 412,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wattle.corner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0,
+        -1.933
+      ],
+      [
+        1.021,
+        1.103,
+        0.088
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.512,
+          0
+        ],
+        "size": [
+          2,
+          1.024,
+          0.171
+        ]
+      },
+      {
+        "center": [
+          0.933,
+          0.512,
+          -0.933
+        ],
+        "size": [
+          0.171,
+          1.024,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Corner return from Woven Hurdle Fences",
+    "dimensions_m": [
+      2.021,
+      1.103,
+      2.021
+    ],
+    "file": "portable/wattle/corner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Corner return",
+    "pivot": "ground",
+    "preview": "previews/wattle/corner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7c38ffe5ad7e4c72d5b136d5a010bfb06284a5ae02d852128685baf62b97f4e4",
+    "sockets_m": {},
+    "source": "source/wattle.py#corner",
+    "style": "stylized-low-poly",
+    "subcategory": "corner",
+    "tags": [
+      "right",
+      "angle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "woodland",
+      "hazel",
+      "rural"
+    ],
+    "triangles": 1296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wattle.crop": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0,
+        -0.137
+      ],
+      [
+        1.0,
+        0.755,
+        0.088
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.317,
+          0
+        ],
+        "size": [
+          2,
+          0.634,
+          0.174
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crop guard from Woven Hurdle Fences",
+    "dimensions_m": [
+      2.0,
+      0.755,
+      0.225
+    ],
+    "file": "portable/wattle/crop.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crop guard",
+    "pivot": "ground",
+    "preview": "previews/wattle/crop.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "25e32f7aed82e22f855db2b71a21d2f84ed427a2ef8cdc9bbb3953e21cb50b23",
+    "sockets_m": {},
+    "source": "source/wattle.py#crop",
+    "style": "stylized-low-poly",
+    "subcategory": "crop",
+    "tags": [
+      "short",
+      "weave"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "woodland",
+      "hazel",
+      "rural"
+    ],
+    "triangles": 544,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wattle.fence": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0,
+        -0.088
+      ],
+      [
+        1.0,
+        1.335,
+        0.088
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6205,
+          0
+        ],
+        "size": [
+          2,
+          1.241,
+          0.167
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Field hurdle from Woven Hurdle Fences",
+    "dimensions_m": [
+      2.0,
+      1.335,
+      0.176
+    ],
+    "file": "portable/wattle/fence.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Field hurdle",
+    "pivot": "ground",
+    "preview": "previews/wattle/fence.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f3f81940b89914d781b8c6e62bb1f2db0453aec564a2e1be3d7120238b3b66c5",
+    "sockets_m": {},
+    "source": "source/wattle.py#fence",
+    "style": "stylized-low-poly",
+    "subcategory": "fence",
+    "tags": [
+      "high",
+      "weave"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "woodland",
+      "hazel",
+      "rural"
+    ],
+    "triangles": 808,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wattle.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.0785
+      ],
+      [
+        1.0,
+        1.637,
+        0.1465
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.75,
+          0
+        ],
+        "size": [
+          2,
+          1.5,
+          0.173
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wicket gate from Woven Hurdle Fences",
+    "dimensions_m": [
+      2.0,
+      1.637,
+      0.225
+    ],
+    "file": "portable/wattle/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wicket gate",
+    "pivot": "ground",
+    "preview": "previews/wattle/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7abdab85b47c07be43c53b655549535044438e51d6c3cd4cd92079a848b0d68f",
+    "sockets_m": {},
+    "source": "source/wattle.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "closed",
+      "gate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "woodland",
+      "hazel",
+      "rural"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wattle.stile": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0,
+        -0.531
+      ],
+      [
+        1.0,
+        1.728,
+        0.531
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.451,
+          0
+        ],
+        "size": [
+          2,
+          0.902,
+          0.178
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.203,
+          -0.385
+        ],
+        "size": [
+          1.015,
+          0.406,
+          0.292
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.203,
+          0.385
+        ],
+        "size": [
+          1.015,
+          0.406,
+          0.292
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stepped stile from Woven Hurdle Fences",
+    "dimensions_m": [
+      2.0,
+      1.728,
+      1.062
+    ],
+    "file": "portable/wattle/stile.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stepped stile",
+    "pivot": "ground",
+    "preview": "previews/wattle/stile.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e8151b22453d016e26910d4770ef8523a30de0767024bf975e251e8e34e36ece",
+    "sockets_m": {},
+    "source": "source/wattle.py#stile",
+    "style": "stylized-low-poly",
+    "subcategory": "stile",
+    "tags": [
+      "footboards"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "woodland",
+      "hazel",
+      "rural"
+    ],
+    "triangles": 816,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
