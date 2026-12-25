@@ -1,0 +1,756 @@
+{
+  "mintmark.coffer": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art coffer",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mintmark/coffer.png",
+    "license": "CC0-1.0",
+    "name": "Coffer",
+    "preview": "portable/mintmark/coffer.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f6b6b3663516fb20b8ce72909b02f5de40b780aee75dd29dcd15e31f8bd43792",
+    "source": "source/mintmark.py",
+    "style": "pixel-art",
+    "subcategory": "coffer",
+    "tags": [
+      "medieval",
+      "mint",
+      "trade",
+      "coffer"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "medieval",
+      "craft"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "mintmark.guard": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art guard",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mintmark/guard.png",
+    "license": "CC0-1.0",
+    "name": "Guard",
+    "preview": "portable/mintmark/guard.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "14ec2a837c23e0a111c980cb6a0a7478cae990ad46ce5d99f2d04c04fb9bfdb1",
+    "source": "source/mintmark.py",
+    "style": "pixel-art",
+    "subcategory": "guard",
+    "tags": [
+      "medieval",
+      "mint",
+      "trade",
+      "guard"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "medieval",
+      "craft"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "mintmark.hammer": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "strike": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/mintmark/stamp.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art hammer",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mintmark/hammer.png",
+    "license": "CC0-1.0",
+    "name": "Hammer",
+    "preview": "portable/mintmark/hammer.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "46318ea6d2162127aeaf9d0e77a340e897e2868ff9326d3a83e8640e20ed2992",
+    "source": "source/mintmark.py",
+    "style": "pixel-art",
+    "subcategory": "hammer",
+    "tags": [
+      "medieval",
+      "mint",
+      "trade",
+      "hammer"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "medieval",
+      "craft"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "mintmark.ingot": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art ingot",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mintmark/ingot.png",
+    "license": "CC0-1.0",
+    "name": "Ingot",
+    "preview": "portable/mintmark/ingot.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1f23d9cfccd66c7d8c08390880c1f7ac1f7e2bd2f120da2addcfdc27a5e6fb10",
+    "source": "source/mintmark.py",
+    "style": "pixel-art",
+    "subcategory": "ingot",
+    "tags": [
+      "medieval",
+      "mint",
+      "trade",
+      "ingot"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "medieval",
+      "craft"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "mintmark.ledger": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art ledger",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mintmark/ledger.png",
+    "license": "CC0-1.0",
+    "name": "Ledger",
+    "preview": "portable/mintmark/ledger.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "70b69b24c0f0f82abee2b9b27e364206f4a2c76dfdf2748bcdd07d84bb0cb313",
+    "source": "source/mintmark.py",
+    "style": "pixel-art",
+    "subcategory": "ledger",
+    "tags": [
+      "medieval",
+      "mint",
+      "trade",
+      "ledger"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "medieval",
+      "craft"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "mintmark.lock": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art lock",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mintmark/lock.png",
+    "license": "CC0-1.0",
+    "name": "Lock",
+    "preview": "portable/mintmark/lock.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9c6f3a187e8bbae3ebb6d05670520fe64015091bdae0d3616b4583edb09bbb21",
+    "source": "source/mintmark.py",
+    "style": "pixel-art",
+    "subcategory": "lock",
+    "tags": [
+      "medieval",
+      "mint",
+      "trade",
+      "lock"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "medieval",
+      "craft"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "mintmark.purse": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art purse",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mintmark/purse.png",
+    "license": "CC0-1.0",
+    "name": "Purse",
+    "preview": "portable/mintmark/purse.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "07b563255f1dca47467077db7231598489cc069aed7999ad2eb62815e4a1a1ce",
+    "source": "source/mintmark.py",
+    "style": "pixel-art",
+    "subcategory": "purse",
+    "tags": [
+      "medieval",
+      "mint",
+      "trade",
+      "purse"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "medieval",
+      "craft"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "mintmark.scale": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art scale",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mintmark/scale.png",
+    "license": "CC0-1.0",
+    "name": "Scale",
+    "preview": "portable/mintmark/scale.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "2c28fe8b485bee60e294b3a4136832d85303d683a92f17b0cf930e558d7705e9",
+    "source": "source/mintmark.py",
+    "style": "pixel-art",
+    "subcategory": "scale",
+    "tags": [
+      "medieval",
+      "mint",
+      "trade",
+      "scale"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "medieval",
+      "craft"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "mintmark.seal": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art seal",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mintmark/seal.png",
+    "license": "CC0-1.0",
+    "name": "Seal",
+    "preview": "portable/mintmark/seal.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "8ca168e61bd8d3d60e4d2072d6ab301ccbcb7d57950f64a411a8c0624021117b",
+    "source": "source/mintmark.py",
+    "style": "pixel-art",
+    "subcategory": "seal",
+    "tags": [
+      "medieval",
+      "mint",
+      "trade",
+      "seal"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "medieval",
+      "craft"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "mintmark.stack": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art stack",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mintmark/stack.png",
+    "license": "CC0-1.0",
+    "name": "Stack",
+    "preview": "portable/mintmark/stack.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "8f02d569fb03b5b555af98a3521bc072fae453e3a7314495e0b233c13c944749",
+    "source": "source/mintmark.py",
+    "style": "pixel-art",
+    "subcategory": "stack",
+    "tags": [
+      "medieval",
+      "mint",
+      "trade",
+      "stack"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "medieval",
+      "craft"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "mintmark.stamps": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art stamps",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mintmark/stamps.png",
+    "license": "CC0-1.0",
+    "name": "Stamps",
+    "preview": "portable/mintmark/stamps.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b408bb91e5b3d83bca323f0d11200604829581010e0974180f2a3a58a0641b94",
+    "source": "source/mintmark.py",
+    "style": "pixel-art",
+    "subcategory": "stamps",
+    "tags": [
+      "medieval",
+      "mint",
+      "trade",
+      "stamps"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "medieval",
+      "craft"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "mintmark.tally": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tally",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mintmark/tally.png",
+    "license": "CC0-1.0",
+    "name": "Tally",
+    "preview": "portable/mintmark/tally.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "5f4533215cc6ff2a2388859b6e00051ab6bf44ee5951f356b600932b77090394",
+    "source": "source/mintmark.py",
+    "style": "pixel-art",
+    "subcategory": "tally",
+    "tags": [
+      "medieval",
+      "mint",
+      "trade",
+      "tally"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "medieval",
+      "craft"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "mintmark.till": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art till",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mintmark/till.png",
+    "license": "CC0-1.0",
+    "name": "Till",
+    "preview": "portable/mintmark/till.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9383a2048f45e5f16277447fac9b31f2b75f96657adfabf960d4f17380ba414c",
+    "source": "source/mintmark.py",
+    "style": "pixel-art",
+    "subcategory": "till",
+    "tags": [
+      "medieval",
+      "mint",
+      "trade",
+      "till"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "medieval",
+      "craft"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "mintmark.token": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art token",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mintmark/token.png",
+    "license": "CC0-1.0",
+    "name": "Token",
+    "preview": "portable/mintmark/token.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1e4c66b2dd87a823827b51d9719f32075a9feb8e33b716861b27685e0147c2f6",
+    "source": "source/mintmark.py",
+    "style": "pixel-art",
+    "subcategory": "token",
+    "tags": [
+      "medieval",
+      "mint",
+      "trade",
+      "token"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "medieval",
+      "craft"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "mintmark.tongs": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tongs",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mintmark/tongs.png",
+    "license": "CC0-1.0",
+    "name": "Tongs",
+    "preview": "portable/mintmark/tongs.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "082229e6dfff14e0558768fe4b5c419893563a824b8eb5370060b256ce83a6f7",
+    "source": "source/mintmark.py",
+    "style": "pixel-art",
+    "subcategory": "tongs",
+    "tags": [
+      "medieval",
+      "mint",
+      "trade",
+      "tongs"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "medieval",
+      "craft"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "mintmark.weigh": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art weigh",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mintmark/weigh.png",
+    "license": "CC0-1.0",
+    "name": "Weigh",
+    "preview": "portable/mintmark/weigh.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "118ba22736a36ed4f9f8f36198ec37144e68ead35d2e94511fdfb1c623172950",
+    "source": "source/mintmark.py",
+    "style": "pixel-art",
+    "subcategory": "weigh",
+    "tags": [
+      "medieval",
+      "mint",
+      "trade",
+      "weigh"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "medieval",
+      "craft"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

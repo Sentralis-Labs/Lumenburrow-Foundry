@@ -74,6 +74,10 @@ pupdash
 trialtent
 sapgrove
 boilhouse
+cherryslope
+beanwheel
+crownstone
+diescale
 dunemouth
 coalcoil
 resinrow
@@ -343,6 +347,8 @@ wardkey
 tickshop
 wagloop
 sapsong
+roastday
+mintmark
 saltspur
 scentstall
 skyplume
@@ -481,6 +487,8 @@ COLLECTIONS = {
     "tickshop": ("tickshop.json", "0.1.0"),
     "wagloop": ("wagloop.json", "0.1.0"),
     "sapsong": ("sapsong.json", "0.1.0"),
+    "roastday": ("roastday.json", "0.1.0"),
+    "mintmark": ("mintmark.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -546,6 +554,10 @@ COLLECTIONS = {
     "trialtent": ("trialtent.json", "0.1.0"),
     "sapgrove": ("sapgrove.json", "0.1.0"),
     "boilhouse": ("boilhouse.json", "0.1.0"),
+    "cherryslope": ("cherryslope.json", "0.1.0"),
+    "beanwheel": ("beanwheel.json", "0.1.0"),
+    "crownstone": ("crownstone.json", "0.1.0"),
+    "diescale": ("diescale.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -1954,6 +1966,14 @@ def audit(base):
         path = f"portable/sapsong/{filename}.png"
         png(path, (width,32))
         claim(files, path, "sapsong " + filename)
+    for filename,width in (("atlas",512),("turn",256)):
+        path = f"portable/roastday/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "roastday " + filename)
+    for filename,width in (("atlas",512),("stamp",256)):
+        path = f"portable/mintmark/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "mintmark " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

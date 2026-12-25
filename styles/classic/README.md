@@ -70,6 +70,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Library Shelves and Furniture](../../showcase/bookhaven-v0.1.0-contact-sheet.png) | [Models](../../portable/bookhaven) | [Guide](../../docs/BOOKHAVEN.md) |
 | [Marsh Hut and Walkways](../../showcase/reedbend-v0.1.0-contact-sheet.png) | [Models](../../portable/reedbend) | [Guide](../../docs/REEDBEND.md) |
 | [Medieval Attic Structure](../../showcase/beambay-v0.1.0-contact-sheet.png) | [Models](../../portable/beambay) | [Guide](../../docs/BEAMBAY.md) |
+| [Medieval Royal Mint Hall](../../showcase/crownstone-v0.1.0-contact-sheet.png) | [Models](../../portable/crownstone) | [Guide](../../docs/CROWNSTONE.md) |
 | [Medieval Steam Bathhouse](../../showcase/mintwell-v0.1.0-contact-sheet.png) | [Models](../../portable/mintwell) | [Guide](../../docs/MINTWELL.md) |
 | [Medieval Townhouse Loft](../../showcase/beamcroft-v0.1.0-contact-sheet.png) | [Models](../../portable/beamcroft) | [Guide](../../docs/BEAMCROFT.md) |
 | [Medieval Washhouse and Soap Equipment](../../showcase/brooklinen-v0.1.0-contact-sheet.png) | [Models](../../portable/brooklinen) | [Guide](../../docs/BROOKLINEN.md) |
@@ -187,6 +188,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Cartography Studio](../../showcase/meridian-v0.1.0-contact-sheet.png) | [Models](../../portable/meridian) | [Guide](../../docs/MERIDIAN.md) |
 | [Charcoal Making Tools](../../showcase/embercopse-v0.1.0-contact-sheet.png) | [Models](../../portable/embercopse) | [Guide](../../docs/EMBERCOPSE.md) |
 | [Clothing Alterations Studio](../../showcase/pinlane-v0.1.0-contact-sheet.png) | [Models](../../portable/pinlane) | [Guide](../../docs/PINLANE.md) |
+| [Coin Striking and Assay Equipment](../../showcase/diescale-v0.1.0-contact-sheet.png) | [Models](../../portable/diescale) | [Guide](../../docs/DIESCALE.md) |
 | [Felt Hat Workshop](../../showcase/quillcap-v0.1.0-contact-sheet.png) | [Models](../../portable/quillcap) | [Guide](../../docs/QUILLCAP.md) |
 | [Gem Cutting Workshop](../../showcase/cutglow-v0.1.0-contact-sheet.png) | [Models](../../portable/cutglow) | [Guide](../../docs/CUTGLOW.md) |
 | [Glassblower Workshop and Displays](../../showcase/fluxhill-v0.1.0-contact-sheet.png) | [Models](../../portable/fluxhill) | [Guide](../../docs/FLUXHILL.md) |
@@ -312,6 +314,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Citrus Orchard](../../showcase/goldrind-v0.1.0-contact-sheet.png) | [Models](../../portable/goldrind) | [Guide](../../docs/GOLDRIND.md) |
 | [Coastal Orchard Irrigation](../../showcase/brinepear-v0.1.0-contact-sheet.png) | [Models](../../portable/brinepear) | [Guide](../../docs/BRINEPEAR.md) |
 | [Coastal Salt Ponds](../../showcase/brinefold-v0.1.0-contact-sheet.png) | [Models](../../portable/brinefold) | [Guide](../../docs/BRINEFOLD.md) |
+| [Coffee Processing and Roasting](../../showcase/beanwheel-v0.1.0-contact-sheet.png) | [Models](../../portable/beanwheel) | [Guide](../../docs/BEANWHEEL.md) |
 | [Cranberry Harvest Beds](../../showcase/rubyfen-v0.1.0-contact-sheet.png) | [Models](../../portable/rubyfen) | [Guide](../../docs/RUBYFEN.md) |
 | [Cranberry Packing Shed](../../showcase/crimsoncrate-v0.1.0-contact-sheet.png) | [Models](../../portable/crimsoncrate) | [Guide](../../docs/CRIMSONCRATE.md) |
 | [Dairy Shed Furniture](../../showcase/butterfold-v0.1.0-contact-sheet.png) | [Models](../../portable/butterfold) | [Guide](../../docs/BUTTERFOLD.md) |
@@ -328,6 +331,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Grain Mill and Sails](../../showcase/oatwatch-v0.1.0-contact-sheet.png) | [Models](../../portable/oatwatch) | [Guide](../../docs/OATWATCH.md) |
 | [Grain Storage Equipment](../../showcase/chafford-v0.1.0-contact-sheet.png) | [Models](../../portable/chafford) | [Guide](../../docs/CHAFFORD.md) |
 | [Grain Threshing Yard](../../showcase/oatsway-v0.1.0-contact-sheet.png) | [Models](../../portable/oatsway) | [Guide](../../docs/OATSWAY.md) |
+| [Highland Coffee Garden](../../showcase/cherryslope-v0.1.0-contact-sheet.png) | [Models](../../portable/cherryslope) | [Guide](../../docs/CHERRYSLOPE.md) |
 | [Honey Harvest Equipment](../../showcase/goldskein-v0.1.0-contact-sheet.png) | [Models](../../portable/goldskein) | [Guide](../../docs/GOLDSKEIN.md) |
 | [Hop Drying Barn](../../showcase/hopgarth-v0.1.0-contact-sheet.png) | [Models](../../portable/hopgarth) | [Guide](../../docs/HOPGARTH.md) |
 | [Hop Farm and Drying Kiln](../../showcase/binehill-v0.1.0-contact-sheet.png) | [Models](../../portable/binehill) | [Guide](../../docs/BINEHILL.md) |

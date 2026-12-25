@@ -10,7 +10,7 @@ sides=(-1,1)
 
 def wheel(x,r):
     def point(j,d,y):
-        a=j*tau/16
+        a=(j%16)*tau/16
         return x+(r-d)*cos(a),y,r+(r-d)*sin(a)
     profile=[(0,-.022),(0,.022),(.044,.022),(.044,-.022)]
     for j in range(16):
