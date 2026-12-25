@@ -1,0 +1,434 @@
+{
+  "windcrew.burner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.625,
+        0.0,
+        -0.5
+      ],
+      [
+        0.625,
+        1.875,
+        0.5
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.865,
+          0
+        ],
+        "size": [
+          1.25,
+          1.73,
+          0.98
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Burner test rig from Voxel Flight Preparation Equipment",
+    "dimensions_m": [
+      1.25,
+      1.875,
+      1.0
+    ],
+    "file": "portable/windcrew/burner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Burner test rig",
+    "pivot": "ground",
+    "preview": "previews/windcrew/burner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e3669be4ac347fc96db89f5a6e3a24b64bf77cba9e5142194c8b760ad68ba1e8",
+    "sockets_m": {},
+    "source": "source/windcrew.py#burner",
+    "style": "stylized-low-poly",
+    "subcategory": "burner",
+    "tags": [
+      "heat",
+      "coils"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "flight",
+      "balloon"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windcrew.cart": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.875
+      ],
+      [
+        1.875,
+        1.25,
+        0.875
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.455,
+          0
+        ],
+        "size": [
+          2,
+          0.91,
+          1.63
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ballast trolley from Voxel Flight Preparation Equipment",
+    "dimensions_m": [
+      2.875,
+      1.25,
+      1.75
+    ],
+    "file": "portable/windcrew/cart.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ballast trolley",
+    "pivot": "ground",
+    "preview": "previews/windcrew/cart.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1273302ed8822cd67e81d588760e621c3931a24f6e3d342888d9bb7ce6e601ce",
+    "sockets_m": {},
+    "source": "source/windcrew.py#cart",
+    "style": "stylized-low-poly",
+    "subcategory": "cart",
+    "tags": [
+      "sand",
+      "bags"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "flight",
+      "balloon"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windcrew.chart": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.5
+      ],
+      [
+        1.0,
+        2.125,
+        0.75
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0315,
+          0
+        ],
+        "size": [
+          1.875,
+          2.063,
+          0.96
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flight chart from Voxel Flight Preparation Equipment",
+    "dimensions_m": [
+      2.0,
+      2.125,
+      1.25
+    ],
+    "file": "portable/windcrew/chart.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flight chart",
+    "pivot": "ground",
+    "preview": "previews/windcrew/chart.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "008359602cda521ccc2747f992ae3f7bd8db7969f39107997025c24fd11c32b3",
+    "sockets_m": {},
+    "source": "source/windcrew.py#chart",
+    "style": "stylized-low-poly",
+    "subcategory": "chart",
+    "tags": [
+      "route",
+      "line"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "flight",
+      "balloon"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windcrew.cups": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.125,
+        0.0,
+        -1.125
+      ],
+      [
+        1.125,
+        2.625,
+        1.125
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1875,
+          0
+        ],
+        "size": [
+          0.865,
+          2.375,
+          0.865
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cup anemometer from Voxel Flight Preparation Equipment",
+    "dimensions_m": [
+      2.25,
+      2.625,
+      2.25
+    ],
+    "file": "portable/windcrew/cups.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cup anemometer",
+    "pivot": "ground",
+    "preview": "previews/windcrew/cups.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b95732c4501c087f89b0ad58f56b0a90f2e47d913f8ac109d5a7f24a57c02ede",
+    "sockets_m": {},
+    "source": "source/windcrew.py#cups",
+    "style": "stylized-low-poly",
+    "subcategory": "cups",
+    "tags": [
+      "wind",
+      "arms"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "flight",
+      "balloon"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windcrew.reel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.5
+      ],
+      [
+        1.375,
+        1.25,
+        0.5
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.615,
+          0
+        ],
+        "size": [
+          1.5,
+          1.23,
+          0.98
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tether winch from Voxel Flight Preparation Equipment",
+    "dimensions_m": [
+      2.125,
+      1.25,
+      1.0
+    ],
+    "file": "portable/windcrew/reel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tether winch",
+    "pivot": "ground",
+    "preview": "previews/windcrew/reel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "000d5b27c48e90b82e3fb3ad0449014581cdb072771f125f9b45979d019865a5",
+    "sockets_m": {},
+    "source": "source/windcrew.py#reel",
+    "style": "stylized-low-poly",
+    "subcategory": "reel",
+    "tags": [
+      "hand",
+      "crank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "flight",
+      "balloon"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windcrew.tank": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.375
+      ],
+      [
+        0.75,
+        2.25,
+        0.375
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.76,
+          0
+        ],
+        "size": [
+          1.5,
+          1.52,
+          0.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin gas bottles from Voxel Flight Preparation Equipment",
+    "dimensions_m": [
+      1.5,
+      2.25,
+      0.75
+    ],
+    "file": "portable/windcrew/tank.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin gas bottles",
+    "pivot": "ground",
+    "preview": "previews/windcrew/tank.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dd629fd980a824d7ba19ec7624312e268da990613f7d8f56bd61f257becde3f8",
+    "sockets_m": {},
+    "source": "source/windcrew.py#tank",
+    "style": "stylized-low-poly",
+    "subcategory": "tank",
+    "tags": [
+      "valve",
+      "rail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "flight",
+      "balloon"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -104,6 +104,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Balcony Garden Sprites](showcase/potglen-v0.1.0-contact-sheet.png) · [Sprites](portable/potglen) · [Godot render](previews/potglen/potglen-v0.1.0-showcase.png) · [Setup](docs/POTGLEN.md)
 
+[Balloon Flight Sprites](showcase/flarerise-v0.1.0-contact-sheet.png) · [Sprites](portable/flarerise) · [Godot render](previews/flarerise/flarerise-v0.1.0-showcase.png) · [Setup](docs/FLARERISE.md)
+
 [Bamboo Craft Workshop](showcase/braidvale-v0.1.0-contact-sheet.png) · [Models](portable/braidvale) · [Demo](previews/braidvale/braidvale-v0.1.0-preview.png) · [Guide](docs/BRAIDVALE.md)
 
 [Bamboo Forest Gateway](showcase/cloudculm-v0.1.0-contact-sheet.png) · [Models](portable/cloudculm) · [Demo](previews/cloudculm/cloudculm-v0.1.0-preview.png) · [Guide](docs/CLOUDCULM.md)
@@ -1608,9 +1610,13 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Volcanic Plants and Fungi](showcase/scoriawake-v0.1.0-contact-sheet.png) · [Models](portable/scoriawake) · [Demo](previews/scoriawake/scoriawake-v0.1.0-preview.png) · [Guide](docs/SCORIAWAKE.md)
 
+[Voxel Balloon Landing Field](showcase/skyrally-v0.1.0-contact-sheet.png) · [Models](portable/skyrally) · [Demo](previews/skyrally/skyrally-v0.1.0-preview.png) · [Guide](docs/SKYRALLY.md)
+
 [Voxel Crypt Reliquary](showcase/burial-v0.1.0-contact-sheet.png) · [Models](portable/burial) · [Demo](previews/burial/burial-v0.1.0-preview.png) · [Guide](docs/BURIAL.md)
 
 [Voxel Crypt Turntable](showcase/crossrotor-v0.1.0-contact-sheet.png) · [Models](portable/crossrotor) · [Demo](previews/crossrotor/crossrotor-v0.1.0-preview.png) · [Guide](docs/CROSSROTOR.md)
+
+[Voxel Flight Preparation Equipment](showcase/windcrew-v0.1.0-contact-sheet.png) · [Models](portable/windcrew) · [Demo](previews/windcrew/windcrew-v0.1.0-preview.png) · [Guide](docs/WINDCREW.md)
 
 [Voxel Forge Equipment](showcase/embergrid-v0.1.0-contact-sheet.png) · [Models](portable/embergrid) · [Demo](previews/embergrid/embergrid-v0.1.0-preview.png) · [Guide](docs/EMBERGRID.md)
 

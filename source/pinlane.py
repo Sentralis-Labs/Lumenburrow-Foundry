@@ -77,6 +77,9 @@ def pattern():
 
 def mirror():
     for i in [-1,0,1]:
+        if i:
+            for z in (.43,1.763):
+                rod((.342*i,0,z),(.359*i,.101,z),.042,20,6)
         a=-i*.593
         x,y=.629*i,-.102*abs(i)
         def panel(w,d,z,h,c):

@@ -373,3 +373,6 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Medieval Royal Mint Hall | source/crownstone.py, source/mesh.py | Original AI-assisted modular stone hall, grille, passage and vault front. No external art. |
 | Coin Striking and Assay Equipment | source/diescale.py, source/mesh.py | Original AI-assisted strike station, dies, balance and counting equipment. No external art. |
 | Royal Mint Sprites | source/mintmark.py | Original AI-assisted minting pixel art. The striking loop extends the hammer and the atlas combines individual sprites. |
+| Voxel Balloon Landing Field | source/skyrally.py, source/mesh.py | Original AI-assisted balloon, arrival target, boarding stairs and ground signals. No external art. |
+| Voxel Flight Preparation Equipment | source/windcrew.py, source/mesh.py | Original AI-assisted ground crew trolley, instrument and rigging equipment. No external art. |
+| Balloon Flight Sprites | source/flarerise.py | Original AI-assisted balloon flight pixel art. The flame loop extends the burner and the atlas combines individual sprites. |

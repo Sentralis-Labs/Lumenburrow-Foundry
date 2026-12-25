@@ -1,0 +1,421 @@
+{
+  "skyrally.balloon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.75,
+        0.0,
+        -1.75
+      ],
+      [
+        1.75,
+        6.0,
+        1.75
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0,
+          0
+        ],
+        "size": [
+          1.38,
+          2,
+          1.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sunrise balloon from Voxel Balloon Landing Field",
+    "dimensions_m": [
+      3.5,
+      6.0,
+      3.5
+    ],
+    "file": "portable/skyrally/balloon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sunrise balloon",
+    "pivot": "ground",
+    "preview": "previews/skyrally/balloon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d9e08b75b41aeb806e400339db7d582545208a72429100397e24750ad14eb129",
+    "sockets_m": {},
+    "source": "source/skyrally.py#balloon",
+    "style": "stylized-low-poly",
+    "subcategory": "balloon",
+    "tags": [
+      "striped",
+      "envelope"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "flight",
+      "balloon"
+    ],
+    "triangles": 696,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skyrally.cleat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.875,
+        0.0,
+        -0.5
+      ],
+      [
+        0.875,
+        1.125,
+        0.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5,
+          0
+        ],
+        "size": [
+          1.5,
+          1,
+          1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mooring cleat from Voxel Balloon Landing Field",
+    "dimensions_m": [
+      1.75,
+      1.125,
+      1.0
+    ],
+    "file": "portable/skyrally/cleat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mooring cleat",
+    "pivot": "ground",
+    "preview": "previews/skyrally/cleat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3c2ab66fa19cc9797e0d3a435b9717a2fa495b6ea8992a5e3421b5132aed5d2b",
+    "sockets_m": {},
+    "source": "source/skyrally.py#cleat",
+    "style": "stylized-low-poly",
+    "subcategory": "cleat",
+    "tags": [
+      "cable",
+      "wraps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "flight",
+      "balloon"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skyrally.pad": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.25,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Landing target from Voxel Balloon Landing Field",
+    "dimensions_m": [
+      3.0,
+      0.25,
+      3.0
+    ],
+    "file": "portable/skyrally/pad.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Landing target",
+    "pivot": "ground",
+    "preview": "previews/skyrally/pad.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8c47de0c7c22e8220966bbd316647bf93a5d1a21c9a7e4f841f9631a66b39887",
+    "sockets_m": {},
+    "source": "source/skyrally.py#pad",
+    "style": "stylized-low-poly",
+    "subcategory": "pad",
+    "tags": [
+      "touchdown",
+      "cross"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "flight",
+      "balloon"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skyrally.signal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5,
+        0.0,
+        -0.5
+      ],
+      [
+        0.5,
+        3.0,
+        0.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          1,
+          3,
+          1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Field beacon from Voxel Balloon Landing Field",
+    "dimensions_m": [
+      1.0,
+      3.0,
+      1.0
+    ],
+    "file": "portable/skyrally/signal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Field beacon",
+    "pivot": "ground",
+    "preview": "previews/skyrally/signal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1f79f8202f4be69f5992a23a310a938c3ec40ba1cc2c00a6aa659cefc44ee490",
+    "sockets_m": {},
+    "source": "source/skyrally.py#signal",
+    "style": "stylized-low-poly",
+    "subcategory": "signal",
+    "tags": [
+      "amber",
+      "lamp"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "flight",
+      "balloon"
+    ],
+    "triangles": 96,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skyrally.steps": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -1.0
+      ],
+      [
+        0.75,
+        2.125,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5,
+          0
+        ],
+        "size": [
+          1.5,
+          1,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Boarding steps from Voxel Balloon Landing Field",
+    "dimensions_m": [
+      1.5,
+      2.125,
+      2.0
+    ],
+    "file": "portable/skyrally/steps.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Boarding steps",
+    "pivot": "ground",
+    "preview": "previews/skyrally/steps.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1122f68f123771c4de9abe47bafe7db0aadf4afc9cc68b4f97d56c9ca6739f7f",
+    "sockets_m": {},
+    "source": "source/skyrally.py#steps",
+    "style": "stylized-low-poly",
+    "subcategory": "steps",
+    "tags": [
+      "twin",
+      "rails"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "flight",
+      "balloon"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skyrally.vane": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5,
+        0.0,
+        -0.5
+      ],
+      [
+        2.125,
+        3.75,
+        0.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          0.875,
+          3,
+          0.875
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wind sock from Voxel Balloon Landing Field",
+    "dimensions_m": [
+      2.625,
+      3.75,
+      1.0
+    ],
+    "file": "portable/skyrally/vane.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wind sock",
+    "pivot": "ground",
+    "preview": "previews/skyrally/vane.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "04b2cd0625605691a9d12d9e215e57693beeb4e48f129a559beff85e52f5d7a1",
+    "sockets_m": {},
+    "source": "source/skyrally.py#vane",
+    "style": "stylized-low-poly",
+    "subcategory": "vane",
+    "tags": [
+      "striped",
+      "cone"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "flight",
+      "balloon"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

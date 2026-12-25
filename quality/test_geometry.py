@@ -138,3 +138,114 @@ class Geometry(TestCase):
                 issues = contact_report(name,parts)["advisory"]
                 self.assertTrue(any(v["issue"]=="unsupported" for v in issues))
                 self.assertEqual(sum(v["issue"]=="detached" for v in issues),2)
+
+
+# These are single physical assemblies. Keep separate freestanding props out.
+REPAIRED_CONTACTS = """
+alderpad.squirrel
+beambay.chimney
+bunlane.stile
+canterpost.block
+chalkwick.mapstand
+chimehall.stalls
+coalrest.bunk
+fleecebay.trolley
+millbank.coop
+nuthearth.grader
+oatsway.cart
+pinlane.mirror
+stackmere.stool
+tickmantel.torsion
+tideclaw.lobster
+tokenloop.capsule
+tokenloop.scale
+turncall.station
+twinegate.cart
+updrift.routeboard
+vacrow.change
+vacrow.scent
+vaultdeep.arch
+vellumstar.ring
+velvetpin.treadle
+verdantcourt.ceiling
+vesperhall.veil
+vigilwax.ledger
+violetcut.grader
+violetwell.mint
+walnutrise.closet
+warpcrest.warp
+weftwood.loom
+wickglass.lens
+winterhaul.sled
+wrenbrake.sloe
+zipwake.tower
+""".split()
+
+REPAIRED_SURFACES = """
+amberveil.canopy
+batchbay.chute
+batchbay.conveyor
+beamcroft.dormer
+beamcroft.run
+bladeclub.pole
+cloudmedusa.fan
+cragkid.shelter
+dayward.bed
+freshwalk.curb
+keywatch.cell
+ochrepool.cracked
+reednest.hut
+roseling.moth
+roseling.skate
+rushcabin.hatch
+sealbench.balance
+sealbench.bench
+sealbench.witness
+siroccourt.arch
+spokehill.folder
+spokehill.utility
+sproutmalt.shovel
+stringbright.booth
+stringbright.drum
+toybriar.rocker
+veinfall.rosette
+walnutrise.flight
+""".split()
+
+
+class RepairedRecipes(TestCase):
+    def test_repaired_parts(self):
+        from collections import Counter
+        from math import fsum
+        from runpy import run_module
+        from quality.trace_library import islands
+
+        for key in REPAIRED_CONTACTS + REPAIRED_SURFACES:
+            with self.subTest(asset=key):
+                pack, slug = key.split(".")
+                palette = mesh.palette[:]
+                try:
+                    module = run_module("source." + pack)
+                    pieces = capture(module[slug])
+                finally:
+                    mesh.faces.clear()
+                    mesh.palette[:] = palette
+                self.assertTrue(pieces)
+                if key in REPAIRED_CONTACTS:
+                    self.assertEqual(len(islands(pieces)), 1)
+                    continue
+
+                # A hollow or curved piece can be concave with correct winding.
+                # Each directed edge must have one opposite on the same shell.
+                for part in pieces:
+                    edges = Counter()
+                    terms = []
+                    for face in part.faces:
+                        ring = list(map(tuple, face))
+                        edges.update(zip(ring, ring[1:] + ring[:1]))
+                        a = ring[0]
+                        for b, c in zip(ring[1:], ring[2:]):
+                            terms.append(sum(x*y for x, y in zip(a, mesh.cross(b, c))))
+                    self.assertTrue(all(count == 1 and edges[b, a] == 1
+                                        for (a, b), count in edges.items()), part.name)
+                    self.assertGreater(fsum(terms), 0, part.name)
