@@ -1,0 +1,18 @@
+name: Review preview bytes
+on:
+  push:
+    branches: [codex/review-veil]
+permissions:
+  contents: read
+jobs:
+  digest:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 65c02c2ae3aae0121fa74cb2f87e538cfbe45e45
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /previews/vesperhall/veil.png
+      - run: sha256sum previews/vesperhall/veil.png
