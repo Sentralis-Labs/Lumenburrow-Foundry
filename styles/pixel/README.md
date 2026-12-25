@@ -130,6 +130,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Cacao Harvest Sprites](../../showcase/podrake-v0.1.0-contact-sheet.png) | [Sprites](../../portable/podrake) | [Guide](../../docs/PODRAKE.md) |
 | [Chestnut Harvest Sprites](../../showcase/burrgold-v0.1.0-contact-sheet.png) | [Sprites](../../portable/burrgold) | [Guide](../../docs/BURRGOLD.md) |
 | [Cranberry Harvest Sprites](../../showcase/blushbog-v0.1.0-contact-sheet.png) | [Sprites](../../portable/blushbog) | [Guide](../../docs/BLUSHBOG.md) |
 | [Crop Growth Animations](../../showcase/hoprise-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hoprise) | [Guide](../../docs/HOPRISE.md) |

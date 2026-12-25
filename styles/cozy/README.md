@@ -23,6 +23,8 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Cacao Fermentation and Drying Yard](../../showcase/beanrise-v0.1.0-contact-sheet.png) | [Models](../../portable/beanrise) | [Guide](../../docs/BEANRISE.md) |
+| [Cacao Orchard](../../showcase/podgrove-v0.1.0-contact-sheet.png) | [Models](../../portable/podgrove) | [Guide](../../docs/PODGROVE.md) |
 | [Maple Sap Collection Equipment](../../showcase/maplesap-v0.1.0-contact-sheet.png) | [Models](../../portable/maplesap) | [Guide](../../docs/MAPLESAP.md) |
 | [Orchard Grafting Workshop](../../showcase/graftshop-v0.1.0-contact-sheet.png) | [Models](../../portable/graftshop) | [Guide](../../docs/GRAFTSHOP.md) |
 

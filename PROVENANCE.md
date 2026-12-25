@@ -331,3 +331,6 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Street Basketball Court | source/halfpark.py, source/mesh.py | Original AI-assisted play surface, sideline, goal, mesh fence, lamp and gate. No external art. |
 | Basketball Sideline Equipment | source/benchline.py, source/mesh.py | Original AI-assisted basketball cart, substitution seats, scoreboard table, cooler, bibs and horn. No external art. |
 | Street Basketball Sprites | source/streetshot.py | Original AI-assisted pickup basketball pixel art. The dribble loop extends the ball and the atlas combines individual sprites. |
+| Cacao Orchard | source/podgrove.py, source/mesh.py | Original AI-assisted fruiting tree, plantain, shade tree, cutback stool, seedlings and picking stage. No external art. |
+| Cacao Fermentation and Drying Yard | source/beanrise.py, source/mesh.py | Original AI-assisted fermentation bays, raised drying table and cover, hamper, sorter and rake stand. No external art. |
+| Cacao Harvest Sprites | source/podrake.py | Original AI-assisted cacao harvest pixel art. The raking loop extends the rake and the atlas combines individual sprites. |

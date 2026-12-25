@@ -1,0 +1,506 @@
+{
+  "beanrise.basket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.36274,
+        0,
+        -0.37029
+      ],
+      [
+        0.376,
+        0.817,
+        0.37029
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4085,
+          0
+        ],
+        "size": [
+          0.727,
+          0.817,
+          0.727
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pod hamper from Cacao Fermentation and Drying Yard",
+    "dimensions_m": [
+      0.73874,
+      0.817,
+      0.74058
+    ],
+    "file": "portable/beanrise/basket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pod hamper",
+    "pivot": "ground",
+    "preview": "previews/beanrise/basket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "03126ed9cf5ee565c796b0bad02e54f75f2a840f72e62701063e24c93efeeef5",
+    "sockets_m": {},
+    "source": "source/beanrise.py#basket",
+    "style": "stylized-low-poly",
+    "subcategory": "basket",
+    "tags": [
+      "tall",
+      "loop"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "orchard",
+      "tropical"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "beanrise.cover": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.7485,
+        0.0,
+        -1.0015
+      ],
+      [
+        1.7485,
+        2.6275,
+        1.0015
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.519,
+          1,
+          0.829
+        ],
+        "size": [
+          0.175,
+          2,
+          0.168
+        ]
+      },
+      {
+        "center": [
+          -1.519,
+          1,
+          -0.829
+        ],
+        "size": [
+          0.175,
+          2,
+          0.168
+        ]
+      },
+      {
+        "center": [
+          1.519,
+          1,
+          0.829
+        ],
+        "size": [
+          0.175,
+          2,
+          0.168
+        ]
+      },
+      {
+        "center": [
+          1.519,
+          1,
+          -0.829
+        ],
+        "size": [
+          0.175,
+          2,
+          0.168
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.307,
+          0
+        ],
+        "size": [
+          3.492,
+          0.644,
+          2.02
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rain canopy from Cacao Fermentation and Drying Yard",
+    "dimensions_m": [
+      3.497,
+      2.6275,
+      2.003
+    ],
+    "file": "portable/beanrise/cover.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rain canopy",
+    "pivot": "ground",
+    "preview": "previews/beanrise/cover.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "564e065a9514dece93439ac07f101f8781fe0a78f39cc54ccda1abb44ccd45a7",
+    "sockets_m": {},
+    "source": "source/beanrise.py#cover",
+    "style": "stylized-low-poly",
+    "subcategory": "cover",
+    "tags": [
+      "striped",
+      "roof"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "orchard",
+      "tropical"
+    ],
+    "triangles": 676,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "beanrise.dryer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.283,
+        0.0,
+        -0.6285
+      ],
+      [
+        1.283,
+        0.964,
+        0.6285
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4825,
+          0
+        ],
+        "size": [
+          2.542,
+          0.965,
+          1.241
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sun drying table from Cacao Fermentation and Drying Yard",
+    "dimensions_m": [
+      2.566,
+      0.964,
+      1.257
+    ],
+    "file": "portable/beanrise/dryer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sun drying table",
+    "pivot": "ground",
+    "preview": "previews/beanrise/dryer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "67d199fb52f4e2b7f1a9770234e4cec6f41b10ca78590189f0cee4aa8cc0f02e",
+    "sockets_m": {},
+    "source": "source/beanrise.py#dryer",
+    "style": "stylized-low-poly",
+    "subcategory": "dryer",
+    "tags": [
+      "bean",
+      "rows"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "orchard",
+      "tropical"
+    ],
+    "triangles": 1140,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "beanrise.rake": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4915,
+        0.0,
+        -0.218
+      ],
+      [
+        0.4915,
+        1.824,
+        0.218
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.912,
+          0
+        ],
+        "size": [
+          0.984,
+          1.824,
+          0.438
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drying rake stand from Cacao Fermentation and Drying Yard",
+    "dimensions_m": [
+      0.983,
+      1.824,
+      0.436
+    ],
+    "file": "portable/beanrise/rake.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drying rake stand",
+    "pivot": "ground",
+    "preview": "previews/beanrise/rake.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "00e24053e25f348cafc175659b3ec960ec647492df1289e964971dfbac362b96",
+    "sockets_m": {},
+    "source": "source/beanrise.py#rake",
+    "style": "stylized-low-poly",
+    "subcategory": "rake",
+    "tags": [
+      "paired",
+      "combs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "orchard",
+      "tropical"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "beanrise.sorter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.738,
+        0.0,
+        -0.4455
+      ],
+      [
+        0.738,
+        1.098,
+        0.5705
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5515,
+          0
+        ],
+        "size": [
+          1.476,
+          1.103,
+          0.932
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grading bench from Cacao Fermentation and Drying Yard",
+    "dimensions_m": [
+      1.476,
+      1.098,
+      1.016
+    ],
+    "file": "portable/beanrise/sorter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grading bench",
+    "pivot": "ground",
+    "preview": "previews/beanrise/sorter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "940b1a901a32f1d34316dc64d8ef5df3e979bfea1610700fa16079c56e835f24",
+    "sockets_m": {},
+    "source": "source/beanrise.py#sorter",
+    "style": "stylized-low-poly",
+    "subcategory": "sorter",
+    "tags": [
+      "three",
+      "bins"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "orchard",
+      "tropical"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "beanrise.stair": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.28,
+        0.0,
+        -0.538
+      ],
+      [
+        1.28,
+        1.411,
+        0.5825
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.853,
+          0.7055,
+          0
+        ],
+        "size": [
+          0.853,
+          1.411,
+          1.073
+        ]
+      },
+      {
+        "center": [
+          0.0,
+          0.5185,
+          0
+        ],
+        "size": [
+          0.853,
+          1.037,
+          1.073
+        ]
+      },
+      {
+        "center": [
+          0.853,
+          0.3315,
+          0
+        ],
+        "size": [
+          0.853,
+          0.663,
+          1.073
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fermentation cascade from Cacao Fermentation and Drying Yard",
+    "dimensions_m": [
+      2.56,
+      1.411,
+      1.1205
+    ],
+    "file": "portable/beanrise/stair.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fermentation cascade",
+    "pivot": "ground",
+    "preview": "previews/beanrise/stair.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "06a382bc9b5e2e7c7af193e2a44a8ecd154612ec98c6a2ecbd236893ab6a7653",
+    "sockets_m": {},
+    "source": "source/beanrise.py#stair",
+    "style": "stylized-low-poly",
+    "subcategory": "stair",
+    "tags": [
+      "numbered",
+      "bays"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "orchard",
+      "tropical"
+    ],
+    "triangles": 1116,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
