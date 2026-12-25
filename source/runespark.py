@@ -32,7 +32,7 @@ for index, name in enumerate(["eye","arrow","trident","key","dial","press","lexi
         rect(4,4,24,24,ink)
         rect(6,6,20,20,teal)
         rect(7,7,18,18,night)
-        glyph(0,8,8,3,[teal,jade,cream,jade][f%4])
+        glyph(0,8,8,3,[jade,cream,gold,cream][f%4])
         x,y=[(5,5),(14,5),(25,5),(25,14),(25,25),(14,25),(5,25),(5,14)][f]
         rect(x-1,y-1,4,4,gold)
         rect(x,y,2,2,cream)
@@ -68,7 +68,7 @@ for index, name in enumerate(["eye","arrow","trident","key","dial","press","lexi
         rect(9,16,14,4,rose)
         rect(8,4,16,3,jade)
     elif name=="lexicon":
-        rect(3,9,26,17,ink)
+        rect(3,6,26,20,ink)
         for x in (4,17):
             rect(x,7,11,16,cream)
             for j in range(3): rect(x+2,10+4*j,7-j,2,stone)
@@ -86,8 +86,8 @@ for index, name in enumerate(["eye","arrow","trident","key","dial","press","lexi
             rect(7,7+i*6,18,5,teal)
             rect(13,8+i*6,6,2,gold)
     elif name=="lantern":
-        rect(14,3,4,25,stone)
-        rect(10,24,12,4,night)
+        rect(14,3,4,25,cloud)
+        rect(10,24,12,4,stone)
         rect(8,6,16,14,ink)
         rect(10,7,12,10,jade)
         rect(13,8,5,7,cream)
@@ -111,7 +111,8 @@ for index, name in enumerate(["eye","arrow","trident","key","dial","press","lexi
             rect(3+j*2,3+j*2,26-j*4,26-j*4,c)
         glyph(2,11,11,2,rose)
     elif name=="scroll":
-        rect(8,7,16,17,cream)
+        rect(7,7,18,17,stone)
+        rect(9,7,14,17,cream)
         for y in (4,23):
             rect(5,y,22,5,stone)
             rect(7,y,18,2,gold)
