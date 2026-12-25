@@ -40,6 +40,8 @@ berth
 buffetcar
 skyfair
 windshop
+waxworks
+wickhall
 dunemouth
 coalcoil
 resinrow
@@ -292,6 +294,7 @@ sortables
 canalwatch
 nightporter
 hillwind
+waxlight
 saltspur
 scentstall
 skyplume
@@ -413,6 +416,7 @@ COLLECTIONS = {
     "canalwatch": ("canalwatch.json", "0.1.0"),
     "nightporter": ("nightporter.json", "0.1.0"),
     "hillwind": ("hillwind.json", "0.1.0"),
+    "waxlight": ("waxlight.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -444,6 +448,8 @@ COLLECTIONS = {
     "buffetcar": ("buffetcar.json", "0.1.0"),
     "skyfair": ("skyfair.json", "0.1.0"),
     "windshop": ("windshop.json", "0.1.0"),
+    "waxworks": ("waxworks.json", "0.1.0"),
+    "wickhall": ("wickhall.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -1784,6 +1790,10 @@ def audit(base):
         path = f"portable/hillwind/{filename}.png"
         png(path, (width,32))
         claim(files, path, "hillwind " + filename)
+    for filename,width in (("atlas",512),("flicker",256)):
+        path = f"portable/waxlight/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "waxlight " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

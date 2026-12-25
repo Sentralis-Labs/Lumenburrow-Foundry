@@ -81,6 +81,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Candle Maker Sprites](../../showcase/waxlight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/waxlight) | [Guide](../../docs/WAXLIGHT.md) |
 | [Carpet Market Sprites](../../showcase/knotmart-v0.1.0-contact-sheet.png) | [Sprites](../../portable/knotmart) | [Guide](../../docs/KNOTMART.md) |
 | [Clock Mechanism Animations](../../showcase/tickspin-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tickspin) | [Guide](../../docs/TICKSPIN.md) |
 | [Embroidery Workshop Sprites](../../showcase/silkstitch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/silkstitch) | [Guide](../../docs/SILKSTITCH.md) |
