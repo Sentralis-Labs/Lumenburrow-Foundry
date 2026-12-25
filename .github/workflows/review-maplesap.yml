@@ -62,7 +62,10 @@ jobs:
           assert abs((h+.616)-z-.053)<.009
           assert tap[-2].bounds[1][1]<depth-.02
           assert h+pail[3].bounds[2][1] < tap[-3].bounds[2][0]
-          assert abs(layout["pail"][1][2]-sled[14].bounds[2][1])<1e-6
+          deck=sled[16:23]
+          assert len(deck)==7
+          for plank in deck:
+              assert abs(layout["pail"][1][2]-plank.bounds[2][1])<1e-6
           assert layout["yoke"][0][1]+.1<layout["sled"][0][1]-.49
           print("Verified pail on spile and on sled, independent yoke clearance")
           PY
