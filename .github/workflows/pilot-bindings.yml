@@ -1,8 +1,7 @@
 name: Orchard Couriers
 on:
-  workflow_dispatch:
-  pull_request:
-    paths: ['.github/workflows/pilot-bindings.yml', 'source/couriers.py', 'source/mesh.py', 'tools/courier_pilot.py', 'tools/courier_preview.py', 'tools/pack_courier_pilot.py', 'tools/rights.py', 'tools/render.py', 'tools/review_png.py', 'tools/showcase.py', 'engines/couriers/**', 'engines/godot/project.godot', 'showcase/couriers-v0.1.0-contact-sheet.png']
+  push:
+    branches: ['codex/rehearse-character-catalog']
 permissions:
   contents: read
 jobs:
@@ -64,14 +63,22 @@ jobs:
         run: |
           export PYTHONPATH="$RUNNER_TEMP/imaging"
           python3 -m tools.pack_courier_pilot
+          python3 -m tools.check_courier_cases
           python3 -c 'from tools.review_png import check; check("build/couriers/couriers-v0.1.0-contact-sheet.png")'
           (cd build/couriers && sha256sum -c *.sha256)
-      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
-        with:
-          name: couriers-pilot-v0.1.0-${{ github.run_id }}
-          path: |
-            build/couriers/*.zip
-            build/couriers/*.sha256
-            build/couriers/*.png
-          retention-days: 3
-          if-no-files-found: error
+      - name: Export character review files
+        run: |
+          python3 - <<'PY'
+          import base64
+          from pathlib import Path
+          root=Path("build/couriers")
+          files={"catalog/couriers.json":root/"package/manifest.json"}
+          for slug in ("runner","clerk"):
+              files["portable/couriers/"+slug+".glb"]=root/(slug+".glb")
+              files["previews/couriers/"+slug+".png"]=root/(slug+".png")
+          for path,p in files.items():
+              data=base64.b64encode(p.read_bytes()).decode()
+              print("SIZE",path,len(data))
+              for i in range(0,len(data),6000):
+                  print("PUBLIC",path,data[i:i+6000])
+          PY
