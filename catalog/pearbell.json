@@ -1,0 +1,421 @@
+{
+  "pearbell.bell": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.42889,
+        0,
+        -0.36
+      ],
+      [
+        0.892,
+        2.28362,
+        0.36
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0,
+          0
+        ],
+        "size": [
+          0.31,
+          2,
+          0.31
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dispatch bell from Pearbell   /   Orchard post",
+    "dimensions_m": [
+      1.32089,
+      2.28362,
+      0.72
+    ],
+    "file": "portable/pearbell/bell.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dispatch bell",
+    "pivot": "ground",
+    "preview": "previews/pearbell/bell.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b08d2086c201994e8d353ca555946876432f75c711da51449a36f9e8a80be0a1",
+    "sockets_m": {},
+    "source": "source/pearbell.py#bell",
+    "style": "stylized-low-poly",
+    "subcategory": "bell",
+    "tags": [
+      "brass",
+      "chime"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "postal",
+      "orchard"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pearbell.drop": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.45,
+        0,
+        -0.45
+      ],
+      [
+        0.45,
+        1.714,
+        0.482
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.77,
+          0
+        ],
+        "size": [
+          0.67,
+          1.54,
+          0.67
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Letter pillar from Pearbell   /   Orchard post",
+    "dimensions_m": [
+      0.9,
+      1.714,
+      0.932
+    ],
+    "file": "portable/pearbell/drop.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Letter pillar",
+    "pivot": "ground",
+    "preview": "previews/pearbell/drop.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "80a348706fbd8b88f98408c54ba45c4f815f62629c7d228a53acc57a2f79c392",
+    "sockets_m": {},
+    "source": "source/pearbell.py#drop",
+    "style": "stylized-low-poly",
+    "subcategory": "drop",
+    "tags": [
+      "mail",
+      "slot"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "postal",
+      "orchard"
+    ],
+    "triangles": 476,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pearbell.kiosk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.18,
+        0,
+        -1.18
+      ],
+      [
+        1.18,
+        3.11062,
+        1.5395
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.97,
+          0
+        ],
+        "size": [
+          2,
+          1.94,
+          2.04
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pear post office from Pearbell   /   Orchard post",
+    "dimensions_m": [
+      2.36,
+      3.11062,
+      2.7195
+    ],
+    "file": "portable/pearbell/kiosk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pear post office",
+    "pivot": "ground",
+    "preview": "previews/pearbell/kiosk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ff460a2ff9e36891b4a8193720ff6b7dc7376d5647ccff1417e705bf580e733a",
+    "sockets_m": {},
+    "source": "source/pearbell.py#kiosk",
+    "style": "stylized-low-poly",
+    "subcategory": "kiosk",
+    "tags": [
+      "service",
+      "counter",
+      "canopy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "postal",
+      "orchard"
+    ],
+    "triangles": 900,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pearbell.letters": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.254,
+        0.0,
+        -0.1795
+      ],
+      [
+        0.254,
+        0.302,
+        0.1795
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Tied letters from Pearbell   /   Orchard post",
+    "dimensions_m": [
+      0.508,
+      0.302,
+      0.359
+    ],
+    "file": "portable/pearbell/letters.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tied letters",
+    "pivot": "ground",
+    "preview": "previews/pearbell/letters.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d968c6049f459aff47957f3e32c1c36c305e904480faa4569e736a113e2e2943",
+    "sockets_m": {},
+    "source": "source/pearbell.py#letters",
+    "style": "stylized-low-poly",
+    "subcategory": "letters",
+    "tags": [
+      "envelopes",
+      "stationery"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "postal",
+      "orchard"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pearbell.marker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6135,
+        0,
+        -0.265
+      ],
+      [
+        0.6135,
+        1.99562,
+        0.265
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.82,
+          0
+        ],
+        "size": [
+          0.266,
+          1.64,
+          0.266
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Route marker from Pearbell   /   Orchard post",
+    "dimensions_m": [
+      1.227,
+      1.99562,
+      0.53
+    ],
+    "file": "portable/pearbell/marker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Route marker",
+    "pivot": "ground",
+    "preview": "previews/pearbell/marker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1af5879ea826d82a013b16747e9b74a13495277bdb514fa3bd304dd36bbdbd7a",
+    "sockets_m": {},
+    "source": "source/pearbell.py#marker",
+    "style": "stylized-low-poly",
+    "subcategory": "marker",
+    "tags": [
+      "signpost"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "postal",
+      "orchard"
+    ],
+    "triangles": 356,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pearbell.trolley": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.77874,
+        0.0,
+        -0.432
+      ],
+      [
+        0.58473,
+        1.07174,
+        0.432
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.46,
+          0
+        ],
+        "size": [
+          1.12,
+          0.92,
+          0.696
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Parcel cart from Pearbell   /   Orchard post",
+    "dimensions_m": [
+      1.36347,
+      1.07174,
+      0.864
+    ],
+    "file": "portable/pearbell/trolley.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Parcel cart",
+    "pivot": "ground",
+    "preview": "previews/pearbell/trolley.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0f8d1e5753fc60241904ef5ca496b901c566bd87ae4fa41c5a03b377c9b7ea70",
+    "sockets_m": {},
+    "source": "source/pearbell.py#trolley",
+    "style": "stylized-low-poly",
+    "subcategory": "trolley",
+    "tags": [
+      "luggage",
+      "wagon"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "postal",
+      "orchard"
+    ],
+    "triangles": 552,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
