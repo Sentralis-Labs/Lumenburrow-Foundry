@@ -1,0 +1,756 @@
+{
+  "wagloop.ball": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art ball",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/wagloop/ball.png",
+    "license": "CC0-1.0",
+    "name": "Ball",
+    "preview": "portable/wagloop/ball.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "002fbb8a3009746248b6f6a09df8502077f45432d808c829948988721caef03d",
+    "source": "source/wagloop.py",
+    "style": "pixel-art",
+    "subcategory": "ball",
+    "tags": [
+      "dog",
+      "agility",
+      "sport",
+      "ball"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "sport",
+      "park"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "wagloop.bone": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bone",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/wagloop/bone.png",
+    "license": "CC0-1.0",
+    "name": "Bone",
+    "preview": "portable/wagloop/bone.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "13696c9ab7c970681f9e2c69a7eb6cdbefc1e5df57821a716a76b9d09ea974fd",
+    "source": "source/wagloop.py",
+    "style": "pixel-art",
+    "subcategory": "bone",
+    "tags": [
+      "dog",
+      "agility",
+      "sport",
+      "bone"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "sport",
+      "park"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "wagloop.bowl": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bowl",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/wagloop/bowl.png",
+    "license": "CC0-1.0",
+    "name": "Bowl",
+    "preview": "portable/wagloop/bowl.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "e6184ec1c299ab23550d9c763462fad77450221cb57b15f200b57d666efc9233",
+    "source": "source/wagloop.py",
+    "style": "pixel-art",
+    "subcategory": "bowl",
+    "tags": [
+      "dog",
+      "agility",
+      "sport",
+      "bowl"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "sport",
+      "park"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "wagloop.clock": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art clock",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/wagloop/clock.png",
+    "license": "CC0-1.0",
+    "name": "Clock",
+    "preview": "portable/wagloop/clock.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f814d37f83e9f0db52d4cbe7103b2bcfcbdc79ef5f20a72749d4a894227eb9bf",
+    "source": "source/wagloop.py",
+    "style": "pixel-art",
+    "subcategory": "clock",
+    "tags": [
+      "dog",
+      "agility",
+      "sport",
+      "clock"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "sport",
+      "park"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "wagloop.dog": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "run": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/wagloop/stride.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art dog",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/wagloop/dog.png",
+    "license": "CC0-1.0",
+    "name": "Dog",
+    "preview": "portable/wagloop/dog.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a2e1931a852efce006055fc4528ca823ae46cc89ec22e2546e7da32acb9e5aab",
+    "source": "source/wagloop.py",
+    "style": "pixel-art",
+    "subcategory": "dog",
+    "tags": [
+      "dog",
+      "agility",
+      "sport",
+      "dog"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "sport",
+      "park"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "wagloop.flag": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art flag",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/wagloop/flag.png",
+    "license": "CC0-1.0",
+    "name": "Flag",
+    "preview": "portable/wagloop/flag.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "8973094f299116bfbde6d5037e585cd78ffee8a8b31899a4425e9dfdf25f0b26",
+    "source": "source/wagloop.py",
+    "style": "pixel-art",
+    "subcategory": "flag",
+    "tags": [
+      "dog",
+      "agility",
+      "sport",
+      "flag"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "sport",
+      "park"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "wagloop.hoop": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art hoop",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/wagloop/hoop.png",
+    "license": "CC0-1.0",
+    "name": "Hoop",
+    "preview": "portable/wagloop/hoop.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "e8d51f54a913c0ac9bfa69b2a5855c90a9e9438bb7dd47db4661aa67253dae03",
+    "source": "source/wagloop.py",
+    "style": "pixel-art",
+    "subcategory": "hoop",
+    "tags": [
+      "dog",
+      "agility",
+      "sport",
+      "hoop"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "sport",
+      "park"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "wagloop.jump": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art jump",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/wagloop/jump.png",
+    "license": "CC0-1.0",
+    "name": "Jump",
+    "preview": "portable/wagloop/jump.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "e8f582ce7436ab14ac4862ab10ba9865b8d72c0173ff1930d92d23948112fb3e",
+    "source": "source/wagloop.py",
+    "style": "pixel-art",
+    "subcategory": "jump",
+    "tags": [
+      "dog",
+      "agility",
+      "sport",
+      "jump"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "sport",
+      "park"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "wagloop.leash": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art leash",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/wagloop/leash.png",
+    "license": "CC0-1.0",
+    "name": "Leash",
+    "preview": "portable/wagloop/leash.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "24ee1df3bccbc57effc7d93cc427e6632182e8d770b96d3e74d9db44221d9b71",
+    "source": "source/wagloop.py",
+    "style": "pixel-art",
+    "subcategory": "leash",
+    "tags": [
+      "dog",
+      "agility",
+      "sport",
+      "leash"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "sport",
+      "park"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "wagloop.paw": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art paw",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/wagloop/paw.png",
+    "license": "CC0-1.0",
+    "name": "Paw",
+    "preview": "portable/wagloop/paw.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "bac3a725697e0fd3506e82361df5387a8a64865f860966a00f70cd1cbe18daa3",
+    "source": "source/wagloop.py",
+    "style": "pixel-art",
+    "subcategory": "paw",
+    "tags": [
+      "dog",
+      "agility",
+      "sport",
+      "paw"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "sport",
+      "park"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "wagloop.ribbon": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art ribbon",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/wagloop/ribbon.png",
+    "license": "CC0-1.0",
+    "name": "Ribbon",
+    "preview": "portable/wagloop/ribbon.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3cbaa0cee7f0ea3a8501c0c5f0feb03b378a91895872f018c636604775630259",
+    "source": "source/wagloop.py",
+    "style": "pixel-art",
+    "subcategory": "ribbon",
+    "tags": [
+      "dog",
+      "agility",
+      "sport",
+      "ribbon"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "sport",
+      "park"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "wagloop.shade": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art shade",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/wagloop/shade.png",
+    "license": "CC0-1.0",
+    "name": "Shade",
+    "preview": "portable/wagloop/shade.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d842a09ab0b10c7ed84403b9f605e33eeb480f598f2433e6da923d917a3a86a3",
+    "source": "source/wagloop.py",
+    "style": "pixel-art",
+    "subcategory": "shade",
+    "tags": [
+      "dog",
+      "agility",
+      "sport",
+      "shade"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "sport",
+      "park"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "wagloop.trophy": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art trophy",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/wagloop/trophy.png",
+    "license": "CC0-1.0",
+    "name": "Trophy",
+    "preview": "portable/wagloop/trophy.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "81cb61fc84905a03e8a7d833e04e1277ac5b6f5d8bf8e9b09d18c5d98b244e9c",
+    "source": "source/wagloop.py",
+    "style": "pixel-art",
+    "subcategory": "trophy",
+    "tags": [
+      "dog",
+      "agility",
+      "sport",
+      "trophy"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "sport",
+      "park"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "wagloop.tunnel": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tunnel",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/wagloop/tunnel.png",
+    "license": "CC0-1.0",
+    "name": "Tunnel",
+    "preview": "portable/wagloop/tunnel.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "ed36526d2e915804a1b536db0194ef900c20c83441204c00596506b4390fce75",
+    "source": "source/wagloop.py",
+    "style": "pixel-art",
+    "subcategory": "tunnel",
+    "tags": [
+      "dog",
+      "agility",
+      "sport",
+      "tunnel"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "sport",
+      "park"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "wagloop.weave": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art weave",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/wagloop/weave.png",
+    "license": "CC0-1.0",
+    "name": "Weave",
+    "preview": "portable/wagloop/weave.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7252c76f1873572b8f9c9f484b36087215278bf58392aa6f8cd9966a69328db5",
+    "source": "source/wagloop.py",
+    "style": "pixel-art",
+    "subcategory": "weave",
+    "tags": [
+      "dog",
+      "agility",
+      "sport",
+      "weave"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "sport",
+      "park"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "wagloop.whistle": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art whistle",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/wagloop/whistle.png",
+    "license": "CC0-1.0",
+    "name": "Whistle",
+    "preview": "portable/wagloop/whistle.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "62ca72e193d3a37754f22dfc3249399aef60facf560277adc84be92ce2e2c68a",
+    "source": "source/wagloop.py",
+    "style": "pixel-art",
+    "subcategory": "whistle",
+    "tags": [
+      "dog",
+      "agility",
+      "sport",
+      "whistle"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "sport",
+      "park"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

@@ -627,8 +627,10 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Basketball Sideline Equipment](../../showcase/benchline-v0.1.0-contact-sheet.png) | [Models](../../portable/benchline) | [Guide](../../docs/BENCHLINE.md) |
 | [Billiard Lounge Furniture](../../showcase/cueclub-v0.1.0-contact-sheet.png) | [Models](../../portable/cueclub) | [Guide](../../docs/CUECLUB.md) |
 | [Bowling Alley Modules](../../showcase/strikebay-v0.1.0-contact-sheet.png) | [Models](../../portable/strikebay) | [Guide](../../docs/STRIKEBAY.md) |
+| [Canine Trial Station](../../showcase/trialtent-v0.1.0-contact-sheet.png) | [Models](../../portable/trialtent) | [Guide](../../docs/TRIALTENT.md) |
 | [City Playground Equipment](../../showcase/kitepark-v0.1.0-contact-sheet.png) | [Models](../../portable/kitepark) | [Guide](../../docs/KITEPARK.md) |
 | [Competition Pool Equipment](../../showcase/splitwake-v0.1.0-contact-sheet.png) | [Models](../../portable/splitwake) | [Guide](../../docs/SPLITWAKE.md) |
+| [Dog Agility Course](../../showcase/pupdash-v0.1.0-contact-sheet.png) | [Models](../../portable/pupdash) | [Guide](../../docs/PUPDASH.md) |
 | [Forest Adventure Park Equipment](../../showcase/zipwake-v0.1.0-contact-sheet.png) | [Models](../../portable/zipwake) | [Guide](../../docs/ZIPWAKE.md) |
 | [Gymnastics Apparatus](../../showcase/vaultline-v0.1.0-contact-sheet.png) | [Models](../../portable/vaultline) | [Guide](../../docs/VAULTLINE.md) |
 | [Gymnastics Competition Equipment](../../showcase/matyard-v0.1.0-contact-sheet.png) | [Models](../../portable/matyard) | [Guide](../../docs/MATYARD.md) |

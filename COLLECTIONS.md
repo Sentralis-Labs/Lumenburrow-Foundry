@@ -198,6 +198,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Candle Maker Sprites](showcase/waxlight-v0.1.0-contact-sheet.png) · [Sprites](portable/waxlight) · [Godot render](previews/waxlight/waxlight-v0.1.0-showcase.png) · [Setup](docs/WAXLIGHT.md)
 
+[Canine Trial Station](showcase/trialtent-v0.1.0-contact-sheet.png) · [Models](portable/trialtent) · [Demo](previews/trialtent/trialtent-v0.1.0-preview.png) · [Guide](docs/TRIALTENT.md)
+
 [Canopy Workshop and Beetle Tack](showcase/sapstitch-v0.1.0-contact-sheet.png) · [Models](portable/sapstitch) · [Demo](previews/sapstitch/sapstitch-v0.1.0-preview.png) · [Guide](docs/SAPSTITCH.md)
 
 [Canyon Freight Station](showcase/spanrock-v0.1.0-contact-sheet.png) · [Models](portable/spanrock) · [Demo](previews/spanrock/spanrock-v0.1.0-preview.png) · [Guide](docs/SPANROCK.md)
@@ -320,6 +322,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Clockmaker Tool Icons](showcase/hourspring-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/hourspring) · [Godot render](previews/hourspring/hourspring-v0.1.0-showcase.png) · [Setup](docs/HOURSPRING.md)
 
+[Clockmaker Toy Shop](showcase/springcase-v0.1.0-contact-sheet.png) · [Models](portable/springcase) · [Demo](previews/springcase/springcase-v0.1.0-preview.png) · [Guide](docs/SPRINGCASE.md)
+
 [Clockwork Guardians](showcase/tickwatch-v0.1.0-contact-sheet.png) · [Models](portable/tickwatch) · [Demo](previews/tickwatch/tickwatch-v0.1.0-preview.png) · [Guide](docs/TICKWATCH.md)
 
 [Clothing Alterations Studio](showcase/pinlane-v0.1.0-contact-sheet.png) · [Models](portable/pinlane) · [Demo](previews/pinlane/pinlane-v0.1.0-preview.png) · [Guide](docs/PINLANE.md)
@@ -425,6 +429,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Diving and Salvage Sprites](showcase/driftbit-v0.1.0-contact-sheet.png) · [Sprites](portable/driftbit) · [Godot render](previews/driftbit/driftbit-v0.1.0-showcase.png) · [Setup](docs/DRIFTBIT.md)
 
 [Dockside Net Repair Shop](showcase/knotshore-v0.1.0-contact-sheet.png) · [Models](portable/knotshore) · [Demo](previews/knotshore/knotshore-v0.1.0-preview.png) · [Guide](docs/KNOTSHORE.md)
+
+[Dog Agility Course](showcase/pupdash-v0.1.0-contact-sheet.png) · [Models](portable/pupdash) · [Demo](previews/pupdash/pupdash-v0.1.0-preview.png) · [Guide](docs/PUPDASH.md)
+
+[Dog Agility Sprites](showcase/wagloop-v0.1.0-contact-sheet.png) · [Sprites](portable/wagloop) · [Godot render](previews/wagloop/wagloop-v0.1.0-showcase.png) · [Setup](docs/WAGLOOP.md)
 
 [Dog Sled Camp](showcase/pawstation-v0.1.0-contact-sheet.png) · [Models](portable/pawstation) · [Demo](previews/pawstation/pawstation-v0.1.0-preview.png) · [Guide](docs/PAWSTATION.md)
 
@@ -1631,6 +1639,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Wind Pump and Cistern](showcase/kitespur-v0.1.0-contact-sheet.png) · [Models](portable/kitespur) · [Demo](previews/kitespur/kitespur-v0.1.0-preview.png) · [Guide](docs/KITESPUR.md)
 
 [Windmill Tower and Machinery](showcase/westmere-v0.1.0-contact-sheet.png) · [Models](portable/westmere) · [Demo](previews/westmere/westmere-v0.1.0-preview.png) · [Guide](docs/WESTMERE.md)
+
+[Windup Toy Animals](showcase/cogpets-v0.1.0-contact-sheet.png) · [Models](portable/cogpets) · [Demo](previews/cogpets/cogpets-v0.1.0-preview.png) · [Guide](docs/COGPETS.md)
+
+[Windup Toy Sprites](showcase/tickshop-v0.1.0-contact-sheet.png) · [Sprites](portable/tickshop) · [Godot render](previews/tickshop/tickshop-v0.1.0-showcase.png) · [Setup](docs/TICKSHOP.md)
 
 [Winter Farrier Workshop](showcase/snowiron-v0.1.0-contact-sheet.png) · [Models](portable/snowiron) · [Demo](previews/snowiron/snowiron-v0.1.0-preview.png) · [Guide](docs/SNOWIRON.md)
 
