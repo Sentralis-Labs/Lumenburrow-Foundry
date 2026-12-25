@@ -147,11 +147,12 @@ for index, name in enumerate(["cutter","carrier","spade","sod","clamp","creel","
         rect(14,17,3,4,light)
     elif name=="rope":
         for x,y in [(4,8),(7,6),(9,9)]:
+            draw.ellipse((x-1,y-1,x+17,y+17),outline=peat,width=4)
             draw.ellipse((x,y,x+16,y+16),outline=gold,width=2)
         line([(15,18),(23,25),(28,24)],clay,3)
-        rect(15,5,3,9,light)
+        rect(15,5,3,9,teal)
     elif name=="lamp":
-        draw.ellipse((10,3,21,15),outline=sky,width=2)
+        draw.ellipse((10,3,21,15),outline=teal,width=2)
         rect(7,10,18,17,teal)
         rect(10,13,12,11,gold)
         poly([(12,22),(16,15),(19,22)],light)
