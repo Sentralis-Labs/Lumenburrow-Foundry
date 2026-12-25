@@ -1,0 +1,445 @@
+{
+  "oretram.beacon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4375,
+        0.0,
+        -0.375
+      ],
+      [
+        0.4375,
+        3.0625,
+        0.375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.53125,
+          0
+        ],
+        "size": [
+          0.625,
+          3.0625,
+          0.625
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Block signal from Voxel Ore Tram",
+    "dimensions_m": [
+      0.875,
+      3.0625,
+      0.75
+    ],
+    "file": "portable/oretram/beacon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Block signal",
+    "pivot": "ground",
+    "preview": "previews/oretram/beacon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "828df43938940a992a39d00b84d18a3a2e9c01cc9f9df6411f60634207646971",
+    "sockets_m": {},
+    "source": "source/oretram.py#beacon",
+    "style": "stylized-low-poly",
+    "subcategory": "beacon",
+    "tags": [
+      "trackside",
+      "lamp"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "forge",
+      "railway"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oretram.bogie": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.125,
+        0.0,
+        -0.75
+      ],
+      [
+        1.125,
+        1.6875,
+        0.75
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.25,
+          0
+        ],
+        "size": [
+          2,
+          0.5,
+          1.5
+        ]
+      },
+      {
+        "center": [
+          -0.90625,
+          1.09375,
+          0
+        ],
+        "size": [
+          0.1875,
+          1.1875,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          0.90625,
+          1.09375,
+          0
+        ],
+        "size": [
+          0.1875,
+          1.1875,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tram underframe from Voxel Ore Tram",
+    "dimensions_m": [
+      2.25,
+      1.6875,
+      1.5
+    ],
+    "file": "portable/oretram/bogie.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tram underframe",
+    "pivot": "ground",
+    "preview": "previews/oretram/bogie.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6a3173bb1552aeef69f922286339c3cb8cf671c820d40e775835f6a12fb8fa13",
+    "sockets_m": {},
+    "source": "source/oretram.py#bogie",
+    "style": "stylized-low-poly",
+    "subcategory": "bogie",
+    "tags": [
+      "wheels",
+      "bearings"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "forge",
+      "railway"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oretram.bunker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0625,
+        0.0,
+        -0.625
+      ],
+      [
+        1.0625,
+        0.9375,
+        0.625
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.40625,
+          0
+        ],
+        "size": [
+          2.125,
+          0.8125,
+          1.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Receiving bunker from Voxel Ore Tram",
+    "dimensions_m": [
+      2.125,
+      0.9375,
+      1.25
+    ],
+    "file": "portable/oretram/bunker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Receiving bunker",
+    "pivot": "ground",
+    "preview": "previews/oretram/bunker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "40e6f3fb13a473ea9d7af4c878951242d5216cf33f9ee1f8c2ecd11cea1fc790",
+    "sockets_m": {},
+    "source": "source/oretram.py#bunker",
+    "style": "stylized-low-poly",
+    "subcategory": "bunker",
+    "tags": [
+      "ore",
+      "stockpile"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "forge",
+      "railway"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oretram.hopper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.75
+      ],
+      [
+        0.75,
+        1.0,
+        0.75
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Tipping hopper from Voxel Ore Tram",
+    "dimensions_m": [
+      1.5,
+      1.0,
+      1.5
+    ],
+    "file": "portable/oretram/hopper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tipping hopper",
+    "pivot": "ground",
+    "preview": "previews/oretram/hopper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fb91802c9f97f189b9e5a864b7fcf82c0495b160098163e1ce4bfb4550db89f5",
+    "sockets_m": {},
+    "source": "source/oretram.py#hopper",
+    "style": "stylized-low-poly",
+    "subcategory": "hopper",
+    "tags": [
+      "ore",
+      "vessel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "forge",
+      "railway"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oretram.stop": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3125,
+        0.0,
+        -0.8125
+      ],
+      [
+        0.3125,
+        1.0,
+        0.8125
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5,
+          0
+        ],
+        "size": [
+          0.625,
+          1,
+          1.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Buffer stop from Voxel Ore Tram",
+    "dimensions_m": [
+      0.625,
+      1.0,
+      1.625
+    ],
+    "file": "portable/oretram/stop.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Buffer stop",
+    "pivot": "ground",
+    "preview": "previews/oretram/stop.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "119e857f386cdaf776d600d73fb54518deb931d3d1b4576ca810fadb4a5b4fc4",
+    "sockets_m": {},
+    "source": "source/oretram.py#stop",
+    "style": "stylized-low-poly",
+    "subcategory": "stop",
+    "tags": [
+      "track",
+      "terminal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "forge",
+      "railway"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oretram.track": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.75
+      ],
+      [
+        1.0,
+        0.25,
+        0.75
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.125,
+          0
+        ],
+        "size": [
+          2,
+          0.25,
+          1.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sleeper track from Voxel Ore Tram",
+    "dimensions_m": [
+      2.0,
+      0.25,
+      1.5
+    ],
+    "file": "portable/oretram/track.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sleeper track",
+    "pivot": "ground",
+    "preview": "previews/oretram/track.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "180cc8ed836f862bee6a3e31ec16eeea17a566538734ac7d7d22db56223d73be",
+    "sockets_m": {},
+    "source": "source/oretram.py#track",
+    "style": "stylized-low-poly",
+    "subcategory": "track",
+    "tags": [
+      "rail",
+      "segment"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "forge",
+      "railway"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

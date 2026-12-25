@@ -1476,6 +1476,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 ## W
 
+[Voxel Ore Tram](showcase/oretram-v0.1.0-contact-sheet.png) · [Models](portable/oretram) · [Demo](previews/oretram/oretram-v0.1.0-preview.png) · [Guide](docs/ORETRAM.md)
+
 [Watch Repair Workshop](showcase/pivotreed-v0.1.0-contact-sheet.png) · [Models](portable/pivotreed) · [Demo](previews/pivotreed/pivotreed-v0.1.0-preview.png) · [Guide](docs/PIVOTREED.md)
 
 [Water Powered Paper Mill](showcase/feltstream-v0.1.0-contact-sheet.png) · [Models](portable/feltstream) · [Demo](previews/feltstream/feltstream-v0.1.0-preview.png) · [Guide](docs/FELTSTREAM.md)

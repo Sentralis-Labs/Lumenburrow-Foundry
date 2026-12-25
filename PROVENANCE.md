@@ -292,3 +292,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Modular Voxel Forge Hall | source/forgehall.py, source/mesh.py | Original AI-assisted Voxel basalt forge walls, grate and vented roof. No external art. |
 | Parcel Sorting Line | source/parcelmill.py, source/mesh.py | Original AI-assisted Cozy sorting conveyors, diverter and delivery bins. No external art. |
 | Forge Shift Sprites | source/forgeshift.py | Original AI-assisted smith and workshop pixel art. The splash loop extends the tank and the atlas combines individual sprites. |
+| Voxel Ore Tram | source/oretram.py, source/mesh.py | Original AI-assisted voxel tram, track, signal, buffer, bunker and tilting hopper. No external art. |

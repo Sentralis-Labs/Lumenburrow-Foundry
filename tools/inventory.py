@@ -24,6 +24,7 @@ maplesap
 couriers
 forgehall
 parcelmill
+oretram
 dunemouth
 coalcoil
 resinrow
@@ -396,6 +397,7 @@ COLLECTIONS = {
     "couriers": ("couriers.json", "0.1.0"),
     "forgehall": ("forgehall.json", "0.1.0"),
     "parcelmill": ("parcelmill.json", "0.1.0"),
+    "oretram": ("oretram.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),

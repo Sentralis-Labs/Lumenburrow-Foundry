@@ -18,7 +18,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Music and festivals](#music-and-festivals) | [21](#music-and-festivals-3d) | [3](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [38](#plants-and-gardens-3d) | [8](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [38](#public-services-and-utilities-3d) | [5](#public-services-and-utilities-2d) |
-| [Roads and transportation](#roads-and-transportation) | [33](#roads-and-transportation-3d) | [6](#roads-and-transportation-2d) |
+| [Roads and transportation](#roads-and-transportation) | [34](#roads-and-transportation-3d) | [6](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [34](#shops-and-hospitality-3d) | [7](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [25](#sports-and-recreation-3d) | [7](#sports-and-recreation-2d) |
 | [Waterways and seafaring](#waterways-and-seafaring) | [34](#waterways-and-seafaring-3d) | [9](#waterways-and-seafaring-2d) |
@@ -891,6 +891,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Tram Stop and Depot](showcase/tractionhill-v0.1.0-contact-sheet.png) | [Models](portable/tractionhill) | [Guide](docs/TRACTIONHILL.md) |
 | [Treetop Cable Cars](showcase/catkinrail-v0.1.0-contact-sheet.png) | [Models](portable/catkinrail) | [Guide](docs/CATKINRAIL.md) |
 | [Urban Bus Terminal](showcase/rainline-v0.1.0-contact-sheet.png) | [Models](portable/rainline) | [Guide](docs/RAINLINE.md) |
+| [Voxel Ore Tram](showcase/oretram-v0.1.0-contact-sheet.png) | [Models](portable/oretram) | [Guide](docs/ORETRAM.md) |
 
 [Back to subjects](#browse-by-subject)
 

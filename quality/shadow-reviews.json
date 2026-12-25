@@ -27,6 +27,9 @@
     "finwax.wax": "022963fe8c9a99da0b1a7c63bd9ed5049a0e1188da3b6acc1d6a2535d4a657fc",
     "fleecebay.trolley": "abfaae92922907d6cc29947b56c4028e4807aa594749c6a36b22881441d01402",
     "flintbend.cairn": "801e08a67b91f5498f889a6214aa51a55db4d0b2ed1bd32fc2efaf73383e9c99",
+    "forgehall.bay": "a35fb1fad8a31843355326ee342e12110014e2d82ad17673bbf9c1a7d52e3d8c",
+    "forgehall.wall": "192490105c05a7ca265aad50bd853d111a557eefdbcda333c7d2df89ff2be9e2",
+    "forgehall.window": "877bdaa3bf714bc257a23ea69a023173f132c1271856732d4a89690f42e34e13",
     "foxrelay.trolley": "57b5ce7fca4b4aa3c63f92dfc06f14ea2bcc0795e0b9f620616f146dee875f54",
     "garbrow.collar": "ffca7184206ad3c03abfc258793b74cc13a09c7ae310faba965681b7bab30786",
     "giltstripe.wagon": "f5c110583de5678f341cd3a6291bf711e0f88900f978508e3ea634b29e212bde",
@@ -72,5 +75,17 @@
     "vigilwax.wheel": "1d9463193c615da89ef1fa9e6a526d864a632fd0c26d2c0aa6589965c503dc20",
     "wellveil.screen": "fa5655b69cd33d5d1bae03b0c58cf1528e8b969aff90feaf1a5011f8617c3856",
     "zincroft.hopper": "99796d0445b6bd3205913e942632b07dbd2301d270193bf1ffac3a37785c7304"
-  }
+  },
+  "additional_reviews": [
+    {
+      "pull_request": 1351,
+      "inspection_run": 51825987927,
+      "ids": [
+        "forgehall.bay",
+        "forgehall.wall",
+        "forgehall.window"
+      ],
+      "decision": "Right-edge floor shadows only. All model silhouettes have visible margins."
+    }
+  ]
 }
