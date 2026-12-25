@@ -293,3 +293,4 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Parcel Sorting Line | source/parcelmill.py, source/mesh.py | Original AI-assisted Cozy sorting conveyors, diverter and delivery bins. No external art. |
 | Forge Shift Sprites | source/forgeshift.py | Original AI-assisted smith and workshop pixel art. The splash loop extends the tank and the atlas combines individual sprites. |
 | Voxel Ore Tram | source/oretram.py, source/mesh.py | Original AI-assisted voxel tram, track, signal, buffer, bunker and tilting hopper. No external art. |
+| Voxel Quarry Terraces | source/cutbank.py, source/mesh.py | Original AI-assisted voxel terraced quarry, haul incline, loading dock, portal, exposed seam and retaining end. No external art. |

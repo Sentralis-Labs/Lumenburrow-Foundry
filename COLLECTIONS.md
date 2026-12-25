@@ -1476,6 +1476,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Voxel Ore Tram](showcase/oretram-v0.1.0-contact-sheet.png) · [Models](portable/oretram) · [Demo](previews/oretram/oretram-v0.1.0-preview.png) · [Guide](docs/ORETRAM.md)
 
+[Voxel Quarry Terraces](showcase/cutbank-v0.1.0-contact-sheet.png) · [Models](portable/cutbank) · [Demo](previews/cutbank/cutbank-v0.1.0-preview.png) · [Guide](docs/CUTBANK.md)
+
 ## W
 
 [Watch Repair Workshop](showcase/pivotreed-v0.1.0-contact-sheet.png) · [Models](portable/pivotreed) · [Demo](previews/pivotreed/pivotreed-v0.1.0-preview.png) · [Guide](docs/PIVOTREED.md)

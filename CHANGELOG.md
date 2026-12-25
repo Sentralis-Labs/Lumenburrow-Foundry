@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Voxel Quarry Terraces with a stepped haul route and a tram clearance fixture.
+
 - Reconnected the mill spindle, cane bundle, choir fittings, drying screen, entry sconces and drawer pulls. Existing IDs and placements are unchanged.
 
 - Added Voxel Ore Tram and a Godot tippler demo with two wagons.

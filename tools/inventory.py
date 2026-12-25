@@ -25,6 +25,7 @@ couriers
 forgehall
 parcelmill
 oretram
+cutbank
 dunemouth
 coalcoil
 resinrow
@@ -398,6 +399,7 @@ COLLECTIONS = {
     "forgehall": ("forgehall.json", "0.1.0"),
     "parcelmill": ("parcelmill.json", "0.1.0"),
     "oretram": ("oretram.json", "0.1.0"),
+    "cutbank": ("cutbank.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
