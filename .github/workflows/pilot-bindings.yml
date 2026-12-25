@@ -2,7 +2,7 @@ name: Orchard Couriers
 on:
   workflow_dispatch:
   pull_request:
-    paths: ['.github/workflows/pilot-bindings.yml', 'source/couriers.py', 'source/mesh.py', 'tools/courier_pilot.py', 'tools/render_couriers.py', 'tools/pack_courier_pilot.py', 'tools/rights.py', 'tools/render.py', 'tools/review_png.py', 'tools/showcase.py', 'engines/couriers/**', 'engines/godot/project.godot', 'showcase/couriers-v0.1.0-contact-sheet.png']
+    paths: ['.github/workflows/pilot-bindings.yml', 'source/couriers.py', 'source/mesh.py', 'tools/courier_pilot.py', 'tools/courier_preview.py', 'tools/pack_courier_pilot.py', 'tools/rights.py', 'tools/render.py', 'tools/review_png.py', 'tools/showcase.py', 'engines/couriers/**', 'engines/godot/project.godot', 'showcase/couriers-v0.1.0-contact-sheet.png']
 permissions:
   contents: read
 jobs:
@@ -36,7 +36,7 @@ jobs:
               break
             fi
           done
-          "$RUNNER_TEMP/$archive/blender" -b --factory-startup --python-exit-code 1 -P tools/render_couriers.py
+          "$RUNNER_TEMP/$archive/blender" -b --factory-startup --python-exit-code 1 -P tools/courier_preview.py
           python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
           export PYTHONPATH="$RUNNER_TEMP/imaging"
           python3 - <<'PY'
