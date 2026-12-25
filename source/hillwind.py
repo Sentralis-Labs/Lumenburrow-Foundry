@@ -29,11 +29,10 @@ for index, name in enumerate(["windsock","diamond","manta","boxkite","swallow","
         rect(5,3,4,3,sun)
         y=[11,9,7,6,8,12,14,13][f]
         line([(7,9),(12,6),(12,14),(7,9)],navy,1)
-        for i in range(5):
-            a=10+round((y-10)*i/5)
-            b=10+round((y-10)*(i+1)/5)
-            h=5-i//2
-            poly([(12+3*i,a-h),(15+3*i,b-h),(15+3*i,b+h),(12+3*i,a+h)],signal if i%2==0 else cream)
+        for i in range(16):
+            a=10+round((y-10)*i/15)
+            h=5-i//6
+            rect(12+i,a-h,1,2*h+1,signal if min(i//3,4)%2==0 else cream)
         rect(11,5,2,11,plank)
     if name=="windsock":
         breeze(0)
