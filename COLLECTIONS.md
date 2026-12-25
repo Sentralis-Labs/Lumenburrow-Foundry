@@ -1,6 +1,6 @@
 # Asset collections
 
-[Back to Lumenburrow Foundry](README.md) · [Browse by subject and format](BROWSE.md)
+[Back to Lumenburrow Foundry](README.md) · [Art styles](styles/) · [Browse by subject and format](BROWSE.md)
 
 Select a collection name to preview its artwork. Use the links beside it to download files or read the guide.
 
