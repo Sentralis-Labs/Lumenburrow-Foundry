@@ -6,6 +6,12 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 
 [![Orchard Post Office](../../previews/pearbell/pearbell-v0.1.0-preview.png)](../../previews/pearbell/pearbell-v0.1.0-preview.png)
 
+## Animals and characters
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Orchard Couriers](../../showcase/couriers-v0.1.0-contact-sheet.png) | [Models](../../portable/couriers) | [Guide](../../docs/COURIERS.md) |
+
 ## Public services and utilities
 
 | Preview | Files | Reference |

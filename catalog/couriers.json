@@ -1,0 +1,142 @@
+{
+  "couriers.clerk": {
+    "animation": {
+      "clips": [
+        "idle",
+        "walk"
+      ],
+      "seconds": 1
+    },
+    "animations": [
+      "idle",
+      "walk"
+    ],
+    "bounds_m": [
+      [
+        -0.36982,
+        0.0,
+        -0.30814
+      ],
+      [
+        0.36982,
+        1.85,
+        0.517
+      ]
+    ],
+    "category": "character",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Loaded orchard courier with rigid segmented limbs",
+    "dimensions_m": [
+      0.73964,
+      1.85,
+      0.82514
+    ],
+    "file": "portable/couriers/clerk.glb",
+    "joint_count": 16,
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Letter clerk",
+    "pivot": "ground",
+    "preview": "previews/couriers/clerk.png",
+    "provenance": "Original AI-assisted Foundry geometry and joint animation",
+    "rig": "rigid-courier-v1",
+    "scale_m": 1,
+    "sha256": "921f3a38927109d04b111b995a921e986b812bf391b1ea4cb5a2f48ef35dc3fc",
+    "sockets_m": {},
+    "source": "source/couriers.py#clerk",
+    "style": "stylized-low-poly",
+    "subcategory": "clerk",
+    "tags": [
+      "courier",
+      "clerk"
+    ],
+    "targets": [
+      "godot-3d"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d",
+      "blender/5.3.0"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "orchard",
+      "postal"
+    ],
+    "triangles": 872,
+    "validation": "Godot checked 64 poses including grip and ankle positions. Blender rendered the loaded stride.",
+    "version": "0.1.0"
+  },
+  "couriers.runner": {
+    "animation": {
+      "clips": [
+        "idle",
+        "walk"
+      ],
+      "seconds": 1
+    },
+    "animations": [
+      "idle",
+      "walk"
+    ],
+    "bounds_m": [
+      [
+        -0.36982,
+        0.0,
+        -0.3235
+      ],
+      [
+        0.36982,
+        1.656,
+        0.5305
+      ]
+    ],
+    "category": "character",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Loaded orchard courier with rigid segmented limbs",
+    "dimensions_m": [
+      0.73964,
+      1.656,
+      0.854
+    ],
+    "file": "portable/couriers/runner.glb",
+    "joint_count": 16,
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Parcel runner",
+    "pivot": "ground",
+    "preview": "previews/couriers/runner.png",
+    "provenance": "Original AI-assisted Foundry geometry and joint animation",
+    "rig": "rigid-courier-v1",
+    "scale_m": 1,
+    "sha256": "aab8e7e85dbbb29ed6119735045fa82502c4dd42755b403cb4728622397b7d2b",
+    "sockets_m": {},
+    "source": "source/couriers.py#runner",
+    "style": "stylized-low-poly",
+    "subcategory": "runner",
+    "tags": [
+      "courier",
+      "runner"
+    ],
+    "targets": [
+      "godot-3d"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d",
+      "blender/5.3.0"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "orchard",
+      "postal"
+    ],
+    "triangles": 828,
+    "validation": "Godot checked 64 poses including grip and ankle positions. Blender rendered the loaded stride.",
+    "version": "0.1.0"
+  }
+}

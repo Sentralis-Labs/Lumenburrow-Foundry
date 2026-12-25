@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added two animated Orchard Couriers for Godot and independent checks for rigid character files.
+
 - Added the Orchard Post Office Furniture and three peat harvest character loops.
 - Seated the bamboo awning, workbench, wreck planks, net weights and wharf cords.
 

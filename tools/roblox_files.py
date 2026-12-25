@@ -1,4 +1,4 @@
-"""File preflight for Foundry static GLBs. Does not invoke Studio or upload files."""
+"""Static Roblox file preflight with separate reporting for animated Godot-only models. Does not invoke Studio or upload files."""
 from collections import Counter
 from hashlib import sha256
 import json
@@ -50,14 +50,25 @@ def main():
         files.add(record["file"])
         packs.add(pack)
         try:
-            item = dict(preflight="pass", **inspect(record))
+            if pack=="couriers":
+                from tools.courier_check import verify
+                require(key in {"couriers.clerk","couriers.runner"} and
+                        record["file"]=="portable/couriers/"+key.split(".")[1]+".glb" and
+                        record["targets"]==["godot-3d"] and record["rig"]=="rigid-courier-v1" and
+                        record["animation"]=={"clips":["idle","walk"],"seconds":1} and
+                        record["collision"]=="none" and record["collision_boxes_m"]==[], "animated profile")
+                item = dict(preflight="outside_static_profile", file_validation="pass",
+                            **verify(Path(record["file"]).read_bytes(),record))
+            else:
+                item = dict(preflight="pass", **inspect(record))
         except (ValueError, KeyError, OSError, IndexError, ArithmeticError, TypeError) as exc:
             item = dict(preflight="fail", file=record["file"], reason=str(exc))
         results[key] = dict(item, studio="not_run", roblox_engine="not_run")
     require(files and files == {p.as_posix() for p in Path("portable").rglob("*.glb")}, "GLB coverage")
     counts = Counter(r["preflight"] for r in results.values())
     write("roblox-files.json",dict(profile="static-glb-v1",counts=counts,assets=results))
-    print("Static GLB preflight",len(results),"files",len(packs),"packs",dict(counts))
+    print("GLB coverage",len(results),"files",len(packs),"packs",dict(counts))
+    print("Roblox static file checks passed",counts["pass"],"Godot-only rig checks",counts["outside_static_profile"])
     for key in [k for k,v in results.items() if v["preflight"]=="fail"][:20]:
         print(key,results[key]["reason"])
     require(not counts["fail"], "See roblox-files.json")

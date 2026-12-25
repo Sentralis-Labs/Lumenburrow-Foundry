@@ -1,0 +1,30 @@
+name: Verify character profiles
+on:
+  push:
+    branches: ['codex/rehearse-rig-audit']
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
+          export PYTHONPATH="$RUNNER_TEMP/imaging"
+          python3 - <<'PY'
+          from quality.visual import visual_rules
+          from quality.report import assess
+          from quality.trace_library import trace
+          import json
+          db=json.load(open("catalog/couriers.json"))
+          for key,r in db.items():
+              checks=assess(key,r,visual_rules(key,r,r["category"],{}))
+              print("REVIEW",key,[c for c in checks["checks"] if c["status"] in ["warning","failed","error"]])
+          for key,report in trace("couriers",db):
+              print("TRACE",key,report["state"],report.get("reason"),report.get("elevated"))
+          PY
+          python3 -m tools.roblox_files
