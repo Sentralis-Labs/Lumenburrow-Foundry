@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Added Runlet drainage modules, Sedgeway rain garden and Rainpocket park sprites.
+- Added Moorcut peat banks, Turfhold yard and Moorwick harvest sprites.
+
 - Seated Apronlight gate slats and board trim, supported Ashmend masonry and decking, and secured Catkinrail freight and terminus lights.
 
 - Added Leadvine pixel sprites, Prismcourt guild lights, Glazewick leadlight shop, Pearbell orchard post and Embergrid basalt forge, including the first Cozy and Voxel pilot scenes.

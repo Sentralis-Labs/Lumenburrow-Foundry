@@ -808,6 +808,10 @@ Select a collection name to preview its artwork. Use the links beside it to down
 
 [Moontroupe](showcase/moontroupe-v0.1.0-contact-sheet.png) · [Models](portable/moontroupe) · [Demo](previews/moontroupe/moontroupe-v0.1.0-preview.png) · [Guide](docs/MOONTROUPE.md)
 
+[Moorcut](showcase/moorcut-v0.1.0-contact-sheet.png) · [Models](portable/moorcut) · [Demo](previews/moorcut/moorcut-v0.1.0-preview.png) · [Guide](docs/MOORCUT.md)
+
+[Moorwick](showcase/moorwick-v0.1.0-contact-sheet.png) · [Sprites](portable/moorwick) · [Godot render](previews/moorwick/moorwick-v0.1.0-showcase.png) · [Setup](docs/MOORWICK.md)
+
 [Mortarcamp](showcase/mortarcamp-v0.1.0-contact-sheet.png) · [Models](portable/mortarcamp) · [Demo](previews/mortarcamp/mortarcamp-v0.1.0-preview.png) · [Guide](docs/MORTARCAMP.md)
 
 [Mosscradle](showcase/mosscradle-v0.1.0-contact-sheet.png) · [Models](portable/mosscradle) · [Demo](previews/mosscradle/mosscradle-v0.1.0-preview.png) · [Guide](docs/MOSSCRADLE.md)
@@ -1026,6 +1030,8 @@ Select a collection name to preview its artwork. Use the links beside it to down
 
 [Rainmaw](showcase/rainmaw-v0.1.0-contact-sheet.png) · [Models](portable/rainmaw) · [Demo](previews/rainmaw/rainmaw-v0.1.0-preview.png) · [Guide](docs/RAINMAW.md)
 
+[Rainpocket](showcase/rainpocket-v0.1.0-contact-sheet.png) · [Sprites](portable/rainpocket) · [Godot render](previews/rainpocket/rainpocket-v0.1.0-showcase.png) · [Setup](docs/RAINPOCKET.md)
+
 [Rainsill](showcase/rainsill-v0.1.0-contact-sheet.png) · [Models](portable/rainsill) · [Demo](previews/rainsill/rainsill-v0.1.0-preview.png) · [Guide](docs/RAINSILL.md)
 
 [Ravenfell](showcase/ravenfell-v0.1.0-contact-sheet.png) · [Models](portable/ravenfell) · [Demo](previews/ravenfell/ravenfell-v0.1.0-preview.png) · [Guide](docs/RAVENFELL.md)
@@ -1128,6 +1134,8 @@ Select a collection name to preview its artwork. Use the links beside it to down
 
 [Runeplate](showcase/runeplate-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/runeplate) · [Godot render](previews/runeplate/runeplate-v0.1.0-showcase.png) · [Setup](docs/RUNEPLATE.md)
 
+[Runlet](showcase/runlet-v0.1.0-contact-sheet.png) · [Models](portable/runlet) · [Demo](previews/runlet/runlet-v0.1.0-preview.png) · [Guide](docs/RUNLET.md)
+
 [Runstone](showcase/runstone-v0.1.0-contact-sheet.png) · [Models](portable/runstone) · [Demo](previews/runstone/runstone-v0.1.0-preview.png) · [Guide](docs/RUNSTONE.md)
 
 [Runwood](showcase/runwood-v0.1.0-contact-sheet.png) · [Models](portable/runwood) · [Demo](previews/runwood/runwood-v0.1.0-preview.png) · [Guide](docs/RUNWOOD.md)
@@ -1179,6 +1187,8 @@ Select a collection name to preview its artwork. Use the links beside it to down
 [Sealwind](showcase/sealwind-v0.1.0-contact-sheet.png) · [Models](portable/sealwind) · [Demo](previews/sealwind/sealwind-v0.1.0-preview.png) · [Guide](docs/SEALWIND.md)
 
 [Sedgehide](showcase/sedgehide-v0.1.0-contact-sheet.png) · [Models](portable/sedgehide) · [Demo](previews/sedgehide/sedgehide-v0.1.0-preview.png) · [Guide](docs/SEDGEHIDE.md)
+
+[Sedgeway](showcase/sedgeway-v0.1.0-contact-sheet.png) · [Models](portable/sedgeway) · [Demo](previews/sedgeway/sedgeway-v0.1.0-preview.png) · [Guide](docs/SEDGEWAY.md)
 
 [Seedfoot](showcase/seedfoot-v0.1.0-contact-sheet.png) · [Models](portable/seedfoot) · [Demo](previews/seedfoot/seedfoot-v0.1.0-preview.png) · [Guide](docs/SEEDFOOT.md)
 
@@ -1387,6 +1397,8 @@ Select a collection name to preview its artwork. Use the links beside it to down
 [Trekcrest](showcase/trekcrest-v0.1.0-contact-sheet.png) · [Sprites](portable/trekcrest) · [Godot render](previews/trekcrest/trekcrest-v0.1.0-showcase.png) · [Setup](docs/TREKCREST.md)
 
 [Tundramat](showcase/tundramat-v0.1.0-contact-sheet.png) · [Models](portable/tundramat) · [Demo](previews/tundramat/tundramat-v0.1.0-preview.png) · [Guide](docs/TUNDRAMAT.md)
+
+[Turfhold](showcase/turfhold-v0.1.0-contact-sheet.png) · [Models](portable/turfhold) · [Demo](previews/turfhold/turfhold-v0.1.0-preview.png) · [Guide](docs/TURFHOLD.md)
 
 [Turncall](showcase/turncall-v0.1.0-contact-sheet.png) · [Models](portable/turncall) · [Demo](previews/turncall/turncall-v0.1.0-preview.png) · [Guide](docs/TURNCALL.md)
 

@@ -1,0 +1,446 @@
+{
+  "sedgeway.basin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.77
+      ],
+      [
+        1.0,
+        0.90477,
+        0.77
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.137,
+          0
+        ],
+        "size": [
+          2,
+          0.274,
+          1.54
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Planted swale from Sedgeway   /   Rain garden",
+    "dimensions_m": [
+      2.0,
+      0.90477,
+      1.54
+    ],
+    "file": "portable/sedgeway/basin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Planted swale",
+    "pivot": "ground",
+    "preview": "previews/sedgeway/basin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fd296b6181d7777bab95b1bf52d18f3f3f8643b9c0d40377148a2cc18a1ce30e",
+    "sockets_m": {},
+    "source": "source/sedgeway.py#basin",
+    "style": "stylized-low-poly",
+    "subcategory": "basin",
+    "tags": [
+      "stormwater",
+      "pond"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "garden",
+      "stormwater"
+    ],
+    "triangles": 756,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sedgeway.checkdam": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.994,
+        0,
+        -0.2895
+      ],
+      [
+        0.994,
+        0.674,
+        0.2895
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.337,
+          0
+        ],
+        "size": [
+          1.961,
+          0.674,
+          0.551
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Log barrier from Sedgeway   /   Rain garden",
+    "dimensions_m": [
+      1.988,
+      0.674,
+      0.579
+    ],
+    "file": "portable/sedgeway/checkdam.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Log barrier",
+    "pivot": "ground",
+    "preview": "previews/sedgeway/checkdam.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e070c6e240d6ceeff4794075b81b2e3a613971acf3a2cca34e182ba968590277",
+    "sockets_m": {},
+    "source": "source/sedgeway.py#checkdam",
+    "style": "stylized-low-poly",
+    "subcategory": "checkdam",
+    "tags": [
+      "check",
+      "dam"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "garden",
+      "stormwater"
+    ],
+    "triangles": 412,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sedgeway.gauge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.292,
+        0,
+        -0.292
+      ],
+      [
+        0.292,
+        1.969,
+        0.292
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9285,
+          0
+        ],
+        "size": [
+          0.351,
+          1.857,
+          0.351
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rain gauge from Sedgeway   /   Rain garden",
+    "dimensions_m": [
+      0.584,
+      1.969,
+      0.584
+    ],
+    "file": "portable/sedgeway/gauge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rain gauge",
+    "pivot": "ground",
+    "preview": "previews/sedgeway/gauge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "37f19d3dea6b88c37b98e961bab2af87604832d2cda4def07e48dbdab40df091",
+    "sockets_m": {},
+    "source": "source/sedgeway.py#gauge",
+    "style": "stylized-low-poly",
+    "subcategory": "gauge",
+    "tags": [
+      "meter",
+      "funnel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "garden",
+      "stormwater"
+    ],
+    "triangles": 380,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sedgeway.shelf": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9505,
+        0.0,
+        -0.403
+      ],
+      [
+        0.972,
+        0.87877,
+        0.403
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.151,
+          0
+        ],
+        "size": [
+          1.897,
+          0.302,
+          0.798
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sedge shelf from Sedgeway   /   Rain garden",
+    "dimensions_m": [
+      1.9225,
+      0.87877,
+      0.806
+    ],
+    "file": "portable/sedgeway/shelf.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sedge shelf",
+    "pivot": "ground",
+    "preview": "previews/sedgeway/shelf.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f18bdf11e0cfaf14e9d7894869de08a5b75ce012070a06f03f0296cbc97f380b",
+    "sockets_m": {},
+    "source": "source/sedgeway.py#shelf",
+    "style": "stylized-low-poly",
+    "subcategory": "shelf",
+    "tags": [
+      "reeds",
+      "border"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "garden",
+      "stormwater"
+    ],
+    "triangles": 756,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sedgeway.spillway": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.804,
+        0.0,
+        -0.74643
+      ],
+      [
+        0.804,
+        0.798,
+        0.75443
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3475,
+          0
+        ],
+        "size": [
+          1.61,
+          0.695,
+          1.48
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rock cascade from Sedgeway   /   Rain garden",
+    "dimensions_m": [
+      1.608,
+      0.798,
+      1.50086
+    ],
+    "file": "portable/sedgeway/spillway.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rock cascade",
+    "pivot": "ground",
+    "preview": "previews/sedgeway/spillway.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d421c3f70e5aa06893a7a1764fa6c5d4131ef6c696d4abf480026cae6a779586",
+    "sockets_m": {},
+    "source": "source/sedgeway.py#spillway",
+    "style": "stylized-low-poly",
+    "subcategory": "spillway",
+    "tags": [
+      "weir",
+      "channel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "garden",
+      "stormwater"
+    ],
+    "triangles": 460,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sedgeway.walk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.662
+      ],
+      [
+        1.0,
+        1.538,
+        0.662
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.303,
+          0
+        ],
+        "size": [
+          2,
+          0.606,
+          1.324
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.069,
+          -0.597
+        ],
+        "size": [
+          2,
+          0.917,
+          0.083
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Raised path from Sedgeway   /   Rain garden",
+    "dimensions_m": [
+      2.0,
+      1.538,
+      1.324
+    ],
+    "file": "portable/sedgeway/walk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Raised path",
+    "pivot": "ground",
+    "preview": "previews/sedgeway/walk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "82399a92ee71c6803ad1b8f53c17bf4f8c16f167a75e4590907b8e2bb8a59ecb",
+    "sockets_m": {},
+    "source": "source/sedgeway.py#walk",
+    "style": "stylized-low-poly",
+    "subcategory": "walk",
+    "tags": [
+      "boardwalk",
+      "railing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "garden",
+      "stormwater"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

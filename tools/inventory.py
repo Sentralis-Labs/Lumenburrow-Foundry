@@ -15,6 +15,10 @@ pearbell
 embergrid
 glazewick
 prismcourt
+runlet
+sedgeway
+moorcut
+turfhold
 dunemouth
 coalcoil
 resinrow
@@ -255,6 +259,8 @@ def model_path(path):
 
 PIXEL_FOLDERS = frozenset("""
 leadvine
+rainpocket
+moorwick
 saltspur
 scentstall
 skyplume
@@ -364,12 +370,18 @@ def pixel_path(path):
 
 COLLECTIONS = {
     "leadvine": ("leadvine.json", "0.1.0"),
+    "rainpocket": ("rainpocket.json", "0.1.0"),
+    "moorwick": ("moorwick.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
     "embergrid": ("embergrid.json", "0.1.0"),
     "glazewick": ("glazewick.json", "0.1.0"),
     "prismcourt": ("prismcourt.json", "0.1.0"),
+    "runlet": ("runlet.json", "0.1.0"),
+    "sedgeway": ("sedgeway.json", "0.1.0"),
+    "moorcut": ("moorcut.json", "0.1.0"),
+    "turfhold": ("turfhold.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -1661,6 +1673,12 @@ def audit(base):
     leadvine = "portable/leadvine/atlas.png"
     png(leadvine, (512,32))
     claim(files, leadvine, "leadvine atlas")
+    rainpocket = "portable/rainpocket/atlas.png"
+    png(rainpocket, (512,32))
+    claim(files, rainpocket, "rainpocket atlas")
+    moorwick = "portable/moorwick/atlas.png"
+    png(moorwick, (512,32))
+    claim(files, moorwick, "moorwick atlas")
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
