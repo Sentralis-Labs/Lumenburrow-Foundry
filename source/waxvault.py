@@ -14,10 +14,10 @@ category="structure"
 
 
 def comb(x,y,z,c):
-    for i,w in enumerate([2,3,4,4,4,4,3,2]):
-        cell(x-w,y,z+i,2*w,1,1,21)
+    for i,w,h in [(0,2,1),(1,3,1),(2,4,4),(6,3,1),(7,2,1)]:
+        cell(x-w,y,z+i,2*w,1,h,21)
         if 0<i<7:
-            cell(x-w+1,y-1,z+i,2*w-2,1,1,c)
+            cell(x-w+1,y-1,z+i,2*w-2,1,h,c)
 
 
 def gate():
