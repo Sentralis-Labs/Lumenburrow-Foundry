@@ -87,7 +87,7 @@ def bundle():
         for i in range(4-j):
             y=(i-1.5+j*.5)*.122
             x=.731+.067*cos(j+i)
-            z=.061+j*.11
+            z=.061+j*.091
             rod((-x,y,z),(x,y,z),.061,24+i%3,6)
             for s in [-1,1]:
                 rod((s*x,y,z),(s*(x+.013),y,z),.051,22,6)
