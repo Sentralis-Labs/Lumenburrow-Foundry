@@ -18,6 +18,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Abbey Scriptorium](showcase/giltleaf-v0.1.0-contact-sheet.png) · [Models](portable/giltleaf) · [Demo](previews/giltleaf/giltleaf-v0.1.0-preview.png) · [Guide](docs/GILTLEAF.md)
 
+[Acorn Village Sprites](showcase/nutwhirl-v0.1.0-contact-sheet.png) · [Sprites](portable/nutwhirl) · [Godot render](previews/nutwhirl/nutwhirl-v0.1.0-showcase.png) · [Setup](docs/NUTWHIRL.md)
+
 [Adventure Gear and Armor Icons](showcase/runeplate-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/runeplate) · [Godot render](previews/runeplate/runeplate-v0.1.0-showcase.png) · [Setup](docs/RUNEPLATE.md)
 
 [Airmail and Navigation Icons](showcase/skymark-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/skymark) · [Godot render](previews/skymark/skymark-v0.1.0-showcase.png) · [Setup](docs/SKYMARK.md)
@@ -392,6 +394,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Covered Timber Market Stalls](showcase/barterhall-v0.1.0-contact-sheet.png) · [Models](portable/barterhall) · [Demo](previews/barterhall/barterhall-v0.1.0-preview.png) · [Guide](docs/BARTERHALL.md)
 
+[Cozy Acorn Furnishings](showcase/capnook-v0.1.0-contact-sheet.png) · [Models](portable/capnook) · [Demo](previews/capnook/capnook-v0.1.0-preview.png) · [Guide](docs/CAPNOOK.md)
+
+[Cozy Acorn Hamlet](showcase/cupule-v0.1.0-contact-sheet.png) · [Models](portable/cupule) · [Demo](previews/cupule/cupule-v0.1.0-preview.png) · [Guide](docs/CUPULE.md)
+
 [Cozy Jam Kitchen](showcase/jamleaf-v0.1.0-contact-sheet.png) · [Models](portable/jamleaf) · [Demo](previews/jamleaf/jamleaf-v0.1.0-preview.png) · [Guide](docs/JAMLEAF.md)
 
 [Cozy Peach Orchard](showcase/blushrow-v0.1.0-contact-sheet.png) · [Models](portable/blushrow) · [Demo](previews/blushrow/blushrow-v0.1.0-preview.png) · [Guide](docs/BLUSHROW.md)
@@ -503,6 +509,12 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Elevated Monorail Track](showcase/skygirder-v0.1.0-contact-sheet.png) · [Models](portable/skygirder) · [Demo](previews/skygirder/skygirder-v0.1.0-preview.png) · [Guide](docs/SKYGIRDER.md)
 
 [Elevated Water Channel](showcase/turnwell-v0.1.0-contact-sheet.png) · [Models](portable/turnwell) · [Demo](previews/turnwell/turnwell-v0.1.0-preview.png) · [Guide](docs/TURNWELL.md)
+
+[Emberwing Dragon Nursery](showcase/embernest-v0.1.0-contact-sheet.png) · [Models](portable/embernest) · [Demo](previews/embernest/embernest-v0.1.0-preview.png) · [Guide](docs/EMBERNEST.md)
+
+[Emberwing Hatchlings](showcase/whelpwing-v0.1.0-contact-sheet.png) · [Models](portable/whelpwing) · [Demo](previews/whelpwing/whelpwing-v0.1.0-preview.png) · [Guide](docs/WHELPWING.md)
+
+[Emberwing Nursery Sprites](showcase/shellrock-v0.1.0-contact-sheet.png) · [Sprites](portable/shellrock) · [Godot render](previews/shellrock/shellrock-v0.1.0-showcase.png) · [Setup](docs/SHELLROCK.md)
 
 [Embroidered Manor Seating](showcase/rosehall-v0.1.0-contact-sheet.png) · [Models](portable/rosehall) · [Demo](previews/rosehall/rosehall-v0.1.0-preview.png) · [Guide](docs/ROSEHALL.md)
 

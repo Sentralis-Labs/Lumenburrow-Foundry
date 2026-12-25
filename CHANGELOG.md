@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Added an Emberwing nursery, six young dragons and sprites with a rocking egg.
+
+- Added a Cozy acorn hamlet, furnishings and village sprites with turning sails.
+
 - Added a television news set, mobile broadcast unit and Pixel equipment with a silent meter loop.
 
 - Added a natural history gallery, prehistoric exhibits and museum sprites with a scanning magnifier.

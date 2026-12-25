@@ -59,3 +59,10 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | [Clockmaker Toy Shop](../../showcase/springcase-v0.1.0-contact-sheet.png) | [Models](../../portable/springcase) | [Guide](../../docs/SPRINGCASE.md) |
 | [Village Florist Stall](../../showcase/petalshop-v0.1.0-contact-sheet.png) | [Models](../../portable/petalshop) | [Guide](../../docs/PETALSHOP.md) |
 | [Windup Toy Animals](../../showcase/cogpets-v0.1.0-contact-sheet.png) | [Models](../../portable/cogpets) | [Guide](../../docs/COGPETS.md) |
+
+## Fantasy and magic
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Cozy Acorn Furnishings](../../showcase/capnook-v0.1.0-contact-sheet.png) | [Models](../../portable/capnook) | [Guide](../../docs/CAPNOOK.md) |
+| [Cozy Acorn Hamlet](../../showcase/cupule-v0.1.0-contact-sheet.png) | [Models](../../portable/cupule) | [Guide](../../docs/CUPULE.md) |

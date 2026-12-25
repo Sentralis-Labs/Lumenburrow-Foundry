@@ -1,0 +1,435 @@
+{
+  "cupule.bell": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.966,
+        0,
+        -0.91872
+      ],
+      [
+        0.966,
+        2.87387,
+        0.91872
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.123,
+          0
+        ],
+        "size": [
+          1.494,
+          2.246,
+          0.979
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gathering bell from Cozy Acorn Hamlet",
+    "dimensions_m": [
+      1.932,
+      2.87387,
+      1.83744
+    ],
+    "file": "portable/cupule/bell.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gathering bell",
+    "pivot": "ground",
+    "preview": "previews/cupule/bell.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c704fb8b617aef68ca89f572965de29f69cf0039ab834d21308e57788d44d808",
+    "sockets_m": {},
+    "source": "source/cupule.py#bell",
+    "style": "stylized-low-poly",
+    "subcategory": "bell",
+    "tags": [
+      "grove",
+      "meeting"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "acorn",
+      "village"
+    ],
+    "triangles": 464,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cupule.lamp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.523,
+        0,
+        -0.4974
+      ],
+      [
+        0.523,
+        2.29,
+        0.4974
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9995,
+          0
+        ],
+        "size": [
+          0.493,
+          1.999,
+          0.451
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cap lantern from Cozy Acorn Hamlet",
+    "dimensions_m": [
+      1.046,
+      2.29,
+      0.9948
+    ],
+    "file": "portable/cupule/lamp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cap lantern",
+    "pivot": "ground",
+    "preview": "previews/cupule/lamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "133d1efad658167e2ddca553ba3f7d449213c01f58030430b965ecb7faf5ed33",
+    "sockets_m": {},
+    "source": "source/cupule.py#lamp",
+    "style": "stylized-low-poly",
+    "subcategory": "lamp",
+    "tags": [
+      "amber",
+      "glass"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "acorn",
+      "village"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cupule.lodge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.819,
+        0,
+        -1.83005
+      ],
+      [
+        1.819,
+        3.82032,
+        1.83005
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5795,
+          0
+        ],
+        "size": [
+          3.071,
+          3.159,
+          3.107
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Acorn cottage from Cozy Acorn Hamlet",
+    "dimensions_m": [
+      3.638,
+      3.82032,
+      3.6601
+    ],
+    "file": "portable/cupule/lodge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Acorn cottage",
+    "pivot": "ground",
+    "preview": "previews/cupule/lodge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "480a06ef389e2bcf024413ccbbac15dfc82756947d54173df88ee57958923359",
+    "sockets_m": {},
+    "source": "source/cupule.py#lodge",
+    "style": "stylized-low-poly",
+    "subcategory": "lodge",
+    "tags": [
+      "seed",
+      "cap",
+      "roof"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "acorn",
+      "village"
+    ],
+    "triangles": 976,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cupule.mill": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.52591,
+        0,
+        -1.242
+      ],
+      [
+        1.52591,
+        3.80691,
+        1.502
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.6015,
+          0
+        ],
+        "size": [
+          2.19,
+          3.203,
+          2.183
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Leaf sail mill from Cozy Acorn Hamlet",
+    "dimensions_m": [
+      3.05182,
+      3.80691,
+      2.744
+    ],
+    "file": "portable/cupule/mill.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Leaf sail mill",
+    "pivot": "ground",
+    "preview": "previews/cupule/mill.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c439e4b1acd36646307a02b857b1bc44ab35464ab0854bf51da96b64c161a97e",
+    "sockets_m": {},
+    "source": "source/cupule.py#mill",
+    "style": "stylized-low-poly",
+    "subcategory": "mill",
+    "tags": [
+      "green",
+      "vanes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "acorn",
+      "village"
+    ],
+    "triangles": 428,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cupule.post": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.943,
+        0,
+        -0.327
+      ],
+      [
+        0.943,
+        2.37277,
+        0.327
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9095,
+          0
+        ],
+        "size": [
+          0.484,
+          1.819,
+          0.473
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fork sign from Cozy Acorn Hamlet",
+    "dimensions_m": [
+      1.886,
+      2.37277,
+      0.654
+    ],
+    "file": "portable/cupule/post.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fork sign",
+    "pivot": "ground",
+    "preview": "previews/cupule/post.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "09640bfd5bd2b350fa3d08f5d519e29b5e5c41f0580b522cd71d021c2ccf489f",
+    "sockets_m": {},
+    "source": "source/cupule.py#post",
+    "style": "stylized-low-poly",
+    "subcategory": "post",
+    "tags": [
+      "berry",
+      "paths"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "acorn",
+      "village"
+    ],
+    "triangles": 296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cupule.trough": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.847,
+        0,
+        -0.82607
+      ],
+      [
+        0.847,
+        1.97183,
+        0.80554
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.373,
+          0
+        ],
+        "size": [
+          1.563,
+          0.746,
+          1.562
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spring basin from Cozy Acorn Hamlet",
+    "dimensions_m": [
+      1.694,
+      1.97183,
+      1.63161
+    ],
+    "file": "portable/cupule/trough.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spring basin",
+    "pivot": "ground",
+    "preview": "previews/cupule/trough.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "afb61ae088d19cf98fe52a90c74ea0594521a186a7ee18a9948b42c82743e558",
+    "sockets_m": {},
+    "source": "source/cupule.py#trough",
+    "style": "stylized-low-poly",
+    "subcategory": "trough",
+    "tags": [
+      "twig",
+      "spout"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "acorn",
+      "village"
+    ],
+    "triangles": 356,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
