@@ -31,7 +31,7 @@ for index, name in enumerate(["lens","footprint","skull","spine","wing","tusks",
         line([(7,18),(13,11),(20,17),(23,12)],bone,2)
         x=[9,10,13,16,19,18,15,12][f]
         y=[15,12,10,10,13,16,18,18][f]
-        line([(x+4,y+4),(x+9,y+9)],brass,4)
+        line([(x+4,y+4),(x+8,y+8)],brass,4)
         oval(x-6,y-6,13,13,teal)
         oval(x-4,y-4,9,9,sage)
         line([(x-3,y+2),(x+3,y-2)],bone,3)
@@ -55,8 +55,8 @@ for index, name in enumerate(["lens","footprint","skull","spine","wing","tusks",
             oval(x-3,15,6,5,bone)
     elif name=="wing":
         for s in (-1,1):
-            line([(16,16),(16+s*9,6),(16+s*13,19)],teal,3)
-            line([(16,16),(16+s*9,6),(16+s*13,19)],bone,1)
+            line([(16,16),(16+s*9,6),(16+s*12,19)],teal,3)
+            line([(16,16),(16+s*9,6),(16+s*12,19)],bone,1)
             line([(16+s*9,6),(16+s*5,21)],blue,2)
         rect(14,10,5,15,wood)
     elif name=="tusks":
@@ -102,7 +102,7 @@ for index, name in enumerate(["lens","footprint","skull","spine","wing","tusks",
         oval(18,6,9,8,sun)
     elif name=="brush":
         line([(6,26),(21,11)],wood,5)
-        poly([(14,10),(20,3),(29,12),(21,18)],teal)
+        poly([(14,10),(20,3),(28,12),(21,18)],teal)
         line([(14,10),(21,17)],soil,3)
     elif name=="tray":
         rect(4,8,24,16,wood)
