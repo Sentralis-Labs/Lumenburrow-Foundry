@@ -32,20 +32,23 @@ for index, name in enumerate(["graft","shears","knife","raffia","seal","wax","ta
         poly([(11,24),(13,19),(13,14),(16,16),(19,14),(19,21),(22,24)],brown)
         rect(14,17,2,7,wood)
         line([(13,14),(16,16),(19,14)],gold)
-        y=[10,12,14,14,14,14,14,12][f]
+        y=[10,12,14,14,14,14,14,14][f]
         poly([(14,y-6),(18,y-6),(18,y),(16,y+2),(14,y)],leaf)
         rect(15,y-6,2,6,moss)
         blade(16,y-1,1)
-        if f in (4,5,6):
+        if f in (5,6,7):
             blade(15,y-2,-1)
         else:
             rect(12,y-4,3,3,lime)
-        if f in (3,4,5,6):
-            for j in range([0,0,0,1,2,3,2,0][f]):
+        if f in (3,4,5,6,7):
+            for j in range([0,0,0,1,2,3,3,3][f]):
                 line([(11,17-j*2),(20,15-j*2)],cream if j%2==0 else gold)
-            if f==5:
+            if f>=6:
                 rect(20,13,4,3,rose)
                 rect(22,16,2,4,red)
+        if f==7:
+            oval(9,5,5,5,rose)
+            rect(10,6,2,2,cream)
         if f<=1:
             line([(4,19-f*2),(9,15-f*2)],brown,4)
             poly([(8,15-f*2),(12,11-f*2),(14,11-f*2),(10,16-f*2)],sky)
@@ -186,7 +189,7 @@ for frame in range(8):
     bounds=cell.getbbox()
     assert min(bounds[:2])>=1 and max(bounds[2:])<=31,(frame,bounds)
     assert cell.crop((0,25,20,32)).tobytes()==Image.open(out/"graft.png").crop((0,25,20,32)).tobytes()
-    if 2<=frame<=6:
+    if 2<=frame<=7:
         for y in range(10,22):
             assert cell.getpixel((16,y))[3]==255,(frame,y)
     unique.add(cell.tobytes())
