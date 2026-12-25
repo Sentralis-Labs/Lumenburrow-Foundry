@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Added a medieval chandler workshop, abbey candle chapel and candle maker sprites with an animated flame.
+- Connected the mushroom stem wall, three wagon plaques, ginkgo sprig and leaf drift, and the uncapping tool.
+
 - Connected the lean-to roof, lantern fringe, projector reels and controls, cutter, wire guides, door grille and shutters.
 
 - Added six bridled kites, a kite making workshop and festival sprites with an animated windsock.

@@ -316,3 +316,6 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Hillside Kite Festival | source/skyfair.py, source/mesh.py | Original AI-assisted festival kite panels, spars and bridles. No external art. |
 | Kite Maker Workshop | source/windshop.py, source/mesh.py | Original AI-assisted kite making tools, dyed sheets and carrying frame. No external art. |
 | Kite Festival Sprites | source/hillwind.py | Original AI-assisted kite festival pixel art. The flutter loop extends the windsock and the atlas combines individual sprites. |
+| Medieval Chandler Workshop | source/waxworks.py, source/mesh.py | Original AI-assisted medieval candle tools, dipping frame and wax kettle. No external art. |
+| Abbey Candle Chapel | source/wickhall.py, source/mesh.py | Original AI-assisted stone altar, hanging light and votive chapel furniture. No external art. |
+| Candle Maker Sprites | source/waxlight.py | Original AI-assisted wax and candle pixel art. The flicker loop extends the votive and the atlas combines individual sprites. |

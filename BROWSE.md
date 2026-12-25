@@ -7,10 +7,10 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
 | [Animals and characters](#animals-and-characters) | [21](#animals-and-characters-3d) | [26](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [68](#architecture-and-interiors-3d) | [8](#architecture-and-interiors-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [69](#architecture-and-interiors-3d) | [8](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [18](#castles-and-military-camps-3d) | [3](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [30](#caves-and-mining-3d) | [6](#caves-and-mining-2d) |
-| [Crafts and workshops](#crafts-and-workshops) | [59](#crafts-and-workshops-3d) | [12](#crafts-and-workshops-2d) |
+| [Crafts and workshops](#crafts-and-workshops) | [60](#crafts-and-workshops-3d) | [13](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [52](#fantasy-and-magic-3d) | [21](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [70](#farms-and-food-production-3d) | [19](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [34](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
@@ -98,6 +98,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Abbey Candle Chapel](showcase/wickhall-v0.1.0-contact-sheet.png) | [Models](portable/wickhall) | [Guide](docs/WICKHALL.md) |
 | [Apartment Laundry Equipment](showcase/airfold-v0.1.0-contact-sheet.png) | [Models](portable/airfold) | [Guide](docs/AIRFOLD.md) |
 | [Apartment Lobby and Service Area](showcase/doorbell-v0.1.0-contact-sheet.png) | [Models](portable/doorbell) | [Guide](docs/DOORBELL.md) |
 | [Apartment Lounge and Pet Accessories](showcase/larkden-v0.1.0-contact-sheet.png) | [Models](portable/larkden) | [Guide](docs/LARKDEN.md) |
@@ -316,6 +317,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Magic Bookbinding Workshop](showcase/vellumstar-v0.1.0-contact-sheet.png) | [Models](portable/vellumstar) | [Guide](docs/VELLUMSTAR.md) |
 | [Manuscript Illumination Studio](showcase/shellgold-v0.1.0-contact-sheet.png) | [Models](portable/shellgold) | [Guide](docs/SHELLGOLD.md) |
 | [Marble Sculpture Courtyard](showcase/griffstone-v0.1.0-contact-sheet.png) | [Models](portable/griffstone) | [Guide](docs/GRIFFSTONE.md) |
+| [Medieval Chandler Workshop](showcase/waxworks-v0.1.0-contact-sheet.png) | [Models](portable/waxworks) | [Guide](docs/WAXWORKS.md) |
 | [Medieval Fulling Mill](showcase/fulling-v0.1.0-contact-sheet.png) | [Models](portable/fulling) | [Guide](docs/FULLING.md) |
 | [Medieval Incense Workshop](showcase/coalcoil-v0.1.0-contact-sheet.png) | [Models](portable/coalcoil) | [Guide](docs/COALCOIL.md) |
 | [Medieval Tenter Yard](showcase/tenter-v0.1.0-contact-sheet.png) | [Models](portable/tenter) | [Guide](docs/TENTER.md) |
@@ -359,6 +361,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Candle Maker Sprites](showcase/waxlight-v0.1.0-contact-sheet.png) | [Sprites](portable/waxlight) | [Guide](docs/WAXLIGHT.md) |
 | [Carpet Market Sprites](showcase/knotmart-v0.1.0-contact-sheet.png) | [Sprites](portable/knotmart) | [Guide](docs/KNOTMART.md) |
 | [Clock Mechanism Animations](showcase/tickspin-v0.1.0-contact-sheet.png) | [Sprites](portable/tickspin) | [Guide](docs/TICKSPIN.md) |
 | [Embroidery Workshop Sprites](showcase/silkstitch-v0.1.0-contact-sheet.png) | [Sprites](portable/silkstitch) | [Guide](docs/SILKSTITCH.md) |

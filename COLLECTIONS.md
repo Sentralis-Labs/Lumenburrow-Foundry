@@ -12,6 +12,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 ## A
 
+[Abbey Candle Chapel](showcase/wickhall-v0.1.0-contact-sheet.png) · [Models](portable/wickhall) · [Demo](previews/wickhall/wickhall-v0.1.0-preview.png) · [Guide](docs/WICKHALL.md)
+
 [Abbey Herb Garden](showcase/rosechapel-v0.1.0-contact-sheet.png) · [Models](portable/rosechapel) · [Demo](previews/rosechapel/rosechapel-v0.1.0-preview.png) · [Guide](docs/ROSECHAPEL.md)
 
 [Abbey Scriptorium](showcase/giltleaf-v0.1.0-contact-sheet.png) · [Models](portable/giltleaf) · [Demo](previews/giltleaf/giltleaf-v0.1.0-preview.png) · [Guide](docs/GILTLEAF.md)
@@ -183,6 +185,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Canal Walls and Stairs](showcase/tidemark-v0.1.0-contact-sheet.png) · [Models](portable/tidemark) · [Demo](previews/tidemark/tidemark-v0.1.0-preview.png) · [Guide](docs/TIDEMARK.md)
 
 [Canal Watch Sprites](showcase/canalwatch-v0.1.0-contact-sheet.png) · [Sprites](portable/canalwatch) · [Godot render](previews/canalwatch/canalwatch-v0.1.0-showcase.png) · [Setup](docs/CANALWATCH.md)
+
+[Candle Maker Sprites](showcase/waxlight-v0.1.0-contact-sheet.png) · [Sprites](portable/waxlight) · [Godot render](previews/waxlight/waxlight-v0.1.0-showcase.png) · [Setup](docs/WAXLIGHT.md)
 
 [Canopy Workshop and Beetle Tack](showcase/sapstitch-v0.1.0-contact-sheet.png) · [Models](portable/sapstitch) · [Demo](previews/sapstitch/sapstitch-v0.1.0-preview.png) · [Guide](docs/SAPSTITCH.md)
 
@@ -819,6 +823,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Medieval Attic Structure](showcase/beambay-v0.1.0-contact-sheet.png) · [Models](portable/beambay) · [Demo](previews/beambay/beambay-v0.1.0-preview.png) · [Guide](docs/BEAMBAY.md)
 
 [Medieval Causeway and Gate](showcase/tollstone-v0.1.0-contact-sheet.png) · [Models](portable/tollstone) · [Demo](previews/tollstone/tollstone-v0.1.0-preview.png) · [Guide](docs/TOLLSTONE.md)
+
+[Medieval Chandler Workshop](showcase/waxworks-v0.1.0-contact-sheet.png) · [Models](portable/waxworks) · [Demo](previews/waxworks/waxworks-v0.1.0-preview.png) · [Guide](docs/WAXWORKS.md)
 
 [Medieval Character Sprites](showcase/burrowfolk-v0.1.0-contact-sheet.png) · [Villagers](portable/burrowfolk) · [Godot render](previews/burrowfolk/burrowfolk-v0.1.0-showcase.png) · [Setup](docs/BURROWFOLK.md)
 
