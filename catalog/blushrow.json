@@ -1,0 +1,407 @@
+{
+  "blushrow.fan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.393,
+        0,
+        -0.128
+      ],
+      [
+        1.393,
+        2.308,
+        0.28718
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0745,
+          0
+        ],
+        "size": [
+          2.654,
+          2.149,
+          0.322
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fan espalier from Cozy Peach Orchard",
+    "dimensions_m": [
+      2.786,
+      2.308,
+      0.41518
+    ],
+    "file": "portable/blushrow/fan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fan espalier",
+    "pivot": "ground",
+    "preview": "previews/blushrow/fan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b6931286e52ab30c32e5ba1b8030b5c2c17bde6b85bc6cb7084941403d40a388",
+    "sockets_m": {},
+    "source": "source/blushrow.py#fan",
+    "style": "stylized-low-poly",
+    "subcategory": "fan",
+    "tags": [
+      "trained",
+      "fruit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "peach",
+      "orchard"
+    ],
+    "triangles": 976,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blushrow.ladder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.588,
+        0,
+        -0.773
+      ],
+      [
+        0.588,
+        2.27078,
+        0.46
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.113,
+          0
+        ],
+        "size": [
+          0.966,
+          2.226,
+          0.953
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Orchard ladder from Cozy Peach Orchard",
+    "dimensions_m": [
+      1.176,
+      2.27078,
+      1.233
+    ],
+    "file": "portable/blushrow/ladder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Orchard ladder",
+    "pivot": "ground",
+    "preview": "previews/blushrow/ladder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "223c5327cd2fcba55f785d0bbf5766d180e2f6ce99952e8e83ca0d4152058140",
+    "sockets_m": {},
+    "source": "source/blushrow.py#ladder",
+    "style": "stylized-low-poly",
+    "subcategory": "ladder",
+    "tags": [
+      "mint",
+      "brace"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "peach",
+      "orchard"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blushrow.potting": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.37212,
+        0,
+        -0.38998
+      ],
+      [
+        0.396,
+        1.39613,
+        0.38998
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.281,
+          0
+        ],
+        "size": [
+          0.721,
+          0.562,
+          0.707
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Peach nursery pot from Cozy Peach Orchard",
+    "dimensions_m": [
+      0.76812,
+      1.39613,
+      0.77996
+    ],
+    "file": "portable/blushrow/potting.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Peach nursery pot",
+    "pivot": "ground",
+    "preview": "previews/blushrow/potting.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "435ecbca99d1c2c6997fa2c9a9fa27be1ab83232d8316d9d25d7ff8cb1532c64",
+    "sockets_m": {},
+    "source": "source/blushrow.py#potting",
+    "style": "stylized-low-poly",
+    "subcategory": "potting",
+    "tags": [
+      "terracotta"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "peach",
+      "orchard"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blushrow.sling": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.42532,
+        0,
+        -0.421
+      ],
+      [
+        0.42532,
+        1.01051,
+        0.421
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Picking sling from Cozy Peach Orchard",
+    "dimensions_m": [
+      0.85064,
+      1.01051,
+      0.842
+    ],
+    "file": "portable/blushrow/sling.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Picking sling",
+    "pivot": "ground",
+    "preview": "previews/blushrow/sling.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "52c82907784f8d6c82f980b3ad18e203c302267e286fc0d157127af6f59bfb1b",
+    "sockets_m": {},
+    "source": "source/blushrow.py#sling",
+    "style": "stylized-low-poly",
+    "subcategory": "sling",
+    "tags": [
+      "padded",
+      "rim"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "peach",
+      "orchard"
+    ],
+    "triangles": 364,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blushrow.spray": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.17972,
+        0,
+        -0.07507
+      ],
+      [
+        0.64324,
+        1.02435,
+        0.09558
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Flowering spur from Cozy Peach Orchard",
+    "dimensions_m": [
+      0.82296,
+      1.02435,
+      0.17065
+    ],
+    "file": "portable/blushrow/spray.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flowering spur",
+    "pivot": "ground",
+    "preview": "previews/blushrow/spray.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "45fda6f5e61705e4373e8825b3d98c14093bb5803d3be5ca6a8ceec24a1e96d3",
+    "sockets_m": {},
+    "source": "source/blushrow.py#spray",
+    "style": "stylized-low-poly",
+    "subcategory": "spray",
+    "tags": [
+      "peach",
+      "blossom"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "peach",
+      "orchard"
+    ],
+    "triangles": 220,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blushrow.tree": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.24624,
+        0,
+        -1.21142
+      ],
+      [
+        1.46399,
+        3.014,
+        1.49434
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7865,
+          0
+        ],
+        "size": [
+          0.556,
+          1.573,
+          0.547
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Peach tree from Cozy Peach Orchard",
+    "dimensions_m": [
+      2.71023,
+      3.014,
+      2.70576
+    ],
+    "file": "portable/blushrow/tree.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Peach tree",
+    "pivot": "ground",
+    "preview": "previews/blushrow/tree.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e41c69e377483a45239ccd90f1561c7d71e85b18ce4210b4086475e7a5317ef9",
+    "sockets_m": {},
+    "source": "source/blushrow.py#tree",
+    "style": "stylized-low-poly",
+    "subcategory": "tree",
+    "tags": [
+      "blushing",
+      "crown"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "peach",
+      "orchard"
+    ],
+    "triangles": 278,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -25,6 +25,8 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | --- | --- | --- |
 | [Cacao Fermentation and Drying Yard](../../showcase/beanrise-v0.1.0-contact-sheet.png) | [Models](../../portable/beanrise) | [Guide](../../docs/BEANRISE.md) |
 | [Cacao Orchard](../../showcase/podgrove-v0.1.0-contact-sheet.png) | [Models](../../portable/podgrove) | [Guide](../../docs/PODGROVE.md) |
+| [Cozy Jam Kitchen](../../showcase/jamleaf-v0.1.0-contact-sheet.png) | [Models](../../portable/jamleaf) | [Guide](../../docs/JAMLEAF.md) |
+| [Cozy Peach Orchard](../../showcase/blushrow-v0.1.0-contact-sheet.png) | [Models](../../portable/blushrow) | [Guide](../../docs/BLUSHROW.md) |
 | [Maple Sap Collection Equipment](../../showcase/maplesap-v0.1.0-contact-sheet.png) | [Models](../../portable/maplesap) | [Guide](../../docs/MAPLESAP.md) |
 | [Orchard Grafting Workshop](../../showcase/graftshop-v0.1.0-contact-sheet.png) | [Models](../../portable/graftshop) | [Guide](../../docs/GRAFTSHOP.md) |
 

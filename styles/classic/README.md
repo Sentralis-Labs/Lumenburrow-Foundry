@@ -28,6 +28,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Rocky Shore Animals](../../showcase/tideclaw-v0.1.0-contact-sheet.png) | [Models](../../portable/tideclaw) | [Guide](../../docs/TIDECLAW.md) |
 | [Rooftop Animals](../../showcase/eavesfolk-v0.1.0-contact-sheet.png) | [Models](../../portable/eavesfolk) | [Guide](../../docs/EAVESFOLK.md) |
 | [Salt Cave Creatures](../../showcase/roseling-v0.1.0-contact-sheet.png) | [Models](../../portable/roseling) | [Guide](../../docs/ROSELING.md) |
+| [Southern Ocean Wildlife](../../showcase/australis-v0.1.0-contact-sheet.png) | [Models](../../portable/australis) | [Guide](../../docs/AUSTRALIS.md) |
 | [Woodland Animal Poses](../../showcase/alderpad-v0.1.0-contact-sheet.png) | [Models](../../portable/alderpad) | [Guide](../../docs/ALDERPAD.md) |
 | [Woodland Animals](../../showcase/nutglean-v0.1.0-contact-sheet.png) | [Models](../../portable/nutglean) | [Guide](../../docs/NUTGLEAN.md) |
 
@@ -383,6 +384,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Alpine Trail and Overlook](../../showcase/stagfold-v0.1.0-contact-sheet.png) | [Models](../../portable/stagfold) | [Guide](../../docs/STAGFOLD.md) |
+| [Antarctic Rookery Terrain](../../showcase/pebbleice-v0.1.0-contact-sheet.png) | [Models](../../portable/pebbleice) | [Guide](../../docs/PEBBLEICE.md) |
 | [Arctic Ground Cover](../../showcase/tundramat-v0.1.0-contact-sheet.png) | [Models](../../portable/tundramat) | [Guide](../../docs/TUNDRAMAT.md) |
 | [Braided Tree and Mossy Crossing](../../showcase/twistfen-v0.1.0-contact-sheet.png) | [Models](../../portable/twistfen) | [Guide](../../docs/TWISTFEN.md) |
 | [Carved Moorland Megaliths](../../showcase/greywold-v0.1.0-contact-sheet.png) | [Models](../../portable/greywold) | [Guide](../../docs/GREYWOLD.md) |

@@ -6,14 +6,14 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [21](#animals-and-characters-3d) | [26](#animals-and-characters-2d) |
+| [Animals and characters](#animals-and-characters) | [22](#animals-and-characters-3d) | [27](#animals-and-characters-2d) |
 | [Architecture and interiors](#architecture-and-interiors) | [72](#architecture-and-interiors-3d) | [9](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [20](#castles-and-military-camps-3d) | [4](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [30](#caves-and-mining-3d) | [6](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [61](#crafts-and-workshops-3d) | [14](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [56](#fantasy-and-magic-3d) | [23](#fantasy-and-magic-2d) |
-| [Farms and food production](#farms-and-food-production) | [79](#farms-and-food-production-3d) | [23](#farms-and-food-production-2d) |
-| [Landscapes and trails](#landscapes-and-trails) | [34](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
+| [Farms and food production](#farms-and-food-production) | [81](#farms-and-food-production-3d) | [24](#farms-and-food-production-2d) |
+| [Landscapes and trails](#landscapes-and-trails) | [35](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [35](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [23](#music-and-festivals-3d) | [4](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [41](#plants-and-gardens-3d) | [9](#plants-and-gardens-2d) |
@@ -50,6 +50,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Rocky Shore Animals](showcase/tideclaw-v0.1.0-contact-sheet.png) | [Models](portable/tideclaw) | [Guide](docs/TIDECLAW.md) |
 | [Rooftop Animals](showcase/eavesfolk-v0.1.0-contact-sheet.png) | [Models](portable/eavesfolk) | [Guide](docs/EAVESFOLK.md) |
 | [Salt Cave Creatures](showcase/roseling-v0.1.0-contact-sheet.png) | [Models](portable/roseling) | [Guide](docs/ROSELING.md) |
+| [Southern Ocean Wildlife](showcase/australis-v0.1.0-contact-sheet.png) | [Models](portable/australis) | [Guide](docs/AUSTRALIS.md) |
 | [Woodland Animal Poses](showcase/alderpad-v0.1.0-contact-sheet.png) | [Models](portable/alderpad) | [Guide](docs/ALDERPAD.md) |
 | [Woodland Animals](showcase/nutglean-v0.1.0-contact-sheet.png) | [Models](portable/nutglean) | [Guide](docs/NUTGLEAN.md) |
 
@@ -62,6 +63,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Airport Passenger and Staff Sprites](showcase/gatecrowd-v0.1.0-contact-sheet.png) | [Sprites](portable/gatecrowd) | [Guide](docs/GATECROWD.md) |
+| [Antarctic Expedition Sprites](showcase/snowmarch-v0.1.0-contact-sheet.png) | [Sprites](portable/snowmarch) | [Guide](docs/SNOWMARCH.md) |
 | [Choir School Character Sprites](showcase/chimecrew-v0.1.0-contact-sheet.png) | [Sprites](portable/chimecrew) | [Guide](docs/CHIMECREW.md) |
 | [Coral Reef Wildlife Sprites](showcase/atollight-v0.1.0-contact-sheet.png) | [Sprites](portable/atollight) | [Guide](docs/ATOLLIGHT.md) |
 | [Fish Market Worker Animations](showcase/quaybeat-v0.1.0-contact-sheet.png) | [Sprites](portable/quaybeat) | [Guide](docs/QUAYBEAT.md) |
@@ -510,6 +512,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Coastal Orchard Irrigation](showcase/brinepear-v0.1.0-contact-sheet.png) | [Models](portable/brinepear) | [Guide](docs/BRINEPEAR.md) |
 | [Coastal Salt Ponds](showcase/brinefold-v0.1.0-contact-sheet.png) | [Models](portable/brinefold) | [Guide](docs/BRINEFOLD.md) |
 | [Coffee Processing and Roasting](showcase/beanwheel-v0.1.0-contact-sheet.png) | [Models](portable/beanwheel) | [Guide](docs/BEANWHEEL.md) |
+| [Cozy Jam Kitchen](showcase/jamleaf-v0.1.0-contact-sheet.png) | [Models](portable/jamleaf) | [Guide](docs/JAMLEAF.md) |
+| [Cozy Peach Orchard](showcase/blushrow-v0.1.0-contact-sheet.png) | [Models](portable/blushrow) | [Guide](docs/BLUSHROW.md) |
 | [Cranberry Harvest Beds](showcase/rubyfen-v0.1.0-contact-sheet.png) | [Models](portable/rubyfen) | [Guide](docs/RUBYFEN.md) |
 | [Cranberry Packing Shed](showcase/crimsoncrate-v0.1.0-contact-sheet.png) | [Models](portable/crimsoncrate) | [Guide](docs/CRIMSONCRATE.md) |
 | [Dairy Shed Furniture](showcase/butterfold-v0.1.0-contact-sheet.png) | [Models](portable/butterfold) | [Guide](docs/BUTTERFOLD.md) |
@@ -599,6 +603,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Orchard and Pollinator Sprites](showcase/boughbell-v0.1.0-contact-sheet.png) | [Sprites](portable/boughbell) | [Guide](docs/BOUGHBELL.md) |
 | [Orchard Grafting Sprites](showcase/budcare-v0.1.0-contact-sheet.png) | [Sprites](portable/budcare) | [Guide](docs/BUDCARE.md) |
 | [Palm Grove Sprites](showcase/datewell-v0.1.0-contact-sheet.png) | [Sprites](portable/datewell) | [Guide](docs/DATEWELL.md) |
+| [Peach Preserving Sprites](showcase/jamdrop-v0.1.0-contact-sheet.png) | [Sprites](portable/jamdrop) | [Guide](docs/JAMDROP.md) |
 | [Peat Harvest Sprites](showcase/moorwick-v0.1.0-contact-sheet.png) | [Sprites](portable/moorwick) | [Guide](docs/MOORWICK.md) |
 | [Root Cellar Sprites](showcase/croproot-v0.1.0-contact-sheet.png) | [Sprites](portable/croproot) | [Guide](docs/CROPROOT.md) |
 | [Rooted Crop Sprites](showcase/bitgarden-v0.1.0-contact-sheet.png) | [Rooted crops](portable/bitgarden) | [Guide](docs/BITGARDEN.md) |
@@ -616,6 +621,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Alpine Trail and Overlook](showcase/stagfold-v0.1.0-contact-sheet.png) | [Models](portable/stagfold) | [Guide](docs/STAGFOLD.md) |
+| [Antarctic Rookery Terrain](showcase/pebbleice-v0.1.0-contact-sheet.png) | [Models](portable/pebbleice) | [Guide](docs/PEBBLEICE.md) |
 | [Arctic Ground Cover](showcase/tundramat-v0.1.0-contact-sheet.png) | [Models](portable/tundramat) | [Guide](docs/TUNDRAMAT.md) |
 | [Braided Tree and Mossy Crossing](showcase/twistfen-v0.1.0-contact-sheet.png) | [Models](portable/twistfen) | [Guide](docs/TWISTFEN.md) |
 | [Carved Moorland Megaliths](showcase/greywold-v0.1.0-contact-sheet.png) | [Models](portable/greywold) | [Guide](docs/GREYWOLD.md) |

@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Added a Cozy peach orchard, jam kitchen and Pixel illustrations with a bubbling kettle.
+
+- Added Southern Ocean wildlife, Antarctic terrain and expedition sprites with a waddling penguin.
+
 - Added a Voxel balloon landing field, flight equipment and Pixel sprites with an animated burner.
 
 - Added a medieval mint hall, assay equipment and sprites with an animated hammer.

@@ -11,6 +11,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Airport Passenger and Staff Sprites](../../showcase/gatecrowd-v0.1.0-contact-sheet.png) | [Sprites](../../portable/gatecrowd) | [Guide](../../docs/GATECROWD.md) |
+| [Antarctic Expedition Sprites](../../showcase/snowmarch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/snowmarch) | [Guide](../../docs/SNOWMARCH.md) |
 | [Choir School Character Sprites](../../showcase/chimecrew-v0.1.0-contact-sheet.png) | [Sprites](../../portable/chimecrew) | [Guide](../../docs/CHIMECREW.md) |
 | [Coral Reef Wildlife Sprites](../../showcase/atollight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/atollight) | [Guide](../../docs/ATOLLIGHT.md) |
 | [Fish Market Worker Animations](../../showcase/quaybeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/quaybeat) | [Guide](../../docs/QUAYBEAT.md) |
@@ -152,6 +153,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Orchard and Pollinator Sprites](../../showcase/boughbell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/boughbell) | [Guide](../../docs/BOUGHBELL.md) |
 | [Orchard Grafting Sprites](../../showcase/budcare-v0.1.0-contact-sheet.png) | [Sprites](../../portable/budcare) | [Guide](../../docs/BUDCARE.md) |
 | [Palm Grove Sprites](../../showcase/datewell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/datewell) | [Guide](../../docs/DATEWELL.md) |
+| [Peach Preserving Sprites](../../showcase/jamdrop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/jamdrop) | [Guide](../../docs/JAMDROP.md) |
 | [Peat Harvest Sprites](../../showcase/moorwick-v0.1.0-contact-sheet.png) | [Sprites](../../portable/moorwick) | [Guide](../../docs/MOORWICK.md) |
 | [Root Cellar Sprites](../../showcase/croproot-v0.1.0-contact-sheet.png) | [Sprites](../../portable/croproot) | [Guide](../../docs/CROPROOT.md) |
 | [Rooted Crop Sprites](../../showcase/bitgarden-v0.1.0-contact-sheet.png) | [Rooted crops](../../portable/bitgarden) | [Guide](../../docs/BITGARDEN.md) |
