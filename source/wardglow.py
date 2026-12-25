@@ -32,7 +32,7 @@ for index, name in enumerate(["lantern","roller","crutch","poultice","flask","mo
         line([(16,5),(x,y-3)],wood)
         rect(x-6,y,13,14,ink)
         rect(x-4,y+2,9,10,sun)
-        oval(x-3+(f//4),y+4-f%2,5,7,cream)
+        oval(x-3+(f//4),y+4-[0,1,0,2,1,2,0,1][f],5,7,cream)
         for a in (-3,3): rect(x+a,y,1,13,wood)
         rect(x-7,y+13,15,2,soil)
         rect(x-7,y-1,15,3,teal)
