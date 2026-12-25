@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Added a television news set, mobile broadcast unit and Pixel equipment with a silent meter loop.
+
+- Added a natural history gallery, prehistoric exhibits and museum sprites with a scanning magnifier.
+
 - Added a Cozy peach orchard, jam kitchen and Pixel illustrations with a bubbling kettle.
 
 - Added Southern Ocean wildlife, Antarctic terrain and expedition sprites with a waddling penguin.

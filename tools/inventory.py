@@ -84,6 +84,10 @@ australis
 pebbleice
 blushrow
 jamleaf
+stratavault
+bonemount
+onair
+uplinkvan
 dunemouth
 coalcoil
 resinrow
@@ -358,6 +362,8 @@ mintmark
 flarerise
 snowmarch
 jamdrop
+fossilview
+newsline
 saltspur
 scentstall
 skyplume
@@ -501,6 +507,8 @@ COLLECTIONS = {
     "flarerise": ("flarerise.json", "0.1.0"),
     "snowmarch": ("snowmarch.json", "0.1.0"),
     "jamdrop": ("jamdrop.json", "0.1.0"),
+    "fossilview": ("fossilview.json", "0.1.0"),
+    "newsline": ("newsline.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -576,6 +584,10 @@ COLLECTIONS = {
     "pebbleice": ("pebbleice.json", "0.1.0"),
     "blushrow": ("blushrow.json", "0.1.0"),
     "jamleaf": ("jamleaf.json", "0.1.0"),
+    "stratavault": ("stratavault.json", "0.1.0"),
+    "bonemount": ("bonemount.json", "0.1.0"),
+    "onair": ("onair.json", "0.1.0"),
+    "uplinkvan": ("uplinkvan.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -2004,6 +2016,14 @@ def audit(base):
         path = f"portable/jamdrop/{filename}.png"
         png(path, (width,32))
         claim(files, path, "jamdrop " + filename)
+    for filename,width in (("atlas",512),("scan",256)):
+        path = f"portable/fossilview/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "fossilview " + filename)
+    for filename,width in (("atlas",512),("level",256)):
+        path = f"portable/newsline/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "newsline " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

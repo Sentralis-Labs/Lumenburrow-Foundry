@@ -382,3 +382,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Cozy Peach Orchard | source/blushrow.py, source/mesh.py | Original AI-assisted peach tree, espalier, blossoms and picking equipment. No external art. |
 | Cozy Jam Kitchen | source/jamleaf.py, source/mesh.py | Original AI-assisted jam kettle, kitchen furniture and labeling tools. No external art. |
 | Peach Preserving Sprites | source/jamdrop.py | Original AI-assisted peach harvest pixel art. The bubble loop extends the kettle and the atlas combines individual sprites. |
+| Natural History Gallery | source/stratavault.py, source/mesh.py | Original AI-assisted stone museum gallery and visitor fixtures. No external art. |
+| Prehistoric Specimen Mounts | source/bonemount.py, source/mesh.py | Original AI-assisted stylized skeletal mounts, vertebrae and footprint cast. No external art. |
+| Natural History Museum Sprites | source/fossilview.py | Original AI-assisted museum and specimen pixel art. The scan loop extends the lens and the atlas combines individual sprites. |
+| Television Newsroom Set | source/onair.py, source/mesh.py | Original AI-assisted fictional newsroom, camera, desk and audience seating. No external art. |
+| Outside Broadcast Equipment | source/uplinkvan.py, source/mesh.py | Original AI-assisted broadcast vehicle, antenna and field equipment. No external art. |
+| Television News Sprites | source/newsline.py | Original AI-assisted television field production pixel art. The level loop extends the meter and the atlas combines individual sprites. |

@@ -261,7 +261,9 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Civic Office Icons](../../showcase/civicdesk-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/civicdesk) | [Guide](../../docs/CIVICDESK.md) |
 | [Courtroom Staff and Furniture Sprites](../../showcase/writdesk-v0.1.0-contact-sheet.png) | [Sprites](../../portable/writdesk) | [Guide](../../docs/WRITDESK.md) |
 | [Infirmary Inventory Sprites](../../showcase/wardglow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/wardglow) | [Guide](../../docs/WARDGLOW.md) |
+| [Natural History Museum Sprites](../../showcase/fossilview-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fossilview) | [Guide](../../docs/FOSSILVIEW.md) |
 | [Sewer Animations](../../showcase/sluicedrop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sluicedrop) | [Guide](../../docs/SLUICEDROP.md) |
+| [Television News Sprites](../../showcase/newsline-v0.1.0-contact-sheet.png) | [Sprites](../../portable/newsline) | [Guide](../../docs/NEWSLINE.md) |
 | [Urban Recycling Sprites](../../showcase/sortables-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sortables) | [Guide](../../docs/SORTABLES.md) |
 
 [Back to top](#pixel)
