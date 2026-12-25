@@ -304,3 +304,6 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Voxel Crypt Turntable | source/crossrotor.py, source/mesh.py | Original AI-assisted voxel causeway, gate, bearing, landing, lantern and lever. No external art. |
 | Voxel Crypt Reliquary | source/burial.py, source/mesh.py | Original AI-assisted voxel niches, casket, sarcophagus and ceremonial furnishings. No external art. |
 | Crypt Crossing Sprites | source/cryptsigns.py | Original AI-assisted crypt puzzle pixel art. The spin loop extends the rotor and the atlas combines individual sprites. |
+| Urban Recycling Station | source/dropoff.py, source/mesh.py | Original AI-assisted unbranded collection points, bottle return kiosk and sorting counter. No external art. |
+| Materials Recovery Depot | source/recovery.py, source/mesh.py | Original AI-assisted baler, cage, scale, bound cardboard and handling equipment. No external art. |
+| Urban Recycling Sprites | source/sortables.py | Original AI-assisted recycling pixel art. The intake loop extends the returner and the atlas combines individual sprites. |

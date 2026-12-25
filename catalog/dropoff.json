@@ -1,0 +1,435 @@
+{
+  "dropoff.cells": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2505,
+        0,
+        -0.2273
+      ],
+      [
+        0.2505,
+        1.2375,
+        0.2345
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.611,
+          0
+        ],
+        "size": [
+          0.464,
+          1.222,
+          0.381
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Battery post from Urban Recycling Station",
+    "dimensions_m": [
+      0.501,
+      1.2375,
+      0.4618
+    ],
+    "file": "portable/dropoff/cells.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Battery post",
+    "pivot": "ground",
+    "preview": "previews/dropoff/cells.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eb766a39f3f5d8121596b862a0bad7f8986cd2b1c768cdc837c1460086778839",
+    "sockets_m": {},
+    "source": "source/dropoff.py#cells",
+    "style": "stylized-low-poly",
+    "subcategory": "cells",
+    "tags": [
+      "cell",
+      "collection"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "industrial",
+      "recycling"
+    ],
+    "triangles": 152,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dropoff.glass": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.632,
+        0,
+        -0.632
+      ],
+      [
+        0.632,
+        1.436,
+        0.6535
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6835,
+          0
+        ],
+        "size": [
+          1.146,
+          1.367,
+          1.14
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bottle bank from Urban Recycling Station",
+    "dimensions_m": [
+      1.264,
+      1.436,
+      1.2855
+    ],
+    "file": "portable/dropoff/glass.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bottle bank",
+    "pivot": "ground",
+    "preview": "previews/dropoff/glass.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6ffd0cbd27b1443d33337b061f3293f49fb44c12bf9647797ab0894864ef12d6",
+    "sockets_m": {},
+    "source": "source/dropoff.py#glass",
+    "style": "stylized-low-poly",
+    "subcategory": "glass",
+    "tags": [
+      "round",
+      "glass",
+      "intake"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "industrial",
+      "recycling"
+    ],
+    "triangles": 460,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dropoff.kiosk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4895,
+        0.0,
+        -0.4415
+      ],
+      [
+        0.4895,
+        1.9495,
+        0.481
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.965,
+          0
+        ],
+        "size": [
+          0.95,
+          1.93,
+          0.84
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bottle return kiosk from Urban Recycling Station",
+    "dimensions_m": [
+      0.979,
+      1.9495,
+      0.9225
+    ],
+    "file": "portable/dropoff/kiosk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bottle return kiosk",
+    "pivot": "ground",
+    "preview": "previews/dropoff/kiosk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ccb822b7825b2bbf0a9d503913bddffd715ce7e8e34496ff4665bec230a6eec3",
+    "sockets_m": {},
+    "source": "source/dropoff.py#kiosk",
+    "style": "stylized-low-poly",
+    "subcategory": "kiosk",
+    "tags": [
+      "deposit",
+      "scanner"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "industrial",
+      "recycling"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dropoff.paper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.681,
+        0.0,
+        -0.361
+      ],
+      [
+        0.681,
+        1.2685,
+        0.404
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6205,
+          0
+        ],
+        "size": [
+          1.332,
+          1.241,
+          0.751
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paper hopper from Urban Recycling Station",
+    "dimensions_m": [
+      1.362,
+      1.2685,
+      0.765
+    ],
+    "file": "portable/dropoff/paper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paper hopper",
+    "pivot": "ground",
+    "preview": "previews/dropoff/paper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2d914f0bf31be8e1bad30680ea4043b96119bfba1cce55ba54ae00a83d872e6b",
+    "sockets_m": {},
+    "source": "source/dropoff.py#paper",
+    "style": "stylized-low-poly",
+    "subcategory": "paper",
+    "tags": [
+      "wide",
+      "slot"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "industrial",
+      "recycling"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dropoff.sort": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.905,
+        0.0,
+        -0.4315
+      ],
+      [
+        0.905,
+        1.3045,
+        0.4235
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.445,
+          0
+        ],
+        "size": [
+          1.813,
+          0.89,
+          0.852
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sorting counter from Urban Recycling Station",
+    "dimensions_m": [
+      1.81,
+      1.3045,
+      0.855
+    ],
+    "file": "portable/dropoff/sort.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sorting counter",
+    "pivot": "ground",
+    "preview": "previews/dropoff/sort.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9ce97d0ad32bf5b96f2e5eba3bcf60260ea1ea348edcd14a53c15c1862ee8609",
+    "sockets_m": {},
+    "source": "source/dropoff.py#sort",
+    "style": "stylized-low-poly",
+    "subcategory": "sort",
+    "tags": [
+      "sorting",
+      "tubs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "industrial",
+      "recycling"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dropoff.textile": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6265,
+        0.0,
+        -0.515
+      ],
+      [
+        0.6265,
+        1.6945,
+        0.81
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.815,
+          0
+        ],
+        "size": [
+          1.13,
+          1.63,
+          1.106
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Clothing bank from Urban Recycling Station",
+    "dimensions_m": [
+      1.253,
+      1.6945,
+      1.325
+    ],
+    "file": "portable/dropoff/textile.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Clothing bank",
+    "pivot": "ground",
+    "preview": "previews/dropoff/textile.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8e2644d70e08fc14039099773f562bafe44d0341f260565c82c05f83f8db3766",
+    "sockets_m": {},
+    "source": "source/dropoff.py#textile",
+    "style": "stylized-low-poly",
+    "subcategory": "textile",
+    "tags": [
+      "garment",
+      "chute"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "industrial",
+      "recycling"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

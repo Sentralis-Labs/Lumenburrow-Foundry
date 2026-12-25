@@ -1,0 +1,421 @@
+{
+  "recovery.bale": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.54534,
+        0.0,
+        -0.4305
+      ],
+      [
+        0.55211,
+        0.6945,
+        0.4425
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Bound cardboard from Materials Recovery Depot",
+    "dimensions_m": [
+      1.09745,
+      0.6945,
+      0.873
+    ],
+    "file": "portable/recovery/bale.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bound cardboard",
+    "pivot": "ground",
+    "preview": "previews/recovery/bale.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "787b40c9f81188fd4cbbd86415aaa8db40b4b1e4d4a97606b74dafa6ffa043c5",
+    "sockets_m": {},
+    "source": "source/recovery.py#bale",
+    "style": "stylized-low-poly",
+    "subcategory": "bale",
+    "tags": [
+      "wire",
+      "bale"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "industrial",
+      "recycling"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "recovery.baler": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.884,
+        0.0,
+        -0.632
+      ],
+      [
+        0.924,
+        2.714,
+        0.731
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.215,
+          0
+        ],
+        "size": [
+          1.77,
+          2.43,
+          1.254
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Vertical baler from Materials Recovery Depot",
+    "dimensions_m": [
+      1.808,
+      2.714,
+      1.363
+    ],
+    "file": "portable/recovery/baler.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Vertical baler",
+    "pivot": "ground",
+    "preview": "previews/recovery/baler.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cebe8b30750240ec90f2c37389f877d3d8648ff186ac64d696d4121149035848",
+    "sockets_m": {},
+    "source": "source/recovery.py#baler",
+    "style": "stylized-low-poly",
+    "subcategory": "baler",
+    "tags": [
+      "compression",
+      "press"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "industrial",
+      "recycling"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "recovery.cage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7685,
+        0.0,
+        -0.601
+      ],
+      [
+        0.7685,
+        1.6735,
+        0.601
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.82,
+          0
+        ],
+        "size": [
+          1.47,
+          1.64,
+          1.146
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Roll cage from Materials Recovery Depot",
+    "dimensions_m": [
+      1.537,
+      1.6735,
+      1.202
+    ],
+    "file": "portable/recovery/cage.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Roll cage",
+    "pivot": "ground",
+    "preview": "previews/recovery/cage.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a4b6a1f1e17173868f2df0a6d5c0451384756efe230797166f89fb0de4c6e7d9",
+    "sockets_m": {},
+    "source": "source/recovery.py#cage",
+    "style": "stylized-low-poly",
+    "subcategory": "cage",
+    "tags": [
+      "mesh",
+      "bin"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "industrial",
+      "recycling"
+    ],
+    "triangles": 552,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "recovery.fork": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.553,
+        0.0,
+        -0.556
+      ],
+      [
+        0.553,
+        0.916,
+        0.7115
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.445,
+          0
+        ],
+        "size": [
+          1.111,
+          0.89,
+          1.206
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fork carriage from Materials Recovery Depot",
+    "dimensions_m": [
+      1.106,
+      0.916,
+      1.2675
+    ],
+    "file": "portable/recovery/fork.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fork carriage",
+    "pivot": "ground",
+    "preview": "previews/recovery/fork.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "69e0e05fddfd5280abf7b890f8ac0bfc1363189ed91fa367a21029e3862c2be4",
+    "sockets_m": {},
+    "source": "source/recovery.py#fork",
+    "style": "stylized-low-poly",
+    "subcategory": "fork",
+    "tags": [
+      "pallet",
+      "tines"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "industrial",
+      "recycling"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "recovery.scale": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8145,
+        0.0,
+        -0.7505
+      ],
+      [
+        0.8145,
+        1.4425,
+        0.7205
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.082,
+          0
+        ],
+        "size": [
+          1.614,
+          0.164,
+          1.432
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Platform scale from Materials Recovery Depot",
+    "dimensions_m": [
+      1.629,
+      1.4425,
+      1.471
+    ],
+    "file": "portable/recovery/scale.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Platform scale",
+    "pivot": "ground",
+    "preview": "previews/recovery/scale.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4d06af0eaf2fc5968d9fccef5316d47466dbbdb7fd7fa70e2fbce317ca8b9cf8",
+    "sockets_m": {},
+    "source": "source/recovery.py#scale",
+    "style": "stylized-low-poly",
+    "subcategory": "scale",
+    "tags": [
+      "digital",
+      "weighing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "industrial",
+      "recycling"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "recovery.trolley": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4365,
+        0.0,
+        -0.62
+      ],
+      [
+        0.4365,
+        1.18712,
+        0.62
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4,
+          0
+        ],
+        "size": [
+          0.847,
+          0.8,
+          1.212
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sorting trolley from Materials Recovery Depot",
+    "dimensions_m": [
+      0.873,
+      1.18712,
+      1.24
+    ],
+    "file": "portable/recovery/trolley.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sorting trolley",
+    "pivot": "ground",
+    "preview": "previews/recovery/trolley.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d2287317a55a69fe905d9dde96d538b3608155821f916ef9c7fd2e56102bbe8b",
+    "sockets_m": {},
+    "source": "source/recovery.py#trolley",
+    "style": "stylized-low-poly",
+    "subcategory": "trolley",
+    "tags": [
+      "bin",
+      "cart"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "industrial",
+      "recycling"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

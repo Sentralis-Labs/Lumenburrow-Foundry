@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added an urban recycling station, recovery depot and sorting sprites with animated bottle intake.
+
 - Added a rotating voxel crossing, burial hall and animated crypt sprites.
 
 - Added a working medieval fulling mill, a tenter yard and animated finishing sprites.
