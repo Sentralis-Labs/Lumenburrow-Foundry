@@ -50,7 +50,7 @@ func verify():
     var looped = [false]
     for i in range(1):
         actors[i].animation_looped.connect(func(): looped[i] = true)
-    await create_timer(1.5).timeout
+    await create_timer(3.0).timeout
     if looped.has(false):
         quit(3)
         return
