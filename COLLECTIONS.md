@@ -354,6 +354,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Crop Growth Animations](showcase/hoprise-v0.1.0-contact-sheet.png) · [Sprites](portable/hoprise) · [Godot render](previews/hoprise/hoprise-v0.1.0-showcase.png) · [Setup](docs/HOPRISE.md)
 
+[Crypt Crossing Sprites](showcase/cryptsigns-v0.1.0-contact-sheet.png) · [Sprites](portable/cryptsigns) · [Godot render](previews/cryptsigns/cryptsigns-v0.1.0-showcase.png) · [Setup](docs/CRYPTSIGNS.md)
+
 [Crystal Cave Exploration Sprites](showcase/duskvein-v0.1.0-contact-sheet.png) · [Sprites](portable/duskvein) · [Godot render](previews/duskvein/duskvein-v0.1.0-showcase.png) · [Setup](docs/DUSKVEIN.md)
 
 [Crystal Light Puzzle](showcase/rayvault-v0.1.0-contact-sheet.png) · [Models](portable/rayvault) · [Demo](previews/rayvault/rayvault-v0.1.0-preview.png) · [Guide](docs/RAYVAULT.md)
@@ -1485,6 +1487,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Volcanic Lava Tunnel](showcase/cinderthroat-v0.1.0-contact-sheet.png) · [Models](portable/cinderthroat) · [Demo](previews/cinderthroat/cinderthroat-v0.1.0-preview.png) · [Guide](docs/CINDERTHROAT.md)
 
 [Volcanic Plants and Fungi](showcase/scoriawake-v0.1.0-contact-sheet.png) · [Models](portable/scoriawake) · [Demo](previews/scoriawake/scoriawake-v0.1.0-preview.png) · [Guide](docs/SCORIAWAKE.md)
+
+[Voxel Crypt Reliquary](showcase/burial-v0.1.0-contact-sheet.png) · [Models](portable/burial) · [Demo](previews/burial/burial-v0.1.0-preview.png) · [Guide](docs/BURIAL.md)
+
+[Voxel Crypt Turntable](showcase/crossrotor-v0.1.0-contact-sheet.png) · [Models](portable/crossrotor) · [Demo](previews/crossrotor/crossrotor-v0.1.0-preview.png) · [Guide](docs/CROSSROTOR.md)
 
 [Voxel Forge Equipment](showcase/embergrid-v0.1.0-contact-sheet.png) · [Models](portable/embergrid) · [Demo](previews/embergrid/embergrid-v0.1.0-preview.png) · [Guide](docs/EMBERGRID.md)
 

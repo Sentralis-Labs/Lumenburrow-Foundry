@@ -19,6 +19,13 @@ Block shapes and stepped silhouettes built on a grid. The forge uses 6.25 cm cel
 | [Modular Voxel Forge Hall](../../showcase/forgehall-v0.1.0-contact-sheet.png) | [Models](../../portable/forgehall) | [Guide](../../docs/FORGEHALL.md) |
 | [Voxel Forge Equipment](../../showcase/embergrid-v0.1.0-contact-sheet.png) | [Models](../../portable/embergrid) | [Guide](../../docs/EMBERGRID.md) |
 
+## Fantasy and magic
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Voxel Crypt Reliquary](../../showcase/burial-v0.1.0-contact-sheet.png) | [Models](../../portable/burial) | [Guide](../../docs/BURIAL.md) |
+| [Voxel Crypt Turntable](../../showcase/crossrotor-v0.1.0-contact-sheet.png) | [Models](../../portable/crossrotor) | [Guide](../../docs/CROSSROTOR.md) |
+
 ## Roads and transportation
 
 | Preview | Files | Reference |

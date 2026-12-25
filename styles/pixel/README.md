@@ -103,6 +103,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Alchemy Plant Growth Animations](../../showcase/rootspell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rootspell) | [Guide](../../docs/ROOTSPELL.md) |
 | [Ant Dungeon Sprites](../../showcase/clayhive-v0.1.0-contact-sheet.png) | [Sprites](../../portable/clayhive) | [Guide](../../docs/CLAYHIVE.md) |
 | [Beanstalk Growth Animations](../../showcase/cloudbean-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cloudbean) | [Guide](../../docs/CLOUDBEAN.md) |
+| [Crypt Crossing Sprites](../../showcase/cryptsigns-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cryptsigns) | [Guide](../../docs/CRYPTSIGNS.md) |
 | [Dungeon Interaction Icons](../../showcase/deepvault-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/deepvault) | [Guide](../../docs/DEEPVAULT.md) |
 | [Dungeon Light Animations](../../showcase/duskflare-v0.1.0-contact-sheet.png) | [Sprites](../../portable/duskflare) | [Guide](../../docs/DUSKFLARE.md) |
 | [Dungeon Machinery Sprites](../../showcase/darkchain-v0.1.0-contact-sheet.png) | [Sprites](../../portable/darkchain) | [Guide](../../docs/DARKCHAIN.md) |
