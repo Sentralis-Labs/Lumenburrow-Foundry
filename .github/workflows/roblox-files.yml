@@ -1,0 +1,24 @@
+name: Roblox static file preflight
+on:
+  workflow_dispatch:
+  pull_request:
+    paths: ['.github/workflows/roblox-files.yml','tools/roblox_files.py','tools/test_roblox_files.py','tools/validate.py','tools/inventory.py','quality/baseline.py','portable/**/*.glb','catalog/*.json']
+permissions:
+  contents: read
+jobs:
+  preflight:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest tools.test_roblox_files
+      - run: python3 -m tools.roblox_files
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        if: always()
+        with:
+          name: static-glb-preflight
+          path: build/reports/roblox-files.json
+          retention-days: 3
+          if-no-files-found: error
