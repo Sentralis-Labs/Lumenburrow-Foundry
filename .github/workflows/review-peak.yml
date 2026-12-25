@@ -1,0 +1,18 @@
+name: Review preview bytes
+on:
+  push:
+    branches: [codex/review-peak]
+permissions:
+  contents: read
+jobs:
+  digest:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 576e44cb6114049b9d4466ba708c90c5b7342211
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /previews/mintcourt/peak.png
+      - run: sha256sum previews/mintcourt/peak.png
