@@ -11,6 +11,15 @@ from source import mesh
 class Fittings(TestCase):
     def test_named_contacts(self):
         cases = {
+            "braidvale": {
+                "shade": (63,[(9,20+2*i) for i in range(21)]
+                           + [(19,21+2*i) for i in range(21)]),
+                "strip": (19,[(6,7),(7,18)] + [(6,8+2*i) for i in range(5)])},
+            "brinebreak": {"stern": (40,[(base+i,base+i+1) for base in (2,13) for i in range(4)])},
+            "brinecot": {"loft": (82,[(0,6),(3,6)]
+                                  + [(i,i+1) for i in (8,11,16,22,27,33,38,44,49,55,60,66,71,77)])},
+            "brinehook": {"nets": (46,[(15,30+2*i) for i in range(8)]
+                                  + [(18,31+2*i) for i in range(8)])},
             "ashlaunder": {"hearth": (11,[(0,i) for i in range(7,11)])},
             "bellowsrest": {"shutter": (29,[(i,j) for base in (0,14)
                                            for i in (base+6,base+10)
