@@ -82,7 +82,7 @@ for index, name in enumerate(["drum","cherries","blossom","seedling","bean","bas
         rect(9,17,14,8,soil)
         rect(15,20,3,3,sun)
         oval(7,9,18,7,teal)
-        line([(16,11),(16,6),(25,6)],ink)
+        line([(16,11),(16,6),(25,6)],sun)
         rect(23,3,5,6,red)
     elif name=="filter":
         poly([(4,7),(28,7),(18,23),(14,23)],cream)
@@ -90,15 +90,17 @@ for index, name in enumerate(["drum","cherries","blossom","seedling","bean","bas
         oval(7,6,18,4,soil)
         oval(14,25,4,4,soil)
     elif name=="pot":
-        line([(21,11),(27,11),(27,20),(21,21)],ink,3)
+        line([(21,11),(27,11),(27,20),(21,21)],sun,3)
         poly([(5,7),(22,7),(20,16),(23,27),(6,27),(9,16)],teal)
         rect(8,15,13,3,sun)
         rect(11,4,6,4,ink)
         rect(10,19,3,6,moss)
     elif name=="cup":
         oval(3,22,25,5,wood)
+        oval(18,9,12,12,soil)
         oval(19,10,10,10,cream)
         oval(21,12,6,6,ink)
+        oval(4,8,19,17,soil)
         oval(5,9,17,15,cream)
         oval(5,7,17,7,soil)
         oval(9,8,9,3,sun)
