@@ -312,6 +312,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cliff Railway and Station](showcase/deepfare-v0.1.0-contact-sheet.png) · [Models](portable/deepfare) · [Demo](previews/deepfare/deepfare-v0.1.0-preview.png) · [Guide](docs/DEEPFARE.md)
 
+[Climbing Rose Garden](showcase/briarwalk-v0.1.0-contact-sheet.png) · [Models](portable/briarwalk) · [Demo](previews/briarwalk/briarwalk-v0.1.0-preview.png) · [Guide](docs/BRIARWALK.md)
+
 [Clock Mechanism Animations](showcase/tickspin-v0.1.0-contact-sheet.png) · [Sprites](portable/tickspin) · [Godot render](previews/tickspin/tickspin-v0.1.0-showcase.png) · [Setup](docs/TICKSPIN.md)
 
 [Clockmaker Tool Icons](showcase/hourspring-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/hourspring) · [Godot render](previews/hourspring/hourspring-v0.1.0-showcase.png) · [Setup](docs/HOURSPRING.md)
@@ -547,6 +549,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Floating Cloud Orchard](showcase/hushfruit-v0.1.0-contact-sheet.png) · [Models](portable/hushfruit) · [Demo](previews/hushfruit/hushfruit-v0.1.0-preview.png) · [Guide](docs/HUSHFRUIT.md)
 
 [Flooded Dungeon Corridors](showcase/underflow-v0.1.0-contact-sheet.png) · [Models](portable/underflow) · [Demo](previews/underflow/underflow-v0.1.0-preview.png) · [Guide](docs/UNDERFLOW.md)
+
+[Florist Shop Sprites](showcase/roseloop-v0.1.0-contact-sheet.png) · [Sprites](portable/roseloop) · [Godot render](previews/roseloop/roseloop-v0.1.0-showcase.png) · [Setup](docs/ROSELOOP.md)
 
 [Flowering Wisteria Trees](showcase/vinebell-v0.1.0-contact-sheet.png) · [Models](portable/vinebell) · [Demo](previews/vinebell/vinebell-v0.1.0-preview.png) · [Guide](docs/VINEBELL.md)
 
@@ -1533,6 +1537,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Village Bakery Storefront](showcase/crustwick-v0.1.0-contact-sheet.png) · [Models](portable/crustwick) · [Demo](previews/crustwick/crustwick-v0.1.0-preview.png) · [Guide](docs/CRUSTWICK.md)
 
 [Village Cloth Shop](showcase/silkfold-v0.1.0-contact-sheet.png) · [Models](portable/silkfold) · [Demo](previews/silkfold/silkfold-v0.1.0-preview.png) · [Guide](docs/SILKFOLD.md)
+
+[Village Florist Stall](showcase/petalshop-v0.1.0-contact-sheet.png) · [Models](portable/petalshop) · [Demo](previews/petalshop/petalshop-v0.1.0-preview.png) · [Guide](docs/PETALSHOP.md)
 
 [Village Guard Room and Cell](showcase/keywatch-v0.1.0-contact-sheet.png) · [Models](portable/keywatch) · [Demo](previews/keywatch/keywatch-v0.1.0-preview.png) · [Guide](docs/KEYWATCH.md)
 

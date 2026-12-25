@@ -279,6 +279,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Art Deco Hotel Sprites](../../showcase/brassguest-v0.1.0-contact-sheet.png) | [Sprites](../../portable/brassguest) | [Guide](../../docs/BRASSGUEST.md) |
 | [Caravan Market Sprites](../../showcase/dunewick-v0.1.0-contact-sheet.png) | [Sprites](../../portable/dunewick) | [Guide](../../docs/DUNEWICK.md) |
 | [Fish Market Sprites](../../showcase/fishyard-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fishyard) | [Guide](../../docs/FISHYARD.md) |
+| [Florist Shop Sprites](../../showcase/roseloop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/roseloop) | [Guide](../../docs/ROSELOOP.md) |
 | [Mushroom Inn Sprites](../../showcase/hearthcap-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hearthcap) | [Guide](../../docs/HEARTHCAP.md) |
 | [Noodle Bar Sprites](../../showcase/slurprow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/slurprow) | [Guide](../../docs/SLURPROW.md) |
 | [Old City Storefront Sprites](../../showcase/rowrise-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rowrise) | [Guide](../../docs/ROWRISE.md) |

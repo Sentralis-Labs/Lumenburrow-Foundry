@@ -32,6 +32,7 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Climbing Rose Garden](../../showcase/briarwalk-v0.1.0-contact-sheet.png) | [Models](../../portable/briarwalk) | [Guide](../../docs/BRIARWALK.md) |
 | [Trained Orchard Trees](../../showcase/fruitforms-v0.1.0-contact-sheet.png) | [Models](../../portable/fruitforms) | [Guide](../../docs/FRUITFORMS.md) |
 
 ## Public services and utilities
@@ -48,3 +49,9 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | --- | --- | --- |
 | [Night Train Dining Car](../../showcase/buffetcar-v0.1.0-contact-sheet.png) | [Models](../../portable/buffetcar) | [Guide](../../docs/BUFFETCAR.md) |
 | [Night Train Sleeper Compartment](../../showcase/berth-v0.1.0-contact-sheet.png) | [Models](../../portable/berth) | [Guide](../../docs/BERTH.md) |
+
+## Shops and hospitality
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Village Florist Stall](../../showcase/petalshop-v0.1.0-contact-sheet.png) | [Models](../../portable/petalshop) | [Guide](../../docs/PETALSHOP.md) |

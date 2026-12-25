@@ -16,10 +16,10 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Landscapes and trails](#landscapes-and-trails) | [34](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [35](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [23](#music-and-festivals-3d) | [4](#music-and-festivals-2d) |
-| [Plants and gardens](#plants-and-gardens) | [40](#plants-and-gardens-3d) | [9](#plants-and-gardens-2d) |
+| [Plants and gardens](#plants-and-gardens) | [41](#plants-and-gardens-3d) | [9](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [42](#public-services-and-utilities-3d) | [7](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [38](#roads-and-transportation-3d) | [8](#roads-and-transportation-2d) |
-| [Shops and hospitality](#shops-and-hospitality) | [34](#shops-and-hospitality-3d) | [7](#shops-and-hospitality-2d) |
+| [Shops and hospitality](#shops-and-hospitality) | [35](#shops-and-hospitality-3d) | [8](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [27](#sports-and-recreation-3d) | [8](#sports-and-recreation-2d) |
 | [Waterways and seafaring](#waterways-and-seafaring) | [34](#waterways-and-seafaring-3d) | [10](#waterways-and-seafaring-2d) |
 
@@ -765,6 +765,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Butterfly Habitat Plants](showcase/nectarglen-v0.1.0-contact-sheet.png) | [Models](portable/nectarglen) | [Guide](docs/NECTARGLEN.md) |
 | [Canal Garden Footbridge](showcase/irisrun-v0.1.0-contact-sheet.png) | [Models](portable/irisrun) | [Guide](docs/IRISRUN.md) |
 | [Carnivorous Wetland Plants](showcase/dewsnare-v0.1.0-contact-sheet.png) | [Models](portable/dewsnare) | [Guide](docs/DEWSNARE.md) |
+| [Climbing Rose Garden](showcase/briarwalk-v0.1.0-contact-sheet.png) | [Models](portable/briarwalk) | [Guide](docs/BRIARWALK.md) |
 | [Coastal Redwood Forest](showcase/emberwood-v0.1.0-contact-sheet.png) | [Models](portable/emberwood) | [Guide](docs/EMBERWOOD.md) |
 | [Community Garden Furniture](showcase/shareleaf-v0.1.0-contact-sheet.png) | [Models](portable/shareleaf) | [Guide](docs/SHARELEAF.md) |
 | [Courtyard Koi Pond](showcase/cinnapool-v0.1.0-contact-sheet.png) | [Models](portable/cinnapool) | [Guide](docs/CINNAPOOL.md) |
@@ -994,6 +995,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Sidewalk Cafe Terrace](showcase/limebar-v0.1.0-contact-sheet.png) | [Models](portable/limebar) | [Guide](docs/LIMEBAR.md) |
 | [Village Bakery Storefront](showcase/crustwick-v0.1.0-contact-sheet.png) | [Models](portable/crustwick) | [Guide](docs/CRUSTWICK.md) |
 | [Village Cloth Shop](showcase/silkfold-v0.1.0-contact-sheet.png) | [Models](portable/silkfold) | [Guide](docs/SILKFOLD.md) |
+| [Village Florist Stall](showcase/petalshop-v0.1.0-contact-sheet.png) | [Models](portable/petalshop) | [Guide](docs/PETALSHOP.md) |
 | [Woodland Pantry Furniture](showcase/burloak-v0.1.0-contact-sheet.png) | [Models](portable/burloak) | [Guide](docs/BURLOAK.md) |
 
 [Back to subjects](#browse-by-subject)
@@ -1007,6 +1009,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Art Deco Hotel Sprites](showcase/brassguest-v0.1.0-contact-sheet.png) | [Sprites](portable/brassguest) | [Guide](docs/BRASSGUEST.md) |
 | [Caravan Market Sprites](showcase/dunewick-v0.1.0-contact-sheet.png) | [Sprites](portable/dunewick) | [Guide](docs/DUNEWICK.md) |
 | [Fish Market Sprites](showcase/fishyard-v0.1.0-contact-sheet.png) | [Sprites](portable/fishyard) | [Guide](docs/FISHYARD.md) |
+| [Florist Shop Sprites](showcase/roseloop-v0.1.0-contact-sheet.png) | [Sprites](portable/roseloop) | [Guide](docs/ROSELOOP.md) |
 | [Mushroom Inn Sprites](showcase/hearthcap-v0.1.0-contact-sheet.png) | [Sprites](portable/hearthcap) | [Guide](docs/HEARTHCAP.md) |
 | [Noodle Bar Sprites](showcase/slurprow-v0.1.0-contact-sheet.png) | [Sprites](portable/slurprow) | [Guide](docs/SLURPROW.md) |
 | [Old City Storefront Sprites](showcase/rowrise-v0.1.0-contact-sheet.png) | [Sprites](portable/rowrise) | [Guide](docs/ROWRISE.md) |

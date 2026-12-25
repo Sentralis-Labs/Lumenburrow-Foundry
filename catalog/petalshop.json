@@ -1,0 +1,482 @@
+{
+  "petalshop.awning": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9965,
+        0.0,
+        -0.7335
+      ],
+      [
+        0.9965,
+        2.6715,
+        0.93347
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.882,
+          1.178,
+          -0.501
+        ],
+        "size": [
+          0.114,
+          2.356,
+          0.112
+        ]
+      },
+      {
+        "center": [
+          -0.882,
+          1.178,
+          0.501
+        ],
+        "size": [
+          0.114,
+          2.356,
+          0.112
+        ]
+      },
+      {
+        "center": [
+          0.882,
+          1.178,
+          -0.501
+        ],
+        "size": [
+          0.114,
+          2.356,
+          0.112
+        ]
+      },
+      {
+        "center": [
+          0.882,
+          1.178,
+          0.501
+        ],
+        "size": [
+          0.114,
+          2.356,
+          0.112
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.344,
+          0
+        ],
+        "size": [
+          2,
+          0.627,
+          1.491
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rose awning from Village Florist Stall",
+    "dimensions_m": [
+      1.993,
+      2.6715,
+      1.66697
+    ],
+    "file": "portable/petalshop/awning.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rose awning",
+    "pivot": "ground",
+    "preview": "previews/petalshop/awning.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "812c368209b80f8843712423e32996339e6683d6a7e55fc0ac928013eb110a4d",
+    "sockets_m": {},
+    "source": "source/petalshop.py#awning",
+    "style": "stylized-low-poly",
+    "subcategory": "awning",
+    "tags": [
+      "striped",
+      "canopy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "village",
+      "flowers"
+    ],
+    "triangles": 1034,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "petalshop.barrow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7525,
+        0.0,
+        -0.481
+      ],
+      [
+        1.345,
+        1.39753,
+        0.481
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.468,
+          0
+        ],
+        "size": [
+          1.514,
+          0.936,
+          0.934
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Market barrow from Village Florist Stall",
+    "dimensions_m": [
+      2.0975,
+      1.39753,
+      0.962
+    ],
+    "file": "portable/petalshop/barrow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Market barrow",
+    "pivot": "ground",
+    "preview": "previews/petalshop/barrow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "35c7087a86f51c1a671bcfd92468c0eefc830a2d29b682f9f15c6dcbbb30a0d7",
+    "sockets_m": {},
+    "source": "source/petalshop.py#barrow",
+    "style": "stylized-low-poly",
+    "subcategory": "barrow",
+    "tags": [
+      "flower",
+      "cart"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "village",
+      "flowers"
+    ],
+    "triangles": 932,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "petalshop.board": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.391,
+        0.0,
+        -0.2965
+      ],
+      [
+        0.391,
+        1.31926,
+        0.2965
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.66,
+          0
+        ],
+        "size": [
+          0.766,
+          1.32,
+          0.596
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Florist board from Village Florist Stall",
+    "dimensions_m": [
+      0.782,
+      1.31926,
+      0.593
+    ],
+    "file": "portable/petalshop/board.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Florist board",
+    "pivot": "ground",
+    "preview": "previews/petalshop/board.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "264ceedab035be852c5afd37790a24edc22fac2275de7c7972edc812fd7a9229",
+    "sockets_m": {},
+    "source": "source/petalshop.py#board",
+    "style": "stylized-low-poly",
+    "subcategory": "board",
+    "tags": [
+      "chalk",
+      "sign"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "village",
+      "flowers"
+    ],
+    "triangles": 208,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "petalshop.buckets": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5205,
+        0.0,
+        -0.2335
+      ],
+      [
+        0.5205,
+        0.94261,
+        0.2335
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4135,
+          0
+        ],
+        "size": [
+          1.071,
+          0.827,
+          0.467
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bouquet buckets from Village Florist Stall",
+    "dimensions_m": [
+      1.041,
+      0.94261,
+      0.467
+    ],
+    "file": "portable/petalshop/buckets.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bouquet buckets",
+    "pivot": "ground",
+    "preview": "previews/petalshop/buckets.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9f0f0e585704c8fefafa8863c7fd71328ed2a5aff6c30764220d5bf4144d89e4",
+    "sockets_m": {},
+    "source": "source/petalshop.py#buckets",
+    "style": "stylized-low-poly",
+    "subcategory": "buckets",
+    "tags": [
+      "three",
+      "bunches"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "village",
+      "flowers"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "petalshop.counter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7765,
+        0.0,
+        -0.3395
+      ],
+      [
+        0.7765,
+        1.57822,
+        0.47436
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.425,
+          0
+        ],
+        "size": [
+          1.55,
+          0.85,
+          0.697
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Posy counter from Village Florist Stall",
+    "dimensions_m": [
+      1.553,
+      1.57822,
+      0.81386
+    ],
+    "file": "portable/petalshop/counter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Posy counter",
+    "pivot": "ground",
+    "preview": "previews/petalshop/counter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9b71c8e037e47347809071239affb18059ed504e1b9676ab2463643462b301f6",
+    "sockets_m": {},
+    "source": "source/petalshop.py#counter",
+    "style": "stylized-low-poly",
+    "subcategory": "counter",
+    "tags": [
+      "floral",
+      "relief"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "village",
+      "flowers"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "petalshop.spool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.583,
+        0.0,
+        -0.3135
+      ],
+      [
+        0.583,
+        1.184,
+        0.3135
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.592,
+          0
+        ],
+        "size": [
+          1.167,
+          1.184,
+          0.619
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ribbon ladder from Village Florist Stall",
+    "dimensions_m": [
+      1.166,
+      1.184,
+      0.627
+    ],
+    "file": "portable/petalshop/spool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ribbon ladder",
+    "pivot": "ground",
+    "preview": "previews/petalshop/spool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e38cafe80a37415a0bb48e5037a77eb9d9804973b5b141e5440c47cd6070c0aa",
+    "sockets_m": {},
+    "source": "source/petalshop.py#spool",
+    "style": "stylized-low-poly",
+    "subcategory": "spool",
+    "tags": [
+      "double",
+      "spindle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "village",
+      "flowers"
+    ],
+    "triangles": 304,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
