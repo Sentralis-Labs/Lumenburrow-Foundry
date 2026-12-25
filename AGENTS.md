@@ -10,6 +10,8 @@ Use standard GitHub-hosted runners exclusively for all possible asset generation
 
 Local Roblox Studio use requires explicit approval for the specific session and scope before launch. Limit it to small representative batches, new categories or significant pipeline changes. Never iterate through the whole library. No background Studio automation. Keep uploads off. Report manual observations separately from automated preflight checks and never extrapolate to untested IDs.
 
+Use tools/<pack>_preview.py for a collection-specific renderer and select that path in its own workflow. Reserve tools/render*.py for shared code because that pattern triggers all 3D pack checks. Check the hosted Renderer scope result before opening a PR that adds a matching filename. Register intentional new shared renderer names in .github/workflows/renderer-scope.yml after reviewing the affected workflows.
+
 For Cinderfair, Wayside Rest and Wayfinding batches needing generated files, use stage/<batch> for hosted generation before submitting the reviewed outputs on a development PR. Only successful pull_request checks qualify for merge. Never count a push or manual generation run as PR validation.
 
 The repository owner grants standing approval to merge clean, validated PRs through the existing merge lane. Do not ask again for routine merges. Merge reviewed, non-draft PRs only after checking the exact head, intended base, successful required checks and absence of unresolved issues. Keep changes needing owner decisions open. Obtain owner approval before publishing releases, destructive operations, changing the licensing policy or incurring costs.
