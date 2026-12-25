@@ -12,7 +12,7 @@ Choose a short, unique English title in title case. Name the actual subject and 
 
 - Choose a stable lowercase key derived from the subject for new collections. Keep existing keys, asset IDs, recipes, URLs and filenames permanent.
 - Add the key and title to [the directory](collection_names.json). Use the title in the guide heading, provenance register, new previews and public descriptions.
-- Link the collection in [the index](COLLECTIONS.md) under its title’s first letter, sorted alphabetically. Retain earlier heading anchors with HTML named anchors when changing a title.
+- Link the collection in [the index](COLLECTIONS.md) under its title’s first letter, sorted alphabetically. Add the same preview and file links once in [the subject browser](BROWSE.md) under the closest subject and format, and update the linked count. Retain earlier heading anchors with HTML named anchors when changing a title.
 - The hosted collection names check verifies directory coverage, title structure, index order, guide headings and compatibility with existing asset IDs and links. Reviewers decide whether a name is descriptive.
 
 ## Submit a change

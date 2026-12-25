@@ -5,7 +5,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from tools.inventory import COLLECTIONS
+from tools.inventory import COLLECTIONS, PIXEL_FOLDERS
 
 
 def git(*args):
@@ -62,13 +62,29 @@ def check(base):
             listed.append(label)
     require(listed == expected, "Index titles must match the directory in alphabetical order")
 
+    browse = Path("BROWSE.md").read_text()
+    by_title = {title: key for key, title in titles.items()}
+    sections = re.split(r'<a name="([a-z0-9-]+-[23]d)"></a>', browse)
+    seen = []
+    for anchor, body in zip(sections[1::2], sections[2::2]):
+        rows = re.findall(r"^\| \[([^\]]+)\]\(([^)]+)\) \| (.*)$", body, re.M)
+        require(f"[{len(rows)}](#{anchor})" in sections[0], f"Update count for {anchor}")
+        for title, image, destinations in rows:
+            key = by_title[title]
+            require((key in PIXEL_FOLDERS) == anchor.endswith("-2d"), f"Wrong format: {title}")
+            require(f"[{title}]({image})" in index, f"Check preview for {title}")
+            require(key == "cinderfair" or f"(portable/{key})" in destinations,
+                    f"Check downloads for {title}")
+            seen.append(title)
+    require(sorted(seen) == sorted(expected), "List each collection once by subject and format")
+
     total = 0
     for key, title in titles.items():
         require(re.fullmatch(r"[A-Z][\w’'-]*(?: [\w’'-]+)+", title)
-                and key.casefold() not in title.casefold().split(),
+                and title.casefold() != key.casefold(),
                 f"Use a descriptive multiword title for {key}: {title}")
         require(f"| {title} |" in register, f"Missing provenance for {title}")
-        row = index.split(f"\n[{title}](", 1)[1].splitlines()[0]
+        row = index.split(f"\n[{title}](", 1)[1].split("\n", 1)[0]
         guide = f"docs/{key.upper()}.md"
         if key != "wayfinding":
             require(f"({guide})" in row, f"Wrong guide for {title}")

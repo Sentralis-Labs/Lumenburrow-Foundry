@@ -1,0 +1,1073 @@
+# Browse by subject
+
+[Foundry home](README.md) · [Alphabetical index](COLLECTIONS.md)
+
+Choose a number to jump to a format. Select a title to preview the collection, or open its files and guide.
+
+| Subject | 3D models | 2D art |
+| --- | ---: | ---: |
+| [Animals and characters](#animals-and-characters) | [20](#animals-and-characters-3d) | [26](#animals-and-characters-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [66](#architecture-and-interiors-3d) | [8](#architecture-and-interiors-2d) |
+| [Castles and military camps](#castles-and-military-camps) | [18](#castles-and-military-camps-3d) | [3](#castles-and-military-camps-2d) |
+| [Caves and mining](#caves-and-mining) | [29](#caves-and-mining-3d) | [5](#caves-and-mining-2d) |
+| [Crafts and workshops](#crafts-and-workshops) | [56](#crafts-and-workshops-3d) | [10](#crafts-and-workshops-2d) |
+| [Fantasy and magic](#fantasy-and-magic) | [50](#fantasy-and-magic-3d) | [20](#fantasy-and-magic-2d) |
+| [Farms and food production](#farms-and-food-production) | [67](#farms-and-food-production-3d) | [16](#farms-and-food-production-2d) |
+| [Landscapes and trails](#landscapes-and-trails) | [33](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
+| [Maps and inventory icons](#maps-and-inventory-icons) | — | [35](#maps-and-inventory-icons-2d) |
+| [Music and festivals](#music-and-festivals) | [21](#music-and-festivals-3d) | [3](#music-and-festivals-2d) |
+| [Plants and gardens](#plants-and-gardens) | [37](#plants-and-gardens-3d) | [7](#plants-and-gardens-2d) |
+| [Public services and utilities](#public-services-and-utilities) | [35](#public-services-and-utilities-3d) | [5](#public-services-and-utilities-2d) |
+| [Roads and transportation](#roads-and-transportation) | [33](#roads-and-transportation-3d) | [6](#roads-and-transportation-2d) |
+| [Shops and hospitality](#shops-and-hospitality) | [34](#shops-and-hospitality-3d) | [7](#shops-and-hospitality-2d) |
+| [Sports and recreation](#sports-and-recreation) | [25](#sports-and-recreation-3d) | [7](#sports-and-recreation-2d) |
+| [Waterways and seafaring](#waterways-and-seafaring) | [34](#waterways-and-seafaring-3d) | [9](#waterways-and-seafaring-2d) |
+
+## Animals and characters
+
+<a name="animals-and-characters-3d"></a>
+
+### 3D models · Animals and characters
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Aquatic Cave Animals](showcase/nacregill-v0.1.0-contact-sheet.png) | [Models](portable/nacregill) | [Guide](docs/NACREGILL.md) |
+| [Beaver Colony and Dam](showcase/alderchew-v0.1.0-contact-sheet.png) | [Models](portable/alderchew) | [Guide](docs/ALDERCHEW.md) |
+| [Burrowing Desert Creatures](showcase/dunemouth-v0.1.0-contact-sheet.png) | [Models](portable/dunemouth) | [Guide](docs/DUNEMOUTH.md) |
+| [Cliff Griffin Characters](showcase/crownclaw-v0.1.0-contact-sheet.png) | [Models](portable/crownclaw) | [Guide](docs/CROWNCLAW.md) |
+| [Dog Sled Camp](showcase/pawstation-v0.1.0-contact-sheet.png) | [Models](portable/pawstation) | [Guide](docs/PAWSTATION.md) |
+| [Falconry Shelter and Equipment](showcase/jessvale-v0.1.0-contact-sheet.png) | [Models](portable/jessvale) | [Guide](docs/JESSVALE.md) |
+| [Fantasy Pollinating Insects](showcase/flutterrest-v0.1.0-contact-sheet.png) | [Models](portable/flutterrest) | [Guide](docs/FLUTTERREST.md) |
+| [Fantasy Pond Amphibians](showcase/peepbank-v0.1.0-contact-sheet.png) | [Models](portable/peepbank) | [Guide](docs/PEEPBANK.md) |
+| [Giant Ant Colony Creatures](showcase/leafraid-v0.1.0-contact-sheet.png) | [Models](portable/leafraid) | [Guide](docs/LEAFRAID.md) |
+| [Mountain Sled Dogs](showcase/froststride-v0.1.0-contact-sheet.png) | [Models](portable/froststride) | [Guide](docs/FROSTSTRIDE.md) |
+| [Nesting Seabirds and Coastal Plants](showcase/skerryfolk-v0.1.0-contact-sheet.png) | [Models](portable/skerryfolk) | [Guide](docs/SKERRYFOLK.md) |
+| [Orchard Wildlife](showcase/seedfoot-v0.1.0-contact-sheet.png) | [Models](portable/seedfoot) | [Guide](docs/SEEDFOOT.md) |
+| [Pack and Herd Goats](showcase/cragbleat-v0.1.0-contact-sheet.png) | [Models](portable/cragbleat) | [Guide](docs/CRAGBLEAT.md) |
+| [Polar Wildlife](showcase/floeherd-v0.1.0-contact-sheet.png) | [Models](portable/floeherd) | [Guide](docs/FLOEHERD.md) |
+| [River Birds](showcase/reedmere-v0.1.0-contact-sheet.png) | [Models](portable/reedmere) | [Guide](docs/REEDMERE.md) |
+| [Rocky Shore Animals](showcase/tideclaw-v0.1.0-contact-sheet.png) | [Models](portable/tideclaw) | [Guide](docs/TIDECLAW.md) |
+| [Rooftop Animals](showcase/eavesfolk-v0.1.0-contact-sheet.png) | [Models](portable/eavesfolk) | [Guide](docs/EAVESFOLK.md) |
+| [Salt Cave Creatures](showcase/roseling-v0.1.0-contact-sheet.png) | [Models](portable/roseling) | [Guide](docs/ROSELING.md) |
+| [Woodland Animal Poses](showcase/alderpad-v0.1.0-contact-sheet.png) | [Models](portable/alderpad) | [Guide](docs/ALDERPAD.md) |
+| [Woodland Animals](showcase/nutglean-v0.1.0-contact-sheet.png) | [Models](portable/nutglean) | [Guide](docs/NUTGLEAN.md) |
+
+[Back to subjects](#browse-by-subject)
+
+<a name="animals-and-characters-2d"></a>
+
+### 2D art · Animals and characters
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Airport Passenger and Staff Sprites](showcase/gatecrowd-v0.1.0-contact-sheet.png) | [Sprites](portable/gatecrowd) | [Guide](docs/GATECROWD.md) |
+| [Choir School Character Sprites](showcase/chimecrew-v0.1.0-contact-sheet.png) | [Sprites](portable/chimecrew) | [Guide](docs/CHIMECREW.md) |
+| [Coral Reef Wildlife Sprites](showcase/atollight-v0.1.0-contact-sheet.png) | [Sprites](portable/atollight) | [Guide](docs/ATOLLIGHT.md) |
+| [Fish Market Worker Animations](showcase/quaybeat-v0.1.0-contact-sheet.png) | [Sprites](portable/quaybeat) | [Guide](docs/QUAYBEAT.md) |
+| [Flying Animal Animations](showcase/meadowflight-v0.1.0-contact-sheet.png) | [Sprite strips](portable/meadowflight) | [Guide](docs/MEADOWFLIGHT.md) |
+| [Forest Floor Creature Sprites](showcase/leafscurry-v0.1.0-contact-sheet.png) | [Sprites](portable/leafscurry) | [Guide](docs/LEAFSCURRY.md) |
+| [Forest Insect Sprites](showcase/glintbug-v0.1.0-contact-sheet.png) | [Sprites](portable/glintbug) | [Guide](docs/GLINTBUG.md) |
+| [Glowing Cave Creature Sprites](showcase/glimclick-v0.1.0-contact-sheet.png) | [Sprites](portable/glimclick) | [Guide](docs/GLIMCLICK.md) |
+| [Lobster Landing and Tide Pool Sprites](showcase/shoretin-v0.1.0-contact-sheet.png) | [Sprites](portable/shoretin) | [Guide](docs/SHORETIN.md) |
+| [Marsh Wildlife Sprites](showcase/miredawn-v0.1.0-contact-sheet.png) | [Sprites](portable/miredawn) | [Guide](docs/MIREDAWN.md) |
+| [Medieval Character Sprites](showcase/burrowfolk-v0.1.0-contact-sheet.png) | [Villagers](portable/burrowfolk) | [Guide](docs/BURROWFOLK.md) |
+| [Medieval Civic Map Buildings](showcase/charterward-v0.1.0-contact-sheet.png) | [Sprites](portable/charterward) | [Guide](docs/CHARTERWARD.md) |
+| [Mineral Spring Creature Sprites](showcase/rillkin-v0.1.0-contact-sheet.png) | [Sprites](portable/rillkin) | [Guide](docs/RILLKIN.md) |
+| [Mountain Caravan Sprites](showcase/trekcrest-v0.1.0-contact-sheet.png) | [Sprites](portable/trekcrest) | [Guide](docs/TREKCREST.md) |
+| [Mountain Courier Walk Cycles](showcase/ridgepost-v0.1.0-contact-sheet.png) | [Sprites](portable/ridgepost) | [Guide](docs/RIDGEPOST.md) |
+| [Pond Wildlife Sprites](showcase/willripple-v0.1.0-contact-sheet.png) | [Sprites](portable/willripple) | [Guide](docs/WILLRIPPLE.md) |
+| [Rainforest Canopy Animal Sprites](showcase/limbcrest-v0.1.0-contact-sheet.png) | [Sprites](portable/limbcrest) | [Guide](docs/LIMBCREST.md) |
+| [Rainforest Wildlife Sprites](showcase/verdelark-v0.1.0-contact-sheet.png) | [Sprites](portable/verdelark) | [Guide](docs/VERDELARK.md) |
+| [River Fishing Sprites](showcase/brookcast-v0.1.0-contact-sheet.png) | [Sprites](portable/brookcast) | [Guide](docs/BROOKCAST.md) |
+| [Savanna Wildlife Sprites](showcase/grasscall-v0.1.0-contact-sheet.png) | [Sprites](portable/grasscall) | [Guide](docs/GRASSCALL.md) |
+| [Sled Dog Mail Sprites](showcase/pawpost-v0.1.0-contact-sheet.png) | [Sprites](portable/pawpost) | [Guide](docs/PAWPOST.md) |
+| [Subway Passenger and Staff Sprites](showcase/rushbell-v0.1.0-contact-sheet.png) | [Sprites](portable/rushbell) | [Guide](docs/RUSHBELL.md) |
+| [Tide Pool Wildlife Sprites](showcase/tidebrim-v0.1.0-contact-sheet.png) | [Sprites](portable/tidebrim) | [Guide](docs/TIDEBRIM.md) |
+| [Tomb Guardian Sprites](showcase/sunward-v0.1.0-contact-sheet.png) | [Sprites](portable/sunward) | [Guide](docs/SUNWARD.md) |
+| [Village Worker Sprites](showcase/craftfolk-v0.1.0-contact-sheet.png) | [Sprites](portable/craftfolk) | [Guide](docs/CRAFTFOLK.md) |
+| [Woodland Character Walk Cycles](showcase/pawamble-v0.1.0-contact-sheet.png) | [Sprites](portable/pawamble) | [Guide](docs/PAWAMBLE.md) |
+
+[Back to subjects](#browse-by-subject)
+
+## Architecture and interiors
+
+<a name="architecture-and-interiors-3d"></a>
+
+### 3D models · Architecture and interiors
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Apartment Laundry Equipment](showcase/airfold-v0.1.0-contact-sheet.png) | [Models](portable/airfold) | [Guide](docs/AIRFOLD.md) |
+| [Apartment Lobby and Service Area](showcase/doorbell-v0.1.0-contact-sheet.png) | [Models](portable/doorbell) | [Guide](docs/DOORBELL.md) |
+| [Apartment Lounge and Pet Accessories](showcase/larkden-v0.1.0-contact-sheet.png) | [Models](portable/larkden) | [Guide](docs/LARKDEN.md) |
+| [Attic Framing and Furnishings](showcase/peakrest-v0.1.0-contact-sheet.png) | [Models](portable/peakrest) | [Guide](docs/PEAKREST.md) |
+| [Attic Furniture](showcase/eaveroom-v0.1.0-contact-sheet.png) | [Models](portable/eaveroom) | [Guide](docs/EAVEROOM.md) |
+| [Bathhouse Supplies and Boiler](showcase/embermint-v0.1.0-contact-sheet.png) | [Models](portable/embermint) | [Guide](docs/EMBERMINT.md) |
+| [Birch Library Study Area](showcase/stackmere-v0.1.0-contact-sheet.png) | [Models](portable/stackmere) | [Guide](docs/STACKMERE.md) |
+| [Blacksmith’s Sleeping Loft](showcase/bellowsrest-v0.1.0-contact-sheet.png) | [Models](portable/bellowsrest) | [Guide](docs/BELLOWSREST.md) |
+| [Brick Apartment Exterior](showcase/brickmarch-v0.1.0-contact-sheet.png) | [Models](portable/brickmarch) | [Guide](docs/BRICKMARCH.md) |
+| [Cedar Bathhouse Furniture](showcase/mistlinen-v0.1.0-contact-sheet.png) | [Models](portable/mistlinen) | [Guide](docs/MISTLINEN.md) |
+| [Compact Apartment Bedroom](showcase/larkflat-v0.1.0-contact-sheet.png) | [Models](portable/larkflat) | [Guide](docs/LARKFLAT.md) |
+| [Cottage Furniture and Hearth](showcase/oakrest-v0.1.0-contact-sheet.png) | [Six models](portable/oakrest) | [Guide](docs/OAKREST.md) |
+| [Desert Salon Pavilion](showcase/amberveil-v0.1.0-contact-sheet.png) | [Models](portable/amberveil) | [Guide](docs/AMBERVEIL.md) |
+| [Desert Terrace Furnishings](showcase/sunpalm-v0.1.0-contact-sheet.png) | [Models](portable/sunpalm) | [Guide](docs/SUNPALM.md) |
+| [Desert Wind Tower Modules](showcase/siroccourt-v0.1.0-contact-sheet.png) | [Models](portable/siroccourt) | [Guide](docs/SIROCCOURT.md) |
+| [Embroidered Manor Seating](showcase/rosehall-v0.1.0-contact-sheet.png) | [Models](portable/rosehall) | [Guide](docs/ROSEHALL.md) |
+| [Garden Tea Pavilion](showcase/petalcourt-v0.1.0-contact-sheet.png) | [Models](portable/petalcourt) | [Guide](docs/PETALCOURT.md) |
+| [Giant’s Hillside Cottage](showcase/mossheel-v0.1.0-contact-sheet.png) | [Models](portable/mossheel) | [Guide](docs/MOSSHEEL.md) |
+| [Gothic Church Walls and Windows](showcase/ogeefall-v0.1.0-contact-sheet.png) | [Models](portable/ogeefall) | [Guide](docs/OGEEFALL.md) |
+| [Gothic Stone Waterspouts](showcase/rainmaw-v0.1.0-contact-sheet.png) | [Models](portable/rainmaw) | [Guide](docs/RAINMAW.md) |
+| [Guild Council Furniture](showcase/charterbay-v0.1.0-contact-sheet.png) | [Models](portable/charterbay) | [Guide](docs/CHARTERBAY.md) |
+| [Guildhall Dining Furniture](showcase/hearthcourt-v0.1.0-contact-sheet.png) | [Models](portable/hearthcourt) | [Guide](docs/HEARTHCOURT.md) |
+| [Hillside Cottage Kitchen](showcase/nookettle-v0.1.0-contact-sheet.png) | [Models](portable/nookettle) | [Guide](docs/NOOKETTLE.md) |
+| [Hotel Guest Suite Furniture](showcase/velvetkey-v0.1.0-contact-sheet.png) | [Models](portable/velvetkey) | [Guide](docs/VELVETKEY.md) |
+| [Lakeside Pavilion](showcase/reedspire-v0.1.0-contact-sheet.png) | [Models](portable/reedspire) | [Guide](docs/REEDSPIRE.md) |
+| [Library Checkout Desk and Entrance](showcase/loanbridge-v0.1.0-contact-sheet.png) | [Models](portable/loanbridge) | [Guide](docs/LOANBRIDGE.md) |
+| [Library Reading Gallery](showcase/codexmere-v0.1.0-contact-sheet.png) | [Models](portable/codexmere) | [Guide](docs/CODEXMERE.md) |
+| [Library Shelves and Furniture](showcase/bookhaven-v0.1.0-contact-sheet.png) | [Models](portable/bookhaven) | [Guide](docs/BOOKHAVEN.md) |
+| [Marsh Hut and Walkways](showcase/reedbend-v0.1.0-contact-sheet.png) | [Models](portable/reedbend) | [Guide](docs/REEDBEND.md) |
+| [Medieval Attic Structure](showcase/beambay-v0.1.0-contact-sheet.png) | [Models](portable/beambay) | [Guide](docs/BEAMBAY.md) |
+| [Medieval Steam Bathhouse](showcase/mintwell-v0.1.0-contact-sheet.png) | [Models](portable/mintwell) | [Guide](docs/MINTWELL.md) |
+| [Medieval Townhouse Loft](showcase/beamcroft-v0.1.0-contact-sheet.png) | [Models](portable/beamcroft) | [Guide](docs/BEAMCROFT.md) |
+| [Medieval Washhouse and Soap Equipment](showcase/brooklinen-v0.1.0-contact-sheet.png) | [Models](portable/brooklinen) | [Guide](docs/BROOKLINEN.md) |
+| [Memorial Vault Architecture](showcase/vesperhall-v0.1.0-contact-sheet.png) | [Models](portable/vesperhall) | [Guide](docs/VESPERHALL.md) |
+| [Merchant Stairway Furnishings](showcase/walnutrise-v0.1.0-contact-sheet.png) | [Models](portable/walnutrise) | [Guide](docs/WALNUTRISE.md) |
+| [Modern Bathroom Fixtures](showcase/mistfern-v0.1.0-contact-sheet.png) | [Models](portable/mistfern) | [Guide](docs/MISTFERN.md) |
+| [Modular Adobe Facades](showcase/ochrewell-v0.1.0-contact-sheet.png) | [Models](portable/ochrewell) | [Guide](docs/OCHREWELL.md) |
+| [Modular Apartment Kitchen](showcase/havenflat-v0.1.0-contact-sheet.png) | [Models](portable/havenflat) | [Guide](docs/HAVENFLAT.md) |
+| [Modular Astronomical Observatory](showcase/astralock-v0.1.0-contact-sheet.png) | [Models](portable/astralock) | [Guide](docs/ASTRALOCK.md) |
+| [Modular Clock Tower](showcase/hourspire-v0.1.0-contact-sheet.png) | [Models](portable/hourspire) | [Guide](docs/HOURSPIRE.md) |
+| [Modular Cloister Roof and Gallery](showcase/vesperbay-v0.1.0-contact-sheet.png) | [Models](portable/vesperbay) | [Guide](docs/VESPERBAY.md) |
+| [Modular Guildhall Facade](showcase/pikehall-v0.1.0-contact-sheet.png) | [Models](portable/pikehall) | [Guide](docs/PIKEHALL.md) |
+| [Modular Mansard Rooftops](showcase/zincroft-v0.1.0-contact-sheet.png) | [Models](portable/zincroft) | [Guide](docs/ZINCROFT.md) |
+| [Modular Stairs and Storage](showcase/walnut-v0.1.0-contact-sheet.png) | [Models](portable/walnut) | [Guide](docs/WALNUT.md) |
+| [Modular Stilt House](showcase/rushfen-v0.1.0-contact-sheet.png) | [Models](portable/rushfen) | [Guide](docs/RUSHFEN.md) |
+| [Modular Timber Buildings](showcase/timbercross-v0.1.0-contact-sheet.png) | [Models](portable/timbercross) | [Guide](docs/TIMBERCROSS.md) |
+| [Mosaic Courtyard Furniture](showcase/knotcourt-v0.1.0-contact-sheet.png) | [Models](portable/knotcourt) | [Guide](docs/KNOTCOURT.md) |
+| [Ossuary Records Room](showcase/vigilwax-v0.1.0-contact-sheet.png) | [Models](portable/vigilwax) | [Guide](docs/VIGILWAX.md) |
+| [Ossuary Vaults and Sculptures](showcase/marrowarch-v0.1.0-contact-sheet.png) | [Models](portable/marrowarch) | [Guide](docs/MARROWARCH.md) |
+| [Outdoor Hearth Kitchen](showcase/kettleacre-v0.1.0-contact-sheet.png) | [Models](portable/kettleacre) | [Guide](docs/KETTLEACRE.md) |
+| [Painted Palace Hall](showcase/sunbull-v0.1.0-contact-sheet.png) | [Models](portable/sunbull) | [Guide](docs/SUNBULL.md) |
+| [Patterned Serving Dishes](showcase/delfbloom-v0.1.0-contact-sheet.png) | [Models](portable/delfbloom) | [Guide](docs/DELFBLOOM.md) |
+| [Porch and Door Fittings](showcase/rowanstep-v0.1.0-contact-sheet.png) | [Models](portable/rowanstep) | [Guide](docs/ROWANSTEP.md) |
+| [Romanesque Cloister Modules](showcase/dawnclose-v0.1.0-contact-sheet.png) | [Models](portable/dawnclose) | [Guide](docs/DAWNCLOSE.md) |
+| [Sandstone Temple Entrance](showcase/dayvault-v0.1.0-contact-sheet.png) | [Models](portable/dayvault) | [Guide](docs/DAYVAULT.md) |
+| [Snowy Sauna Cabin](showcase/emberbirch-v0.1.0-contact-sheet.png) | [Models](portable/emberbirch) | [Guide](docs/EMBERBIRCH.md) |
+| [Stone Shrine Courtyard](showcase/solstice-v0.1.0-contact-sheet.png) | [Models](portable/solstice) | [Guide](docs/SOLSTICE.md) |
+| [Thatched Cottage Frame](showcase/bowhall-v0.1.0-contact-sheet.png) | [Models](portable/bowhall) | [Guide](docs/BOWHALL.md) |
+| [Tiled Stove Room](showcase/hearthblue-v0.1.0-contact-sheet.png) | [Models](portable/hearthblue) | [Guide](docs/HEARTHBLUE.md) |
+| [Town Paving and Curbs](showcase/roundsett-v0.1.0-contact-sheet.png) | [Models](portable/roundsett) | [Guide](docs/ROUNDSETT.md) |
+| [Townhouse Heirlooms and Furniture](showcase/eaveskeep-v0.1.0-contact-sheet.png) | [Models](portable/eaveskeep) | [Guide](docs/EAVESKEEP.md) |
+| [Turf Roof Cottage Exterior](showcase/rootbank-v0.1.0-contact-sheet.png) | [Models](portable/rootbank) | [Guide](docs/ROOTBANK.md) |
+| [Turf Roof Longhouse](showcase/hearthpine-v0.1.0-contact-sheet.png) | [Models](portable/hearthpine) | [Guide](docs/HEARTHPINE.md) |
+| [Winter Lodge Furnishings](showcase/frosthearth-v0.1.0-contact-sheet.png) | [Models](portable/frosthearth) | [Guide](docs/FROSTHEARTH.md) |
+| [Winter Observatory Instruments](showcase/sleetstar-v0.1.0-contact-sheet.png) | [Models](portable/sleetstar) | [Guide](docs/SLEETSTAR.md) |
+| [Woven Rugs and Floor Coverings](showcase/madderweft-v0.1.0-contact-sheet.png) | [Models](portable/madderweft) | [Guide](docs/MADDERWEFT.md) |
+
+[Back to subjects](#browse-by-subject)
+
+<a name="architecture-and-interiors-2d"></a>
+
+### 2D art · Architecture and interiors
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Arched Cottage Interior Sprites](showcase/hearthvale-v0.1.0-contact-sheet.png) | [Sprites](portable/hearthvale) | [Guide](docs/HEARTHVALE.md) |
+| [Desert Village Sprites](showcase/clayvista-v0.1.0-contact-sheet.png) | [Sprites](portable/clayvista) | [Guide](docs/CLAYVISTA.md) |
+| [Medieval Attic Sprites](showcase/garretglow-v0.1.0-contact-sheet.png) | [Sprites](portable/garretglow) | [Guide](docs/GARRETGLOW.md) |
+| [Palace Floor Tiles](showcase/stonecourt-v0.1.0-contact-sheet.png) | [Floor tiles](portable/stonecourt) | [Guide](docs/STONECOURT.md) |
+| [Palace Ornament Sprites](showcase/friezegold-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/friezegold) | [Guide](docs/FRIEZEGOLD.md) |
+| [Terracotta Roof Tiles](showcase/russetrow-v0.1.0-contact-sheet.png) | [Roof tiles](portable/russetrow) | [Guide](docs/RUSSETROW.md) |
+| [Thatched Cottage Sprites](showcase/reedgable-v0.1.0-contact-sheet.png) | [Sprites](portable/reedgable) | [Guide](docs/REEDGABLE.md) |
+| [Workshop Floor and Rug Tiles](showcase/loomfloor-v0.1.0-contact-sheet.png) | [Floor tiles](portable/loomfloor) | [Guide](docs/LOOMFLOOR.md) |
+
+[Back to subjects](#browse-by-subject)
+
+## Castles and military camps
+
+<a name="castles-and-military-camps-3d"></a>
+
+### 3D models · Castles and military camps
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Castle Drawbridge Machinery](showcase/latchspan-v0.1.0-contact-sheet.png) | [Models](portable/latchspan) | [Guide](docs/LATCHSPAN.md) |
+| [Castle Gatehouse Mechanisms](showcase/wolfbar-v0.1.0-contact-sheet.png) | [Models](portable/wolfbar) | [Guide](docs/WOLFBAR.md) |
+| [Castle Kitchen Equipment](showcase/redwick-v0.1.0-contact-sheet.png) | [Models](portable/redwick) | [Guide](docs/REDWICK.md) |
+| [Castle Moat Walls](showcase/ditchward-v0.1.0-contact-sheet.png) | [Models](portable/ditchward) | [Guide](docs/DITCHWARD.md) |
+| [Castle Wall Repairs](showcase/ashmend-v0.1.0-contact-sheet.png) | [Models](portable/ashmend) | [Guide](docs/ASHMEND.md) |
+| [Ceremonial Armory Displays](showcase/kestrel-v0.1.0-contact-sheet.png) | [Models](portable/kestrel) | [Guide](docs/KESTREL.md) |
+| [Fortress Gatehouse Defenses](showcase/ravenfell-v0.1.0-contact-sheet.png) | [Models](portable/ravenfell) | [Guide](docs/RAVENFELL.md) |
+| [Jousting Arena and Tents](showcase/tiltvale-v0.1.0-contact-sheet.png) | [Models](portable/tiltvale) | [Guide](docs/TILTVALE.md) |
+| [Masonry Work Camp](showcase/mortarcamp-v0.1.0-contact-sheet.png) | [Models](portable/mortarcamp) | [Guide](docs/MORTARCAMP.md) |
+| [Medieval Causeway and Gate](showcase/tollstone-v0.1.0-contact-sheet.png) | [Models](portable/tollstone) | [Guide](docs/TOLLSTONE.md) |
+| [Medieval Siege Camp](showcase/rookfield-v0.1.0-contact-sheet.png) | [Models](portable/rookfield) | [Guide](docs/ROOKFIELD.md) |
+| [Medieval Throne Room](showcase/verdantcourt-v0.1.0-contact-sheet.png) | [Models](portable/verdantcourt) | [Guide](docs/VERDANTCOURT.md) |
+| [Medieval Toll Booth](showcase/dutywick-v0.1.0-contact-sheet.png) | [Models](portable/dutywick) | [Guide](docs/DUTYWICK.md) |
+| [Military Field Camp](showcase/campquill-v0.1.0-contact-sheet.png) | [Models](portable/campquill) | [Guide](docs/CAMPQUILL.md) |
+| [Modular Citadel Walls](showcase/crownscar-v0.1.0-contact-sheet.png) | [Models](portable/crownscar) | [Guide](docs/CROWNSCAR.md) |
+| [Mountain Guard Post](showcase/cairnwatch-v0.1.0-contact-sheet.png) | [Models](portable/cairnwatch) | [Guide](docs/CAIRNWATCH.md) |
+| [Royal Chariot Workshop](showcase/reinwake-v0.1.0-contact-sheet.png) | [Models](portable/reinwake) | [Guide](docs/REINWAKE.md) |
+| [Ruined Fort Lookout](showcase/flintwatch-v0.1.0-contact-sheet.png) | [Models](portable/flintwatch) | [Guide](docs/FLINTWATCH.md) |
+
+[Back to subjects](#browse-by-subject)
+
+<a name="castles-and-military-camps-2d"></a>
+
+### 2D art · Castles and military camps
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Field Camp Scout Sprites](showcase/marchtent-v0.1.0-contact-sheet.png) | [Sprites](portable/marchtent) | [Guide](docs/MARCHTENT.md) |
+| [Medieval Masonry Sprites](showcase/ashhoist-v0.1.0-contact-sheet.png) | [Sprites](portable/ashhoist) | [Guide](docs/ASHHOIST.md) |
+| [Medieval Toll Road Sprites](showcase/tariffway-v0.1.0-contact-sheet.png) | [Sprites](portable/tariffway) | [Guide](docs/TARIFFWAY.md) |
+
+[Back to subjects](#browse-by-subject)
+
+## Caves and mining
+
+<a name="caves-and-mining-3d"></a>
+
+### 3D models · Caves and mining
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Amethyst Cave Formations](showcase/violetfault-v0.1.0-contact-sheet.png) | [Models](portable/violetfault) | [Guide](docs/VIOLETFAULT.md) |
+| [Amethyst Mine and Sorting Station](showcase/violetcut-v0.1.0-contact-sheet.png) | [Models](portable/violetcut) | [Guide](docs/VIOLETCUT.md) |
+| [Basalt Cavern Formations](showcase/riftmouth-v0.1.0-contact-sheet.png) | [Models](portable/riftmouth) | [Guide](docs/RIFTMOUTH.md) |
+| [Calcite Cave Habitats](showcase/pearlfen-v0.1.0-contact-sheet.png) | [Models](portable/pearlfen) | [Guide](docs/PEARLFEN.md) |
+| [Cave Descent Equipment](showcase/plumbdeep-v0.1.0-contact-sheet.png) | [Models](portable/plumbdeep) | [Guide](docs/PLUMBDEEP.md) |
+| [Cave Fungi and Spore Plants](showcase/mycelune-v0.1.0-contact-sheet.png) | [Models](portable/mycelune) | [Guide](docs/MYCELUNE.md) |
+| [Cave Lift Machinery](showcase/underhaul-v0.1.0-contact-sheet.png) | [Models](portable/underhaul) | [Guide](docs/UNDERHAUL.md) |
+| [Cave Mapping Tools](showcase/slatechain-v0.1.0-contact-sheet.png) | [Models](portable/slatechain) | [Guide](docs/SLATECHAIN.md) |
+| [Cave Rope Walkway](showcase/veinspan-v0.1.0-contact-sheet.png) | [Models](portable/veinspan) | [Guide](docs/VEINSPAN.md) |
+| [Cave Survey Equipment](showcase/surveyorn-v0.1.0-contact-sheet.png) | [Models](portable/surveyorn) | [Guide](docs/SURVEYORN.md) |
+| [Cave Vegetation](showcase/glimmerdeep-v0.1.0-contact-sheet.png) | [Models](portable/glimmerdeep) | [Guide](docs/GLIMMERDEEP.md) |
+| [Crystal Shelves and Cave Roots](showcase/prismhush-v0.1.0-contact-sheet.png) | [Models](portable/prismhush) | [Guide](docs/PRISMHUSH.md) |
+| [Dungeon Masonry and Minerals](showcase/vaultdeep-v0.1.0-contact-sheet.png) | [Models](portable/vaultdeep) | [Guide](docs/VAULTDEEP.md) |
+| [Fossil Beds and Amber](showcase/relicshale-v0.1.0-contact-sheet.png) | [Models](portable/relicshale) | [Guide](docs/RELICSHALE.md) |
+| [Fossil Excavation Camp](showcase/stratacamp-v0.1.0-contact-sheet.png) | [Models](portable/stratacamp) | [Guide](docs/STRATACAMP.md) |
+| [Geothermal Cave Formations](showcase/mistpipe-v0.1.0-contact-sheet.png) | [Models](portable/mistpipe) | [Guide](docs/MISTPIPE.md) |
+| [Geothermal Power Machinery](showcase/heatworn-v0.1.0-contact-sheet.png) | [Models](portable/heatworn) | [Guide](docs/HEATWORN.md) |
+| [Gypsum Cave Crystals](showcase/gypslight-v0.1.0-contact-sheet.png) | [Models](portable/gypslight) | [Guide](docs/GYPSLIGHT.md) |
+| [Hot Spring Shrine and Baths](showcase/wellveil-v0.1.0-contact-sheet.png) | [Models](portable/wellveil) | [Guide](docs/WELLVEIL.md) |
+| [Ice Cave Crossing](showcase/driftice-v0.1.0-contact-sheet.png) | [Models](portable/driftice) | [Guide](docs/DRIFTICE.md) |
+| [Limestone Cave Roost](showcase/batspire-v0.1.0-contact-sheet.png) | [Models](portable/batspire) | [Guide](docs/BATSPIRE.md) |
+| [Marble Quarry Equipment](showcase/veinrise-v0.1.0-contact-sheet.png) | [Models](portable/veinrise) | [Guide](docs/VEINRISE.md) |
+| [Mine Entrance and Hauling Equipment](showcase/ironvein-v0.1.0-contact-sheet.png) | [Models](portable/ironvein) | [Guide](docs/IRONVEIN.md) |
+| [Miner Bunkroom and Washroom](showcase/coalrest-v0.1.0-contact-sheet.png) | [Models](portable/coalrest) | [Guide](docs/COALREST.md) |
+| [Mineral Cave Formations](showcase/veinfall-v0.1.0-contact-sheet.png) | [Models](portable/veinfall) | [Guide](docs/VEINFALL.md) |
+| [Painted Cave Entrance and Mineral Reliefs](showcase/russetwall-v0.1.0-contact-sheet.png) | [Models](portable/russetwall) | [Guide](docs/RUSSETWALL.md) |
+| [Salt Cave Mine](showcase/brinehollow-v0.1.0-contact-sheet.png) | [Models](portable/brinehollow) | [Guide](docs/BRINEHOLLOW.md) |
+| [Terraced Hot Spring Pools](showcase/miststep-v0.1.0-contact-sheet.png) | [Models](portable/miststep) | [Guide](docs/MISTSTEP.md) |
+| [Volcanic Lava Tunnel](showcase/cinderthroat-v0.1.0-contact-sheet.png) | [Models](portable/cinderthroat) | [Guide](docs/CINDERTHROAT.md) |
+
+[Back to subjects](#browse-by-subject)
+
+<a name="caves-and-mining-2d"></a>
+
+### 2D art · Caves and mining
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Cave Pool Edge Tiles](showcase/grottofen-v0.1.0-contact-sheet.png) | [Cave pool tiles](portable/grottofen) | [Guide](docs/GROTTOFEN.md) |
+| [Cave Survey Sprites](showcase/sparglow-v0.1.0-contact-sheet.png) | [Sprites](portable/sparglow) | [Guide](docs/SPARGLOW.md) |
+| [Crystal Cave Exploration Sprites](showcase/duskvein-v0.1.0-contact-sheet.png) | [Sprites](portable/duskvein) | [Guide](docs/DUSKVEIN.md) |
+| [Glacial Cave Sprites](showcase/rimeveil-v0.1.0-contact-sheet.png) | [Sprites](portable/rimeveil) | [Guide](docs/RIMEVEIL.md) |
+| [Thermal Cave Animations](showcase/poolhiss-v0.1.0-contact-sheet.png) | [Sprites](portable/poolhiss) | [Guide](docs/POOLHISS.md) |
+
+[Back to subjects](#browse-by-subject)
+
+## Crafts and workshops
+
+<a name="crafts-and-workshops-3d"></a>
+
+### 3D models · Crafts and workshops
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Abbey Scriptorium](showcase/giltleaf-v0.1.0-contact-sheet.png) | [Models](portable/giltleaf) | [Guide](docs/GILTLEAF.md) |
+| [Antique Clocks](showcase/tickmantel-v0.1.0-contact-sheet.png) | [Models](portable/tickmantel) | [Guide](docs/TICKMANTEL.md) |
+| [Bamboo Craft Workshop](showcase/braidvale-v0.1.0-contact-sheet.png) | [Models](portable/braidvale) | [Guide](docs/BRAIDVALE.md) |
+| [Bell Casting Workshop](showcase/brasswick-v0.1.0-contact-sheet.png) | [Models](portable/brasswick) | [Guide](docs/BRASSWICK.md) |
+| [Bell Molds and Tuning Tools](showcase/bronzechime-v0.1.0-contact-sheet.png) | [Models](portable/bronzechime) | [Guide](docs/BRONZECHIME.md) |
+| [Bicycle Repair Shop](showcase/hubway-v0.1.0-contact-sheet.png) | [Models](portable/hubway) | [Guide](docs/HUBWAY.md) |
+| [Blacksmith Tools and Forge](showcase/emberpost-v0.1.0-contact-sheet.png) | [Models](portable/emberpost) | [Guide](docs/EMBERPOST.md) |
+| [Bronze Bell Foundry](showcase/pealcast-v0.1.0-contact-sheet.png) | [Models](portable/pealcast) | [Guide](docs/PEALCAST.md) |
+| [Cartography Studio](showcase/meridian-v0.1.0-contact-sheet.png) | [Models](portable/meridian) | [Guide](docs/MERIDIAN.md) |
+| [Charcoal Making Tools](showcase/embercopse-v0.1.0-contact-sheet.png) | [Models](portable/embercopse) | [Guide](docs/EMBERCOPSE.md) |
+| [Clothing Alterations Studio](showcase/pinlane-v0.1.0-contact-sheet.png) | [Models](portable/pinlane) | [Guide](docs/PINLANE.md) |
+| [Felt Hat Workshop](showcase/quillcap-v0.1.0-contact-sheet.png) | [Models](portable/quillcap) | [Guide](docs/QUILLCAP.md) |
+| [Gem Cutting Workshop](showcase/cutglow-v0.1.0-contact-sheet.png) | [Models](portable/cutglow) | [Guide](docs/CUTGLOW.md) |
+| [Glassblower Workshop and Displays](showcase/fluxhill-v0.1.0-contact-sheet.png) | [Models](portable/fluxhill) | [Guide](docs/FLUXHILL.md) |
+| [Glassblower Workshop and Stemware](showcase/vitrelle-v0.1.0-contact-sheet.png) | [Models](portable/vitrelle) | [Guide](docs/VITRELLE.md) |
+| [Guild Emblem Windows](showcase/prismcourt-v0.1.0-contact-sheet.png) | [Models](portable/prismcourt) | [Guide](docs/PRISMCOURT.md) |
+| [Hand Bookbinding Tools](showcase/quireford-v0.1.0-contact-sheet.png) | [Models](portable/quireford) | [Guide](docs/QUIREFORD.md) |
+| [Historical Clothing Displays](showcase/garbrow-v0.1.0-contact-sheet.png) | [Models](portable/garbrow) | [Guide](docs/GARBROW.md) |
+| [Lavender Oil and Soap Workshop](showcase/stillpetal-v0.1.0-contact-sheet.png) | [Models](portable/stillpetal) | [Guide](docs/STILLPETAL.md) |
+| [Leather Finishing Tools](showcase/waxwelt-v0.1.0-contact-sheet.png) | [Models](portable/waxwelt) | [Guide](docs/WAXWELT.md) |
+| [Limestone Cutting Equipment](showcase/cutstone-v0.1.0-contact-sheet.png) | [Models](portable/cutstone) | [Guide](docs/CUTSTONE.md) |
+| [Linen Processing Tools](showcase/bastwood-v0.1.0-contact-sheet.png) | [Models](portable/bastwood) | [Guide](docs/BASTWOOD.md) |
+| [Magic Bookbinding Workshop](showcase/vellumstar-v0.1.0-contact-sheet.png) | [Models](portable/vellumstar) | [Guide](docs/VELLUMSTAR.md) |
+| [Manuscript Illumination Studio](showcase/shellgold-v0.1.0-contact-sheet.png) | [Models](portable/shellgold) | [Guide](docs/SHELLGOLD.md) |
+| [Marble Sculpture Courtyard](showcase/griffstone-v0.1.0-contact-sheet.png) | [Models](portable/griffstone) | [Guide](docs/GRIFFSTONE.md) |
+| [Medieval Incense Workshop](showcase/coalcoil-v0.1.0-contact-sheet.png) | [Models](portable/coalcoil) | [Guide](docs/COALCOIL.md) |
+| [Mineral Pigment Workshop](showcase/ochrestep-v0.1.0-contact-sheet.png) | [Models](portable/ochrestep) | [Guide](docs/OCHRESTEP.md) |
+| [Mobile Farrier Forge](showcase/hoofwell-v0.1.0-contact-sheet.png) | [Models](portable/hoofwell) | [Guide](docs/HOOFWELL.md) |
+| [Mosaic Tile Workshop](showcase/chipglaze-v0.1.0-contact-sheet.png) | [Models](portable/chipglaze) | [Guide](docs/CHIPGLAZE.md) |
+| [Pottery Workshop](showcase/claywick-v0.1.0-contact-sheet.png) | [Models](portable/claywick) | [Guide](docs/CLAYWICK.md) |
+| [Printing Press and Paper Shop](showcase/leafpress-v0.1.0-contact-sheet.png) | [Models](portable/leafpress) | [Guide](docs/LEAFPRESS.md) |
+| [Rope Making Workshop](showcase/twinegate-v0.1.0-contact-sheet.png) | [Models](portable/twinegate) | [Guide](docs/TWINEGATE.md) |
+| [Rose Embroidery Workshop](showcase/rosethread-v0.1.0-contact-sheet.png) | [Models](portable/rosethread) | [Guide](docs/ROSETHREAD.md) |
+| [Royal Jeweler’s Workshop](showcase/gemwright-v0.1.0-contact-sheet.png) | [Models](portable/gemwright) | [Guide](docs/GEMWRIGHT.md) |
+| [Rural Silk Farm](showcase/cocoonhill-v0.1.0-contact-sheet.png) | [Models](portable/cocoonhill) | [Guide](docs/COCOONHILL.md) |
+| [Saddle Making Equipment](showcase/reinwright-v0.1.0-contact-sheet.png) | [Models](portable/reinwright) | [Guide](docs/REINWRIGHT.md) |
+| [Sail Making Loft](showcase/boltloft-v0.1.0-contact-sheet.png) | [Models](portable/boltloft) | [Guide](docs/BOLTLOFT.md) |
+| [Shoemaker’s Workshop](showcase/solewick-v0.1.0-contact-sheet.png) | [Models](portable/solewick) | [Guide](docs/SOLEWICK.md) |
+| [Silk Reeling Workshop](showcase/softreel-v0.1.0-contact-sheet.png) | [Models](portable/softreel) | [Guide](docs/SOFTREEL.md) |
+| [Spice Processing Equipment](showcase/barkmill-v0.1.0-contact-sheet.png) | [Models](portable/barkmill) | [Guide](docs/BARKMILL.md) |
+| [Stained Glass Workshop](showcase/glazewick-v0.1.0-contact-sheet.png) | [Models](portable/glazewick) | [Guide](docs/GLAZEWICK.md) |
+| [Stone Yard Equipment](showcase/slatecut-v0.1.0-contact-sheet.png) | [Models](portable/slatecut) | [Guide](docs/SLATECUT.md) |
+| [Tailor’s Fitting Room](showcase/hemshop-v0.1.0-contact-sheet.png) | [Models](portable/hemshop) | [Guide](docs/HEMSHOP.md) |
+| [Tannery and Leatherworking Tools](showcase/oakstain-v0.1.0-contact-sheet.png) | [Models](portable/oakstain) | [Guide](docs/OAKSTAIN.md) |
+| [Thatching and Weaving Tools](showcase/rushbraid-v0.1.0-contact-sheet.png) | [Models](portable/rushbraid) | [Guide](docs/RUSHBRAID.md) |
+| [Victorian Sewing Room](showcase/velvetpin-v0.1.0-contact-sheet.png) | [Models](portable/velvetpin) | [Guide](docs/VELVETPIN.md) |
+| [Village Pottery Shop](showcase/ochrecoil-v0.1.0-contact-sheet.png) | [Models](portable/ochrecoil) | [Guide](docs/OCHRECOIL.md) |
+| [Voxel Forge Equipment](showcase/embergrid-v0.1.0-contact-sheet.png) | [Models](portable/embergrid) | [Guide](docs/EMBERGRID.md) |
+| [Watch Repair Workshop](showcase/pivotreed-v0.1.0-contact-sheet.png) | [Models](portable/pivotreed) | [Guide](docs/PIVOTREED.md) |
+| [Water Powered Paper Mill](showcase/feltstream-v0.1.0-contact-sheet.png) | [Models](portable/feltstream) | [Guide](docs/FELTSTREAM.md) |
+| [Water Powered Sawmill](showcase/pinekerf-v0.1.0-contact-sheet.png) | [Models](portable/pinekerf) | [Guide](docs/PINEKERF.md) |
+| [Wattle and Daub Construction](showcase/hazelbend-v0.1.0-contact-sheet.png) | [Models](portable/hazelbend) | [Guide](docs/HAZELBEND.md) |
+| [Weaving Room Equipment](showcase/weftwood-v0.1.0-contact-sheet.png) | [Models](portable/weftwood) | [Guide](docs/WEFTWOOD.md) |
+| [Weighted Loom and Wool Tools](showcase/warpcrest-v0.1.0-contact-sheet.png) | [Models](portable/warpcrest) | [Guide](docs/WARPCREST.md) |
+| [Winter Farrier Workshop](showcase/snowiron-v0.1.0-contact-sheet.png) | [Models](portable/snowiron) | [Guide](docs/SNOWIRON.md) |
+| [Woodland Dye Garden](showcase/woadvale-v0.1.0-contact-sheet.png) | [Models](portable/woadvale) | [Guide](docs/WOADVALE.md) |
+
+[Back to subjects](#browse-by-subject)
+
+<a name="crafts-and-workshops-2d"></a>
+
+### 2D art · Crafts and workshops
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Carpet Market Sprites](showcase/knotmart-v0.1.0-contact-sheet.png) | [Sprites](portable/knotmart) | [Guide](docs/KNOTMART.md) |
+| [Clock Mechanism Animations](showcase/tickspin-v0.1.0-contact-sheet.png) | [Sprites](portable/tickspin) | [Guide](docs/TICKSPIN.md) |
+| [Embroidery Workshop Sprites](showcase/silkstitch-v0.1.0-contact-sheet.png) | [Sprites](portable/silkstitch) | [Guide](docs/SILKSTITCH.md) |
+| [Incense Merchant Sprites](showcase/scentstall-v0.1.0-contact-sheet.png) | [Sprites](portable/scentstall) | [Guide](docs/SCENTSTALL.md) |
+| [Manuscript Illumination Icons](showcase/goldleaf-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/goldleaf) | [Guide](docs/GOLDLEAF.md) |
+| [Marble Carving Tool Icons](showcase/chiselcut-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/chiselcut) | [Guide](docs/CHISELCUT.md) |
+| [Mosaic Workshop Sprites](showcase/tessera-v0.1.0-contact-sheet.png) | [Sprites](portable/tessera) | [Guide](docs/TESSERA.md) |
+| [Silk Production Sprites](showcase/loomvale-v0.1.0-contact-sheet.png) | [Sprites](portable/loomvale) | [Guide](docs/LOOMVALE.md) |
+| [Stained Glass Workshop Sprites](showcase/leadvine-v0.1.0-contact-sheet.png) | [Sprites](portable/leadvine) | [Guide](docs/LEADVINE.md) |
+| [Village Tailor Sprites](showcase/thimbleway-v0.1.0-contact-sheet.png) | [Sprites](portable/thimbleway) | [Guide](docs/THIMBLEWAY.md) |
+
+[Back to subjects](#browse-by-subject)
+
+## Fantasy and magic
+
+<a name="fantasy-and-magic-3d"></a>
+
+### 3D models · Fantasy and magic
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Airship Boarding Tower](showcase/bellmoor-v0.1.0-contact-sheet.png) | [Models](portable/bellmoor) | [Guide](docs/BELLMOOR.md) |
+| [Ant Nest Tunnels and Nursery](showcase/sapburrow-v0.1.0-contact-sheet.png) | [Models](portable/sapburrow) | [Guide](docs/SAPBURROW.md) |
+| [Basalt Dungeon Bridge and Floors](showcase/nightspan-v0.1.0-contact-sheet.png) | [Models](portable/nightspan) | [Guide](docs/NIGHTSPAN.md) |
+| [Canopy Workshop and Beetle Tack](showcase/sapstitch-v0.1.0-contact-sheet.png) | [Models](portable/sapstitch) | [Guide](docs/SAPSTITCH.md) |
+| [Caravan Living Equipment](showcase/hearthstrap-v0.1.0-contact-sheet.png) | [Models](portable/hearthstrap) | [Guide](docs/HEARTHSTRAP.md) |
+| [Celestial Puzzle Altar](showcase/vesperkey-v0.1.0-contact-sheet.png) | [Models](portable/vesperkey) | [Guide](docs/VESPERKEY.md) |
+| [Clockwork Guardians](showcase/tickwatch-v0.1.0-contact-sheet.png) | [Models](portable/tickwatch) | [Guide](docs/TICKWATCH.md) |
+| [Counterweight Door Puzzle](showcase/pawlkeep-v0.1.0-contact-sheet.png) | [Models](portable/pawlkeep) | [Guide](docs/PAWLKEEP.md) |
+| [Crystal Light Puzzle](showcase/rayvault-v0.1.0-contact-sheet.png) | [Models](portable/rayvault) | [Guide](docs/RAYVAULT.md) |
+| [Dungeon Scriptorium Furniture](showcase/gloamleaf-v0.1.0-contact-sheet.png) | [Models](portable/gloamleaf) | [Guide](docs/GLOAMLEAF.md) |
+| [Dungeon Sluice Gates](showcase/underspill-v0.1.0-contact-sheet.png) | [Models](portable/underspill) | [Guide](docs/UNDERSPILL.md) |
+| [Dwarven Furnace Gallery](showcase/hammerdeep-v0.1.0-contact-sheet.png) | [Models](portable/hammerdeep) | [Guide](docs/HAMMERDEEP.md) |
+| [Fantasy Apothecary Furniture](showcase/asterhall-v0.1.0-contact-sheet.png) | [Models](portable/asterhall) | [Guide](docs/ASTERHALL.md) |
+| [Fantasy Mushroom Cellar](showcase/capcellar-v0.1.0-contact-sheet.png) | [Models](portable/capcellar) | [Guide](docs/CAPCELLAR.md) |
+| [Fantasy Weather Instruments](showcase/thunderward-v0.1.0-contact-sheet.png) | [Models](portable/thunderward) | [Guide](docs/THUNDERWARD.md) |
+| [Firefly Observation Camp](showcase/glimmerfen-v0.1.0-contact-sheet.png) | [Models](portable/glimmerfen) | [Guide](docs/GLIMMERFEN.md) |
+| [Floating Cloud Orchard](showcase/hushfruit-v0.1.0-contact-sheet.png) | [Models](portable/hushfruit) | [Guide](docs/HUSHFRUIT.md) |
+| [Flooded Dungeon Corridors](showcase/underflow-v0.1.0-contact-sheet.png) | [Models](portable/underflow) | [Guide](docs/UNDERFLOW.md) |
+| [Flying Jellyfish Ferry](showcase/cloudmedusa-v0.1.0-contact-sheet.png) | [Models](portable/cloudmedusa) | [Guide](docs/CLOUDMEDUSA.md) |
+| [Forest Stag Memorial](showcase/hartmere-v0.1.0-contact-sheet.png) | [Models](portable/hartmere) | [Guide](docs/HARTMERE.md) |
+| [Giant Caravan Snails](showcase/trailhorn-v0.1.0-contact-sheet.png) | [Models](portable/trailhorn) | [Guide](docs/TRAILHORN.md) |
+| [Giant Flytrap Bog Crossing](showcase/briarjaw-v0.1.0-contact-sheet.png) | [Models](portable/briarjaw) | [Guide](docs/BRIARJAW.md) |
+| [Giant Spiders and Nests](showcase/orbsilk-v0.1.0-contact-sheet.png) | [Models](portable/orbsilk) | [Guide](docs/ORBSILK.md) |
+| [Giant Tortoise Village](showcase/shellstead-v0.1.0-contact-sheet.png) | [Models](portable/shellstead) | [Guide](docs/SHELLSTEAD.md) |
+| [Goblin Metal Workshop](showcase/coppersnout-v0.1.0-contact-sheet.png) | [Models](portable/coppersnout) | [Guide](docs/COPPERSNOUT.md) |
+| [Griffin Courier Roost](showcase/galeperch-v0.1.0-contact-sheet.png) | [Models](portable/galeperch) | [Guide](docs/GALEPERCH.md) |
+| [Haunted Guest Suite](showcase/crookguest-v0.1.0-contact-sheet.png) | [Models](portable/crookguest) | [Guide](docs/CROOKGUEST.md) |
+| [Kiln Spirit Characters](showcase/claykin-v0.1.0-contact-sheet.png) | [Models](portable/claykin) | [Guide](docs/CLAYKIN.md) |
+| [Kiln Spirit Workshop](showcase/ashvault-v0.1.0-contact-sheet.png) | [Models](portable/ashvault) | [Guide](docs/ASHVAULT.md) |
+| [Living Furniture Mimics](showcase/bitewood-v0.1.0-contact-sheet.png) | [Models](portable/bitewood) | [Guide](docs/BITEWOOD.md) |
+| [Magic Mirrors and Portal](showcase/lumeniris-v0.1.0-contact-sheet.png) | [Models](portable/lumeniris) | [Guide](docs/LUMENIRIS.md) |
+| [Magical Storm Plants](showcase/voltpetal-v0.1.0-contact-sheet.png) | [Models](portable/voltpetal) | [Guide](docs/VOLTPETAL.md) |
+| [Mail Airship Cabin Furnishings](showcase/postloft-v0.1.0-contact-sheet.png) | [Models](portable/postloft) | [Guide](docs/POSTLOFT.md) |
+| [Mail Delivery Airship](showcase/sealwind-v0.1.0-contact-sheet.png) | [Models](portable/sealwind) | [Guide](docs/SEALWIND.md) |
+| [Metal Casting Stations](showcase/castwheel-v0.1.0-contact-sheet.png) | [Models](portable/castwheel) | [Guide](docs/CASTWHEEL.md) |
+| [Modular Crypt Passages](showcase/hushvault-v0.1.0-contact-sheet.png) | [Models](portable/hushvault) | [Guide](docs/HUSHVAULT.md) |
+| [Modular Mushroom House](showcase/gillsong-v0.1.0-contact-sheet.png) | [Models](portable/gillsong) | [Guide](docs/GILLSONG.md) |
+| [Modular Tree Bark House](showcase/boughshell-v0.1.0-contact-sheet.png) | [Models](portable/boughshell) | [Guide](docs/BOUGHSHELL.md) |
+| [Mountain Shrine Ruins](showcase/cragvow-v0.1.0-contact-sheet.png) | [Models](portable/cragvow) | [Guide](docs/CRAGVOW.md) |
+| [Mushroom Garden Tools](showcase/sporevale-v0.1.0-contact-sheet.png) | [Models](portable/sporevale) | [Guide](docs/SPOREVALE.md) |
+| [Musical Dungeon Mechanisms](showcase/chordsink-v0.1.0-contact-sheet.png) | [Models](portable/chordsink) | [Guide](docs/CHORDSINK.md) |
+| [River Shrine Puzzle](showcase/eelward-v0.1.0-contact-sheet.png) | [Models](portable/eelward) | [Guide](docs/EELWARD.md) |
+| [Snail Caravan Camp](showcase/mossrein-v0.1.0-contact-sheet.png) | [Models](portable/mossrein) | [Guide](docs/MOSSREIN.md) |
+| [Sound Cave Creatures](showcase/pingkin-v0.1.0-contact-sheet.png) | [Models](portable/pingkin) | [Guide](docs/PINGKIN.md) |
+| [Sun Dial Tomb Puzzle](showcase/flarelock-v0.1.0-contact-sheet.png) | [Models](portable/flarelock) | [Guide](docs/FLARELOCK.md) |
+| [Underwater Market Stalls](showcase/shellbarter-v0.1.0-contact-sheet.png) | [Models](portable/shellbarter) | [Guide](docs/SHELLBARTER.md) |
+| [Underwater Shell Cottages](showcase/reefspire-v0.1.0-contact-sheet.png) | [Models](portable/reefspire) | [Guide](docs/REEFSPIRE.md) |
+| [Webbed Cave Crossing](showcase/snareway-v0.1.0-contact-sheet.png) | [Models](portable/snareway) | [Guide](docs/SNAREWAY.md) |
+| [Wooden Nursery Toys](showcase/toybriar-v0.1.0-contact-sheet.png) | [Models](portable/toybriar) | [Guide](docs/TOYBRIAR.md) |
+| [Woodland Fox Shrine](showcase/mossveil-v0.1.0-contact-sheet.png) | [Models](portable/mossveil) | [Guide](docs/MOSSVEIL.md) |
+
+[Back to subjects](#browse-by-subject)
+
+<a name="fantasy-and-magic-2d"></a>
+
+### 2D art · Fantasy and magic
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Alchemy Plant Growth Animations](showcase/rootspell-v0.1.0-contact-sheet.png) | [Sprites](portable/rootspell) | [Guide](docs/ROOTSPELL.md) |
+| [Ant Dungeon Sprites](showcase/clayhive-v0.1.0-contact-sheet.png) | [Sprites](portable/clayhive) | [Guide](docs/CLAYHIVE.md) |
+| [Beanstalk Growth Animations](showcase/cloudbean-v0.1.0-contact-sheet.png) | [Sprites](portable/cloudbean) | [Guide](docs/CLOUDBEAN.md) |
+| [Dungeon Interaction Icons](showcase/deepvault-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/deepvault) | [Guide](docs/DEEPVAULT.md) |
+| [Dungeon Light Animations](showcase/duskflare-v0.1.0-contact-sheet.png) | [Sprites](portable/duskflare) | [Guide](docs/DUSKFLARE.md) |
+| [Dungeon Machinery Sprites](showcase/darkchain-v0.1.0-contact-sheet.png) | [Sprites](portable/darkchain) | [Guide](docs/DARKCHAIN.md) |
+| [Dungeon Mechanism Icons](showcase/latchwell-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/latchwell) | [Guide](docs/LATCHWELL.md) |
+| [Dungeon Trap Sprites](showcase/cogwrit-v0.1.0-contact-sheet.png) | [Sprites](portable/cogwrit) | [Guide](docs/COGWRIT.md) |
+| [Dwarven Foundry Sprites](showcase/slagrow-v0.1.0-contact-sheet.png) | [Sprites](portable/slagrow) | [Guide](docs/SLAGROW.md) |
+| [Fantasy Spell Icons](showcase/starvault-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/starvault) | [Guide](docs/STARVAULT.md) |
+| [Forest Apothecary Sprites](showcase/mossremedy-v0.1.0-contact-sheet.png) | [Sprites](portable/mossremedy) | [Guide](docs/MOSSREMEDY.md) |
+| [Griffin Courier Sprites](showcase/skyplume-v0.1.0-contact-sheet.png) | [Sprites](portable/skyplume) | [Guide](docs/SKYPLUME.md) |
+| [Haunted Guest Suite Sprites](showcase/fangroom-v0.1.0-contact-sheet.png) | [Sprites](portable/fangroom) | [Guide](docs/FANGROOM.md) |
+| [Kiln Workshop Sprites](showcase/emberling-v0.1.0-contact-sheet.png) | [Sprites](portable/emberling) | [Guide](docs/EMBERLING.md) |
+| [Mirror Puzzle Sprites](showcase/prismveil-v0.1.0-contact-sheet.png) | [Sprites](portable/prismveil) | [Guide](docs/PRISMVEIL.md) |
+| [Mushroom Cave Garden Sprites](showcase/duskcap-v0.1.0-contact-sheet.png) | [Sprites](portable/duskcap) | [Guide](docs/DUSKCAP.md) |
+| [Snail Caravan Sprites](showcase/shellstride-v0.1.0-contact-sheet.png) | [Sprites](portable/shellstride) | [Guide](docs/SHELLSTRIDE.md) |
+| [Spider Cave Sprites](showcase/webglen-v0.1.0-contact-sheet.png) | [Sprites](portable/webglen) | [Guide](docs/WEBGLEN.md) |
+| [Tortoise Caravan Sprites](showcase/towild-v0.1.0-contact-sheet.png) | [Sprites](portable/towild) | [Guide](docs/TOWILD.md) |
+| [Treasure Reveal Animations](showcase/cacheglow-v0.1.0-contact-sheet.png) | [Sprites](portable/cacheglow) | [Guide](docs/CACHEGLOW.md) |
+
+[Back to subjects](#browse-by-subject)
+
+## Farms and food production
+
+<a name="farms-and-food-production-3d"></a>
+
+### 3D models · Farms and food production
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Alpine Hay Harvest](showcase/highswath-v0.1.0-contact-sheet.png) | [Models](portable/highswath) | [Guide](docs/HIGHSWATH.md) |
+| [Apple Orchard and Cider Equipment](showcase/summergold-v0.1.0-contact-sheet.png) | [Models](portable/summergold) | [Guide](docs/SUMMERGOLD.md) |
+| [Bakehouse Hearth and Tools](showcase/crustmere-v0.1.0-contact-sheet.png) | [Models](portable/crustmere) | [Guide](docs/CRUSTMERE.md) |
+| [Bread Oven and Workstations](showcase/maltfield-v0.1.0-contact-sheet.png) | [Models](portable/maltfield) | [Guide](docs/MALTFIELD.md) |
+| [Calf Nursery](showcase/cloverpail-v0.1.0-contact-sheet.png) | [Models](portable/cloverpail) | [Guide](docs/CLOVERPAIL.md) |
+| [Cheese Press and Dairy Tools](showcase/curdwell-v0.1.0-contact-sheet.png) | [Models](portable/curdwell) | [Guide](docs/CURDWELL.md) |
+| [Chestnut Drying House and Stall](showcase/nuthearth-v0.1.0-contact-sheet.png) | [Models](portable/nuthearth) | [Guide](docs/NUTHEARTH.md) |
+| [Chestnut Orchard](showcase/burrvale-v0.1.0-contact-sheet.png) | [Models](portable/burrvale) | [Guide](docs/BURRVALE.md) |
+| [Cider Mill Machinery](showcase/pipwell-v0.1.0-contact-sheet.png) | [Models](portable/pipwell) | [Guide](docs/PIPWELL.md) |
+| [Cider Orchard Harvest](showcase/pearwain-v0.1.0-contact-sheet.png) | [Models](portable/pearwain) | [Guide](docs/PEARWAIN.md) |
+| [Citrus Orchard](showcase/goldrind-v0.1.0-contact-sheet.png) | [Models](portable/goldrind) | [Guide](docs/GOLDRIND.md) |
+| [Coastal Orchard Irrigation](showcase/brinepear-v0.1.0-contact-sheet.png) | [Models](portable/brinepear) | [Guide](docs/BRINEPEAR.md) |
+| [Coastal Salt Ponds](showcase/brinefold-v0.1.0-contact-sheet.png) | [Models](portable/brinefold) | [Guide](docs/BRINEFOLD.md) |
+| [Cranberry Harvest Beds](showcase/rubyfen-v0.1.0-contact-sheet.png) | [Models](portable/rubyfen) | [Guide](docs/RUBYFEN.md) |
+| [Cranberry Packing Shed](showcase/crimsoncrate-v0.1.0-contact-sheet.png) | [Models](portable/crimsoncrate) | [Guide](docs/CRIMSONCRATE.md) |
+| [Dairy Shed Furniture](showcase/butterfold-v0.1.0-contact-sheet.png) | [Models](portable/butterfold) | [Guide](docs/BUTTERFOLD.md) |
+| [Dairy Washroom and Butter Churn](showcase/scaldbeck-v0.1.0-contact-sheet.png) | [Models](portable/scaldbeck) | [Guide](docs/SCALDBECK.md) |
+| [Date Palm Oasis](showcase/dateloom-v0.1.0-contact-sheet.png) | [Models](portable/dateloom) | [Guide](docs/DATELOOM.md) |
+| [Duck Pond Farm](showcase/reednest-v0.1.0-contact-sheet.png) | [Models](portable/reednest) | [Guide](docs/REEDNEST.md) |
+| [Egg Market Stall](showcase/shellfair-v0.1.0-contact-sheet.png) | [Models](portable/shellfair) | [Guide](docs/SHELLFAIR.md) |
+| [Farm Buildings and Equipment](showcase/millbank-v0.1.0-contact-sheet.png) | [Models](portable/millbank) | [Guide](docs/MILLBANK.md) |
+| [Farmhouse Pickling Equipment](showcase/dillhouse-v0.1.0-contact-sheet.png) | [Models](portable/dillhouse) | [Guide](docs/DILLHOUSE.md) |
+| [Flax Fields and Harvest Tools](showcase/flaxfen-v0.1.0-contact-sheet.png) | [Models](portable/flaxfen) | [Guide](docs/FLAXFEN.md) |
+| [Glass Orangery](showcase/sunpane-v0.1.0-contact-sheet.png) | [Models](portable/sunpane) | [Guide](docs/SUNPANE.md) |
+| [Goat Dairy and Play Yard](showcase/cragkid-v0.1.0-contact-sheet.png) | [Models](portable/cragkid) | [Guide](docs/CRAGKID.md) |
+| [Grain Mill and Sails](showcase/oatwatch-v0.1.0-contact-sheet.png) | [Models](portable/oatwatch) | [Guide](docs/OATWATCH.md) |
+| [Grain Storage Equipment](showcase/chafford-v0.1.0-contact-sheet.png) | [Models](portable/chafford) | [Guide](docs/CHAFFORD.md) |
+| [Grain Threshing Yard](showcase/oatsway-v0.1.0-contact-sheet.png) | [Models](portable/oatsway) | [Guide](docs/OATSWAY.md) |
+| [Honey Harvest Equipment](showcase/goldskein-v0.1.0-contact-sheet.png) | [Models](portable/goldskein) | [Guide](docs/GOLDSKEIN.md) |
+| [Hop Drying Barn](showcase/hopgarth-v0.1.0-contact-sheet.png) | [Models](portable/hopgarth) | [Guide](docs/HOPGARTH.md) |
+| [Hop Farm and Drying Kiln](showcase/binehill-v0.1.0-contact-sheet.png) | [Models](portable/binehill) | [Guide](docs/BINEHILL.md) |
+| [Ice Harvest Equipment](showcase/winterhaul-v0.1.0-contact-sheet.png) | [Models](portable/winterhaul) | [Guide](docs/WINTERHAUL.md) |
+| [Kitchen Garden Greenhouse](showcase/leaflight-v0.1.0-contact-sheet.png) | [Models](portable/leaflight) | [Guide](docs/LEAFLIGHT.md) |
+| [Lavender Fields and Harvest Tools](showcase/violetacre-v0.1.0-contact-sheet.png) | [Models](portable/violetacre) | [Guide](docs/VIOLETACRE.md) |
+| [Livestock and Field Shelter](showcase/fellbeck-v0.1.0-contact-sheet.png) | [Models](portable/fellbeck) | [Guide](docs/FELLBECK.md) |
+| [Malt House Equipment](showcase/sproutmalt-v0.1.0-contact-sheet.png) | [Models](portable/sproutmalt) | [Guide](docs/SPROUTMALT.md) |
+| [Market Garden Beds and Tools](showcase/fernwick-v0.1.0-contact-sheet.png) | [Models](portable/fernwick) | [Guide](docs/FERNWICK.md) |
+| [Mountain Rice Village](showcase/reedholm-v0.1.0-contact-sheet.png) | [Models](portable/reedholm) | [Guide](docs/REEDHOLM.md) |
+| [Mulberry Orchard](showcase/berryspindle-v0.1.0-contact-sheet.png) | [Models](portable/berryspindle) | [Guide](docs/BERRYSPINDLE.md) |
+| [Mushroom Growing Cellar](showcase/sporevault-v0.1.0-contact-sheet.png) | [Models](portable/sporevault) | [Guide](docs/SPOREVAULT.md) |
+| [Oasis Irrigation Channels](showcase/ringrill-v0.1.0-contact-sheet.png) | [Models](portable/ringrill) | [Guide](docs/RINGRILL.md) |
+| [Olive Grove and Harvest Tools](showcase/olivefold-v0.1.0-contact-sheet.png) | [Models](portable/olivefold) | [Guide](docs/OLIVEFOLD.md) |
+| [Olive Oil Mill](showcase/matstone-v0.1.0-contact-sheet.png) | [Models](portable/matstone) | [Guide](docs/MATSTONE.md) |
+| [Orchard and Vineyard Equipment](showcase/sunvale-v0.1.0-contact-sheet.png) | [Models](portable/sunvale) | [Guide](docs/SUNVALE.md) |
+| [Orchard Beekeeping Equipment](showcase/combwell-v0.1.0-contact-sheet.png) | [Models](portable/combwell) | [Guide](docs/COMBWELL.md) |
+| [Orchard Fruit Press](showcase/pomerill-v0.1.0-contact-sheet.png) | [Models](portable/pomerill) | [Guide](docs/POMERILL.md) |
+| [Pickling Cellar](showcase/dillcroft-v0.1.0-contact-sheet.png) | [Models](portable/dillcroft) | [Guide](docs/DILLCROFT.md) |
+| [Rice Terrace Irrigation](showcase/stepwater-v0.1.0-contact-sheet.png) | [Models](portable/stepwater) | [Guide](docs/STEPWATER.md) |
+| [Rice Terraces and Harvest Sled](showcase/paddygold-v0.1.0-contact-sheet.png) | [Models](portable/paddygold) | [Guide](docs/PADDYGOLD.md) |
+| [Root Vegetable Harvest](showcase/ridgecrop-v0.1.0-contact-sheet.png) | [Models](portable/ridgecrop) | [Guide](docs/RIDGECROP.md) |
+| [Sheep Shearing Equipment](showcase/fleecebay-v0.1.0-contact-sheet.png) | [Models](portable/fleecebay) | [Guide](docs/FLEECEBAY.md) |
+| [Stone Sheep Pens](showcase/gritfold-v0.1.0-contact-sheet.png) | [Models](portable/gritfold) | [Guide](docs/GRITFOLD.md) |
+| [Sugar Cane Fields](showcase/caneshade-v0.1.0-contact-sheet.png) | [Models](portable/caneshade) | [Guide](docs/CANESHADE.md) |
+| [Sugar Mill Equipment](showcase/honeyturn-v0.1.0-contact-sheet.png) | [Models](portable/honeyturn) | [Guide](docs/HONEYTURN.md) |
+| [Summer Vegetable Garden](showcase/tendrilrow-v0.1.0-contact-sheet.png) | [Models](portable/tendrilrow) | [Guide](docs/TENDRILROW.md) |
+| [Tea Plantation Terraces](showcase/leafstep-v0.1.0-contact-sheet.png) | [Models](portable/leafstep) | [Guide](docs/LEAFSTEP.md) |
+| [Tea Processing Equipment](showcase/teaweald-v0.1.0-contact-sheet.png) | [Models](portable/teaweald) | [Guide](docs/TEAWEALD.md) |
+| [Traveling Beekeeping Equipment](showcase/heatherhaul-v0.1.0-contact-sheet.png) | [Models](portable/heatherhaul) | [Guide](docs/HEATHERHAUL.md) |
+| [Underground Root Cellar](showcase/bankroot-v0.1.0-contact-sheet.png) | [Models](portable/bankroot) | [Guide](docs/BANKROOT.md) |
+| [Upland Sheepfold Gate and Gear](showcase/woolgate-v0.1.0-contact-sheet.png) | [Models](portable/woolgate) | [Guide](docs/WOOLGATE.md) |
+| [Vineyard and Tasting Equipment](showcase/vespervine-v0.1.0-contact-sheet.png) | [Models](portable/vespervine) | [Guide](docs/VESPERVINE.md) |
+| [Wetland Herb Harvest](showcase/rushmere-v0.1.0-contact-sheet.png) | [Models](portable/rushmere) | [Guide](docs/RUSHMERE.md) |
+| [Windmill Tower and Machinery](showcase/westmere-v0.1.0-contact-sheet.png) | [Models](portable/westmere) | [Guide](docs/WESTMERE.md) |
+| [Winter Horse Stable](showcase/pinehalter-v0.1.0-contact-sheet.png) | [Models](portable/pinehalter) | [Guide](docs/PINEHALTER.md) |
+| [Winter Pantry Equipment](showcase/loafkeep-v0.1.0-contact-sheet.png) | [Models](portable/loafkeep) | [Guide](docs/LOAFKEEP.md) |
+| [Winter Produce Storage](showcase/rootwick-v0.1.0-contact-sheet.png) | [Models](portable/rootwick) | [Guide](docs/ROOTWICK.md) |
+| [Winter Vegetable Beds](showcase/coldrow-v0.1.0-contact-sheet.png) | [Models](portable/coldrow) | [Guide](docs/COLDROW.md) |
+
+[Back to subjects](#browse-by-subject)
+
+<a name="farms-and-food-production-2d"></a>
+
+### 2D art · Farms and food production
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Chestnut Harvest Sprites](showcase/burrgold-v0.1.0-contact-sheet.png) | [Sprites](portable/burrgold) | [Guide](docs/BURRGOLD.md) |
+| [Cranberry Harvest Sprites](showcase/blushbog-v0.1.0-contact-sheet.png) | [Sprites](portable/blushbog) | [Guide](docs/BLUSHBOG.md) |
+| [Crop Growth Animations](showcase/hoprise-v0.1.0-contact-sheet.png) | [Sprites](portable/hoprise) | [Guide](docs/HOPRISE.md) |
+| [Farm Animal Feeding Animations](showcase/pasturetide-v0.1.0-contact-sheet.png) | [Sprites](portable/pasturetide) | [Guide](docs/PASTURETIDE.md) |
+| [Farm Machine Animations](showcase/gearfield-v0.1.0-contact-sheet.png) | [Sprites](portable/gearfield) | [Guide](docs/GEARFIELD.md) |
+| [Farm Worker Animations](showcase/fieldbeat-v0.1.0-contact-sheet.png) | [Sprites](portable/fieldbeat) | [Guide](docs/FIELDBEAT.md) |
+| [Farmyard Sprites](showcase/hedgefield-v0.1.0-contact-sheet.png) | [Sprites](portable/hedgefield) | [Guide](docs/HEDGEFIELD.md) |
+| [Heathland Beekeeping Sprites](showcase/briarbell-v0.1.0-contact-sheet.png) | [Sprites](portable/briarbell) | [Guide](docs/BRIARBELL.md) |
+| [Mountain Rice Paddy Tiles](showcase/floodstep-v0.1.0-contact-sheet.png) | [Rice terraces](portable/floodstep) | [Guide](docs/FLOODSTEP.md) |
+| [Olive Harvest Sprites](showcase/oilmark-v0.1.0-contact-sheet.png) | [Sprites](portable/oilmark) | [Guide](docs/OILMARK.md) |
+| [Orchard and Pollinator Sprites](showcase/boughbell-v0.1.0-contact-sheet.png) | [Sprites](portable/boughbell) | [Guide](docs/BOUGHBELL.md) |
+| [Palm Grove Sprites](showcase/datewell-v0.1.0-contact-sheet.png) | [Sprites](portable/datewell) | [Guide](docs/DATEWELL.md) |
+| [Root Cellar Sprites](showcase/croproot-v0.1.0-contact-sheet.png) | [Sprites](portable/croproot) | [Guide](docs/CROPROOT.md) |
+| [Rooted Crop Sprites](showcase/bitgarden-v0.1.0-contact-sheet.png) | [Rooted crops](portable/bitgarden) | [Guide](docs/BITGARDEN.md) |
+| [Vegetable Preserving Sprites](showcase/jarvine-v0.1.0-contact-sheet.png) | [Sprites](portable/jarvine) | [Guide](docs/JARVINE.md) |
+| [Winter Garden and Pickling Sprites](showcase/frostjar-v0.1.0-contact-sheet.png) | [Sprites](portable/frostjar) | [Guide](docs/FROSTJAR.md) |
+
+[Back to subjects](#browse-by-subject)
+
+## Landscapes and trails
+
+<a name="landscapes-and-trails-3d"></a>
+
+### 3D models · Landscapes and trails
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Alpine Trail and Overlook](showcase/stagfold-v0.1.0-contact-sheet.png) | [Models](portable/stagfold) | [Guide](docs/STAGFOLD.md) |
+| [Arctic Ground Cover](showcase/tundramat-v0.1.0-contact-sheet.png) | [Models](portable/tundramat) | [Guide](docs/TUNDRAMAT.md) |
+| [Braided Tree and Mossy Crossing](showcase/twistfen-v0.1.0-contact-sheet.png) | [Models](portable/twistfen) | [Guide](docs/TWISTFEN.md) |
+| [Carved Moorland Megaliths](showcase/greywold-v0.1.0-contact-sheet.png) | [Models](portable/greywold) | [Guide](docs/GREYWOLD.md) |
+| [Coastal Cliff Habitats](showcase/skerry-v0.1.0-contact-sheet.png) | [Models](portable/skerry) | [Guide](docs/SKERRY.md) |
+| [Coastal Stairs and Rock Arch](showcase/spindrift-v0.1.0-contact-sheet.png) | [Models](portable/spindrift) | [Guide](docs/SPINDRIFT.md) |
+| [Desert Caravan Equipment](showcase/saffronway-v0.1.0-contact-sheet.png) | [Models](portable/saffronway) | [Guide](docs/SAFFRONWAY.md) |
+| [Desert Signal Markers](showcase/sunvane-v0.1.0-contact-sheet.png) | [Models](portable/sunvane) | [Guide](docs/SUNVANE.md) |
+| [Earth and Fieldstone Terrain](showcase/hillfold-v0.1.0-contact-sheet.png) | [Models](portable/hillfold) | [Guide](docs/HILLFOLD.md) |
+| [Frozen Hot Spring Terraces](showcase/opalrime-v0.1.0-contact-sheet.png) | [Models](portable/opalrime) | [Guide](docs/OPALRIME.md) |
+| [Hillside Caravan Tents](showcase/hearthstride-v0.1.0-contact-sheet.png) | [Models](portable/hearthstride) | [Guide](docs/HEARTHSTRIDE.md) |
+| [Hillside Flagstone Stairs](showcase/flintbend-v0.1.0-contact-sheet.png) | [Models](portable/flintbend) | [Guide](docs/FLINTBEND.md) |
+| [Mountain Caravan Shelter](showcase/packridge-v0.1.0-contact-sheet.png) | [Models](portable/packridge) | [Guide](docs/PACKRIDGE.md) |
+| [Prehistoric Winter Camp](showcase/ivorycamp-v0.1.0-contact-sheet.png) | [Models](portable/ivorycamp) | [Guide](docs/IVORYCAMP.md) |
+| [Rainforest Rope Crossing](showcase/vinespan-v0.1.0-contact-sheet.png) | [Models](portable/vinespan) | [Guide](docs/VINESPAN.md) |
+| [Red Rock Livestock Trail](showcase/droverbell-v0.1.0-contact-sheet.png) | [Models](portable/droverbell) | [Guide](docs/DROVERBELL.md) |
+| [Redwood Tree Lookout](showcase/needleway-v0.1.0-contact-sheet.png) | [Models](portable/needleway) | [Guide](docs/NEEDLEWAY.md) |
+| [Riverbank Stepping Stones](showcase/rushford-v0.1.0-contact-sheet.png) | [Models](portable/rushford) | [Guide](docs/RUSHFORD.md) |
+| [Roadside Rest Stop](showcase/wayside-v0.1.0-contact-sheet.png) | [Models](portable/wayside) | [Guide](docs/WAYSIDE.md) |
+| [Ruined Aqueduct](showcase/vaultwater-v0.1.0-contact-sheet.png) | [Models](portable/vaultwater) | [Guide](docs/VAULTWATER.md) |
+| [Salt Flat Road Modules](showcase/haliteway-v0.1.0-contact-sheet.png) | [Models](portable/haliteway) | [Guide](docs/HALITEWAY.md) |
+| [Sandstone Canyon Modules](showcase/ochregap-v0.1.0-contact-sheet.png) | [Models](portable/ochregap) | [Guide](docs/OCHREGAP.md) |
+| [Sandworm Desert Crossing](showcase/dunetrace-v0.1.0-contact-sheet.png) | [Models](portable/dunetrace) | [Guide](docs/DUNETRACE.md) |
+| [Savanna Waterhole](showcase/ochrepool-v0.1.0-contact-sheet.png) | [Models](portable/ochrepool) | [Guide](docs/OCHREPOOL.md) |
+| [Seaside Promenade Modules](showcase/tidestrip-v0.1.0-contact-sheet.png) | [Models](portable/tidestrip) | [Guide](docs/TIDESTRIP.md) |
+| [Snowy Mountain Checkpoint](showcase/rimewatch-v0.1.0-contact-sheet.png) | [Models](portable/rimewatch) | [Guide](docs/RIMEWATCH.md) |
+| [Snowy Mountain Trail](showcase/rimeswitch-v0.1.0-contact-sheet.png) | [Models](portable/rimeswitch) | [Guide](docs/RIMESWITCH.md) |
+| [Stone Switchback Trail](showcase/shalewind-v0.1.0-contact-sheet.png) | [Models](portable/shalewind) | [Guide](docs/SHALEWIND.md) |
+| [Sunken Lane and Farm Gates](showcase/bunlane-v0.1.0-contact-sheet.png) | [Models](portable/bunlane) | [Guide](docs/BUNLANE.md) |
+| [Treetop Signal Station](showcase/branchwake-v0.1.0-contact-sheet.png) | [Models](portable/branchwake) | [Guide](docs/BRANCHWAKE.md) |
+| [Woodland Paths and Arches](showcase/boughway-v0.1.0-contact-sheet.png) | [Models](portable/boughway) | [Guide](docs/BOUGHWAY.md) |
+| [Woodland River Ford](showcase/dunford-v0.1.0-contact-sheet.png) | [Models](portable/dunford) | [Guide](docs/DUNFORD.md) |
+| [Woodland Stream Crossing](showcase/runwood-v0.1.0-contact-sheet.png) | [Models](portable/runwood) | [Guide](docs/RUNWOOD.md) |
+
+[Back to subjects](#browse-by-subject)
+
+<a name="landscapes-and-trails-2d"></a>
+
+### 2D art · Landscapes and trails
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Alpine Terrain Tiles](showcase/frostpass-v0.1.0-contact-sheet.png) | [Terrain atlas](portable/frostpass) | [Guide](docs/FROSTPASS.md) |
+| [Autumn Forest Path Tiles](showcase/leafroad-v0.1.0-contact-sheet.png) | [Autumn trail tiles](portable/leafroad) | [Guide](docs/LEAFROAD.md) |
+| [Coastal Terrain Tiles](showcase/shellbay-v0.1.0-contact-sheet.png) | [Terrain tiles](portable/shellbay) | [Guide](docs/SHELLBAY.md) |
+| [Desert Trail Sprites](showcase/saltspur-v0.1.0-contact-sheet.png) | [Sprites](portable/saltspur) | [Guide](docs/SALTSPUR.md) |
+| [Lava Channel Tiles](showcase/riftspill-v0.1.0-contact-sheet.png) | [Lava channels](portable/riftspill) | [Guide](docs/RIFTSPILL.md) |
+| [Marble and Sand Tiles](showcase/nacreway-v0.1.0-contact-sheet.png) | [Sunken court tiles](portable/nacreway) | [Guide](docs/NACREWAY.md) |
+| [Meadow Path Tiles](showcase/oldroad-v0.1.0-contact-sheet.png) | [Terrain atlas](portable/oldroad) | [Guide](docs/OLDROAD.md) |
+| [Mountain Path and Stair Tiles](showcase/cragroute-v0.1.0-contact-sheet.png) | [Mountain trails](portable/cragroute) | [Guide](docs/CRAGROUTE.md) |
+| [Mountain Trail Sprites](showcase/taluspass-v0.1.0-contact-sheet.png) | [Sprites](portable/taluspass) | [Guide](docs/TALUSPASS.md) |
+| [Peat and Log Road Tiles](showcase/peatwalk-v0.1.0-contact-sheet.png) | [Road tiles](portable/peatwalk) | [Guide](docs/PEATWALK.md) |
+| [Salt Flat Road Tiles](showcase/brinetrace-v0.1.0-contact-sheet.png) | [Terrain tiles](portable/brinetrace) | [Guide](docs/BRINETRACE.md) |
+| [Snowy Street Tiles](showcase/driftlane-v0.1.0-contact-sheet.png) | [Snowy streets](portable/driftlane) | [Guide](docs/DRIFTLANE.md) |
+| [Winter Weather Animations](showcase/rimepuff-v0.1.0-contact-sheet.png) | [Sprites](portable/rimepuff) | [Guide](docs/RIMEPUFF.md) |
+
+[Back to subjects](#browse-by-subject)
+
+## Maps and inventory icons
+
+<a name="maps-and-inventory-icons-2d"></a>
+
+### 2D art · Maps and inventory icons
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Adventure Gear and Armor Icons](showcase/runeplate-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/runeplate) | [Guide](docs/RUNEPLATE.md) |
+| [Airmail and Navigation Icons](showcase/skymark-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/skymark) | [Guide](docs/SKYMARK.md) |
+| [Alchemy Ingredient Icons](showcase/glasshouse-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/glasshouse) | [Guide](docs/GLASSHOUSE.md) |
+| [Alpine Rescue Icons](showcase/alpenguard-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/alpenguard) | [Guide](docs/ALPENGUARD.md) |
+| [Aquatic Inventory Icons](showcase/saltmarsh-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/saltmarsh) | [Guide](docs/SALTMARSH.md) |
+| [Astronomy Instrument Icons](showcase/orbitglass-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/orbitglass) | [Guide](docs/ORBITGLASS.md) |
+| [Cave Hazard Markers](showcase/cairnview-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/cairnview) | [Guide](docs/CAIRNVIEW.md) |
+| [Clockmaker Tool Icons](showcase/hourspring-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/hourspring) | [Guide](docs/HOURSPRING.md) |
+| [Coastal Trade Flags and Emblems](showcase/pennquay-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/pennquay) | [Guide](docs/PENNQUAY.md) |
+| [Crafting Tool Icons](showcase/guild-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/guild) | [Guide](docs/GUILD.md) |
+| [Enchanted Forest Floor Icons](showcase/nightbloom-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/nightbloom) | [Guide](docs/NIGHTBLOOM.md) |
+| [Enchanted Quest Reward Icons](showcase/mothsigil-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/mothsigil) | [Guide](docs/MOTHSIGIL.md) |
+| [Enchanted Tea Service Icons](showcase/teabrim-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/teabrim) | [Guide](docs/TEABRIM.md) |
+| [Firefighting Equipment Icons](showcase/bellgear-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/bellgear) | [Guide](docs/BELLGEAR.md) |
+| [Forest Foraging Icons](showcase/grovebag-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/grovebag) | [Guide](docs/GROVEBAG.md) |
+| [Forest Trail Marker Icons](showcase/woodmark-v0.1.0-contact-sheet.png) | [Sprites](portable/woodmark) | [Guide](docs/WOODMARK.md) |
+| [Marsh Fishing Icons](showcase/finknot-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/finknot) | [Guide](docs/FINKNOT.md) |
+| [Medieval Courier Icons](showcase/posthorn-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/posthorn) | [Guide](docs/POSTHORN.md) |
+| [Medieval Trade Sign Icons](showcase/hearthmarks-v0.1.0-contact-sheet.png) | [Eight village trade icons and atlas](portable/hearthmarks) | [Guide](docs/HEARTHMARKS.md) |
+| [Mineral and Gem Cutting Icons](showcase/dopgem-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/dopgem) | [Guide](docs/DOPGEM.md) |
+| [Mining Logistics Icons](showcase/orehaul-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/orehaul) | [Guide](docs/OREHAUL.md) |
+| [Nautical Equipment and Cargo Icons](showcase/tideglass-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/tideglass) | [Guide](docs/TIDEGLASS.md) |
+| [Navigation Icons](showcase/wayfinding-v0.1.0-contact-sheet.png) | [Icons](portable/wayfinding) | [Metadata](catalog/wayfinding.json) |
+| [Nordic Longhouse Meal Icons](showcase/feastboard-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/feastboard) | [Guide](docs/FEASTBOARD.md) |
+| [Overworld Map Icons](showcase/castleward-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/castleward) | [Guide](docs/CASTLEWARD.md) |
+| [Pantry Food Icons](showcase/pantry-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/pantry) | [Guide](docs/PANTRY.md) |
+| [Sound Puzzle Icons](showcase/humkey-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/humkey) | [Guide](docs/HUMKEY.md) |
+| [Sugar and Candy Icons](showcase/syruprow-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/syruprow) | [Guide](docs/SYRUPROW.md) |
+| [Tavern Entertainment Icons](showcase/innbet-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/innbet) | [Guide](docs/INNBET.md) |
+| [Terrain Map Symbols](showcase/ridgefold-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/ridgefold) | [Guide](docs/RIDGEFOLD.md) |
+| [Tool Upgrade Status Icons](showcase/rivetkit-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/rivetkit) | [Guide](docs/RIVETKIT.md) |
+| [Urban Maintenance Icons](showcase/ironworks-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/ironworks) | [Guide](docs/IRONWORKS.md) |
+| [Urban Transit Sign Icons](showcase/cityway-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/cityway) | [Guide](docs/CITYWAY.md) |
+| [Winter Pantry Icons](showcase/storecell-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/storecell) | [Guide](docs/STORECELL.md) |
+| [Winter Survival Icons](showcase/winterkeep-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/winterkeep) | [Guide](docs/WINTERKEEP.md) |
+
+[Back to subjects](#browse-by-subject)
+
+## Music and festivals
+
+<a name="music-and-festivals-3d"></a>
+
+### 3D models · Music and festivals
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Carousel Animals](showcase/giltstride-v0.1.0-contact-sheet.png) | [Models](portable/giltstride) | [Guide](docs/GILTSTRIDE.md) |
+| [Carousel Pavilion and Ticket Booth](showcase/crownwhirl-v0.1.0-contact-sheet.png) | [Models](portable/crownwhirl) | [Guide](docs/CROWNWHIRL.md) |
+| [Choir Stalls and Pipe Organ](showcase/cantorwell-v0.1.0-contact-sheet.png) | [Models](portable/cantorwell) | [Guide](docs/CANTORWELL.md) |
+| [Cinema Auditorium Seating](showcase/staraisle-v0.1.0-contact-sheet.png) | [Models](portable/staraisle) | [Guide](docs/STARAISLE.md) |
+| [Circus Performance Props](showcase/vaultsilk-v0.1.0-contact-sheet.png) | [Models](portable/vaultsilk) | [Guide](docs/VAULTSILK.md) |
+| [Circus Tent and Ticket Wagon](showcase/giltstripe-v0.1.0-contact-sheet.png) | [Models](portable/giltstripe) | [Guide](docs/GILTSTRIPE.md) |
+| [Festival Games and Puppet Stage](showcase/pennypop-v0.1.0-contact-sheet.png) | [Models](portable/pennypop) | [Guide](docs/PENNYPOP.md) |
+| [Festival Mask Workshop](showcase/maskfire-v0.1.0-contact-sheet.png) | [Models](portable/maskfire) | [Guide](docs/MASKFIRE.md) |
+| [Fiddle Maker’s Workshop](showcase/bowhollow-v0.1.0-contact-sheet.png) | [Models](portable/bowhollow) | [Guide](docs/BOWHOLLOW.md) |
+| [Film Projection Booth](showcase/framegate-v0.1.0-contact-sheet.png) | [Models](portable/framegate) | [Guide](docs/FRAMEGATE.md) |
+| [Lantern Parade Decorations](showcase/finwake-v0.1.0-contact-sheet.png) | [Models](portable/finwake) | [Guide](docs/FINWAKE.md) |
+| [Mechanical Marionette Theater](showcase/stringbright-v0.1.0-contact-sheet.png) | [Models](portable/stringbright) | [Guide](docs/STRINGBRIGHT.md) |
+| [Medieval Traveling Theater](showcase/moontroupe-v0.1.0-contact-sheet.png) | [Models](portable/moontroupe) | [Guide](docs/MOONTROUPE.md) |
+| [Music Festival Entrance](showcase/crowdfold-v0.1.0-contact-sheet.png) | [Models](portable/crowdfold) | [Guide](docs/CROWDFOLD.md) |
+| [Music Rehearsal Room](showcase/chordstead-v0.1.0-contact-sheet.png) | [Models](portable/chordstead) | [Guide](docs/CHORDSTEAD.md) |
+| [Outdoor Concert Stage](showcase/pulsepark-v0.1.0-contact-sheet.png) | [Models](portable/pulsepark) | [Guide](docs/PULSEPARK.md) |
+| [Record Store Fixtures](showcase/groovefold-v0.1.0-contact-sheet.png) | [Models](portable/groovefold) | [Guide](docs/GROOVEFOLD.md) |
+| [Recording Studio Equipment](showcase/velvetake-v0.1.0-contact-sheet.png) | [Models](portable/velvetake) | [Guide](docs/VELVETAKE.md) |
+| [Tavern Music Stage](showcase/honeystring-v0.1.0-contact-sheet.png) | [Models](portable/honeystring) | [Guide](docs/HONEYSTRING.md) |
+| [Theater Costume Room](showcase/plumepaint-v0.1.0-contact-sheet.png) | [Models](portable/plumepaint) | [Guide](docs/PLUMEPAINT.md) |
+| [Tournament Stands and Awards](showcase/crownrow-v0.1.0-contact-sheet.png) | [Models](portable/crownrow) | [Guide](docs/CROWNROW.md) |
+
+[Back to subjects](#browse-by-subject)
+
+<a name="music-and-festivals-2d"></a>
+
+### 2D art · Music and festivals
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Carousel and Carnival Sprites](showcase/coronetfair-v0.1.0-contact-sheet.png) | [Sprites](portable/coronetfair) | [Guide](docs/CORONETFAIR.md) |
+| [Festival Stall and Mask Sprites](showcase/moontide-v0.1.0-contact-sheet.png) | [Sprites](portable/moontide) | [Guide](docs/MOONTIDE.md) |
+| [Lantern Festival Sprites](showcase/foxwake-v0.1.0-contact-sheet.png) | [Sprites](portable/foxwake) | [Guide](docs/FOXWAKE.md) |
+
+[Back to subjects](#browse-by-subject)
+
+## Plants and gardens
+
+<a name="plants-and-gardens-3d"></a>
+
+### 3D models · Plants and gardens
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Abbey Herb Garden](showcase/rosechapel-v0.1.0-contact-sheet.png) | [Models](portable/rosechapel) | [Guide](docs/ROSECHAPEL.md) |
+| [Autumn Chestnut Woods](showcase/burrwood-v0.1.0-contact-sheet.png) | [Models](portable/burrwood) | [Guide](docs/BURRWOOD.md) |
+| [Bamboo Forest Gateway](showcase/cloudculm-v0.1.0-contact-sheet.png) | [Models](portable/cloudculm) | [Guide](docs/CLOUDCULM.md) |
+| [Bonsai Nursery Tools](showcase/loamrest-v0.1.0-contact-sheet.png) | [Models](portable/loamrest) | [Guide](docs/LOAMREST.md) |
+| [Bramble Hedges and Wildflowers](showcase/briarbank-v0.1.0-contact-sheet.png) | [Models](portable/briarbank) | [Guide](docs/BRIARBANK.md) |
+| [Butterfly Habitat Plants](showcase/nectarglen-v0.1.0-contact-sheet.png) | [Models](portable/nectarglen) | [Guide](docs/NECTARGLEN.md) |
+| [Canal Garden Footbridge](showcase/irisrun-v0.1.0-contact-sheet.png) | [Models](portable/irisrun) | [Guide](docs/IRISRUN.md) |
+| [Carnivorous Wetland Plants](showcase/dewsnare-v0.1.0-contact-sheet.png) | [Models](portable/dewsnare) | [Guide](docs/DEWSNARE.md) |
+| [Coastal Redwood Forest](showcase/emberwood-v0.1.0-contact-sheet.png) | [Models](portable/emberwood) | [Guide](docs/EMBERWOOD.md) |
+| [Community Garden Furniture](showcase/shareleaf-v0.1.0-contact-sheet.png) | [Models](portable/shareleaf) | [Guide](docs/SHARELEAF.md) |
+| [Courtyard Koi Pond](showcase/cinnapool-v0.1.0-contact-sheet.png) | [Models](portable/cinnapool) | [Guide](docs/CINNAPOOL.md) |
+| [Cypress Swamp Plants](showcase/kneewater-v0.1.0-contact-sheet.png) | [Models](portable/kneewater) | [Guide](docs/KNEEWATER.md) |
+| [Desert Shrubs and Flowers](showcase/dustbloom-v0.1.0-contact-sheet.png) | [Models](portable/dustbloom) | [Guide](docs/DUSTBLOOM.md) |
+| [Dry Grassland Plants](showcase/sunbark-v0.1.0-contact-sheet.png) | [Models](portable/sunbark) | [Guide](docs/SUNBARK.md) |
+| [Fantasy Herb Garden](showcase/violetwell-v0.1.0-contact-sheet.png) | [Models](portable/violetwell) | [Guide](docs/VIOLETWELL.md) |
+| [Flowering Wisteria Trees](showcase/vinebell-v0.1.0-contact-sheet.png) | [Models](portable/vinebell) | [Guide](docs/VINEBELL.md) |
+| [Garden Topiary Sculptures](showcase/leafcourt-v0.1.0-contact-sheet.png) | [Models](portable/leafcourt) | [Guide](docs/LEAFCOURT.md) |
+| [Ginkgo Trees and Leaves](showcase/ginkgowalk-v0.1.0-contact-sheet.png) | [Models](portable/ginkgowalk) | [Guide](docs/GINKGOWALK.md) |
+| [Heathland Plants and Rocks](showcase/bellheath-v0.1.0-contact-sheet.png) | [Models](portable/bellheath) | [Guide](docs/BELLHEATH.md) |
+| [Mangrove Shoreline](showcase/brackroot-v0.1.0-contact-sheet.png) | [Models](portable/brackroot) | [Guide](docs/BRACKROOT.md) |
+| [Marsh Birdwatching Shelter](showcase/sedgehide-v0.1.0-contact-sheet.png) | [Models](portable/sedgehide) | [Guide](docs/SEDGEHIDE.md) |
+| [Modular Conservatory](showcase/mintcourt-v0.1.0-contact-sheet.png) | [Models](portable/mintcourt) | [Guide](docs/MINTCOURT.md) |
+| [Modular Garden Walkway](showcase/arborbend-v0.1.0-contact-sheet.png) | [Models](portable/arborbend) | [Guide](docs/ARBORBEND.md) |
+| [Orchard Garden Bridge](showcase/blossomford-v0.1.0-contact-sheet.png) | [Models](portable/blossomford) | [Guide](docs/BLOSSOMFORD.md) |
+| [Palace Hedge Maze Modules](showcase/larkmaze-v0.1.0-contact-sheet.png) | [Models](portable/larkmaze) | [Guide](docs/LARKMAZE.md) |
+| [Potted Bonsai Trees](showcase/mosscradle-v0.1.0-contact-sheet.png) | [Models](portable/mosscradle) | [Guide](docs/MOSSCRADLE.md) |
+| [Rainforest Observation Platforms](showcase/vinecross-v0.1.0-contact-sheet.png) | [Models](portable/vinecross) | [Guide](docs/VINECROSS.md) |
+| [Rainforest Trees and Fungi](showcase/bromelvale-v0.1.0-contact-sheet.png) | [Models](portable/bromelvale) | [Guide](docs/BROMELVALE.md) |
+| [Rainforest Understory Plants](showcase/rainfold-v0.1.0-contact-sheet.png) | [Models](portable/rainfold) | [Guide](docs/RAINFOLD.md) |
+| [Riverbank Trees and Plants](showcase/oxbend-v0.1.0-contact-sheet.png) | [Models](portable/oxbend) | [Guide](docs/OXBEND.md) |
+| [Riverbank Vegetation](showcase/wispbank-v0.1.0-contact-sheet.png) | [Models](portable/wispbank) | [Guide](docs/WISPBANK.md) |
+| [Rooftop Hydroponic Greenhouse](showcase/roofsprig-v0.1.0-contact-sheet.png) | [Models](portable/roofsprig) | [Guide](docs/ROOFSPRIG.md) |
+| [Stone Orchard Terraces](showcase/pipledge-v0.1.0-contact-sheet.png) | [Models](portable/pipledge) | [Guide](docs/PIPLEDGE.md) |
+| [Temperate Hedgerow Plants](showcase/wrenbrake-v0.1.0-contact-sheet.png) | [Models](portable/wrenbrake) | [Guide](docs/WRENBRAKE.md) |
+| [Terracotta Garden Props](showcase/rosebank-v0.1.0-contact-sheet.png) | [Models](portable/rosebank) | [Guide](docs/ROSEBANK.md) |
+| [Volcanic Plants and Fungi](showcase/scoriawake-v0.1.0-contact-sheet.png) | [Models](portable/scoriawake) | [Guide](docs/SCORIAWAKE.md) |
+| [Woodland Trees and Foliage](showcase/greenhollow-v0.1.0-contact-sheet.png) | [Models](portable/greenhollow) | [Guide](docs/GREENHOLLOW.md) |
+
+[Back to subjects](#browse-by-subject)
+
+<a name="plants-and-gardens-2d"></a>
+
+### 2D art · Plants and gardens
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Balcony Garden Sprites](showcase/potglen-v0.1.0-contact-sheet.png) | [Sprites](portable/potglen) | [Guide](docs/POTGLEN.md) |
+| [Bonsai Garden Sprites](showcase/pinetray-v0.1.0-contact-sheet.png) | [Sprites](portable/pinetray) | [Guide](docs/PINETRAY.md) |
+| [Butterfly Garden Sprites](showcase/petalflight-v0.1.0-contact-sheet.png) | [Sprites](portable/petalflight) | [Guide](docs/PETALFLIGHT.md) |
+| [Carnivorous Bog Sprites](showcase/mawfen-v0.1.0-contact-sheet.png) | [Sprites](portable/mawfen) | [Guide](docs/MAWFEN.md) |
+| [Formal Garden Hedge Tiles](showcase/mazeglen-v0.1.0-contact-sheet.png) | [Hedge maze tiles](portable/mazeglen) | [Guide](docs/MAZEGLEN.md) |
+| [Garden Prop Sprites](showcase/seedplot-v0.1.0-contact-sheet.png) | [Garden sprites](portable/seedplot) | [Guide](docs/SEEDPLOT.md) |
+| [Wisteria Garden Sprites](showcase/violetbay-v0.1.0-contact-sheet.png) | [Sprites](portable/violetbay) | [Guide](docs/VIOLETBAY.md) |
+
+[Back to subjects](#browse-by-subject)
+
+## Public services and utilities
+
+<a name="public-services-and-utilities-3d"></a>
+
+### 3D models · Public services and utilities
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Brick Sewer Tunnels](showcase/siltvault-v0.1.0-contact-sheet.png) | [Models](portable/siltvault) | [Guide](docs/SILTVAULT.md) |
+| [Car Wash Tunnel](showcase/jetlane-v0.1.0-contact-sheet.png) | [Models](portable/jetlane) | [Guide](docs/JETLANE.md) |
+| [Courtroom Furniture](showcase/oakcircuit-v0.1.0-contact-sheet.png) | [Models](portable/oakcircuit) | [Guide](docs/OAKCIRCUIT.md) |
+| [Courtyard Laundry Equipment](showcase/linenwake-v0.1.0-contact-sheet.png) | [Models](portable/linenwake) | [Guide](docs/LINENWAKE.md) |
+| [Dolphin Fountain Plaza](showcase/foamcourt-v0.1.0-contact-sheet.png) | [Models](portable/foamcourt) | [Guide](docs/FOAMCOURT.md) |
+| [Drain Maintenance Tools](showcase/latchtail-v0.1.0-contact-sheet.png) | [Models](portable/latchtail) | [Guide](docs/LATCHTAIL.md) |
+| [Elevated Water Channel](showcase/turnwell-v0.1.0-contact-sheet.png) | [Models](portable/turnwell) | [Guide](docs/TURNWELL.md) |
+| [Fire Engine and Rescue Gear](showcase/bellrun-v0.1.0-contact-sheet.png) | [Models](portable/bellrun) | [Guide](docs/BELLRUN.md) |
+| [Fire Station Interior](showcase/turncall-v0.1.0-contact-sheet.png) | [Models](portable/turncall) | [Guide](docs/TURNCALL.md) |
+| [Garden Compost Station](showcase/rotturn-v0.1.0-contact-sheet.png) | [Models](portable/rotturn) | [Guide](docs/ROTTURN.md) |
+| [Hospital Reception Area](showcase/bluewing-v0.1.0-contact-sheet.png) | [Models](portable/bluewing) | [Guide](docs/BLUEWING.md) |
+| [Hospital Recovery Room](showcase/dayward-v0.1.0-contact-sheet.png) | [Models](portable/dayward) | [Guide](docs/DAYWARD.md) |
+| [Manor Court Furniture](showcase/sealbench-v0.1.0-contact-sheet.png) | [Models](portable/sealbench) | [Guide](docs/SEALBENCH.md) |
+| [Medieval Choir School](showcase/chimehall-v0.1.0-contact-sheet.png) | [Models](portable/chimehall) | [Guide](docs/CHIMEHALL.md) |
+| [Mountain Rescue Hut](showcase/cragwatch-v0.1.0-contact-sheet.png) | [Models](portable/cragwatch) | [Guide](docs/CRAGWATCH.md) |
+| [Orchard Post Office](showcase/pearbell-v0.1.0-contact-sheet.png) | [Models](portable/pearbell) | [Guide](docs/PEARBELL.md) |
+| [Pigeon Post Equipment](showcase/quillrun-v0.1.0-contact-sheet.png) | [Models](portable/quillrun) | [Guide](docs/QUILLRUN.md) |
+| [Pigeon Tower and Nest Boxes](showcase/dovespire-v0.1.0-contact-sheet.png) | [Models](portable/dovespire) | [Guide](docs/DOVESPIRE.md) |
+| [Public Park Furniture](showcase/eastbank-v0.1.0-contact-sheet.png) | [Models](portable/eastbank) | [Guide](docs/EASTBANK.md) |
+| [Public Records Office](showcase/docketrow-v0.1.0-contact-sheet.png) | [Models](portable/docketrow) | [Guide](docs/DOCKETROW.md) |
+| [Roof Maintenance Equipment](showcase/liftline-v0.1.0-contact-sheet.png) | [Models](portable/liftline) | [Guide](docs/LIFTLINE.md) |
+| [Schoolhouse Furniture](showcase/chalkwick-v0.1.0-contact-sheet.png) | [Models](portable/chalkwick) | [Guide](docs/CHALKWICK.md) |
+| [Schoolroom Writing and Drafting Tools](showcase/waxmark-v0.1.0-contact-sheet.png) | [Models](portable/waxmark) | [Guide](docs/WAXMARK.md) |
+| [Snowbound Rescue Shelter](showcase/driftward-v0.1.0-contact-sheet.png) | [Models](portable/driftward) | [Guide](docs/DRIFTWARD.md) |
+| [Town Water and Drainage Systems](showcase/spoutlane-v0.1.0-contact-sheet.png) | [Models](portable/spoutlane) | [Guide](docs/SPOUTLANE.md) |
+| [Underground Flood Controls](showcase/drownwell-v0.1.0-contact-sheet.png) | [Models](portable/drownwell) | [Guide](docs/DROWNWELL.md) |
+| [Urban Rain Garden](showcase/rainsill-v0.1.0-contact-sheet.png) | [Models](portable/rainsill) | [Guide](docs/RAINSILL.md) |
+| [Urban Rooftop Utilities](showcase/skyrail-v0.1.0-contact-sheet.png) | [Models](portable/skyrail) | [Guide](docs/SKYRAIL.md) |
+| [Urban Street Furniture](showcase/crosswalk-v0.1.0-contact-sheet.png) | [Models](portable/crosswalk) | [Guide](docs/CROSSWALK.md) |
+| [Vehicle Detailing Station](showcase/vacrow-v0.1.0-contact-sheet.png) | [Models](portable/vacrow) | [Guide](docs/VACROW.md) |
+| [Village Guard Room and Cell](showcase/keywatch-v0.1.0-contact-sheet.png) | [Models](portable/keywatch) | [Guide](docs/KEYWATCH.md) |
+| [Village Washhouse](showcase/ashlaunder-v0.1.0-contact-sheet.png) | [Models](portable/ashlaunder) | [Guide](docs/ASHLAUNDER.md) |
+| [Wetland Survey Equipment](showcase/rillmark-v0.1.0-contact-sheet.png) | [Models](portable/rillmark) | [Guide](docs/RILLMARK.md) |
+| [Wind Pump and Cistern](showcase/kitespur-v0.1.0-contact-sheet.png) | [Models](portable/kitespur) | [Guide](docs/KITESPUR.md) |
+| [Woodland Mail Room](showcase/nutletter-v0.1.0-contact-sheet.png) | [Models](portable/nutletter) | [Guide](docs/NUTLETTER.md) |
+
+[Back to subjects](#browse-by-subject)
+
+<a name="public-services-and-utilities-2d"></a>
+
+### 2D art · Public services and utilities
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Autumn Street Sprites](showcase/autumngate-v0.1.0-contact-sheet.png) | [Sprites](portable/autumngate) | [Guide](docs/AUTUMNGATE.md) |
+| [Car Wash Sprites](showcase/washwheel-v0.1.0-contact-sheet.png) | [Sprites](portable/washwheel) | [Guide](docs/WASHWHEEL.md) |
+| [Civic Office Icons](showcase/civicdesk-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/civicdesk) | [Guide](docs/CIVICDESK.md) |
+| [Courtroom Staff and Furniture Sprites](showcase/writdesk-v0.1.0-contact-sheet.png) | [Sprites](portable/writdesk) | [Guide](docs/WRITDESK.md) |
+| [Sewer Animations](showcase/sluicedrop-v0.1.0-contact-sheet.png) | [Sprites](portable/sluicedrop) | [Guide](docs/SLUICEDROP.md) |
+
+[Back to subjects](#browse-by-subject)
+
+## Roads and transportation
+
+<a name="roads-and-transportation-3d"></a>
+
+### 3D models · Roads and transportation
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Airport Baggage Handling](showcase/loopport-v0.1.0-contact-sheet.png) | [Models](portable/loopport) | [Guide](docs/LOOPPORT.md) |
+| [Airport Departure Lounge](showcase/apronlight-v0.1.0-contact-sheet.png) | [Models](portable/apronlight) | [Guide](docs/APRONLIGHT.md) |
+| [Alpine Cable Cars](showcase/snowcarrier-v0.1.0-contact-sheet.png) | [Models](portable/snowcarrier) | [Guide](docs/SNOWCARRIER.md) |
+| [Bicycle Transit Station](showcase/mintlock-v0.1.0-contact-sheet.png) | [Models](portable/mintlock) | [Guide](docs/MINTLOCK.md) |
+| [Bus Depot Passenger Facilities](showcase/routebell-v0.1.0-contact-sheet.png) | [Models](portable/routebell) | [Guide](docs/ROUTEBELL.md) |
+| [Canyon Freight Station](showcase/spanrock-v0.1.0-contact-sheet.png) | [Models](portable/spanrock) | [Guide](docs/SPANROCK.md) |
+| [City Bikes and Repair Station](showcase/spokehill-v0.1.0-contact-sheet.png) | [Models](portable/spokehill) | [Guide](docs/SPOKEHILL.md) |
+| [Cliff Railway and Station](showcase/deepfare-v0.1.0-contact-sheet.png) | [Models](portable/deepfare) | [Guide](docs/DEEPFARE.md) |
+| [Coach Station Equipment](showcase/foxrelay-v0.1.0-contact-sheet.png) | [Models](portable/foxrelay) | [Guide](docs/FOXRELAY.md) |
+| [Concrete Mixing Plant](showcase/batchbay-v0.1.0-contact-sheet.png) | [Models](portable/batchbay) | [Guide](docs/BATCHBAY.md) |
+| [Elevated Monorail Track](showcase/skygirder-v0.1.0-contact-sheet.png) | [Models](portable/skygirder) | [Guide](docs/SKYGIRDER.md) |
+| [Metro Passenger Car](showcase/looprail-v0.1.0-contact-sheet.png) | [Models](portable/looprail) | [Guide](docs/LOOPRAIL.md) |
+| [Metro Station Furniture](showcase/northline-v0.1.0-contact-sheet.png) | [Models](portable/northline) | [Guide](docs/NORTHLINE.md) |
+| [Modular Log Roads](showcase/logspan-v0.1.0-contact-sheet.png) | [Models](portable/logspan) | [Guide](docs/LOGSPAN.md) |
+| [Monorail Passenger Cars](showcase/loopliner-v0.1.0-contact-sheet.png) | [Models](portable/loopliner) | [Guide](docs/LOOPLINER.md) |
+| [Mountain Freight Cableway](showcase/cragline-v0.1.0-contact-sheet.png) | [Models](portable/cragline) | [Guide](docs/CRAGLINE.md) |
+| [Protected Cycle Lane Modules](showcase/mintway-v0.1.0-contact-sheet.png) | [Models](portable/mintway) | [Guide](docs/MINTWAY.md) |
+| [Rail Tunnel Modules](showcase/deepbore-v0.1.0-contact-sheet.png) | [Models](portable/deepbore) | [Guide](docs/DEEPBORE.md) |
+| [Railway Tracks and Signals](showcase/branchpin-v0.1.0-contact-sheet.png) | [Models](portable/branchpin) | [Guide](docs/BRANCHPIN.md) |
+| [Road Repair and Utility Covers](showcase/curbcraft-v0.1.0-contact-sheet.png) | [Models](portable/curbcraft) | [Guide](docs/CURBCRAFT.md) |
+| [Roadside Timber Equipment](showcase/boghitch-v0.1.0-contact-sheet.png) | [Models](portable/boghitch) | [Guide](docs/BOGHITCH.md) |
+| [Rural Road Maintenance Tools](showcase/roadwright-v0.1.0-contact-sheet.png) | [Models](portable/roadwright) | [Guide](docs/ROADWRIGHT.md) |
+| [Salt Transport Wagon](showcase/salttrace-v0.1.0-contact-sheet.png) | [Models](portable/salttrace) | [Guide](docs/SALTTRACE.md) |
+| [Scooter Parking Plaza](showcase/parkbend-v0.1.0-contact-sheet.png) | [Models](portable/parkbend) | [Guide](docs/PARKBEND.md) |
+| [Sidewalk Construction Modules](showcase/freshwalk-v0.1.0-contact-sheet.png) | [Models](portable/freshwalk) | [Guide](docs/FRESHWALK.md) |
+| [Ski Station Boarding Platform](showcase/updrift-v0.1.0-contact-sheet.png) | [Models](portable/updrift) | [Guide](docs/UPDRIFT.md) |
+| [Steam Locomotive and Rail Cars](showcase/thistleline-v0.1.0-contact-sheet.png) | [Models](portable/thistleline) | [Guide](docs/THISTLELINE.md) |
+| [Steel Fire Escape Modules](showcase/ironzig-v0.1.0-contact-sheet.png) | [Models](portable/ironzig) | [Guide](docs/IRONZIG.md) |
+| [Taxi Stand and Street Shelter](showcase/rainford-v0.1.0-contact-sheet.png) | [Models](portable/rainford) | [Guide](docs/RAINFORD.md) |
+| [Temporary Roadworks Equipment](showcase/lanecrest-v0.1.0-contact-sheet.png) | [Models](portable/lanecrest) | [Guide](docs/LANECREST.md) |
+| [Tram Stop and Depot](showcase/tractionhill-v0.1.0-contact-sheet.png) | [Models](portable/tractionhill) | [Guide](docs/TRACTIONHILL.md) |
+| [Treetop Cable Cars](showcase/catkinrail-v0.1.0-contact-sheet.png) | [Models](portable/catkinrail) | [Guide](docs/CATKINRAIL.md) |
+| [Urban Bus Terminal](showcase/rainline-v0.1.0-contact-sheet.png) | [Models](portable/rainline) | [Guide](docs/RAINLINE.md) |
+
+[Back to subjects](#browse-by-subject)
+
+<a name="roads-and-transportation-2d"></a>
+
+### 2D art · Roads and transportation
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [City Sidewalk Tiles](showcase/kerbline-v0.1.0-contact-sheet.png) | [City sidewalks](portable/kerbline) | [Guide](docs/KERBLINE.md) |
+| [Monorail Transit Sprites](showcase/metrojet-v0.1.0-contact-sheet.png) | [Sprites](portable/metrojet) | [Guide](docs/METROJET.md) |
+| [Road Construction Vehicle Sprites](showcase/crewfleet-v0.1.0-contact-sheet.png) | [Sprites](portable/crewfleet) | [Guide](docs/CREWFLEET.md) |
+| [Rural Railway Station Sprites](showcase/railholt-v0.1.0-contact-sheet.png) | [Sprites](portable/railholt) | [Guide](docs/RAILHOLT.md) |
+| [Urban Cycling Sprites](showcase/ridespur-v0.1.0-contact-sheet.png) | [Sprites](portable/ridespur) | [Guide](docs/RIDESPUR.md) |
+| [Woodland Courier Sprites](showcase/nutpost-v0.1.0-contact-sheet.png) | [Sprites](portable/nutpost) | [Guide](docs/NUTPOST.md) |
+
+[Back to subjects](#browse-by-subject)
+
+## Shops and hospitality
+
+<a name="shops-and-hospitality-3d"></a>
+
+### 3D models · Shops and hospitality
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Art Deco Hotel Lobby](showcase/fancrest-v0.1.0-contact-sheet.png) | [Models](portable/fancrest) | [Guide](docs/FANCREST.md) |
+| [Bakery Tools and Fixtures](showcase/crustmill-v0.1.0-contact-sheet.png) | [Models](portable/crustmill) | [Guide](docs/CRUSTMILL.md) |
+| [Barber Shop Equipment](showcase/bladeclub-v0.1.0-contact-sheet.png) | [Models](portable/bladeclub) | [Guide](docs/BLADECLUB.md) |
+| [Carpet Merchant Stalls](showcase/fringegate-v0.1.0-contact-sheet.png) | [Models](portable/fringegate) | [Guide](docs/FRINGEGATE.md) |
+| [Citrus Terrace Furniture](showcase/solpatio-v0.1.0-contact-sheet.png) | [Models](portable/solpatio) | [Guide](docs/SOLPATIO.md) |
+| [Cloud Candy Shop](showcase/puffwhirl-v0.1.0-contact-sheet.png) | [Models](portable/puffwhirl) | [Guide](docs/PUFFWHIRL.md) |
+| [Coin Laundry and Linen Carts](showcase/foamline-v0.1.0-contact-sheet.png) | [Models](portable/foamline) | [Guide](docs/FOAMLINE.md) |
+| [Covered Timber Market Stalls](showcase/barterhall-v0.1.0-contact-sheet.png) | [Models](portable/barterhall) | [Guide](docs/BARTERHALL.md) |
+| [Desert Market and Well](showcase/dunepalm-v0.1.0-contact-sheet.png) | [Models](portable/dunepalm) | [Guide](docs/DUNEPALM.md) |
+| [Diner Booths and Jukebox](showcase/cherryplate-v0.1.0-contact-sheet.png) | [Models](portable/cherryplate) | [Guide](docs/CHERRYPLATE.md) |
+| [Dry Cleaning Equipment](showcase/pressbay-v0.1.0-contact-sheet.png) | [Models](portable/pressbay) | [Guide](docs/PRESSBAY.md) |
+| [Electronics Repair Shop](showcase/voltrow-v0.1.0-contact-sheet.png) | [Models](portable/voltrow) | [Guide](docs/VOLTROW.md) |
+| [Fish Market Displays](showcase/brinebell-v0.1.0-contact-sheet.png) | [Models](portable/brinebell) | [Guide](docs/BRINEBELL.md) |
+| [Giant’s Kitchen and Cookware](showcase/brothbarrel-v0.1.0-contact-sheet.png) | [Models](portable/brothbarrel) | [Guide](docs/BROTHBARREL.md) |
+| [Grocery Store Fixtures](showcase/fernline-v0.1.0-contact-sheet.png) | [Models](portable/fernline) | [Guide](docs/FERNLINE.md) |
+| [Harbor Bakery](showcase/crusthaven-v0.1.0-contact-sheet.png) | [Models](portable/crusthaven) | [Guide](docs/CRUSTHAVEN.md) |
+| [Herbalist Shopfront](showcase/hyssopgate-v0.1.0-contact-sheet.png) | [Models](portable/hyssopgate) | [Guide](docs/HYSSOPGATE.md) |
+| [Incense Market Stall](showcase/resinrow-v0.1.0-contact-sheet.png) | [Models](portable/resinrow) | [Guide](docs/RESINROW.md) |
+| [Laundromat Fixtures](showcase/spinrow-v0.1.0-contact-sheet.png) | [Models](portable/spinrow) | [Guide](docs/SPINROW.md) |
+| [Market Canopy and Scales](showcase/saffron-v0.1.0-contact-sheet.png) | [Models](portable/saffron) | [Guide](docs/SAFFRON.md) |
+| [Medieval Market Props](previews/market.png) | [Model links](docs/CINDERFAIR.md) | [Catalog](catalog/assets.json) |
+| [Medieval Spice Market](showcase/emberseed-v0.1.0-contact-sheet.png) | [Models](portable/emberseed) | [Guide](docs/EMBERSEED.md) |
+| [Modular Shop Facades](showcase/gilden-v0.1.0-contact-sheet.png) | [Models](portable/gilden) | [Guide](docs/GILDEN.md) |
+| [Mushroom Inn Furniture](showcase/mottlecap-v0.1.0-contact-sheet.png) | [Models](portable/mottlecap) | [Guide](docs/MOTTLECAP.md) |
+| [Newsstand and Parcel Lockers](showcase/presswalk-v0.1.0-contact-sheet.png) | [Models](portable/presswalk) | [Guide](docs/PRESSWALK.md) |
+| [Noodle Bar Counter](showcase/redladle-v0.1.0-contact-sheet.png) | [Models](portable/redladle) | [Guide](docs/REDLADLE.md) |
+| [Noodle Shop Kitchen](showcase/stockrail-v0.1.0-contact-sheet.png) | [Models](portable/stockrail) | [Guide](docs/STOCKRAIL.md) |
+| [Pastry Shop Displays](showcase/nouvelle-v0.1.0-contact-sheet.png) | [Models](portable/nouvelle) | [Guide](docs/NOUVELLE.md) |
+| [Roadside Diner Exterior](showcase/jetmalt-v0.1.0-contact-sheet.png) | [Models](portable/jetmalt) | [Guide](docs/JETMALT.md) |
+| [Shoe and Leather Market Stall](showcase/hidefair-v0.1.0-contact-sheet.png) | [Models](portable/hidefair) | [Guide](docs/HIDEFAIR.md) |
+| [Sidewalk Cafe Terrace](showcase/limebar-v0.1.0-contact-sheet.png) | [Models](portable/limebar) | [Guide](docs/LIMEBAR.md) |
+| [Village Bakery Storefront](showcase/crustwick-v0.1.0-contact-sheet.png) | [Models](portable/crustwick) | [Guide](docs/CRUSTWICK.md) |
+| [Village Cloth Shop](showcase/silkfold-v0.1.0-contact-sheet.png) | [Models](portable/silkfold) | [Guide](docs/SILKFOLD.md) |
+| [Woodland Pantry Furniture](showcase/burloak-v0.1.0-contact-sheet.png) | [Models](portable/burloak) | [Guide](docs/BURLOAK.md) |
+
+[Back to subjects](#browse-by-subject)
+
+<a name="shops-and-hospitality-2d"></a>
+
+### 2D art · Shops and hospitality
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Art Deco Hotel Sprites](showcase/brassguest-v0.1.0-contact-sheet.png) | [Sprites](portable/brassguest) | [Guide](docs/BRASSGUEST.md) |
+| [Caravan Market Sprites](showcase/dunewick-v0.1.0-contact-sheet.png) | [Sprites](portable/dunewick) | [Guide](docs/DUNEWICK.md) |
+| [Fish Market Sprites](showcase/fishyard-v0.1.0-contact-sheet.png) | [Sprites](portable/fishyard) | [Guide](docs/FISHYARD.md) |
+| [Mushroom Inn Sprites](showcase/hearthcap-v0.1.0-contact-sheet.png) | [Sprites](portable/hearthcap) | [Guide](docs/HEARTHCAP.md) |
+| [Noodle Bar Sprites](showcase/slurprow-v0.1.0-contact-sheet.png) | [Sprites](portable/slurprow) | [Guide](docs/SLURPROW.md) |
+| [Old City Storefront Sprites](showcase/rowrise-v0.1.0-contact-sheet.png) | [Sprites](portable/rowrise) | [Guide](docs/ROWRISE.md) |
+| [Spice Market Sprites](showcase/cloverow-v0.1.0-contact-sheet.png) | [Sprites](portable/cloverow) | [Guide](docs/CLOVEROW.md) |
+
+[Back to subjects](#browse-by-subject)
+
+## Sports and recreation
+
+<a name="sports-and-recreation-3d"></a>
+
+### 3D models · Sports and recreation
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Arcade Machines and Game Tables](showcase/pulsehall-v0.1.0-contact-sheet.png) | [Models](portable/pulsehall) | [Guide](docs/PULSEHALL.md) |
+| [Arcade Prize Counter](showcase/tokenloop-v0.1.0-contact-sheet.png) | [Models](portable/tokenloop) | [Guide](docs/TOKENLOOP.md) |
+| [Billiard Lounge Furniture](showcase/cueclub-v0.1.0-contact-sheet.png) | [Models](portable/cueclub) | [Guide](docs/CUECLUB.md) |
+| [Bowling Alley Modules](showcase/strikebay-v0.1.0-contact-sheet.png) | [Models](portable/strikebay) | [Guide](docs/STRIKEBAY.md) |
+| [City Playground Equipment](showcase/kitepark-v0.1.0-contact-sheet.png) | [Models](portable/kitepark) | [Guide](docs/KITEPARK.md) |
+| [Competition Pool Equipment](showcase/splitwake-v0.1.0-contact-sheet.png) | [Models](portable/splitwake) | [Guide](docs/SPLITWAKE.md) |
+| [Forest Adventure Park Equipment](showcase/zipwake-v0.1.0-contact-sheet.png) | [Models](portable/zipwake) | [Guide](docs/ZIPWAKE.md) |
+| [Gymnastics Apparatus](showcase/vaultline-v0.1.0-contact-sheet.png) | [Models](portable/vaultline) | [Guide](docs/VAULTLINE.md) |
+| [Gymnastics Competition Equipment](showcase/matyard-v0.1.0-contact-sheet.png) | [Models](portable/matyard) | [Guide](docs/MATYARD.md) |
+| [Indoor Climbing Wall](showcase/gripstone-v0.1.0-contact-sheet.png) | [Models](portable/gripstone) | [Guide](docs/GRIPSTONE.md) |
+| [Indoor Squash Court](showcase/squashway-v0.1.0-contact-sheet.png) | [Models](portable/squashway) | [Guide](docs/SQUASHWAY.md) |
+| [Longboard Rental Shop](showcase/finwax-v0.1.0-contact-sheet.png) | [Models](portable/finwax) | [Guide](docs/FINWAX.md) |
+| [Modular Tennis Courts](showcase/bluebreak-v0.1.0-contact-sheet.png) | [Models](portable/bluebreak) | [Guide](docs/BLUEBREAK.md) |
+| [Neighborhood Cinema](showcase/luxrow-v0.1.0-contact-sheet.png) | [Models](portable/luxrow) | [Guide](docs/LUXROW.md) |
+| [Parkour Obstacles](showcase/vaultstep-v0.1.0-contact-sheet.png) | [Models](portable/vaultstep) | [Guide](docs/VAULTSTEP.md) |
+| [Pool Locker Room](showcase/lanehouse-v0.1.0-contact-sheet.png) | [Models](portable/lanehouse) | [Guide](docs/LANEHOUSE.md) |
+| [Public Pool and Changing Rooms](showcase/swimwick-v0.1.0-contact-sheet.png) | [Models](portable/swimwick) | [Guide](docs/SWIMWICK.md) |
+| [Riding School Jumps](showcase/canterpost-v0.1.0-contact-sheet.png) | [Models](portable/canterpost) | [Guide](docs/CANTERPOST.md) |
+| [Riverside Skatepark Ramps](showcase/railbend-v0.1.0-contact-sheet.png) | [Models](portable/railbend) | [Guide](docs/RAILBEND.md) |
+| [Skate Shop Equipment](showcase/deckfix-v0.1.0-contact-sheet.png) | [Models](portable/deckfix) | [Guide](docs/DECKFIX.md) |
+| [Skatepark Ramps and Obstacles](showcase/skatebolt-v0.1.0-contact-sheet.png) | [Models](portable/skatebolt) | [Guide](docs/SKATEBOLT.md) |
+| [Skatepark Spectator Seating](showcase/scoredeck-v0.1.0-contact-sheet.png) | [Models](portable/scoredeck) | [Guide](docs/SCOREDECK.md) |
+| [Squash Racket Equipment](showcase/racketrow-v0.1.0-contact-sheet.png) | [Models](portable/racketrow) | [Guide](docs/RACKETROW.md) |
+| [Tennis Court Equipment](showcase/limecourt-v0.1.0-contact-sheet.png) | [Models](portable/limecourt) | [Guide](docs/LIMECOURT.md) |
+| [Treetop Obstacle Course](showcase/pinecourse-v0.1.0-contact-sheet.png) | [Models](portable/pinecourse) | [Guide](docs/PINECOURSE.md) |
+
+[Back to subjects](#browse-by-subject)
+
+<a name="sports-and-recreation-2d"></a>
+
+### 2D art · Sports and recreation
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Arcade Prize Sprites](showcase/prizepin-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/prizepin) | [Guide](docs/PRIZEPIN.md) |
+| [Bowling and Billiards Sprites](showcase/pocketlane-v0.1.0-contact-sheet.png) | [Sprites](portable/pocketlane) | [Guide](docs/POCKETLANE.md) |
+| [Forest Adventure Park Sprites](showcase/cordpine-v0.1.0-contact-sheet.png) | [Sprites](portable/cordpine) | [Guide](docs/CORDPINE.md) |
+| [Gymnastics Competition Sprites](showcase/twistfloor-v0.1.0-contact-sheet.png) | [Sprites](portable/twistfloor) | [Guide](docs/TWISTFLOOR.md) |
+| [Skatepark Sprites](showcase/kickline-v0.1.0-contact-sheet.png) | [Sprites](portable/kickline) | [Guide](docs/KICKLINE.md) |
+| [Squash Court Sprites](showcase/squashbell-v0.1.0-contact-sheet.png) | [Sprites](portable/squashbell) | [Guide](docs/SQUASHBELL.md) |
+| [Tennis Club Sprites](showcase/setclub-v0.1.0-contact-sheet.png) | [Sprites](portable/setclub) | [Guide](docs/SETCLUB.md) |
+
+[Back to subjects](#browse-by-subject)
+
+## Waterways and seafaring
+
+<a name="waterways-and-seafaring-3d"></a>
+
+### 3D models · Waterways and seafaring
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Basalt Tide Pools](showcase/lowstrand-v0.1.0-contact-sheet.png) | [Models](portable/lowstrand) | [Guide](docs/LOWSTRAND.md) |
+| [Brass Diving Station](showcase/brassdeep-v0.1.0-contact-sheet.png) | [Models](portable/brassdeep) | [Guide](docs/BRASSDEEP.md) |
+| [Canal Narrowboat Exterior](showcase/rushcabin-v0.1.0-contact-sheet.png) | [Models](portable/rushcabin) | [Guide](docs/RUSHCABIN.md) |
+| [Canal Towpath Modules](showcase/lockbend-v0.1.0-contact-sheet.png) | [Models](portable/lockbend) | [Guide](docs/LOCKBEND.md) |
+| [Canal Walls and Stairs](showcase/tidemark-v0.1.0-contact-sheet.png) | [Models](portable/tidemark) | [Guide](docs/TIDEMARK.md) |
+| [Cold Water Kelp Forest](showcase/goldcurrent-v0.1.0-contact-sheet.png) | [Models](portable/goldcurrent) | [Guide](docs/GOLDCURRENT.md) |
+| [Covered Ferry Landing](showcase/bellreach-v0.1.0-contact-sheet.png) | [Models](portable/bellreach) | [Guide](docs/BELLREACH.md) |
+| [Dockside Net Repair Shop](showcase/knotshore-v0.1.0-contact-sheet.png) | [Models](portable/knotshore) | [Guide](docs/KNOTSHORE.md) |
+| [Dragon Prow Longship](showcase/wavewyrm-v0.1.0-contact-sheet.png) | [Models](portable/wavewyrm) | [Guide](docs/WAVEWYRM.md) |
+| [Dry Dock Machinery](showcase/keelpit-v0.1.0-contact-sheet.png) | [Models](portable/keelpit) | [Guide](docs/KEELPIT.md) |
+| [Fishing Wharf and Boat](showcase/brinehook-v0.1.0-contact-sheet.png) | [Models](portable/brinehook) | [Guide](docs/BRINEHOOK.md) |
+| [Hand Cranked Chain Ferry](showcase/chainford-v0.1.0-contact-sheet.png) | [Models](portable/chainford) | [Guide](docs/CHAINFORD.md) |
+| [Lighthouse Keeper’s Workshop](showcase/wickglass-v0.1.0-contact-sheet.png) | [Models](portable/wickglass) | [Guide](docs/WICKGLASS.md) |
+| [Lobster Fishing Equipment](showcase/mooncreel-v0.1.0-contact-sheet.png) | [Models](portable/mooncreel) | [Guide](docs/MOONCREEL.md) |
+| [Marsh Cargo Landing](showcase/reedquay-v0.1.0-contact-sheet.png) | [Models](portable/reedquay) | [Guide](docs/REEDQUAY.md) |
+| [Modular Coastal Lighthouse](showcase/gullflare-v0.1.0-contact-sheet.png) | [Models](portable/gullflare) | [Guide](docs/GULLFLARE.md) |
+| [Narrowboat Cabin and Kitchen](showcase/cutgalley-v0.1.0-contact-sheet.png) | [Models](portable/cutgalley) | [Guide](docs/CUTGALLEY.md) |
+| [Net Maker’s Cottage](showcase/brinecot-v0.1.0-contact-sheet.png) | [Models](portable/brinecot) | [Guide](docs/BRINECOT.md) |
+| [Oyster Farming Equipment](showcase/oysterline-v0.1.0-contact-sheet.png) | [Models](portable/oysterline) | [Guide](docs/OYSTERLINE.md) |
+| [Quay Steps and Mooring Gear](showcase/tiderise-v0.1.0-contact-sheet.png) | [Models](portable/tiderise) | [Guide](docs/TIDERISE.md) |
+| [Reed Boat and Ferry Landing](showcase/rushwing-v0.1.0-contact-sheet.png) | [Models](portable/rushwing) | [Guide](docs/RUSHWING.md) |
+| [River Boathouse and Pontoon](showcase/oarholt-v0.1.0-contact-sheet.png) | [Models](portable/oarholt) | [Guide](docs/OARHOLT.md) |
+| [Rural Bridge and Drainage Modules](showcase/runstone-v0.1.0-contact-sheet.png) | [Models](portable/runstone) | [Guide](docs/RUNSTONE.md) |
+| [Ship Rope Finishing Tools](showcase/tarhaven-v0.1.0-contact-sheet.png) | [Models](portable/tarhaven) | [Guide](docs/TARHAVEN.md) |
+| [Ship Supply Shop](showcase/tallowquay-v0.1.0-contact-sheet.png) | [Models](portable/tallowquay) | [Guide](docs/TALLOWQUAY.md) |
+| [Shipbuilding Yard](showcase/ribshore-v0.1.0-contact-sheet.png) | [Models](portable/ribshore) | [Guide](docs/RIBSHORE.md) |
+| [Sunken Shipwreck Modules](showcase/brinebreak-v0.1.0-contact-sheet.png) | [Models](portable/brinebreak) | [Guide](docs/BRINEBREAK.md) |
+| [Tidal Channel Modules](showcase/ebbcut-v0.1.0-contact-sheet.png) | [Models](portable/ebbcut) | [Guide](docs/EBBCUT.md) |
+| [Tidal Restoration Nursery](showcase/propbank-v0.1.0-contact-sheet.png) | [Models](portable/propbank) | [Guide](docs/PROPBANK.md) |
+| [Tropical Reef and Sea Life](showcase/ribbonbay-v0.1.0-contact-sheet.png) | [Models](portable/ribbonbay) | [Guide](docs/RIBBONBAY.md) |
+| [Underground River Fishery](showcase/blindwater-v0.1.0-contact-sheet.png) | [Models](portable/blindwater) | [Guide](docs/BLINDWATER.md) |
+| [Waterway Structures](showcase/lockwater-v0.1.0-contact-sheet.png) | [Models](portable/lockwater) | [Guide](docs/LOCKWATER.md) |
+| [Wetland Plants and Heron](showcase/nileplume-v0.1.0-contact-sheet.png) | [Models](portable/nileplume) | [Guide](docs/NILEPLUME.md) |
+| [Wool Barge and Canal Dock](showcase/lockmere-v0.1.0-contact-sheet.png) | [Models](portable/lockmere) | [Guide](docs/LOCKMERE.md) |
+
+[Back to subjects](#browse-by-subject)
+
+<a name="waterways-and-seafaring-2d"></a>
+
+### 2D art · Waterways and seafaring
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Bayou Field Station Sprites](showcase/fenlit-v0.1.0-contact-sheet.png) | [Sprites](portable/fenlit) | [Guide](docs/FENLIT.md) |
+| [Canal and Towboat Sprites](showcase/canalwick-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/canalwick) | [Guide](docs/CANALWICK.md) |
+| [Canal Towpath Tiles](showcase/towbank-v0.1.0-contact-sheet.png) | [Canal towpaths](portable/towbank) | [Guide](docs/TOWBANK.md) |
+| [Diving and Salvage Sprites](showcase/driftbit-v0.1.0-contact-sheet.png) | [Sprites](portable/driftbit) | [Guide](docs/DRIFTBIT.md) |
+| [Fishing Camp Sprites](showcase/weircatch-v0.1.0-contact-sheet.png) | [Sprites](portable/weircatch) | [Guide](docs/WEIRCATCH.md) |
+| [Harbor Vehicle Sprites](showcase/harborfive-v0.1.0-contact-sheet.png) | [Sprites](portable/harborfive) | [Guide](docs/HARBORFIVE.md) |
+| [Mosaic Bath Tiles](showcase/mintpool-v0.1.0-contact-sheet.png) | [Mosaic baths](portable/mintpool) | [Guide](docs/MINTPOOL.md) |
+| [Seafront Rental Sprites](showcase/surfwalk-v0.1.0-contact-sheet.png) | [Sprites](portable/surfwalk) | [Guide](docs/SURFWALK.md) |
+| [Tidal Channel Tiles](showcase/mudrun-v0.1.0-contact-sheet.png) | [Channel tiles](portable/mudrun) | [Guide](docs/MUDRUN.md) |
+
+[Back to subjects](#browse-by-subject)
