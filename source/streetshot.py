@@ -24,7 +24,7 @@ for index, name in enumerate(["ball","hoop","jersey","shoe","clock","whistle","c
     def line(p,c,w=2):
         draw.line(p,c,width=w)
     def bounce(f):
-        y=[6,7,10,15,22,16,11,8][f]
+        y=[7,8,10,15,22,16,11,9][f]
         h=4 if f==4 else 5
         draw.ellipse((8,26,23,28),fill=ink)
         draw.ellipse((9,y-h,22,y+h+1),fill=orange,outline=ink)
