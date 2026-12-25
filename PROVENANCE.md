@@ -284,4 +284,5 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Rain Garden Sprites | source/rainpocket.py | Original AI-assisted rain garden pixel drawings. The atlas is derived from the sixteen individual sprites. |
 | Peat Banks and Trench Crossing | source/moorcut.py, source/mesh.py | Original AI-assisted turf banks with a shared trench section and plank crossing. No external art. |
 | Peat Harvest Yard | source/turfhold.py, source/mesh.py | Original AI-assisted harvest yard with a fitted barrow and removable creel. No external art. |
-| Peat Harvest Sprites | source/moorwick.py | Original AI-assisted peat harvest pixel drawings. The atlas is derived from the sixteen individual sprites. |
+| Peat Harvest Sprites | source/moorwick.py | Original AI-assisted peat harvest pixel drawings. The three original AI-assisted action sequences reuse the cutter and carrier designs. The atlas is derived from the sixteen individual sprites. |
+| Orchard Post Office Furniture | source/postroom.py, source/mesh.py | Original AI-assisted Cozy postal room fixtures and a folding counter for the Orchard Post Office. The envelope emblem uses the original source/pearbell.py recipe. No external art. |

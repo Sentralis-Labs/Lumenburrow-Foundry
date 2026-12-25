@@ -174,6 +174,81 @@ for index, name in enumerate(["cutter","carrier","spade","sod","clamp","creel","
         targets=["godot-2d"], tested=[], validation="alpha and cell bounds",
         sha256=hashlib.sha256((out/(name+".png")).read_bytes()).hexdigest())
 
+
+# Three action rows share a ground anchor, with an eight-frame loop per row.
+crew = Image.new("RGBA",(256,96))
+for row,(actor,action,fps) in enumerate([("cutter","cut",8),("carrier","lift",8),("carrier","carry",10)]):
+    rec=records["moorwick."+actor]
+    rec.setdefault("animations",{})[action]=dict(
+        file="portable/moorwick/crew.png", region=[0,row*32,256,32],
+        frames=8, fps=fps, loop=True, anchor=[16,28])
+    seen=set()
+    for t in range(8):
+        cell=Image.new("RGBA",(32,32))
+        draw=ImageDraw.Draw(cell)
+        dip=([0,1,3,4,5,4,2,0],[1,4,6,5,3,1,0,0],[0,1,2,1,0,1,2,1])[row][t]
+        dx=([0,1,2,2,1,1,0,-1],[1,2,2,1,0,0,-1,0],[0]*8)[row][t]
+        x,y=10+dx,12+dip
+        # Back leg, then foreground leg. One foot always touches the baseline.
+        for i in (0,1):
+            leg=Image.new('RGBA',(32,32))
+            draw=ImageDraw.Draw(leg)
+            phase=(t+4*i)%8
+            foot=([8,10,12,15,18,15,12,9][phase] if row==2 else 9+7*i)
+            lift=([0,0,0,0,0,1,2,1][phase] if row==2 else 0)
+            knee=(x+3+i*4+foot)//2+lift+2
+            line([(x+3+i*4,20+dip),(knee,23-lift),(foot+2,26-lift)],ink,5)
+            line([(x+3+i*4,20+dip),(knee,23-lift),(foot+2,26-lift)],peat if i else wood,3)
+            draw.rectangle((0,26-lift,31,31),fill=(0,0,0,0))
+            rect(foot,26-lift,6,2,clay if i else wood)
+            cell.alpha_composite(leg)
+        draw=ImageDraw.Draw(cell)
+        if row:
+            rect(x-7,y-2,10,12,wood)
+            for j in (0,3,6,9):
+                rect(x-7,y-1+j,9,1,gold)
+            if row==2:
+                sod(x-7,y-6)
+        rect(x,y,12,10,ink)
+        rect(x+1,y+1,10,7,moss if row else teal)
+        rect(x+2,y+1,9,2,reed)
+        rect(x+3,y-7,9,8,peat)
+        rect(x+6,y-5,7,5,light)
+        rect(x+10,y-4,1,2,ink)
+        rect(x+2,y-8,10,4,red if row else gold)
+        rect(x,y-5,15,1,clay)
+        if row==0:
+            bx=[24,25,26,26,25,24,23,23][t]
+            by=[17,19,22,24,25,23,21,18][t]
+            hx=[26,26,25,23,22,21,22,24][t]
+            line([(hx,by-14),(bx,by)],clay,2)
+            rect(hx-2,by-15,5,2,gold)
+            rect(bx-2,by-1,6,5,sky)
+            rect(bx-2,by+3,6,1,teal)
+            grip=((hx+bx)//2,by-7)
+        elif row==1:
+            sx=[19,20,20,19,18,17,16,17][t]
+            sy=[17,21,22,20,17,15,14,15][t]
+            sod(sx,sy)
+            grip=(sx+1,sy+3)
+        else:
+            grip=([20,18,15,12,10,12,15,18][t],y+[4,5,6,6,5,4,4,3][t])
+        line([(x+3,y+4),(x+6,y+7),grip],gold,3)
+        rect(grip[0]-1,grip[1]-1,3,3,light)
+        left,top,right,bottom=cell.getbbox()
+        assert left>=1 and top>=1 and right<=31 and bottom<=30
+        assert cell.crop((7,27,24,28)).getbbox()
+        # Only the cutting edge can pass one pixel below grade.
+        assert not cell.crop((0,28,23,32)).getbbox()
+        if row or t!=4:
+            assert not cell.crop((0,28,32,32)).getbbox()
+        else:
+            assert bottom==29 and cell.getpixel((25,28))[3]==255
+        seen.add(cell.tobytes())
+        crew.paste(cell,(32*t,row*32))
+    assert len(seen)==8,action
+crew.save(out/"crew.png")
+
 atlas.save(out/"atlas.png")
 (out/"moorwick.json").write_text(json.dumps(records,indent=2,sort_keys=True)+"\n")
 sheet=Image.new("RGB",(960,1030),"#38263e")

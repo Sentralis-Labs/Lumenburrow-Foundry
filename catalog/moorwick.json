@@ -96,6 +96,40 @@
       16,
       28
     ],
+    "animations": {
+      "carry": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/moorwick/crew.png",
+        "fps": 10,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          64,
+          256,
+          32
+        ]
+      },
+      "lift": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/moorwick/crew.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          32,
+          256,
+          32
+        ]
+      }
+    },
     "category": "sprite",
     "dependencies": [],
     "description": "Pixel-art carrier",
@@ -134,7 +168,7 @@
       "rural",
       "historical"
     ],
-    "validation": "Godot atlas and nearest scaling",
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
     "version": "0.1.0"
   },
   "moorwick.clamp": {
@@ -234,6 +268,24 @@
       16,
       28
     ],
+    "animations": {
+      "cut": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/moorwick/crew.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
     "category": "sprite",
     "dependencies": [],
     "description": "Pixel-art cutter",
@@ -272,7 +324,7 @@
       "rural",
       "historical"
     ],
-    "validation": "Godot atlas and nearest scaling",
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
     "version": "0.1.0"
   },
   "moorwick.ditch": {
