@@ -51,18 +51,20 @@ for index, name in enumerate(["glazier","pliers","iron","cutter","strips","came"
         oval(13,12,6,6,gold)
         rect(15,14,2,2,ink)
     elif name=="iron":
-        line([(5,26),(24,7)],ink,5)
+        line([(5,26),(24,7)],teal,5)
+        line([(10,20),(23,7)],sky,2)
         line([(5,25),(15,15)],wood,5)
         line([(14,13),(18,17)],gold,3)
-        poly([(19,9),(26,4),(27,9),(23,13)],red)
+        poly([(18,10),(26,4),(27,9),(22,14)],red)
         rect(24,6,3,3,gold)
     elif name=="cutter":
         line([(8,23),(22,8)],teal,5)
         line([(13,16),(22,7)],sky,2)
-        oval(4,18,10,10,ink)
+        oval(4,18,10,10,wood)
         oval(6,20,6,6,gold)
         rect(8,22,2,2,wood)
         rect(20,4,6,6,red)
+        rect(20,8,5,2,gold)
     elif name=="strips":
         for i,c in enumerate([teal,red,gold,sky]):
             x=4+i*6
