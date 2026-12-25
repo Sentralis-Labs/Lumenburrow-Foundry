@@ -53,7 +53,7 @@ func advance(t):
     bridge.rotation.y=(quarter+smoothstep(1.5,3.5,phase))*PI/2
     for i in range(4):
         var height=smoothstep(1,1.45,phase) if (quarter+i)%2==0 else 1.0-smoothstep(3.55,4,phase)
-        barriers[i].position.y=0.875*height
+        barriers[i].position.y=lerpf(-0.125,0.875,height)
 
 func _ready():
     if "--audit" in OS.get_cmdline_user_args():
