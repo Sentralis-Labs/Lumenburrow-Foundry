@@ -18,7 +18,7 @@ def bough(x,y,z,r,c):
     pot(x,y,z,[(0,.429*r),(.389*r,.946*r),(.936*r,r),(1.388*r,.497*r)],c,8)
     for i in range(3 if r<.4 else 5):
         a=i*2*pi/(3 if r<.4 else 5)
-        lemon(x+.767*r*cos(a),y+.767*r*sin(a),z+.064*r+.169*r*(i%2),r*.155)
+        lemon(x+.879*r*cos(a),y+.879*r*sin(a),z+.162*r+.225*r*(i%2),r*.199)
 
 
 def standard():
