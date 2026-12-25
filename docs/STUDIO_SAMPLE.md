@@ -1,6 +1,6 @@
 # Roblox Studio sample
 
-The [file preflight](../.github/workflows/studio-sample.yml) covers the Cinderfair canopy, fence and jug. It checks file hashes, geometry, ground pivots, dimensions in meters and catalog collision counts. The fence connectors sit one meter to either side of the origin.
+The [file preflight](../.github/workflows/studio-sample.yml) covers the canopy, fence and jug from Medieval Market Props. It checks file hashes, geometry, ground pivots, dimensions in meters and catalog collision counts. The fence connectors sit one meter to either side of the origin.
 
 The GLBs do not install collision boxes in Studio. See the [canopy observation](RESULTS.md#manual-studio-observation) for the scope of the manual import.
 

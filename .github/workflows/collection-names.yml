@@ -16,5 +16,9 @@ jobs:
             docs
             tools
             catalog
+            source
       - name: Check collection names, links and permanent IDs
-        run: python3 tools/collection_names.py --base HEAD^1
+        run: |
+          python3 -m tools.collection_names HEAD^1
+          python3 foundry.py search "Fantasy Spell Icons" > "$RUNNER_TEMP/results"
+          grep -F "starvault." "$RUNNER_TEMP/results"

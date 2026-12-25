@@ -2,7 +2,7 @@
 
 Stay in this repository. Work on development branches and open pull requests. Never push directly to main. Keep private implementation details, credentials and proprietary art out of contributions.
 
-Read CONTRIBUTING.md and the relevant collection guide before editing. List new collections alphabetically in COLLECTIONS.md. Keep the README concise and focused on using assets. Preserve permanent IDs and source recipes. Record only engine versions actually tested against the current bytes.
+Read CONTRIBUTING.md and the relevant collection guide before editing. Follow the descriptive naming convention in CONTRIBUTING.md. Register new titles in collection_names.json and list them alphabetically by title in COLLECTIONS.md. Keep the README concise and focused on using assets. Preserve permanent IDs and source recipes. Record only engine versions actually tested against the current bytes.
 
 ## Execution policy
 
