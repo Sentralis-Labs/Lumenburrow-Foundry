@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Seated the loose date, wardrobe pulls and arrows. Bound the cradle rings and fitted the lower bellows leaf.
+
 - Connected the roller frame, navigation tool, chapter grille, station sign, intercom button and dovecote planks to their supports.
 
 - Added a modular lock keeper cottage, furnishings and canal sprites with an animated level gauge.

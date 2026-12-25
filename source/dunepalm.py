@@ -90,7 +90,7 @@ def dates():
     for j in range(3):
         for k in range(11-3*j):
             a=k*tau/(11-3*j)
-            r=.32-.12*j
+            r=.32-.12*j+(.026 if j==1 and k==4 else 0)
             pot(r*cos(a),r*sin(a),.338+.044*j,[(0,.072),(.095,.068)],16+(k%3),6)
     for s in sides:
         rod((.38*s,0,.301),(.311*s,0,.652),.034,20,6)
