@@ -198,6 +198,8 @@ for row,(actor,action,fps) in enumerate([("cutter","cut",8),("carrier","lift",8)
             line([(x+3+i*4,20+dip),(knee,23-lift),(foot+2,26-lift)],ink,5)
             line([(x+3+i*4,20+dip),(knee,23-lift),(foot+2,26-lift)],peat if i else wood,3)
             rect(foot,26-lift,6,2,clay if i else wood)
+        # Clip the diagonal leg strokes to the sole line.
+        draw.rectangle((0,28,31,31),fill=(0,0,0,0))
         if row:
             rect(x-7,y-2,10,12,wood)
             for j in (0,3,6,9):
