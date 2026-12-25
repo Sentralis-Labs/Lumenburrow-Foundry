@@ -20,7 +20,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Public services and utilities](#public-services-and-utilities) | [42](#public-services-and-utilities-3d) | [7](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [36](#roads-and-transportation-3d) | [7](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [34](#shops-and-hospitality-3d) | [7](#shops-and-hospitality-2d) |
-| [Sports and recreation](#sports-and-recreation) | [25](#sports-and-recreation-3d) | [7](#sports-and-recreation-2d) |
+| [Sports and recreation](#sports-and-recreation) | [27](#sports-and-recreation-3d) | [8](#sports-and-recreation-2d) |
 | [Waterways and seafaring](#waterways-and-seafaring) | [34](#waterways-and-seafaring-3d) | [10](#waterways-and-seafaring-2d) |
 
 ## Animals and characters
@@ -1015,6 +1015,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | --- | --- | --- |
 | [Arcade Machines and Game Tables](showcase/pulsehall-v0.1.0-contact-sheet.png) | [Models](portable/pulsehall) | [Guide](docs/PULSEHALL.md) |
 | [Arcade Prize Counter](showcase/tokenloop-v0.1.0-contact-sheet.png) | [Models](portable/tokenloop) | [Guide](docs/TOKENLOOP.md) |
+| [Basketball Sideline Equipment](showcase/benchline-v0.1.0-contact-sheet.png) | [Models](portable/benchline) | [Guide](docs/BENCHLINE.md) |
 | [Billiard Lounge Furniture](showcase/cueclub-v0.1.0-contact-sheet.png) | [Models](portable/cueclub) | [Guide](docs/CUECLUB.md) |
 | [Bowling Alley Modules](showcase/strikebay-v0.1.0-contact-sheet.png) | [Models](portable/strikebay) | [Guide](docs/STRIKEBAY.md) |
 | [City Playground Equipment](showcase/kitepark-v0.1.0-contact-sheet.png) | [Models](portable/kitepark) | [Guide](docs/KITEPARK.md) |
@@ -1036,6 +1037,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Skatepark Ramps and Obstacles](showcase/skatebolt-v0.1.0-contact-sheet.png) | [Models](portable/skatebolt) | [Guide](docs/SKATEBOLT.md) |
 | [Skatepark Spectator Seating](showcase/scoredeck-v0.1.0-contact-sheet.png) | [Models](portable/scoredeck) | [Guide](docs/SCOREDECK.md) |
 | [Squash Racket Equipment](showcase/racketrow-v0.1.0-contact-sheet.png) | [Models](portable/racketrow) | [Guide](docs/RACKETROW.md) |
+| [Street Basketball Court](showcase/halfpark-v0.1.0-contact-sheet.png) | [Models](portable/halfpark) | [Guide](docs/HALFPARK.md) |
 | [Tennis Court Equipment](showcase/limecourt-v0.1.0-contact-sheet.png) | [Models](portable/limecourt) | [Guide](docs/LIMECOURT.md) |
 | [Treetop Obstacle Course](showcase/pinecourse-v0.1.0-contact-sheet.png) | [Models](portable/pinecourse) | [Guide](docs/PINECOURSE.md) |
 
@@ -1053,6 +1055,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Gymnastics Competition Sprites](showcase/twistfloor-v0.1.0-contact-sheet.png) | [Sprites](portable/twistfloor) | [Guide](docs/TWISTFLOOR.md) |
 | [Skatepark Sprites](showcase/kickline-v0.1.0-contact-sheet.png) | [Sprites](portable/kickline) | [Guide](docs/KICKLINE.md) |
 | [Squash Court Sprites](showcase/squashbell-v0.1.0-contact-sheet.png) | [Sprites](portable/squashbell) | [Guide](docs/SQUASHBELL.md) |
+| [Street Basketball Sprites](showcase/streetshot-v0.1.0-contact-sheet.png) | [Sprites](portable/streetshot) | [Guide](docs/STREETSHOT.md) |
 | [Tennis Club Sprites](showcase/setclub-v0.1.0-contact-sheet.png) | [Sprites](portable/setclub) | [Guide](docs/SETCLUB.md) |
 
 [Back to subjects](#browse-by-subject)

@@ -114,6 +114,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Basalt Tide Pools](showcase/lowstrand-v0.1.0-contact-sheet.png) · [Models](portable/lowstrand) · [Demo](previews/lowstrand/lowstrand-v0.1.0-preview.png) · [Guide](docs/LOWSTRAND.md)
 
+[Basketball Sideline Equipment](showcase/benchline-v0.1.0-contact-sheet.png) · [Models](portable/benchline) · [Demo](previews/benchline/benchline-v0.1.0-preview.png) · [Guide](docs/BENCHLINE.md)
+
 [Bathhouse Supplies and Boiler](showcase/embermint-v0.1.0-contact-sheet.png) · [Models](portable/embermint) · [Demo](previews/embermint/embermint-v0.1.0-preview.png) · [Guide](docs/EMBERMINT.md)
 
 [Bayou Field Station Sprites](showcase/fenlit-v0.1.0-contact-sheet.png) · [Sprites](portable/fenlit) · [Godot render](previews/fenlit/fenlit-v0.1.0-showcase.png) · [Setup](docs/FENLIT.md)
@@ -1367,6 +1369,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Stone Switchback Trail](showcase/shalewind-v0.1.0-contact-sheet.png) · [Models](portable/shalewind) · [Demo](previews/shalewind/shalewind-v0.1.0-preview.png) · [Guide](docs/SHALEWIND.md)
 
 [Stone Yard Equipment](showcase/slatecut-v0.1.0-contact-sheet.png) · [Models](portable/slatecut) · [Demo](previews/slatecut/slatecut-v0.1.0-preview.png) · [Guide](docs/SLATECUT.md)
+
+[Street Basketball Court](showcase/halfpark-v0.1.0-contact-sheet.png) · [Models](portable/halfpark) · [Demo](previews/halfpark/halfpark-v0.1.0-preview.png) · [Guide](docs/HALFPARK.md)
+
+[Street Basketball Sprites](showcase/streetshot-v0.1.0-contact-sheet.png) · [Sprites](portable/streetshot) · [Godot render](previews/streetshot/streetshot-v0.1.0-showcase.png) · [Setup](docs/STREETSHOT.md)
 
 [Subway Passenger and Staff Sprites](showcase/rushbell-v0.1.0-contact-sheet.png) · [Sprites](portable/rushbell) · [Godot render](previews/rushbell/rushbell-v0.1.0-showcase.png) · [Setup](docs/RUSHBELL.md)
 
