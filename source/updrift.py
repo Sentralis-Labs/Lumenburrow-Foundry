@@ -87,7 +87,7 @@ def routeboard():
     for a,b in zip(p,p[1:]):
         rod(a,b,.037,24,5)
     for x,y,z in p:
-        rod((x,-.144,z),(x,-.081,z),.075,21,8)
+        rod((x,-.144,z),(x,-.044,z),.075,21,8)
 
 
 items={

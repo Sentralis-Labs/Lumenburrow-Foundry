@@ -72,6 +72,8 @@ cogpets
 springcase
 pupdash
 trialtent
+sapgrove
+boilhouse
 dunemouth
 coalcoil
 resinrow
@@ -340,6 +342,7 @@ pitayapick
 wardkey
 tickshop
 wagloop
+sapsong
 saltspur
 scentstall
 skyplume
@@ -477,6 +480,7 @@ COLLECTIONS = {
     "wardkey": ("wardkey.json", "0.1.0"),
     "tickshop": ("tickshop.json", "0.1.0"),
     "wagloop": ("wagloop.json", "0.1.0"),
+    "sapsong": ("sapsong.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -540,6 +544,8 @@ COLLECTIONS = {
     "springcase": ("springcase.json", "0.1.0"),
     "pupdash": ("pupdash.json", "0.1.0"),
     "trialtent": ("trialtent.json", "0.1.0"),
+    "sapgrove": ("sapgrove.json", "0.1.0"),
+    "boilhouse": ("boilhouse.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -1944,6 +1950,10 @@ def audit(base):
         path = f"portable/wagloop/{filename}.png"
         png(path, (width,32))
         claim(files, path, "wagloop " + filename)
+    for filename,width in (("atlas",512),("fall",256)):
+        path = f"portable/sapsong/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "sapsong " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

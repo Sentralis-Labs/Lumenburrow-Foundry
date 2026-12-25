@@ -12,7 +12,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Caves and mining](#caves-and-mining) | [30](#caves-and-mining-3d) | [6](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [60](#crafts-and-workshops-3d) | [13](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [56](#fantasy-and-magic-3d) | [23](#fantasy-and-magic-2d) |
-| [Farms and food production](#farms-and-food-production) | [75](#farms-and-food-production-3d) | [21](#farms-and-food-production-2d) |
+| [Farms and food production](#farms-and-food-production) | [77](#farms-and-food-production-3d) | [22](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [34](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [35](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [23](#music-and-festivals-3d) | [4](#music-and-festivals-2d) |
@@ -492,6 +492,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | --- | --- | --- |
 | [Alpine Hay Harvest](showcase/highswath-v0.1.0-contact-sheet.png) | [Models](portable/highswath) | [Guide](docs/HIGHSWATH.md) |
 | [Apple Orchard and Cider Equipment](showcase/summergold-v0.1.0-contact-sheet.png) | [Models](portable/summergold) | [Guide](docs/SUMMERGOLD.md) |
+| [Autumn Maple Sugar Bush](showcase/sapgrove-v0.1.0-contact-sheet.png) | [Models](portable/sapgrove) | [Guide](docs/SAPGROVE.md) |
 | [Bakehouse Hearth and Tools](showcase/crustmere-v0.1.0-contact-sheet.png) | [Models](portable/crustmere) | [Guide](docs/CRUSTMERE.md) |
 | [Bread Oven and Workstations](showcase/maltfield-v0.1.0-contact-sheet.png) | [Models](portable/maltfield) | [Guide](docs/MALTFIELD.md) |
 | [Cacao Fermentation and Drying Yard](showcase/beanrise-v0.1.0-contact-sheet.png) | [Models](portable/beanrise) | [Guide](docs/BEANRISE.md) |
@@ -530,6 +531,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Livestock and Field Shelter](showcase/fellbeck-v0.1.0-contact-sheet.png) | [Models](portable/fellbeck) | [Guide](docs/FELLBECK.md) |
 | [Malt House Equipment](showcase/sproutmalt-v0.1.0-contact-sheet.png) | [Models](portable/sproutmalt) | [Guide](docs/SPROUTMALT.md) |
 | [Maple Sap Collection Equipment](showcase/maplesap-v0.1.0-contact-sheet.png) | [Models](portable/maplesap) | [Guide](docs/MAPLESAP.md) |
+| [Maple Tasting Fair](showcase/boilhouse-v0.1.0-contact-sheet.png) | [Models](portable/boilhouse) | [Guide](docs/BOILHOUSE.md) |
 | [Market Garden Beds and Tools](showcase/fernwick-v0.1.0-contact-sheet.png) | [Models](portable/fernwick) | [Guide](docs/FERNWICK.md) |
 | [Mountain Rice Village](showcase/reedholm-v0.1.0-contact-sheet.png) | [Models](portable/reedholm) | [Guide](docs/REEDHOLM.md) |
 | [Mulberry Orchard](showcase/berryspindle-v0.1.0-contact-sheet.png) | [Models](portable/berryspindle) | [Guide](docs/BERRYSPINDLE.md) |
@@ -584,6 +586,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Farm Worker Animations](showcase/fieldbeat-v0.1.0-contact-sheet.png) | [Sprites](portable/fieldbeat) | [Guide](docs/FIELDBEAT.md) |
 | [Farmyard Sprites](showcase/hedgefield-v0.1.0-contact-sheet.png) | [Sprites](portable/hedgefield) | [Guide](docs/HEDGEFIELD.md) |
 | [Heathland Beekeeping Sprites](showcase/briarbell-v0.1.0-contact-sheet.png) | [Sprites](portable/briarbell) | [Guide](docs/BRIARBELL.md) |
+| [Maple Festival Sprites](showcase/sapsong-v0.1.0-contact-sheet.png) | [Sprites](portable/sapsong) | [Guide](docs/SAPSONG.md) |
 | [Maple Syrup Making Sprites](showcase/maplesyrup-v0.1.0-contact-sheet.png) | [Sprites](portable/maplesyrup) | [Guide](docs/MAPLESYRUP.md) |
 | [Mountain Rice Paddy Tiles](showcase/floodstep-v0.1.0-contact-sheet.png) | [Rice terraces](portable/floodstep) | [Guide](docs/FLOODSTEP.md) |
 | [Olive Harvest Sprites](showcase/oilmark-v0.1.0-contact-sheet.png) | [Sprites](portable/oilmark) | [Guide](docs/OILMARK.md) |
