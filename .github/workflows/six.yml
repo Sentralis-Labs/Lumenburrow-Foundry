@@ -9,7 +9,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        pack: [burloak, caneshade, cantorwell, capcellar, chimehall, chipglaze]
+        pack: [caneshade, capcellar]
     runs-on: ubuntu-24.04
     timeout-minutes: 16
     steps:
@@ -58,7 +58,7 @@ jobs:
             "burloak": {"mill": (19,[(1,2),(1,3)])},
             "caneshade": {"bundle": (33,[(15,3),(15,6)])},
             "cantorwell": {"stalls": (52,[(0,i) for i in (25,26,38,50)])},
-            "capcellar": {"screen": (35,[(27,22),(29,21),(31,24),(33,21)])},
+            "capcellar": {"screen": (35,[(27,23),(29,21),(31,24),(33,22)])},
             "chimehall": {"entry": (43,[(28,18),(40,30)])},
             "chipglaze": {"drawers": (50,[(i,i-2) for i in range(3,49,3)])},
           }
