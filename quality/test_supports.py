@@ -22,6 +22,13 @@ class Fittings(TestCase):
                                     + [(3,24),(7,24),(15,25),(19,25)])},
             "larkmaze": {"arch": (34,[(26,33)]),
                          "seat": (39,[(i,j) for i in (35,36) for j in range(30,35)])},
+            "apronlight": {"gate": (22,[(i,i+j) for i in (0,11) for j in (8,9,10)]),
+                           "measure": (19,[(8,11),(8,12)])},
+            "ashmend": {"breach": (31,[(i,i+1) for base in (0,9) for i in range(base,base+7)]),
+                        "scaffold": (55,[(0,37)] + [(37,i) for i in range(32,37)]
+                                     + [(i,j) for i in (38,39) for j in range(46,51)])},
+            "catkinrail": {"hamper": (35,[(0,21),(0,27),(21,22),(27,28)]),
+                           "terminus": (12,[(7,i) for i in (1,2,4,5)])},
         }
         palette = mesh.palette[:]
         try:
@@ -35,10 +42,13 @@ class Fittings(TestCase):
                         self.assertEqual(data,Path(f"portable/{name}/{slug}.glb").read_bytes())
                         self.assertEqual(len(parts),n)
                         groups = islands(parts)
-                        if (name,slug) == ("eastbank","picnic"):
-                            # The table and the pavilion stand independently.
+                        # Each pair of independent structures has two grounded groups.
+                        independent = {("eastbank","picnic"):24, ("apronlight","gate"):11,
+                                       ("ashmend","scaffold"):38}
+                        if (name,slug) in independent:
+                            second = independent[name,slug]
                             self.assertEqual(len(groups),2)
-                            self.assertFalse(any(0 in g and 24 in g for g in groups))
+                            self.assertFalse(any(0 in g and second in g for g in groups))
                             self.assertTrue(all(min(parts[i].bounds[2][0] for i in g) <= .001 for g in groups))
                         else:
                             self.assertEqual(len(groups),1)

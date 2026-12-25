@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Seated Apronlight gate slats and board trim, supported Ashmend masonry and decking, and secured Catkinrail freight and terminus lights.
+
 - Attached the Amberveil sunbursts and arm caps, the Eastbank map pin and table planks, and the Larkmaze arch ornament and seat back.
 
 - Supported the Limebar chair seat, connected the canvas rolls to the Tallowquay chest, and seated the Bellrun cab trim and ladder steps.
