@@ -26,6 +26,10 @@ func verify():
         if (i==240 and (car[1].rotation_degrees.x<120 or car[2].visible)) or (i==0 and not car[2].visible):
             quit(4)
             return
+        if i==232 and car[2].position.distance_to(Vector3(0,0.8,1.625))>0.05:
+            push_error("Load missed bunker")
+            quit(6)
+            return
         for part in shapes:
             var bounds=part.global_transform*part.get_aabb()
             if bounds.position.y<=0.75 or bounds.position.x<x-0.751 or bounds.end.x>x+0.751:

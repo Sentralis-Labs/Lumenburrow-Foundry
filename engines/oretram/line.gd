@@ -47,7 +47,7 @@ func advance(t):
         car[1].position=pivot-car[1].basis.y*0.5
         var drop=smoothstep(3.05,3.88,t)
         car[2].visible=i==0 and t<3.88
-        car[2].position=pivot+car[1].basis.y*(0.035+drop*1.2)-Vector3.UP*drop*drop*0.48
+        car[2].position=pivot+car[1].basis.y*0.035+Vector3(0,-0.94*drop*drop,1.6*drop)
         car[2].basis=car[1].basis
         car[2].scale=Vector3.ONE*(1.0-0.98*drop)
 
