@@ -43,9 +43,9 @@ jobs:
           (cd build/parcelmill && sha256sum -c SHA256SUMS)
           cp -r engines/parcelmill build/parcelmill/demo
           cp -r build/parcelmill/package/portable build/parcelmill/demo/
-          cp LICENSING.md build/parcelmill/demo/
+          cp LICENSE LICENSING.md build/parcelmill/package/manifest.json build/parcelmill/package/pack.json build/parcelmill/demo/
           set -o pipefail
-          timeout 60 "$RUNNER_TEMP/$engine" --headless --path build/parcelmill/demo --script verify.gd -- --audit "$GITHUB_WORKSPACE/build/parcelmill/demo/portable/parcelmill" 2>&1 | tee build/transfer.log
+          timeout 60 "$RUNNER_TEMP/Godot_v4.8-stable_linux.x86_64" --headless --path build/parcelmill/demo --script verify.gd -- --audit "$GITHUB_WORKSPACE/build/parcelmill/demo/portable/parcelmill" 2>&1 | tee build/transfer.log
           grep -q '262 parcel positions' build/transfer.log
           if grep -q 'ERROR:' build/transfer.log; then exit 1; fi
           python3 - <<'PY'
