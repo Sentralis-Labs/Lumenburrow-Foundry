@@ -39,7 +39,7 @@ def pile():
     for j in range(3):
         for k in range(4-j):
             y=(k-1.5+j*.5)*.294
-            h=.291+j*.249
+            h=.288+j*.239
             d=.896+.041*((j+k)%3)
             rod((-d,y,h),(d,y,h),.148,18+j%2,8)
             for s in sides:

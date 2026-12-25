@@ -1,0 +1,493 @@
+{
+  "siltworks.overflow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.25,
+        0.0,
+        -1.25
+      ],
+      [
+        1.25,
+        2.0,
+        1.25
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4375,
+          0
+        ],
+        "size": [
+          2.5,
+          0.875,
+          2.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Overflow reservoir from Voxel Waterworks Equipment",
+    "dimensions_m": [
+      2.5,
+      2.0,
+      2.5
+    ],
+    "file": "portable/siltworks/overflow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Overflow reservoir",
+    "pivot": "ground",
+    "preview": "previews/siltworks/overflow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fbf739398ddd22a977b091bae303a83eb0f825ab68f2864d8b079b477a175828",
+    "sockets_m": {},
+    "source": "source/siltworks.py#overflow",
+    "style": "stylized-low-poly",
+    "subcategory": "overflow",
+    "tags": [
+      "cascade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "desert",
+      "water"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "siltworks.platform": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.875
+      ],
+      [
+        1.5,
+        2.25,
+        1.875
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.625,
+          0
+        ],
+        "size": [
+          3,
+          1.25,
+          1.75
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.125,
+          1.75
+        ],
+        "size": [
+          1.25,
+          0.25,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.25,
+          1.5
+        ],
+        "size": [
+          1.25,
+          0.5,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.375,
+          1.25
+        ],
+        "size": [
+          1.25,
+          0.75,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.5,
+          1.0
+        ],
+        "size": [
+          1.25,
+          1.0,
+          0.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Access platform from Voxel Waterworks Equipment",
+    "dimensions_m": [
+      3.0,
+      2.25,
+      2.75
+    ],
+    "file": "portable/siltworks/platform.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Access platform",
+    "pivot": "ground",
+    "preview": "previews/siltworks/platform.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3e207603a1f4035b44064822b2f1a6bd1aafbed2940b47df8955e0384c6b4aee",
+    "sockets_m": {},
+    "source": "source/siltworks.py#platform",
+    "style": "stylized-low-poly",
+    "subcategory": "platform",
+    "tags": [
+      "four",
+      "steps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "desert",
+      "water"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "siltworks.screen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.5
+      ],
+      [
+        1.0,
+        1.5,
+        0.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.75,
+          0
+        ],
+        "size": [
+          2,
+          1.5,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grit screen from Voxel Waterworks Equipment",
+    "dimensions_m": [
+      2.0,
+      1.5,
+      1.0
+    ],
+    "file": "portable/siltworks/screen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grit screen",
+    "pivot": "ground",
+    "preview": "previews/siltworks/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c3409eb6b317f91c818a3d97a558cc406471c7fe4165f0ced55036d70915f79e",
+    "sockets_m": {},
+    "source": "source/siltworks.py#screen",
+    "style": "stylized-low-poly",
+    "subcategory": "screen",
+    "tags": [
+      "bar",
+      "screen"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "desert",
+      "water"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "siltworks.spout": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.625
+      ],
+      [
+        0.75,
+        2.25,
+        1.625
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.125,
+          0
+        ],
+        "size": [
+          1.5,
+          2.25,
+          1.125
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.188,
+          1.125
+        ],
+        "size": [
+          1.25,
+          0.376,
+          1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Distribution spout from Voxel Waterworks Equipment",
+    "dimensions_m": [
+      1.5,
+      2.25,
+      2.25
+    ],
+    "file": "portable/siltworks/spout.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Distribution spout",
+    "pivot": "ground",
+    "preview": "previews/siltworks/spout.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "76aea10a8ad8ac4a9a7e9ef33a338bbb054728ee15fa8e0165f282d060af6271",
+    "sockets_m": {},
+    "source": "source/siltworks.py#spout",
+    "style": "stylized-low-poly",
+    "subcategory": "spout",
+    "tags": [
+      "stepped",
+      "flow"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "desert",
+      "water"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "siltworks.tank": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.375,
+        0.0,
+        -0.875
+      ],
+      [
+        1.375,
+        1.25,
+        1.125
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.625,
+          0
+        ],
+        "size": [
+          2.75,
+          1.25,
+          1.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Settling tank from Voxel Waterworks Equipment",
+    "dimensions_m": [
+      2.75,
+      1.25,
+      2.0
+    ],
+    "file": "portable/siltworks/tank.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Settling tank",
+    "pivot": "ground",
+    "preview": "previews/siltworks/tank.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b11f699aab1571f8767976b37edfae9aaf47642ccd2e17149223c5843fb034b0",
+    "sockets_m": {},
+    "source": "source/siltworks.py#tank",
+    "style": "stylized-low-poly",
+    "subcategory": "tank",
+    "tags": [
+      "three",
+      "chambers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "desert",
+      "water"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "siltworks.winch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.625
+      ],
+      [
+        1.625,
+        1.75,
+        0.625
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.79,
+          0
+        ],
+        "size": [
+          1.839,
+          1.58,
+          1.003
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Service winch from Voxel Waterworks Equipment",
+    "dimensions_m": [
+      2.625,
+      1.75,
+      1.25
+    ],
+    "file": "portable/siltworks/winch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Service winch",
+    "pivot": "ground",
+    "preview": "previews/siltworks/winch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c2de2768897728d6e47806df16776f6096af913c1bf0e5a65fca86cb51a72aa0",
+    "sockets_m": {},
+    "source": "source/siltworks.py#winch",
+    "style": "stylized-low-poly",
+    "subcategory": "winch",
+    "tags": [
+      "hoist",
+      "drum"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "desert",
+      "water"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Added a voxel sandstone aqueduct, waterworks equipment and service sprites with an animated spout.
+- Seated lighthouse fittings, a sink control, stacked timber, hive boxes and tailoring shears.
+
 - Added hazel woodland, woven hurdles and coppice sprites with a swaying sapling.
 
 - Added a medieval chandler workshop, abbey candle chapel and candle maker sprites with an animated flame.
