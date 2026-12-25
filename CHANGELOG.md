@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added an orchard grafting workshop, trained fruit trees and companion sprites with an eight-frame grafting animation.
+
 - Attached the shelter backrest to the bench, seated both harmonium bellows and added support rails under the berry grader.
 
 - Added Quarry Shift Sprites and an eight-frame mining animation.

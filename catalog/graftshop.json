@@ -1,0 +1,409 @@
+{
+  "graftshop.bench": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.93,
+        0.0,
+        -0.41
+      ],
+      [
+        0.93,
+        1.322,
+        0.43075
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          1.86,
+          0.9,
+          0.82
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grafting bench from Orchard Grafting Workshop",
+    "dimensions_m": [
+      1.86,
+      1.322,
+      0.84075
+    ],
+    "file": "portable/graftshop/bench.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grafting bench",
+    "pivot": "ground",
+    "preview": "previews/graftshop/bench.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "85c7729c1232b09af449b05572676966c89c5d9577126accc086bbd879c9d288",
+    "sockets_m": {},
+    "source": "source/graftshop.py#bench",
+    "style": "stylized-low-poly",
+    "subcategory": "bench",
+    "tags": [
+      "pegboard",
+      "worktop"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "orchard",
+      "rural"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "graftshop.carrier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3305,
+        0.0,
+        -0.217
+      ],
+      [
+        0.3305,
+        0.8508,
+        0.217
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.215,
+          0
+        ],
+        "size": [
+          0.66,
+          0.43,
+          0.43
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Root bag carrier from Orchard Grafting Workshop",
+    "dimensions_m": [
+      0.661,
+      0.8508,
+      0.434
+    ],
+    "file": "portable/graftshop/carrier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Root bag carrier",
+    "pivot": "ground",
+    "preview": "previews/graftshop/carrier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "36826d2c1225c24e2cc2f6c792753d713a17a4e432aaeb1a6ff1175d4128265e",
+    "sockets_m": {},
+    "source": "source/graftshop.py#carrier",
+    "style": "stylized-low-poly",
+    "subcategory": "carrier",
+    "tags": [
+      "field",
+      "frame"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "orchard",
+      "rural"
+    ],
+    "triangles": 460,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "graftshop.clamp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.245,
+        0.0,
+        -0.157
+      ],
+      [
+        0.208,
+        0.2615,
+        0.157
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Splice clamp from Orchard Grafting Workshop",
+    "dimensions_m": [
+      0.453,
+      0.2615,
+      0.314
+    ],
+    "file": "portable/graftshop/clamp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Splice clamp",
+    "pivot": "ground",
+    "preview": "previews/graftshop/clamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c03aa25d67b231db0f9b2965306f35e62629300c627423aa1171924ea807d643",
+    "sockets_m": {},
+    "source": "source/graftshop.py#clamp",
+    "style": "stylized-low-poly",
+    "subcategory": "clamp",
+    "tags": [
+      "padded",
+      "vise"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "orchard",
+      "rural"
+    ],
+    "triangles": 184,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "graftshop.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.613,
+        0.0,
+        -0.306
+      ],
+      [
+        0.613,
+        1.24298,
+        0.306
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.58,
+          0
+        ],
+        "size": [
+          1.18,
+          1.16,
+          0.42
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Scion rack from Orchard Grafting Workshop",
+    "dimensions_m": [
+      1.226,
+      1.24298,
+      0.612
+    ],
+    "file": "portable/graftshop/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Scion rack",
+    "pivot": "ground",
+    "preview": "previews/graftshop/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3574dacd0b2b1cc57b8c78bc6d80a4d25bf78ca97dea2699954767f1120b689d",
+    "sockets_m": {},
+    "source": "source/graftshop.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "cutting",
+      "storage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "orchard",
+      "rural"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "graftshop.trench": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9835,
+        0.0,
+        -0.3735
+      ],
+      [
+        0.9835,
+        0.78881,
+        0.3735
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.165,
+          0
+        ],
+        "size": [
+          1.96,
+          0.33,
+          0.74
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rootstock trench from Orchard Grafting Workshop",
+    "dimensions_m": [
+      1.967,
+      0.78881,
+      0.747
+    ],
+    "file": "portable/graftshop/trench.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rootstock trench",
+    "pivot": "ground",
+    "preview": "previews/graftshop/trench.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "93a40995700ffa2bb60305b27ecf3367775fdb5ed1e680e5807e03000ce4078d",
+    "sockets_m": {},
+    "source": "source/graftshop.py#trench",
+    "style": "stylized-low-poly",
+    "subcategory": "trench",
+    "tags": [
+      "plant",
+      "labels"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "orchard",
+      "rural"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "graftshop.warmer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.276,
+        0,
+        -0.213
+      ],
+      [
+        0.276,
+        0.60771,
+        0.213
+      ]
+    ],
+    "category": "furniture",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Wax warmer from Orchard Grafting Workshop",
+    "dimensions_m": [
+      0.552,
+      0.60771,
+      0.426
+    ],
+    "file": "portable/graftshop/warmer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wax warmer",
+    "pivot": "ground",
+    "preview": "previews/graftshop/warmer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "82f9204a243068fbc4e1f575ddfeb4a0863fb98bbdfbf812ef4b8ae12cfd7b80",
+    "sockets_m": {},
+    "source": "source/graftshop.py#warmer",
+    "style": "stylized-low-poly",
+    "subcategory": "warmer",
+    "tags": [
+      "enamel",
+      "glue",
+      "pot"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "orchard",
+      "rural"
+    ],
+    "triangles": 304,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

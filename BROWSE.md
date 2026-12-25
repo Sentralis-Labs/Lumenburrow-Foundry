@@ -12,11 +12,11 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Caves and mining](#caves-and-mining) | [30](#caves-and-mining-3d) | [6](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [57](#crafts-and-workshops-3d) | [11](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [50](#fantasy-and-magic-3d) | [20](#fantasy-and-magic-2d) |
-| [Farms and food production](#farms-and-food-production) | [69](#farms-and-food-production-3d) | [18](#farms-and-food-production-2d) |
+| [Farms and food production](#farms-and-food-production) | [70](#farms-and-food-production-3d) | [19](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [34](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [35](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [21](#music-and-festivals-3d) | [3](#music-and-festivals-2d) |
-| [Plants and gardens](#plants-and-gardens) | [38](#plants-and-gardens-3d) | [8](#plants-and-gardens-2d) |
+| [Plants and gardens](#plants-and-gardens) | [39](#plants-and-gardens-3d) | [8](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [38](#public-services-and-utilities-3d) | [5](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [34](#roads-and-transportation-3d) | [6](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [34](#shops-and-hospitality-3d) | [7](#shops-and-hospitality-2d) |
@@ -514,6 +514,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Orchard and Vineyard Equipment](showcase/sunvale-v0.1.0-contact-sheet.png) | [Models](portable/sunvale) | [Guide](docs/SUNVALE.md) |
 | [Orchard Beekeeping Equipment](showcase/combwell-v0.1.0-contact-sheet.png) | [Models](portable/combwell) | [Guide](docs/COMBWELL.md) |
 | [Orchard Fruit Press](showcase/pomerill-v0.1.0-contact-sheet.png) | [Models](portable/pomerill) | [Guide](docs/POMERILL.md) |
+| [Orchard Grafting Workshop](showcase/graftshop-v0.1.0-contact-sheet.png) | [Models](portable/graftshop) | [Guide](docs/GRAFTSHOP.md) |
 | [Peat Harvest Yard](showcase/turfhold-v0.1.0-contact-sheet.png) | [Models](portable/turfhold) | [Guide](docs/TURFHOLD.md) |
 | [Pickling Cellar](showcase/dillcroft-v0.1.0-contact-sheet.png) | [Models](portable/dillcroft) | [Guide](docs/DILLCROFT.md) |
 | [Rice Terrace Irrigation](showcase/stepwater-v0.1.0-contact-sheet.png) | [Models](portable/stepwater) | [Guide](docs/STEPWATER.md) |
@@ -557,6 +558,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Mountain Rice Paddy Tiles](showcase/floodstep-v0.1.0-contact-sheet.png) | [Rice terraces](portable/floodstep) | [Guide](docs/FLOODSTEP.md) |
 | [Olive Harvest Sprites](showcase/oilmark-v0.1.0-contact-sheet.png) | [Sprites](portable/oilmark) | [Guide](docs/OILMARK.md) |
 | [Orchard and Pollinator Sprites](showcase/boughbell-v0.1.0-contact-sheet.png) | [Sprites](portable/boughbell) | [Guide](docs/BOUGHBELL.md) |
+| [Orchard Grafting Sprites](showcase/budcare-v0.1.0-contact-sheet.png) | [Sprites](portable/budcare) | [Guide](docs/BUDCARE.md) |
 | [Palm Grove Sprites](showcase/datewell-v0.1.0-contact-sheet.png) | [Sprites](portable/datewell) | [Guide](docs/DATEWELL.md) |
 | [Peat Harvest Sprites](showcase/moorwick-v0.1.0-contact-sheet.png) | [Sprites](portable/moorwick) | [Guide](docs/MOORWICK.md) |
 | [Root Cellar Sprites](showcase/croproot-v0.1.0-contact-sheet.png) | [Sprites](portable/croproot) | [Guide](docs/CROPROOT.md) |
@@ -767,6 +769,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Stone Orchard Terraces](showcase/pipledge-v0.1.0-contact-sheet.png) | [Models](portable/pipledge) | [Guide](docs/PIPLEDGE.md) |
 | [Temperate Hedgerow Plants](showcase/wrenbrake-v0.1.0-contact-sheet.png) | [Models](portable/wrenbrake) | [Guide](docs/WRENBRAKE.md) |
 | [Terracotta Garden Props](showcase/rosebank-v0.1.0-contact-sheet.png) | [Models](portable/rosebank) | [Guide](docs/ROSEBANK.md) |
+| [Trained Orchard Trees](showcase/fruitforms-v0.1.0-contact-sheet.png) | [Models](portable/fruitforms) | [Guide](docs/FRUITFORMS.md) |
 | [Volcanic Plants and Fungi](showcase/scoriawake-v0.1.0-contact-sheet.png) | [Models](portable/scoriawake) | [Guide](docs/SCORIAWAKE.md) |
 | [Woodland Trees and Foliage](showcase/greenhollow-v0.1.0-contact-sheet.png) | [Models](portable/greenhollow) | [Guide](docs/GREENHOLLOW.md) |
 

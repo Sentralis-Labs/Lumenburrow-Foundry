@@ -295,3 +295,6 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Voxel Ore Tram | source/oretram.py, source/mesh.py | Original AI-assisted voxel tram, track, signal, buffer, bunker and tilting hopper. No external art. |
 | Voxel Quarry Terraces | source/cutbank.py, source/mesh.py | Original AI-assisted voxel terraced quarry, haul incline, loading dock, portal, exposed seam and retaining end. No external art. |
 | Quarry Shift Sprites | source/pitshift.py | Original AI-assisted quarry crew and equipment pixel art. The strike loop extends the miner and the atlas combines individual sprites. |
+| Orchard Grafting Workshop | source/graftshop.py, source/mesh.py | Original AI-assisted Cozy grafting tools, workbench, carrier and nursery storage. No external art. |
+| Trained Orchard Trees | source/fruitforms.py, source/mesh.py | Original AI-assisted Cozy trellises, fruit arch, hedge, boughs and staked tree. No external art. |
+| Orchard Grafting Sprites | source/budcare.py | Original AI-assisted orchard grafting sequence and tools pixel art. The splice loop extends the graft and the atlas combines individual sprites. |

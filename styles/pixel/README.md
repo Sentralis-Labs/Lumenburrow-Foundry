@@ -138,6 +138,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Mountain Rice Paddy Tiles](../../showcase/floodstep-v0.1.0-contact-sheet.png) | [Rice terraces](../../portable/floodstep) | [Guide](../../docs/FLOODSTEP.md) |
 | [Olive Harvest Sprites](../../showcase/oilmark-v0.1.0-contact-sheet.png) | [Sprites](../../portable/oilmark) | [Guide](../../docs/OILMARK.md) |
 | [Orchard and Pollinator Sprites](../../showcase/boughbell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/boughbell) | [Guide](../../docs/BOUGHBELL.md) |
+| [Orchard Grafting Sprites](../../showcase/budcare-v0.1.0-contact-sheet.png) | [Sprites](../../portable/budcare) | [Guide](../../docs/BUDCARE.md) |
 | [Palm Grove Sprites](../../showcase/datewell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/datewell) | [Guide](../../docs/DATEWELL.md) |
 | [Peat Harvest Sprites](../../showcase/moorwick-v0.1.0-contact-sheet.png) | [Sprites](../../portable/moorwick) | [Guide](../../docs/MOORWICK.md) |
 | [Root Cellar Sprites](../../showcase/croproot-v0.1.0-contact-sheet.png) | [Sprites](../../portable/croproot) | [Guide](../../docs/CROPROOT.md) |
