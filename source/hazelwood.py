@@ -62,7 +62,8 @@ def fern():
         def coord(t,u,v):
             return (t*cos(a)-u*sin(a),t*sin(a)+u*cos(a),v)
         z=.338+.105*(j%3)
-        loft([[coord(t,u,h+offset) for t,u,h in [(.018,0,.063),(.36,-.109,z),(.714,0,z-.086),(.36,.109,z)]] for offset in (0,.026)],23+j%4)
+        for tri in [[(.018,0,.063),(.36,-.109,z),(.36,.109,z)],[(.36,-.109,z),(.714,0,z-.086),(.36,.109,z)]]:
+            loft([[coord(t,u,h+offset) for t,u,h in tri] for offset in (0,.026)],23+j%4)
         rod(coord(.026,0,.068),coord(.371,0,z+.026),.015,26)
 
 
