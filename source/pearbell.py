@@ -31,7 +31,7 @@ def kiosk():
     box(0,-1.017,1.146,1.066,.054,.765,16)
     for s in (-1,1):
         box(.454*s,-1.041,1.156,.068,.074,.778,17)
-    box(0,-1.05,.779,1.46,.418,.119,23)
+    box(0,-1.193,.779,1.46,.693,.119,23)
     for i in range(-3,4):
         rod((i*.204,-.89,1.698),(i*.204,-1.25,1.558),.116,21 if i%2 else 19,10)
     letter(0,-1.063,1.173,.64)
@@ -98,7 +98,7 @@ items = {
     drop: ("Letter pillar","mail slot",(.67,1.54,.67),(1.03,.98,0,0)),
     trolley: ("Parcel cart","luggage wagon",(1.12,.92,.696),(-1.54,-1.096,0,14)),
     bell: ("Dispatch bell","brass chime",(.31,2,.31),(2.412,1.312,0,-29)),
-    marker: ("Route marker","signpost",(.266,1.64,.266),(1.635,-1.09,0,9)),
-    letters: ("Tied letters","envelopes stationery",None,(-1.847,.04,.8385,0)),
+    marker: ("Route marker","signpost",(.266,1.64,.266),(2.243,-1.09,0,9)),
+    letters: ("Tied letters","envelopes stationery",None,(-1.847,-.177,.8385,0)),
 }
 route = [(0,2.5),(0,-2.6)]
