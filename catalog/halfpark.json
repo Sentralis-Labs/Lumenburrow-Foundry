@@ -1,0 +1,484 @@
+{
+  "halfpark.apron": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -2.5
+      ],
+      [
+        1.0,
+        0.104,
+        2.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.052,
+          0
+        ],
+        "size": [
+          2,
+          0.104,
+          5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drained sideline from Street Basketball Court",
+    "dimensions_m": [
+      2.0,
+      0.104,
+      5.0
+    ],
+    "file": "portable/halfpark/apron.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drained sideline",
+    "pivot": "ground",
+    "preview": "previews/halfpark/apron.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9790143abf766e88b4ef66ab69adf85567b2c788e23ba5cbd9baab85a09c804d",
+    "sockets_m": {},
+    "source": "source/halfpark.py#apron",
+    "style": "stylized-low-poly",
+    "subcategory": "apron",
+    "tags": [
+      "runoff",
+      "slots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban",
+      "sport"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "halfpark.cage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.0665
+      ],
+      [
+        1.5,
+        2.624,
+        0.0665
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.312,
+          0
+        ],
+        "size": [
+          3,
+          2.624,
+          0.133
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ball fence from Street Basketball Court",
+    "dimensions_m": [
+      3.0,
+      2.624,
+      0.133
+    ],
+    "file": "portable/halfpark/cage.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ball fence",
+    "pivot": "ground",
+    "preview": "previews/halfpark/cage.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a4cbf7fc1827ad98ab52af6b12a488230db8e94bfe21189501f9fe7bf651cb7c",
+    "sockets_m": {},
+    "source": "source/halfpark.py#cage",
+    "style": "stylized-low-poly",
+    "subcategory": "cage",
+    "tags": [
+      "welded",
+      "mesh"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban",
+      "sport"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "halfpark.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.1085
+      ],
+      [
+        1.5,
+        2.6655,
+        0.13951
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.322,
+          1.294,
+          0
+        ],
+        "size": [
+          0.356,
+          2.588,
+          0.211
+        ]
+      },
+      {
+        "center": [
+          1.322,
+          1.294,
+          0
+        ],
+        "size": [
+          0.356,
+          2.588,
+          0.211
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.53,
+          0
+        ],
+        "size": [
+          2.948,
+          0.271,
+          0.217
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Entry gantry from Street Basketball Court",
+    "dimensions_m": [
+      3.0,
+      2.6655,
+      0.24801
+    ],
+    "file": "portable/halfpark/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Entry gantry",
+    "pivot": "ground",
+    "preview": "previews/halfpark/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "66a13d7b46390fdc33fe889fd6175b8df7274db6ab60f0b3d0e07e33e1f6f712",
+    "sockets_m": {},
+    "source": "source/halfpark.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "arrow",
+      "header"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban",
+      "sport"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "halfpark.goal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.901,
+        0.0,
+        -0.3355
+      ],
+      [
+        0.901,
+        3.9835,
+        2.00684
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.875,
+          0
+        ],
+        "size": [
+          1.012,
+          1.75,
+          0.671
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.548,
+          0
+        ],
+        "size": [
+          0.228,
+          1.612,
+          0.247
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.451,
+          1.284
+        ],
+        "size": [
+          1.802,
+          1.065,
+          0.119
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Basket standard from Street Basketball Court",
+    "dimensions_m": [
+      1.802,
+      3.9835,
+      2.34234
+    ],
+    "file": "portable/halfpark/goal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Basket standard",
+    "pivot": "ground",
+    "preview": "previews/halfpark/goal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "52ebbf795df6e1ce4328e6d4f6e12d82e2b701d6b4c9e8138a473aa87c688d4e",
+    "sockets_m": {},
+    "source": "source/halfpark.py#goal",
+    "style": "stylized-low-poly",
+    "subcategory": "goal",
+    "tags": [
+      "rim",
+      "and",
+      "net"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban",
+      "sport"
+    ],
+    "triangles": 764,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "halfpark.lamp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.633,
+        0,
+        -0.249
+      ],
+      [
+        0.633,
+        4.5385,
+        1.1415
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.257,
+          0
+        ],
+        "size": [
+          0.43,
+          4.514,
+          0.43
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Five-panel light from Street Basketball Court",
+    "dimensions_m": [
+      1.266,
+      4.5385,
+      1.3905
+    ],
+    "file": "portable/halfpark/lamp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Five-panel light",
+    "pivot": "ground",
+    "preview": "previews/halfpark/lamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e30bd585f14307327ac530b51701fbbd3ea9e1a1324fb9d0538b08fa41c07a79",
+    "sockets_m": {},
+    "source": "source/halfpark.py#lamp",
+    "style": "stylized-low-poly",
+    "subcategory": "lamp",
+    "tags": [
+      "pole",
+      "and",
+      "brace"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban",
+      "sport"
+    ],
+    "triangles": 188,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "halfpark.paint": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -6.0,
+        0.0,
+        -5.0
+      ],
+      [
+        6.0,
+        0.104,
+        5.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.052,
+          0
+        ],
+        "size": [
+          12,
+          0.104,
+          10
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Painted half court from Street Basketball Court",
+    "dimensions_m": [
+      12.0,
+      0.104,
+      10.0
+    ],
+    "file": "portable/halfpark/paint.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Painted half court",
+    "pivot": "ground",
+    "preview": "previews/halfpark/paint.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4a422e0de84d8136f2b6a0f7a2d870f84a5c5d4f65584b5b190bb24ca5731af6",
+    "sockets_m": {},
+    "source": "source/halfpark.py#paint",
+    "style": "stylized-low-poly",
+    "subcategory": "paint",
+    "tags": [
+      "arc",
+      "markings"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "modern",
+      "urban",
+      "sport"
+    ],
+    "triangles": 996,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

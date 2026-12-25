@@ -328,3 +328,6 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Caravanserai Courtyard Modules | source/sandcourt.py, source/mesh.py | Original AI-assisted courtyard arches, shade, lattice, parapet, paving and buttress. No external art. |
 | Caravanserai Guest Furnishings | source/courtguest.py, source/mesh.py | Original AI-assisted guest seating, tea service, cupboard, writing table, screen and baggage stand. No external art. |
 | Caravanserai Courtyard Tiles | source/courtflow.py | Original AI-assisted courtyard water tiles. Atlas assembled from the individual tiles. |
+| Street Basketball Court | source/halfpark.py, source/mesh.py | Original AI-assisted play surface, sideline, goal, mesh fence, lamp and gate. No external art. |
+| Basketball Sideline Equipment | source/benchline.py, source/mesh.py | Original AI-assisted basketball cart, substitution seats, scoreboard table, cooler, bibs and horn. No external art. |
+| Street Basketball Sprites | source/streetshot.py | Original AI-assisted pickup basketball pixel art. The dribble loop extends the ball and the atlas combines individual sprites. |

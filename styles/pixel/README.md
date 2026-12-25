@@ -293,6 +293,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Gymnastics Competition Sprites](../../showcase/twistfloor-v0.1.0-contact-sheet.png) | [Sprites](../../portable/twistfloor) | [Guide](../../docs/TWISTFLOOR.md) |
 | [Skatepark Sprites](../../showcase/kickline-v0.1.0-contact-sheet.png) | [Sprites](../../portable/kickline) | [Guide](../../docs/KICKLINE.md) |
 | [Squash Court Sprites](../../showcase/squashbell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/squashbell) | [Guide](../../docs/SQUASHBELL.md) |
+| [Street Basketball Sprites](../../showcase/streetshot-v0.1.0-contact-sheet.png) | [Sprites](../../portable/streetshot) | [Guide](../../docs/STREETSHOT.md) |
 | [Tennis Club Sprites](../../showcase/setclub-v0.1.0-contact-sheet.png) | [Sprites](../../portable/setclub) | [Guide](../../docs/SETCLUB.md) |
 
 [Back to top](#pixel)

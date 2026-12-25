@@ -1,0 +1,756 @@
+{
+  "streetshot.bag": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bag",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/streetshot/bag.png",
+    "license": "CC0-1.0",
+    "name": "Bag",
+    "preview": "portable/streetshot/bag.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3f6cf94e4b830c74876e5add98c8a6933eea4cb45803eef60d1ac96af0c808ec",
+    "source": "source/streetshot.py",
+    "style": "pixel-art",
+    "subcategory": "bag",
+    "tags": [
+      "sport",
+      "urban",
+      "basketball",
+      "bag"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "urban",
+      "sport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "streetshot.ball": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "bounce": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/streetshot/dribble.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art ball",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/streetshot/ball.png",
+    "license": "CC0-1.0",
+    "name": "Ball",
+    "preview": "portable/streetshot/ball.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "62bdc37e79a47aef5d59594293d262ac96eb363d62d63413e81be1dc1889166a",
+    "source": "source/streetshot.py",
+    "style": "pixel-art",
+    "subcategory": "ball",
+    "tags": [
+      "sport",
+      "urban",
+      "basketball",
+      "ball"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "urban",
+      "sport"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "streetshot.bench": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bench",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/streetshot/bench.png",
+    "license": "CC0-1.0",
+    "name": "Bench",
+    "preview": "portable/streetshot/bench.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c1780c290681857252d30d336c9ab9a0ad28d45372bdf0ebd79608ce2dbb4bbc",
+    "source": "source/streetshot.py",
+    "style": "pixel-art",
+    "subcategory": "bench",
+    "tags": [
+      "sport",
+      "urban",
+      "basketball",
+      "bench"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "urban",
+      "sport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "streetshot.bottle": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bottle",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/streetshot/bottle.png",
+    "license": "CC0-1.0",
+    "name": "Bottle",
+    "preview": "portable/streetshot/bottle.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a00d5f356e53109ceccaf2dda12499c7cf4d910e1a806579d7a766dbfc533114",
+    "source": "source/streetshot.py",
+    "style": "pixel-art",
+    "subcategory": "bottle",
+    "tags": [
+      "sport",
+      "urban",
+      "basketball",
+      "bottle"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "urban",
+      "sport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "streetshot.clipboard": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art clipboard",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/streetshot/clipboard.png",
+    "license": "CC0-1.0",
+    "name": "Clipboard",
+    "preview": "portable/streetshot/clipboard.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1f889fa1870144d5c4c406116aa4d824807f1263fd653c2786a89b5412752e44",
+    "source": "source/streetshot.py",
+    "style": "pixel-art",
+    "subcategory": "clipboard",
+    "tags": [
+      "sport",
+      "urban",
+      "basketball",
+      "clipboard"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "urban",
+      "sport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "streetshot.clock": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art clock",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/streetshot/clock.png",
+    "license": "CC0-1.0",
+    "name": "Clock",
+    "preview": "portable/streetshot/clock.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "28eef514c0ed03b107db3b9e016d8f9d34715f19406649d1129c02776b768f06",
+    "source": "source/streetshot.py",
+    "style": "pixel-art",
+    "subcategory": "clock",
+    "tags": [
+      "sport",
+      "urban",
+      "basketball",
+      "clock"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "urban",
+      "sport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "streetshot.cone": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art cone",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/streetshot/cone.png",
+    "license": "CC0-1.0",
+    "name": "Cone",
+    "preview": "portable/streetshot/cone.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9489e887af7e93450ce61b56280ba8709938bc633de991782d84565467ab6e81",
+    "source": "source/streetshot.py",
+    "style": "pixel-art",
+    "subcategory": "cone",
+    "tags": [
+      "sport",
+      "urban",
+      "basketball",
+      "cone"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "urban",
+      "sport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "streetshot.flag": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art flag",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/streetshot/flag.png",
+    "license": "CC0-1.0",
+    "name": "Flag",
+    "preview": "portable/streetshot/flag.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d9e5fee689f9d3446f4fca4759226cfcb1ab08dd52d4770d82df6a57fe917b19",
+    "source": "source/streetshot.py",
+    "style": "pixel-art",
+    "subcategory": "flag",
+    "tags": [
+      "sport",
+      "urban",
+      "basketball",
+      "flag"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "urban",
+      "sport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "streetshot.hoop": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art hoop",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/streetshot/hoop.png",
+    "license": "CC0-1.0",
+    "name": "Hoop",
+    "preview": "portable/streetshot/hoop.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "ff4f7bc62ea63dfe8bddce177078966645d3f45ef70920861c2c1c414670227b",
+    "source": "source/streetshot.py",
+    "style": "pixel-art",
+    "subcategory": "hoop",
+    "tags": [
+      "sport",
+      "urban",
+      "basketball",
+      "hoop"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "urban",
+      "sport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "streetshot.jersey": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art jersey",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/streetshot/jersey.png",
+    "license": "CC0-1.0",
+    "name": "Jersey",
+    "preview": "portable/streetshot/jersey.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "8674aa42aaa11e9068f3ff48012972a564bcaf8369d7f93148449b297fe0aa96",
+    "source": "source/streetshot.py",
+    "style": "pixel-art",
+    "subcategory": "jersey",
+    "tags": [
+      "sport",
+      "urban",
+      "basketball",
+      "jersey"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "urban",
+      "sport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "streetshot.kit": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art kit",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/streetshot/kit.png",
+    "license": "CC0-1.0",
+    "name": "Kit",
+    "preview": "portable/streetshot/kit.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "901afabf3e8d9047a8a8fc41557deb24a22d6f7320cf76d5443baa8a0b12cd31",
+    "source": "source/streetshot.py",
+    "style": "pixel-art",
+    "subcategory": "kit",
+    "tags": [
+      "sport",
+      "urban",
+      "basketball",
+      "kit"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "urban",
+      "sport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "streetshot.medal": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art medal",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/streetshot/medal.png",
+    "license": "CC0-1.0",
+    "name": "Medal",
+    "preview": "portable/streetshot/medal.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c2a4fd9897122dbc4305556c2c727278fe6d10fb4fd1308ae59a44b1c770d95c",
+    "source": "source/streetshot.py",
+    "style": "pixel-art",
+    "subcategory": "medal",
+    "tags": [
+      "sport",
+      "urban",
+      "basketball",
+      "medal"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "urban",
+      "sport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "streetshot.pump": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art pump",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/streetshot/pump.png",
+    "license": "CC0-1.0",
+    "name": "Pump",
+    "preview": "portable/streetshot/pump.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "fa9d29281c4dbbc7518cb8f999a97a4878738c07cdde49b1e64ce509a9f5b7fa",
+    "source": "source/streetshot.py",
+    "style": "pixel-art",
+    "subcategory": "pump",
+    "tags": [
+      "sport",
+      "urban",
+      "basketball",
+      "pump"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "urban",
+      "sport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "streetshot.shoe": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art shoe",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/streetshot/shoe.png",
+    "license": "CC0-1.0",
+    "name": "Shoe",
+    "preview": "portable/streetshot/shoe.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "5d55d577b95b2c83f7bec46b542bf4437bd7ad2d5b7da5ca859f2f559c3b106f",
+    "source": "source/streetshot.py",
+    "style": "pixel-art",
+    "subcategory": "shoe",
+    "tags": [
+      "sport",
+      "urban",
+      "basketball",
+      "shoe"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "urban",
+      "sport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "streetshot.towel": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art towel",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/streetshot/towel.png",
+    "license": "CC0-1.0",
+    "name": "Towel",
+    "preview": "portable/streetshot/towel.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "ef9d8759c5efe13e533a412454207b6cb350b18efeab32967a3fcd88dbfbf5ad",
+    "source": "source/streetshot.py",
+    "style": "pixel-art",
+    "subcategory": "towel",
+    "tags": [
+      "sport",
+      "urban",
+      "basketball",
+      "towel"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "urban",
+      "sport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "streetshot.whistle": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art whistle",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/streetshot/whistle.png",
+    "license": "CC0-1.0",
+    "name": "Whistle",
+    "preview": "portable/streetshot/whistle.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "ac31a525c62ef05ceea8eb725d8559daff6b20617745461d77bca3bfc5134686",
+    "source": "source/streetshot.py",
+    "style": "pixel-art",
+    "subcategory": "whistle",
+    "tags": [
+      "sport",
+      "urban",
+      "basketball",
+      "whistle"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "urban",
+      "sport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}
