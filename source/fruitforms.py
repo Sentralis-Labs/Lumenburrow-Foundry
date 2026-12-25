@@ -1,5 +1,6 @@
 """Training silhouettes with a shared row clearance and distinct branching habits."""
 from source.mesh import box, palette, pot, rod
+from source.collision import box as proxy
 from math import cos, sin, pi
 
 palette.extend("453135 704233 a96643 dc9b57 ffe5b2 386161 76a39a b8d6bc 993740 db5242 f59f31 394250 315e46 579251 99bb53 e8da74".split())
@@ -11,13 +12,14 @@ def sprig(x,y,z,s):
 
 title="Trained Orchard Trees"
 category="vegetation"
+categories={"fan":"structure","tier":"structure","arch":"structure"}
 
 
 def crown(x,y,z,r,c,fruit=False):
-    pot(x,y,z-r*.55,[(0,.47*r),(.37*r,r),(.92*r,.833*r),(1.36*r,.233*r)],c,7)
+    pot(x,y,z-r*.55,[(0,.47*r),(.51*r,r),(1.36*r,.332*r)],c,5)
     if fruit:
         a=y-.745*r
-        pot(x,a,z-.48*r,[(0,.048),(.071,.098),(.149,.065)],25,7)
+        pot(x,a,z-.48*r,[(0,.048),(.071,.098),(.149,.065)],25,4)
         rod((x,a,z-.351*r),(x+.034,a,z+.042),.013,17,5)
 
 
@@ -64,40 +66,38 @@ def tier():
 def pleach():
     for s in (-1,1):
         x=s*.722
-        pot(x,0,0,[(0,.154),(.156,.1),(2.47,.068)],17,8)
+        pot(x,0,0,[(0,.154),(.156,.1),(2.47,.068)],17,4)
         for i in range(3):
-            rod((x,0,1.37+i*.29),(-x,0,1.76+i*.29),.041,18,6)
-    for i in range(5):
+            rod((x,0,1.37+i*.29),(-x,0,1.76+i*.29),.041,18,3)
+    for i in range(4):
         for j in range(2):
-            crown((i-2)*.434,0,1.745+j*.508,.452,28+(i+j)%3)
+            crown((i-1.5)*.517,0,1.74+j*.488,.509,28+(i+j)%3)
 
 
 def bow():
-    trunk(1.661)
-    for i in range(5):
-        a=i*2*pi/5
+    pot(0,0,0,[(0,.21),(.252,.118),(1.55,.069)],17,5)
+    for i in range(3):
+        a=i*2*pi/3+.348
         def at(r,z):
             return (r*cos(a),r*sin(a),z)
-        peak=at(.58,1.935+.155*(i%2))
-        tip=at(1.079,1.27+i*.056)
-        rod((0,0,1.143),peak,.086,17,7)
-        rod(peak,tip,.053,18,7)
-        crown(*peak,.456,29+i%2)
-        crown(*tip,.324,28+i%3,True)
-        crown(*at(.876,(peak[2]+tip[2])*.5),.331,29+i%2,True)
-    crown(0,0,1.902,.571,30)
+        peak=at(.517,1.954+.164*(i%2))
+        tip=at(.968,1.266+i*.083)
+        rod((0,0,1.143),peak,.104,17,3)
+        rod(peak,tip,.067,18,3)
+        crown(*peak,.609,29+i%2)
+        crown(*tip,.432,28+i,True)
 
 
 def stake():
-    pot(0,0,0,[(0,.231),(.211,.344),(.361,.281),(.456,.134)],19,9)
+    pot(0,0,0,[(0,.231),(.211,.344),(.361,.281),(.456,.134)],19,6)
     box(.213,0,.887,.065,.073,1.774,18)
-    rod((0,0,.353),(-.094,0,1.928),.044,17,7)
+    rod((0,0,.353),(-.094,0,1.928),.044,17,4)
     for z in (.77,1.331):
         box(.078,0,z,.374,.127,.066,22)
-    for i in range(5):
+    for i in range(4):
         x=.26*(-1)**i
         z=1.159+i*.155
-        rod((-.061,0,z),(x,0,z+.219),.022,17,6)
+        rod((-.061,0,z),(x,0,z+.219),.022,17,3)
         crown(x,0,z+.219,.143,29+i%2)
     crown(-.094,0,1.952,.192,30)
 
@@ -116,7 +116,6 @@ def arch():
     crown(0,0,2.669,.428,28,True)
 
 
-from source.collision import box as proxy
 items={
     fan:("Fan-trained plum","radial espalier",(2.21,1.92,.32),(-3,2,0,0)),
     tier:("Tiered pear","horizontal espalier",(2.21,2.09,.32),(0,2,0,0)),
