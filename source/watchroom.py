@@ -114,7 +114,7 @@ items={
     bunk:("Drawer bed","lock keeper bunk",(2.119,.744,1.029),(-2.372,1.589,.125,0)),
     stand:("Oilskin stand","boots rain capes",(.867,1.692,.526),(-2.248,-1.972,.125,180)),
     charts:("Chart chest","shallow map drawers",(1.35,1.023,.783),(2.648,1.673,.125,0)),
-    gauge:("Level board","water markers",None,(-1.569,-2.389,1.116,180)),
+    gauge:("Level board","water markers",None,(2.58,2.473,1.329,0)),
     stove:("Kettle stove","red kettle",(.71,.79,.62),(3.168,-1.454,.125,-90)),
 }
 route_height=1.057

@@ -55,9 +55,13 @@ jobs:
               assert len(islands(parts))==1,fn.__name__
               x,y,z,r=layout[fn.__name__][0]
               a,b=[max(abs(p[i]) for part in parts for p in part.points) for i in range(2)]
+              if fn==m.gauge:
+                  assert r==0 and abs(y+max(p.bounds[1][1] for p in parts)-(2.6-.179/2))<.00001
+                  assert z>1.3 and z+max(p.bounds[2][1] for p in parts)<2.8
+                  continue
               if r%180: a,b=b,a
               assert abs(x)+a<=3.75 and abs(y)+b<=2.5 and (abs(x)-a>.65 or y-b>1.1)
-              assert z==.125 or fn==m.gauge
+              assert z==.125
               for u,v,w,h in boxes:
                   assert abs(x-u)>=a+w or abs(y-v)>=b+h
               boxes.append((x,y,a,b))
