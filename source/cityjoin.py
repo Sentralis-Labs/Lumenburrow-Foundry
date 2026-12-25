@@ -11,6 +11,7 @@ ink, wood, gold, light, red, teal, sky, shadow = colors = [
     "#d54242", "#198587", "#75e9df", "#423456"]
 atlas = Image.new("RGBA", (512, 32))
 records = {}
+labels="Plaza|North|East|NE bend|South|Vertical|SE bend|T east|West|NW bend|Horizontal|T north|SW bend|T west|T south|Crossing".split("|")
 for i, name in enumerate(["plaza","north","east","ne","south","vertical","se","westless","west","nw","horizontal","southless","sw","eastless","northless","crossing"]):
     cell = Image.new("RGBA", (32,32))
     draw = ImageDraw.Draw(cell)
@@ -60,16 +61,19 @@ for i, name in enumerate(["plaza","north","east","ne","south","vertical","se","w
         a=1 if i&2 else -1
         b=-1 if i&1 else 1
         draw.line([(x-a*6,y+b*4),(x-a*6,y-b*3),(x-a*3,y-b*6),(x+a*4,y-b*6)],fill=gold,width=2)
-        if i==3: tile(9,19,11,21,line)
+        if i==3:
+            for j in range(3): tile(8+2*j,19,8+2*j,22,line)
         if i==6: stripes(23,9,True)
-        if i==9: tile(20,19,22,21,drain)
+        if i==9:
+            tile(19,18,22,22,drain)
+            tile(20,19,21,21,gold)
         if i==12: stripes(9,22,False)
     elif i==5:
-        for j in range(3): tile(15,3+j*10,16,7+j*10,gold)
+        for j in (0,2): tile(15,3+j*10,16,7+j*10,gold)
         stripes(9,12,False)
         tile(8,3,9,28,sea)
     elif i==10:
-        for j in range(4): tile(2+j*8,15,5+j*8,16,paint)
+        for j in (0,3): tile(2+j*8,15,5+j*8,16,paint)
         for x in (8,19): stripes(x,9,True)
     elif i==7:
         stripes(22,9,True)
@@ -101,7 +105,7 @@ for i, name in enumerate(["plaza","north","east","ne","south","vertical","se","w
     atlas.paste(cell,(32*i,0))
     cell.save(out / (name+".png"))
     records["cityjoin."+name] = dict(
-        name=name.title(), description=f"Pixel-art {name}",
+        name=labels[i], description=f"Street tile {labels[i]}",
         region=[32*i,0,32,32], anchor=[16,16], dimensions_px=[32,32],
         category="tile", subcategory=name, tags=["city","road","tile",name],
         theme=["modern","urban"], file=f"portable/cityjoin/{name}.png",
@@ -124,5 +128,5 @@ for i,key in enumerate(records):
     sheet.paste(icon,(x+20,y+60),icon)
     big=icon.resize((160,160),Image.Resampling.NEAREST)
     sheet.paste(big,(x+56,y),big)
-    pen.text((x+70,y+170),key.split(".")[1].title(),fill=light if (i//4)%2==0 else ink,font=font)
+    pen.text((x+70,y+170),labels[i],fill=light if (i//4)%2==0 else ink,font=font)
 sheet.save(out/"cityjoin-v0.1.0-contact-sheet.png")
