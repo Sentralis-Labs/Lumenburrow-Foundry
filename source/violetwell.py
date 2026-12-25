@@ -53,7 +53,7 @@ def mint():
         for k in range(4):
             for s in range(2):
                 t=.339+k*.209
-                leaf(x*t,y*t,h*t+.023,j+.78*k+3.142*s,.162-.017*k,.064,.069,17+k%3)
+                leaf(x*t,y*t,.041+(h-.041)*t,j+.78*k+3.142*s,.162-.017*k,.064,.069,17+k%3)
 
 
 def calendula():
