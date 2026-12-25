@@ -19,7 +19,7 @@ def leaf(x,y,z,a,length,c):
 
 
 def cluster(x,y,z,r,c):
-    pot(x,y,z-r*.317,[(0,.413*r),(.263*r,r),(.705*r,.682*r),(.804*r,.271*r)],c,6)
+    pot(x,y,z-r*.317,[(0,.413*r),(.263*r,r),(.758*r,.443*r)],c,5)
 
 title="Cacao Orchard"
 category="vegetation"
@@ -28,13 +28,13 @@ categories={"nursery":"furniture","platform":"structure"}
 
 def cacao():
     pot(0,0,0,[(0,.218),(.264,.137),(1.86,.086)],17,7)
-    for i in range(4):
-        a=i*pi/2+.41
+    for i in range(3):
+        a=i*2*pi/3+.41
         x,y=.69*cos(a),.69*sin(a)
-        z=1.78+i*.177
-        rod((0,0,1.33),(x,y,z),.078,18,5)
+        z=1.78+i*.233
+        rod((0,0,1.33),(x,y,z),.078,18,4)
         cluster(x,y,z,.749,22+i%4)
-        pod(.147*cos(a),.147*sin(a),.504+i*.21,[27,29,28,29][i])
+        pod(.147*cos(a),.147*sin(a),.504+i*.21,[27,29,28][i])
     cluster(0,0,2.314,.758,24)
 
 
@@ -65,7 +65,7 @@ def shade():
     for i in range(5):
         a=i*2*pi/5
         x,y=1.04*cos(a),1.04*sin(a)
-        rod((0,0,1.78),(x,y,2.714),.097,17,5)
+        rod((0,0,1.78),(x,y,2.714),.097,17,4)
         cluster(x,y,2.714,.922,22+i%3)
     cluster(0,0,3.226,1.248,25)
 
@@ -76,7 +76,7 @@ def nursery():
         box(0,s*.337,.167,1.174,.064,.189,30)
     for j in range(6):
         x,y=(j%3-1)*.361,(j//3-.5)*.306
-        pot(x,y,.156,[(0,.087),(.221,.136)],18,5)
+        pot(x,y,.156,[(0,.087),(.221,.136)],18,4)
         h=.494+j*.028
         rod((x,y,.361),(x,y,h),.016,22)
         for i in (-1,1):
