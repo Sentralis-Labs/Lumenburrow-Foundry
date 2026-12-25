@@ -53,7 +53,8 @@ jobs:
               assert len(islands(p))==1,(fn.__name__,islands(p))
               assert all(abs(v*16-round(v*16))<1e-6 for a in p for q in a.points for v in q)
           print("Verified guardian contacts and 62.5 mm grid")
-          PY      - name: Inspect attachments and export public review candidates
+          PY
+      - name: Inspect attachments and export public review candidates
         run: |
           PYTHONPATH="$RUNNER_TEMP/imaging" python3 - <<'PY'
           import base64
