@@ -15,11 +15,11 @@ def gem(points,c):
 
 
 def lead(a,b,c=16):
-    rod((a[0],-.063,a[1]),(b[0],-.063,b[1]),.018,c,6)
+    rod((a[0],-.052,a[1]),(b[0],-.052,b[1]),.018,c,6)
 
 
 def roundel(x,z,r,c):
-    rod((x,-.043,z),(x,-.085,z),r,c,12)
+    rod((x,-.038,z),(x,-.085,z),r,c,12)
 
 
 def frame():
