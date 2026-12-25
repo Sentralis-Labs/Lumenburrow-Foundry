@@ -66,6 +66,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Aquatic Inventory Icons](showcase/saltmarsh-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/saltmarsh) · [Godot render](previews/saltmarsh/saltmarsh-v0.1.0-showcase.png) · [Setup](docs/SALTMARSH.md)
 
+[Aqueduct Service Sprites](showcase/sunspill-v0.1.0-contact-sheet.png) · [Sprites](portable/sunspill) · [Godot render](previews/sunspill/sunspill-v0.1.0-showcase.png) · [Setup](docs/SUNSPILL.md)
+
 [Arcade Machines and Game Tables](showcase/pulsehall-v0.1.0-contact-sheet.png) · [Models](portable/pulsehall) · [Demo](previews/pulsehall/pulsehall-v0.1.0-preview.png) · [Guide](docs/PULSEHALL.md)
 
 [Arcade Prize Counter](showcase/tokenloop-v0.1.0-contact-sheet.png) · [Models](portable/tokenloop) · [Demo](previews/tokenloop/tokenloop-v0.1.0-preview.png) · [Guide](docs/TOKENLOOP.md)
@@ -1531,6 +1533,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Voxel Ore Tram](showcase/oretram-v0.1.0-contact-sheet.png) · [Models](portable/oretram) · [Demo](previews/oretram/oretram-v0.1.0-preview.png) · [Guide](docs/ORETRAM.md)
 
 [Voxel Quarry Terraces](showcase/cutbank-v0.1.0-contact-sheet.png) · [Models](portable/cutbank) · [Demo](previews/cutbank/cutbank-v0.1.0-preview.png) · [Guide](docs/CUTBANK.md)
+
+[Voxel Sandstone Aqueduct](showcase/highwater-v0.1.0-contact-sheet.png) · [Models](portable/highwater) · [Demo](previews/highwater/highwater-v0.1.0-preview.png) · [Guide](docs/HIGHWATER.md)
+
+[Voxel Waterworks Equipment](showcase/siltworks-v0.1.0-contact-sheet.png) · [Models](portable/siltworks) · [Demo](previews/siltworks/siltworks-v0.1.0-preview.png) · [Guide](docs/SILTWORKS.md)
 
 ## W
 

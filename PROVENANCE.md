@@ -322,3 +322,6 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Hazel Coppice and Understory | source/hazelwood.py, source/mesh.py | Original AI-assisted managed hazel woodland, arch, fern and bank. No external art. |
 | Woven Hurdle Fences | source/wattle.py, source/mesh.py | Original AI-assisted woven fences, corner, stile, wicket and brake. No external art. |
 | Coppice Craft Sprites | source/hurdles.py | Original AI-assisted coppice pixel art. The sway loop extends the sapling and the atlas combines individual sprites. |
+| Voxel Sandstone Aqueduct | source/highwater.py, source/mesh.py | Original AI-assisted voxel distribution channels, sandstone arcade and piers. No external art. |
+| Voxel Waterworks Equipment | source/siltworks.py, source/mesh.py | Original AI-assisted voxel settling tank, spout, reservoir and maintenance equipment. No external art. |
+| Aqueduct Service Sprites | source/sunspill.py | Original AI-assisted aqueduct pixel art. The spill loop extends the spout and the atlas combines individual sprites. |

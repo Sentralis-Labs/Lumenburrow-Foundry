@@ -244,6 +244,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Aqueduct Service Sprites](../../showcase/sunspill-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sunspill) | [Guide](../../docs/SUNSPILL.md) |
 | [Autumn Street Sprites](../../showcase/autumngate-v0.1.0-contact-sheet.png) | [Sprites](../../portable/autumngate) | [Guide](../../docs/AUTUMNGATE.md) |
 | [Car Wash Sprites](../../showcase/washwheel-v0.1.0-contact-sheet.png) | [Sprites](../../portable/washwheel) | [Guide](../../docs/WASHWHEEL.md) |
 | [Civic Office Icons](../../showcase/civicdesk-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/civicdesk) | [Guide](../../docs/CIVICDESK.md) |

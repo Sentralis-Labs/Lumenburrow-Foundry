@@ -1,0 +1,614 @@
+{
+  "highwater.arcade": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.875
+      ],
+      [
+        1.5,
+        3.0,
+        0.875
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.25,
+          1.25,
+          0
+        ],
+        "size": [
+          0.5,
+          2.5,
+          1.5
+        ]
+      },
+      {
+        "center": [
+          1.25,
+          1.25,
+          0
+        ],
+        "size": [
+          0.5,
+          2.5,
+          1.5
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.6875,
+          0
+        ],
+        "size": [
+          3,
+          0.625,
+          1.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stepped arcade from Voxel Sandstone Aqueduct",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      1.75
+    ],
+    "file": "portable/highwater/arcade.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stepped arcade",
+    "pivot": "ground",
+    "preview": "previews/highwater/arcade.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "928750bf40b1a8041532e003312798eda82bf01ba1262cc4e6bed139030fd485",
+    "sockets_m": {},
+    "source": "source/highwater.py#arcade",
+    "style": "stylized-low-poly",
+    "subcategory": "arcade",
+    "tags": [
+      "stone",
+      "span"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "desert",
+      "water"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "highwater.elbow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.75
+      ],
+      [
+        0.75,
+        0.75,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.375,
+          0.375,
+          0
+        ],
+        "size": [
+          2.25,
+          0.75,
+          1.5
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.375,
+          1.125
+        ],
+        "size": [
+          1.5,
+          0.75,
+          0.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Corner channel from Voxel Sandstone Aqueduct",
+    "dimensions_m": [
+      2.25,
+      0.75,
+      2.25
+    ],
+    "file": "portable/highwater/elbow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Corner channel",
+    "pivot": "ground",
+    "preview": "previews/highwater/elbow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "92cbcd6d5b424318a0c4d7e7bcf643169672029a399adb49e784938a8757259f",
+    "sockets_m": {},
+    "source": "source/highwater.py#elbow",
+    "style": "stylized-low-poly",
+    "subcategory": "elbow",
+    "tags": [
+      "quarter",
+      "bend"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "desert",
+      "water"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "highwater.fork": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.75
+      ],
+      [
+        1.5,
+        0.75,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.375,
+          0
+        ],
+        "size": [
+          3,
+          0.75,
+          1.5
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.375,
+          1.125
+        ],
+        "size": [
+          1.5,
+          0.75,
+          0.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Branch channel from Voxel Sandstone Aqueduct",
+    "dimensions_m": [
+      3.0,
+      0.75,
+      2.25
+    ],
+    "file": "portable/highwater/fork.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Branch channel",
+    "pivot": "ground",
+    "preview": "previews/highwater/fork.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c9c75da47ecc970ae21bd0df537fec82cc55df18f60bb64e18365294a0287168",
+    "sockets_m": {},
+    "source": "source/highwater.py#fork",
+    "style": "stylized-low-poly",
+    "subcategory": "fork",
+    "tags": [
+      "tee",
+      "junction"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "desert",
+      "water"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "highwater.pier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.75
+      ],
+      [
+        0.75,
+        3.0,
+        0.75
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          1,
+          3,
+          1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tile pier from Voxel Sandstone Aqueduct",
+    "dimensions_m": [
+      1.5,
+      3.0,
+      1.5
+    ],
+    "file": "portable/highwater/pier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tile pier",
+    "pivot": "ground",
+    "preview": "previews/highwater/pier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0b51623144b59a66cb111cd6fc5a8bb926d2924d68b0d9f1e13d09a6e299614f",
+    "sockets_m": {},
+    "source": "source/highwater.py#pier",
+    "style": "stylized-low-poly",
+    "subcategory": "pier",
+    "tags": [
+      "blue",
+      "inset"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "desert",
+      "water"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "highwater.stair": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -1.5
+      ],
+      [
+        0.75,
+        3.5,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.125,
+          -1.375
+        ],
+        "size": [
+          1.5,
+          0.25,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.25,
+          -1.125
+        ],
+        "size": [
+          1.5,
+          0.5,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.375,
+          -0.875
+        ],
+        "size": [
+          1.5,
+          0.75,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.5,
+          -0.625
+        ],
+        "size": [
+          1.5,
+          1.0,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.625,
+          -0.375
+        ],
+        "size": [
+          1.5,
+          1.25,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.75,
+          -0.125
+        ],
+        "size": [
+          1.5,
+          1.5,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.875,
+          0.125
+        ],
+        "size": [
+          1.5,
+          1.75,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.0,
+          0.375
+        ],
+        "size": [
+          1.5,
+          2.0,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.125,
+          0.625
+        ],
+        "size": [
+          1.5,
+          2.25,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.25,
+          0.875
+        ],
+        "size": [
+          1.5,
+          2.5,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.375,
+          1.125
+        ],
+        "size": [
+          1.5,
+          2.75,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.5,
+          1.375
+        ],
+        "size": [
+          1.5,
+          3.0,
+          0.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Service stairs from Voxel Sandstone Aqueduct",
+    "dimensions_m": [
+      1.5,
+      3.5,
+      3.0
+    ],
+    "file": "portable/highwater/stair.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Service stairs",
+    "pivot": "ground",
+    "preview": "previews/highwater/stair.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "93dc9e933641ea7f5834ecd7ae57e2f240c89c978faf722da5c21f6fab5496ef",
+    "sockets_m": {},
+    "source": "source/highwater.py#stair",
+    "style": "stylized-low-poly",
+    "subcategory": "stair",
+    "tags": [
+      "twelve",
+      "rises"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "desert",
+      "water"
+    ],
+    "triangles": 648,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "highwater.trough": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.875
+      ],
+      [
+        1.5,
+        0.75,
+        0.875
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.375,
+          0
+        ],
+        "size": [
+          3,
+          0.75,
+          1.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Straight channel from Voxel Sandstone Aqueduct",
+    "dimensions_m": [
+      3.0,
+      0.75,
+      1.75
+    ],
+    "file": "portable/highwater/trough.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Straight channel",
+    "pivot": "ground",
+    "preview": "previews/highwater/trough.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "051f453c6c7eb281dc3477617092642bbc0e70a46022217aee40720a7768e9bf",
+    "sockets_m": {},
+    "source": "source/highwater.py#trough",
+    "style": "stylized-low-poly",
+    "subcategory": "trough",
+    "tags": [
+      "open",
+      "trough"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "desert",
+      "water"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

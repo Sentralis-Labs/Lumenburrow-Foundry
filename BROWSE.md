@@ -17,7 +17,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [35](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [23](#music-and-festivals-3d) | [4](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [40](#plants-and-gardens-3d) | [9](#plants-and-gardens-2d) |
-| [Public services and utilities](#public-services-and-utilities) | [40](#public-services-and-utilities-3d) | [6](#public-services-and-utilities-2d) |
+| [Public services and utilities](#public-services-and-utilities) | [42](#public-services-and-utilities-3d) | [7](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [36](#roads-and-transportation-3d) | [7](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [34](#shops-and-hospitality-3d) | [7](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [25](#sports-and-recreation-3d) | [7](#sports-and-recreation-2d) |
@@ -854,6 +854,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Vehicle Detailing Station](showcase/vacrow-v0.1.0-contact-sheet.png) | [Models](portable/vacrow) | [Guide](docs/VACROW.md) |
 | [Village Guard Room and Cell](showcase/keywatch-v0.1.0-contact-sheet.png) | [Models](portable/keywatch) | [Guide](docs/KEYWATCH.md) |
 | [Village Washhouse](showcase/ashlaunder-v0.1.0-contact-sheet.png) | [Models](portable/ashlaunder) | [Guide](docs/ASHLAUNDER.md) |
+| [Voxel Sandstone Aqueduct](showcase/highwater-v0.1.0-contact-sheet.png) | [Models](portable/highwater) | [Guide](docs/HIGHWATER.md) |
+| [Voxel Waterworks Equipment](showcase/siltworks-v0.1.0-contact-sheet.png) | [Models](portable/siltworks) | [Guide](docs/SILTWORKS.md) |
 | [Wetland Survey Equipment](showcase/rillmark-v0.1.0-contact-sheet.png) | [Models](portable/rillmark) | [Guide](docs/RILLMARK.md) |
 | [Wind Pump and Cistern](showcase/kitespur-v0.1.0-contact-sheet.png) | [Models](portable/kitespur) | [Guide](docs/KITESPUR.md) |
 | [Woodland Mail Room](showcase/nutletter-v0.1.0-contact-sheet.png) | [Models](portable/nutletter) | [Guide](docs/NUTLETTER.md) |
@@ -866,6 +868,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Aqueduct Service Sprites](showcase/sunspill-v0.1.0-contact-sheet.png) | [Sprites](portable/sunspill) | [Guide](docs/SUNSPILL.md) |
 | [Autumn Street Sprites](showcase/autumngate-v0.1.0-contact-sheet.png) | [Sprites](portable/autumngate) | [Guide](docs/AUTUMNGATE.md) |
 | [Car Wash Sprites](showcase/washwheel-v0.1.0-contact-sheet.png) | [Sprites](portable/washwheel) | [Guide](docs/WASHWHEEL.md) |
 | [Civic Office Icons](showcase/civicdesk-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/civicdesk) | [Guide](docs/CIVICDESK.md) |

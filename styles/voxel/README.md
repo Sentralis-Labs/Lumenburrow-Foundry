@@ -26,6 +26,13 @@ Block shapes and stepped silhouettes built on a grid. The forge uses 6.25 cm cel
 | [Voxel Crypt Reliquary](../../showcase/burial-v0.1.0-contact-sheet.png) | [Models](../../portable/burial) | [Guide](../../docs/BURIAL.md) |
 | [Voxel Crypt Turntable](../../showcase/crossrotor-v0.1.0-contact-sheet.png) | [Models](../../portable/crossrotor) | [Guide](../../docs/CROSSROTOR.md) |
 
+## Public services and utilities
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Voxel Sandstone Aqueduct](../../showcase/highwater-v0.1.0-contact-sheet.png) | [Models](../../portable/highwater) | [Guide](../../docs/HIGHWATER.md) |
+| [Voxel Waterworks Equipment](../../showcase/siltworks-v0.1.0-contact-sheet.png) | [Models](../../portable/siltworks) | [Guide](../../docs/SILTWORKS.md) |
+
 ## Roads and transportation
 
 | Preview | Files | Reference |
