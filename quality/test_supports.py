@@ -11,6 +11,14 @@ from source import mesh
 class Fittings(TestCase):
     def test_named_contacts(self):
         cases = {
+            "ashlaunder": {"hearth": (11,[(0,i) for i in range(7,11)])},
+            "bellowsrest": {"shutter": (29,[(i,j) for base in (0,14)
+                                           for i in (base+6,base+10)
+                                           for j in range(base+2,base+6)] + [(2,28),(16,28)])},
+            "bellreach": {"bay": (21,[(4,9),(14,19),(9,20),(19,20)])},
+            "blindwater": {"trap": (75,[(48,72),(51,72),(72,73),(73,74)])},
+            "boltloft": {"battens": (44,[(2+2*i,20+6*i) for i in range(4)]
+                                     + [(12+2*i,21+6*i) for i in range(4)])},
             "limebar": {"chair": (20,[(i,j) for i in (6,13) for j in range(14,18)])},
             "tallowquay": {"chest": (12,[(1,11),(8,11),(9,11),(10,11)])},
             "bellrun": {"engine": (57,[(3,56)]),

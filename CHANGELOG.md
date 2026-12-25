@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Supported the hearth logs, shutter fittings, ferry canopy, trap float and sail battens in five existing models.
+
 - Added Runlet drainage modules, Sedgeway rain garden and Rainpocket park sprites.
 - Added Moorcut peat banks, Turfhold yard and Moorwick harvest sprites.
 
