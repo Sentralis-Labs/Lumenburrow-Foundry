@@ -37,7 +37,8 @@ for index, name in enumerate(["rake","tree","seedling","blossom","pods","split",
             for j in range(3):
                 rect(6+i*4+((j+f//3)%2),15+j*3,3,2,earth if (i+j)%2 else ochre)
         x=[8,10,14,19,23,21,16,11][f]
-        line([(x,19),(16,4)],cream,3)
+        line([(x,19),(16,4)],earth,5)
+        line([(x,19),(16,4)],sun,2)
         rect(x-4,17,9,3,sun)
         for j in (-3,0,3): rect(x+j,20,2,3,cream)
     if name=="rake":
@@ -66,7 +67,7 @@ for index, name in enumerate(["rake","tree","seedling","blossom","pods","split",
         pod(16,12,fire)
     elif name=="split":
         oval(5,4,15,24,fire)
-        oval(7,6,11,20,cream)
+        oval(7,6,11,20,earth)
         for y in (9,14,19):
             for x in (9,13): oval(x,y,4,5,ochre)
         oval(19,17,8,10,earth)
@@ -75,7 +76,7 @@ for index, name in enumerate(["rake","tree","seedling","blossom","pods","split",
         line([(22,12),(25,7),(21,4),(14,6),(12,11)],mint,3)
         line([(13,18),(16,21)],sun)
     elif name=="hamper":
-        draw.arc((8,4,23,24),180,360,cream,3)
+        draw.arc((8,4,23,24),180,360,teal,3)
         oval(5,10,11,15,red)
         oval(15,10,10,14,sun)
         rect(5,16,22,11,wood)
@@ -90,7 +91,7 @@ for index, name in enumerate(["rake","tree","seedling","blossom","pods","split",
     elif name=="beans":
         for x,y in [(6,15),(11,5),(18,16)]:
             oval(x,y,9,12,earth)
-            oval(x+1,y+1,6,9,wood)
+            oval(x+1,y+1,6,9,ochre)
             line([(x+3,y+2),(x+6,y+6),(x+4,y+9)],ink,1)
     elif name=="awning":
         for x in (6,24): rect(x,10,3,18,earth)
@@ -108,7 +109,7 @@ for index, name in enumerate(["rake","tree","seedling","blossom","pods","split",
     elif name=="sack":
         oval(6,9,20,19,ochre)
         oval(9,12,13,13,sun)
-        rect(10,5,12,6,cream)
+        rect(10,5,12,6,wood)
         rect(9,9,14,3,teal)
         oval(13,15,6,8,earth)
     elif name=="ledger":
@@ -119,9 +120,10 @@ for index, name in enumerate(["rake","tree","seedling","blossom","pods","split",
             rect(19,y,3,2,teal)
         rect(6,4,3,23,teal)
     elif name=="pallet":
-        rect(4,23,24,4,wood)
+        rect(4,23,24,4,earth)
         for x,y in [(5,15),(16,15),(10,7)]:
-            oval(x,y,11,9,sun)
+            oval(x,y,11,9,wood)
+            oval(x+1,y+1,9,7,sun)
             rect(x+4,y+1,2,7,earth)
     else:
         rect(14,6,4,21,ink)
