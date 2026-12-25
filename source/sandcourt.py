@@ -32,7 +32,7 @@ def entry():
         for j in range(8):
             def point(i):
                 t=i/8
-                return (.93*(1-t*t),1.9+.942*t)
+                return (.93*(1-t*t),2.041+.801*t)
             l,h=point(j)
             r,k=point(j+1)
             a,b=sorted([(l*s,h),(r*s,k)])
@@ -109,9 +109,9 @@ items={
     entry:("Pointed gateway","stone voussoirs",None,(0,-3.27,0,0)),
     shade:("Striped arcade","shaded bay",None,[(x,-3.27,0,0) for x in (-3,3)]),
     lattice:("Carved lattice","diamond window",(3,3,.421),[(x,3.27,0,180) for x in (-3,0,3)]),
-    parapet:("Crenellated wall","stepped parapet",(3,.727,.412),[(x,y,3,0 if y<0 else 180) for x in (-3,0,3) for y in (-3.27,3.27)]),
+    parapet:("Crenellated wall","stepped parapet",(3,.79,.478),[(x,y,3,0 if y<0 else 180) for x in (-3,0,3) for y in (-3.27,3.27)]),
     plinth:("Tiled plinth","sandstone pavers",(3,.25,3),[(x,y,0,0) for x in (-3,0,3) for y in (-1.5,1.5)]),
-    corner:("Corner buttress","blue lozenges",(.883,3,.883),[(x,y,0,0 if y<0 else 180) for x in (-4.935,4.935) for y in (-3.27,3.27)]),
+    corner:("Corner buttress","blue lozenges",(1.017,3,1.017),[(x,y,0,0 if y<0 else 180) for x in (-4.935,4.935) for y in (-3.27,3.27)]),
 }
 proxies={"entry":[proxy(s*1.215,1.5,0,.57,3,.522) for s in (-1,1)]+[proxy(0,2.646,0,1.86,.708,.522)],
          "shade":[proxy(s*1.326,1.5,0,.348,3,.402) for s in (-1,1)]+[proxy(0,2.753,.411,3,.482,1.173)]}
