@@ -1,0 +1,77 @@
+name: Orchard Couriers
+on:
+  workflow_dispatch:
+  pull_request:
+    paths: ['.github/workflows/pilot-bindings.yml', 'source/couriers.py', 'source/mesh.py', 'tools/courier_pilot.py', 'tools/render_couriers.py', 'tools/pack_courier_pilot.py', 'tools/rights.py', 'tools/render.py', 'tools/review_png.py', 'tools/showcase.py', 'engines/couriers/**', 'engines/godot/project.godot', 'showcase/couriers-v0.1.0-contact-sheet.png']
+permissions:
+  contents: read
+jobs:
+  collection:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 16
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Export and test original models in Godot 4.8 stable
+        run: |
+          python3 -m tools.courier_pilot
+          cp engines/godot/project.godot engines/couriers/pose.gd build/couriers/
+          engine=Godot_v4.8-stable_linux.x86_64
+          curl -fsSL --retry 3 "https://github.com/godotengine/godot/releases/download/4.8-stable/$engine.zip" -o "$RUNNER_TEMP/engine.zip"
+          echo "3b56f9fe8f0ea24c9af9ed820d6f7897664aef4aa0fba5fa8cfc2ed6022782bba1a7a1ca69b940e680b0e942b3e154c651db1609c9eb9c96f31f2fad8352193b  $RUNNER_TEMP/engine.zip" | sha512sum -c -
+          unzip -q "$RUNNER_TEMP/engine.zip" -d "$RUNNER_TEMP"
+          "$RUNNER_TEMP/$engine" --headless --version | grep -Fx '4.8.stable.official.6b1d9928d'
+          set -o pipefail
+          timeout 60 "$RUNNER_TEMP/$engine" --headless --path build/couriers --script pose.gd 2>&1 | tee build/engine.log
+          test "$(grep -c 'grip and boot height' build/engine.log)" = 2
+          if grep -q ERROR: build/engine.log; then exit 1; fi
+      - name: Render the courier walk cycle in Blender 5.3.0
+        run: |
+          archive=blender-5.3.0-linux-x64
+          for server in https://download.blender.org/release https://mirrors.dotsrc.org/blender/release; do
+            if curl -fsSL --retry 1 --connect-timeout 15 --max-time 115 --retry-max-time 110 "$server/Blender5.3/$archive.tar.xz" -o "$RUNNER_TEMP/blender.tar.xz" &&
+               echo "dacb8264197a3f7fda6001285a5a506fc97ee943881261c2c3bd63c882f22e05  $RUNNER_TEMP/blender.tar.xz" | sha256sum -c -; then
+              tar xJf "$RUNNER_TEMP/blender.tar.xz" -C "$RUNNER_TEMP"
+              break
+            fi
+          done
+          "$RUNNER_TEMP/$archive/blender" -b --factory-startup --python-exit-code 1 -P tools/render_couriers.py
+          python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
+          export PYTHONPATH="$RUNNER_TEMP/imaging"
+          python3 - <<'PY'
+          from pathlib import Path
+          from PIL import Image, ImageDraw, ImageFont
+          root=Path('build/couriers')
+          sheet=Image.new('RGB',(1536,800),'#152d30')
+          draw=ImageDraw.Draw(sheet)
+          font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',27)
+          draw.text((22,19),'Orchard Couriers    /    Loaded stride      •      16 joints      •      CC0 1.0',font=font,fill='#fff1ce')
+          seen=set()
+          for i in range(8):
+              im=Image.open(root/f'phase{i}.png').convert('RGB')
+              seen.add(im.tobytes())
+              x,y=i%4*384,68+i//4*364
+              sheet.paste(im.resize((380,333),Image.Resampling.LANCZOS),(x,y))
+              draw.text((x+16,y+336),f'{i+1:02}     {i*125} ms',fill='#f5cc71',font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',18))
+          assert len(seen)==8
+          path=root/'couriers-v0.1.0-contact-sheet.png'
+          sheet.quantize(colors=240,dither=Image.Dither.NONE).save(path,optimize=True)
+          from tools.review_png import compact
+          path.write_bytes(compact(path.read_bytes()))
+          PY
+      - name: Check and package the two animated models
+        run: |
+          export PYTHONPATH="$RUNNER_TEMP/imaging"
+          python3 -m tools.pack_courier_pilot
+          python3 -c 'from tools.review_png import check; check("build/couriers/couriers-v0.1.0-contact-sheet.png")'
+          (cd build/couriers && sha256sum -c *.sha256)
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: couriers-pilot-v0.1.0-${{ github.run_id }}
+          path: |
+            build/couriers/*.zip
+            build/couriers/*.sha256
+            build/couriers/*.png
+          retention-days: 3
+          if-no-files-found: error
