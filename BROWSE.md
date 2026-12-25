@@ -12,7 +12,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Caves and mining](#caves-and-mining) | [30](#caves-and-mining-3d) | [6](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [60](#crafts-and-workshops-3d) | [13](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [52](#fantasy-and-magic-3d) | [21](#fantasy-and-magic-2d) |
-| [Farms and food production](#farms-and-food-production) | [71](#farms-and-food-production-3d) | [19](#farms-and-food-production-2d) |
+| [Farms and food production](#farms-and-food-production) | [73](#farms-and-food-production-3d) | [20](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [34](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [35](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [23](#music-and-festivals-3d) | [4](#music-and-festivals-2d) |
@@ -485,6 +485,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Apple Orchard and Cider Equipment](showcase/summergold-v0.1.0-contact-sheet.png) | [Models](portable/summergold) | [Guide](docs/SUMMERGOLD.md) |
 | [Bakehouse Hearth and Tools](showcase/crustmere-v0.1.0-contact-sheet.png) | [Models](portable/crustmere) | [Guide](docs/CRUSTMERE.md) |
 | [Bread Oven and Workstations](showcase/maltfield-v0.1.0-contact-sheet.png) | [Models](portable/maltfield) | [Guide](docs/MALTFIELD.md) |
+| [Cacao Fermentation and Drying Yard](showcase/beanrise-v0.1.0-contact-sheet.png) | [Models](portable/beanrise) | [Guide](docs/BEANRISE.md) |
+| [Cacao Orchard](showcase/podgrove-v0.1.0-contact-sheet.png) | [Models](portable/podgrove) | [Guide](docs/PODGROVE.md) |
 | [Calf Nursery](showcase/cloverpail-v0.1.0-contact-sheet.png) | [Models](portable/cloverpail) | [Guide](docs/CLOVERPAIL.md) |
 | [Cheese Press and Dairy Tools](showcase/curdwell-v0.1.0-contact-sheet.png) | [Models](portable/curdwell) | [Guide](docs/CURDWELL.md) |
 | [Chestnut Drying House and Stall](showcase/nuthearth-v0.1.0-contact-sheet.png) | [Models](portable/nuthearth) | [Guide](docs/NUTHEARTH.md) |
@@ -561,6 +563,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Cacao Harvest Sprites](showcase/podrake-v0.1.0-contact-sheet.png) | [Sprites](portable/podrake) | [Guide](docs/PODRAKE.md) |
 | [Chestnut Harvest Sprites](showcase/burrgold-v0.1.0-contact-sheet.png) | [Sprites](portable/burrgold) | [Guide](docs/BURRGOLD.md) |
 | [Cranberry Harvest Sprites](showcase/blushbog-v0.1.0-contact-sheet.png) | [Sprites](portable/blushbog) | [Guide](docs/BLUSHBOG.md) |
 | [Crop Growth Animations](showcase/hoprise-v0.1.0-contact-sheet.png) | [Sprites](portable/hoprise) | [Guide](docs/HOPRISE.md) |

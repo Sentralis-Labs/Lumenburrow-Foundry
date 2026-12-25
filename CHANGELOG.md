@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a cacao orchard, fermentation and drying yard, plus pixel art with a sweeping rake.
+
 - Added a street basketball court, sideline equipment and pickup game sprites with a bouncing ball.
 
 - Added a caravanserai courtyard, matching furnishings and channel tiles.

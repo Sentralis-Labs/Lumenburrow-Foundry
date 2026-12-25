@@ -172,6 +172,12 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 ## C
 
+[Cacao Fermentation and Drying Yard](showcase/beanrise-v0.1.0-contact-sheet.png) · [Models](portable/beanrise) · [Demo](previews/beanrise/beanrise-v0.1.0-preview.png) · [Guide](docs/BEANRISE.md)
+
+[Cacao Harvest Sprites](showcase/podrake-v0.1.0-contact-sheet.png) · [Sprites](portable/podrake) · [Godot render](previews/podrake/podrake-v0.1.0-showcase.png) · [Setup](docs/PODRAKE.md)
+
+[Cacao Orchard](showcase/podgrove-v0.1.0-contact-sheet.png) · [Models](portable/podgrove) · [Demo](previews/podgrove/podgrove-v0.1.0-preview.png) · [Guide](docs/PODGROVE.md)
+
 [Calcite Cave Habitats](showcase/pearlfen-v0.1.0-contact-sheet.png) · [Models](portable/pearlfen) · [Demo](previews/pearlfen/pearlfen-v0.1.0-preview.png) · [Guide](docs/PEARLFEN.md)
 
 [Calf Nursery](showcase/cloverpail-v0.1.0-contact-sheet.png) · [Models](portable/cloverpail) · [Demo](previews/cloverpail/cloverpail-v0.1.0-preview.png) · [Guide](docs/CLOVERPAIL.md)
