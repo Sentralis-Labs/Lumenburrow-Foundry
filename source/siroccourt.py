@@ -79,8 +79,8 @@ def arch():
         for i in range(6):
             a=i*pi/12
             b=a+pi/12
-            loft([[(s*.969*cos(t),y,h) for t,h in [(a,1.948+.823*sin(a)),(b,1.948+.823*sin(b)),(b,3),(a,3)]] for y in [-.25,.25]],19)
-            loft([[(s*r*cos(t),y,1.948+.856*r*sin(t)) for t,r in [(a,.958),(b,.958),(b,1.129),(a,1.129)]] for y in [-.296,.296]],20 if i%2 else 18)
+            loft([[(s*.969*cos(t),y,h) for t,h in [(a,1.948+.823*sin(a)),(b,1.948+.823*sin(b)),(b,3),(a,3)]] for y in [-.25,.25]][::s],19)
+            loft([[(s*r*cos(t),y,1.948+.856*r*sin(t)) for t,r in [(a,.958),(b,.958),(b,1.129),(a,1.129)]] for y in [-.296,.296]][::s],20 if i%2 else 18)
 
 
 def stairs():

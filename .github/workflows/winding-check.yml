@@ -1,0 +1,52 @@
+name: Inspect grounded groups and face orientation
+on:
+  push:
+    branches: ['codex/winding-check']
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Distinguish curvature from winding
+        run: |
+          python3 - <<'PY'
+          from quality import trace_library as t
+          from collections import Counter
+          import math
+          original=t.result
+          def inspect(parts):
+              entry=original(parts)
+              findings=[]
+              for i,p in enumerate(parts):
+                  if not p.defects: continue
+                  edges=Counter()
+                  volume=[]
+                  for face in p.faces:
+                      vs=list(map(tuple,face))
+                      edges.update(zip(vs,vs[1:]+vs[:1]))
+                      a=vs[0]
+                      for b,c in zip(vs[1:],vs[2:]):
+                          volume.append(sum(x*y for x,y in zip(a,t.mesh.cross(b,c))))
+                  if any(n!=1 or edges[b,a]!=1 for (a,b),n in edges.items()):
+                      findings.append((i,"edges"))
+                  elif math.fsum(volume)<=0:
+                      findings.append((i,"volume"))
+              return dict(entry,winding=findings)
+          from importlib import import_module
+          failures=[]
+          for n in ["amberveil","batchbay","beamcroft","bladeclub","cloudmedusa","cragkid","dayward","freshwalk","keywatch","ochrepool","reednest","roseling","rushcabin","sealbench","siroccourt","spokehill","sproutmalt","stringbright","toybriar","veinfall","walnutrise"]:
+              palette=t.mesh.palette[:]
+              mod=import_module("source."+n)
+              for fn in mod.items:
+                  t.mesh.faces.clear()
+                  r=inspect(t.capture(fn))
+                  if r["winding"]: failures.append((n,fn.__name__,r["winding"][:3]))
+              t.mesh.palette[:]=palette
+          print("WINDING",failures)
+          assert not failures
+          PY
