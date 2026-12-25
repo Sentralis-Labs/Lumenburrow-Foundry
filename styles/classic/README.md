@@ -520,14 +520,18 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Medieval Infirmary Hall](../../showcase/balmward-v0.1.0-contact-sheet.png) | [Models](../../portable/balmward) | [Guide](../../docs/BALMWARD.md) |
 | [Modular Street Drainage](../../showcase/runlet-v0.1.0-contact-sheet.png) | [Models](../../portable/runlet) | [Guide](../../docs/RUNLET.md) |
 | [Mountain Rescue Hut](../../showcase/cragwatch-v0.1.0-contact-sheet.png) | [Models](../../portable/cragwatch) | [Guide](../../docs/CRAGWATCH.md) |
+| [Natural History Gallery](../../showcase/stratavault-v0.1.0-contact-sheet.png) | [Models](../../portable/stratavault) | [Guide](../../docs/STRATAVAULT.md) |
+| [Outside Broadcast Equipment](../../showcase/uplinkvan-v0.1.0-contact-sheet.png) | [Models](../../portable/uplinkvan) | [Guide](../../docs/UPLINKVAN.md) |
 | [Pigeon Post Equipment](../../showcase/quillrun-v0.1.0-contact-sheet.png) | [Models](../../portable/quillrun) | [Guide](../../docs/QUILLRUN.md) |
 | [Pigeon Tower and Nest Boxes](../../showcase/dovespire-v0.1.0-contact-sheet.png) | [Models](../../portable/dovespire) | [Guide](../../docs/DOVESPIRE.md) |
+| [Prehistoric Specimen Mounts](../../showcase/bonemount-v0.1.0-contact-sheet.png) | [Models](../../portable/bonemount) | [Guide](../../docs/BONEMOUNT.md) |
 | [Public Park Furniture](../../showcase/eastbank-v0.1.0-contact-sheet.png) | [Models](../../portable/eastbank) | [Guide](../../docs/EASTBANK.md) |
 | [Public Records Office](../../showcase/docketrow-v0.1.0-contact-sheet.png) | [Models](../../portable/docketrow) | [Guide](../../docs/DOCKETROW.md) |
 | [Roof Maintenance Equipment](../../showcase/liftline-v0.1.0-contact-sheet.png) | [Models](../../portable/liftline) | [Guide](../../docs/LIFTLINE.md) |
 | [Schoolhouse Furniture](../../showcase/chalkwick-v0.1.0-contact-sheet.png) | [Models](../../portable/chalkwick) | [Guide](../../docs/CHALKWICK.md) |
 | [Schoolroom Writing and Drafting Tools](../../showcase/waxmark-v0.1.0-contact-sheet.png) | [Models](../../portable/waxmark) | [Guide](../../docs/WAXMARK.md) |
 | [Snowbound Rescue Shelter](../../showcase/driftward-v0.1.0-contact-sheet.png) | [Models](../../portable/driftward) | [Guide](../../docs/DRIFTWARD.md) |
+| [Television Newsroom Set](../../showcase/onair-v0.1.0-contact-sheet.png) | [Models](../../portable/onair) | [Guide](../../docs/ONAIR.md) |
 | [Town Water and Drainage Systems](../../showcase/spoutlane-v0.1.0-contact-sheet.png) | [Models](../../portable/spoutlane) | [Guide](../../docs/SPOUTLANE.md) |
 | [Underground Flood Controls](../../showcase/drownwell-v0.1.0-contact-sheet.png) | [Models](../../portable/drownwell) | [Guide](../../docs/DROWNWELL.md) |
 | [Urban Rain Garden](../../showcase/rainsill-v0.1.0-contact-sheet.png) | [Models](../../portable/rainsill) | [Guide](../../docs/RAINSILL.md) |

@@ -1,0 +1,434 @@
+{
+  "onair.camera": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.44,
+        0,
+        -0.73345
+      ],
+      [
+        0.44,
+        1.8295,
+        0.699
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.866,
+          0
+        ],
+        "size": [
+          0.783,
+          1.732,
+          0.836
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pedestal camera from Television Newsroom Set",
+    "dimensions_m": [
+      0.88,
+      1.8295,
+      1.43245
+    ],
+    "file": "portable/onair/camera.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pedestal camera",
+    "pivot": "ground",
+    "preview": "previews/onair/camera.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3d930823da23162b232a2b6db5f61079103b0b8ca24a42f4363af4eeb64d8ca5",
+    "sockets_m": {},
+    "source": "source/onair.py#camera",
+    "style": "stylized-low-poly",
+    "subcategory": "camera",
+    "tags": [
+      "tally",
+      "lamp"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "news",
+      "broadcast",
+      "modern"
+    ],
+    "triangles": 236,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "onair.desk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.61999,
+        0,
+        -0.77814
+      ],
+      [
+        1.61999,
+        1.4085,
+        0.462
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5345,
+          0
+        ],
+        "size": [
+          3.057,
+          1.069,
+          1.136
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Anchor desk from Television Newsroom Set",
+    "dimensions_m": [
+      3.23998,
+      1.4085,
+      1.24014
+    ],
+    "file": "portable/onair/desk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Anchor desk",
+    "pivot": "ground",
+    "preview": "previews/onair/desk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bd08ca751f1785b295fb8deec90276414858e7026bc01edc4ae1bcd71ff28e36",
+    "sockets_m": {},
+    "source": "source/onair.py#desk",
+    "style": "stylized-low-poly",
+    "subcategory": "desk",
+    "tags": [
+      "dual",
+      "screens"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "news",
+      "broadcast",
+      "modern"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "onair.riser": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.457,
+        0.0,
+        -1.01
+      ],
+      [
+        1.457,
+        1.404,
+        1.02
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.661,
+          0
+        ],
+        "size": [
+          2.912,
+          1.322,
+          1.998
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Audience riser from Television Newsroom Set",
+    "dimensions_m": [
+      2.914,
+      1.404,
+      2.03
+    ],
+    "file": "portable/onair/riser.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Audience riser",
+    "pivot": "ground",
+    "preview": "previews/onair/riser.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c1d1a56ef589f63f0bc7a4a0c87e0d755fde945a2d2ee6d1dca5c396175d65ee",
+    "sockets_m": {},
+    "source": "source/onair.py#riser",
+    "style": "stylized-low-poly",
+    "subcategory": "riser",
+    "tags": [
+      "tier",
+      "seats"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "news",
+      "broadcast",
+      "modern"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "onair.sign": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.701,
+        0.0,
+        -0.313
+      ],
+      [
+        0.701,
+        2.4715,
+        0.313
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2255,
+          0
+        ],
+        "size": [
+          1.221,
+          2.451,
+          0.353
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Live indicator from Television Newsroom Set",
+    "dimensions_m": [
+      1.402,
+      2.4715,
+      0.626
+    ],
+    "file": "portable/onair/sign.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Live indicator",
+    "pivot": "ground",
+    "preview": "previews/onair/sign.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "081ffdbbc7b3e00bc044ee3875e5540435c14dd0a492891a187109c2890a782e",
+    "sockets_m": {},
+    "source": "source/onair.py#sign",
+    "style": "stylized-low-poly",
+    "subcategory": "sign",
+    "tags": [
+      "signal",
+      "bars"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "news",
+      "broadcast",
+      "modern"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "onair.softbox": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.512,
+        0,
+        -0.323
+      ],
+      [
+        0.512,
+        2.891,
+        0.559
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.376,
+          0
+        ],
+        "size": [
+          0.542,
+          2.752,
+          0.614
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Key light from Television Newsroom Set",
+    "dimensions_m": [
+      1.024,
+      2.891,
+      0.882
+    ],
+    "file": "portable/onair/softbox.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Key light",
+    "pivot": "ground",
+    "preview": "previews/onair/softbox.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c7e5397d0e6e0b87a386c5ddd106ddeb5830bd9cfe7bd9d537a0e9613daf89b1",
+    "sockets_m": {},
+    "source": "source/onair.py#softbox",
+    "style": "stylized-low-poly",
+    "subcategory": "softbox",
+    "tags": [
+      "fabric",
+      "diffuser"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "news",
+      "broadcast",
+      "modern"
+    ],
+    "triangles": 112,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "onair.weather": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.728,
+        0.0,
+        -0.473
+      ],
+      [
+        1.728,
+        2.717,
+        0.473
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3545,
+          0
+        ],
+        "size": [
+          3.411,
+          2.709,
+          0.487
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Forecast wall from Television Newsroom Set",
+    "dimensions_m": [
+      3.456,
+      2.717,
+      0.946
+    ],
+    "file": "portable/onair/weather.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Forecast wall",
+    "pivot": "ground",
+    "preview": "previews/onair/weather.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "262d7e6e865e687ca431f8d28bb91712c97bbb689113809a2cf3bf4142614733",
+    "sockets_m": {},
+    "source": "source/onair.py#weather",
+    "style": "stylized-low-poly",
+    "subcategory": "weather",
+    "tags": [
+      "map",
+      "panel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "news",
+      "broadcast",
+      "modern"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

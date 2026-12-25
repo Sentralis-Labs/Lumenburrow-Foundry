@@ -17,7 +17,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [35](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [23](#music-and-festivals-3d) | [4](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [41](#plants-and-gardens-3d) | [9](#plants-and-gardens-2d) |
-| [Public services and utilities](#public-services-and-utilities) | [44](#public-services-and-utilities-3d) | [8](#public-services-and-utilities-2d) |
+| [Public services and utilities](#public-services-and-utilities) | [48](#public-services-and-utilities-3d) | [10](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [40](#roads-and-transportation-3d) | [9](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [37](#shops-and-hospitality-3d) | [9](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [31](#sports-and-recreation-3d) | [10](#sports-and-recreation-2d) |
@@ -870,17 +870,21 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Medieval Infirmary Hall](showcase/balmward-v0.1.0-contact-sheet.png) | [Models](portable/balmward) | [Guide](docs/BALMWARD.md) |
 | [Modular Street Drainage](showcase/runlet-v0.1.0-contact-sheet.png) | [Models](portable/runlet) | [Guide](docs/RUNLET.md) |
 | [Mountain Rescue Hut](showcase/cragwatch-v0.1.0-contact-sheet.png) | [Models](portable/cragwatch) | [Guide](docs/CRAGWATCH.md) |
+| [Natural History Gallery](showcase/stratavault-v0.1.0-contact-sheet.png) | [Models](portable/stratavault) | [Guide](docs/STRATAVAULT.md) |
 | [Orchard Post Office](showcase/pearbell-v0.1.0-contact-sheet.png) | [Models](portable/pearbell) | [Guide](docs/PEARBELL.md) |
 | [Orchard Post Office Furniture](showcase/postroom-v0.1.0-contact-sheet.png) | [Models](portable/postroom) | [Guide](docs/POSTROOM.md) |
+| [Outside Broadcast Equipment](showcase/uplinkvan-v0.1.0-contact-sheet.png) | [Models](portable/uplinkvan) | [Guide](docs/UPLINKVAN.md) |
 | [Parcel Sorting Line](showcase/parcelmill-v0.1.0-contact-sheet.png) | [Models](portable/parcelmill) | [Guide](docs/PARCELMILL.md) |
 | [Pigeon Post Equipment](showcase/quillrun-v0.1.0-contact-sheet.png) | [Models](portable/quillrun) | [Guide](docs/QUILLRUN.md) |
 | [Pigeon Tower and Nest Boxes](showcase/dovespire-v0.1.0-contact-sheet.png) | [Models](portable/dovespire) | [Guide](docs/DOVESPIRE.md) |
+| [Prehistoric Specimen Mounts](showcase/bonemount-v0.1.0-contact-sheet.png) | [Models](portable/bonemount) | [Guide](docs/BONEMOUNT.md) |
 | [Public Park Furniture](showcase/eastbank-v0.1.0-contact-sheet.png) | [Models](portable/eastbank) | [Guide](docs/EASTBANK.md) |
 | [Public Records Office](showcase/docketrow-v0.1.0-contact-sheet.png) | [Models](portable/docketrow) | [Guide](docs/DOCKETROW.md) |
 | [Roof Maintenance Equipment](showcase/liftline-v0.1.0-contact-sheet.png) | [Models](portable/liftline) | [Guide](docs/LIFTLINE.md) |
 | [Schoolhouse Furniture](showcase/chalkwick-v0.1.0-contact-sheet.png) | [Models](portable/chalkwick) | [Guide](docs/CHALKWICK.md) |
 | [Schoolroom Writing and Drafting Tools](showcase/waxmark-v0.1.0-contact-sheet.png) | [Models](portable/waxmark) | [Guide](docs/WAXMARK.md) |
 | [Snowbound Rescue Shelter](showcase/driftward-v0.1.0-contact-sheet.png) | [Models](portable/driftward) | [Guide](docs/DRIFTWARD.md) |
+| [Television Newsroom Set](showcase/onair-v0.1.0-contact-sheet.png) | [Models](portable/onair) | [Guide](docs/ONAIR.md) |
 | [Town Water and Drainage Systems](showcase/spoutlane-v0.1.0-contact-sheet.png) | [Models](portable/spoutlane) | [Guide](docs/SPOUTLANE.md) |
 | [Underground Flood Controls](showcase/drownwell-v0.1.0-contact-sheet.png) | [Models](portable/drownwell) | [Guide](docs/DROWNWELL.md) |
 | [Urban Rain Garden](showcase/rainsill-v0.1.0-contact-sheet.png) | [Models](portable/rainsill) | [Guide](docs/RAINSILL.md) |
@@ -910,7 +914,9 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Civic Office Icons](showcase/civicdesk-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/civicdesk) | [Guide](docs/CIVICDESK.md) |
 | [Courtroom Staff and Furniture Sprites](showcase/writdesk-v0.1.0-contact-sheet.png) | [Sprites](portable/writdesk) | [Guide](docs/WRITDESK.md) |
 | [Infirmary Inventory Sprites](showcase/wardglow-v0.1.0-contact-sheet.png) | [Sprites](portable/wardglow) | [Guide](docs/WARDGLOW.md) |
+| [Natural History Museum Sprites](showcase/fossilview-v0.1.0-contact-sheet.png) | [Sprites](portable/fossilview) | [Guide](docs/FOSSILVIEW.md) |
 | [Sewer Animations](showcase/sluicedrop-v0.1.0-contact-sheet.png) | [Sprites](portable/sluicedrop) | [Guide](docs/SLUICEDROP.md) |
+| [Television News Sprites](showcase/newsline-v0.1.0-contact-sheet.png) | [Sprites](portable/newsline) | [Guide](docs/NEWSLINE.md) |
 | [Urban Recycling Sprites](showcase/sortables-v0.1.0-contact-sheet.png) | [Sprites](portable/sortables) | [Guide](docs/SORTABLES.md) |
 
 [Back to subjects](#browse-by-subject)

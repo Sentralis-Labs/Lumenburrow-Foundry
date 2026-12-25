@@ -1080,6 +1080,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Narrowboat Cabin and Kitchen](showcase/cutgalley-v0.1.0-contact-sheet.png) · [Models](portable/cutgalley) · [Demo](previews/cutgalley/cutgalley-v0.1.0-preview.png) · [Guide](docs/CUTGALLEY.md)
 
+[Natural History Gallery](showcase/stratavault-v0.1.0-contact-sheet.png) · [Models](portable/stratavault) · [Demo](previews/stratavault/stratavault-v0.1.0-preview.png) · [Guide](docs/STRATAVAULT.md)
+
+[Natural History Museum Sprites](showcase/fossilview-v0.1.0-contact-sheet.png) · [Sprites](portable/fossilview) · [Godot render](previews/fossilview/fossilview-v0.1.0-showcase.png) · [Setup](docs/FOSSILVIEW.md)
+
 [Nautical Equipment and Cargo Icons](showcase/tideglass-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/tideglass) · [Godot render](previews/tideglass/tideglass-v0.1.0-showcase.png) · [Setup](docs/TIDEGLASS.md)
 
 [Navigation Icons](showcase/wayfinding-v0.1.0-contact-sheet.png) · [Icons](portable/wayfinding) · [Atlas](portable/wayfinding/atlas.png) · [Frame metadata](catalog/wayfinding.json)
@@ -1150,6 +1154,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Outdoor Hearth Kitchen](showcase/kettleacre-v0.1.0-contact-sheet.png) · [Models](portable/kettleacre) · [Demo](previews/kettleacre/kettleacre-v0.1.0-preview.png) · [Guide](docs/KETTLEACRE.md)
 
+[Outside Broadcast Equipment](showcase/uplinkvan-v0.1.0-contact-sheet.png) · [Models](portable/uplinkvan) · [Demo](previews/uplinkvan/uplinkvan-v0.1.0-preview.png) · [Guide](docs/UPLINKVAN.md)
+
 [Overworld Map Icons](showcase/castleward-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/castleward) · [Godot render](previews/castleward/castleward-v0.1.0-showcase.png) · [Setup](docs/CASTLEWARD.md)
 
 [Oyster Farming Equipment](showcase/oysterline-v0.1.0-contact-sheet.png) · [Models](portable/oysterline) · [Demo](previews/oysterline/oysterline-v0.1.0-preview.png) · [Guide](docs/OYSTERLINE.md)
@@ -1209,6 +1215,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Potted Bonsai Trees](showcase/mosscradle-v0.1.0-contact-sheet.png) · [Models](portable/mosscradle) · [Demo](previews/mosscradle/mosscradle-v0.1.0-preview.png) · [Guide](docs/MOSSCRADLE.md)
 
 [Pottery Workshop](showcase/claywick-v0.1.0-contact-sheet.png) · [Models](portable/claywick) · [Demo](previews/claywick/claywick-v0.1.0-preview.png) · [Guide](docs/CLAYWICK.md)
+
+[Prehistoric Specimen Mounts](showcase/bonemount-v0.1.0-contact-sheet.png) · [Models](portable/bonemount) · [Demo](previews/bonemount/bonemount-v0.1.0-preview.png) · [Guide](docs/BONEMOUNT.md)
 
 [Prehistoric Winter Camp](showcase/ivorycamp-v0.1.0-contact-sheet.png) · [Models](portable/ivorycamp) · [Demo](previews/ivorycamp/ivorycamp-v0.1.0-preview.png) · [Guide](docs/IVORYCAMP.md)
 
@@ -1489,6 +1497,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Tea Plantation Terraces](showcase/leafstep-v0.1.0-contact-sheet.png) · [Models](portable/leafstep) · [Demo](previews/leafstep/leafstep-v0.1.0-preview.png) · [Guide](docs/LEAFSTEP.md)
 
 [Tea Processing Equipment](showcase/teaweald-v0.1.0-contact-sheet.png) · [Models](portable/teaweald) · [Demo](previews/teaweald/teaweald-v0.1.0-preview.png) · [Guide](docs/TEAWEALD.md)
+
+[Television News Sprites](showcase/newsline-v0.1.0-contact-sheet.png) · [Sprites](portable/newsline) · [Godot render](previews/newsline/newsline-v0.1.0-showcase.png) · [Setup](docs/NEWSLINE.md)
+
+[Television Newsroom Set](showcase/onair-v0.1.0-contact-sheet.png) · [Models](portable/onair) · [Demo](previews/onair/onair-v0.1.0-preview.png) · [Guide](docs/ONAIR.md)
 
 [Temperate Hedgerow Plants](showcase/wrenbrake-v0.1.0-contact-sheet.png) · [Models](portable/wrenbrake) · [Demo](previews/wrenbrake/wrenbrake-v0.1.0-preview.png) · [Guide](docs/WRENBRAKE.md)
 

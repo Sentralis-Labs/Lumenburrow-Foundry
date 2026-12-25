@@ -1,0 +1,458 @@
+{
+  "stratavault.alcove": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.327
+      ],
+      [
+        2.0,
+        3.765,
+        0.769
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.882,
+          0
+        ],
+        "size": [
+          4,
+          3.764,
+          0.742
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Display recess from Natural History Gallery",
+    "dimensions_m": [
+      4.0,
+      3.765,
+      1.096
+    ],
+    "file": "portable/stratavault/alcove.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Display recess",
+    "pivot": "ground",
+    "preview": "previews/stratavault/alcove.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3452588bbe5c01918e7cbf2d72f74f7fe1b2def9b92892b1590bcd0bd8499022",
+    "sockets_m": {},
+    "source": "source/stratavault.py#alcove",
+    "style": "stylized-low-poly",
+    "subcategory": "alcove",
+    "tags": [
+      "sunburst",
+      "back"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "museum",
+      "fossils",
+      "history"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stratavault.barrier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.591,
+        0,
+        -0.24157
+      ],
+      [
+        1.591,
+        1.135,
+        0.24157
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5305,
+          0
+        ],
+        "size": [
+          3.117,
+          1.061,
+          0.321
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Velvet cord from Natural History Gallery",
+    "dimensions_m": [
+      3.182,
+      1.135,
+      0.48314
+    ],
+    "file": "portable/stratavault/barrier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Velvet cord",
+    "pivot": "ground",
+    "preview": "previews/stratavault/barrier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "be6a0df330237b38a1b34e737a1c290531109a8da1c03ac4ff305590df358c00",
+    "sockets_m": {},
+    "source": "source/stratavault.py#barrier",
+    "style": "stylized-low-poly",
+    "subcategory": "barrier",
+    "tags": [
+      "brass",
+      "finials"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "museum",
+      "fossils",
+      "history"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stratavault.counter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3235,
+        0.0,
+        -0.4465
+      ],
+      [
+        1.3235,
+        1.447,
+        0.4465
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.553,
+          0
+        ],
+        "size": [
+          2.646,
+          1.106,
+          0.886
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Admission counter from Natural History Gallery",
+    "dimensions_m": [
+      2.647,
+      1.447,
+      0.893
+    ],
+    "file": "portable/stratavault/counter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Admission counter",
+    "pivot": "ground",
+    "preview": "previews/stratavault/counter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "602927be1c6a0b13129f3cc303137c82d6223d6933a89b03fa312e5273ba9917",
+    "sockets_m": {},
+    "source": "source/stratavault.py#counter",
+    "style": "stylized-low-poly",
+    "subcategory": "counter",
+    "tags": [
+      "ticket",
+      "trays"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "museum",
+      "fossils",
+      "history"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stratavault.panel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.868,
+        0.0,
+        -0.3855
+      ],
+      [
+        0.868,
+        2.074,
+        0.3855
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.044,
+          0
+        ],
+        "size": [
+          1.661,
+          2.088,
+          0.455
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Epoch panel from Natural History Gallery",
+    "dimensions_m": [
+      1.736,
+      2.074,
+      0.771
+    ],
+    "file": "portable/stratavault/panel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Epoch panel",
+    "pivot": "ground",
+    "preview": "previews/stratavault/panel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b29f53bd449a6c9d50673e40f955e29a9aa9719c3591b1b7d4d79d20732cedc5",
+    "sockets_m": {},
+    "source": "source/stratavault.py#panel",
+    "style": "stylized-low-poly",
+    "subcategory": "panel",
+    "tags": [
+      "time",
+      "markers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "museum",
+      "fossils",
+      "history"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stratavault.portal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.327
+      ],
+      [
+        2.0,
+        3.765,
+        0.327
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.588,
+          1.88,
+          0
+        ],
+        "size": [
+          0.695,
+          3.76,
+          0.653
+        ]
+      },
+      {
+        "center": [
+          1.588,
+          1.88,
+          0
+        ],
+        "size": [
+          0.695,
+          3.76,
+          0.653
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.252,
+          0
+        ],
+        "size": [
+          2.521,
+          1.027,
+          0.559
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gallery entry from Natural History Gallery",
+    "dimensions_m": [
+      4.0,
+      3.765,
+      0.654
+    ],
+    "file": "portable/stratavault/portal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gallery entry",
+    "pivot": "ground",
+    "preview": "previews/stratavault/portal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5bdf14085ff050de597467342dc71df6a635e4389a32c624a890167ac05fbb4b",
+    "sockets_m": {},
+    "source": "source/stratavault.py#portal",
+    "style": "stylized-low-poly",
+    "subcategory": "portal",
+    "tags": [
+      "braced",
+      "opening"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "museum",
+      "fossils",
+      "history"
+    ],
+    "triangles": 440,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stratavault.seat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3405,
+        0,
+        -0.3195
+      ],
+      [
+        1.3405,
+        0.6335,
+        0.3385
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.316,
+          0
+        ],
+        "size": [
+          2.655,
+          0.632,
+          0.63
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gallery rest bench from Natural History Gallery",
+    "dimensions_m": [
+      2.681,
+      0.6335,
+      0.658
+    ],
+    "file": "portable/stratavault/seat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gallery rest bench",
+    "pivot": "ground",
+    "preview": "previews/stratavault/seat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "20606f73c68652926d88ad94f58e076791378145bebba4d5b64cabdbd2563e5f",
+    "sockets_m": {},
+    "source": "source/stratavault.py#seat",
+    "style": "stylized-low-poly",
+    "subcategory": "seat",
+    "tags": [
+      "teal",
+      "pads"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "museum",
+      "fossils",
+      "history"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

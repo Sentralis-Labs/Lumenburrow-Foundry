@@ -1,0 +1,433 @@
+{
+  "bonemount.printbed": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7245,
+        0.0,
+        -0.598
+      ],
+      [
+        0.7245,
+        0.519,
+        0.598
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.216,
+          0
+        ],
+        "size": [
+          1.405,
+          0.432,
+          1.152
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Track cast from Prehistoric Specimen Mounts",
+    "dimensions_m": [
+      1.449,
+      0.519,
+      1.196
+    ],
+    "file": "portable/bonemount/printbed.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Track cast",
+    "pivot": "ground",
+    "preview": "previews/bonemount/printbed.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4206674cd237fa2b2431d02c9d7c9ee14ee7e5729c2ea9eddafce63068a04fd7",
+    "sockets_m": {},
+    "source": "source/bonemount.py#printbed",
+    "style": "stylized-low-poly",
+    "subcategory": "printbed",
+    "tags": [
+      "three",
+      "toes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "museum",
+      "fossils",
+      "history"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bonemount.runner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.80321,
+        0.0,
+        -0.6165
+      ],
+      [
+        1.6305,
+        2.2575,
+        0.6165
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.119,
+          0
+        ],
+        "size": [
+          3.22,
+          0.238,
+          1.18
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Runner skeleton from Prehistoric Specimen Mounts",
+    "dimensions_m": [
+      3.43371,
+      2.2575,
+      1.233
+    ],
+    "file": "portable/bonemount/runner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Runner skeleton",
+    "pivot": "ground",
+    "preview": "previews/bonemount/runner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "de07dbf37cdbe759e9efac7b5278c0f389dec9dc208aa5cac9e41e7e20849f58",
+    "sockets_m": {},
+    "source": "source/bonemount.py#runner",
+    "style": "stylized-low-poly",
+    "subcategory": "runner",
+    "tags": [
+      "biped"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "museum",
+      "fossils",
+      "history"
+    ],
+    "triangles": 1108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bonemount.spine": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1425,
+        0.0,
+        -0.461
+      ],
+      [
+        1.1425,
+        1.44867,
+        0.461
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.125,
+          0
+        ],
+        "size": [
+          2.241,
+          0.25,
+          0.878
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Vertebra series from Prehistoric Specimen Mounts",
+    "dimensions_m": [
+      2.285,
+      1.44867,
+      0.922
+    ],
+    "file": "portable/bonemount/spine.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Vertebra series",
+    "pivot": "ground",
+    "preview": "previews/bonemount/spine.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7eaf6f47155488a1a219ca5d6c79a8fd98919771dab47568cf4ed720659aef3b",
+    "sockets_m": {},
+    "source": "source/bonemount.py#spine",
+    "style": "stylized-low-poly",
+    "subcategory": "spine",
+    "tags": [
+      "size",
+      "comparison"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "museum",
+      "fossils",
+      "history"
+    ],
+    "triangles": 536,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bonemount.swimmer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.82475,
+        0.0,
+        -0.87819
+      ],
+      [
+        1.88665,
+        1.30747,
+        0.87567
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1245,
+          0
+        ],
+        "size": [
+          3.461,
+          0.249,
+          1.293
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Marine reptile from Prehistoric Specimen Mounts",
+    "dimensions_m": [
+      3.7114,
+      1.30747,
+      1.75386
+    ],
+    "file": "portable/bonemount/swimmer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Marine reptile",
+    "pivot": "ground",
+    "preview": "previews/bonemount/swimmer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0baf535779e34f937adfc4ea27705a8e1f5a618b873979e3c6b5e97030810280",
+    "sockets_m": {},
+    "source": "source/bonemount.py#swimmer",
+    "style": "stylized-low-poly",
+    "subcategory": "swimmer",
+    "tags": [
+      "paddle",
+      "bones"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "museum",
+      "fossils",
+      "history"
+    ],
+    "triangles": 1128,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bonemount.tusk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.93005,
+        0.0,
+        -0.6905
+      ],
+      [
+        0.93005,
+        1.95,
+        1.04517
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1245,
+          0
+        ],
+        "size": [
+          1.783,
+          0.249,
+          1.337
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mammoth skull from Prehistoric Specimen Mounts",
+    "dimensions_m": [
+      1.8601,
+      1.95,
+      1.73567
+    ],
+    "file": "portable/bonemount/tusk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mammoth skull",
+    "pivot": "ground",
+    "preview": "previews/bonemount/tusk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7096f6bfde19974def7422bf4a3453f963b8f84013945f8318e3494c68f71a4b",
+    "sockets_m": {},
+    "source": "source/bonemount.py#tusk",
+    "style": "stylized-low-poly",
+    "subcategory": "tusk",
+    "tags": [
+      "paired",
+      "tusks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "museum",
+      "fossils",
+      "history"
+    ],
+    "triangles": 388,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bonemount.wing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.92712,
+        0.0,
+        -0.495
+      ],
+      [
+        1.93872,
+        2.66051,
+        0.80063
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1245,
+          0
+        ],
+        "size": [
+          1.926,
+          0.249,
+          0.946
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wing mount from Prehistoric Specimen Mounts",
+    "dimensions_m": [
+      3.86584,
+      2.66051,
+      1.29563
+    ],
+    "file": "portable/bonemount/wing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wing mount",
+    "pivot": "ground",
+    "preview": "previews/bonemount/wing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "15a71383206045e47993336cd24b35b1ed8dcea53d3ecbc490ed32c813ad5978",
+    "sockets_m": {},
+    "source": "source/bonemount.py#wing",
+    "style": "stylized-low-poly",
+    "subcategory": "wing",
+    "tags": [
+      "long",
+      "metacarpals"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "museum",
+      "fossils",
+      "history"
+    ],
+    "triangles": 736,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
