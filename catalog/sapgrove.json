@@ -1,0 +1,408 @@
+{
+  "sapgrove.brush": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.644,
+        0,
+        -0.55671
+      ],
+      [
+        0.651,
+        0.728,
+        0.64925
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Autumn understory from Autumn Maple Sugar Bush",
+    "dimensions_m": [
+      1.295,
+      0.728,
+      1.20596
+    ],
+    "file": "portable/sapgrove/brush.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Autumn understory",
+    "pivot": "ground",
+    "preview": "previews/sapgrove/brush.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "52886718e155ef51066c96e3e2e39cf17d9daffde3bdadce8a900830513445cf",
+    "sockets_m": {},
+    "source": "source/sapgrove.py#brush",
+    "style": "stylized-low-poly",
+    "subcategory": "brush",
+    "tags": [
+      "leaf",
+      "whorls"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "woodland",
+      "farm"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sapgrove.fork": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.835,
+        0,
+        -1.973
+      ],
+      [
+        1.835,
+        5.55468,
+        1.973
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.442,
+          0
+        ],
+        "size": [
+          0.571,
+          2.884,
+          0.571
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Forked maple from Autumn Maple Sugar Bush",
+    "dimensions_m": [
+      3.67,
+      5.55468,
+      3.946
+    ],
+    "file": "portable/sapgrove/fork.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Forked maple",
+    "pivot": "ground",
+    "preview": "previews/sapgrove/fork.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fe8a929af592cb907e1d1f8b37dd1a2932a21483c6aafa3c3e6b408725767dd8",
+    "sockets_m": {},
+    "source": "source/sapgrove.py#fork",
+    "style": "stylized-low-poly",
+    "subcategory": "fork",
+    "tags": [
+      "red",
+      "crown"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "woodland",
+      "farm"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sapgrove.log": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.221,
+        0.0,
+        -0.26534
+      ],
+      [
+        1.221,
+        1.35064,
+        0.337
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.263,
+          0
+        ],
+        "size": [
+          2.414,
+          0.526,
+          0.552
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Nurse log from Autumn Maple Sugar Bush",
+    "dimensions_m": [
+      2.442,
+      1.35064,
+      0.60234
+    ],
+    "file": "portable/sapgrove/log.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Nurse log",
+    "pivot": "ground",
+    "preview": "previews/sapgrove/log.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "08165800502956a5b8d0ae49515c2970ae3c5b93ccd3365bd0d4154efb3db1f6",
+    "sockets_m": {},
+    "source": "source/sapgrove.py#log",
+    "style": "stylized-low-poly",
+    "subcategory": "log",
+    "tags": [
+      "moss",
+      "seedling"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "woodland",
+      "farm"
+    ],
+    "triangles": 256,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sapgrove.seed": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.634,
+        0,
+        -0.0663
+      ],
+      [
+        0.634,
+        0.671,
+        0.0663
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Winged seeds from Autumn Maple Sugar Bush",
+    "dimensions_m": [
+      1.268,
+      0.671,
+      0.1326
+    ],
+    "file": "portable/sapgrove/seed.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Winged seeds",
+    "pivot": "ground",
+    "preview": "previews/sapgrove/seed.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "68ab078547054924a26874214be157b72d4d7012da2274163fc75688b144de74",
+    "sockets_m": {},
+    "source": "source/sapgrove.py#seed",
+    "style": "stylized-low-poly",
+    "subcategory": "seed",
+    "tags": [
+      "paired",
+      "samara"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "woodland",
+      "farm"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sapgrove.shoots": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.60334,
+        0,
+        -0.64453
+      ],
+      [
+        0.655,
+        1.46364,
+        0.68053
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2865,
+          0
+        ],
+        "size": [
+          0.752,
+          0.573,
+          0.768
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Coppice stump from Autumn Maple Sugar Bush",
+    "dimensions_m": [
+      1.25834,
+      1.46364,
+      1.32506
+    ],
+    "file": "portable/sapgrove/shoots.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Coppice stump",
+    "pivot": "ground",
+    "preview": "previews/sapgrove/shoots.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4371de6eda9716a744a2a23c643b81247d69d6912162ab30febf15a81bec2632",
+    "sockets_m": {},
+    "source": "source/sapgrove.py#shoots",
+    "style": "stylized-low-poly",
+    "subcategory": "shoots",
+    "tags": [
+      "young",
+      "shoots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "woodland",
+      "farm"
+    ],
+    "triangles": 270,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sapgrove.wind": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.841,
+        0,
+        -0.883
+      ],
+      [
+        0.184,
+        2.66049,
+        0.866
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.693,
+          0
+        ],
+        "size": [
+          0.324,
+          1.386,
+          0.333
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Leaning sapling from Autumn Maple Sugar Bush",
+    "dimensions_m": [
+      2.025,
+      2.66049,
+      1.749
+    ],
+    "file": "portable/sapgrove/wind.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Leaning sapling",
+    "pivot": "ground",
+    "preview": "previews/sapgrove/wind.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "60736fe8f9006adce0c786e2a69c0773dc6a04e2c11c8631d3f698e5d7b9ebba",
+    "sockets_m": {},
+    "source": "source/sapgrove.py#wind",
+    "style": "stylized-low-poly",
+    "subcategory": "wind",
+    "tags": [
+      "swept",
+      "branches"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "autumn",
+      "woodland",
+      "farm"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

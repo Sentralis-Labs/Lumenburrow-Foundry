@@ -300,6 +300,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | --- | --- | --- |
 | [Alpine Hay Harvest](../../showcase/highswath-v0.1.0-contact-sheet.png) | [Models](../../portable/highswath) | [Guide](../../docs/HIGHSWATH.md) |
 | [Apple Orchard and Cider Equipment](../../showcase/summergold-v0.1.0-contact-sheet.png) | [Models](../../portable/summergold) | [Guide](../../docs/SUMMERGOLD.md) |
+| [Autumn Maple Sugar Bush](../../showcase/sapgrove-v0.1.0-contact-sheet.png) | [Models](../../portable/sapgrove) | [Guide](../../docs/SAPGROVE.md) |
 | [Bakehouse Hearth and Tools](../../showcase/crustmere-v0.1.0-contact-sheet.png) | [Models](../../portable/crustmere) | [Guide](../../docs/CRUSTMERE.md) |
 | [Bread Oven and Workstations](../../showcase/maltfield-v0.1.0-contact-sheet.png) | [Models](../../portable/maltfield) | [Guide](../../docs/MALTFIELD.md) |
 | [Calf Nursery](../../showcase/cloverpail-v0.1.0-contact-sheet.png) | [Models](../../portable/cloverpail) | [Guide](../../docs/CLOVERPAIL.md) |
@@ -335,6 +336,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Lavender Fields and Harvest Tools](../../showcase/violetacre-v0.1.0-contact-sheet.png) | [Models](../../portable/violetacre) | [Guide](../../docs/VIOLETACRE.md) |
 | [Livestock and Field Shelter](../../showcase/fellbeck-v0.1.0-contact-sheet.png) | [Models](../../portable/fellbeck) | [Guide](../../docs/FELLBECK.md) |
 | [Malt House Equipment](../../showcase/sproutmalt-v0.1.0-contact-sheet.png) | [Models](../../portable/sproutmalt) | [Guide](../../docs/SPROUTMALT.md) |
+| [Maple Tasting Fair](../../showcase/boilhouse-v0.1.0-contact-sheet.png) | [Models](../../portable/boilhouse) | [Guide](../../docs/BOILHOUSE.md) |
 | [Market Garden Beds and Tools](../../showcase/fernwick-v0.1.0-contact-sheet.png) | [Models](../../portable/fernwick) | [Guide](../../docs/FERNWICK.md) |
 | [Mountain Rice Village](../../showcase/reedholm-v0.1.0-contact-sheet.png) | [Models](../../portable/reedholm) | [Guide](../../docs/REEDHOLM.md) |
 | [Mulberry Orchard](../../showcase/berryspindle-v0.1.0-contact-sheet.png) | [Models](../../portable/berryspindle) | [Guide](../../docs/BERRYSPINDLE.md) |

@@ -143,6 +143,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Farm Worker Animations](../../showcase/fieldbeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fieldbeat) | [Guide](../../docs/FIELDBEAT.md) |
 | [Farmyard Sprites](../../showcase/hedgefield-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hedgefield) | [Guide](../../docs/HEDGEFIELD.md) |
 | [Heathland Beekeeping Sprites](../../showcase/briarbell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/briarbell) | [Guide](../../docs/BRIARBELL.md) |
+| [Maple Festival Sprites](../../showcase/sapsong-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sapsong) | [Guide](../../docs/SAPSONG.md) |
 | [Maple Syrup Making Sprites](../../showcase/maplesyrup-v0.1.0-contact-sheet.png) | [Sprites](../../portable/maplesyrup) | [Guide](../../docs/MAPLESYRUP.md) |
 | [Mountain Rice Paddy Tiles](../../showcase/floodstep-v0.1.0-contact-sheet.png) | [Rice terraces](../../portable/floodstep) | [Guide](../../docs/FLOODSTEP.md) |
 | [Olive Harvest Sprites](../../showcase/oilmark-v0.1.0-contact-sheet.png) | [Sprites](../../portable/oilmark) | [Guide](../../docs/OILMARK.md) |

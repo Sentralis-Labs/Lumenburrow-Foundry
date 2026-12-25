@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added an autumn maple grove, tasting fair and sprites with a falling samara.
+
 - Added a dog agility course, trial station and sprites with a running dog.
 
 - Added six Cozy windup animals, shop furniture and sprites with an animated key.

@@ -364,3 +364,6 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Dog Agility Course | source/pupdash.py, source/mesh.py | Original AI-assisted training obstacles including slalom, tunnel and tire jump. No external art. |
 | Canine Trial Station | source/trialtent.py, source/mesh.py | Original AI-assisted field shelter, clock, marker, bowls, gate and podium. No external art. |
 | Dog Agility Sprites | source/wagloop.py | Original AI-assisted dog agility pixel art. The stride loop extends the dog and the atlas combines individual sprites. |
+| Autumn Maple Sugar Bush | source/sapgrove.py, source/mesh.py | Original AI-assisted autumn forest, maple seeds, nurse log and foliage. No external art. |
+| Maple Tasting Fair | source/boilhouse.py, source/mesh.py | Original AI-assisted maple tasting pavilion, serving props and fixtures. No external art. |
+| Maple Festival Sprites | source/sapsong.py | Original AI-assisted maple fair pixel art. The fall loop extends the samara and the atlas combines individual sprites. |

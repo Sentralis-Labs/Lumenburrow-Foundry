@@ -92,6 +92,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Autumn Forest Path Tiles](showcase/leafroad-v0.1.0-contact-sheet.png) · [Autumn trail tiles](portable/leafroad) · [Godot render](previews/leafroad/leafroad-v0.1.0-showcase.png) · [Setup](docs/LEAFROAD.md)
 
+[Autumn Maple Sugar Bush](showcase/sapgrove-v0.1.0-contact-sheet.png) · [Models](portable/sapgrove) · [Demo](previews/sapgrove/sapgrove-v0.1.0-preview.png) · [Guide](docs/SAPGROVE.md)
+
 [Autumn Street Sprites](showcase/autumngate-v0.1.0-contact-sheet.png) · [Sprites](portable/autumngate) · [Godot render](previews/autumngate/autumngate-v0.1.0-showcase.png) · [Setup](docs/AUTUMNGATE.md)
 
 ## B
@@ -836,9 +838,13 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Manuscript Illumination Studio](showcase/shellgold-v0.1.0-contact-sheet.png) · [Models](portable/shellgold) · [Demo](previews/shellgold/shellgold-v0.1.0-preview.png) · [Guide](docs/SHELLGOLD.md)
 
+[Maple Festival Sprites](showcase/sapsong-v0.1.0-contact-sheet.png) · [Sprites](portable/sapsong) · [Godot render](previews/sapsong/sapsong-v0.1.0-showcase.png) · [Setup](docs/SAPSONG.md)
+
 [Maple Sap Collection Equipment](showcase/maplesap-v0.1.0-contact-sheet.png) · [Models](portable/maplesap) · [Demo](previews/maplesap/maplesap-v0.1.0-preview.png) · [Guide](docs/MAPLESAP.md)
 
 [Maple Syrup Making Sprites](showcase/maplesyrup-v0.1.0-contact-sheet.png) · [Sprites](portable/maplesyrup) · [Godot render](previews/maplesyrup/maplesyrup-v0.1.0-showcase.png) · [Setup](docs/MAPLESYRUP.md)
+
+[Maple Tasting Fair](showcase/boilhouse-v0.1.0-contact-sheet.png) · [Models](portable/boilhouse) · [Demo](previews/boilhouse/boilhouse-v0.1.0-preview.png) · [Guide](docs/BOILHOUSE.md)
 
 [Marble and Sand Tiles](showcase/nacreway-v0.1.0-contact-sheet.png) · [Sunken court tiles](portable/nacreway) · [Godot render](previews/nacreway/nacreway-v0.1.0-showcase.png) · [Setup](docs/NACREWAY.md)
 
