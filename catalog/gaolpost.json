@@ -1,0 +1,434 @@
+{
+  "gaolpost.desk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.743,
+        0.0,
+        -0.4055
+      ],
+      [
+        0.743,
+        1.28164,
+        0.4055
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5215,
+          0
+        ],
+        "size": [
+          1.486,
+          1.043,
+          0.811
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ledger desk from Gaoler Station Furnishings",
+    "dimensions_m": [
+      1.486,
+      1.28164,
+      0.811
+    ],
+    "file": "portable/gaolpost/desk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ledger desk",
+    "pivot": "ground",
+    "preview": "previews/gaolpost/desk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "06bc1e1cbcb23b62f22f1d7b0dd6f85c269cc9867b4215ac865a9faf8747978b",
+    "sockets_m": {},
+    "source": "source/gaolpost.py#desk",
+    "style": "stylized-low-poly",
+    "subcategory": "desk",
+    "tags": [
+      "open",
+      "log"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "castle",
+      "dungeon"
+    ],
+    "triangles": 296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gaolpost.hatch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5255,
+        0.0,
+        -0.3645
+      ],
+      [
+        0.5255,
+        1.309,
+        0.3645
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6545,
+          0
+        ],
+        "size": [
+          1.051,
+          1.309,
+          0.729
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ration hatch from Gaoler Station Furnishings",
+    "dimensions_m": [
+      1.051,
+      1.309,
+      0.729
+    ],
+    "file": "portable/gaolpost/hatch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ration hatch",
+    "pivot": "ground",
+    "preview": "previews/gaolpost/hatch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2483ac5ca35675bc3383c15243862f557c444d67388cbe3f05f6fd1e91eb267e",
+    "sockets_m": {},
+    "source": "source/gaolpost.py#hatch",
+    "style": "stylized-low-poly",
+    "subcategory": "hatch",
+    "tags": [
+      "broth",
+      "bowl"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "castle",
+      "dungeon"
+    ],
+    "triangles": 268,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gaolpost.hook": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.348,
+        0,
+        -0.348
+      ],
+      [
+        0.601,
+        2.0225,
+        0.348
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0115,
+          0
+        ],
+        "size": [
+          0.62,
+          2.023,
+          0.62
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lamp post from Gaoler Station Furnishings",
+    "dimensions_m": [
+      0.949,
+      2.0225,
+      0.696
+    ],
+    "file": "portable/gaolpost/hook.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lamp post",
+    "pivot": "ground",
+    "preview": "previews/gaolpost/hook.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f1886fe073cfa25bb2dd49d712a62a2b20a8d3ddf9aeb20038ee45d74850490c",
+    "sockets_m": {},
+    "source": "source/gaolpost.py#hook",
+    "style": "stylized-low-poly",
+    "subcategory": "hook",
+    "tags": [
+      "hanging",
+      "cage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "castle",
+      "dungeon"
+    ],
+    "triangles": 176,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gaolpost.keys": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5885,
+        0.0,
+        -0.2485
+      ],
+      [
+        0.5885,
+        1.751,
+        0.2485
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8755,
+          0
+        ],
+        "size": [
+          1.177,
+          1.751,
+          0.497
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Key stand from Gaoler Station Furnishings",
+    "dimensions_m": [
+      1.177,
+      1.751,
+      0.497
+    ],
+    "file": "portable/gaolpost/keys.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Key stand",
+    "pivot": "ground",
+    "preview": "previews/gaolpost/keys.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4e7efe1a821ed74fb9f479ad2c0e1395601aa5fbdab854eb6dec1095523ec8b0",
+    "sockets_m": {},
+    "source": "source/gaolpost.py#keys",
+    "style": "stylized-low-poly",
+    "subcategory": "keys",
+    "tags": [
+      "iron",
+      "pegs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "castle",
+      "dungeon"
+    ],
+    "triangles": 296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gaolpost.pallet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.477,
+        0.0,
+        -0.943
+      ],
+      [
+        0.476,
+        0.432,
+        0.943
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.216,
+          0
+        ],
+        "size": [
+          0.962,
+          0.432,
+          1.886
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Straw pallet from Gaoler Station Furnishings",
+    "dimensions_m": [
+      0.953,
+      0.432,
+      1.886
+    ],
+    "file": "portable/gaolpost/pallet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Straw pallet",
+    "pivot": "ground",
+    "preview": "previews/gaolpost/pallet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1df92698754187238dcdcebc3d05d655408ac08d0e01f19bef415d7e40554e56",
+    "sockets_m": {},
+    "source": "source/gaolpost.py#pallet",
+    "style": "stylized-low-poly",
+    "subcategory": "pallet",
+    "tags": [
+      "tied",
+      "rushes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "castle",
+      "dungeon"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "gaolpost.stool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.303,
+        0.0,
+        -0.28817
+      ],
+      [
+        0.303,
+        0.57019,
+        0.28817
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2835,
+          0
+        ],
+        "size": [
+          0.595,
+          0.567,
+          0.595
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tally stool from Gaoler Station Furnishings",
+    "dimensions_m": [
+      0.606,
+      0.57019,
+      0.57634
+    ],
+    "file": "portable/gaolpost/stool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tally stool",
+    "pivot": "ground",
+    "preview": "previews/gaolpost/stool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "698f6bfc5adaa4a7c6ea58675ae8cd725e0b81ef2fc072931f5c04fc022dac41",
+    "sockets_m": {},
+    "source": "source/gaolpost.py#stool",
+    "style": "stylized-low-poly",
+    "subcategory": "stool",
+    "tags": [
+      "five",
+      "marks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "castle",
+      "dungeon"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

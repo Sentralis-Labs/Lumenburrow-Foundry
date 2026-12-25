@@ -117,9 +117,11 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Castle Gatehouse Mechanisms](../../showcase/wolfbar-v0.1.0-contact-sheet.png) | [Models](../../portable/wolfbar) | [Guide](../../docs/WOLFBAR.md) |
 | [Castle Kitchen Equipment](../../showcase/redwick-v0.1.0-contact-sheet.png) | [Models](../../portable/redwick) | [Guide](../../docs/REDWICK.md) |
 | [Castle Moat Walls](../../showcase/ditchward-v0.1.0-contact-sheet.png) | [Models](../../portable/ditchward) | [Guide](../../docs/DITCHWARD.md) |
+| [Castle Prison Gallery](../../showcase/ironwrit-v0.1.0-contact-sheet.png) | [Models](../../portable/ironwrit) | [Guide](../../docs/IRONWRIT.md) |
 | [Castle Wall Repairs](../../showcase/ashmend-v0.1.0-contact-sheet.png) | [Models](../../portable/ashmend) | [Guide](../../docs/ASHMEND.md) |
 | [Ceremonial Armory Displays](../../showcase/kestrel-v0.1.0-contact-sheet.png) | [Models](../../portable/kestrel) | [Guide](../../docs/KESTREL.md) |
 | [Fortress Gatehouse Defenses](../../showcase/ravenfell-v0.1.0-contact-sheet.png) | [Models](../../portable/ravenfell) | [Guide](../../docs/RAVENFELL.md) |
+| [Gaoler Station Furnishings](../../showcase/gaolpost-v0.1.0-contact-sheet.png) | [Models](../../portable/gaolpost) | [Guide](../../docs/GAOLPOST.md) |
 | [Jousting Arena and Tents](../../showcase/tiltvale-v0.1.0-contact-sheet.png) | [Models](../../portable/tiltvale) | [Guide](../../docs/TILTVALE.md) |
 | [Masonry Work Camp](../../showcase/mortarcamp-v0.1.0-contact-sheet.png) | [Models](../../portable/mortarcamp) | [Guide](../../docs/MORTARCAMP.md) |
 | [Medieval Causeway and Gate](../../showcase/tollstone-v0.1.0-contact-sheet.png) | [Models](../../portable/tollstone) | [Guide](../../docs/TOLLSTONE.md) |
@@ -314,6 +316,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Dairy Shed Furniture](../../showcase/butterfold-v0.1.0-contact-sheet.png) | [Models](../../portable/butterfold) | [Guide](../../docs/BUTTERFOLD.md) |
 | [Dairy Washroom and Butter Churn](../../showcase/scaldbeck-v0.1.0-contact-sheet.png) | [Models](../../portable/scaldbeck) | [Guide](../../docs/SCALDBECK.md) |
 | [Date Palm Oasis](../../showcase/dateloom-v0.1.0-contact-sheet.png) | [Models](../../portable/dateloom) | [Guide](../../docs/DATELOOM.md) |
+| [Dragon Fruit Orchard](../../showcase/pitaya-v0.1.0-contact-sheet.png) | [Models](../../portable/pitaya) | [Guide](../../docs/PITAYA.md) |
 | [Duck Pond Farm](../../showcase/reednest-v0.1.0-contact-sheet.png) | [Models](../../portable/reednest) | [Guide](../../docs/REEDNEST.md) |
 | [Egg Market Stall](../../showcase/shellfair-v0.1.0-contact-sheet.png) | [Models](../../portable/shellfair) | [Guide](../../docs/SHELLFAIR.md) |
 | [Farm Buildings and Equipment](../../showcase/millbank-v0.1.0-contact-sheet.png) | [Models](../../portable/millbank) | [Guide](../../docs/MILLBANK.md) |
@@ -336,6 +339,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Mountain Rice Village](../../showcase/reedholm-v0.1.0-contact-sheet.png) | [Models](../../portable/reedholm) | [Guide](../../docs/REEDHOLM.md) |
 | [Mulberry Orchard](../../showcase/berryspindle-v0.1.0-contact-sheet.png) | [Models](../../portable/berryspindle) | [Guide](../../docs/BERRYSPINDLE.md) |
 | [Mushroom Growing Cellar](../../showcase/sporevault-v0.1.0-contact-sheet.png) | [Models](../../portable/sporevault) | [Guide](../../docs/SPOREVAULT.md) |
+| [Night Pollination Equipment](../../showcase/moonbrush-v0.1.0-contact-sheet.png) | [Models](../../portable/moonbrush) | [Guide](../../docs/MOONBRUSH.md) |
 | [Oasis Irrigation Channels](../../showcase/ringrill-v0.1.0-contact-sheet.png) | [Models](../../portable/ringrill) | [Guide](../../docs/RINGRILL.md) |
 | [Olive Grove and Harvest Tools](../../showcase/olivefold-v0.1.0-contact-sheet.png) | [Models](../../portable/olivefold) | [Guide](../../docs/OLIVEFOLD.md) |
 | [Olive Oil Mill](../../showcase/matstone-v0.1.0-contact-sheet.png) | [Models](../../portable/matstone) | [Guide](../../docs/MATSTONE.md) |

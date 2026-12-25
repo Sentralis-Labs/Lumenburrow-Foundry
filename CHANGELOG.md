@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Added a castle prison gallery, gaoler furnishings and escape sprites with a turning key.
+
+- Added a dragon fruit orchard, night pollination equipment and sprites with an animated flower.
+
 - Added a voxel ice palace, frost court furniture and sprites with an animated spell.
 
 - Added a gliding field, sailplane club equipment and sprites with an animated windsock.
