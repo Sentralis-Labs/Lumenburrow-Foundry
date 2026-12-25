@@ -1,4 +1,6 @@
-# Ditchward · 0.1.0
+# Castle Moat Walls · 0.1.0
+
+<a name="ditchward--010"></a>
 
 [Contact sheet](../showcase/ditchward-v0.1.0-contact-sheet.png) · [Demo](../previews/ditchward/ditchward-v0.1.0-preview.png) · [Catalog](../catalog/ditchward.json) · [Recipe](../source/ditchward.py)
 

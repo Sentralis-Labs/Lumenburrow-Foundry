@@ -1,4 +1,6 @@
-# Thimbleway · 0.1.0
+# Village Tailor Sprites · 0.1.0
+
+<a name="thimbleway--010"></a>
 
 [Contact sheet](../showcase/thimbleway-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/thimbleway/thimbleway-v0.1.0-showcase.png) · [Catalog](../catalog/thimbleway.json)
 

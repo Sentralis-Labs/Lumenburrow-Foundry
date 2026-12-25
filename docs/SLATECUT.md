@@ -1,4 +1,6 @@
-# Slatecut · 0.1.0
+# Stone Yard Equipment · 0.1.0
+
+<a name="slatecut--010"></a>
 
 [Contact sheet](../showcase/slatecut-v0.1.0-contact-sheet.png) · [Demo](../previews/slatecut/slatecut-v0.1.0-preview.png) · [Catalog](../catalog/slatecut.json) · [Recipe](../source/slatecut.py)
 

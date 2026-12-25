@@ -1,4 +1,6 @@
-# Flarelock · 0.1.0
+# Sun Dial Tomb Puzzle · 0.1.0
+
+<a name="flarelock--010"></a>
 
 [Contact sheet](../showcase/flarelock-v0.1.0-contact-sheet.png) · [Demo](../previews/flarelock/flarelock-v0.1.0-preview.png) · [Catalog](../catalog/flarelock.json) · [Recipe](../source/flarelock.py)
 

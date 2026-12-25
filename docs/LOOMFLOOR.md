@@ -1,4 +1,6 @@
-# Loomfloor · 0.1.0
+# Workshop Floor and Rug Tiles · 0.1.0
+
+<a name="loomfloor--010"></a>
 
 [Contact sheet](../showcase/loomfloor-v0.1.0-contact-sheet.png) · [Godot floor demo](../previews/loomfloor/loomfloor-v0.1.0-showcase.png) · [Catalog](../catalog/loomfloor.json) · [Recipe](../source/loomfloor.py)
 

@@ -1,4 +1,6 @@
-# Crosswalk · 0.1.0
+# Urban Street Furniture · 0.1.0
+
+<a name="crosswalk--010"></a>
 
 [Contact sheet](../showcase/crosswalk-v0.1.0-contact-sheet.png) · [Demo](../previews/crosswalk/crosswalk-v0.1.0-preview.png) · [Catalog](../catalog/crosswalk.json) · [Recipe](../source/crosswalk.py)
 

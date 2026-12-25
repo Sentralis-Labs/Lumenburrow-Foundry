@@ -1,4 +1,6 @@
-# Wickglass · 0.1.0
+# Lighthouse Keeper’s Workshop · 0.1.0
+
+<a name="wickglass--010"></a>
 
 [Contact sheet](../showcase/wickglass-v0.1.0-contact-sheet.png) · [Demo](../previews/wickglass/wickglass-v0.1.0-preview.png) · [Catalog](../catalog/wickglass.json) · [Recipe](../source/wickglass.py)
 

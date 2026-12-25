@@ -1,4 +1,6 @@
-# Staraisle · 0.1.0
+# Cinema Auditorium Seating · 0.1.0
+
+<a name="staraisle--010"></a>
 
 [Contact sheet](../showcase/staraisle-v0.1.0-contact-sheet.png) · [Demo](../previews/staraisle/staraisle-v0.1.0-preview.png) · [Catalog](../catalog/staraisle.json) · [Recipe](../source/staraisle.py)
 

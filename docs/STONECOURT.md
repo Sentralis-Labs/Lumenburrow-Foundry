@@ -1,4 +1,6 @@
-# Stonecourt · 0.1.0
+# Palace Floor Tiles · 0.1.0
+
+<a name="stonecourt--010"></a>
 
 [Contact sheet](../showcase/stonecourt-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/stonecourt/stonecourt-v0.1.0-showcase.png) · [Catalog](../catalog/stonecourt.json)
 

@@ -1,4 +1,6 @@
-# Redwick · 0.1.0
+# Castle Kitchen Equipment · 0.1.0
+
+<a name="redwick--010"></a>
 
 [Contact sheet](../showcase/redwick-v0.1.0-contact-sheet.png) · [Demo](../previews/redwick/redwick-v0.1.0-preview.png) · [Catalog](../catalog/redwick.json) · [Recipe](../source/redwick.py)
 

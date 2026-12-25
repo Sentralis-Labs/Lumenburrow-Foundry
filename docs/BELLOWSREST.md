@@ -1,4 +1,6 @@
-# Bellowsrest · 0.1.0
+# Blacksmith’s Sleeping Loft · 0.1.0
+
+<a name="bellowsrest--010"></a>
 
 [Contact sheet](../showcase/bellowsrest-v0.1.0-contact-sheet.png) · [Demo](../previews/bellowsrest/bellowsrest-v0.1.0-preview.png) · [Catalog](../catalog/bellowsrest.json) · [Recipe](../source/bellowsrest.py)
 

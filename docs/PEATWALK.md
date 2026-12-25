@@ -1,4 +1,6 @@
-# Peatwalk · 0.1.0
+# Peat and Log Road Tiles · 0.1.0
+
+<a name="peatwalk--010"></a>
 
 [Contact sheet](../showcase/peatwalk-v0.1.0-contact-sheet.png) · [Godot corduroy path demo](../previews/peatwalk/peatwalk-v0.1.0-showcase.png) · [Catalog](../catalog/peatwalk.json) · [Recipe](../source/peatwalk.py)
 

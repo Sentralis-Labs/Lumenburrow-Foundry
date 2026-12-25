@@ -1,4 +1,6 @@
-# Sunpalm · 0.1.0
+# Desert Terrace Furnishings · 0.1.0
+
+<a name="sunpalm--010"></a>
 
 [Contact sheet](../showcase/sunpalm-v0.1.0-contact-sheet.png) · [Demo](../previews/sunpalm/sunpalm-v0.1.0-preview.png) · [Catalog](../catalog/sunpalm.json) · [Recipe](../source/sunpalm.py)
 

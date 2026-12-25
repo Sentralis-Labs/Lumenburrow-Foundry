@@ -1,4 +1,6 @@
-# Rivetkit · 0.1.0
+# Tool Upgrade Status Icons · 0.1.0
+
+<a name="rivetkit--010"></a>
 
 [Contact sheet](../showcase/rivetkit-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/rivetkit/rivetkit-v0.1.0-showcase.png) · [Catalog](../catalog/rivetkit.json)
 

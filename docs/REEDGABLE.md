@@ -1,4 +1,6 @@
-# Reedgable · 0.1.0
+# Thatched Cottage Sprites · 0.1.0
+
+<a name="reedgable--010"></a>
 
 [Contact sheet](../showcase/reedgable-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/reedgable/reedgable-v0.1.0-showcase.png) · [Catalog](../catalog/reedgable.json)
 

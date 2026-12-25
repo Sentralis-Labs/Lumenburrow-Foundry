@@ -1,4 +1,6 @@
-# Brinehollow · 0.1.0
+# Salt Cave Mine · 0.1.0
+
+<a name="brinehollow--010"></a>
 
 [Contact sheet](../showcase/brinehollow-v0.1.0-contact-sheet.png) · [Demo](../previews/brinehollow/brinehollow-v0.1.0-preview.png) · [Catalog](../catalog/brinehollow.json) · [Recipe](../source/brinehollow.py)
 

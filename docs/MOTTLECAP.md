@@ -1,4 +1,6 @@
-# Mottlecap · 0.1.0
+# Mushroom Inn Furniture · 0.1.0
+
+<a name="mottlecap--010"></a>
 
 [Contact sheet](../showcase/mottlecap-v0.1.0-contact-sheet.png) · [Demo](../previews/mottlecap/mottlecap-v0.1.0-preview.png) · [Catalog](../catalog/mottlecap.json) · [Recipe](../source/mottlecap.py)
 

@@ -1,4 +1,6 @@
-# Garretglow · 0.1.0
+# Medieval Attic Sprites · 0.1.0
+
+<a name="garretglow--010"></a>
 
 [Contact sheet](../showcase/garretglow-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/garretglow/garretglow-v0.1.0-showcase.png) · [Catalog](../catalog/garretglow.json)
 

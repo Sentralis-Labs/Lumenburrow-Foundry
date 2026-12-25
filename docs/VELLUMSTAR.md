@@ -1,4 +1,6 @@
-# Vellumstar · 0.1.0
+# Magic Bookbinding Workshop · 0.1.0
+
+<a name="vellumstar--010"></a>
 
 [Contact sheet](../showcase/vellumstar-v0.1.0-contact-sheet.png) · [Demo](../previews/vellumstar/vellumstar-v0.1.0-preview.png) · [Catalog](../catalog/vellumstar.json) · [Recipe](../source/vellumstar.py)
 

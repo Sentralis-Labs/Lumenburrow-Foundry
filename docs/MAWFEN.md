@@ -1,4 +1,6 @@
-# Mawfen · 0.1.0
+# Carnivorous Bog Sprites · 0.1.0
+
+<a name="mawfen--010"></a>
 
 [Contact sheet](../showcase/mawfen-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/mawfen/mawfen-v0.1.0-showcase.png) · [Catalog](../catalog/mawfen.json)
 

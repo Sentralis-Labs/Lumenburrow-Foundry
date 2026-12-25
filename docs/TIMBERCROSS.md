@@ -1,4 +1,6 @@
-# Timbercross · Village house · 0.1.0
+# Modular Timber Buildings · 0.1.0
+
+<a name="timbercross--village-house--010"></a>
 
 [Modules](../showcase/timbercross-v0.1.0-contact-sheet.png) · [Assembly](../previews/timbercross/timbercross-v0.1.0-preview.png) · [Catalog](../catalog/timbercross.json)
 

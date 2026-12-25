@@ -1,4 +1,6 @@
-# Craftfolk · 0.1.0
+# Village Worker Sprites · 0.1.0
+
+<a name="craftfolk--010"></a>
 
 [Contact sheet](../showcase/craftfolk-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/craftfolk/craftfolk-v0.1.0-showcase.png) · [Catalog](../catalog/craftfolk.json)
 

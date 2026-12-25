@@ -1,4 +1,6 @@
-# Rayvault · 0.1.0
+# Crystal Light Puzzle · 0.1.0
+
+<a name="rayvault--010"></a>
 
 [Contact sheet](../showcase/rayvault-v0.1.0-contact-sheet.png) · [Demo](../previews/rayvault/rayvault-v0.1.0-preview.png) · [Catalog](../catalog/rayvault.json) · [Recipe](../source/rayvault.py)
 

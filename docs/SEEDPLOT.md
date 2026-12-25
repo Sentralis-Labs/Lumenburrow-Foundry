@@ -1,4 +1,6 @@
-# Seedplot · 0.1.0
+# Garden Prop Sprites · 0.1.0
+
+<a name="seedplot--010"></a>
 
 [Contact sheet](../showcase/seedplot-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/seedplot/seedplot-v0.1.0-showcase.png) · [Catalog](../catalog/seedplot.json)
 

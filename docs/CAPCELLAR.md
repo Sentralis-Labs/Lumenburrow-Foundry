@@ -1,4 +1,6 @@
-# Capcellar · 0.1.0
+# Fantasy Mushroom Cellar · 0.1.0
+
+<a name="capcellar--010"></a>
 
 [Contact sheet](../showcase/capcellar-v0.1.0-contact-sheet.png) · [Demo](../previews/capcellar/capcellar-v0.1.0-preview.png) · [Catalog](../catalog/capcellar.json) · [Recipe](../source/capcellar.py)
 

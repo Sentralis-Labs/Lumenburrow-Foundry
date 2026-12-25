@@ -1,4 +1,6 @@
-# Chimehall · 0.1.0
+# Medieval Choir School · 0.1.0
+
+<a name="chimehall--010"></a>
 
 [Contact sheet](../showcase/chimehall-v0.1.0-contact-sheet.png) · [Demo](../previews/chimehall/chimehall-v0.1.0-preview.png) · [Catalog](../catalog/chimehall.json) · [Recipe](../source/chimehall.py)
 

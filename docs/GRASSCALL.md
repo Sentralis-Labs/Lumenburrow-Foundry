@@ -1,4 +1,6 @@
-# Grasscall · 0.1.0
+# Savanna Wildlife Sprites · 0.1.0
+
+<a name="grasscall--010"></a>
 
 [Contact sheet](../showcase/grasscall-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/grasscall/grasscall-v0.1.0-showcase.png) · [Catalog](../catalog/grasscall.json)
 

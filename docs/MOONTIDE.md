@@ -1,4 +1,6 @@
-# Moontide · 0.1.0
+# Festival Stall and Mask Sprites · 0.1.0
+
+<a name="moontide--010"></a>
 
 [Contact sheet](../showcase/moontide-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/moontide/moontide-v0.1.0-showcase.png) · [Catalog](../catalog/moontide.json)
 

@@ -1,4 +1,6 @@
-# Setclub · 0.1.0
+# Tennis Club Sprites · 0.1.0
+
+<a name="setclub--010"></a>
 
 [Contact sheet](../showcase/setclub-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/setclub/setclub-v0.1.0-showcase.png) · [Catalog](../catalog/setclub.json)
 

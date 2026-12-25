@@ -1,4 +1,6 @@
-# Meridian · 0.1.0
+# Cartography Studio · 0.1.0
+
+<a name="meridian--010"></a>
 
 [Contact sheet](../showcase/meridian-v0.1.0-contact-sheet.png) · [Demo](../previews/meridian/meridian-v0.1.0-preview.png) · [Catalog](../catalog/meridian.json) · [Recipe](../source/meridian.py)
 

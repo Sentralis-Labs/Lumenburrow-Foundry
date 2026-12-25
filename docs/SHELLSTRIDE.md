@@ -1,4 +1,6 @@
-# Shellstride · 0.1.0
+# Snail Caravan Sprites · 0.1.0
+
+<a name="shellstride--010"></a>
 
 [Contact sheet](../showcase/shellstride-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/shellstride/shellstride-v0.1.0-showcase.png) · [Catalog](../catalog/shellstride.json)
 

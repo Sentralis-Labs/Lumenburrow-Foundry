@@ -1,4 +1,6 @@
-# Honeystring · 0.1.0
+# Tavern Music Stage · 0.1.0
+
+<a name="honeystring--010"></a>
 
 [Contact sheet](../showcase/honeystring-v0.1.0-contact-sheet.png) · [Demo](../previews/honeystring/honeystring-v0.1.0-preview.png) · [Catalog](../catalog/honeystring.json) · [Recipe](../source/honeystring.py)
 

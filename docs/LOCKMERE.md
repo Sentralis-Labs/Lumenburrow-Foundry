@@ -1,4 +1,6 @@
-# Lockmere · 0.1.0
+# Wool Barge and Canal Dock · 0.1.0
+
+<a name="lockmere--010"></a>
 
 [Contact sheet](../showcase/lockmere-v0.1.0-contact-sheet.png) · [Demo](../previews/lockmere/lockmere-v0.1.0-preview.png) · [Catalog](../catalog/lockmere.json) · [Recipe](../source/lockmere.py)
 

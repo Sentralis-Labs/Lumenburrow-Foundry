@@ -1,4 +1,6 @@
-# Crookguest · 0.1.0
+# Haunted Guest Suite · 0.1.0
+
+<a name="crookguest--010"></a>
 
 [Contact sheet](../showcase/crookguest-v0.1.0-contact-sheet.png) · [Demo](../previews/crookguest/crookguest-v0.1.0-preview.png) · [Catalog](../catalog/crookguest.json) · [Recipe](../source/crookguest.py)
 

@@ -1,4 +1,6 @@
-# Waxmark · 0.1.0
+# Schoolroom Writing and Drafting Tools · 0.1.0
+
+<a name="waxmark--010"></a>
 
 [Contact sheet](../showcase/waxmark-v0.1.0-contact-sheet.png) · [Demo](../previews/waxmark/waxmark-v0.1.0-preview.png) · [Catalog](../catalog/waxmark.json) · [Recipe](../source/waxmark.py)
 

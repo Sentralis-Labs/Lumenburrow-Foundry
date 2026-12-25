@@ -1,4 +1,6 @@
-# Reedspire · 0.1.0
+# Lakeside Pavilion · 0.1.0
+
+<a name="reedspire--010"></a>
 
 [Contact sheet](../showcase/reedspire-v0.1.0-contact-sheet.png) · [Demo](../previews/reedspire/reedspire-v0.1.0-preview.png) · [Catalog](../catalog/reedspire.json) · [Recipe](../source/reedspire.py)
 

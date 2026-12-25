@@ -1,4 +1,6 @@
-# Splitwake · 0.1.0
+# Competition Pool Equipment · 0.1.0
+
+<a name="splitwake--010"></a>
 
 [Contact sheet](../showcase/splitwake-v0.1.0-contact-sheet.png) · [Demo](../previews/splitwake/splitwake-v0.1.0-preview.png) · [Catalog](../catalog/splitwake.json) · [Recipe](../source/splitwake.py)
 

@@ -1,4 +1,6 @@
-# Pikehall · 0.1.0
+# Modular Guildhall Facade · 0.1.0
+
+<a name="pikehall--010"></a>
 
 [Contact sheet](../showcase/pikehall-v0.1.0-contact-sheet.png) · [Demo](../previews/pikehall/pikehall-v0.1.0-preview.png) · [Catalog](../catalog/pikehall.json) · [Recipe](../source/pikehall.py)
 

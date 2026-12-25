@@ -1,4 +1,6 @@
-# Latchwell · 0.1.0
+# Dungeon Mechanism Icons · 0.1.0
+
+<a name="latchwell--010"></a>
 
 [Contact sheet](../showcase/latchwell-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/latchwell/latchwell-v0.1.0-showcase.png) · [Catalog](../catalog/latchwell.json)
 

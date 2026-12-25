@@ -1,4 +1,6 @@
-# Pantry Row · 0.1.0
+# Pantry Food Icons · 0.1.0
+
+<a name="pantry-row--010"></a>
 
 [Contact sheet](../showcase/pantry-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/pantry/pantry-v0.1.0-showcase.png) · [Catalog](../catalog/pantry.json)
 

@@ -1,4 +1,6 @@
-# Civicdesk · 0.1.0
+# Civic Office Icons · 0.1.0
+
+<a name="civicdesk--010"></a>
 
 [Contact sheet](../showcase/civicdesk-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/civicdesk/civicdesk-v0.1.0-showcase.png) · [Catalog](../catalog/civicdesk.json)
 

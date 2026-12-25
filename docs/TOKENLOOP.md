@@ -1,4 +1,6 @@
-# Tokenloop · 0.1.0
+# Arcade Prize Counter · 0.1.0
+
+<a name="tokenloop--010"></a>
 
 [Contact sheet](../showcase/tokenloop-v0.1.0-contact-sheet.png) · [Demo](../previews/tokenloop/tokenloop-v0.1.0-preview.png) · [Catalog](../catalog/tokenloop.json) · [Recipe](../source/tokenloop.py)
 

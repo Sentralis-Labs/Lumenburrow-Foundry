@@ -1,4 +1,6 @@
-# Shellgold · 0.1.0
+# Manuscript Illumination Studio · 0.1.0
+
+<a name="shellgold--010"></a>
 
 [Contact sheet](../showcase/shellgold-v0.1.0-contact-sheet.png) · [Demo](../previews/shellgold/shellgold-v0.1.0-preview.png) · [Catalog](../catalog/shellgold.json) · [Recipe](../source/shellgold.py)
 

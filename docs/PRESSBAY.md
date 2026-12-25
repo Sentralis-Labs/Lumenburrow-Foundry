@@ -1,4 +1,6 @@
-# Pressbay · 0.1.0
+# Dry Cleaning Equipment · 0.1.0
+
+<a name="pressbay--010"></a>
 
 [Contact sheet](../showcase/pressbay-v0.1.0-contact-sheet.png) · [Demo](../previews/pressbay/pressbay-v0.1.0-preview.png) · [Catalog](../catalog/pressbay.json) · [Recipe](../source/pressbay.py)
 

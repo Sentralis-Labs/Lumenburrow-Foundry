@@ -1,4 +1,6 @@
-# Sunvane · 0.1.0
+# Desert Signal Markers · 0.1.0
+
+<a name="sunvane--010"></a>
 
 [Contact sheet](../showcase/sunvane-v0.1.0-contact-sheet.png) · [Demo](../previews/sunvane/sunvane-v0.1.0-preview.png) · [Catalog](../catalog/sunvane.json) · [Recipe](../source/sunvane.py)
 

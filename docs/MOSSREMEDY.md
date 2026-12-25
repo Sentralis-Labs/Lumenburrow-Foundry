@@ -1,4 +1,6 @@
-# Mossremedy · 0.1.0
+# Forest Apothecary Sprites · 0.1.0
+
+<a name="mossremedy--010"></a>
 
 [Contact sheet](../showcase/mossremedy-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/mossremedy/mossremedy-v0.1.0-showcase.png) · [Catalog](../catalog/mossremedy.json)
 

@@ -1,4 +1,6 @@
-# Pinetray · 0.1.0
+# Bonsai Garden Sprites · 0.1.0
+
+<a name="pinetray--010"></a>
 
 [Contact sheet](../showcase/pinetray-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/pinetray/pinetray-v0.1.0-showcase.png) · [Catalog](../catalog/pinetray.json)
 

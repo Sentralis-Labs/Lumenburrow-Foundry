@@ -1,4 +1,6 @@
-# Mintpool · 0.1.0
+# Mosaic Bath Tiles · 0.1.0
+
+<a name="mintpool--010"></a>
 
 [Contact sheet](../showcase/mintpool-v0.1.0-contact-sheet.png) · [Godot bathhouse demo](../previews/mintpool/mintpool-v0.1.0-showcase.png) · [Catalog](../catalog/mintpool.json) · [Recipe](../source/mintpool.py)
 

@@ -1,4 +1,6 @@
-# Ochrecoil · 0.1.0
+# Village Pottery Shop · 0.1.0
+
+<a name="ochrecoil--010"></a>
 
 [Contact sheet](../showcase/ochrecoil-v0.1.0-contact-sheet.png) · [Demo](../previews/ochrecoil/ochrecoil-v0.1.0-preview.png) · [Catalog](../catalog/ochrecoil.json) · [Recipe](../source/ochrecoil.py)
 

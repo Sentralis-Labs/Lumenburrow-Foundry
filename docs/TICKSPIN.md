@@ -1,4 +1,6 @@
-# Tickspin · 0.1.0
+# Clock Mechanism Animations · 0.1.0
+
+<a name="tickspin--010"></a>
 
 [Contact sheet](../showcase/tickspin-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/tickspin/tickspin-v0.1.0-showcase.png) · [Catalog](../catalog/tickspin.json)
 

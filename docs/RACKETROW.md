@@ -1,4 +1,6 @@
-# Racketrow · 0.1.0
+# Squash Racket Equipment · 0.1.0
+
+<a name="racketrow--010"></a>
 
 [Contact sheet](../showcase/racketrow-v0.1.0-contact-sheet.png) · [Demo](../previews/racketrow/racketrow-v0.1.0-preview.png) · [Catalog](../catalog/racketrow.json) · [Recipe](../source/racketrow.py)
 

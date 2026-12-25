@@ -1,4 +1,6 @@
-# Nutpost · 0.1.0
+# Woodland Courier Sprites · 0.1.0
+
+<a name="nutpost--010"></a>
 
 [Contact sheet](../showcase/nutpost-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/nutpost/nutpost-v0.1.0-showcase.png) · [Catalog](../catalog/nutpost.json)
 

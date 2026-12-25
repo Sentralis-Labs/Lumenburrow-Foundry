@@ -1,4 +1,6 @@
-# Chalkwick · 0.1.0
+# Schoolhouse Furniture · 0.1.0
+
+<a name="chalkwick--010"></a>
 
 [Contact sheet](../showcase/chalkwick-v0.1.0-contact-sheet.png) · [Demo](../previews/chalkwick/chalkwick-v0.1.0-preview.png) · [Catalog](../catalog/chalkwick.json) · [Recipe](../source/chalkwick.py)
 

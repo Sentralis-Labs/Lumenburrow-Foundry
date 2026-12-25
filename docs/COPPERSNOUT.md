@@ -1,4 +1,6 @@
-# Coppersnout · 0.1.0
+# Goblin Metal Workshop · 0.1.0
+
+<a name="coppersnout--010"></a>
 
 [Contact sheet](../showcase/coppersnout-v0.1.0-contact-sheet.png) · [Demo](../previews/coppersnout/coppersnout-v0.1.0-preview.png) · [Catalog](../catalog/coppersnout.json) · [Recipe](../source/coppersnout.py)
 

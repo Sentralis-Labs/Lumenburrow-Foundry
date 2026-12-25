@@ -1,4 +1,6 @@
-# Knotmart · 0.1.0
+# Carpet Market Sprites · 0.1.0
+
+<a name="knotmart--010"></a>
 
 [Contact sheet](../showcase/knotmart-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/knotmart/knotmart-v0.1.0-showcase.png) · [Catalog](../catalog/knotmart.json)
 

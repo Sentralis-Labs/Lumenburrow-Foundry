@@ -1,4 +1,6 @@
-# Gypslight · 0.1.0
+# Gypsum Cave Crystals · 0.1.0
+
+<a name="gypslight--010"></a>
 
 [Contact sheet](../showcase/gypslight-v0.1.0-contact-sheet.png) · [Demo](../previews/gypslight/gypslight-v0.1.0-preview.png) · [Catalog](../catalog/gypslight.json) · [Recipe](../source/gypslight.py)
 

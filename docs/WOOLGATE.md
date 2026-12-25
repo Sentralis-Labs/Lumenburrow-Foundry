@@ -1,4 +1,6 @@
-# Woolgate · 0.1.0
+# Upland Sheepfold Gate and Gear · 0.1.0
+
+<a name="woolgate--010"></a>
 
 [Contact sheet](../showcase/woolgate-v0.1.0-contact-sheet.png) · [Demo](../previews/woolgate/woolgate-v0.1.0-preview.png) · [Catalog](../catalog/woolgate.json) · [Recipe](../source/woolgate.py)
 

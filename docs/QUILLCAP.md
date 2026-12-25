@@ -1,4 +1,6 @@
-# Quillcap · 0.1.0
+# Felt Hat Workshop · 0.1.0
+
+<a name="quillcap--010"></a>
 
 [Contact sheet](../showcase/quillcap-v0.1.0-contact-sheet.png) · [Demo](../previews/quillcap/quillcap-v0.1.0-preview.png) · [Catalog](../catalog/quillcap.json) · [Recipe](../source/quillcap.py)
 

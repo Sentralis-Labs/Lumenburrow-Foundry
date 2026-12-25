@@ -1,4 +1,6 @@
-# Spindrift · 0.1.0
+# Coastal Stairs and Rock Arch · 0.1.0
+
+<a name="spindrift--010"></a>
 
 [Contact sheet](../showcase/spindrift-v0.1.0-contact-sheet.png) · [Demo](../previews/spindrift/spindrift-v0.1.0-preview.png) · [Catalog](../catalog/spindrift.json) · [Recipe](../source/spindrift.py)
 

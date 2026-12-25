@@ -1,4 +1,6 @@
-# Petalflight · 0.1.0
+# Butterfly Garden Sprites · 0.1.0
+
+<a name="petalflight--010"></a>
 
 [Contact sheet](../showcase/petalflight-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/petalflight/petalflight-v0.1.0-showcase.png) · [Catalog](../catalog/petalflight.json)
 

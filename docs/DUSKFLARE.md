@@ -1,4 +1,6 @@
-# Duskflare · 0.1.0
+# Dungeon Light Animations · 0.1.0
+
+<a name="duskflare--010"></a>
 
 [Contact sheet](../showcase/duskflare-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/duskflare/duskflare-v0.1.0-showcase.png) · [Catalog](../catalog/duskflare.json)
 

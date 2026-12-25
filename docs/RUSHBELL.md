@@ -1,4 +1,6 @@
-# Rushbell · 0.1.0
+# Subway Passenger and Staff Sprites · 0.1.0
+
+<a name="rushbell--010"></a>
 
 [Contact sheet](../showcase/rushbell-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/rushbell/rushbell-v0.1.0-showcase.png) · [Catalog](../catalog/rushbell.json)
 

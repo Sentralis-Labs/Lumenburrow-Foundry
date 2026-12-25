@@ -1,4 +1,6 @@
-# Castleward · 0.1.0
+# Overworld Map Icons · 0.1.0
+
+<a name="castleward--010"></a>
 
 [Contact sheet](../showcase/castleward-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/castleward/castleward-v0.1.0-showcase.png) · [Catalog](../catalog/castleward.json)
 

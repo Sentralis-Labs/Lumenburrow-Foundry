@@ -1,4 +1,6 @@
-# Opalrime · 0.1.0
+# Frozen Hot Spring Terraces · 0.1.0
+
+<a name="opalrime--010"></a>
 
 [Contact sheet](../showcase/opalrime-v0.1.0-contact-sheet.png) · [Demo](../previews/opalrime/opalrime-v0.1.0-preview.png) · [Catalog](../catalog/opalrime.json) · [Recipe](../source/opalrime.py)
 

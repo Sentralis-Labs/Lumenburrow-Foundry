@@ -1,4 +1,6 @@
-# Nookettle · 0.1.0
+# Hillside Cottage Kitchen · 0.1.0
+
+<a name="nookettle--010"></a>
 
 [Contact sheet](../showcase/nookettle-v0.1.0-contact-sheet.png) · [Demo](../previews/nookettle/nookettle-v0.1.0-preview.png) · [Catalog](../catalog/nookettle.json) · [Recipe](../source/nookettle.py)
 

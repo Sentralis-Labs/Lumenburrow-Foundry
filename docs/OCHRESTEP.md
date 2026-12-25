@@ -1,4 +1,6 @@
-# Ochrestep · 0.1.0
+# Mineral Pigment Workshop · 0.1.0
+
+<a name="ochrestep--010"></a>
 
 [Contact sheet](../showcase/ochrestep-v0.1.0-contact-sheet.png) · [Demo](../previews/ochrestep/ochrestep-v0.1.0-preview.png) · [Catalog](../catalog/ochrestep.json) · [Recipe](../source/ochrestep.py)
 

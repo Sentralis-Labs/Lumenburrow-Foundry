@@ -1,4 +1,6 @@
-# Teabrim · 0.1.0
+# Enchanted Tea Service Icons · 0.1.0
+
+<a name="teabrim--010"></a>
 
 [Contact sheet](../showcase/teabrim-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/teabrim/teabrim-v0.1.0-showcase.png) · [Catalog](../catalog/teabrim.json)
 

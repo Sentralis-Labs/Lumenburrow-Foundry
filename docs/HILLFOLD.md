@@ -1,4 +1,6 @@
-# Hillfold · 0.1.0
+# Earth and Fieldstone Terrain · 0.1.0
+
+<a name="hillfold--010"></a>
 
 [Contact sheet](../showcase/hillfold-v0.1.0-contact-sheet.png) · [Demo](../previews/hillfold/hillfold-v0.1.0-preview.png) · [Catalog](../catalog/hillfold.json) · [Recipe](../source/hillfold.py)
 

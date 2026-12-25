@@ -1,4 +1,6 @@
-# Tidemark · 0.1.0
+# Canal Walls and Stairs · 0.1.0
+
+<a name="tidemark--010"></a>
 
 [Contact sheet](../showcase/tidemark-v0.1.0-contact-sheet.png) · [Demo](../previews/tidemark/tidemark-v0.1.0-preview.png) · [Catalog](../catalog/tidemark.json) · [Recipe](../source/tidemark.py)
 

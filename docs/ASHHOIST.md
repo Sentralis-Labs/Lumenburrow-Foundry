@@ -1,4 +1,6 @@
-# Ashhoist · 0.1.0
+# Medieval Masonry Sprites · 0.1.0
+
+<a name="ashhoist--010"></a>
 
 [Contact sheet](../showcase/ashhoist-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/ashhoist/ashhoist-v0.1.0-showcase.png) · [Catalog](../catalog/ashhoist.json)
 

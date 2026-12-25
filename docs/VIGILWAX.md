@@ -1,4 +1,6 @@
-# Vigilwax · 0.1.0
+# Ossuary Records Room · 0.1.0
+
+<a name="vigilwax--010"></a>
 
 [Contact sheet](../showcase/vigilwax-v0.1.0-contact-sheet.png) · [Demo](../previews/vigilwax/vigilwax-v0.1.0-preview.png) · [Catalog](../catalog/vigilwax.json) · [Recipe](../source/vigilwax.py)
 

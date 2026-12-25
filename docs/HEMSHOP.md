@@ -1,4 +1,6 @@
-# Hemshop · 0.1.0
+# Tailor’s Fitting Room · 0.1.0
+
+<a name="hemshop--010"></a>
 
 [Contact sheet](../showcase/hemshop-v0.1.0-contact-sheet.png) · [Demo](../previews/hemshop/hemshop-v0.1.0-preview.png) · [Catalog](../catalog/hemshop.json) · [Recipe](../source/hemshop.py)
 

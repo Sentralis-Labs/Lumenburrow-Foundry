@@ -1,4 +1,6 @@
-# Stackmere · 0.1.0
+# Birch Library Study Area · 0.1.0
+
+<a name="stackmere--010"></a>
 
 [Contact sheet](../showcase/stackmere-v0.1.0-contact-sheet.png) · [Demo](../previews/stackmere/stackmere-v0.1.0-preview.png) · [Catalog](../catalog/stackmere.json) · [Recipe](../source/stackmere.py)
 

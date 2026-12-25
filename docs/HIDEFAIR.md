@@ -1,4 +1,6 @@
-# Hidefair · 0.1.0
+# Shoe and Leather Market Stall · 0.1.0
+
+<a name="hidefair--010"></a>
 
 [Contact sheet](../showcase/hidefair-v0.1.0-contact-sheet.png) · [Demo](../previews/hidefair/hidefair-v0.1.0-preview.png) · [Catalog](../catalog/hidefair.json) · [Recipe](../source/hidefair.py)
 

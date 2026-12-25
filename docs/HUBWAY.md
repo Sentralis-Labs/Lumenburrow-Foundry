@@ -1,4 +1,6 @@
-# Hubway · 0.1.0
+# Bicycle Repair Shop · 0.1.0
+
+<a name="hubway--010"></a>
 
 [Contact sheet](../showcase/hubway-v0.1.0-contact-sheet.png) · [Demo](../previews/hubway/hubway-v0.1.0-preview.png) · [Catalog](../catalog/hubway.json) · [Recipe](../source/hubway.py)
 

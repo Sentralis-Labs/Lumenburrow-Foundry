@@ -1,4 +1,6 @@
-# Madderweft · 0.1.0
+# Woven Rugs and Floor Coverings · 0.1.0
+
+<a name="madderweft--010"></a>
 
 [Contact sheet](../showcase/madderweft-v0.1.0-contact-sheet.png) · [Demo](../previews/madderweft/madderweft-v0.1.0-preview.png) · [Catalog](../catalog/madderweft.json) · [Recipe](../source/madderweft.py)
 

@@ -1,4 +1,6 @@
-# Glimmerfen · 0.1.0
+# Firefly Observation Camp · 0.1.0
+
+<a name="glimmerfen--010"></a>
 
 [Contact sheet](../showcase/glimmerfen-v0.1.0-contact-sheet.png) · [Demo](../previews/glimmerfen/glimmerfen-v0.1.0-preview.png) · [Catalog](../catalog/glimmerfen.json) · [Recipe](../source/glimmerfen.py)
 

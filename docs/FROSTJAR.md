@@ -1,4 +1,6 @@
-# Frostjar · 0.1.0
+# Winter Garden and Pickling Sprites · 0.1.0
+
+<a name="frostjar--010"></a>
 
 [Contact sheet](../showcase/frostjar-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/frostjar/frostjar-v0.1.0-showcase.png) · [Catalog](../catalog/frostjar.json)
 

@@ -1,4 +1,6 @@
-# Saltspur · 0.1.0
+# Desert Trail Sprites · 0.1.0
+
+<a name="saltspur--010"></a>
 
 [Contact sheet](../showcase/saltspur-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/saltspur/saltspur-v0.1.0-showcase.png) · [Catalog](../catalog/saltspur.json)
 

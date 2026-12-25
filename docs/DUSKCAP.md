@@ -1,4 +1,6 @@
-# Duskcap · 0.1.0
+# Mushroom Cave Garden Sprites · 0.1.0
+
+<a name="duskcap--010"></a>
 
 [Contact sheet](../showcase/duskcap-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/duskcap/duskcap-v0.1.0-showcase.png) · [Catalog](../catalog/duskcap.json)
 

@@ -1,4 +1,6 @@
-# Velvetpin · 0.1.0
+# Victorian Sewing Room · 0.1.0
+
+<a name="velvetpin--010"></a>
 
 [Contact sheet](../showcase/velvetpin-v0.1.0-contact-sheet.png) · [Demo](../previews/velvetpin/velvetpin-v0.1.0-preview.png) · [Catalog](../catalog/velvetpin.json) · [Recipe](../source/velvetpin.py)
 

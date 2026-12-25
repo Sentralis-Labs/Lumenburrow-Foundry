@@ -1,4 +1,6 @@
-# Cutstone · 0.1.0
+# Limestone Cutting Equipment · 0.1.0
+
+<a name="cutstone--010"></a>
 
 [Contact sheet](../showcase/cutstone-v0.1.0-contact-sheet.png) · [Demo](../previews/cutstone/cutstone-v0.1.0-preview.png) · [Catalog](../catalog/cutstone.json) · [Recipe](../source/cutstone.py)
 

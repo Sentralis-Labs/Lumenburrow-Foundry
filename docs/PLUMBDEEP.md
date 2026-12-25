@@ -1,4 +1,6 @@
-# Plumbdeep · 0.1.0
+# Cave Descent Equipment · 0.1.0
+
+<a name="plumbdeep--010"></a>
 
 [Contact sheet](../showcase/plumbdeep-v0.1.0-contact-sheet.png) · [Demo](../previews/plumbdeep/plumbdeep-v0.1.0-preview.png) · [Catalog](../catalog/plumbdeep.json) · [Recipe](../source/plumbdeep.py)
 

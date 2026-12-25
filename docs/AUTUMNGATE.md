@@ -1,4 +1,6 @@
-# Autumngate · 0.1.0
+# Autumn Street Sprites · 0.1.0
+
+<a name="autumngate--010"></a>
 
 [Contact sheet](../showcase/autumngate-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/autumngate/autumngate-v0.1.0-showcase.png) · [Catalog](../catalog/autumngate.json)
 

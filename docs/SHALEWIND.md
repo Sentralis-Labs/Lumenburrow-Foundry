@@ -1,4 +1,6 @@
-# Shalewind · 0.1.0
+# Stone Switchback Trail · 0.1.0
+
+<a name="shalewind--010"></a>
 
 [Contact sheet](../showcase/shalewind-v0.1.0-contact-sheet.png) · [Demo](../previews/shalewind/shalewind-v0.1.0-preview.png) · [Catalog](../catalog/shalewind.json) · [Recipe](../source/shalewind.py)
 

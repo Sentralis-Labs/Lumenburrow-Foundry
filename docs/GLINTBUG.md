@@ -1,4 +1,6 @@
-# Glintbug · 0.1.0
+# Forest Insect Sprites · 0.1.0
+
+<a name="glintbug--010"></a>
 
 [Contact sheet](../showcase/glintbug-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/glintbug/glintbug-v0.1.0-showcase.png) · [Catalog](../catalog/glintbug.json)
 

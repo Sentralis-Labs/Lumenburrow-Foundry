@@ -1,4 +1,6 @@
-# Rimeswitch · 0.1.0
+# Snowy Mountain Trail · 0.1.0
+
+<a name="rimeswitch--010"></a>
 
 [Contact sheet](../showcase/rimeswitch-v0.1.0-contact-sheet.png) · [Demo](../previews/rimeswitch/rimeswitch-v0.1.0-preview.png) · [Catalog](../catalog/rimeswitch.json) · [Recipe](../source/rimeswitch.py)
 

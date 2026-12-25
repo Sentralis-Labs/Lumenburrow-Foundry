@@ -1,4 +1,6 @@
-# Leafraid · 0.1.0
+# Giant Ant Colony Creatures · 0.1.0
+
+<a name="leafraid--010"></a>
 
 [Contact sheet](../showcase/leafraid-v0.1.0-contact-sheet.png) · [Demo](../previews/leafraid/leafraid-v0.1.0-preview.png) · [Catalog](../catalog/leafraid.json) · [Recipe](../source/leafraid.py)
 

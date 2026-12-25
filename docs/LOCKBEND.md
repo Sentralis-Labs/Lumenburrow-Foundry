@@ -1,4 +1,6 @@
-# Lockbend · 0.1.0
+# Canal Towpath Modules · 0.1.0
+
+<a name="lockbend--010"></a>
 
 [Contact sheet](../showcase/lockbend-v0.1.0-contact-sheet.png) · [Demo](../previews/lockbend/lockbend-v0.1.0-preview.png) · [Catalog](../catalog/lockbend.json) · [Recipe](../source/lockbend.py)
 

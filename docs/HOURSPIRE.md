@@ -1,4 +1,6 @@
-# Hourspire · 0.1.0
+# Modular Clock Tower · 0.1.0
+
+<a name="hourspire--010"></a>
 
 [Contact sheet](../showcase/hourspire-v0.1.0-contact-sheet.png) · [Demo](../previews/hourspire/hourspire-v0.1.0-preview.png) · [Catalog](../catalog/hourspire.json) · [Recipe](../source/hourspire.py)
 

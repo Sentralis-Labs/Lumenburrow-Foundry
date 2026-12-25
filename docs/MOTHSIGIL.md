@@ -1,4 +1,6 @@
-# Mothsigil · 0.1.0
+# Enchanted Quest Reward Icons · 0.1.0
+
+<a name="mothsigil--010"></a>
 
 [Contact sheet](../showcase/mothsigil-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/mothsigil/mothsigil-v0.1.0-showcase.png) · [Catalog](../catalog/mothsigil.json)
 

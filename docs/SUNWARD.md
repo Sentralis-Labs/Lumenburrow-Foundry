@@ -1,4 +1,6 @@
-# Sunward · 0.1.0
+# Tomb Guardian Sprites · 0.1.0
+
+<a name="sunward--010"></a>
 
 [Contact sheet](../showcase/sunward-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/sunward/sunward-v0.1.0-showcase.png) · [Catalog](../catalog/sunward.json)
 

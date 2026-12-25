@@ -1,4 +1,6 @@
-# Pinlane · 0.1.0
+# Clothing Alterations Studio · 0.1.0
+
+<a name="pinlane--010"></a>
 
 [Contact sheet](../showcase/pinlane-v0.1.0-contact-sheet.png) · [Demo](../previews/pinlane/pinlane-v0.1.0-preview.png) · [Catalog](../catalog/pinlane.json) · [Recipe](../source/pinlane.py)
 

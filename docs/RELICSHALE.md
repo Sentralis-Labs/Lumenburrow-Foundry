@@ -1,4 +1,6 @@
-# Relicshale · 0.1.0
+# Fossil Beds and Amber · 0.1.0
+
+<a name="relicshale--010"></a>
 
 [Contact sheet](../showcase/relicshale-v0.1.0-contact-sheet.png) · [Demo](../previews/relicshale/relicshale-v0.1.0-preview.png) · [Catalog](../catalog/relicshale.json) · [Recipe](../source/relicshale.py)
 

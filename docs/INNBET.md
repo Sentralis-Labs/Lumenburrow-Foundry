@@ -1,4 +1,6 @@
-# Innbet · 0.1.0
+# Tavern Entertainment Icons · 0.1.0
+
+<a name="innbet--010"></a>
 
 [Contact sheet](../showcase/innbet-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/innbet/innbet-v0.1.0-showcase.png) · [Catalog](../catalog/innbet.json)
 

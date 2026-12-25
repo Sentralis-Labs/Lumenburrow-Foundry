@@ -1,4 +1,6 @@
-# Blushbog · 0.1.0
+# Cranberry Harvest Sprites · 0.1.0
+
+<a name="blushbog--010"></a>
 
 [Contact sheet](../showcase/blushbog-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/blushbog/blushbog-v0.1.0-showcase.png) · [Catalog](../catalog/blushbog.json)
 

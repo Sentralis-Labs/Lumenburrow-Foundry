@@ -1,4 +1,6 @@
-# Cutglow · 0.1.0
+# Gem Cutting Workshop · 0.1.0
+
+<a name="cutglow--010"></a>
 
 [Contact sheet](../showcase/cutglow-v0.1.0-contact-sheet.png) · [Demo](../previews/cutglow/cutglow-v0.1.0-preview.png) · [Catalog](../catalog/cutglow.json) · [Recipe](../source/cutglow.py)
 

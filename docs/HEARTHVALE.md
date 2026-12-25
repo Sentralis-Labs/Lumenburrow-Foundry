@@ -1,4 +1,6 @@
-# Hearthvale · 0.1.0
+# Arched Cottage Interior Sprites · 0.1.0
+
+<a name="hearthvale--010"></a>
 
 [Contact sheet](../showcase/hearthvale-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/hearthvale/hearthvale-v0.1.0-showcase.png) · [Catalog](../catalog/hearthvale.json)
 

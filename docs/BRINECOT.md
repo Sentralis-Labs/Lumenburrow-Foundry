@@ -1,4 +1,6 @@
-# Brinecot · 0.1.0
+# Net Maker’s Cottage · 0.1.0
+
+<a name="brinecot--010"></a>
 
 [Contact sheet](../showcase/brinecot-v0.1.0-contact-sheet.png) · [Demo](../previews/brinecot/brinecot-v0.1.0-preview.png) · [Catalog](../catalog/brinecot.json) · [Recipe](../source/brinecot.py)
 

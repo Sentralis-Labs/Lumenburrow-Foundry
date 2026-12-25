@@ -1,4 +1,6 @@
-# Trailhorn · 0.1.0
+# Giant Caravan Snails · 0.1.0
+
+<a name="trailhorn--010"></a>
 
 [Contact sheet](../showcase/trailhorn-v0.1.0-contact-sheet.png) · [Demo](../previews/trailhorn/trailhorn-v0.1.0-preview.png) · [Catalog](../catalog/trailhorn.json) · [Recipe](../source/trailhorn.py)
 

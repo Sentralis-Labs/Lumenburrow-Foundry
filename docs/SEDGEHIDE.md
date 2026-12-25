@@ -1,4 +1,6 @@
-# Sedgehide · 0.1.0
+# Marsh Birdwatching Shelter · 0.1.0
+
+<a name="sedgehide--010"></a>
 
 [Contact sheet](../showcase/sedgehide-v0.1.0-contact-sheet.png) · [Demo](../previews/sedgehide/sedgehide-v0.1.0-preview.png) · [Catalog](../catalog/sedgehide.json) · [Recipe](../source/sedgehide.py)
 

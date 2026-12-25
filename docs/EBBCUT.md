@@ -1,4 +1,6 @@
-# Ebbcut · 0.1.0
+# Tidal Channel Modules · 0.1.0
+
+<a name="ebbcut--010"></a>
 
 [Contact sheet](../showcase/ebbcut-v0.1.0-contact-sheet.png) · [Demo](../previews/ebbcut/ebbcut-v0.1.0-preview.png) · [Catalog](../catalog/ebbcut.json) · [Recipe](../source/ebbcut.py)
 

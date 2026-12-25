@@ -1,4 +1,6 @@
-# Emberling · 0.1.0
+# Kiln Workshop Sprites · 0.1.0
+
+<a name="emberling--010"></a>
 
 [Contact sheet](../showcase/emberling-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/emberling/emberling-v0.1.0-showcase.png) · [Catalog](../catalog/emberling.json)
 

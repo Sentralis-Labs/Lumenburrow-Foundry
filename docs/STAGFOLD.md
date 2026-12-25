@@ -1,4 +1,6 @@
-# Stagfold · 0.1.0
+# Alpine Trail and Overlook · 0.1.0
+
+<a name="stagfold--010"></a>
 
 [Contact sheet](../showcase/stagfold-v0.1.0-contact-sheet.png) · [Demo](../previews/stagfold/stagfold-v0.1.0-preview.png) · [Catalog](../catalog/stagfold.json) · [Recipe](../source/stagfold.py)
 

@@ -1,4 +1,6 @@
-# Embergrid · 0.1.0
+# Voxel Forge Equipment · 0.1.0
+
+<a name="embergrid--010"></a>
 
 [Contact sheet](../showcase/embergrid-v0.1.0-contact-sheet.png) · [Demo](../previews/embergrid/embergrid-v0.1.0-preview.png) · [Catalog](../catalog/embergrid.json) · [Recipe](../source/embergrid.py)
 

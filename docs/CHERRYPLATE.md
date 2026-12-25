@@ -1,4 +1,6 @@
-# Cherryplate · 0.1.0
+# Diner Booths and Jukebox · 0.1.0
+
+<a name="cherryplate--010"></a>
 
 [Contact sheet](../showcase/cherryplate-v0.1.0-contact-sheet.png) · [Demo](../previews/cherryplate/cherryplate-v0.1.0-preview.png) · [Catalog](../catalog/cherryplate.json) · [Recipe](../source/cherryplate.py)
 

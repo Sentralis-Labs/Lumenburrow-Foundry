@@ -1,4 +1,6 @@
-# Charterbay · 0.1.0
+# Guild Council Furniture · 0.1.0
+
+<a name="charterbay--010"></a>
 
 [Contact sheet](../showcase/charterbay-v0.1.0-contact-sheet.png) · [Demo](../previews/charterbay/charterbay-v0.1.0-preview.png) · [Catalog](../catalog/charterbay.json) · [Recipe](../source/charterbay.py)
 

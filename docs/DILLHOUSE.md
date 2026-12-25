@@ -1,4 +1,6 @@
-# Dillhouse · 0.1.0
+# Farmhouse Pickling Equipment · 0.1.0
+
+<a name="dillhouse--010"></a>
 
 [Contact sheet](../showcase/dillhouse-v0.1.0-contact-sheet.png) · [Demo](../previews/dillhouse/dillhouse-v0.1.0-preview.png) · [Catalog](../catalog/dillhouse.json) · [Recipe](../source/dillhouse.py)
 

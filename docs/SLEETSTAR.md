@@ -1,4 +1,6 @@
-# Sleetstar · 0.1.0
+# Winter Observatory Instruments · 0.1.0
+
+<a name="sleetstar--010"></a>
 
 [Contact sheet](../showcase/sleetstar-v0.1.0-contact-sheet.png) · [Demo](../previews/sleetstar/sleetstar-v0.1.0-preview.png) · [Catalog](../catalog/sleetstar.json) · [Recipe](../source/sleetstar.py)
 

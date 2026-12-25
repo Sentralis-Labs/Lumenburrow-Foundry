@@ -1,4 +1,6 @@
-# Leafpress · 0.1.0
+# Printing Press and Paper Shop · 0.1.0
+
+<a name="leafpress--010"></a>
 
 [Contact sheet](../showcase/leafpress-v0.1.0-contact-sheet.png) · [Demo](../previews/leafpress/leafpress-v0.1.0-preview.png) · [Catalog](../catalog/leafpress.json) · [Recipe](../source/leafpress.py)
 

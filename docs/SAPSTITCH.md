@@ -1,4 +1,6 @@
-# Sapstitch · 0.1.0
+# Canopy Workshop and Beetle Tack · 0.1.0
+
+<a name="sapstitch--010"></a>
 
 [Contact sheet](../showcase/sapstitch-v0.1.0-contact-sheet.png) · [Demo](../previews/sapstitch/sapstitch-v0.1.0-preview.png) · [Catalog](../catalog/sapstitch.json) · [Recipe](../source/sapstitch.py)
 

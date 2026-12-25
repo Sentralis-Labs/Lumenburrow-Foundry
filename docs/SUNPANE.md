@@ -1,4 +1,6 @@
-# Sunpane · 0.1.0
+# Glass Orangery · 0.1.0
+
+<a name="sunpane--010"></a>
 
 [Contact sheet](../showcase/sunpane-v0.1.0-contact-sheet.png) · [Demo](../previews/sunpane/sunpane-v0.1.0-preview.png) · [Catalog](../catalog/sunpane.json) · [Recipe](../source/sunpane.py)
 

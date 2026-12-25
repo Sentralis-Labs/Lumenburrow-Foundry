@@ -1,4 +1,6 @@
-# Miststep · 0.1.0
+# Terraced Hot Spring Pools · 0.1.0
+
+<a name="miststep--010"></a>
 
 [Contact sheet](../showcase/miststep-v0.1.0-contact-sheet.png) · [Demo](../previews/miststep/miststep-v0.1.0-preview.png) · [Catalog](../catalog/miststep.json) · [Recipe](../source/miststep.py)
 

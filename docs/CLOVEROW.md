@@ -1,4 +1,6 @@
-# Cloverow · 0.1.0
+# Spice Market Sprites · 0.1.0
+
+<a name="cloverow--010"></a>
 
 [Contact sheet](../showcase/cloverow-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/cloverow/cloverow-v0.1.0-showcase.png) · [Catalog](../catalog/cloverow.json)
 

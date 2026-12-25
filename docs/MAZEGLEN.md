@@ -1,4 +1,6 @@
-# Mazeglen · 0.1.0
+# Formal Garden Hedge Tiles · 0.1.0
+
+<a name="mazeglen--010"></a>
 
 [Contact sheet](../showcase/mazeglen-v0.1.0-contact-sheet.png) · [Godot hedge maze demo](../previews/mazeglen/mazeglen-v0.1.0-showcase.png) · [Catalog](../catalog/mazeglen.json) · [Recipe](../source/mazeglen.py)
 

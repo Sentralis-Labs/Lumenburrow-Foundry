@@ -1,4 +1,6 @@
-# Clayvista · 0.1.0
+# Desert Village Sprites · 0.1.0
+
+<a name="clayvista--010"></a>
 
 [Contact sheet](../showcase/clayvista-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/clayvista/clayvista-v0.1.0-showcase.png) · [Catalog](../catalog/clayvista.json)
 

@@ -1,4 +1,6 @@
-# Garbrow · 0.1.0
+# Historical Clothing Displays · 0.1.0
+
+<a name="garbrow--010"></a>
 
 [Contact sheet](../showcase/garbrow-v0.1.0-contact-sheet.png) · [Demo](../previews/garbrow/garbrow-v0.1.0-preview.png) · [Catalog](../catalog/garbrow.json) · [Recipe](../source/garbrow.py)
 

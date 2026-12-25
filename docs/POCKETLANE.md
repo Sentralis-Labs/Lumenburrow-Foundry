@@ -1,4 +1,6 @@
-# Pocketlane · 0.1.0
+# Bowling and Billiards Sprites · 0.1.0
+
+<a name="pocketlane--010"></a>
 
 [Contact sheet](../showcase/pocketlane-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/pocketlane/pocketlane-v0.1.0-showcase.png) · [Catalog](../catalog/pocketlane.json)
 
