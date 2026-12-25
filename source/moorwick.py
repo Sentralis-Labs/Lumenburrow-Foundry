@@ -238,7 +238,12 @@ for row,(actor,action,fps) in enumerate([("cutter","cut",8),("carrier","lift",8)
         left,top,right,bottom=cell.getbbox()
         assert left>=1 and top>=1 and right<=31 and bottom<=30
         assert cell.crop((7,27,24,28)).getbbox()
-        assert not cell.crop((0,28,32,32)).getbbox()
+        # Only the cutting edge can pass one pixel below grade.
+        assert not cell.crop((0,28,23,32)).getbbox()
+        if row or t!=4:
+            assert not cell.crop((0,28,32,32)).getbbox()
+        else:
+            assert bottom==29 and cell.getpixel((25,28))[3]==255
         seen.add(cell.tobytes())
         crew.paste(cell,(32*t,row*32))
     assert len(seen)==8,action
