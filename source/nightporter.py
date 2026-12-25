@@ -87,8 +87,9 @@ for index, name in enumerate(["porter","valise","ticket","punch","whistle","hand
         poly([(8,20),(26,20),(24,23),(11,24)],ink)
         oval(13,11,6,5,sun)
     elif name=="pillow":
-        poly([(3,8),(9,10),(23,10),(28,8),(26,16),(28,24),(22,22),(9,22),(3,24),(5,17)],foam)
-        rect(7,11,18,9,cream)
+        poly([(3,8),(9,10),(23,10),(28,8),(26,16),(28,24),(22,22),(9,22),(3,24),(5,17)],lake)
+        rect(6,11,20,10,foam)
+        rect(8,11,16,8,cream)
         rect(6,14,3,3,cream)
     elif name=="sleeper":
         for y in (6,17):
@@ -134,7 +135,7 @@ for index, name in enumerate(["porter","valise","ticket","punch","whistle","hand
         rect(12,16,9,2,cream)
     elif name=="timepiece":
         oval(12,3,8,7,brass)
-        oval(5,7,22,22,sun)
+        oval(5,7,22,22,plank)
         oval(7,9,18,18,cream)
         line([(16,11),(16,18),(21,21)],ink)
     elif name=="carriage":
@@ -164,7 +165,7 @@ for index, name in enumerate(["porter","valise","ticket","punch","whistle","hand
 
 
 
-wave_strip=Image.new("RGBA",(256,32))
+salute=Image.new("RGBA",(256,32))
 unique=set()
 for frame in range(8):
     cell=Image.new("RGBA",(32,32))
@@ -174,10 +175,10 @@ for frame in range(8):
     assert min(bounds[:2])>=1 and max(bounds[2:])<=31,(frame,bounds)
     assert cell.crop((7,5,14,25)).tobytes()==Image.open(out/"porter.png").crop((7,5,14,25)).tobytes()
     unique.add(cell.tobytes())
-    wave_strip.paste(cell,(32*frame,0))
+    salute.paste(cell,(32*frame,0))
 assert len(unique)==8
-wave_strip.save(out/"wave_strip.png")
-records["nightporter.porter"]["animations"]={"wave":dict(file="portable/nightporter/wave_strip.png",region=[0,0,256,32],frames=8,fps=4,loop=True,anchor=[16,28])}
+salute.save(out/"salute.png")
+records["nightporter.porter"]["animations"]={"wave":dict(file="portable/nightporter/salute.png",region=[0,0,256,32],frames=8,fps=4,loop=True,anchor=[16,28])}
 atlas.save(out/"atlas.png")
 (out/"nightporter.json").write_text(json.dumps(records,indent=2,sort_keys=True)+"\n")
 sheet=Image.new("RGB",(960,1030),"#38263e")

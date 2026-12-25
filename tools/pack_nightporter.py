@@ -25,9 +25,9 @@ for record in icons.values():
     if "animations" in record:
         record["validation"] += ", Godot loop signals and rendered frames"
     shutil.copyfile(path, dest / path.name)
-png(root / "wave_strip.png", (256, 32))
-png(root / "nightporter-wave_strip-v0.1.0-showcase.png", (768,384))
-shutil.copyfile(root / "wave_strip.png", dest / "wave_strip.png")
+png(root / "salute.png", (256, 32))
+png(root / "nightporter-salute-v0.1.0-showcase.png", (768,384))
+shutil.copyfile(root / "salute.png", dest / "salute.png")
 png(root / "atlas.png", (512, 32))
 png(root / "nightporter-v0.1.0-showcase.png", (1600, 800))
 png(root / "nightporter-v0.1.0-contact-sheet.png", (960, 1030))
@@ -36,7 +36,7 @@ shutil.copyfile("LICENSING.md", folder / "LICENSING.md")
 catalog.write_text(json.dumps(icons,indent=2,sort_keys=True)+"\n")
 shutil.copyfile(catalog, folder / "manifest.json")
 target = root / "nightporter-v0.1.0.zip"
-write_pack(folder, "nightporter", "0.1.0", icons, {"portable/nightporter/atlas.png": list(icons), "portable/nightporter/wave_strip.png": ["nightporter.porter"]})
+write_pack(folder, "nightporter", "0.1.0", icons, {"portable/nightporter/atlas.png": list(icons), "portable/nightporter/salute.png": ["nightporter.porter"]})
 archive(folder, target)
 target.with_suffix(".zip.sha256").write_text(f"{digest(target.read_bytes())}  {target.name}\n")
 print("Verified sixteen items and the atlas in", target)
