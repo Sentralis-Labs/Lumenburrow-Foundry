@@ -45,11 +45,13 @@ for index, name in enumerate(["miner","marshal","drill","wedges","sieve","barrow
         rect(x-2,y-1,13,2,wood)
         rect(x+6,y-3,3,3,light)
         rock(20,21)
-        a,b=[(20,7),(15,5),(9,5),(21,6),(26,15),(24,22),(25,17),(23,11)][f]
-        u,v=[(4,1),(4,-1),(3,-2),(4,1),(1,4),(-2,4),(1,4),(3,2)][f]
-        hx,hy=x+6,y+8
-        line([(hx-2,hy+2),(a,b)],wood)
+        a,b=[(24,8),(22,5),(17,3),(24,6),(26,15),(24,22),(25,17),(25,11)][f]
+        u,v=[(3,2),(4,1),(4,0),(3,2),(1,4),(-2,4),(1,4),(3,2)][f]
+        hx,hy=x+10,y+8
+        line([(hx-2,hy+2),(a,b)],ink)
+        line([(hx-2,hy+2),(a,b)],rust,1)
         line([(x+1,y+7),(hx,hy)],gold,3)
+        rect(hx-1,hy-1,3,3,light)
         line([(a-u,b-v),(a,b-1),(a+u,b+v)],iron)
         rect(a-1,b-1,2,2,light)
         if f in (5,6):
@@ -118,6 +120,7 @@ for index, name in enumerate(["miner","marshal","drill","wedges","sieve","barrow
         line([(19,19),(27,8)],ink)
         rect(7,24,18,4,slate)
         rect(12,16,3,6,gold)
+        rect(25,7,4,3,iron)
     elif name=="cradle":
         for x in (5,23): rect(x,11,4,16,wood)
         for y in (10,18): rect(5,y,22,4,rust)
