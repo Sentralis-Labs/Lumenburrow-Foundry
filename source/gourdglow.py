@@ -12,12 +12,13 @@ def gourd(x,y,z,r,h,face=False):
     for j in range(8):
         a=pi*j/4
         bun(x+r*.542*cos(a),y+r*.542*sin(a),z+h,r*.464,h,30 if j%2 else 21,8)
-    bun(x,y,z+h,r*.413,h*.953,30,8)
+    bun(x,y,z+h,r*.413,h*.953,30,5)
     rod((x,y,z+h*1.51),(x+.19*r,y,z+2.4*h),r*.176,25,7)
     if face:
         for s in (-1,1):
-            bun(x+s*.34*r,y-.818*r,z+1.23*h,r*.138,.19*h,16)
-        box(x,y-.974*r,z+.74*h,r*.54,r*.156,h*.13,16)
+            bun(x+s*.34*r,y-.818*r,z+1.23*h,r*.138,.19*h,16,5)
+            rod((x+s*.163*r,y-.964*r,z+.733*h),(x+s*.409*r,y-.856*r,z+.911*h),.06*r,16,5)
+        box(x,y-.974*r,z+.74*h,r*.416,r*.156,h*.13,16)
 
 
 title="Cozy Pumpkin Festival"
