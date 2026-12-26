@@ -1,0 +1,464 @@
+{
+  "steamrim.cones": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.18745,
+        0.0,
+        -0.87361
+      ],
+      [
+        1.24751,
+        2.51885,
+        0.94899
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.93,
+          0
+        ],
+        "size": [
+          1.727,
+          1.86,
+          1.259
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fumarole cluster from Stylized Geothermal Terraces",
+    "dimensions_m": [
+      2.43496,
+      2.51885,
+      1.8226
+    ],
+    "file": "portable/steamrim/cones.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fumarole cluster",
+    "pivot": "ground",
+    "preview": "previews/steamrim/cones.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c28702d0c6dc8a032ca499725603fe2368d516e3d92a810a9962310c5a758ae8",
+    "sockets_m": {},
+    "source": "source/steamrim.py#cones",
+    "style": "stylized-low-poly",
+    "subcategory": "cones",
+    "tags": [
+      "vent"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "mineral",
+      "spring"
+    ],
+    "triangles": 828,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "steamrim.eye": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.32985,
+        0.0,
+        -1.07953
+      ],
+      [
+        1.40099,
+        0.928,
+        1.17555
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.242,
+          0
+        ],
+        "size": [
+          2.179,
+          0.484,
+          1.859
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Turquoise eye from Stylized Geothermal Terraces",
+    "dimensions_m": [
+      2.73084,
+      0.928,
+      2.25508
+    ],
+    "file": "portable/steamrim/eye.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Turquoise eye",
+    "pivot": "ground",
+    "preview": "previews/steamrim/eye.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "116f83b7d0db2e88d7bea82ace1138535439d2099fa5c3a9eaafa1c22b8b8824",
+    "sockets_m": {},
+    "source": "source/steamrim.py#eye",
+    "style": "stylized-low-poly",
+    "subcategory": "eye",
+    "tags": [
+      "geyser"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "mineral",
+      "spring"
+    ],
+    "triangles": 1184,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "steamrim.shelf": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.365,
+        0.0,
+        -1.16323
+      ],
+      [
+        1.365,
+        1.91489,
+        1.09362
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.273,
+          0
+        ],
+        "size": [
+          2.276,
+          0.546,
+          1.971
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.021,
+          -0.802
+        ],
+        "size": [
+          1.794,
+          0.95,
+          0.571
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Basalt spring from Stylized Geothermal Terraces",
+    "dimensions_m": [
+      2.73,
+      1.91489,
+      2.25685
+    ],
+    "file": "portable/steamrim/shelf.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Basalt spring",
+    "pivot": "ground",
+    "preview": "previews/steamrim/shelf.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3ca3370f791fb9f71f300aa66e6162cee0d64da7255923b1cef50c944f1f710c",
+    "sockets_m": {},
+    "source": "source/steamrim.py#shelf",
+    "style": "stylized-low-poly",
+    "subcategory": "shelf",
+    "tags": [
+      "columns"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "mineral",
+      "spring"
+    ],
+    "triangles": 824,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "steamrim.steps": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.56305,
+        0.0,
+        -1.01109
+      ],
+      [
+        1.6821,
+        0.755,
+        1.04216
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2685,
+          0
+        ],
+        "size": [
+          2.734,
+          0.537,
+          1.458
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Calcite crossing from Stylized Geothermal Terraces",
+    "dimensions_m": [
+      3.24515,
+      0.755,
+      2.05325
+    ],
+    "file": "portable/steamrim/steps.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Calcite crossing",
+    "pivot": "ground",
+    "preview": "previews/steamrim/steps.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "23e968fd0f2190b5238dba7935eb85873edcfd18a2126c0cd5f868d9ecfe71f0",
+    "sockets_m": {},
+    "source": "source/steamrim.py#steps",
+    "style": "stylized-low-poly",
+    "subcategory": "steps",
+    "tags": [
+      "stones"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "mineral",
+      "spring"
+    ],
+    "triangles": 688,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "steamrim.tier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.49458,
+        0.0,
+        -1.21184
+      ],
+      [
+        1.57002,
+        1.23738,
+        1.31601
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.218,
+          0
+        ],
+        "size": [
+          2.703,
+          0.436,
+          2.122
+        ]
+      },
+      {
+        "center": [
+          -0.197,
+          0.61,
+          -0.294
+        ],
+        "size": [
+          1.947,
+          0.348,
+          1.462
+        ]
+      },
+      {
+        "center": [
+          -0.394,
+          0.947,
+          -0.536
+        ],
+        "size": [
+          1.283,
+          0.326,
+          0.941
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Travertine stairs from Stylized Geothermal Terraces",
+    "dimensions_m": [
+      3.0646,
+      1.23738,
+      2.52785
+    ],
+    "file": "portable/steamrim/tier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Travertine stairs",
+    "pivot": "ground",
+    "preview": "previews/steamrim/tier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2eb7099ba219bd10cb8172afe6a8ee7f159f7aebb4a59ce3114c5de79e77d9c3",
+    "sockets_m": {},
+    "source": "source/steamrim.py#tier",
+    "style": "stylized-low-poly",
+    "subcategory": "tier",
+    "tags": [
+      "terrace"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "mineral",
+      "spring"
+    ],
+    "triangles": 1104,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "steamrim.twins": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.41869,
+        0.0,
+        -1.06527
+      ],
+      [
+        1.48963,
+        0.58548,
+        0.94905
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2255,
+          0
+        ],
+        "size": [
+          2.582,
+          0.451,
+          1.331
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin mineral wells from Stylized Geothermal Terraces",
+    "dimensions_m": [
+      2.90832,
+      0.58548,
+      2.01432
+    ],
+    "file": "portable/steamrim/twins.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin mineral wells",
+    "pivot": "ground",
+    "preview": "previews/steamrim/twins.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8bcfec2c123a5ad9e713a8dc85c83aa71531bb0e36164da16d94757487266aa5",
+    "sockets_m": {},
+    "source": "source/steamrim.py#twins",
+    "style": "stylized-low-poly",
+    "subcategory": "twins",
+    "tags": [
+      "pools"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "mineral",
+      "spring"
+    ],
+    "triangles": 832,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

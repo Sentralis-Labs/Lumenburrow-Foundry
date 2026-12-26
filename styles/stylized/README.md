@@ -10,6 +10,7 @@ Sweeping contours, asymmetrical forms and bright bands of color emphasize silhou
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Stylized Geothermal Terraces](../../showcase/steamrim-v0.1.0-contact-sheet.png) | [Models](../../portable/steamrim) | [Guide](../../docs/STEAMRIM.md) |
 | [Stylized Wind Carved Mesas](../../showcase/windmesa-v0.1.0-contact-sheet.png) | [Models](../../portable/windmesa) | [Guide](../../docs/WINDMESA.md) |
 
 ## Plants and gardens
@@ -17,3 +18,9 @@ Sweeping contours, asymmetrical forms and bright bands of color emphasize silhou
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Stylized Desert Succulents](../../showcase/sandbloom-v0.1.0-contact-sheet.png) | [Models](../../portable/sandbloom) | [Guide](../../docs/SANDBLOOM.md) |
+
+## Animals and characters
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Stylized Thermal Spring Wildlife](../../showcase/heatfin-v0.1.0-contact-sheet.png) | [Models](../../portable/heatfin) | [Guide](../../docs/HEATFIN.md) |

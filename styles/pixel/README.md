@@ -249,6 +249,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Savanna Field Camp Sprites](../../showcase/thorncamp-v0.1.0-contact-sheet.png) | [Sprites](../../portable/thorncamp) | [Guide](../../docs/THORNCAMP.md) |
 | [Savanna Game Trail Tiles](../../showcase/pawprint-v0.1.0-contact-sheet.png) | [Tiles](../../portable/pawprint) | [Guide](../../docs/PAWPRINT.md) |
 | [Snowy Street Tiles](../../showcase/driftlane-v0.1.0-contact-sheet.png) | [Snowy streets](../../portable/driftlane) | [Guide](../../docs/DRIFTLANE.md) |
+| [Thermal Spring Sprites](../../showcase/hisspool-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hisspool) | [Guide](../../docs/HISSPOOL.md) |
 | [Treetop Rope Bridge Tiles](../../showcase/canopycord-v0.1.0-contact-sheet.png) | [Tiles](../../portable/canopycord) | [Guide](../../docs/CANOPYCORD.md) |
 | [Winter Weather Animations](../../showcase/rimepuff-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rimepuff) | [Guide](../../docs/RIMEPUFF.md) |
 
@@ -333,6 +334,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Garden Prop Sprites](../../showcase/seedplot-v0.1.0-contact-sheet.png) | [Garden sprites](../../portable/seedplot) | [Guide](../../docs/SEEDPLOT.md) |
 | [Lily Pond Crossing Tiles](../../showcase/lotuswalk-v0.1.0-contact-sheet.png) | [Tiles](../../portable/lotuswalk) | [Guide](../../docs/LOTUSWALK.md) |
 | [Rain Garden Sprites](../../showcase/rainpocket-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rainpocket) | [Guide](../../docs/RAINPOCKET.md) |
+| [Thornwood Ruin Sprites](../../showcase/thornbud-v0.1.0-contact-sheet.png) | [Sprites](../../portable/thornbud) | [Guide](../../docs/THORNBUD.md) |
 | [Wisteria Garden Sprites](../../showcase/violetbay-v0.1.0-contact-sheet.png) | [Sprites](../../portable/violetbay) | [Guide](../../docs/VIOLETBAY.md) |
 
 [Back to top](#pixel)
