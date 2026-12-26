@@ -33,6 +33,7 @@ for index, name in enumerate(["bloom","fan","tendril","bell","rosette","bulbs","
         poly([(17,24),(22,18),(27,18),(25,23)],mint)
         oval(12,10-d//2,8,10,sun)
         for x in (11-d,14+d):
+            line([(15,18),(x+3,15+d//2)],berry,3)
             oval(x,7+d//2,7,12,rose)
             rect(x+2,9+d//2,3,4,pink)
         for j in range(3):
