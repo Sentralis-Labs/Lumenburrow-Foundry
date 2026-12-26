@@ -29,12 +29,12 @@ for index, name in enumerate(["falcon","eagle","owl","kite","hawk","kestrel","ho
     def flap(f):
         h=(3,6,12,18,24,21,14,7)[f]
         z=(14,14,13,12,11,12,13,14)[f]
-        poly([(11,z+3),(5,z+10),(16,z+6),(23,z-1),(14,z-2)],navy)
+        poly([(11,z+3),(5,z+10),(16,z+6),(23,z-1),(14,z-2)],silver)
         for s in (-1,1):
             x=15+s*12
-            poly([(15,z),(15+6*s,(z+h)//2-3),(x,h),(x-3*s,h+4),(15,z+5)],silver if s==1 else pine)
-            line([(15,z),(x-2*s,h+1)],navy)
-        oval(14,z-4,10,8,navy)
+            poly([(15,z),(15+6*s,(z+h)//2-3),(x,h),(x-3*s,h+4),(15,z+5)],silver if s==1 else '#21bba9')
+            line([(15,z),(x-2*s,h+1)],bronze)
+        oval(14,z-4,10,8,pine)
         rect(20,z-2,2,2,cream)
         rect(23,z,5,2,sun)
     if name=="falcon": flap(0)
@@ -45,7 +45,7 @@ for index, name in enumerate(["falcon","eagle","owl","kite","hawk","kestrel","ho
         rect(20,13,6,3,sun)
     elif name=="owl":
         poly([(6,3),(12,7),(20,7),(26,3),(23,23),(9,23)],bronze)
-        oval(8,12,16,17,soil)
+        oval(8,12,16,17,bronze)
         for x in (6,16):
             oval(x,8,10,11,sun)
             oval(x+3,10,5,7,navy)
@@ -88,7 +88,7 @@ for index, name in enumerate(["falcon","eagle","owl","kite","hawk","kestrel","ho
         rect(6,25,20,4,silver)
         for x in (6,23):rect(x,5,3,8,sun)
     elif name=="bath":
-        oval(6,21,20,8,navy)
+        oval(6,21,20,8,pine)
         rect(12,11,8,14,silver)
         oval(3,4,26,14,bronze)
         oval(5,5,22,10,pine)
