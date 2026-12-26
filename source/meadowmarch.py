@@ -71,8 +71,8 @@ for index, name in enumerate(["hatching","waddle","run","peck","preen","sip","sw
                 face(11+x,9+y,coat)
             else:
                 h=17+2*y
-                line([(16,13),(20+x//2,13),(21,h)],coat,4)
-                face(21,h,coat)
+                line([(16,13),(20+x//2,13),(20+round(.8*x),h)],coat,4)
+                face(20+round(.8*x),h,coat)
                 if index==5:pond()
                 else:
                     for u in (20,24,27):rect(u,26,2,2,hay)
@@ -97,7 +97,7 @@ for index, name in enumerate(["hatching","waddle","run","peck","preen","sip","sw
                 rect(14+s*4,21,4,6,foot)
             oval(10,13,12,11,coat);face(16,10,coat)
         elif index==10:
-            flight(16+x,14+y,7+x)
+            flight(16+x,14+y,6+x)
             for j in range(4):
                 oval(4+j*4,20+(f+j)%4,3,3,wake)
             pond()
