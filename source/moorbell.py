@@ -88,20 +88,20 @@ for index, name in enumerate(["cow","calf","byre","wall","gate","bale","thistle"
         for x in (7,21): rect(x,19,4,9,peat)
     elif name=="crook":
         draw.arc((11,3,25,17),150,370,fill=wood,width=4)
-        line([(12,11),(7,28)],peat,4)
+        line([(12,11),(7,28)],wood,4)
         rect(9,13,5,5,oat)
     elif name=="boot":
         rect(6,4,12,22,moss)
         rect(4,4,16,5,sage)
         oval(8,17,20,10,moss)
-        rect(5,25,23,4,peat)
+        rect(5,25,23,4,wood)
     elif name=="bell":
-        draw.arc((4,3,27,23),0,180,fill=peat,width=4)
+        draw.arc((4,3,27,23),0,180,fill=wood,width=4)
         oval(13,23,6,6,wood)
         poly([(11,14),(20,14),(24,26),(7,26)],sun)
         rect(10,20,6,2,cream)
     elif name=="pail":
-        draw.arc((5,3,26,23),180,360,fill=peat,width=3)
+        draw.arc((5,3,26,23),180,360,fill=oat,width=3)
         poly([(4,12),(27,12),(23,27),(8,27)],denim)
         oval(4,10,24,7,loch)
         oval(7,11,18,4,cream)
