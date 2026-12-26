@@ -68,7 +68,7 @@ for index, name in enumerate(["panda","sleep","climb","reach","play","walk","gro
         for x in (6,20): rect(x,17,5,10,fur)
         oval(6,8,23,15,fur)
         oval(7,9,21,13,cream)
-        head(10,13,8)
+        head(11,13,8)
     elif name=="grove":
         for x,y in [(5,9),(14,4),(22,11)]:
             rect(x,y,4,28-y,moss)
