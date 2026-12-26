@@ -544,7 +544,7 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Dungeon Mechanism Icons](showcase/latchwell-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/latchwell) · [Godot render](previews/latchwell/latchwell-v0.1.0-showcase.png) · [Setup](docs/LATCHWELL.md)
 
-[Dungeon Poison Canal Tiles](showcase/deepweir-v0.1.0-contact-sheet.png) · [Sprites](portable/deepweir) · [Godot render](previews/deepweir/deepweir-v0.1.0-showcase.png) · [Setup](docs/DEEPWEIR.md)
+[Dungeon Poison Canal Tiles](showcase/deepweir-v0.1.0-contact-sheet.png) · [Tiles](portable/deepweir) · [Godot render](previews/deepweir/deepweir-v0.1.0-showcase.png) · [Setup](docs/DEEPWEIR.md)
 
 [Dungeon Scriptorium Furniture](showcase/gloamleaf-v0.1.0-contact-sheet.png) · [Models](portable/gloamleaf) · [Demo](previews/gloamleaf/gloamleaf-v0.1.0-preview.png) · [Guide](docs/GLOAMLEAF.md)
 
@@ -1198,7 +1198,9 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Neon Canal Fleet](showcase/wakejet-v0.1.0-contact-sheet.png) · [Models](portable/wakejet) · [Demo](previews/wakejet/wakejet-v0.1.0-preview.png) · [Guide](docs/WAKEJET.md)
 
-[Neon Circuit Tiles](showcase/voltrail-v0.1.0-contact-sheet.png) · [Sprites](portable/voltrail) · [Godot render](previews/voltrail/voltrail-v0.1.0-showcase.png) · [Setup](docs/VOLTRAIL.md)
+[Neon Circuit Tiles](showcase/voltrail-v0.1.0-contact-sheet.png) · [Tiles](portable/voltrail) · [Godot render](previews/voltrail/voltrail-v0.1.0-showcase.png) · [Setup](docs/VOLTRAIL.md)
+
+[Neon Water Taxi Canal Tiles](showcase/lumencut-v0.1.0-contact-sheet.png) · [Tiles](portable/lumencut) · [Godot render](previews/lumencut/lumencut-v0.1.0-showcase.png) · [Setup](docs/LUMENCUT.md)
 
 [Neon Water Taxi Sprites](showcase/taxiglow-v0.1.0-contact-sheet.png) · [Sprites](portable/taxiglow) · [Godot render](previews/taxiglow/taxiglow-v0.1.0-showcase.png) · [Setup](docs/TAXIGLOW.md)
 
@@ -1252,7 +1254,7 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Orchard Beekeeping Equipment](showcase/combwell-v0.1.0-contact-sheet.png) · [Models](portable/combwell) · [Demo](previews/combwell/combwell-v0.1.0-preview.png) · [Guide](docs/COMBWELL.md)
 
-[Orchard Cart Track Tiles](showcase/berrylane-v0.1.0-contact-sheet.png) · [Sprites](portable/berrylane) · [Godot render](previews/berrylane/berrylane-v0.1.0-showcase.png) · [Setup](docs/BERRYLANE.md)
+[Orchard Cart Track Tiles](showcase/berrylane-v0.1.0-contact-sheet.png) · [Tiles](portable/berrylane) · [Godot render](previews/berrylane/berrylane-v0.1.0-showcase.png) · [Setup](docs/BERRYLANE.md)
 
 [Orchard Couriers](showcase/couriers-v0.1.0-contact-sheet.png) · [Models](portable/couriers) · [Guide](docs/COURIERS.md)
 
@@ -1276,6 +1278,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Ossuary Vaults and Sculptures](showcase/marrowarch-v0.1.0-contact-sheet.png) · [Models](portable/marrowarch) · [Demo](previews/marrowarch/marrowarch-v0.1.0-preview.png) · [Guide](docs/MARROWARCH.md)
 
+[Otter Creek Tiles](showcase/otterbend-v0.1.0-contact-sheet.png) · [Tiles](portable/otterbend) · [Godot render](previews/otterbend/otterbend-v0.1.0-showcase.png) · [Setup](docs/OTTERBEND.md)
+
 [Outdoor Concert Stage](showcase/pulsepark-v0.1.0-contact-sheet.png) · [Models](portable/pulsepark) · [Demo](previews/pulsepark/pulsepark-v0.1.0-preview.png) · [Guide](docs/PULSEPARK.md)
 
 [Outdoor Hearth Kitchen](showcase/kettleacre-v0.1.0-contact-sheet.png) · [Models](portable/kettleacre) · [Demo](previews/kettleacre/kettleacre-v0.1.0-preview.png) · [Guide](docs/KETTLEACRE.md)
@@ -1283,6 +1287,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Outside Broadcast Equipment](showcase/uplinkvan-v0.1.0-contact-sheet.png) · [Models](portable/uplinkvan) · [Demo](previews/uplinkvan/uplinkvan-v0.1.0-preview.png) · [Guide](docs/UPLINKVAN.md)
 
 [Overworld Map Icons](showcase/castleward-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/castleward) · [Godot render](previews/castleward/castleward-v0.1.0-showcase.png) · [Setup](docs/CASTLEWARD.md)
+
+[Owl Fortress Wall Tiles](showcase/leafhold-v0.1.0-contact-sheet.png) · [Tiles](portable/leafhold) · [Godot render](previews/leafhold/leafhold-v0.1.0-showcase.png) · [Setup](docs/LEAFHOLD.md)
 
 [Oyster Farming Equipment](showcase/oysterline-v0.1.0-contact-sheet.png) · [Models](portable/oysterline) · [Demo](previews/oysterline/oysterline-v0.1.0-preview.png) · [Guide](docs/OYSTERLINE.md)
 
@@ -1600,7 +1606,7 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Ski Station Boarding Platform](showcase/updrift-v0.1.0-contact-sheet.png) · [Models](portable/updrift) · [Demo](previews/updrift/updrift-v0.1.0-preview.png) · [Guide](docs/UPDRIFT.md)
 
-[Sky Island Bridge Tiles](showcase/skychain-v0.1.0-contact-sheet.png) · [Sprites](portable/skychain) · [Godot render](previews/skychain/skychain-v0.1.0-showcase.png) · [Setup](docs/SKYCHAIN.md)
+[Sky Island Bridge Tiles](showcase/skychain-v0.1.0-contact-sheet.png) · [Tiles](portable/skychain) · [Godot render](previews/skychain/skychain-v0.1.0-showcase.png) · [Setup](docs/SKYCHAIN.md)
 
 [Sled Dog Mail Sprites](showcase/pawpost-v0.1.0-contact-sheet.png) · [Sprites](portable/pawpost) · [Godot render](previews/pawpost/pawpost-v0.1.0-showcase.png) · [Setup](docs/PAWPOST.md)
 
@@ -1608,7 +1614,7 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Snail Caravan Sprites](showcase/shellstride-v0.1.0-contact-sheet.png) · [Sprites](portable/shellstride) · [Godot render](previews/shellstride/shellstride-v0.1.0-showcase.png) · [Setup](docs/SHELLSTRIDE.md)
 
-[Snowbound Rail Tiles](showcase/snowcut-v0.1.0-contact-sheet.png) · [Sprites](portable/snowcut) · [Godot render](previews/snowcut/snowcut-v0.1.0-showcase.png) · [Setup](docs/SNOWCUT.md)
+[Snowbound Rail Tiles](showcase/snowcut-v0.1.0-contact-sheet.png) · [Tiles](portable/snowcut) · [Godot render](previews/snowcut/snowcut-v0.1.0-showcase.png) · [Setup](docs/SNOWCUT.md)
 
 [Snowbound Rescue Shelter](showcase/driftward-v0.1.0-contact-sheet.png) · [Models](portable/driftward) · [Demo](previews/driftward/driftward-v0.1.0-preview.png) · [Guide](docs/DRIFTWARD.md)
 
@@ -1766,6 +1772,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Treetop Cable Cars](showcase/catkinrail-v0.1.0-contact-sheet.png) · [Models](portable/catkinrail) · [Demo](previews/catkinrail/catkinrail-v0.1.0-preview.png) · [Guide](docs/CATKINRAIL.md)
 
+[Treetop Fortress Sprites](showcase/featherpost-v0.1.0-contact-sheet.png) · [Sprites](portable/featherpost) · [Godot render](previews/featherpost/featherpost-v0.1.0-showcase.png) · [Setup](docs/FEATHERPOST.md)
+
 [Treetop Obstacle Course](showcase/pinecourse-v0.1.0-contact-sheet.png) · [Models](portable/pinecourse) · [Demo](previews/pinecourse/pinecourse-v0.1.0-preview.png) · [Guide](docs/PINECOURSE.md)
 
 [Treetop Signal Station](showcase/branchwake-v0.1.0-contact-sheet.png) · [Models](portable/branchwake) · [Demo](previews/branchwake/branchwake-v0.1.0-preview.png) · [Guide](docs/BRANCHWAKE.md)
@@ -1868,6 +1876,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Voxel Ore Tram](showcase/oretram-v0.1.0-contact-sheet.png) · [Models](portable/oretram) · [Demo](previews/oretram/oretram-v0.1.0-preview.png) · [Guide](docs/ORETRAM.md)
 
+[Voxel Owl Guards](showcase/hootwatch-v0.1.0-contact-sheet.png) · [Models](portable/hootwatch) · [Demo](previews/hootwatch/hootwatch-v0.1.0-preview.png) · [Guide](docs/HOOTWATCH.md)
+
 [Voxel Quarry Terraces](showcase/cutbank-v0.1.0-contact-sheet.png) · [Models](portable/cutbank) · [Demo](previews/cutbank/cutbank-v0.1.0-preview.png) · [Guide](docs/CUTBANK.md)
 
 [Voxel Rune Archive](showcase/runehall-v0.1.0-contact-sheet.png) · [Models](portable/runehall) · [Demo](previews/runehall/runehall-v0.1.0-preview.png) · [Guide](docs/RUNEHALL.md)
@@ -1877,6 +1887,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Voxel Sandstone Aqueduct](showcase/highwater-v0.1.0-contact-sheet.png) · [Models](portable/highwater) · [Demo](previews/highwater/highwater-v0.1.0-preview.png) · [Guide](docs/HIGHWATER.md)
 
 [Voxel Sunken City](showcase/brinegrid-v0.1.0-contact-sheet.png) · [Models](portable/brinegrid) · [Demo](previews/brinegrid/brinegrid-v0.1.0-preview.png) · [Guide](docs/BRINEGRID.md)
+
+[Voxel Treetop Fortress](showcase/boughfort-v0.1.0-contact-sheet.png) · [Models](portable/boughfort) · [Demo](previews/boughfort/boughfort-v0.1.0-preview.png) · [Guide](docs/BOUGHFORT.md)
 
 [Voxel Waterworks Equipment](showcase/siltworks-v0.1.0-contact-sheet.png) · [Models](portable/siltworks) · [Demo](previews/siltworks/siltworks-v0.1.0-preview.png) · [Guide](docs/SILTWORKS.md)
 

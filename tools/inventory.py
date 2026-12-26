@@ -159,6 +159,8 @@ nightquay
 wakejet
 reedlodge
 brookpaws
+boughfort
+hootwatch
 dunemouth
 coalcoil
 resinrow
@@ -474,6 +476,10 @@ deepweir
 skychain
 taxiglow
 otterloot
+featherpost
+lumencut
+otterbend
+leafhold
 saltspur
 scentstall
 skyplume
@@ -658,6 +664,10 @@ COLLECTIONS = {
     "skychain": ("skychain.json", "0.1.0"),
     "taxiglow": ("taxiglow.json", "0.1.0"),
     "otterloot": ("otterloot.json", "0.1.0"),
+    "featherpost": ("featherpost.json", "0.1.0"),
+    "lumencut": ("lumencut.json", "0.1.0"),
+    "otterbend": ("otterbend.json", "0.1.0"),
+    "leafhold": ("leafhold.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -808,6 +818,8 @@ COLLECTIONS = {
     "wakejet": ("wakejet.json", "0.1.0"),
     "reedlodge": ("reedlodge.json", "0.1.0"),
     "brookpaws": ("brookpaws.json", "0.1.0"),
+    "boughfort": ("boughfort.json", "0.1.0"),
+    "hootwatch": ("hootwatch.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -2390,6 +2402,16 @@ def audit(base):
         path = f"portable/otterloot/{filename}.png"
         png(path, (width,32))
         claim(files, path, "otterloot " + filename)
+    for filename,width in (("atlas",512),("flutter",256)):
+        path = f"portable/featherpost/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "featherpost " + filename)
+    png("portable/lumencut/atlas.png", (512,32))
+    claim(files, "portable/lumencut/atlas.png", "lumencut atlas")
+    png("portable/otterbend/atlas.png", (512,32))
+    claim(files, "portable/otterbend/atlas.png", "otterbend atlas")
+    png("portable/leafhold/atlas.png", (512,32))
+    claim(files, "portable/leafhold/atlas.png", "leafhold atlas")
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
