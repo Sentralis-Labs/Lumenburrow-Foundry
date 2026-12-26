@@ -13,6 +13,18 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -m engines.roblox.village.build
+      - name: Render inventory and village
+        run: |
+          python3 -m pip install --only-binary=:all: moderngl==5.12.0 glcontext==3.0.0 numpy==2.2.6 Pillow==11.3.0
+          python3 -m engines.roblox.village.preview
+      - name: Compile packaged Luau without Studio
+        run: |
+          git init "$RUNNER_TEMP/luau"
+          git -C "$RUNNER_TEMP/luau" fetch --depth=1 https://github.com/luau-lang/luau.git e190754565fd9aae95d81007902fe184193b0689
+          git -C "$RUNNER_TEMP/luau" checkout --detach FETCH_HEAD
+          cmake -S "$RUNNER_TEMP/luau" -B "$RUNNER_TEMP/compiler" -DLUAU_BUILD_TESTS=OFF
+          cmake --build "$RUNNER_TEMP/compiler" --target Luau.Compile.CLI -j 3
+          "$RUNNER_TEMP/compiler/luau-compile" build/village/*.luau > /dev/null
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
         with:
           name: cozy-village-review
