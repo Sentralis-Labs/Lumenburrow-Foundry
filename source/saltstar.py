@@ -101,7 +101,7 @@ for index, name in enumerate(["bubble","crab","hermit","ray","star","octopus","p
         oval(13,9,6,5,cream)
     elif name=="coral":
         for j in range(5):
-            x=4+6*j
+            x=6+5*j
             y=5+abs(j-2)*3
             line([(16,26),(x,y+5),(x,y)],red if j%2 else coral,4)
             oval(x-2,y-2,5,5,sun)
