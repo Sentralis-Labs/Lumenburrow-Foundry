@@ -46,6 +46,7 @@ for index, name in enumerate(["knight","archer","witch","mage","bard","smith","p
         rect(10,7+y,12,8,skin if index%3 else "#b46847")
         rect(10,7+y,5,7,soil)
         rect(19,10+y,2,3,navy)
+        rect(19,16+y,6,3,skin)
         if name=="knight":
             rect(9,5+y,14,6,mail)
             rect(12,4+y,4,3,red)
@@ -80,7 +81,7 @@ for index, name in enumerate(["knight","archer","witch","mage","bard","smith","p
             rect(14,13+y,8,4,soil)
             rect(13,16+y,7,5,ink)
             rect(23,11+y,2,12,wood)
-            rect(20,8+y,8,5,metal)
+            rect(21,8+y,8,5,metal)
         elif name=="priest":
             poly([(10,9+y),(11,5+y),(16,3+y),(21,5+y),(22,9+y)],cream)
             rect(15,5+y,2,5,sun)
@@ -120,7 +121,8 @@ for index, name in enumerate(["knight","archer","witch","mage","bard","smith","p
             poly([(7,6+y),(13,8+y),(16,3+y),(20,7+y),(25,5+y),(22,10+y),(9,10+y)],navy)
             rect(15,6+y,3,3,cream)
             rect(9,12+y,4,6,red)
-            rect(17,10+y,5,3,ink)
+            rect(18,10+y,4,3,ink)
+            rect(19,10+y,2,1,metal)
             oval(22,15+y,5,6,sun)
         elif name=="monk":
             oval(10,5+y,12,6,wood)
