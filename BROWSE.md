@@ -6,18 +6,18 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [55](#animals-and-characters-3d) | [38](#animals-and-characters-2d) |
+| [Animals and characters](#animals-and-characters) | [56](#animals-and-characters-3d) | [38](#animals-and-characters-2d) |
 | [Architecture and interiors](#architecture-and-interiors) | [86](#architecture-and-interiors-3d) | [11](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [25](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [32](#caves-and-mining-3d) | [9](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [68](#crafts-and-workshops-3d) | [22](#crafts-and-workshops-2d) |
-| [Fantasy and magic](#fantasy-and-magic) | [67](#fantasy-and-magic-3d) | [35](#fantasy-and-magic-2d) |
+| [Fantasy and magic](#fantasy-and-magic) | [68](#fantasy-and-magic-3d) | [36](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [93](#farms-and-food-production-3d) | [33](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [36](#landscapes-and-trails-3d) | [18](#landscapes-and-trails-2d) |
-| [Maps and inventory icons](#maps-and-inventory-icons) | — | [37](#maps-and-inventory-icons-2d) |
-| [Music and festivals](#music-and-festivals) | [26](#music-and-festivals-3d) | [7](#music-and-festivals-2d) |
+| [Maps and inventory icons](#maps-and-inventory-icons) | — | [38](#maps-and-inventory-icons-2d) |
+| [Music and festivals](#music-and-festivals) | [27](#music-and-festivals-3d) | [7](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [43](#plants-and-gardens-3d) | [10](#plants-and-gardens-2d) |
-| [Public services and utilities](#public-services-and-utilities) | [52](#public-services-and-utilities-3d) | [14](#public-services-and-utilities-2d) |
+| [Public services and utilities](#public-services-and-utilities) | [53](#public-services-and-utilities-3d) | [14](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [53](#roads-and-transportation-3d) | [14](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [43](#shops-and-hospitality-3d) | [15](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [37](#sports-and-recreation-3d) | [17](#sports-and-recreation-2d) |
@@ -47,6 +47,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cozy Alpaca Herd](showcase/tuftfolk-v0.1.0-contact-sheet.png) | [Models](portable/tuftfolk) | [Guide](docs/TUFTFOLK.md) |
 | [Cozy Badger Bakers](showcase/crumbkin-v0.1.0-contact-sheet.png) | [Models](portable/crumbkin) | [Guide](docs/CRUMBKIN.md) |
 | [Cozy Cat Familiars](showcase/purrward-v0.1.0-contact-sheet.png) | [Models](portable/purrward) | [Guide](docs/PURRWARD.md) |
+| [Cozy Fairy Couriers](showcase/seedwing-v0.1.0-contact-sheet.png) | [Models](portable/seedwing) | [Guide](docs/SEEDWING.md) |
 | [Cozy Highland Cattle](showcase/brackenfold-v0.1.0-contact-sheet.png) | [Models](portable/brackenfold) | [Guide](docs/BRACKENFOLD.md) |
 | [Cozy Mouse Tradesfolk](showcase/crumbfolk-v0.1.0-contact-sheet.png) | [Models](portable/crumbfolk) | [Guide](docs/CRUMBFOLK.md) |
 | [Cozy Panda Family](showcase/pandakin-v0.1.0-contact-sheet.png) | [Models](portable/pandakin) | [Guide](docs/PANDAKIN.md) |
@@ -495,6 +496,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Counterweight Door Puzzle](showcase/pawlkeep-v0.1.0-contact-sheet.png) | [Models](portable/pawlkeep) | [Guide](docs/PAWLKEEP.md) |
 | [Cozy Acorn Furnishings](showcase/capnook-v0.1.0-contact-sheet.png) | [Models](portable/capnook) | [Guide](docs/CAPNOOK.md) |
 | [Cozy Acorn Hamlet](showcase/cupule-v0.1.0-contact-sheet.png) | [Models](portable/cupule) | [Guide](docs/CUPULE.md) |
+| [Cozy Flower Fairy Cottages](showcase/budhome-v0.1.0-contact-sheet.png) | [Models](portable/budhome) | [Guide](docs/BUDHOME.md) |
 | [Cozy Witch Kitchen](showcase/moonbrew-v0.1.0-contact-sheet.png) | [Models](portable/moonbrew) | [Guide](docs/MOONBREW.md) |
 | [Crystal Light Puzzle](showcase/rayvault-v0.1.0-contact-sheet.png) | [Models](portable/rayvault) | [Guide](docs/RAYVAULT.md) |
 | [Dungeon Scriptorium Furniture](showcase/gloamleaf-v0.1.0-contact-sheet.png) | [Models](portable/gloamleaf) | [Guide](docs/GLOAMLEAF.md) |
@@ -577,6 +579,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Dungeon Trap Sprites](showcase/cogwrit-v0.1.0-contact-sheet.png) | [Sprites](portable/cogwrit) | [Guide](docs/COGWRIT.md) |
 | [Dwarven Foundry Sprites](showcase/slagrow-v0.1.0-contact-sheet.png) | [Sprites](portable/slagrow) | [Guide](docs/SLAGROW.md) |
 | [Emberwing Nursery Sprites](showcase/shellrock-v0.1.0-contact-sheet.png) | [Sprites](portable/shellrock) | [Guide](docs/SHELLROCK.md) |
+| [Fairy Post Sprites](showcase/budmail-v0.1.0-contact-sheet.png) | [Sprites](portable/budmail) | [Guide](docs/BUDMAIL.md) |
 | [Fantasy Spell Icons](showcase/starvault-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/starvault) | [Guide](docs/STARVAULT.md) |
 | [Floating Cloud Trail Tiles](showcase/lambent-v0.1.0-contact-sheet.png) | [Tiles](portable/lambent) | [Guide](docs/LAMBENT.md) |
 | [Forest Apothecary Sprites](showcase/mossremedy-v0.1.0-contact-sheet.png) | [Sprites](portable/mossremedy) | [Guide](docs/MOSSREMEDY.md) |
@@ -854,6 +857,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Nordic Longhouse Meal Icons](showcase/feastboard-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/feastboard) | [Guide](docs/FEASTBOARD.md) |
 | [Overworld Map Icons](showcase/castleward-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/castleward) | [Guide](docs/CASTLEWARD.md) |
 | [Pantry Food Icons](showcase/pantry-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/pantry) | [Guide](docs/PANTRY.md) |
+| [Planetarium Sprites](showcase/starpass-v0.1.0-contact-sheet.png) | [Sprites](portable/starpass) | [Guide](docs/STARPASS.md) |
 | [Sound Puzzle Icons](showcase/humkey-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/humkey) | [Guide](docs/HUMKEY.md) |
 | [Sugar and Candy Icons](showcase/syruprow-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/syruprow) | [Guide](docs/SYRUPROW.md) |
 | [Tavern Entertainment Icons](showcase/innbet-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/innbet) | [Guide](docs/INNBET.md) |
@@ -897,6 +901,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Painted Court Musicians](showcase/courtband-v0.1.0-contact-sheet.png) | [Models](portable/courtband) | [Guide](docs/COURTBAND.md) |
 | [Record Store Fixtures](showcase/groovefold-v0.1.0-contact-sheet.png) | [Models](portable/groovefold) | [Guide](docs/GROOVEFOLD.md) |
 | [Recording Studio Equipment](showcase/velvetake-v0.1.0-contact-sheet.png) | [Models](portable/velvetake) | [Guide](docs/VELVETAKE.md) |
+| [Retro Planetarium Theater](showcase/skyseat-v0.1.0-contact-sheet.png) | [Models](portable/skyseat) | [Guide](docs/SKYSEAT.md) |
 | [Stage Magician Props](showcase/trickbox-v0.1.0-contact-sheet.png) | [Models](portable/trickbox) | [Guide](docs/TRICKBOX.md) |
 | [Tavern Music Stage](showcase/honeystring-v0.1.0-contact-sheet.png) | [Models](portable/honeystring) | [Guide](docs/HONEYSTRING.md) |
 | [Theater Costume Room](showcase/plumepaint-v0.1.0-contact-sheet.png) | [Models](portable/plumepaint) | [Guide](docs/PLUMEPAINT.md) |
@@ -1034,6 +1039,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Prehistoric Specimen Mounts](showcase/bonemount-v0.1.0-contact-sheet.png) | [Models](portable/bonemount) | [Guide](docs/BONEMOUNT.md) |
 | [Public Park Furniture](showcase/eastbank-v0.1.0-contact-sheet.png) | [Models](portable/eastbank) | [Guide](docs/EASTBANK.md) |
 | [Public Records Office](showcase/docketrow-v0.1.0-contact-sheet.png) | [Models](portable/docketrow) | [Guide](docs/DOCKETROW.md) |
+| [Retro Space Science Exhibits](showcase/orbitshow-v0.1.0-contact-sheet.png) | [Models](portable/orbitshow) | [Guide](docs/ORBITSHOW.md) |
 | [Roof Maintenance Equipment](showcase/liftline-v0.1.0-contact-sheet.png) | [Models](portable/liftline) | [Guide](docs/LIFTLINE.md) |
 | [Schoolhouse Furniture](showcase/chalkwick-v0.1.0-contact-sheet.png) | [Models](portable/chalkwick) | [Guide](docs/CHALKWICK.md) |
 | [Schoolroom Writing and Drafting Tools](showcase/waxmark-v0.1.0-contact-sheet.png) | [Models](portable/waxmark) | [Guide](docs/WAXMARK.md) |

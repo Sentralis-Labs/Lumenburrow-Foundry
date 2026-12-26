@@ -1,0 +1,431 @@
+{
+  "orbitshow.eclipse": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.173,
+        0,
+        -0.50026
+      ],
+      [
+        1.124,
+        1.761,
+        0.50026
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.724,
+          0
+        ],
+        "size": [
+          1.957,
+          1.448,
+          0.589
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Eclipse alignment from Retro Space Science Exhibits",
+    "dimensions_m": [
+      2.297,
+      1.761,
+      1.00052
+    ],
+    "file": "portable/orbitshow/eclipse.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Eclipse alignment",
+    "pivot": "ground",
+    "preview": "previews/orbitshow/eclipse.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fdd377b1736940901d78817ff3a4cad7ba613c0ca76a5c4e8f1f27ccdeec3e21",
+    "sockets_m": {},
+    "source": "source/orbitshow.py#eclipse",
+    "style": "stylized-low-poly",
+    "subcategory": "eclipse",
+    "tags": [
+      "shadow"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "science",
+      "planetarium"
+    ],
+    "triangles": 528,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orbitshow.orbit": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.83556,
+        0,
+        -0.48314
+      ],
+      [
+        0.83556,
+        2.45523,
+        0.48314
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0995,
+          0
+        ],
+        "size": [
+          1.422,
+          2.199,
+          0.858
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Equatorial globe from Retro Space Science Exhibits",
+    "dimensions_m": [
+      1.67112,
+      2.45523,
+      0.96628
+    ],
+    "file": "portable/orbitshow/orbit.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Equatorial globe",
+    "pivot": "ground",
+    "preview": "previews/orbitshow/orbit.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e4912e50b2864eab6f02747bb3180ece1fabfb60722622aed33e9d6589c5961a",
+    "sockets_m": {},
+    "source": "source/orbitshow.py#orbit",
+    "style": "stylized-low-poly",
+    "subcategory": "orbit",
+    "tags": [
+      "meridian"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "science",
+      "planetarium"
+    ],
+    "triangles": 704,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orbitshow.orrery": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.222,
+        0,
+        -0.795
+      ],
+      [
+        0.944,
+        1.86,
+        0.54781
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.837,
+          0
+        ],
+        "size": [
+          0.924,
+          1.674,
+          0.894
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Planet orrery from Retro Space Science Exhibits",
+    "dimensions_m": [
+      2.166,
+      1.86,
+      1.34281
+    ],
+    "file": "portable/orbitshow/orrery.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Planet orrery",
+    "pivot": "ground",
+    "preview": "previews/orbitshow/orrery.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c3c2038ccb7ddab44044fbff120ac01b3731862564b6661317f60d2c10ea39df",
+    "sockets_m": {},
+    "source": "source/orbitshow.py#orrery",
+    "style": "stylized-low-poly",
+    "subcategory": "orrery",
+    "tags": [
+      "radial",
+      "arms"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "science",
+      "planetarium"
+    ],
+    "triangles": 700,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orbitshow.rocket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.62706,
+        0,
+        -0.53449
+      ],
+      [
+        0.62706,
+        2.775,
+        0.53449
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1775,
+          0
+        ],
+        "size": [
+          1.06,
+          2.355,
+          0.982
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Display rocket from Retro Space Science Exhibits",
+    "dimensions_m": [
+      1.25412,
+      2.775,
+      1.06898
+    ],
+    "file": "portable/orbitshow/rocket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Display rocket",
+    "pivot": "ground",
+    "preview": "previews/orbitshow/rocket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e2331453dcde8284a71c97bb61668c8ca7be3b2c063fd76cc1fbc4b952cda65c",
+    "sockets_m": {},
+    "source": "source/orbitshow.py#rocket",
+    "style": "stylized-low-poly",
+    "subcategory": "rocket",
+    "tags": [
+      "display",
+      "rocket"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "science",
+      "planetarium"
+    ],
+    "triangles": 364,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orbitshow.saturn": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.97228,
+        0,
+        -0.97397
+      ],
+      [
+        0.97228,
+        2.177,
+        0.97397
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.004,
+          0
+        ],
+        "size": [
+          1.22,
+          2.008,
+          1.203
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ringed planet from Retro Space Science Exhibits",
+    "dimensions_m": [
+      1.94456,
+      2.177,
+      1.94794
+    ],
+    "file": "portable/orbitshow/saturn.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ringed planet",
+    "pivot": "ground",
+    "preview": "previews/orbitshow/saturn.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8f6a32ee8800d52ca9a72c1c5e801be594b63a376ab530110442322d9bb2131d",
+    "sockets_m": {},
+    "source": "source/orbitshow.py#saturn",
+    "style": "stylized-low-poly",
+    "subcategory": "saturn",
+    "tags": [
+      "tilted",
+      "belt"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "science",
+      "planetarium"
+    ],
+    "triangles": 688,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orbitshow.spectra": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8995,
+        0,
+        -0.57824
+      ],
+      [
+        0.8995,
+        2.251,
+        0.57824
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.911,
+          0
+        ],
+        "size": [
+          1.727,
+          1.822,
+          0.796
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spectrum bars from Retro Space Science Exhibits",
+    "dimensions_m": [
+      1.799,
+      2.251,
+      1.15648
+    ],
+    "file": "portable/orbitshow/spectra.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spectrum bars",
+    "pivot": "ground",
+    "preview": "previews/orbitshow/spectra.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "82a58bde99fc006b62b665cd958d8397a35a0b283f4fd53138073b37a6bd2f51",
+    "sockets_m": {},
+    "source": "source/orbitshow.py#spectra",
+    "style": "stylized-low-poly",
+    "subcategory": "spectra",
+    "tags": [
+      "wavelengths"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "science",
+      "planetarium"
+    ],
+    "triangles": 256,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

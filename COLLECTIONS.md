@@ -496,6 +496,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cozy Croft Pastures](showcase/heatherlea-v0.1.0-contact-sheet.png) · [Models](portable/heatherlea) · [Demo](previews/heatherlea/heatherlea-v0.1.0-preview.png) · [Guide](docs/HEATHERLEA.md)
 
+[Cozy Fairy Couriers](showcase/seedwing-v0.1.0-contact-sheet.png) · [Models](portable/seedwing) · [Demo](previews/seedwing/seedwing-v0.1.0-preview.png) · [Guide](docs/SEEDWING.md)
+
+[Cozy Flower Fairy Cottages](showcase/budhome-v0.1.0-contact-sheet.png) · [Models](portable/budhome) · [Demo](previews/budhome/budhome-v0.1.0-preview.png) · [Guide](docs/BUDHOME.md)
+
 [Cozy Highland Cattle](showcase/brackenfold-v0.1.0-contact-sheet.png) · [Models](portable/brackenfold) · [Demo](previews/brackenfold/brackenfold-v0.1.0-preview.png) · [Guide](docs/BRACKENFOLD.md)
 
 [Cozy Jam Kitchen](showcase/jamleaf-v0.1.0-contact-sheet.png) · [Models](portable/jamleaf) · [Demo](previews/jamleaf/jamleaf-v0.1.0-preview.png) · [Guide](docs/JAMLEAF.md)
@@ -661,6 +665,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Enchanted Tea Service Icons](showcase/teabrim-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/teabrim) · [Godot render](previews/teabrim/teabrim-v0.1.0-showcase.png) · [Setup](docs/TEABRIM.md)
 
 ## F
+
+[Fairy Post Sprites](showcase/budmail-v0.1.0-contact-sheet.png) · [Sprites](portable/budmail) · [Godot render](previews/budmail/budmail-v0.1.0-showcase.png) · [Setup](docs/BUDMAIL.md)
 
 [Falconry Shelter and Equipment](showcase/jessvale-v0.1.0-contact-sheet.png) · [Models](portable/jessvale) · [Demo](previews/jessvale/jessvale-v0.1.0-preview.png) · [Guide](docs/JESSVALE.md)
 
@@ -1508,6 +1514,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Pirate Island Sprites](showcase/redpennant-v0.1.0-contact-sheet.png) · [Sprites](portable/redpennant) · [Godot render](previews/redpennant/redpennant-v0.1.0-showcase.png) · [Setup](docs/REDPENNANT.md)
 
+[Planetarium Sprites](showcase/starpass-v0.1.0-contact-sheet.png) · [Sprites](portable/starpass) · [Godot render](previews/starpass/starpass-v0.1.0-showcase.png) · [Setup](docs/STARPASS.md)
+
 [Polar Wildlife](showcase/floeherd-v0.1.0-contact-sheet.png) · [Models](portable/floeherd) · [Demo](previews/floeherd/floeherd-v0.1.0-preview.png) · [Guide](docs/FLOEHERD.md)
 
 [Pomegranate Juice Workshop](showcase/rubypress-v0.1.0-contact-sheet.png) · [Models](portable/rubypress) · [Demo](previews/rubypress/rubypress-v0.1.0-preview.png) · [Guide](docs/RUBYPRESS.md)
@@ -1608,6 +1616,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Retro Orbital Terminal](showcase/orbitgate-v0.1.0-contact-sheet.png) · [Models](portable/orbitgate) · [Demo](previews/orbitgate/orbitgate-v0.1.0-preview.png) · [Guide](docs/ORBITGATE.md)
 
+[Retro Planetarium Theater](showcase/skyseat-v0.1.0-contact-sheet.png) · [Models](portable/skyseat) · [Demo](previews/skyseat/skyseat-v0.1.0-preview.png) · [Guide](docs/SKYSEAT.md)
+
 [Retro Research Submersibles](showcase/finpod-v0.1.0-contact-sheet.png) · [Models](portable/finpod) · [Demo](previews/finpod/finpod-v0.1.0-preview.png) · [Guide](docs/FINPOD.md)
 
 [Retro Roadside Motel](showcase/motorcourt-v0.1.0-contact-sheet.png) · [Models](portable/motorcourt) · [Demo](previews/motorcourt/motorcourt-v0.1.0-preview.png) · [Guide](docs/MOTORCOURT.md)
@@ -1617,6 +1627,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Retro Roller Disco](showcase/glowrink-v0.1.0-contact-sheet.png) · [Models](portable/glowrink) · [Demo](previews/glowrink/glowrink-v0.1.0-preview.png) · [Guide](docs/GLOWRINK.md)
 
 [Retro Roller Skaters](showcase/glidesquad-v0.1.0-contact-sheet.png) · [Models](portable/glidesquad) · [Demo](previews/glidesquad/glidesquad-v0.1.0-preview.png) · [Guide](docs/GLIDESQUAD.md)
+
+[Retro Space Science Exhibits](showcase/orbitshow-v0.1.0-contact-sheet.png) · [Models](portable/orbitshow) · [Demo](previews/orbitshow/orbitshow-v0.1.0-preview.png) · [Guide](docs/ORBITSHOW.md)
 
 [Retro Spaceport Robots](showcase/portbots-v0.1.0-contact-sheet.png) · [Models](portable/portbots) · [Demo](previews/portbots/portbots-v0.1.0-preview.png) · [Guide](docs/PORTBOTS.md)
 

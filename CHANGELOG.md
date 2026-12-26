@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Cozy Flower Fairy Cottages, Cozy Fairy Couriers, Fairy Post Sprites, Retro Planetarium Theater, Retro Space Science Exhibits, Planetarium Sprites.
+
 - Added Modern Grain Farm Vehicles, Modern Grain Elevator Yard, Grain Farm Machinery Sprites, Rainforest Wildlife Animations, Orchestra Animations, Orbital Maintenance Robot Animations.
 
 - Added Painted Rainforest Primates, Painted Treetop Outposts, Treetop Research Sprites, Voxel Snow Groomers and Sleds, Voxel Ski Park, Ski Park Sprites, Treetop Rope Bridge Tiles, Ski Park Piste Tiles, Asteroid Ore Conveyor Tiles, Dragon Air Race Tiles.

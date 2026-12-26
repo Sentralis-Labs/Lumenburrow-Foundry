@@ -61,3 +61,15 @@ Stepped forms, saturated stripes and high contrast controls evoke analog electro
 | --- | --- | --- |
 | [Retro Deep Sea Laboratory](../../showcase/trenchlab-v0.1.0-contact-sheet.png) | [Models](../../portable/trenchlab) | [Guide](../../docs/TRENCHLAB.md) |
 | [Retro Research Submersibles](../../showcase/finpod-v0.1.0-contact-sheet.png) | [Models](../../portable/finpod) | [Guide](../../docs/FINPOD.md) |
+
+## Music and festivals
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Retro Planetarium Theater](../../showcase/skyseat-v0.1.0-contact-sheet.png) | [Models](../../portable/skyseat) | [Guide](../../docs/SKYSEAT.md) |
+
+## Public services and utilities
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Retro Space Science Exhibits](../../showcase/orbitshow-v0.1.0-contact-sheet.png) | [Models](../../portable/orbitshow) | [Guide](../../docs/ORBITSHOW.md) |

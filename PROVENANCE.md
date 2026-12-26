@@ -615,3 +615,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Rainforest Wildlife Animations | source/boughbeat.py | Original AI-assisted Rainforest Wildlife Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
 | Orchestra Animations | source/pitpulse.py | Original AI-assisted Orchestra Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
 | Orbital Maintenance Robot Animations | source/orbitfix.py | Original AI-assisted Orbital Maintenance Robot Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Cozy Flower Fairy Cottages | source/budhome.py, source/mesh.py | Original AI-assisted Cozy Flower Fairy Cottages artwork. No third-party material. |
+| Cozy Fairy Couriers | source/seedwing.py, source/mesh.py | Original AI-assisted Cozy Fairy Couriers artwork. No third-party material. |
+| Fairy Post Sprites | source/budmail.py | Original AI-assisted Fairy Post Sprites artwork. No third-party material. The flutter loop extends the courier and the atlas combines the individual sprites. |
+| Retro Planetarium Theater | source/skyseat.py, source/mesh.py | Original AI-assisted Retro Planetarium Theater artwork. No third-party material. |
+| Retro Space Science Exhibits | source/orbitshow.py, source/mesh.py | Original AI-assisted Retro Space Science Exhibits artwork. No third-party material. |
+| Planetarium Sprites | source/starpass.py | Original AI-assisted Planetarium Sprites artwork. No third-party material. The orbit loop extends the satellite and the atlas combines the individual sprites. |
