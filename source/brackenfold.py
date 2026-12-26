@@ -15,7 +15,7 @@ category="animal"
 
 def cow(r,h,neck,lift,spread,tip,c,fringe,stride=0,bell=False):
     def tuft(x,y,z,a,b,t):
-        pot(x*r,y*r,z*r,[(0,.312*a*r),(.68*b*r,a*r),(b*r,.674*a*r)],t,5)
+        pot(x*r,y*r,z*r,[(0,.312*a*r),(.68*b*r,a*r),(b*r,.674*a*r)],t,4)
     for s in (-1,1):
         for k in (-1,1):
             x=s*.228*r
@@ -24,7 +24,7 @@ def cow(r,h,neck,lift,spread,tip,c,fringe,stride=0,bell=False):
             pot(x,foot,0,[(0,.107*r),(.138*r,.096*r)],17,6)
             rod((x,foot,.105*r),(x,y,h*r),.122*r,c,6)
     for i in (-1,1):
-        bun(0,i*.291*r,h*r,.435*r,.481*r,c,8)
+        bun(0,i*.291*r,h*r,.435*r,.481*r,c,7)
         for s in (-1,1):
             for j in (0,1):
                 tuft(.334*s,.312*i-.123+j*.252,h-.476+.046*j,.149,.519,fringe)
@@ -34,8 +34,8 @@ def cow(r,h,neck,lift,spread,tip,c,fringe,stride=0,bell=False):
     bun(0,-neck*r,lift*r,.368*r,.387*r,c,8)
     bun(0,-(neck+.282)*r,(lift-.13)*r,.253*r,.168*r,22,7)
     for s in (-1,1):
-        bun(s*.091*r,-(neck+.499)*r,(lift-.126)*r,.046*r,.039*r,17,5)
-        bun(s*.201*r,-(neck+.273)*r,(lift+.034)*r,.046*r,.058*r,16,5)
+        bun(s*.091*r,-(neck+.499)*r,(lift-.126)*r,.046*r,.039*r,17,4)
+        bun(s*.201*r,-(neck+.273)*r,(lift+.034)*r,.046*r,.058*r,16,4)
         rod((s*.249*r,-neck*r,lift*r),(s*.532*r,-neck*r,(lift+.096)*r),.087*r,c,5)
         a=(s*.219*r,-neck*r,(lift+.197)*r)
         b=(s*spread*r,-neck*r,(lift+.293)*r)
