@@ -27,12 +27,13 @@ for i, name in enumerate(["pavement","north","east","ne","south","vertical","se"
             seed=(x*13+y*37+x*y*5)%103
 
             c=blue if inside and (x%8==0 or y%8==0) else road
-            axis=y if u<v else x
+            axis=y if i==5 or (i!=10 and u<v) else x
             if d<=21:c=iron
-            if d<=17 and axis%5 in (2,3) and inside:c=tie
+            if d<=17 and i not in (5,10) and axis%5 in (2,3) and inside:c=tie
             if d in (9,11):c=copper if d==11 else spark
+            if i in (5,10) and d<=17 and axis%8 in (3,4) and d not in (9,11):c=tie
             draw.point((x,y),fill=c)
-    if i:
+    if i and i not in (5,10):
         draw.rectangle((7,7,24,24),fill=iron)
         draw.ellipse((8,8,23,23),fill=blue,outline=copper,width=2)
         draw.ellipse((12,12,19,19),fill=iron,outline=spark)
