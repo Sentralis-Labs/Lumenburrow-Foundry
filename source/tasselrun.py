@@ -32,7 +32,7 @@ for index, name in enumerate(["camel","bactrian","donkey","kid","rug","indigo","
         for k in range(4):
             x=9+(k//2)*10+k%2
             i=(f+k*2)%8
-            line([(x,16+h),(x+stride[i],26-(i in (2,3,4))*2)],clay if k%2 else soil,2)
+            line([(x,16+h),(x+stride[i],26-(i in (2,3,4))*2)],clay if k%2 else "#e0a255",2)
         oval(6,8+h,12,11,clay)
         oval(5,12+h,18,8,clay)
         line([(20,16+h),(23,7+h)],clay,4)
@@ -44,16 +44,16 @@ for index, name in enumerate(["camel","bactrian","donkey","kid","rug","indigo","
     if name=="camel": amble(0)
     elif name=="bactrian":
         for x in (7,16):
-            oval(x,7,8,13,soil)
-            rect(x,16,4,11,soil)
-        rect(5,13,19,8,soil)
-        rect(21,6,4,11,soil)
+            oval(x,7,8,13,"#cd8253")
+            rect(x,16,4,11,"#cd8253")
+        rect(5,13,19,8,"#cd8253")
+        rect(21,6,4,11,"#cd8253")
         rect(21,4,8,6,clay)
         rect(23,5,2,2,dusk)
         for x in (9,16): rect(x,13,5,7,aqua)
     elif name=="donkey":
         rect(5,11,19,9,"#ad8073")
-        for x in (6,19): rect(x,16,4,11,soil)
+        for x in (6,19): rect(x,16,4,11,"#cd8253")
         rect(19,7,10,9,"#ad8073")
         for x in (19,24): rect(x,3,3,5,"#ad8073")
         rect(23,9,2,2,dusk)
