@@ -334,6 +334,8 @@ cedarmat
 blackbelt
 froststage
 spiralpair
+plantbay
+keephex
 dunemouth
 coalcoil
 resinrow
@@ -861,6 +863,7 @@ arrowmark
 formstep
 bladeglint
 crowdcheer
+crowpen
 saltspur
 scentstall
 skyplume
@@ -1257,6 +1260,7 @@ COLLECTIONS = {
     "formstep": ("formstep.json", "0.1.0"),
     "bladeglint": ("bladeglint.json", "0.1.0"),
     "crowdcheer": ("crowdcheer.json", "0.1.0"),
+    "crowpen": ("crowpen.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -1582,6 +1586,8 @@ COLLECTIONS = {
     "blackbelt": ("blackbelt.json", "0.1.0"),
     "froststage": ("froststage.json", "0.1.0"),
     "spiralpair": ("spiralpair.json", "0.1.0"),
+    "plantbay": ("plantbay.json", "0.1.0"),
+    "keephex": ("keephex.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -3872,6 +3878,10 @@ def audit(base):
         path = f"portable/crowdcheer/{filename}.png"
         png(path, (width,512 if width==256 else 32))
         claim(files, path, "crowdcheer " + filename)
+    for filename,width in (("atlas",512),("unfold",256)):
+        path = f"portable/crowpen/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "crowpen " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

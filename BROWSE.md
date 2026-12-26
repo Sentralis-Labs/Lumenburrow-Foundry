@@ -8,16 +8,16 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | --- | ---: | ---: |
 | [Animals and characters](#animals-and-characters) | [86](#animals-and-characters-3d) | [52](#animals-and-characters-2d) |
 | [Architecture and interiors](#architecture-and-interiors) | [106](#architecture-and-interiors-3d) | [24](#architecture-and-interiors-2d) |
-| [Castles and military camps](#castles-and-military-camps) | [25](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
+| [Castles and military camps](#castles-and-military-camps) | [26](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [33](#caves-and-mining-3d) | [12](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [75](#crafts-and-workshops-3d) | [33](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [77](#fantasy-and-magic-3d) | [51](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [100](#farms-and-food-production-3d) | [44](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [42](#landscapes-and-trails-3d) | [28](#landscapes-and-trails-2d) |
-| [Maps and inventory icons](#maps-and-inventory-icons) | — | [48](#maps-and-inventory-icons-2d) |
+| [Maps and inventory icons](#maps-and-inventory-icons) | — | [49](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [30](#music-and-festivals-3d) | [12](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [49](#plants-and-gardens-3d) | [21](#plants-and-gardens-2d) |
-| [Public services and utilities](#public-services-and-utilities) | [55](#public-services-and-utilities-3d) | [19](#public-services-and-utilities-2d) |
+| [Public services and utilities](#public-services-and-utilities) | [56](#public-services-and-utilities-3d) | [19](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [62](#roads-and-transportation-3d) | [23](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [48](#shops-and-hospitality-3d) | [25](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [40](#sports-and-recreation-3d) | [30](#sports-and-recreation-2d) |
@@ -357,6 +357,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Medieval Throne Room](showcase/verdantcourt-v0.1.0-contact-sheet.png) | [Models](portable/verdantcourt) | [Guide](docs/VERDANTCOURT.md) |
 | [Medieval Toll Booth](showcase/dutywick-v0.1.0-contact-sheet.png) | [Models](portable/dutywick) | [Guide](docs/DUTYWICK.md) |
 | [Military Field Camp](showcase/campquill-v0.1.0-contact-sheet.png) | [Models](portable/campquill) | [Guide](docs/CAMPQUILL.md) |
+| [Miniature Hill Forts](showcase/keephex-v0.1.0-contact-sheet.png) | [Models](portable/keephex) | [Guide](docs/KEEPHEX.md) |
 | [Modular Citadel Walls](showcase/crownscar-v0.1.0-contact-sheet.png) | [Models](portable/crownscar) | [Guide](docs/CROWNSCAR.md) |
 | [Mountain Guard Post](showcase/cairnwatch-v0.1.0-contact-sheet.png) | [Models](portable/cairnwatch) | [Guide](docs/CAIRNWATCH.md) |
 | [Painted Castle Mews](showcase/mewsward-v0.1.0-contact-sheet.png) | [Models](portable/mewsward) | [Guide](docs/MEWSWARD.md) |
@@ -1010,6 +1011,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Firefighting Equipment Icons](showcase/bellgear-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/bellgear) | [Guide](docs/BELLGEAR.md) |
 | [Forest Foraging Icons](showcase/grovebag-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/grovebag) | [Guide](docs/GROVEBAG.md) |
 | [Forest Trail Marker Icons](showcase/woodmark-v0.1.0-contact-sheet.png) | [Sprites](portable/woodmark) | [Guide](docs/WOODMARK.md) |
+| [Ink Raven Heraldry Sprites](showcase/crowpen-v0.1.0-contact-sheet.png) | [Sprites](portable/crowpen) | [Guide](docs/CROWPEN.md) |
 | [Lunar Survey Sprites](showcase/lunascan-v0.1.0-contact-sheet.png) | [Sprites](portable/lunascan) | [Guide](docs/LUNASCAN.md) |
 | [Marsh Fishing Icons](showcase/finknot-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/finknot) | [Guide](docs/FINKNOT.md) |
 | [Medieval Courier Icons](showcase/posthorn-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/posthorn) | [Guide](docs/POSTHORN.md) |
@@ -1231,6 +1233,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Prehistoric Specimen Mounts](showcase/bonemount-v0.1.0-contact-sheet.png) | [Models](portable/bonemount) | [Guide](docs/BONEMOUNT.md) |
 | [Public Park Furniture](showcase/eastbank-v0.1.0-contact-sheet.png) | [Models](portable/eastbank) | [Guide](docs/EASTBANK.md) |
 | [Public Records Office](showcase/docketrow-v0.1.0-contact-sheet.png) | [Models](portable/docketrow) | [Guide](docs/DOCKETROW.md) |
+| [Realism Mechanical Room Fixtures](showcase/plantbay-v0.1.0-contact-sheet.png) | [Models](portable/plantbay) | [Guide](docs/PLANTBAY.md) |
 | [Retro Solar Power Station](showcase/sunstation-v0.1.0-contact-sheet.png) | [Models](portable/sunstation) | [Guide](docs/SUNSTATION.md) |
 | [Retro Space Science Exhibits](showcase/orbitshow-v0.1.0-contact-sheet.png) | [Models](portable/orbitshow) | [Guide](docs/ORBITSHOW.md) |
 | [Roof Maintenance Equipment](showcase/liftline-v0.1.0-contact-sheet.png) | [Models](portable/liftline) | [Guide](docs/LIFTLINE.md) |

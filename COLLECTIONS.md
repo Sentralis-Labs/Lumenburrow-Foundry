@@ -1200,6 +1200,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Infirmary Ward Furniture](showcase/wardlinen-v0.1.0-contact-sheet.png) · [Models](portable/wardlinen) · [Demo](previews/wardlinen/wardlinen-v0.1.0-preview.png) · [Guide](docs/WARDLINEN.md)
 
+[Ink Raven Heraldry Sprites](showcase/crowpen-v0.1.0-contact-sheet.png) · [Sprites](portable/crowpen) · [Godot render](previews/crowpen/crowpen-v0.1.0-showcase.png) · [Setup](docs/CROWPEN.md)
+
 ## J
 
 [Jellyfish Drift Animations](showcase/driftbell-v0.1.0-contact-sheet.png) · [Sprites](portable/driftbell) · [Godot render](previews/driftbell/driftbell-v0.1.0-showcase.png) · [Setup](docs/DRIFTBELL.md)
@@ -1447,6 +1449,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Mini Golf Course Obstacles](showcase/puttgate-v0.1.0-contact-sheet.png) · [Models](portable/puttgate) · [Demo](previews/puttgate/puttgate-v0.1.0-preview.png) · [Guide](docs/PUTTGATE.md)
 
 [Mini Golf Sprites](showcase/puttshot-v0.1.0-contact-sheet.png) · [Sprites](portable/puttshot) · [Godot render](previews/puttshot/puttshot-v0.1.0-showcase.png) · [Setup](docs/PUTTSHOT.md)
+
+[Miniature Hill Forts](showcase/keephex-v0.1.0-contact-sheet.png) · [Models](portable/keephex) · [Demo](previews/keephex/keephex-v0.1.0-preview.png) · [Guide](docs/KEEPHEX.md)
 
 [Mining Logistics Icons](showcase/orehaul-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/orehaul) · [Godot render](previews/orehaul/orehaul-v0.1.0-showcase.png) · [Setup](docs/OREHAUL.md)
 
@@ -1939,6 +1943,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Rainforest Wildlife Animations](showcase/boughbeat-v0.1.0-contact-sheet.png) · [Sprites](portable/boughbeat) · [Godot render](previews/boughbeat/boughbeat-v0.1.0-showcase.png) · [Setup](docs/BOUGHBEAT.md)
 
 [Rainforest Wildlife Sprites](showcase/verdelark-v0.1.0-contact-sheet.png) · [Sprites](portable/verdelark) · [Godot render](previews/verdelark/verdelark-v0.1.0-showcase.png) · [Setup](docs/VERDELARK.md)
+
+[Realism Mechanical Room Fixtures](showcase/plantbay-v0.1.0-contact-sheet.png) · [Models](portable/plantbay) · [Demo](previews/plantbay/plantbay-v0.1.0-preview.png) · [Guide](docs/PLANTBAY.md)
 
 [Reclamation Yard Sprites](showcase/ramcycle-v0.1.0-contact-sheet.png) · [Sprites](portable/ramcycle) · [Godot render](previews/ramcycle/ramcycle-v0.1.0-showcase.png) · [Setup](docs/RAMCYCLE.md)
 
