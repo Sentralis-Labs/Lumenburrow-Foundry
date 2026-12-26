@@ -31,9 +31,9 @@ for index, name in enumerate(["crab","fiddler","swimmer","decorator","spider","h
         y=[-1,0,1,2,1,0,-1,-2][f]
         for s in (-1,1):
             for j in range(3):
-                u=16+s*(5+3*j)+x
+                u=16+s*(5+2*j)+x
                 line([(16+x+s*4,18),(u,18+j),(u+s,25-(f+j+(s+1))%3)],rock)
-            u=16+s*9+x
+            u=16+s*10+x
             line([(16+x,19),(u,15+y)],shell,3)
             oval(u-3,9+y,6,7,shell);rect(u-3,6+y,2,5,coral);rect(u+1,7+y,2,4,coral)
         oval(8+x,13,16,10,shell);rect(12+x,20,8,2,coral)
