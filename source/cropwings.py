@@ -27,8 +27,14 @@ def canopy(h,c):
 
 def wings(span,y,z,d,c,t):
     for s in (-1,1):
-        box(s*(span-.355)/4,y,z,(span-.355)/2,d,.142,c)
-        box(s*(span-.179)/2,y,z,.179,d,.146,t)
+        def section(u):
+            x=s*u*span/2
+            chord=d*(1-.41*max(0,u-.425))
+            mid=y+d*.211*u*u
+            return x,mid-chord/2,mid+chord/2
+        for a,b,color in [(0,.49,c),(.49,.601,t),(.601,.922,c),(.922,1,t)]:
+            l,r=sorted([section(a),section(b)])
+            loft([[(l[0],l[1],h),(r[0],r[1],h),(r[0],r[2],h),(l[0],l[2],h)] for h in (z-.071,z+.071)],color)
 
 
 def prop(x,y,z,r):
