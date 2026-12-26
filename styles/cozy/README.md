@@ -12,6 +12,7 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | --- | --- | --- |
 | [Cozy Panda Family](../../showcase/pandakin-v0.1.0-contact-sheet.png) | [Models](../../portable/pandakin) | [Guide](../../docs/PANDAKIN.md) |
 | [Cozy Rabbit Family](../../showcase/cloverkin-v0.1.0-contact-sheet.png) | [Models](../../portable/cloverkin) | [Guide](../../docs/CLOVERKIN.md) |
+| [Cozy River Otters](../../showcase/brookpaws-v0.1.0-contact-sheet.png) | [Models](../../portable/brookpaws) | [Guide](../../docs/BROOKPAWS.md) |
 | [Orchard Couriers](../../showcase/couriers-v0.1.0-contact-sheet.png) | [Models](../../portable/couriers) | [Guide](../../docs/COURIERS.md) |
 
 ## Architecture and interiors
@@ -72,3 +73,9 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | --- | --- | --- |
 | [Cozy Acorn Furnishings](../../showcase/capnook-v0.1.0-contact-sheet.png) | [Models](../../portable/capnook) | [Guide](../../docs/CAPNOOK.md) |
 | [Cozy Acorn Hamlet](../../showcase/cupule-v0.1.0-contact-sheet.png) | [Models](../../portable/cupule) | [Guide](../../docs/CUPULE.md) |
+
+## Waterways and seafaring
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Cozy Otter Fishing Camp](../../showcase/reedlodge-v0.1.0-contact-sheet.png) | [Models](../../portable/reedlodge) | [Guide](../../docs/REEDLODGE.md) |

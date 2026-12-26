@@ -444,6 +444,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cozy Jam Kitchen](showcase/jamleaf-v0.1.0-contact-sheet.png) · [Models](portable/jamleaf) · [Demo](previews/jamleaf/jamleaf-v0.1.0-preview.png) · [Guide](docs/JAMLEAF.md)
 
+[Cozy Otter Fishing Camp](showcase/reedlodge-v0.1.0-contact-sheet.png) · [Models](portable/reedlodge) · [Demo](previews/reedlodge/reedlodge-v0.1.0-preview.png) · [Guide](docs/REEDLODGE.md)
+
 [Cozy Panda Family](showcase/pandakin-v0.1.0-contact-sheet.png) · [Models](portable/pandakin) · [Demo](previews/pandakin/pandakin-v0.1.0-preview.png) · [Guide](docs/PANDAKIN.md)
 
 [Cozy Peach Orchard](showcase/blushrow-v0.1.0-contact-sheet.png) · [Models](portable/blushrow) · [Demo](previews/blushrow/blushrow-v0.1.0-preview.png) · [Guide](docs/BLUSHROW.md)
@@ -451,6 +453,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Cozy Rabbit Burrow](showcase/mossden-v0.1.0-contact-sheet.png) · [Models](portable/mossden) · [Demo](previews/mossden/mossden-v0.1.0-preview.png) · [Guide](docs/MOSSDEN.md)
 
 [Cozy Rabbit Family](showcase/cloverkin-v0.1.0-contact-sheet.png) · [Models](portable/cloverkin) · [Demo](previews/cloverkin/cloverkin-v0.1.0-preview.png) · [Guide](docs/CLOVERKIN.md)
+
+[Cozy River Otters](showcase/brookpaws-v0.1.0-contact-sheet.png) · [Models](portable/brookpaws) · [Demo](previews/brookpaws/brookpaws-v0.1.0-preview.png) · [Guide](docs/BROOKPAWS.md)
 
 [Crafting Tool Icons](showcase/guild-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/guild) · [Godot render](previews/guild/guild-v0.1.0-showcase.png) · [Setup](docs/GUILD.md)
 
@@ -1192,7 +1196,13 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Neighborhood Cinema](showcase/luxrow-v0.1.0-contact-sheet.png) · [Models](portable/luxrow) · [Demo](previews/luxrow/luxrow-v0.1.0-preview.png) · [Guide](docs/LUXROW.md)
 
+[Neon Canal Fleet](showcase/wakejet-v0.1.0-contact-sheet.png) · [Models](portable/wakejet) · [Demo](previews/wakejet/wakejet-v0.1.0-preview.png) · [Guide](docs/WAKEJET.md)
+
 [Neon Circuit Tiles](showcase/voltrail-v0.1.0-contact-sheet.png) · [Sprites](portable/voltrail) · [Godot render](previews/voltrail/voltrail-v0.1.0-showcase.png) · [Setup](docs/VOLTRAIL.md)
+
+[Neon Water Taxi Sprites](showcase/taxiglow-v0.1.0-contact-sheet.png) · [Sprites](portable/taxiglow) · [Godot render](previews/taxiglow/taxiglow-v0.1.0-showcase.png) · [Setup](docs/TAXIGLOW.md)
+
+[Neon Water Taxi Stations](showcase/nightquay-v0.1.0-contact-sheet.png) · [Models](portable/nightquay) · [Demo](previews/nightquay/nightquay-v0.1.0-preview.png) · [Guide](docs/NIGHTQUAY.md)
 
 [Nesting Seabirds and Coastal Plants](showcase/skerryfolk-v0.1.0-contact-sheet.png) · [Models](portable/skerryfolk) · [Demo](previews/skerryfolk/skerryfolk-v0.1.0-preview.png) · [Guide](docs/SKERRYFOLK.md)
 
@@ -1449,6 +1459,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [River Fishing Sprites](showcase/brookcast-v0.1.0-contact-sheet.png) · [Sprites](portable/brookcast) · [Godot render](previews/brookcast/brookcast-v0.1.0-showcase.png) · [Setup](docs/BROOKCAST.md)
 
 [River Log Drive](showcase/driftboom-v0.1.0-contact-sheet.png) · [Models](portable/driftboom) · [Demo](previews/driftboom/driftboom-v0.1.0-preview.png) · [Guide](docs/DRIFTBOOM.md)
+
+[River Otter Fishing Sprites](showcase/otterloot-v0.1.0-contact-sheet.png) · [Sprites](portable/otterloot) · [Godot render](previews/otterloot/otterloot-v0.1.0-showcase.png) · [Setup](docs/OTTERLOOT.md)
 
 [River Shrine Puzzle](showcase/eelward-v0.1.0-contact-sheet.png) · [Models](portable/eelward) · [Demo](previews/eelward/eelward-v0.1.0-preview.png) · [Guide](docs/EELWARD.md)
 

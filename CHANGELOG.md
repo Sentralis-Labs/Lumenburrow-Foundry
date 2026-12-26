@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Neon Water Taxi Stations, Neon Canal Fleet, Neon Water Taxi Sprites, Cozy Otter Fishing Camp, Cozy River Otters, River Otter Fishing Sprites.
+
 - Added Neon Circuit Tiles, Orchard Cart Track Tiles, Snowbound Rail Tiles, Dungeon Poison Canal Tiles, Sky Island Bridge Tiles.
 
 - Added Cartoon Candy Caverns, Cartoon Candy Creatures, Candy Cavern Sprites, Rural Airfield Modules, Bush Planes and Farm Aircraft, Rural Airfield Sprites.

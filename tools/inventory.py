@@ -155,6 +155,10 @@ fudgevault
 trufflekin
 grassstrip
 cropwings
+nightquay
+wakejet
+reedlodge
+brookpaws
 dunemouth
 coalcoil
 resinrow
@@ -468,6 +472,8 @@ berrylane
 snowcut
 deepweir
 skychain
+taxiglow
+otterloot
 saltspur
 scentstall
 skyplume
@@ -650,6 +656,8 @@ COLLECTIONS = {
     "snowcut": ("snowcut.json", "0.1.0"),
     "deepweir": ("deepweir.json", "0.1.0"),
     "skychain": ("skychain.json", "0.1.0"),
+    "taxiglow": ("taxiglow.json", "0.1.0"),
+    "otterloot": ("otterloot.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -796,6 +804,10 @@ COLLECTIONS = {
     "trufflekin": ("trufflekin.json", "0.1.0"),
     "grassstrip": ("grassstrip.json", "0.1.0"),
     "cropwings": ("cropwings.json", "0.1.0"),
+    "nightquay": ("nightquay.json", "0.1.0"),
+    "wakejet": ("wakejet.json", "0.1.0"),
+    "reedlodge": ("reedlodge.json", "0.1.0"),
+    "brookpaws": ("brookpaws.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -2370,6 +2382,14 @@ def audit(base):
     claim(files, "portable/deepweir/atlas.png", "deepweir atlas")
     png("portable/skychain/atlas.png", (512,32))
     claim(files, "portable/skychain/atlas.png", "skychain atlas")
+    for filename,width in (("atlas",512),("pulse",256)):
+        path = f"portable/taxiglow/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "taxiglow " + filename)
+    for filename,width in (("atlas",512),("bob",256)):
+        path = f"portable/otterloot/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "otterloot " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

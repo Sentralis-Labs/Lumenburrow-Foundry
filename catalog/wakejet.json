@@ -1,0 +1,518 @@
+{
+  "wakejet.express": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.978,
+        0,
+        -0.66381
+      ],
+      [
+        1.978,
+        1.64001,
+        0.66381
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.29,
+          0
+        ],
+        "size": [
+          3.741,
+          0.58,
+          1.28
+        ]
+      },
+      {
+        "center": [
+          -0.426,
+          0.938,
+          0
+        ],
+        "size": [
+          1.991,
+          0.716,
+          1.01
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fin express from Neon Canal Fleet",
+    "dimensions_m": [
+      3.956,
+      1.64001,
+      1.32762
+    ],
+    "file": "portable/wakejet/express.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fin express",
+    "pivot": "ground",
+    "preview": "previews/wakejet/express.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "db82bdd3b24bbf6b8b9b999eab26de2395e719678f13371329d0e9b1c901997e",
+    "sockets_m": {},
+    "source": "source/wakejet.py#express",
+    "style": "stylized-low-poly",
+    "subcategory": "express",
+    "tags": [
+      "speed",
+      "shuttle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "neon",
+      "canal"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wakejet.freight": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.9555,
+        0,
+        -0.969
+      ],
+      [
+        1.9555,
+        1.7655,
+        0.969
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.29,
+          0
+        ],
+        "size": [
+          3.74,
+          0.58,
+          1.89
+        ]
+      },
+      {
+        "center": [
+          -0.281,
+          1.1469999999999998,
+          0
+        ],
+        "size": [
+          2.953,
+          1.134,
+          1.642
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Parcel lighter from Neon Canal Fleet",
+    "dimensions_m": [
+      3.911,
+      1.7655,
+      1.938
+    ],
+    "file": "portable/wakejet/freight.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Parcel lighter",
+    "pivot": "ground",
+    "preview": "previews/wakejet/freight.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "03bb32deeeb5bdc92c9dc5dc5a7c08b97a0d1b5ff5ec7f092159b446b323ea5c",
+    "sockets_m": {},
+    "source": "source/wakejet.py#freight",
+    "style": "stylized-low-poly",
+    "subcategory": "freight",
+    "tags": [
+      "delivery",
+      "freight"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "neon",
+      "canal"
+    ],
+    "triangles": 436,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wakejet.rescue": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.797,
+        0,
+        -0.7895
+      ],
+      [
+        1.797,
+        2.033,
+        0.7895
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.29,
+          0
+        ],
+        "size": [
+          3.413,
+          0.58,
+          1.53
+        ]
+      },
+      {
+        "center": [
+          -0.291,
+          1.228,
+          0
+        ],
+        "size": [
+          1.2,
+          1.296,
+          1.22
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Canal fireboat from Neon Canal Fleet",
+    "dimensions_m": [
+      3.594,
+      2.033,
+      1.579
+    ],
+    "file": "portable/wakejet/rescue.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Canal fireboat",
+    "pivot": "ground",
+    "preview": "previews/wakejet/rescue.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5aed64a5f2083b281f9fa445a4cf884281bff32b02cfb56ea3421dcb2f1bd3e4",
+    "sockets_m": {},
+    "source": "source/wakejet.py#rescue",
+    "style": "stylized-low-poly",
+    "subcategory": "rescue",
+    "tags": [
+      "rescue",
+      "nozzle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "neon",
+      "canal"
+    ],
+    "triangles": 440,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wakejet.taxi": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.8865,
+        0,
+        -0.755
+      ],
+      [
+        1.8865,
+        2.024,
+        0.755
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.29,
+          0
+        ],
+        "size": [
+          3.582,
+          0.58,
+          1.48
+        ]
+      },
+      {
+        "center": [
+          -0.302,
+          1.2149999999999999,
+          0
+        ],
+        "size": [
+          2.31,
+          1.27,
+          1.24
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Checker cab launch from Neon Canal Fleet",
+    "dimensions_m": [
+      3.773,
+      2.024,
+      1.51
+    ],
+    "file": "portable/wakejet/taxi.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Checker cab launch",
+    "pivot": "ground",
+    "preview": "previews/wakejet/taxi.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "13ef538fc2076924579a87613f153ee21b671c0b77aa3e1014424368b37a3001",
+    "sockets_m": {},
+    "source": "source/wakejet.py#taxi",
+    "style": "stylized-low-poly",
+    "subcategory": "taxi",
+    "tags": [
+      "fare",
+      "passenger"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "neon",
+      "canal"
+    ],
+    "triangles": 532,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wakejet.tow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.699,
+        0,
+        -0.989
+      ],
+      [
+        1.699,
+        2.233,
+        0.989
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.29,
+          0
+        ],
+        "size": [
+          3.31,
+          0.58,
+          1.931
+        ]
+      },
+      {
+        "center": [
+          0.098,
+          1.325,
+          0
+        ],
+        "size": [
+          1.384,
+          1.49,
+          1.237
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bumper tug from Neon Canal Fleet",
+    "dimensions_m": [
+      3.398,
+      2.233,
+      1.978
+    ],
+    "file": "portable/wakejet/tow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bumper tug",
+    "pivot": "ground",
+    "preview": "previews/wakejet/tow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9a9346b75540a131095eca54116db829b301571adad37142332601aef97a0578",
+    "sockets_m": {},
+    "source": "source/wakejet.py#tow",
+    "style": "stylized-low-poly",
+    "subcategory": "tow",
+    "tags": [
+      "towing",
+      "tires"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "neon",
+      "canal"
+    ],
+    "triangles": 732,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "wakejet.twin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.9155,
+        0,
+        -1.0535
+      ],
+      [
+        1.9155,
+        2.6325,
+        1.0535
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.29,
+          0
+        ],
+        "size": [
+          3.612,
+          0.58,
+          2.03
+        ]
+      },
+      {
+        "center": [
+          -0.186,
+          1.0899999999999999,
+          0
+        ],
+        "size": [
+          2.995,
+          1.02,
+          1.98
+        ]
+      },
+      {
+        "center": [
+          -0.184,
+          2.549,
+          0
+        ],
+        "size": [
+          3.074,
+          0.11,
+          2.018
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Solar catamaran from Neon Canal Fleet",
+    "dimensions_m": [
+      3.831,
+      2.6325,
+      2.107
+    ],
+    "file": "portable/wakejet/twin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Solar catamaran",
+    "pivot": "ground",
+    "preview": "previews/wakejet/twin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "13d06b3e154616cf2165fcd83752032465704782961cc36235a42e7312a70a9f",
+    "sockets_m": {},
+    "source": "source/wakejet.py#twin",
+    "style": "stylized-low-poly",
+    "subcategory": "twin",
+    "tags": [
+      "tour",
+      "sightseeing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "neon",
+      "canal"
+    ],
+    "triangles": 476,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
