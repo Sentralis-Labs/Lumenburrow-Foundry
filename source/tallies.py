@@ -50,6 +50,7 @@ for index, name in enumerate(["deposit","withdraw","exchange","balance","receipt
             for t in (a,a+pi):
                 line([point(t+j*.2,10) for j in range(10)],jade)
                 coin(*point(t,8))
+            disc(*point(a,8),2,jade)
         elif index==3:
             rect(15,7,3,19,oak);rect(9,24,15,3,edge)
             line([(7,10+y),(25,10-y)],metal,3)
@@ -57,7 +58,7 @@ for index, name in enumerate(["deposit","withdraw","exchange","balance","receipt
                 u,v=16+9*s,10-y*s
                 line([(u-4,v+8),(u,v),(u+4,v+8)],edge)
                 rect(u-4,v+8,9,3,metal)
-            disc(16,10,3,shine);rect(15+x,6,2,2,metal)
+            disc(16,10,3,shine);rect(15+x,4,2,2,metal)
         elif index in (4,8,13):
             rect(6,5,20,22,oak);rect(8,5,17,20,paper)
             for v in range(8,22,4):rect(10,v,11,2,edge)
