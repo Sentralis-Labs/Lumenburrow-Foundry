@@ -56,7 +56,7 @@ for index, name in enumerate(["lance","bloom","seal","lantern","thorns","crow","
         elif index==3:
             rect(9+x,10+y,14,13,black)
             rect(12+x,12+y,8,9,tan)
-            line([(8+x,10+y),(16+x,4+y),(24+x,10+y)],ash,3)
+            line([(8+x,10+y),(16+x,6+y),(24+x,10+y)],ash,3)
             rect(8+x,23+y,16,2,night)
             spark(16+x,16+y)
         elif index==4:
