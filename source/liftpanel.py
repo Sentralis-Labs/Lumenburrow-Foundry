@@ -26,7 +26,7 @@ for index, name in enumerate(["load","boom","reach","retract","basket","fork","l
     def oval(x,y,w,h,c):
         draw.ellipse((x,y,x+w-1,y+h-1),fill=c)
     iron,edge,body,shine,alarm,go="#172030","#53667a","#e78223","#ffe396","#f14734","#3ad3bd"
-    def frame(x,y,w,h):
+    def border(x,y,w,h):
         rect(x,y,w,h,iron)
         rect(x+2,y+2,w-4,h-4,body)
     def hook(f):
@@ -34,7 +34,7 @@ for index, name in enumerate(["load","boom","reach","retract","basket","fork","l
         rect(5,3,22,3,edge)
         rect(15,5,2,y-4,iron)
         line([(8,y+4),(16,y),(24,y+4)],edge)
-        frame(6,y+4,20,9)
+        border(6,y+4,20,9)
         rect(14,y+5,4,6,shine)
     def arrow(x,y,dx,dy,c):
         u,v=x+dx*7,y+dy*7
@@ -45,13 +45,13 @@ for index, name in enumerate(["load","boom","reach","retract","basket","fork","l
         line([(5,24),(24,8)],iron,7);line([(5,24),(24,8)],body,4)
         oval(3,20,9,9,edge);oval(5,22,5,5,shine)
     elif name=="reach":
-        frame(3,13,15,10);rect(18,15,11,6,edge)
+        border(3,13,15,10);rect(18,15,11,6,edge)
         arrow(15,8,1,0,go)
     elif name=="retract":
-        frame(4,16,21,10);rect(24,18,5,6,edge)
+        border(4,16,21,10);rect(24,18,5,6,edge)
         arrow(17,9,-1,0,alarm)
     elif name=="basket":
-        frame(4,20,24,7)
+        border(4,20,24,7)
         for x in (5,15,24):rect(x,6,3,15,body)
         rect(5,6,22,3,shine);rect(5,13,22,2,edge)
     elif name=="fork":
@@ -60,9 +60,9 @@ for index, name in enumerate(["load","boom","reach","retract","basket","fork","l
             rect(5,y,5,6,body)
     elif name=="latch":
         oval(5,3,21,21,edge);oval(9,7,13,13,ink)
-        frame(4,13,24,15);rect(14,17,4,7,iron)
+        border(4,13,24,15);rect(14,17,4,7,iron)
     elif name=="level":
-        frame(3,10,26,13);rect(7,14,18,5,edge)
+        border(3,10,26,13);rect(7,14,18,5,edge)
         oval(13,13,7,7,go)
     elif name=="limit":
         poly([(16,3),(29,27),(3,27)],alarm)
@@ -73,7 +73,7 @@ for index, name in enumerate(["load","boom","reach","retract","basket","fork","l
     elif name=="ground":
         arrow(16,11,0,1,go);rect(4,24,24,4,edge)
     elif name=="stabilizer":
-        frame(10,4,12,14);rect(13,17,6,7,edge)
+        border(10,4,12,14);rect(13,17,6,7,edge)
         rect(5,23,22,4,iron)
         for x in range(6,26,5):rect(x,24,3,2,shine)
     elif name=="pressure":
