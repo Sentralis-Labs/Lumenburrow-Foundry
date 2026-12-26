@@ -1,0 +1,1026 @@
+{
+  "trackpulse.beacon": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "transit": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/trackpulse/transit.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          192,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art beacon",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/trackpulse/beacon.png",
+    "license": "CC0-1.0",
+    "name": "Beacon",
+    "preview": "portable/trackpulse/beacon.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b4443abd0a727f16589e0bb045288213617a27766ad5ead821d9fbc8bd7b4125",
+    "source": "source/trackpulse.py",
+    "style": "pixel-art",
+    "subcategory": "beacon",
+    "tags": [
+      "tram",
+      "station",
+      "transit",
+      "beacon"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tram",
+      "station"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "trackpulse.board": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "transit": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/trackpulse/transit.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          416,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art board",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/trackpulse/board.png",
+    "license": "CC0-1.0",
+    "name": "Board",
+    "preview": "portable/trackpulse/board.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "229981a6e25f5c572c9c00367cdde3a48949e5c0f78f665cfbe25ed35d166281",
+    "source": "source/trackpulse.py",
+    "style": "pixel-art",
+    "subcategory": "board",
+    "tags": [
+      "tram",
+      "station",
+      "transit",
+      "board"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tram",
+      "station"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "trackpulse.brake": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "transit": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/trackpulse/transit.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          288,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art brake",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/trackpulse/brake.png",
+    "license": "CC0-1.0",
+    "name": "Brake",
+    "preview": "portable/trackpulse/brake.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4247bf801c1e80c06168dc273ca325af71752b66e6c321f06eda1319bcf8a595",
+    "source": "source/trackpulse.py",
+    "style": "pixel-art",
+    "subcategory": "brake",
+    "tags": [
+      "tram",
+      "station",
+      "transit",
+      "brake"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tram",
+      "station"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "trackpulse.collector": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "transit": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/trackpulse/transit.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          32,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art collector",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/trackpulse/collector.png",
+    "license": "CC0-1.0",
+    "name": "Collector",
+    "preview": "portable/trackpulse/collector.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "91eb9910c17af137907d4425c9521521c5a3e4282d3b66f64e3952c22f3b30ef",
+    "source": "source/trackpulse.py",
+    "style": "pixel-art",
+    "subcategory": "collector",
+    "tags": [
+      "tram",
+      "station",
+      "transit",
+      "collector"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tram",
+      "station"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "trackpulse.depot": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "transit": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/trackpulse/transit.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          480,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art depot",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/trackpulse/depot.png",
+    "license": "CC0-1.0",
+    "name": "Depot",
+    "preview": "portable/trackpulse/depot.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9e1578258bcebca86d32db21178bb221a706e8f027bdce94d0897e249ef43ace",
+    "source": "source/trackpulse.py",
+    "style": "pixel-art",
+    "subcategory": "depot",
+    "tags": [
+      "tram",
+      "station",
+      "transit",
+      "depot"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tram",
+      "station"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "trackpulse.doors": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "transit": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/trackpulse/transit.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art doors",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/trackpulse/doors.png",
+    "license": "CC0-1.0",
+    "name": "Doors",
+    "preview": "portable/trackpulse/doors.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "e59d35e0ea7cae89559cbc2210d4ee201e7cca1a448eb6aa019128bc61303f3c",
+    "source": "source/trackpulse.py",
+    "style": "pixel-art",
+    "subcategory": "doors",
+    "tags": [
+      "tram",
+      "station",
+      "transit",
+      "doors"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tram",
+      "station"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "trackpulse.gate": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "transit": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/trackpulse/transit.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          160,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art gate",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/trackpulse/gate.png",
+    "license": "CC0-1.0",
+    "name": "Gate",
+    "preview": "portable/trackpulse/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7fa4a871b55565b8d591bcac5698356832f8baa876801905fb0d4e150100347c",
+    "source": "source/trackpulse.py",
+    "style": "pixel-art",
+    "subcategory": "gate",
+    "tags": [
+      "tram",
+      "station",
+      "transit",
+      "gate"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tram",
+      "station"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "trackpulse.queue": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "transit": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/trackpulse/transit.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          256,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art queue",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/trackpulse/queue.png",
+    "license": "CC0-1.0",
+    "name": "Queue",
+    "preview": "portable/trackpulse/queue.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6f311ed8e1640d2d3afa39c49628097b33d91d1f340bbe1ffe0806183f14df97",
+    "source": "source/trackpulse.py",
+    "style": "pixel-art",
+    "subcategory": "queue",
+    "tags": [
+      "tram",
+      "station",
+      "transit",
+      "queue"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tram",
+      "station"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "trackpulse.request": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "transit": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/trackpulse/transit.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          64,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art request",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/trackpulse/request.png",
+    "license": "CC0-1.0",
+    "name": "Request",
+    "preview": "portable/trackpulse/request.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "5956352263a62f0f908f7390ca1553ac76c9e329551f45b12c650669ec3d0943",
+    "source": "source/trackpulse.py",
+    "style": "pixel-art",
+    "subcategory": "request",
+    "tags": [
+      "tram",
+      "station",
+      "transit",
+      "request"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tram",
+      "station"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "trackpulse.sparks": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "transit": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/trackpulse/transit.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          448,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art sparks",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/trackpulse/sparks.png",
+    "license": "CC0-1.0",
+    "name": "Sparks",
+    "preview": "portable/trackpulse/sparks.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "805f2ddc1406d13e5151003dda588aab63c0fe998e859419c8bd68f76d33de80",
+    "source": "source/trackpulse.py",
+    "style": "pixel-art",
+    "subcategory": "sparks",
+    "tags": [
+      "tram",
+      "station",
+      "transit",
+      "sparks"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tram",
+      "station"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "trackpulse.switch": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "transit": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/trackpulse/transit.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          96,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art switch",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/trackpulse/switch.png",
+    "license": "CC0-1.0",
+    "name": "Switch",
+    "preview": "portable/trackpulse/switch.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "8782d17888bce9c273a48cf3cc1b26cb1dafa7866adcd2e799c54aae7c50e925",
+    "source": "source/trackpulse.py",
+    "style": "pixel-art",
+    "subcategory": "switch",
+    "tags": [
+      "tram",
+      "station",
+      "transit",
+      "switch"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tram",
+      "station"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "trackpulse.transfer": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "transit": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/trackpulse/transit.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          384,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art transfer",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/trackpulse/transfer.png",
+    "license": "CC0-1.0",
+    "name": "Transfer",
+    "preview": "portable/trackpulse/transfer.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4be44b466a873459316b53b348b795f1ffaa2681d3867c1208d164aa60b799be",
+    "source": "source/trackpulse.py",
+    "style": "pixel-art",
+    "subcategory": "transfer",
+    "tags": [
+      "tram",
+      "station",
+      "transit",
+      "transfer"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tram",
+      "station"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "trackpulse.trolley": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "transit": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/trackpulse/transit.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          352,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art trolley",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/trackpulse/trolley.png",
+    "license": "CC0-1.0",
+    "name": "Trolley",
+    "preview": "portable/trackpulse/trolley.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "dd9892500f0cece2591d8f77f372e37a389fc03541e4a78638e7250e8336bd1d",
+    "source": "source/trackpulse.py",
+    "style": "pixel-art",
+    "subcategory": "trolley",
+    "tags": [
+      "tram",
+      "station",
+      "transit",
+      "trolley"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tram",
+      "station"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "trackpulse.turnstile": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "transit": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/trackpulse/transit.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          224,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art turnstile",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/trackpulse/turnstile.png",
+    "license": "CC0-1.0",
+    "name": "Turnstile",
+    "preview": "portable/trackpulse/turnstile.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "de4202d6c678ed715b53882cac5b9b30df132f4c15414218a15150b1a1a70089",
+    "source": "source/trackpulse.py",
+    "style": "pixel-art",
+    "subcategory": "turnstile",
+    "tags": [
+      "tram",
+      "station",
+      "transit",
+      "turnstile"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tram",
+      "station"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "trackpulse.validator": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "transit": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/trackpulse/transit.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          128,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art validator",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/trackpulse/validator.png",
+    "license": "CC0-1.0",
+    "name": "Validator",
+    "preview": "portable/trackpulse/validator.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "8e639fe58bdc8e7817e9221edd043d2b293d5d0dc120f086cb08237280ea98a6",
+    "source": "source/trackpulse.py",
+    "style": "pixel-art",
+    "subcategory": "validator",
+    "tags": [
+      "tram",
+      "station",
+      "transit",
+      "validator"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tram",
+      "station"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "trackpulse.wiper": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "transit": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/trackpulse/transit.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          320,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art wiper",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/trackpulse/wiper.png",
+    "license": "CC0-1.0",
+    "name": "Wiper",
+    "preview": "portable/trackpulse/wiper.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "e0bd54c42551fd6019f0d9b77e912b8093f403d0962676d9f4d9ca1a7c21eb9d",
+    "source": "source/trackpulse.py",
+    "style": "pixel-art",
+    "subcategory": "wiper",
+    "tags": [
+      "tram",
+      "station",
+      "transit",
+      "wiper"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tram",
+      "station"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  }
+}

@@ -721,3 +721,11 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Cozy Nordic Fishing Cabins | source/redstilt.py, source/mesh.py | Original AI-assisted Cozy Nordic Fishing Cabins artwork. No third-party material. |
 | Cozy Cod Drying Yard | source/drycod.py, source/mesh.py | Original AI-assisted Cozy Cod Drying Yard artwork. No third-party material. |
 | Nordic Fishing Village Sprites | source/fjordflag.py | Original AI-assisted Nordic Fishing Village Sprites artwork. No third-party material. The waving loop extends the flag and the atlas combines the individual sprites. |
+| Fjord Waterline Effects | source/wakefoam.py | Original AI-assisted Fjord Waterline Effects artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Streetcar Transit Animations | source/trackpulse.py | Original AI-assisted Streetcar Transit Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Enchanted Bookshop Animations | source/inkspell.py | Original AI-assisted Enchanted Bookshop Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Beekeeper Garden Animations | source/apiarydance.py | Original AI-assisted Beekeeper Garden Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Fishing Village Jetty Tiles | source/lanternpier.py | Original AI-assisted Fishing Village Jetty Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Enchanted Library Shelf Tiles | source/bookmaze.py | Original AI-assisted Enchanted Library Shelf Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Wildflower Apiary Trail Tiles | source/pollenbend.py | Original AI-assisted Wildflower Apiary Trail Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Streetcar Junction Tiles | source/coppertram.py | Original AI-assisted Streetcar Junction Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
