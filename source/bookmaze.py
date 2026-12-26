@@ -29,7 +29,7 @@ for i, name in enumerate(["parquet","north","east","ne","south","vertical","se",
 
             c=boards if inside and ((x//4+y//4)%2) else floor
             if inside and (x%4==0 or y%4==0):c=oak
-            along=y if u<v else x
+            along=y if i==5 or (i!=10 and u<v) else x
             if d<=17:c=edge
             if d in (7,15):c=oak
             if d in (1,3,5,9,11,13) and along%4:
@@ -37,7 +37,7 @@ for i, name in enumerate(["parquet","north","east","ne","south","vertical","se",
                 if d in (5,13) and along%4!=3:c=gold
             if d<=17 and not inside:c=edge
             draw.point((x,y),fill=c)
-    if i:
+    if i and i not in (5,10):
         draw.rectangle((7,7,24,24),fill=edge)
         draw.rectangle((9,9,22,22),outline=gold)
         draw.polygon([(11,12),(15,14),(20,12),(20,18),(16,20),(11,18)],fill=gold)
