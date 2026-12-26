@@ -39,7 +39,7 @@ for index, name in enumerate(["ambulance","pickup","entrance","chair","scanner",
         for i in range(2):
             rect(6+i*6,7,5,3,(cyan,warm)[i] if f//4==i else ocean)
         rect(6+(f%4)*3,7,2,2,lit)
-        rect(4+f*3,4,3,2,cyan if f<4 else warm)
+        rect(6+f%4*3,5,2,2,cyan if f<4 else warm)
     if name=="ambulance": alert(0)
     elif name=="pickup":
         rect(3,16,26,7,ocean)
@@ -47,6 +47,7 @@ for index, name in enumerate(["ambulance","pickup","entrance","chair","scanner",
         rect(13,11,8,5,navy)
         rect(14,6,7,3,warm)
         for x in (5,20):oval(x,20,7,7,navy)
+        for x in (7,22): rect(x,22,3,3,chrome)
     elif name=="entrance":
         rect(5,4,22,24,chrome)
         rect(8,13,16,15,ocean)
