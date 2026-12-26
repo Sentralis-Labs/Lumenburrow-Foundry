@@ -50,6 +50,7 @@ def bridge():
     for i in range(-5,6):
         box(0,.156*i,.154+.037*(5-abs(i)),1.124,.161,.075,20+i%2)
     for x in (-.524,.524):
+        box(x,0,.208,.079,1.042,.181,20)
         for y in (-.624,0,.624):
             box(x,y,.292,.091,.094,.344,28)
         rod((x,-.638,.46),(x,.638,.46),.033,29,7)
@@ -75,9 +76,9 @@ def cup():
 items={
     tee:("Tee mat","start markers",(2,.12,2),(0,1.81,0,0)),
     bend:("Banked dogleg","diagonal bank",(2,.12,2),(0,3.81,0,0)),
-    straight:("Arrow straight","aim line",(2,.12,2),(2,3.81,0,90)),
-    bridge:("Hump bridge","arched boards",(2,.12,2),(-2,-2.213,0,90)),
-    slalom:("Bumper slalom","offset discs",(2,.12,2),(0,-2.213,0,90)),
-    cup:("Flag finish","cup marking",(2,.12,2),(2,-2.213,0,90)),
+    straight:("Arrow straight","aim line",(2,.12,2),(2,3.81,0,-90)),
+    bridge:("Hump bridge","arched boards",(2,.12,2),(-2,-2.213,0,-90)),
+    slalom:("Bumper slalom","offset discs",(2,.12,2),(0,-2.213,0,-90)),
+    cup:("Flag finish","cup marking",(2,.12,2),(2,-2.213,0,-90)),
 }
 route=[(-4.716,0),(4.731,0)]
