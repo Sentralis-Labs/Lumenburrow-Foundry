@@ -43,7 +43,7 @@ for index, name in enumerate(["smoker","sulphur","geyser","tremor","chimney","er
             rect(u-r//2+1,v,r-2,2,amber)
         if index==0:
             for j in range(5):
-                disc(15+round(4*cos(a+j)),7+3*j,6-j,slate if j%2 else rock)
+                disc(15+round(4*cos(a+j)),9+3*j,6-j,slate if j%2 else rock)
             cone(16,17,10)
         elif index==1:
             for j in range(9):
@@ -51,7 +51,7 @@ for index, name in enumerate(["smoker","sulphur","geyser","tremor","chimney","er
                 rect(u,v,4,3,amber);rect(u,v,2,1,hot)
         elif index==2:
             for j in range(5):
-                line([(16,24),(16+(j-2)*2,14),(16+5*(j-2)+x,8+y+j%2*3)],mist if j%2 else water,2)
+                line([(16,24),(16+(j-2)*2,14),(16+4*(j-2)+x,8+y+j%2*3)],mist if j%2 else water,2)
             oval(5,22,22,4,water)
         elif index==3:
             for k in range(3):
