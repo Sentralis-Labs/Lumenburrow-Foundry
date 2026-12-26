@@ -492,3 +492,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Snowbound Rail Tiles | source/snowcut.py | Original AI-assisted Snowbound Rail Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
 | Dungeon Poison Canal Tiles | source/deepweir.py | Original AI-assisted Dungeon Poison Canal Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
 | Sky Island Bridge Tiles | source/skychain.py | Original AI-assisted Sky Island Bridge Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Neon Water Taxi Stations | source/nightquay.py, source/mesh.py | Original AI-assisted Neon Water Taxi Stations artwork. No third-party material. |
+| Neon Canal Fleet | source/wakejet.py, source/mesh.py | Original AI-assisted Neon Canal Fleet artwork. No third-party material. |
+| Neon Water Taxi Sprites | source/taxiglow.py | Original AI-assisted Neon Water Taxi Sprites artwork. No third-party material. The pulse loop extends the hail and the atlas combines the individual sprites. |
+| Cozy Otter Fishing Camp | source/reedlodge.py, source/mesh.py | Original AI-assisted Cozy Otter Fishing Camp artwork. No third-party material. |
+| Cozy River Otters | source/brookpaws.py, source/mesh.py | Original AI-assisted Cozy River Otters artwork. No third-party material. |
+| River Otter Fishing Sprites | source/otterloot.py | Original AI-assisted River Otter Fishing Sprites artwork. No third-party material. The bob loop extends the float and the atlas combines the individual sprites. |

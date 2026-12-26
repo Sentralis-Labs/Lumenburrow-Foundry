@@ -1,0 +1,482 @@
+{
+  "reedlodge.creel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.38801,
+        0,
+        -0.39169
+      ],
+      [
+        0.39297,
+        0.803,
+        0.39169
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2795,
+          0
+        ],
+        "size": [
+          0.669,
+          0.559,
+          0.669
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Woven creel from Cozy Otter Fishing Camp",
+    "dimensions_m": [
+      0.78098,
+      0.803,
+      0.78338
+    ],
+    "file": "portable/reedlodge/creel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Woven creel",
+    "pivot": "ground",
+    "preview": "previews/reedlodge/creel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "36cc93bae35b7344bd5500271eaf290ef426c5f2ed726a68b4ccff98972e9f89",
+    "sockets_m": {},
+    "source": "source/reedlodge.py#creel",
+    "style": "stylized-low-poly",
+    "subcategory": "creel",
+    "tags": [
+      "willow",
+      "basket"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "river",
+      "fishing"
+    ],
+    "triangles": 556,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedlodge.drying": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.07,
+        0.0,
+        -0.465
+      ],
+      [
+        1.07,
+        1.635,
+        0.465
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.771,
+          0
+        ],
+        "size": [
+          1.937,
+          1.542,
+          0.368
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Catch drying rack from Cozy Otter Fishing Camp",
+    "dimensions_m": [
+      2.14,
+      1.635,
+      0.93
+    ],
+    "file": "portable/reedlodge/drying.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Catch drying rack",
+    "pivot": "ground",
+    "preview": "previews/reedlodge/drying.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6a64a1c124c39177889157eab416bb5ab677e90fa953901706c74d376869d163",
+    "sockets_m": {},
+    "source": "source/reedlodge.py#drying",
+    "style": "stylized-low-poly",
+    "subcategory": "drying",
+    "tags": [
+      "hanging",
+      "fish"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "river",
+      "fishing"
+    ],
+    "triangles": 732,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedlodge.rodstand": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6965,
+        0.0,
+        -0.344
+      ],
+      [
+        0.6965,
+        2.531,
+        0.344
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4255,
+          0
+        ],
+        "size": [
+          1.368,
+          0.851,
+          0.491
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Three pole stand from Cozy Otter Fishing Camp",
+    "dimensions_m": [
+      1.393,
+      2.531,
+      0.688
+    ],
+    "file": "portable/reedlodge/rodstand.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Three pole stand",
+    "pivot": "ground",
+    "preview": "previews/reedlodge/rodstand.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4091ce547fcbf457198a055e2988548a18a0d1a90f79d0f6579030c40a691f8b",
+    "sockets_m": {},
+    "source": "source/reedlodge.py#rodstand",
+    "style": "stylized-low-poly",
+    "subcategory": "rodstand",
+    "tags": [
+      "rod",
+      "float"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "river",
+      "fishing"
+    ],
+    "triangles": 414,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedlodge.shelter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.796,
+        0,
+        -1.48081
+      ],
+      [
+        1.796,
+        3.47187,
+        1.48081
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.324,
+          1.11,
+          -0.953
+        ],
+        "size": [
+          0.268,
+          2.22,
+          0.268
+        ]
+      },
+      {
+        "center": [
+          -1.324,
+          1.11,
+          0.953
+        ],
+        "size": [
+          0.268,
+          2.22,
+          0.268
+        ]
+      },
+      {
+        "center": [
+          1.324,
+          1.11,
+          -0.953
+        ],
+        "size": [
+          0.268,
+          2.22,
+          0.268
+        ]
+      },
+      {
+        "center": [
+          1.324,
+          1.11,
+          0.953
+        ],
+        "size": [
+          0.268,
+          2.22,
+          0.268
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.627,
+          0
+        ],
+        "size": [
+          3.512,
+          0.857,
+          2.748
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Willow sun shelter from Cozy Otter Fishing Camp",
+    "dimensions_m": [
+      3.592,
+      3.47187,
+      2.96162
+    ],
+    "file": "portable/reedlodge/shelter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Willow sun shelter",
+    "pivot": "ground",
+    "preview": "previews/reedlodge/shelter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "31f2e3f7cd50d8e3115ec1dd9cdcbe0b2c6f7c1bf6e841e3f236c99283414682",
+    "sockets_m": {},
+    "source": "source/reedlodge.py#shelter",
+    "style": "stylized-low-poly",
+    "subcategory": "shelter",
+    "tags": [
+      "reed",
+      "thatch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "river",
+      "fishing"
+    ],
+    "triangles": 1136,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedlodge.stool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.32431,
+        0,
+        -0.33456
+      ],
+      [
+        0.338,
+        0.647,
+        0.33456
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.312,
+          0
+        ],
+        "size": [
+          0.561,
+          0.624,
+          0.561
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Padded fishing stool from Cozy Otter Fishing Camp",
+    "dimensions_m": [
+      0.66231,
+      0.647,
+      0.66912
+    ],
+    "file": "portable/reedlodge/stool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Padded fishing stool",
+    "pivot": "ground",
+    "preview": "previews/reedlodge/stool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dfe2fee2885329e765d9b562de0276d5902ebbec130b8b6d865bf4c0280e5876",
+    "sockets_m": {},
+    "source": "source/reedlodge.py#stool",
+    "style": "stylized-low-poly",
+    "subcategory": "stool",
+    "tags": [
+      "tripod",
+      "seat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "river",
+      "fishing"
+    ],
+    "triangles": 198,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedlodge.tub": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7115,
+        0,
+        -0.57423
+      ],
+      [
+        0.7115,
+        0.70625,
+        0.57423
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.241,
+          0
+        ],
+        "size": [
+          1.112,
+          0.482,
+          1.038
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Live bait tub from Cozy Otter Fishing Camp",
+    "dimensions_m": [
+      1.423,
+      0.70625,
+      1.14846
+    ],
+    "file": "portable/reedlodge/tub.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Live bait tub",
+    "pivot": "ground",
+    "preview": "previews/reedlodge/tub.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2049c2ac899cadf82221df1e8c116911e9f945c6d509f2ce95dc448f79b367fa",
+    "sockets_m": {},
+    "source": "source/reedlodge.py#tub",
+    "style": "stylized-low-poly",
+    "subcategory": "tub",
+    "tags": [
+      "fish",
+      "barrel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "river",
+      "fishing"
+    ],
+    "triangles": 632,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

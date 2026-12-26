@@ -6,7 +6,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [36](#animals-and-characters-3d) | [32](#animals-and-characters-2d) |
+| [Animals and characters](#animals-and-characters) | [37](#animals-and-characters-3d) | [32](#animals-and-characters-2d) |
 | [Architecture and interiors](#architecture-and-interiors) | [78](#architecture-and-interiors-3d) | [11](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [23](#castles-and-military-camps-3d) | [6](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [31](#caves-and-mining-3d) | [8](#caves-and-mining-2d) |
@@ -18,10 +18,10 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Music and festivals](#music-and-festivals) | [25](#music-and-festivals-3d) | [5](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [43](#plants-and-gardens-3d) | [10](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [48](#public-services-and-utilities-3d) | [11](#public-services-and-utilities-2d) |
-| [Roads and transportation](#roads-and-transportation) | [47](#roads-and-transportation-3d) | [13](#roads-and-transportation-2d) |
+| [Roads and transportation](#roads-and-transportation) | [49](#roads-and-transportation-3d) | [14](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [39](#shops-and-hospitality-3d) | [10](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [34](#sports-and-recreation-3d) | [12](#sports-and-recreation-2d) |
-| [Waterways and seafaring](#waterways-and-seafaring) | [40](#waterways-and-seafaring-3d) | [13](#waterways-and-seafaring-2d) |
+| [Waterways and seafaring](#waterways-and-seafaring) | [41](#waterways-and-seafaring-3d) | [14](#waterways-and-seafaring-2d) |
 
 ## Animals and characters
 
@@ -42,6 +42,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cliff Griffin Characters](showcase/crownclaw-v0.1.0-contact-sheet.png) | [Models](portable/crownclaw) | [Guide](docs/CROWNCLAW.md) |
 | [Cozy Panda Family](showcase/pandakin-v0.1.0-contact-sheet.png) | [Models](portable/pandakin) | [Guide](docs/PANDAKIN.md) |
 | [Cozy Rabbit Family](showcase/cloverkin-v0.1.0-contact-sheet.png) | [Models](portable/cloverkin) | [Guide](docs/CLOVERKIN.md) |
+| [Cozy River Otters](showcase/brookpaws-v0.1.0-contact-sheet.png) | [Models](portable/brookpaws) | [Guide](docs/BROOKPAWS.md) |
 | [Dog Sled Camp](showcase/pawstation-v0.1.0-contact-sheet.png) | [Models](portable/pawstation) | [Guide](docs/PAWSTATION.md) |
 | [Falconry Shelter and Equipment](showcase/jessvale-v0.1.0-contact-sheet.png) | [Models](portable/jessvale) | [Guide](docs/JESSVALE.md) |
 | [Fantasy Pollinating Insects](showcase/flutterrest-v0.1.0-contact-sheet.png) | [Models](portable/flutterrest) | [Guide](docs/FLUTTERREST.md) |
@@ -1025,6 +1026,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Modular Parking Garage](showcase/baydeck-v0.1.0-contact-sheet.png) | [Models](portable/baydeck) | [Guide](docs/BAYDECK.md) |
 | [Monorail Passenger Cars](showcase/loopliner-v0.1.0-contact-sheet.png) | [Models](portable/loopliner) | [Guide](docs/LOOPLINER.md) |
 | [Mountain Freight Cableway](showcase/cragline-v0.1.0-contact-sheet.png) | [Models](portable/cragline) | [Guide](docs/CRAGLINE.md) |
+| [Neon Canal Fleet](showcase/wakejet-v0.1.0-contact-sheet.png) | [Models](portable/wakejet) | [Guide](docs/WAKEJET.md) |
+| [Neon Water Taxi Stations](showcase/nightquay-v0.1.0-contact-sheet.png) | [Models](portable/nightquay) | [Guide](docs/NIGHTQUAY.md) |
 | [Night Train Dining Car](showcase/buffetcar-v0.1.0-contact-sheet.png) | [Models](portable/buffetcar) | [Guide](docs/BUFFETCAR.md) |
 | [Night Train Sleeper Compartment](showcase/berth-v0.1.0-contact-sheet.png) | [Models](portable/berth) | [Guide](docs/BERTH.md) |
 | [Pedestrian Signal Equipment](showcase/walklight-v0.1.0-contact-sheet.png) | [Models](portable/walklight) | [Guide](docs/WALKLIGHT.md) |
@@ -1066,6 +1069,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [City Parking Sprites](showcase/liftarm-v0.1.0-contact-sheet.png) | [Sprites](portable/liftarm) | [Guide](docs/LIFTARM.md) |
 | [City Sidewalk Tiles](showcase/kerbline-v0.1.0-contact-sheet.png) | [City sidewalks](portable/kerbline) | [Guide](docs/KERBLINE.md) |
 | [Monorail Transit Sprites](showcase/metrojet-v0.1.0-contact-sheet.png) | [Sprites](portable/metrojet) | [Guide](docs/METROJET.md) |
+| [Neon Water Taxi Sprites](showcase/taxiglow-v0.1.0-contact-sheet.png) | [Sprites](portable/taxiglow) | [Guide](docs/TAXIGLOW.md) |
 | [Night Train Porter Sprites](showcase/nightporter-v0.1.0-contact-sheet.png) | [Sprites](portable/nightporter) | [Guide](docs/NIGHTPORTER.md) |
 | [Orbital Terminal Sprites](showcase/orbitblink-v0.1.0-contact-sheet.png) | [Sprites](portable/orbitblink) | [Guide](docs/ORBITBLINK.md) |
 | [Road Construction Vehicle Sprites](showcase/crewfleet-v0.1.0-contact-sheet.png) | [Sprites](portable/crewfleet) | [Guide](docs/CREWFLEET.md) |
@@ -1227,6 +1231,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Canal Walls and Stairs](showcase/tidemark-v0.1.0-contact-sheet.png) | [Models](portable/tidemark) | [Guide](docs/TIDEMARK.md) |
 | [Cold Water Kelp Forest](showcase/goldcurrent-v0.1.0-contact-sheet.png) | [Models](portable/goldcurrent) | [Guide](docs/GOLDCURRENT.md) |
 | [Covered Ferry Landing](showcase/bellreach-v0.1.0-contact-sheet.png) | [Models](portable/bellreach) | [Guide](docs/BELLREACH.md) |
+| [Cozy Otter Fishing Camp](showcase/reedlodge-v0.1.0-contact-sheet.png) | [Models](portable/reedlodge) | [Guide](docs/REEDLODGE.md) |
 | [Dockside Net Repair Shop](showcase/knotshore-v0.1.0-contact-sheet.png) | [Models](portable/knotshore) | [Guide](docs/KNOTSHORE.md) |
 | [Dragon Prow Longship](showcase/wavewyrm-v0.1.0-contact-sheet.png) | [Models](portable/wavewyrm) | [Guide](docs/WAVEWYRM.md) |
 | [Dry Dock Machinery](showcase/keelpit-v0.1.0-contact-sheet.png) | [Models](portable/keelpit) | [Guide](docs/KEELPIT.md) |
@@ -1279,6 +1284,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Harbor Vehicle Sprites](showcase/harborfive-v0.1.0-contact-sheet.png) | [Sprites](portable/harborfive) | [Guide](docs/HARBORFIVE.md) |
 | [Mosaic Bath Tiles](showcase/mintpool-v0.1.0-contact-sheet.png) | [Mosaic baths](portable/mintpool) | [Guide](docs/MINTPOOL.md) |
 | [Pirate Island Sprites](showcase/redpennant-v0.1.0-contact-sheet.png) | [Sprites](portable/redpennant) | [Guide](docs/REDPENNANT.md) |
+| [River Otter Fishing Sprites](showcase/otterloot-v0.1.0-contact-sheet.png) | [Sprites](portable/otterloot) | [Guide](docs/OTTERLOOT.md) |
 | [Seafront Rental Sprites](showcase/surfwalk-v0.1.0-contact-sheet.png) | [Sprites](portable/surfwalk) | [Guide](docs/SURFWALK.md) |
 | [Sunken City Sprites](showcase/sonarring-v0.1.0-contact-sheet.png) | [Sprites](portable/sonarring) | [Guide](docs/SONARRING.md) |
 | [Tidal Channel Tiles](showcase/mudrun-v0.1.0-contact-sheet.png) | [Channel tiles](portable/mudrun) | [Guide](docs/MUDRUN.md) |

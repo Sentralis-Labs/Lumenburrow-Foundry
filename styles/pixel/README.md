@@ -304,6 +304,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [City Parking Sprites](../../showcase/liftarm-v0.1.0-contact-sheet.png) | [Sprites](../../portable/liftarm) | [Guide](../../docs/LIFTARM.md) |
 | [City Sidewalk Tiles](../../showcase/kerbline-v0.1.0-contact-sheet.png) | [City sidewalks](../../portable/kerbline) | [Guide](../../docs/KERBLINE.md) |
 | [Monorail Transit Sprites](../../showcase/metrojet-v0.1.0-contact-sheet.png) | [Sprites](../../portable/metrojet) | [Guide](../../docs/METROJET.md) |
+| [Neon Water Taxi Sprites](../../showcase/taxiglow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/taxiglow) | [Guide](../../docs/TAXIGLOW.md) |
 | [Night Train Porter Sprites](../../showcase/nightporter-v0.1.0-contact-sheet.png) | [Sprites](../../portable/nightporter) | [Guide](../../docs/NIGHTPORTER.md) |
 | [Orbital Terminal Sprites](../../showcase/orbitblink-v0.1.0-contact-sheet.png) | [Sprites](../../portable/orbitblink) | [Guide](../../docs/ORBITBLINK.md) |
 | [Road Construction Vehicle Sprites](../../showcase/crewfleet-v0.1.0-contact-sheet.png) | [Sprites](../../portable/crewfleet) | [Guide](../../docs/CREWFLEET.md) |
@@ -365,6 +366,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Harbor Vehicle Sprites](../../showcase/harborfive-v0.1.0-contact-sheet.png) | [Sprites](../../portable/harborfive) | [Guide](../../docs/HARBORFIVE.md) |
 | [Mosaic Bath Tiles](../../showcase/mintpool-v0.1.0-contact-sheet.png) | [Mosaic baths](../../portable/mintpool) | [Guide](../../docs/MINTPOOL.md) |
 | [Pirate Island Sprites](../../showcase/redpennant-v0.1.0-contact-sheet.png) | [Sprites](../../portable/redpennant) | [Guide](../../docs/REDPENNANT.md) |
+| [River Otter Fishing Sprites](../../showcase/otterloot-v0.1.0-contact-sheet.png) | [Sprites](../../portable/otterloot) | [Guide](../../docs/OTTERLOOT.md) |
 | [Seafront Rental Sprites](../../showcase/surfwalk-v0.1.0-contact-sheet.png) | [Sprites](../../portable/surfwalk) | [Guide](../../docs/SURFWALK.md) |
 | [Sunken City Sprites](../../showcase/sonarring-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sonarring) | [Guide](../../docs/SONARRING.md) |
 | [Tidal Channel Tiles](../../showcase/mudrun-v0.1.0-contact-sheet.png) | [Channel tiles](../../portable/mudrun) | [Guide](../../docs/MUDRUN.md) |

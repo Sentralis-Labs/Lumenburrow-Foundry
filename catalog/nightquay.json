@@ -1,0 +1,566 @@
+{
+  "nightquay.bench": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.5
+      ],
+      [
+        2.0,
+        1.666,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.28,
+          0
+        ],
+        "size": [
+          4,
+          0.56,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.84,
+          -0.762
+        ],
+        "size": [
+          3.2,
+          0.56,
+          0.66
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.357,
+          -1.114
+        ],
+        "size": [
+          3.2,
+          0.62,
+          0.134
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Waiting seats from Neon Water Taxi Stations",
+    "dimensions_m": [
+      4.0,
+      1.666,
+      3.0
+    ],
+    "file": "portable/nightquay/bench.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Waiting seats",
+    "pivot": "ground",
+    "preview": "previews/nightquay/bench.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7cceba2280a12a80060f25169379d52604d7d1be6f9be4858b5848b9ac5f9081",
+    "sockets_m": {},
+    "source": "source/nightquay.py#bench",
+    "style": "stylized-low-poly",
+    "subcategory": "bench",
+    "tags": [
+      "bench",
+      "platform"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "neon",
+      "canal"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nightquay.booth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.5
+      ],
+      [
+        2.0,
+        2.765,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.28,
+          0
+        ],
+        "size": [
+          4,
+          0.56,
+          3
+        ]
+      },
+      {
+        "center": [
+          -1.06,
+          1.65,
+          -0.766
+        ],
+        "size": [
+          1.29,
+          2.18,
+          1.024
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fare machine from Neon Water Taxi Stations",
+    "dimensions_m": [
+      4.0,
+      2.765,
+      3.0
+    ],
+    "file": "portable/nightquay/booth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fare machine",
+    "pivot": "ground",
+    "preview": "previews/nightquay/booth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a513d5123145f0e68b5d0d4a255c8505080841e6db9f982a447f010ae71fe49c",
+    "sockets_m": {},
+    "source": "source/nightquay.py#booth",
+    "style": "stylized-low-poly",
+    "subcategory": "booth",
+    "tags": [
+      "ticket",
+      "dispenser"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "neon",
+      "canal"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nightquay.pier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.5
+      ],
+      [
+        2.0,
+        0.862,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.28,
+          0
+        ],
+        "size": [
+          4,
+          0.56,
+          3
+        ]
+      },
+      {
+        "center": [
+          -1.67,
+          0.71,
+          1
+        ],
+        "size": [
+          0.356,
+          0.3,
+          0.356
+        ]
+      },
+      {
+        "center": [
+          1.67,
+          0.71,
+          1
+        ],
+        "size": [
+          0.356,
+          0.3,
+          0.356
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Taxi berth from Neon Water Taxi Stations",
+    "dimensions_m": [
+      4.0,
+      0.862,
+      3.0
+    ],
+    "file": "portable/nightquay/pier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Taxi berth",
+    "pivot": "ground",
+    "preview": "previews/nightquay/pier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3090fed0d9c5a17e1f902d5629a36139b9c95a19e26018093a123369d069673c",
+    "sockets_m": {},
+    "source": "source/nightquay.py#pier",
+    "style": "stylized-low-poly",
+    "subcategory": "pier",
+    "tags": [
+      "bollard",
+      "mooring"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "neon",
+      "canal"
+    ],
+    "triangles": 404,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nightquay.rail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.5
+      ],
+      [
+        2.0,
+        1.7545,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.28,
+          0
+        ],
+        "size": [
+          4,
+          0.56,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.151,
+          -1.267
+        ],
+        "size": [
+          4,
+          1.182,
+          0.169
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Safety railing from Neon Water Taxi Stations",
+    "dimensions_m": [
+      4.0,
+      1.7545,
+      3.0
+    ],
+    "file": "portable/nightquay/rail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Safety railing",
+    "pivot": "ground",
+    "preview": "previews/nightquay/rail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "54ed6f851b9cea9fc8c7d8e36653c84f6501196f7e030e13f8cd1a6ca924fc41",
+    "sockets_m": {},
+    "source": "source/nightquay.py#rail",
+    "style": "stylized-low-poly",
+    "subcategory": "rail",
+    "tags": [
+      "guard",
+      "fence"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "neon",
+      "canal"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nightquay.shelter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.5
+      ],
+      [
+        2.0,
+        3.335,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.28,
+          0
+        ],
+        "size": [
+          4,
+          0.56,
+          3
+        ]
+      },
+      {
+        "center": [
+          -1.786,
+          1.84,
+          -1.215
+        ],
+        "size": [
+          0.244,
+          2.56,
+          0.32
+        ]
+      },
+      {
+        "center": [
+          1.786,
+          1.84,
+          -1.215
+        ],
+        "size": [
+          0.244,
+          2.56,
+          0.32
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.193,
+          -0.283
+        ],
+        "size": [
+          4,
+          0.206,
+          2.333
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rain canopy from Neon Water Taxi Stations",
+    "dimensions_m": [
+      4.0,
+      3.335,
+      3.0
+    ],
+    "file": "portable/nightquay/shelter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rain canopy",
+    "pivot": "ground",
+    "preview": "previews/nightquay/shelter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "074d96d7f9a1fb375f2a7df1d0598faf6faf722b3c906073466242d54049abba",
+    "sockets_m": {},
+    "source": "source/nightquay.py#shelter",
+    "style": "stylized-low-poly",
+    "subcategory": "shelter",
+    "tags": [
+      "covered",
+      "waiting"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "neon",
+      "canal"
+    ],
+    "triangles": 400,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nightquay.sign": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.5
+      ],
+      [
+        2.0,
+        3.5405,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.28,
+          0
+        ],
+        "size": [
+          4,
+          0.56,
+          3
+        ]
+      },
+      {
+        "center": [
+          1.328,
+          1.527,
+          -1.031
+        ],
+        "size": [
+          0.224,
+          1.934,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0.054,
+          3.007,
+          -1.037
+        ],
+        "size": [
+          3.352,
+          1.067,
+          0.377
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Direction board from Neon Water Taxi Stations",
+    "dimensions_m": [
+      4.0,
+      3.5405,
+      3.0
+    ],
+    "file": "portable/nightquay/sign.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Direction board",
+    "pivot": "ground",
+    "preview": "previews/nightquay/sign.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c2d80a0f3e21ee3b245de83edc043c5be1cb0923b7fda83699ce064216bd353d",
+    "sockets_m": {},
+    "source": "source/nightquay.py#sign",
+    "style": "stylized-low-poly",
+    "subcategory": "sign",
+    "tags": [
+      "arrow",
+      "sign"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "neon",
+      "canal"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

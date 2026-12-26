@@ -1,0 +1,756 @@
+{
+  "otterloot.angler": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art angler",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/otterloot/angler.png",
+    "license": "CC0-1.0",
+    "name": "Angler",
+    "preview": "portable/otterloot/angler.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3924cc70d3675ed9c6341a2ba2b45eaa56865d0473d018ad7edf3c74c0d97ed2",
+    "source": "source/otterloot.py",
+    "style": "pixel-art",
+    "subcategory": "angler",
+    "tags": [
+      "otter",
+      "river",
+      "fishing",
+      "angler"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "otter",
+      "river"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "otterloot.bucket": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bucket",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/otterloot/bucket.png",
+    "license": "CC0-1.0",
+    "name": "Bucket",
+    "preview": "portable/otterloot/bucket.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c2aedd4c9c528f677ba193e49f4fe3d64351ef1f2c21407dc8fd9f3cf0c27e51",
+    "source": "source/otterloot.py",
+    "style": "pixel-art",
+    "subcategory": "bucket",
+    "tags": [
+      "otter",
+      "river",
+      "fishing",
+      "bucket"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "otter",
+      "river"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "otterloot.creel": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art creel",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/otterloot/creel.png",
+    "license": "CC0-1.0",
+    "name": "Creel",
+    "preview": "portable/otterloot/creel.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c018b919dc0e700131bf658b490307de91094847c70c3d4a0e5f3b91981e7f5c",
+    "source": "source/otterloot.py",
+    "style": "pixel-art",
+    "subcategory": "creel",
+    "tags": [
+      "otter",
+      "river",
+      "fishing",
+      "creel"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "otter",
+      "river"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "otterloot.float": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "bobber": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/otterloot/bob.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art float",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/otterloot/float.png",
+    "license": "CC0-1.0",
+    "name": "Float",
+    "preview": "portable/otterloot/float.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "21274963466b8d3b84bd3f911e901742f58921f844dfafd9663392f44378a3ce",
+    "source": "source/otterloot.py",
+    "style": "pixel-art",
+    "subcategory": "float",
+    "tags": [
+      "otter",
+      "river",
+      "fishing",
+      "float"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "otter",
+      "river"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "otterloot.hook": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art hook",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/otterloot/hook.png",
+    "license": "CC0-1.0",
+    "name": "Hook",
+    "preview": "portable/otterloot/hook.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1e7d9dc9952009d7c18f9df0fda4add2e5a9ce992428d0cdb7bad25373a56ace",
+    "source": "source/otterloot.py",
+    "style": "pixel-art",
+    "subcategory": "hook",
+    "tags": [
+      "otter",
+      "river",
+      "fishing",
+      "hook"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "otter",
+      "river"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "otterloot.lookout": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art lookout",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/otterloot/lookout.png",
+    "license": "CC0-1.0",
+    "name": "Lookout",
+    "preview": "portable/otterloot/lookout.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4d9e39fc45c4aaa30f5a95417ca1877a54f75ac8145205f396a8daf1777e4c67",
+    "source": "source/otterloot.py",
+    "style": "pixel-art",
+    "subcategory": "lookout",
+    "tags": [
+      "otter",
+      "river",
+      "fishing",
+      "lookout"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "otter",
+      "river"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "otterloot.paw": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art paw",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/otterloot/paw.png",
+    "license": "CC0-1.0",
+    "name": "Paw",
+    "preview": "portable/otterloot/paw.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "53191b408d43ae4145b022d10cc431b22e388e3ddcfdf10cc994f61d07a99882",
+    "source": "source/otterloot.py",
+    "style": "pixel-art",
+    "subcategory": "paw",
+    "tags": [
+      "otter",
+      "river",
+      "fishing",
+      "paw"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "otter",
+      "river"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "otterloot.pearl": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art pearl",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/otterloot/pearl.png",
+    "license": "CC0-1.0",
+    "name": "Pearl",
+    "preview": "portable/otterloot/pearl.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a79c1c574957927450b7f704bc59e40654e993953cd1b25baa358fb2e13c076a",
+    "source": "source/otterloot.py",
+    "style": "pixel-art",
+    "subcategory": "pearl",
+    "tags": [
+      "otter",
+      "river",
+      "fishing",
+      "pearl"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "otter",
+      "river"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "otterloot.pup": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art pup",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/otterloot/pup.png",
+    "license": "CC0-1.0",
+    "name": "Pup",
+    "preview": "portable/otterloot/pup.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "464656a7b52e77748392c80b0052b290e04b6abef43cda0326a6bb2fb125136a",
+    "source": "source/otterloot.py",
+    "style": "pixel-art",
+    "subcategory": "pup",
+    "tags": [
+      "otter",
+      "river",
+      "fishing",
+      "pup"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "otter",
+      "river"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "otterloot.rack": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art rack",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/otterloot/rack.png",
+    "license": "CC0-1.0",
+    "name": "Rack",
+    "preview": "portable/otterloot/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "496b302a678f4bc159fd5d1da00945e5ea286b0d71b943706c838dcafab19066",
+    "source": "source/otterloot.py",
+    "style": "pixel-art",
+    "subcategory": "rack",
+    "tags": [
+      "otter",
+      "river",
+      "fishing",
+      "rack"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "otter",
+      "river"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "otterloot.reed": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art reed",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/otterloot/reed.png",
+    "license": "CC0-1.0",
+    "name": "Reed",
+    "preview": "portable/otterloot/reed.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "27652c3e829f9930932e1cd39bd708913ffd0e3d010138b98c4fbe6ae99e1129",
+    "source": "source/otterloot.py",
+    "style": "pixel-art",
+    "subcategory": "reed",
+    "tags": [
+      "otter",
+      "river",
+      "fishing",
+      "reed"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "otter",
+      "river"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "otterloot.rod": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art rod",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/otterloot/rod.png",
+    "license": "CC0-1.0",
+    "name": "Rod",
+    "preview": "portable/otterloot/rod.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "bc37acbaa537e3f1ab54a2ae59c79dc0c967b478b0a0d338b35643db3a6bc0eb",
+    "source": "source/otterloot.py",
+    "style": "pixel-art",
+    "subcategory": "rod",
+    "tags": [
+      "otter",
+      "river",
+      "fishing",
+      "rod"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "otter",
+      "river"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "otterloot.shelter": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art shelter",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/otterloot/shelter.png",
+    "license": "CC0-1.0",
+    "name": "Shelter",
+    "preview": "portable/otterloot/shelter.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3f1a045af59ef0710d3656891b1726e367adbe4871a758869f47379ab399d275",
+    "source": "source/otterloot.py",
+    "style": "pixel-art",
+    "subcategory": "shelter",
+    "tags": [
+      "otter",
+      "river",
+      "fishing",
+      "shelter"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "otter",
+      "river"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "otterloot.sleep": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art sleep",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/otterloot/sleep.png",
+    "license": "CC0-1.0",
+    "name": "Sleep",
+    "preview": "portable/otterloot/sleep.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "23ef2f83ada2c9fa78a31a5b8be2ee49962734ac95c42693290335031053a1ee",
+    "source": "source/otterloot.py",
+    "style": "pixel-art",
+    "subcategory": "sleep",
+    "tags": [
+      "otter",
+      "river",
+      "fishing",
+      "sleep"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "otter",
+      "river"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "otterloot.trout": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art trout",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/otterloot/trout.png",
+    "license": "CC0-1.0",
+    "name": "Trout",
+    "preview": "portable/otterloot/trout.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "44fd07967f9cf5a428d4b4b0cb574c8f54757187f43091e9742ff38696f4980a",
+    "source": "source/otterloot.py",
+    "style": "pixel-art",
+    "subcategory": "trout",
+    "tags": [
+      "otter",
+      "river",
+      "fishing",
+      "trout"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "otter",
+      "river"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "otterloot.worm": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art worm",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/otterloot/worm.png",
+    "license": "CC0-1.0",
+    "name": "Worm",
+    "preview": "portable/otterloot/worm.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7d9f8582ff84444f50596607de2aa32cd8cb430951c1c7003ca884cc2ee443bf",
+    "source": "source/otterloot.py",
+    "style": "pixel-art",
+    "subcategory": "worm",
+    "tags": [
+      "otter",
+      "river",
+      "fishing",
+      "worm"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "otter",
+      "river"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}
