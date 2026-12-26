@@ -19,7 +19,7 @@ def courier(c,hair,wing,w,h,hat,load,skin):
         for end,tip,r in [(w,h,.099),(w-.03,.199,.069)]:
             dx,dz=end-.067,tip-.344
             length=(dx*dx+dz*dz)**.5
-            loft([[(s*(.067+t*dx+k*dz/length),.073+.087*t+d,.344+t*dz-k*dx/length) for k,d in [(0,-b),(size,0),(0,b),(-size,0)]] for t,size,b in [(0,.024,.017),(.64,r,.039),(1,.011,.008)]],wing)
+            loft([[(s*(.067+t*dx+k*dz/length),.073+.087*t+d,.344+t*dz-k*dx/length) for k,d in [(0,-b),(size,0),(0,b),(-size,0)]][::s] for t,size,b in [(0,.024,.017),(.64,r,.039),(1,.011,.008)]],wing)
             rod((s*.067,.062,.344),(s*end,.153,tip),.011,22,4)
         rod((s*.108,0,.371),(s*.129,-.188,.317),.049,c,6)
         bun(s*.129,-.188,.317,.041,.05,skin,5)
