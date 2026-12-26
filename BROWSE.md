@@ -6,22 +6,22 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [86](#animals-and-characters-3d) | [52](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [106](#architecture-and-interiors-3d) | [24](#architecture-and-interiors-2d) |
+| [Animals and characters](#animals-and-characters) | [87](#animals-and-characters-3d) | [52](#animals-and-characters-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [107](#architecture-and-interiors-3d) | [24](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [26](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [33](#caves-and-mining-3d) | [12](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [75](#crafts-and-workshops-3d) | [33](#crafts-and-workshops-2d) |
-| [Fantasy and magic](#fantasy-and-magic) | [77](#fantasy-and-magic-3d) | [51](#fantasy-and-magic-2d) |
-| [Farms and food production](#farms-and-food-production) | [100](#farms-and-food-production-3d) | [44](#farms-and-food-production-2d) |
-| [Landscapes and trails](#landscapes-and-trails) | [42](#landscapes-and-trails-3d) | [28](#landscapes-and-trails-2d) |
+| [Fantasy and magic](#fantasy-and-magic) | [78](#fantasy-and-magic-3d) | [51](#fantasy-and-magic-2d) |
+| [Farms and food production](#farms-and-food-production) | [101](#farms-and-food-production-3d) | [44](#farms-and-food-production-2d) |
+| [Landscapes and trails](#landscapes-and-trails) | [43](#landscapes-and-trails-3d) | [28](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [50](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [30](#music-and-festivals-3d) | [12](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [49](#plants-and-gardens-3d) | [21](#plants-and-gardens-2d) |
-| [Public services and utilities](#public-services-and-utilities) | [56](#public-services-and-utilities-3d) | [19](#public-services-and-utilities-2d) |
+| [Public services and utilities](#public-services-and-utilities) | [57](#public-services-and-utilities-3d) | [19](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [64](#roads-and-transportation-3d) | [23](#roads-and-transportation-2d) |
-| [Shops and hospitality](#shops-and-hospitality) | [48](#shops-and-hospitality-3d) | [25](#shops-and-hospitality-2d) |
+| [Shops and hospitality](#shops-and-hospitality) | [49](#shops-and-hospitality-3d) | [25](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [40](#sports-and-recreation-3d) | [30](#sports-and-recreation-2d) |
-| [Waterways and seafaring](#waterways-and-seafaring) | [49](#waterways-and-seafaring-3d) | [37](#waterways-and-seafaring-2d) |
+| [Waterways and seafaring](#waterways-and-seafaring) | [52](#waterways-and-seafaring-3d) | [37](#waterways-and-seafaring-2d) |
 
 ## Animals and characters
 
@@ -105,6 +105,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Stylized Abyssal Jellyfish](showcase/silkbell-v0.1.0-contact-sheet.png) | [Models](portable/silkbell) | [Guide](docs/SILKBELL.md) |
 | [Stylized North Atlantic Seabirds](showcase/aeriecliff-v0.1.0-contact-sheet.png) | [Models](portable/aeriecliff) | [Guide](docs/AERIECLIFF.md) |
 | [Stylized Pond Amphibians](showcase/reedcall-v0.1.0-contact-sheet.png) | [Models](portable/reedcall) | [Guide](docs/REEDCALL.md) |
+| [Stylized Reef Rays and Skates](showcase/shellfin-v0.1.0-contact-sheet.png) | [Models](portable/shellfin) | [Guide](docs/SHELLFIN.md) |
 | [Stylized Seal Colony](showcase/sealbank-v0.1.0-contact-sheet.png) | [Models](portable/sealbank) | [Guide](docs/SEALBANK.md) |
 | [Stylized Shore Crabs](showcase/pinchwalk-v0.1.0-contact-sheet.png) | [Models](portable/pinchwalk) | [Guide](docs/PINCHWALK.md) |
 | [Stylized Spice Merchants](showcase/dunekit-v0.1.0-contact-sheet.png) | [Models](portable/dunekit) | [Guide](docs/DUNEKIT.md) |
@@ -274,6 +275,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Painted Tudor Bookshop Modules](showcase/foliofront-v0.1.0-contact-sheet.png) | [Models](portable/foliofront) | [Guide](docs/FOLIOFRONT.md) |
 | [Patterned Serving Dishes](showcase/delfbloom-v0.1.0-contact-sheet.png) | [Models](portable/delfbloom) | [Guide](docs/DELFBLOOM.md) |
 | [Porch and Door Fittings](showcase/rowanstep-v0.1.0-contact-sheet.png) | [Models](portable/rowanstep) | [Guide](docs/ROWANSTEP.md) |
+| [Realism Alpine Weather Station Modules](showcase/snowlab-v0.1.0-contact-sheet.png) | [Models](portable/snowlab) | [Guide](docs/SNOWLAB.md) |
 | [Retro Lunar Outpost](showcase/lunardome-v0.1.0-contact-sheet.png) | [Models](portable/lunardome) | [Guide](docs/LUNARDOME.md) |
 | [Retro Roadside Motel](showcase/motorcourt-v0.1.0-contact-sheet.png) | [Models](portable/motorcourt) | [Guide](docs/MOTORCOURT.md) |
 | [Retro Walker Hangar](showcase/hangarbay-v0.1.0-contact-sheet.png) | [Models](portable/hangarbay) | [Guide](docs/HANGARBAY.md) |
@@ -624,6 +626,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Gothic Moth Sanctuary](showcase/nightspire-v0.1.0-contact-sheet.png) | [Models](portable/nightspire) | [Guide](docs/NIGHTSPIRE.md) |
 | [Gothic Stained Glass Moths](showcase/glassmoth-v0.1.0-contact-sheet.png) | [Models](portable/glassmoth) | [Guide](docs/GLASSMOTH.md) |
 | [Gothic Stone Gargoyles](showcase/vesperwing-v0.1.0-contact-sheet.png) | [Models](portable/vesperwing) | [Guide](docs/VESPERWING.md) |
+| [Gothic Submerged Cathedral Relics](showcase/wreckchoir-v0.1.0-contact-sheet.png) | [Models](portable/wreckchoir) | [Guide](docs/WRECKCHOIR.md) |
 | [Gothic Vampire Furnishings](showcase/nightvelvet-v0.1.0-contact-sheet.png) | [Models](portable/nightvelvet) | [Guide](docs/NIGHTVELVET.md) |
 | [Griffin Courier Roost](showcase/galeperch-v0.1.0-contact-sheet.png) | [Models](portable/galeperch) | [Guide](docs/GALEPERCH.md) |
 | [Haunted Guest Suite](showcase/crookguest-v0.1.0-contact-sheet.png) | [Models](portable/crookguest) | [Guide](docs/CROOKGUEST.md) |
@@ -791,6 +794,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Maple Sap Collection Equipment](showcase/maplesap-v0.1.0-contact-sheet.png) | [Models](portable/maplesap) | [Guide](docs/MAPLESAP.md) |
 | [Maple Tasting Fair](showcase/boilhouse-v0.1.0-contact-sheet.png) | [Models](portable/boilhouse) | [Guide](docs/BOILHOUSE.md) |
 | [Market Garden Beds and Tools](showcase/fernwick-v0.1.0-contact-sheet.png) | [Models](portable/fernwick) | [Guide](docs/FERNWICK.md) |
+| [Miniature Kingdom Food Sites](showcase/grainhex-v0.1.0-contact-sheet.png) | [Models](portable/grainhex) | [Guide](docs/GRAINHEX.md) |
 | [Modern Grain Elevator Yard](showcase/grainrise-v0.1.0-contact-sheet.png) | [Models](portable/grainrise) | [Guide](docs/GRAINRISE.md) |
 | [Modern Grain Farm Vehicles](showcase/fieldgear-v0.1.0-contact-sheet.png) | [Models](portable/fieldgear) | [Guide](docs/FIELDGEAR.md) |
 | [Mountain Rice Village](showcase/reedholm-v0.1.0-contact-sheet.png) | [Models](portable/reedholm) | [Guide](docs/REEDHOLM.md) |
@@ -911,6 +915,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Frozen Hot Spring Terraces](showcase/opalrime-v0.1.0-contact-sheet.png) | [Models](portable/opalrime) | [Guide](docs/OPALRIME.md) |
 | [Hillside Caravan Tents](showcase/hearthstride-v0.1.0-contact-sheet.png) | [Models](portable/hearthstride) | [Guide](docs/HEARTHSTRIDE.md) |
 | [Hillside Flagstone Stairs](showcase/flintbend-v0.1.0-contact-sheet.png) | [Models](portable/flintbend) | [Guide](docs/FLINTBEND.md) |
+| [Miniature Kingdom Mountain Sites](showcase/ridgehex-v0.1.0-contact-sheet.png) | [Models](portable/ridgehex) | [Guide](docs/RIDGEHEX.md) |
 | [Mountain Caravan Shelter](showcase/packridge-v0.1.0-contact-sheet.png) | [Models](portable/packridge) | [Guide](docs/PACKRIDGE.md) |
 | [Peat Banks and Trench Crossing](showcase/moorcut-v0.1.0-contact-sheet.png) | [Models](portable/moorcut) | [Guide](docs/MOORCUT.md) |
 | [Prehistoric Winter Camp](showcase/ivorycamp-v0.1.0-contact-sheet.png) | [Models](portable/ivorycamp) | [Guide](docs/IVORYCAMP.md) |
@@ -1234,6 +1239,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Prehistoric Specimen Mounts](showcase/bonemount-v0.1.0-contact-sheet.png) | [Models](portable/bonemount) | [Guide](docs/BONEMOUNT.md) |
 | [Public Park Furniture](showcase/eastbank-v0.1.0-contact-sheet.png) | [Models](portable/eastbank) | [Guide](docs/EASTBANK.md) |
 | [Public Records Office](showcase/docketrow-v0.1.0-contact-sheet.png) | [Models](portable/docketrow) | [Guide](docs/DOCKETROW.md) |
+| [Realism Field Weather Instruments](showcase/galeprobe-v0.1.0-contact-sheet.png) | [Models](portable/galeprobe) | [Guide](docs/GALEPROBE.md) |
 | [Realism Mechanical Room Fixtures](showcase/plantbay-v0.1.0-contact-sheet.png) | [Models](portable/plantbay) | [Guide](docs/PLANTBAY.md) |
 | [Retro Solar Power Station](showcase/sunstation-v0.1.0-contact-sheet.png) | [Models](portable/sunstation) | [Guide](docs/SUNSTATION.md) |
 | [Retro Space Science Exhibits](showcase/orbitshow-v0.1.0-contact-sheet.png) | [Models](portable/orbitshow) | [Guide](docs/ORBITSHOW.md) |
@@ -1429,6 +1435,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Market Canopy and Scales](showcase/saffron-v0.1.0-contact-sheet.png) | [Models](portable/saffron) | [Guide](docs/SAFFRON.md) |
 | [Medieval Market Props](previews/market.png) | [Model links](docs/CINDERFAIR.md) | [Catalog](catalog/assets.json) |
 | [Medieval Spice Market](showcase/emberseed-v0.1.0-contact-sheet.png) | [Models](portable/emberseed) | [Guide](docs/EMBERSEED.md) |
+| [Miniature Kingdom Trade Sites](showcase/guildhex-v0.1.0-contact-sheet.png) | [Models](portable/guildhex) | [Guide](docs/GUILDHEX.md) |
 | [Modern Fashion Boutique](showcase/tailorline-v0.1.0-contact-sheet.png) | [Models](portable/tailorline) | [Guide](docs/TAILORLINE.md) |
 | [Modular Shop Facades](showcase/gilden-v0.1.0-contact-sheet.png) | [Models](portable/gilden) | [Guide](docs/GILDEN.md) |
 | [Mushroom Inn Furniture](showcase/mottlecap-v0.1.0-contact-sheet.png) | [Models](portable/mottlecap) | [Guide](docs/MOTTLECAP.md) |
@@ -1606,6 +1613,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Lighthouse Keeper’s Workshop](showcase/wickglass-v0.1.0-contact-sheet.png) | [Models](portable/wickglass) | [Guide](docs/WICKGLASS.md) |
 | [Lobster Fishing Equipment](showcase/mooncreel-v0.1.0-contact-sheet.png) | [Models](portable/mooncreel) | [Guide](docs/MOONCREEL.md) |
 | [Marsh Cargo Landing](showcase/reedquay-v0.1.0-contact-sheet.png) | [Models](portable/reedquay) | [Guide](docs/REEDQUAY.md) |
+| [Miniature Kingdom River Crossings](showcase/riverhex-v0.1.0-contact-sheet.png) | [Models](portable/riverhex) | [Guide](docs/RIVERHEX.md) |
 | [Modular Coastal Lighthouse](showcase/gullflare-v0.1.0-contact-sheet.png) | [Models](portable/gullflare) | [Guide](docs/GULLFLARE.md) |
 | [Narrowboat Cabin and Kitchen](showcase/cutgalley-v0.1.0-contact-sheet.png) | [Models](portable/cutgalley) | [Guide](docs/CUTGALLEY.md) |
 | [Net Maker’s Cottage](showcase/brinecot-v0.1.0-contact-sheet.png) | [Models](portable/brinecot) | [Guide](docs/BRINECOT.md) |
@@ -1623,6 +1631,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Ship Rope Finishing Tools](showcase/tarhaven-v0.1.0-contact-sheet.png) | [Models](portable/tarhaven) | [Guide](docs/TARHAVEN.md) |
 | [Ship Supply Shop](showcase/tallowquay-v0.1.0-contact-sheet.png) | [Models](portable/tallowquay) | [Guide](docs/TALLOWQUAY.md) |
 | [Shipbuilding Yard](showcase/ribshore-v0.1.0-contact-sheet.png) | [Models](portable/ribshore) | [Guide](docs/RIBSHORE.md) |
+| [Stylized Coral Fan Gardens](showcase/fanbank-v0.1.0-contact-sheet.png) | [Models](portable/fanbank) | [Guide](docs/FANBANK.md) |
+| [Stylized Pearl Diving Outpost](showcase/pearldome-v0.1.0-contact-sheet.png) | [Models](portable/pearldome) | [Guide](docs/PEARLDOME.md) |
 | [Stylized Shell Beach](showcase/spiraltide-v0.1.0-contact-sheet.png) | [Models](portable/spiraltide) | [Guide](docs/SPIRALTIDE.md) |
 | [Sunken Shipwreck Modules](showcase/brinebreak-v0.1.0-contact-sheet.png) | [Models](portable/brinebreak) | [Guide](docs/BRINEBREAK.md) |
 | [Tidal Channel Modules](showcase/ebbcut-v0.1.0-contact-sheet.png) | [Models](portable/ebbcut) | [Guide](docs/EBBCUT.md) |

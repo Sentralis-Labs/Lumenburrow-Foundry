@@ -1054,6 +1054,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Gothic Stone Waterspouts](showcase/rainmaw-v0.1.0-contact-sheet.png) · [Models](portable/rainmaw) · [Demo](previews/rainmaw/rainmaw-v0.1.0-preview.png) · [Guide](docs/RAINMAW.md)
 
+[Gothic Submerged Cathedral Relics](showcase/wreckchoir-v0.1.0-contact-sheet.png) · [Models](portable/wreckchoir) · [Demo](previews/wreckchoir/wreckchoir-v0.1.0-preview.png) · [Guide](docs/WRECKCHOIR.md)
+
 [Gothic Thornwood Ruins](showcase/thorncourt-v0.1.0-contact-sheet.png) · [Models](portable/thorncourt) · [Demo](previews/thorncourt/thorncourt-v0.1.0-preview.png) · [Guide](docs/THORNCOURT.md)
 
 [Gothic Tomb Monuments](showcase/vaultsleep-v0.1.0-contact-sheet.png) · [Models](portable/vaultsleep) · [Demo](previews/vaultsleep/vaultsleep-v0.1.0-preview.png) · [Guide](docs/VAULTSLEEP.md)
@@ -1453,6 +1455,14 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Mini Golf Sprites](showcase/puttshot-v0.1.0-contact-sheet.png) · [Sprites](portable/puttshot) · [Godot render](previews/puttshot/puttshot-v0.1.0-showcase.png) · [Setup](docs/PUTTSHOT.md)
 
 [Miniature Hill Forts](showcase/keephex-v0.1.0-contact-sheet.png) · [Models](portable/keephex) · [Demo](previews/keephex/keephex-v0.1.0-preview.png) · [Guide](docs/KEEPHEX.md)
+
+[Miniature Kingdom Food Sites](showcase/grainhex-v0.1.0-contact-sheet.png) · [Models](portable/grainhex) · [Demo](previews/grainhex/grainhex-v0.1.0-preview.png) · [Guide](docs/GRAINHEX.md)
+
+[Miniature Kingdom Mountain Sites](showcase/ridgehex-v0.1.0-contact-sheet.png) · [Models](portable/ridgehex) · [Demo](previews/ridgehex/ridgehex-v0.1.0-preview.png) · [Guide](docs/RIDGEHEX.md)
+
+[Miniature Kingdom River Crossings](showcase/riverhex-v0.1.0-contact-sheet.png) · [Models](portable/riverhex) · [Demo](previews/riverhex/riverhex-v0.1.0-preview.png) · [Guide](docs/RIVERHEX.md)
+
+[Miniature Kingdom Trade Sites](showcase/guildhex-v0.1.0-contact-sheet.png) · [Models](portable/guildhex) · [Demo](previews/guildhex/guildhex-v0.1.0-preview.png) · [Guide](docs/GUILDHEX.md)
 
 [Mining Logistics Icons](showcase/orehaul-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/orehaul) · [Godot render](previews/orehaul/orehaul-v0.1.0-showcase.png) · [Setup](docs/OREHAUL.md)
 
@@ -1946,6 +1956,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Rainforest Wildlife Sprites](showcase/verdelark-v0.1.0-contact-sheet.png) · [Sprites](portable/verdelark) · [Godot render](previews/verdelark/verdelark-v0.1.0-showcase.png) · [Setup](docs/VERDELARK.md)
 
+[Realism Alpine Weather Station Modules](showcase/snowlab-v0.1.0-contact-sheet.png) · [Models](portable/snowlab) · [Demo](previews/snowlab/snowlab-v0.1.0-preview.png) · [Guide](docs/SNOWLAB.md)
+
+[Realism Field Weather Instruments](showcase/galeprobe-v0.1.0-contact-sheet.png) · [Models](portable/galeprobe) · [Demo](previews/galeprobe/galeprobe-v0.1.0-preview.png) · [Guide](docs/GALEPROBE.md)
+
 [Realism Material Handling Fleet](showcase/yardlift-v0.1.0-contact-sheet.png) · [Models](portable/yardlift) · [Demo](previews/yardlift/yardlift-v0.1.0-preview.png) · [Guide](docs/YARDLIFT.md)
 
 [Realism Mechanical Room Fixtures](showcase/plantbay-v0.1.0-contact-sheet.png) · [Models](portable/plantbay) · [Demo](previews/plantbay/plantbay-v0.1.0-preview.png) · [Guide](docs/PLANTBAY.md)
@@ -2330,6 +2344,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Stylized Canyon Bazaar Stalls](showcase/spicegate-v0.1.0-contact-sheet.png) · [Models](portable/spicegate) · [Demo](previews/spicegate/spicegate-v0.1.0-preview.png) · [Guide](docs/SPICEGATE.md)
 
+[Stylized Coral Fan Gardens](showcase/fanbank-v0.1.0-contact-sheet.png) · [Models](portable/fanbank) · [Demo](previews/fanbank/fanbank-v0.1.0-preview.png) · [Guide](docs/FANBANK.md)
+
 [Stylized Desert Succulents](showcase/sandbloom-v0.1.0-contact-sheet.png) · [Models](portable/sandbloom) · [Demo](previews/sandbloom/sandbloom-v0.1.0-preview.png) · [Guide](docs/SANDBLOOM.md)
 
 [Stylized Fjord Sea Stacks](showcase/basaltbay-v0.1.0-contact-sheet.png) · [Models](portable/basaltbay) · [Demo](previews/basaltbay/basaltbay-v0.1.0-preview.png) · [Guide](docs/BASALTBAY.md)
@@ -2344,7 +2360,11 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Stylized North Atlantic Seabirds](showcase/aeriecliff-v0.1.0-contact-sheet.png) · [Models](portable/aeriecliff) · [Demo](previews/aeriecliff/aeriecliff-v0.1.0-preview.png) · [Guide](docs/AERIECLIFF.md)
 
+[Stylized Pearl Diving Outpost](showcase/pearldome-v0.1.0-contact-sheet.png) · [Models](portable/pearldome) · [Demo](previews/pearldome/pearldome-v0.1.0-preview.png) · [Guide](docs/PEARLDOME.md)
+
 [Stylized Pond Amphibians](showcase/reedcall-v0.1.0-contact-sheet.png) · [Models](portable/reedcall) · [Demo](previews/reedcall/reedcall-v0.1.0-preview.png) · [Guide](docs/REEDCALL.md)
+
+[Stylized Reef Rays and Skates](showcase/shellfin-v0.1.0-contact-sheet.png) · [Models](portable/shellfin) · [Demo](previews/shellfin/shellfin-v0.1.0-preview.png) · [Guide](docs/SHELLFIN.md)
 
 [Stylized Seal Colony](showcase/sealbank-v0.1.0-contact-sheet.png) · [Models](portable/sealbank) · [Demo](previews/sealbank/sealbank-v0.1.0-preview.png) · [Guide](docs/SEALBANK.md)
 

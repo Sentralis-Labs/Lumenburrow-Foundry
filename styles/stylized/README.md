@@ -30,6 +30,7 @@ Sweeping contours, asymmetrical forms and bright bands of color emphasize silhou
 | [Stylized Abyssal Jellyfish](../../showcase/silkbell-v0.1.0-contact-sheet.png) | [Models](../../portable/silkbell) | [Guide](../../docs/SILKBELL.md) |
 | [Stylized North Atlantic Seabirds](../../showcase/aeriecliff-v0.1.0-contact-sheet.png) | [Models](../../portable/aeriecliff) | [Guide](../../docs/AERIECLIFF.md) |
 | [Stylized Pond Amphibians](../../showcase/reedcall-v0.1.0-contact-sheet.png) | [Models](../../portable/reedcall) | [Guide](../../docs/REEDCALL.md) |
+| [Stylized Reef Rays and Skates](../../showcase/shellfin-v0.1.0-contact-sheet.png) | [Models](../../portable/shellfin) | [Guide](../../docs/SHELLFIN.md) |
 | [Stylized Seal Colony](../../showcase/sealbank-v0.1.0-contact-sheet.png) | [Models](../../portable/sealbank) | [Guide](../../docs/SEALBANK.md) |
 | [Stylized Shore Crabs](../../showcase/pinchwalk-v0.1.0-contact-sheet.png) | [Models](../../portable/pinchwalk) | [Guide](../../docs/PINCHWALK.md) |
 | [Stylized Spice Merchants](../../showcase/dunekit-v0.1.0-contact-sheet.png) | [Models](../../portable/dunekit) | [Guide](../../docs/DUNEKIT.md) |
@@ -51,6 +52,8 @@ Sweeping contours, asymmetrical forms and bright bands of color emphasize silhou
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Stylized Coral Fan Gardens](../../showcase/fanbank-v0.1.0-contact-sheet.png) | [Models](../../portable/fanbank) | [Guide](../../docs/FANBANK.md) |
+| [Stylized Pearl Diving Outpost](../../showcase/pearldome-v0.1.0-contact-sheet.png) | [Models](../../portable/pearldome) | [Guide](../../docs/PEARLDOME.md) |
 | [Stylized Shell Beach](../../showcase/spiraltide-v0.1.0-contact-sheet.png) | [Models](../../portable/spiraltide) | [Guide](../../docs/SPIRALTIDE.md) |
 
 ## Caves and mining

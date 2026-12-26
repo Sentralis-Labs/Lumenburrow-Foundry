@@ -891,3 +891,13 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Realism Telehandler Articulation Kit | source/liftjaw.py, source/mesh.py | Original AI-assisted Realism Telehandler Articulation Kit artwork. No third-party material. |
 | Realism Material Handling Fleet | source/yardlift.py, source/mesh.py | Original AI-assisted Realism Material Handling Fleet artwork. No third-party material. |
 | Handling Equipment Control Sprites | source/liftpanel.py | Original AI-assisted Handling Equipment Control Sprites artwork. No third-party material. The hoisting loop extends the load and the atlas combines the individual sprites. |
+| Realism Alpine Weather Station Modules | source/snowlab.py, source/mesh.py | Original AI-assisted Realism Alpine Weather Station Modules artwork. No third-party material. |
+| Realism Field Weather Instruments | source/galeprobe.py, source/mesh.py | Original AI-assisted Realism Field Weather Instruments artwork. No third-party material. |
+| Miniature Kingdom Food Sites | source/grainhex.py, source/mesh.py | Original AI-assisted Miniature Kingdom Food Sites artwork. No third-party material. |
+| Miniature Kingdom Trade Sites | source/guildhex.py, source/mesh.py | Original AI-assisted Miniature Kingdom Trade Sites artwork. No third-party material. |
+| Miniature Kingdom River Crossings | source/riverhex.py, source/mesh.py | Original AI-assisted Miniature Kingdom River Crossings artwork. No third-party material. |
+| Miniature Kingdom Mountain Sites | source/ridgehex.py, source/mesh.py | Original AI-assisted Miniature Kingdom Mountain Sites artwork. No third-party material. |
+| Stylized Coral Fan Gardens | source/fanbank.py, source/mesh.py | Original AI-assisted Stylized Coral Fan Gardens artwork. No third-party material. |
+| Stylized Reef Rays and Skates | source/shellfin.py, source/mesh.py | Original AI-assisted Stylized Reef Rays and Skates artwork. No third-party material. |
+| Stylized Pearl Diving Outpost | source/pearldome.py, source/mesh.py | Original AI-assisted Stylized Pearl Diving Outpost artwork. No third-party material. |
+| Gothic Submerged Cathedral Relics | source/wreckchoir.py, source/mesh.py | Original AI-assisted Gothic Submerged Cathedral Relics artwork. No third-party material. |

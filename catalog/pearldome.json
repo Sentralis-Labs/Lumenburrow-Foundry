@@ -1,0 +1,428 @@
+{
+  "pearldome.airlock": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.84171,
+        0,
+        -1.034
+      ],
+      [
+        0.84171,
+        1.08046,
+        1.076
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.502,
+          0
+        ],
+        "size": [
+          1.429,
+          1.004,
+          1.701
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Diver pressure lock from Stylized Pearl Diving Outpost",
+    "dimensions_m": [
+      1.68342,
+      1.08046,
+      2.11
+    ],
+    "file": "portable/pearldome/airlock.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Diver pressure lock",
+    "pivot": "ground",
+    "preview": "previews/pearldome/airlock.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5436979d278750e7593af76fe324fb1bec9f3b2becda8ecbdcb0c200f2129898",
+    "sockets_m": {},
+    "source": "source/pearldome.py#airlock",
+    "style": "stylized-low-poly",
+    "subcategory": "airlock",
+    "tags": [
+      "lock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "coral",
+      "reef"
+    ],
+    "triangles": 1004,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pearldome.ballast": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.84738,
+        0,
+        -0.642
+      ],
+      [
+        0.863,
+        1.088,
+        0.67795
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4415,
+          0
+        ],
+        "size": [
+          1.588,
+          0.883,
+          1.136
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Oxygen bank from Stylized Pearl Diving Outpost",
+    "dimensions_m": [
+      1.71038,
+      1.088,
+      1.31995
+    ],
+    "file": "portable/pearldome/ballast.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Oxygen bank",
+    "pivot": "ground",
+    "preview": "previews/pearldome/ballast.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1648011bdbabc16b821fe4c41eade802bf208914600ab07e2f5ff25b2c677cb0",
+    "sockets_m": {},
+    "source": "source/pearldome.py#ballast",
+    "style": "stylized-low-poly",
+    "subcategory": "ballast",
+    "tags": [
+      "oxygen"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "coral",
+      "reef"
+    ],
+    "triangles": 912,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pearldome.command": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.07,
+        0,
+        -0.933
+      ],
+      [
+        1.07,
+        2.1,
+        0.98525
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.864,
+          0
+        ],
+        "size": [
+          1.826,
+          1.728,
+          1.729
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dome command station from Stylized Pearl Diving Outpost",
+    "dimensions_m": [
+      2.14,
+      2.1,
+      1.91825
+    ],
+    "file": "portable/pearldome/command.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dome command station",
+    "pivot": "ground",
+    "preview": "previews/pearldome/command.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cd564fb89e951981b7e9fe024acdf86a960ce530356340e97b3eae29859a3ade",
+    "sockets_m": {},
+    "source": "source/pearldome.py#command",
+    "style": "stylized-low-poly",
+    "subcategory": "command",
+    "tags": [
+      "command"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "coral",
+      "reef"
+    ],
+    "triangles": 1432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pearldome.hatchery": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.05324,
+        0,
+        -0.517
+      ],
+      [
+        1.03434,
+        0.69219,
+        0.54595
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.315,
+          0
+        ],
+        "size": [
+          1.945,
+          0.63,
+          0.921
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin research pods from Stylized Pearl Diving Outpost",
+    "dimensions_m": [
+      2.08758,
+      0.69219,
+      1.06295
+    ],
+    "file": "portable/pearldome/hatchery.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin research pods",
+    "pivot": "ground",
+    "preview": "previews/pearldome/hatchery.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5bb268aef494983eb73eecab1bc841a17d8837e1b298db7f66e5417b376d4f05",
+    "sockets_m": {},
+    "source": "source/pearldome.py#hatchery",
+    "style": "stylized-low-poly",
+    "subcategory": "hatchery",
+    "tags": [
+      "research"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "coral",
+      "reef"
+    ],
+    "triangles": 1404,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pearldome.nursery": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.83545,
+        0,
+        -0.801
+      ],
+      [
+        0.83545,
+        1.295,
+        0.84586
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5225,
+          0
+        ],
+        "size": [
+          1.488,
+          1.045,
+          1.461
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pearl seed nursery from Stylized Pearl Diving Outpost",
+    "dimensions_m": [
+      1.6709,
+      1.295,
+      1.64686
+    ],
+    "file": "portable/pearldome/nursery.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pearl seed nursery",
+    "pivot": "ground",
+    "preview": "previews/pearldome/nursery.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "27502540f5176400e0c3a44ab19c92e055246ae51a6ea037c5e8463625ae34b6",
+    "sockets_m": {},
+    "source": "source/pearldome.py#nursery",
+    "style": "stylized-low-poly",
+    "subcategory": "nursery",
+    "tags": [
+      "pearls"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "coral",
+      "reef"
+    ],
+    "triangles": 952,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pearldome.relay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.70195,
+        0,
+        -0.673
+      ],
+      [
+        0.70195,
+        2.168,
+        0.71069
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.861,
+          0
+        ],
+        "size": [
+          1.162,
+          1.722,
+          1.16
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hydrophone relay from Stylized Pearl Diving Outpost",
+    "dimensions_m": [
+      1.4039,
+      2.168,
+      1.38369
+    ],
+    "file": "portable/pearldome/relay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hydrophone relay",
+    "pivot": "ground",
+    "preview": "previews/pearldome/relay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5a4a3f70560d190ac570156629d6eeb22c0908a9092ecdd020db5641a7c54225",
+    "sockets_m": {},
+    "source": "source/pearldome.py#relay",
+    "style": "stylized-low-poly",
+    "subcategory": "relay",
+    "tags": [
+      "relay"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "coral",
+      "reef"
+    ],
+    "triangles": 820,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -338,6 +338,16 @@ plantbay
 keephex
 liftjaw
 yardlift
+snowlab
+galeprobe
+grainhex
+guildhex
+riverhex
+ridgehex
+fanbank
+shellfin
+pearldome
+wreckchoir
 dunemouth
 coalcoil
 resinrow
@@ -1594,6 +1604,16 @@ COLLECTIONS = {
     "keephex": ("keephex.json", "0.1.0"),
     "liftjaw": ("liftjaw.json", "0.1.0"),
     "yardlift": ("yardlift.json", "0.1.0"),
+    "snowlab": ("snowlab.json", "0.1.0"),
+    "galeprobe": ("galeprobe.json", "0.1.0"),
+    "grainhex": ("grainhex.json", "0.1.0"),
+    "guildhex": ("guildhex.json", "0.1.0"),
+    "riverhex": ("riverhex.json", "0.1.0"),
+    "ridgehex": ("ridgehex.json", "0.1.0"),
+    "fanbank": ("fanbank.json", "0.1.0"),
+    "shellfin": ("shellfin.json", "0.1.0"),
+    "pearldome": ("pearldome.json", "0.1.0"),
+    "wreckchoir": ("wreckchoir.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
