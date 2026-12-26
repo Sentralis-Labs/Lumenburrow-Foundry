@@ -36,6 +36,7 @@ for index, name in enumerate(["moonflower","gate","pillar","bench","well","niche
             a=j*pi/3+f*pi/12
             x=round(r*cos(a))
             y=round(r*sin(a))
+            line([(16,13),(16+x,13+y)],gilt if j%2 else cream,3)
             oval(13+x,10+y,6,6,cream if j%2 else gilt)
         oval(13,10,6,6,ruby)
         rect(15,11,2,2,gilt)
