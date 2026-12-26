@@ -26,6 +26,10 @@ for index, name in enumerate(["wing","raven","talon","mask","quill","eye","crown
     def oval(x,y,w,h,c):
         draw.ellipse((x,y,x+w-1,y+h-1),fill=c)
     soot,paper,seal="#16141e","#fff2cb","#bc3036"
+    def keyline():
+        for x,y in [(x,y) for x in range(2,30) for y in range(2,30)
+                    if cell.getpixel((x,y))[3]==0 and any(cell.getpixel((x+a,y+b))[3] for a,b in ((1,0),(-1,0),(0,1),(0,-1)))]:
+            rect(x,y,1,1,paper)
     def hatch(x,y,w,h):
         for i in range(0,w-2,3):
             line([(x+i,y+h),(x+i+2,y)],paper,1)
@@ -38,7 +42,7 @@ for index, name in enumerate(["wing","raven","talon","mask","quill","eye","crown
         oval(4,23,5,5,seal)
     if name=="wing": feather(0)
     elif name=="raven":
-        poly([(5,27),(7,12),(13,5),(21,6),(23,11),(29,15),(20,15),(17,20),(23,26)],soot)
+        poly([(5,27),(7,12),(13,5),(21,6),(23,11),(28,15),(20,15),(17,20),(23,26)],soot)
         oval(16,9,5,4,paper);rect(18,9,2,3,seal)
         hatch(8,20,10,5)
     elif name=="talon":
@@ -56,7 +60,7 @@ for index, name in enumerate(["wing","raven","talon","mask","quill","eye","crown
         line([(4,28),(23,7)],soot,2);line([(11,20),(23,7)],paper,1)
         rect(17,24,11,2,seal)
     elif name=="eye":
-        poly([(2,16),(10,8),(19,7),(29,15),(20,23),(12,24)],soot)
+        poly([(3,16),(10,8),(19,7),(28,15),(20,23),(12,24)],soot)
         oval(8,10,16,12,paper);oval(12,10,9,12,seal);rect(16,11,2,9,soot)
     elif name=="crown":
         poly([(4,7),(12,14),(16,3),(20,14),(28,7),(24,25),(8,25)],soot)
@@ -94,6 +98,7 @@ for index, name in enumerate(["wing","raven","talon","mask","quill","eye","crown
     else:
         oval(4,4,24,24,soot);oval(7,7,18,18,paper);oval(9,9,14,14,seal)
         poly([(10,13),(16,15),(22,13),(16,21)],soot)
+    keyline()
     bounds = cell.getbbox()
     if not bounds or min(bounds[:2]) < 2 or max(bounds[2:]) > 30:
         raise ValueError(name)
@@ -119,6 +124,7 @@ for frame in range(8):
     cell=Image.new("RGBA",(32,32))
     draw=ImageDraw.Draw(cell)
     feather(frame)
+    keyline()
     bounds=cell.getbbox()
     assert min(bounds[:2])>=1 and max(bounds[2:])<=31,(frame,bounds)
     if frame==0: assert cell.tobytes()==Image.open(out/'wing.png').tobytes()
