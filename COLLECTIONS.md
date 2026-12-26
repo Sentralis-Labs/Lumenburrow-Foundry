@@ -406,6 +406,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Clock Mechanism Animations](showcase/tickspin-v0.1.0-contact-sheet.png) · [Sprites](portable/tickspin) · [Godot render](previews/tickspin/tickspin-v0.1.0-showcase.png) · [Setup](docs/TICKSPIN.md)
 
+[Clock Tower Gear Train Tiles](showcase/brassmesh-v0.1.0-contact-sheet.png) · [Tiles](portable/brassmesh) · [Godot render](previews/brassmesh/brassmesh-v0.1.0-showcase.png) · [Setup](docs/BRASSMESH.md)
+
 [Clock Tower Sprites](showcase/chimeday-v0.1.0-contact-sheet.png) · [Sprites](portable/chimeday) · [Godot render](previews/chimeday/chimeday-v0.1.0-showcase.png) · [Setup](docs/CHIMEDAY.md)
 
 [Clockmaker Tool Icons](showcase/hourspring-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/hourspring) · [Godot render](previews/hourspring/hourspring-v0.1.0-showcase.png) · [Setup](docs/HOURSPRING.md)
@@ -413,6 +415,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Clockmaker Toy Shop](showcase/springcase-v0.1.0-contact-sheet.png) · [Models](portable/springcase) · [Demo](previews/springcase/springcase-v0.1.0-preview.png) · [Guide](docs/SPRINGCASE.md)
 
 [Clockwork Guardians](showcase/tickwatch-v0.1.0-contact-sheet.png) · [Models](portable/tickwatch) · [Demo](previews/tickwatch/tickwatch-v0.1.0-preview.png) · [Guide](docs/TICKWATCH.md)
+
+[Clockwork Workshop Animations](showcase/springtask-v0.1.0-contact-sheet.png) · [Sprites](portable/springtask) · [Godot render](previews/springtask/springtask-v0.1.0-showcase.png) · [Setup](docs/SPRINGTASK.md)
 
 [Clothing Alterations Studio](showcase/pinlane-v0.1.0-contact-sheet.png) · [Models](portable/pinlane) · [Demo](previews/pinlane/pinlane-v0.1.0-preview.png) · [Guide](docs/PINLANE.md)
 
@@ -671,6 +675,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Enchanted Tea Service Icons](showcase/teabrim-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/teabrim) · [Godot render](previews/teabrim/teabrim-v0.1.0-showcase.png) · [Setup](docs/TEABRIM.md)
 
 ## F
+
+[Fairy Garden Weather Effects](showcase/leafloop-v0.1.0-contact-sheet.png) · [Sprites](portable/leafloop) · [Godot render](previews/leafloop/leafloop-v0.1.0-showcase.png) · [Setup](docs/LEAFLOOP.md)
 
 [Fairy Post Garden Path Tiles](showcase/mossletter-v0.1.0-contact-sheet.png) · [Tiles](portable/mossletter) · [Godot render](previews/mossletter/mossletter-v0.1.0-showcase.png) · [Setup](docs/MOSSLETTER.md)
 
@@ -1536,6 +1542,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Pirate Skiff Channel Tiles](showcase/reefrun-v0.1.0-contact-sheet.png) · [Tiles](portable/reefrun) · [Godot render](previews/reefrun/reefrun-v0.1.0-showcase.png) · [Setup](docs/REEFRUN.md)
 
+[Pirate Treasure Effects](showcase/seahex-v0.1.0-contact-sheet.png) · [Sprites](portable/seahex) · [Godot render](previews/seahex/seahex-v0.1.0-showcase.png) · [Setup](docs/SEAHEX.md)
+
 [Planetarium Sprites](showcase/starpass-v0.1.0-contact-sheet.png) · [Sprites](portable/starpass) · [Godot render](previews/starpass/starpass-v0.1.0-showcase.png) · [Setup](docs/STARPASS.md)
 
 [Planetarium Star Map Tiles](showcase/orbitchart-v0.1.0-contact-sheet.png) · [Tiles](portable/orbitchart) · [Godot render](previews/orbitchart/orbitchart-v0.1.0-showcase.png) · [Setup](docs/ORBITCHART.md)
@@ -1795,6 +1803,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Schoolroom Writing and Drafting Tools](showcase/waxmark-v0.1.0-contact-sheet.png) · [Models](portable/waxmark) · [Demo](previews/waxmark/waxmark-v0.1.0-preview.png) · [Guide](docs/WAXMARK.md)
 
 [Scooter Parking Plaza](showcase/parkbend-v0.1.0-contact-sheet.png) · [Models](portable/parkbend) · [Demo](previews/parkbend/parkbend-v0.1.0-preview.png) · [Guide](docs/PARKBEND.md)
+
+[Scriptorium Mosaic Tiles](showcase/quillpath-v0.1.0-contact-sheet.png) · [Tiles](portable/quillpath) · [Godot render](previews/quillpath/quillpath-v0.1.0-showcase.png) · [Setup](docs/QUILLPATH.md)
 
 [Seafront Rental Sprites](showcase/surfwalk-v0.1.0-contact-sheet.png) · [Sprites](portable/surfwalk) · [Godot render](previews/surfwalk/surfwalk-v0.1.0-showcase.png) · [Setup](docs/SURFWALK.md)
 
@@ -2153,6 +2163,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Voxel Waterworks Equipment](showcase/siltworks-v0.1.0-contact-sheet.png) · [Models](portable/siltworks) · [Demo](previews/siltworks/siltworks-v0.1.0-preview.png) · [Guide](docs/SILTWORKS.md)
 
 ## W
+
+[Warehouse Aisle Tiles](showcase/stockpath-v0.1.0-contact-sheet.png) · [Tiles](portable/stockpath) · [Godot render](previews/stockpath/stockpath-v0.1.0-showcase.png) · [Setup](docs/STOCKPATH.md)
 
 [Warehouse Logistics Sprites](showcase/forkbeat-v0.1.0-contact-sheet.png) · [Sprites](portable/forkbeat) · [Godot render](previews/forkbeat/forkbeat-v0.1.0-showcase.png) · [Setup](docs/FORKBEAT.md)
 

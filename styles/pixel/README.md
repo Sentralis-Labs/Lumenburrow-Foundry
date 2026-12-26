@@ -64,6 +64,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Palace Floor Tiles](../../showcase/stonecourt-v0.1.0-contact-sheet.png) | [Floor tiles](../../portable/stonecourt) | [Guide](../../docs/STONECOURT.md) |
 | [Palace Ornament Sprites](../../showcase/friezegold-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/friezegold) | [Guide](../../docs/FRIEZEGOLD.md) |
 | [Peacock Palace Sprites](../../showcase/plumefan-v0.1.0-contact-sheet.png) | [Sprites](../../portable/plumefan) | [Guide](../../docs/PLUMEFAN.md) |
+| [Scriptorium Mosaic Tiles](../../showcase/quillpath-v0.1.0-contact-sheet.png) | [Tiles](../../portable/quillpath) | [Guide](../../docs/QUILLPATH.md) |
 | [Terracotta Roof Tiles](../../showcase/russetrow-v0.1.0-contact-sheet.png) | [Roof tiles](../../portable/russetrow) | [Guide](../../docs/RUSSETROW.md) |
 | [Thatched Cottage Sprites](../../showcase/reedgable-v0.1.0-contact-sheet.png) | [Sprites](../../portable/reedgable) | [Guide](../../docs/REEDGABLE.md) |
 | [Workshop Floor and Rug Tiles](../../showcase/loomfloor-v0.1.0-contact-sheet.png) | [Floor tiles](../../portable/loomfloor) | [Guide](../../docs/LOOMFLOOR.md) |
@@ -110,6 +111,8 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Candle Maker Sprites](../../showcase/waxlight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/waxlight) | [Guide](../../docs/WAXLIGHT.md) |
 | [Carpet Market Sprites](../../showcase/knotmart-v0.1.0-contact-sheet.png) | [Sprites](../../portable/knotmart) | [Guide](../../docs/KNOTMART.md) |
 | [Clock Mechanism Animations](../../showcase/tickspin-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tickspin) | [Guide](../../docs/TICKSPIN.md) |
+| [Clock Tower Gear Train Tiles](../../showcase/brassmesh-v0.1.0-contact-sheet.png) | [Tiles](../../portable/brassmesh) | [Guide](../../docs/BRASSMESH.md) |
+| [Clockwork Workshop Animations](../../showcase/springtask-v0.1.0-contact-sheet.png) | [Sprites](../../portable/springtask) | [Guide](../../docs/SPRINGTASK.md) |
 | [Construction Site Sprites](../../showcase/pourcrew-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pourcrew) | [Guide](../../docs/POURCREW.md) |
 | [Cooperage Sprites](../../showcase/hooptap-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hooptap) | [Guide](../../docs/HOOPTAP.md) |
 | [Embroidery Workshop Sprites](../../showcase/silkstitch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/silkstitch) | [Guide](../../docs/SILKSTITCH.md) |
@@ -128,6 +131,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Spaceport Robot Sprites](../../showcase/botcharge-v0.1.0-contact-sheet.png) | [Sprites](../../portable/botcharge) | [Guide](../../docs/BOTCHARGE.md) |
 | [Stained Glass Workshop Sprites](../../showcase/leadvine-v0.1.0-contact-sheet.png) | [Sprites](../../portable/leadvine) | [Guide](../../docs/LEADVINE.md) |
 | [Village Tailor Sprites](../../showcase/thimbleway-v0.1.0-contact-sheet.png) | [Sprites](../../portable/thimbleway) | [Guide](../../docs/THIMBLEWAY.md) |
+| [Warehouse Aisle Tiles](../../showcase/stockpath-v0.1.0-contact-sheet.png) | [Tiles](../../portable/stockpath) | [Guide](../../docs/STOCKPATH.md) |
 | [Warehouse Logistics Sprites](../../showcase/forkbeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/forkbeat) | [Guide](../../docs/FORKBEAT.md) |
 
 [Back to top](#pixel)
@@ -312,6 +316,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Butterfly Garden Sprites](../../showcase/petalflight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/petalflight) | [Guide](../../docs/PETALFLIGHT.md) |
 | [Carnivorous Bog Sprites](../../showcase/mawfen-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mawfen) | [Guide](../../docs/MAWFEN.md) |
 | [Coppice Craft Sprites](../../showcase/hurdles-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hurdles) | [Guide](../../docs/HURDLES.md) |
+| [Fairy Garden Weather Effects](../../showcase/leafloop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/leafloop) | [Guide](../../docs/LEAFLOOP.md) |
 | [Formal Garden Hedge Tiles](../../showcase/mazeglen-v0.1.0-contact-sheet.png) | [Hedge maze tiles](../../portable/mazeglen) | [Guide](../../docs/MAZEGLEN.md) |
 | [Garden Prop Sprites](../../showcase/seedplot-v0.1.0-contact-sheet.png) | [Garden sprites](../../portable/seedplot) | [Guide](../../docs/SEEDPLOT.md) |
 | [Rain Garden Sprites](../../showcase/rainpocket-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rainpocket) | [Guide](../../docs/RAINPOCKET.md) |
@@ -430,6 +435,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Pirate Fish Sprites](../../showcase/finflag-v0.1.0-contact-sheet.png) | [Sprites](../../portable/finflag) | [Guide](../../docs/FINFLAG.md) |
 | [Pirate Island Sprites](../../showcase/redpennant-v0.1.0-contact-sheet.png) | [Sprites](../../portable/redpennant) | [Guide](../../docs/REDPENNANT.md) |
 | [Pirate Skiff Channel Tiles](../../showcase/reefrun-v0.1.0-contact-sheet.png) | [Tiles](../../portable/reefrun) | [Guide](../../docs/REEFRUN.md) |
+| [Pirate Treasure Effects](../../showcase/seahex-v0.1.0-contact-sheet.png) | [Sprites](../../portable/seahex) | [Guide](../../docs/SEAHEX.md) |
 | [Reef Swimming Animations](../../showcase/finflow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/finflow) | [Guide](../../docs/FINFLOW.md) |
 | [River Otter Fishing Sprites](../../showcase/otterloot-v0.1.0-contact-sheet.png) | [Sprites](../../portable/otterloot) | [Guide](../../docs/OTTERLOOT.md) |
 | [Seafront Rental Sprites](../../showcase/surfwalk-v0.1.0-contact-sheet.png) | [Sprites](../../portable/surfwalk) | [Guide](../../docs/SURFWALK.md) |

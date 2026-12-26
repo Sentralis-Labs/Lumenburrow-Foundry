@@ -613,6 +613,12 @@ reefrun
 inkfolio
 chimeday
 forkbeat
+seahex
+springtask
+leafloop
+quillpath
+brassmesh
+stockpath
 saltspur
 scentstall
 skyplume
@@ -864,6 +870,12 @@ COLLECTIONS = {
     "inkfolio": ("inkfolio.json", "0.1.0"),
     "chimeday": ("chimeday.json", "0.1.0"),
     "forkbeat": ("forkbeat.json", "0.1.0"),
+    "seahex": ("seahex.json", "0.1.0"),
+    "springtask": ("springtask.json", "0.1.0"),
+    "leafloop": ("leafloop.json", "0.1.0"),
+    "quillpath": ("quillpath.json", "0.1.0"),
+    "brassmesh": ("brassmesh.json", "0.1.0"),
+    "stockpath": ("stockpath.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -2898,6 +2910,24 @@ def audit(base):
         path = f"portable/forkbeat/{filename}.png"
         png(path, (width,32))
         claim(files, path, "forkbeat " + filename)
+    for filename,width in (("atlas",512),("cast",256)):
+        path = f"portable/seahex/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "seahex " + filename)
+    for filename,width in (("atlas",512),("operate",256)):
+        path = f"portable/springtask/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "springtask " + filename)
+    for filename,width in (("atlas",512),("breeze",256)):
+        path = f"portable/leafloop/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "leafloop " + filename)
+    png("portable/quillpath/atlas.png", (512,32))
+    claim(files, "portable/quillpath/atlas.png", "quillpath atlas")
+    png("portable/brassmesh/atlas.png", (512,32))
+    claim(files, "portable/brassmesh/atlas.png", "brassmesh atlas")
+    png("portable/stockpath/atlas.png", (512,32))
+    claim(files, "portable/stockpath/atlas.png", "stockpath atlas")
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
