@@ -40,7 +40,7 @@ for index, name in enumerate(["moon","box","compass","crown","friedegg","helmet"
         def stream(u,v,h,c,k):
             for j in range(h):rect(u+round(2*sin(a+k+j*.51)),v+j,2,1,c)
         if index<6:
-            hue=(teal,sea,lemon,rose,pearl,flame)[index]
+            hue=(teal,sea,lemon,rose,rose,flame)[index]
             for k in range(4):
                 stream(8+k*5,14,11-k%3,hue,k)
             if index==0:
@@ -56,7 +56,7 @@ for index, name in enumerate(["moon","box","compass","crown","friedegg","helmet"
                 for j in range(5):disc(8+4*j,11+y+j%2*2,4,hue)
                 poly([(9,14+y),(14,6+y),(22,14+y)],pink)
             elif index==4:
-                oval(4,10+y,24,9,hue);disc(16,11+y,5,lemon)
+                oval(4,10+y,24,9,hue);oval(6,11+y,20,7,pearl);disc(16,11+y,5,lemon)
                 disc(16+x,10+y,2,flame)
             else:
                 oval(9,5+y,14,14,hue);rect(7,14+y,18,4,rose)
@@ -101,7 +101,7 @@ for index, name in enumerate(["moon","box","compass","crown","friedegg","helmet"
             for j in range(8):
                 t=j*pi/4+a*.5
                 line([(16,16),point(t,10)],rose)
-                disc(*point(t,10),2,pearl if j else flame)
+                disc(*point(t,10),2,sea if j else flame)
             disc(16,16,5,pink)
     animate(0)
     bounds = cell.getbbox()
