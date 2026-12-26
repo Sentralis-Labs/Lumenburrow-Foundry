@@ -30,16 +30,16 @@ for index, name in enumerate(["skater","goalie","referee","puck","stick","net","
         j=(0,2,4,2,0,-2,-4,-2)[f]
         z=int(f%4 in (1,2))
         for s in (-1,1):
-            x=14+s*4+j*s
-            line([(14+s*2,17+z),(x,24)],indigo if s==1 else night,3)
-            rect(x-2,24,6,2,night)
+            x=13+s*4+j
+            line([(14+s*2,17+z),(x,24)],indigo if s==1 else steel,3)
+            rect(x-2,24,6,2,steel)
             rect(x-2,26,7,1,ice)
         rect(9,10+z,11,9,trim)
         rect(9,16+z,11,2,cream)
         oval(10,3+z,11,10,cream)
         rect(10,3+z,11,5,indigo)
         rect(17,8+z,2,2,night)
-        line([(9,11+z),(20,16+z),(24,22+j//2),(28,22+j//2)],night,2)
+        line([(9,11+z),(20,16+z),(24,22+j//2),(28,22+j//2)],wood,2)
         rect(17,13+z,5,5,lemon)
         rect(11,4,4,2,ice)
         rect((21,22,23,24,25,24,23,22)[f],23+j//2,4,2,night)
@@ -76,7 +76,7 @@ for index, name in enumerate(["skater","goalie","referee","puck","stick","net","
     elif name=="skate":
         rect(6,4,11,16,night)
         rect(6,13,20,8,night)
-        for y in (6,10,14): rect(12,y,6,2,cream)
+        for y in (6,10,14): rect(12,y,5,2,ice)
         for x in (8,20): rect(x,21,3,5,steel)
         line([(5,26),(23,26),(27,24)],steel,3)
     elif name=="helmet":
