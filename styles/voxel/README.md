@@ -64,6 +64,7 @@ Block shapes and stepped silhouettes built on a grid. The forge uses 6.25 cm cel
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Voxel Clockwork Birds](../../showcase/brassbeak-v0.1.0-contact-sheet.png) | [Models](../../portable/brassbeak) | [Guide](../../docs/BRASSBEAK.md) |
 | [Voxel Dinosaurs](../../showcase/blockdino-v0.1.0-contact-sheet.png) | [Models](../../portable/blockdino) | [Guide](../../docs/BLOCKDINO.md) |
 | [Voxel Owl Guards](../../showcase/hootwatch-v0.1.0-contact-sheet.png) | [Models](../../portable/hootwatch) | [Guide](../../docs/HOOTWATCH.md) |
 | [Voxel Rune Golems](../../showcase/coreguard-v0.1.0-contact-sheet.png) | [Models](../../portable/coreguard) | [Guide](../../docs/COREGUARD.md) |
@@ -86,6 +87,7 @@ Block shapes and stepped silhouettes built on a grid. The forge uses 6.25 cm cel
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Voxel Cliff Monastery](../../showcase/windvow-v0.1.0-contact-sheet.png) | [Models](../../portable/windvow) | [Guide](../../docs/WINDVOW.md) |
+| [Voxel Clock Tower Modules](../../showcase/tickspire-v0.1.0-contact-sheet.png) | [Models](../../portable/tickspire) | [Guide](../../docs/TICKSPIRE.md) |
 
 ## Sports and recreation
 

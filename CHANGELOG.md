@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Painted Royal Scriptorium, Painted Royal Scribes, Royal Scriptorium Sprites, Voxel Clock Tower Modules, Voxel Clockwork Birds, Clock Tower Sprites, Modern Warehouse Lift Fleet, Modern Warehouse Pallet Loads, Warehouse Logistics Sprites.
+
 - Added Cartoon Pirate Fish Crew, Cartoon Pirate Skiffs, Pirate Fish Sprites, Grain Field Tractor Track Tiles, Fairy Post Garden Path Tiles, Planetarium Star Map Tiles, Pirate Skiff Channel Tiles.
 
 - Added Cozy Flower Fairy Cottages, Cozy Fairy Couriers, Fairy Post Sprites, Retro Planetarium Theater, Retro Space Science Exhibits, Planetarium Sprites.

@@ -1,0 +1,1004 @@
+{
+  "quillhall.banner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.3305,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1,
+          0
+        ],
+        "size": [
+          3,
+          0.2,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.701,
+          -1.337
+        ],
+        "size": [
+          3,
+          3,
+          0.326
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.042,
+          1.279
+        ],
+        "size": [
+          3,
+          0.331,
+          0.388
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.245,
+          -1.312
+        ],
+        "size": [
+          2.248,
+          0.171,
+          0.376
+        ]
+      },
+      {
+        "center": [
+          -1.311,
+          1.639,
+          1.278
+        ],
+        "size": [
+          0.378,
+          2.878,
+          0.402
+        ]
+      },
+      {
+        "center": [
+          1.311,
+          1.639,
+          1.278
+        ],
+        "size": [
+          0.378,
+          2.878,
+          0.402
+        ]
+      },
+      {
+        "center": [
+          -1.312,
+          3.245,
+          0
+        ],
+        "size": [
+          0.376,
+          0.171,
+          3
+        ]
+      },
+      {
+        "center": [
+          1.312,
+          3.245,
+          0
+        ],
+        "size": [
+          0.376,
+          0.171,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.5405,
+          -0.8875000000000001
+        ],
+        "size": [
+          2.14,
+          0.681,
+          0.675
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Guild tapestry from Painted Royal Scriptorium",
+    "dimensions_m": [
+      3.0,
+      3.3305,
+      3.0
+    ],
+    "file": "portable/quillhall/banner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Guild tapestry",
+    "pivot": "ground",
+    "preview": "previews/quillhall/banner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aea513447657f66cca0ee741e959e0c901a7a0f7309cf53133cefd017cd06b13",
+    "sockets_m": {},
+    "source": "source/quillhall.py#banner",
+    "style": "stylized-low-poly",
+    "subcategory": "banner",
+    "tags": [
+      "crest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "manuscript",
+      "royal"
+    ],
+    "triangles": 560,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quillhall.desk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.3305,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1,
+          0
+        ],
+        "size": [
+          3,
+          0.2,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.701,
+          -1.337
+        ],
+        "size": [
+          3,
+          3,
+          0.326
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.042,
+          1.279
+        ],
+        "size": [
+          3,
+          0.331,
+          0.388
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.245,
+          -1.312
+        ],
+        "size": [
+          2.248,
+          0.171,
+          0.376
+        ]
+      },
+      {
+        "center": [
+          -1.311,
+          1.639,
+          1.278
+        ],
+        "size": [
+          0.378,
+          2.878,
+          0.402
+        ]
+      },
+      {
+        "center": [
+          1.311,
+          1.639,
+          1.278
+        ],
+        "size": [
+          0.378,
+          2.878,
+          0.402
+        ]
+      },
+      {
+        "center": [
+          -1.312,
+          3.245,
+          0
+        ],
+        "size": [
+          0.376,
+          0.171,
+          3
+        ]
+      },
+      {
+        "center": [
+          1.312,
+          3.245,
+          0
+        ],
+        "size": [
+          0.376,
+          0.171,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.6545000000000001,
+          -0.8180000000000001
+        ],
+        "size": [
+          2.209,
+          0.909,
+          0.814
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Copy desk from Painted Royal Scriptorium",
+    "dimensions_m": [
+      3.0,
+      3.3305,
+      3.0
+    ],
+    "file": "portable/quillhall/desk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Copy desk",
+    "pivot": "ground",
+    "preview": "previews/quillhall/desk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "de4a0b24ae338946bfcc96986bbec3e6365a1ec3407d8510b995531c46cb4fb1",
+    "sockets_m": {},
+    "source": "source/quillhall.py#desk",
+    "style": "stylized-low-poly",
+    "subcategory": "desk",
+    "tags": [
+      "quill"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "manuscript",
+      "royal"
+    ],
+    "triangles": 592,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quillhall.press": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.3305,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1,
+          0
+        ],
+        "size": [
+          3,
+          0.2,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.701,
+          -1.337
+        ],
+        "size": [
+          3,
+          3,
+          0.326
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.042,
+          1.279
+        ],
+        "size": [
+          3,
+          0.331,
+          0.388
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.245,
+          -1.312
+        ],
+        "size": [
+          2.248,
+          0.171,
+          0.376
+        ]
+      },
+      {
+        "center": [
+          -1.311,
+          1.639,
+          1.278
+        ],
+        "size": [
+          0.378,
+          2.878,
+          0.402
+        ]
+      },
+      {
+        "center": [
+          1.311,
+          1.639,
+          1.278
+        ],
+        "size": [
+          0.378,
+          2.878,
+          0.402
+        ]
+      },
+      {
+        "center": [
+          -1.312,
+          3.245,
+          0
+        ],
+        "size": [
+          0.376,
+          0.171,
+          3
+        ]
+      },
+      {
+        "center": [
+          1.312,
+          3.245,
+          0
+        ],
+        "size": [
+          0.376,
+          0.171,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.2585,
+          -0.8420000000000001
+        ],
+        "size": [
+          1.706,
+          2.117,
+          0.766
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Binding press from Painted Royal Scriptorium",
+    "dimensions_m": [
+      3.0,
+      3.3305,
+      3.0
+    ],
+    "file": "portable/quillhall/press.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Binding press",
+    "pivot": "ground",
+    "preview": "previews/quillhall/press.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "285a6af4110b9e8c18454b3ea128ec6223da122b3f479a9d3d91c20299793b23",
+    "sockets_m": {},
+    "source": "source/quillhall.py#press",
+    "style": "stylized-low-poly",
+    "subcategory": "press",
+    "tags": [
+      "screw"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "manuscript",
+      "royal"
+    ],
+    "triangles": 552,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quillhall.scrolls": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.3305,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1,
+          0
+        ],
+        "size": [
+          3,
+          0.2,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.701,
+          -1.337
+        ],
+        "size": [
+          3,
+          3,
+          0.326
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.042,
+          1.279
+        ],
+        "size": [
+          3,
+          0.331,
+          0.388
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.245,
+          -1.312
+        ],
+        "size": [
+          2.248,
+          0.171,
+          0.376
+        ]
+      },
+      {
+        "center": [
+          -1.311,
+          1.639,
+          1.278
+        ],
+        "size": [
+          0.378,
+          2.878,
+          0.402
+        ]
+      },
+      {
+        "center": [
+          1.311,
+          1.639,
+          1.278
+        ],
+        "size": [
+          0.378,
+          2.878,
+          0.402
+        ]
+      },
+      {
+        "center": [
+          -1.312,
+          3.245,
+          0
+        ],
+        "size": [
+          0.376,
+          0.171,
+          3
+        ]
+      },
+      {
+        "center": [
+          1.312,
+          3.245,
+          0
+        ],
+        "size": [
+          0.376,
+          0.171,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.8294999999999999,
+          -0.913
+        ],
+        "size": [
+          2.102,
+          1.259,
+          0.624
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Vellum bins from Painted Royal Scriptorium",
+    "dimensions_m": [
+      3.0,
+      3.3305,
+      3.0
+    ],
+    "file": "portable/quillhall/scrolls.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Vellum bins",
+    "pivot": "ground",
+    "preview": "previews/quillhall/scrolls.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a1922aba28c9f2bf5b6cda7820b4a0b6398caddba06a504f947cb56fbd22717f",
+    "sockets_m": {},
+    "source": "source/quillhall.py#scrolls",
+    "style": "stylized-low-poly",
+    "subcategory": "scrolls",
+    "tags": [
+      "scrolls"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "manuscript",
+      "royal"
+    ],
+    "triangles": 1020,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quillhall.shelves": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.3305,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1,
+          0
+        ],
+        "size": [
+          3,
+          0.2,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.701,
+          -1.337
+        ],
+        "size": [
+          3,
+          3,
+          0.326
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.042,
+          1.279
+        ],
+        "size": [
+          3,
+          0.331,
+          0.388
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.245,
+          -1.312
+        ],
+        "size": [
+          2.248,
+          0.171,
+          0.376
+        ]
+      },
+      {
+        "center": [
+          -1.311,
+          1.639,
+          1.278
+        ],
+        "size": [
+          0.378,
+          2.878,
+          0.402
+        ]
+      },
+      {
+        "center": [
+          1.311,
+          1.639,
+          1.278
+        ],
+        "size": [
+          0.378,
+          2.878,
+          0.402
+        ]
+      },
+      {
+        "center": [
+          -1.312,
+          3.245,
+          0
+        ],
+        "size": [
+          0.376,
+          0.171,
+          3
+        ]
+      },
+      {
+        "center": [
+          1.312,
+          3.245,
+          0
+        ],
+        "size": [
+          0.376,
+          0.171,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.4415,
+          -0.9590000000000001
+        ],
+        "size": [
+          2.366,
+          2.483,
+          0.532
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Manuscript stacks from Painted Royal Scriptorium",
+    "dimensions_m": [
+      3.0,
+      3.3305,
+      3.0
+    ],
+    "file": "portable/quillhall/shelves.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Manuscript stacks",
+    "pivot": "ground",
+    "preview": "previews/quillhall/shelves.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "77890d4eea0aec4d3662097f5cae0d880184d11d002a6e1d82859926a75dfa03",
+    "sockets_m": {},
+    "source": "source/quillhall.py#shelves",
+    "style": "stylized-low-poly",
+    "subcategory": "shelves",
+    "tags": [
+      "books"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "manuscript",
+      "royal"
+    ],
+    "triangles": 1428,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quillhall.windows": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.3305,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1,
+          0
+        ],
+        "size": [
+          3,
+          0.2,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.701,
+          -1.337
+        ],
+        "size": [
+          3,
+          3,
+          0.326
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.042,
+          1.279
+        ],
+        "size": [
+          3,
+          0.331,
+          0.388
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.245,
+          -1.312
+        ],
+        "size": [
+          2.248,
+          0.171,
+          0.376
+        ]
+      },
+      {
+        "center": [
+          -1.311,
+          1.639,
+          1.278
+        ],
+        "size": [
+          0.378,
+          2.878,
+          0.402
+        ]
+      },
+      {
+        "center": [
+          1.311,
+          1.639,
+          1.278
+        ],
+        "size": [
+          0.378,
+          2.878,
+          0.402
+        ]
+      },
+      {
+        "center": [
+          -1.312,
+          3.245,
+          0
+        ],
+        "size": [
+          0.376,
+          0.171,
+          3
+        ]
+      },
+      {
+        "center": [
+          1.312,
+          3.245,
+          0
+        ],
+        "size": [
+          0.376,
+          0.171,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.3895,
+          -1.0595
+        ],
+        "size": [
+          2.123,
+          2.379,
+          0.331
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stained lancets from Painted Royal Scriptorium",
+    "dimensions_m": [
+      3.0,
+      3.3305,
+      3.0
+    ],
+    "file": "portable/quillhall/windows.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stained lancets",
+    "pivot": "ground",
+    "preview": "previews/quillhall/windows.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cb83c217f9c0fb692eb0116e6f3cc820efb73875383429dbf6f28b2ae8033e54",
+    "sockets_m": {},
+    "source": "source/quillhall.py#windows",
+    "style": "stylized-low-poly",
+    "subcategory": "windows",
+    "tags": [
+      "glass"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "manuscript",
+      "royal"
+    ],
+    "triangles": 708,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -1,0 +1,465 @@
+{
+  "tickspire.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.0,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.25,
+          1.125,
+          0
+        ],
+        "size": [
+          0.5,
+          2.25,
+          3
+        ]
+      },
+      {
+        "center": [
+          1.25,
+          1.125,
+          0
+        ],
+        "size": [
+          0.5,
+          2.25,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.625,
+          0
+        ],
+        "size": [
+          3,
+          0.75,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tower arch from Voxel Clock Tower Modules",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      3.0
+    ],
+    "file": "portable/tickspire/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tower arch",
+    "pivot": "ground",
+    "preview": "previews/tickspire/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "94e28fdbf675fecd3c924a05e2ab2a10b988f43347e55f4bc0400d6adcc3b5cd",
+    "sockets_m": {},
+    "source": "source/tickspire.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "stone",
+      "entry"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "clockwork",
+      "belfry"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tickspire.bell": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.0,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          2.983,
+          3,
+          2.983
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Great bell from Voxel Clock Tower Modules",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      3.0
+    ],
+    "file": "portable/tickspire/bell.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Great bell",
+    "pivot": "ground",
+    "preview": "previews/tickspire/bell.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8ce91edab41aed4064a3cefbd2ca67e54b96740743d9ebf110f10bad8bab5ae8",
+    "sockets_m": {},
+    "source": "source/tickspire.py#bell",
+    "style": "stylized-low-poly",
+    "subcategory": "bell",
+    "tags": [
+      "belfry"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "clockwork",
+      "belfry"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tickspire.dial": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.0,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          3,
+          3,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Clock dial from Voxel Clock Tower Modules",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      3.0
+    ],
+    "file": "portable/tickspire/dial.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Clock dial",
+    "pivot": "ground",
+    "preview": "previews/tickspire/dial.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "84fdfbd66a307c36e6a0715f9f72c1980255839cc6489d78ff27d3a4b37f137a",
+    "sockets_m": {},
+    "source": "source/tickspire.py#dial",
+    "style": "stylized-low-poly",
+    "subcategory": "dial",
+    "tags": [
+      "hands"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "clockwork",
+      "belfry"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tickspire.gallery": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.0,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          2.971,
+          3,
+          2.971
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Watch gallery from Voxel Clock Tower Modules",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      3.0
+    ],
+    "file": "portable/tickspire/gallery.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Watch gallery",
+    "pivot": "ground",
+    "preview": "previews/tickspire/gallery.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5020e4a02270829deca321d9b524775b545b9780f5a607fd62b5fcab668a7135",
+    "sockets_m": {},
+    "source": "source/tickspire.py#gallery",
+    "style": "stylized-low-poly",
+    "subcategory": "gallery",
+    "tags": [
+      "balustrade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "clockwork",
+      "belfry"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tickspire.spire": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.0,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.625,
+          0
+        ],
+        "size": [
+          2.753,
+          1.25,
+          2.753
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.875,
+          0
+        ],
+        "size": [
+          1,
+          1.25,
+          1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Copper spire from Voxel Clock Tower Modules",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      3.0
+    ],
+    "file": "portable/tickspire/spire.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Copper spire",
+    "pivot": "ground",
+    "preview": "previews/tickspire/spire.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3155ba6d3a74b1e0b27b00b85740b9b777f4f4bcb249f7c731949bd347aeffd1",
+    "sockets_m": {},
+    "source": "source/tickspire.py#spire",
+    "style": "stylized-low-poly",
+    "subcategory": "spire",
+    "tags": [
+      "finial"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "clockwork",
+      "belfry"
+    ],
+    "triangles": 96,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tickspire.weights": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.0,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          3,
+          3,
+          2.983
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Counterweights from Voxel Clock Tower Modules",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      3.0
+    ],
+    "file": "portable/tickspire/weights.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Counterweights",
+    "pivot": "ground",
+    "preview": "previews/tickspire/weights.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e01d61269c46016f11b4d133afdcfbe7a6a7dca5911f59c32352e8964867f0d2",
+    "sockets_m": {},
+    "source": "source/tickspire.py#weights",
+    "style": "stylized-low-poly",
+    "subcategory": "weights",
+    "tags": [
+      "chains"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "clockwork",
+      "belfry"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

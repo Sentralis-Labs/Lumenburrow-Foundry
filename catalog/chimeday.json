@@ -1,0 +1,756 @@
+{
+  "chimeday.arch": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art arch",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chimeday/arch.png",
+    "license": "CC0-1.0",
+    "name": "Arch",
+    "preview": "portable/chimeday/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "107be360e18746c016460ee25479fc5158f52590c2c8c9cf8c406b67dc44abca",
+    "source": "source/chimeday.py",
+    "style": "pixel-art",
+    "subcategory": "arch",
+    "tags": [
+      "clock",
+      "tower",
+      "mechanical",
+      "arch"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "clock",
+      "tower"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "chimeday.bell": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bell",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chimeday/bell.png",
+    "license": "CC0-1.0",
+    "name": "Bell",
+    "preview": "portable/chimeday/bell.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "198ab1aa0fd4f38f6ab46c0d205e06986a95186896da1bee33d26aea714626a8",
+    "source": "source/chimeday.py",
+    "style": "pixel-art",
+    "subcategory": "bell",
+    "tags": [
+      "clock",
+      "tower",
+      "mechanical",
+      "bell"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "clock",
+      "tower"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "chimeday.clock": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "turn": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/chimeday/tick.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art clock",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chimeday/clock.png",
+    "license": "CC0-1.0",
+    "name": "Clock",
+    "preview": "portable/chimeday/clock.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "49326a474347c292695121f1f05dd3cb1972fead54d3fdd08a3cb87c5a82b6b8",
+    "source": "source/chimeday.py",
+    "style": "pixel-art",
+    "subcategory": "clock",
+    "tags": [
+      "clock",
+      "tower",
+      "mechanical",
+      "clock"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "clock",
+      "tower"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "chimeday.cuckoo": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art cuckoo",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chimeday/cuckoo.png",
+    "license": "CC0-1.0",
+    "name": "Cuckoo",
+    "preview": "portable/chimeday/cuckoo.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "dbe8573c21d959719af9dc3b2c23a1fcca7250f1463b6fa8e2a4b5e6b1a74554",
+    "source": "source/chimeday.py",
+    "style": "pixel-art",
+    "subcategory": "cuckoo",
+    "tags": [
+      "clock",
+      "tower",
+      "mechanical",
+      "cuckoo"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "clock",
+      "tower"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "chimeday.duck": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art duck",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chimeday/duck.png",
+    "license": "CC0-1.0",
+    "name": "Duck",
+    "preview": "portable/chimeday/duck.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6cbbc3d797806f6e61eb58d42dfdd18a98d55fc77dc48ccc385800f6e8f8853f",
+    "source": "source/chimeday.py",
+    "style": "pixel-art",
+    "subcategory": "duck",
+    "tags": [
+      "clock",
+      "tower",
+      "mechanical",
+      "duck"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "clock",
+      "tower"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "chimeday.falcon": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art falcon",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chimeday/falcon.png",
+    "license": "CC0-1.0",
+    "name": "Falcon",
+    "preview": "portable/chimeday/falcon.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "63b7a10520ceda7311f5d1a883831124692296bcde56731ee49646f291123273",
+    "source": "source/chimeday.py",
+    "style": "pixel-art",
+    "subcategory": "falcon",
+    "tags": [
+      "clock",
+      "tower",
+      "mechanical",
+      "falcon"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "clock",
+      "tower"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "chimeday.gallery": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art gallery",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chimeday/gallery.png",
+    "license": "CC0-1.0",
+    "name": "Gallery",
+    "preview": "portable/chimeday/gallery.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "30d2a7ec88add0d457bf697141c1b4b624001cebbe16815ea971bc73a9f4a313",
+    "source": "source/chimeday.py",
+    "style": "pixel-art",
+    "subcategory": "gallery",
+    "tags": [
+      "clock",
+      "tower",
+      "mechanical",
+      "gallery"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "clock",
+      "tower"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "chimeday.gear": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art gear",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chimeday/gear.png",
+    "license": "CC0-1.0",
+    "name": "Gear",
+    "preview": "portable/chimeday/gear.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "5864bf32dedef5a8fc37271a6c2f044e0d2bc769adce2f359a571b68db311b7a",
+    "source": "source/chimeday.py",
+    "style": "pixel-art",
+    "subcategory": "gear",
+    "tags": [
+      "clock",
+      "tower",
+      "mechanical",
+      "gear"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "clock",
+      "tower"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "chimeday.heron": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art heron",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chimeday/heron.png",
+    "license": "CC0-1.0",
+    "name": "Heron",
+    "preview": "portable/chimeday/heron.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "79af4984c996aa4153339ebe0b5b798851845154a01680ae575243c94e16a1b3",
+    "source": "source/chimeday.py",
+    "style": "pixel-art",
+    "subcategory": "heron",
+    "tags": [
+      "clock",
+      "tower",
+      "mechanical",
+      "heron"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "clock",
+      "tower"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "chimeday.key": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art key",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chimeday/key.png",
+    "license": "CC0-1.0",
+    "name": "Key",
+    "preview": "portable/chimeday/key.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1276239d46873db258885b462864e92a6bdbbf8ed8f9ba16c0349ac11ae753d8",
+    "source": "source/chimeday.py",
+    "style": "pixel-art",
+    "subcategory": "key",
+    "tags": [
+      "clock",
+      "tower",
+      "mechanical",
+      "key"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "clock",
+      "tower"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "chimeday.peacock": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art peacock",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chimeday/peacock.png",
+    "license": "CC0-1.0",
+    "name": "Peacock",
+    "preview": "portable/chimeday/peacock.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b94d1857b4438c3fc1c43c494d659b47d5661d59a390bc6040ee509f8279f878",
+    "source": "source/chimeday.py",
+    "style": "pixel-art",
+    "subcategory": "peacock",
+    "tags": [
+      "clock",
+      "tower",
+      "mechanical",
+      "peacock"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "clock",
+      "tower"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "chimeday.pendulum": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art pendulum",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chimeday/pendulum.png",
+    "license": "CC0-1.0",
+    "name": "Pendulum",
+    "preview": "portable/chimeday/pendulum.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9008c5871bca2f99560ddb54e15727ecba691bde0a884cceac007078ec340b06",
+    "source": "source/chimeday.py",
+    "style": "pixel-art",
+    "subcategory": "pendulum",
+    "tags": [
+      "clock",
+      "tower",
+      "mechanical",
+      "pendulum"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "clock",
+      "tower"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "chimeday.rooster": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art rooster",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chimeday/rooster.png",
+    "license": "CC0-1.0",
+    "name": "Rooster",
+    "preview": "portable/chimeday/rooster.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "51b52124822ce9e0f3c81c513dbff7543b36253343d8977f92e283e845ef82ce",
+    "source": "source/chimeday.py",
+    "style": "pixel-art",
+    "subcategory": "rooster",
+    "tags": [
+      "clock",
+      "tower",
+      "mechanical",
+      "rooster"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "clock",
+      "tower"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "chimeday.spring": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art spring",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chimeday/spring.png",
+    "license": "CC0-1.0",
+    "name": "Spring",
+    "preview": "portable/chimeday/spring.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6ab02591f3a99ee8f9fab7a4deee36415f70b27e95e4b1a4ee1c900f6109acb9",
+    "source": "source/chimeday.py",
+    "style": "pixel-art",
+    "subcategory": "spring",
+    "tags": [
+      "clock",
+      "tower",
+      "mechanical",
+      "spring"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "clock",
+      "tower"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "chimeday.tower": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tower",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chimeday/tower.png",
+    "license": "CC0-1.0",
+    "name": "Tower",
+    "preview": "portable/chimeday/tower.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a97d9d35cb10998c4513255450caa471924f35591ca3d0ca37384b00ea4c3ee0",
+    "source": "source/chimeday.py",
+    "style": "pixel-art",
+    "subcategory": "tower",
+    "tags": [
+      "clock",
+      "tower",
+      "mechanical",
+      "tower"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "clock",
+      "tower"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "chimeday.weights": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art weights",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chimeday/weights.png",
+    "license": "CC0-1.0",
+    "name": "Weights",
+    "preview": "portable/chimeday/weights.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b3d7689801fc3fe7e72df6b414421d5c41f2c7648d2ba3b831c6b9ac8aebcdbd",
+    "source": "source/chimeday.py",
+    "style": "pixel-art",
+    "subcategory": "weights",
+    "tags": [
+      "clock",
+      "tower",
+      "mechanical",
+      "weights"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "clock",
+      "tower"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

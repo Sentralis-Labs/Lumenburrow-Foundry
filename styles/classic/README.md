@@ -220,6 +220,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Medieval Tenter Yard](../../showcase/tenter-v0.1.0-contact-sheet.png) | [Models](../../portable/tenter) | [Guide](../../docs/TENTER.md) |
 | [Mineral Pigment Workshop](../../showcase/ochrestep-v0.1.0-contact-sheet.png) | [Models](../../portable/ochrestep) | [Guide](../../docs/OCHRESTEP.md) |
 | [Mobile Farrier Forge](../../showcase/hoofwell-v0.1.0-contact-sheet.png) | [Models](../../portable/hoofwell) | [Guide](../../docs/HOOFWELL.md) |
+| [Modern Warehouse Pallet Loads](../../showcase/crateyard-v0.1.0-contact-sheet.png) | [Models](../../portable/crateyard) | [Guide](../../docs/CRATEYARD.md) |
 | [Mosaic Tile Workshop](../../showcase/chipglaze-v0.1.0-contact-sheet.png) | [Models](../../portable/chipglaze) | [Guide](../../docs/CHIPGLAZE.md) |
 | [Pottery Workshop](../../showcase/claywick-v0.1.0-contact-sheet.png) | [Models](../../portable/claywick) | [Guide](../../docs/CLAYWICK.md) |
 | [Printing Press and Paper Shop](../../showcase/leafpress-v0.1.0-contact-sheet.png) | [Models](../../portable/leafpress) | [Guide](../../docs/LEAFPRESS.md) |
@@ -593,6 +594,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Elevated Monorail Track](../../showcase/skygirder-v0.1.0-contact-sheet.png) | [Models](../../portable/skygirder) | [Guide](../../docs/SKYGIRDER.md) |
 | [Metro Passenger Car](../../showcase/looprail-v0.1.0-contact-sheet.png) | [Models](../../portable/looprail) | [Guide](../../docs/LOOPRAIL.md) |
 | [Metro Station Furniture](../../showcase/northline-v0.1.0-contact-sheet.png) | [Models](../../portable/northline) | [Guide](../../docs/NORTHLINE.md) |
+| [Modern Warehouse Lift Fleet](../../showcase/forkhaul-v0.1.0-contact-sheet.png) | [Models](../../portable/forkhaul) | [Guide](../../docs/FORKHAUL.md) |
 | [Modular City Crosswalks](../../showcase/curbloop-v0.1.0-contact-sheet.png) | [Models](../../portable/curbloop) | [Guide](../../docs/CURBLOOP.md) |
 | [Modular Log Roads](../../showcase/logspan-v0.1.0-contact-sheet.png) | [Models](../../portable/logspan) | [Guide](../../docs/LOGSPAN.md) |
 | [Modular Parking Garage](../../showcase/baydeck-v0.1.0-contact-sheet.png) | [Models](../../portable/baydeck) | [Guide](../../docs/BAYDECK.md) |

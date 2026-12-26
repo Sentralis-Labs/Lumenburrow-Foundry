@@ -628,3 +628,12 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Fairy Post Garden Path Tiles | source/mossletter.py | Original AI-assisted Fairy Post Garden Path Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
 | Planetarium Star Map Tiles | source/orbitchart.py | Original AI-assisted Planetarium Star Map Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
 | Pirate Skiff Channel Tiles | source/reefrun.py | Original AI-assisted Pirate Skiff Channel Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Painted Royal Scriptorium | source/quillhall.py, source/mesh.py | Original AI-assisted Painted Royal Scriptorium artwork. No third-party material. |
+| Painted Royal Scribes | source/vellumkin.py, source/mesh.py | Original AI-assisted Painted Royal Scribes artwork. No third-party material. |
+| Royal Scriptorium Sprites | source/inkfolio.py | Original AI-assisted Royal Scriptorium Sprites artwork. No third-party material. The write loop extends the quill and the atlas combines the individual sprites. |
+| Voxel Clock Tower Modules | source/tickspire.py, source/mesh.py | Original AI-assisted Voxel Clock Tower Modules artwork. No third-party material. |
+| Voxel Clockwork Birds | source/brassbeak.py, source/mesh.py | Original AI-assisted Voxel Clockwork Birds artwork. No third-party material. |
+| Clock Tower Sprites | source/chimeday.py | Original AI-assisted Clock Tower Sprites artwork. No third-party material. The tick loop extends the clock and the atlas combines the individual sprites. |
+| Modern Warehouse Lift Fleet | source/forkhaul.py, source/mesh.py | Original AI-assisted Modern Warehouse Lift Fleet artwork. No third-party material. |
+| Modern Warehouse Pallet Loads | source/crateyard.py, source/mesh.py | Original AI-assisted Modern Warehouse Pallet Loads artwork. No third-party material. |
+| Warehouse Logistics Sprites | source/forkbeat.py | Original AI-assisted Warehouse Logistics Sprites artwork. No third-party material. The hoisting loop extends the forklift and the atlas combines the individual sprites. |
