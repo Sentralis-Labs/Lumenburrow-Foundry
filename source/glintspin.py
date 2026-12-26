@@ -44,7 +44,7 @@ for index, name in enumerate(["mirrorball","racer","glider","marshal","carver","
         hue=[neon,purple,cyan,red,inkblue,sun][k]
         skin=[wood,soil,cream,wood,soil,pink][k]
         for s in (-1,1):
-            foot=[(4,21),(8,21),(7,19),(12,24),(7,22),(10,24)][k][s>0]
+            foot=[(6,21),(8,21),(7,19),(12,24),(7,22),(10,24)][k][s>0]
             z=25-(6 if (s<0 and k==0 or s>0 and k==5) else 0)
             line([(x+2*s,y+9),(foot,z)],midnight,3)
             rect(foot-3,z-2,7,4,cyan)
