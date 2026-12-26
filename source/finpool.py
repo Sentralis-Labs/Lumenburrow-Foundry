@@ -9,11 +9,17 @@ title="Tropical Aquarium Fish"
 category="animal"
 
 
+from source.mesh import faces
+
+
 def body(l,w,h,z,tones,tail,tailh):
-    for j,c in enumerate(tones):
-        section=[(-.5,.28),(-.37,.83),(-.18,1),(.071,.90),(.262,.58),(.362,.238)][j:j+2]
-        loft([[(w*r*cos(i*pi/5),l*y,z+h*r*sin(i*pi/5)) for i in range(10)] for y,r in section],c)
-    loft([[(s*.009,l*y,z+t*ht) for s,t in [(-1,-1),(1,-1),(1,1),(-1,1)]] for y,ht in [(.347,h*.193),(.578,tailh)]],tail)
+    section=[(-.5,.28),(-.37,.83),(-.18,1),(.071,.90),(.262,.58),(.362,.238)]
+    start=len(faces)
+    loft([[(w*r*cos(i*pi/5),l*y,z-h*r*sin(i*pi/5)) for i in range(10)] for y,r in section],tones[0])
+    for i in range(50):
+        k=start+2+i
+        faces[k]=(faces[k][0],tones[i//10])
+    loft([[(s*.009,l*y,z-t*ht) for s,t in [(-1,-1),(1,-1),(1,1),(-1,1)]] for y,ht in [(.347,h*.193),(.578,tailh)]],tail)
     for s in (-1,1):
         rod((s*w*.61,-l*.327,z+.208*h),(s*w*.937,-l*.327,z+.208*h),.018,39,8)
         rod((s*w*.911,-l*.327,z+.208*h),(s*w*.99,-l*.327,z+.208*h),.011,16,8)
@@ -21,7 +27,7 @@ def body(l,w,h,z,tones,tail,tailh):
 
 
 def fin(y,z,length,height,c):
-    loft([[(x,y+t*length+d,z+t*height) for x,d in [(-.006,-r),(.006,-r),(.006,r),(-.006,r)]] for t,r in [(0,.047),(1,.005)]],c)
+    loft([[(x,y+t*length+d,z+t*height) for x,d in [(-.006,-r),(.006,-r),(.006,r),(-.006,r)]] [::1 if height>0 else -1] for t,r in [(0,.047),(1,.005)]],c)
 
 
 def clown():
