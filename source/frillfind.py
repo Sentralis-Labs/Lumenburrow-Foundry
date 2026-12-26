@@ -30,8 +30,8 @@ for index, name in enumerate(["egg","longneck","rex","horns","plates","club","cr
         from math import sin,pi
         t=round(4*(1-cosine(f)))
         oval(6,11,20,17,cream)
-        oval(10,12-t//2,12,11,mint)
-        for x in (12,18):rect(x,15-t//2,2,3,ink)
+        oval(10,10-t//2,12,10,mint)
+        for x in (12,18):rect(x,13-t//2,2,3,ink)
         oval(6,10-t,20,8,cream)
         for j in range(3):oval(8+j*5,11-t,4,4,moss)
         line([(7,18),(11,21),(16,18),(21,21),(25,18)],wood,1)
@@ -77,7 +77,7 @@ for index, name in enumerate(["egg","longneck","rex","horns","plates","club","cr
             rect(3,17,26,6,sun)
         if index==9:
             line([(12,20),(22,5)],sun,4)
-            line([(22,5),(25,14)],ink,1)
+            line([(22,5),(25,14)],lemon,1)
             oval(23,13,5,5,red)
             rect(3,17,19,6,hot)
             rect(4,10,8,8,teal)
@@ -97,6 +97,8 @@ for index, name in enumerate(["egg","longneck","rex","horns","plates","club","cr
         oval(6,5,15,15,pool)
         rect(9,8,3,4,cream)
     elif name=="bone":
+        line([(8,23),(23,8)],soil,8)
+        for x,y in [(4,17),(8,21),(17,4),(21,8)]:oval(x-1,y-1,9,9,soil)
         line([(8,23),(23,8)],cream,5)
         for x,y in [(4,17),(8,21),(17,4),(21,8)]:oval(x,y,7,7,cream)
         line([(10,24),(24,10)],wood,1)
