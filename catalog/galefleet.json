@@ -1,0 +1,428 @@
+{
+  "galefleet.cable": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.625
+      ],
+      [
+        1.0,
+        2.25,
+        1.625
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.812,
+          0
+        ],
+        "size": [
+          1.681,
+          1.624,
+          3.166
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cable laying vessel from Voxel Offshore Service Vessels",
+    "dimensions_m": [
+      2.0,
+      2.25,
+      3.25
+    ],
+    "file": "portable/galefleet/cable.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cable laying vessel",
+    "pivot": "ground",
+    "preview": "previews/galefleet/cable.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ba7730d4913d0139f388d90ab81c015de5207e756a955f316d025266b0c347e6",
+    "sockets_m": {},
+    "source": "source/galefleet.py#cable",
+    "style": "stylized-low-poly",
+    "subcategory": "cable",
+    "tags": [
+      "cable"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "offshore",
+      "wind"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "galefleet.crane": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.875,
+        0.0,
+        -1.5
+      ],
+      [
+        0.875,
+        3.0,
+        1.5
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7145,
+          0
+        ],
+        "size": [
+          1.75,
+          1.429,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Service crane barge from Voxel Offshore Service Vessels",
+    "dimensions_m": [
+      1.75,
+      3.0,
+      3.0
+    ],
+    "file": "portable/galefleet/crane.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Service crane barge",
+    "pivot": "ground",
+    "preview": "previews/galefleet/crane.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6dce7475e1ef7f6570b4ca589cb4800734bcc2cf7f037021a5a7c04adc2bd4d5",
+    "sockets_m": {},
+    "source": "source/galefleet.py#crane",
+    "style": "stylized-low-poly",
+    "subcategory": "crane",
+    "tags": [
+      "barge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "offshore",
+      "wind"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "galefleet.crew": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -1.375
+      ],
+      [
+        0.75,
+        2.25,
+        1.375
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6715,
+          0
+        ],
+        "size": [
+          1.426,
+          1.343,
+          2.523
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crew catamaran from Voxel Offshore Service Vessels",
+    "dimensions_m": [
+      1.5,
+      2.25,
+      2.75
+    ],
+    "file": "portable/galefleet/crew.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crew catamaran",
+    "pivot": "ground",
+    "preview": "previews/galefleet/crew.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ad7800c1c11dc58eba0e10c120e3f0764779ba8cb035611dc8a73900793804a7",
+    "sockets_m": {},
+    "source": "source/galefleet.py#crew",
+    "style": "stylized-low-poly",
+    "subcategory": "crew",
+    "tags": [
+      "crew"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "offshore",
+      "wind"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "galefleet.supply": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.75
+      ],
+      [
+        1.0,
+        2.25,
+        1.75
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.75,
+          0
+        ],
+        "size": [
+          1.698,
+          1.5,
+          3.36
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Supply ship from Voxel Offshore Service Vessels",
+    "dimensions_m": [
+      2.0,
+      2.25,
+      3.5
+    ],
+    "file": "portable/galefleet/supply.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Supply ship",
+    "pivot": "ground",
+    "preview": "previews/galefleet/supply.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e327d2246d803d07c8531cad3ddda3cc34dfc2c877af3b8590277c826e6811d5",
+    "sockets_m": {},
+    "source": "source/galefleet.py#supply",
+    "style": "stylized-low-poly",
+    "subcategory": "supply",
+    "tags": [
+      "supply"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "offshore",
+      "wind"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "galefleet.survey": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -1.5
+      ],
+      [
+        0.75,
+        2.25,
+        1.5
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.709,
+          0
+        ],
+        "size": [
+          1.171,
+          1.418,
+          2.931
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Survey launch from Voxel Offshore Service Vessels",
+    "dimensions_m": [
+      1.5,
+      2.25,
+      3.0
+    ],
+    "file": "portable/galefleet/survey.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Survey launch",
+    "pivot": "ground",
+    "preview": "previews/galefleet/survey.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5ce98c00782a5ea9a176470674d3471f899ae79d46377348b36c595b7e2769d0",
+    "sockets_m": {},
+    "source": "source/galefleet.py#survey",
+    "style": "stylized-low-poly",
+    "subcategory": "survey",
+    "tags": [
+      "survey"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "offshore",
+      "wind"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "galefleet.tug": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.875,
+        0.0,
+        -1.25
+      ],
+      [
+        0.875,
+        2.25,
+        1.375
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.713,
+          0
+        ],
+        "size": [
+          1.578,
+          1.426,
+          2.397
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Turbine harbor tug from Voxel Offshore Service Vessels",
+    "dimensions_m": [
+      1.75,
+      2.25,
+      2.625
+    ],
+    "file": "portable/galefleet/tug.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Turbine harbor tug",
+    "pivot": "ground",
+    "preview": "previews/galefleet/tug.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fb3c5d40ce16ffb3994e4176a51512ed9a5bb02901fe21ec5917f3189683847e",
+    "sockets_m": {},
+    "source": "source/galefleet.py#tug",
+    "style": "stylized-low-poly",
+    "subcategory": "tug",
+    "tags": [
+      "tug"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "offshore",
+      "wind"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

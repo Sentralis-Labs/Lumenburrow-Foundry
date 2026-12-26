@@ -809,3 +809,12 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Masquerade Light Effects | source/waltzlight.py | Original AI-assisted Masquerade Light Effects artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
 | Shell Beach Wildlife Animations | source/tidalstep.py | Original AI-assisted Shell Beach Wildlife Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
 | Ice Cream Parlor Effects | source/sodafizz.py | Original AI-assisted Ice Cream Parlor Effects artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Cozy Eucalyptus Woodland | source/gumtree.py, source/mesh.py | Original AI-assisted Cozy Eucalyptus Woodland artwork. No third-party material. |
+| Cozy Australian Wildlife | source/gumjoey.py, source/mesh.py | Original AI-assisted Cozy Australian Wildlife artwork. No third-party material. |
+| Eucalyptus Woodland Sprites | source/bushtrail.py | Original AI-assisted Eucalyptus Woodland Sprites artwork. No third-party material. The hopping loop extends the kangaroo and the atlas combines the individual sprites. |
+| Painted Medieval Counting House | source/goldbay.py, source/mesh.py | Original AI-assisted Painted Medieval Counting House artwork. No third-party material. |
+| Painted Money Changer Furniture | source/goldledger.py, source/mesh.py | Original AI-assisted Painted Money Changer Furniture artwork. No third-party material. |
+| Medieval Counting House Sprites | source/tallycoin.py | Original AI-assisted Medieval Counting House Sprites artwork. No third-party material. The turning loop extends the coin and the atlas combines the individual sprites. |
+| Voxel Offshore Wind Farm | source/galegrid.py, source/mesh.py | Original AI-assisted Voxel Offshore Wind Farm artwork. No third-party material. |
+| Voxel Offshore Service Vessels | source/galefleet.py, source/mesh.py | Original AI-assisted Voxel Offshore Service Vessels artwork. No third-party material. |
+| Offshore Wind Farm Sprites | source/seavolt.py | Original AI-assisted Offshore Wind Farm Sprites artwork. No third-party material. The spinning loop extends the turbine and the atlas combines the individual sprites. |

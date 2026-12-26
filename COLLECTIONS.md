@@ -526,6 +526,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cozy Alpaca Pasture](showcase/fleecemead-v0.1.0-contact-sheet.png) · [Models](portable/fleecemead) · [Demo](previews/fleecemead/fleecemead-v0.1.0-preview.png) · [Guide](docs/FLEECEMEAD.md)
 
+[Cozy Australian Wildlife](showcase/gumjoey-v0.1.0-contact-sheet.png) · [Models](portable/gumjoey) · [Demo](previews/gumjoey/gumjoey-v0.1.0-preview.png) · [Guide](docs/GUMJOEY.md)
+
 [Cozy Badger Bakers](showcase/crumbkin-v0.1.0-contact-sheet.png) · [Models](portable/crumbkin) · [Demo](previews/crumbkin/crumbkin-v0.1.0-preview.png) · [Guide](docs/CRUMBKIN.md)
 
 [Cozy Bamboo Panda Habitat](showcase/pandapark-v0.1.0-contact-sheet.png) · [Models](portable/pandapark) · [Demo](previews/pandapark/pandapark-v0.1.0-preview.png) · [Guide](docs/PANDAPARK.md)
@@ -549,6 +551,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Cozy Croft Pastures](showcase/heatherlea-v0.1.0-contact-sheet.png) · [Models](portable/heatherlea) · [Demo](previews/heatherlea/heatherlea-v0.1.0-preview.png) · [Guide](docs/HEATHERLEA.md)
 
 [Cozy Domestic Geese](showcase/downflock-v0.1.0-contact-sheet.png) · [Models](portable/downflock) · [Demo](previews/downflock/downflock-v0.1.0-preview.png) · [Guide](docs/DOWNFLOCK.md)
+
+[Cozy Eucalyptus Woodland](showcase/gumtree-v0.1.0-contact-sheet.png) · [Models](portable/gumtree) · [Demo](previews/gumtree/gumtree-v0.1.0-preview.png) · [Guide](docs/GUMTREE.md)
 
 [Cozy Fairy Couriers](showcase/seedwing-v0.1.0-contact-sheet.png) · [Models](portable/seedwing) · [Demo](previews/seedwing/seedwing-v0.1.0-preview.png) · [Guide](docs/SEEDWING.md)
 
@@ -765,6 +769,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Enchanted Quest Reward Icons](showcase/mothsigil-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/mothsigil) · [Godot render](previews/mothsigil/mothsigil-v0.1.0-showcase.png) · [Setup](docs/MOTHSIGIL.md)
 
 [Enchanted Tea Service Icons](showcase/teabrim-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/teabrim) · [Godot render](previews/teabrim/teabrim-v0.1.0-showcase.png) · [Setup](docs/TEABRIM.md)
+
+[Eucalyptus Woodland Sprites](showcase/bushtrail-v0.1.0-contact-sheet.png) · [Sprites](portable/bushtrail) · [Godot render](previews/bushtrail/bushtrail-v0.1.0-showcase.png) · [Setup](docs/BUSHTRAIL.md)
 
 ## F
 
@@ -1294,6 +1300,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Medieval Cooperage](showcase/hoopfire-v0.1.0-contact-sheet.png) · [Models](portable/hoopfire) · [Demo](previews/hoopfire/hoopfire-v0.1.0-preview.png) · [Guide](docs/HOOPFIRE.md)
 
+[Medieval Counting House Sprites](showcase/tallycoin-v0.1.0-contact-sheet.png) · [Sprites](portable/tallycoin) · [Godot render](previews/tallycoin/tallycoin-v0.1.0-showcase.png) · [Setup](docs/TALLYCOIN.md)
+
 [Medieval Courier Icons](showcase/posthorn-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/posthorn) · [Godot render](previews/posthorn/posthorn-v0.1.0-showcase.png) · [Setup](docs/POSTHORN.md)
 
 [Medieval Craft Animations](showcase/forgebeat-v0.1.0-contact-sheet.png) · [Sprites](portable/forgebeat) · [Godot render](previews/forgebeat/forgebeat-v0.1.0-showcase.png) · [Setup](docs/FORGEBEAT.md)
@@ -1566,6 +1574,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Office Tower Sprites](showcase/liftlight-v0.1.0-contact-sheet.png) · [Sprites](portable/liftlight) · [Godot render](previews/liftlight/liftlight-v0.1.0-showcase.png) · [Setup](docs/LIFTLIGHT.md)
 
+[Offshore Wind Farm Sprites](showcase/seavolt-v0.1.0-contact-sheet.png) · [Sprites](portable/seavolt) · [Godot render](previews/seavolt/seavolt-v0.1.0-showcase.png) · [Setup](docs/SEAVOLT.md)
+
 [Old City Storefront Sprites](showcase/rowrise-v0.1.0-contact-sheet.png) · [Sprites](portable/rowrise) · [Godot render](previews/rowrise/rowrise-v0.1.0-showcase.png) · [Setup](docs/ROWRISE.md)
 
 [Olive Grove and Harvest Tools](showcase/olivefold-v0.1.0-contact-sheet.png) · [Models](portable/olivefold) · [Demo](previews/olivefold/olivefold-v0.1.0-preview.png) · [Guide](docs/OLIVEFOLD.md)
@@ -1660,7 +1670,11 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Painted Jewel Beetles](showcase/gemcarapace-v0.1.0-contact-sheet.png) · [Models](portable/gemcarapace) · [Demo](previews/gemcarapace/gemcarapace-v0.1.0-preview.png) · [Guide](docs/GEMCARAPACE.md)
 
+[Painted Medieval Counting House](showcase/goldbay-v0.1.0-contact-sheet.png) · [Models](portable/goldbay) · [Demo](previews/goldbay/goldbay-v0.1.0-preview.png) · [Guide](docs/GOLDBAY.md)
+
 [Painted Minstrel Gallery](showcase/songaisle-v0.1.0-contact-sheet.png) · [Models](portable/songaisle) · [Demo](previews/songaisle/songaisle-v0.1.0-preview.png) · [Guide](docs/SONGAISLE.md)
+
+[Painted Money Changer Furniture](showcase/goldledger-v0.1.0-contact-sheet.png) · [Models](portable/goldledger) · [Demo](previews/goldledger/goldledger-v0.1.0-preview.png) · [Guide](docs/GOLDLEDGER.md)
 
 [Painted Palace Birds](showcase/plumebird-v0.1.0-contact-sheet.png) · [Models](portable/plumebird) · [Demo](previews/plumebird/plumebird-v0.1.0-preview.png) · [Guide](docs/PLUMEBIRD.md)
 
@@ -2455,6 +2469,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Voxel Mountain Guardians](showcase/mossward-v0.1.0-contact-sheet.png) · [Models](portable/mossward) · [Demo](previews/mossward/mossward-v0.1.0-preview.png) · [Guide](docs/MOSSWARD.md)
 
 [Voxel Obsidian Sanctum](showcase/slagvault-v0.1.0-contact-sheet.png) · [Models](portable/slagvault) · [Demo](previews/slagvault/slagvault-v0.1.0-preview.png) · [Guide](docs/SLAGVAULT.md)
+
+[Voxel Offshore Service Vessels](showcase/galefleet-v0.1.0-contact-sheet.png) · [Models](portable/galefleet) · [Demo](previews/galefleet/galefleet-v0.1.0-preview.png) · [Guide](docs/GALEFLEET.md)
+
+[Voxel Offshore Wind Farm](showcase/galegrid-v0.1.0-contact-sheet.png) · [Models](portable/galegrid) · [Demo](previews/galegrid/galegrid-v0.1.0-preview.png) · [Guide](docs/GALEGRID.md)
 
 [Voxel Ore Tram](showcase/oretram-v0.1.0-contact-sheet.png) · [Models](portable/oretram) · [Demo](previews/oretram/oretram-v0.1.0-preview.png) · [Guide](docs/ORETRAM.md)
 

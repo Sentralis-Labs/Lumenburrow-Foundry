@@ -20,6 +20,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Cycad Valley Sprites](../../showcase/cycadhatch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cycadhatch) | [Guide](../../docs/CYCADHATCH.md) |
 | [Dinosaur Safari Sprites](../../showcase/frillfind-v0.1.0-contact-sheet.png) | [Sprites](../../portable/frillfind) | [Guide](../../docs/FRILLFIND.md) |
 | [Emergency Crew Walk Cycles](../../showcase/shiftstep-v0.1.0-contact-sheet.png) | [Sprites](../../portable/shiftstep) | [Guide](../../docs/SHIFTSTEP.md) |
+| [Eucalyptus Woodland Sprites](../../showcase/bushtrail-v0.1.0-contact-sheet.png) | [Sprites](../../portable/bushtrail) | [Guide](../../docs/BUSHTRAIL.md) |
 | [Fantasy Guild Walk Cycles](../../showcase/moonwork-v0.1.0-contact-sheet.png) | [Sprites](../../portable/moonwork) | [Guide](../../docs/MOONWORK.md) |
 | [Fish Market Worker Animations](../../showcase/quaybeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/quaybeat) | [Guide](../../docs/QUAYBEAT.md) |
 | [Fjord Birdwatching Sprites](../../showcase/puffinpin-v0.1.0-contact-sheet.png) | [Sprites](../../portable/puffinpin) | [Guide](../../docs/PUFFINPIN.md) |
@@ -405,6 +406,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Municipal Service Sprites](../../showcase/worklight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/worklight) | [Guide](../../docs/WORKLIGHT.md) |
 | [Natural History Museum Sprites](../../showcase/fossilview-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fossilview) | [Guide](../../docs/FOSSILVIEW.md) |
 | [Neon Circuit Tiles](../../showcase/voltrail-v0.1.0-contact-sheet.png) | [Tiles](../../portable/voltrail) | [Guide](../../docs/VOLTRAIL.md) |
+| [Offshore Wind Farm Sprites](../../showcase/seavolt-v0.1.0-contact-sheet.png) | [Sprites](../../portable/seavolt) | [Guide](../../docs/SEAVOLT.md) |
 | [Sewer Animations](../../showcase/sluicedrop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sluicedrop) | [Guide](../../docs/SLUICEDROP.md) |
 | [Solar Power Station Sprites](../../showcase/sunpulse-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sunpulse) | [Guide](../../docs/SUNPULSE.md) |
 | [Solar Station Busbar Tiles](../../showcase/sunbus-v0.1.0-contact-sheet.png) | [Tiles](../../portable/sunbus) | [Guide](../../docs/SUNBUS.md) |
@@ -456,6 +458,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Ice Cream Parlor Effects](../../showcase/sodafizz-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sodafizz) | [Guide](../../docs/SODAFIZZ.md) |
 | [Ice Cream Parlor Sprites](../../showcase/chillcone-v0.1.0-contact-sheet.png) | [Sprites](../../portable/chillcone) | [Guide](../../docs/CHILLCONE.md) |
 | [Mall Shopping Sprites](../../showcase/mallcard-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mallcard) | [Guide](../../docs/MALLCARD.md) |
+| [Medieval Counting House Sprites](../../showcase/tallycoin-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tallycoin) | [Guide](../../docs/TALLYCOIN.md) |
 | [Mouse Village Sprites](../../showcase/nibblenook-v0.1.0-contact-sheet.png) | [Sprites](../../portable/nibblenook) | [Guide](../../docs/NIBBLENOOK.md) |
 | [Mushroom Inn Sprites](../../showcase/hearthcap-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hearthcap) | [Guide](../../docs/HEARTHCAP.md) |
 | [Neon Night Market Sprites](../../showcase/slurpstrip-v0.1.0-contact-sheet.png) | [Sprites](../../portable/slurpstrip) | [Guide](../../docs/SLURPSTRIP.md) |

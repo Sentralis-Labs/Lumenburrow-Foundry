@@ -43,6 +43,7 @@ Block shapes and stepped silhouettes built on a grid. The forge uses 6.25 cm cel
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Voxel Offshore Wind Farm](../../showcase/galegrid-v0.1.0-contact-sheet.png) | [Models](../../portable/galegrid) | [Guide](../../docs/GALEGRID.md) |
 | [Voxel Sandstone Aqueduct](../../showcase/highwater-v0.1.0-contact-sheet.png) | [Models](../../portable/highwater) | [Guide](../../docs/HIGHWATER.md) |
 | [Voxel Waterworks Equipment](../../showcase/siltworks-v0.1.0-contact-sheet.png) | [Models](../../portable/siltworks) | [Guide](../../docs/SILTWORKS.md) |
 
@@ -77,6 +78,7 @@ Block shapes and stepped silhouettes built on a grid. The forge uses 6.25 cm cel
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Voxel Deep Sea Explorers](../../showcase/depthcrew-v0.1.0-contact-sheet.png) | [Models](../../portable/depthcrew) | [Guide](../../docs/DEPTHCREW.md) |
+| [Voxel Offshore Service Vessels](../../showcase/galefleet-v0.1.0-contact-sheet.png) | [Models](../../portable/galefleet) | [Guide](../../docs/GALEFLEET.md) |
 | [Voxel Sunken City](../../showcase/brinegrid-v0.1.0-contact-sheet.png) | [Models](../../portable/brinegrid) | [Guide](../../docs/BRINEGRID.md) |
 
 ## Castles and military camps
