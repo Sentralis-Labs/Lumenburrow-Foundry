@@ -46,7 +46,7 @@ for index, name in enumerate(["doors","collector","request","switch","validator"
             line([(16,24),(5+z,15),(16,5+z),(27-z,15),(16,24)],sky,3)
             rect(9,4+z,14,3,deep)
         elif index==2:
-            oval(4,4,24,24,deep)
+            oval(4,4,24,24,fir)
             oval(7,7,18,18,buoy)
             poly([(11,10),(22,16),(11,22)],foam)
             oval(14+round(11*cos(a)),14+round(11*sin(a)),4,4,sun)
@@ -57,7 +57,7 @@ for index, name in enumerate(["doors","collector","request","switch","validator"
             oval(13,15,7,7,buoy)
         elif index==4:
             rect(6,13,20,15,sea)
-            rect(10,3+z,12,13,foam)
+            rect(10,3+z,12,13,ice)
             rect(12,5+z,8,3,buoy)
             rect(8,16,16,5,deep)
             rect(12,23,8,3,ice if z>4 else sun)
@@ -66,12 +66,12 @@ for index, name in enumerate(["doors","collector","request","switch","validator"
             for j in range(6):
                 u=7+round(3*j*cos(z*.19))
                 v=18-round(3*j*sin(z*.19))
-                rect(u-2,v-1,5,4,buoy if j%2 else foam)
+                rect(u-2,v-1,5,4,buoy if j%2 else sky)
             oval(4,15,6,6,sun)
         elif index==6:
             rect(4,23,24,5,deep)
             oval(7,7,18,18,buoy)
-            rect(14+x*2,10+y,4,9,sun)
+            rect(14+x,10+y,4,9,sun)
             rect(6,20,20,4,sky)
         elif index==7:
             rect(12,11,8,17,fir)
@@ -82,9 +82,9 @@ for index, name in enumerate(["doors","collector","request","switch","validator"
         elif index==8:
             rect(4,23,24,4,sky)
             for j in range(3):
-                u=4+(j*8+f)%21
-                oval(u,8,6,6,deep)
-                rect(u,14,6,8,[ice,sun,buoy][j])
+                u=2+(j*8+f)%24
+                oval(u,8,6,6,fir)
+                rect(u,14,6,9,[ice,sun,buoy][j])
         elif index==9:
             wheel(16,16,10)
             for u in (2,26):rect(u,9,4,15,buoy)
