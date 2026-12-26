@@ -40,7 +40,7 @@ for index, name in enumerate(["banner","sentry","keeper","herald","scout","medic
                 rect(x+8,y+6-d,1,1+2*d,honey)
             if 7<=x<=9:rect(x+8,y+5,1,3,bark)
     def owl(c,shut=False):
-        rect(9,11,14,14,c)
+        rect(9,11,14,14,c if c!=bark else oak)
         rect(11,14,10,9,belly)
         for x in (6,21):
             rect(x,5,5,15,c)
@@ -55,8 +55,8 @@ for index, name in enumerate(["banner","sentry","keeper","herald","scout","medic
     if name=="banner": wave(0)
     elif name=="sentry":
         owl(oak)
-        rect(4,7,2,22,bark)
-        poly([(5,2),(8,9),(2,9)],teal)
+        rect(4,7,2,22,belly)
+        poly([(5,2),(8,9),(2,9)],sky)
     elif name=="keeper":
         owl(bark)
         rect(8,5,16,3,fern)
@@ -67,7 +67,9 @@ for index, name in enumerate(["banner","sentry","keeper","herald","scout","medic
         owl(oak)
         rect(10,16,12,4,sun)
         poly([(13,18),(5,12),(5,24)],honey)
-        rect(4,12,3,13,wood)
+        rect(4,12,3,13,cloth)
+        rect(5,14,2,9,bark)
+        rect(7,16,3,4,cream)
     elif name=="scout":
         owl(soil)
         for x in (2,22):
@@ -104,7 +106,10 @@ for index, name in enumerate(["banner","sentry","keeper","herald","scout","medic
             h=5-abs(4-i)
             rect(x,8+h,3,2,belly)
             rect(x,16+h,3,4,wood if i%2 else soil)
-        for x in (3,26):rect(x,6,3,18,bark)
+        for x in (3,26):
+            rect(x,6,4,19,oak)
+            rect(x,8,4,2,honey)
+        for x in (9,15,21):rect(x,11,1,10,belly)
     elif name=="trunk":
         rect(10,4,12,24,bark)
         rect(12,6,3,22,oak)
