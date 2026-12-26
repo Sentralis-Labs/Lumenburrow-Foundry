@@ -1,5 +1,13 @@
 # Painted
 
-Planned for phase 2 of the [Foundry roadmap](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/1325). No collections are available in this style yet.
+[All styles](../README.md) · [All subjects](../../BROWSE.md) · [A–Z index](../../COLLECTIONS.md)
 
-[Browse available styles](../README.md) · [Browse by subject](../../BROWSE.md)
+Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use vertex colors.
+
+[![Painted Wildflower Ceramics](../../previews/bloomware/bloomware-v0.1.0-preview.png)](../../previews/bloomware/bloomware-v0.1.0-preview.png)
+
+## Crafts and workshops
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Painted Wildflower Ceramics](../../showcase/bloomware-v0.1.0-contact-sheet.png) | [Models](../../portable/bloomware) | [Guide](../../docs/BLOOMWARE.md) |

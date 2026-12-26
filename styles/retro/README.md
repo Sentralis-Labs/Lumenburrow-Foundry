@@ -1,5 +1,20 @@
 # Retro
 
-Planned for phase 2 of the [Foundry roadmap](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/1325). No collections are available in this style yet.
+[All styles](../README.md) · [All subjects](../../BROWSE.md) · [A–Z index](../../COLLECTIONS.md)
 
-[Browse available styles](../README.md) · [Browse by subject](../../BROWSE.md)
+Stepped forms, saturated stripes and high contrast controls evoke analog electronics.
+
+[![Retro Video Rental Store](../../previews/tapestore/tapestore-v0.1.0-preview.png)](../../previews/tapestore/tapestore-v0.1.0-preview.png)
+
+## Shops and hospitality
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Retro Video Rental Store](../../showcase/tapestore-v0.1.0-contact-sheet.png) | [Models](../../portable/tapestore) | [Guide](../../docs/TAPESTORE.md) |
+
+## Roads and transportation
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Retro Orbital Shuttle Fleet](../../showcase/orbitfleet-v0.1.0-contact-sheet.png) | [Models](../../portable/orbitfleet) | [Guide](../../docs/ORBITFLEET.md) |
+| [Retro Orbital Terminal](../../showcase/orbitgate-v0.1.0-contact-sheet.png) | [Models](../../portable/orbitgate) | [Guide](../../docs/ORBITGATE.md) |

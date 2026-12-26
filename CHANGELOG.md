@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Painted Wildflower Ceramics, Retro Video Rental Store, Cartoon Fruit Parade, Retro Orbital Terminal, Retro Orbital Shuttle Fleet, Orbital Terminal Sprites.
+
 - Added Castle Hound Kennels, Castle Hounds, Castle Kennel Sprites, Voxel Cycad Valley, Voxel Dinosaurs, Cycad Valley Sprites, Lagoon Gondola Landing, Lagoon Gondolas and Rowing Gear, Gondola Landing Sprites.
 
 - Added Cozy Bamboo Panda Habitat, Cozy Panda Family, Panda Refuge Sprites, Pomegranate Orchard, Pomegranate Juice Workshop, Pomegranate Press Sprites, Modular Mini Golf Greens, Mini Golf Course Obstacles, Mini Golf Sprites.

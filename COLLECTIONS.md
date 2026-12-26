@@ -248,6 +248,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cartography Studio](showcase/meridian-v0.1.0-contact-sheet.png) · [Models](portable/meridian) · [Demo](previews/meridian/meridian-v0.1.0-preview.png) · [Guide](docs/MERIDIAN.md)
 
+[Cartoon Fruit Parade](showcase/fruitmarch-v0.1.0-contact-sheet.png) · [Models](portable/fruitmarch) · [Demo](previews/fruitmarch/fruitmarch-v0.1.0-preview.png) · [Guide](docs/FRUITMARCH.md)
+
 [Carved Moorland Megaliths](showcase/greywold-v0.1.0-contact-sheet.png) · [Models](portable/greywold) · [Demo](previews/greywold/greywold-v0.1.0-preview.png) · [Guide](docs/GREYWOLD.md)
 
 [Castle Drawbridge Machinery](showcase/latchspan-v0.1.0-contact-sheet.png) · [Models](portable/latchspan) · [Demo](previews/latchspan/latchspan-v0.1.0-preview.png) · [Guide](docs/LATCHSPAN.md)
@@ -1196,6 +1198,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Olive Oil Mill](showcase/matstone-v0.1.0-contact-sheet.png) · [Models](portable/matstone) · [Demo](previews/matstone/matstone-v0.1.0-preview.png) · [Guide](docs/MATSTONE.md)
 
+[Orbital Terminal Sprites](showcase/orbitblink-v0.1.0-contact-sheet.png) · [Sprites](portable/orbitblink) · [Godot render](previews/orbitblink/orbitblink-v0.1.0-showcase.png) · [Setup](docs/ORBITBLINK.md)
+
 [Orchard and Pollinator Sprites](showcase/boughbell-v0.1.0-contact-sheet.png) · [Sprites](portable/boughbell) · [Godot render](previews/boughbell/boughbell-v0.1.0-showcase.png) · [Setup](docs/BOUGHBELL.md)
 
 [Orchard and Vineyard Equipment](showcase/sunvale-v0.1.0-contact-sheet.png) · [Models](portable/sunvale) · [Demo](previews/sunvale/sunvale-v0.1.0-preview.png) · [Guide](docs/SUNVALE.md)
@@ -1241,6 +1245,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Painted Cave Entrance and Mineral Reliefs](showcase/russetwall-v0.1.0-contact-sheet.png) · [Models](portable/russetwall) · [Demo](previews/russetwall/russetwall-v0.1.0-preview.png) · [Guide](docs/RUSSETWALL.md)
 
 [Painted Palace Hall](showcase/sunbull-v0.1.0-contact-sheet.png) · [Models](portable/sunbull) · [Demo](previews/sunbull/sunbull-v0.1.0-preview.png) · [Guide](docs/SUNBULL.md)
+
+[Painted Wildflower Ceramics](showcase/bloomware-v0.1.0-contact-sheet.png) · [Models](portable/bloomware) · [Demo](previews/bloomware/bloomware-v0.1.0-preview.png) · [Guide](docs/BLOOMWARE.md)
 
 [Palace Floor Tiles](showcase/stonecourt-v0.1.0-contact-sheet.png) · [Floor tiles](portable/stonecourt) · [Godot render](previews/stonecourt/stonecourt-v0.1.0-showcase.png) · [Setup](docs/STONECOURT.md)
 
@@ -1357,6 +1363,12 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Redwood Tree Lookout](showcase/needleway-v0.1.0-contact-sheet.png) · [Models](portable/needleway) · [Demo](previews/needleway/needleway-v0.1.0-preview.png) · [Guide](docs/NEEDLEWAY.md)
 
 [Reed Boat and Ferry Landing](showcase/rushwing-v0.1.0-contact-sheet.png) · [Models](portable/rushwing) · [Demo](previews/rushwing/rushwing-v0.1.0-preview.png) · [Guide](docs/RUSHWING.md)
+
+[Retro Orbital Shuttle Fleet](showcase/orbitfleet-v0.1.0-contact-sheet.png) · [Models](portable/orbitfleet) · [Demo](previews/orbitfleet/orbitfleet-v0.1.0-preview.png) · [Guide](docs/ORBITFLEET.md)
+
+[Retro Orbital Terminal](showcase/orbitgate-v0.1.0-contact-sheet.png) · [Models](portable/orbitgate) · [Demo](previews/orbitgate/orbitgate-v0.1.0-preview.png) · [Guide](docs/ORBITGATE.md)
+
+[Retro Video Rental Store](showcase/tapestore-v0.1.0-contact-sheet.png) · [Models](portable/tapestore) · [Demo](previews/tapestore/tapestore-v0.1.0-preview.png) · [Guide](docs/TAPESTORE.md)
 
 [Rice Terrace Irrigation](showcase/stepwater-v0.1.0-contact-sheet.png) · [Models](portable/stepwater) · [Demo](previews/stepwater/stepwater-v0.1.0-preview.png) · [Guide](docs/STEPWATER.md)
 

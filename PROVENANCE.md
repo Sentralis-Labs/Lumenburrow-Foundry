@@ -442,3 +442,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Lagoon Gondola Landing | source/lagoonwalk.py, source/mesh.py | Original AI-assisted Lagoon Gondola Landing artwork. No third-party material. |
 | Lagoon Gondolas and Rowing Gear | source/lagoonboat.py, source/mesh.py | Original AI-assisted Lagoon Gondolas and Rowing Gear artwork. No third-party material. |
 | Gondola Landing Sprites | source/lagoontide.py | Original AI-assisted Gondola Landing Sprites artwork. No third-party material. The rocking loop extends the boat and the atlas combines the individual sprites. |
+| Painted Wildflower Ceramics | source/bloomware.py, source/mesh.py | Original AI-assisted Painted Wildflower Ceramics artwork. No third-party material. |
+| Retro Video Rental Store | source/tapestore.py, source/mesh.py | Original AI-assisted Retro Video Rental Store artwork. No third-party material. |
+| Cartoon Fruit Parade | source/fruitmarch.py, source/mesh.py | Original AI-assisted Cartoon Fruit Parade artwork. No third-party material. |
+| Retro Orbital Terminal | source/orbitgate.py, source/mesh.py | Original AI-assisted Retro Orbital Terminal artwork. No third-party material. |
+| Retro Orbital Shuttle Fleet | source/orbitfleet.py, source/mesh.py | Original AI-assisted Retro Orbital Shuttle Fleet artwork. No third-party material. |
+| Orbital Terminal Sprites | source/orbitblink.py | Original AI-assisted Orbital Terminal Sprites artwork. No third-party material. The beacon loop extends the signal and the atlas combines the individual sprites. |

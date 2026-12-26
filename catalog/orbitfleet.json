@@ -1,0 +1,435 @@
+{
+  "orbitfleet.bus": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.06268,
+        0.0,
+        -2.20855
+      ],
+      [
+        1.06268,
+        1.7725,
+        2.4485
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7765,
+          0
+        ],
+        "size": [
+          1.659,
+          1.553,
+          3.911
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Passenger shuttle from Retro Orbital Shuttle Fleet",
+    "dimensions_m": [
+      2.12536,
+      1.7725,
+      4.65705
+    ],
+    "file": "portable/orbitfleet/bus.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Passenger shuttle",
+    "pivot": "ground",
+    "preview": "previews/orbitfleet/bus.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "418ed3452b26ec899cbe342b8678f0f703b426f7c6f30984fb8d5939bc01ed60",
+    "sockets_m": {},
+    "source": "source/orbitfleet.py#bus",
+    "style": "stylized-low-poly",
+    "subcategory": "bus",
+    "tags": [
+      "six",
+      "windows"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "orbital",
+      "shuttle"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orbitfleet.courier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.7055,
+        0.0,
+        -1.7201
+      ],
+      [
+        1.7055,
+        1.903,
+        2.4805
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6235,
+          0
+        ],
+        "size": [
+          2.373,
+          1.247,
+          3.671
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Express courier from Retro Orbital Shuttle Fleet",
+    "dimensions_m": [
+      3.411,
+      1.903,
+      4.2006
+    ],
+    "file": "portable/orbitfleet/courier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Express courier",
+    "pivot": "ground",
+    "preview": "previews/orbitfleet/courier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "79b43494737f62841d129cb8b509d958c6c7c463bd347cca9929727fc617df11",
+    "sockets_m": {},
+    "source": "source/orbitfleet.py#courier",
+    "style": "stylized-low-poly",
+    "subcategory": "courier",
+    "tags": [
+      "swept",
+      "wing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "orbital",
+      "shuttle"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orbitfleet.freight": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.26099,
+        0.0,
+        -2.10068
+      ],
+      [
+        1.26099,
+        1.6715,
+        2.2055
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7905,
+          0
+        ],
+        "size": [
+          2.026,
+          1.581,
+          3.939
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Container shuttle from Retro Orbital Shuttle Fleet",
+    "dimensions_m": [
+      2.52198,
+      1.6715,
+      4.30618
+    ],
+    "file": "portable/orbitfleet/freight.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Container shuttle",
+    "pivot": "ground",
+    "preview": "previews/orbitfleet/freight.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e4727475314aeac1a60ea8337cb900d64daed668c7d57df97aa57334c0f6f113",
+    "sockets_m": {},
+    "source": "source/orbitfleet.py#freight",
+    "style": "stylized-low-poly",
+    "subcategory": "freight",
+    "tags": [
+      "three",
+      "freight",
+      "pods"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "orbital",
+      "shuttle"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orbitfleet.rescue": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.10652,
+        0.0,
+        -1.57064
+      ],
+      [
+        1.10652,
+        2.015,
+        1.7515
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8205,
+          0
+        ],
+        "size": [
+          1.864,
+          1.641,
+          2.942
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rescue tender from Retro Orbital Shuttle Fleet",
+    "dimensions_m": [
+      2.21304,
+      2.015,
+      3.32214
+    ],
+    "file": "portable/orbitfleet/rescue.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rescue tender",
+    "pivot": "ground",
+    "preview": "previews/orbitfleet/rescue.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5f4f20d86a20b37812fa7aaf4cf6d55ee70b83e40a74f62eb50a81fdddf98708",
+    "sockets_m": {},
+    "source": "source/orbitfleet.py#rescue",
+    "style": "stylized-low-poly",
+    "subcategory": "rescue",
+    "tags": [
+      "light",
+      "bar"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "orbital",
+      "shuttle"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orbitfleet.survey": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.8165,
+        0.0,
+        -1.51434
+      ],
+      [
+        1.8165,
+        2.51,
+        1.6625
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.949,
+          0
+        ],
+        "size": [
+          1.89,
+          1.898,
+          2.516
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Survey shuttle from Retro Orbital Shuttle Fleet",
+    "dimensions_m": [
+      3.633,
+      2.51,
+      3.17684
+    ],
+    "file": "portable/orbitfleet/survey.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Survey shuttle",
+    "pivot": "ground",
+    "preview": "previews/orbitfleet/survey.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dbd5921508d72ba112d78d8ab683601cb4cd5c2e0735800bac725ebc5b002681",
+    "sockets_m": {},
+    "source": "source/orbitfleet.py#survey",
+    "style": "stylized-low-poly",
+    "subcategory": "survey",
+    "tags": [
+      "antenna",
+      "dish"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "orbital",
+      "shuttle"
+    ],
+    "triangles": 562,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orbitfleet.tug": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2105,
+        0.0,
+        -1.29301
+      ],
+      [
+        1.2105,
+        1.369,
+        1.876
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5935,
+          0
+        ],
+        "size": [
+          2.233,
+          1.187,
+          2.598
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dock tug from Retro Orbital Shuttle Fleet",
+    "dimensions_m": [
+      2.421,
+      1.369,
+      3.16901
+    ],
+    "file": "portable/orbitfleet/tug.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dock tug",
+    "pivot": "ground",
+    "preview": "previews/orbitfleet/tug.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4879498b9bf2e03820ce5683157333e1d704695849b70ab56935c7e6edf2710a",
+    "sockets_m": {},
+    "source": "source/orbitfleet.py#tug",
+    "style": "stylized-low-poly",
+    "subcategory": "tug",
+    "tags": [
+      "capture",
+      "arms"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "orbital",
+      "shuttle"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

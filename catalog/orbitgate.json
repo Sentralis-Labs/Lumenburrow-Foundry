@@ -1,0 +1,482 @@
+{
+  "orbitgate.collar": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.657
+      ],
+      [
+        1.5,
+        2.9,
+        0.735
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.225,
+          1.142,
+          0
+        ],
+        "size": [
+          0.55,
+          2.284,
+          1.313
+        ]
+      },
+      {
+        "center": [
+          1.225,
+          1.142,
+          0
+        ],
+        "size": [
+          0.55,
+          2.284,
+          1.313
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.592,
+          0
+        ],
+        "size": [
+          3,
+          0.616,
+          1.314
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Docking collar from Retro Orbital Terminal",
+    "dimensions_m": [
+      3.0,
+      2.9,
+      1.392
+    ],
+    "file": "portable/orbitgate/collar.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Docking collar",
+    "pivot": "ground",
+    "preview": "previews/orbitgate/collar.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7a32f426777e77baf83df017780fbd19127dc55ceefa4027fbaf8ae33d54efc5",
+    "sockets_m": {},
+    "source": "source/orbitgate.py#collar",
+    "style": "stylized-low-poly",
+    "subcategory": "collar",
+    "tags": [
+      "ribbed",
+      "walls"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "orbital",
+      "terminal"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orbitgate.console": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.791,
+        0.0,
+        -0.561
+      ],
+      [
+        0.791,
+        2.063,
+        0.561
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9085,
+          0
+        ],
+        "size": [
+          1.473,
+          1.817,
+          0.867
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flight desk from Retro Orbital Terminal",
+    "dimensions_m": [
+      1.582,
+      2.063,
+      1.122
+    ],
+    "file": "portable/orbitgate/console.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flight desk",
+    "pivot": "ground",
+    "preview": "previews/orbitgate/console.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fd82fe562b7f8cf031d5ad50ef9eb4a93cf1a796f66d14a68d50eff0d869098f",
+    "sockets_m": {},
+    "source": "source/orbitgate.py#console",
+    "style": "stylized-low-poly",
+    "subcategory": "console",
+    "tags": [
+      "manifest",
+      "screen"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "orbital",
+      "terminal"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orbitgate.portal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.3835
+      ],
+      [
+        1.5,
+        2.88,
+        0.3835
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.212,
+          1.44,
+          0
+        ],
+        "size": [
+          0.576,
+          2.88,
+          0.636
+        ]
+      },
+      {
+        "center": [
+          1.212,
+          1.44,
+          0
+        ],
+        "size": [
+          0.576,
+          2.88,
+          0.636
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.637,
+          0
+        ],
+        "size": [
+          1.848,
+          0.486,
+          0.649
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Passenger portal from Retro Orbital Terminal",
+    "dimensions_m": [
+      3.0,
+      2.88,
+      0.767
+    ],
+    "file": "portable/orbitgate/portal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Passenger portal",
+    "pivot": "ground",
+    "preview": "previews/orbitgate/portal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "966385b754d017ecda0ed9b931235996f8683b87ba5df6e88b7c6711513cb089",
+    "sockets_m": {},
+    "source": "source/orbitgate.py#portal",
+    "style": "stylized-low-poly",
+    "subcategory": "portal",
+    "tags": [
+      "cyan",
+      "trim"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "orbital",
+      "terminal"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orbitgate.pressure": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.1935
+      ],
+      [
+        1.5,
+        2.876,
+        0.3165
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.4355,
+          0
+        ],
+        "size": [
+          3,
+          2.871,
+          0.493
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pressure doors from Retro Orbital Terminal",
+    "dimensions_m": [
+      3.0,
+      2.876,
+      0.51
+    ],
+    "file": "portable/orbitgate/pressure.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pressure doors",
+    "pivot": "ground",
+    "preview": "previews/orbitgate/pressure.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4bee7bfb7e5fd16d0ccab7ce86350f680c6a9fd6fa291a127c498fcc0ddb71a7",
+    "sockets_m": {},
+    "source": "source/orbitgate.py#pressure",
+    "style": "stylized-low-poly",
+    "subcategory": "pressure",
+    "tags": [
+      "sealed",
+      "leaves"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "orbital",
+      "terminal"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orbitgate.sign": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2255,
+        0.0,
+        -0.3135
+      ],
+      [
+        1.2255,
+        2.8865,
+        0.3135
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.347,
+          0
+        ],
+        "size": [
+          2.241,
+          2.694,
+          0.319
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Boarding arrows from Retro Orbital Terminal",
+    "dimensions_m": [
+      2.451,
+      2.8865,
+      0.627
+    ],
+    "file": "portable/orbitgate/sign.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Boarding arrows",
+    "pivot": "ground",
+    "preview": "previews/orbitgate/sign.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "104f341a74968ed4f97dcdc41e645e06d15802a999ec2b6fd8485e0992e8f16f",
+    "sockets_m": {},
+    "source": "source/orbitgate.py#sign",
+    "style": "stylized-low-poly",
+    "subcategory": "sign",
+    "tags": [
+      "departure",
+      "sign"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "orbital",
+      "terminal"
+    ],
+    "triangles": 232,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orbitgate.window": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.186
+      ],
+      [
+        1.5,
+        2.872,
+        0.32625
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.436,
+          0
+        ],
+        "size": [
+          3,
+          2.872,
+          0.421
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Observation bay from Retro Orbital Terminal",
+    "dimensions_m": [
+      3.0,
+      2.872,
+      0.51225
+    ],
+    "file": "portable/orbitgate/window.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Observation bay",
+    "pivot": "ground",
+    "preview": "previews/orbitgate/window.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f546698cd5364997d19ccb551a6e3b84d6504d38612830a4650ae171d8d5e6a4",
+    "sockets_m": {},
+    "source": "source/orbitgate.py#window",
+    "style": "stylized-low-poly",
+    "subcategory": "window",
+    "tags": [
+      "triple",
+      "pane"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "orbital",
+      "terminal"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
