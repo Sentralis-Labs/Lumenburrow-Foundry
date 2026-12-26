@@ -12,8 +12,8 @@ palette.extend("863646 c34560 f3949c 99cfc1 33787b 576790".split())
 
 
 def spool(x,y,z,r,h,c):
-    pot(x,y,z,[(0,r),(.112*h,r),(.145*h,r*.54),(.859*h,r*.54),(.901*h,r),(h,r)],21,7)
-    pot(x,y,z+.11*h,[(0,r*.851),(.793*h,r*.851)],c,8)
+    pot(x,y,z,[(0,r),(.112*h,r),(.506*h,r*.52),(.901*h,r),(h,r)],21,5)
+    pot(x,y,z+.11*h,[(0,r*.851),(.793*h,r*.851)],c,6)
 
 
 title="Cozy Hedgehog Sewing Den"
