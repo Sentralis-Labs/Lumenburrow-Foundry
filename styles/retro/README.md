@@ -25,10 +25,12 @@ Stepped forms, saturated stripes and high contrast controls evoke analog electro
 | [Retro Asteroid Tug Fleet](../../showcase/rockhaul-v0.1.0-contact-sheet.png) | [Models](../../portable/rockhaul) | [Guide](../../docs/ROCKHAUL.md) |
 | [Retro Drive-In Cars](../../showcase/tailchrome-v0.1.0-contact-sheet.png) | [Models](../../portable/tailchrome) | [Guide](../../docs/TAILCHROME.md) |
 | [Retro Electric Streetcars](../../showcase/railshift-v0.1.0-contact-sheet.png) | [Models](../../portable/railshift) | [Guide](../../docs/RAILSHIFT.md) |
+| [Retro Floatplane Fleet](../../showcase/winglake-v0.1.0-contact-sheet.png) | [Models](../../portable/winglake) | [Guide](../../docs/WINGLAKE.md) |
 | [Retro Industrial Walkers](../../showcase/ironstep-v0.1.0-contact-sheet.png) | [Models](../../portable/ironstep) | [Guide](../../docs/IRONSTEP.md) |
 | [Retro Lunar Rovers](../../showcase/moonbuggy-v0.1.0-contact-sheet.png) | [Models](../../portable/moonbuggy) | [Guide](../../docs/MOONBUGGY.md) |
 | [Retro Orbital Shuttle Fleet](../../showcase/orbitfleet-v0.1.0-contact-sheet.png) | [Models](../../portable/orbitfleet) | [Guide](../../docs/ORBITFLEET.md) |
 | [Retro Orbital Terminal](../../showcase/orbitgate-v0.1.0-contact-sheet.png) | [Models](../../portable/orbitgate) | [Guide](../../docs/ORBITGATE.md) |
+| [Retro Seaplane Terminal](../../showcase/floatport-v0.1.0-contact-sheet.png) | [Models](../../portable/floatport) | [Guide](../../docs/FLOATPORT.md) |
 | [Retro Solar Utility Fleet](../../showcase/sunconvoy-v0.1.0-contact-sheet.png) | [Models](../../portable/sunconvoy) | [Guide](../../docs/SUNCONVOY.md) |
 | [Retro Street Railway Modules](../../showcase/tramway-v0.1.0-contact-sheet.png) | [Models](../../portable/tramway) | [Guide](../../docs/TRAMWAY.md) |
 

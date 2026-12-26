@@ -1,0 +1,428 @@
+{
+  "pinkwater.blooms": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.45951,
+        0,
+        -0.48157
+      ],
+      [
+        0.489,
+        0.991,
+        0.48157
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.492,
+          0
+        ],
+        "size": [
+          0.637,
+          0.984,
+          0.637
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sea lavender from Painted Flamingo Lagoon",
+    "dimensions_m": [
+      0.94851,
+      0.991,
+      0.96314
+    ],
+    "file": "portable/pinkwater/blooms.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sea lavender",
+    "pivot": "ground",
+    "preview": "previews/pinkwater/blooms.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d117d449504156841c1e4a512d0d3bab12f8e5f97f28b395d033ebf41669097f",
+    "sockets_m": {},
+    "source": "source/pinkwater.py#blooms",
+    "style": "stylized-low-poly",
+    "subcategory": "blooms",
+    "tags": [
+      "flower"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "flamingo",
+      "lagoon"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pinkwater.hummock": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.64745,
+        0,
+        -0.67853
+      ],
+      [
+        0.689,
+        0.66,
+        0.67853
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.313,
+          0
+        ],
+        "size": [
+          0.908,
+          0.626,
+          0.908
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Glasswort hummock from Painted Flamingo Lagoon",
+    "dimensions_m": [
+      1.33645,
+      0.66,
+      1.35706
+    ],
+    "file": "portable/pinkwater/hummock.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Glasswort hummock",
+    "pivot": "ground",
+    "preview": "previews/pinkwater/hummock.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "80f1763e8dcecfabc8560ee3fb96b72e4916a1700c65559ffafb89b8294c2a3d",
+    "sockets_m": {},
+    "source": "source/pinkwater.py#hummock",
+    "style": "stylized-low-poly",
+    "subcategory": "hummock",
+    "tags": [
+      "glasswort"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "flamingo",
+      "lagoon"
+    ],
+    "triangles": 198,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pinkwater.nest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.42568,
+        0,
+        -0.44612
+      ],
+      [
+        0.453,
+        0.612,
+        0.44612
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3005,
+          0
+        ],
+        "size": [
+          0.673,
+          0.601,
+          0.673
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mud cone nest from Painted Flamingo Lagoon",
+    "dimensions_m": [
+      0.87868,
+      0.612,
+      0.89224
+    ],
+    "file": "portable/pinkwater/nest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mud cone nest",
+    "pivot": "ground",
+    "preview": "previews/pinkwater/nest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cafa7106fae3bc265c6aa6d1c4bb4c010c31c70a9c807465d5215277758aed95",
+    "sockets_m": {},
+    "source": "source/pinkwater.py#nest",
+    "style": "stylized-low-poly",
+    "subcategory": "nest",
+    "tags": [
+      "nest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "flamingo",
+      "lagoon"
+    ],
+    "triangles": 138,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pinkwater.plankton": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.77243,
+        0,
+        -0.80951
+      ],
+      [
+        0.822,
+        0.189,
+        0.80951
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.0835,
+          0
+        ],
+        "size": [
+          1.229,
+          0.167,
+          1.229
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Algae feeding pool from Painted Flamingo Lagoon",
+    "dimensions_m": [
+      1.59443,
+      0.189,
+      1.61902
+    ],
+    "file": "portable/pinkwater/plankton.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Algae feeding pool",
+    "pivot": "ground",
+    "preview": "previews/pinkwater/plankton.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a574fa48a9c8356a770e59a35fd6f4d4497c1fcfc18a2a70b882b99759eccc66",
+    "sockets_m": {},
+    "source": "source/pinkwater.py#plankton",
+    "style": "stylized-low-poly",
+    "subcategory": "plankton",
+    "tags": [
+      "algae"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "flamingo",
+      "lagoon"
+    ],
+    "triangles": 242,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pinkwater.reeds": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.483,
+        0,
+        -0.50619
+      ],
+      [
+        0.514,
+        1.263,
+        0.50619
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6185,
+          0
+        ],
+        "size": [
+          0.62,
+          1.237,
+          0.62
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rose reed heads from Painted Flamingo Lagoon",
+    "dimensions_m": [
+      0.997,
+      1.263,
+      1.01238
+    ],
+    "file": "portable/pinkwater/reeds.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rose reed heads",
+    "pivot": "ground",
+    "preview": "previews/pinkwater/reeds.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e5c3e13aa5c3d0d1b5081b3e63eddef4cf0e47aa4d7132d971ad8f132ba148fc",
+    "sockets_m": {},
+    "source": "source/pinkwater.py#reeds",
+    "style": "stylized-low-poly",
+    "subcategory": "reeds",
+    "tags": [
+      "reed"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "flamingo",
+      "lagoon"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pinkwater.saltbush": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.56757,
+        0,
+        -0.59482
+      ],
+      [
+        0.604,
+        0.707,
+        0.59482
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3405,
+          0
+        ],
+        "size": [
+          0.842,
+          0.681,
+          0.842
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lagoon saltbush from Painted Flamingo Lagoon",
+    "dimensions_m": [
+      1.17157,
+      0.707,
+      1.18964
+    ],
+    "file": "portable/pinkwater/saltbush.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lagoon saltbush",
+    "pivot": "ground",
+    "preview": "previews/pinkwater/saltbush.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "de8e90e69173465e9c4b4986f3bd39f30776b520ed114304ca020785e37ef688",
+    "sockets_m": {},
+    "source": "source/pinkwater.py#saltbush",
+    "style": "stylized-low-poly",
+    "subcategory": "saltbush",
+    "tags": [
+      "saltbush"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "flamingo",
+      "lagoon"
+    ],
+    "triangles": 274,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

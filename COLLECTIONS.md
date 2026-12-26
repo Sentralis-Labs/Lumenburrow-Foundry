@@ -20,6 +20,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Abbey Scriptorium](showcase/giltleaf-v0.1.0-contact-sheet.png) · [Models](portable/giltleaf) · [Demo](previews/giltleaf/giltleaf-v0.1.0-preview.png) · [Guide](docs/GILTLEAF.md)
 
+[Abyssal Vent Sprites](showcase/riftlife-v0.1.0-contact-sheet.png) · [Sprites](portable/riftlife) · [Godot render](previews/riftlife/riftlife-v0.1.0-showcase.png) · [Setup](docs/RIFTLIFE.md)
+
 [Acorn Village Sprites](showcase/nutwhirl-v0.1.0-contact-sheet.png) · [Sprites](portable/nutwhirl) · [Godot render](previews/nutwhirl/nutwhirl-v0.1.0-showcase.png) · [Setup](docs/NUTWHIRL.md)
 
 [Adventure Gear and Armor Icons](showcase/runeplate-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/runeplate) · [Godot render](previews/runeplate/runeplate-v0.1.0-showcase.png) · [Setup](docs/RUNEPLATE.md)
@@ -866,6 +868,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Fjord Waterline Effects](showcase/wakefoam-v0.1.0-contact-sheet.png) · [Sprites](portable/wakefoam) · [Godot render](previews/wakefoam/wakefoam-v0.1.0-showcase.png) · [Setup](docs/WAKEFOAM.md)
 
+[Flamingo Lagoon Sprites](showcase/pinknest-v0.1.0-contact-sheet.png) · [Sprites](portable/pinknest) · [Godot render](previews/pinknest/pinknest-v0.1.0-showcase.png) · [Setup](docs/PINKNEST.md)
+
 [Flax Fields and Harvest Tools](showcase/flaxfen-v0.1.0-contact-sheet.png) · [Models](portable/flaxfen) · [Demo](previews/flaxfen/flaxfen-v0.1.0-preview.png) · [Guide](docs/FLAXFEN.md)
 
 [Floating Cloud Orchard](showcase/hushfruit-v0.1.0-contact-sheet.png) · [Models](portable/hushfruit) · [Demo](previews/hushfruit/hushfruit-v0.1.0-preview.png) · [Guide](docs/HUSHFRUIT.md)
@@ -1688,6 +1692,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Painted Falconry Birds](showcase/highstoop-v0.1.0-contact-sheet.png) · [Models](portable/highstoop) · [Demo](previews/highstoop/highstoop-v0.1.0-preview.png) · [Guide](docs/HIGHSTOOP.md)
 
+[Painted Flamingo Flock](showcase/sievebill-v0.1.0-contact-sheet.png) · [Models](portable/sievebill) · [Demo](previews/sievebill/sievebill-v0.1.0-preview.png) · [Guide](docs/SIEVEBILL.md)
+
+[Painted Flamingo Lagoon](showcase/pinkwater-v0.1.0-contact-sheet.png) · [Models](portable/pinkwater) · [Demo](previews/pinkwater/pinkwater-v0.1.0-preview.png) · [Guide](docs/PINKWATER.md)
+
 [Painted Flowering Cherry Trees](showcase/pinkbough-v0.1.0-contact-sheet.png) · [Models](portable/pinkbough) · [Demo](previews/pinkbough/pinkbough-v0.1.0-preview.png) · [Guide](docs/PINKBOUGH.md)
 
 [Painted Harbor Quays](showcase/tidecourt-v0.1.0-contact-sheet.png) · [Models](portable/tidecourt) · [Demo](previews/tidecourt/tidecourt-v0.1.0-preview.png) · [Guide](docs/TIDECOURT.md)
@@ -1898,6 +1906,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Retro Electric Streetcars](showcase/railshift-v0.1.0-contact-sheet.png) · [Models](portable/railshift) · [Demo](previews/railshift/railshift-v0.1.0-preview.png) · [Guide](docs/RAILSHIFT.md)
 
+[Retro Floatplane Fleet](showcase/winglake-v0.1.0-contact-sheet.png) · [Models](portable/winglake) · [Demo](previews/winglake/winglake-v0.1.0-preview.png) · [Guide](docs/WINGLAKE.md)
+
 [Retro Ice Cream Parlor](showcase/sodaparlor-v0.1.0-contact-sheet.png) · [Models](portable/sodaparlor) · [Demo](previews/sodaparlor/sodaparlor-v0.1.0-preview.png) · [Guide](docs/SODAPARLOR.md)
 
 [Retro Industrial Walkers](showcase/ironstep-v0.1.0-contact-sheet.png) · [Models](portable/ironstep) · [Demo](previews/ironstep/ironstep-v0.1.0-preview.png) · [Guide](docs/IRONSTEP.md)
@@ -1931,6 +1941,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Retro Roller Disco](showcase/glowrink-v0.1.0-contact-sheet.png) · [Models](portable/glowrink) · [Demo](previews/glowrink/glowrink-v0.1.0-preview.png) · [Guide](docs/GLOWRINK.md)
 
 [Retro Roller Skaters](showcase/glidesquad-v0.1.0-contact-sheet.png) · [Models](portable/glidesquad) · [Demo](previews/glidesquad/glidesquad-v0.1.0-preview.png) · [Guide](docs/GLIDESQUAD.md)
+
+[Retro Seaplane Terminal](showcase/floatport-v0.1.0-contact-sheet.png) · [Models](portable/floatport) · [Demo](previews/floatport/floatport-v0.1.0-preview.png) · [Guide](docs/FLOATPORT.md)
 
 [Retro Solar Power Station](showcase/sunstation-v0.1.0-contact-sheet.png) · [Models](portable/sunstation) · [Demo](previews/sunstation/sunstation-v0.1.0-preview.png) · [Guide](docs/SUNSTATION.md)
 
@@ -2094,6 +2106,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Seafront Rental Sprites](showcase/surfwalk-v0.1.0-contact-sheet.png) · [Sprites](portable/surfwalk) · [Godot render](previews/surfwalk/surfwalk-v0.1.0-showcase.png) · [Setup](docs/SURFWALK.md)
 
+[Seaplane Terminal Sprites](showcase/airsign-v0.1.0-contact-sheet.png) · [Sprites](portable/airsign) · [Godot render](previews/airsign/airsign-v0.1.0-showcase.png) · [Setup](docs/AIRSIGN.md)
+
 [Seaside Promenade Modules](showcase/tidestrip-v0.1.0-contact-sheet.png) · [Models](portable/tidestrip) · [Demo](previews/tidestrip/tidestrip-v0.1.0-preview.png) · [Guide](docs/TIDESTRIP.md)
 
 [Sewer Animations](showcase/sluicedrop-v0.1.0-contact-sheet.png) · [Sprites](portable/sluicedrop) · [Godot render](previews/sluicedrop/sluicedrop-v0.1.0-showcase.png) · [Setup](docs/SLUICEDROP.md)
@@ -2228,6 +2242,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Streetcar Transit Animations](showcase/trackpulse-v0.1.0-contact-sheet.png) · [Sprites](portable/trackpulse) · [Godot render](previews/trackpulse/trackpulse-v0.1.0-showcase.png) · [Setup](docs/TRACKPULSE.md)
 
+[Stylized Abyssal Jellyfish](showcase/silkbell-v0.1.0-contact-sheet.png) · [Models](portable/silkbell) · [Demo](previews/silkbell/silkbell-v0.1.0-preview.png) · [Guide](docs/SILKBELL.md)
+
 [Stylized Canyon Bazaar Stalls](showcase/spicegate-v0.1.0-contact-sheet.png) · [Models](portable/spicegate) · [Demo](previews/spicegate/spicegate-v0.1.0-preview.png) · [Guide](docs/SPICEGATE.md)
 
 [Stylized Desert Succulents](showcase/sandbloom-v0.1.0-contact-sheet.png) · [Models](portable/sandbloom) · [Demo](previews/sandbloom/sandbloom-v0.1.0-preview.png) · [Guide](docs/SANDBLOOM.md)
@@ -2235,6 +2251,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Stylized Fjord Sea Stacks](showcase/basaltbay-v0.1.0-contact-sheet.png) · [Models](portable/basaltbay) · [Demo](previews/basaltbay/basaltbay-v0.1.0-preview.png) · [Guide](docs/BASALTBAY.md)
 
 [Stylized Geothermal Terraces](showcase/steamrim-v0.1.0-contact-sheet.png) · [Models](portable/steamrim) · [Demo](previews/steamrim/steamrim-v0.1.0-preview.png) · [Guide](docs/STEAMRIM.md)
+
+[Stylized Hydrothermal Vent Field](showcase/blacksmoke-v0.1.0-contact-sheet.png) · [Models](portable/blacksmoke) · [Demo](previews/blacksmoke/blacksmoke-v0.1.0-preview.png) · [Guide](docs/BLACKSMOKE.md)
 
 [Stylized Iceberg Coast](showcase/bluefloe-v0.1.0-contact-sheet.png) · [Models](portable/bluefloe) · [Demo](previews/bluefloe/bluefloe-v0.1.0-preview.png) · [Guide](docs/BLUEFLOE.md)
 

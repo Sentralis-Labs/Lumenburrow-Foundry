@@ -316,6 +316,12 @@ sunperch
 sunbird
 quillhouse
 quillchart
+blacksmoke
+silkbell
+pinkwater
+sievebill
+floatport
+winglake
 dunemouth
 coalcoil
 resinrow
@@ -810,6 +816,9 @@ tallies
 windwatch
 fireplume
 mapmarks
+riftlife
+pinknest
+airsign
 saltspur
 scentstall
 skyplume
@@ -1173,6 +1182,9 @@ COLLECTIONS = {
     "windwatch": ("windwatch.json", "0.1.0"),
     "fireplume": ("fireplume.json", "0.1.0"),
     "mapmarks": ("mapmarks.json", "0.1.0"),
+    "riftlife": ("riftlife.json", "0.1.0"),
+    "pinknest": ("pinknest.json", "0.1.0"),
+    "airsign": ("airsign.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -1480,6 +1492,12 @@ COLLECTIONS = {
     "sunbird": ("sunbird.json", "0.1.0"),
     "quillhouse": ("quillhouse.json", "0.1.0"),
     "quillchart": ("quillchart.json", "0.1.0"),
+    "blacksmoke": ("blacksmoke.json", "0.1.0"),
+    "silkbell": ("silkbell.json", "0.1.0"),
+    "pinkwater": ("pinkwater.json", "0.1.0"),
+    "sievebill": ("sievebill.json", "0.1.0"),
+    "floatport": ("floatport.json", "0.1.0"),
+    "winglake": ("winglake.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -3662,6 +3680,18 @@ def audit(base):
         path = f"portable/mapmarks/{filename}.png"
         png(path, (width,512 if width==256 else 32))
         claim(files, path, "mapmarks " + filename)
+    for filename,width in (("atlas",512),("pulsing",256)):
+        path = f"portable/riftlife/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "riftlife " + filename)
+    for filename,width in (("atlas",512),("wading",256)):
+        path = f"portable/pinknest/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "pinknest " + filename)
+    for filename,width in (("atlas",512),("spinning",256)):
+        path = f"portable/airsign/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "airsign " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

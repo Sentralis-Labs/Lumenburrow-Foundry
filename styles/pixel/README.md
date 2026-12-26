@@ -25,6 +25,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Fantasy Guild Walk Cycles](../../showcase/moonwork-v0.1.0-contact-sheet.png) | [Sprites](../../portable/moonwork) | [Guide](../../docs/MOONWORK.md) |
 | [Fish Market Worker Animations](../../showcase/quaybeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/quaybeat) | [Guide](../../docs/QUAYBEAT.md) |
 | [Fjord Birdwatching Sprites](../../showcase/puffinpin-v0.1.0-contact-sheet.png) | [Sprites](../../portable/puffinpin) | [Guide](../../docs/PUFFINPIN.md) |
+| [Flamingo Lagoon Sprites](../../showcase/pinknest-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pinknest) | [Guide](../../docs/PINKNEST.md) |
 | [Flying Animal Animations](../../showcase/meadowflight-v0.1.0-contact-sheet.png) | [Sprite strips](../../portable/meadowflight) | [Guide](../../docs/MEADOWFLIGHT.md) |
 | [Forest Floor Creature Sprites](../../showcase/leafscurry-v0.1.0-contact-sheet.png) | [Sprites](../../portable/leafscurry) | [Guide](../../docs/LEAFSCURRY.md) |
 | [Forest Insect Sprites](../../showcase/glintbug-v0.1.0-contact-sheet.png) | [Sprites](../../portable/glintbug) | [Guide](../../docs/GLINTBUG.md) |
@@ -445,6 +446,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Road Construction Vehicle Sprites](../../showcase/crewfleet-v0.1.0-contact-sheet.png) | [Sprites](../../portable/crewfleet) | [Guide](../../docs/CREWFLEET.md) |
 | [Rural Airfield Sprites](../../showcase/fieldwind-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fieldwind) | [Guide](../../docs/FIELDWIND.md) |
 | [Rural Railway Station Sprites](../../showcase/railholt-v0.1.0-contact-sheet.png) | [Sprites](../../portable/railholt) | [Guide](../../docs/RAILHOLT.md) |
+| [Seaplane Terminal Sprites](../../showcase/airsign-v0.1.0-contact-sheet.png) | [Sprites](../../portable/airsign) | [Guide](../../docs/AIRSIGN.md) |
 | [Sky Harbor Sprites](../../showcase/quayspin-v0.1.0-contact-sheet.png) | [Sprites](../../portable/quayspin) | [Guide](../../docs/QUAYSPIN.md) |
 | [Snowbound Rail Tiles](../../showcase/snowcut-v0.1.0-contact-sheet.png) | [Tiles](../../portable/snowcut) | [Guide](../../docs/SNOWCUT.md) |
 | [Streetcar Junction Tiles](../../showcase/coppertram-v0.1.0-contact-sheet.png) | [Tiles](../../portable/coppertram) | [Guide](../../docs/COPPERTRAM.md) |
@@ -514,6 +516,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Abyssal Vent Sprites](../../showcase/riftlife-v0.1.0-contact-sheet.png) | [Sprites](../../portable/riftlife) | [Guide](../../docs/RIFTLIFE.md) |
 | [Aquarium Coral Ridge Tiles](../../showcase/reefwall-v0.1.0-contact-sheet.png) | [Tiles](../../portable/reefwall) | [Guide](../../docs/REEFWALL.md) |
 | [Bayou Field Station Sprites](../../showcase/fenlit-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fenlit) | [Guide](../../docs/FENLIT.md) |
 | [Canal and Towboat Sprites](../../showcase/canalwick-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/canalwick) | [Guide](../../docs/CANALWICK.md) |

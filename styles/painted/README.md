@@ -20,6 +20,7 @@ Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Painted Alien Garden](../../showcase/xenobloom-v0.1.0-contact-sheet.png) | [Models](../../portable/xenobloom) | [Guide](../../docs/XENOBLOOM.md) |
+| [Painted Flamingo Lagoon](../../showcase/pinkwater-v0.1.0-contact-sheet.png) | [Models](../../portable/pinkwater) | [Guide](../../docs/PINKWATER.md) |
 | [Painted Flowering Cherry Trees](../../showcase/pinkbough-v0.1.0-contact-sheet.png) | [Models](../../portable/pinkbough) | [Guide](../../docs/PINKBOUGH.md) |
 
 ## Animals and characters
@@ -29,6 +30,7 @@ Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use
 | [Painted Alien Wildlife](../../showcase/xenobeast-v0.1.0-contact-sheet.png) | [Models](../../portable/xenobeast) | [Guide](../../docs/XENOBEAST.md) |
 | [Painted Desert Caravan Animals](../../showcase/dunekin-v0.1.0-contact-sheet.png) | [Models](../../portable/dunekin) | [Guide](../../docs/DUNEKIN.md) |
 | [Painted Falconry Birds](../../showcase/highstoop-v0.1.0-contact-sheet.png) | [Models](../../portable/highstoop) | [Guide](../../docs/HIGHSTOOP.md) |
+| [Painted Flamingo Flock](../../showcase/sievebill-v0.1.0-contact-sheet.png) | [Models](../../portable/sievebill) | [Guide](../../docs/SIEVEBILL.md) |
 | [Painted Jewel Beetles](../../showcase/gemcarapace-v0.1.0-contact-sheet.png) | [Models](../../portable/gemcarapace) | [Guide](../../docs/GEMCARAPACE.md) |
 | [Painted Palace Birds](../../showcase/plumebird-v0.1.0-contact-sheet.png) | [Models](../../portable/plumebird) | [Guide](../../docs/PLUMEBIRD.md) |
 | [Painted Rainforest Primates](../../showcase/vinekin-v0.1.0-contact-sheet.png) | [Models](../../portable/vinekin) | [Guide](../../docs/VINEKIN.md) |

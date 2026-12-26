@@ -1,0 +1,756 @@
+{
+  "riftlife.angler": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art angler",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/riftlife/angler.png",
+    "license": "CC0-1.0",
+    "name": "Angler",
+    "preview": "portable/riftlife/angler.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "595acdf92899615a979803c31d821c30b0ae92c3564d84fb4564d2ebe39a8770",
+    "source": "source/riftlife.py",
+    "style": "pixel-art",
+    "subcategory": "angler",
+    "tags": [
+      "abyss",
+      "vent",
+      "ocean",
+      "angler"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "abyss",
+      "vent"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "riftlife.bell": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "pulse": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/riftlife/pulsing.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bell",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/riftlife/bell.png",
+    "license": "CC0-1.0",
+    "name": "Bell",
+    "preview": "portable/riftlife/bell.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "5f1ce2657e869c5b47f614bb0c2a88667c0d05b4b39869dbc34ae39e18c72aba",
+    "source": "source/riftlife.py",
+    "style": "pixel-art",
+    "subcategory": "bell",
+    "tags": [
+      "abyss",
+      "vent",
+      "ocean",
+      "bell"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "abyss",
+      "vent"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "riftlife.brine": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art brine",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/riftlife/brine.png",
+    "license": "CC0-1.0",
+    "name": "Brine",
+    "preview": "portable/riftlife/brine.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "bcda1aa6a9934f0386d525ef0ce3f01062462e1fd520246bd0ab01dc446f6ddd",
+    "source": "source/riftlife.py",
+    "style": "pixel-art",
+    "subcategory": "brine",
+    "tags": [
+      "abyss",
+      "vent",
+      "ocean",
+      "brine"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "abyss",
+      "vent"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "riftlife.bubbles": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bubbles",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/riftlife/bubbles.png",
+    "license": "CC0-1.0",
+    "name": "Bubbles",
+    "preview": "portable/riftlife/bubbles.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3f8d0c5b1e312cff419f2fb18d306ebe754fb3785661926c04bd5ac8a7b99b59",
+    "source": "source/riftlife.py",
+    "style": "pixel-art",
+    "subcategory": "bubbles",
+    "tags": [
+      "abyss",
+      "vent",
+      "ocean",
+      "bubbles"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "abyss",
+      "vent"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "riftlife.chimney": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art chimney",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/riftlife/chimney.png",
+    "license": "CC0-1.0",
+    "name": "Chimney",
+    "preview": "portable/riftlife/chimney.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3ade658bd755459ada928a6fbad16a0747bd8cc40fe5d1fc9759affb464eddcb",
+    "source": "source/riftlife.py",
+    "style": "pixel-art",
+    "subcategory": "chimney",
+    "tags": [
+      "abyss",
+      "vent",
+      "ocean",
+      "chimney"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "abyss",
+      "vent"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "riftlife.core": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art core",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/riftlife/core.png",
+    "license": "CC0-1.0",
+    "name": "Core",
+    "preview": "portable/riftlife/core.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "8003501a3bb1a0311c7ed7ca0fbdc0318ce86859e281008c7f5e4db3818b387f",
+    "source": "source/riftlife.py",
+    "style": "pixel-art",
+    "subcategory": "core",
+    "tags": [
+      "abyss",
+      "vent",
+      "ocean",
+      "core"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "abyss",
+      "vent"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "riftlife.lamp": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art lamp",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/riftlife/lamp.png",
+    "license": "CC0-1.0",
+    "name": "Lamp",
+    "preview": "portable/riftlife/lamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3ee45047d6c4227a42f483101ccbe8e755aae89428adf8ef0328286d38e962b8",
+    "source": "source/riftlife.py",
+    "style": "pixel-art",
+    "subcategory": "lamp",
+    "tags": [
+      "abyss",
+      "vent",
+      "ocean",
+      "lamp"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "abyss",
+      "vent"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "riftlife.mussel": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art mussel",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/riftlife/mussel.png",
+    "license": "CC0-1.0",
+    "name": "Mussel",
+    "preview": "portable/riftlife/mussel.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f4321662439486efac8a69a6368a875e3fe0dff66ec5a4361dcee701ea0fcf62",
+    "source": "source/riftlife.py",
+    "style": "pixel-art",
+    "subcategory": "mussel",
+    "tags": [
+      "abyss",
+      "vent",
+      "ocean",
+      "mussel"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "abyss",
+      "vent"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "riftlife.plume": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art plume",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/riftlife/plume.png",
+    "license": "CC0-1.0",
+    "name": "Plume",
+    "preview": "portable/riftlife/plume.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "551810d2deaaa2fa753a720358ebc74b61b9f224d9eb1146bfd776dfd1aad584",
+    "source": "source/riftlife.py",
+    "style": "pixel-art",
+    "subcategory": "plume",
+    "tags": [
+      "abyss",
+      "vent",
+      "ocean",
+      "plume"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "abyss",
+      "vent"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "riftlife.probe": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art probe",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/riftlife/probe.png",
+    "license": "CC0-1.0",
+    "name": "Probe",
+    "preview": "portable/riftlife/probe.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d906628102d3ae98a6f954e9d48f1074452eac737d4dc828039face575eae8c4",
+    "source": "source/riftlife.py",
+    "style": "pixel-art",
+    "subcategory": "probe",
+    "tags": [
+      "abyss",
+      "vent",
+      "ocean",
+      "probe"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "abyss",
+      "vent"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "riftlife.shrimp": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art shrimp",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/riftlife/shrimp.png",
+    "license": "CC0-1.0",
+    "name": "Shrimp",
+    "preview": "portable/riftlife/shrimp.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b9d7f6943871bf2357c97fea777ed599ddb2bd0477b3cb710b394a474df92f33",
+    "source": "source/riftlife.py",
+    "style": "pixel-art",
+    "subcategory": "shrimp",
+    "tags": [
+      "abyss",
+      "vent",
+      "ocean",
+      "shrimp"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "abyss",
+      "vent"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "riftlife.sonar": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art sonar",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/riftlife/sonar.png",
+    "license": "CC0-1.0",
+    "name": "Sonar",
+    "preview": "portable/riftlife/sonar.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d45ca5dabcaddbb41068f6c953281c9883f9d311d195df0d66d91cbe54c236bc",
+    "source": "source/riftlife.py",
+    "style": "pixel-art",
+    "subcategory": "sonar",
+    "tags": [
+      "abyss",
+      "vent",
+      "ocean",
+      "sonar"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "abyss",
+      "vent"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "riftlife.sub": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art sub",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/riftlife/sub.png",
+    "license": "CC0-1.0",
+    "name": "Sub",
+    "preview": "portable/riftlife/sub.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c04d2cad79f2520044a8aca360d20c34c6fd1e382e1848ab4c82316e15cf0027",
+    "source": "source/riftlife.py",
+    "style": "pixel-art",
+    "subcategory": "sub",
+    "tags": [
+      "abyss",
+      "vent",
+      "ocean",
+      "sub"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "abyss",
+      "vent"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "riftlife.suit": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art suit",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/riftlife/suit.png",
+    "license": "CC0-1.0",
+    "name": "Suit",
+    "preview": "portable/riftlife/suit.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "526bbaaf4551db56f47c4abfd28744578ebfe2c5dc7227a0e8bd4437ac9e0ae0",
+    "source": "source/riftlife.py",
+    "style": "pixel-art",
+    "subcategory": "suit",
+    "tags": [
+      "abyss",
+      "vent",
+      "ocean",
+      "suit"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "abyss",
+      "vent"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "riftlife.sulfur": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art sulfur",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/riftlife/sulfur.png",
+    "license": "CC0-1.0",
+    "name": "Sulfur",
+    "preview": "portable/riftlife/sulfur.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "920c92837d2eab0a10995bb07234045e93eb9b3d4c7ade974594237979c55156",
+    "source": "source/riftlife.py",
+    "style": "pixel-art",
+    "subcategory": "sulfur",
+    "tags": [
+      "abyss",
+      "vent",
+      "ocean",
+      "sulfur"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "abyss",
+      "vent"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "riftlife.worm": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art worm",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/riftlife/worm.png",
+    "license": "CC0-1.0",
+    "name": "Worm",
+    "preview": "portable/riftlife/worm.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c25ddb17d1e243149a46de037b75571a182af545d91db6a3ae5738bf075db35a",
+    "source": "source/riftlife.py",
+    "style": "pixel-art",
+    "subcategory": "worm",
+    "tags": [
+      "abyss",
+      "vent",
+      "ocean",
+      "worm"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "abyss",
+      "vent"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

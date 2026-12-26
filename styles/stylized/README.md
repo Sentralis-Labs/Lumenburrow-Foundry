@@ -27,6 +27,7 @@ Sweeping contours, asymmetrical forms and bright bands of color emphasize silhou
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Stylized Abyssal Jellyfish](../../showcase/silkbell-v0.1.0-contact-sheet.png) | [Models](../../portable/silkbell) | [Guide](../../docs/SILKBELL.md) |
 | [Stylized North Atlantic Seabirds](../../showcase/aeriecliff-v0.1.0-contact-sheet.png) | [Models](../../portable/aeriecliff) | [Guide](../../docs/AERIECLIFF.md) |
 | [Stylized Pond Amphibians](../../showcase/reedcall-v0.1.0-contact-sheet.png) | [Models](../../portable/reedcall) | [Guide](../../docs/REEDCALL.md) |
 | [Stylized Seal Colony](../../showcase/sealbank-v0.1.0-contact-sheet.png) | [Models](../../portable/sealbank) | [Guide](../../docs/SEALBANK.md) |
@@ -51,3 +52,9 @@ Sweeping contours, asymmetrical forms and bright bands of color emphasize silhou
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Stylized Shell Beach](../../showcase/spiraltide-v0.1.0-contact-sheet.png) | [Models](../../portable/spiraltide) | [Guide](../../docs/SPIRALTIDE.md) |
+
+## Caves and mining
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Stylized Hydrothermal Vent Field](../../showcase/blacksmoke-v0.1.0-contact-sheet.png) | [Models](../../portable/blacksmoke) | [Guide](../../docs/BLACKSMOKE.md) |

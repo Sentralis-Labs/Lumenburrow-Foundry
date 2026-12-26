@@ -834,3 +834,12 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Wind Farm Operations Animations | source/windwatch.py | Original AI-assisted Wind Farm Operations Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
 | Phoenix Rebirth Effects | source/fireplume.py | Original AI-assisted Phoenix Rebirth Effects artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
 | Canal Survey Marker Animations | source/mapmarks.py | Original AI-assisted Canal Survey Marker Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Stylized Hydrothermal Vent Field | source/blacksmoke.py, source/mesh.py | Original AI-assisted Stylized Hydrothermal Vent Field artwork. No third-party material. |
+| Stylized Abyssal Jellyfish | source/silkbell.py, source/mesh.py | Original AI-assisted Stylized Abyssal Jellyfish artwork. No third-party material. |
+| Abyssal Vent Sprites | source/riftlife.py | Original AI-assisted Abyssal Vent Sprites artwork. No third-party material. The pulsing loop extends the bell and the atlas combines the individual sprites. |
+| Painted Flamingo Lagoon | source/pinkwater.py, source/mesh.py | Original AI-assisted Painted Flamingo Lagoon artwork. No third-party material. |
+| Painted Flamingo Flock | source/sievebill.py, source/mesh.py | Original AI-assisted Painted Flamingo Flock artwork. No third-party material. |
+| Flamingo Lagoon Sprites | source/pinknest.py | Original AI-assisted Flamingo Lagoon Sprites artwork. No third-party material. The wading loop extends the flamingo and the atlas combines the individual sprites. |
+| Retro Seaplane Terminal | source/floatport.py, source/mesh.py | Original AI-assisted Retro Seaplane Terminal artwork. No third-party material. |
+| Retro Floatplane Fleet | source/winglake.py, source/mesh.py | Original AI-assisted Retro Floatplane Fleet artwork. No third-party material. |
+| Seaplane Terminal Sprites | source/airsign.py | Original AI-assisted Seaplane Terminal Sprites artwork. No third-party material. The spinning loop extends the propeller and the atlas combines the individual sprites. |

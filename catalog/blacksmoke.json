@@ -1,0 +1,428 @@
+{
+  "blacksmoke.basin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.21032,
+        0,
+        -1.26843
+      ],
+      [
+        1.288,
+        1.44433,
+        1.26843
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.505,
+          0
+        ],
+        "size": [
+          1.874,
+          1.01,
+          1.874
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Brine basin from Stylized Hydrothermal Vent Field",
+    "dimensions_m": [
+      2.49832,
+      1.44433,
+      2.53686
+    ],
+    "file": "portable/blacksmoke/basin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Brine basin",
+    "pivot": "ground",
+    "preview": "previews/blacksmoke/basin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dd2e79403e1f356e8f1b97f3356620d4cacbc3fa0700ebc5e0e971b37773651b",
+    "sockets_m": {},
+    "source": "source/blacksmoke.py#basin",
+    "style": "stylized-low-poly",
+    "subcategory": "basin",
+    "tags": [
+      "basin"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "abyss",
+      "vent"
+    ],
+    "triangles": 702,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blacksmoke.crown": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.14361,
+        0,
+        -1.19851
+      ],
+      [
+        1.217,
+        2.18752,
+        1.19851
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.091,
+          0
+        ],
+        "size": [
+          1.588,
+          2.182,
+          1.588
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chimney colony from Stylized Hydrothermal Vent Field",
+    "dimensions_m": [
+      2.36061,
+      2.18752,
+      2.39702
+    ],
+    "file": "portable/blacksmoke/crown.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chimney colony",
+    "pivot": "ground",
+    "preview": "previews/blacksmoke/crown.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e8325088679b9101ea3364031185176dc83095b4776eae065a28ceb157449272",
+    "sockets_m": {},
+    "source": "source/blacksmoke.py#crown",
+    "style": "stylized-low-poly",
+    "subcategory": "crown",
+    "tags": [
+      "ring"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "abyss",
+      "vent"
+    ],
+    "triangles": 1120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blacksmoke.fork": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.95186,
+        0,
+        -0.87057
+      ],
+      [
+        0.98152,
+        3.31817,
+        0.87057
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.6585,
+          0
+        ],
+        "size": [
+          0.91,
+          3.317,
+          0.91
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Thermal trident from Stylized Hydrothermal Vent Field",
+    "dimensions_m": [
+      1.93338,
+      3.31817,
+      1.74114
+    ],
+    "file": "portable/blacksmoke/fork.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Thermal trident",
+    "pivot": "ground",
+    "preview": "previews/blacksmoke/fork.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d672171a319b4da3cf23cdb682c3a1ee34cc48b5498d4f8085d04b4545834d51",
+    "sockets_m": {},
+    "source": "source/blacksmoke.py#fork",
+    "style": "stylized-low-poly",
+    "subcategory": "fork",
+    "tags": [
+      "fork"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "abyss",
+      "vent"
+    ],
+    "triangles": 484,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blacksmoke.ledges": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.88613,
+        0,
+        -0.92867
+      ],
+      [
+        0.952,
+        2.30626,
+        0.92867
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1505,
+          0
+        ],
+        "size": [
+          1.165,
+          2.301,
+          1.156
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Manganese shelves from Stylized Hydrothermal Vent Field",
+    "dimensions_m": [
+      1.83813,
+      2.30626,
+      1.85734
+    ],
+    "file": "portable/blacksmoke/ledges.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Manganese shelves",
+    "pivot": "ground",
+    "preview": "previews/blacksmoke/ledges.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "713527b5747e32649e8dcfdca06d102e9bedb3266196e41d6bc3c99c7b6a76b7",
+    "sockets_m": {},
+    "source": "source/blacksmoke.py#ledges",
+    "style": "stylized-low-poly",
+    "subcategory": "ledges",
+    "tags": [
+      "ledge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "abyss",
+      "vent"
+    ],
+    "triangles": 428,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blacksmoke.spire": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.91714,
+        0,
+        -0.96117
+      ],
+      [
+        0.976,
+        3.18038,
+        0.96117
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.59,
+          0
+        ],
+        "size": [
+          1.041,
+          3.18,
+          1.035
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Blue smoker from Stylized Hydrothermal Vent Field",
+    "dimensions_m": [
+      1.89314,
+      3.18038,
+      1.92234
+    ],
+    "file": "portable/blacksmoke/spire.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Blue smoker",
+    "pivot": "ground",
+    "preview": "previews/blacksmoke/spire.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "72e4eb32d5600cbdc5bdd7a2c874afab7717242587c41c5393b36b9b526998ab",
+    "sockets_m": {},
+    "source": "source/blacksmoke.py#spire",
+    "style": "stylized-low-poly",
+    "subcategory": "spire",
+    "tags": [
+      "spire"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "abyss",
+      "vent"
+    ],
+    "triangles": 790,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blacksmoke.twins": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0938,
+        0,
+        -1.14632
+      ],
+      [
+        1.164,
+        3.16742,
+        1.14632
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.57,
+          0
+        ],
+        "size": [
+          1.722,
+          3.14,
+          0.919
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sulfur twins from Stylized Hydrothermal Vent Field",
+    "dimensions_m": [
+      2.2578,
+      3.16742,
+      2.29264
+    ],
+    "file": "portable/blacksmoke/twins.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sulfur twins",
+    "pivot": "ground",
+    "preview": "previews/blacksmoke/twins.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3faf200b10e36d9740d4c1b6eefad774773f8ce9b3916a4848ff5ba4aad2b68b",
+    "sockets_m": {},
+    "source": "source/blacksmoke.py#twins",
+    "style": "stylized-low-poly",
+    "subcategory": "twins",
+    "tags": [
+      "twins"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "abyss",
+      "vent"
+    ],
+    "triangles": 418,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
