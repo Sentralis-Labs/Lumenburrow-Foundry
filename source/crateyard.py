@@ -20,8 +20,8 @@ def cartons():
         for x in (-.291,.291):
             for y in (-.238,.238):
                 z=.361+.354*j
-                box(x,y,z,.576,.468,.354,29 if j%2 else 22)
-                box(x,y,z,.059,.474,.354,23)
+                box(x,y,z,.576,.468,.354,29 if j%2 else 23)
+                box(x,y,z,.059,.474,.358,18)
                 box(x-.131,y-.233,z,.156,.012,.084,21)
 
 
@@ -37,7 +37,7 @@ def drums():
 def timber():
     pallet()
     for j in range(7):
-        for i in range(4):box(0,-.348+.232*i,.239+j*.11,1.153,.224,.11,22 if (i+j)%2 else 29)
+        for i in range(4):box(0,-.348+.232*i,.239+j*.11,1.153,.224,.11,23 if (i+j)%2 else 29)
     for x in (-.39,.39):box(x,0,.575,.061,.951,.786,17)
 
 
