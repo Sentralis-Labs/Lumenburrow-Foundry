@@ -36,6 +36,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Alchemy Plant Growth Animations](showcase/rootspell-v0.1.0-contact-sheet.png) · [Sprites](portable/rootspell) · [Godot render](previews/rootspell/rootspell-v0.1.0-showcase.png) · [Setup](docs/ROOTSPELL.md)
 
+[Alien Garden Sprites](showcase/sporepop-v0.1.0-contact-sheet.png) · [Sprites](portable/sporepop) · [Godot render](previews/sporepop/sporepop-v0.1.0-showcase.png) · [Setup](docs/SPOREPOP.md)
+
 [Alpine Cable Cars](showcase/snowcarrier-v0.1.0-contact-sheet.png) · [Models](portable/snowcarrier) · [Demo](previews/snowcarrier/snowcarrier-v0.1.0-preview.png) · [Guide](docs/SNOWCARRIER.md)
 
 [Alpine Hay Harvest](showcase/highswath-v0.1.0-contact-sheet.png) · [Models](portable/highswath) · [Demo](previews/highswath/highswath-v0.1.0-preview.png) · [Guide](docs/HIGHSWATH.md)
@@ -249,6 +251,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Cartography Studio](showcase/meridian-v0.1.0-contact-sheet.png) · [Models](portable/meridian) · [Demo](previews/meridian/meridian-v0.1.0-preview.png) · [Guide](docs/MERIDIAN.md)
 
 [Cartoon Fruit Parade](showcase/fruitmarch-v0.1.0-contact-sheet.png) · [Models](portable/fruitmarch) · [Demo](previews/fruitmarch/fruitmarch-v0.1.0-preview.png) · [Guide](docs/FRUITMARCH.md)
+
+[Cartoon Street Food Trucks](showcase/foodwheels-v0.1.0-contact-sheet.png) · [Models](portable/foodwheels) · [Demo](previews/foodwheels/foodwheels-v0.1.0-preview.png) · [Guide](docs/FOODWHEELS.md)
+
+[Cartoon Street Food Vendors](showcase/curbcrew-v0.1.0-contact-sheet.png) · [Models](portable/curbcrew) · [Demo](previews/curbcrew/curbcrew-v0.1.0-preview.png) · [Guide](docs/CURBCREW.md)
 
 [Carved Moorland Megaliths](showcase/greywold-v0.1.0-contact-sheet.png) · [Models](portable/greywold) · [Demo](previews/greywold/greywold-v0.1.0-preview.png) · [Guide](docs/GREYWOLD.md)
 
@@ -1248,6 +1254,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Pack and Herd Goats](showcase/cragbleat-v0.1.0-contact-sheet.png) · [Models](portable/cragbleat) · [Demo](previews/cragbleat/cragbleat-v0.1.0-preview.png) · [Guide](docs/CRAGBLEAT.md)
 
+[Painted Alien Garden](showcase/xenobloom-v0.1.0-contact-sheet.png) · [Models](portable/xenobloom) · [Demo](previews/xenobloom/xenobloom-v0.1.0-preview.png) · [Guide](docs/XENOBLOOM.md)
+
+[Painted Alien Wildlife](showcase/xenobeast-v0.1.0-contact-sheet.png) · [Models](portable/xenobeast) · [Demo](previews/xenobeast/xenobeast-v0.1.0-preview.png) · [Guide](docs/XENOBEAST.md)
+
 [Painted Cave Entrance and Mineral Reliefs](showcase/russetwall-v0.1.0-contact-sheet.png) · [Models](portable/russetwall) · [Demo](previews/russetwall/russetwall-v0.1.0-preview.png) · [Guide](docs/RUSSETWALL.md)
 
 [Painted Palace Hall](showcase/sunbull-v0.1.0-contact-sheet.png) · [Models](portable/sunbull) · [Demo](previews/sunbull/sunbull-v0.1.0-preview.png) · [Guide](docs/SUNBULL.md)
@@ -1583,6 +1593,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Street Basketball Court](showcase/halfpark-v0.1.0-contact-sheet.png) · [Models](portable/halfpark) · [Demo](previews/halfpark/halfpark-v0.1.0-preview.png) · [Guide](docs/HALFPARK.md)
 
 [Street Basketball Sprites](showcase/streetshot-v0.1.0-contact-sheet.png) · [Sprites](portable/streetshot) · [Godot render](previews/streetshot/streetshot-v0.1.0-showcase.png) · [Setup](docs/STREETSHOT.md)
+
+[Street Food Festival Sprites](showcase/curbflip-v0.1.0-contact-sheet.png) · [Sprites](portable/curbflip) · [Godot render](previews/curbflip/curbflip-v0.1.0-showcase.png) · [Setup](docs/CURBFLIP.md)
 
 [Subway Passenger and Staff Sprites](showcase/rushbell-v0.1.0-contact-sheet.png) · [Sprites](portable/rushbell) · [Godot render](previews/rushbell/rushbell-v0.1.0-showcase.png) · [Setup](docs/RUSHBELL.md)
 

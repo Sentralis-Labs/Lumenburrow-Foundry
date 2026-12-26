@@ -454,3 +454,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Retro Robot Maintenance Bay | source/botbay.py, source/mesh.py | Original AI-assisted Retro Robot Maintenance Bay artwork. No third-party material. |
 | Retro Spaceport Robots | source/portbots.py, source/mesh.py | Original AI-assisted Retro Spaceport Robots artwork. No third-party material. |
 | Spaceport Robot Sprites | source/botcharge.py | Original AI-assisted Spaceport Robot Sprites artwork. No third-party material. The charging loop extends the battery and the atlas combines the individual sprites. |
+| Cartoon Street Food Trucks | source/foodwheels.py, source/mesh.py | Original AI-assisted Cartoon Street Food Trucks artwork. No third-party material. |
+| Cartoon Street Food Vendors | source/curbcrew.py, source/mesh.py | Original AI-assisted Cartoon Street Food Vendors artwork. No third-party material. |
+| Street Food Festival Sprites | source/curbflip.py | Original AI-assisted Street Food Festival Sprites artwork. No third-party material. The flipping loop extends the pan and the atlas combines the individual sprites. |
+| Painted Alien Garden | source/xenobloom.py, source/mesh.py | Original AI-assisted Painted Alien Garden artwork. No third-party material. |
+| Painted Alien Wildlife | source/xenobeast.py, source/mesh.py | Original AI-assisted Painted Alien Wildlife artwork. No third-party material. |
+| Alien Garden Sprites | source/sporepop.py | Original AI-assisted Alien Garden Sprites artwork. No third-party material. The opening loop extends the bloom and the atlas combines the individual sprites. |
