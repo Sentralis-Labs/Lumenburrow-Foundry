@@ -35,7 +35,7 @@ for index, name in enumerate(["folio","reading","chain","font","stacks","rails",
         for h in (2,13):rect(u,v+h,16,2,gold)
         poly([(u+5,v+8),(u+9,v+5),(u+13,v+8),(u+9,v+11)],foam)
     def surface(f):
-        book(8,(12,8,5,4,3,5,8,11)[f]);waves(f)
+        book(8,(12,9,6,4,3,5,8,11)[f]);waves(f)
     def deck():
         waves()
         for u in (4,22):rect(u,14,6,11,stone)
