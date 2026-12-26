@@ -38,6 +38,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Alien Garden Sprites](showcase/sporepop-v0.1.0-contact-sheet.png) · [Sprites](portable/sporepop) · [Godot render](previews/sporepop/sporepop-v0.1.0-showcase.png) · [Setup](docs/SPOREPOP.md)
 
+[Alpaca Pasture Sprites](showcase/softskein-v0.1.0-contact-sheet.png) · [Sprites](portable/softskein) · [Godot render](previews/softskein/softskein-v0.1.0-showcase.png) · [Setup](docs/SOFTSKEIN.md)
+
 [Alpine Cable Cars](showcase/snowcarrier-v0.1.0-contact-sheet.png) · [Models](portable/snowcarrier) · [Demo](previews/snowcarrier/snowcarrier-v0.1.0-preview.png) · [Guide](docs/SNOWCARRIER.md)
 
 [Alpine Hay Harvest](showcase/highswath-v0.1.0-contact-sheet.png) · [Models](portable/highswath) · [Demo](previews/highswath/highswath-v0.1.0-preview.png) · [Guide](docs/HIGHSWATH.md)
@@ -440,9 +442,15 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cozy Acorn Hamlet](showcase/cupule-v0.1.0-contact-sheet.png) · [Models](portable/cupule) · [Demo](previews/cupule/cupule-v0.1.0-preview.png) · [Guide](docs/CUPULE.md)
 
+[Cozy Alpaca Herd](showcase/tuftfolk-v0.1.0-contact-sheet.png) · [Models](portable/tuftfolk) · [Demo](previews/tuftfolk/tuftfolk-v0.1.0-preview.png) · [Guide](docs/TUFTFOLK.md)
+
+[Cozy Alpaca Pasture](showcase/fleecemead-v0.1.0-contact-sheet.png) · [Models](portable/fleecemead) · [Demo](previews/fleecemead/fleecemead-v0.1.0-preview.png) · [Guide](docs/FLEECEMEAD.md)
+
 [Cozy Bamboo Panda Habitat](showcase/pandapark-v0.1.0-contact-sheet.png) · [Models](portable/pandapark) · [Demo](previews/pandapark/pandapark-v0.1.0-preview.png) · [Guide](docs/PANDAPARK.md)
 
 [Cozy Barnyard Flock](showcase/farmflock-v0.1.0-contact-sheet.png) · [Models](portable/farmflock) · [Demo](previews/farmflock/farmflock-v0.1.0-preview.png) · [Guide](docs/FARMFLOCK.md)
+
+[Cozy Cat Familiars](showcase/purrward-v0.1.0-contact-sheet.png) · [Models](portable/purrward) · [Demo](previews/purrward/purrward-v0.1.0-preview.png) · [Guide](docs/PURRWARD.md)
 
 [Cozy Chicken Run](showcase/cluckyard-v0.1.0-contact-sheet.png) · [Models](portable/cluckyard) · [Demo](previews/cluckyard/cluckyard-v0.1.0-preview.png) · [Guide](docs/CLUCKYARD.md)
 
@@ -459,6 +467,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Cozy Rabbit Family](showcase/cloverkin-v0.1.0-contact-sheet.png) · [Models](portable/cloverkin) · [Demo](previews/cloverkin/cloverkin-v0.1.0-preview.png) · [Guide](docs/CLOVERKIN.md)
 
 [Cozy River Otters](showcase/brookpaws-v0.1.0-contact-sheet.png) · [Models](portable/brookpaws) · [Demo](previews/brookpaws/brookpaws-v0.1.0-preview.png) · [Guide](docs/BROOKPAWS.md)
+
+[Cozy Witch Kitchen](showcase/moonbrew-v0.1.0-contact-sheet.png) · [Models](portable/moonbrew) · [Demo](previews/moonbrew/moonbrew-v0.1.0-preview.png) · [Guide](docs/MOONBREW.md)
 
 [Crafting Tool Icons](showcase/guild-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/guild) · [Godot render](previews/guild/guild-v0.1.0-showcase.png) · [Setup](docs/GUILD.md)
 
@@ -1971,6 +1981,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Winter Weather Animations](showcase/rimepuff-v0.1.0-contact-sheet.png) · [Sprites](portable/rimepuff) · [Godot render](previews/rimepuff/rimepuff-v0.1.0-showcase.png) · [Setup](docs/RIMEPUFF.md)
 
 [Wisteria Garden Sprites](showcase/violetbay-v0.1.0-contact-sheet.png) · [Sprites](portable/violetbay) · [Godot render](previews/violetbay/violetbay-v0.1.0-showcase.png) · [Setup](docs/VIOLETBAY.md)
+
+[Witch Kitchen Sprites](showcase/broomjar-v0.1.0-contact-sheet.png) · [Sprites](portable/broomjar) · [Godot render](previews/broomjar/broomjar-v0.1.0-showcase.png) · [Setup](docs/BROOMJAR.md)
 
 [Wooden Nursery Toys](showcase/toybriar-v0.1.0-contact-sheet.png) · [Models](portable/toybriar) · [Demo](previews/toybriar/toybriar-v0.1.0-preview.png) · [Guide](docs/TOYBRIAR.md)
 

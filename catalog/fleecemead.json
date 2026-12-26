@@ -1,0 +1,494 @@
+{
+  "fleecemead.drink": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.986,
+        0.0,
+        -0.449
+      ],
+      [
+        0.986,
+        0.9657,
+        0.449
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2965,
+          0
+        ],
+        "size": [
+          1.939,
+          0.593,
+          0.832
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pasture trough from Cozy Alpaca Pasture",
+    "dimensions_m": [
+      1.972,
+      0.9657,
+      0.898
+    ],
+    "file": "portable/fleecemead/drink.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pasture trough",
+    "pivot": "ground",
+    "preview": "previews/fleecemead/drink.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cbae0894c429be91b95cd72e0d9baacb681bddb0dc53a1d88bb1faf12e3db6aa",
+    "sockets_m": {},
+    "source": "source/fleecemead.py#drink",
+    "style": "stylized-low-poly",
+    "subcategory": "drink",
+    "tags": [
+      "water",
+      "tap"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "alpaca",
+      "farm"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fleecemead.entry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -0.137
+      ],
+      [
+        1.5,
+        2.624,
+        0.207
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.19,
+          1.091,
+          0
+        ],
+        "size": [
+          0.62,
+          2.182,
+          0.238
+        ]
+      },
+      {
+        "center": [
+          1.19,
+          1.091,
+          0
+        ],
+        "size": [
+          0.62,
+          2.182,
+          0.238
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.38,
+          0
+        ],
+        "size": [
+          3,
+          0.398,
+          0.267
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pasture portal from Cozy Alpaca Pasture",
+    "dimensions_m": [
+      3.0,
+      2.624,
+      0.344
+    ],
+    "file": "portable/fleecemead/entry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pasture portal",
+    "pivot": "ground",
+    "preview": "previews/fleecemead/entry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c3f20bd874cfde57fb2fb7dc650b2e097af544574aa65c2f39bcfae6e041638d",
+    "sockets_m": {},
+    "source": "source/fleecemead.py#entry",
+    "style": "stylized-low-poly",
+    "subcategory": "entry",
+    "tags": [
+      "entry",
+      "arch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "alpaca",
+      "farm"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fleecemead.hay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8465,
+        0.0,
+        -0.55643
+      ],
+      [
+        0.8465,
+        1.32309,
+        0.55643
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.558,
+          0
+        ],
+        "size": [
+          1.668,
+          1.116,
+          0.862
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hay cradle from Cozy Alpaca Pasture",
+    "dimensions_m": [
+      1.693,
+      1.32309,
+      1.11286
+    ],
+    "file": "portable/fleecemead/hay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hay cradle",
+    "pivot": "ground",
+    "preview": "previews/fleecemead/hay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2cabba741c133e6767a9dc801a7c5e5f78ee06a0f2964c28e270cdfa85b037f9",
+    "sockets_m": {},
+    "source": "source/fleecemead.py#hay",
+    "style": "stylized-low-poly",
+    "subcategory": "hay",
+    "tags": [
+      "fodder",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "alpaca",
+      "farm"
+    ],
+    "triangles": 644,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fleecemead.shelter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.9135,
+        0.0,
+        -1.3645
+      ],
+      [
+        1.9135,
+        2.532,
+        1.4115
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.637,
+          1.123,
+          0
+        ],
+        "size": [
+          0.193,
+          2.246,
+          2.327
+        ]
+      },
+      {
+        "center": [
+          1.637,
+          1.123,
+          0
+        ],
+        "size": [
+          0.193,
+          2.246,
+          2.327
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.123,
+          -1.098
+        ],
+        "size": [
+          3.081,
+          2.246,
+          0.132
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.388,
+          0
+        ],
+        "size": [
+          3.827,
+          0.29,
+          2.729
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Alpaca shelter from Cozy Alpaca Pasture",
+    "dimensions_m": [
+      3.827,
+      2.532,
+      2.776
+    ],
+    "file": "portable/fleecemead/shelter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Alpaca shelter",
+    "pivot": "ground",
+    "preview": "previews/fleecemead/shelter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5b2f42ca956878706376c4e0cab612606b56daddbbbe2a2549ae8689aecd9a33",
+    "sockets_m": {},
+    "source": "source/fleecemead.py#shelter",
+    "style": "stylized-low-poly",
+    "subcategory": "shelter",
+    "tags": [
+      "open",
+      "shed"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "alpaca",
+      "farm"
+    ],
+    "triangles": 600,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fleecemead.split": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -0.137
+      ],
+      [
+        1.5,
+        1.409,
+        0.137
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5705,
+          0
+        ],
+        "size": [
+          3,
+          1.141,
+          0.196
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Split rail fence from Cozy Alpaca Pasture",
+    "dimensions_m": [
+      3.0,
+      1.409,
+      0.274
+    ],
+    "file": "portable/fleecemead/split.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Split rail fence",
+    "pivot": "ground",
+    "preview": "previews/fleecemead/split.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b50295b3261e74f77fd1a9bef94bad2cc7615e2dbc06ceaeaede73df5ddd4732",
+    "sockets_m": {},
+    "source": "source/fleecemead.py#split",
+    "style": "stylized-low-poly",
+    "subcategory": "split",
+    "tags": [
+      "grazing",
+      "rails"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "alpaca",
+      "farm"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fleecemead.wool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.497,
+        0,
+        -0.497
+      ],
+      [
+        0.497,
+        0.919,
+        0.497
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3905,
+          0
+        ],
+        "size": [
+          0.922,
+          0.781,
+          0.922
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fleece hamper from Cozy Alpaca Pasture",
+    "dimensions_m": [
+      0.994,
+      0.919,
+      0.994
+    ],
+    "file": "portable/fleecemead/wool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fleece hamper",
+    "pivot": "ground",
+    "preview": "previews/fleecemead/wool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7afb3870269b9f930567e2f8fb889070c9f9eceb241e9b03a164b11558e22093",
+    "sockets_m": {},
+    "source": "source/fleecemead.py#wool",
+    "style": "stylized-low-poly",
+    "subcategory": "wool",
+    "tags": [
+      "wool",
+      "tub"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "alpaca",
+      "farm"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

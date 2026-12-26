@@ -6,13 +6,13 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [40](#animals-and-characters-3d) | [32](#animals-and-characters-2d) |
+| [Animals and characters](#animals-and-characters) | [42](#animals-and-characters-3d) | [32](#animals-and-characters-2d) |
 | [Architecture and interiors](#architecture-and-interiors) | [79](#architecture-and-interiors-3d) | [11](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [24](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [31](#caves-and-mining-3d) | [8](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [65](#crafts-and-workshops-3d) | [16](#crafts-and-workshops-2d) |
-| [Fantasy and magic](#fantasy-and-magic) | [65](#fantasy-and-magic-3d) | [29](#fantasy-and-magic-2d) |
-| [Farms and food production](#farms-and-food-production) | [89](#farms-and-food-production-3d) | [29](#farms-and-food-production-2d) |
+| [Fantasy and magic](#fantasy-and-magic) | [66](#fantasy-and-magic-3d) | [30](#fantasy-and-magic-2d) |
+| [Farms and food production](#farms-and-food-production) | [90](#farms-and-food-production-3d) | [30](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [36](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [36](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [25](#music-and-festivals-3d) | [5](#music-and-festivals-2d) |
@@ -41,6 +41,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cartoon Tide Pool Friends](showcase/tinyfins-v0.1.0-contact-sheet.png) | [Models](portable/tinyfins) | [Guide](docs/TINYFINS.md) |
 | [Castle Hounds](showcase/houndpack-v0.1.0-contact-sheet.png) | [Models](portable/houndpack) | [Guide](docs/HOUNDPACK.md) |
 | [Cliff Griffin Characters](showcase/crownclaw-v0.1.0-contact-sheet.png) | [Models](portable/crownclaw) | [Guide](docs/CROWNCLAW.md) |
+| [Cozy Alpaca Herd](showcase/tuftfolk-v0.1.0-contact-sheet.png) | [Models](portable/tuftfolk) | [Guide](docs/TUFTFOLK.md) |
+| [Cozy Cat Familiars](showcase/purrward-v0.1.0-contact-sheet.png) | [Models](portable/purrward) | [Guide](docs/PURRWARD.md) |
 | [Cozy Panda Family](showcase/pandakin-v0.1.0-contact-sheet.png) | [Models](portable/pandakin) | [Guide](docs/PANDAKIN.md) |
 | [Cozy Rabbit Family](showcase/cloverkin-v0.1.0-contact-sheet.png) | [Models](portable/cloverkin) | [Guide](docs/CLOVERKIN.md) |
 | [Cozy River Otters](showcase/brookpaws-v0.1.0-contact-sheet.png) | [Models](portable/brookpaws) | [Guide](docs/BROOKPAWS.md) |
@@ -455,6 +457,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Counterweight Door Puzzle](showcase/pawlkeep-v0.1.0-contact-sheet.png) | [Models](portable/pawlkeep) | [Guide](docs/PAWLKEEP.md) |
 | [Cozy Acorn Furnishings](showcase/capnook-v0.1.0-contact-sheet.png) | [Models](portable/capnook) | [Guide](docs/CAPNOOK.md) |
 | [Cozy Acorn Hamlet](showcase/cupule-v0.1.0-contact-sheet.png) | [Models](portable/cupule) | [Guide](docs/CUPULE.md) |
+| [Cozy Witch Kitchen](showcase/moonbrew-v0.1.0-contact-sheet.png) | [Models](portable/moonbrew) | [Guide](docs/MOONBREW.md) |
 | [Crystal Light Puzzle](showcase/rayvault-v0.1.0-contact-sheet.png) | [Models](portable/rayvault) | [Guide](docs/RAYVAULT.md) |
 | [Dungeon Scriptorium Furniture](showcase/gloamleaf-v0.1.0-contact-sheet.png) | [Models](portable/gloamleaf) | [Guide](docs/GLOAMLEAF.md) |
 | [Dungeon Sluice Gates](showcase/underspill-v0.1.0-contact-sheet.png) | [Models](portable/underspill) | [Guide](docs/UNDERSPILL.md) |
@@ -548,6 +551,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Spider Cave Sprites](showcase/webglen-v0.1.0-contact-sheet.png) | [Sprites](portable/webglen) | [Guide](docs/WEBGLEN.md) |
 | [Tortoise Caravan Sprites](showcase/towild-v0.1.0-contact-sheet.png) | [Sprites](portable/towild) | [Guide](docs/TOWILD.md) |
 | [Treasure Reveal Animations](showcase/cacheglow-v0.1.0-contact-sheet.png) | [Sprites](portable/cacheglow) | [Guide](docs/CACHEGLOW.md) |
+| [Witch Kitchen Sprites](showcase/broomjar-v0.1.0-contact-sheet.png) | [Sprites](portable/broomjar) | [Guide](docs/BROOMJAR.md) |
 
 [Back to subjects](#browse-by-subject)
 
@@ -576,6 +580,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Coastal Orchard Irrigation](showcase/brinepear-v0.1.0-contact-sheet.png) | [Models](portable/brinepear) | [Guide](docs/BRINEPEAR.md) |
 | [Coastal Salt Ponds](showcase/brinefold-v0.1.0-contact-sheet.png) | [Models](portable/brinefold) | [Guide](docs/BRINEFOLD.md) |
 | [Coffee Processing and Roasting](showcase/beanwheel-v0.1.0-contact-sheet.png) | [Models](portable/beanwheel) | [Guide](docs/BEANWHEEL.md) |
+| [Cozy Alpaca Pasture](showcase/fleecemead-v0.1.0-contact-sheet.png) | [Models](portable/fleecemead) | [Guide](docs/FLEECEMEAD.md) |
 | [Cozy Barnyard Flock](showcase/farmflock-v0.1.0-contact-sheet.png) | [Models](portable/farmflock) | [Guide](docs/FARMFLOCK.md) |
 | [Cozy Chicken Run](showcase/cluckyard-v0.1.0-contact-sheet.png) | [Models](portable/cluckyard) | [Guide](docs/CLUCKYARD.md) |
 | [Cozy Jam Kitchen](showcase/jamleaf-v0.1.0-contact-sheet.png) | [Models](portable/jamleaf) | [Guide](docs/JAMLEAF.md) |
@@ -657,6 +662,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Alpaca Pasture Sprites](showcase/softskein-v0.1.0-contact-sheet.png) | [Sprites](portable/softskein) | [Guide](docs/SOFTSKEIN.md) |
 | [Cacao Harvest Sprites](showcase/podrake-v0.1.0-contact-sheet.png) | [Sprites](portable/podrake) | [Guide](docs/PODRAKE.md) |
 | [Chestnut Harvest Sprites](showcase/burrgold-v0.1.0-contact-sheet.png) | [Sprites](portable/burrgold) | [Guide](docs/BURRGOLD.md) |
 | [Chicken Run Sprites](showcase/peckyard-v0.1.0-contact-sheet.png) | [Sprites](portable/peckyard) | [Guide](docs/PECKYARD.md) |

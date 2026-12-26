@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Cozy Alpaca Pasture, Cozy Alpaca Herd, Alpaca Pasture Sprites, Cozy Witch Kitchen, Cozy Cat Familiars, Witch Kitchen Sprites.
+
 - Added Retro Deep Sea Laboratory, Retro Research Submersibles, Deep Sea Research Sprites, Cartoon Tide Pool Playground, Cartoon Tide Pool Friends, Tide Pool Playground Sprites.
 
 - Added Painted Scarab Vault, Painted Jewel Beetles, Scarab Vault Sprites, Shopping Mall Concourse, Modern Fashion Boutique, Mall Shopping Sprites.

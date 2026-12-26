@@ -10,6 +10,8 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Cozy Alpaca Herd](../../showcase/tuftfolk-v0.1.0-contact-sheet.png) | [Models](../../portable/tuftfolk) | [Guide](../../docs/TUFTFOLK.md) |
+| [Cozy Cat Familiars](../../showcase/purrward-v0.1.0-contact-sheet.png) | [Models](../../portable/purrward) | [Guide](../../docs/PURRWARD.md) |
 | [Cozy Panda Family](../../showcase/pandakin-v0.1.0-contact-sheet.png) | [Models](../../portable/pandakin) | [Guide](../../docs/PANDAKIN.md) |
 | [Cozy Rabbit Family](../../showcase/cloverkin-v0.1.0-contact-sheet.png) | [Models](../../portable/cloverkin) | [Guide](../../docs/CLOVERKIN.md) |
 | [Cozy River Otters](../../showcase/brookpaws-v0.1.0-contact-sheet.png) | [Models](../../portable/brookpaws) | [Guide](../../docs/BROOKPAWS.md) |
@@ -29,6 +31,7 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | --- | --- | --- |
 | [Cacao Fermentation and Drying Yard](../../showcase/beanrise-v0.1.0-contact-sheet.png) | [Models](../../portable/beanrise) | [Guide](../../docs/BEANRISE.md) |
 | [Cacao Orchard](../../showcase/podgrove-v0.1.0-contact-sheet.png) | [Models](../../portable/podgrove) | [Guide](../../docs/PODGROVE.md) |
+| [Cozy Alpaca Pasture](../../showcase/fleecemead-v0.1.0-contact-sheet.png) | [Models](../../portable/fleecemead) | [Guide](../../docs/FLEECEMEAD.md) |
 | [Cozy Barnyard Flock](../../showcase/farmflock-v0.1.0-contact-sheet.png) | [Models](../../portable/farmflock) | [Guide](../../docs/FARMFLOCK.md) |
 | [Cozy Chicken Run](../../showcase/cluckyard-v0.1.0-contact-sheet.png) | [Models](../../portable/cluckyard) | [Guide](../../docs/CLUCKYARD.md) |
 | [Cozy Jam Kitchen](../../showcase/jamleaf-v0.1.0-contact-sheet.png) | [Models](../../portable/jamleaf) | [Guide](../../docs/JAMLEAF.md) |
@@ -73,6 +76,7 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | --- | --- | --- |
 | [Cozy Acorn Furnishings](../../showcase/capnook-v0.1.0-contact-sheet.png) | [Models](../../portable/capnook) | [Guide](../../docs/CAPNOOK.md) |
 | [Cozy Acorn Hamlet](../../showcase/cupule-v0.1.0-contact-sheet.png) | [Models](../../portable/cupule) | [Guide](../../docs/CUPULE.md) |
+| [Cozy Witch Kitchen](../../showcase/moonbrew-v0.1.0-contact-sheet.png) | [Models](../../portable/moonbrew) | [Guide](../../docs/MOONBREW.md) |
 
 ## Waterways and seafaring
 

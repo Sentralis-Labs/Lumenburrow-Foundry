@@ -516,3 +516,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Cartoon Tide Pool Playground | source/shellcove.py, source/mesh.py | Original AI-assisted Cartoon Tide Pool Playground artwork. No third-party material. |
 | Cartoon Tide Pool Friends | source/tinyfins.py, source/mesh.py | Original AI-assisted Cartoon Tide Pool Friends artwork. No third-party material. |
 | Tide Pool Playground Sprites | source/saltstar.py | Original AI-assisted Tide Pool Playground Sprites artwork. No third-party material. The pop loop extends the bubble and the atlas combines the individual sprites. |
+| Cozy Alpaca Pasture | source/fleecemead.py, source/mesh.py | Original AI-assisted Cozy Alpaca Pasture artwork. No third-party material. |
+| Cozy Alpaca Herd | source/tuftfolk.py, source/mesh.py | Original AI-assisted Cozy Alpaca Herd artwork. No third-party material. |
+| Alpaca Pasture Sprites | source/softskein.py | Original AI-assisted Alpaca Pasture Sprites artwork. No third-party material. The spin loop extends the yarn and the atlas combines the individual sprites. |
+| Cozy Witch Kitchen | source/moonbrew.py, source/mesh.py | Original AI-assisted Cozy Witch Kitchen artwork. No third-party material. |
+| Cozy Cat Familiars | source/purrward.py, source/mesh.py | Original AI-assisted Cozy Cat Familiars artwork. No third-party material. |
+| Witch Kitchen Sprites | source/broomjar.py | Original AI-assisted Witch Kitchen Sprites artwork. No third-party material. The simmering loop extends the kettle and the atlas combines the individual sprites. |

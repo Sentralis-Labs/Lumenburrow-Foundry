@@ -149,6 +149,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Spider Cave Sprites](../../showcase/webglen-v0.1.0-contact-sheet.png) | [Sprites](../../portable/webglen) | [Guide](../../docs/WEBGLEN.md) |
 | [Tortoise Caravan Sprites](../../showcase/towild-v0.1.0-contact-sheet.png) | [Sprites](../../portable/towild) | [Guide](../../docs/TOWILD.md) |
 | [Treasure Reveal Animations](../../showcase/cacheglow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cacheglow) | [Guide](../../docs/CACHEGLOW.md) |
+| [Witch Kitchen Sprites](../../showcase/broomjar-v0.1.0-contact-sheet.png) | [Sprites](../../portable/broomjar) | [Guide](../../docs/BROOMJAR.md) |
 
 [Back to top](#pixel)
 
@@ -156,6 +157,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Alpaca Pasture Sprites](../../showcase/softskein-v0.1.0-contact-sheet.png) | [Sprites](../../portable/softskein) | [Guide](../../docs/SOFTSKEIN.md) |
 | [Cacao Harvest Sprites](../../showcase/podrake-v0.1.0-contact-sheet.png) | [Sprites](../../portable/podrake) | [Guide](../../docs/PODRAKE.md) |
 | [Chestnut Harvest Sprites](../../showcase/burrgold-v0.1.0-contact-sheet.png) | [Sprites](../../portable/burrgold) | [Guide](../../docs/BURRGOLD.md) |
 | [Chicken Run Sprites](../../showcase/peckyard-v0.1.0-contact-sheet.png) | [Sprites](../../portable/peckyard) | [Guide](../../docs/PECKYARD.md) |
