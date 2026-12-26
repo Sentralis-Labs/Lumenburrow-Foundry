@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Alchemist Reaction Effects, Coaching Inn Yard Animations, Moonlit Fen Animations, Moth Sanctuary Effects, Alchemist Pipe Tiles, Stable Yard Fence Tiles, Moonlit Fen Channel Tiles, Moth Sanctuary Mosaic Tiles.
+
 - Added Painted Saffron Crocus Farm, Painted Saffron Processing Room, Saffron Crocus Farm Sprites, Cozy Goose Meadow, Cozy Domestic Geese, Goose Meadow Sprites.
 
 - Added Stylized Moonlit Willow Fen, Stylized Pond Amphibians, Moonlit Willow Fen Sprites, Gothic Moth Sanctuary, Gothic Stained Glass Moths, Stained Glass Moth Sprites.

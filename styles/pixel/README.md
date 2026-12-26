@@ -60,6 +60,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Abbey Cloister Sprites](../../showcase/roseglass-v0.1.0-contact-sheet.png) | [Sprites](../../portable/roseglass) | [Guide](../../docs/ROSEGLASS.md) |
+| [Alchemist Pipe Tiles](../../showcase/copperflow-v0.1.0-contact-sheet.png) | [Tiles](../../portable/copperflow) | [Guide](../../docs/COPPERFLOW.md) |
 | [Arched Cottage Interior Sprites](../../showcase/hearthvale-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hearthvale) | [Guide](../../docs/HEARTHVALE.md) |
 | [Caravanserai Courtyard Tiles](../../showcase/courtflow-v0.1.0-contact-sheet.png) | [Tiles](../../portable/courtflow) | [Guide](../../docs/COURTFLOW.md) |
 | [Clock Tower Sprites](../../showcase/chimeday-v0.1.0-contact-sheet.png) | [Sprites](../../portable/chimeday) | [Guide](../../docs/CHIMEDAY.md) |
@@ -155,6 +156,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | --- | --- | --- |
 | [Acorn Village Sprites](../../showcase/nutwhirl-v0.1.0-contact-sheet.png) | [Sprites](../../portable/nutwhirl) | [Guide](../../docs/NUTWHIRL.md) |
 | [Alchemist Cellar Sprites](../../showcase/copperwort-v0.1.0-contact-sheet.png) | [Sprites](../../portable/copperwort) | [Guide](../../docs/COPPERWORT.md) |
+| [Alchemist Reaction Effects](../../showcase/retortfire-v0.1.0-contact-sheet.png) | [Sprites](../../portable/retortfire) | [Guide](../../docs/RETORTFIRE.md) |
 | [Alchemy Plant Growth Animations](../../showcase/rootspell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rootspell) | [Guide](../../docs/ROOTSPELL.md) |
 | [Amber Hive Sprites](../../showcase/dripwax-v0.1.0-contact-sheet.png) | [Sprites](../../portable/dripwax) | [Guide](../../docs/DRIPWAX.md) |
 | [Ant Dungeon Sprites](../../showcase/clayhive-v0.1.0-contact-sheet.png) | [Sprites](../../portable/clayhive) | [Guide](../../docs/CLAYHIVE.md) |
@@ -181,6 +183,8 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Haunted Guest Suite Sprites](../../showcase/fangroom-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fangroom) | [Guide](../../docs/FANGROOM.md) |
 | [Kiln Workshop Sprites](../../showcase/emberling-v0.1.0-contact-sheet.png) | [Sprites](../../portable/emberling) | [Guide](../../docs/EMBERLING.md) |
 | [Mirror Puzzle Sprites](../../showcase/prismveil-v0.1.0-contact-sheet.png) | [Sprites](../../portable/prismveil) | [Guide](../../docs/PRISMVEIL.md) |
+| [Moth Sanctuary Effects](../../showcase/silkhalo-v0.1.0-contact-sheet.png) | [Sprites](../../portable/silkhalo) | [Guide](../../docs/SILKHALO.md) |
+| [Moth Sanctuary Mosaic Tiles](../../showcase/wingpath-v0.1.0-contact-sheet.png) | [Tiles](../../portable/wingpath) | [Guide](../../docs/WINGPATH.md) |
 | [Mushroom Cave Garden Sprites](../../showcase/duskcap-v0.1.0-contact-sheet.png) | [Sprites](../../portable/duskcap) | [Guide](../../docs/DUSKCAP.md) |
 | [Obsidian Encounter Sprites](../../showcase/ventpulse-v0.1.0-contact-sheet.png) | [Sprites](../../portable/ventpulse) | [Guide](../../docs/VENTPULSE.md) |
 | [Rune Archive Sprites](../../showcase/runespark-v0.1.0-contact-sheet.png) | [Sprites](../../portable/runespark) | [Guide](../../docs/RUNESPARK.md) |
@@ -236,6 +240,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Root Cellar Sprites](../../showcase/croproot-v0.1.0-contact-sheet.png) | [Sprites](../../portable/croproot) | [Guide](../../docs/CROPROOT.md) |
 | [Rooted Crop Sprites](../../showcase/bitgarden-v0.1.0-contact-sheet.png) | [Rooted crops](../../portable/bitgarden) | [Guide](../../docs/BITGARDEN.md) |
 | [Saffron Crocus Farm Sprites](../../showcase/goldpollen-v0.1.0-contact-sheet.png) | [Sprites](../../portable/goldpollen) | [Guide](../../docs/GOLDPOLLEN.md) |
+| [Stable Yard Fence Tiles](../../showcase/coachyard-v0.1.0-contact-sheet.png) | [Tiles](../../portable/coachyard) | [Guide](../../docs/COACHYARD.md) |
 | [Vegetable Preserving Sprites](../../showcase/jarvine-v0.1.0-contact-sheet.png) | [Sprites](../../portable/jarvine) | [Guide](../../docs/JARVINE.md) |
 | [Winter Garden and Pickling Sprites](../../showcase/frostjar-v0.1.0-contact-sheet.png) | [Sprites](../../portable/frostjar) | [Guide](../../docs/FROSTJAR.md) |
 
@@ -351,6 +356,8 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Formal Garden Hedge Tiles](../../showcase/mazeglen-v0.1.0-contact-sheet.png) | [Hedge maze tiles](../../portable/mazeglen) | [Guide](../../docs/MAZEGLEN.md) |
 | [Garden Prop Sprites](../../showcase/seedplot-v0.1.0-contact-sheet.png) | [Garden sprites](../../portable/seedplot) | [Guide](../../docs/SEEDPLOT.md) |
 | [Lily Pond Crossing Tiles](../../showcase/lotuswalk-v0.1.0-contact-sheet.png) | [Tiles](../../portable/lotuswalk) | [Guide](../../docs/LOTUSWALK.md) |
+| [Moonlit Fen Animations](../../showcase/fenlight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fenlight) | [Guide](../../docs/FENLIGHT.md) |
+| [Moonlit Fen Channel Tiles](../../showcase/rushway-v0.1.0-contact-sheet.png) | [Tiles](../../portable/rushway) | [Guide](../../docs/RUSHWAY.md) |
 | [Rain Garden Sprites](../../showcase/rainpocket-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rainpocket) | [Guide](../../docs/RAINPOCKET.md) |
 | [Thornwood Ruin Sprites](../../showcase/thornbud-v0.1.0-contact-sheet.png) | [Sprites](../../portable/thornbud) | [Guide](../../docs/THORNBUD.md) |
 | [Wildflower Apiary Trail Tiles](../../showcase/pollenbend-v0.1.0-contact-sheet.png) | [Tiles](../../portable/pollenbend) | [Guide](../../docs/POLLENBEND.md) |
@@ -389,6 +396,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [City Crossing Tiles](../../showcase/cityjoin-v0.1.0-contact-sheet.png) | [Tiles](../../portable/cityjoin) | [Guide](../../docs/CITYJOIN.md) |
 | [City Parking Sprites](../../showcase/liftarm-v0.1.0-contact-sheet.png) | [Sprites](../../portable/liftarm) | [Guide](../../docs/LIFTARM.md) |
 | [City Sidewalk Tiles](../../showcase/kerbline-v0.1.0-contact-sheet.png) | [City sidewalks](../../portable/kerbline) | [Guide](../../docs/KERBLINE.md) |
+| [Coaching Inn Yard Animations](../../showcase/stablebell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/stablebell) | [Guide](../../docs/STABLEBELL.md) |
 | [Electric Streetcar Sprites](../../showcase/farecard-v0.1.0-contact-sheet.png) | [Sprites](../../portable/farecard) | [Guide](../../docs/FARECARD.md) |
 | [Monorail Transit Sprites](../../showcase/metrojet-v0.1.0-contact-sheet.png) | [Sprites](../../portable/metrojet) | [Guide](../../docs/METROJET.md) |
 | [Neon Water Taxi Sprites](../../showcase/taxiglow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/taxiglow) | [Guide](../../docs/TAXIGLOW.md) |

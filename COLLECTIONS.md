@@ -38,6 +38,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Alchemist Cellar Sprites](showcase/copperwort-v0.1.0-contact-sheet.png) · [Sprites](portable/copperwort) · [Godot render](previews/copperwort/copperwort-v0.1.0-showcase.png) · [Setup](docs/COPPERWORT.md)
 
+[Alchemist Pipe Tiles](showcase/copperflow-v0.1.0-contact-sheet.png) · [Tiles](portable/copperflow) · [Godot render](previews/copperflow/copperflow-v0.1.0-showcase.png) · [Setup](docs/COPPERFLOW.md)
+
+[Alchemist Reaction Effects](showcase/retortfire-v0.1.0-contact-sheet.png) · [Sprites](portable/retortfire) · [Godot render](previews/retortfire/retortfire-v0.1.0-showcase.png) · [Setup](docs/RETORTFIRE.md)
+
 [Alchemy Ingredient Icons](showcase/glasshouse-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/glasshouse) · [Godot render](previews/glasshouse/glasshouse-v0.1.0-showcase.png) · [Setup](docs/GLASSHOUSE.md)
 
 [Alchemy Plant Growth Animations](showcase/rootspell-v0.1.0-contact-sheet.png) · [Sprites](portable/rootspell) · [Godot render](previews/rootspell/rootspell-v0.1.0-showcase.png) · [Setup](docs/ROOTSPELL.md)
@@ -441,6 +445,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Coach Station Equipment](showcase/foxrelay-v0.1.0-contact-sheet.png) · [Models](portable/foxrelay) · [Demo](previews/foxrelay/foxrelay-v0.1.0-preview.png) · [Guide](docs/FOXRELAY.md)
 
 [Coaching Inn Stable Sprites](showcase/shoesign-v0.1.0-contact-sheet.png) · [Sprites](portable/shoesign) · [Godot render](previews/shoesign/shoesign-v0.1.0-showcase.png) · [Setup](docs/SHOESIGN.md)
+
+[Coaching Inn Yard Animations](showcase/stablebell-v0.1.0-contact-sheet.png) · [Sprites](portable/stablebell) · [Godot render](previews/stablebell/stablebell-v0.1.0-showcase.png) · [Setup](docs/STABLEBELL.md)
 
 [Coastal Cliff Habitats](showcase/skerry-v0.1.0-contact-sheet.png) · [Models](portable/skerry) · [Demo](previews/skerry/skerry-v0.1.0-preview.png) · [Guide](docs/SKERRY.md)
 
@@ -1376,6 +1382,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Monster School Sprites](showcase/blinkbook-v0.1.0-contact-sheet.png) · [Sprites](portable/blinkbook) · [Godot render](previews/blinkbook/blinkbook-v0.1.0-showcase.png) · [Setup](docs/BLINKBOOK.md)
 
+[Moonlit Fen Animations](showcase/fenlight-v0.1.0-contact-sheet.png) · [Sprites](portable/fenlight) · [Godot render](previews/fenlight/fenlight-v0.1.0-showcase.png) · [Setup](docs/FENLIGHT.md)
+
+[Moonlit Fen Channel Tiles](showcase/rushway-v0.1.0-contact-sheet.png) · [Tiles](portable/rushway) · [Godot render](previews/rushway/rushway-v0.1.0-showcase.png) · [Setup](docs/RUSHWAY.md)
+
 [Moonlit Willow Fen Sprites](showcase/pondsong-v0.1.0-contact-sheet.png) · [Sprites](portable/pondsong) · [Godot render](previews/pondsong/pondsong-v0.1.0-showcase.png) · [Setup](docs/PONDSONG.md)
 
 [Mosaic Bath Tiles](showcase/mintpool-v0.1.0-contact-sheet.png) · [Mosaic baths](portable/mintpool) · [Godot render](previews/mintpool/mintpool-v0.1.0-showcase.png) · [Setup](docs/MINTPOOL.md)
@@ -1385,6 +1395,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Mosaic Tile Workshop](showcase/chipglaze-v0.1.0-contact-sheet.png) · [Models](portable/chipglaze) · [Demo](previews/chipglaze/chipglaze-v0.1.0-preview.png) · [Guide](docs/CHIPGLAZE.md)
 
 [Mosaic Workshop Sprites](showcase/tessera-v0.1.0-contact-sheet.png) · [Sprites](portable/tessera) · [Godot render](previews/tessera/tessera-v0.1.0-showcase.png) · [Setup](docs/TESSERA.md)
+
+[Moth Sanctuary Effects](showcase/silkhalo-v0.1.0-contact-sheet.png) · [Sprites](portable/silkhalo) · [Godot render](previews/silkhalo/silkhalo-v0.1.0-showcase.png) · [Setup](docs/SILKHALO.md)
+
+[Moth Sanctuary Mosaic Tiles](showcase/wingpath-v0.1.0-contact-sheet.png) · [Tiles](portable/wingpath) · [Godot render](previews/wingpath/wingpath-v0.1.0-showcase.png) · [Setup](docs/WINGPATH.md)
 
 [Mountain Caravan Shelter](showcase/packridge-v0.1.0-contact-sheet.png) · [Models](portable/packridge) · [Demo](previews/packridge/packridge-v0.1.0-preview.png) · [Guide](docs/PACKRIDGE.md)
 
@@ -2047,6 +2061,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Squash Court Sprites](showcase/squashbell-v0.1.0-contact-sheet.png) · [Sprites](portable/squashbell) · [Godot render](previews/squashbell/squashbell-v0.1.0-showcase.png) · [Setup](docs/SQUASHBELL.md)
 
 [Squash Racket Equipment](showcase/racketrow-v0.1.0-contact-sheet.png) · [Models](portable/racketrow) · [Demo](previews/racketrow/racketrow-v0.1.0-preview.png) · [Guide](docs/RACKETROW.md)
+
+[Stable Yard Fence Tiles](showcase/coachyard-v0.1.0-contact-sheet.png) · [Tiles](portable/coachyard) · [Godot render](previews/coachyard/coachyard-v0.1.0-showcase.png) · [Setup](docs/COACHYARD.md)
 
 [Stage Magician Props](showcase/trickbox-v0.1.0-contact-sheet.png) · [Models](portable/trickbox) · [Demo](previews/trickbox/trickbox-v0.1.0-preview.png) · [Guide](docs/TRICKBOX.md)
 

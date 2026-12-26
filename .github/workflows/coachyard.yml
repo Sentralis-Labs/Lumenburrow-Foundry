@@ -1,0 +1,52 @@
+name: Stable Yard Fence Tiles
+on:
+  push:
+    branches: ['batch/coachyard']
+  pull_request:
+    paths: ['source/coachyard.py', 'engines/godot2d/**', 'engines/pixel/coachyard/**', 'portable/coachyard/**', 'catalog/coachyard.json', 'tools/review_bundle.py', 'tools/review_png.py', 'tools/pack_coachyard.py', 'tools/rights.py', 'foundry.py', 'LICENSING.md', '.github/workflows/coachyard.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  atlas:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Draw connected tiles and a comparison sheet
+        run: |
+          python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 source/coachyard.py
+          cp engines/pixel/coachyard/*.gd engines/godot2d/project.godot build/coachyard/
+      - name: Compare imported atlas regions and render both scales
+        env:
+          LIBGL_ALWAYS_SOFTWARE: '1'
+        run: |
+          engine=Godot_v4.8-stable_linux.x86_64
+          curl -fsSL --retry 3 "https://github.com/godotengine/godot/releases/download/4.8-stable/$engine.zip" -o "$RUNNER_TEMP/engine.zip"
+          echo "3b56f9fe8f0ea24c9af9ed820d6f7897664aef4aa0fba5fa8cfc2ed6022782bba1a7a1ca69b940e680b0e942b3e154c651db1609c9eb9c96f31f2fad8352193b  $RUNNER_TEMP/engine.zip" | sha512sum -c -
+          unzip -q "$RUNNER_TEMP/engine.zip" -d "$RUNNER_TEMP"
+          "$RUNNER_TEMP/$engine" --headless --path build/coachyard --import
+          timeout 90 xvfb-run -a "$RUNNER_TEMP/$engine" --path build/coachyard --audio-driver Dummy --resolution 1600x800 --script coachyard.gd
+          test -s build/coachyard/coachyard-v0.1.0-showcase.png
+          "$RUNNER_TEMP/$engine" --headless --version | grep -Fx '4.8.stable.official.6b1d9928d'
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 -m tools.pack_coachyard
+          (cd build/coachyard && sha256sum -c *.sha256)
+          if [[ "$GITHUB_EVENT_NAME" == pull_request ]]; then
+            python3 foundry.py pack coachyard.straw coachyard.crossing --out build/selected-coachyard
+            cmp build/coachyard/coachyard.json catalog/coachyard.json
+            diff -qr build/coachyard/package/portable/coachyard portable/coachyard
+          fi
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: coachyard-v0.1.0-${{ github.run_id }}
+          retention-days: 3
+          if-no-files-found: error
+          path: |
+            build/coachyard/showcase/*.png
+            build/coachyard/*.png
+            build/coachyard/coachyard.json
+            build/coachyard/*.zip
+            build/coachyard/*.sha256
