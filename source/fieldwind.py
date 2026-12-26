@@ -31,8 +31,8 @@ for index, name in enumerate(["windsock","hangar","beacon","landing","bend","cen
         rect(3,25,9,4,night)
         oval(5,3,4,4,sun)
         for i in range(19):
-            q=(f-i//3)%8
-            y=7+i//5+round(i*[0,2,4,6,5,3,1,-1][q]/18)
+            from math import sin,pi
+            y=round(7+i*.215+i*.241*sin(f*pi/4-i*.163))
             rect(8+i,y,1,9-i//3,trim if i//4%2==0 else cream)
     if name=="windsock": breeze(0)
     elif name=="hangar":
@@ -69,8 +69,8 @@ for index, name in enumerate(["windsock","hangar","beacon","landing","bend","cen
         rect(15,9,2,3,sky)
         if k==2:
             for x in (7,22):
-                rect(x,7,3,11,teal)
-                rect(x-2,6,7,2,night)
+                rect(x,7,3,11,canopy)
+                rect(x-2,6,7,2,steel)
         elif k==5:
             rect(6,10,20,1,trim)
             rect(15,24,2,5,red)
