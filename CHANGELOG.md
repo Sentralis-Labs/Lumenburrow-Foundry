@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Added Realism Alpine Weather Station Modules, Realism Field Weather Instruments, Ink Mountain Storm Animations.
+- Added Realism Alpine Weather Station Modules, Realism Field Weather Instruments.
 
 - Added Realism Telehandler Articulation Kit, Realism Material Handling Fleet, Handling Equipment Control Sprites.
 

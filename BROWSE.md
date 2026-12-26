@@ -13,7 +13,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Crafts and workshops](#crafts-and-workshops) | [75](#crafts-and-workshops-3d) | [33](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [77](#fantasy-and-magic-3d) | [51](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [100](#farms-and-food-production-3d) | [44](#farms-and-food-production-2d) |
-| [Landscapes and trails](#landscapes-and-trails) | [42](#landscapes-and-trails-3d) | [29](#landscapes-and-trails-2d) |
+| [Landscapes and trails](#landscapes-and-trails) | [42](#landscapes-and-trails-3d) | [28](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [50](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [30](#music-and-festivals-3d) | [12](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [49](#plants-and-gardens-3d) | [21](#plants-and-gardens-2d) |
@@ -962,7 +962,6 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Geothermal Mineral Surface Tiles](showcase/calcirock-v0.1.0-contact-sheet.png) | [Tiles](portable/calcirock) | [Guide](docs/CALCIROCK.md) |
 | [Geothermal Spring Effects](showcase/steamveil-v0.1.0-contact-sheet.png) | [Sprites](portable/steamveil) | [Guide](docs/STEAMVEIL.md) |
 | [Glacier Crevasse Tiles](showcase/coldrift-v0.1.0-contact-sheet.png) | [Tiles](portable/coldrift) | [Guide](docs/COLDRIFT.md) |
-| [Ink Mountain Storm Animations](showcase/squallink-v0.1.0-contact-sheet.png) | [Sprites](portable/squallink) | [Guide](docs/SQUALLINK.md) |
 | [Lava Channel Tiles](showcase/riftspill-v0.1.0-contact-sheet.png) | [Lava channels](portable/riftspill) | [Guide](docs/RIFTSPILL.md) |
 | [Marble and Sand Tiles](showcase/nacreway-v0.1.0-contact-sheet.png) | [Sunken court tiles](portable/nacreway) | [Guide](docs/NACREWAY.md) |
 | [Meadow Path Tiles](showcase/oldroad-v0.1.0-contact-sheet.png) | [Terrain atlas](portable/oldroad) | [Guide](docs/OLDROAD.md) |

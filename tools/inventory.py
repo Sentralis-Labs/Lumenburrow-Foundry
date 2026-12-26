@@ -869,7 +869,6 @@ bladeglint
 crowdcheer
 crowpen
 liftpanel
-squallink
 saltspur
 scentstall
 skyplume
@@ -1268,7 +1267,6 @@ COLLECTIONS = {
     "crowdcheer": ("crowdcheer.json", "0.1.0"),
     "crowpen": ("crowpen.json", "0.1.0"),
     "liftpanel": ("liftpanel.json", "0.1.0"),
-    "squallink": ("squallink.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -3898,10 +3896,6 @@ def audit(base):
         path = f"portable/liftpanel/{filename}.png"
         png(path, (width,32))
         claim(files, path, "liftpanel " + filename)
-    for filename,width in (("atlas",512),("forecast",256)):
-        path = f"portable/squallink/{filename}.png"
-        png(path, (width,512 if width==256 else 32))
-        claim(files, path, "squallink " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

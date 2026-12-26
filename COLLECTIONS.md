@@ -1202,8 +1202,6 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Infirmary Ward Furniture](showcase/wardlinen-v0.1.0-contact-sheet.png) · [Models](portable/wardlinen) · [Demo](previews/wardlinen/wardlinen-v0.1.0-preview.png) · [Guide](docs/WARDLINEN.md)
 
-[Ink Mountain Storm Animations](showcase/squallink-v0.1.0-contact-sheet.png) · [Sprites](portable/squallink) · [Godot render](previews/squallink/squallink-v0.1.0-showcase.png) · [Setup](docs/SQUALLINK.md)
-
 [Ink Raven Heraldry Sprites](showcase/crowpen-v0.1.0-contact-sheet.png) · [Sprites](portable/crowpen) · [Godot render](previews/crowpen/crowpen-v0.1.0-showcase.png) · [Setup](docs/CROWPEN.md)
 
 ## J

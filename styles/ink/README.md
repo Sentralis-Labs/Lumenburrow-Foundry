@@ -11,9 +11,3 @@ Bold silhouettes, fine hatching and vermilion accents evoke printed emblems at s
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Ink Raven Heraldry Sprites](../../showcase/crowpen-v0.1.0-contact-sheet.png) | [Sprites](../../portable/crowpen) | [Guide](../../docs/CROWPEN.md) |
-
-## Landscapes and trails
-
-| Preview | Files | Reference |
-| --- | --- | --- |
-| [Ink Mountain Storm Animations](../../showcase/squallink-v0.1.0-contact-sheet.png) | [Sprites](../../portable/squallink) | [Guide](../../docs/SQUALLINK.md) |
