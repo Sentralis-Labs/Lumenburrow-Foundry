@@ -609,3 +609,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Ski Park Piste Tiles | source/pisteturn.py | Original AI-assisted Ski Park Piste Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
 | Asteroid Ore Conveyor Tiles | source/spacebelt.py | Original AI-assisted Asteroid Ore Conveyor Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
 | Dragon Air Race Tiles | source/skycourse.py | Original AI-assisted Dragon Air Race Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Modern Grain Farm Vehicles | source/fieldgear.py, source/mesh.py | Original AI-assisted Modern Grain Farm Vehicles artwork. No third-party material. |
+| Modern Grain Elevator Yard | source/grainrise.py, source/mesh.py | Original AI-assisted Modern Grain Elevator Yard artwork. No third-party material. |
+| Grain Farm Machinery Sprites | source/reelcrop.py | Original AI-assisted Grain Farm Machinery Sprites artwork. No third-party material. The reap loop extends the combine and the atlas combines the individual sprites. |
+| Rainforest Wildlife Animations | source/boughbeat.py | Original AI-assisted Rainforest Wildlife Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Orchestra Animations | source/pitpulse.py | Original AI-assisted Orchestra Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Orbital Maintenance Robot Animations | source/orbitfix.py | Original AI-assisted Orbital Maintenance Robot Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |

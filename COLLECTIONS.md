@@ -830,6 +830,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Gothic Stone Waterspouts](showcase/rainmaw-v0.1.0-contact-sheet.png) · [Models](portable/rainmaw) · [Demo](previews/rainmaw/rainmaw-v0.1.0-preview.png) · [Guide](docs/RAINMAW.md)
 
+[Grain Farm Machinery Sprites](showcase/reelcrop-v0.1.0-contact-sheet.png) · [Sprites](portable/reelcrop) · [Godot render](previews/reelcrop/reelcrop-v0.1.0-showcase.png) · [Setup](docs/REELCROP.md)
+
 [Grain Mill and Sails](showcase/oatwatch-v0.1.0-contact-sheet.png) · [Models](portable/oatwatch) · [Demo](previews/oatwatch/oatwatch-v0.1.0-preview.png) · [Guide](docs/OATWATCH.md)
 
 [Grain Storage Equipment](showcase/chafford-v0.1.0-contact-sheet.png) · [Models](portable/chafford) · [Demo](previews/chafford/chafford-v0.1.0-preview.png) · [Guide](docs/CHAFFORD.md)
@@ -1180,6 +1182,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Modern Fashion Boutique](showcase/tailorline-v0.1.0-contact-sheet.png) · [Models](portable/tailorline) · [Demo](previews/tailorline/tailorline-v0.1.0-preview.png) · [Guide](docs/TAILORLINE.md)
 
+[Modern Grain Elevator Yard](showcase/grainrise-v0.1.0-contact-sheet.png) · [Models](portable/grainrise) · [Demo](previews/grainrise/grainrise-v0.1.0-preview.png) · [Guide](docs/GRAINRISE.md)
+
+[Modern Grain Farm Vehicles](showcase/fieldgear-v0.1.0-contact-sheet.png) · [Models](portable/fieldgear) · [Demo](previews/fieldgear/fieldgear-v0.1.0-preview.png) · [Guide](docs/FIELDGEAR.md)
+
 [Modular Adobe Facades](showcase/ochrewell-v0.1.0-contact-sheet.png) · [Models](portable/ochrewell) · [Demo](previews/ochrewell/ochrewell-v0.1.0-preview.png) · [Guide](docs/OCHREWELL.md)
 
 [Modular Apartment Kitchen](showcase/havenflat-v0.1.0-contact-sheet.png) · [Models](portable/havenflat) · [Demo](previews/havenflat/havenflat-v0.1.0-preview.png) · [Guide](docs/HAVENFLAT.md)
@@ -1360,6 +1366,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Olive Oil Mill](showcase/matstone-v0.1.0-contact-sheet.png) · [Models](portable/matstone) · [Demo](previews/matstone/matstone-v0.1.0-preview.png) · [Guide](docs/MATSTONE.md)
 
+[Orbital Maintenance Robot Animations](showcase/orbitfix-v0.1.0-contact-sheet.png) · [Sprites](portable/orbitfix) · [Godot render](previews/orbitfix/orbitfix-v0.1.0-showcase.png) · [Setup](docs/ORBITFIX.md)
+
 [Orbital Terminal Sprites](showcase/orbitblink-v0.1.0-contact-sheet.png) · [Sprites](portable/orbitblink) · [Godot render](previews/orbitblink/orbitblink-v0.1.0-showcase.png) · [Setup](docs/ORBITBLINK.md)
 
 [Orchard and Pollinator Sprites](showcase/boughbell-v0.1.0-contact-sheet.png) · [Sprites](portable/boughbell) · [Godot render](previews/boughbell/boughbell-v0.1.0-showcase.png) · [Setup](docs/BOUGHBELL.md)
@@ -1387,6 +1395,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Orchard Post Office Furniture](showcase/postroom-v0.1.0-contact-sheet.png) · [Models](portable/postroom) · [Demo](previews/postroom/postroom-v0.1.0-preview.png) · [Guide](docs/POSTROOM.md)
 
 [Orchard Wildlife](showcase/seedfoot-v0.1.0-contact-sheet.png) · [Models](portable/seedfoot) · [Demo](previews/seedfoot/seedfoot-v0.1.0-preview.png) · [Guide](docs/SEEDFOOT.md)
+
+[Orchestra Animations](showcase/pitpulse-v0.1.0-contact-sheet.png) · [Sprites](portable/pitpulse) · [Godot render](previews/pitpulse/pitpulse-v0.1.0-showcase.png) · [Setup](docs/PITPULSE.md)
 
 [Ossuary Records Room](showcase/vigilwax-v0.1.0-contact-sheet.png) · [Models](portable/vigilwax) · [Demo](previews/vigilwax/vigilwax-v0.1.0-preview.png) · [Guide](docs/VIGILWAX.md)
 
@@ -1561,6 +1571,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Rainforest Trees and Fungi](showcase/bromelvale-v0.1.0-contact-sheet.png) · [Models](portable/bromelvale) · [Demo](previews/bromelvale/bromelvale-v0.1.0-preview.png) · [Guide](docs/BROMELVALE.md)
 
 [Rainforest Understory Plants](showcase/rainfold-v0.1.0-contact-sheet.png) · [Models](portable/rainfold) · [Demo](previews/rainfold/rainfold-v0.1.0-preview.png) · [Guide](docs/RAINFOLD.md)
+
+[Rainforest Wildlife Animations](showcase/boughbeat-v0.1.0-contact-sheet.png) · [Sprites](portable/boughbeat) · [Godot render](previews/boughbeat/boughbeat-v0.1.0-showcase.png) · [Setup](docs/BOUGHBEAT.md)
 
 [Rainforest Wildlife Sprites](showcase/verdelark-v0.1.0-contact-sheet.png) · [Sprites](portable/verdelark) · [Godot render](previews/verdelark/verdelark-v0.1.0-showcase.png) · [Setup](docs/VERDELARK.md)
 

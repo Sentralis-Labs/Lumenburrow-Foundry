@@ -1,0 +1,457 @@
+{
+  "fieldgear.baler": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.26,
+        0.0,
+        -1.426
+      ],
+      [
+        1.26,
+        2.54821,
+        2.704
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.284,
+          0
+        ],
+        "size": [
+          2.226,
+          2.568,
+          2.869
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Round baler from Modern Grain Farm Vehicles",
+    "dimensions_m": [
+      2.52,
+      2.54821,
+      4.13
+    ],
+    "file": "portable/fieldgear/baler.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Round baler",
+    "pivot": "ground",
+    "preview": "previews/fieldgear/baler.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "54444a19e0af15cdd00f5981804ae2543c65e3e1ddea8bc22f2ceab50b4ae0b5",
+    "sockets_m": {},
+    "source": "source/fieldgear.py#baler",
+    "style": "stylized-low-poly",
+    "subcategory": "baler",
+    "tags": [
+      "pickup",
+      "drum"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "farm",
+      "grain"
+    ],
+    "triangles": 428,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fieldgear.boom": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -4.0995,
+        0.0,
+        -2.32491
+      ],
+      [
+        4.0995,
+        3.4535,
+        2.09315
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.726,
+          0
+        ],
+        "size": [
+          2.439,
+          3.452,
+          4.122
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.137,
+          -2.243
+        ],
+        "size": [
+          8.199,
+          0.461,
+          0.19
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crop sprayer from Modern Grain Farm Vehicles",
+    "dimensions_m": [
+      8.199,
+      3.4535,
+      4.41806
+    ],
+    "file": "portable/fieldgear/boom.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crop sprayer",
+    "pivot": "ground",
+    "preview": "previews/fieldgear/boom.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c5892c695d564cc51587c770f8f2adee36e8fa57b123145736f1c79711e36660",
+    "sockets_m": {},
+    "source": "source/fieldgear.py#boom",
+    "style": "stylized-low-poly",
+    "subcategory": "boom",
+    "tags": [
+      "extended",
+      "boom"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "farm",
+      "grain"
+    ],
+    "triangles": 872,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fieldgear.cart": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.68321,
+        0.0,
+        -1.8095
+      ],
+      [
+        1.521,
+        3.56437,
+        3.1295
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5375,
+          0
+        ],
+        "size": [
+          2.951,
+          3.075,
+          3.541
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Auger wagon from Modern Grain Farm Vehicles",
+    "dimensions_m": [
+      3.20421,
+      3.56437,
+      4.939
+    ],
+    "file": "portable/fieldgear/cart.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Auger wagon",
+    "pivot": "ground",
+    "preview": "previews/fieldgear/cart.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f5d85ba54003399790924a503b69b0832438f5b1769f99a249d627d557177d55",
+    "sockets_m": {},
+    "source": "source/fieldgear.py#cart",
+    "style": "stylized-low-poly",
+    "subcategory": "cart",
+    "tags": [
+      "hopper"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "farm",
+      "grain"
+    ],
+    "triangles": 340,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fieldgear.combine": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.816,
+        0.0,
+        -2.494
+      ],
+      [
+        2.816,
+        3.4885,
+        3.45655
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.742,
+          -0.147
+        ],
+        "size": [
+          2.812,
+          3.484,
+          4.63
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.819,
+          2.89
+        ],
+        "size": [
+          5.632,
+          1.168,
+          1.285
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grain combine from Modern Grain Farm Vehicles",
+    "dimensions_m": [
+      5.632,
+      3.4885,
+      5.95055
+    ],
+    "file": "portable/fieldgear/combine.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grain combine",
+    "pivot": "ground",
+    "preview": "previews/fieldgear/combine.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cb706fbfcd496b83b77a081542a672f0b7a27e17aac5470cb2c22228dad68dd2",
+    "sockets_m": {},
+    "source": "source/fieldgear.py#combine",
+    "style": "stylized-low-poly",
+    "subcategory": "combine",
+    "tags": [
+      "header",
+      "reel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "farm",
+      "grain"
+    ],
+    "triangles": 916,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fieldgear.tipper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.311,
+        0.0,
+        -3.131
+      ],
+      [
+        1.311,
+        2.7495,
+        2.913
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.347,
+          0
+        ],
+        "size": [
+          2.584,
+          2.694,
+          6.025
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Loaded grain truck from Modern Grain Farm Vehicles",
+    "dimensions_m": [
+      2.622,
+      2.7495,
+      6.044
+    ],
+    "file": "portable/fieldgear/tipper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Loaded grain truck",
+    "pivot": "ground",
+    "preview": "previews/fieldgear/tipper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f77a6e287856f7be0ab3ce44cfd00aefa995b0dbba54a7405021da8673cedeba",
+    "sockets_m": {},
+    "source": "source/fieldgear.py#tipper",
+    "style": "stylized-low-poly",
+    "subcategory": "tipper",
+    "tags": [
+      "tipper",
+      "bed"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "farm",
+      "grain"
+    ],
+    "triangles": 996,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fieldgear.tractor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.303,
+        0.0,
+        -2.1055
+      ],
+      [
+        1.303,
+        2.8545,
+        2.003
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.421,
+          0
+        ],
+        "size": [
+          2.492,
+          2.842,
+          3.87
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Field tractor from Modern Grain Farm Vehicles",
+    "dimensions_m": [
+      2.606,
+      2.8545,
+      4.1085
+    ],
+    "file": "portable/fieldgear/tractor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Field tractor",
+    "pivot": "ground",
+    "preview": "previews/fieldgear/tractor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8201e8ea29b61f18535981451855ecd9af70fa549a73c7a9cc6a10264d2f092c",
+    "sockets_m": {},
+    "source": "source/fieldgear.py#tractor",
+    "style": "stylized-low-poly",
+    "subcategory": "tractor",
+    "tags": [
+      "exhaust",
+      "stack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "farm",
+      "grain"
+    ],
+    "triangles": 720,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

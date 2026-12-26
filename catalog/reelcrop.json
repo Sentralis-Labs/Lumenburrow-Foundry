@@ -1,0 +1,756 @@
+{
+  "reelcrop.auger": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art auger",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/reelcrop/auger.png",
+    "license": "CC0-1.0",
+    "name": "Auger",
+    "preview": "portable/reelcrop/auger.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4833812859265d7accd9cb67bc372abea6f47c5b2f4fa4ceb2927b29dae9aad1",
+    "source": "source/reelcrop.py",
+    "style": "pixel-art",
+    "subcategory": "auger",
+    "tags": [
+      "grain",
+      "machinery",
+      "harvest",
+      "auger"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "grain",
+      "machinery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "reelcrop.bale": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bale",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/reelcrop/bale.png",
+    "license": "CC0-1.0",
+    "name": "Bale",
+    "preview": "portable/reelcrop/bale.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "54d761475557c5227ea613e1bfed0fb5e5afa6d0c8ccba77782fa81184cb9e10",
+    "source": "source/reelcrop.py",
+    "style": "pixel-art",
+    "subcategory": "bale",
+    "tags": [
+      "grain",
+      "machinery",
+      "harvest",
+      "bale"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "grain",
+      "machinery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "reelcrop.combine": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "spin": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/reelcrop/reap.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art combine",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/reelcrop/combine.png",
+    "license": "CC0-1.0",
+    "name": "Combine",
+    "preview": "portable/reelcrop/combine.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9d60bd8e4327a581059f30d30d239327b7d3180b2061dcbf8434d2c652138f9c",
+    "source": "source/reelcrop.py",
+    "style": "pixel-art",
+    "subcategory": "combine",
+    "tags": [
+      "grain",
+      "machinery",
+      "harvest",
+      "combine"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "grain",
+      "machinery"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "reelcrop.diesel": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art diesel",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/reelcrop/diesel.png",
+    "license": "CC0-1.0",
+    "name": "Diesel",
+    "preview": "portable/reelcrop/diesel.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "0ec740bebafa4a9be0a6961b45c5139f13313b877353a39bab3ea5f817aec605",
+    "source": "source/reelcrop.py",
+    "style": "pixel-art",
+    "subcategory": "diesel",
+    "tags": [
+      "grain",
+      "machinery",
+      "harvest",
+      "diesel"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "grain",
+      "machinery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "reelcrop.dryer": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art dryer",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/reelcrop/dryer.png",
+    "license": "CC0-1.0",
+    "name": "Dryer",
+    "preview": "portable/reelcrop/dryer.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "803ef4b4a8bf6c3f57780bb5eb9e8d6724f82b5b5bad467113cd8089a3d40d28",
+    "source": "source/reelcrop.py",
+    "style": "pixel-art",
+    "subcategory": "dryer",
+    "tags": [
+      "grain",
+      "machinery",
+      "harvest",
+      "dryer"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "grain",
+      "machinery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "reelcrop.elevator": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art elevator",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/reelcrop/elevator.png",
+    "license": "CC0-1.0",
+    "name": "Elevator",
+    "preview": "portable/reelcrop/elevator.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "800ecb35bc7a9354023d70d58a9877cbec5e4e23409e62ee2b7e9d31bf97f4e0",
+    "source": "source/reelcrop.py",
+    "style": "pixel-art",
+    "subcategory": "elevator",
+    "tags": [
+      "grain",
+      "machinery",
+      "harvest",
+      "elevator"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "grain",
+      "machinery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "reelcrop.moisture": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art moisture",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/reelcrop/moisture.png",
+    "license": "CC0-1.0",
+    "name": "Moisture",
+    "preview": "portable/reelcrop/moisture.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "03801f6b5aa74481d7ecfc25feffb818c4c0a3eb35bc53c2edb619780eeb7095",
+    "source": "source/reelcrop.py",
+    "style": "pixel-art",
+    "subcategory": "moisture",
+    "tags": [
+      "grain",
+      "machinery",
+      "harvest",
+      "moisture"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "grain",
+      "machinery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "reelcrop.sack": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art sack",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/reelcrop/sack.png",
+    "license": "CC0-1.0",
+    "name": "Sack",
+    "preview": "portable/reelcrop/sack.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "98236af21edcb860bc3679375ee892ed93dd5ca963cefa1041228df4ba723803",
+    "source": "source/reelcrop.py",
+    "style": "pixel-art",
+    "subcategory": "sack",
+    "tags": [
+      "grain",
+      "machinery",
+      "harvest",
+      "sack"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "grain",
+      "machinery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "reelcrop.scale": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art scale",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/reelcrop/scale.png",
+    "license": "CC0-1.0",
+    "name": "Scale",
+    "preview": "portable/reelcrop/scale.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "42604f48a9683fdaccc87aec62afb79dea929d6b53e32183e1b19b6b3ef37110",
+    "source": "source/reelcrop.py",
+    "style": "pixel-art",
+    "subcategory": "scale",
+    "tags": [
+      "grain",
+      "machinery",
+      "harvest",
+      "scale"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "grain",
+      "machinery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "reelcrop.seeder": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art seeder",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/reelcrop/seeder.png",
+    "license": "CC0-1.0",
+    "name": "Seeder",
+    "preview": "portable/reelcrop/seeder.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c5ad59935cb0dd361e631a5300baa11caddf88c70e7444f56cb4707346de898f",
+    "source": "source/reelcrop.py",
+    "style": "pixel-art",
+    "subcategory": "seeder",
+    "tags": [
+      "grain",
+      "machinery",
+      "harvest",
+      "seeder"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "grain",
+      "machinery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "reelcrop.silo": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art silo",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/reelcrop/silo.png",
+    "license": "CC0-1.0",
+    "name": "Silo",
+    "preview": "portable/reelcrop/silo.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9e07c118617875badd0771ab06df842616e7996359ebaa76b51571e14270019b",
+    "source": "source/reelcrop.py",
+    "style": "pixel-art",
+    "subcategory": "silo",
+    "tags": [
+      "grain",
+      "machinery",
+      "harvest",
+      "silo"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "grain",
+      "machinery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "reelcrop.sprayer": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art sprayer",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/reelcrop/sprayer.png",
+    "license": "CC0-1.0",
+    "name": "Sprayer",
+    "preview": "portable/reelcrop/sprayer.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "95faf6ab60d84aed625774d1297bdaa6c475fbccdd7db2a68329c6a6700e27c2",
+    "source": "source/reelcrop.py",
+    "style": "pixel-art",
+    "subcategory": "sprayer",
+    "tags": [
+      "grain",
+      "machinery",
+      "harvest",
+      "sprayer"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "grain",
+      "machinery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "reelcrop.stubble": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art stubble",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/reelcrop/stubble.png",
+    "license": "CC0-1.0",
+    "name": "Stubble",
+    "preview": "portable/reelcrop/stubble.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d25a48569c7c062889437a99f34fcc543c929e8925815608b21e416f0f811c21",
+    "source": "source/reelcrop.py",
+    "style": "pixel-art",
+    "subcategory": "stubble",
+    "tags": [
+      "grain",
+      "machinery",
+      "harvest",
+      "stubble"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "grain",
+      "machinery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "reelcrop.tractor": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tractor",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/reelcrop/tractor.png",
+    "license": "CC0-1.0",
+    "name": "Tractor",
+    "preview": "portable/reelcrop/tractor.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "0c7581a59ed584b71d7b8362f910c251dcb8c09f87d57b7d917f68e4029bcd09",
+    "source": "source/reelcrop.py",
+    "style": "pixel-art",
+    "subcategory": "tractor",
+    "tags": [
+      "grain",
+      "machinery",
+      "harvest",
+      "tractor"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "grain",
+      "machinery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "reelcrop.wagon": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art wagon",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/reelcrop/wagon.png",
+    "license": "CC0-1.0",
+    "name": "Wagon",
+    "preview": "portable/reelcrop/wagon.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "5de51130d0b13fa5b4decbafe5d4499666e05ccf206abfe7dd24971336b0a9fa",
+    "source": "source/reelcrop.py",
+    "style": "pixel-art",
+    "subcategory": "wagon",
+    "tags": [
+      "grain",
+      "machinery",
+      "harvest",
+      "wagon"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "grain",
+      "machinery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "reelcrop.wheat": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art wheat",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/reelcrop/wheat.png",
+    "license": "CC0-1.0",
+    "name": "Wheat",
+    "preview": "portable/reelcrop/wheat.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "fd7cd5342155bbee75c661aa3360c31279932f3c28dc02be6c58142130f1bdfe",
+    "source": "source/reelcrop.py",
+    "style": "pixel-art",
+    "subcategory": "wheat",
+    "tags": [
+      "grain",
+      "machinery",
+      "harvest",
+      "wheat"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "grain",
+      "machinery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

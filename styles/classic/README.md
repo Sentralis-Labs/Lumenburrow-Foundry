@@ -358,6 +358,8 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Malt House Equipment](../../showcase/sproutmalt-v0.1.0-contact-sheet.png) | [Models](../../portable/sproutmalt) | [Guide](../../docs/SPROUTMALT.md) |
 | [Maple Tasting Fair](../../showcase/boilhouse-v0.1.0-contact-sheet.png) | [Models](../../portable/boilhouse) | [Guide](../../docs/BOILHOUSE.md) |
 | [Market Garden Beds and Tools](../../showcase/fernwick-v0.1.0-contact-sheet.png) | [Models](../../portable/fernwick) | [Guide](../../docs/FERNWICK.md) |
+| [Modern Grain Elevator Yard](../../showcase/grainrise-v0.1.0-contact-sheet.png) | [Models](../../portable/grainrise) | [Guide](../../docs/GRAINRISE.md) |
+| [Modern Grain Farm Vehicles](../../showcase/fieldgear-v0.1.0-contact-sheet.png) | [Models](../../portable/fieldgear) | [Guide](../../docs/FIELDGEAR.md) |
 | [Mountain Rice Village](../../showcase/reedholm-v0.1.0-contact-sheet.png) | [Models](../../portable/reedholm) | [Guide](../../docs/REEDHOLM.md) |
 | [Mulberry Orchard](../../showcase/berryspindle-v0.1.0-contact-sheet.png) | [Models](../../portable/berryspindle) | [Guide](../../docs/BERRYSPINDLE.md) |
 | [Mushroom Growing Cellar](../../showcase/sporevault-v0.1.0-contact-sheet.png) | [Models](../../portable/sporevault) | [Guide](../../docs/SPOREVAULT.md) |
