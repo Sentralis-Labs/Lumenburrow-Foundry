@@ -30,7 +30,7 @@ for index, name in enumerate(["vice","press","saw","drill","belt","wheel","sprin
         from math import sin,cos,pi
         a=f*pi/4
         x,y=round(3*cos(a)),round(3*sin(a))
-        metal,iron,steel,hot,brass,cold,ivory="#a0a2b7","#302937","#575875","#f25435","#ffa639","#4fb9b2","#fff3c9"
+        metal,iron,steel,hot,brass,cold,ivory="#a0a2b7","#604868","#575875","#f25435","#ffa639","#4fb9b2","#fff3c9"
         def bearing(i,j,r,t,c):
             oval(i-r,j-r,2*r+1,2*r+1,iron)
             oval(i-r+2,j-r+2,2*r-3,2*r-3,c)
@@ -78,7 +78,7 @@ for index, name in enumerate(["vice","press","saw","drill","belt","wheel","sprin
             h=8+y
             for k in range(5):
                 j=h+round(k*(23-h)/5)
-                line([(10,j),(22,j+2)],steel)
+                line([(10,j),(22,j+2),(10,h+round((k+1)*(23-h)/5))],steel,1)
             rect(8,h-2,16,4,brass)
             rect(14+x,h-4,3,2,iron)
         elif index==7:
@@ -101,6 +101,7 @@ for index, name in enumerate(["vice","press","saw","drill","belt","wheel","sprin
             rect(10,12,11,11,cold)
             rect(14,6+y,3,10,metal)
             line([(6,7+y),(25,7-y)],brass,3)
+            line([(19,13),(24+x,14),(24+x,16+y)],metal)
             rect(22+x,15+y,4,6,metal)
         elif index==11:
             base()
