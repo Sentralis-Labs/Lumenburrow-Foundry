@@ -9,17 +9,17 @@ category="furniture"
 
 def glaze(profile,base,petal,phase=0):
     # Wrap two eight-column floral repeats around the shoulder.
-    stamp=["..v.v...","...v..v.","..ppp...","..p*p...","..ppp..."]
+    stamp=["..vv.v..","...vv...","...p....","..p*p...","...p...."]
     n=16
     start=len(faces)
     pot(0,0,0,profile,base,n)
     for band in range(len(profile)-1):
         for i in range(n):
-            col=(i+phase)%8
+            col=(i+5)%8
             tone=base+(i+band//2)%2
             if 1<=band<=5:
                 mark=stamp[band-1][col]
-                tone={"v":26,"p":petal+(i+band)%2,"*":31,".":tone}[mark]
+                tone={"v":26,"p":petal+(i+band+phase)%2,"*":31,".":tone}[mark]
             elif band==0:
                 tone=18
             else:
