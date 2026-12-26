@@ -46,6 +46,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Alpine Trail and Overlook](showcase/stagfold-v0.1.0-contact-sheet.png) · [Models](portable/stagfold) · [Demo](previews/stagfold/stagfold-v0.1.0-preview.png) · [Guide](docs/STAGFOLD.md)
 
+[Amber Hive Sprites](showcase/dripwax-v0.1.0-contact-sheet.png) · [Sprites](portable/dripwax) · [Godot render](previews/dripwax/dripwax-v0.1.0-showcase.png) · [Setup](docs/DRIPWAX.md)
+
 [Amethyst Cave Formations](showcase/violetfault-v0.1.0-contact-sheet.png) · [Models](portable/violetfault) · [Demo](previews/violetfault/violetfault-v0.1.0-preview.png) · [Guide](docs/VIOLETFAULT.md)
 
 [Amethyst Mine and Sorting Station](showcase/violetcut-v0.1.0-contact-sheet.png) · [Models](portable/violetcut) · [Demo](previews/violetcut/violetcut-v0.1.0-preview.png) · [Guide](docs/VIOLETCUT.md)
@@ -316,6 +318,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [City Crossing Tiles](showcase/cityjoin-v0.1.0-contact-sheet.png) · [Tiles](portable/cityjoin) · [Godot render](previews/cityjoin/cityjoin-v0.1.0-showcase.png) · [Setup](docs/CITYJOIN.md)
 
+[City Parking Sprites](showcase/liftarm-v0.1.0-contact-sheet.png) · [Sprites](portable/liftarm) · [Godot render](previews/liftarm/liftarm-v0.1.0-showcase.png) · [Setup](docs/LIFTARM.md)
+
 [City Playground Equipment](showcase/kitepark-v0.1.0-contact-sheet.png) · [Models](portable/kitepark) · [Demo](previews/kitepark/kitepark-v0.1.0-preview.png) · [Guide](docs/KITEPARK.md)
 
 [City Sidewalk Tiles](showcase/kerbline-v0.1.0-contact-sheet.png) · [City sidewalks](portable/kerbline) · [Godot render](previews/kerbline/kerbline-v0.1.0-showcase.png) · [Setup](docs/KERBLINE.md)
@@ -369,6 +373,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Community Garden Furniture](showcase/shareleaf-v0.1.0-contact-sheet.png) · [Models](portable/shareleaf) · [Demo](previews/shareleaf/shareleaf-v0.1.0-preview.png) · [Guide](docs/SHARELEAF.md)
 
 [Compact Apartment Bedroom](showcase/larkflat-v0.1.0-contact-sheet.png) · [Models](portable/larkflat) · [Demo](previews/larkflat/larkflat-v0.1.0-preview.png) · [Guide](docs/LARKFLAT.md)
+
+[Compact City Vehicles](showcase/curbfleet-v0.1.0-contact-sheet.png) · [Models](portable/curbfleet) · [Demo](previews/curbfleet/curbfleet-v0.1.0-preview.png) · [Guide](docs/CURBFLEET.md)
 
 [Competition Pool Equipment](showcase/splitwake-v0.1.0-contact-sheet.png) · [Models](portable/splitwake) · [Demo](previews/splitwake/splitwake-v0.1.0-preview.png) · [Guide](docs/SPLITWAKE.md)
 
@@ -772,6 +778,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Ice Harvest Equipment](showcase/winterhaul-v0.1.0-contact-sheet.png) · [Models](portable/winterhaul) · [Demo](previews/winterhaul/winterhaul-v0.1.0-preview.png) · [Guide](docs/WINTERHAUL.md)
 
+[Illusion Show Sprites](showcase/hatpop-v0.1.0-contact-sheet.png) · [Sprites](portable/hatpop) · [Godot render](previews/hatpop/hatpop-v0.1.0-showcase.png) · [Setup](docs/HATPOP.md)
+
+[Illusion Theater](showcase/velvetmoon-v0.1.0-contact-sheet.png) · [Models](portable/velvetmoon) · [Demo](previews/velvetmoon/velvetmoon-v0.1.0-preview.png) · [Guide](docs/VELVETMOON.md)
+
 [Incense Market Stall](showcase/resinrow-v0.1.0-contact-sheet.png) · [Models](portable/resinrow) · [Demo](previews/resinrow/resinrow-v0.1.0-preview.png) · [Guide](docs/RESINROW.md)
 
 [Incense Merchant Sprites](showcase/scentstall-v0.1.0-contact-sheet.png) · [Sprites](portable/scentstall) · [Godot render](previews/scentstall/scentstall-v0.1.0-showcase.png) · [Setup](docs/SCENTSTALL.md)
@@ -1026,6 +1036,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Modular Mushroom House](showcase/gillsong-v0.1.0-contact-sheet.png) · [Models](portable/gillsong) · [Demo](previews/gillsong/gillsong-v0.1.0-preview.png) · [Guide](docs/GILLSONG.md)
 
+[Modular Parking Garage](showcase/baydeck-v0.1.0-contact-sheet.png) · [Models](portable/baydeck) · [Demo](previews/baydeck/baydeck-v0.1.0-preview.png) · [Guide](docs/BAYDECK.md)
+
 [Modular Shop Facades](showcase/gilden-v0.1.0-contact-sheet.png) · [Models](portable/gilden) · [Demo](previews/gilden/gilden-v0.1.0-preview.png) · [Guide](docs/GILDEN.md)
 
 [Modular Stairs and Storage](showcase/walnut-v0.1.0-contact-sheet.png) · [Models](portable/walnut) · [Demo](previews/walnut/walnut-v0.1.0-preview.png) · [Guide](docs/WALNUT.md)
@@ -1223,6 +1235,12 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Pigeon Post Equipment](showcase/quillrun-v0.1.0-contact-sheet.png) · [Models](portable/quillrun) · [Demo](previews/quillrun/quillrun-v0.1.0-preview.png) · [Guide](docs/QUILLRUN.md)
 
 [Pigeon Tower and Nest Boxes](showcase/dovespire-v0.1.0-contact-sheet.png) · [Models](portable/dovespire) · [Demo](previews/dovespire/dovespire-v0.1.0-preview.png) · [Guide](docs/DOVESPIRE.md)
+
+[Pirate Captain Quarters](showcase/chartberth-v0.1.0-contact-sheet.png) · [Models](portable/chartberth) · [Demo](previews/chartberth/chartberth-v0.1.0-preview.png) · [Guide](docs/CHARTBERTH.md)
+
+[Pirate Island Hideout](showcase/keelcove-v0.1.0-contact-sheet.png) · [Models](portable/keelcove) · [Demo](previews/keelcove/keelcove-v0.1.0-preview.png) · [Guide](docs/KEELCOVE.md)
+
+[Pirate Island Sprites](showcase/redpennant-v0.1.0-contact-sheet.png) · [Sprites](portable/redpennant) · [Godot render](previews/redpennant/redpennant-v0.1.0-showcase.png) · [Setup](docs/REDPENNANT.md)
 
 [Polar Wildlife](showcase/floeherd-v0.1.0-contact-sheet.png) · [Models](portable/floeherd) · [Demo](previews/floeherd/floeherd-v0.1.0-preview.png) · [Guide](docs/FLOEHERD.md)
 
@@ -1466,6 +1484,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Squash Racket Equipment](showcase/racketrow-v0.1.0-contact-sheet.png) · [Models](portable/racketrow) · [Demo](previews/racketrow/racketrow-v0.1.0-preview.png) · [Guide](docs/RACKETROW.md)
 
+[Stage Magician Props](showcase/trickbox-v0.1.0-contact-sheet.png) · [Models](portable/trickbox) · [Demo](previews/trickbox/trickbox-v0.1.0-preview.png) · [Guide](docs/TRICKBOX.md)
+
 [Stained Glass Workshop](showcase/glazewick-v0.1.0-contact-sheet.png) · [Models](portable/glazewick) · [Demo](previews/glazewick/glazewick-v0.1.0-preview.png) · [Guide](docs/GLAZEWICK.md)
 
 [Stained Glass Workshop Sprites](showcase/leadvine-v0.1.0-contact-sheet.png) · [Sprites](portable/leadvine) · [Native and 4×](previews/leadvine/leadvine-v0.1.0-showcase.png) · [Guide](docs/LEADVINE.md)
@@ -1658,6 +1678,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Volcanic Plants and Fungi](showcase/scoriawake-v0.1.0-contact-sheet.png) · [Models](portable/scoriawake) · [Demo](previews/scoriawake/scoriawake-v0.1.0-preview.png) · [Guide](docs/SCORIAWAKE.md)
 
+[Voxel Amber Hive](showcase/waxvault-v0.1.0-contact-sheet.png) · [Models](portable/waxvault) · [Demo](previews/waxvault/waxvault-v0.1.0-preview.png) · [Guide](docs/WAXVAULT.md)
+
 [Voxel Balloon Landing Field](showcase/skyrally-v0.1.0-contact-sheet.png) · [Models](portable/skyrally) · [Demo](previews/skyrally/skyrally-v0.1.0-preview.png) · [Guide](docs/SKYRALLY.md)
 
 [Voxel Crypt Reliquary](showcase/burial-v0.1.0-contact-sheet.png) · [Models](portable/burial) · [Demo](previews/burial/burial-v0.1.0-preview.png) · [Guide](docs/BURIAL.md)
@@ -1669,6 +1691,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Voxel Forge Equipment](showcase/embergrid-v0.1.0-contact-sheet.png) · [Models](portable/embergrid) · [Demo](previews/embergrid/embergrid-v0.1.0-preview.png) · [Guide](docs/EMBERGRID.md)
 
 [Voxel Frost Court Furniture](showcase/frostseat-v0.1.0-contact-sheet.png) · [Models](portable/frostseat) · [Demo](previews/frostseat/frostseat-v0.1.0-preview.png) · [Guide](docs/FROSTSEAT.md)
+
+[Voxel Hive Guardians](showcase/waxguard-v0.1.0-contact-sheet.png) · [Models](portable/waxguard) · [Demo](previews/waxguard/waxguard-v0.1.0-preview.png) · [Guide](docs/WAXGUARD.md)
 
 [Voxel Ice Palace](showcase/rimehall-v0.1.0-contact-sheet.png) · [Models](portable/rimehall) · [Demo](previews/rimehall/rimehall-v0.1.0-preview.png) · [Guide](docs/RIMEHALL.md)
 

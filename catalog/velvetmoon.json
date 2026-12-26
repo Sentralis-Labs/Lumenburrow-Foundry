@@ -1,0 +1,458 @@
+{
+  "velvetmoon.deck": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.2,
+        0.0,
+        -1.2
+      ],
+      [
+        2.2,
+        0.495,
+        1.249
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2475,
+          0
+        ],
+        "size": [
+          4.4,
+          0.495,
+          2.4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Footlight deck from Illusion Theater",
+    "dimensions_m": [
+      4.4,
+      0.495,
+      2.449
+    ],
+    "file": "portable/velvetmoon/deck.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Footlight deck",
+    "pivot": "ground",
+    "preview": "previews/velvetmoon/deck.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0239e6ce11e4dce64c54cfc673998bded64b4b4333c3dca5ad38f21c75f7649d",
+    "sockets_m": {},
+    "source": "source/velvetmoon.py#deck",
+    "style": "stylized-low-poly",
+    "subcategory": "deck",
+    "tags": [
+      "stage",
+      "edge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "illusion",
+      "theater"
+    ],
+    "triangles": 344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "velvetmoon.drape": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.159,
+        0.0,
+        -0.181
+      ],
+      [
+        2.159,
+        3.435,
+        0.412
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.671,
+          1.401,
+          0
+        ],
+        "size": [
+          0.953,
+          2.802,
+          0.569
+        ]
+      },
+      {
+        "center": [
+          1.671,
+          1.401,
+          0
+        ],
+        "size": [
+          0.953,
+          2.802,
+          0.569
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.059,
+          0
+        ],
+        "size": [
+          4.31,
+          0.613,
+          0.624
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Velvet entrance from Illusion Theater",
+    "dimensions_m": [
+      4.318,
+      3.435,
+      0.593
+    ],
+    "file": "portable/velvetmoon/drape.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Velvet entrance",
+    "pivot": "ground",
+    "preview": "previews/velvetmoon/drape.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6c5e6b90bd1d223a5b568f77edfe0c549c7997022df142651b4f0fbb084a28b0",
+    "sockets_m": {},
+    "source": "source/velvetmoon.py#drape",
+    "style": "stylized-low-poly",
+    "subcategory": "drape",
+    "tags": [
+      "golden",
+      "ties"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "illusion",
+      "theater"
+    ],
+    "triangles": 608,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "velvetmoon.moon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.183,
+        0.0,
+        -0.105
+      ],
+      [
+        2.183,
+        3.066,
+        0.295
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.533,
+          0
+        ],
+        "size": [
+          4.357,
+          3.066,
+          0.231
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crescent backdrop from Illusion Theater",
+    "dimensions_m": [
+      4.366,
+      3.066,
+      0.4
+    ],
+    "file": "portable/velvetmoon/moon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crescent backdrop",
+    "pivot": "ground",
+    "preview": "previews/velvetmoon/moon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "917a8c238563867b30acf391c901e93efcd5feedc9faa97a4a4490936dbea632",
+    "sockets_m": {},
+    "source": "source/velvetmoon.py#moon",
+    "style": "stylized-low-poly",
+    "subcategory": "moon",
+    "tags": [
+      "star",
+      "field"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "illusion",
+      "theater"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "velvetmoon.sign": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.947,
+        0,
+        -0.292
+      ],
+      [
+        0.947,
+        2.05145,
+        0.292
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9705,
+          0
+        ],
+        "size": [
+          1.841,
+          1.941,
+          0.277
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Star marquee from Illusion Theater",
+    "dimensions_m": [
+      1.894,
+      2.05145,
+      0.584
+    ],
+    "file": "portable/velvetmoon/sign.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Star marquee",
+    "pivot": "ground",
+    "preview": "previews/velvetmoon/sign.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e96ddae39b690e94dc9e9490d2a5e5be81671602075f0574ef35ffa620946363",
+    "sockets_m": {},
+    "source": "source/velvetmoon.py#sign",
+    "style": "stylized-low-poly",
+    "subcategory": "sign",
+    "tags": [
+      "three",
+      "stars"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "illusion",
+      "theater"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "velvetmoon.spot": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.507,
+        0,
+        -0.61027
+      ],
+      [
+        0.507,
+        2.44422,
+        0.6174
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.997,
+          0
+        ],
+        "size": [
+          0.622,
+          1.994,
+          0.598
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Follow spot from Illusion Theater",
+    "dimensions_m": [
+      1.014,
+      2.44422,
+      1.22767
+    ],
+    "file": "portable/velvetmoon/spot.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Follow spot",
+    "pivot": "ground",
+    "preview": "previews/velvetmoon/spot.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a1ec1d1bfb808c3d7c9a7b1b6bb1072ee4885deadb475b71a131ecf7f6d2e13d",
+    "sockets_m": {},
+    "source": "source/velvetmoon.py#spot",
+    "style": "stylized-low-poly",
+    "subcategory": "spot",
+    "tags": [
+      "brass",
+      "ring"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "illusion",
+      "theater"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "velvetmoon.stair": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.941,
+        0.0,
+        -0.4905
+      ],
+      [
+        0.941,
+        0.5045,
+        0.509
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.173,
+          0
+        ],
+        "size": [
+          1.866,
+          0.346,
+          0.975
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Carpet steps from Illusion Theater",
+    "dimensions_m": [
+      1.882,
+      0.5045,
+      0.9995
+    ],
+    "file": "portable/velvetmoon/stair.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Carpet steps",
+    "pivot": "ground",
+    "preview": "previews/velvetmoon/stair.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aaec98fa164dcb927ab1204803102cf3291c46400e16e6f5bd79d0dd8c089a6b",
+    "sockets_m": {},
+    "source": "source/velvetmoon.py#stair",
+    "style": "stylized-low-poly",
+    "subcategory": "stair",
+    "tags": [
+      "red",
+      "runner"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "illusion",
+      "theater"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

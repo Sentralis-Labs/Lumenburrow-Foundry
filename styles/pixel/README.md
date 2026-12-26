@@ -108,6 +108,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | --- | --- | --- |
 | [Acorn Village Sprites](../../showcase/nutwhirl-v0.1.0-contact-sheet.png) | [Sprites](../../portable/nutwhirl) | [Guide](../../docs/NUTWHIRL.md) |
 | [Alchemy Plant Growth Animations](../../showcase/rootspell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rootspell) | [Guide](../../docs/ROOTSPELL.md) |
+| [Amber Hive Sprites](../../showcase/dripwax-v0.1.0-contact-sheet.png) | [Sprites](../../portable/dripwax) | [Guide](../../docs/DRIPWAX.md) |
 | [Ant Dungeon Sprites](../../showcase/clayhive-v0.1.0-contact-sheet.png) | [Sprites](../../portable/clayhive) | [Guide](../../docs/CLAYHIVE.md) |
 | [Beanstalk Growth Animations](../../showcase/cloudbean-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cloudbean) | [Guide](../../docs/CLOUDBEAN.md) |
 | [Crypt Crossing Sprites](../../showcase/cryptsigns-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cryptsigns) | [Guide](../../docs/CRYPTSIGNS.md) |
@@ -234,6 +235,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | --- | --- | --- |
 | [Carousel and Carnival Sprites](../../showcase/coronetfair-v0.1.0-contact-sheet.png) | [Sprites](../../portable/coronetfair) | [Guide](../../docs/CORONETFAIR.md) |
 | [Festival Stall and Mask Sprites](../../showcase/moontide-v0.1.0-contact-sheet.png) | [Sprites](../../portable/moontide) | [Guide](../../docs/MOONTIDE.md) |
+| [Illusion Show Sprites](../../showcase/hatpop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hatpop) | [Guide](../../docs/HATPOP.md) |
 | [Kite Festival Sprites](../../showcase/hillwind-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hillwind) | [Guide](../../docs/HILLWIND.md) |
 | [Lantern Festival Sprites](../../showcase/foxwake-v0.1.0-contact-sheet.png) | [Sprites](../../portable/foxwake) | [Guide](../../docs/FOXWAKE.md) |
 
@@ -278,6 +280,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | --- | --- | --- |
 | [Balloon Flight Sprites](../../showcase/flarerise-v0.1.0-contact-sheet.png) | [Sprites](../../portable/flarerise) | [Guide](../../docs/FLARERISE.md) |
 | [City Crossing Tiles](../../showcase/cityjoin-v0.1.0-contact-sheet.png) | [Tiles](../../portable/cityjoin) | [Guide](../../docs/CITYJOIN.md) |
+| [City Parking Sprites](../../showcase/liftarm-v0.1.0-contact-sheet.png) | [Sprites](../../portable/liftarm) | [Guide](../../docs/LIFTARM.md) |
 | [City Sidewalk Tiles](../../showcase/kerbline-v0.1.0-contact-sheet.png) | [City sidewalks](../../portable/kerbline) | [Guide](../../docs/KERBLINE.md) |
 | [Monorail Transit Sprites](../../showcase/metrojet-v0.1.0-contact-sheet.png) | [Sprites](../../portable/metrojet) | [Guide](../../docs/METROJET.md) |
 | [Night Train Porter Sprites](../../showcase/nightporter-v0.1.0-contact-sheet.png) | [Sprites](../../portable/nightporter) | [Guide](../../docs/NIGHTPORTER.md) |
@@ -333,6 +336,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Fishing Camp Sprites](../../showcase/weircatch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/weircatch) | [Guide](../../docs/WEIRCATCH.md) |
 | [Harbor Vehicle Sprites](../../showcase/harborfive-v0.1.0-contact-sheet.png) | [Sprites](../../portable/harborfive) | [Guide](../../docs/HARBORFIVE.md) |
 | [Mosaic Bath Tiles](../../showcase/mintpool-v0.1.0-contact-sheet.png) | [Mosaic baths](../../portable/mintpool) | [Guide](../../docs/MINTPOOL.md) |
+| [Pirate Island Sprites](../../showcase/redpennant-v0.1.0-contact-sheet.png) | [Sprites](../../portable/redpennant) | [Guide](../../docs/REDPENNANT.md) |
 | [Seafront Rental Sprites](../../showcase/surfwalk-v0.1.0-contact-sheet.png) | [Sprites](../../portable/surfwalk) | [Guide](../../docs/SURFWALK.md) |
 | [Tidal Channel Tiles](../../showcase/mudrun-v0.1.0-contact-sheet.png) | [Channel tiles](../../portable/mudrun) | [Guide](../../docs/MUDRUN.md) |
 

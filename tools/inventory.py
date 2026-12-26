@@ -96,6 +96,14 @@ sunrind
 coolzest
 driftboom
 hoopfire
+waxvault
+waxguard
+baydeck
+curbfleet
+keelcove
+chartberth
+velvetmoon
+trickbox
 dunemouth
 coalcoil
 resinrow
@@ -376,6 +384,10 @@ nutwhirl
 shellrock
 summerpour
 hooptap
+dripwax
+liftarm
+redpennant
+hatpop
 saltspur
 scentstall
 skyplume
@@ -525,6 +537,10 @@ COLLECTIONS = {
     "shellrock": ("shellrock.json", "0.1.0"),
     "summerpour": ("summerpour.json", "0.1.0"),
     "hooptap": ("hooptap.json", "0.1.0"),
+    "dripwax": ("dripwax.json", "0.1.0"),
+    "liftarm": ("liftarm.json", "0.1.0"),
+    "redpennant": ("redpennant.json", "0.1.0"),
+    "hatpop": ("hatpop.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -612,6 +628,14 @@ COLLECTIONS = {
     "coolzest": ("coolzest.json", "0.1.0"),
     "driftboom": ("driftboom.json", "0.1.0"),
     "hoopfire": ("hoopfire.json", "0.1.0"),
+    "waxvault": ("waxvault.json", "0.1.0"),
+    "waxguard": ("waxguard.json", "0.1.0"),
+    "baydeck": ("baydeck.json", "0.1.0"),
+    "curbfleet": ("curbfleet.json", "0.1.0"),
+    "keelcove": ("keelcove.json", "0.1.0"),
+    "chartberth": ("chartberth.json", "0.1.0"),
+    "velvetmoon": ("velvetmoon.json", "0.1.0"),
+    "trickbox": ("trickbox.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -2064,6 +2088,22 @@ def audit(base):
         path = f"portable/hooptap/{filename}.png"
         png(path, (width,32))
         claim(files, path, "hooptap " + filename)
+    for filename,width in (("atlas",512),("drizzle",256)):
+        path = f"portable/dripwax/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "dripwax " + filename)
+    for filename,width in (("atlas",512),("swing",256)):
+        path = f"portable/liftarm/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "liftarm " + filename)
+    for filename,width in (("atlas",512),("flutter",256)):
+        path = f"portable/redpennant/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "redpennant " + filename)
+    for filename,width in (("atlas",512),("reveal",256)):
+        path = f"portable/hatpop/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "hatpop " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

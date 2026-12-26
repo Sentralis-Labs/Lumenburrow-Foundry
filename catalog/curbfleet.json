@@ -1,0 +1,434 @@
+{
+  "curbfleet.cab": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.962,
+        0.0,
+        -2.2685
+      ],
+      [
+        0.962,
+        1.755,
+        2.2925
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7385,
+          0
+        ],
+        "size": [
+          1.724,
+          1.477,
+          4.384
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "City taxi from Compact City Vehicles",
+    "dimensions_m": [
+      1.924,
+      1.755,
+      4.561
+    ],
+    "file": "portable/curbfleet/cab.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "City taxi",
+    "pivot": "ground",
+    "preview": "previews/curbfleet/cab.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "65dff286040b90ad2dcbac63c0e16c8d726e5e1992a0083e2b9d99fa53f3bee8",
+    "sockets_m": {},
+    "source": "source/curbfleet.py#cab",
+    "style": "stylized-low-poly",
+    "subcategory": "cab",
+    "tags": [
+      "roof",
+      "light"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "urban",
+      "parking"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "curbfleet.hatch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8855,
+        0.0,
+        -1.8065
+      ],
+      [
+        0.8855,
+        1.5965,
+        1.8305
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7105,
+          0
+        ],
+        "size": [
+          1.587,
+          1.421,
+          3.492
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Two door hatchback from Compact City Vehicles",
+    "dimensions_m": [
+      1.771,
+      1.5965,
+      3.637
+    ],
+    "file": "portable/curbfleet/hatch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Two door hatchback",
+    "pivot": "ground",
+    "preview": "previews/curbfleet/hatch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "65aaa07f5a4bf5973fa22b919e53c3a88e9498f412dfc519669314bfefb7a575",
+    "sockets_m": {},
+    "source": "source/curbfleet.py#hatch",
+    "style": "stylized-low-poly",
+    "subcategory": "hatch",
+    "tags": [
+      "short",
+      "wheelbase"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "urban",
+      "parking"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "curbfleet.pickup": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9715,
+        0.0,
+        -2.465
+      ],
+      [
+        0.9715,
+        1.758,
+        2.489
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.629,
+          0
+        ],
+        "size": [
+          1.74,
+          1.258,
+          4.811
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Utility pickup from Compact City Vehicles",
+    "dimensions_m": [
+      1.943,
+      1.758,
+      4.954
+    ],
+    "file": "portable/curbfleet/pickup.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Utility pickup",
+    "pivot": "ground",
+    "preview": "previews/curbfleet/pickup.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "440f6a3d42cfa9786fa9c602ffae0a290fc65f50eccb4d0224d7ca44cfa69a81",
+    "sockets_m": {},
+    "source": "source/curbfleet.py#pickup",
+    "style": "stylized-low-poly",
+    "subcategory": "pickup",
+    "tags": [
+      "open",
+      "bed"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "urban",
+      "parking"
+    ],
+    "triangles": 516,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "curbfleet.roadster": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9225,
+        0.0,
+        -1.966
+      ],
+      [
+        0.9225,
+        1.484,
+        1.99
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5085,
+          0
+        ],
+        "size": [
+          1.635,
+          1.017,
+          3.84
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open roadster from Compact City Vehicles",
+    "dimensions_m": [
+      1.845,
+      1.484,
+      3.956
+    ],
+    "file": "portable/curbfleet/roadster.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open roadster",
+    "pivot": "ground",
+    "preview": "previews/curbfleet/roadster.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7143918a8406d250d5774955ee838fde8ba45eaa34388e9120894d8ea000a243",
+    "sockets_m": {},
+    "source": "source/curbfleet.py#roadster",
+    "style": "stylized-low-poly",
+    "subcategory": "roadster",
+    "tags": [
+      "rear",
+      "spoiler"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "urban",
+      "parking"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "curbfleet.van": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.985,
+        0.0,
+        -2.3865
+      ],
+      [
+        0.985,
+        2.17,
+        2.4105
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.066,
+          0
+        ],
+        "size": [
+          1.781,
+          2.132,
+          4.623
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Parcel van from Compact City Vehicles",
+    "dimensions_m": [
+      1.97,
+      2.17,
+      4.797
+    ],
+    "file": "portable/curbfleet/van.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Parcel van",
+    "pivot": "ground",
+    "preview": "previews/curbfleet/van.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ad85e3569787234b5de4f7503f31c0b5458ecfac5799933d1a6d2a6d8d5124e7",
+    "sockets_m": {},
+    "source": "source/curbfleet.py#van",
+    "style": "stylized-low-poly",
+    "subcategory": "van",
+    "tags": [
+      "box",
+      "cargo"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "urban",
+      "parking"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "curbfleet.wagon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9435,
+        0.0,
+        -2.3285
+      ],
+      [
+        0.9435,
+        2.1,
+        2.3525
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8385,
+          0
+        ],
+        "size": [
+          1.693,
+          1.677,
+          4.536
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Touring wagon from Compact City Vehicles",
+    "dimensions_m": [
+      1.887,
+      2.1,
+      4.681
+    ],
+    "file": "portable/curbfleet/wagon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Touring wagon",
+    "pivot": "ground",
+    "preview": "previews/curbfleet/wagon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e0c2e8a7e4f930ec3ffebb53a36f4ae4feefabc976c090574db89a82c623e51f",
+    "sockets_m": {},
+    "source": "source/curbfleet.py#wagon",
+    "style": "stylized-low-poly",
+    "subcategory": "wagon",
+    "tags": [
+      "roof",
+      "box"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "urban",
+      "parking"
+    ],
+    "triangles": 528,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

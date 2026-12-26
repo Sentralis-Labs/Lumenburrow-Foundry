@@ -11,17 +11,17 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Castles and military camps](#castles-and-military-camps) | [20](#castles-and-military-camps-3d) | [4](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [30](#caves-and-mining-3d) | [6](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [63](#crafts-and-workshops-3d) | [15](#crafts-and-workshops-2d) |
-| [Fantasy and magic](#fantasy-and-magic) | [60](#fantasy-and-magic-3d) | [25](#fantasy-and-magic-2d) |
+| [Fantasy and magic](#fantasy-and-magic) | [62](#fantasy-and-magic-3d) | [26](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [83](#farms-and-food-production-3d) | [25](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [35](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [35](#maps-and-inventory-icons-2d) |
-| [Music and festivals](#music-and-festivals) | [23](#music-and-festivals-3d) | [4](#music-and-festivals-2d) |
+| [Music and festivals](#music-and-festivals) | [25](#music-and-festivals-3d) | [5](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [41](#plants-and-gardens-3d) | [9](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [48](#public-services-and-utilities-3d) | [10](#public-services-and-utilities-2d) |
-| [Roads and transportation](#roads-and-transportation) | [40](#roads-and-transportation-3d) | [9](#roads-and-transportation-2d) |
+| [Roads and transportation](#roads-and-transportation) | [42](#roads-and-transportation-3d) | [10](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [37](#shops-and-hospitality-3d) | [9](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [31](#sports-and-recreation-3d) | [10](#sports-and-recreation-2d) |
-| [Waterways and seafaring](#waterways-and-seafaring) | [34](#waterways-and-seafaring-3d) | [10](#waterways-and-seafaring-2d) |
+| [Waterways and seafaring](#waterways-and-seafaring) | [36](#waterways-and-seafaring-3d) | [11](#waterways-and-seafaring-2d) |
 
 ## Animals and characters
 
@@ -450,9 +450,11 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Sun Dial Tomb Puzzle](showcase/flarelock-v0.1.0-contact-sheet.png) | [Models](portable/flarelock) | [Guide](docs/FLARELOCK.md) |
 | [Underwater Market Stalls](showcase/shellbarter-v0.1.0-contact-sheet.png) | [Models](portable/shellbarter) | [Guide](docs/SHELLBARTER.md) |
 | [Underwater Shell Cottages](showcase/reefspire-v0.1.0-contact-sheet.png) | [Models](portable/reefspire) | [Guide](docs/REEFSPIRE.md) |
+| [Voxel Amber Hive](showcase/waxvault-v0.1.0-contact-sheet.png) | [Models](portable/waxvault) | [Guide](docs/WAXVAULT.md) |
 | [Voxel Crypt Reliquary](showcase/burial-v0.1.0-contact-sheet.png) | [Models](portable/burial) | [Guide](docs/BURIAL.md) |
 | [Voxel Crypt Turntable](showcase/crossrotor-v0.1.0-contact-sheet.png) | [Models](portable/crossrotor) | [Guide](docs/CROSSROTOR.md) |
 | [Voxel Frost Court Furniture](showcase/frostseat-v0.1.0-contact-sheet.png) | [Models](portable/frostseat) | [Guide](docs/FROSTSEAT.md) |
+| [Voxel Hive Guardians](showcase/waxguard-v0.1.0-contact-sheet.png) | [Models](portable/waxguard) | [Guide](docs/WAXGUARD.md) |
 | [Voxel Ice Palace](showcase/rimehall-v0.1.0-contact-sheet.png) | [Models](portable/rimehall) | [Guide](docs/RIMEHALL.md) |
 | [Voxel Rune Archive](showcase/runehall-v0.1.0-contact-sheet.png) | [Models](portable/runehall) | [Guide](docs/RUNEHALL.md) |
 | [Voxel Rune Decoding Equipment](showcase/keyglyph-v0.1.0-contact-sheet.png) | [Models](portable/keyglyph) | [Guide](docs/KEYGLYPH.md) |
@@ -470,6 +472,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | --- | --- | --- |
 | [Acorn Village Sprites](showcase/nutwhirl-v0.1.0-contact-sheet.png) | [Sprites](portable/nutwhirl) | [Guide](docs/NUTWHIRL.md) |
 | [Alchemy Plant Growth Animations](showcase/rootspell-v0.1.0-contact-sheet.png) | [Sprites](portable/rootspell) | [Guide](docs/ROOTSPELL.md) |
+| [Amber Hive Sprites](showcase/dripwax-v0.1.0-contact-sheet.png) | [Sprites](portable/dripwax) | [Guide](docs/DRIPWAX.md) |
 | [Ant Dungeon Sprites](showcase/clayhive-v0.1.0-contact-sheet.png) | [Sprites](portable/clayhive) | [Guide](docs/CLAYHIVE.md) |
 | [Beanstalk Growth Animations](showcase/cloudbean-v0.1.0-contact-sheet.png) | [Sprites](portable/cloudbean) | [Guide](docs/CLOUDBEAN.md) |
 | [Crypt Crossing Sprites](showcase/cryptsigns-v0.1.0-contact-sheet.png) | [Sprites](portable/cryptsigns) | [Guide](docs/CRYPTSIGNS.md) |
@@ -757,6 +760,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Fiddle Maker’s Workshop](showcase/bowhollow-v0.1.0-contact-sheet.png) | [Models](portable/bowhollow) | [Guide](docs/BOWHOLLOW.md) |
 | [Film Projection Booth](showcase/framegate-v0.1.0-contact-sheet.png) | [Models](portable/framegate) | [Guide](docs/FRAMEGATE.md) |
 | [Hillside Kite Festival](showcase/skyfair-v0.1.0-contact-sheet.png) | [Models](portable/skyfair) | [Guide](docs/SKYFAIR.md) |
+| [Illusion Theater](showcase/velvetmoon-v0.1.0-contact-sheet.png) | [Models](portable/velvetmoon) | [Guide](docs/VELVETMOON.md) |
 | [Kite Maker Workshop](showcase/windshop-v0.1.0-contact-sheet.png) | [Models](portable/windshop) | [Guide](docs/WINDSHOP.md) |
 | [Lantern Parade Decorations](showcase/finwake-v0.1.0-contact-sheet.png) | [Models](portable/finwake) | [Guide](docs/FINWAKE.md) |
 | [Mechanical Marionette Theater](showcase/stringbright-v0.1.0-contact-sheet.png) | [Models](portable/stringbright) | [Guide](docs/STRINGBRIGHT.md) |
@@ -766,6 +770,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Outdoor Concert Stage](showcase/pulsepark-v0.1.0-contact-sheet.png) | [Models](portable/pulsepark) | [Guide](docs/PULSEPARK.md) |
 | [Record Store Fixtures](showcase/groovefold-v0.1.0-contact-sheet.png) | [Models](portable/groovefold) | [Guide](docs/GROOVEFOLD.md) |
 | [Recording Studio Equipment](showcase/velvetake-v0.1.0-contact-sheet.png) | [Models](portable/velvetake) | [Guide](docs/VELVETAKE.md) |
+| [Stage Magician Props](showcase/trickbox-v0.1.0-contact-sheet.png) | [Models](portable/trickbox) | [Guide](docs/TRICKBOX.md) |
 | [Tavern Music Stage](showcase/honeystring-v0.1.0-contact-sheet.png) | [Models](portable/honeystring) | [Guide](docs/HONEYSTRING.md) |
 | [Theater Costume Room](showcase/plumepaint-v0.1.0-contact-sheet.png) | [Models](portable/plumepaint) | [Guide](docs/PLUMEPAINT.md) |
 | [Tournament Stands and Awards](showcase/crownrow-v0.1.0-contact-sheet.png) | [Models](portable/crownrow) | [Guide](docs/CROWNROW.md) |
@@ -780,6 +785,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | --- | --- | --- |
 | [Carousel and Carnival Sprites](showcase/coronetfair-v0.1.0-contact-sheet.png) | [Sprites](portable/coronetfair) | [Guide](docs/CORONETFAIR.md) |
 | [Festival Stall and Mask Sprites](showcase/moontide-v0.1.0-contact-sheet.png) | [Sprites](portable/moontide) | [Guide](docs/MOONTIDE.md) |
+| [Illusion Show Sprites](showcase/hatpop-v0.1.0-contact-sheet.png) | [Sprites](portable/hatpop) | [Guide](docs/HATPOP.md) |
 | [Kite Festival Sprites](showcase/hillwind-v0.1.0-contact-sheet.png) | [Sprites](portable/hillwind) | [Guide](docs/HILLWIND.md) |
 | [Lantern Festival Sprites](showcase/foxwake-v0.1.0-contact-sheet.png) | [Sprites](portable/foxwake) | [Guide](docs/FOXWAKE.md) |
 
@@ -950,12 +956,14 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [City Bikes and Repair Station](showcase/spokehill-v0.1.0-contact-sheet.png) | [Models](portable/spokehill) | [Guide](docs/SPOKEHILL.md) |
 | [Cliff Railway and Station](showcase/deepfare-v0.1.0-contact-sheet.png) | [Models](portable/deepfare) | [Guide](docs/DEEPFARE.md) |
 | [Coach Station Equipment](showcase/foxrelay-v0.1.0-contact-sheet.png) | [Models](portable/foxrelay) | [Guide](docs/FOXRELAY.md) |
+| [Compact City Vehicles](showcase/curbfleet-v0.1.0-contact-sheet.png) | [Models](portable/curbfleet) | [Guide](docs/CURBFLEET.md) |
 | [Concrete Mixing Plant](showcase/batchbay-v0.1.0-contact-sheet.png) | [Models](portable/batchbay) | [Guide](docs/BATCHBAY.md) |
 | [Elevated Monorail Track](showcase/skygirder-v0.1.0-contact-sheet.png) | [Models](portable/skygirder) | [Guide](docs/SKYGIRDER.md) |
 | [Metro Passenger Car](showcase/looprail-v0.1.0-contact-sheet.png) | [Models](portable/looprail) | [Guide](docs/LOOPRAIL.md) |
 | [Metro Station Furniture](showcase/northline-v0.1.0-contact-sheet.png) | [Models](portable/northline) | [Guide](docs/NORTHLINE.md) |
 | [Modular City Crosswalks](showcase/curbloop-v0.1.0-contact-sheet.png) | [Models](portable/curbloop) | [Guide](docs/CURBLOOP.md) |
 | [Modular Log Roads](showcase/logspan-v0.1.0-contact-sheet.png) | [Models](portable/logspan) | [Guide](docs/LOGSPAN.md) |
+| [Modular Parking Garage](showcase/baydeck-v0.1.0-contact-sheet.png) | [Models](portable/baydeck) | [Guide](docs/BAYDECK.md) |
 | [Monorail Passenger Cars](showcase/loopliner-v0.1.0-contact-sheet.png) | [Models](portable/loopliner) | [Guide](docs/LOOPLINER.md) |
 | [Mountain Freight Cableway](showcase/cragline-v0.1.0-contact-sheet.png) | [Models](portable/cragline) | [Guide](docs/CRAGLINE.md) |
 | [Night Train Dining Car](showcase/buffetcar-v0.1.0-contact-sheet.png) | [Models](portable/buffetcar) | [Guide](docs/BUFFETCAR.md) |
@@ -992,6 +1000,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | --- | --- | --- |
 | [Balloon Flight Sprites](showcase/flarerise-v0.1.0-contact-sheet.png) | [Sprites](portable/flarerise) | [Guide](docs/FLARERISE.md) |
 | [City Crossing Tiles](showcase/cityjoin-v0.1.0-contact-sheet.png) | [Tiles](portable/cityjoin) | [Guide](docs/CITYJOIN.md) |
+| [City Parking Sprites](showcase/liftarm-v0.1.0-contact-sheet.png) | [Sprites](portable/liftarm) | [Guide](docs/LIFTARM.md) |
 | [City Sidewalk Tiles](showcase/kerbline-v0.1.0-contact-sheet.png) | [City sidewalks](portable/kerbline) | [Guide](docs/KERBLINE.md) |
 | [Monorail Transit Sprites](showcase/metrojet-v0.1.0-contact-sheet.png) | [Sprites](portable/metrojet) | [Guide](docs/METROJET.md) |
 | [Night Train Porter Sprites](showcase/nightporter-v0.1.0-contact-sheet.png) | [Sprites](portable/nightporter) | [Guide](docs/NIGHTPORTER.md) |
@@ -1156,6 +1165,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Narrowboat Cabin and Kitchen](showcase/cutgalley-v0.1.0-contact-sheet.png) | [Models](portable/cutgalley) | [Guide](docs/CUTGALLEY.md) |
 | [Net Maker’s Cottage](showcase/brinecot-v0.1.0-contact-sheet.png) | [Models](portable/brinecot) | [Guide](docs/BRINECOT.md) |
 | [Oyster Farming Equipment](showcase/oysterline-v0.1.0-contact-sheet.png) | [Models](portable/oysterline) | [Guide](docs/OYSTERLINE.md) |
+| [Pirate Captain Quarters](showcase/chartberth-v0.1.0-contact-sheet.png) | [Models](portable/chartberth) | [Guide](docs/CHARTBERTH.md) |
+| [Pirate Island Hideout](showcase/keelcove-v0.1.0-contact-sheet.png) | [Models](portable/keelcove) | [Guide](docs/KEELCOVE.md) |
 | [Quay Steps and Mooring Gear](showcase/tiderise-v0.1.0-contact-sheet.png) | [Models](portable/tiderise) | [Guide](docs/TIDERISE.md) |
 | [Reed Boat and Ferry Landing](showcase/rushwing-v0.1.0-contact-sheet.png) | [Models](portable/rushwing) | [Guide](docs/RUSHWING.md) |
 | [River Boathouse and Pontoon](showcase/oarholt-v0.1.0-contact-sheet.png) | [Models](portable/oarholt) | [Guide](docs/OARHOLT.md) |
@@ -1188,6 +1199,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Fishing Camp Sprites](showcase/weircatch-v0.1.0-contact-sheet.png) | [Sprites](portable/weircatch) | [Guide](docs/WEIRCATCH.md) |
 | [Harbor Vehicle Sprites](showcase/harborfive-v0.1.0-contact-sheet.png) | [Sprites](portable/harborfive) | [Guide](docs/HARBORFIVE.md) |
 | [Mosaic Bath Tiles](showcase/mintpool-v0.1.0-contact-sheet.png) | [Mosaic baths](portable/mintpool) | [Guide](docs/MINTPOOL.md) |
+| [Pirate Island Sprites](showcase/redpennant-v0.1.0-contact-sheet.png) | [Sprites](portable/redpennant) | [Guide](docs/REDPENNANT.md) |
 | [Seafront Rental Sprites](showcase/surfwalk-v0.1.0-contact-sheet.png) | [Sprites](portable/surfwalk) | [Guide](docs/SURFWALK.md) |
 | [Tidal Channel Tiles](showcase/mudrun-v0.1.0-contact-sheet.png) | [Channel tiles](portable/mudrun) | [Guide](docs/MUDRUN.md) |
 

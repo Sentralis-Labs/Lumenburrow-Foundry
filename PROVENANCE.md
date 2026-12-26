@@ -400,3 +400,15 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | River Log Drive | source/driftboom.py, source/mesh.py | Original AI-assisted steered river raft, sorting boom, roller slip and bank equipment. No external art. |
 | Medieval Cooperage | source/hoopfire.py, source/mesh.py | Original AI-assisted shaving horse, roller bender, stave jig, heater, heading bench and casks. No external art. |
 | Cooperage Sprites | source/hooptap.py | Original AI-assisted river and cooperage pixel art. The hammer loop extends the mallet and the atlas combines individual sprites. |
+| Voxel Amber Hive | source/waxvault.py, source/mesh.py | Original AI-assisted Voxel Amber Hive artwork. No third-party material. |
+| Voxel Hive Guardians | source/waxguard.py, source/mesh.py | Original AI-assisted Voxel Hive Guardians artwork. No third-party material. |
+| Amber Hive Sprites | source/dripwax.py | Original AI-assisted Amber Hive Sprites artwork. No third-party material. The drizzle loop extends the drop and the atlas combines the individual sprites. |
+| Modular Parking Garage | source/baydeck.py, source/mesh.py | Original AI-assisted Modular Parking Garage artwork. No third-party material. |
+| Compact City Vehicles | source/curbfleet.py, source/mesh.py | Original AI-assisted Compact City Vehicles artwork. No third-party material. |
+| City Parking Sprites | source/liftarm.py | Original AI-assisted City Parking Sprites artwork. No third-party material. The swing loop extends the gate and the atlas combines the individual sprites. |
+| Pirate Island Hideout | source/keelcove.py, source/mesh.py | Original AI-assisted Pirate Island Hideout artwork. No third-party material. |
+| Pirate Captain Quarters | source/chartberth.py, source/mesh.py | Original AI-assisted Pirate Captain Quarters artwork. No third-party material. |
+| Pirate Island Sprites | source/redpennant.py | Original AI-assisted Pirate Island Sprites artwork. No third-party material. The flutter loop extends the flag and the atlas combines the individual sprites. |
+| Illusion Theater | source/velvetmoon.py, source/mesh.py | Original AI-assisted Illusion Theater artwork. No third-party material. |
+| Stage Magician Props | source/trickbox.py, source/mesh.py | Original AI-assisted Stage Magician Props artwork. No third-party material. |
+| Illusion Show Sprites | source/hatpop.py | Original AI-assisted Illusion Show Sprites artwork. No third-party material. The reveal loop extends the hat and the atlas combines the individual sprites. |

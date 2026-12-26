@@ -1,0 +1,756 @@
+{
+  "dripwax.altar": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art altar",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dripwax/altar.png",
+    "license": "CC0-1.0",
+    "name": "Altar",
+    "preview": "portable/dripwax/altar.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "0bc682603784d1f31ecb28201eb951606c147150d2379ba12055a876cdf1f991",
+    "source": "source/dripwax.py",
+    "style": "pixel-art",
+    "subcategory": "altar",
+    "tags": [
+      "hive",
+      "honey",
+      "dungeon",
+      "altar"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hive",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "dripwax.beetle": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art beetle",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dripwax/beetle.png",
+    "license": "CC0-1.0",
+    "name": "Beetle",
+    "preview": "portable/dripwax/beetle.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "5e1688b9eb5468486fa96824de7ec65f5e62f5dc6a6e6880b6349d1041695401",
+    "source": "source/dripwax.py",
+    "style": "pixel-art",
+    "subcategory": "beetle",
+    "tags": [
+      "hive",
+      "honey",
+      "dungeon",
+      "beetle"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hive",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "dripwax.bridge": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bridge",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dripwax/bridge.png",
+    "license": "CC0-1.0",
+    "name": "Bridge",
+    "preview": "portable/dripwax/bridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "ff7994078e2f79ee7f106c66c65f71e191bb31eaf4c4ac0e479cb57b0a00e9d6",
+    "source": "source/dripwax.py",
+    "style": "pixel-art",
+    "subcategory": "bridge",
+    "tags": [
+      "hive",
+      "honey",
+      "dungeon",
+      "bridge"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hive",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "dripwax.cocoon": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art cocoon",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dripwax/cocoon.png",
+    "license": "CC0-1.0",
+    "name": "Cocoon",
+    "preview": "portable/dripwax/cocoon.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "507fa2f5e4377093512a6bc2129cf926e72245e73b1e99f68abaf5b85d8bca23",
+    "source": "source/dripwax.py",
+    "style": "pixel-art",
+    "subcategory": "cocoon",
+    "tags": [
+      "hive",
+      "honey",
+      "dungeon",
+      "cocoon"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hive",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "dripwax.drop": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "drip": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/dripwax/drizzle.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art drop",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dripwax/drop.png",
+    "license": "CC0-1.0",
+    "name": "Drop",
+    "preview": "portable/dripwax/drop.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "693ea046d5faf250ba21448c5c666474fc8173b0e3572264f7859ec86231e759",
+    "source": "source/dripwax.py",
+    "style": "pixel-art",
+    "subcategory": "drop",
+    "tags": [
+      "hive",
+      "honey",
+      "dungeon",
+      "drop"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hive",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "dripwax.gate": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art gate",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dripwax/gate.png",
+    "license": "CC0-1.0",
+    "name": "Gate",
+    "preview": "portable/dripwax/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "68e81f0667775bc885a625360a0a4afa1697c525641abea4e4b220b86e443f3b",
+    "source": "source/dripwax.py",
+    "style": "pixel-art",
+    "subcategory": "gate",
+    "tags": [
+      "hive",
+      "honey",
+      "dungeon",
+      "gate"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hive",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "dripwax.grub": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art grub",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dripwax/grub.png",
+    "license": "CC0-1.0",
+    "name": "Grub",
+    "preview": "portable/dripwax/grub.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "51d32cd3530ab3d987725c63f381550cd0d2554c6c17f362ab0ab81381858545",
+    "source": "source/dripwax.py",
+    "style": "pixel-art",
+    "subcategory": "grub",
+    "tags": [
+      "hive",
+      "honey",
+      "dungeon",
+      "grub"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hive",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "dripwax.key": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art key",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dripwax/key.png",
+    "license": "CC0-1.0",
+    "name": "Key",
+    "preview": "portable/dripwax/key.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "442f1550c1b00fc5e2d27b97dcf28202ec8019a504f7490a65ccaa61d1e05d7c",
+    "source": "source/dripwax.py",
+    "style": "pixel-art",
+    "subcategory": "key",
+    "tags": [
+      "hive",
+      "honey",
+      "dungeon",
+      "key"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hive",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "dripwax.mite": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art mite",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dripwax/mite.png",
+    "license": "CC0-1.0",
+    "name": "Mite",
+    "preview": "portable/dripwax/mite.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "2ea1769d9d6e26213c55bbbd8709d7284c795e16657237bdee4b792b23f7cb06",
+    "source": "source/dripwax.py",
+    "style": "pixel-art",
+    "subcategory": "mite",
+    "tags": [
+      "hive",
+      "honey",
+      "dungeon",
+      "mite"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hive",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "dripwax.pollen": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art pollen",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dripwax/pollen.png",
+    "license": "CC0-1.0",
+    "name": "Pollen",
+    "preview": "portable/dripwax/pollen.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d6568cd37538fa2ec0e86eac9f03689da47c99e6fe6a6c21839eff2d0d4e4bfe",
+    "source": "source/dripwax.py",
+    "style": "pixel-art",
+    "subcategory": "pollen",
+    "tags": [
+      "hive",
+      "honey",
+      "dungeon",
+      "pollen"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hive",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "dripwax.queen": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art queen",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dripwax/queen.png",
+    "license": "CC0-1.0",
+    "name": "Queen",
+    "preview": "portable/dripwax/queen.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f7b0eb4731ec1f850ff2aeeb6219187cdfe0f10a295e63a8cdc96a9234826262",
+    "source": "source/dripwax.py",
+    "style": "pixel-art",
+    "subcategory": "queen",
+    "tags": [
+      "hive",
+      "honey",
+      "dungeon",
+      "queen"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hive",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "dripwax.scout": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art scout",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dripwax/scout.png",
+    "license": "CC0-1.0",
+    "name": "Scout",
+    "preview": "portable/dripwax/scout.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "5dd244a20929ac9d63568c877eb2a206e56c87623c8acc6525d737596b01baf1",
+    "source": "source/dripwax.py",
+    "style": "pixel-art",
+    "subcategory": "scout",
+    "tags": [
+      "hive",
+      "honey",
+      "dungeon",
+      "scout"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hive",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "dripwax.sting": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art sting",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dripwax/sting.png",
+    "license": "CC0-1.0",
+    "name": "Sting",
+    "preview": "portable/dripwax/sting.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b4eca1232d61456bb4eca708cfce2eaf71b0a6e258bfc54bab9488e6d820f374",
+    "source": "source/dripwax.py",
+    "style": "pixel-art",
+    "subcategory": "sting",
+    "tags": [
+      "hive",
+      "honey",
+      "dungeon",
+      "sting"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hive",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "dripwax.wall": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art wall",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dripwax/wall.png",
+    "license": "CC0-1.0",
+    "name": "Wall",
+    "preview": "portable/dripwax/wall.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "73882aa60d1af16314fe658b8c7d99890344c42760fbefadab318b05a12d872f",
+    "source": "source/dripwax.py",
+    "style": "pixel-art",
+    "subcategory": "wall",
+    "tags": [
+      "hive",
+      "honey",
+      "dungeon",
+      "wall"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hive",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "dripwax.wax": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art wax",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dripwax/wax.png",
+    "license": "CC0-1.0",
+    "name": "Wax",
+    "preview": "portable/dripwax/wax.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7faa1137a853851a2a04fc0bbd5a712d9a767dad2ab1820300669e46f79278c0",
+    "source": "source/dripwax.py",
+    "style": "pixel-art",
+    "subcategory": "wax",
+    "tags": [
+      "hive",
+      "honey",
+      "dungeon",
+      "wax"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hive",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "dripwax.worker": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art worker",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dripwax/worker.png",
+    "license": "CC0-1.0",
+    "name": "Worker",
+    "preview": "portable/dripwax/worker.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "cc7b3a344878a27a0895ce6ff1e1f23a2af414e30ddbc02a258d13e030dd6fe0",
+    "source": "source/dripwax.py",
+    "style": "pixel-art",
+    "subcategory": "worker",
+    "tags": [
+      "hive",
+      "honey",
+      "dungeon",
+      "worker"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hive",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

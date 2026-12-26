@@ -1,0 +1,756 @@
+{
+  "liftarm.arrow": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art arrow",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/liftarm/arrow.png",
+    "license": "CC0-1.0",
+    "name": "Arrow",
+    "preview": "portable/liftarm/arrow.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "0c4e0fa1fa11c0be929a3e5752ca91c58d2e11b7644a84b06657f7b097818866",
+    "source": "source/liftarm.py",
+    "style": "pixel-art",
+    "subcategory": "arrow",
+    "tags": [
+      "parking",
+      "city",
+      "vehicle",
+      "arrow"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "parking",
+      "city"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "liftarm.cone": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art cone",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/liftarm/cone.png",
+    "license": "CC0-1.0",
+    "name": "Cone",
+    "preview": "portable/liftarm/cone.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3a3674a1f085dfbe37a1b7d1114ac355b0c306960d057f61f0d4f843fd663e36",
+    "source": "source/liftarm.py",
+    "style": "pixel-art",
+    "subcategory": "cone",
+    "tags": [
+      "parking",
+      "city",
+      "vehicle",
+      "cone"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "parking",
+      "city"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "liftarm.gate": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "lift": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/liftarm/swing.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art gate",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/liftarm/gate.png",
+    "license": "CC0-1.0",
+    "name": "Gate",
+    "preview": "portable/liftarm/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "0bf98ebe266304761b5f8b4f45774796be3b164d5fd8bffe40166ff00ad9f847",
+    "source": "source/liftarm.py",
+    "style": "pixel-art",
+    "subcategory": "gate",
+    "tags": [
+      "parking",
+      "city",
+      "vehicle",
+      "gate"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "parking",
+      "city"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "liftarm.hatch": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art hatch",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/liftarm/hatch.png",
+    "license": "CC0-1.0",
+    "name": "Hatch",
+    "preview": "portable/liftarm/hatch.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "e2b7ed1a6c2b2b8cced2fb9aba9d0b729fa9340860fb524cc649a0f74895869d",
+    "source": "source/liftarm.py",
+    "style": "pixel-art",
+    "subcategory": "hatch",
+    "tags": [
+      "parking",
+      "city",
+      "vehicle",
+      "hatch"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "parking",
+      "city"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "liftarm.level": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art level",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/liftarm/level.png",
+    "license": "CC0-1.0",
+    "name": "Level",
+    "preview": "portable/liftarm/level.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7d654adec6e88e965cf328daa2093f2270602a1fb274ab31b55c037d72ef663e",
+    "source": "source/liftarm.py",
+    "style": "pixel-art",
+    "subcategory": "level",
+    "tags": [
+      "parking",
+      "city",
+      "vehicle",
+      "level"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "parking",
+      "city"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "liftarm.meter": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art meter",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/liftarm/meter.png",
+    "license": "CC0-1.0",
+    "name": "Meter",
+    "preview": "portable/liftarm/meter.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "e5792746190150207dec6a68453ae7c2d17857dbaf83c61d8ca9c5e270e618dd",
+    "source": "source/liftarm.py",
+    "style": "pixel-art",
+    "subcategory": "meter",
+    "tags": [
+      "parking",
+      "city",
+      "vehicle",
+      "meter"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "parking",
+      "city"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "liftarm.pickup": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art pickup",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/liftarm/pickup.png",
+    "license": "CC0-1.0",
+    "name": "Pickup",
+    "preview": "portable/liftarm/pickup.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a7a241370b8d9d12aef73a24896c5eef3321f9fe2c069db9145e1943b5dbaaed",
+    "source": "source/liftarm.py",
+    "style": "pixel-art",
+    "subcategory": "pickup",
+    "tags": [
+      "parking",
+      "city",
+      "vehicle",
+      "pickup"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "parking",
+      "city"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "liftarm.ramp": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art ramp",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/liftarm/ramp.png",
+    "license": "CC0-1.0",
+    "name": "Ramp",
+    "preview": "portable/liftarm/ramp.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "5b7bad609d2bb5608661017bfa2f036117ea9d7faa97f5e31e6bc850208dd522",
+    "source": "source/liftarm.py",
+    "style": "pixel-art",
+    "subcategory": "ramp",
+    "tags": [
+      "parking",
+      "city",
+      "vehicle",
+      "ramp"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "parking",
+      "city"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "liftarm.roadster": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art roadster",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/liftarm/roadster.png",
+    "license": "CC0-1.0",
+    "name": "Roadster",
+    "preview": "portable/liftarm/roadster.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "77556821da8bc08337e177b29f42139655c15e646ea9565c232686cbda97e101",
+    "source": "source/liftarm.py",
+    "style": "pixel-art",
+    "subcategory": "roadster",
+    "tags": [
+      "parking",
+      "city",
+      "vehicle",
+      "roadster"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "parking",
+      "city"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "liftarm.signal": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art signal",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/liftarm/signal.png",
+    "license": "CC0-1.0",
+    "name": "Signal",
+    "preview": "portable/liftarm/signal.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "ac8441405ecdb23ed3e5257fa276e4e981ba7aee598367276e1ef818b8b5cea8",
+    "source": "source/liftarm.py",
+    "style": "pixel-art",
+    "subcategory": "signal",
+    "tags": [
+      "parking",
+      "city",
+      "vehicle",
+      "signal"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "parking",
+      "city"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "liftarm.stall": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art stall",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/liftarm/stall.png",
+    "license": "CC0-1.0",
+    "name": "Stall",
+    "preview": "portable/liftarm/stall.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "650cd26ae7d99ae5caa6db1d7f6949a462704816918e41eb43fbb60e3a329d7c",
+    "source": "source/liftarm.py",
+    "style": "pixel-art",
+    "subcategory": "stall",
+    "tags": [
+      "parking",
+      "city",
+      "vehicle",
+      "stall"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "parking",
+      "city"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "liftarm.stop": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art stop",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/liftarm/stop.png",
+    "license": "CC0-1.0",
+    "name": "Stop",
+    "preview": "portable/liftarm/stop.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6d210ec41e3fb07328cf26eb0fe09852f106b957560ce68ff971330d303dfd9c",
+    "source": "source/liftarm.py",
+    "style": "pixel-art",
+    "subcategory": "stop",
+    "tags": [
+      "parking",
+      "city",
+      "vehicle",
+      "stop"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "parking",
+      "city"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "liftarm.taxi": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art taxi",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/liftarm/taxi.png",
+    "license": "CC0-1.0",
+    "name": "Taxi",
+    "preview": "portable/liftarm/taxi.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "08bc3f4207c0d0f2dbd2261272e6cdb4e71e58ff72cf717e728db207343d96a4",
+    "source": "source/liftarm.py",
+    "style": "pixel-art",
+    "subcategory": "taxi",
+    "tags": [
+      "parking",
+      "city",
+      "vehicle",
+      "taxi"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "parking",
+      "city"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "liftarm.ticket": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art ticket",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/liftarm/ticket.png",
+    "license": "CC0-1.0",
+    "name": "Ticket",
+    "preview": "portable/liftarm/ticket.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "47c3e8d8008af243bfee23f7ebfb882862e1c506d607514cb0f20f08f4388651",
+    "source": "source/liftarm.py",
+    "style": "pixel-art",
+    "subcategory": "ticket",
+    "tags": [
+      "parking",
+      "city",
+      "vehicle",
+      "ticket"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "parking",
+      "city"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "liftarm.van": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art van",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/liftarm/van.png",
+    "license": "CC0-1.0",
+    "name": "Van",
+    "preview": "portable/liftarm/van.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3871c236eebdb273b3ef2680474cf3a81e226f67ad78b8c78458cf970b0912c5",
+    "source": "source/liftarm.py",
+    "style": "pixel-art",
+    "subcategory": "van",
+    "tags": [
+      "parking",
+      "city",
+      "vehicle",
+      "van"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "parking",
+      "city"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "liftarm.wagon": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art wagon",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/liftarm/wagon.png",
+    "license": "CC0-1.0",
+    "name": "Wagon",
+    "preview": "portable/liftarm/wagon.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7890095805de8ed7f6780e261c6178c7b332da42cfb76169bb180b71c2276583",
+    "source": "source/liftarm.py",
+    "style": "pixel-art",
+    "subcategory": "wagon",
+    "tags": [
+      "parking",
+      "city",
+      "vehicle",
+      "wagon"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "parking",
+      "city"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}
