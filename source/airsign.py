@@ -45,9 +45,9 @@ for index, name in enumerate(["propeller","aircraft","pontoon","fuel","ticket","
         for u in (10,19):rect(u,8,3,14,gold)
     elif name=="fuel":
         rect(5,6,14,21,coral);rect(7,9,10,6,peach)
-        line([(18,16),(22,23),(25,21),(25,11),(22,8)],navy)
+        line([(18,16),(22,23),(25,21),(25,11),(22,8)],sky)
     elif name=="ticket":
-        rect(4,9,24,14,peach);rect(19,9,2,14,coral);rect(7,12,9,3,navy)
+        rect(3,8,26,16,navy);rect(4,9,24,14,peach);rect(19,9,2,14,coral);rect(7,12,9,3,navy)
         for u in range(7,17,3):rect(u,17,2,3,blue)
     elif name=="suitcase":
         rect(11,5,10,7,navy);rect(5,10,22,16,violet)
