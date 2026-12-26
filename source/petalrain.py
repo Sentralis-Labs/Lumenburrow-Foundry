@@ -34,6 +34,7 @@ for index, name in enumerate(["unfurl","flutter","pollen","bough","weeping","sho
         def flower(u,v,r):
             for j in range(5):
                 b=j*2*pi/5
+                line([(u,v),(u+round(r*cos(b)),v+round(r*sin(b)))],rose,3)
                 oval(u+round(r*cos(b))-2,v+round(r*sin(b))-2,5,5,pink if j%2 else rose)
             oval(u-2,v-2,5,5,gold)
         def drift(u,v,j):
@@ -44,7 +45,7 @@ for index, name in enumerate(["unfurl","flutter","pollen","bough","weeping","sho
             for j in range(3):rect(6+7*j+round(3*sin(j+a)),20+j*2,5,1,snow)
         if index==0:
             line([(9,26),(16,16),(19,8)],stem,3)
-            flower(16,14+y,5+x)
+            flower(16,14+y,4+round(x*.65))
         elif index==1:
             poly([(8+x,20+y),(11+x,7+y),(16+x,10+y),(22+x,5+y),(25+x,15+y),(15+x,21+y)],rose)
             line([(9+x,21+y),(17+x,15+y),(19+x,11+y)],pink,3)
@@ -52,7 +53,7 @@ for index, name in enumerate(["unfurl","flutter","pollen","bough","weeping","sho
             flower(11,18,6)
             for j in range(6):
                 t=(f+j)%8
-                rect(13+2*t,13-2*j+t,2,2,gold)
+                rect(13+2*t,6+(5*j+f)%12,2,2,gold)
         elif index==3:
             line([(6,26),(10,15),(19+x,10+y)],bark,3)
             flower(19+x,10+y,4);flower(12,15,3)
