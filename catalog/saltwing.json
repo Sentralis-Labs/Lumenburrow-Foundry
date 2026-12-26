@@ -1,0 +1,434 @@
+{
+  "saltwing.cutter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.214,
+        0.0,
+        -0.742
+      ],
+      [
+        2.87324,
+        4.591,
+        0.742
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3445,
+          0
+        ],
+        "size": [
+          4.012,
+          0.689,
+          1.323
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gold reef cutter from Painted Coastal Sailing Fleet",
+    "dimensions_m": [
+      5.08724,
+      4.591,
+      1.484
+    ],
+    "file": "portable/saltwing/cutter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gold reef cutter",
+    "pivot": "ground",
+    "preview": "previews/saltwing/cutter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "06df5b0d748a8361795c1cac68d1f199fa393e01cf2f94096b9c4af136545001",
+    "sockets_m": {},
+    "source": "source/saltwing.py#cutter",
+    "style": "stylized-low-poly",
+    "subcategory": "cutter",
+    "tags": [
+      "bowsprit",
+      "jib"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "coastal",
+      "sail"
+    ],
+    "triangles": 428,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "saltwing.ferry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.48,
+        0.0,
+        -0.8415
+      ],
+      [
+        2.52464,
+        3.9,
+        0.8415
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.319,
+          0
+        ],
+        "size": [
+          4.46,
+          0.638,
+          1.526
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Canopy ferry from Painted Coastal Sailing Fleet",
+    "dimensions_m": [
+      5.00464,
+      3.9,
+      1.683
+    ],
+    "file": "portable/saltwing/ferry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Canopy ferry",
+    "pivot": "ground",
+    "preview": "previews/saltwing/ferry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a2e18b609abf83dc65af03949896521f78670e14858b53a0acea368b32f210bc",
+    "sockets_m": {},
+    "source": "source/saltwing.py#ferry",
+    "style": "stylized-low-poly",
+    "subcategory": "ferry",
+    "tags": [
+      "passenger",
+      "deck"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "coastal",
+      "sail"
+    ],
+    "triangles": 400,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "saltwing.ketch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.71,
+        0.0,
+        -0.936
+      ],
+      [
+        2.75878,
+        5.136,
+        0.936
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.441,
+          0
+        ],
+        "size": [
+          4.95,
+          0.882,
+          1.681
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ruby ketch from Painted Coastal Sailing Fleet",
+    "dimensions_m": [
+      5.46878,
+      5.136,
+      1.872
+    ],
+    "file": "portable/saltwing/ketch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ruby ketch",
+    "pivot": "ground",
+    "preview": "previews/saltwing/ketch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ce8bfde5697961f9ad2c51d31fc953389dcd011a08b5f03b0204ce49fe5a7b44",
+    "sockets_m": {},
+    "source": "source/saltwing.py#ketch",
+    "style": "stylized-low-poly",
+    "subcategory": "ketch",
+    "tags": [
+      "twin",
+      "mast"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "coastal",
+      "sail"
+    ],
+    "triangles": 544,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "saltwing.skiff": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.595,
+        0.0,
+        -0.623
+      ],
+      [
+        1.62371,
+        3.57,
+        0.623
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.235,
+          0
+        ],
+        "size": [
+          2.88,
+          0.47,
+          1.095
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lagoon skiff from Painted Coastal Sailing Fleet",
+    "dimensions_m": [
+      3.21871,
+      3.57,
+      1.246
+    ],
+    "file": "portable/saltwing/skiff.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lagoon skiff",
+    "pivot": "ground",
+    "preview": "previews/saltwing/skiff.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b086b27b32163c224444b036fbe7c175d3321d9ef7eb78daefba390b01e2d95e",
+    "sockets_m": {},
+    "source": "source/saltwing.py#skiff",
+    "style": "stylized-low-poly",
+    "subcategory": "skiff",
+    "tags": [
+      "dinghy",
+      "sail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "coastal",
+      "sail"
+    ],
+    "triangles": 284,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "saltwing.trader": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.9,
+        0.0,
+        -1.0565
+      ],
+      [
+        2.9522,
+        5.46,
+        1.0565
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.472,
+          0
+        ],
+        "size": [
+          5.33,
+          0.944,
+          1.924
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Barrel trader from Painted Coastal Sailing Fleet",
+    "dimensions_m": [
+      5.8522,
+      5.46,
+      2.113
+    ],
+    "file": "portable/saltwing/trader.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Barrel trader",
+    "pivot": "ground",
+    "preview": "previews/saltwing/trader.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d6d2f9c45af4ce5c653d37cff69becbba3355d156a431800b0366508637a5253",
+    "sockets_m": {},
+    "source": "source/saltwing.py#trader",
+    "style": "stylized-low-poly",
+    "subcategory": "trader",
+    "tags": [
+      "merchant",
+      "cargo"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "coastal",
+      "sail"
+    ],
+    "triangles": 568,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "saltwing.twin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.9075,
+        0.0,
+        -1.112
+      ],
+      [
+        1.94183,
+        4.425,
+        1.112
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.314,
+          0
+        ],
+        "size": [
+          3.27,
+          0.628,
+          2.117
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sunset catamaran from Painted Coastal Sailing Fleet",
+    "dimensions_m": [
+      3.84933,
+      4.425,
+      2.224
+    ],
+    "file": "portable/saltwing/twin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sunset catamaran",
+    "pivot": "ground",
+    "preview": "previews/saltwing/twin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "54ce0b1f038113417054e15e4b62fcb42591167c32cfb34c962f05115c7dfe7d",
+    "sockets_m": {},
+    "source": "source/saltwing.py#twin",
+    "style": "stylized-low-poly",
+    "subcategory": "twin",
+    "tags": [
+      "twin",
+      "hull"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "coastal",
+      "sail"
+    ],
+    "triangles": 540,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -21,7 +21,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Roads and transportation](#roads-and-transportation) | [51](#roads-and-transportation-3d) | [14](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [41](#shops-and-hospitality-3d) | [13](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [35](#sports-and-recreation-3d) | [13](#sports-and-recreation-2d) |
-| [Waterways and seafaring](#waterways-and-seafaring) | [44](#waterways-and-seafaring-3d) | [21](#waterways-and-seafaring-2d) |
+| [Waterways and seafaring](#waterways-and-seafaring) | [46](#waterways-and-seafaring-3d) | [22](#waterways-and-seafaring-2d) |
 
 ## Animals and characters
 
@@ -1301,6 +1301,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Narrowboat Cabin and Kitchen](showcase/cutgalley-v0.1.0-contact-sheet.png) | [Models](portable/cutgalley) | [Guide](docs/CUTGALLEY.md) |
 | [Net Maker’s Cottage](showcase/brinecot-v0.1.0-contact-sheet.png) | [Models](portable/brinecot) | [Guide](docs/BRINECOT.md) |
 | [Oyster Farming Equipment](showcase/oysterline-v0.1.0-contact-sheet.png) | [Models](portable/oysterline) | [Guide](docs/OYSTERLINE.md) |
+| [Painted Coastal Sailing Fleet](showcase/saltwing-v0.1.0-contact-sheet.png) | [Models](portable/saltwing) | [Guide](docs/SALTWING.md) |
+| [Painted Harbor Quays](showcase/tidecourt-v0.1.0-contact-sheet.png) | [Models](portable/tidecourt) | [Guide](docs/TIDECOURT.md) |
 | [Pirate Captain Quarters](showcase/chartberth-v0.1.0-contact-sheet.png) | [Models](portable/chartberth) | [Guide](docs/CHARTBERTH.md) |
 | [Pirate Island Hideout](showcase/keelcove-v0.1.0-contact-sheet.png) | [Models](portable/keelcove) | [Guide](docs/KEELCOVE.md) |
 | [Quay Steps and Mooring Gear](showcase/tiderise-v0.1.0-contact-sheet.png) | [Models](portable/tiderise) | [Guide](docs/TIDERISE.md) |
@@ -1335,6 +1337,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Canal and Towboat Sprites](showcase/canalwick-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/canalwick) | [Guide](docs/CANALWICK.md) |
 | [Canal Towpath Tiles](showcase/towbank-v0.1.0-contact-sheet.png) | [Canal towpaths](portable/towbank) | [Guide](docs/TOWBANK.md) |
 | [Canal Watch Sprites](showcase/canalwatch-v0.1.0-contact-sheet.png) | [Sprites](portable/canalwatch) | [Guide](docs/CANALWATCH.md) |
+| [Coastal Sailing Sprites](showcase/tradegust-v0.1.0-contact-sheet.png) | [Sprites](portable/tradegust) | [Guide](docs/TRADEGUST.md) |
 | [Deep Sea Research Sprites](showcase/divepanel-v0.1.0-contact-sheet.png) | [Sprites](portable/divepanel) | [Guide](docs/DIVEPANEL.md) |
 | [Diving and Salvage Sprites](showcase/driftbit-v0.1.0-contact-sheet.png) | [Sprites](portable/driftbit) | [Guide](docs/DRIFTBIT.md) |
 | [Fishing Camp Sprites](showcase/weircatch-v0.1.0-contact-sheet.png) | [Sprites](portable/weircatch) | [Guide](docs/WEIRCATCH.md) |

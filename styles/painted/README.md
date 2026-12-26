@@ -48,3 +48,10 @@ Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Painted Court Musicians](../../showcase/courtband-v0.1.0-contact-sheet.png) | [Models](../../portable/courtband) | [Guide](../../docs/COURTBAND.md) |
+
+## Waterways and seafaring
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Painted Coastal Sailing Fleet](../../showcase/saltwing-v0.1.0-contact-sheet.png) | [Models](../../portable/saltwing) | [Guide](../../docs/SALTWING.md) |
+| [Painted Harbor Quays](../../showcase/tidecourt-v0.1.0-contact-sheet.png) | [Models](../../portable/tidecourt) | [Guide](../../docs/TIDECOURT.md) |

@@ -1,0 +1,710 @@
+{
+  "tidecourt.cargo": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.0,
+        0.0,
+        -3.0
+      ],
+      [
+        3.0,
+        3.2475,
+        3.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.375,
+          0
+        ],
+        "size": [
+          6,
+          0.75,
+          6
+        ]
+      },
+      {
+        "center": [
+          -1.914,
+          1.166,
+          -2.158
+        ],
+        "size": [
+          0.892,
+          0.832,
+          1.163
+        ]
+      },
+      {
+        "center": [
+          -0.957,
+          1.5819999999999999,
+          -2.158
+        ],
+        "size": [
+          0.892,
+          1.664,
+          1.163
+        ]
+      },
+      {
+        "center": [
+          0.0,
+          1.998,
+          -2.158
+        ],
+        "size": [
+          0.892,
+          2.496,
+          1.163
+        ]
+      },
+      {
+        "center": [
+          0.957,
+          1.166,
+          -2.158
+        ],
+        "size": [
+          0.892,
+          0.832,
+          1.163
+        ]
+      },
+      {
+        "center": [
+          1.914,
+          1.5819999999999999,
+          -2.158
+        ],
+        "size": [
+          0.892,
+          1.664,
+          1.163
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Freight wharf from Painted Harbor Quays",
+    "dimensions_m": [
+      6.0,
+      3.2475,
+      6.0
+    ],
+    "file": "portable/tidecourt/cargo.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Freight wharf",
+    "pivot": "ground",
+    "preview": "previews/tidecourt/cargo.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a703bfa905d1416be0b15e450a0e53507bc055cb094e802eef636ac85f537d85",
+    "sockets_m": {},
+    "source": "source/tidecourt.py#cargo",
+    "style": "stylized-low-poly",
+    "subcategory": "cargo",
+    "tags": [
+      "cargo",
+      "stacks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "harbor",
+      "quay"
+    ],
+    "triangles": 864,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tidecourt.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.0,
+        0.0,
+        -3.0
+      ],
+      [
+        3.0,
+        5.0385,
+        3.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.375,
+          0
+        ],
+        "size": [
+          6,
+          0.75,
+          6
+        ]
+      },
+      {
+        "center": [
+          -2.28,
+          2.627,
+          0
+        ],
+        "size": [
+          0.559,
+          3.754,
+          0.564
+        ]
+      },
+      {
+        "center": [
+          2.28,
+          2.627,
+          0
+        ],
+        "size": [
+          0.559,
+          3.754,
+          0.564
+        ]
+      },
+      {
+        "center": [
+          0,
+          4.771,
+          0
+        ],
+        "size": [
+          5.718,
+          0.535,
+          0.798
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Admiralty arch from Painted Harbor Quays",
+    "dimensions_m": [
+      6.0,
+      5.0385,
+      6.0
+    ],
+    "file": "portable/tidecourt/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Admiralty arch",
+    "pivot": "ground",
+    "preview": "previews/tidecourt/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d3cc9f887d2607e82602e013f592942496c891326ae28464bd946cf55bc82917",
+    "sockets_m": {},
+    "source": "source/tidecourt.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "harbor",
+      "entrance"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "harbor",
+      "quay"
+    ],
+    "triangles": 728,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tidecourt.landing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.0,
+        0.0,
+        -3.0
+      ],
+      [
+        3.0,
+        1.351,
+        3.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.375,
+          0
+        ],
+        "size": [
+          6,
+          0.75,
+          6
+        ]
+      },
+      {
+        "center": [
+          -2.32,
+          1.05,
+          2.38
+        ],
+        "size": [
+          0.429,
+          0.601,
+          0.429
+        ]
+      },
+      {
+        "center": [
+          -2.32,
+          1.05,
+          -2.38
+        ],
+        "size": [
+          0.429,
+          0.601,
+          0.429
+        ]
+      },
+      {
+        "center": [
+          2.32,
+          1.05,
+          2.38
+        ],
+        "size": [
+          0.429,
+          0.601,
+          0.429
+        ]
+      },
+      {
+        "center": [
+          2.32,
+          1.05,
+          -2.38
+        ],
+        "size": [
+          0.429,
+          0.601,
+          0.429
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mooring square from Painted Harbor Quays",
+    "dimensions_m": [
+      6.0,
+      1.351,
+      6.0
+    ],
+    "file": "portable/tidecourt/landing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mooring square",
+    "pivot": "ground",
+    "preview": "previews/tidecourt/landing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e6a7fff3427de7c6af433304269284e0b5b558cfd11fde8a650a2130b13881ae",
+    "sockets_m": {},
+    "source": "source/tidecourt.py#landing",
+    "style": "stylized-low-poly",
+    "subcategory": "landing",
+    "tags": [
+      "bollard",
+      "landing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "harbor",
+      "quay"
+    ],
+    "triangles": 736,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tidecourt.light": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.0,
+        0.0,
+        -3.0
+      ],
+      [
+        3.0,
+        4.029,
+        3.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.375,
+          0
+        ],
+        "size": [
+          6,
+          0.75,
+          6
+        ]
+      },
+      {
+        "center": [
+          -2.3,
+          1.05,
+          2.38
+        ],
+        "size": [
+          0.43,
+          0.6,
+          0.43
+        ]
+      },
+      {
+        "center": [
+          -2.3,
+          2.348,
+          -2.3
+        ],
+        "size": [
+          0.719,
+          3.196,
+          0.719
+        ]
+      },
+      {
+        "center": [
+          2.3,
+          1.05,
+          2.38
+        ],
+        "size": [
+          0.43,
+          0.6,
+          0.43
+        ]
+      },
+      {
+        "center": [
+          2.3,
+          2.348,
+          -2.3
+        ],
+        "size": [
+          0.719,
+          3.196,
+          0.719
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lantern pier from Painted Harbor Quays",
+    "dimensions_m": [
+      6.0,
+      4.029,
+      6.0
+    ],
+    "file": "portable/tidecourt/light.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lantern pier",
+    "pivot": "ground",
+    "preview": "previews/tidecourt/light.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9e9098e722467d88552d8c0a7954037326d63f75523abc11c96029ef6abc231d",
+    "sockets_m": {},
+    "source": "source/tidecourt.py#light",
+    "style": "stylized-low-poly",
+    "subcategory": "light",
+    "tags": [
+      "paired",
+      "beacons"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "harbor",
+      "quay"
+    ],
+    "triangles": 816,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tidecourt.rail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.0,
+        0.0,
+        -3.0
+      ],
+      [
+        3.0,
+        2.0265,
+        3.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.375,
+          0
+        ],
+        "size": [
+          6,
+          0.75,
+          6
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.389,
+          -2.67
+        ],
+        "size": [
+          5.87,
+          1.278,
+          0.19
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Promenade balustrade from Painted Harbor Quays",
+    "dimensions_m": [
+      6.0,
+      2.0265,
+      6.0
+    ],
+    "file": "portable/tidecourt/rail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Promenade balustrade",
+    "pivot": "ground",
+    "preview": "previews/tidecourt/rail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0d662a739ea8fdad17a733d29115515695f02c2bb33ff707714f85759abbe8b6",
+    "sockets_m": {},
+    "source": "source/tidecourt.py#rail",
+    "style": "stylized-low-poly",
+    "subcategory": "rail",
+    "tags": [
+      "safety",
+      "railing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "harbor",
+      "quay"
+    ],
+    "triangles": 684,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tidecourt.shelter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.0,
+        0.0,
+        -3.0
+      ],
+      [
+        3.0,
+        3.4645,
+        3.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.375,
+          0
+        ],
+        "size": [
+          6,
+          0.75,
+          6
+        ]
+      },
+      {
+        "center": [
+          -2.56,
+          2.025,
+          -1.39
+        ],
+        "size": [
+          0.193,
+          2.55,
+          0.193
+        ]
+      },
+      {
+        "center": [
+          -2.56,
+          2.025,
+          -2.681
+        ],
+        "size": [
+          0.193,
+          2.55,
+          0.193
+        ]
+      },
+      {
+        "center": [
+          2.56,
+          2.025,
+          -1.39
+        ],
+        "size": [
+          0.193,
+          2.55,
+          0.193
+        ]
+      },
+      {
+        "center": [
+          2.56,
+          2.025,
+          -2.681
+        ],
+        "size": [
+          0.193,
+          2.55,
+          0.193
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.383,
+          -2.04
+        ],
+        "size": [
+          5.786,
+          0.163,
+          1.878
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.046,
+          -2.37
+        ],
+        "size": [
+          4.766,
+          0.592,
+          0.602
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ferry stop from Painted Harbor Quays",
+    "dimensions_m": [
+      6.0,
+      3.4645,
+      6.0
+    ],
+    "file": "portable/tidecourt/shelter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ferry stop",
+    "pivot": "ground",
+    "preview": "previews/tidecourt/shelter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a2e19d3e8f8b9517fa0722809bded69a76153f180fed718bfb21342e70307385",
+    "sockets_m": {},
+    "source": "source/tidecourt.py#shelter",
+    "style": "stylized-low-poly",
+    "subcategory": "shelter",
+    "tags": [
+      "awning",
+      "seat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "harbor",
+      "quay"
+    ],
+    "triangles": 768,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

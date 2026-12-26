@@ -383,6 +383,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Canal and Towboat Sprites](../../showcase/canalwick-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/canalwick) | [Guide](../../docs/CANALWICK.md) |
 | [Canal Towpath Tiles](../../showcase/towbank-v0.1.0-contact-sheet.png) | [Canal towpaths](../../portable/towbank) | [Guide](../../docs/TOWBANK.md) |
 | [Canal Watch Sprites](../../showcase/canalwatch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/canalwatch) | [Guide](../../docs/CANALWATCH.md) |
+| [Coastal Sailing Sprites](../../showcase/tradegust-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tradegust) | [Guide](../../docs/TRADEGUST.md) |
 | [Deep Sea Research Sprites](../../showcase/divepanel-v0.1.0-contact-sheet.png) | [Sprites](../../portable/divepanel) | [Guide](../../docs/DIVEPANEL.md) |
 | [Diving and Salvage Sprites](../../showcase/driftbit-v0.1.0-contact-sheet.png) | [Sprites](../../portable/driftbit) | [Guide](../../docs/DRIFTBIT.md) |
 | [Fishing Camp Sprites](../../showcase/weircatch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/weircatch) | [Guide](../../docs/WEIRCATCH.md) |

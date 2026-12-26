@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Painted Coastal Sailing Fleet, Painted Harbor Quays, Coastal Sailing Sprites.
+
 - Added Arcane Ward Animations, Waterfall and River Animations, City Signal Animations.
 
 - Added City Maintenance Vehicles, Municipal Service Yard, Municipal Service Sprites, Painted Court Musicians, Painted Minstrel Gallery, Court Musician Sprites, Savanna Herd Animals, Savanna Predators and Birds, Savanna Field Camp Sprites.
