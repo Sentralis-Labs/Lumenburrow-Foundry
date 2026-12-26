@@ -30,7 +30,7 @@ for index, name in enumerate(["bell","wheel","parcel","horseshoe","flag","lanter
         from math import sin,cos,pi
         a=f*pi/4
         x,y=round(3*cos(a)),round(3*sin(a))
-        oak,bark,gilt,coal,fire,milk,sky,leaf="#ac5c34","#623038","#ffbb48","#343048","#ef5137","#fff1c6","#67ccc9","#147364"
+        oak,bark,gilt,coal,fire,milk,sky,leaf="#ac5c34","#623038","#ffbb48","#606084","#ef5137","#fff1c6","#67ccc9","#147364"
         def timber():
             rect(5,4,22,24,bark)
             for j in range(4):rect(6+5*j,6,4,20,oak)
@@ -75,7 +75,7 @@ for index, name in enumerate(["bell","wheel","parcel","horseshoe","flag","lanter
             for h in (15,21):rect(9+x,h+y,14,2,bark)
         elif index==7:
             rect(4,19,24,7,oak)
-            for j in range(6):line([(10+2*j+x*2,14),(10+2*j+x*2,20+y)],milk)
+            for j in range(6):line([(10+2*j+x*2,14),(10+2*j+x*2,20+y)],gilt)
             rect(8+x*2,10,16,6,leaf)
             rect(11+x*2,7,9,4,bark)
         elif index==8:
@@ -85,8 +85,8 @@ for index, name in enumerate(["bell","wheel","parcel","horseshoe","flag","lanter
             rect(14+3*x,14+3*y,4,4,milk)
         elif index==9:
             rect(4,24,24,4,coal)
-            line([(6,20),(20+x,11+2*y)],oak,4)
-            rect(15+x,7+2*y,11,8,coal)
+            line([(6,20),(20+x,14+2*y)],oak,4)
+            rect(15+x,10+2*y,11,8,coal)
             flare(19-x,20+y)
         elif index==10:
             oval(5,6,22,12,bark);rect(6,13,20,5,fire)
