@@ -1,0 +1,452 @@
+{
+  "goldbay.ceiling": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.313,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.155,
+          0
+        ],
+        "size": [
+          3,
+          0.31,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Painted coffer ceiling from Painted Medieval Counting House",
+    "dimensions_m": [
+      3.0,
+      0.313,
+      3.0
+    ],
+    "file": "portable/goldbay/ceiling.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Painted coffer ceiling",
+    "pivot": "ground",
+    "preview": "previews/goldbay/ceiling.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b2c12dd8c8be678148f32522420525537ac6a0947be938fe86896bb737ce34c1",
+    "sockets_m": {},
+    "source": "source/goldbay.py#ceiling",
+    "style": "stylized-low-poly",
+    "subcategory": "ceiling",
+    "tags": [
+      "ceiling"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "medieval",
+      "exchange"
+    ],
+    "triangles": 792,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "goldbay.floor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.123,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          3,
+          0.12,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Money changer marble from Painted Medieval Counting House",
+    "dimensions_m": [
+      3.0,
+      0.123,
+      3.0
+    ],
+    "file": "portable/goldbay/floor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Money changer marble",
+    "pivot": "ground",
+    "preview": "previews/goldbay/floor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9f6479b6ab15a56d296c29f85b866213084858a34d64d56c8a166ac983d4004f",
+    "sockets_m": {},
+    "source": "source/goldbay.py#floor",
+    "style": "stylized-low-poly",
+    "subcategory": "floor",
+    "tags": [
+      "floor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "medieval",
+      "exchange"
+    ],
+    "triangles": 648,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "goldbay.mural": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.28
+      ],
+      [
+        1.5,
+        3.06,
+        0.43884
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.53,
+          0
+        ],
+        "size": [
+          3,
+          3.06,
+          0.721
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Balance scale relief from Painted Medieval Counting House",
+    "dimensions_m": [
+      3.0,
+      3.06,
+      0.71884
+    ],
+    "file": "portable/goldbay/mural.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Balance scale relief",
+    "pivot": "ground",
+    "preview": "previews/goldbay/mural.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cf17df116fe40f7632e6095bd81284b64466d225ce2e015111ff373202437b49",
+    "sockets_m": {},
+    "source": "source/goldbay.py#mural",
+    "style": "stylized-low-poly",
+    "subcategory": "mural",
+    "tags": [
+      "mural"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "medieval",
+      "exchange"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "goldbay.portal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.28
+      ],
+      [
+        1.5,
+        3.06,
+        0.348
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.242,
+          1.116,
+          0
+        ],
+        "size": [
+          0.516,
+          2.232,
+          0.484
+        ]
+      },
+      {
+        "center": [
+          1.242,
+          1.116,
+          0
+        ],
+        "size": [
+          0.516,
+          2.232,
+          0.484
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.647,
+          0
+        ],
+        "size": [
+          3,
+          0.83,
+          0.481
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gilt entrance arch from Painted Medieval Counting House",
+    "dimensions_m": [
+      3.0,
+      3.06,
+      0.628
+    ],
+    "file": "portable/goldbay/portal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gilt entrance arch",
+    "pivot": "ground",
+    "preview": "previews/goldbay/portal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "edc76716b44ecc3e8d12a9f1787167c8ece17008347288c72eb14e1604a67562",
+    "sockets_m": {},
+    "source": "source/goldbay.py#portal",
+    "style": "stylized-low-poly",
+    "subcategory": "portal",
+    "tags": [
+      "arch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "medieval",
+      "exchange"
+    ],
+    "triangles": 412,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "goldbay.teller": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.371
+      ],
+      [
+        1.5,
+        3.06,
+        0.371
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.53,
+          0
+        ],
+        "size": [
+          3,
+          3.06,
+          0.54
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Brass teller grille from Painted Medieval Counting House",
+    "dimensions_m": [
+      3.0,
+      3.06,
+      0.742
+    ],
+    "file": "portable/goldbay/teller.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Brass teller grille",
+    "pivot": "ground",
+    "preview": "previews/goldbay/teller.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a06c2f2d186838cfeecb6dcc2c2584a601cd14a766b716b94b63c8cad96cda55",
+    "sockets_m": {},
+    "source": "source/goldbay.py#teller",
+    "style": "stylized-low-poly",
+    "subcategory": "teller",
+    "tags": [
+      "grille"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "medieval",
+      "exchange"
+    ],
+    "triangles": 632,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "goldbay.treasury": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.28
+      ],
+      [
+        1.5,
+        3.06,
+        0.4425
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.53,
+          0
+        ],
+        "size": [
+          3,
+          3.06,
+          0.731
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Closed treasury door from Painted Medieval Counting House",
+    "dimensions_m": [
+      3.0,
+      3.06,
+      0.7225
+    ],
+    "file": "portable/goldbay/treasury.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Closed treasury door",
+    "pivot": "ground",
+    "preview": "previews/goldbay/treasury.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4b534dd2c04fe35c7fad65cde471cff3226395b795fe7ae00196f483df1d26ed",
+    "sockets_m": {},
+    "source": "source/goldbay.py#treasury",
+    "style": "stylized-low-poly",
+    "subcategory": "treasury",
+    "tags": [
+      "vault"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "medieval",
+      "exchange"
+    ],
+    "triangles": 592,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

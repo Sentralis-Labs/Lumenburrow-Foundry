@@ -11,6 +11,7 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Cozy Alpaca Herd](../../showcase/tuftfolk-v0.1.0-contact-sheet.png) | [Models](../../portable/tuftfolk) | [Guide](../../docs/TUFTFOLK.md) |
+| [Cozy Australian Wildlife](../../showcase/gumjoey-v0.1.0-contact-sheet.png) | [Models](../../portable/gumjoey) | [Guide](../../docs/GUMJOEY.md) |
 | [Cozy Badger Bakers](../../showcase/crumbkin-v0.1.0-contact-sheet.png) | [Models](../../portable/crumbkin) | [Guide](../../docs/CRUMBKIN.md) |
 | [Cozy Cat Familiars](../../showcase/purrward-v0.1.0-contact-sheet.png) | [Models](../../portable/purrward) | [Guide](../../docs/PURRWARD.md) |
 | [Cozy Courier Hat Badges](../../showcase/postpin-v0.1.0-contact-sheet.png) | [Models](../../portable/postpin) | [Guide](../../docs/POSTPIN.md) |
@@ -64,6 +65,7 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | --- | --- | --- |
 | [Climbing Rose Garden](../../showcase/briarwalk-v0.1.0-contact-sheet.png) | [Models](../../portable/briarwalk) | [Guide](../../docs/BRIARWALK.md) |
 | [Cozy Bamboo Panda Habitat](../../showcase/pandapark-v0.1.0-contact-sheet.png) | [Models](../../portable/pandapark) | [Guide](../../docs/PANDAPARK.md) |
+| [Cozy Eucalyptus Woodland](../../showcase/gumtree-v0.1.0-contact-sheet.png) | [Models](../../portable/gumtree) | [Guide](../../docs/GUMTREE.md) |
 | [Cozy Squirrel Canopy](../../showcase/nutbridge-v0.1.0-contact-sheet.png) | [Models](../../portable/nutbridge) | [Guide](../../docs/NUTBRIDGE.md) |
 | [Trained Orchard Trees](../../showcase/fruitforms-v0.1.0-contact-sheet.png) | [Models](../../portable/fruitforms) | [Guide](../../docs/FRUITFORMS.md) |
 

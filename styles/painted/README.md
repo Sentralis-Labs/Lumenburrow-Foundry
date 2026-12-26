@@ -12,6 +12,7 @@ Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use
 | --- | --- | --- |
 | [Painted Caravan Dye Camp](../../showcase/dyecamp-v0.1.0-contact-sheet.png) | [Models](../../portable/dyecamp) | [Guide](../../docs/DYECAMP.md) |
 | [Painted Coaching Inn Tack Room](../../showcase/saddletree-v0.1.0-contact-sheet.png) | [Models](../../portable/saddletree) | [Guide](../../docs/SADDLETREE.md) |
+| [Painted Money Changer Furniture](../../showcase/goldledger-v0.1.0-contact-sheet.png) | [Models](../../portable/goldledger) | [Guide](../../docs/GOLDLEDGER.md) |
 | [Painted Wildflower Ceramics](../../showcase/bloomware-v0.1.0-contact-sheet.png) | [Models](../../portable/bloomware) | [Guide](../../docs/BLOOMWARE.md) |
 
 ## Plants and gardens
@@ -42,6 +43,7 @@ Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use
 | --- | --- | --- |
 | [Painted Blossom Courtyard](../../showcase/petalwalk-v0.1.0-contact-sheet.png) | [Models](../../portable/petalwalk) | [Guide](../../docs/PETALWALK.md) |
 | [Painted Coaching Inn Stable](../../showcase/bridlearch-v0.1.0-contact-sheet.png) | [Models](../../portable/bridlearch) | [Guide](../../docs/BRIDLEARCH.md) |
+| [Painted Medieval Counting House](../../showcase/goldbay-v0.1.0-contact-sheet.png) | [Models](../../portable/goldbay) | [Guide](../../docs/GOLDBAY.md) |
 | [Painted Minstrel Gallery](../../showcase/songaisle-v0.1.0-contact-sheet.png) | [Models](../../portable/songaisle) | [Guide](../../docs/SONGAISLE.md) |
 | [Painted Peacock Palace](../../showcase/plumegate-v0.1.0-contact-sheet.png) | [Models](../../portable/plumegate) | [Guide](../../docs/PLUMEGATE.md) |
 | [Painted Royal Scriptorium](../../showcase/quillhall-v0.1.0-contact-sheet.png) | [Models](../../portable/quillhall) | [Guide](../../docs/QUILLHALL.md) |

@@ -306,6 +306,12 @@ spiraltide
 pinchwalk
 sodaparlor
 scooptop
+gumtree
+gumjoey
+goldbay
+goldledger
+galegrid
+galefleet
 dunemouth
 coalcoil
 resinrow
@@ -785,6 +791,9 @@ winerywind
 waltzlight
 tidalstep
 sodafizz
+bushtrail
+tallycoin
+seavolt
 saltspur
 scentstall
 skyplume
@@ -1133,6 +1142,9 @@ COLLECTIONS = {
     "waltzlight": ("waltzlight.json", "0.1.0"),
     "tidalstep": ("tidalstep.json", "0.1.0"),
     "sodafizz": ("sodafizz.json", "0.1.0"),
+    "bushtrail": ("bushtrail.json", "0.1.0"),
+    "tallycoin": ("tallycoin.json", "0.1.0"),
+    "seavolt": ("seavolt.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -1430,6 +1442,12 @@ COLLECTIONS = {
     "pinchwalk": ("pinchwalk.json", "0.1.0"),
     "sodaparlor": ("sodaparlor.json", "0.1.0"),
     "scooptop": ("scooptop.json", "0.1.0"),
+    "gumtree": ("gumtree.json", "0.1.0"),
+    "gumjoey": ("gumjoey.json", "0.1.0"),
+    "goldbay": ("goldbay.json", "0.1.0"),
+    "goldledger": ("goldledger.json", "0.1.0"),
+    "galegrid": ("galegrid.json", "0.1.0"),
+    "galefleet": ("galefleet.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -3562,6 +3580,18 @@ def audit(base):
         path = f"portable/sodafizz/{filename}.png"
         png(path, (width,512 if width==256 else 32))
         claim(files, path, "sodafizz " + filename)
+    for filename,width in (("atlas",512),("hopping",256)):
+        path = f"portable/bushtrail/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "bushtrail " + filename)
+    for filename,width in (("atlas",512),("turning",256)):
+        path = f"portable/tallycoin/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "tallycoin " + filename)
+    for filename,width in (("atlas",512),("spinning",256)):
+        path = f"portable/seavolt/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "seavolt " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

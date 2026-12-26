@@ -1,0 +1,548 @@
+{
+  "galegrid.buoy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5,
+        0.0,
+        -0.5
+      ],
+      [
+        0.5,
+        2.5,
+        0.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.115,
+          0
+        ],
+        "size": [
+          0.776,
+          2.23,
+          0.776
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wave sensor buoy from Voxel Offshore Wind Farm",
+    "dimensions_m": [
+      1.0,
+      2.5,
+      1.0
+    ],
+    "file": "portable/galegrid/buoy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wave sensor buoy",
+    "pivot": "ground",
+    "preview": "previews/galegrid/buoy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "78d0b33de6f1b6881a594b1db8b0d13b5b6ab0f4589d65598ca7ff13cdc2cc80",
+    "sockets_m": {},
+    "source": "source/galegrid.py#buoy",
+    "style": "stylized-low-poly",
+    "subcategory": "buoy",
+    "tags": [
+      "buoy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "offshore",
+      "wind"
+    ],
+    "triangles": 96,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "galegrid.landing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.25,
+        0.0,
+        -1.0
+      ],
+      [
+        1.25,
+        2.25,
+        1.125
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0.0,
+          1.5,
+          0.0
+        ],
+        "size": [
+          2.5,
+          0.25,
+          2.0
+        ]
+      },
+      {
+        "center": [
+          -1.1875,
+          1.9375,
+          0.0
+        ],
+        "size": [
+          0.125,
+          0.625,
+          2.0
+        ]
+      },
+      {
+        "center": [
+          1.1875,
+          1.9375,
+          0.0
+        ],
+        "size": [
+          0.125,
+          0.625,
+          2.0
+        ]
+      },
+      {
+        "center": [
+          -0.9375,
+          0.6875,
+          0.6875
+        ],
+        "size": [
+          0.375,
+          1.375,
+          0.375
+        ]
+      },
+      {
+        "center": [
+          -0.9375,
+          0.6875,
+          -0.6875
+        ],
+        "size": [
+          0.375,
+          1.375,
+          0.375
+        ]
+      },
+      {
+        "center": [
+          0.9375,
+          0.6875,
+          0.6875
+        ],
+        "size": [
+          0.375,
+          1.375,
+          0.375
+        ]
+      },
+      {
+        "center": [
+          0.9375,
+          0.6875,
+          -0.6875
+        ],
+        "size": [
+          0.375,
+          1.375,
+          0.375
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Transfer landing from Voxel Offshore Wind Farm",
+    "dimensions_m": [
+      2.5,
+      2.25,
+      2.125
+    ],
+    "file": "portable/galegrid/landing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Transfer landing",
+    "pivot": "ground",
+    "preview": "previews/galegrid/landing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a2c4d6dbd761cd62b76f5880a7be2e5b1b4ff19833b5b6de3be457e1f57d3b8a",
+    "sockets_m": {},
+    "source": "source/galegrid.py#landing",
+    "style": "stylized-low-poly",
+    "subcategory": "landing",
+    "tags": [
+      "pier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "offshore",
+      "wind"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "galegrid.relay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.75
+      ],
+      [
+        0.75,
+        4.625,
+        0.75
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0.0,
+          0.8125,
+          0.0
+        ],
+        "size": [
+          1.0,
+          1.625,
+          1.0
+        ]
+      },
+      {
+        "center": [
+          0.0,
+          3.125,
+          0.0
+        ],
+        "size": [
+          0.75,
+          3.0,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Weather relay mast from Voxel Offshore Wind Farm",
+    "dimensions_m": [
+      1.5,
+      4.625,
+      1.5
+    ],
+    "file": "portable/galegrid/relay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Weather relay mast",
+    "pivot": "ground",
+    "preview": "previews/galegrid/relay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7d7b39af8d420f87d8eb23d7a0ad7b0d51a2518384e9df77e8e3ae0d514daf1d",
+    "sockets_m": {},
+    "source": "source/galegrid.py#relay",
+    "style": "stylized-low-poly",
+    "subcategory": "relay",
+    "tags": [
+      "radio"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "offshore",
+      "wind"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "galegrid.substation": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.25,
+        0.0,
+        -1.0
+      ],
+      [
+        1.25,
+        3.0,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2225,
+          0
+        ],
+        "size": [
+          2.164,
+          2.445,
+          1.672
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Export substation from Voxel Offshore Wind Farm",
+    "dimensions_m": [
+      2.5,
+      3.0,
+      2.0
+    ],
+    "file": "portable/galegrid/substation.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Export substation",
+    "pivot": "ground",
+    "preview": "previews/galegrid/substation.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "027e0f657e94e8cad58ff4a3b30c7a2a1d32e6c7287d51cf31581654fff3a34c",
+    "sockets_m": {},
+    "source": "source/galegrid.py#substation",
+    "style": "stylized-low-poly",
+    "subcategory": "substation",
+    "tags": [
+      "station"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "offshore",
+      "wind"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "galegrid.turbine": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.375,
+        0.0,
+        -0.75
+      ],
+      [
+        1.375,
+        6.25,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0.0,
+          0.8125,
+          0.0
+        ],
+        "size": [
+          1.0,
+          1.625,
+          1.0
+        ]
+      },
+      {
+        "center": [
+          0.0,
+          3.3125,
+          0.0
+        ],
+        "size": [
+          0.5,
+          3.375,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          0.0,
+          5.0625,
+          0.75
+        ],
+        "size": [
+          2.75,
+          2.375,
+          0.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Three blade turbine from Voxel Offshore Wind Farm",
+    "dimensions_m": [
+      2.75,
+      6.25,
+      1.75
+    ],
+    "file": "portable/galegrid/turbine.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Three blade turbine",
+    "pivot": "ground",
+    "preview": "previews/galegrid/turbine.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6d9f6ff0c23cdf1a695e8a46d773b6aa89b25352902a4dc3ee08efd00dddda3e",
+    "sockets_m": {},
+    "source": "source/galegrid.py#turbine",
+    "style": "stylized-low-poly",
+    "subcategory": "turbine",
+    "tags": [
+      "rotor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "offshore",
+      "wind"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "galegrid.vertical": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.875,
+        0.0,
+        -0.75
+      ],
+      [
+        0.875,
+        4.25,
+        0.75
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0.0,
+          0.8125,
+          0.0
+        ],
+        "size": [
+          1.0,
+          1.625,
+          1.0
+        ]
+      },
+      {
+        "center": [
+          0.0,
+          2.9375,
+          0.0
+        ],
+        "size": [
+          1.75,
+          2.625,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Vertical axis turbine from Voxel Offshore Wind Farm",
+    "dimensions_m": [
+      1.75,
+      4.25,
+      1.5
+    ],
+    "file": "portable/galegrid/vertical.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Vertical axis turbine",
+    "pivot": "ground",
+    "preview": "previews/galegrid/vertical.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9f3e0f8e3c3690b572cb2fe55a21e3ae3bcabeba68d547e528d82308057f01a9",
+    "sockets_m": {},
+    "source": "source/galegrid.py#vertical",
+    "style": "stylized-low-poly",
+    "subcategory": "vertical",
+    "tags": [
+      "vertical"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "offshore",
+      "wind"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
