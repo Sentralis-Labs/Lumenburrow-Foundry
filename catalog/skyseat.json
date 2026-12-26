@@ -1,0 +1,429 @@
+{
+  "skyseat.control": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9225,
+        0.0,
+        -0.5075
+      ],
+      [
+        0.9225,
+        1.4635,
+        0.5075
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7025,
+          0
+        ],
+        "size": [
+          1.805,
+          1.405,
+          0.957
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dome control desk from Retro Planetarium Theater",
+    "dimensions_m": [
+      1.845,
+      1.4635,
+      1.015
+    ],
+    "file": "portable/skyseat/control.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dome control desk",
+    "pivot": "ground",
+    "preview": "previews/skyseat/control.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "54cca566ebc40dc201be89ecc777b9f86378b62f0ea6704c8a82ed1c07ef23f8",
+    "sockets_m": {},
+    "source": "source/skyseat.py#control",
+    "style": "stylized-low-poly",
+    "subcategory": "control",
+    "tags": [
+      "equalisers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "science",
+      "planetarium"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skyseat.podium": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.415,
+        0,
+        -0.37377
+      ],
+      [
+        0.415,
+        1.49641,
+        0.37377
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5555,
+          0
+        ],
+        "size": [
+          0.718,
+          1.111,
+          0.529
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Astronomy lectern from Retro Planetarium Theater",
+    "dimensions_m": [
+      0.83,
+      1.49641,
+      0.74754
+    ],
+    "file": "portable/skyseat/podium.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Astronomy lectern",
+    "pivot": "ground",
+    "preview": "previews/skyseat/podium.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0fc6a663210003118eeb48a53c7657b9c8b0960f000253f467a3d102130ebf2e",
+    "sockets_m": {},
+    "source": "source/skyseat.py#podium",
+    "style": "stylized-low-poly",
+    "subcategory": "podium",
+    "tags": [
+      "microphone"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "science",
+      "planetarium"
+    ],
+    "triangles": 208,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skyseat.projector": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.085,
+        0,
+        -0.59821
+      ],
+      [
+        1.085,
+        1.75822,
+        0.59821
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8315,
+          0
+        ],
+        "size": [
+          1.945,
+          1.663,
+          0.84
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin star projector from Retro Planetarium Theater",
+    "dimensions_m": [
+      2.17,
+      1.75822,
+      1.19642
+    ],
+    "file": "portable/skyseat/projector.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin star projector",
+    "pivot": "ground",
+    "preview": "previews/skyseat/projector.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cc134ef0302260c8972c34393f561e0aceaba1ea55713f04857ba33b9a0d752e",
+    "sockets_m": {},
+    "source": "source/skyseat.py#projector",
+    "style": "stylized-low-poly",
+    "subcategory": "projector",
+    "tags": [
+      "lens",
+      "clusters"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "science",
+      "planetarium"
+    ],
+    "triangles": 1008,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skyseat.recliner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4385,
+        0.0,
+        -0.74
+      ],
+      [
+        0.4385,
+        1.181,
+        0.752
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.556,
+          0
+        ],
+        "size": [
+          0.841,
+          1.112,
+          1.21
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sky recliner from Retro Planetarium Theater",
+    "dimensions_m": [
+      0.877,
+      1.181,
+      1.492
+    ],
+    "file": "portable/skyseat/recliner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sky recliner",
+    "pivot": "ground",
+    "preview": "previews/skyseat/recliner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f1c482f7f2a3e5652b282ba5b7787355c6810e27aa3fcb23ff6510c3d41f67cc",
+    "sockets_m": {},
+    "source": "source/skyseat.py#recliner",
+    "style": "stylized-low-poly",
+    "subcategory": "recliner",
+    "tags": [
+      "footrest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "science",
+      "planetarium"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skyseat.speaker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.377,
+        0.0,
+        -0.3555
+      ],
+      [
+        0.377,
+        1.628,
+        0.473
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.814,
+          0
+        ],
+        "size": [
+          0.739,
+          1.628,
+          0.742
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Surround tower from Retro Planetarium Theater",
+    "dimensions_m": [
+      0.754,
+      1.628,
+      0.8285
+    ],
+    "file": "portable/skyseat/speaker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Surround tower",
+    "pivot": "ground",
+    "preview": "previews/skyseat/speaker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bbc2ee6811a7d26105dfff3969c5ef4a7ded3b136a04d57f4988a15b519a3f9a",
+    "sockets_m": {},
+    "source": "source/skyseat.py#speaker",
+    "style": "stylized-low-poly",
+    "subcategory": "speaker",
+    "tags": [
+      "speaker"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "science",
+      "planetarium"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skyseat.tickets": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5275,
+        0.0,
+        -0.4145
+      ],
+      [
+        0.5275,
+        1.701,
+        0.572
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8505,
+          0
+        ],
+        "size": [
+          0.957,
+          1.701,
+          0.789
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ticket dispenser from Retro Planetarium Theater",
+    "dimensions_m": [
+      1.055,
+      1.701,
+      0.9865
+    ],
+    "file": "portable/skyseat/tickets.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ticket dispenser",
+    "pivot": "ground",
+    "preview": "previews/skyseat/tickets.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "683143cfb8eaa6064966a540e11a45d431adc93589b907c8b2b3d979e5b2bfda",
+    "sockets_m": {},
+    "source": "source/skyseat.py#tickets",
+    "style": "stylized-low-poly",
+    "subcategory": "tickets",
+    "tags": [
+      "stub"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "science",
+      "planetarium"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -149,6 +149,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Dungeon Trap Sprites](../../showcase/cogwrit-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cogwrit) | [Guide](../../docs/COGWRIT.md) |
 | [Dwarven Foundry Sprites](../../showcase/slagrow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/slagrow) | [Guide](../../docs/SLAGROW.md) |
 | [Emberwing Nursery Sprites](../../showcase/shellrock-v0.1.0-contact-sheet.png) | [Sprites](../../portable/shellrock) | [Guide](../../docs/SHELLROCK.md) |
+| [Fairy Post Sprites](../../showcase/budmail-v0.1.0-contact-sheet.png) | [Sprites](../../portable/budmail) | [Guide](../../docs/BUDMAIL.md) |
 | [Fantasy Spell Icons](../../showcase/starvault-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/starvault) | [Guide](../../docs/STARVAULT.md) |
 | [Floating Cloud Trail Tiles](../../showcase/lambent-v0.1.0-contact-sheet.png) | [Tiles](../../portable/lambent) | [Guide](../../docs/LAMBENT.md) |
 | [Forest Apothecary Sprites](../../showcase/mossremedy-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mossremedy) | [Guide](../../docs/MOSSREMEDY.md) |
@@ -267,6 +268,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Nordic Longhouse Meal Icons](../../showcase/feastboard-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/feastboard) | [Guide](../../docs/FEASTBOARD.md) |
 | [Overworld Map Icons](../../showcase/castleward-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/castleward) | [Guide](../../docs/CASTLEWARD.md) |
 | [Pantry Food Icons](../../showcase/pantry-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/pantry) | [Guide](../../docs/PANTRY.md) |
+| [Planetarium Sprites](../../showcase/starpass-v0.1.0-contact-sheet.png) | [Sprites](../../portable/starpass) | [Guide](../../docs/STARPASS.md) |
 | [Sound Puzzle Icons](../../showcase/humkey-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/humkey) | [Guide](../../docs/HUMKEY.md) |
 | [Sugar and Candy Icons](../../showcase/syruprow-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/syruprow) | [Guide](../../docs/SYRUPROW.md) |
 | [Tavern Entertainment Icons](../../showcase/innbet-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/innbet) | [Guide](../../docs/INNBET.md) |

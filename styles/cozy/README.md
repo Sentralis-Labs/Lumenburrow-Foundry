@@ -13,6 +13,7 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | [Cozy Alpaca Herd](../../showcase/tuftfolk-v0.1.0-contact-sheet.png) | [Models](../../portable/tuftfolk) | [Guide](../../docs/TUFTFOLK.md) |
 | [Cozy Badger Bakers](../../showcase/crumbkin-v0.1.0-contact-sheet.png) | [Models](../../portable/crumbkin) | [Guide](../../docs/CRUMBKIN.md) |
 | [Cozy Cat Familiars](../../showcase/purrward-v0.1.0-contact-sheet.png) | [Models](../../portable/purrward) | [Guide](../../docs/PURRWARD.md) |
+| [Cozy Fairy Couriers](../../showcase/seedwing-v0.1.0-contact-sheet.png) | [Models](../../portable/seedwing) | [Guide](../../docs/SEEDWING.md) |
 | [Cozy Highland Cattle](../../showcase/brackenfold-v0.1.0-contact-sheet.png) | [Models](../../portable/brackenfold) | [Guide](../../docs/BRACKENFOLD.md) |
 | [Cozy Mouse Tradesfolk](../../showcase/crumbfolk-v0.1.0-contact-sheet.png) | [Models](../../portable/crumbfolk) | [Guide](../../docs/CRUMBFOLK.md) |
 | [Cozy Panda Family](../../showcase/pandakin-v0.1.0-contact-sheet.png) | [Models](../../portable/pandakin) | [Guide](../../docs/PANDAKIN.md) |
@@ -82,6 +83,7 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | --- | --- | --- |
 | [Cozy Acorn Furnishings](../../showcase/capnook-v0.1.0-contact-sheet.png) | [Models](../../portable/capnook) | [Guide](../../docs/CAPNOOK.md) |
 | [Cozy Acorn Hamlet](../../showcase/cupule-v0.1.0-contact-sheet.png) | [Models](../../portable/cupule) | [Guide](../../docs/CUPULE.md) |
+| [Cozy Flower Fairy Cottages](../../showcase/budhome-v0.1.0-contact-sheet.png) | [Models](../../portable/budhome) | [Guide](../../docs/BUDHOME.md) |
 | [Cozy Witch Kitchen](../../showcase/moonbrew-v0.1.0-contact-sheet.png) | [Models](../../portable/moonbrew) | [Guide](../../docs/MOONBREW.md) |
 
 ## Waterways and seafaring

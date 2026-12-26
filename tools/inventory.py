@@ -219,6 +219,10 @@ powdertread
 poleslope
 fieldgear
 grainrise
+budhome
+seedwing
+skyseat
+orbitshow
 dunemouth
 coalcoil
 resinrow
@@ -591,6 +595,8 @@ reelcrop
 boughbeat
 pitpulse
 orbitfix
+budmail
+starpass
 saltspur
 scentstall
 skyplume
@@ -832,6 +838,8 @@ COLLECTIONS = {
     "boughbeat": ("boughbeat.json", "0.1.0"),
     "pitpulse": ("pitpulse.json", "0.1.0"),
     "orbitfix": ("orbitfix.json", "0.1.0"),
+    "budmail": ("budmail.json", "0.1.0"),
+    "starpass": ("starpass.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -1042,6 +1050,10 @@ COLLECTIONS = {
     "poleslope": ("poleslope.json", "0.1.0"),
     "fieldgear": ("fieldgear.json", "0.1.0"),
     "grainrise": ("grainrise.json", "0.1.0"),
+    "budhome": ("budhome.json", "0.1.0"),
+    "seedwing": ("seedwing.json", "0.1.0"),
+    "skyseat": ("skyseat.json", "0.1.0"),
+    "orbitshow": ("orbitshow.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -2822,6 +2834,14 @@ def audit(base):
         path = f"portable/orbitfix/{filename}.png"
         png(path, (width,512 if width==256 else 32))
         claim(files, path, "orbitfix " + filename)
+    for filename,width in (("atlas",512),("flutter",256)):
+        path = f"portable/budmail/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "budmail " + filename)
+    for filename,width in (("atlas",512),("orbit",256)):
+        path = f"portable/starpass/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "starpass " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
