@@ -20,7 +20,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Public services and utilities](#public-services-and-utilities) | [55](#public-services-and-utilities-3d) | [19](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [62](#roads-and-transportation-3d) | [23](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [48](#shops-and-hospitality-3d) | [25](#shops-and-hospitality-2d) |
-| [Sports and recreation](#sports-and-recreation) | [40](#sports-and-recreation-3d) | [22](#sports-and-recreation-2d) |
+| [Sports and recreation](#sports-and-recreation) | [40](#sports-and-recreation-3d) | [30](#sports-and-recreation-2d) |
 | [Waterways and seafaring](#waterways-and-seafaring) | [49](#waterways-and-seafaring-3d) | [37](#waterways-and-seafaring-2d) |
 
 ## Animals and characters
@@ -1541,8 +1541,12 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | --- | --- | --- |
 | [Arcade Prize Sprites](showcase/prizepin-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/prizepin) | [Guide](docs/PRIZEPIN.md) |
 | [Archery Green Sprites](showcase/bullseye-v0.1.0-contact-sheet.png) | [Sprites](portable/bullseye) | [Guide](docs/BULLSEYE.md) |
+| [Archery Range Boundary Tiles](showcase/targetlane-v0.1.0-contact-sheet.png) | [Tiles](portable/targetlane) | [Guide](docs/TARGETLANE.md) |
+| [Archery Scoring Animations](showcase/arrowmark-v0.1.0-contact-sheet.png) | [Sprites](portable/arrowmark) | [Guide](docs/ARROWMARK.md) |
 | [Bowling and Billiards Sprites](showcase/pocketlane-v0.1.0-contact-sheet.png) | [Sprites](portable/pocketlane) | [Guide](docs/POCKETLANE.md) |
 | [Dog Agility Sprites](showcase/wagloop-v0.1.0-contact-sheet.png) | [Sprites](portable/wagloop) | [Guide](docs/WAGLOOP.md) |
+| [Dojo Practice Animations](showcase/formstep-v0.1.0-contact-sheet.png) | [Sprites](portable/formstep) | [Guide](docs/FORMSTEP.md) |
+| [Dojo Training Lane Tiles](showcase/matseam-v0.1.0-contact-sheet.png) | [Tiles](portable/matseam) | [Guide](docs/MATSEAM.md) |
 | [Dojo Training Sprites](showcase/dojostar-v0.1.0-contact-sheet.png) | [Sprites](portable/dojostar) | [Guide](docs/DOJOSTAR.md) |
 | [Dragon Air Race Tiles](showcase/skycourse-v0.1.0-contact-sheet.png) | [Tiles](portable/skycourse) | [Guide](docs/SKYCOURSE.md) |
 | [Dragon Race Sprites](showcase/racedash-v0.1.0-contact-sheet.png) | [Sprites](portable/racedash) | [Guide](docs/RACEDASH.md) |
@@ -1551,16 +1555,20 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Gliding Club Sprites](showcase/liftflag-v0.1.0-contact-sheet.png) | [Sprites](portable/liftflag) | [Guide](docs/LIFTFLAG.md) |
 | [Gymnastics Competition Sprites](showcase/twistfloor-v0.1.0-contact-sheet.png) | [Sprites](portable/twistfloor) | [Guide](docs/TWISTFLOOR.md) |
 | [Ice Hockey Sprites](showcase/rinkrush-v0.1.0-contact-sheet.png) | [Sprites](portable/rinkrush) | [Guide](docs/RINKRUSH.md) |
+| [Ice Skating Effects](showcase/bladeglint-v0.1.0-contact-sheet.png) | [Sprites](portable/bladeglint) | [Guide](docs/BLADEGLINT.md) |
 | [Laser Tag Power Line Tiles](showcase/beamgrid-v0.1.0-contact-sheet.png) | [Tiles](portable/beamgrid) | [Guide](docs/BEAMGRID.md) |
 | [Laser Tag Sprites](showcase/powerhit-v0.1.0-contact-sheet.png) | [Sprites](portable/powerhit) | [Guide](docs/POWERHIT.md) |
 | [Mini Golf Sprites](showcase/puttshot-v0.1.0-contact-sheet.png) | [Sprites](portable/puttshot) | [Guide](docs/PUTTSHOT.md) |
 | [Roller Disco Sprites](showcase/glintspin-v0.1.0-contact-sheet.png) | [Sprites](portable/glintspin) | [Guide](docs/GLINTSPIN.md) |
 | [Skatepark Sprites](showcase/kickline-v0.1.0-contact-sheet.png) | [Sprites](portable/kickline) | [Guide](docs/KICKLINE.md) |
+| [Skating Figure Trace Tiles](showcase/iceribbon-v0.1.0-contact-sheet.png) | [Tiles](portable/iceribbon) | [Guide](docs/ICERIBBON.md) |
 | [Ski Park Piste Tiles](showcase/pisteturn-v0.1.0-contact-sheet.png) | [Tiles](portable/pisteturn) | [Guide](docs/PISTETURN.md) |
 | [Ski Park Sprites](showcase/pistesign-v0.1.0-contact-sheet.png) | [Sprites](portable/pistesign) | [Guide](docs/PISTESIGN.md) |
 | [Squash Court Sprites](showcase/squashbell-v0.1.0-contact-sheet.png) | [Sprites](portable/squashbell) | [Guide](docs/SQUASHBELL.md) |
+| [Stadium Concourse Tiles](showcase/crowdpath-v0.1.0-contact-sheet.png) | [Tiles](portable/crowdpath) | [Guide](docs/CROWDPATH.md) |
 | [Street Basketball Sprites](showcase/streetshot-v0.1.0-contact-sheet.png) | [Sprites](portable/streetshot) | [Guide](docs/STREETSHOT.md) |
 | [Tennis Club Sprites](showcase/setclub-v0.1.0-contact-sheet.png) | [Sprites](portable/setclub) | [Guide](docs/SETCLUB.md) |
+| [Tournament Celebration Effects](showcase/crowdcheer-v0.1.0-contact-sheet.png) | [Sprites](portable/crowdcheer) | [Guide](docs/CROWDCHEER.md) |
 
 [Back to subjects](#browse-by-subject)
 

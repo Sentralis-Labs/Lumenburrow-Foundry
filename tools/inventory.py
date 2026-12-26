@@ -853,6 +853,14 @@ spafoam
 bullseye
 dojostar
 skaterink
+targetlane
+matseam
+iceribbon
+crowdpath
+arrowmark
+formstep
+bladeglint
+crowdcheer
 saltspur
 scentstall
 skyplume
@@ -1241,6 +1249,14 @@ COLLECTIONS = {
     "bullseye": ("bullseye.json", "0.1.0"),
     "dojostar": ("dojostar.json", "0.1.0"),
     "skaterink": ("skaterink.json", "0.1.0"),
+    "targetlane": ("targetlane.json", "0.1.0"),
+    "matseam": ("matseam.json", "0.1.0"),
+    "iceribbon": ("iceribbon.json", "0.1.0"),
+    "crowdpath": ("crowdpath.json", "0.1.0"),
+    "arrowmark": ("arrowmark.json", "0.1.0"),
+    "formstep": ("formstep.json", "0.1.0"),
+    "bladeglint": ("bladeglint.json", "0.1.0"),
+    "crowdcheer": ("crowdcheer.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -3832,6 +3848,30 @@ def audit(base):
         path = f"portable/skaterink/{filename}.png"
         png(path, (width,32))
         claim(files, path, "skaterink " + filename)
+    png("portable/targetlane/atlas.png", (512,32))
+    claim(files, "portable/targetlane/atlas.png", "targetlane atlas")
+    png("portable/matseam/atlas.png", (512,32))
+    claim(files, "portable/matseam/atlas.png", "matseam atlas")
+    png("portable/iceribbon/atlas.png", (512,32))
+    claim(files, "portable/iceribbon/atlas.png", "iceribbon atlas")
+    png("portable/crowdpath/atlas.png", (512,32))
+    claim(files, "portable/crowdpath/atlas.png", "crowdpath atlas")
+    for filename,width in (("atlas",512),("scoring",256)):
+        path = f"portable/arrowmark/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "arrowmark " + filename)
+    for filename,width in (("atlas",512),("training",256)):
+        path = f"portable/formstep/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "formstep " + filename)
+    for filename,width in (("atlas",512),("gliding",256)):
+        path = f"portable/bladeglint/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "bladeglint " + filename)
+    for filename,width in (("atlas",512),("cheering",256)):
+        path = f"portable/crowdcheer/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "crowdcheer " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

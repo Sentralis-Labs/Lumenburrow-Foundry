@@ -877,3 +877,11 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Retro Figure Skating Arena | source/froststage.py, source/mesh.py | Original AI-assisted Retro Figure Skating Arena artwork. No third-party material. |
 | Retro Figure Skaters | source/spiralpair.py, source/mesh.py | Original AI-assisted Retro Figure Skaters artwork. No third-party material. |
 | Figure Skating Sprites | source/skaterink.py | Original AI-assisted Figure Skating Sprites artwork. No third-party material. The rotating loop extends the skate and the atlas combines the individual sprites. |
+| Archery Range Boundary Tiles | source/targetlane.py | Original AI-assisted Archery Range Boundary Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Dojo Training Lane Tiles | source/matseam.py | Original AI-assisted Dojo Training Lane Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Skating Figure Trace Tiles | source/iceribbon.py | Original AI-assisted Skating Figure Trace Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Stadium Concourse Tiles | source/crowdpath.py | Original AI-assisted Stadium Concourse Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Archery Scoring Animations | source/arrowmark.py | Original AI-assisted Archery Scoring Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Dojo Practice Animations | source/formstep.py | Original AI-assisted Dojo Practice Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Ice Skating Effects | source/bladeglint.py | Original AI-assisted Ice Skating Effects artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Tournament Celebration Effects | source/crowdcheer.py | Original AI-assisted Tournament Celebration Effects artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |

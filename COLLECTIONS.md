@@ -106,6 +106,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Archery Green Sprites](showcase/bullseye-v0.1.0-contact-sheet.png) · [Sprites](portable/bullseye) · [Godot render](previews/bullseye/bullseye-v0.1.0-showcase.png) · [Setup](docs/BULLSEYE.md)
 
+[Archery Range Boundary Tiles](showcase/targetlane-v0.1.0-contact-sheet.png) · [Tiles](portable/targetlane) · [Godot render](previews/targetlane/targetlane-v0.1.0-showcase.png) · [Setup](docs/TARGETLANE.md)
+
+[Archery Scoring Animations](showcase/arrowmark-v0.1.0-contact-sheet.png) · [Sprites](portable/arrowmark) · [Godot render](previews/arrowmark/arrowmark-v0.1.0-showcase.png) · [Setup](docs/ARROWMARK.md)
+
 [Arctic Ground Cover](showcase/tundramat-v0.1.0-contact-sheet.png) · [Models](portable/tundramat) · [Demo](previews/tundramat/tundramat-v0.1.0-preview.png) · [Guide](docs/TUNDRAMAT.md)
 
 [Art Deco Hotel Lobby](showcase/fancrest-v0.1.0-contact-sheet.png) · [Models](portable/fancrest) · [Demo](previews/fancrest/fancrest-v0.1.0-preview.png) · [Guide](docs/FANCREST.md)
@@ -708,6 +712,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Dog Sled Camp](showcase/pawstation-v0.1.0-contact-sheet.png) · [Models](portable/pawstation) · [Demo](previews/pawstation/pawstation-v0.1.0-preview.png) · [Guide](docs/PAWSTATION.md)
 
+[Dojo Practice Animations](showcase/formstep-v0.1.0-contact-sheet.png) · [Sprites](portable/formstep) · [Godot render](previews/formstep/formstep-v0.1.0-showcase.png) · [Setup](docs/FORMSTEP.md)
+
+[Dojo Training Lane Tiles](showcase/matseam-v0.1.0-contact-sheet.png) · [Tiles](portable/matseam) · [Godot render](previews/matseam/matseam-v0.1.0-showcase.png) · [Setup](docs/MATSEAM.md)
+
 [Dojo Training Sprites](showcase/dojostar-v0.1.0-contact-sheet.png) · [Sprites](portable/dojostar) · [Godot render](previews/dojostar/dojostar-v0.1.0-showcase.png) · [Setup](docs/DOJOSTAR.md)
 
 [Dolphin Fountain Plaza](showcase/foamcourt-v0.1.0-contact-sheet.png) · [Models](portable/foamcourt) · [Demo](previews/foamcourt/foamcourt-v0.1.0-preview.png) · [Guide](docs/FOAMCOURT.md)
@@ -1169,6 +1177,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Ice Harvest Equipment](showcase/winterhaul-v0.1.0-contact-sheet.png) · [Models](portable/winterhaul) · [Demo](previews/winterhaul/winterhaul-v0.1.0-preview.png) · [Guide](docs/WINTERHAUL.md)
 
 [Ice Hockey Sprites](showcase/rinkrush-v0.1.0-contact-sheet.png) · [Sprites](portable/rinkrush) · [Godot render](previews/rinkrush/rinkrush-v0.1.0-showcase.png) · [Setup](docs/RINKRUSH.md)
+
+[Ice Skating Effects](showcase/bladeglint-v0.1.0-contact-sheet.png) · [Sprites](portable/bladeglint) · [Godot render](previews/bladeglint/bladeglint-v0.1.0-showcase.png) · [Setup](docs/BLADEGLINT.md)
 
 [Iceberg Coast Sprites](showcase/sealwake-v0.1.0-contact-sheet.png) · [Sprites](portable/sealwake) · [Godot render](previews/sealwake/sealwake-v0.1.0-showcase.png) · [Setup](docs/SEALWAKE.md)
 
@@ -2206,6 +2216,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Skatepark Sprites](showcase/kickline-v0.1.0-contact-sheet.png) · [Sprites](portable/kickline) · [Godot render](previews/kickline/kickline-v0.1.0-showcase.png) · [Setup](docs/KICKLINE.md)
 
+[Skating Figure Trace Tiles](showcase/iceribbon-v0.1.0-contact-sheet.png) · [Tiles](portable/iceribbon) · [Godot render](previews/iceribbon/iceribbon-v0.1.0-showcase.png) · [Setup](docs/ICERIBBON.md)
+
 [Ski Park Piste Tiles](showcase/pisteturn-v0.1.0-contact-sheet.png) · [Tiles](portable/pisteturn) · [Godot render](previews/pisteturn/pisteturn-v0.1.0-showcase.png) · [Setup](docs/PISTETURN.md)
 
 [Ski Park Sprites](showcase/pistesign-v0.1.0-contact-sheet.png) · [Sprites](portable/pistesign) · [Godot render](previews/pistesign/pistesign-v0.1.0-showcase.png) · [Setup](docs/PISTESIGN.md)
@@ -2267,6 +2279,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Squirrel Canopy Sprites](showcase/nutcrack-v0.1.0-contact-sheet.png) · [Sprites](portable/nutcrack) · [Godot render](previews/nutcrack/nutcrack-v0.1.0-showcase.png) · [Setup](docs/NUTCRACK.md)
 
 [Stable Yard Fence Tiles](showcase/coachyard-v0.1.0-contact-sheet.png) · [Tiles](portable/coachyard) · [Godot render](previews/coachyard/coachyard-v0.1.0-showcase.png) · [Setup](docs/COACHYARD.md)
+
+[Stadium Concourse Tiles](showcase/crowdpath-v0.1.0-contact-sheet.png) · [Tiles](portable/crowdpath) · [Godot render](previews/crowdpath/crowdpath-v0.1.0-showcase.png) · [Setup](docs/CROWDPATH.md)
 
 [Stage Magician Props](showcase/trickbox-v0.1.0-contact-sheet.png) · [Models](portable/trickbox) · [Demo](previews/trickbox/trickbox-v0.1.0-preview.png) · [Guide](docs/TRICKBOX.md)
 
@@ -2429,6 +2443,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Tortoise Caravan Sprites](showcase/towild-v0.1.0-contact-sheet.png) · [Sprites](portable/towild) · [Godot render](previews/towild/towild-v0.1.0-showcase.png) · [Setup](docs/TOWILD.md)
 
 [Tournament Cavalry Sprites](showcase/listflag-v0.1.0-contact-sheet.png) · [Sprites](portable/listflag) · [Godot render](previews/listflag/listflag-v0.1.0-showcase.png) · [Setup](docs/LISTFLAG.md)
+
+[Tournament Celebration Effects](showcase/crowdcheer-v0.1.0-contact-sheet.png) · [Sprites](portable/crowdcheer) · [Godot render](previews/crowdcheer/crowdcheer-v0.1.0-showcase.png) · [Setup](docs/CROWDCHEER.md)
 
 [Tournament Stands and Awards](showcase/crownrow-v0.1.0-contact-sheet.png) · [Models](portable/crownrow) · [Demo](previews/crownrow/crownrow-v0.1.0-preview.png) · [Guide](docs/CROWNROW.md)
 
