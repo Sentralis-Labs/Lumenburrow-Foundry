@@ -96,6 +96,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Art Deco Hotel Sprites](showcase/brassguest-v0.1.0-contact-sheet.png) · [Sprites](portable/brassguest) · [Godot render](previews/brassguest/brassguest-v0.1.0-showcase.png) · [Setup](docs/BRASSGUEST.md)
 
+[Asteroid Ore Conveyor Tiles](showcase/spacebelt-v0.1.0-contact-sheet.png) · [Tiles](portable/spacebelt) · [Godot render](previews/spacebelt/spacebelt-v0.1.0-showcase.png) · [Setup](docs/SPACEBELT.md)
+
 [Asteroid Refinery Sprites](showcase/stardross-v0.1.0-contact-sheet.png) · [Sprites](portable/stardross) · [Godot render](previews/stardross/stardross-v0.1.0-showcase.png) · [Setup](docs/STARDROSS.md)
 
 [Astronomy Instrument Icons](showcase/orbitglass-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/orbitglass) · [Godot render](previews/orbitglass/orbitglass-v0.1.0-showcase.png) · [Setup](docs/ORBITGLASS.md)
@@ -581,6 +583,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Dog Sled Camp](showcase/pawstation-v0.1.0-contact-sheet.png) · [Models](portable/pawstation) · [Demo](previews/pawstation/pawstation-v0.1.0-preview.png) · [Guide](docs/PAWSTATION.md)
 
 [Dolphin Fountain Plaza](showcase/foamcourt-v0.1.0-contact-sheet.png) · [Models](portable/foamcourt) · [Demo](previews/foamcourt/foamcourt-v0.1.0-preview.png) · [Guide](docs/FOAMCOURT.md)
+
+[Dragon Air Race Tiles](showcase/skycourse-v0.1.0-contact-sheet.png) · [Tiles](portable/skycourse) · [Godot render](previews/skycourse/skycourse-v0.1.0-showcase.png) · [Setup](docs/SKYCOURSE.md)
 
 [Dragon Fruit Harvest Sprites](showcase/pitayapick-v0.1.0-contact-sheet.png) · [Sprites](portable/pitayapick) · [Godot render](previews/pitayapick/pitayapick-v0.1.0-showcase.png) · [Setup](docs/PITAYAPICK.md)
 
@@ -1436,11 +1440,15 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Painted Peacock Palace](showcase/plumegate-v0.1.0-contact-sheet.png) · [Models](portable/plumegate) · [Demo](previews/plumegate/plumegate-v0.1.0-preview.png) · [Guide](docs/PLUMEGATE.md)
 
+[Painted Rainforest Primates](showcase/vinekin-v0.1.0-contact-sheet.png) · [Models](portable/vinekin) · [Demo](previews/vinekin/vinekin-v0.1.0-preview.png) · [Guide](docs/VINEKIN.md)
+
 [Painted Scarab Vault](showcase/sunglyph-v0.1.0-contact-sheet.png) · [Models](portable/sunglyph) · [Demo](previews/sunglyph/sunglyph-v0.1.0-preview.png) · [Guide](docs/SUNGLYPH.md)
 
 [Painted Tournament Knights](showcase/crestguard-v0.1.0-contact-sheet.png) · [Models](portable/crestguard) · [Demo](previews/crestguard/crestguard-v0.1.0-preview.png) · [Guide](docs/CRESTGUARD.md)
 
 [Painted Tournament Mounts](showcase/crestmount-v0.1.0-contact-sheet.png) · [Models](portable/crestmount) · [Demo](previews/crestmount/crestmount-v0.1.0-preview.png) · [Guide](docs/CRESTMOUNT.md)
+
+[Painted Treetop Outposts](showcase/perchpost-v0.1.0-contact-sheet.png) · [Models](portable/perchpost) · [Demo](previews/perchpost/perchpost-v0.1.0-preview.png) · [Guide](docs/PERCHPOST.md)
 
 [Painted Wildflower Ceramics](showcase/bloomware-v0.1.0-contact-sheet.png) · [Models](portable/bloomware) · [Demo](previews/bloomware/bloomware-v0.1.0-preview.png) · [Guide](docs/BLOOMWARE.md)
 
@@ -1774,6 +1782,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Skatepark Sprites](showcase/kickline-v0.1.0-contact-sheet.png) · [Sprites](portable/kickline) · [Godot render](previews/kickline/kickline-v0.1.0-showcase.png) · [Setup](docs/KICKLINE.md)
 
+[Ski Park Piste Tiles](showcase/pisteturn-v0.1.0-contact-sheet.png) · [Tiles](portable/pisteturn) · [Godot render](previews/pisteturn/pisteturn-v0.1.0-showcase.png) · [Setup](docs/PISTETURN.md)
+
+[Ski Park Sprites](showcase/pistesign-v0.1.0-contact-sheet.png) · [Sprites](portable/pistesign) · [Godot render](previews/pistesign/pistesign-v0.1.0-showcase.png) · [Setup](docs/PISTESIGN.md)
+
 [Ski Station Boarding Platform](showcase/updrift-v0.1.0-contact-sheet.png) · [Models](portable/updrift) · [Demo](previews/updrift/updrift-v0.1.0-preview.png) · [Guide](docs/UPDRIFT.md)
 
 [Sky Island Bridge Tiles](showcase/skychain-v0.1.0-contact-sheet.png) · [Tiles](portable/skychain) · [Godot render](previews/skychain/skychain-v0.1.0-showcase.png) · [Setup](docs/SKYCHAIN.md)
@@ -1950,6 +1962,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Treetop Obstacle Course](showcase/pinecourse-v0.1.0-contact-sheet.png) · [Models](portable/pinecourse) · [Demo](previews/pinecourse/pinecourse-v0.1.0-preview.png) · [Guide](docs/PINECOURSE.md)
 
+[Treetop Research Sprites](showcase/leaflens-v0.1.0-contact-sheet.png) · [Sprites](portable/leaflens) · [Godot render](previews/leaflens/leaflens-v0.1.0-showcase.png) · [Setup](docs/LEAFLENS.md)
+
+[Treetop Rope Bridge Tiles](showcase/canopycord-v0.1.0-contact-sheet.png) · [Tiles](portable/canopycord) · [Godot render](previews/canopycord/canopycord-v0.1.0-showcase.png) · [Setup](docs/CANOPYCORD.md)
+
 [Treetop Signal Station](showcase/branchwake-v0.1.0-contact-sheet.png) · [Models](portable/branchwake) · [Demo](previews/branchwake/branchwake-v0.1.0-preview.png) · [Guide](docs/BRANCHWAKE.md)
 
 [Tropical Reef and Sea Life](showcase/ribbonbay-v0.1.0-contact-sheet.png) · [Models](portable/ribbonbay) · [Demo](previews/ribbonbay/ribbonbay-v0.1.0-preview.png) · [Guide](docs/RIBBONBAY.md)
@@ -2071,6 +2087,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Voxel Rune Golems](showcase/coreguard-v0.1.0-contact-sheet.png) · [Models](portable/coreguard) · [Demo](previews/coreguard/coreguard-v0.1.0-preview.png) · [Guide](docs/COREGUARD.md)
 
 [Voxel Sandstone Aqueduct](showcase/highwater-v0.1.0-contact-sheet.png) · [Models](portable/highwater) · [Demo](previews/highwater/highwater-v0.1.0-preview.png) · [Guide](docs/HIGHWATER.md)
+
+[Voxel Ski Park](showcase/poleslope-v0.1.0-contact-sheet.png) · [Models](portable/poleslope) · [Demo](previews/poleslope/poleslope-v0.1.0-preview.png) · [Guide](docs/POLESLOPE.md)
+
+[Voxel Snow Groomers and Sleds](showcase/powdertread-v0.1.0-contact-sheet.png) · [Models](portable/powdertread) · [Demo](previews/powdertread/powdertread-v0.1.0-preview.png) · [Guide](docs/POWDERTREAD.md)
 
 [Voxel Sunken City](showcase/brinegrid-v0.1.0-contact-sheet.png) · [Models](portable/brinegrid) · [Demo](previews/brinegrid/brinegrid-v0.1.0-preview.png) · [Guide](docs/BRINEGRID.md)
 

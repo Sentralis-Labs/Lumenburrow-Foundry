@@ -1,0 +1,479 @@
+{
+  "poleslope.finish": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.375
+      ],
+      [
+        2.0,
+        4.375,
+        0.375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.75,
+          1.5,
+          0
+        ],
+        "size": [
+          0.5,
+          3,
+          0.625
+        ]
+      },
+      {
+        "center": [
+          1.75,
+          1.5,
+          0
+        ],
+        "size": [
+          0.5,
+          3,
+          0.625
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.5,
+          0
+        ],
+        "size": [
+          4,
+          1,
+          0.625
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chequered finish from Voxel Ski Park",
+    "dimensions_m": [
+      4.0,
+      4.375,
+      0.75
+    ],
+    "file": "portable/poleslope/finish.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chequered finish",
+    "pivot": "ground",
+    "preview": "previews/poleslope/finish.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9c6cb5d0f3ba40eb45f4e0f397a1d6bc6a0318f1c60972fbdda6337095e369ba",
+    "sockets_m": {},
+    "source": "source/poleslope.py#finish",
+    "style": "stylized-low-poly",
+    "subcategory": "finish",
+    "tags": [
+      "banner"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "winter",
+      "ski"
+    ],
+    "triangles": 468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "poleslope.flag": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.25
+      ],
+      [
+        0.75,
+        2.375,
+        0.25
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1875,
+          0
+        ],
+        "size": [
+          1.312,
+          2.375,
+          0.41
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Slalom marker from Voxel Ski Park",
+    "dimensions_m": [
+      1.5,
+      2.375,
+      0.5
+    ],
+    "file": "portable/poleslope/flag.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Slalom marker",
+    "pivot": "ground",
+    "preview": "previews/poleslope/flag.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "11b663646d8240314727869395658c63b5addf202382f889345953f6783163db",
+    "sockets_m": {},
+    "source": "source/poleslope.py#flag",
+    "style": "stylized-low-poly",
+    "subcategory": "flag",
+    "tags": [
+      "red",
+      "flag"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "winter",
+      "ski"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "poleslope.grind": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.375,
+        0.0,
+        -1.5
+      ],
+      [
+        0.375,
+        1.0,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5,
+          0
+        ],
+        "size": [
+          0.25,
+          1,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grind rail from Voxel Ski Park",
+    "dimensions_m": [
+      0.75,
+      1.0,
+      3.0
+    ],
+    "file": "portable/poleslope/grind.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grind rail",
+    "pivot": "ground",
+    "preview": "previews/poleslope/grind.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2fd0cf9f5c987360b409093a2f68084f3199d7101c5c9bdb72679cdec4207241",
+    "sockets_m": {},
+    "source": "source/poleslope.py#grind",
+    "style": "stylized-low-poly",
+    "subcategory": "grind",
+    "tags": [
+      "snowboard"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "winter",
+      "ski"
+    ],
+    "triangles": 96,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "poleslope.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.5
+      ],
+      [
+        1.0,
+        2.375,
+        0.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.125,
+          0
+        ],
+        "size": [
+          2,
+          2.25,
+          0.842
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ski rack from Voxel Ski Park",
+    "dimensions_m": [
+      2.0,
+      2.375,
+      1.0
+    ],
+    "file": "portable/poleslope/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ski rack",
+    "pivot": "ground",
+    "preview": "previews/poleslope/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fa6805d1d8aa355a221742c0d2da0981ad9b4fbcfe6528b09dfee7728c189538",
+    "sockets_m": {},
+    "source": "source/poleslope.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "equipment"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "winter",
+      "ski"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "poleslope.start": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.375
+      ],
+      [
+        2.0,
+        3.75,
+        0.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.75,
+          1.5,
+          0
+        ],
+        "size": [
+          0.5,
+          3,
+          0.625
+        ]
+      },
+      {
+        "center": [
+          1.75,
+          1.5,
+          0
+        ],
+        "size": [
+          0.5,
+          3,
+          0.625
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.5,
+          0
+        ],
+        "size": [
+          4,
+          1,
+          0.625
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Start lights from Voxel Ski Park",
+    "dimensions_m": [
+      4.0,
+      3.75,
+      0.875
+    ],
+    "file": "portable/poleslope/start.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Start lights",
+    "pivot": "ground",
+    "preview": "previews/poleslope/start.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7c1e7f275f8cb6a0f1c7d57a274e9c5b3d267e12cf460ab67a11ee28722cbcb2",
+    "sockets_m": {},
+    "source": "source/poleslope.py#start",
+    "style": "stylized-low-poly",
+    "subcategory": "start",
+    "tags": [
+      "green",
+      "signal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "winter",
+      "ski"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "poleslope.timer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.125,
+        0.0,
+        -0.375
+      ],
+      [
+        1.125,
+        2.625,
+        0.375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3125,
+          0
+        ],
+        "size": [
+          2.056,
+          2.625,
+          0.696
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Race clock from Voxel Ski Park",
+    "dimensions_m": [
+      2.25,
+      2.625,
+      0.75
+    ],
+    "file": "portable/poleslope/timer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Race clock",
+    "pivot": "ground",
+    "preview": "previews/poleslope/timer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c045160d5dbf04416bd782a5d2a1f756eff5eafdf27d47e1fe98cec67c75ec11",
+    "sockets_m": {},
+    "source": "source/poleslope.py#timer",
+    "style": "stylized-low-poly",
+    "subcategory": "timer",
+    "tags": [
+      "timing",
+      "board"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "winter",
+      "ski"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

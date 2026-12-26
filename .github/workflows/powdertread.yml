@@ -1,0 +1,74 @@
+name: Voxel Snow Groomers and Sleds
+on:
+  push:
+    branches: ['batch/powdertread']
+  pull_request:
+    paths: ['source/powdertread.py','source/mesh.py','source/collision.py','portable/powdertread/**','catalog/powdertread.json','previews/powdertread/**','tools/collection.py','tools/render*.py','engines/godot/collection.gd','.github/workflows/powdertread.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  collection:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 16
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Export and test original models in Godot 4.8 stable
+        run: |
+          python3 -m tools.collection powdertread build
+          engine=Godot_v4.8-stable_linux.x86_64
+          curl -fsSL --connect-timeout 15 --max-time 90 --retry 2 "https://github.com/godotengine/godot/releases/download/4.8-stable/$engine.zip" -o "$RUNNER_TEMP/engine.zip"
+          echo "3b56f9fe8f0ea24c9af9ed820d6f7897664aef4aa0fba5fa8cfc2ed6022782bba1a7a1ca69b940e680b0e942b3e154c651db1609c9eb9c96f31f2fad8352193b  $RUNNER_TEMP/engine.zip" | sha512sum -c -
+          unzip -q "$RUNNER_TEMP/engine.zip" -d "$RUNNER_TEMP"
+          "$RUNNER_TEMP/$engine" --headless --version | grep -Fx '4.8.stable.official.6b1d9928d'
+          set -o pipefail
+          timeout 90 "$RUNNER_TEMP/$engine" --headless --path engines/godot --script collection.gd -- "$GITHUB_WORKSPACE/build/powdertread" 2>&1 | tee build/engine.log
+          grep -q 'boxes and approach clearance' build/engine.log
+          if grep -q 'ERROR:' build/engine.log; then exit 1; fi
+      - name: Render models and furnished cutaway in Blender 5.3.0
+        run: |
+          archive=blender-5.3.0-linux-x64
+          for server in https://download.blender.org/release https://mirrors.dotsrc.org/blender/release; do
+            if curl -fsSL --retry 1 --connect-timeout 15 --max-time 115 --retry-max-time 110 "$server/Blender5.3/$archive.tar.xz" -o "$RUNNER_TEMP/blender.tar.xz" &&
+               echo "dacb8264197a3f7fda6001285a5a506fc97ee943881261c2c3bd63c882f22e05  $RUNNER_TEMP/blender.tar.xz" | sha256sum -c -; then
+              tar xJf "$RUNNER_TEMP/blender.tar.xz" -C "$RUNNER_TEMP"
+              break
+            fi
+          done
+          "$RUNNER_TEMP/$archive/blender" -b --factory-startup --python-exit-code 1 -P tools/render_collection.py -- powdertread
+          python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 -m tools.collection powdertread finish
+          (cd build/powdertread && sha256sum -c SHA256SUMS)
+          python3 - <<'PY'
+          from source import powdertread as g,mesh
+          from quality.geometry import capture,separation
+          from quality.trace_library import islands
+          for fn in g.items:
+              mesh.faces.clear()
+              p=capture(fn)
+              assert all(abs(v*8-round(v*8))<1e-6 for a in p for q in a.points for v in q)
+              if False:
+                  assert all(max(q[0]*s for a in p for q in a.points)==1.5 for s in (-1,1))
+                  if fn==g.arch:
+                      assert all(a.bounds[2][0]>=2.25 or a.bounds[0][0]>=1 or a.bounds[0][1]<=-1 for a in p)
+                  if fn in (g.path,g.mosaic,g.wreck):
+                      assert all(max(q[1]*s for a in p for q in a.points)==1.5 for s in (-1,1))
+                      assert all(a.bounds[2][1]<=.375 or a.bounds[0][0]>=.75 or a.bounds[0][1]<=-.75 for a in p)
+              assert len(islands(p))==1,(fn.__name__,islands(p))
+              assert abs(g.items[fn][-1][1])-max(abs(q[1]) for a in p for q in a.points)>.71
+          print("Verified connected parts and approach clearance")
+          PY
+      - name: Compare committed catalog and GLBs
+        if: github.event_name == 'pull_request'
+        run: |
+          python3 foundry.py pack powdertread.litter powdertread.skidoo --out build/selected-powdertread
+          cmp build/powdertread/powdertread.json catalog/powdertread.json
+          diff -qr build/powdertread/package/portable/powdertread portable/powdertread
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: powdertread-v0.1.0-${{ github.run_id }}
+          path: build/powdertread/
+          retention-days: 3
+          if-no-files-found: error

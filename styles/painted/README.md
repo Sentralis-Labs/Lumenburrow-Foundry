@@ -28,6 +28,7 @@ Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use
 | [Painted Falconry Birds](../../showcase/highstoop-v0.1.0-contact-sheet.png) | [Models](../../portable/highstoop) | [Guide](../../docs/HIGHSTOOP.md) |
 | [Painted Jewel Beetles](../../showcase/gemcarapace-v0.1.0-contact-sheet.png) | [Models](../../portable/gemcarapace) | [Guide](../../docs/GEMCARAPACE.md) |
 | [Painted Palace Birds](../../showcase/plumebird-v0.1.0-contact-sheet.png) | [Models](../../portable/plumebird) | [Guide](../../docs/PLUMEBIRD.md) |
+| [Painted Rainforest Primates](../../showcase/vinekin-v0.1.0-contact-sheet.png) | [Models](../../portable/vinekin) | [Guide](../../docs/VINEKIN.md) |
 | [Painted Tournament Knights](../../showcase/crestguard-v0.1.0-contact-sheet.png) | [Models](../../portable/crestguard) | [Guide](../../docs/CRESTGUARD.md) |
 | [Painted Tournament Mounts](../../showcase/crestmount-v0.1.0-contact-sheet.png) | [Models](../../portable/crestmount) | [Guide](../../docs/CRESTMOUNT.md) |
 
@@ -37,6 +38,7 @@ Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use
 | --- | --- | --- |
 | [Painted Minstrel Gallery](../../showcase/songaisle-v0.1.0-contact-sheet.png) | [Models](../../portable/songaisle) | [Guide](../../docs/SONGAISLE.md) |
 | [Painted Peacock Palace](../../showcase/plumegate-v0.1.0-contact-sheet.png) | [Models](../../portable/plumegate) | [Guide](../../docs/PLUMEGATE.md) |
+| [Painted Treetop Outposts](../../showcase/perchpost-v0.1.0-contact-sheet.png) | [Models](../../portable/perchpost) | [Guide](../../docs/PERCHPOST.md) |
 
 ## Fantasy and magic
 

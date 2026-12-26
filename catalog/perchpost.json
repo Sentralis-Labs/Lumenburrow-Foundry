@@ -1,0 +1,671 @@
+{
+  "perchpost.awning": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -1.3
+      ],
+      [
+        1.5,
+        4.4845,
+        1.3
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.895,
+          0
+        ],
+        "size": [
+          3,
+          0.21,
+          2.6
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.895,
+          0
+        ],
+        "size": [
+          1.23,
+          1.79,
+          1.23
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.485,
+          1.212
+        ],
+        "size": [
+          3,
+          0.97,
+          0.149
+        ]
+      },
+      {
+        "center": [
+          -1.183,
+          3.17,
+          -0.837
+        ],
+        "size": [
+          0.182,
+          2.34,
+          0.212
+        ]
+      },
+      {
+        "center": [
+          1.183,
+          3.17,
+          -0.837
+        ],
+        "size": [
+          0.182,
+          2.34,
+          0.212
+        ]
+      },
+      {
+        "center": [
+          0,
+          4.412,
+          -0.114
+        ],
+        "size": [
+          2.97,
+          0.145,
+          2.305
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Striped shelter from Painted Treetop Outposts",
+    "dimensions_m": [
+      3.0,
+      4.4845,
+      2.6
+    ],
+    "file": "portable/perchpost/awning.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Striped shelter",
+    "pivot": "ground",
+    "preview": "previews/perchpost/awning.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "283e50facf24eea2eea716c2da72a20eb1d05cdc01f9bd7a85b626e97360ca1f",
+    "sockets_m": {},
+    "source": "source/perchpost.py#awning",
+    "style": "stylized-low-poly",
+    "subcategory": "awning",
+    "tags": [
+      "awning"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "treetop",
+      "research"
+    ],
+    "triangles": 704,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "perchpost.beacon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -1.3
+      ],
+      [
+        1.5,
+        4.627,
+        1.3
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.895,
+          0
+        ],
+        "size": [
+          3,
+          0.21,
+          2.6
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.895,
+          0
+        ],
+        "size": [
+          1.23,
+          1.79,
+          1.23
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.485,
+          1.212
+        ],
+        "size": [
+          3,
+          0.97,
+          0.149
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.2975000000000003,
+          -0.824
+        ],
+        "size": [
+          0.788,
+          2.595,
+          0.83
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Signal lanterns from Painted Treetop Outposts",
+    "dimensions_m": [
+      3.0,
+      4.627,
+      2.6
+    ],
+    "file": "portable/perchpost/beacon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Signal lanterns",
+    "pivot": "ground",
+    "preview": "previews/perchpost/beacon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "50b0ac0e45d9b370700d199511fed4cbe777016534e705b00bf6cc30600d8ddb",
+    "sockets_m": {},
+    "source": "source/perchpost.py#beacon",
+    "style": "stylized-low-poly",
+    "subcategory": "beacon",
+    "tags": [
+      "stacked",
+      "lamps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "treetop",
+      "research"
+    ],
+    "triangles": 672,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "perchpost.cistern": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -1.30643
+      ],
+      [
+        1.5,
+        3.836,
+        1.3
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.895,
+          0
+        ],
+        "size": [
+          3,
+          0.21,
+          2.6
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.895,
+          0
+        ],
+        "size": [
+          1.23,
+          1.79,
+          1.23
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.485,
+          1.212
+        ],
+        "size": [
+          3,
+          0.97,
+          0.149
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.9210000000000003,
+          -0.824
+        ],
+        "size": [
+          2.292,
+          1.842,
+          1.006
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rain harvesters from Painted Treetop Outposts",
+    "dimensions_m": [
+      3.0,
+      3.836,
+      2.60643
+    ],
+    "file": "portable/perchpost/cistern.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rain harvesters",
+    "pivot": "ground",
+    "preview": "previews/perchpost/cistern.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7bb7b92bd73844c3579a24e4db49518c39ec61769d4339f4afef40267fb18f81",
+    "sockets_m": {},
+    "source": "source/perchpost.py#cistern",
+    "style": "stylized-low-poly",
+    "subcategory": "cistern",
+    "tags": [
+      "water",
+      "tanks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "treetop",
+      "research"
+    ],
+    "triangles": 796,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "perchpost.herbarium": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -1.3
+      ],
+      [
+        1.5,
+        3.74227,
+        1.3
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.895,
+          0
+        ],
+        "size": [
+          3,
+          0.21,
+          2.6
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.895,
+          0
+        ],
+        "size": [
+          1.23,
+          1.79,
+          1.23
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.485,
+          1.212
+        ],
+        "size": [
+          3,
+          0.97,
+          0.149
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.7955,
+          -0.824
+        ],
+        "size": [
+          2.61,
+          1.591,
+          0.749
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Herbarium from Painted Treetop Outposts",
+    "dimensions_m": [
+      3.0,
+      3.74227,
+      2.6
+    ],
+    "file": "portable/perchpost/herbarium.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Herbarium",
+    "pivot": "ground",
+    "preview": "previews/perchpost/herbarium.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2de0e7c75f267735a4db75041e660ba7816369561dc4caee4eeb2114332c57ea",
+    "sockets_m": {},
+    "source": "source/perchpost.py#herbarium",
+    "style": "stylized-low-poly",
+    "subcategory": "herbarium",
+    "tags": [
+      "seed",
+      "drawers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "treetop",
+      "research"
+    ],
+    "triangles": 1108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "perchpost.radio": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -1.3
+      ],
+      [
+        1.5,
+        4.63481,
+        1.3
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.895,
+          0
+        ],
+        "size": [
+          3,
+          0.21,
+          2.6
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.895,
+          0
+        ],
+        "size": [
+          1.23,
+          1.79,
+          1.23
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.485,
+          1.212
+        ],
+        "size": [
+          3,
+          0.97,
+          0.149
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.7515,
+          -0.824
+        ],
+        "size": [
+          2.055,
+          1.503,
+          0.913
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Field radio from Painted Treetop Outposts",
+    "dimensions_m": [
+      3.0,
+      4.63481,
+      2.6
+    ],
+    "file": "portable/perchpost/radio.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Field radio",
+    "pivot": "ground",
+    "preview": "previews/perchpost/radio.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "590c09110a62f67a420e1821b2b25ddf9cb30cf7a9fa4dddd4dc3e3240ba4953",
+    "sockets_m": {},
+    "source": "source/perchpost.py#radio",
+    "style": "stylized-low-poly",
+    "subcategory": "radio",
+    "tags": [
+      "antenna"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "treetop",
+      "research"
+    ],
+    "triangles": 596,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "perchpost.scope": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -1.65396
+      ],
+      [
+        1.5,
+        3.86206,
+        1.3
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.895,
+          0
+        ],
+        "size": [
+          3,
+          0.21,
+          2.6
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.895,
+          0
+        ],
+        "size": [
+          1.23,
+          1.79,
+          1.23
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.485,
+          1.212
+        ],
+        "size": [
+          3,
+          0.97,
+          0.149
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.928,
+          -0.824
+        ],
+        "size": [
+          1.437,
+          1.856,
+          1.02
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Canopy telescope from Painted Treetop Outposts",
+    "dimensions_m": [
+      3.0,
+      3.86206,
+      2.95396
+    ],
+    "file": "portable/perchpost/scope.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Canopy telescope",
+    "pivot": "ground",
+    "preview": "previews/perchpost/scope.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eacb4dd4c8f21ee1e7c4a82eeb57ef8ad942bf30ad7d7aded9f72acc55d70ec0",
+    "sockets_m": {},
+    "source": "source/perchpost.py#scope",
+    "style": "stylized-low-poly",
+    "subcategory": "scope",
+    "tags": [
+      "optics"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "treetop",
+      "research"
+    ],
+    "triangles": 576,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -52,6 +52,7 @@ Block shapes and stepped silhouettes built on a grid. The forge uses 6.25 cm cel
 | [Voxel Construction Machines](../../showcase/blockfleet-v0.1.0-contact-sheet.png) | [Models](../../portable/blockfleet) | [Guide](../../docs/BLOCKFLEET.md) |
 | [Voxel Flight Preparation Equipment](../../showcase/windcrew-v0.1.0-contact-sheet.png) | [Models](../../portable/windcrew) | [Guide](../../docs/WINDCREW.md) |
 | [Voxel Ore Tram](../../showcase/oretram-v0.1.0-contact-sheet.png) | [Models](../../portable/oretram) | [Guide](../../docs/ORETRAM.md) |
+| [Voxel Snow Groomers and Sleds](../../showcase/powdertread-v0.1.0-contact-sheet.png) | [Models](../../portable/powdertread) | [Guide](../../docs/POWDERTREAD.md) |
 
 ## Landscapes and trails
 
@@ -85,3 +86,9 @@ Block shapes and stepped silhouettes built on a grid. The forge uses 6.25 cm cel
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Voxel Cliff Monastery](../../showcase/windvow-v0.1.0-contact-sheet.png) | [Models](../../portable/windvow) | [Guide](../../docs/WINDVOW.md) |
+
+## Sports and recreation
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Voxel Ski Park](../../showcase/poleslope-v0.1.0-contact-sheet.png) | [Models](../../portable/poleslope) | [Guide](../../docs/POLESLOPE.md) |
