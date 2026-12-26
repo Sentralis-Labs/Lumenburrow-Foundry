@@ -86,6 +86,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Arcade Prize Sprites](showcase/prizepin-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/prizepin) · [Godot render](previews/prizepin/prizepin-v0.1.0-showcase.png) · [Setup](docs/PRIZEPIN.md)
 
+[Arcane Ward Animations](showcase/runeveil-v0.1.0-contact-sheet.png) · [Sprites](portable/runeveil) · [Godot render](previews/runeveil/runeveil-v0.1.0-showcase.png) · [Setup](docs/RUNEVEIL.md)
+
 [Arched Cottage Interior Sprites](showcase/hearthvale-v0.1.0-contact-sheet.png) · [Sprites](portable/hearthvale) · [Godot render](previews/hearthvale/hearthvale-v0.1.0-showcase.png) · [Setup](docs/HEARTHVALE.md)
 
 [Arctic Ground Cover](showcase/tundramat-v0.1.0-contact-sheet.png) · [Models](portable/tundramat) · [Demo](previews/tundramat/tundramat-v0.1.0-preview.png) · [Guide](docs/TUNDRAMAT.md)
@@ -367,6 +369,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [City Playground Equipment](showcase/kitepark-v0.1.0-contact-sheet.png) · [Models](portable/kitepark) · [Demo](previews/kitepark/kitepark-v0.1.0-preview.png) · [Guide](docs/KITEPARK.md)
 
 [City Sidewalk Tiles](showcase/kerbline-v0.1.0-contact-sheet.png) · [City sidewalks](portable/kerbline) · [Godot render](previews/kerbline/kerbline-v0.1.0-showcase.png) · [Setup](docs/KERBLINE.md)
+
+[City Signal Animations](showcase/signalbox-v0.1.0-contact-sheet.png) · [Sprites](portable/signalbox) · [Godot render](previews/signalbox/signalbox-v0.1.0-showcase.png) · [Setup](docs/SIGNALBOX.md)
 
 [Civic Office Icons](showcase/civicdesk-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/civicdesk) · [Godot render](previews/civicdesk/civicdesk-v0.1.0-showcase.png) · [Setup](docs/CIVICDESK.md)
 
@@ -2007,6 +2011,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Water Powered Paper Mill](showcase/feltstream-v0.1.0-contact-sheet.png) · [Models](portable/feltstream) · [Demo](previews/feltstream/feltstream-v0.1.0-preview.png) · [Guide](docs/FELTSTREAM.md)
 
 [Water Powered Sawmill](showcase/pinekerf-v0.1.0-contact-sheet.png) · [Models](portable/pinekerf) · [Demo](previews/pinekerf/pinekerf-v0.1.0-preview.png) · [Guide](docs/PINEKERF.md)
+
+[Waterfall and River Animations](showcase/foamfall-v0.1.0-contact-sheet.png) · [Sprites](portable/foamfall) · [Godot render](previews/foamfall/foamfall-v0.1.0-showcase.png) · [Setup](docs/FOAMFALL.md)
 
 [Waterway Structures](showcase/lockwater-v0.1.0-contact-sheet.png) · [Models](portable/lockwater) · [Demo](previews/lockwater/lockwater-v0.1.0-preview.png) · [Guide](docs/LOCKWATER.md)
 

@@ -11,17 +11,17 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Castles and military camps](#castles-and-military-camps) | [24](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [32](#caves-and-mining-3d) | [9](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [67](#crafts-and-workshops-3d) | [18](#crafts-and-workshops-2d) |
-| [Fantasy and magic](#fantasy-and-magic) | [66](#fantasy-and-magic-3d) | [32](#fantasy-and-magic-2d) |
+| [Fantasy and magic](#fantasy-and-magic) | [66](#fantasy-and-magic-3d) | [33](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [90](#farms-and-food-production-3d) | [30](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [36](#landscapes-and-trails-3d) | [16](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [36](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [26](#music-and-festivals-3d) | [6](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [43](#plants-and-gardens-3d) | [10](#plants-and-gardens-2d) |
-| [Public services and utilities](#public-services-and-utilities) | [50](#public-services-and-utilities-3d) | [12](#public-services-and-utilities-2d) |
+| [Public services and utilities](#public-services-and-utilities) | [50](#public-services-and-utilities-3d) | [13](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [51](#roads-and-transportation-3d) | [14](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [41](#shops-and-hospitality-3d) | [13](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [35](#sports-and-recreation-3d) | [13](#sports-and-recreation-2d) |
-| [Waterways and seafaring](#waterways-and-seafaring) | [44](#waterways-and-seafaring-3d) | [20](#waterways-and-seafaring-2d) |
+| [Waterways and seafaring](#waterways-and-seafaring) | [44](#waterways-and-seafaring-3d) | [21](#waterways-and-seafaring-2d) |
 
 ## Animals and characters
 
@@ -544,6 +544,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Alchemy Plant Growth Animations](showcase/rootspell-v0.1.0-contact-sheet.png) | [Sprites](portable/rootspell) | [Guide](docs/ROOTSPELL.md) |
 | [Amber Hive Sprites](showcase/dripwax-v0.1.0-contact-sheet.png) | [Sprites](portable/dripwax) | [Guide](docs/DRIPWAX.md) |
 | [Ant Dungeon Sprites](showcase/clayhive-v0.1.0-contact-sheet.png) | [Sprites](portable/clayhive) | [Guide](docs/CLAYHIVE.md) |
+| [Arcane Ward Animations](showcase/runeveil-v0.1.0-contact-sheet.png) | [Sprites](portable/runeveil) | [Guide](docs/RUNEVEIL.md) |
 | [Beanstalk Growth Animations](showcase/cloudbean-v0.1.0-contact-sheet.png) | [Sprites](portable/cloudbean) | [Guide](docs/CLOUDBEAN.md) |
 | [Crypt Crossing Sprites](showcase/cryptsigns-v0.1.0-contact-sheet.png) | [Sprites](portable/cryptsigns) | [Guide](docs/CRYPTSIGNS.md) |
 | [Dungeon Interaction Icons](showcase/deepvault-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/deepvault) | [Guide](docs/DEEPVAULT.md) |
@@ -1029,6 +1030,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Aqueduct Service Sprites](showcase/sunspill-v0.1.0-contact-sheet.png) | [Sprites](portable/sunspill) | [Guide](docs/SUNSPILL.md) |
 | [Autumn Street Sprites](showcase/autumngate-v0.1.0-contact-sheet.png) | [Sprites](portable/autumngate) | [Guide](docs/AUTUMNGATE.md) |
 | [Car Wash Sprites](showcase/washwheel-v0.1.0-contact-sheet.png) | [Sprites](portable/washwheel) | [Guide](docs/WASHWHEEL.md) |
+| [City Signal Animations](showcase/signalbox-v0.1.0-contact-sheet.png) | [Sprites](portable/signalbox) | [Guide](docs/SIGNALBOX.md) |
 | [Civic Office Icons](showcase/civicdesk-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/civicdesk) | [Guide](docs/CIVICDESK.md) |
 | [Courtroom Staff and Furniture Sprites](showcase/writdesk-v0.1.0-contact-sheet.png) | [Sprites](portable/writdesk) | [Guide](docs/WRITDESK.md) |
 | [Infirmary Inventory Sprites](showcase/wardglow-v0.1.0-contact-sheet.png) | [Sprites](portable/wardglow) | [Guide](docs/WARDGLOW.md) |
@@ -1349,5 +1351,6 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Sunken City Sprites](showcase/sonarring-v0.1.0-contact-sheet.png) | [Sprites](portable/sonarring) | [Guide](docs/SONARRING.md) |
 | [Tidal Channel Tiles](showcase/mudrun-v0.1.0-contact-sheet.png) | [Channel tiles](portable/mudrun) | [Guide](docs/MUDRUN.md) |
 | [Tide Pool Playground Sprites](showcase/saltstar-v0.1.0-contact-sheet.png) | [Sprites](portable/saltstar) | [Guide](docs/SALTSTAR.md) |
+| [Waterfall and River Animations](showcase/foamfall-v0.1.0-contact-sheet.png) | [Sprites](portable/foamfall) | [Guide](docs/FOAMFALL.md) |
 
 [Back to subjects](#browse-by-subject)

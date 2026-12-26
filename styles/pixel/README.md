@@ -129,6 +129,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Alchemy Plant Growth Animations](../../showcase/rootspell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rootspell) | [Guide](../../docs/ROOTSPELL.md) |
 | [Amber Hive Sprites](../../showcase/dripwax-v0.1.0-contact-sheet.png) | [Sprites](../../portable/dripwax) | [Guide](../../docs/DRIPWAX.md) |
 | [Ant Dungeon Sprites](../../showcase/clayhive-v0.1.0-contact-sheet.png) | [Sprites](../../portable/clayhive) | [Guide](../../docs/CLAYHIVE.md) |
+| [Arcane Ward Animations](../../showcase/runeveil-v0.1.0-contact-sheet.png) | [Sprites](../../portable/runeveil) | [Guide](../../docs/RUNEVEIL.md) |
 | [Beanstalk Growth Animations](../../showcase/cloudbean-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cloudbean) | [Guide](../../docs/CLOUDBEAN.md) |
 | [Crypt Crossing Sprites](../../showcase/cryptsigns-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cryptsigns) | [Guide](../../docs/CRYPTSIGNS.md) |
 | [Dungeon Interaction Icons](../../showcase/deepvault-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/deepvault) | [Guide](../../docs/DEEPVAULT.md) |
@@ -300,6 +301,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Aqueduct Service Sprites](../../showcase/sunspill-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sunspill) | [Guide](../../docs/SUNSPILL.md) |
 | [Autumn Street Sprites](../../showcase/autumngate-v0.1.0-contact-sheet.png) | [Sprites](../../portable/autumngate) | [Guide](../../docs/AUTUMNGATE.md) |
 | [Car Wash Sprites](../../showcase/washwheel-v0.1.0-contact-sheet.png) | [Sprites](../../portable/washwheel) | [Guide](../../docs/WASHWHEEL.md) |
+| [City Signal Animations](../../showcase/signalbox-v0.1.0-contact-sheet.png) | [Sprites](../../portable/signalbox) | [Guide](../../docs/SIGNALBOX.md) |
 | [Civic Office Icons](../../showcase/civicdesk-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/civicdesk) | [Guide](../../docs/CIVICDESK.md) |
 | [Courtroom Staff and Furniture Sprites](../../showcase/writdesk-v0.1.0-contact-sheet.png) | [Sprites](../../portable/writdesk) | [Guide](../../docs/WRITDESK.md) |
 | [Infirmary Inventory Sprites](../../showcase/wardglow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/wardglow) | [Guide](../../docs/WARDGLOW.md) |
@@ -397,5 +399,6 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Sunken City Sprites](../../showcase/sonarring-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sonarring) | [Guide](../../docs/SONARRING.md) |
 | [Tidal Channel Tiles](../../showcase/mudrun-v0.1.0-contact-sheet.png) | [Channel tiles](../../portable/mudrun) | [Guide](../../docs/MUDRUN.md) |
 | [Tide Pool Playground Sprites](../../showcase/saltstar-v0.1.0-contact-sheet.png) | [Sprites](../../portable/saltstar) | [Guide](../../docs/SALTSTAR.md) |
+| [Waterfall and River Animations](../../showcase/foamfall-v0.1.0-contact-sheet.png) | [Sprites](../../portable/foamfall) | [Guide](../../docs/FOAMFALL.md) |
 
 [Back to top](#pixel)
