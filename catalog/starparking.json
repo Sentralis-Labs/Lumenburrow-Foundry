@@ -1,0 +1,488 @@
+{
+  "starparking.arrow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3985,
+        0,
+        -0.54755
+      ],
+      [
+        1.3985,
+        2.848,
+        0.54755
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3345,
+          0
+        ],
+        "size": [
+          0.561,
+          2.669,
+          0.516
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Neon turn arrow from Retro Drive-In Cinema",
+    "dimensions_m": [
+      2.797,
+      2.848,
+      1.0951
+    ],
+    "file": "portable/starparking/arrow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Neon turn arrow",
+    "pivot": "ground",
+    "preview": "previews/starparking/arrow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3c7a38a9cd9b1e596a909815f4ec74ff05a770ab79e03b5734c6a2097a7e4da0",
+    "sockets_m": {},
+    "source": "source/starparking.py#arrow",
+    "style": "stylized-low-poly",
+    "subcategory": "arrow",
+    "tags": [
+      "sign"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "cinema",
+      "drivein"
+    ],
+    "triangles": 304,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "starparking.bay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.728,
+        0.0,
+        -2.84
+      ],
+      [
+        1.728,
+        1.6435,
+        2.84
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          3.456,
+          0.12,
+          5.68
+        ]
+      },
+      {
+        "center": [
+          -1.521,
+          0.876,
+          0.616
+        ],
+        "size": [
+          0.266,
+          1.512,
+          0.238
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.21,
+          2.636
+        ],
+        "size": [
+          1.914,
+          0.18,
+          0.23
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Speaker bay from Retro Drive-In Cinema",
+    "dimensions_m": [
+      3.456,
+      1.6435,
+      5.68
+    ],
+    "file": "portable/starparking/bay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Speaker bay",
+    "pivot": "ground",
+    "preview": "previews/starparking/bay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b307cb0bab0f816ebd118e502e9d8505f0132f51f6ac7df3324db11f2005ce63",
+    "sockets_m": {},
+    "source": "source/starparking.py#bay",
+    "style": "stylized-low-poly",
+    "subcategory": "bay",
+    "tags": [
+      "parking"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "cinema",
+      "drivein"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "starparking.popcorn": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9515,
+        0.0,
+        -0.6095
+      ],
+      [
+        0.9515,
+        2.232,
+        0.6095
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0595,
+          0
+        ],
+        "size": [
+          1.69,
+          2.119,
+          1.051
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Striped snack stand from Retro Drive-In Cinema",
+    "dimensions_m": [
+      1.903,
+      2.232,
+      1.219
+    ],
+    "file": "portable/starparking/popcorn.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Striped snack stand",
+    "pivot": "ground",
+    "preview": "previews/starparking/popcorn.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "320a42c9df55cc220105ee8d547665832f443df0a5e30133408ee64bc1129a8c",
+    "sockets_m": {},
+    "source": "source/starparking.py#popcorn",
+    "style": "stylized-low-poly",
+    "subcategory": "popcorn",
+    "tags": [
+      "popcorn"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "cinema",
+      "drivein"
+    ],
+    "triangles": 732,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "starparking.projector": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6515,
+        0.0,
+        -0.81406
+      ],
+      [
+        0.6515,
+        2.51406,
+        1.309
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.089,
+          0
+        ],
+        "size": [
+          1.112,
+          2.178,
+          1.544
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin reel projector from Retro Drive-In Cinema",
+    "dimensions_m": [
+      1.303,
+      2.51406,
+      2.12306
+    ],
+    "file": "portable/starparking/projector.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin reel projector",
+    "pivot": "ground",
+    "preview": "previews/starparking/projector.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "28624982e06137c3de887712f4247cdf16e763942daa23ae7dba7db0b697ccc9",
+    "sockets_m": {},
+    "source": "source/starparking.py#projector",
+    "style": "stylized-low-poly",
+    "subcategory": "projector",
+    "tags": [
+      "projection"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "cinema",
+      "drivein"
+    ],
+    "triangles": 500,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "starparking.screen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -4.0,
+        0.0,
+        -0.8555
+      ],
+      [
+        4.0,
+        6.315,
+        0.8555
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -3.037,
+          0.836,
+          0
+        ],
+        "size": [
+          0.459,
+          1.672,
+          0.808
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.836,
+          0
+        ],
+        "size": [
+          0.459,
+          1.672,
+          0.808
+        ]
+      },
+      {
+        "center": [
+          3.037,
+          0.836,
+          0
+        ],
+        "size": [
+          0.459,
+          1.672,
+          0.808
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.956,
+          0.167
+        ],
+        "size": [
+          7.844,
+          4.564,
+          0.303
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lot screen from Retro Drive-In Cinema",
+    "dimensions_m": [
+      8.0,
+      6.315,
+      1.711
+    ],
+    "file": "portable/starparking/screen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lot screen",
+    "pivot": "ground",
+    "preview": "previews/starparking/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "339865ca8bfdc37cc3b20048e5565eb84d337dd865f7aa0de2d5b8232b9327a1",
+    "sockets_m": {},
+    "source": "source/starparking.py#screen",
+    "style": "stylized-low-poly",
+    "subcategory": "screen",
+    "tags": [
+      "cinema"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "cinema",
+      "drivein"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "starparking.ticket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.211,
+        0.0,
+        -1.0905
+      ],
+      [
+        1.211,
+        3.26,
+        1.0905
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3265,
+          0
+        ],
+        "size": [
+          1.874,
+          2.653,
+          1.64
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ticket booth from Retro Drive-In Cinema",
+    "dimensions_m": [
+      2.422,
+      3.26,
+      2.181
+    ],
+    "file": "portable/starparking/ticket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ticket booth",
+    "pivot": "ground",
+    "preview": "previews/starparking/ticket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e85c01ec9c8169766c3687284ace5a378a2a15b325f12802583021c8501aa099",
+    "sockets_m": {},
+    "source": "source/starparking.py#ticket",
+    "style": "stylized-low-poly",
+    "subcategory": "ticket",
+    "tags": [
+      "entrance"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "cinema",
+      "drivein"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
