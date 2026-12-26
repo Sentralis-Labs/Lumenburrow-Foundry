@@ -182,6 +182,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Bus Depot Passenger Facilities](showcase/routebell-v0.1.0-contact-sheet.png) · [Models](portable/routebell) · [Demo](previews/routebell/routebell-v0.1.0-preview.png) · [Guide](docs/ROUTEBELL.md)
 
+[Bush Planes and Farm Aircraft](showcase/cropwings-v0.1.0-contact-sheet.png) · [Models](portable/cropwings) · [Demo](previews/cropwings/cropwings-v0.1.0-preview.png) · [Guide](docs/CROPWINGS.md)
+
 [Butterfly Garden Sprites](showcase/petalflight-v0.1.0-contact-sheet.png) · [Sprites](portable/petalflight) · [Godot render](previews/petalflight/petalflight-v0.1.0-showcase.png) · [Setup](docs/PETALFLIGHT.md)
 
 [Butterfly Habitat Plants](showcase/nectarglen-v0.1.0-contact-sheet.png) · [Models](portable/nectarglen) · [Demo](previews/nectarglen/nectarglen-v0.1.0-preview.png) · [Guide](docs/NECTARGLEN.md)
@@ -213,6 +215,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Canal Watch Sprites](showcase/canalwatch-v0.1.0-contact-sheet.png) · [Sprites](portable/canalwatch) · [Godot render](previews/canalwatch/canalwatch-v0.1.0-showcase.png) · [Setup](docs/CANALWATCH.md)
 
 [Candle Maker Sprites](showcase/waxlight-v0.1.0-contact-sheet.png) · [Sprites](portable/waxlight) · [Godot render](previews/waxlight/waxlight-v0.1.0-showcase.png) · [Setup](docs/WAXLIGHT.md)
+
+[Candy Cavern Sprites](showcase/meltpot-v0.1.0-contact-sheet.png) · [Sprites](portable/meltpot) · [Godot render](previews/meltpot/meltpot-v0.1.0-showcase.png) · [Setup](docs/MELTPOT.md)
 
 [Canine Trial Station](showcase/trialtent-v0.1.0-contact-sheet.png) · [Models](portable/trialtent) · [Demo](previews/trialtent/trialtent-v0.1.0-preview.png) · [Guide](docs/TRIALTENT.md)
 
@@ -249,6 +253,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Carpet Merchant Stalls](showcase/fringegate-v0.1.0-contact-sheet.png) · [Models](portable/fringegate) · [Demo](previews/fringegate/fringegate-v0.1.0-preview.png) · [Guide](docs/FRINGEGATE.md)
 
 [Cartography Studio](showcase/meridian-v0.1.0-contact-sheet.png) · [Models](portable/meridian) · [Demo](previews/meridian/meridian-v0.1.0-preview.png) · [Guide](docs/MERIDIAN.md)
+
+[Cartoon Candy Caverns](showcase/fudgevault-v0.1.0-contact-sheet.png) · [Models](portable/fudgevault) · [Demo](previews/fudgevault/fudgevault-v0.1.0-preview.png) · [Guide](docs/FUDGEVAULT.md)
+
+[Cartoon Candy Creatures](showcase/trufflekin-v0.1.0-contact-sheet.png) · [Models](portable/trufflekin) · [Demo](previews/trufflekin/trufflekin-v0.1.0-preview.png) · [Guide](docs/TRUFFLEKIN.md)
 
 [Cartoon Fruit Parade](showcase/fruitmarch-v0.1.0-contact-sheet.png) · [Models](portable/fruitmarch) · [Demo](previews/fruitmarch/fruitmarch-v0.1.0-preview.png) · [Guide](docs/FRUITMARCH.md)
 
@@ -1491,6 +1499,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Ruined Fort Lookout](showcase/flintwatch-v0.1.0-contact-sheet.png) · [Models](portable/flintwatch) · [Demo](previews/flintwatch/flintwatch-v0.1.0-preview.png) · [Guide](docs/FLINTWATCH.md)
 
 [Rune Archive Sprites](showcase/runespark-v0.1.0-contact-sheet.png) · [Sprites](portable/runespark) · [Godot render](previews/runespark/runespark-v0.1.0-showcase.png) · [Setup](docs/RUNESPARK.md)
+
+[Rural Airfield Modules](showcase/grassstrip-v0.1.0-contact-sheet.png) · [Models](portable/grassstrip) · [Demo](previews/grassstrip/grassstrip-v0.1.0-preview.png) · [Guide](docs/GRASSSTRIP.md)
+
+[Rural Airfield Sprites](showcase/fieldwind-v0.1.0-contact-sheet.png) · [Sprites](portable/fieldwind) · [Godot render](previews/fieldwind/fieldwind-v0.1.0-showcase.png) · [Setup](docs/FIELDWIND.md)
 
 [Rural Bridge and Drainage Modules](showcase/runstone-v0.1.0-contact-sheet.png) · [Models](portable/runstone) · [Demo](previews/runstone/runstone-v0.1.0-preview.png) · [Guide](docs/RUNSTONE.md)
 

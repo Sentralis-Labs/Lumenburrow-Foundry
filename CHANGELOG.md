@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Cartoon Candy Caverns, Cartoon Candy Creatures, Candy Cavern Sprites, Rural Airfield Modules, Bush Planes and Farm Aircraft, Rural Airfield Sprites.
+
 - Added Retro Roller Disco, Retro Roller Skaters, Roller Disco Sprites, Painted Tournament Knights, Painted Tournament Mounts, Tournament Cavalry Sprites.
 
 - Added Voxel Sunken City, Voxel Deep Sea Explorers, Sunken City Sprites, Cozy Rabbit Burrow, Cozy Rabbit Family, Rabbit Burrow Sprites.

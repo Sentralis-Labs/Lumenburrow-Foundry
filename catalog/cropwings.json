@@ -1,0 +1,590 @@
+{
+  "cropwings.biplane": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.7165,
+        0.0,
+        -2.84521
+      ],
+      [
+        3.7165,
+        2.351,
+        2.216
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.987,
+          -0.412776
+        ],
+        "size": [
+          0.933,
+          0.953,
+          4.707611999999999
+        ]
+      },
+      {
+        "center": [
+          -1.91425,
+          0.773,
+          0.29
+        ],
+        "size": [
+          2.8955,
+          0.149,
+          1.073
+        ]
+      },
+      {
+        "center": [
+          1.91425,
+          0.773,
+          0.29
+        ],
+        "size": [
+          2.8955,
+          0.149,
+          1.073
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.28,
+          0.453
+        ],
+        "size": [
+          7.433,
+          0.15,
+          1.197
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Field biplane from Bush Planes and Farm Aircraft",
+    "dimensions_m": [
+      7.433,
+      2.351,
+      5.06121
+    ],
+    "file": "portable/cropwings/biplane.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Field biplane",
+    "pivot": "ground",
+    "preview": "previews/cropwings/biplane.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f3e1b1246c3088801f468bf9e676649d9f42149d51e07102d22233c469615079",
+    "sockets_m": {},
+    "source": "source/cropwings.py#biplane",
+    "style": "stylized-low-poly",
+    "subcategory": "biplane",
+    "tags": [
+      "open",
+      "cockpit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "rural",
+      "aviation"
+    ],
+    "triangles": 732,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cropwings.bush": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -4.3565,
+        0.0,
+        -3.12081
+      ],
+      [
+        4.3565,
+        2.167,
+        2.399
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.018,
+          -0.45276
+        ],
+        "size": [
+          0.933,
+          0.953,
+          5.16362
+        ]
+      },
+      {
+        "center": [
+          -2.4114999999999998,
+          1.956,
+          0.216
+        ],
+        "size": [
+          3.8899999999999997,
+          0.149,
+          1.491
+        ]
+      },
+      {
+        "center": [
+          2.4114999999999998,
+          1.956,
+          0.216
+        ],
+        "size": [
+          3.8899999999999997,
+          0.149,
+          1.491
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "High wing scout from Bush Planes and Farm Aircraft",
+    "dimensions_m": [
+      8.713,
+      2.167,
+      5.51981
+    ],
+    "file": "portable/cropwings/bush.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "High wing scout",
+    "pivot": "ground",
+    "preview": "previews/cropwings/bush.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "caa7a670671ccf434ca98353cb49f2ecb65b94b6215f4cb6cd9a9983fc29a708",
+    "sockets_m": {},
+    "source": "source/cropwings.py#bush",
+    "style": "stylized-low-poly",
+    "subcategory": "bush",
+    "tags": [
+      "tundra",
+      "tires"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "rural",
+      "aviation"
+    ],
+    "triangles": 572,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cropwings.crop": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -4.724,
+        0.0,
+        -3.42305
+      ],
+      [
+        4.724,
+        2.262,
+        2.613
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.113,
+          -0.49660800000000005
+        ],
+        "size": [
+          0.933,
+          0.953,
+          5.663696
+        ]
+      },
+      {
+        "center": [
+          -2.59525,
+          0.899,
+          0.592
+        ],
+        "size": [
+          4.2575,
+          0.149,
+          1.323
+        ]
+      },
+      {
+        "center": [
+          2.59525,
+          0.899,
+          0.592
+        ],
+        "size": [
+          4.2575,
+          0.149,
+          1.323
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spray plane from Bush Planes and Farm Aircraft",
+    "dimensions_m": [
+      9.448,
+      2.262,
+      6.03605
+    ],
+    "file": "portable/cropwings/crop.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spray plane",
+    "pivot": "ground",
+    "preview": "previews/cropwings/crop.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "37fb77bd73a3c96a59debab6a1ece1ba76fcd042e829a2aa2229bb03c38f66af",
+    "sockets_m": {},
+    "source": "source/cropwings.py#crop",
+    "style": "stylized-low-poly",
+    "subcategory": "crop",
+    "tags": [
+      "farm",
+      "boom"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "rural",
+      "aviation"
+    ],
+    "triangles": 856,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cropwings.floats": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -4.561,
+        0.0,
+        -3.19029
+      ],
+      [
+        4.561,
+        2.417,
+        2.457
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.268,
+          -0.46284000000000003
+        ],
+        "size": [
+          0.933,
+          0.953,
+          5.27858
+        ]
+      },
+      {
+        "center": [
+          -2.51375,
+          2.212,
+          0.197
+        ],
+        "size": [
+          4.0945,
+          0.149,
+          1.227
+        ]
+      },
+      {
+        "center": [
+          2.51375,
+          2.212,
+          0.197
+        ],
+        "size": [
+          4.0945,
+          0.149,
+          1.227
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lake floatplane from Bush Planes and Farm Aircraft",
+    "dimensions_m": [
+      9.122,
+      2.417,
+      5.64729
+    ],
+    "file": "portable/cropwings/floats.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lake floatplane",
+    "pivot": "ground",
+    "preview": "previews/cropwings/floats.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c3986ae662d2af44b93de4de94d7dee60d47d18d1803baeb5a6f1805513a6ac3",
+    "sockets_m": {},
+    "source": "source/cropwings.py#floats",
+    "style": "stylized-low-poly",
+    "subcategory": "floats",
+    "tags": [
+      "pontoon",
+      "pair"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "rural",
+      "aviation"
+    ],
+    "triangles": 476,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cropwings.glider": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -5.331,
+        0.0,
+        -3.26556
+      ],
+      [
+        5.331,
+        1.953,
+        2.256
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.742,
+          -0.47376
+        ],
+        "size": [
+          0.933,
+          0.953,
+          5.4031199999999995
+        ]
+      },
+      {
+        "center": [
+          -2.89875,
+          0.984,
+          -0.092
+        ],
+        "size": [
+          4.8645000000000005,
+          0.149,
+          0.864
+        ]
+      },
+      {
+        "center": [
+          2.89875,
+          0.984,
+          -0.092
+        ],
+        "size": [
+          4.8645000000000005,
+          0.149,
+          0.864
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Survey glider from Bush Planes and Farm Aircraft",
+    "dimensions_m": [
+      10.662,
+      1.953,
+      5.52156
+    ],
+    "file": "portable/cropwings/glider.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Survey glider",
+    "pivot": "ground",
+    "preview": "previews/cropwings/glider.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "080be514fdb7fa13a6b889ee5883a9d19202fce376573f77415dc9192fa8ff98",
+    "sockets_m": {},
+    "source": "source/cropwings.py#glider",
+    "style": "stylized-low-poly",
+    "subcategory": "glider",
+    "tags": [
+      "long",
+      "wings"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "rural",
+      "aviation"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cropwings.twin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -5.107,
+        0.0,
+        -3.47979
+      ],
+      [
+        5.107,
+        2.304,
+        2.404
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.155,
+          -0.5048400000000001
+        ],
+        "size": [
+          0.933,
+          0.953,
+          5.75758
+        ]
+      },
+      {
+        "center": [
+          -2.78675,
+          1.144,
+          0.411
+        ],
+        "size": [
+          4.6405,
+          0.149,
+          1.483
+        ]
+      },
+      {
+        "center": [
+          2.78675,
+          1.144,
+          0.411
+        ],
+        "size": [
+          4.6405,
+          0.149,
+          1.483
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin courier from Bush Planes and Farm Aircraft",
+    "dimensions_m": [
+      10.214,
+      2.304,
+      5.88379
+    ],
+    "file": "portable/cropwings/twin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin courier",
+    "pivot": "ground",
+    "preview": "previews/cropwings/twin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1666f19e35d1b67d24cc0a3b212bcebaa99ea81383e065e2e5900ccea4876169",
+    "sockets_m": {},
+    "source": "source/cropwings.py#twin",
+    "style": "stylized-low-poly",
+    "subcategory": "twin",
+    "tags": [
+      "mail",
+      "aircraft"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "rural",
+      "aviation"
+    ],
+    "triangles": 716,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

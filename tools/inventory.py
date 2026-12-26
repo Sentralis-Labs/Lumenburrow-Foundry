@@ -151,6 +151,10 @@ glowrink
 glidesquad
 crestguard
 crestmount
+fudgevault
+trufflekin
+grassstrip
+cropwings
 dunemouth
 coalcoil
 resinrow
@@ -457,6 +461,8 @@ sonarring
 burrowwink
 glintspin
 listflag
+meltpot
+fieldwind
 saltspur
 scentstall
 skyplume
@@ -632,6 +638,8 @@ COLLECTIONS = {
     "burrowwink": ("burrowwink.json", "0.1.0"),
     "glintspin": ("glintspin.json", "0.1.0"),
     "listflag": ("listflag.json", "0.1.0"),
+    "meltpot": ("meltpot.json", "0.1.0"),
+    "fieldwind": ("fieldwind.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -774,6 +782,10 @@ COLLECTIONS = {
     "glidesquad": ("glidesquad.json", "0.1.0"),
     "crestguard": ("crestguard.json", "0.1.0"),
     "crestmount": ("crestmount.json", "0.1.0"),
+    "fudgevault": ("fudgevault.json", "0.1.0"),
+    "trufflekin": ("trufflekin.json", "0.1.0"),
+    "grassstrip": ("grassstrip.json", "0.1.0"),
+    "cropwings": ("cropwings.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -2330,6 +2342,14 @@ def audit(base):
         path = f"portable/listflag/{filename}.png"
         png(path, (width,32))
         claim(files, path, "listflag " + filename)
+    for filename,width in (("atlas",512),("bubble",256)):
+        path = f"portable/meltpot/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "meltpot " + filename)
+    for filename,width in (("atlas",512),("gust",256)):
+        path = f"portable/fieldwind/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "fieldwind " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

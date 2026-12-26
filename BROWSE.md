@@ -6,10 +6,10 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [35](#animals-and-characters-3d) | [32](#animals-and-characters-2d) |
+| [Animals and characters](#animals-and-characters) | [36](#animals-and-characters-3d) | [32](#animals-and-characters-2d) |
 | [Architecture and interiors](#architecture-and-interiors) | [78](#architecture-and-interiors-3d) | [11](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [23](#castles-and-military-camps-3d) | [6](#castles-and-military-camps-2d) |
-| [Caves and mining](#caves-and-mining) | [30](#caves-and-mining-3d) | [6](#caves-and-mining-2d) |
+| [Caves and mining](#caves-and-mining) | [31](#caves-and-mining-3d) | [7](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [65](#crafts-and-workshops-3d) | [16](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [64](#fantasy-and-magic-3d) | [27](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [89](#farms-and-food-production-3d) | [28](#farms-and-food-production-2d) |
@@ -18,7 +18,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Music and festivals](#music-and-festivals) | [25](#music-and-festivals-3d) | [5](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [43](#plants-and-gardens-3d) | [10](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [48](#public-services-and-utilities-3d) | [10](#public-services-and-utilities-2d) |
-| [Roads and transportation](#roads-and-transportation) | [45](#roads-and-transportation-3d) | [11](#roads-and-transportation-2d) |
+| [Roads and transportation](#roads-and-transportation) | [47](#roads-and-transportation-3d) | [12](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [39](#shops-and-hospitality-3d) | [10](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [34](#sports-and-recreation-3d) | [12](#sports-and-recreation-2d) |
 | [Waterways and seafaring](#waterways-and-seafaring) | [40](#waterways-and-seafaring-3d) | [13](#waterways-and-seafaring-2d) |
@@ -34,6 +34,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Aquatic Cave Animals](showcase/nacregill-v0.1.0-contact-sheet.png) | [Models](portable/nacregill) | [Guide](docs/NACREGILL.md) |
 | [Beaver Colony and Dam](showcase/alderchew-v0.1.0-contact-sheet.png) | [Models](portable/alderchew) | [Guide](docs/ALDERCHEW.md) |
 | [Burrowing Desert Creatures](showcase/dunemouth-v0.1.0-contact-sheet.png) | [Models](portable/dunemouth) | [Guide](docs/DUNEMOUTH.md) |
+| [Cartoon Candy Creatures](showcase/trufflekin-v0.1.0-contact-sheet.png) | [Models](portable/trufflekin) | [Guide](docs/TRUFFLEKIN.md) |
 | [Cartoon Fruit Parade](showcase/fruitmarch-v0.1.0-contact-sheet.png) | [Models](portable/fruitmarch) | [Guide](docs/FRUITMARCH.md) |
 | [Cartoon Monster Students](showcase/pupilpod-v0.1.0-contact-sheet.png) | [Models](portable/pupilpod) | [Guide](docs/PUPILPOD.md) |
 | [Cartoon Street Food Vendors](showcase/curbcrew-v0.1.0-contact-sheet.png) | [Models](portable/curbcrew) | [Guide](docs/CURBCREW.md) |
@@ -280,6 +281,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Amethyst Mine and Sorting Station](showcase/violetcut-v0.1.0-contact-sheet.png) | [Models](portable/violetcut) | [Guide](docs/VIOLETCUT.md) |
 | [Basalt Cavern Formations](showcase/riftmouth-v0.1.0-contact-sheet.png) | [Models](portable/riftmouth) | [Guide](docs/RIFTMOUTH.md) |
 | [Calcite Cave Habitats](showcase/pearlfen-v0.1.0-contact-sheet.png) | [Models](portable/pearlfen) | [Guide](docs/PEARLFEN.md) |
+| [Cartoon Candy Caverns](showcase/fudgevault-v0.1.0-contact-sheet.png) | [Models](portable/fudgevault) | [Guide](docs/FUDGEVAULT.md) |
 | [Cave Descent Equipment](showcase/plumbdeep-v0.1.0-contact-sheet.png) | [Models](portable/plumbdeep) | [Guide](docs/PLUMBDEEP.md) |
 | [Cave Fungi and Spore Plants](showcase/mycelune-v0.1.0-contact-sheet.png) | [Models](portable/mycelune) | [Guide](docs/MYCELUNE.md) |
 | [Cave Lift Machinery](showcase/underhaul-v0.1.0-contact-sheet.png) | [Models](portable/underhaul) | [Guide](docs/UNDERHAUL.md) |
@@ -315,6 +317,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Candy Cavern Sprites](showcase/meltpot-v0.1.0-contact-sheet.png) | [Sprites](portable/meltpot) | [Guide](docs/MELTPOT.md) |
 | [Cave Pool Edge Tiles](showcase/grottofen-v0.1.0-contact-sheet.png) | [Cave pool tiles](portable/grottofen) | [Guide](docs/GROTTOFEN.md) |
 | [Cave Survey Sprites](showcase/sparglow-v0.1.0-contact-sheet.png) | [Sprites](portable/sparglow) | [Guide](docs/SPARGLOW.md) |
 | [Crystal Cave Exploration Sprites](showcase/duskvein-v0.1.0-contact-sheet.png) | [Sprites](portable/duskvein) | [Guide](docs/DUSKVEIN.md) |
@@ -1003,6 +1006,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Alpine Cable Cars](showcase/snowcarrier-v0.1.0-contact-sheet.png) | [Models](portable/snowcarrier) | [Guide](docs/SNOWCARRIER.md) |
 | [Bicycle Transit Station](showcase/mintlock-v0.1.0-contact-sheet.png) | [Models](portable/mintlock) | [Guide](docs/MINTLOCK.md) |
 | [Bus Depot Passenger Facilities](showcase/routebell-v0.1.0-contact-sheet.png) | [Models](portable/routebell) | [Guide](docs/ROUTEBELL.md) |
+| [Bush Planes and Farm Aircraft](showcase/cropwings-v0.1.0-contact-sheet.png) | [Models](portable/cropwings) | [Guide](docs/CROPWINGS.md) |
 | [Canyon Freight Station](showcase/spanrock-v0.1.0-contact-sheet.png) | [Models](portable/spanrock) | [Guide](docs/SPANROCK.md) |
 | [City Bikes and Repair Station](showcase/spokehill-v0.1.0-contact-sheet.png) | [Models](portable/spokehill) | [Guide](docs/SPOKEHILL.md) |
 | [Cliff Railway and Station](showcase/deepfare-v0.1.0-contact-sheet.png) | [Models](portable/deepfare) | [Guide](docs/DEEPFARE.md) |
@@ -1028,6 +1032,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Retro Orbital Terminal](showcase/orbitgate-v0.1.0-contact-sheet.png) | [Models](portable/orbitgate) | [Guide](docs/ORBITGATE.md) |
 | [Road Repair and Utility Covers](showcase/curbcraft-v0.1.0-contact-sheet.png) | [Models](portable/curbcraft) | [Guide](docs/CURBCRAFT.md) |
 | [Roadside Timber Equipment](showcase/boghitch-v0.1.0-contact-sheet.png) | [Models](portable/boghitch) | [Guide](docs/BOGHITCH.md) |
+| [Rural Airfield Modules](showcase/grassstrip-v0.1.0-contact-sheet.png) | [Models](portable/grassstrip) | [Guide](docs/GRASSSTRIP.md) |
 | [Rural Road Maintenance Tools](showcase/roadwright-v0.1.0-contact-sheet.png) | [Models](portable/roadwright) | [Guide](docs/ROADWRIGHT.md) |
 | [Salt Transport Wagon](showcase/salttrace-v0.1.0-contact-sheet.png) | [Models](portable/salttrace) | [Guide](docs/SALTTRACE.md) |
 | [Scooter Parking Plaza](showcase/parkbend-v0.1.0-contact-sheet.png) | [Models](portable/parkbend) | [Guide](docs/PARKBEND.md) |
@@ -1060,6 +1065,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Night Train Porter Sprites](showcase/nightporter-v0.1.0-contact-sheet.png) | [Sprites](portable/nightporter) | [Guide](docs/NIGHTPORTER.md) |
 | [Orbital Terminal Sprites](showcase/orbitblink-v0.1.0-contact-sheet.png) | [Sprites](portable/orbitblink) | [Guide](docs/ORBITBLINK.md) |
 | [Road Construction Vehicle Sprites](showcase/crewfleet-v0.1.0-contact-sheet.png) | [Sprites](portable/crewfleet) | [Guide](docs/CREWFLEET.md) |
+| [Rural Airfield Sprites](showcase/fieldwind-v0.1.0-contact-sheet.png) | [Sprites](portable/fieldwind) | [Guide](docs/FIELDWIND.md) |
 | [Rural Railway Station Sprites](showcase/railholt-v0.1.0-contact-sheet.png) | [Sprites](portable/railholt) | [Guide](docs/RAILHOLT.md) |
 | [Urban Cycling Sprites](showcase/ridespur-v0.1.0-contact-sheet.png) | [Sprites](portable/ridespur) | [Guide](docs/RIDESPUR.md) |
 | [Woodland Courier Sprites](showcase/nutpost-v0.1.0-contact-sheet.png) | [Sprites](portable/nutpost) | [Guide](docs/NUTPOST.md) |
