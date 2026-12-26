@@ -83,7 +83,7 @@ for index, name in enumerate(["hatching","waddle","run","peck","preen","sip","sw
                 poly([(15,v),(5,10+y),(6,18)],feather)
                 for j in range(5):
                     k=(j+f)%8
-                    rect(4+j*5,19-k*(7-k),2,4,wake)
+                    rect(3+j*3,20-k*(7-k)//2,2,4,wake)
             pond()
         elif index==8:
             oval(7+x,12+y,16,13,coat)
@@ -102,12 +102,12 @@ for index, name in enumerate(["hatching","waddle","run","peck","preen","sip","sw
                 oval(4+j*4,20+(f+j)%4,3,3,wake)
             pond()
         elif index==11:
-            flight(15+x,16,3*y)
-            line([(12+x,16),(7+x,16+2*y)],coat,3)
+            flight(15+y,16,round(9*cos(a)))
+            line([(12+y,16),(7+y,16+2*x)],coat,3)
         elif index==12:
             poly([(4,13+y),(16,17),(27,12-y),(21,20),(10,20)],feather)
             oval(12,8+y,8,17,coat);rect(14,6+y,4,4,foot)
-            rect(14+x,23,3,5,feather)
+            rect(14+x,21+y,3,5,feather)
         elif index==13:
             for j in range(3):
                 u=8+j*8;v=8+abs(j-1)*10+round(2*sin(a+j))
