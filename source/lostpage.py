@@ -35,7 +35,7 @@ for index, name in enumerate(["folio","reading","chain","font","stacks","rails",
         for h in (2,13):rect(u,v+h,16,2,gold)
         poly([(u+5,v+8),(u+9,v+5),(u+13,v+8),(u+9,v+11)],foam)
     def surface(f):
-        book(8,(12,9,6,4,3,5,8,11)[f]);waves(f)
+        book(8,(12,9,6,4,3,5,8,11)[f]);waves(f);rect(4,24,24,5,sea)
     def deck():
         waves()
         for u in (4,22):rect(u,14,6,11,stone)
@@ -84,13 +84,14 @@ for index, name in enumerate(["folio","reading","chain","font","stacks","rails",
         line([(11,22),(21,9)],ruby,3);oval(13,13,6,6,foam)
     elif name=="quill":
         line([(6,26),(24,5)],gold)
-        poly([(9,21),(13,7),(26,4),(22,15)],page)
+        poly([(8,23),(12,6),(27,3),(23,16)],slate)
+        poly([(10,20),(14,8),(25,5),(21,14)],page)
         line([(10,20),(21,10)],slate,1)
     elif name=="inkwell":
         rect(8,12,16,15,slate);rect(11,7,10,6,stone)
         oval(10,5,12,7,shadow);rect(10,16,12,5,sea)
     elif name=="scroll":
-        rect(8,6,16,20,page)
+        rect(7,6,18,20,slate);rect(8,6,16,20,page)
         for v in (5,23):rect(5,v,22,4,gold)
         for j in range(3):rect(10,11+4*j,11-j*2,2,slate)
     else:
