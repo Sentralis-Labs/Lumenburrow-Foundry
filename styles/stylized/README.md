@@ -10,6 +10,7 @@ Sweeping contours, asymmetrical forms and bright bands of color emphasize silhou
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Stylized Fjord Sea Stacks](../../showcase/basaltbay-v0.1.0-contact-sheet.png) | [Models](../../portable/basaltbay) | [Guide](../../docs/BASALTBAY.md) |
 | [Stylized Geothermal Terraces](../../showcase/steamrim-v0.1.0-contact-sheet.png) | [Models](../../portable/steamrim) | [Guide](../../docs/STEAMRIM.md) |
 | [Stylized Wind Carved Mesas](../../showcase/windmesa-v0.1.0-contact-sheet.png) | [Models](../../portable/windmesa) | [Guide](../../docs/WINDMESA.md) |
 
@@ -23,6 +24,7 @@ Sweeping contours, asymmetrical forms and bright bands of color emphasize silhou
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Stylized North Atlantic Seabirds](../../showcase/aeriecliff-v0.1.0-contact-sheet.png) | [Models](../../portable/aeriecliff) | [Guide](../../docs/AERIECLIFF.md) |
 | [Stylized Spice Merchants](../../showcase/dunekit-v0.1.0-contact-sheet.png) | [Models](../../portable/dunekit) | [Guide](../../docs/DUNEKIT.md) |
 | [Stylized Thermal Spring Wildlife](../../showcase/heatfin-v0.1.0-contact-sheet.png) | [Models](../../portable/heatfin) | [Guide](../../docs/HEATFIN.md) |
 

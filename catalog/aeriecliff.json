@@ -1,0 +1,428 @@
+{
+  "aeriecliff.gannet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.24232,
+        0.0,
+        -0.479
+      ],
+      [
+        0.24232,
+        0.73353,
+        0.629
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.315,
+          0
+        ],
+        "size": [
+          0.414,
+          0.63,
+          0.774
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Northern gannet from Stylized North Atlantic Seabirds",
+    "dimensions_m": [
+      0.48464,
+      0.73353,
+      1.108
+    ],
+    "file": "portable/aeriecliff/gannet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Northern gannet",
+    "pivot": "ground",
+    "preview": "previews/aeriecliff/gannet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eb77d736400907626649eb0107e4fcb552a6b2e3101bdde2d042122ca34c7e96",
+    "sockets_m": {},
+    "source": "source/aeriecliff.py#gannet",
+    "style": "stylized-low-poly",
+    "subcategory": "gannet",
+    "tags": [
+      "gannet"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "fjord",
+      "atlantic"
+    ],
+    "triangles": 640,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "aeriecliff.gull": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.18057,
+        0.0,
+        -0.35696
+      ],
+      [
+        0.18057,
+        0.53097,
+        0.438
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2315,
+          0
+        ],
+        "size": [
+          0.311,
+          0.463,
+          0.588
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Herring gull from Stylized North Atlantic Seabirds",
+    "dimensions_m": [
+      0.36114,
+      0.53097,
+      0.79496
+    ],
+    "file": "portable/aeriecliff/gull.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Herring gull",
+    "pivot": "ground",
+    "preview": "previews/aeriecliff/gull.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a7ebc426b302c6d82afa34d1e6d778c2016280cb5405783f038165ca77da5079",
+    "sockets_m": {},
+    "source": "source/aeriecliff.py#gull",
+    "style": "stylized-low-poly",
+    "subcategory": "gull",
+    "tags": [
+      "gull"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "fjord",
+      "atlantic"
+    ],
+    "triangles": 536,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "aeriecliff.puffin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.15494,
+        0.0,
+        -0.20435
+      ],
+      [
+        0.15494,
+        0.49521,
+        0.317
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.236,
+          0
+        ],
+        "size": [
+          0.253,
+          0.472,
+          0.363
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Atlantic puffin from Stylized North Atlantic Seabirds",
+    "dimensions_m": [
+      0.30988,
+      0.49521,
+      0.52135
+    ],
+    "file": "portable/aeriecliff/puffin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Atlantic puffin",
+    "pivot": "ground",
+    "preview": "previews/aeriecliff/puffin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c4209373a404ee2fe137ed656a34349e4cae19425b193f38b34a698a410fab29",
+    "sockets_m": {},
+    "source": "source/aeriecliff.py#puffin",
+    "style": "stylized-low-poly",
+    "subcategory": "puffin",
+    "tags": [
+      "puffin"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "fjord",
+      "atlantic"
+    ],
+    "triangles": 648,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "aeriecliff.razorbill": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.1398,
+        0.0,
+        -0.21174
+      ],
+      [
+        0.1398,
+        0.51585,
+        0.27
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2345,
+          0
+        ],
+        "size": [
+          0.241,
+          0.469,
+          0.291
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Razorbill from Stylized North Atlantic Seabirds",
+    "dimensions_m": [
+      0.2796,
+      0.51585,
+      0.48174
+    ],
+    "file": "portable/aeriecliff/razorbill.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Razorbill",
+    "pivot": "ground",
+    "preview": "previews/aeriecliff/razorbill.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "53003e71894af0fa63ab5092b60c3e7481c114a2a7fde8b6fcad30373710d403",
+    "sockets_m": {},
+    "source": "source/aeriecliff.py#razorbill",
+    "style": "stylized-low-poly",
+    "subcategory": "razorbill",
+    "tags": [
+      "auk"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "fjord",
+      "atlantic"
+    ],
+    "triangles": 616,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "aeriecliff.shag": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.1899,
+        0.0,
+        -0.34392
+      ],
+      [
+        0.1899,
+        0.92908,
+        0.398
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.379,
+          0
+        ],
+        "size": [
+          0.308,
+          0.758,
+          0.469
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "European shag from Stylized North Atlantic Seabirds",
+    "dimensions_m": [
+      0.3798,
+      0.92908,
+      0.74192
+    ],
+    "file": "portable/aeriecliff/shag.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "European shag",
+    "pivot": "ground",
+    "preview": "previews/aeriecliff/shag.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6571eb357836f71c6f6ad7c2743c73ee79b440b7aa40bbdc12ca90f6a467ad59",
+    "sockets_m": {},
+    "source": "source/aeriecliff.py#shag",
+    "style": "stylized-low-poly",
+    "subcategory": "shag",
+    "tags": [
+      "shag"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "fjord",
+      "atlantic"
+    ],
+    "triangles": 596,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "aeriecliff.tern": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.11067,
+        0.0,
+        -0.40435
+      ],
+      [
+        0.11067,
+        0.31878,
+        0.336
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.137,
+          0
+        ],
+        "size": [
+          0.192,
+          0.274,
+          0.402
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Arctic tern from Stylized North Atlantic Seabirds",
+    "dimensions_m": [
+      0.22134,
+      0.31878,
+      0.74035
+    ],
+    "file": "portable/aeriecliff/tern.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Arctic tern",
+    "pivot": "ground",
+    "preview": "previews/aeriecliff/tern.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e754db27728e987d969720fb47f88037c422824286dad799256237fc7dbfa141",
+    "sockets_m": {},
+    "source": "source/aeriecliff.py#tern",
+    "style": "stylized-low-poly",
+    "subcategory": "tern",
+    "tags": [
+      "tern"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "fjord",
+      "atlantic"
+    ],
+    "triangles": 576,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -522,6 +522,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cozy Chicken Run](showcase/cluckyard-v0.1.0-contact-sheet.png) · [Models](portable/cluckyard) · [Demo](previews/cluckyard/cluckyard-v0.1.0-preview.png) · [Guide](docs/CLUCKYARD.md)
 
+[Cozy Cod Drying Yard](showcase/drycod-v0.1.0-contact-sheet.png) · [Models](portable/drycod) · [Demo](previews/drycod/drycod-v0.1.0-preview.png) · [Guide](docs/DRYCOD.md)
+
 [Cozy Courier Hat Badges](showcase/postpin-v0.1.0-contact-sheet.png) · [Models](portable/postpin) · [Demo](previews/postpin/postpin-v0.1.0-preview.png) · [Guide](docs/POSTPIN.md)
 
 [Cozy Courier Parcel Toppers](showcase/giftwrap-v0.1.0-contact-sheet.png) · [Models](portable/giftwrap) · [Demo](previews/giftwrap/giftwrap-v0.1.0-preview.png) · [Guide](docs/GIFTWRAP.md)
@@ -545,6 +547,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Cozy Mouse Tradesfolk](showcase/crumbfolk-v0.1.0-contact-sheet.png) · [Models](portable/crumbfolk) · [Demo](previews/crumbfolk/crumbfolk-v0.1.0-preview.png) · [Guide](docs/CRUMBFOLK.md)
 
 [Cozy Mouse Village](showcase/thimbleton-v0.1.0-contact-sheet.png) · [Models](portable/thimbleton) · [Demo](previews/thimbleton/thimbleton-v0.1.0-preview.png) · [Guide](docs/THIMBLETON.md)
+
+[Cozy Nordic Fishing Cabins](showcase/redstilt-v0.1.0-contact-sheet.png) · [Models](portable/redstilt) · [Demo](previews/redstilt/redstilt-v0.1.0-preview.png) · [Guide](docs/REDSTILT.md)
 
 [Cozy Otter Fishing Camp](showcase/reedlodge-v0.1.0-contact-sheet.png) · [Models](portable/reedlodge) · [Demo](previews/reedlodge/reedlodge-v0.1.0-preview.png) · [Guide](docs/REEDLODGE.md)
 
@@ -783,6 +787,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Fishing Camp Sprites](showcase/weircatch-v0.1.0-contact-sheet.png) · [Sprites](portable/weircatch) · [Godot render](previews/weircatch/weircatch-v0.1.0-showcase.png) · [Setup](docs/WEIRCATCH.md)
 
 [Fishing Wharf and Boat](showcase/brinehook-v0.1.0-contact-sheet.png) · [Models](portable/brinehook) · [Demo](previews/brinehook/brinehook-v0.1.0-preview.png) · [Guide](docs/BRINEHOOK.md)
+
+[Fjord Birdwatching Sprites](showcase/puffinpin-v0.1.0-contact-sheet.png) · [Sprites](portable/puffinpin) · [Godot render](previews/puffinpin/puffinpin-v0.1.0-showcase.png) · [Setup](docs/PUFFINPIN.md)
 
 [Flax Fields and Harvest Tools](showcase/flaxfen-v0.1.0-contact-sheet.png) · [Models](portable/flaxfen) · [Demo](previews/flaxfen/flaxfen-v0.1.0-preview.png) · [Guide](docs/FLAXFEN.md)
 
@@ -1444,6 +1450,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Noodle Shop Kitchen](showcase/stockrail-v0.1.0-contact-sheet.png) · [Models](portable/stockrail) · [Demo](previews/stockrail/stockrail-v0.1.0-preview.png) · [Guide](docs/STOCKRAIL.md)
 
+[Nordic Fishing Village Sprites](showcase/fjordflag-v0.1.0-contact-sheet.png) · [Sprites](portable/fjordflag) · [Godot render](previews/fjordflag/fjordflag-v0.1.0-showcase.png) · [Setup](docs/FJORDFLAG.md)
+
 [Nordic Longhouse Meal Icons](showcase/feastboard-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/feastboard) · [Godot render](previews/feastboard/feastboard-v0.1.0-showcase.png) · [Setup](docs/FEASTBOARD.md)
 
 ## O
@@ -2030,7 +2038,11 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Stylized Desert Succulents](showcase/sandbloom-v0.1.0-contact-sheet.png) · [Models](portable/sandbloom) · [Demo](previews/sandbloom/sandbloom-v0.1.0-preview.png) · [Guide](docs/SANDBLOOM.md)
 
+[Stylized Fjord Sea Stacks](showcase/basaltbay-v0.1.0-contact-sheet.png) · [Models](portable/basaltbay) · [Demo](previews/basaltbay/basaltbay-v0.1.0-preview.png) · [Guide](docs/BASALTBAY.md)
+
 [Stylized Geothermal Terraces](showcase/steamrim-v0.1.0-contact-sheet.png) · [Models](portable/steamrim) · [Demo](previews/steamrim/steamrim-v0.1.0-preview.png) · [Guide](docs/STEAMRIM.md)
+
+[Stylized North Atlantic Seabirds](showcase/aeriecliff-v0.1.0-contact-sheet.png) · [Models](portable/aeriecliff) · [Demo](previews/aeriecliff/aeriecliff-v0.1.0-preview.png) · [Guide](docs/AERIECLIFF.md)
 
 [Stylized Spice Merchants](showcase/dunekit-v0.1.0-contact-sheet.png) · [Models](portable/dunekit) · [Demo](previews/dunekit/dunekit-v0.1.0-preview.png) · [Guide](docs/DUNEKIT.md)
 

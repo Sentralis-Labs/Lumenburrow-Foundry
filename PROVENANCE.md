@@ -715,3 +715,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Retro Electric Streetcars | source/railshift.py, source/mesh.py | Original AI-assisted Retro Electric Streetcars artwork. No third-party material. |
 | Retro Street Railway Modules | source/tramway.py, source/mesh.py | Original AI-assisted Retro Street Railway Modules artwork. No third-party material. |
 | Electric Streetcar Sprites | source/farecard.py | Original AI-assisted Electric Streetcar Sprites artwork. No third-party material. The stamping loop extends the ticket and the atlas combines the individual sprites. |
+| Stylized Fjord Sea Stacks | source/basaltbay.py, source/mesh.py | Original AI-assisted Stylized Fjord Sea Stacks artwork. No third-party material. |
+| Stylized North Atlantic Seabirds | source/aeriecliff.py, source/mesh.py | Original AI-assisted Stylized North Atlantic Seabirds artwork. No third-party material. |
+| Fjord Birdwatching Sprites | source/puffinpin.py | Original AI-assisted Fjord Birdwatching Sprites artwork. No third-party material. The blinking loop extends the puffin and the atlas combines the individual sprites. |
+| Cozy Nordic Fishing Cabins | source/redstilt.py, source/mesh.py | Original AI-assisted Cozy Nordic Fishing Cabins artwork. No third-party material. |
+| Cozy Cod Drying Yard | source/drycod.py, source/mesh.py | Original AI-assisted Cozy Cod Drying Yard artwork. No third-party material. |
+| Nordic Fishing Village Sprites | source/fjordflag.py | Original AI-assisted Nordic Fishing Village Sprites artwork. No third-party material. The waving loop extends the flag and the atlas combines the individual sprites. |

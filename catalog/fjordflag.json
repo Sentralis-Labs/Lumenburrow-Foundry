@@ -1,0 +1,756 @@
+{
+  "fjordflag.buoys": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art buoys",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/fjordflag/buoys.png",
+    "license": "CC0-1.0",
+    "name": "Buoys",
+    "preview": "portable/fjordflag/buoys.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "bed00e524bb34936ac025fc27d1685f531e4f06abd90ac3eb9e728db6ef7dfe2",
+    "source": "source/fjordflag.py",
+    "style": "pixel-art",
+    "subcategory": "buoys",
+    "tags": [
+      "nordic",
+      "fishing",
+      "harbour",
+      "buoys"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "nordic",
+      "fishing"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "fjordflag.catch": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art catch",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/fjordflag/catch.png",
+    "license": "CC0-1.0",
+    "name": "Catch",
+    "preview": "portable/fjordflag/catch.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "e466e4fbd43c3446c28e2c68744a293add0b9e17a7a1d161363f0f84a06856e0",
+    "source": "source/fjordflag.py",
+    "style": "pixel-art",
+    "subcategory": "catch",
+    "tags": [
+      "nordic",
+      "fishing",
+      "harbour",
+      "catch"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "nordic",
+      "fishing"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "fjordflag.deck": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art deck",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/fjordflag/deck.png",
+    "license": "CC0-1.0",
+    "name": "Deck",
+    "preview": "portable/fjordflag/deck.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7c3c2204c54fb2b6f94370ec43072a54e0774e40358832c32dd537d4bf17c66d",
+    "source": "source/fjordflag.py",
+    "style": "pixel-art",
+    "subcategory": "deck",
+    "tags": [
+      "nordic",
+      "fishing",
+      "harbour",
+      "deck"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "nordic",
+      "fishing"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "fjordflag.entry": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art entry",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/fjordflag/entry.png",
+    "license": "CC0-1.0",
+    "name": "Entry",
+    "preview": "portable/fjordflag/entry.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c824220ab0f56761f6062f44e0152eb6a979d5771f6e58e1d18121d5cfe2496c",
+    "source": "source/fjordflag.py",
+    "style": "pixel-art",
+    "subcategory": "entry",
+    "tags": [
+      "nordic",
+      "fishing",
+      "harbour",
+      "entry"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "nordic",
+      "fishing"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "fjordflag.flag": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "wave": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/fjordflag/waving.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art flag",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/fjordflag/flag.png",
+    "license": "CC0-1.0",
+    "name": "Flag",
+    "preview": "portable/fjordflag/flag.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b2232befb9cbd75cf5ca39b393e5898b59cb77848be2a6553ba8baa28c61e978",
+    "source": "source/fjordflag.py",
+    "style": "pixel-art",
+    "subcategory": "flag",
+    "tags": [
+      "nordic",
+      "fishing",
+      "harbour",
+      "flag"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "nordic",
+      "fishing"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "fjordflag.hook": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art hook",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/fjordflag/hook.png",
+    "license": "CC0-1.0",
+    "name": "Hook",
+    "preview": "portable/fjordflag/hook.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "532adcd5abceda32418942387d7f1343a080dbf12ea578d4f4452b4f8045a4ed",
+    "source": "source/fjordflag.py",
+    "style": "pixel-art",
+    "subcategory": "hook",
+    "tags": [
+      "nordic",
+      "fishing",
+      "harbour",
+      "hook"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "nordic",
+      "fishing"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "fjordflag.pier": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art pier",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/fjordflag/pier.png",
+    "license": "CC0-1.0",
+    "name": "Pier",
+    "preview": "portable/fjordflag/pier.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d22c919f0b1d6c1fc3f3c3d2fb238dde4c5f69ad507ca2fda37ba39c6787f378",
+    "source": "source/fjordflag.py",
+    "style": "pixel-art",
+    "subcategory": "pier",
+    "tags": [
+      "nordic",
+      "fishing",
+      "harbour",
+      "pier"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "nordic",
+      "fishing"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "fjordflag.rack": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art rack",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/fjordflag/rack.png",
+    "license": "CC0-1.0",
+    "name": "Rack",
+    "preview": "portable/fjordflag/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "114d3e1e39ab71d555aceb1bb5a07c4e16d60e39b2c3250c4ace644535036784",
+    "source": "source/fjordflag.py",
+    "style": "pixel-art",
+    "subcategory": "rack",
+    "tags": [
+      "nordic",
+      "fishing",
+      "harbour",
+      "rack"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "nordic",
+      "fishing"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "fjordflag.ring": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art ring",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/fjordflag/ring.png",
+    "license": "CC0-1.0",
+    "name": "Ring",
+    "preview": "portable/fjordflag/ring.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9d57ae37f70657076ca5c745e22b7789f263554901a98995878142bc848002fd",
+    "source": "source/fjordflag.py",
+    "style": "pixel-art",
+    "subcategory": "ring",
+    "tags": [
+      "nordic",
+      "fishing",
+      "harbour",
+      "ring"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "nordic",
+      "fishing"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "fjordflag.roof": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art roof",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/fjordflag/roof.png",
+    "license": "CC0-1.0",
+    "name": "Roof",
+    "preview": "portable/fjordflag/roof.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6f8e9082ef3e55a7e2eb048cc0fccc5544f179b88bfb25c171cad594fea788ce",
+    "source": "source/fjordflag.py",
+    "style": "pixel-art",
+    "subcategory": "roof",
+    "tags": [
+      "nordic",
+      "fishing",
+      "harbour",
+      "roof"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "nordic",
+      "fishing"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "fjordflag.salt": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art salt",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/fjordflag/salt.png",
+    "license": "CC0-1.0",
+    "name": "Salt",
+    "preview": "portable/fjordflag/salt.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "364cf23839a4f0838dae6085e48408d99457c23f5853a599d7cc52c530cc089a",
+    "source": "source/fjordflag.py",
+    "style": "pixel-art",
+    "subcategory": "salt",
+    "tags": [
+      "nordic",
+      "fishing",
+      "harbour",
+      "salt"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "nordic",
+      "fishing"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "fjordflag.scale": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art scale",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/fjordflag/scale.png",
+    "license": "CC0-1.0",
+    "name": "Scale",
+    "preview": "portable/fjordflag/scale.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f582c376c0229fa93fcb5cb250998be24ea9af68c95fd6ff986614fcf8d0d17c",
+    "source": "source/fjordflag.py",
+    "style": "pixel-art",
+    "subcategory": "scale",
+    "tags": [
+      "nordic",
+      "fishing",
+      "harbour",
+      "scale"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "nordic",
+      "fishing"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "fjordflag.smoker": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art smoker",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/fjordflag/smoker.png",
+    "license": "CC0-1.0",
+    "name": "Smoker",
+    "preview": "portable/fjordflag/smoker.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "cb9ed944b0b940cafd9ec7b965be2ec4298d6f81a2f721454608d4ff5edb3b36",
+    "source": "source/fjordflag.py",
+    "style": "pixel-art",
+    "subcategory": "smoker",
+    "tags": [
+      "nordic",
+      "fishing",
+      "harbour",
+      "smoker"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "nordic",
+      "fishing"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "fjordflag.stairs": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art stairs",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/fjordflag/stairs.png",
+    "license": "CC0-1.0",
+    "name": "Stairs",
+    "preview": "portable/fjordflag/stairs.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "2c8765b7faa8f45847232c70710fe8859f4d62d016e15ccc38438ed3cc820ea3",
+    "source": "source/fjordflag.py",
+    "style": "pixel-art",
+    "subcategory": "stairs",
+    "tags": [
+      "nordic",
+      "fishing",
+      "harbour",
+      "stairs"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "nordic",
+      "fishing"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "fjordflag.table": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art table",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/fjordflag/table.png",
+    "license": "CC0-1.0",
+    "name": "Table",
+    "preview": "portable/fjordflag/table.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "05dd5e44abbc34e5436b9348059247f77629dff3f6f216cf7d59d45ec0ab71aa",
+    "source": "source/fjordflag.py",
+    "style": "pixel-art",
+    "subcategory": "table",
+    "tags": [
+      "nordic",
+      "fishing",
+      "harbour",
+      "table"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "nordic",
+      "fishing"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "fjordflag.window": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art window",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/fjordflag/window.png",
+    "license": "CC0-1.0",
+    "name": "Window",
+    "preview": "portable/fjordflag/window.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4a73e8d6879899a7a3fbd4909a0ebfb03565d9086da813d9920501371b2b902e",
+    "source": "source/fjordflag.py",
+    "style": "pixel-art",
+    "subcategory": "window",
+    "tags": [
+      "nordic",
+      "fishing",
+      "harbour",
+      "window"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "nordic",
+      "fishing"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

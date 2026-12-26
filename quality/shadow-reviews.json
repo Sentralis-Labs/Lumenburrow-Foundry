@@ -5,6 +5,7 @@
   "finding": "boundary",
   "decision": "Cast shadow reaches the sand-plane boundary. The complete model silhouette remains visible.",
   "previews": {
+    "aeriecliff.gannet": "4bb8a5e491a8b6d01d667221483797fda856d2e2405524eafaaa53570f234c60",
     "blushrow.sling": "f3f5bc68bf07f2b344b12d3b597402a148a64ed25de2b2f2caee4bf143f750cc",
     "bowhollow.clamps": "6a5162216a010950d87356c16abf7b8e5fbcb35ba67eb5f443bf31bee7ca0815",
     "brassdeep.tank": "e0750bd43bdcd1781047d20acd14e207e18fcc5ddac31593ad0f30346ecd6547",
@@ -33,6 +34,8 @@
     "doorbell.closet": "69a90cb6b0ea2753f2b3d1f72e61e58c9be91032936379e075a4943a7b2c0ad1",
     "driftice.dome": "0495ad0654223a34ab76fa6827447596cd9803979d11edb3df131e184459fc06",
     "driftice.span": "1766bd56dc657c7241a46d5ee2b93445f2294af200078dc79b5632288a3c38e3",
+    "drycod.scale": "fd6f88dbfe9010d8f9c9dbf47ad6d1f9bf706cf941f8f29db9d8d4fe346fd03d",
+    "drycod.smoke": "4000c1f94213c6f5f4314455733eebba7141043692a21d69510f0181efe8debe",
     "dustbloom.agave": "9190f24c3dc332d97d86944f2d0df8cf1728eec84bbd333098677b94c0a5ce46",
     "embercopse.mound": "16c7fe5dd8e3ae22290152d65f6dbcc9b346b01b0ac86b28cd671b68f6f07e6d",
     "farmflock.goose": "5e963ebb221d071c0e075d64212d7353fa678de3ca667f286a8531d99985a658",
@@ -444,6 +447,27 @@
         "waxcote.window"
       ],
       "decision": "The full window, sill and posts are in frame. Only the cast shadow reaches the right edge."
+    },
+    {
+      "inspection_run": 51956410181,
+      "ids": [
+        "aeriecliff.gannet"
+      ],
+      "decision": "Bill tip, wing tips and toes are fully framed. Only the shadow at lower right touches the edge."
+    },
+    {
+      "inspection_run": 51956493839,
+      "ids": [
+        "drycod.scale"
+      ],
+      "decision": "Scale pan, dial and base are fully framed. Only the right-hand shadow reaches the boundary."
+    },
+    {
+      "inspection_run": 51956493839,
+      "ids": [
+        "drycod.smoke"
+      ],
+      "decision": "Smoke cupboard, roof and chimney are inside the image. Only the cast shadow reaches the right edge."
     }
   ]
 }
