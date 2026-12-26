@@ -21,8 +21,10 @@ category="structure"
 
 
 def loop(x,y,z,w,h,r,c,n=10):
-    def p(j):return (x+w*cos(2*pi*j/n),y,z+h*sin(2*pi*j/n))
-    for j in range(n):rod(p(j),p(j+1),r,c,5)
+    def ring(j):
+        a=2*pi*j/n
+        return [(x+(w+r*cos(b))*cos(a),y+r*sin(b),z+(h+r*cos(b))*sin(a)) for b in [k*pi/3 for k in range(6)]]
+    for j in range(n):loft([ring(j),ring(j+1)],c)
 
 
 def stand(w,d,h):
@@ -36,7 +38,7 @@ def stand(w,d,h):
 
 def saddle():
     stand(.391,.367,.92)
-    box(0,0,.943,.723,.424,.319,25)
+    box(0,0,.918,.723,.424,.206,25)
     for s in (-1,1):
         box(0,s*.21,.805,.692,.065,.321,24)
         box(0,s*.244,.699,.683,.023,.046,27)
@@ -44,7 +46,7 @@ def saddle():
         loop(-.122,s*.269,.376,.078,.102,.017,27,8)
     for j in range(9):
         x=(j-4)*.076
-        box(x,0,1.173+.007*(j-4)**2,.076,.348,.177,21 if j%3 else 20)
+        loft([[(u,v,.999 if k==0 else 1.264+.92*u*u) for v,k in ((-.174,0),(.174,0),(.174,1),(-.174,1))] for u in (x-.038,x+.038)],21 if j%3 else 20)
     pot(.241,0,1.301,[(0,.069),(.116,.038),(.159,.078)],22,7)
 
 
