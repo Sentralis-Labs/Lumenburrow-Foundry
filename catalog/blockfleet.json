@@ -1,0 +1,494 @@
+{
+  "blockfleet.digger": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.25,
+        0.0,
+        -1.4375
+      ],
+      [
+        1.25,
+        3.875,
+        3.375
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.8125,
+          0
+        ],
+        "size": [
+          2.5,
+          3.625,
+          2.875
+        ]
+      },
+      {
+        "center": [
+          0.5,
+          2.3125,
+          2.34
+        ],
+        "size": [
+          1,
+          3.125,
+          1.96
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crawler excavator from Voxel Construction Machines",
+    "dimensions_m": [
+      2.5,
+      3.875,
+      4.8125
+    ],
+    "file": "portable/blockfleet/digger.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crawler excavator",
+    "pivot": "ground",
+    "preview": "previews/blockfleet/digger.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a692a096e7ea7531f8a973aa8498a2b91f600a9565465c9f86c3b91bcb67a730",
+    "sockets_m": {},
+    "source": "source/blockfleet.py#digger",
+    "style": "stylized-low-poly",
+    "subcategory": "digger",
+    "tags": [
+      "track",
+      "bucket"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "industrial",
+      "construction"
+    ],
+    "triangles": 636,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blockfleet.dozer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.4375
+      ],
+      [
+        1.5,
+        3.375,
+        2.25
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.6875,
+          0
+        ],
+        "size": [
+          2.5,
+          3.375,
+          2.875
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.75,
+          1.91
+        ],
+        "size": [
+          3,
+          1.25,
+          0.74
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Blade bulldozer from Voxel Construction Machines",
+    "dimensions_m": [
+      3.0,
+      3.375,
+      3.6875
+    ],
+    "file": "portable/blockfleet/dozer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Blade bulldozer",
+    "pivot": "ground",
+    "preview": "previews/blockfleet/dozer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "41ff7c7c4f7d94b41908567a6304760e20a583c737299c1b02b9a6b41ea84bf3",
+    "sockets_m": {},
+    "source": "source/blockfleet.py#dozer",
+    "style": "stylized-low-poly",
+    "subcategory": "dozer",
+    "tags": [
+      "blade",
+      "crawler"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "industrial",
+      "construction"
+    ],
+    "triangles": 552,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blockfleet.lifter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.25,
+        0.0,
+        -1.25
+      ],
+      [
+        1.25,
+        3.0,
+        2.5
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          2.375,
+          3,
+          2.5
+        ]
+      },
+      {
+        "center": [
+          -0.625,
+          0.1875,
+          1.875
+        ],
+        "size": [
+          0.25,
+          0.125,
+          1.25
+        ]
+      },
+      {
+        "center": [
+          0.625,
+          0.1875,
+          1.875
+        ],
+        "size": [
+          0.25,
+          0.125,
+          1.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Site forklift from Voxel Construction Machines",
+    "dimensions_m": [
+      2.5,
+      3.0,
+      3.75
+    ],
+    "file": "portable/blockfleet/lifter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Site forklift",
+    "pivot": "ground",
+    "preview": "previews/blockfleet/lifter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "60b17c33455a25770ade4e200bfe07ad1094c72473b92e7ff76253b1325e069b",
+    "sockets_m": {},
+    "source": "source/blockfleet.py#lifter",
+    "style": "stylized-low-poly",
+    "subcategory": "lifter",
+    "tags": [
+      "fork",
+      "lift"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "industrial",
+      "construction"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blockfleet.pump": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.25,
+        0.0,
+        -2.0
+      ],
+      [
+        1.25,
+        3.75,
+        2.125
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.875,
+          0
+        ],
+        "size": [
+          2.375,
+          3.75,
+          4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Concrete boom truck from Voxel Construction Machines",
+    "dimensions_m": [
+      2.5,
+      3.75,
+      4.125
+    ],
+    "file": "portable/blockfleet/pump.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Concrete boom truck",
+    "pivot": "ground",
+    "preview": "previews/blockfleet/pump.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dcd5a3763d667e0bf7f4277d36feec6cda5555cc0343a0d90a80c94e9944490c",
+    "sockets_m": {},
+    "source": "source/blockfleet.py#pump",
+    "style": "stylized-low-poly",
+    "subcategory": "pump",
+    "tags": [
+      "pump",
+      "boom"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "industrial",
+      "construction"
+    ],
+    "triangles": 588,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blockfleet.roller": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.25,
+        0.0,
+        -1.5
+      ],
+      [
+        1.25,
+        3.125,
+        2.0
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5625,
+          -0.54
+        ],
+        "size": [
+          2.375,
+          3.125,
+          1.9
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.6875,
+          1.25
+        ],
+        "size": [
+          2.25,
+          1.375,
+          1.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Single drum roller from Voxel Construction Machines",
+    "dimensions_m": [
+      2.5,
+      3.125,
+      3.5
+    ],
+    "file": "portable/blockfleet/roller.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Single drum roller",
+    "pivot": "ground",
+    "preview": "previews/blockfleet/roller.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fc85cbe6fcbfd5b5bd94f3ac388705e5478f5f2f3e995e38fc47152a291c6b1c",
+    "sockets_m": {},
+    "source": "source/blockfleet.py#roller",
+    "style": "stylized-low-poly",
+    "subcategory": "roller",
+    "tags": [
+      "road",
+      "compactor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "industrial",
+      "construction"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blockfleet.tipper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.25,
+        0.0,
+        -1.875
+      ],
+      [
+        1.25,
+        3.0,
+        2.0
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          2.5,
+          3,
+          3.91
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rubble tipper from Voxel Construction Machines",
+    "dimensions_m": [
+      2.5,
+      3.0,
+      3.875
+    ],
+    "file": "portable/blockfleet/tipper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rubble tipper",
+    "pivot": "ground",
+    "preview": "previews/blockfleet/tipper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d7682c07c9e6979498337e80233e0c1798f815c60f16e3ec4583473f54fad870",
+    "sockets_m": {},
+    "source": "source/blockfleet.py#tipper",
+    "style": "stylized-low-poly",
+    "subcategory": "tipper",
+    "tags": [
+      "dump",
+      "truck"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "industrial",
+      "construction"
+    ],
+    "triangles": 660,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -10,6 +10,7 @@ Stepped forms, saturated stripes and high contrast controls evoke analog electro
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Retro Motel Room Furniture](../../showcase/mintroom-v0.1.0-contact-sheet.png) | [Models](../../portable/mintroom) | [Guide](../../docs/MINTROOM.md) |
 | [Retro Video Rental Store](../../showcase/tapestore-v0.1.0-contact-sheet.png) | [Models](../../portable/tapestore) | [Guide](../../docs/TAPESTORE.md) |
 
 ## Roads and transportation
@@ -40,6 +41,7 @@ Stepped forms, saturated stripes and high contrast controls evoke analog electro
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Retro Lunar Outpost](../../showcase/lunardome-v0.1.0-contact-sheet.png) | [Models](../../portable/lunardome) | [Guide](../../docs/LUNARDOME.md) |
+| [Retro Roadside Motel](../../showcase/motorcourt-v0.1.0-contact-sheet.png) | [Models](../../portable/motorcourt) | [Guide](../../docs/MOTORCOURT.md) |
 
 ## Sports and recreation
 

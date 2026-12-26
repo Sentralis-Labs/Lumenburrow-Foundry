@@ -1,0 +1,506 @@
+{
+  "motorcourt.breezeway": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.2155
+      ],
+      [
+        2.0,
+        3.254,
+        1.0085
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.627,
+          0
+        ],
+        "size": [
+          4,
+          3.254,
+          0.36
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Breeze block screen from Retro Roadside Motel",
+    "dimensions_m": [
+      4.0,
+      3.254,
+      1.224
+    ],
+    "file": "portable/motorcourt/breezeway.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Breeze block screen",
+    "pivot": "ground",
+    "preview": "previews/motorcourt/breezeway.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3dfef192fe4be07becff0c4785c6f599f29df78ffabd6dc4b53906c65dc005a8",
+    "sockets_m": {},
+    "source": "source/motorcourt.py#breezeway",
+    "style": "stylized-low-poly",
+    "subcategory": "breezeway",
+    "tags": [
+      "pierced",
+      "wall"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "roadside",
+      "motel"
+    ],
+    "triangles": 840,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "motorcourt.carport": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.2205
+      ],
+      [
+        2.0,
+        3.254,
+        1.0085
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.823,
+          1.13,
+          0
+        ],
+        "size": [
+          0.354,
+          2.26,
+          0.441
+        ]
+      },
+      {
+        "center": [
+          1.823,
+          1.13,
+          0
+        ],
+        "size": [
+          0.354,
+          2.26,
+          0.441
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.757,
+          0.37
+        ],
+        "size": [
+          4,
+          0.994,
+          1.2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drive through canopy from Retro Roadside Motel",
+    "dimensions_m": [
+      4.0,
+      3.254,
+      1.229
+    ],
+    "file": "portable/motorcourt/carport.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drive through canopy",
+    "pivot": "ground",
+    "preview": "previews/motorcourt/carport.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ff88ec5ffbd7fa12b50a639a3011023f94a997fbc9a7ceef5b9326fd362ddf02",
+    "sockets_m": {},
+    "source": "source/motorcourt.py#carport",
+    "style": "stylized-low-poly",
+    "subcategory": "carport",
+    "tags": [
+      "parking",
+      "gate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "roadside",
+      "motel"
+    ],
+    "triangles": 164,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "motorcourt.office": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.2155
+      ],
+      [
+        2.0,
+        3.254,
+        1.0085
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.627,
+          0
+        ],
+        "size": [
+          4,
+          3.254,
+          1.062
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reception window from Retro Roadside Motel",
+    "dimensions_m": [
+      4.0,
+      3.254,
+      1.224
+    ],
+    "file": "portable/motorcourt/office.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reception window",
+    "pivot": "ground",
+    "preview": "previews/motorcourt/office.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8332e3d3136dbdb4fc264f000392e3b77a05e65e3b5278115801419efd719fcb",
+    "sockets_m": {},
+    "source": "source/motorcourt.py#office",
+    "style": "stylized-low-poly",
+    "subcategory": "office",
+    "tags": [
+      "checkin",
+      "counter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "roadside",
+      "motel"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "motorcourt.passage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.2155
+      ],
+      [
+        2.0,
+        3.254,
+        1.0085
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.38,
+          1.13,
+          0
+        ],
+        "size": [
+          1.24,
+          2.26,
+          0.47
+        ]
+      },
+      {
+        "center": [
+          1.38,
+          1.13,
+          0
+        ],
+        "size": [
+          1.24,
+          2.26,
+          0.47
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.757,
+          0.37
+        ],
+        "size": [
+          4,
+          0.994,
+          1.2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open lobby portal from Retro Roadside Motel",
+    "dimensions_m": [
+      4.0,
+      3.254,
+      1.224
+    ],
+    "file": "portable/motorcourt/passage.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open lobby portal",
+    "pivot": "ground",
+    "preview": "previews/motorcourt/passage.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "837151646ce29a2f40f83a37d94d15a5314f3f092158d217931831417187f1d7",
+    "sockets_m": {},
+    "source": "source/motorcourt.py#passage",
+    "style": "stylized-low-poly",
+    "subcategory": "passage",
+    "tags": [
+      "walk",
+      "entry"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "roadside",
+      "motel"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "motorcourt.room": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.2155
+      ],
+      [
+        2.0,
+        3.254,
+        1.0085
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.627,
+          0
+        ],
+        "size": [
+          4,
+          3.254,
+          0.68
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Guest room facade from Retro Roadside Motel",
+    "dimensions_m": [
+      4.0,
+      3.254,
+      1.224
+    ],
+    "file": "portable/motorcourt/room.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Guest room facade",
+    "pivot": "ground",
+    "preview": "previews/motorcourt/room.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b06dfa2559156dc412546538fb4d6b19fb3b294f3a9bf219c5d936e0dcf2161e",
+    "sockets_m": {},
+    "source": "source/motorcourt.py#room",
+    "style": "stylized-low-poly",
+    "subcategory": "room",
+    "tags": [
+      "door",
+      "window"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "roadside",
+      "motel"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "motorcourt.vacancy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.058,
+        0,
+        -0.5421
+      ],
+      [
+        1.22,
+        4.3675,
+        0.5421
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.17,
+          0
+        ],
+        "size": [
+          1.12,
+          0.34,
+          1.12
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.147,
+          0
+        ],
+        "size": [
+          0.32,
+          1.614,
+          0.32
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.874,
+          0
+        ],
+        "size": [
+          2.116,
+          1.84,
+          0.463
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Neon vacancy pylon from Retro Roadside Motel",
+    "dimensions_m": [
+      2.278,
+      4.3675,
+      1.0842
+    ],
+    "file": "portable/motorcourt/vacancy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Neon vacancy pylon",
+    "pivot": "ground",
+    "preview": "previews/motorcourt/vacancy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6024d0d45817708c911a57882d120dfa6eb7be7b9639e3490db7d90f4fb6f5b6",
+    "sockets_m": {},
+    "source": "source/motorcourt.py#vacancy",
+    "style": "stylized-low-poly",
+    "subcategory": "vacancy",
+    "tags": [
+      "sign",
+      "motel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "roadside",
+      "motel"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

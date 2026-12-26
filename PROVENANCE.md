@@ -525,3 +525,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Fantasy Guild Walk Cycles | source/moonwork.py | Original AI-assisted Fantasy Guild Walk Cycles artwork. No third-party material. Each character has an original eight-frame loop. Both sheets are derived from the same recipes. |
 | Reef Swimming Animations | source/finflow.py | Original AI-assisted Reef Swimming Animations artwork. No third-party material. Each character has an original eight-frame loop. Both sheets are derived from the same recipes. |
 | Dungeon Spirit Animations | source/skyhaunt.py | Original AI-assisted Dungeon Spirit Animations artwork. No third-party material. Each character has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Retro Roadside Motel | source/motorcourt.py, source/mesh.py | Original AI-assisted Retro Roadside Motel artwork. No third-party material. |
+| Retro Motel Room Furniture | source/mintroom.py, source/mesh.py | Original AI-assisted Retro Motel Room Furniture artwork. No third-party material. |
+| Roadside Motel Sprites | source/nightkey.py | Original AI-assisted Roadside Motel Sprites artwork. No third-party material. The blink loop extends the vacancy and the atlas combines the individual sprites. |
+| Voxel Construction Machines | source/blockfleet.py, source/mesh.py | Original AI-assisted Voxel Construction Machines artwork. No third-party material. |
+| Voxel Building Site Equipment | source/pouryard.py, source/mesh.py | Original AI-assisted Voxel Building Site Equipment artwork. No third-party material. |
+| Construction Site Sprites | source/pourcrew.py | Original AI-assisted Construction Site Sprites artwork. No third-party material. The turn loop extends the mixer and the atlas combines the individual sprites. |

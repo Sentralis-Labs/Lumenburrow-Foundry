@@ -416,6 +416,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Concrete Mixing Plant](showcase/batchbay-v0.1.0-contact-sheet.png) · [Models](portable/batchbay) · [Demo](previews/batchbay/batchbay-v0.1.0-preview.png) · [Guide](docs/BATCHBAY.md)
 
+[Construction Site Sprites](showcase/pourcrew-v0.1.0-contact-sheet.png) · [Sprites](portable/pourcrew) · [Godot render](previews/pourcrew/pourcrew-v0.1.0-showcase.png) · [Setup](docs/POURCREW.md)
+
 [Cooperage Sprites](showcase/hooptap-v0.1.0-contact-sheet.png) · [Sprites](portable/hooptap) · [Godot render](previews/hooptap/hooptap-v0.1.0-showcase.png) · [Setup](docs/HOOPTAP.md)
 
 [Coppice Craft Sprites](showcase/hurdles-v0.1.0-contact-sheet.png) · [Sprites](portable/hurdles) · [Godot render](previews/hurdles/hurdles-v0.1.0-showcase.png) · [Setup](docs/HURDLES.md)
@@ -1470,11 +1472,15 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Retro Lunar Rovers](showcase/moonbuggy-v0.1.0-contact-sheet.png) · [Models](portable/moonbuggy) · [Demo](previews/moonbuggy/moonbuggy-v0.1.0-preview.png) · [Guide](docs/MOONBUGGY.md)
 
+[Retro Motel Room Furniture](showcase/mintroom-v0.1.0-contact-sheet.png) · [Models](portable/mintroom) · [Demo](previews/mintroom/mintroom-v0.1.0-preview.png) · [Guide](docs/MINTROOM.md)
+
 [Retro Orbital Shuttle Fleet](showcase/orbitfleet-v0.1.0-contact-sheet.png) · [Models](portable/orbitfleet) · [Demo](previews/orbitfleet/orbitfleet-v0.1.0-preview.png) · [Guide](docs/ORBITFLEET.md)
 
 [Retro Orbital Terminal](showcase/orbitgate-v0.1.0-contact-sheet.png) · [Models](portable/orbitgate) · [Demo](previews/orbitgate/orbitgate-v0.1.0-preview.png) · [Guide](docs/ORBITGATE.md)
 
 [Retro Research Submersibles](showcase/finpod-v0.1.0-contact-sheet.png) · [Models](portable/finpod) · [Demo](previews/finpod/finpod-v0.1.0-preview.png) · [Guide](docs/FINPOD.md)
+
+[Retro Roadside Motel](showcase/motorcourt-v0.1.0-contact-sheet.png) · [Models](portable/motorcourt) · [Demo](previews/motorcourt/motorcourt-v0.1.0-preview.png) · [Guide](docs/MOTORCOURT.md)
 
 [Retro Robot Maintenance Bay](showcase/botbay-v0.1.0-contact-sheet.png) · [Models](portable/botbay) · [Demo](previews/botbay/botbay-v0.1.0-preview.png) · [Guide](docs/BOTBAY.md)
 
@@ -1517,6 +1523,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Road Repair and Utility Covers](showcase/curbcraft-v0.1.0-contact-sheet.png) · [Models](portable/curbcraft) · [Demo](previews/curbcraft/curbcraft-v0.1.0-preview.png) · [Guide](docs/CURBCRAFT.md)
 
 [Roadside Diner Exterior](showcase/jetmalt-v0.1.0-contact-sheet.png) · [Models](portable/jetmalt) · [Demo](previews/jetmalt/jetmalt-v0.1.0-preview.png) · [Guide](docs/JETMALT.md)
+
+[Roadside Motel Sprites](showcase/nightkey-v0.1.0-contact-sheet.png) · [Sprites](portable/nightkey) · [Godot render](previews/nightkey/nightkey-v0.1.0-showcase.png) · [Setup](docs/NIGHTKEY.md)
 
 [Roadside Rest Stop](showcase/wayside-v0.1.0-contact-sheet.png) · [Models](portable/wayside) · [Demo](previews/wayside/wayside-v0.1.0-preview.png) · [Guide](docs/WAYSIDE.md)
 
@@ -1889,6 +1897,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Voxel Amber Hive](showcase/waxvault-v0.1.0-contact-sheet.png) · [Models](portable/waxvault) · [Demo](previews/waxvault/waxvault-v0.1.0-preview.png) · [Guide](docs/WAXVAULT.md)
 
 [Voxel Balloon Landing Field](showcase/skyrally-v0.1.0-contact-sheet.png) · [Models](portable/skyrally) · [Demo](previews/skyrally/skyrally-v0.1.0-preview.png) · [Guide](docs/SKYRALLY.md)
+
+[Voxel Building Site Equipment](showcase/pouryard-v0.1.0-contact-sheet.png) · [Models](portable/pouryard) · [Demo](previews/pouryard/pouryard-v0.1.0-preview.png) · [Guide](docs/POURYARD.md)
+
+[Voxel Construction Machines](showcase/blockfleet-v0.1.0-contact-sheet.png) · [Models](portable/blockfleet) · [Demo](previews/blockfleet/blockfleet-v0.1.0-preview.png) · [Guide](docs/BLOCKFLEET.md)
 
 [Voxel Crypt Reliquary](showcase/burial-v0.1.0-contact-sheet.png) · [Models](portable/burial) · [Demo](previews/burial/burial-v0.1.0-preview.png) · [Guide](docs/BURIAL.md)
 

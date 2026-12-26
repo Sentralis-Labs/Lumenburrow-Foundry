@@ -173,6 +173,10 @@ fleecemead
 tuftfolk
 moonbrew
 purrward
+motorcourt
+mintroom
+blockfleet
+pouryard
 dunemouth
 coalcoil
 resinrow
@@ -501,6 +505,8 @@ broomjar
 moonwork
 finflow
 skyhaunt
+nightkey
+pourcrew
 saltspur
 scentstall
 skyplume
@@ -698,6 +704,8 @@ COLLECTIONS = {
     "moonwork": ("moonwork.json", "0.1.0"),
     "finflow": ("finflow.json", "0.1.0"),
     "skyhaunt": ("skyhaunt.json", "0.1.0"),
+    "nightkey": ("nightkey.json", "0.1.0"),
+    "pourcrew": ("pourcrew.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -862,6 +870,10 @@ COLLECTIONS = {
     "tuftfolk": ("tuftfolk.json", "0.1.0"),
     "moonbrew": ("moonbrew.json", "0.1.0"),
     "purrward": ("purrward.json", "0.1.0"),
+    "motorcourt": ("motorcourt.json", "0.1.0"),
+    "mintroom": ("mintroom.json", "0.1.0"),
+    "blockfleet": ("blockfleet.json", "0.1.0"),
+    "pouryard": ("pouryard.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -2490,6 +2502,14 @@ def audit(base):
         path = f"portable/skyhaunt/{filename}.png"
         png(path, (width,512 if width==256 else 32))
         claim(files, path, "skyhaunt " + filename)
+    for filename,width in (("atlas",512),("blink",256)):
+        path = f"portable/nightkey/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "nightkey " + filename)
+    for filename,width in (("atlas",512),("turn",256)):
+        path = f"portable/pourcrew/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "pourcrew " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

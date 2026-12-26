@@ -101,6 +101,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Candle Maker Sprites](../../showcase/waxlight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/waxlight) | [Guide](../../docs/WAXLIGHT.md) |
 | [Carpet Market Sprites](../../showcase/knotmart-v0.1.0-contact-sheet.png) | [Sprites](../../portable/knotmart) | [Guide](../../docs/KNOTMART.md) |
 | [Clock Mechanism Animations](../../showcase/tickspin-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tickspin) | [Guide](../../docs/TICKSPIN.md) |
+| [Construction Site Sprites](../../showcase/pourcrew-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pourcrew) | [Guide](../../docs/POURCREW.md) |
 | [Cooperage Sprites](../../showcase/hooptap-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hooptap) | [Guide](../../docs/HOOPTAP.md) |
 | [Embroidery Workshop Sprites](../../showcase/silkstitch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/silkstitch) | [Guide](../../docs/SILKSTITCH.md) |
 | [Forge Shift Sprites](../../showcase/forgeshift-v0.1.0-contact-sheet.png) | [Sprites](../../portable/forgeshift) | [Guide](../../docs/FORGESHIFT.md) |
@@ -335,6 +336,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Mushroom Inn Sprites](../../showcase/hearthcap-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hearthcap) | [Guide](../../docs/HEARTHCAP.md) |
 | [Noodle Bar Sprites](../../showcase/slurprow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/slurprow) | [Guide](../../docs/SLURPROW.md) |
 | [Old City Storefront Sprites](../../showcase/rowrise-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rowrise) | [Guide](../../docs/ROWRISE.md) |
+| [Roadside Motel Sprites](../../showcase/nightkey-v0.1.0-contact-sheet.png) | [Sprites](../../portable/nightkey) | [Guide](../../docs/NIGHTKEY.md) |
 | [Spice Market Sprites](../../showcase/cloverow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cloverow) | [Guide](../../docs/CLOVEROW.md) |
 | [Street Food Festival Sprites](../../showcase/curbflip-v0.1.0-contact-sheet.png) | [Sprites](../../portable/curbflip) | [Guide](../../docs/CURBFLIP.md) |
 | [Windup Toy Sprites](../../showcase/tickshop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tickshop) | [Guide](../../docs/TICKSHOP.md) |
