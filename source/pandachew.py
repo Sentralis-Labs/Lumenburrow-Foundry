@@ -28,6 +28,7 @@ for index, name in enumerate(["panda","sleep","climb","reach","play","walk","gro
     fur="#211e31"
     def head(x,y,r,asleep=False):
         for a in (-r,r-4): oval(x+a,y-r,5,5,fur)
+        oval(x-r-1,y-r+1,2*r+2,2*r,fur)
         oval(x-r,y-r+2,2*r,2*r-2,cream)
         for a in (-5,1):
             oval(x+a,y,4,4,fur)
@@ -46,7 +47,7 @@ for index, name in enumerate(["panda","sleep","climb","reach","play","walk","gro
         oval(4,14,23,12,cream)
         head(12,18,8,True)
         oval(17,21,9,5,fur)
-        line([(21,6),(26,6),(21,10),(26,10)],teal)
+        line([(21,6),(26,6),(21,10),(26,10)],sage)
     elif name=="climb":
         rect(10,3,5,26,wood)
         oval(15,13,12,12,cream)
@@ -57,6 +58,7 @@ for index, name in enumerate(["panda","sleep","climb","reach","play","walk","gro
         line([(6,10),(11,20),(24,19),(27,7)],fur,4)
         head(17,10,7)
     elif name=="play":
+        oval(13,12,15,14,fur)
         oval(14,13,13,12,cream)
         head(19,11,8)
         oval(4,16,12,12,red)
@@ -64,6 +66,7 @@ for index, name in enumerate(["panda","sleep","climb","reach","play","walk","gro
         oval(13,17,6,5,fur)
     elif name=="walk":
         for x in (6,20): rect(x,17,5,10,fur)
+        oval(6,8,23,15,fur)
         oval(7,9,21,13,cream)
         head(10,13,8)
     elif name=="grove":
