@@ -1,0 +1,518 @@
+{
+  "scanbay.cart": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.337,
+        0.0,
+        -0.296
+      ],
+      [
+        0.40448,
+        1.582,
+        0.296
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7705,
+          0
+        ],
+        "size": [
+          0.611,
+          1.541,
+          0.535
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ultrasound cart from Hospital Imaging Equipment",
+    "dimensions_m": [
+      0.74148,
+      1.582,
+      0.592
+    ],
+    "file": "portable/scanbay/cart.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ultrasound cart",
+    "pivot": "ground",
+    "preview": "previews/scanbay/cart.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "df6cbd122959531aa676509dae441de6c68f01c8296d4d4b5a00c2821686e46f",
+    "sockets_m": {},
+    "source": "source/scanbay.py#cart",
+    "style": "stylized-low-poly",
+    "subcategory": "cart",
+    "tags": [
+      "probe",
+      "monitor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "hospital",
+      "imaging"
+    ],
+    "triangles": 304,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scanbay.console": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.886,
+        0.0,
+        -0.421
+      ],
+      [
+        0.886,
+        1.4945,
+        0.421
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.695,
+          0.389,
+          0
+        ],
+        "size": [
+          0.203,
+          0.778,
+          0.744
+        ]
+      },
+      {
+        "center": [
+          0.695,
+          0.389,
+          0
+        ],
+        "size": [
+          0.203,
+          0.778,
+          0.744
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.804,
+          0
+        ],
+        "size": [
+          1.772,
+          0.094,
+          0.842
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.172,
+          -0.145
+        ],
+        "size": [
+          1.498,
+          0.642,
+          0.13
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Scan workstation from Hospital Imaging Equipment",
+    "dimensions_m": [
+      1.772,
+      1.4945,
+      0.842
+    ],
+    "file": "portable/scanbay/console.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Scan workstation",
+    "pivot": "ground",
+    "preview": "previews/scanbay/console.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "917569f73a33996f0d2fda4fa4010bfe9ae7af4db0f812b5b2e4bd5515e17639",
+    "sockets_m": {},
+    "source": "source/scanbay.py#console",
+    "style": "stylized-low-poly",
+    "subcategory": "console",
+    "tags": [
+      "dual",
+      "display"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "hospital",
+      "imaging"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scanbay.panel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3515,
+        0.0,
+        -0.3155
+      ],
+      [
+        0.3515,
+        2.1555,
+        0.3155
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.064,
+          0
+        ],
+        "size": [
+          0.634,
+          2.128,
+          0.491
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Detector stand from Hospital Imaging Equipment",
+    "dimensions_m": [
+      0.703,
+      2.1555,
+      0.631
+    ],
+    "file": "portable/scanbay/panel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Detector stand",
+    "pivot": "ground",
+    "preview": "previews/scanbay/panel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0a9c192e5ff11974ab8f3721b86c0e389eb21835a76fe09e5151cd6c9f234ba7",
+    "sockets_m": {},
+    "source": "source/scanbay.py#panel",
+    "style": "stylized-low-poly",
+    "subcategory": "panel",
+    "tags": [
+      "upright",
+      "panel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "hospital",
+      "imaging"
+    ],
+    "triangles": 84,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scanbay.scanner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.00263,
+        0.0,
+        -0.536
+      ],
+      [
+        1.00263,
+        2.17963,
+        0.5915
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.302,
+          0
+        ],
+        "size": [
+          1.86,
+          0.604,
+          1.043
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.949,
+          0
+        ],
+        "size": [
+          1.63,
+          0.446,
+          1.036
+        ]
+      },
+      {
+        "center": [
+          -0.761,
+          1.165,
+          0
+        ],
+        "size": [
+          0.462,
+          1.122,
+          1.041
+        ]
+      },
+      {
+        "center": [
+          0.761,
+          1.165,
+          0
+        ],
+        "size": [
+          0.462,
+          1.122,
+          1.041
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ring scanner from Hospital Imaging Equipment",
+    "dimensions_m": [
+      2.00526,
+      2.17963,
+      1.1275
+    ],
+    "file": "portable/scanbay/scanner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ring scanner",
+    "pivot": "ground",
+    "preview": "previews/scanbay/scanner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b2b78a9fd9849a353d36e3c2c7c452a55748074b7c348d8c7a931e699ee4b138",
+    "sockets_m": {},
+    "source": "source/scanbay.py#scanner",
+    "style": "stylized-low-poly",
+    "subcategory": "scanner",
+    "tags": [
+      "open",
+      "bore"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "hospital",
+      "imaging"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scanbay.shield": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5865,
+        0.0,
+        -0.28
+      ],
+      [
+        0.5865,
+        2.025,
+        0.28
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9945,
+          0
+        ],
+        "size": [
+          1.129,
+          1.989,
+          0.294
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rolling divider from Hospital Imaging Equipment",
+    "dimensions_m": [
+      1.173,
+      2.025,
+      0.56
+    ],
+    "file": "portable/scanbay/shield.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rolling divider",
+    "pivot": "ground",
+    "preview": "previews/scanbay/shield.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "546d2416f89a99fd9e52b1f3fa1a50b97a1766ec754268f8392b3ef19147757e",
+    "sockets_m": {},
+    "source": "source/scanbay.py#shield",
+    "style": "stylized-low-poly",
+    "subcategory": "shield",
+    "tags": [
+      "screen",
+      "barrier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "hospital",
+      "imaging"
+    ],
+    "triangles": 196,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "scanbay.table": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.357,
+        0.0,
+        -1.046
+      ],
+      [
+        0.357,
+        1.0355,
+        1.046
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.379,
+          -0.192
+        ],
+        "size": [
+          0.638,
+          0.758,
+          1.169
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.854,
+          0
+        ],
+        "size": [
+          0.714,
+          0.182,
+          2.092
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Imaging couch from Hospital Imaging Equipment",
+    "dimensions_m": [
+      0.714,
+      1.0355,
+      2.092
+    ],
+    "file": "portable/scanbay/table.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Imaging couch",
+    "pivot": "ground",
+    "preview": "previews/scanbay/table.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e0b5fcbfb9c2bf2d5bd890ff7cd4a991887b0a395956669c7ce19efecb2f2353",
+    "sockets_m": {},
+    "source": "source/scanbay.py#table",
+    "style": "stylized-low-poly",
+    "subcategory": "table",
+    "tags": [
+      "table",
+      "pad"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "hospital",
+      "imaging"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
