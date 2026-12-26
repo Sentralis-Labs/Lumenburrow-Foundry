@@ -26,11 +26,13 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Fish Market Worker Animations](../../showcase/quaybeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/quaybeat) | [Guide](../../docs/QUAYBEAT.md) |
 | [Fjord Birdwatching Sprites](../../showcase/puffinpin-v0.1.0-contact-sheet.png) | [Sprites](../../portable/puffinpin) | [Guide](../../docs/PUFFINPIN.md) |
 | [Flamingo Lagoon Sprites](../../showcase/pinknest-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pinknest) | [Guide](../../docs/PINKNEST.md) |
+| [Flamingo Lagoon Wildlife Animations](../../showcase/flockstep-v0.1.0-contact-sheet.png) | [Sprites](../../portable/flockstep) | [Guide](../../docs/FLOCKSTEP.md) |
 | [Flying Animal Animations](../../showcase/meadowflight-v0.1.0-contact-sheet.png) | [Sprite strips](../../portable/meadowflight) | [Guide](../../docs/MEADOWFLIGHT.md) |
 | [Forest Floor Creature Sprites](../../showcase/leafscurry-v0.1.0-contact-sheet.png) | [Sprites](../../portable/leafscurry) | [Guide](../../docs/LEAFSCURRY.md) |
 | [Forest Insect Sprites](../../showcase/glintbug-v0.1.0-contact-sheet.png) | [Sprites](../../portable/glintbug) | [Guide](../../docs/GLINTBUG.md) |
 | [Glowing Cave Creature Sprites](../../showcase/glimclick-v0.1.0-contact-sheet.png) | [Sprites](../../portable/glimclick) | [Guide](../../docs/GLIMCLICK.md) |
 | [Goose Flock Animations](../../showcase/meadowmarch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/meadowmarch) | [Guide](../../docs/MEADOWMARCH.md) |
+| [Jellyfish Drift Animations](../../showcase/driftbell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/driftbell) | [Guide](../../docs/DRIFTBELL.md) |
 | [Lobster Landing and Tide Pool Sprites](../../showcase/shoretin-v0.1.0-contact-sheet.png) | [Sprites](../../portable/shoretin) | [Guide](../../docs/SHORETIN.md) |
 | [Marsh Wildlife Sprites](../../showcase/miredawn-v0.1.0-contact-sheet.png) | [Sprites](../../portable/miredawn) | [Guide](../../docs/MIREDAWN.md) |
 | [Medieval Character Sprites](../../showcase/burrowfolk-v0.1.0-contact-sheet.png) | [Villagers](../../portable/burrowfolk) | [Guide](../../docs/BURROWFOLK.md) |
@@ -116,6 +118,8 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Crystal Cave Exploration Sprites](../../showcase/duskvein-v0.1.0-contact-sheet.png) | [Sprites](../../portable/duskvein) | [Guide](../../docs/DUSKVEIN.md) |
 | [Dungeon Poison Canal Tiles](../../showcase/deepweir-v0.1.0-contact-sheet.png) | [Tiles](../../portable/deepweir) | [Guide](../../docs/DEEPWEIR.md) |
 | [Glacial Cave Sprites](../../showcase/rimeveil-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rimeveil) | [Guide](../../docs/RIMEVEIL.md) |
+| [Hydrothermal Rift Tiles](../../showcase/hotrift-v0.1.0-contact-sheet.png) | [Tiles](../../portable/hotrift) | [Guide](../../docs/HOTRIFT.md) |
+| [Hydrothermal Vent Effects](../../showcase/heatwave-v0.1.0-contact-sheet.png) | [Sprites](../../portable/heatwave) | [Guide](../../docs/HEATWAVE.md) |
 | [Mine Cart Track Tiles](../../showcase/rootrail-v0.1.0-contact-sheet.png) | [Tiles](../../portable/rootrail) | [Guide](../../docs/ROOTRAIL.md) |
 | [Quarry Shift Sprites](../../showcase/pitshift-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pitshift) | [Guide](../../docs/PITSHIFT.md) |
 | [Thermal Cave Animations](../../showcase/poolhiss-v0.1.0-contact-sheet.png) | [Sprites](../../portable/poolhiss) | [Guide](../../docs/POOLHISS.md) |
@@ -278,6 +282,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Dinosaur Safari Trail Tiles](../../showcase/dinospoor-v0.1.0-contact-sheet.png) | [Tiles](../../portable/dinospoor) | [Guide](../../docs/DINOSPOOR.md) |
 | [Drowned Archive Canal Tiles](../../showcase/tidegate-v0.1.0-contact-sheet.png) | [Tiles](../../portable/tidegate) | [Guide](../../docs/TIDEGATE.md) |
 | [Eucalyptus Bush Track Tiles](../../showcase/gumtrail-v0.1.0-contact-sheet.png) | [Tiles](../../portable/gumtrail) | [Guide](../../docs/GUMTRAIL.md) |
+| [Flamingo Lagoon Channel Tiles](../../showcase/mudflat-v0.1.0-contact-sheet.png) | [Tiles](../../portable/mudflat) | [Guide](../../docs/MUDFLAT.md) |
 | [Geothermal Mineral Surface Tiles](../../showcase/calcirock-v0.1.0-contact-sheet.png) | [Tiles](../../portable/calcirock) | [Guide](../../docs/CALCIROCK.md) |
 | [Geothermal Spring Effects](../../showcase/steamveil-v0.1.0-contact-sheet.png) | [Sprites](../../portable/steamveil) | [Guide](../../docs/STEAMVEIL.md) |
 | [Glacier Crevasse Tiles](../../showcase/coldrift-v0.1.0-contact-sheet.png) | [Tiles](../../portable/coldrift) | [Guide](../../docs/COLDRIFT.md) |
@@ -446,6 +451,8 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Road Construction Vehicle Sprites](../../showcase/crewfleet-v0.1.0-contact-sheet.png) | [Sprites](../../portable/crewfleet) | [Guide](../../docs/CREWFLEET.md) |
 | [Rural Airfield Sprites](../../showcase/fieldwind-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fieldwind) | [Guide](../../docs/FIELDWIND.md) |
 | [Rural Railway Station Sprites](../../showcase/railholt-v0.1.0-contact-sheet.png) | [Sprites](../../portable/railholt) | [Guide](../../docs/RAILHOLT.md) |
+| [Seaplane Flight Signals](../../showcase/skytaxi-v0.1.0-contact-sheet.png) | [Sprites](../../portable/skytaxi) | [Guide](../../docs/SKYTAXI.md) |
+| [Seaplane Pontoon Tiles](../../showcase/piersign-v0.1.0-contact-sheet.png) | [Tiles](../../portable/piersign) | [Guide](../../docs/PIERSIGN.md) |
 | [Seaplane Terminal Sprites](../../showcase/airsign-v0.1.0-contact-sheet.png) | [Sprites](../../portable/airsign) | [Guide](../../docs/AIRSIGN.md) |
 | [Sky Harbor Sprites](../../showcase/quayspin-v0.1.0-contact-sheet.png) | [Sprites](../../portable/quayspin) | [Guide](../../docs/QUAYSPIN.md) |
 | [Snowbound Rail Tiles](../../showcase/snowcut-v0.1.0-contact-sheet.png) | [Tiles](../../portable/snowcut) | [Guide](../../docs/SNOWCUT.md) |
@@ -533,6 +540,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Harbor Pontoon Tiles](../../showcase/ropewalk-v0.1.0-contact-sheet.png) | [Tiles](../../portable/ropewalk) | [Guide](../../docs/ROPEWALK.md) |
 | [Harbor Vehicle Sprites](../../showcase/harborfive-v0.1.0-contact-sheet.png) | [Sprites](../../portable/harborfive) | [Guide](../../docs/HARBORFIVE.md) |
 | [Iceberg Coast Sprites](../../showcase/sealwake-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sealwake) | [Guide](../../docs/SEALWAKE.md) |
+| [Jellyfish Reef Tiles](../../showcase/bellreef-v0.1.0-contact-sheet.png) | [Tiles](../../portable/bellreef) | [Guide](../../docs/BELLREEF.md) |
 | [Marsh Boardwalk Tiles](../../showcase/bogplank-v0.1.0-contact-sheet.png) | [Tiles](../../portable/bogplank) | [Guide](../../docs/BOGPLANK.md) |
 | [Mosaic Bath Tiles](../../showcase/mintpool-v0.1.0-contact-sheet.png) | [Mosaic baths](../../portable/mintpool) | [Guide](../../docs/MINTPOOL.md) |
 | [Neon Water Taxi Canal Tiles](../../showcase/lumencut-v0.1.0-contact-sheet.png) | [Tiles](../../portable/lumencut) | [Guide](../../docs/LUMENCUT.md) |

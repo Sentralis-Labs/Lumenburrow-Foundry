@@ -843,3 +843,11 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Retro Seaplane Terminal | source/floatport.py, source/mesh.py | Original AI-assisted Retro Seaplane Terminal artwork. No third-party material. |
 | Retro Floatplane Fleet | source/winglake.py, source/mesh.py | Original AI-assisted Retro Floatplane Fleet artwork. No third-party material. |
 | Seaplane Terminal Sprites | source/airsign.py | Original AI-assisted Seaplane Terminal Sprites artwork. No third-party material. The spinning loop extends the propeller and the atlas combines the individual sprites. |
+| Hydrothermal Rift Tiles | source/hotrift.py | Original AI-assisted Hydrothermal Rift Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Jellyfish Reef Tiles | source/bellreef.py | Original AI-assisted Jellyfish Reef Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Flamingo Lagoon Channel Tiles | source/mudflat.py | Original AI-assisted Flamingo Lagoon Channel Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Seaplane Pontoon Tiles | source/piersign.py | Original AI-assisted Seaplane Pontoon Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Hydrothermal Vent Effects | source/heatwave.py | Original AI-assisted Hydrothermal Vent Effects artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Jellyfish Drift Animations | source/driftbell.py | Original AI-assisted Jellyfish Drift Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Flamingo Lagoon Wildlife Animations | source/flockstep.py | Original AI-assisted Flamingo Lagoon Wildlife Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Seaplane Flight Signals | source/skytaxi.py | Original AI-assisted Seaplane Flight Signals artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
