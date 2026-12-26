@@ -75,7 +75,7 @@ for index, name in enumerate(["mixer","helmet","vest","cone","trowel","drill","l
         oval(22,22,4,4,ash)
         line([(3,10),(10,12),(24,24)],steel,3)
         line([(12,17),(9,27),(15,27)],steel)
-        poly([(6,9),(29,9),(23,19),(10,19)],signal)
+        poly([(6,9),(28,9),(23,19),(10,19)],signal)
         rect(6,7,23,4,lemon)
     elif name=="boots":
         for x,y in ((4,6),(12,9)):
@@ -87,8 +87,8 @@ for index, name in enumerate(["mixer","helmet","vest","cone","trowel","drill","l
         rect(7,4,6,24,lemon)
         rect(3,7,26,4,signal)
         rect(6,11,10,7,glass)
-        rect(22,11,2,9,tire)
-        line([(23,18),(25,22),(21,24),(19,22)],steel,3)
+        rect(22,11,2,9,ash)
+        line([(23,18),(25,22),(21,24),(19,22)],ash,3)
         rect(4,25,13,4,steel)
     elif name=="goggles":
         rect(3,10,26,10,tire)
@@ -121,7 +121,7 @@ for index, name in enumerate(["mixer","helmet","vest","cone","trowel","drill","l
         for x in (6,23): rect(x,8,3,20,tire)
         for y in (7,16):
             rect(3,y,26,6,signal)
-            for x in (6,14,22): line([(x,y+5),(x+3,y)],cream,3)
+            for x in (6,14,22): line([(x,y+5),(x+3,y)],tire,3)
     bounds = cell.getbbox()
     if not bounds or min(bounds[:2]) < 2 or max(bounds[2:]) > 30:
         raise ValueError(name)
