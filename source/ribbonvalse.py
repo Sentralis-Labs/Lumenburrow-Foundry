@@ -32,7 +32,7 @@ for index, name in enumerate(["dancer","curtain","glass","altar","parquet","mosa
         rect(u-3,v+1,7,7,c);rect(u-4,v+6,9,2,gilt)
     def sway(f):
         x=[0,1,2,1,0,-1,-2,-1][f]
-        y=[0,-1,-2,-1,0,1,2,1][f]
+        y=[-2,-1,0,1,2,1,0,-1][f]
         u=16+x
         poly([(u-3,16),(u+3,16),(u+9-y,26),(u-10-y,26)],velvet)
         poly([(u,16),(u+4,16),(u+5-y,24),(u-5-y,24)],ruby)
