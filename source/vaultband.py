@@ -14,7 +14,7 @@ records = {}
 for i, name in enumerate(["limestone","north","east","ne","south","vertical","se","westless","west","nw","horizontal","southless","sw","eastless","northless","crossing"]):
     cell = Image.new("RGBA", (32,32))
     draw = ImageDraw.Draw(cell)
-    grey,light,grout,jade,gold,oak="#776a65","#c3af83","#3e3a46","#194f49","#eca959","#844e36"
+    grey,limestone,grout,jade,brass,oak="#776a65","#c3af83","#3e3a46","#194f49","#eca959","#844e36"
     for y in range(32):
         for x in range(32):
             u,v=abs(2*x-31),abs(2*y-31)
@@ -26,17 +26,17 @@ for i, name in enumerate(["limestone","north","east","ne","south","vertical","se
             inside=0<x<31 and 0<y<31
             seed=(x*13+y*37+x*y*5)%103
             c=grey
-            if inside and x%8 and y%8:c=light if (x+2*y)%19 else grey
+            if inside and x%8 and y%8:c=limestone if (x+2*y)%19 else grey
             if inside and x%16 in (6,7,8,9,10) and y%16 in (7,8,9):c=grout
             if d<=19:c=grout
-            if d==17 or d==11:c=gold
-            if d in (13,15):c=oak if max(u,v)%8<4 else light
+            if d==17 or d==11:c=brass
+            if d in (13,15):c=oak if max(u,v)%8<4 else limestone
             if d<=9:c=jade
             draw.point((x,y),fill=c)
     if i:
-        draw.ellipse((9,9,22,22),fill=oak,outline=gold)
-        draw.polygon([(16,11),(20,16),(16,20),(11,16)],fill=gold)
-        draw.rectangle((15,14,16,17),fill=light)
+        draw.ellipse((9,9,22,22),fill=oak,outline=brass)
+        draw.polygon([(16,11),(20,16),(16,20),(11,16)],fill=brass)
+        draw.rectangle((15,14,16,17),fill=limestone)
     bounds = cell.getbbox()
     if bounds != (0,0,32,32):
         raise ValueError(name)
