@@ -10,7 +10,7 @@ def cell(x,y,z,w,d,h,c):
 
 
 title="Voxel Salvage Appliances"
-category="prop"
+category="equipment"
 
 
 def tv():
