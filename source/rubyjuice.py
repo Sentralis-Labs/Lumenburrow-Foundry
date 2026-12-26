@@ -88,7 +88,7 @@ for index, name in enumerate(["press","fruit","seeds","tree","blossom","hook","p
     elif name=="syrup":
         rect(12,5,8,10,ruby)
         rect(8,12,16,16,ruby)
-        rect(8,16,16,7,cream)
+        rect(10,16,12,7,cream)
         rect(11,4,10,4,wood)
         oval(14,17,5,5,red)
     elif name=="crate":
