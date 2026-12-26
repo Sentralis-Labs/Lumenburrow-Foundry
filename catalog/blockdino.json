@@ -1,0 +1,434 @@
+{
+  "blockdino.club": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.875
+      ],
+      [
+        1.0,
+        1.25,
+        1.5
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5625,
+          0
+        ],
+        "size": [
+          1.625,
+          1.125,
+          2.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ankylosaurus from Voxel Dinosaurs",
+    "dimensions_m": [
+      2.0,
+      1.25,
+      3.375
+    ],
+    "file": "portable/blockdino/club.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ankylosaurus",
+    "pivot": "ground",
+    "preview": "previews/blockdino/club.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7502b653114613f3381de014356447ee6b0418661b8e3aa0fbe09068c85bfa89",
+    "sockets_m": {},
+    "source": "source/blockdino.py#club",
+    "style": "stylized-low-poly",
+    "subcategory": "club",
+    "tags": [
+      "tail",
+      "mace"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "cycad",
+      "dinosaur"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blockdino.crest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5,
+        0.0,
+        -1.75
+      ],
+      [
+        0.5,
+        2.875,
+        1.75
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0,
+          0
+        ],
+        "size": [
+          0.875,
+          2,
+          2.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Parasaurolophus from Voxel Dinosaurs",
+    "dimensions_m": [
+      1.0,
+      2.875,
+      3.5
+    ],
+    "file": "portable/blockdino/crest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Parasaurolophus",
+    "pivot": "ground",
+    "preview": "previews/blockdino/crest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "362ce53bfdd31b34e4b30460251ee53243b6fef3bf98de5bf7e68002dde0d382",
+    "sockets_m": {},
+    "source": "source/blockdino.py#crest",
+    "style": "stylized-low-poly",
+    "subcategory": "crest",
+    "tags": [
+      "backward",
+      "crest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "cycad",
+      "dinosaur"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blockdino.horn": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -2.0
+      ],
+      [
+        0.75,
+        2.0,
+        2.0
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6875,
+          0
+        ],
+        "size": [
+          1.375,
+          1.375,
+          3.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Triceratops from Voxel Dinosaurs",
+    "dimensions_m": [
+      1.5,
+      2.0,
+      4.0
+    ],
+    "file": "portable/blockdino/horn.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Triceratops",
+    "pivot": "ground",
+    "preview": "previews/blockdino/horn.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f6d35e63bf147b33663cbde55cd91843d4b1c845478041a1c4dff4e462e51401",
+    "sockets_m": {},
+    "source": "source/blockdino.py#horn",
+    "style": "stylized-low-poly",
+    "subcategory": "horn",
+    "tags": [
+      "crown",
+      "frill"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "cycad",
+      "dinosaur"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blockdino.longneck": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -2.875
+      ],
+      [
+        0.75,
+        4.0,
+        2.0
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0,
+          0
+        ],
+        "size": [
+          1.5,
+          2,
+          3.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Brachiosaurus from Voxel Dinosaurs",
+    "dimensions_m": [
+      1.5,
+      4.0,
+      4.875
+    ],
+    "file": "portable/blockdino/longneck.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Brachiosaurus",
+    "pivot": "ground",
+    "preview": "previews/blockdino/longneck.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "886da1a40509db16185534ee499141513b47813eb221ae9f2a7e961f211f3846",
+    "sockets_m": {},
+    "source": "source/blockdino.py#longneck",
+    "style": "stylized-low-poly",
+    "subcategory": "longneck",
+    "tags": [
+      "high",
+      "browse"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "cycad",
+      "dinosaur"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blockdino.plates": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.625,
+        0.0,
+        -2.0
+      ],
+      [
+        0.625,
+        2.25,
+        1.875
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8125,
+          0
+        ],
+        "size": [
+          1.25,
+          1.625,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stegosaurus from Voxel Dinosaurs",
+    "dimensions_m": [
+      1.25,
+      2.25,
+      3.875
+    ],
+    "file": "portable/blockdino/plates.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stegosaurus",
+    "pivot": "ground",
+    "preview": "previews/blockdino/plates.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0b499c1f13a3533f6cb6d62e473f9e40ae9fc7410e5d083d4da5aab6d34b5732",
+    "sockets_m": {},
+    "source": "source/blockdino.py#plates",
+    "style": "stylized-low-poly",
+    "subcategory": "plates",
+    "tags": [
+      "sail",
+      "plates"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "cycad",
+      "dinosaur"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "blockdino.rex": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.625,
+        0.0,
+        -2.125
+      ],
+      [
+        0.625,
+        2.875,
+        2.0
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3125,
+          0
+        ],
+        "size": [
+          1.125,
+          2.625,
+          3.375
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tyrannosaurus from Voxel Dinosaurs",
+    "dimensions_m": [
+      1.25,
+      2.875,
+      4.125
+    ],
+    "file": "portable/blockdino/rex.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tyrannosaurus",
+    "pivot": "ground",
+    "preview": "previews/blockdino/rex.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "82ed54448c935fe01b1ca80b822ceaa12eb21eee8d0ba494973639f62e4d8189",
+    "sockets_m": {},
+    "source": "source/blockdino.py#rex",
+    "style": "stylized-low-poly",
+    "subcategory": "rex",
+    "tags": [
+      "toothed",
+      "jaw"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "cycad",
+      "dinosaur"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -1,0 +1,434 @@
+{
+  "lagoonwalk.bridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.4955,
+        0.0,
+        -0.8503
+      ],
+      [
+        1.4955,
+        1.826,
+        0.8503
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2595,
+          0
+        ],
+        "size": [
+          2.991,
+          0.519,
+          1.481
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lantern bridge from Lagoon Gondola Landing",
+    "dimensions_m": [
+      2.991,
+      1.826,
+      1.7006
+    ],
+    "file": "portable/lagoonwalk/bridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lantern bridge",
+    "pivot": "ground",
+    "preview": "previews/lagoonwalk/bridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e61997f1bd88b7c0f4888ae50829cafc352679f73dee6167979cb506595cca89",
+    "sockets_m": {},
+    "source": "source/lagoonwalk.py#bridge",
+    "style": "stylized-low-poly",
+    "subcategory": "bridge",
+    "tags": [
+      "arched",
+      "rails"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "lagoon",
+      "gondola"
+    ],
+    "triangles": 1316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lagoonwalk.jetty": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.667,
+        0.0,
+        -1.5
+      ],
+      [
+        0.667,
+        0.802,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.202,
+          0
+        ],
+        "size": [
+          1.325,
+          0.404,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Low jetty from Lagoon Gondola Landing",
+    "dimensions_m": [
+      1.334,
+      0.802,
+      3.0
+    ],
+    "file": "portable/lagoonwalk/jetty.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Low jetty",
+    "pivot": "ground",
+    "preview": "previews/lagoonwalk/jetty.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9c2dc3fc9721bd9f86329430fc1d67f0a47c36003882009b412a7d2b15372b35",
+    "sockets_m": {},
+    "source": "source/lagoonwalk.py#jetty",
+    "style": "stylized-low-poly",
+    "subcategory": "jetty",
+    "tags": [
+      "twin",
+      "cleats"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "lagoon",
+      "gondola"
+    ],
+    "triangles": 412,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lagoonwalk.mooring": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6945,
+        0.0,
+        -0.13886
+      ],
+      [
+        0.703,
+        2.662,
+        0.13886
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.88,
+          0
+        ],
+        "size": [
+          1.339,
+          1.76,
+          0.214
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paired moorings from Lagoon Gondola Landing",
+    "dimensions_m": [
+      1.3975,
+      2.662,
+      0.27772
+    ],
+    "file": "portable/lagoonwalk/mooring.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paired moorings",
+    "pivot": "ground",
+    "preview": "previews/lagoonwalk/mooring.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6edace5d33dd4804e39af5bd5ad6542443dc83dd377e334a282b35eff99c9519",
+    "sockets_m": {},
+    "source": "source/lagoonwalk.py#mooring",
+    "style": "stylized-low-poly",
+    "subcategory": "mooring",
+    "tags": [
+      "blue",
+      "posts"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "lagoon",
+      "gondola"
+    ],
+    "triangles": 620,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lagoonwalk.pontoon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.8205
+      ],
+      [
+        1.5,
+        2.138,
+        0.8205
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.265,
+          0
+        ],
+        "size": [
+          3,
+          0.53,
+          1.64
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Striped pontoon from Lagoon Gondola Landing",
+    "dimensions_m": [
+      3.0,
+      2.138,
+      1.641
+    ],
+    "file": "portable/lagoonwalk/pontoon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Striped pontoon",
+    "pivot": "ground",
+    "preview": "previews/lagoonwalk/pontoon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6395028d134d2c703d3d85ed0da4dab85f116753a7dea3f2b977c3ec7f4e5ba0",
+    "sockets_m": {},
+    "source": "source/lagoonwalk.py#pontoon",
+    "style": "stylized-low-poly",
+    "subcategory": "pontoon",
+    "tags": [
+      "red",
+      "posts"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "lagoon",
+      "gondola"
+    ],
+    "triangles": 588,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lagoonwalk.shelter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.957
+      ],
+      [
+        1.5,
+        2.9125,
+        0.957
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.265,
+          0
+        ],
+        "size": [
+          3,
+          0.53,
+          1.64
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Curtained shelter from Lagoon Gondola Landing",
+    "dimensions_m": [
+      3.0,
+      2.9125,
+      1.914
+    ],
+    "file": "portable/lagoonwalk/shelter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Curtained shelter",
+    "pivot": "ground",
+    "preview": "previews/lagoonwalk/shelter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c33e9de662816e9dbd56564ae74b1cdadc0b67d42d60ebc3f7c7a97cd8d11db5",
+    "sockets_m": {},
+    "source": "source/lagoonwalk.py#shelter",
+    "style": "stylized-low-poly",
+    "subcategory": "shelter",
+    "tags": [
+      "striped",
+      "valance"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "lagoon",
+      "gondola"
+    ],
+    "triangles": 648,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lagoonwalk.stairs": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.1145
+      ],
+      [
+        1.5,
+        2.448,
+        1.1115
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.455,
+          0
+        ],
+        "size": [
+          3,
+          0.91,
+          2.214
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Quay steps from Lagoon Gondola Landing",
+    "dimensions_m": [
+      3.0,
+      2.448,
+      2.226
+    ],
+    "file": "portable/lagoonwalk/stairs.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Quay steps",
+    "pivot": "ground",
+    "preview": "previews/lagoonwalk/stairs.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "92a52b02910d08cf802b7268612691f1cb1939246c47f6ea730a0f138d03aa15",
+    "sockets_m": {},
+    "source": "source/lagoonwalk.py#stairs",
+    "style": "stylized-low-poly",
+    "subcategory": "stairs",
+    "tags": [
+      "stone",
+      "treads"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "lagoon",
+      "gondola"
+    ],
+    "triangles": 636,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

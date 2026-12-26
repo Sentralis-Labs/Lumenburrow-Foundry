@@ -48,3 +48,15 @@ Block shapes and stepped silhouettes built on a grid. The forge uses 6.25 cm cel
 | [Voxel Balloon Landing Field](../../showcase/skyrally-v0.1.0-contact-sheet.png) | [Models](../../portable/skyrally) | [Guide](../../docs/SKYRALLY.md) |
 | [Voxel Flight Preparation Equipment](../../showcase/windcrew-v0.1.0-contact-sheet.png) | [Models](../../portable/windcrew) | [Guide](../../docs/WINDCREW.md) |
 | [Voxel Ore Tram](../../showcase/oretram-v0.1.0-contact-sheet.png) | [Models](../../portable/oretram) | [Guide](../../docs/ORETRAM.md) |
+
+## Landscapes and trails
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Voxel Cycad Valley](../../showcase/cycadvale-v0.1.0-contact-sheet.png) | [Models](../../portable/cycadvale) | [Guide](../../docs/CYCADVALE.md) |
+
+## Animals and characters
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Voxel Dinosaurs](../../showcase/blockdino-v0.1.0-contact-sheet.png) | [Models](../../portable/blockdino) | [Guide](../../docs/BLOCKDINO.md) |

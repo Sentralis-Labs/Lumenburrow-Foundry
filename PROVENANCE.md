@@ -433,3 +433,12 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Modular Mini Golf Greens | source/puttgreen.py, source/mesh.py | Original AI-assisted Modular Mini Golf Greens artwork. No third-party material. |
 | Mini Golf Course Obstacles | source/puttgate.py, source/mesh.py | Original AI-assisted Mini Golf Course Obstacles artwork. No third-party material. |
 | Mini Golf Sprites | source/puttshot.py | Original AI-assisted Mini Golf Sprites artwork. No third-party material. The putting loop extends the putt and the atlas combines the individual sprites. |
+| Castle Hound Kennels | source/houndyard.py, source/mesh.py | Original AI-assisted Castle Hound Kennels artwork. No third-party material. |
+| Castle Hounds | source/houndpack.py, source/mesh.py | Original AI-assisted Castle Hounds artwork. No third-party material. |
+| Castle Kennel Sprites | source/houndwag.py | Original AI-assisted Castle Kennel Sprites artwork. No third-party material. The wagging loop extends the dog and the atlas combines the individual sprites. |
+| Voxel Cycad Valley | source/cycadvale.py, source/mesh.py | Original AI-assisted Voxel Cycad Valley artwork. No third-party material. |
+| Voxel Dinosaurs | source/blockdino.py, source/mesh.py | Original AI-assisted Voxel Dinosaurs artwork. No third-party material. |
+| Cycad Valley Sprites | source/cycadhatch.py | Original AI-assisted Cycad Valley Sprites artwork. No third-party material. The hatching loop extends the egg and the atlas combines the individual sprites. |
+| Lagoon Gondola Landing | source/lagoonwalk.py, source/mesh.py | Original AI-assisted Lagoon Gondola Landing artwork. No third-party material. |
+| Lagoon Gondolas and Rowing Gear | source/lagoonboat.py, source/mesh.py | Original AI-assisted Lagoon Gondolas and Rowing Gear artwork. No third-party material. |
+| Gondola Landing Sprites | source/lagoontide.py | Original AI-assisted Gondola Landing Sprites artwork. No third-party material. The rocking loop extends the boat and the atlas combines the individual sprites. |

@@ -6,14 +6,14 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [23](#animals-and-characters-3d) | [28](#animals-and-characters-2d) |
+| [Animals and characters](#animals-and-characters) | [25](#animals-and-characters-3d) | [30](#animals-and-characters-2d) |
 | [Architecture and interiors](#architecture-and-interiors) | [72](#architecture-and-interiors-3d) | [9](#architecture-and-interiors-2d) |
-| [Castles and military camps](#castles-and-military-camps) | [22](#castles-and-military-camps-3d) | [5](#castles-and-military-camps-2d) |
+| [Castles and military camps](#castles-and-military-camps) | [23](#castles-and-military-camps-3d) | [5](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [30](#caves-and-mining-3d) | [6](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [63](#crafts-and-workshops-3d) | [15](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [64](#fantasy-and-magic-3d) | [27](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [89](#farms-and-food-production-3d) | [28](#farms-and-food-production-2d) |
-| [Landscapes and trails](#landscapes-and-trails) | [35](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
+| [Landscapes and trails](#landscapes-and-trails) | [36](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [35](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [25](#music-and-festivals-3d) | [5](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [42](#plants-and-gardens-3d) | [9](#plants-and-gardens-2d) |
@@ -21,7 +21,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Roads and transportation](#roads-and-transportation) | [42](#roads-and-transportation-3d) | [10](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [37](#shops-and-hospitality-3d) | [9](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [33](#sports-and-recreation-3d) | [11](#sports-and-recreation-2d) |
-| [Waterways and seafaring](#waterways-and-seafaring) | [36](#waterways-and-seafaring-3d) | [11](#waterways-and-seafaring-2d) |
+| [Waterways and seafaring](#waterways-and-seafaring) | [38](#waterways-and-seafaring-3d) | [12](#waterways-and-seafaring-2d) |
 
 ## Animals and characters
 
@@ -34,6 +34,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Aquatic Cave Animals](showcase/nacregill-v0.1.0-contact-sheet.png) | [Models](portable/nacregill) | [Guide](docs/NACREGILL.md) |
 | [Beaver Colony and Dam](showcase/alderchew-v0.1.0-contact-sheet.png) | [Models](portable/alderchew) | [Guide](docs/ALDERCHEW.md) |
 | [Burrowing Desert Creatures](showcase/dunemouth-v0.1.0-contact-sheet.png) | [Models](portable/dunemouth) | [Guide](docs/DUNEMOUTH.md) |
+| [Castle Hounds](showcase/houndpack-v0.1.0-contact-sheet.png) | [Models](portable/houndpack) | [Guide](docs/HOUNDPACK.md) |
 | [Cliff Griffin Characters](showcase/crownclaw-v0.1.0-contact-sheet.png) | [Models](portable/crownclaw) | [Guide](docs/CROWNCLAW.md) |
 | [Cozy Panda Family](showcase/pandakin-v0.1.0-contact-sheet.png) | [Models](portable/pandakin) | [Guide](docs/PANDAKIN.md) |
 | [Dog Sled Camp](showcase/pawstation-v0.1.0-contact-sheet.png) | [Models](portable/pawstation) | [Guide](docs/PAWSTATION.md) |
@@ -52,6 +53,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Rooftop Animals](showcase/eavesfolk-v0.1.0-contact-sheet.png) | [Models](portable/eavesfolk) | [Guide](docs/EAVESFOLK.md) |
 | [Salt Cave Creatures](showcase/roseling-v0.1.0-contact-sheet.png) | [Models](portable/roseling) | [Guide](docs/ROSELING.md) |
 | [Southern Ocean Wildlife](showcase/australis-v0.1.0-contact-sheet.png) | [Models](portable/australis) | [Guide](docs/AUSTRALIS.md) |
+| [Voxel Dinosaurs](showcase/blockdino-v0.1.0-contact-sheet.png) | [Models](portable/blockdino) | [Guide](docs/BLOCKDINO.md) |
 | [Woodland Animal Poses](showcase/alderpad-v0.1.0-contact-sheet.png) | [Models](portable/alderpad) | [Guide](docs/ALDERPAD.md) |
 | [Woodland Animals](showcase/nutglean-v0.1.0-contact-sheet.png) | [Models](portable/nutglean) | [Guide](docs/NUTGLEAN.md) |
 
@@ -65,8 +67,10 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | --- | --- | --- |
 | [Airport Passenger and Staff Sprites](showcase/gatecrowd-v0.1.0-contact-sheet.png) | [Sprites](portable/gatecrowd) | [Guide](docs/GATECROWD.md) |
 | [Antarctic Expedition Sprites](showcase/snowmarch-v0.1.0-contact-sheet.png) | [Sprites](portable/snowmarch) | [Guide](docs/SNOWMARCH.md) |
+| [Castle Kennel Sprites](showcase/houndwag-v0.1.0-contact-sheet.png) | [Sprites](portable/houndwag) | [Guide](docs/HOUNDWAG.md) |
 | [Choir School Character Sprites](showcase/chimecrew-v0.1.0-contact-sheet.png) | [Sprites](portable/chimecrew) | [Guide](docs/CHIMECREW.md) |
 | [Coral Reef Wildlife Sprites](showcase/atollight-v0.1.0-contact-sheet.png) | [Sprites](portable/atollight) | [Guide](docs/ATOLLIGHT.md) |
+| [Cycad Valley Sprites](showcase/cycadhatch-v0.1.0-contact-sheet.png) | [Sprites](portable/cycadhatch) | [Guide](docs/CYCADHATCH.md) |
 | [Fish Market Worker Animations](showcase/quaybeat-v0.1.0-contact-sheet.png) | [Sprites](portable/quaybeat) | [Guide](docs/QUAYBEAT.md) |
 | [Flying Animal Animations](showcase/meadowflight-v0.1.0-contact-sheet.png) | [Sprite strips](portable/meadowflight) | [Guide](docs/MEADOWFLIGHT.md) |
 | [Forest Floor Creature Sprites](showcase/leafscurry-v0.1.0-contact-sheet.png) | [Sprites](portable/leafscurry) | [Guide](docs/LEAFSCURRY.md) |
@@ -205,6 +209,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | --- | --- | --- |
 | [Castle Drawbridge Machinery](showcase/latchspan-v0.1.0-contact-sheet.png) | [Models](portable/latchspan) | [Guide](docs/LATCHSPAN.md) |
 | [Castle Gatehouse Mechanisms](showcase/wolfbar-v0.1.0-contact-sheet.png) | [Models](portable/wolfbar) | [Guide](docs/WOLFBAR.md) |
+| [Castle Hound Kennels](showcase/houndyard-v0.1.0-contact-sheet.png) | [Models](portable/houndyard) | [Guide](docs/HOUNDYARD.md) |
 | [Castle Kitchen Equipment](showcase/redwick-v0.1.0-contact-sheet.png) | [Models](portable/redwick) | [Guide](docs/REDWICK.md) |
 | [Castle Moat Walls](showcase/ditchward-v0.1.0-contact-sheet.png) | [Models](portable/ditchward) | [Guide](docs/DITCHWARD.md) |
 | [Castle Prison Gallery](showcase/ironwrit-v0.1.0-contact-sheet.png) | [Models](portable/ironwrit) | [Guide](docs/IRONWRIT.md) |
@@ -684,6 +689,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Stone Switchback Trail](showcase/shalewind-v0.1.0-contact-sheet.png) | [Models](portable/shalewind) | [Guide](docs/SHALEWIND.md) |
 | [Sunken Lane and Farm Gates](showcase/bunlane-v0.1.0-contact-sheet.png) | [Models](portable/bunlane) | [Guide](docs/BUNLANE.md) |
 | [Treetop Signal Station](showcase/branchwake-v0.1.0-contact-sheet.png) | [Models](portable/branchwake) | [Guide](docs/BRANCHWAKE.md) |
+| [Voxel Cycad Valley](showcase/cycadvale-v0.1.0-contact-sheet.png) | [Models](portable/cycadvale) | [Guide](docs/CYCADVALE.md) |
 | [Woodland Paths and Arches](showcase/boughway-v0.1.0-contact-sheet.png) | [Models](portable/boughway) | [Guide](docs/BOUGHWAY.md) |
 | [Woodland River Ford](showcase/dunford-v0.1.0-contact-sheet.png) | [Models](portable/dunford) | [Guide](docs/DUNFORD.md) |
 | [Woodland Stream Crossing](showcase/runwood-v0.1.0-contact-sheet.png) | [Models](portable/runwood) | [Guide](docs/RUNWOOD.md) |
@@ -1179,6 +1185,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Dry Dock Machinery](showcase/keelpit-v0.1.0-contact-sheet.png) | [Models](portable/keelpit) | [Guide](docs/KEELPIT.md) |
 | [Fishing Wharf and Boat](showcase/brinehook-v0.1.0-contact-sheet.png) | [Models](portable/brinehook) | [Guide](docs/BRINEHOOK.md) |
 | [Hand Cranked Chain Ferry](showcase/chainford-v0.1.0-contact-sheet.png) | [Models](portable/chainford) | [Guide](docs/CHAINFORD.md) |
+| [Lagoon Gondola Landing](showcase/lagoonwalk-v0.1.0-contact-sheet.png) | [Models](portable/lagoonwalk) | [Guide](docs/LAGOONWALK.md) |
+| [Lagoon Gondolas and Rowing Gear](showcase/lagoonboat-v0.1.0-contact-sheet.png) | [Models](portable/lagoonboat) | [Guide](docs/LAGOONBOAT.md) |
 | [Lighthouse Keeper’s Workshop](showcase/wickglass-v0.1.0-contact-sheet.png) | [Models](portable/wickglass) | [Guide](docs/WICKGLASS.md) |
 | [Lobster Fishing Equipment](showcase/mooncreel-v0.1.0-contact-sheet.png) | [Models](portable/mooncreel) | [Guide](docs/MOONCREEL.md) |
 | [Marsh Cargo Landing](showcase/reedquay-v0.1.0-contact-sheet.png) | [Models](portable/reedquay) | [Guide](docs/REEDQUAY.md) |
@@ -1218,6 +1226,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Canal Watch Sprites](showcase/canalwatch-v0.1.0-contact-sheet.png) | [Sprites](portable/canalwatch) | [Guide](docs/CANALWATCH.md) |
 | [Diving and Salvage Sprites](showcase/driftbit-v0.1.0-contact-sheet.png) | [Sprites](portable/driftbit) | [Guide](docs/DRIFTBIT.md) |
 | [Fishing Camp Sprites](showcase/weircatch-v0.1.0-contact-sheet.png) | [Sprites](portable/weircatch) | [Guide](docs/WEIRCATCH.md) |
+| [Gondola Landing Sprites](showcase/lagoontide-v0.1.0-contact-sheet.png) | [Sprites](portable/lagoontide) | [Guide](docs/LAGOONTIDE.md) |
 | [Harbor Vehicle Sprites](showcase/harborfive-v0.1.0-contact-sheet.png) | [Sprites](portable/harborfive) | [Guide](docs/HARBORFIVE.md) |
 | [Mosaic Bath Tiles](showcase/mintpool-v0.1.0-contact-sheet.png) | [Mosaic baths](portable/mintpool) | [Guide](docs/MINTPOOL.md) |
 | [Pirate Island Sprites](showcase/redpennant-v0.1.0-contact-sheet.png) | [Sprites](portable/redpennant) | [Guide](docs/REDPENNANT.md) |

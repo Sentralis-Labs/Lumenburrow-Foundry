@@ -13,6 +13,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Aquatic Cave Animals](../../showcase/nacregill-v0.1.0-contact-sheet.png) | [Models](../../portable/nacregill) | [Guide](../../docs/NACREGILL.md) |
 | [Beaver Colony and Dam](../../showcase/alderchew-v0.1.0-contact-sheet.png) | [Models](../../portable/alderchew) | [Guide](../../docs/ALDERCHEW.md) |
 | [Burrowing Desert Creatures](../../showcase/dunemouth-v0.1.0-contact-sheet.png) | [Models](../../portable/dunemouth) | [Guide](../../docs/DUNEMOUTH.md) |
+| [Castle Hounds](../../showcase/houndpack-v0.1.0-contact-sheet.png) | [Models](../../portable/houndpack) | [Guide](../../docs/HOUNDPACK.md) |
 | [Cliff Griffin Characters](../../showcase/crownclaw-v0.1.0-contact-sheet.png) | [Models](../../portable/crownclaw) | [Guide](../../docs/CROWNCLAW.md) |
 | [Dog Sled Camp](../../showcase/pawstation-v0.1.0-contact-sheet.png) | [Models](../../portable/pawstation) | [Guide](../../docs/PAWSTATION.md) |
 | [Falconry Shelter and Equipment](../../showcase/jessvale-v0.1.0-contact-sheet.png) | [Models](../../portable/jessvale) | [Guide](../../docs/JESSVALE.md) |
@@ -117,6 +118,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | --- | --- | --- |
 | [Castle Drawbridge Machinery](../../showcase/latchspan-v0.1.0-contact-sheet.png) | [Models](../../portable/latchspan) | [Guide](../../docs/LATCHSPAN.md) |
 | [Castle Gatehouse Mechanisms](../../showcase/wolfbar-v0.1.0-contact-sheet.png) | [Models](../../portable/wolfbar) | [Guide](../../docs/WOLFBAR.md) |
+| [Castle Hound Kennels](../../showcase/houndyard-v0.1.0-contact-sheet.png) | [Models](../../portable/houndyard) | [Guide](../../docs/HOUNDYARD.md) |
 | [Castle Kitchen Equipment](../../showcase/redwick-v0.1.0-contact-sheet.png) | [Models](../../portable/redwick) | [Guide](../../docs/REDWICK.md) |
 | [Castle Moat Walls](../../showcase/ditchward-v0.1.0-contact-sheet.png) | [Models](../../portable/ditchward) | [Guide](../../docs/DITCHWARD.md) |
 | [Castle Prison Gallery](../../showcase/ironwrit-v0.1.0-contact-sheet.png) | [Models](../../portable/ironwrit) | [Guide](../../docs/IRONWRIT.md) |
@@ -702,6 +704,8 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Dry Dock Machinery](../../showcase/keelpit-v0.1.0-contact-sheet.png) | [Models](../../portable/keelpit) | [Guide](../../docs/KEELPIT.md) |
 | [Fishing Wharf and Boat](../../showcase/brinehook-v0.1.0-contact-sheet.png) | [Models](../../portable/brinehook) | [Guide](../../docs/BRINEHOOK.md) |
 | [Hand Cranked Chain Ferry](../../showcase/chainford-v0.1.0-contact-sheet.png) | [Models](../../portable/chainford) | [Guide](../../docs/CHAINFORD.md) |
+| [Lagoon Gondola Landing](../../showcase/lagoonwalk-v0.1.0-contact-sheet.png) | [Models](../../portable/lagoonwalk) | [Guide](../../docs/LAGOONWALK.md) |
+| [Lagoon Gondolas and Rowing Gear](../../showcase/lagoonboat-v0.1.0-contact-sheet.png) | [Models](../../portable/lagoonboat) | [Guide](../../docs/LAGOONBOAT.md) |
 | [Lighthouse Keeper’s Workshop](../../showcase/wickglass-v0.1.0-contact-sheet.png) | [Models](../../portable/wickglass) | [Guide](../../docs/WICKGLASS.md) |
 | [Lobster Fishing Equipment](../../showcase/mooncreel-v0.1.0-contact-sheet.png) | [Models](../../portable/mooncreel) | [Guide](../../docs/MOONCREEL.md) |
 | [Marsh Cargo Landing](../../showcase/reedquay-v0.1.0-contact-sheet.png) | [Models](../../portable/reedquay) | [Guide](../../docs/REEDQUAY.md) |

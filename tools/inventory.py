@@ -118,6 +118,12 @@ redcrown
 rubypress
 puttgreen
 puttgate
+houndyard
+houndpack
+cycadvale
+blockdino
+lagoonwalk
+lagoonboat
 dunemouth
 coalcoil
 resinrow
@@ -409,6 +415,9 @@ ventpulse
 pandachew
 rubyjuice
 puttshot
+houndwag
+cycadhatch
+lagoontide
 saltspur
 scentstall
 skyplume
@@ -569,6 +578,9 @@ COLLECTIONS = {
     "pandachew": ("pandachew.json", "0.1.0"),
     "rubyjuice": ("rubyjuice.json", "0.1.0"),
     "puttshot": ("puttshot.json", "0.1.0"),
+    "houndwag": ("houndwag.json", "0.1.0"),
+    "cycadhatch": ("cycadhatch.json", "0.1.0"),
+    "lagoontide": ("lagoontide.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -678,6 +690,12 @@ COLLECTIONS = {
     "rubypress": ("rubypress.json", "0.1.0"),
     "puttgreen": ("puttgreen.json", "0.1.0"),
     "puttgate": ("puttgate.json", "0.1.0"),
+    "houndyard": ("houndyard.json", "0.1.0"),
+    "houndpack": ("houndpack.json", "0.1.0"),
+    "cycadvale": ("cycadvale.json", "0.1.0"),
+    "blockdino": ("blockdino.json", "0.1.0"),
+    "lagoonwalk": ("lagoonwalk.json", "0.1.0"),
+    "lagoonboat": ("lagoonboat.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -2174,6 +2192,18 @@ def audit(base):
         path = f"portable/puttshot/{filename}.png"
         png(path, (width,32))
         claim(files, path, "puttshot " + filename)
+    for filename,width in (("atlas",512),("wagging",256)):
+        path = f"portable/houndwag/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "houndwag " + filename)
+    for filename,width in (("atlas",512),("hatching",256)):
+        path = f"portable/cycadhatch/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "cycadhatch " + filename)
+    for filename,width in (("atlas",512),("rocking",256)):
+        path = f"portable/lagoontide/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "lagoontide " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
