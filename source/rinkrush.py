@@ -42,8 +42,7 @@ for index, name in enumerate(["skater","goalie","referee","puck","stick","net","
         line([(9,11+z),(20,16+z),(24,22+j//2),(28,22+j//2)],night,2)
         rect(17,13+z,5,5,lemon)
         rect(11,4,4,2,ice)
-        rect(17,8+z,2,2,night)
-        rect(21+f%5,27,4,2,night)
+        rect((21,22,23,24,25,24,23,22)[f],23+j//2,4,2,night)
     if name=="skater": stride(0)
     elif name=="goalie":
         for x in (6,17):
