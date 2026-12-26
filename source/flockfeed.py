@@ -81,6 +81,7 @@ for index, name in enumerate(["goose","hatch","flight","track","gate","rail","ho
         oval(7,4,18,24,cream);oval(10,5,13,18,feather)
         line([(8,14),(12,18),(17,14),(21,17),(24,13)],bark)
     elif name=="quill":
+        poly([(6,24),(10,8),(27,3),(23,19)],teal)
         poly([(7,23),(11,9),(26,4),(22,18)],feather)
         line([(5,27),(22,10)],wood)
         for i in range(2):line([(14+i*4,21-i*4),(23+i*2,19-i*4)],cream,1)
