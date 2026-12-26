@@ -99,7 +99,7 @@ for index, name in enumerate(["koala","kangaroo","echidna","wombat","platypus","
             oval(12+x,16+y,8,7,beak)
         elif index==14:
             for s in (-1,1):
-                u=16+s*(7+x);disc(u,12+y,5,tan);disc(u,12+y,2,snow);disc(16+s*5,20,4,rust)
+                u=16+s*(6+x);disc(u,12+y,4,tan);disc(u,12+y,2,snow);disc(16+s*5,20,4,rust)
             rect(15,10,3,13,nose)
         else:
             for u in (9,14,19):
