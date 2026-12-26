@@ -1,0 +1,756 @@
+{
+  "ribbonvalse.altar": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art altar",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/ribbonvalse/altar.png",
+    "license": "CC0-1.0",
+    "name": "Altar",
+    "preview": "portable/ribbonvalse/altar.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f35c998fcd67fcba99d30bf205d1eba0662c616d794396a4b68d65f9086db4d3",
+    "source": "source/ribbonvalse.py",
+    "style": "pixel-art",
+    "subcategory": "altar",
+    "tags": [
+      "gothic",
+      "dance",
+      "masquerade",
+      "altar"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "dance"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "ribbonvalse.crescent": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art crescent",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/ribbonvalse/crescent.png",
+    "license": "CC0-1.0",
+    "name": "Crescent",
+    "preview": "portable/ribbonvalse/crescent.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "811c45e431024c497063b9f043e72b1b769ed625ff75e3560b73caa0e3642f8e",
+    "source": "source/ribbonvalse.py",
+    "style": "pixel-art",
+    "subcategory": "crescent",
+    "tags": [
+      "gothic",
+      "dance",
+      "masquerade",
+      "crescent"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "dance"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "ribbonvalse.curtain": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art curtain",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/ribbonvalse/curtain.png",
+    "license": "CC0-1.0",
+    "name": "Curtain",
+    "preview": "portable/ribbonvalse/curtain.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d821244fd10b1694d85f003d65552ab6e99745d3717f5eca290c6c73f5c0e932",
+    "source": "source/ribbonvalse.py",
+    "style": "pixel-art",
+    "subcategory": "curtain",
+    "tags": [
+      "gothic",
+      "dance",
+      "masquerade",
+      "curtain"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "dance"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "ribbonvalse.dancer": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "sway": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/ribbonvalse/waltzing.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art dancer",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/ribbonvalse/dancer.png",
+    "license": "CC0-1.0",
+    "name": "Dancer",
+    "preview": "portable/ribbonvalse/dancer.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1cde6a7e106763a18efb0827d3854a27c5b21ee7e4c56a821387bc8cbbea4f20",
+    "source": "source/ribbonvalse.py",
+    "style": "pixel-art",
+    "subcategory": "dancer",
+    "tags": [
+      "gothic",
+      "dance",
+      "masquerade",
+      "dancer"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "dance"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "ribbonvalse.duke": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art duke",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/ribbonvalse/duke.png",
+    "license": "CC0-1.0",
+    "name": "Duke",
+    "preview": "portable/ribbonvalse/duke.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "86a3c4b18f8be17a9e0599b8bab4f6673e09ecc788bc5434b97e47ab7dca4cdc",
+    "source": "source/ribbonvalse.py",
+    "style": "pixel-art",
+    "subcategory": "duke",
+    "tags": [
+      "gothic",
+      "dance",
+      "masquerade",
+      "duke"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "dance"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "ribbonvalse.fan": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art fan",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/ribbonvalse/fan.png",
+    "license": "CC0-1.0",
+    "name": "Fan",
+    "preview": "portable/ribbonvalse/fan.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "48dbb1e4715dd1bd4aa7a25055a303d3d43e153b7a318ed68302eb6d945452e7",
+    "source": "source/ribbonvalse.py",
+    "style": "pixel-art",
+    "subcategory": "fan",
+    "tags": [
+      "gothic",
+      "dance",
+      "masquerade",
+      "fan"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "dance"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "ribbonvalse.glass": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art glass",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/ribbonvalse/glass.png",
+    "license": "CC0-1.0",
+    "name": "Glass",
+    "preview": "portable/ribbonvalse/glass.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6fe2bcfc6bd79450fad2636a284945faf490b2ec4798baad9c9f3fae8a9d701d",
+    "source": "source/ribbonvalse.py",
+    "style": "pixel-art",
+    "subcategory": "glass",
+    "tags": [
+      "gothic",
+      "dance",
+      "masquerade",
+      "glass"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "dance"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "ribbonvalse.invitation": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art invitation",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/ribbonvalse/invitation.png",
+    "license": "CC0-1.0",
+    "name": "Invitation",
+    "preview": "portable/ribbonvalse/invitation.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "df3b628e8295618870057be9ea3ec9c0fed3fef7534ab352044afbaa36af08cb",
+    "source": "source/ribbonvalse.py",
+    "style": "pixel-art",
+    "subcategory": "invitation",
+    "tags": [
+      "gothic",
+      "dance",
+      "masquerade",
+      "invitation"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "dance"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "ribbonvalse.jester": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art jester",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/ribbonvalse/jester.png",
+    "license": "CC0-1.0",
+    "name": "Jester",
+    "preview": "portable/ribbonvalse/jester.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3c98438dcc6771bf751f851699f80e6475f295198e072d96421ea3818a5ed90f",
+    "source": "source/ribbonvalse.py",
+    "style": "pixel-art",
+    "subcategory": "jester",
+    "tags": [
+      "gothic",
+      "dance",
+      "masquerade",
+      "jester"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "dance"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "ribbonvalse.mask": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art mask",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/ribbonvalse/mask.png",
+    "license": "CC0-1.0",
+    "name": "Mask",
+    "preview": "portable/ribbonvalse/mask.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3bc0b0b13d4076d9f5ec77080e39063d9d880d0e6bbefed8b47dfa1d9e150d2a",
+    "source": "source/ribbonvalse.py",
+    "style": "pixel-art",
+    "subcategory": "mask",
+    "tags": [
+      "gothic",
+      "dance",
+      "masquerade",
+      "mask"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "dance"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "ribbonvalse.mosaic": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art mosaic",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/ribbonvalse/mosaic.png",
+    "license": "CC0-1.0",
+    "name": "Mosaic",
+    "preview": "portable/ribbonvalse/mosaic.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "757c18a16a0217912f1a4f56d13b3406934ac951b94f46b28c12e28d12e05202",
+    "source": "source/ribbonvalse.py",
+    "style": "pixel-art",
+    "subcategory": "mosaic",
+    "tags": [
+      "gothic",
+      "dance",
+      "masquerade",
+      "mosaic"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "dance"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "ribbonvalse.parquet": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art parquet",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/ribbonvalse/parquet.png",
+    "license": "CC0-1.0",
+    "name": "Parquet",
+    "preview": "portable/ribbonvalse/parquet.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "376e9e0ddffde6a1179c5db57967d81e17f102b7d248429354bf0a911a020e14",
+    "source": "source/ribbonvalse.py",
+    "style": "pixel-art",
+    "subcategory": "parquet",
+    "tags": [
+      "gothic",
+      "dance",
+      "masquerade",
+      "parquet"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "dance"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "ribbonvalse.rail": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art rail",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/ribbonvalse/rail.png",
+    "license": "CC0-1.0",
+    "name": "Rail",
+    "preview": "portable/ribbonvalse/rail.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4c076caac76f2821e6db8f70f84af8abbff6de4e5ba1c613dc77c38cde28e4c8",
+    "source": "source/ribbonvalse.py",
+    "style": "pixel-art",
+    "subcategory": "rail",
+    "tags": [
+      "gothic",
+      "dance",
+      "masquerade",
+      "rail"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "dance"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "ribbonvalse.raven": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art raven",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/ribbonvalse/raven.png",
+    "license": "CC0-1.0",
+    "name": "Raven",
+    "preview": "portable/ribbonvalse/raven.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "32eee55f5d586bb7fe9481ee7dfb6f8ff3b39797dc71b657187f87aef3c665a2",
+    "source": "source/ribbonvalse.py",
+    "style": "pixel-art",
+    "subcategory": "raven",
+    "tags": [
+      "gothic",
+      "dance",
+      "masquerade",
+      "raven"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "dance"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "ribbonvalse.ribbon": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art ribbon",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/ribbonvalse/ribbon.png",
+    "license": "CC0-1.0",
+    "name": "Ribbon",
+    "preview": "portable/ribbonvalse/ribbon.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "5879e9e86bd475aac001cd5e81ac229f2c5edb596b4343f041eb17f4bf9910b6",
+    "source": "source/ribbonvalse.py",
+    "style": "pixel-art",
+    "subcategory": "ribbon",
+    "tags": [
+      "gothic",
+      "dance",
+      "masquerade",
+      "ribbon"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "dance"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "ribbonvalse.rose": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art rose",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/ribbonvalse/rose.png",
+    "license": "CC0-1.0",
+    "name": "Rose",
+    "preview": "portable/ribbonvalse/rose.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "941ac00119d40db4f894a4c853ffa8de36f556d13c217d5a7200e780fa3a8350",
+    "source": "source/ribbonvalse.py",
+    "style": "pixel-art",
+    "subcategory": "rose",
+    "tags": [
+      "gothic",
+      "dance",
+      "masquerade",
+      "rose"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "dance"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

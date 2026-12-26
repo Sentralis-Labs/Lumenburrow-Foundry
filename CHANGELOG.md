@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Cozy Hillside Grape Trellises, Cozy Raisin Drying Yard, Grape Harvest Sprites, Gothic Masquerade Ballroom, Gothic Masked Dancers, Masquerade Ball Sprites.
+
 - Added Drowned Archive Canal Tiles, Wind Temple Skybridge Tiles, Drive-In Cinema Lane Tiles, Squirrel Canopy Rope Tiles, Drowned Archive Puzzle Icons, Wind Temple Music Icons, Drive-In Playback Icons, Squirrel Canopy Action Icons.
 
 - Added Retro Drive-In Cinema, Retro Drive-In Cars, Drive-In Cinema Sprites, Cozy Squirrel Canopy, Cozy Red Squirrels, Squirrel Canopy Sprites.

@@ -6,16 +6,16 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [75](#animals-and-characters-3d) | [44](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [101](#architecture-and-interiors-3d) | [20](#architecture-and-interiors-2d) |
+| [Animals and characters](#animals-and-characters) | [76](#animals-and-characters-3d) | [44](#animals-and-characters-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [102](#architecture-and-interiors-3d) | [20](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [25](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [32](#caves-and-mining-3d) | [9](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [72](#crafts-and-workshops-3d) | [30](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [75](#fantasy-and-magic-3d) | [46](#fantasy-and-magic-2d) |
-| [Farms and food production](#farms-and-food-production) | [97](#farms-and-food-production-3d) | [41](#farms-and-food-production-2d) |
+| [Farms and food production](#farms-and-food-production) | [99](#farms-and-food-production-3d) | [42](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [42](#landscapes-and-trails-3d) | [26](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [45](#maps-and-inventory-icons-2d) |
-| [Music and festivals](#music-and-festivals) | [30](#music-and-festivals-3d) | [10](#music-and-festivals-2d) |
+| [Music and festivals](#music-and-festivals) | [30](#music-and-festivals-3d) | [11](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [47](#plants-and-gardens-3d) | [21](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [54](#public-services-and-utilities-3d) | [16](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [60](#roads-and-transportation-3d) | [20](#roads-and-transportation-2d) |
@@ -66,6 +66,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Fantasy Pollinating Insects](showcase/flutterrest-v0.1.0-contact-sheet.png) | [Models](portable/flutterrest) | [Guide](docs/FLUTTERREST.md) |
 | [Fantasy Pond Amphibians](showcase/peepbank-v0.1.0-contact-sheet.png) | [Models](portable/peepbank) | [Guide](docs/PEEPBANK.md) |
 | [Giant Ant Colony Creatures](showcase/leafraid-v0.1.0-contact-sheet.png) | [Models](portable/leafraid) | [Guide](docs/LEAFRAID.md) |
+| [Gothic Masked Dancers](showcase/velvetstep-v0.1.0-contact-sheet.png) | [Models](portable/velvetstep) | [Guide](docs/VELVETSTEP.md) |
 | [Mountain Sled Dogs](showcase/froststride-v0.1.0-contact-sheet.png) | [Models](portable/froststride) | [Guide](docs/FROSTSTRIDE.md) |
 | [Nesting Seabirds and Coastal Plants](showcase/skerryfolk-v0.1.0-contact-sheet.png) | [Models](portable/skerryfolk) | [Guide](docs/SKERRYFOLK.md) |
 | [Orchard Couriers](showcase/couriers-v0.1.0-contact-sheet.png) | [Models](portable/couriers) | [Guide](docs/COURIERS.md) |
@@ -202,6 +203,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Gothic Alchemist Laboratory](showcase/vitriol-v0.1.0-contact-sheet.png) | [Models](portable/vitriol) | [Guide](docs/VITRIOL.md) |
 | [Gothic Church Walls and Windows](showcase/ogeefall-v0.1.0-contact-sheet.png) | [Models](portable/ogeefall) | [Guide](docs/OGEEFALL.md) |
 | [Gothic Drowned Archive](showcase/tidevault-v0.1.0-contact-sheet.png) | [Models](portable/tidevault) | [Guide](docs/TIDEVAULT.md) |
+| [Gothic Masquerade Ballroom](showcase/masquehall-v0.1.0-contact-sheet.png) | [Models](portable/masquehall) | [Guide](docs/MASQUEHALL.md) |
 | [Gothic Stone Waterspouts](showcase/rainmaw-v0.1.0-contact-sheet.png) | [Models](portable/rainmaw) | [Guide](docs/RAINMAW.md) |
 | [Gothic Thornwood Ruins](showcase/thorncourt-v0.1.0-contact-sheet.png) | [Models](portable/thorncourt) | [Guide](docs/THORNCOURT.md) |
 | [Gothic Tomb Monuments](showcase/vaultsleep-v0.1.0-contact-sheet.png) | [Models](portable/vaultsleep) | [Guide](docs/VAULTSLEEP.md) |
@@ -711,8 +713,10 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cozy Cod Drying Yard](showcase/drycod-v0.1.0-contact-sheet.png) | [Models](portable/drycod) | [Guide](docs/DRYCOD.md) |
 | [Cozy Croft Pastures](showcase/heatherlea-v0.1.0-contact-sheet.png) | [Models](portable/heatherlea) | [Guide](docs/HEATHERLEA.md) |
 | [Cozy Goose Meadow](showcase/goosegreen-v0.1.0-contact-sheet.png) | [Models](portable/goosegreen) | [Guide](docs/GOOSEGREEN.md) |
+| [Cozy Hillside Grape Trellises](showcase/vinebend-v0.1.0-contact-sheet.png) | [Models](portable/vinebend) | [Guide](docs/VINEBEND.md) |
 | [Cozy Jam Kitchen](showcase/jamleaf-v0.1.0-contact-sheet.png) | [Models](portable/jamleaf) | [Guide](docs/JAMLEAF.md) |
 | [Cozy Peach Orchard](showcase/blushrow-v0.1.0-contact-sheet.png) | [Models](portable/blushrow) | [Guide](docs/BLUSHROW.md) |
+| [Cozy Raisin Drying Yard](showcase/raisinrack-v0.1.0-contact-sheet.png) | [Models](portable/raisinrack) | [Guide](docs/RAISINRACK.md) |
 | [Cranberry Harvest Beds](showcase/rubyfen-v0.1.0-contact-sheet.png) | [Models](portable/rubyfen) | [Guide](docs/RUBYFEN.md) |
 | [Cranberry Packing Shed](showcase/crimsoncrate-v0.1.0-contact-sheet.png) | [Models](portable/crimsoncrate) | [Guide](docs/CRIMSONCRATE.md) |
 | [Dairy Shed Furniture](showcase/butterfold-v0.1.0-contact-sheet.png) | [Models](portable/butterfold) | [Guide](docs/BUTTERFOLD.md) |
@@ -811,6 +815,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Goose Meadow Trail Tiles](showcase/grassrun-v0.1.0-contact-sheet.png) | [Tiles](portable/grassrun) | [Guide](docs/GRASSRUN.md) |
 | [Grain Farm Machinery Sprites](showcase/reelcrop-v0.1.0-contact-sheet.png) | [Sprites](portable/reelcrop) | [Guide](docs/REELCROP.md) |
 | [Grain Field Tractor Track Tiles](showcase/stubblelane-v0.1.0-contact-sheet.png) | [Tiles](portable/stubblelane) | [Guide](docs/STUBBLELANE.md) |
+| [Grape Harvest Sprites](showcase/sungrape-v0.1.0-contact-sheet.png) | [Sprites](portable/sungrape) | [Guide](docs/SUNGRAPE.md) |
 | [Heathland Beekeeping Sprites](showcase/briarbell-v0.1.0-contact-sheet.png) | [Sprites](portable/briarbell) | [Guide](docs/BRIARBELL.md) |
 | [Highland Dry Stone Wall Tiles](showcase/drystack-v0.1.0-contact-sheet.png) | [Tiles](portable/drystack) | [Guide](docs/DRYSTACK.md) |
 | [Highland Pasture Sprites](showcase/moorbell-v0.1.0-contact-sheet.png) | [Sprites](portable/moorbell) | [Guide](docs/MOORBELL.md) |
@@ -1036,6 +1041,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Illusion Show Sprites](showcase/hatpop-v0.1.0-contact-sheet.png) | [Sprites](portable/hatpop) | [Guide](docs/HATPOP.md) |
 | [Kite Festival Sprites](showcase/hillwind-v0.1.0-contact-sheet.png) | [Sprites](portable/hillwind) | [Guide](docs/HILLWIND.md) |
 | [Lantern Festival Sprites](showcase/foxwake-v0.1.0-contact-sheet.png) | [Sprites](portable/foxwake) | [Guide](docs/FOXWAKE.md) |
+| [Masquerade Ball Sprites](showcase/ribbonvalse-v0.1.0-contact-sheet.png) | [Sprites](portable/ribbonvalse) | [Guide](docs/RIBBONVALSE.md) |
 | [Orchestra Animations](showcase/pitpulse-v0.1.0-contact-sheet.png) | [Sprites](portable/pitpulse) | [Guide](docs/PITPULSE.md) |
 | [Pumpkin Festival Sprites](showcase/spookfair-v0.1.0-contact-sheet.png) | [Sprites](portable/spookfair) | [Guide](docs/SPOOKFAIR.md) |
 | [Swan Ballet Sprites](showcase/swanbow-v0.1.0-contact-sheet.png) | [Sprites](portable/swanbow) | [Guide](docs/SWANBOW.md) |
