@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Drowned Archive Canal Tiles, Wind Temple Skybridge Tiles, Drive-In Cinema Lane Tiles, Squirrel Canopy Rope Tiles, Drowned Archive Puzzle Icons, Wind Temple Music Icons, Drive-In Playback Icons, Squirrel Canopy Action Icons.
+
 - Added Retro Drive-In Cinema, Retro Drive-In Cars, Drive-In Cinema Sprites, Cozy Squirrel Canopy, Cozy Red Squirrels, Squirrel Canopy Sprites.
 
 - Added Gothic Drowned Archive, Gothic Archive Relics, Drowned Archive Sprites, Stylized Wind Temple Terraces, Stylized Wind Sculptures, Wind Temple Sprites.

@@ -781,3 +781,11 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Cozy Squirrel Canopy | source/nutbridge.py, source/mesh.py | Original AI-assisted Cozy Squirrel Canopy artwork. No third-party material. |
 | Cozy Red Squirrels | source/tufttail.py, source/mesh.py | Original AI-assisted Cozy Red Squirrels artwork. No third-party material. |
 | Squirrel Canopy Sprites | source/nutcrack.py | Original AI-assisted Squirrel Canopy Sprites artwork. No third-party material. The nibbling loop extends the squirrel and the atlas combines the individual sprites. |
+| Drowned Archive Canal Tiles | source/tidegate.py | Original AI-assisted Drowned Archive Canal Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Wind Temple Skybridge Tiles | source/skyspan.py | Original AI-assisted Wind Temple Skybridge Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Drive-In Cinema Lane Tiles | source/neonlane.py | Original AI-assisted Drive-In Cinema Lane Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Squirrel Canopy Rope Tiles | source/oaklink.py | Original AI-assisted Squirrel Canopy Rope Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Drowned Archive Puzzle Icons | source/tidecipher.py | Original AI-assisted Drowned Archive Puzzle Icons artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Wind Temple Music Icons | source/windchord.py | Original AI-assisted Wind Temple Music Icons artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Drive-In Playback Icons | source/reelpad.py | Original AI-assisted Drive-In Playback Icons artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Squirrel Canopy Action Icons | source/acornhop.py | Original AI-assisted Squirrel Canopy Action Icons artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
