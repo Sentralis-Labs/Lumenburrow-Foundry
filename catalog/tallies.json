@@ -1,0 +1,1026 @@
+{
+  "tallies.abacus": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "trading": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/tallies/trading.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          320,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art abacus",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tallies/abacus.png",
+    "license": "CC0-1.0",
+    "name": "Abacus",
+    "preview": "portable/tallies/abacus.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d9e9fde3cb67bb65082cd40736b7d2c37140261087fb5e77ad55c0434c0e6361",
+    "source": "source/tallies.py",
+    "style": "pixel-art",
+    "subcategory": "abacus",
+    "tags": [
+      "banking",
+      "trade",
+      "medieval",
+      "abacus"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banking",
+      "trade"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "tallies.balance": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "trading": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/tallies/trading.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          96,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art balance",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tallies/balance.png",
+    "license": "CC0-1.0",
+    "name": "Balance",
+    "preview": "portable/tallies/balance.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c029b4e9e307c958a0fb4f14e0f8f4309a34381dc6beaad1c836d93ed506baac",
+    "source": "source/tallies.py",
+    "style": "pixel-art",
+    "subcategory": "balance",
+    "tags": [
+      "banking",
+      "trade",
+      "medieval",
+      "balance"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banking",
+      "trade"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "tallies.deposit": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "trading": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/tallies/trading.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art deposit",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tallies/deposit.png",
+    "license": "CC0-1.0",
+    "name": "Deposit",
+    "preview": "portable/tallies/deposit.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "8157442f88f2466c17bc2450e4556a9ae8a4055acbafd35a8c2e8e8854d1e626",
+    "source": "source/tallies.py",
+    "style": "pixel-art",
+    "subcategory": "deposit",
+    "tags": [
+      "banking",
+      "trade",
+      "medieval",
+      "deposit"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banking",
+      "trade"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "tallies.dividend": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "trading": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/tallies/trading.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          352,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art dividend",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tallies/dividend.png",
+    "license": "CC0-1.0",
+    "name": "Dividend",
+    "preview": "portable/tallies/dividend.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4b683e3c972f54bd5a97e3616d263a33fb01115e937c99927acff5a4679789e2",
+    "source": "source/tallies.py",
+    "style": "pixel-art",
+    "subcategory": "dividend",
+    "tags": [
+      "banking",
+      "trade",
+      "medieval",
+      "dividend"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banking",
+      "trade"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "tallies.exchange": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "trading": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/tallies/trading.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          64,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art exchange",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tallies/exchange.png",
+    "license": "CC0-1.0",
+    "name": "Exchange",
+    "preview": "portable/tallies/exchange.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4da76b1324f67f65f1d3636b396aee11b9f430bf8b459bcd6d99d3c57d557a34",
+    "source": "source/tallies.py",
+    "style": "pixel-art",
+    "subcategory": "exchange",
+    "tags": [
+      "banking",
+      "trade",
+      "medieval",
+      "exchange"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banking",
+      "trade"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "tallies.fee": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "trading": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/tallies/trading.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          384,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art fee",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tallies/fee.png",
+    "license": "CC0-1.0",
+    "name": "Fee",
+    "preview": "portable/tallies/fee.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f8920bf81acd8faeb25352a95359309863dab354bb42ff0a51e484e56849237e",
+    "source": "source/tallies.py",
+    "style": "pixel-art",
+    "subcategory": "fee",
+    "tags": [
+      "banking",
+      "trade",
+      "medieval",
+      "fee"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banking",
+      "trade"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "tallies.interest": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "trading": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/tallies/trading.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          448,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art interest",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tallies/interest.png",
+    "license": "CC0-1.0",
+    "name": "Interest",
+    "preview": "portable/tallies/interest.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a8a1f46a469c372681ad8f09a98ca5d57818d9b45bbf2012d8dddc0649ab8893",
+    "source": "source/tallies.py",
+    "style": "pixel-art",
+    "subcategory": "interest",
+    "tags": [
+      "banking",
+      "trade",
+      "medieval",
+      "interest"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banking",
+      "trade"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "tallies.ledger": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "trading": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/tallies/trading.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          256,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art ledger",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tallies/ledger.png",
+    "license": "CC0-1.0",
+    "name": "Ledger",
+    "preview": "portable/tallies/ledger.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "17fcf60b3039a24eee1b838b149ac19f92eeccc2132a1a01fc11153c35425e7f",
+    "source": "source/tallies.py",
+    "style": "pixel-art",
+    "subcategory": "ledger",
+    "tags": [
+      "banking",
+      "trade",
+      "medieval",
+      "ledger"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banking",
+      "trade"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "tallies.lock": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "trading": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/tallies/trading.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          224,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art lock",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tallies/lock.png",
+    "license": "CC0-1.0",
+    "name": "Lock",
+    "preview": "portable/tallies/lock.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "5cc2de7d4ea19b1e60a1b7299d33d3ec6db3c468d8393e309d0b5e405306cc25",
+    "source": "source/tallies.py",
+    "style": "pixel-art",
+    "subcategory": "lock",
+    "tags": [
+      "banking",
+      "trade",
+      "medieval",
+      "lock"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banking",
+      "trade"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "tallies.purse": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "trading": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/tallies/trading.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          192,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art purse",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tallies/purse.png",
+    "license": "CC0-1.0",
+    "name": "Purse",
+    "preview": "portable/tallies/purse.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "eab4a0a4675cd53e2e7edcdad54d098ad2f7321a2fe002e304bb3bdf0f8a7afc",
+    "source": "source/tallies.py",
+    "style": "pixel-art",
+    "subcategory": "purse",
+    "tags": [
+      "banking",
+      "trade",
+      "medieval",
+      "purse"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banking",
+      "trade"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "tallies.receipt": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "trading": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/tallies/trading.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          128,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art receipt",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tallies/receipt.png",
+    "license": "CC0-1.0",
+    "name": "Receipt",
+    "preview": "portable/tallies/receipt.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "fc2af1182ae711faf90ce27817eb15baf41cc15425e560e1598c52d1eb9b1c43",
+    "source": "source/tallies.py",
+    "style": "pixel-art",
+    "subcategory": "receipt",
+    "tags": [
+      "banking",
+      "trade",
+      "medieval",
+      "receipt"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banking",
+      "trade"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "tallies.stamp": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "trading": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/tallies/trading.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          160,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art stamp",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tallies/stamp.png",
+    "license": "CC0-1.0",
+    "name": "Stamp",
+    "preview": "portable/tallies/stamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "165c139204af0838156416bba53748eddddd9dbe24c46adf2bd35985908881fa",
+    "source": "source/tallies.py",
+    "style": "pixel-art",
+    "subcategory": "stamp",
+    "tags": [
+      "banking",
+      "trade",
+      "medieval",
+      "stamp"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banking",
+      "trade"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "tallies.tally": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "trading": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/tallies/trading.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          288,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tally",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tallies/tally.png",
+    "license": "CC0-1.0",
+    "name": "Tally",
+    "preview": "portable/tallies/tally.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9765a8a8cd1cc2a7a830cc7ee3faa211a7e293cb6244d189a0a5f77b8c9058e4",
+    "source": "source/tallies.py",
+    "style": "pixel-art",
+    "subcategory": "tally",
+    "tags": [
+      "banking",
+      "trade",
+      "medieval",
+      "tally"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banking",
+      "trade"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "tallies.vault": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "trading": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/tallies/trading.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          480,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art vault",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tallies/vault.png",
+    "license": "CC0-1.0",
+    "name": "Vault",
+    "preview": "portable/tallies/vault.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a0ec0c1841cbb312fb4adde454f9d458e7b4b475f4e7f4988e4d3458ff5e6291",
+    "source": "source/tallies.py",
+    "style": "pixel-art",
+    "subcategory": "vault",
+    "tags": [
+      "banking",
+      "trade",
+      "medieval",
+      "vault"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banking",
+      "trade"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "tallies.verify": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "trading": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/tallies/trading.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          416,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art verify",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tallies/verify.png",
+    "license": "CC0-1.0",
+    "name": "Verify",
+    "preview": "portable/tallies/verify.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "0d4001a9516152338a0d5f7cce1afa29b1cfbb66f0f7d69ff0071d366542b8c1",
+    "source": "source/tallies.py",
+    "style": "pixel-art",
+    "subcategory": "verify",
+    "tags": [
+      "banking",
+      "trade",
+      "medieval",
+      "verify"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banking",
+      "trade"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "tallies.withdraw": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "trading": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/tallies/trading.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          32,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art withdraw",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tallies/withdraw.png",
+    "license": "CC0-1.0",
+    "name": "Withdraw",
+    "preview": "portable/tallies/withdraw.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4b4e8fde78ddf54515e5890f15f67cb05b7a9e54e926de0cf62e1ea91e5d0e20",
+    "source": "source/tallies.py",
+    "style": "pixel-art",
+    "subcategory": "withdraw",
+    "tags": [
+      "banking",
+      "trade",
+      "medieval",
+      "withdraw"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banking",
+      "trade"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  }
+}

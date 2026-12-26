@@ -1,0 +1,1026 @@
+{
+  "mapmarks.bearing": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "mapping": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/mapmarks/mapping.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          352,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bearing",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mapmarks/bearing.png",
+    "license": "CC0-1.0",
+    "name": "Bearing",
+    "preview": "portable/mapmarks/bearing.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c6463833096bbfc4fb21bb9ae0ad96558a09705178327dacd7160de3741140c8",
+    "source": "source/mapmarks.py",
+    "style": "pixel-art",
+    "subcategory": "bearing",
+    "tags": [
+      "survey",
+      "map",
+      "canal",
+      "bearing"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "survey",
+      "map"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "mapmarks.bridge": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "mapping": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/mapmarks/mapping.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          192,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bridge",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mapmarks/bridge.png",
+    "license": "CC0-1.0",
+    "name": "Bridge",
+    "preview": "portable/mapmarks/bridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d013504936354bdf70e0bdcc42563c091099734db7d9fadd7622a4f1c06c9803",
+    "source": "source/mapmarks.py",
+    "style": "pixel-art",
+    "subcategory": "bridge",
+    "tags": [
+      "survey",
+      "map",
+      "canal",
+      "bridge"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "survey",
+      "map"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "mapmarks.compass": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "mapping": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/mapmarks/mapping.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art compass",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mapmarks/compass.png",
+    "license": "CC0-1.0",
+    "name": "Compass",
+    "preview": "portable/mapmarks/compass.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b5e6870b82860beea1acaa7bff81037f18e4ca689a29458fa8ec8f6ed37912f0",
+    "source": "source/mapmarks.py",
+    "style": "pixel-art",
+    "subcategory": "compass",
+    "tags": [
+      "survey",
+      "map",
+      "canal",
+      "compass"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "survey",
+      "map"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "mapmarks.depth": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "mapping": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/mapmarks/mapping.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          128,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art depth",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mapmarks/depth.png",
+    "license": "CC0-1.0",
+    "name": "Depth",
+    "preview": "portable/mapmarks/depth.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d9a1be624ad99d2fd1c5bfcaa34062e5301c3561f56cc2a345b5a2526d7f49cd",
+    "source": "source/mapmarks.py",
+    "style": "pixel-art",
+    "subcategory": "depth",
+    "tags": [
+      "survey",
+      "map",
+      "canal",
+      "depth"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "survey",
+      "map"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "mapmarks.destination": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "mapping": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/mapmarks/mapping.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          480,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art destination",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mapmarks/destination.png",
+    "license": "CC0-1.0",
+    "name": "Destination",
+    "preview": "portable/mapmarks/destination.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "23ea8a413467c789f24cd5c8e6508ed8b8034c4326eafa53d69b29fe41bd32a8",
+    "source": "source/mapmarks.py",
+    "style": "pixel-art",
+    "subcategory": "destination",
+    "tags": [
+      "survey",
+      "map",
+      "canal",
+      "destination"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "survey",
+      "map"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "mapmarks.distance": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "mapping": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/mapmarks/mapping.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          96,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art distance",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mapmarks/distance.png",
+    "license": "CC0-1.0",
+    "name": "Distance",
+    "preview": "portable/mapmarks/distance.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f82b18ea339718307932ee7da7d427551d902fa1c7d19decb5a1b75d6687a908",
+    "source": "source/mapmarks.py",
+    "style": "pixel-art",
+    "subcategory": "distance",
+    "tags": [
+      "survey",
+      "map",
+      "canal",
+      "distance"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "survey",
+      "map"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "mapmarks.divider": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "mapping": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/mapmarks/mapping.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          384,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art divider",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mapmarks/divider.png",
+    "license": "CC0-1.0",
+    "name": "Divider",
+    "preview": "portable/mapmarks/divider.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d285c9a332f60b8ee01ff62acc098fc9c7018a4681f651f2f052599fa6c1fd71",
+    "source": "source/mapmarks.py",
+    "style": "pixel-art",
+    "subcategory": "divider",
+    "tags": [
+      "survey",
+      "map",
+      "canal",
+      "divider"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "survey",
+      "map"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "mapmarks.dock": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "mapping": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/mapmarks/mapping.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          320,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art dock",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mapmarks/dock.png",
+    "license": "CC0-1.0",
+    "name": "Dock",
+    "preview": "portable/mapmarks/dock.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d37e0aaee54b3c49768f08eb95ccdb3c1fa296bb31fd47b9bfdfeee2bf4591bf",
+    "source": "source/mapmarks.py",
+    "style": "pixel-art",
+    "subcategory": "dock",
+    "tags": [
+      "survey",
+      "map",
+      "canal",
+      "dock"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "survey",
+      "map"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "mapmarks.ferry": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "mapping": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/mapmarks/mapping.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          160,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art ferry",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mapmarks/ferry.png",
+    "license": "CC0-1.0",
+    "name": "Ferry",
+    "preview": "portable/mapmarks/ferry.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "25addb148b70f2e7a2f12ab44211cc40d3818d7d9abde38818464a6f0d479a6d",
+    "source": "source/mapmarks.py",
+    "style": "pixel-art",
+    "subcategory": "ferry",
+    "tags": [
+      "survey",
+      "map",
+      "canal",
+      "ferry"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "survey",
+      "map"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "mapmarks.flag": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "mapping": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/mapmarks/mapping.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          32,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art flag",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mapmarks/flag.png",
+    "license": "CC0-1.0",
+    "name": "Flag",
+    "preview": "portable/mapmarks/flag.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "65c5b93a6d1702052e6518df681387a653ae71d254fc562dda86fea23db695cf",
+    "source": "source/mapmarks.py",
+    "style": "pixel-art",
+    "subcategory": "flag",
+    "tags": [
+      "survey",
+      "map",
+      "canal",
+      "flag"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "survey",
+      "map"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "mapmarks.lighthouse": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "mapping": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/mapmarks/mapping.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          288,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art lighthouse",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mapmarks/lighthouse.png",
+    "license": "CC0-1.0",
+    "name": "Lighthouse",
+    "preview": "portable/mapmarks/lighthouse.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d5208fef4d7b1d834d1ab8e8c7c4e11a24a4e221abe8dcd0831bdf5094137615",
+    "source": "source/mapmarks.py",
+    "style": "pixel-art",
+    "subcategory": "lighthouse",
+    "tags": [
+      "survey",
+      "map",
+      "canal",
+      "lighthouse"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "survey",
+      "map"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "mapmarks.lockhouse": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "mapping": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/mapmarks/mapping.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          224,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art lockhouse",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mapmarks/lockhouse.png",
+    "license": "CC0-1.0",
+    "name": "Lockhouse",
+    "preview": "portable/mapmarks/lockhouse.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "ca9ebe7c6a2a87b698aa92d06f17468e61b79ed525ed4f0edd1cac8b02e434d4",
+    "source": "source/mapmarks.py",
+    "style": "pixel-art",
+    "subcategory": "lockhouse",
+    "tags": [
+      "survey",
+      "map",
+      "canal",
+      "lockhouse"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "survey",
+      "map"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "mapmarks.quill": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "mapping": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/mapmarks/mapping.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          416,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art quill",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mapmarks/quill.png",
+    "license": "CC0-1.0",
+    "name": "Quill",
+    "preview": "portable/mapmarks/quill.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "235d99b79631f2d258ce46a3f3dd2aaf03aa2b9342168ec4ff3fde577dc76cac",
+    "source": "source/mapmarks.py",
+    "style": "pixel-art",
+    "subcategory": "quill",
+    "tags": [
+      "survey",
+      "map",
+      "canal",
+      "quill"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "survey",
+      "map"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "mapmarks.scale": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "mapping": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/mapmarks/mapping.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          448,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art scale",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mapmarks/scale.png",
+    "license": "CC0-1.0",
+    "name": "Scale",
+    "preview": "portable/mapmarks/scale.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "468022fc68c4176d5ccf8fbbaa058bf72a70269e44274cd86acb8a1f60240a3b",
+    "source": "source/mapmarks.py",
+    "style": "pixel-art",
+    "subcategory": "scale",
+    "tags": [
+      "survey",
+      "map",
+      "canal",
+      "scale"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "survey",
+      "map"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "mapmarks.shoal": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "mapping": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/mapmarks/mapping.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          256,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art shoal",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mapmarks/shoal.png",
+    "license": "CC0-1.0",
+    "name": "Shoal",
+    "preview": "portable/mapmarks/shoal.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "83f17c822bcf239d465782f6f3d399a40502e2d76a55ee36eeee31d0c6ca65bc",
+    "source": "source/mapmarks.py",
+    "style": "pixel-art",
+    "subcategory": "shoal",
+    "tags": [
+      "survey",
+      "map",
+      "canal",
+      "shoal"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "survey",
+      "map"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "mapmarks.waypoint": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "mapping": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/mapmarks/mapping.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          64,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art waypoint",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/mapmarks/waypoint.png",
+    "license": "CC0-1.0",
+    "name": "Waypoint",
+    "preview": "portable/mapmarks/waypoint.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6eb93365c6085e7816c9646a3e4bbe3837e7b114dfb5693faa23b9cb38bde05d",
+    "source": "source/mapmarks.py",
+    "style": "pixel-art",
+    "subcategory": "waypoint",
+    "tags": [
+      "survey",
+      "map",
+      "canal",
+      "waypoint"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "survey",
+      "map"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  }
+}

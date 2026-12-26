@@ -800,6 +800,16 @@ tallycoin
 seavolt
 hearthwing
 mapquay
+gumtrail
+vaultband
+seaexport
+coalflight
+inking
+bushdance
+tallies
+windwatch
+fireplume
+mapmarks
 saltspur
 scentstall
 skyplume
@@ -1153,6 +1163,16 @@ COLLECTIONS = {
     "seavolt": ("seavolt.json", "0.1.0"),
     "hearthwing": ("hearthwing.json", "0.1.0"),
     "mapquay": ("mapquay.json", "0.1.0"),
+    "gumtrail": ("gumtrail.json", "0.1.0"),
+    "vaultband": ("vaultband.json", "0.1.0"),
+    "seaexport": ("seaexport.json", "0.1.0"),
+    "coalflight": ("coalflight.json", "0.1.0"),
+    "inking": ("inking.json", "0.1.0"),
+    "bushdance": ("bushdance.json", "0.1.0"),
+    "tallies": ("tallies.json", "0.1.0"),
+    "windwatch": ("windwatch.json", "0.1.0"),
+    "fireplume": ("fireplume.json", "0.1.0"),
+    "mapmarks": ("mapmarks.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -3612,6 +3632,36 @@ def audit(base):
         path = f"portable/mapquay/{filename}.png"
         png(path, (width,32))
         claim(files, path, "mapquay " + filename)
+    png("portable/gumtrail/atlas.png", (512,32))
+    claim(files, "portable/gumtrail/atlas.png", "gumtrail atlas")
+    png("portable/vaultband/atlas.png", (512,32))
+    claim(files, "portable/vaultband/atlas.png", "vaultband atlas")
+    png("portable/seaexport/atlas.png", (512,32))
+    claim(files, "portable/seaexport/atlas.png", "seaexport atlas")
+    png("portable/coalflight/atlas.png", (512,32))
+    claim(files, "portable/coalflight/atlas.png", "coalflight atlas")
+    png("portable/inking/atlas.png", (512,32))
+    claim(files, "portable/inking/atlas.png", "inking atlas")
+    for filename,width in (("atlas",512),("foraging",256)):
+        path = f"portable/bushdance/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "bushdance " + filename)
+    for filename,width in (("atlas",512),("trading",256)):
+        path = f"portable/tallies/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "tallies " + filename)
+    for filename,width in (("atlas",512),("operating",256)):
+        path = f"portable/windwatch/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "windwatch " + filename)
+    for filename,width in (("atlas",512),("rising",256)):
+        path = f"portable/fireplume/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "fireplume " + filename)
+    for filename,width in (("atlas",512),("mapping",256)):
+        path = f"portable/mapmarks/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "mapmarks " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

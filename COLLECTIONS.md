@@ -234,6 +234,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Canal Narrowboat Exterior](showcase/rushcabin-v0.1.0-contact-sheet.png) · [Models](portable/rushcabin) · [Demo](previews/rushcabin/rushcabin-v0.1.0-preview.png) · [Guide](docs/RUSHCABIN.md)
 
+[Canal Survey Chart Tiles](showcase/inking-v0.1.0-contact-sheet.png) · [Tiles](portable/inking) · [Godot render](previews/inking/inking-v0.1.0-showcase.png) · [Setup](docs/INKING.md)
+
+[Canal Survey Marker Animations](showcase/mapmarks-v0.1.0-contact-sheet.png) · [Sprites](portable/mapmarks) · [Godot render](previews/mapmarks/mapmarks-v0.1.0-showcase.png) · [Setup](docs/MAPMARKS.md)
+
 [Canal Towpath Modules](showcase/lockbend-v0.1.0-contact-sheet.png) · [Models](portable/lockbend) · [Demo](previews/lockbend/lockbend-v0.1.0-preview.png) · [Guide](docs/LOCKBEND.md)
 
 [Canal Towpath Tiles](showcase/towbank-v0.1.0-contact-sheet.png) · [Canal towpaths](portable/towbank) · [Godot render](previews/towbank/towbank-v0.1.0-showcase.png) · [Setup](docs/TOWBANK.md)
@@ -508,6 +512,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Counterweight Door Puzzle](showcase/pawlkeep-v0.1.0-contact-sheet.png) · [Models](portable/pawlkeep) · [Demo](previews/pawlkeep/pawlkeep-v0.1.0-preview.png) · [Guide](docs/PAWLKEEP.md)
 
+[Counting House Mosaic Tiles](showcase/vaultband-v0.1.0-contact-sheet.png) · [Tiles](portable/vaultband) · [Godot render](previews/vaultband/vaultband-v0.1.0-showcase.png) · [Setup](docs/VAULTBAND.md)
+
+[Counting House Transaction Effects](showcase/tallies-v0.1.0-contact-sheet.png) · [Sprites](portable/tallies) · [Godot render](previews/tallies/tallies-v0.1.0-showcase.png) · [Setup](docs/TALLIES.md)
+
 [Courier Dressing Room Sprites](showcase/postrobe-v0.1.0-contact-sheet.png) · [Sprites](portable/postrobe) · [Godot render](previews/postrobe/postrobe-v0.1.0-showcase.png) · [Setup](docs/POSTROBE.md)
 
 [Court Musician Sprites](showcase/harpbeat-v0.1.0-contact-sheet.png) · [Sprites](portable/harpbeat) · [Godot render](previews/harpbeat/harpbeat-v0.1.0-showcase.png) · [Setup](docs/HARPBEAT.md)
@@ -776,7 +784,11 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Enchanted Tea Service Icons](showcase/teabrim-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/teabrim) · [Godot render](previews/teabrim/teabrim-v0.1.0-showcase.png) · [Setup](docs/TEABRIM.md)
 
+[Eucalyptus Bush Track Tiles](showcase/gumtrail-v0.1.0-contact-sheet.png) · [Tiles](portable/gumtrail) · [Godot render](previews/gumtrail/gumtrail-v0.1.0-showcase.png) · [Setup](docs/GUMTRAIL.md)
+
 [Eucalyptus Woodland Sprites](showcase/bushtrail-v0.1.0-contact-sheet.png) · [Sprites](portable/bushtrail) · [Godot render](previews/bushtrail/bushtrail-v0.1.0-showcase.png) · [Setup](docs/BUSHTRAIL.md)
+
+[Eucalyptus Woodland Wildlife Animations](showcase/bushdance-v0.1.0-contact-sheet.png) · [Sprites](portable/bushdance) · [Godot render](previews/bushdance/bushdance-v0.1.0-showcase.png) · [Setup](docs/BUSHDANCE.md)
 
 ## F
 
@@ -1584,6 +1596,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Office Tower Sprites](showcase/liftlight-v0.1.0-contact-sheet.png) · [Sprites](portable/liftlight) · [Godot render](previews/liftlight/liftlight-v0.1.0-showcase.png) · [Setup](docs/LIFTLIGHT.md)
 
+[Offshore Wind Cable Tiles](showcase/seaexport-v0.1.0-contact-sheet.png) · [Tiles](portable/seaexport) · [Godot render](previews/seaexport/seaexport-v0.1.0-showcase.png) · [Setup](docs/SEAEXPORT.md)
+
 [Offshore Wind Farm Sprites](showcase/seavolt-v0.1.0-contact-sheet.png) · [Sprites](portable/seavolt) · [Godot render](previews/seavolt/seavolt-v0.1.0-showcase.png) · [Setup](docs/SEAVOLT.md)
 
 [Old City Storefront Sprites](showcase/rowrise-v0.1.0-contact-sheet.png) · [Sprites](portable/rowrise) · [Godot render](previews/rowrise/rowrise-v0.1.0-showcase.png) · [Setup](docs/ROWRISE.md)
@@ -1751,6 +1765,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Peat Harvest Yard](showcase/turfhold-v0.1.0-contact-sheet.png) · [Models](portable/turfhold) · [Demo](previews/turfhold/turfhold-v0.1.0-preview.png) · [Guide](docs/TURFHOLD.md)
 
 [Pedestrian Signal Equipment](showcase/walklight-v0.1.0-contact-sheet.png) · [Models](portable/walklight) · [Demo](previews/walklight/walklight-v0.1.0-preview.png) · [Guide](docs/WALKLIGHT.md)
+
+[Phoenix Rebirth Effects](showcase/fireplume-v0.1.0-contact-sheet.png) · [Sprites](portable/fireplume) · [Godot render](previews/fireplume/fireplume-v0.1.0-showcase.png) · [Setup](docs/FIREPLUME.md)
+
+[Phoenix Sanctuary Ember Tiles](showcase/coalflight-v0.1.0-contact-sheet.png) · [Tiles](portable/coalflight) · [Godot render](previews/coalflight/coalflight-v0.1.0-showcase.png) · [Setup](docs/COALFLIGHT.md)
 
 [Phoenix Sanctuary Sprites](showcase/hearthwing-v0.1.0-contact-sheet.png) · [Sprites](portable/hearthwing) · [Godot render](previews/hearthwing/hearthwing-v0.1.0-showcase.png) · [Setup](docs/HEARTHWING.md)
 
@@ -2547,6 +2565,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Wetland Survey Equipment](showcase/rillmark-v0.1.0-contact-sheet.png) · [Models](portable/rillmark) · [Demo](previews/rillmark/rillmark-v0.1.0-preview.png) · [Guide](docs/RILLMARK.md)
 
 [Wildflower Apiary Trail Tiles](showcase/pollenbend-v0.1.0-contact-sheet.png) · [Tiles](portable/pollenbend) · [Godot render](previews/pollenbend/pollenbend-v0.1.0-showcase.png) · [Setup](docs/POLLENBEND.md)
+
+[Wind Farm Operations Animations](showcase/windwatch-v0.1.0-contact-sheet.png) · [Sprites](portable/windwatch) · [Godot render](previews/windwatch/windwatch-v0.1.0-showcase.png) · [Setup](docs/WINDWATCH.md)
 
 [Wind Pump and Cistern](showcase/kitespur-v0.1.0-contact-sheet.png) · [Models](portable/kitespur) · [Demo](previews/kitespur/kitespur-v0.1.0-preview.png) · [Guide](docs/KITESPUR.md)
 

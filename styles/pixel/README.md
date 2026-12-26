@@ -21,6 +21,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Dinosaur Safari Sprites](../../showcase/frillfind-v0.1.0-contact-sheet.png) | [Sprites](../../portable/frillfind) | [Guide](../../docs/FRILLFIND.md) |
 | [Emergency Crew Walk Cycles](../../showcase/shiftstep-v0.1.0-contact-sheet.png) | [Sprites](../../portable/shiftstep) | [Guide](../../docs/SHIFTSTEP.md) |
 | [Eucalyptus Woodland Sprites](../../showcase/bushtrail-v0.1.0-contact-sheet.png) | [Sprites](../../portable/bushtrail) | [Guide](../../docs/BUSHTRAIL.md) |
+| [Eucalyptus Woodland Wildlife Animations](../../showcase/bushdance-v0.1.0-contact-sheet.png) | [Sprites](../../portable/bushdance) | [Guide](../../docs/BUSHDANCE.md) |
 | [Fantasy Guild Walk Cycles](../../showcase/moonwork-v0.1.0-contact-sheet.png) | [Sprites](../../portable/moonwork) | [Guide](../../docs/MOONWORK.md) |
 | [Fish Market Worker Animations](../../showcase/quaybeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/quaybeat) | [Guide](../../docs/QUAYBEAT.md) |
 | [Fjord Birdwatching Sprites](../../showcase/puffinpin-v0.1.0-contact-sheet.png) | [Sprites](../../portable/puffinpin) | [Guide](../../docs/PUFFINPIN.md) |
@@ -69,6 +70,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Canal Map House Sprites](../../showcase/mapquay-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mapquay) | [Guide](../../docs/MAPQUAY.md) |
 | [Caravanserai Courtyard Tiles](../../showcase/courtflow-v0.1.0-contact-sheet.png) | [Tiles](../../portable/courtflow) | [Guide](../../docs/COURTFLOW.md) |
 | [Clock Tower Sprites](../../showcase/chimeday-v0.1.0-contact-sheet.png) | [Sprites](../../portable/chimeday) | [Guide](../../docs/CHIMEDAY.md) |
+| [Counting House Mosaic Tiles](../../showcase/vaultband-v0.1.0-contact-sheet.png) | [Tiles](../../portable/vaultband) | [Guide](../../docs/VAULTBAND.md) |
 | [Desert Village Sprites](../../showcase/clayvista-v0.1.0-contact-sheet.png) | [Sprites](../../portable/clayvista) | [Guide](../../docs/CLAYVISTA.md) |
 | [Enchanted Library Shelf Tiles](../../showcase/bookmaze-v0.1.0-contact-sheet.png) | [Tiles](../../portable/bookmaze) | [Guide](../../docs/BOOKMAZE.md) |
 | [Gothic Encaustic Floor Tiles](../../showcase/abbeyclay-v0.1.0-contact-sheet.png) | [Tiles](../../portable/abbeyclay) | [Guide](../../docs/ABBEYCLAY.md) |
@@ -194,6 +196,8 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Moth Sanctuary Mosaic Tiles](../../showcase/wingpath-v0.1.0-contact-sheet.png) | [Tiles](../../portable/wingpath) | [Guide](../../docs/WINGPATH.md) |
 | [Mushroom Cave Garden Sprites](../../showcase/duskcap-v0.1.0-contact-sheet.png) | [Sprites](../../portable/duskcap) | [Guide](../../docs/DUSKCAP.md) |
 | [Obsidian Encounter Sprites](../../showcase/ventpulse-v0.1.0-contact-sheet.png) | [Sprites](../../portable/ventpulse) | [Guide](../../docs/VENTPULSE.md) |
+| [Phoenix Rebirth Effects](../../showcase/fireplume-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fireplume) | [Guide](../../docs/FIREPLUME.md) |
+| [Phoenix Sanctuary Ember Tiles](../../showcase/coalflight-v0.1.0-contact-sheet.png) | [Tiles](../../portable/coalflight) | [Guide](../../docs/COALFLIGHT.md) |
 | [Phoenix Sanctuary Sprites](../../showcase/hearthwing-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hearthwing) | [Guide](../../docs/HEARTHWING.md) |
 | [Rune Archive Sprites](../../showcase/runespark-v0.1.0-contact-sheet.png) | [Sprites](../../portable/runespark) | [Guide](../../docs/RUNESPARK.md) |
 | [Rune Golem Sprites](../../showcase/runefall-v0.1.0-contact-sheet.png) | [Sprites](../../portable/runefall) | [Guide](../../docs/RUNEFALL.md) |
@@ -272,6 +276,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Desert Trail Sprites](../../showcase/saltspur-v0.1.0-contact-sheet.png) | [Sprites](../../portable/saltspur) | [Guide](../../docs/SALTSPUR.md) |
 | [Dinosaur Safari Trail Tiles](../../showcase/dinospoor-v0.1.0-contact-sheet.png) | [Tiles](../../portable/dinospoor) | [Guide](../../docs/DINOSPOOR.md) |
 | [Drowned Archive Canal Tiles](../../showcase/tidegate-v0.1.0-contact-sheet.png) | [Tiles](../../portable/tidegate) | [Guide](../../docs/TIDEGATE.md) |
+| [Eucalyptus Bush Track Tiles](../../showcase/gumtrail-v0.1.0-contact-sheet.png) | [Tiles](../../portable/gumtrail) | [Guide](../../docs/GUMTRAIL.md) |
 | [Geothermal Mineral Surface Tiles](../../showcase/calcirock-v0.1.0-contact-sheet.png) | [Tiles](../../portable/calcirock) | [Guide](../../docs/CALCIROCK.md) |
 | [Geothermal Spring Effects](../../showcase/steamveil-v0.1.0-contact-sheet.png) | [Sprites](../../portable/steamveil) | [Guide](../../docs/STEAMVEIL.md) |
 | [Glacier Crevasse Tiles](../../showcase/coldrift-v0.1.0-contact-sheet.png) | [Tiles](../../portable/coldrift) | [Guide](../../docs/COLDRIFT.md) |
@@ -305,9 +310,12 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Alpine Rescue Icons](../../showcase/alpenguard-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/alpenguard) | [Guide](../../docs/ALPENGUARD.md) |
 | [Aquatic Inventory Icons](../../showcase/saltmarsh-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/saltmarsh) | [Guide](../../docs/SALTMARSH.md) |
 | [Astronomy Instrument Icons](../../showcase/orbitglass-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/orbitglass) | [Guide](../../docs/ORBITGLASS.md) |
+| [Canal Survey Chart Tiles](../../showcase/inking-v0.1.0-contact-sheet.png) | [Tiles](../../portable/inking) | [Guide](../../docs/INKING.md) |
+| [Canal Survey Marker Animations](../../showcase/mapmarks-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mapmarks) | [Guide](../../docs/MAPMARKS.md) |
 | [Cave Hazard Markers](../../showcase/cairnview-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/cairnview) | [Guide](../../docs/CAIRNVIEW.md) |
 | [Clockmaker Tool Icons](../../showcase/hourspring-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/hourspring) | [Guide](../../docs/HOURSPRING.md) |
 | [Coastal Trade Flags and Emblems](../../showcase/pennquay-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/pennquay) | [Guide](../../docs/PENNQUAY.md) |
+| [Counting House Transaction Effects](../../showcase/tallies-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tallies) | [Guide](../../docs/TALLIES.md) |
 | [Courier Dressing Room Sprites](../../showcase/postrobe-v0.1.0-contact-sheet.png) | [Sprites](../../portable/postrobe) | [Guide](../../docs/POSTROBE.md) |
 | [Crafting Tool Icons](../../showcase/guild-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/guild) | [Guide](../../docs/GUILD.md) |
 | [Drive-In Playback Icons](../../showcase/reelpad-v0.1.0-contact-sheet.png) | [Sprites](../../portable/reelpad) | [Guide](../../docs/REELPAD.md) |
@@ -408,12 +416,14 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Municipal Service Sprites](../../showcase/worklight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/worklight) | [Guide](../../docs/WORKLIGHT.md) |
 | [Natural History Museum Sprites](../../showcase/fossilview-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fossilview) | [Guide](../../docs/FOSSILVIEW.md) |
 | [Neon Circuit Tiles](../../showcase/voltrail-v0.1.0-contact-sheet.png) | [Tiles](../../portable/voltrail) | [Guide](../../docs/VOLTRAIL.md) |
+| [Offshore Wind Cable Tiles](../../showcase/seaexport-v0.1.0-contact-sheet.png) | [Tiles](../../portable/seaexport) | [Guide](../../docs/SEAEXPORT.md) |
 | [Offshore Wind Farm Sprites](../../showcase/seavolt-v0.1.0-contact-sheet.png) | [Sprites](../../portable/seavolt) | [Guide](../../docs/SEAVOLT.md) |
 | [Sewer Animations](../../showcase/sluicedrop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sluicedrop) | [Guide](../../docs/SLUICEDROP.md) |
 | [Solar Power Station Sprites](../../showcase/sunpulse-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sunpulse) | [Guide](../../docs/SUNPULSE.md) |
 | [Solar Station Busbar Tiles](../../showcase/sunbus-v0.1.0-contact-sheet.png) | [Tiles](../../portable/sunbus) | [Guide](../../docs/SUNBUS.md) |
 | [Television News Sprites](../../showcase/newsline-v0.1.0-contact-sheet.png) | [Sprites](../../portable/newsline) | [Guide](../../docs/NEWSLINE.md) |
 | [Urban Recycling Sprites](../../showcase/sortables-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sortables) | [Guide](../../docs/SORTABLES.md) |
+| [Wind Farm Operations Animations](../../showcase/windwatch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/windwatch) | [Guide](../../docs/WINDWATCH.md) |
 
 [Back to top](#pixel)
 

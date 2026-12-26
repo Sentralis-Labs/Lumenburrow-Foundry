@@ -824,3 +824,13 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Gothic Canal Map House | source/quillhouse.py, source/mesh.py | Original AI-assisted Gothic Canal Map House artwork. No third-party material. |
 | Gothic Cartographer Furniture | source/quillchart.py, source/mesh.py | Original AI-assisted Gothic Cartographer Furniture artwork. No third-party material. |
 | Canal Map House Sprites | source/mapquay.py | Original AI-assisted Canal Map House Sprites artwork. No third-party material. The charting loop extends the globe and the atlas combines the individual sprites. |
+| Eucalyptus Bush Track Tiles | source/gumtrail.py | Original AI-assisted Eucalyptus Bush Track Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Counting House Mosaic Tiles | source/vaultband.py | Original AI-assisted Counting House Mosaic Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Offshore Wind Cable Tiles | source/seaexport.py | Original AI-assisted Offshore Wind Cable Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Phoenix Sanctuary Ember Tiles | source/coalflight.py | Original AI-assisted Phoenix Sanctuary Ember Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Canal Survey Chart Tiles | source/inking.py | Original AI-assisted Canal Survey Chart Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Eucalyptus Woodland Wildlife Animations | source/bushdance.py | Original AI-assisted Eucalyptus Woodland Wildlife Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Counting House Transaction Effects | source/tallies.py | Original AI-assisted Counting House Transaction Effects artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Wind Farm Operations Animations | source/windwatch.py | Original AI-assisted Wind Farm Operations Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Phoenix Rebirth Effects | source/fireplume.py | Original AI-assisted Phoenix Rebirth Effects artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Canal Survey Marker Animations | source/mapmarks.py | Original AI-assisted Canal Survey Marker Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
