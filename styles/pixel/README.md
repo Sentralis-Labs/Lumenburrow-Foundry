@@ -12,6 +12,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | --- | --- | --- |
 | [Airport Passenger and Staff Sprites](../../showcase/gatecrowd-v0.1.0-contact-sheet.png) | [Sprites](../../portable/gatecrowd) | [Guide](../../docs/GATECROWD.md) |
 | [Antarctic Expedition Sprites](../../showcase/snowmarch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/snowmarch) | [Guide](../../docs/SNOWMARCH.md) |
+| [Camel Caravan Sprites](../../showcase/tasselrun-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tasselrun) | [Guide](../../docs/TASSELRUN.md) |
 | [Castle Kennel Sprites](../../showcase/houndwag-v0.1.0-contact-sheet.png) | [Sprites](../../portable/houndwag) | [Guide](../../docs/HOUNDWAG.md) |
 | [Choir School Character Sprites](../../showcase/chimecrew-v0.1.0-contact-sheet.png) | [Sprites](../../portable/chimecrew) | [Guide](../../docs/CHIMECREW.md) |
 | [Coral Reef Wildlife Sprites](../../showcase/atollight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/atollight) | [Guide](../../docs/ATOLLIGHT.md) |
@@ -353,6 +354,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Forest Adventure Park Sprites](../../showcase/cordpine-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cordpine) | [Guide](../../docs/CORDPINE.md) |
 | [Gliding Club Sprites](../../showcase/liftflag-v0.1.0-contact-sheet.png) | [Sprites](../../portable/liftflag) | [Guide](../../docs/LIFTFLAG.md) |
 | [Gymnastics Competition Sprites](../../showcase/twistfloor-v0.1.0-contact-sheet.png) | [Sprites](../../portable/twistfloor) | [Guide](../../docs/TWISTFLOOR.md) |
+| [Ice Hockey Sprites](../../showcase/rinkrush-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rinkrush) | [Guide](../../docs/RINKRUSH.md) |
 | [Mini Golf Sprites](../../showcase/puttshot-v0.1.0-contact-sheet.png) | [Sprites](../../portable/puttshot) | [Guide](../../docs/PUTTSHOT.md) |
 | [Roller Disco Sprites](../../showcase/glintspin-v0.1.0-contact-sheet.png) | [Sprites](../../portable/glintspin) | [Guide](../../docs/GLINTSPIN.md) |
 | [Skatepark Sprites](../../showcase/kickline-v0.1.0-contact-sheet.png) | [Sprites](../../portable/kickline) | [Guide](../../docs/KICKLINE.md) |

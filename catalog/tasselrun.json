@@ -1,0 +1,756 @@
+{
+  "tasselrun.bactrian": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bactrian",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tasselrun/bactrian.png",
+    "license": "CC0-1.0",
+    "name": "Bactrian",
+    "preview": "portable/tasselrun/bactrian.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7b943b8a2ff1c085ac9970379be46255f672b676bddd2fd3fdd479cf5895486c",
+    "source": "source/tasselrun.py",
+    "style": "pixel-art",
+    "subcategory": "bactrian",
+    "tags": [
+      "desert",
+      "caravan",
+      "textiles",
+      "bactrian"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "desert",
+      "caravan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "tasselrun.bolt": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bolt",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tasselrun/bolt.png",
+    "license": "CC0-1.0",
+    "name": "Bolt",
+    "preview": "portable/tasselrun/bolt.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6344aa2600c79fba0edee93fe1a0ddea5f787fd7bc755122d4240db5057f79a3",
+    "source": "source/tasselrun.py",
+    "style": "pixel-art",
+    "subcategory": "bolt",
+    "tags": [
+      "desert",
+      "caravan",
+      "textiles",
+      "bolt"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "desert",
+      "caravan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "tasselrun.camel": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "amble": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/tasselrun/walk.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art camel",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tasselrun/camel.png",
+    "license": "CC0-1.0",
+    "name": "Camel",
+    "preview": "portable/tasselrun/camel.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f60b9cdeeeb3357166dfdff77ec1d7111e985fef94f067eb07fec3f26099a95a",
+    "source": "source/tasselrun.py",
+    "style": "pixel-art",
+    "subcategory": "camel",
+    "tags": [
+      "desert",
+      "caravan",
+      "textiles",
+      "camel"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "desert",
+      "caravan"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "tasselrun.donkey": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art donkey",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tasselrun/donkey.png",
+    "license": "CC0-1.0",
+    "name": "Donkey",
+    "preview": "portable/tasselrun/donkey.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "e97f8697d92b4184153b5feb5fa528b5f52d8f58a1f54bdab6c0b8418834592a",
+    "source": "source/tasselrun.py",
+    "style": "pixel-art",
+    "subcategory": "donkey",
+    "tags": [
+      "desert",
+      "caravan",
+      "textiles",
+      "donkey"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "desert",
+      "caravan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "tasselrun.harness": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art harness",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tasselrun/harness.png",
+    "license": "CC0-1.0",
+    "name": "Harness",
+    "preview": "portable/tasselrun/harness.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a936abc71569a76a13d88e65f038d1b3e3517dac137ce6f80be18f8af1bd93b6",
+    "source": "source/tasselrun.py",
+    "style": "pixel-art",
+    "subcategory": "harness",
+    "tags": [
+      "desert",
+      "caravan",
+      "textiles",
+      "harness"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "desert",
+      "caravan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "tasselrun.indigo": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art indigo",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tasselrun/indigo.png",
+    "license": "CC0-1.0",
+    "name": "Indigo",
+    "preview": "portable/tasselrun/indigo.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "0d1caabe182c843569a0b6b877249cb3a1930be50049dec9c57cfc2c14b44b91",
+    "source": "source/tasselrun.py",
+    "style": "pixel-art",
+    "subcategory": "indigo",
+    "tags": [
+      "desert",
+      "caravan",
+      "textiles",
+      "indigo"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "desert",
+      "caravan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "tasselrun.kid": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art kid",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tasselrun/kid.png",
+    "license": "CC0-1.0",
+    "name": "Kid",
+    "preview": "portable/tasselrun/kid.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "18b14f5a645ebef431df00da5baddebb587e9b1384f9e9049dd932daa366c51c",
+    "source": "source/tasselrun.py",
+    "style": "pixel-art",
+    "subcategory": "kid",
+    "tags": [
+      "desert",
+      "caravan",
+      "textiles",
+      "kid"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "desert",
+      "caravan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "tasselrun.madder": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art madder",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tasselrun/madder.png",
+    "license": "CC0-1.0",
+    "name": "Madder",
+    "preview": "portable/tasselrun/madder.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a8e98eedce62f6f263d950f007756569cb82bb978ef7b8f609a4377c3dc2caf1",
+    "source": "source/tasselrun.py",
+    "style": "pixel-art",
+    "subcategory": "madder",
+    "tags": [
+      "desert",
+      "caravan",
+      "textiles",
+      "madder"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "desert",
+      "caravan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "tasselrun.oasis": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art oasis",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tasselrun/oasis.png",
+    "license": "CC0-1.0",
+    "name": "Oasis",
+    "preview": "portable/tasselrun/oasis.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "cc42f537e92b3adbe737f82bf3d6f41dc11a7b59c7a8779324203e85ff62638b",
+    "source": "source/tasselrun.py",
+    "style": "pixel-art",
+    "subcategory": "oasis",
+    "tags": [
+      "desert",
+      "caravan",
+      "textiles",
+      "oasis"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "desert",
+      "caravan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "tasselrun.rug": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art rug",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tasselrun/rug.png",
+    "license": "CC0-1.0",
+    "name": "Rug",
+    "preview": "portable/tasselrun/rug.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "723ba3c47b2311439e2440c0546b3b90aabec0a794fe36e56065de2a1adca010",
+    "source": "source/tasselrun.py",
+    "style": "pixel-art",
+    "subcategory": "rug",
+    "tags": [
+      "desert",
+      "caravan",
+      "textiles",
+      "rug"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "desert",
+      "caravan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "tasselrun.saddle": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art saddle",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tasselrun/saddle.png",
+    "license": "CC0-1.0",
+    "name": "Saddle",
+    "preview": "portable/tasselrun/saddle.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "5c75e5f6468bd32b206abe4a731db24f9c7a6526648ce7500d3c2e01a7c173bd",
+    "source": "source/tasselrun.py",
+    "style": "pixel-art",
+    "subcategory": "saddle",
+    "tags": [
+      "desert",
+      "caravan",
+      "textiles",
+      "saddle"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "desert",
+      "caravan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "tasselrun.saffron": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art saffron",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tasselrun/saffron.png",
+    "license": "CC0-1.0",
+    "name": "Saffron",
+    "preview": "portable/tasselrun/saffron.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "437b6331df633e2f8d81142551bd902bb6b44c43b608fedc48507af02075ac0d",
+    "source": "source/tasselrun.py",
+    "style": "pixel-art",
+    "subcategory": "saffron",
+    "tags": [
+      "desert",
+      "caravan",
+      "textiles",
+      "saffron"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "desert",
+      "caravan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "tasselrun.tassel": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tassel",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tasselrun/tassel.png",
+    "license": "CC0-1.0",
+    "name": "Tassel",
+    "preview": "portable/tasselrun/tassel.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3d059b64b7243fe76730043fb41b00ae924541c82240e120ecc26cc588e7d881",
+    "source": "source/tasselrun.py",
+    "style": "pixel-art",
+    "subcategory": "tassel",
+    "tags": [
+      "desert",
+      "caravan",
+      "textiles",
+      "tassel"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "desert",
+      "caravan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "tasselrun.tent": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tent",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tasselrun/tent.png",
+    "license": "CC0-1.0",
+    "name": "Tent",
+    "preview": "portable/tasselrun/tent.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "83312fb7f6f35ab1ec2c6eb3c153775319f301331f14ee53e1483ce60be4974e",
+    "source": "source/tasselrun.py",
+    "style": "pixel-art",
+    "subcategory": "tent",
+    "tags": [
+      "desert",
+      "caravan",
+      "textiles",
+      "tent"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "desert",
+      "caravan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "tasselrun.water": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art water",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tasselrun/water.png",
+    "license": "CC0-1.0",
+    "name": "Water",
+    "preview": "portable/tasselrun/water.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d256464832729454ab2e32e87d0560a1371ab2d4ef013e226b68cc0e0942068e",
+    "source": "source/tasselrun.py",
+    "style": "pixel-art",
+    "subcategory": "water",
+    "tags": [
+      "desert",
+      "caravan",
+      "textiles",
+      "water"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "desert",
+      "caravan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "tasselrun.yarn": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art yarn",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tasselrun/yarn.png",
+    "license": "CC0-1.0",
+    "name": "Yarn",
+    "preview": "portable/tasselrun/yarn.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1a2a49b03ac4099f23b1db1aa6f58d8fdfb88c8a133bf809ff2ed9c298760d7a",
+    "source": "source/tasselrun.py",
+    "style": "pixel-art",
+    "subcategory": "yarn",
+    "tags": [
+      "desert",
+      "caravan",
+      "textiles",
+      "yarn"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "desert",
+      "caravan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

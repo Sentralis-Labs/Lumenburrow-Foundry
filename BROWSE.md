@@ -6,11 +6,11 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [42](#animals-and-characters-3d) | [33](#animals-and-characters-2d) |
+| [Animals and characters](#animals-and-characters) | [44](#animals-and-characters-3d) | [34](#animals-and-characters-2d) |
 | [Architecture and interiors](#architecture-and-interiors) | [80](#architecture-and-interiors-3d) | [11](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [24](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [31](#caves-and-mining-3d) | [8](#caves-and-mining-2d) |
-| [Crafts and workshops](#crafts-and-workshops) | [66](#crafts-and-workshops-3d) | [17](#crafts-and-workshops-2d) |
+| [Crafts and workshops](#crafts-and-workshops) | [67](#crafts-and-workshops-3d) | [17](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [66](#fantasy-and-magic-3d) | [31](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [90](#farms-and-food-production-3d) | [30](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [36](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
@@ -20,7 +20,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Public services and utilities](#public-services-and-utilities) | [48](#public-services-and-utilities-3d) | [11](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [50](#roads-and-transportation-3d) | [14](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [41](#shops-and-hospitality-3d) | [12](#shops-and-hospitality-2d) |
-| [Sports and recreation](#sports-and-recreation) | [34](#sports-and-recreation-3d) | [12](#sports-and-recreation-2d) |
+| [Sports and recreation](#sports-and-recreation) | [35](#sports-and-recreation-3d) | [13](#sports-and-recreation-2d) |
 | [Waterways and seafaring](#waterways-and-seafaring) | [44](#waterways-and-seafaring-3d) | [19](#waterways-and-seafaring-2d) |
 
 ## Animals and characters
@@ -36,6 +36,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Burrowing Desert Creatures](showcase/dunemouth-v0.1.0-contact-sheet.png) | [Models](portable/dunemouth) | [Guide](docs/DUNEMOUTH.md) |
 | [Cartoon Candy Creatures](showcase/trufflekin-v0.1.0-contact-sheet.png) | [Models](portable/trufflekin) | [Guide](docs/TRUFFLEKIN.md) |
 | [Cartoon Fruit Parade](showcase/fruitmarch-v0.1.0-contact-sheet.png) | [Models](portable/fruitmarch) | [Guide](docs/FRUITMARCH.md) |
+| [Cartoon Hockey Animals](showcase/puckclub-v0.1.0-contact-sheet.png) | [Models](portable/puckclub) | [Guide](docs/PUCKCLUB.md) |
 | [Cartoon Monster Students](showcase/pupilpod-v0.1.0-contact-sheet.png) | [Models](portable/pupilpod) | [Guide](docs/PUPILPOD.md) |
 | [Cartoon Street Food Vendors](showcase/curbcrew-v0.1.0-contact-sheet.png) | [Models](portable/curbcrew) | [Guide](docs/CURBCREW.md) |
 | [Cartoon Tide Pool Friends](showcase/tinyfins-v0.1.0-contact-sheet.png) | [Models](portable/tinyfins) | [Guide](docs/TINYFINS.md) |
@@ -57,6 +58,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Orchard Wildlife](showcase/seedfoot-v0.1.0-contact-sheet.png) | [Models](portable/seedfoot) | [Guide](docs/SEEDFOOT.md) |
 | [Pack and Herd Goats](showcase/cragbleat-v0.1.0-contact-sheet.png) | [Models](portable/cragbleat) | [Guide](docs/CRAGBLEAT.md) |
 | [Painted Alien Wildlife](showcase/xenobeast-v0.1.0-contact-sheet.png) | [Models](portable/xenobeast) | [Guide](docs/XENOBEAST.md) |
+| [Painted Desert Caravan Animals](showcase/dunekin-v0.1.0-contact-sheet.png) | [Models](portable/dunekin) | [Guide](docs/DUNEKIN.md) |
 | [Painted Jewel Beetles](showcase/gemcarapace-v0.1.0-contact-sheet.png) | [Models](portable/gemcarapace) | [Guide](docs/GEMCARAPACE.md) |
 | [Painted Palace Birds](showcase/plumebird-v0.1.0-contact-sheet.png) | [Models](portable/plumebird) | [Guide](docs/PLUMEBIRD.md) |
 | [Painted Tournament Knights](showcase/crestguard-v0.1.0-contact-sheet.png) | [Models](portable/crestguard) | [Guide](docs/CRESTGUARD.md) |
@@ -84,6 +86,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | --- | --- | --- |
 | [Airport Passenger and Staff Sprites](showcase/gatecrowd-v0.1.0-contact-sheet.png) | [Sprites](portable/gatecrowd) | [Guide](docs/GATECROWD.md) |
 | [Antarctic Expedition Sprites](showcase/snowmarch-v0.1.0-contact-sheet.png) | [Sprites](portable/snowmarch) | [Guide](docs/SNOWMARCH.md) |
+| [Camel Caravan Sprites](showcase/tasselrun-v0.1.0-contact-sheet.png) | [Sprites](portable/tasselrun) | [Guide](docs/TASSELRUN.md) |
 | [Castle Kennel Sprites](showcase/houndwag-v0.1.0-contact-sheet.png) | [Sprites](portable/houndwag) | [Guide](docs/HOUNDWAG.md) |
 | [Choir School Character Sprites](showcase/chimecrew-v0.1.0-contact-sheet.png) | [Sprites](portable/chimecrew) | [Guide](docs/CHIMECREW.md) |
 | [Coral Reef Wildlife Sprites](showcase/atollight-v0.1.0-contact-sheet.png) | [Sprites](portable/atollight) | [Guide](docs/ATOLLIGHT.md) |
@@ -383,6 +386,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Mobile Farrier Forge](showcase/hoofwell-v0.1.0-contact-sheet.png) | [Models](portable/hoofwell) | [Guide](docs/HOOFWELL.md) |
 | [Modular Voxel Forge Hall](showcase/forgehall-v0.1.0-contact-sheet.png) | [Models](portable/forgehall) | [Guide](docs/FORGEHALL.md) |
 | [Mosaic Tile Workshop](showcase/chipglaze-v0.1.0-contact-sheet.png) | [Models](portable/chipglaze) | [Guide](docs/CHIPGLAZE.md) |
+| [Painted Caravan Dye Camp](showcase/dyecamp-v0.1.0-contact-sheet.png) | [Models](portable/dyecamp) | [Guide](docs/DYECAMP.md) |
 | [Painted Wildflower Ceramics](showcase/bloomware-v0.1.0-contact-sheet.png) | [Models](portable/bloomware) | [Guide](docs/BLOOMWARE.md) |
 | [Pottery Workshop](showcase/claywick-v0.1.0-contact-sheet.png) | [Models](portable/claywick) | [Guide](docs/CLAYWICK.md) |
 | [Printing Press and Paper Shop](showcase/leafpress-v0.1.0-contact-sheet.png) | [Models](portable/leafpress) | [Guide](docs/LEAFPRESS.md) |
@@ -1189,6 +1193,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Billiard Lounge Furniture](showcase/cueclub-v0.1.0-contact-sheet.png) | [Models](portable/cueclub) | [Guide](docs/CUECLUB.md) |
 | [Bowling Alley Modules](showcase/strikebay-v0.1.0-contact-sheet.png) | [Models](portable/strikebay) | [Guide](docs/STRIKEBAY.md) |
 | [Canine Trial Station](showcase/trialtent-v0.1.0-contact-sheet.png) | [Models](portable/trialtent) | [Guide](docs/TRIALTENT.md) |
+| [Cartoon Ice Hockey Rink](showcase/frostline-v0.1.0-contact-sheet.png) | [Models](portable/frostline) | [Guide](docs/FROSTLINE.md) |
 | [City Playground Equipment](showcase/kitepark-v0.1.0-contact-sheet.png) | [Models](portable/kitepark) | [Guide](docs/KITEPARK.md) |
 | [Competition Pool Equipment](showcase/splitwake-v0.1.0-contact-sheet.png) | [Models](portable/splitwake) | [Guide](docs/SPLITWAKE.md) |
 | [Dog Agility Course](showcase/pupdash-v0.1.0-contact-sheet.png) | [Models](portable/pupdash) | [Guide](docs/PUPDASH.md) |
@@ -1232,6 +1237,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Forest Adventure Park Sprites](showcase/cordpine-v0.1.0-contact-sheet.png) | [Sprites](portable/cordpine) | [Guide](docs/CORDPINE.md) |
 | [Gliding Club Sprites](showcase/liftflag-v0.1.0-contact-sheet.png) | [Sprites](portable/liftflag) | [Guide](docs/LIFTFLAG.md) |
 | [Gymnastics Competition Sprites](showcase/twistfloor-v0.1.0-contact-sheet.png) | [Sprites](portable/twistfloor) | [Guide](docs/TWISTFLOOR.md) |
+| [Ice Hockey Sprites](showcase/rinkrush-v0.1.0-contact-sheet.png) | [Sprites](portable/rinkrush) | [Guide](docs/RINKRUSH.md) |
 | [Mini Golf Sprites](showcase/puttshot-v0.1.0-contact-sheet.png) | [Sprites](portable/puttshot) | [Guide](docs/PUTTSHOT.md) |
 | [Roller Disco Sprites](showcase/glintspin-v0.1.0-contact-sheet.png) | [Sprites](portable/glintspin) | [Guide](docs/GLINTSPIN.md) |
 | [Skatepark Sprites](showcase/kickline-v0.1.0-contact-sheet.png) | [Sprites](portable/kickline) | [Guide](docs/KICKLINE.md) |

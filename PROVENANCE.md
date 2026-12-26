@@ -531,3 +531,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Voxel Construction Machines | source/blockfleet.py, source/mesh.py | Original AI-assisted Voxel Construction Machines artwork. No third-party material. |
 | Voxel Building Site Equipment | source/pouryard.py, source/mesh.py | Original AI-assisted Voxel Building Site Equipment artwork. No third-party material. |
 | Construction Site Sprites | source/pourcrew.py | Original AI-assisted Construction Site Sprites artwork. No third-party material. The turn loop extends the mixer and the atlas combines the individual sprites. |
+| Painted Desert Caravan Animals | source/dunekin.py, source/mesh.py | Original AI-assisted Painted Desert Caravan Animals artwork. No third-party material. |
+| Painted Caravan Dye Camp | source/dyecamp.py, source/mesh.py | Original AI-assisted Painted Caravan Dye Camp artwork. No third-party material. |
+| Camel Caravan Sprites | source/tasselrun.py | Original AI-assisted Camel Caravan Sprites artwork. No third-party material. The walk loop extends the camel and the atlas combines the individual sprites. |
+| Cartoon Ice Hockey Rink | source/frostline.py, source/mesh.py | Original AI-assisted Cartoon Ice Hockey Rink artwork. No third-party material. |
+| Cartoon Hockey Animals | source/puckclub.py, source/mesh.py | Original AI-assisted Cartoon Hockey Animals artwork. No third-party material. |
+| Ice Hockey Sprites | source/rinkrush.py | Original AI-assisted Ice Hockey Sprites artwork. No third-party material. The glide loop extends the skater and the atlas combines the individual sprites. |

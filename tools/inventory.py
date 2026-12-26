@@ -177,6 +177,10 @@ motorcourt
 mintroom
 blockfleet
 pouryard
+dunekin
+dyecamp
+frostline
+puckclub
 dunemouth
 coalcoil
 resinrow
@@ -507,6 +511,8 @@ finflow
 skyhaunt
 nightkey
 pourcrew
+tasselrun
+rinkrush
 saltspur
 scentstall
 skyplume
@@ -706,6 +712,8 @@ COLLECTIONS = {
     "skyhaunt": ("skyhaunt.json", "0.1.0"),
     "nightkey": ("nightkey.json", "0.1.0"),
     "pourcrew": ("pourcrew.json", "0.1.0"),
+    "tasselrun": ("tasselrun.json", "0.1.0"),
+    "rinkrush": ("rinkrush.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -874,6 +882,10 @@ COLLECTIONS = {
     "mintroom": ("mintroom.json", "0.1.0"),
     "blockfleet": ("blockfleet.json", "0.1.0"),
     "pouryard": ("pouryard.json", "0.1.0"),
+    "dunekin": ("dunekin.json", "0.1.0"),
+    "dyecamp": ("dyecamp.json", "0.1.0"),
+    "frostline": ("frostline.json", "0.1.0"),
+    "puckclub": ("puckclub.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -2510,6 +2522,14 @@ def audit(base):
         path = f"portable/pourcrew/{filename}.png"
         png(path, (width,32))
         claim(files, path, "pourcrew " + filename)
+    for filename,width in (("atlas",512),("walk",256)):
+        path = f"portable/tasselrun/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "tasselrun " + filename)
+    for filename,width in (("atlas",512),("glide",256)):
+        path = f"portable/rinkrush/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "rinkrush " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

@@ -12,6 +12,7 @@ Exaggerated silhouettes, expressive faces and oversized shoes give static charac
 | --- | --- | --- |
 | [Cartoon Candy Creatures](../../showcase/trufflekin-v0.1.0-contact-sheet.png) | [Models](../../portable/trufflekin) | [Guide](../../docs/TRUFFLEKIN.md) |
 | [Cartoon Fruit Parade](../../showcase/fruitmarch-v0.1.0-contact-sheet.png) | [Models](../../portable/fruitmarch) | [Guide](../../docs/FRUITMARCH.md) |
+| [Cartoon Hockey Animals](../../showcase/puckclub-v0.1.0-contact-sheet.png) | [Models](../../portable/puckclub) | [Guide](../../docs/PUCKCLUB.md) |
 | [Cartoon Monster Students](../../showcase/pupilpod-v0.1.0-contact-sheet.png) | [Models](../../portable/pupilpod) | [Guide](../../docs/PUPILPOD.md) |
 | [Cartoon Street Food Vendors](../../showcase/curbcrew-v0.1.0-contact-sheet.png) | [Models](../../portable/curbcrew) | [Guide](../../docs/CURBCREW.md) |
 | [Cartoon Tide Pool Friends](../../showcase/tinyfins-v0.1.0-contact-sheet.png) | [Models](../../portable/tinyfins) | [Guide](../../docs/TINYFINS.md) |
@@ -39,3 +40,9 @@ Exaggerated silhouettes, expressive faces and oversized shoes give static charac
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Cartoon Tide Pool Playground](../../showcase/shellcove-v0.1.0-contact-sheet.png) | [Models](../../portable/shellcove) | [Guide](../../docs/SHELLCOVE.md) |
+
+## Sports and recreation
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Cartoon Ice Hockey Rink](../../showcase/frostline-v0.1.0-contact-sheet.png) | [Models](../../portable/frostline) | [Guide](../../docs/FROSTLINE.md) |

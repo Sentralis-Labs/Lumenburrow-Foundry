@@ -1,0 +1,530 @@
+{
+  "frostline.bench": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.162,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.073,
+          0
+        ],
+        "size": [
+          2,
+          0.146,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.654,
+          -0.654
+        ],
+        "size": [
+          2,
+          1.016,
+          0.692
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Substitute bench from Cartoon Ice Hockey Rink",
+    "dimensions_m": [
+      2.0,
+      1.162,
+      2.0
+    ],
+    "file": "portable/frostline/bench.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Substitute bench",
+    "pivot": "ground",
+    "preview": "previews/frostline/bench.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b900bc0e813f9044b50741c16c8740608dd9c26f493122764f791f8875e7eefe",
+    "sockets_m": {},
+    "source": "source/frostline.py#bench",
+    "style": "stylized-low-poly",
+    "subcategory": "bench",
+    "tags": [
+      "team",
+      "seating"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "winter",
+      "hockey"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "frostline.blue": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.15,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.073,
+          0
+        ],
+        "size": [
+          2,
+          0.146,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Blue line from Cartoon Ice Hockey Rink",
+    "dimensions_m": [
+      2.0,
+      0.15,
+      2.0
+    ],
+    "file": "portable/frostline/blue.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Blue line",
+    "pivot": "ground",
+    "preview": "previews/frostline/blue.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "33974593963980f982d86dd672ba5c8b6c20937f0c1844c03bfe805f76e63778",
+    "sockets_m": {},
+    "source": "source/frostline.py#blue",
+    "style": "stylized-low-poly",
+    "subcategory": "blue",
+    "tags": [
+      "zone",
+      "stripe"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "winter",
+      "hockey"
+    ],
+    "triangles": 60,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "frostline.boards": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        2.147,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.073,
+          0
+        ],
+        "size": [
+          2,
+          0.146,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.146,
+          -0.895
+        ],
+        "size": [
+          2,
+          2,
+          0.21
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Glass dasher wall from Cartoon Ice Hockey Rink",
+    "dimensions_m": [
+      2.0,
+      2.147,
+      2.0
+    ],
+    "file": "portable/frostline/boards.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Glass dasher wall",
+    "pivot": "ground",
+    "preview": "previews/frostline/boards.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "49176050ccc80a42a83dd278c001f7a393be738846a72ee3d1d488210a6f8bb6",
+    "sockets_m": {},
+    "source": "source/frostline.py#boards",
+    "style": "stylized-low-poly",
+    "subcategory": "boards",
+    "tags": [
+      "rink",
+      "barrier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "winter",
+      "hockey"
+    ],
+    "triangles": 200,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "frostline.centre": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.16,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.073,
+          0
+        ],
+        "size": [
+          2,
+          0.146,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Faceoff circle from Cartoon Ice Hockey Rink",
+    "dimensions_m": [
+      2.0,
+      0.16,
+      2.0
+    ],
+    "file": "portable/frostline/centre.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Faceoff circle",
+    "pivot": "ground",
+    "preview": "previews/frostline/centre.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0114996feb052e31e581b52bdbc1e3391be7567f01f6c6a5ed0dd9758fd616f8",
+    "sockets_m": {},
+    "source": "source/frostline.py#centre",
+    "style": "stylized-low-poly",
+    "subcategory": "centre",
+    "tags": [
+      "centre",
+      "spot"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "winter",
+      "hockey"
+    ],
+    "triangles": 560,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "frostline.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.437,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.073,
+          0
+        ],
+        "size": [
+          2,
+          0.146,
+          2
+        ]
+      },
+      {
+        "center": [
+          -0.846,
+          0.787,
+          -0.895
+        ],
+        "size": [
+          0.308,
+          1.282,
+          0.21
+        ]
+      },
+      {
+        "center": [
+          0.846,
+          0.787,
+          -0.895
+        ],
+        "size": [
+          0.308,
+          1.282,
+          0.21
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Player gate from Cartoon Ice Hockey Rink",
+    "dimensions_m": [
+      2.0,
+      1.437,
+      2.0
+    ],
+    "file": "portable/frostline/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Player gate",
+    "pivot": "ground",
+    "preview": "previews/frostline/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bac0515c46adc261f37a9b4f1132a4c2e6c0c40f20228b1e4c696fc18548eb38",
+    "sockets_m": {},
+    "source": "source/frostline.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "side",
+      "exit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "winter",
+      "hockey"
+    ],
+    "triangles": 184,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "frostline.goal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.39527,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.073,
+          0
+        ],
+        "size": [
+          2,
+          0.146,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.753,
+          -0.922
+        ],
+        "size": [
+          1.496,
+          1.214,
+          0.044
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.35,
+          -0.513
+        ],
+        "size": [
+          1.784,
+          0.088,
+          0.706
+        ]
+      },
+      {
+        "center": [
+          -0.818,
+          0.746,
+          -0.493
+        ],
+        "size": [
+          0.174,
+          1.2,
+          0.764
+        ]
+      },
+      {
+        "center": [
+          0.818,
+          0.746,
+          -0.493
+        ],
+        "size": [
+          0.174,
+          1.2,
+          0.764
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Red cage goal from Cartoon Ice Hockey Rink",
+    "dimensions_m": [
+      2.0,
+      1.39527,
+      2.0
+    ],
+    "file": "portable/frostline/goal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Red cage goal",
+    "pivot": "ground",
+    "preview": "previews/frostline/goal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1b31916875cdf826a7ec29f1285f4d3c9e3de268c6abf0fdfc1ec542cbef6fab",
+    "sockets_m": {},
+    "source": "source/frostline.py#goal",
+    "style": "stylized-low-poly",
+    "subcategory": "goal",
+    "tags": [
+      "open",
+      "net"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "winter",
+      "hockey"
+    ],
+    "triangles": 952,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

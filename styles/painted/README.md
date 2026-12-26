@@ -10,6 +10,7 @@ Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Painted Caravan Dye Camp](../../showcase/dyecamp-v0.1.0-contact-sheet.png) | [Models](../../portable/dyecamp) | [Guide](../../docs/DYECAMP.md) |
 | [Painted Wildflower Ceramics](../../showcase/bloomware-v0.1.0-contact-sheet.png) | [Models](../../portable/bloomware) | [Guide](../../docs/BLOOMWARE.md) |
 
 ## Plants and gardens
@@ -23,6 +24,7 @@ Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Painted Alien Wildlife](../../showcase/xenobeast-v0.1.0-contact-sheet.png) | [Models](../../portable/xenobeast) | [Guide](../../docs/XENOBEAST.md) |
+| [Painted Desert Caravan Animals](../../showcase/dunekin-v0.1.0-contact-sheet.png) | [Models](../../portable/dunekin) | [Guide](../../docs/DUNEKIN.md) |
 | [Painted Jewel Beetles](../../showcase/gemcarapace-v0.1.0-contact-sheet.png) | [Models](../../portable/gemcarapace) | [Guide](../../docs/GEMCARAPACE.md) |
 | [Painted Palace Birds](../../showcase/plumebird-v0.1.0-contact-sheet.png) | [Models](../../portable/plumebird) | [Guide](../../docs/PLUMEBIRD.md) |
 | [Painted Tournament Knights](../../showcase/crestguard-v0.1.0-contact-sheet.png) | [Models](../../portable/crestguard) | [Guide](../../docs/CRESTGUARD.md) |
