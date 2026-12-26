@@ -80,7 +80,7 @@ for index, name in enumerate(["compass","tide","whirl","kraken","coin","key","id
         elif index==8:
             rect(4,6,24,20,cream)
             oval(6,9,9,9,teal)
-            for j in range(f+1):rect(9+j*2,11+j,2,2,navy)
+            for j in range(f+1):rect(6+j*2,10+j//2,2,2,navy)
             line([(19,15),(25,21)],punch)
             line([(25,15),(19,21)],punch)
         elif index==9:
