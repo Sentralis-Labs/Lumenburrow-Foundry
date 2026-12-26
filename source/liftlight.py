@@ -33,7 +33,7 @@ for index, name in enumerate(["lift","wall","corner","shade","entry","vents","ro
         for x in (7,17+gap):
             rect(x,11,8-gap,16,glass)
             rect(x,22,8-gap,3,blue)
-        line([(13,8),(16,5),(19,8)],sun if f<2 else sage)
+        line([(13,8),(16,5),(19,8)],sun if f==0 else sage)
     if name=="lift": arrive(0)
     elif name=="wall":
         rect(4,4,24,24,slate)
