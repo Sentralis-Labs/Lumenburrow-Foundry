@@ -1,0 +1,434 @@
+{
+  "pandakin.climb": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.32124,
+        0.0,
+        -0.57656
+      ],
+      [
+        0.50422,
+        1.64,
+        0.50373
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.755,
+          0
+        ],
+        "size": [
+          0.61,
+          1.51,
+          1.067
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tree climbing cub from Cozy Panda Family",
+    "dimensions_m": [
+      0.82546,
+      1.64,
+      1.08029
+    ],
+    "file": "portable/pandakin/climb.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tree climbing cub",
+    "pivot": "ground",
+    "preview": "previews/pandakin/climb.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "743b68d02c5e3151b2610ff5c2a28165965e92b19a269b0b8714ecef0573b2d4",
+    "sockets_m": {},
+    "source": "source/pandakin.py#climb",
+    "style": "stylized-low-poly",
+    "subcategory": "climb",
+    "tags": [
+      "forked",
+      "trunk"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "bamboo",
+      "panda"
+    ],
+    "triangles": 702,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pandakin.nap": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.547,
+        0.0,
+        -0.53907
+      ],
+      [
+        0.547,
+        0.57683,
+        0.80162
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.232,
+          0
+        ],
+        "size": [
+          0.947,
+          0.464,
+          1.078
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sleeping cub from Cozy Panda Family",
+    "dimensions_m": [
+      1.094,
+      0.57683,
+      1.34069
+    ],
+    "file": "portable/pandakin/nap.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sleeping cub",
+    "pivot": "ground",
+    "preview": "previews/pandakin/nap.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e2bf4a0490a1986e637a00a4f006d8be299b08e1accb01303663d08b5dd8ca69",
+    "sockets_m": {},
+    "source": "source/pandakin.py#nap",
+    "style": "stylized-low-poly",
+    "subcategory": "nap",
+    "tags": [
+      "eyes",
+      "closed"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "bamboo",
+      "panda"
+    ],
+    "triangles": 690,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pandakin.play": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.362,
+        0.0,
+        -0.48223
+      ],
+      [
+        0.362,
+        0.79554,
+        0.68884
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.369,
+          0
+        ],
+        "size": [
+          0.612,
+          0.738,
+          0.927
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ball chasing cub from Cozy Panda Family",
+    "dimensions_m": [
+      0.724,
+      0.79554,
+      1.17107
+    ],
+    "file": "portable/pandakin/play.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ball chasing cub",
+    "pivot": "ground",
+    "preview": "previews/pandakin/play.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b4d93129c6ddfe3046b44b9d4e8594a8f8e81df0ead90d31b4ae10d4405e17c1",
+    "sockets_m": {},
+    "source": "source/pandakin.py#play",
+    "style": "stylized-low-poly",
+    "subcategory": "play",
+    "tags": [
+      "striped",
+      "ball"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "bamboo",
+      "panda"
+    ],
+    "triangles": 794,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pandakin.reach": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.61984,
+        0.0,
+        -0.36241
+      ],
+      [
+        0.66228,
+        1.61181,
+        0.5247
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.714,
+          0
+        ],
+        "size": [
+          0.742,
+          1.428,
+          0.689
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reaching panda from Cozy Panda Family",
+    "dimensions_m": [
+      1.28212,
+      1.61181,
+      0.88711
+    ],
+    "file": "portable/pandakin/reach.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reaching panda",
+    "pivot": "ground",
+    "preview": "previews/pandakin/reach.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1679ded6d84bec590d091625fbdedbd973007b5640eaa5a5806cddf9f059760a",
+    "sockets_m": {},
+    "source": "source/pandakin.py#reach",
+    "style": "stylized-low-poly",
+    "subcategory": "reach",
+    "tags": [
+      "raised",
+      "paw"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "bamboo",
+      "panda"
+    ],
+    "triangles": 710,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pandakin.sit": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.544,
+        0.0,
+        -0.46581
+      ],
+      [
+        0.66699,
+        1.46134,
+        0.68604
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.663,
+          0
+        ],
+        "size": [
+          0.944,
+          1.326,
+          0.888
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bamboo eater from Cozy Panda Family",
+    "dimensions_m": [
+      1.21099,
+      1.46134,
+      1.15185
+    ],
+    "file": "portable/pandakin/sit.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bamboo eater",
+    "pivot": "ground",
+    "preview": "previews/pandakin/sit.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "025e177623be65c5e741c48b5d401ca44de58b8ac28ebbc358f99c5e9677ccee",
+    "sockets_m": {},
+    "source": "source/pandakin.py#sit",
+    "style": "stylized-low-poly",
+    "subcategory": "sit",
+    "tags": [
+      "held",
+      "shoot"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "bamboo",
+      "panda"
+    ],
+    "triangles": 758,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pandakin.walk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.47924,
+        0.0,
+        -0.65904
+      ],
+      [
+        0.51,
+        1.11667,
+        0.98318
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4795,
+          0
+        ],
+        "size": [
+          0.941,
+          0.959,
+          1.269
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Patrolling panda from Cozy Panda Family",
+    "dimensions_m": [
+      0.98924,
+      1.11667,
+      1.64222
+    ],
+    "file": "portable/pandakin/walk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Patrolling panda",
+    "pivot": "ground",
+    "preview": "previews/pandakin/walk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "76a0ffcbd6f243a7971d7883d20aa958a84c7cf1725df340d714c2c9bd8478d2",
+    "sockets_m": {},
+    "source": "source/pandakin.py#walk",
+    "style": "stylized-low-poly",
+    "subcategory": "walk",
+    "tags": [
+      "long",
+      "stride"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "bamboo",
+      "panda"
+    ],
+    "triangles": 926,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

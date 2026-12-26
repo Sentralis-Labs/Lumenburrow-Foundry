@@ -26,6 +26,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Mineral Spring Creature Sprites](../../showcase/rillkin-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rillkin) | [Guide](../../docs/RILLKIN.md) |
 | [Mountain Caravan Sprites](../../showcase/trekcrest-v0.1.0-contact-sheet.png) | [Sprites](../../portable/trekcrest) | [Guide](../../docs/TREKCREST.md) |
 | [Mountain Courier Walk Cycles](../../showcase/ridgepost-v0.1.0-contact-sheet.png) | [Sprites](../../portable/ridgepost) | [Guide](../../docs/RIDGEPOST.md) |
+| [Panda Refuge Sprites](../../showcase/pandachew-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pandachew) | [Guide](../../docs/PANDACHEW.md) |
 | [Pond Wildlife Sprites](../../showcase/willripple-v0.1.0-contact-sheet.png) | [Sprites](../../portable/willripple) | [Guide](../../docs/WILLRIPPLE.md) |
 | [Rainforest Canopy Animal Sprites](../../showcase/limbcrest-v0.1.0-contact-sheet.png) | [Sprites](../../portable/limbcrest) | [Guide](../../docs/LIMBCREST.md) |
 | [Rainforest Wildlife Sprites](../../showcase/verdelark-v0.1.0-contact-sheet.png) | [Sprites](../../portable/verdelark) | [Guide](../../docs/VERDELARK.md) |
@@ -164,6 +165,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Palm Grove Sprites](../../showcase/datewell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/datewell) | [Guide](../../docs/DATEWELL.md) |
 | [Peach Preserving Sprites](../../showcase/jamdrop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/jamdrop) | [Guide](../../docs/JAMDROP.md) |
 | [Peat Harvest Sprites](../../showcase/moorwick-v0.1.0-contact-sheet.png) | [Sprites](../../portable/moorwick) | [Guide](../../docs/MOORWICK.md) |
+| [Pomegranate Press Sprites](../../showcase/rubyjuice-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rubyjuice) | [Guide](../../docs/RUBYJUICE.md) |
 | [Root Cellar Sprites](../../showcase/croproot-v0.1.0-contact-sheet.png) | [Sprites](../../portable/croproot) | [Guide](../../docs/CROPROOT.md) |
 | [Rooted Crop Sprites](../../showcase/bitgarden-v0.1.0-contact-sheet.png) | [Rooted crops](../../portable/bitgarden) | [Guide](../../docs/BITGARDEN.md) |
 | [Vegetable Preserving Sprites](../../showcase/jarvine-v0.1.0-contact-sheet.png) | [Sprites](../../portable/jarvine) | [Guide](../../docs/JARVINE.md) |
@@ -321,6 +323,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Forest Adventure Park Sprites](../../showcase/cordpine-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cordpine) | [Guide](../../docs/CORDPINE.md) |
 | [Gliding Club Sprites](../../showcase/liftflag-v0.1.0-contact-sheet.png) | [Sprites](../../portable/liftflag) | [Guide](../../docs/LIFTFLAG.md) |
 | [Gymnastics Competition Sprites](../../showcase/twistfloor-v0.1.0-contact-sheet.png) | [Sprites](../../portable/twistfloor) | [Guide](../../docs/TWISTFLOOR.md) |
+| [Mini Golf Sprites](../../showcase/puttshot-v0.1.0-contact-sheet.png) | [Sprites](../../portable/puttshot) | [Guide](../../docs/PUTTSHOT.md) |
 | [Skatepark Sprites](../../showcase/kickline-v0.1.0-contact-sheet.png) | [Sprites](../../portable/kickline) | [Guide](../../docs/KICKLINE.md) |
 | [Squash Court Sprites](../../showcase/squashbell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/squashbell) | [Guide](../../docs/SQUASHBELL.md) |
 | [Street Basketball Sprites](../../showcase/streetshot-v0.1.0-contact-sheet.png) | [Sprites](../../portable/streetshot) | [Guide](../../docs/STREETSHOT.md) |

@@ -424,3 +424,12 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Voxel Obsidian Sanctum | source/slagvault.py, source/mesh.py | Original AI-assisted Voxel Obsidian Sanctum artwork. No third-party material. |
 | Voxel Magma Constructs | source/slaggolem.py, source/mesh.py | Original AI-assisted Voxel Magma Constructs artwork. No third-party material. |
 | Obsidian Encounter Sprites | source/ventpulse.py | Original AI-assisted Obsidian Encounter Sprites artwork. No third-party material. The pulse loop extends the vent and the atlas combines the individual sprites. |
+| Cozy Bamboo Panda Habitat | source/pandapark.py, source/mesh.py | Original AI-assisted Cozy Bamboo Panda Habitat artwork. No third-party material. |
+| Cozy Panda Family | source/pandakin.py, source/mesh.py | Original AI-assisted Cozy Panda Family artwork. No third-party material. |
+| Panda Refuge Sprites | source/pandachew.py | Original AI-assisted Panda Refuge Sprites artwork. No third-party material. The nibble loop extends the panda and the atlas combines the individual sprites. |
+| Pomegranate Orchard | source/redcrown.py, source/mesh.py | Original AI-assisted Pomegranate Orchard artwork. No third-party material. |
+| Pomegranate Juice Workshop | source/rubypress.py, source/mesh.py | Original AI-assisted Pomegranate Juice Workshop artwork. No third-party material. |
+| Pomegranate Press Sprites | source/rubyjuice.py | Original AI-assisted Pomegranate Press Sprites artwork. No third-party material. The squeeze loop extends the press and the atlas combines the individual sprites. |
+| Modular Mini Golf Greens | source/puttgreen.py, source/mesh.py | Original AI-assisted Modular Mini Golf Greens artwork. No third-party material. |
+| Mini Golf Course Obstacles | source/puttgate.py, source/mesh.py | Original AI-assisted Mini Golf Course Obstacles artwork. No third-party material. |
+| Mini Golf Sprites | source/puttshot.py | Original AI-assisted Mini Golf Sprites artwork. No third-party material. The putting loop extends the putt and the atlas combines the individual sprites. |

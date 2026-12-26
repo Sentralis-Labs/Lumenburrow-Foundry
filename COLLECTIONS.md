@@ -410,11 +410,15 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cozy Acorn Hamlet](showcase/cupule-v0.1.0-contact-sheet.png) · [Models](portable/cupule) · [Demo](previews/cupule/cupule-v0.1.0-preview.png) · [Guide](docs/CUPULE.md)
 
+[Cozy Bamboo Panda Habitat](showcase/pandapark-v0.1.0-contact-sheet.png) · [Models](portable/pandapark) · [Demo](previews/pandapark/pandapark-v0.1.0-preview.png) · [Guide](docs/PANDAPARK.md)
+
 [Cozy Barnyard Flock](showcase/farmflock-v0.1.0-contact-sheet.png) · [Models](portable/farmflock) · [Demo](previews/farmflock/farmflock-v0.1.0-preview.png) · [Guide](docs/FARMFLOCK.md)
 
 [Cozy Chicken Run](showcase/cluckyard-v0.1.0-contact-sheet.png) · [Models](portable/cluckyard) · [Demo](previews/cluckyard/cluckyard-v0.1.0-preview.png) · [Guide](docs/CLUCKYARD.md)
 
 [Cozy Jam Kitchen](showcase/jamleaf-v0.1.0-contact-sheet.png) · [Models](portable/jamleaf) · [Demo](previews/jamleaf/jamleaf-v0.1.0-preview.png) · [Guide](docs/JAMLEAF.md)
+
+[Cozy Panda Family](showcase/pandakin-v0.1.0-contact-sheet.png) · [Models](portable/pandakin) · [Demo](previews/pandakin/pandakin-v0.1.0-preview.png) · [Guide](docs/PANDAKIN.md)
 
 [Cozy Peach Orchard](showcase/blushrow-v0.1.0-contact-sheet.png) · [Models](portable/blushrow) · [Demo](previews/blushrow/blushrow-v0.1.0-preview.png) · [Guide](docs/BLUSHROW.md)
 
@@ -1012,6 +1016,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Mineral Spring Creature Sprites](showcase/rillkin-v0.1.0-contact-sheet.png) · [Sprites](portable/rillkin) · [Godot render](previews/rillkin/rillkin-v0.1.0-showcase.png) · [Setup](docs/RILLKIN.md)
 
+[Mini Golf Course Obstacles](showcase/puttgate-v0.1.0-contact-sheet.png) · [Models](portable/puttgate) · [Demo](previews/puttgate/puttgate-v0.1.0-preview.png) · [Guide](docs/PUTTGATE.md)
+
+[Mini Golf Sprites](showcase/puttshot-v0.1.0-contact-sheet.png) · [Sprites](portable/puttshot) · [Godot render](previews/puttshot/puttshot-v0.1.0-showcase.png) · [Setup](docs/PUTTSHOT.md)
+
 [Mining Logistics Icons](showcase/orehaul-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/orehaul) · [Godot render](previews/orehaul/orehaul-v0.1.0-showcase.png) · [Setup](docs/OREHAUL.md)
 
 [Mirror Puzzle Sprites](showcase/prismveil-v0.1.0-contact-sheet.png) · [Sprites](portable/prismveil) · [Godot render](previews/prismveil/prismveil-v0.1.0-showcase.png) · [Setup](docs/PRISMVEIL.md)
@@ -1047,6 +1055,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Modular Log Roads](showcase/logspan-v0.1.0-contact-sheet.png) · [Models](portable/logspan) · [Demo](previews/logspan/logspan-v0.1.0-preview.png) · [Guide](docs/LOGSPAN.md)
 
 [Modular Mansard Rooftops](showcase/zincroft-v0.1.0-contact-sheet.png) · [Models](portable/zincroft) · [Demo](previews/zincroft/zincroft-v0.1.0-preview.png) · [Guide](docs/ZINCROFT.md)
+
+[Modular Mini Golf Greens](showcase/puttgreen-v0.1.0-contact-sheet.png) · [Models](portable/puttgreen) · [Demo](previews/puttgreen/puttgreen-v0.1.0-preview.png) · [Guide](docs/PUTTGREEN.md)
 
 [Modular Mushroom House](showcase/gillsong-v0.1.0-contact-sheet.png) · [Models](portable/gillsong) · [Demo](previews/gillsong/gillsong-v0.1.0-preview.png) · [Guide](docs/GILLSONG.md)
 
@@ -1226,6 +1236,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Palm Grove Sprites](showcase/datewell-v0.1.0-contact-sheet.png) · [Sprites](portable/datewell) · [Godot render](previews/datewell/datewell-v0.1.0-showcase.png) · [Setup](docs/DATEWELL.md)
 
+[Panda Refuge Sprites](showcase/pandachew-v0.1.0-contact-sheet.png) · [Sprites](portable/pandachew) · [Godot render](previews/pandachew/pandachew-v0.1.0-showcase.png) · [Setup](docs/PANDACHEW.md)
+
 [Pantry Food Icons](showcase/pantry-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/pantry) · [Godot render](previews/pantry/pantry-v0.1.0-showcase.png) · [Setup](docs/PANTRY.md)
 
 [Parcel Sorting Line](showcase/parcelmill-v0.1.0-contact-sheet.png) · [Models](portable/parcelmill) · [Demo](previews/parcelmill/parcelmill-v0.1.0-preview.png) · [Guide](docs/PARCELMILL.md)
@@ -1261,6 +1273,12 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Pirate Island Sprites](showcase/redpennant-v0.1.0-contact-sheet.png) · [Sprites](portable/redpennant) · [Godot render](previews/redpennant/redpennant-v0.1.0-showcase.png) · [Setup](docs/REDPENNANT.md)
 
 [Polar Wildlife](showcase/floeherd-v0.1.0-contact-sheet.png) · [Models](portable/floeherd) · [Demo](previews/floeherd/floeherd-v0.1.0-preview.png) · [Guide](docs/FLOEHERD.md)
+
+[Pomegranate Juice Workshop](showcase/rubypress-v0.1.0-contact-sheet.png) · [Models](portable/rubypress) · [Demo](previews/rubypress/rubypress-v0.1.0-preview.png) · [Guide](docs/RUBYPRESS.md)
+
+[Pomegranate Orchard](showcase/redcrown-v0.1.0-contact-sheet.png) · [Models](portable/redcrown) · [Demo](previews/redcrown/redcrown-v0.1.0-preview.png) · [Guide](docs/REDCROWN.md)
+
+[Pomegranate Press Sprites](showcase/rubyjuice-v0.1.0-contact-sheet.png) · [Sprites](portable/rubyjuice) · [Godot render](previews/rubyjuice/rubyjuice-v0.1.0-showcase.png) · [Setup](docs/RUBYJUICE.md)
 
 [Pond Wildlife Sprites](showcase/willripple-v0.1.0-contact-sheet.png) · [Sprites](portable/willripple) · [Godot render](previews/willripple/willripple-v0.1.0-showcase.png) · [Setup](docs/WILLRIPPLE.md)
 
