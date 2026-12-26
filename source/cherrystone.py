@@ -29,7 +29,7 @@ for i, name in enumerate(["moss","north","east","ne","south","vertical","se","we
             c=leaf if inside and seed<22 else grass
             if d<=17:c=base
             if d<=15:c=rock
-            along=y if u<v else x
+            along=y if i==5 or (i!=10 and u<v) else x
             if d<=13 and along%8!=0 and along!=31:
                 c=stone if inside else rock
                 if along%8==1:c=light
