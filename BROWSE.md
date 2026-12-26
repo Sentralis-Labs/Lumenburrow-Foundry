@@ -6,7 +6,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [59](#animals-and-characters-3d) | [38](#animals-and-characters-2d) |
+| [Animals and characters](#animals-and-characters) | [61](#animals-and-characters-3d) | [39](#animals-and-characters-2d) |
 | [Architecture and interiors](#architecture-and-interiors) | [88](#architecture-and-interiors-3d) | [13](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [25](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [32](#caves-and-mining-3d) | [9](#caves-and-mining-2d) |
@@ -15,10 +15,10 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Farms and food production](#farms-and-food-production) | [93](#farms-and-food-production-3d) | [34](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [36](#landscapes-and-trails-3d) | [18](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [39](#maps-and-inventory-icons-2d) |
-| [Music and festivals](#music-and-festivals) | [27](#music-and-festivals-3d) | [7](#music-and-festivals-2d) |
+| [Music and festivals](#music-and-festivals) | [28](#music-and-festivals-3d) | [8](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [43](#plants-and-gardens-3d) | [11](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [53](#public-services-and-utilities-3d) | [14](#public-services-and-utilities-2d) |
-| [Roads and transportation](#roads-and-transportation) | [54](#roads-and-transportation-3d) | [14](#roads-and-transportation-2d) |
+| [Roads and transportation](#roads-and-transportation) | [55](#roads-and-transportation-3d) | [14](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [43](#shops-and-hospitality-3d) | [15](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [37](#sports-and-recreation-3d) | [17](#sports-and-recreation-2d) |
 | [Waterways and seafaring](#waterways-and-seafaring) | [47](#waterways-and-seafaring-3d) | [27](#waterways-and-seafaring-2d) |
@@ -35,6 +35,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Beaver Colony and Dam](showcase/alderchew-v0.1.0-contact-sheet.png) | [Models](portable/alderchew) | [Guide](docs/ALDERCHEW.md) |
 | [Burrowing Desert Creatures](showcase/dunemouth-v0.1.0-contact-sheet.png) | [Models](portable/dunemouth) | [Guide](docs/DUNEMOUTH.md) |
 | [Cartoon Candy Creatures](showcase/trufflekin-v0.1.0-contact-sheet.png) | [Models](portable/trufflekin) | [Guide](docs/TRUFFLEKIN.md) |
+| [Cartoon Dinosaur Safari](showcase/frillpark-v0.1.0-contact-sheet.png) | [Models](portable/frillpark) | [Guide](docs/FRILLPARK.md) |
 | [Cartoon Fruit Parade](showcase/fruitmarch-v0.1.0-contact-sheet.png) | [Models](portable/fruitmarch) | [Guide](docs/FRUITMARCH.md) |
 | [Cartoon Hockey Animals](showcase/puckclub-v0.1.0-contact-sheet.png) | [Models](portable/puckclub) | [Guide](docs/PUCKCLUB.md) |
 | [Cartoon Monster Students](showcase/pupilpod-v0.1.0-contact-sheet.png) | [Models](portable/pupilpod) | [Guide](docs/PUPILPOD.md) |
@@ -49,6 +50,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cozy Badger Bakers](showcase/crumbkin-v0.1.0-contact-sheet.png) | [Models](portable/crumbkin) | [Guide](docs/CRUMBKIN.md) |
 | [Cozy Cat Familiars](showcase/purrward-v0.1.0-contact-sheet.png) | [Models](portable/purrward) | [Guide](docs/PURRWARD.md) |
 | [Cozy Fairy Couriers](showcase/seedwing-v0.1.0-contact-sheet.png) | [Models](portable/seedwing) | [Guide](docs/SEEDWING.md) |
+| [Cozy Festival Ghosts](showcase/sheetfolk-v0.1.0-contact-sheet.png) | [Models](portable/sheetfolk) | [Guide](docs/SHEETFOLK.md) |
 | [Cozy Highland Cattle](showcase/brackenfold-v0.1.0-contact-sheet.png) | [Models](portable/brackenfold) | [Guide](docs/BRACKENFOLD.md) |
 | [Cozy Mouse Tradesfolk](showcase/crumbfolk-v0.1.0-contact-sheet.png) | [Models](portable/crumbfolk) | [Guide](docs/CRUMBFOLK.md) |
 | [Cozy Panda Family](showcase/pandakin-v0.1.0-contact-sheet.png) | [Models](portable/pandakin) | [Guide](docs/PANDAKIN.md) |
@@ -107,6 +109,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Choir School Character Sprites](showcase/chimecrew-v0.1.0-contact-sheet.png) | [Sprites](portable/chimecrew) | [Guide](docs/CHIMECREW.md) |
 | [Coral Reef Wildlife Sprites](showcase/atollight-v0.1.0-contact-sheet.png) | [Sprites](portable/atollight) | [Guide](docs/ATOLLIGHT.md) |
 | [Cycad Valley Sprites](showcase/cycadhatch-v0.1.0-contact-sheet.png) | [Sprites](portable/cycadhatch) | [Guide](docs/CYCADHATCH.md) |
+| [Dinosaur Safari Sprites](showcase/frillfind-v0.1.0-contact-sheet.png) | [Sprites](portable/frillfind) | [Guide](docs/FRILLFIND.md) |
 | [Emergency Crew Walk Cycles](showcase/shiftstep-v0.1.0-contact-sheet.png) | [Sprites](portable/shiftstep) | [Guide](docs/SHIFTSTEP.md) |
 | [Fantasy Guild Walk Cycles](showcase/moonwork-v0.1.0-contact-sheet.png) | [Sprites](portable/moonwork) | [Guide](docs/MOONWORK.md) |
 | [Fish Market Worker Animations](showcase/quaybeat-v0.1.0-contact-sheet.png) | [Sprites](portable/quaybeat) | [Guide](docs/QUAYBEAT.md) |
@@ -901,6 +904,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cinema Auditorium Seating](showcase/staraisle-v0.1.0-contact-sheet.png) | [Models](portable/staraisle) | [Guide](docs/STARAISLE.md) |
 | [Circus Performance Props](showcase/vaultsilk-v0.1.0-contact-sheet.png) | [Models](portable/vaultsilk) | [Guide](docs/VAULTSILK.md) |
 | [Circus Tent and Ticket Wagon](showcase/giltstripe-v0.1.0-contact-sheet.png) | [Models](portable/giltstripe) | [Guide](docs/GILTSTRIPE.md) |
+| [Cozy Pumpkin Festival](showcase/gourdglow-v0.1.0-contact-sheet.png) | [Models](portable/gourdglow) | [Guide](docs/GOURDGLOW.md) |
 | [Festival Games and Puppet Stage](showcase/pennypop-v0.1.0-contact-sheet.png) | [Models](portable/pennypop) | [Guide](docs/PENNYPOP.md) |
 | [Festival Mask Workshop](showcase/maskfire-v0.1.0-contact-sheet.png) | [Models](portable/maskfire) | [Guide](docs/MASKFIRE.md) |
 | [Fiddle Maker’s Workshop](showcase/bowhollow-v0.1.0-contact-sheet.png) | [Models](portable/bowhollow) | [Guide](docs/BOWHOLLOW.md) |
@@ -938,6 +942,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Kite Festival Sprites](showcase/hillwind-v0.1.0-contact-sheet.png) | [Sprites](portable/hillwind) | [Guide](docs/HILLWIND.md) |
 | [Lantern Festival Sprites](showcase/foxwake-v0.1.0-contact-sheet.png) | [Sprites](portable/foxwake) | [Guide](docs/FOXWAKE.md) |
 | [Orchestra Animations](showcase/pitpulse-v0.1.0-contact-sheet.png) | [Sprites](portable/pitpulse) | [Guide](docs/PITPULSE.md) |
+| [Pumpkin Festival Sprites](showcase/spookfair-v0.1.0-contact-sheet.png) | [Sprites](portable/spookfair) | [Guide](docs/SPOOKFAIR.md) |
 
 [Back to subjects](#browse-by-subject)
 
@@ -1117,6 +1122,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Bus Depot Passenger Facilities](showcase/routebell-v0.1.0-contact-sheet.png) | [Models](portable/routebell) | [Guide](docs/ROUTEBELL.md) |
 | [Bush Planes and Farm Aircraft](showcase/cropwings-v0.1.0-contact-sheet.png) | [Models](portable/cropwings) | [Guide](docs/CROPWINGS.md) |
 | [Canyon Freight Station](showcase/spanrock-v0.1.0-contact-sheet.png) | [Models](portable/spanrock) | [Guide](docs/SPANROCK.md) |
+| [Cartoon Safari Vehicles](showcase/rangerbug-v0.1.0-contact-sheet.png) | [Models](portable/rangerbug) | [Guide](docs/RANGERBUG.md) |
 | [City Bikes and Repair Station](showcase/spokehill-v0.1.0-contact-sheet.png) | [Models](portable/spokehill) | [Guide](docs/SPOKEHILL.md) |
 | [Cliff Railway and Station](showcase/deepfare-v0.1.0-contact-sheet.png) | [Models](portable/deepfare) | [Guide](docs/DEEPFARE.md) |
 | [Coach Station Equipment](showcase/foxrelay-v0.1.0-contact-sheet.png) | [Models](portable/foxrelay) | [Guide](docs/FOXRELAY.md) |

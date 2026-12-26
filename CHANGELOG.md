@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Cozy Pumpkin Festival, Cozy Festival Ghosts, Pumpkin Festival Sprites, Cartoon Dinosaur Safari, Cartoon Safari Vehicles, Dinosaur Safari Sprites.
+
 - Added Pirate Treasure Effects, Clockwork Workshop Animations, Fairy Garden Weather Effects, Scriptorium Mosaic Tiles, Clock Tower Gear Train Tiles, Warehouse Aisle Tiles.
 
 - Added Painted Royal Scriptorium, Painted Royal Scribes, Royal Scriptorium Sprites, Voxel Clock Tower Modules, Voxel Clockwork Birds, Clock Tower Sprites, Modern Warehouse Lift Fleet, Modern Warehouse Pallet Loads, Warehouse Logistics Sprites.
