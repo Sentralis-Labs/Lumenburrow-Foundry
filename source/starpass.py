@@ -67,7 +67,7 @@ for index, name in enumerate(["satellite","orrery","rings","comet","prism","sun"
         rect(23,4,2,8,light)
     elif name=="rocket":
         poly([(6,24),(16,3),(26,24)],candy)
-        rect(11,10,10,14,light)
+        rect(11,10,10,14,rim)
         oval(13,12,6,6,teal)
         poly([(13,24),(19,24),(16,29)],gold)
     elif name=="projector":
@@ -103,7 +103,7 @@ for index, name in enumerate(["satellite","orrery","rings","comet","prism","sun"
         line(pts,rim)
         for x,y in pts:rect(x-1,y-1,3,3,light)
     elif name=="guide":
-        oval(8,3,16,15,cream)
+        oval(8,3,16,15,wood)
         rect(6,17,20,11,violet)
         rect(18,19,6,4,gold)
         rect(7,5,18,4,rim)
