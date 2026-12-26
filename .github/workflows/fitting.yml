@@ -27,7 +27,7 @@ jobs:
           mkdir -p build/dressing/models
           cp engines/dressing/* build/dressing/
           cp -r portable/{couriers,postpin,giftwrap} build/dressing/models/
-          LIBGL_ALWAYS_SOFTWARE=1 timeout 95 xvfb-run -a "$RUNNER_TEMP/$engine" --path build/dressing --fixed-fps 60 --script check.gd 2>&1 | tee build/fitting.log
+          LIBGL_ALWAYS_SOFTWARE=1 timeout 95 xvfb-run -a "$RUNNER_TEMP/$engine" --path build/dressing --audio-driver Dummy --fixed-fps 60 --script check.gd 2>&1 | tee build/fitting.log
           grep -q 'Verified 768 animated socket samples' build/fitting.log
           if grep -q 'ERROR:' build/fitting.log; then exit 1; fi
           python3 - <<'PY'
@@ -36,6 +36,9 @@ jobs:
           for i in range(0,len(data),6000):
               print("FITTING",data[i:i+6000])
           PY
+          mkdir build/dressing/catalog
+          cp catalog/couriers.json build/dressing/catalog/
+          cp LICENSING.md build/dressing/
           rm build/dressing/check.gd
           cp LICENSE build/dressing/
           echo "Orchard Couriers, Cozy Courier Hat Badges and Cozy Courier Parcel Toppers by Lumenburrow Foundry. Original CC0-1.0 art. MIT code." > build/dressing/NOTICE.txt
