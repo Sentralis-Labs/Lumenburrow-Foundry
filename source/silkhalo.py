@@ -68,7 +68,7 @@ for index, name in enumerate(["cocoon","larva","emerge","luna","antenna","dust",
         elif index==5:
             for j in range(9):
                 t=(f+3*j)%8
-                rune(6+2*j+round(2*cos(a+j)),25-3*t,1+j%3,[glass,gold,rose][j%3])
+                rune(6+2*j+round(2*cos(a+j)),26-3*t,1+j%3,[glass,gold,rose][j%3])
         elif index==6:
             dais()
             for j in range(3):
@@ -104,7 +104,7 @@ for index, name in enumerate(["cocoon","larva","emerge","luna","antenna","dust",
             draw.ellipse((4,12+y,27,20+y),outline=gold,width=2)
             rune(16+3*x,16+y,3,glass)
         elif index==13:
-            oval(6,6,20,20,ivory);oval(7+2*x,7+y,18,18,night)
+            oval(6,6,20,20,ivory);oval(8+round(1.5*x),7+y,18,18,night)
             draw.ellipse((5,5,26,26),outline=gold)
         elif index==14:
             line([(5,9),(16,4),(26,9)],dusk,3)
