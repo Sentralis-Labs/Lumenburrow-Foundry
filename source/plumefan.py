@@ -68,6 +68,9 @@ for index, name in enumerate(["peacock","flamingo","cockatoo","duck","crane","do
     elif name=="crane":
         for x in (9,13): rect(x,19,2,10,navy)
         poly([(3,21),(11,11),(19,13),(16,21)],navy)
+        oval(7,10,15,12,blue)
+        rect(16,5,6,11,blue)
+        oval(15,3,10,9,blue)
         oval(8,11,13,10,cream)
         rect(17,5,4,12,cream)
         oval(16,4,8,7,cream)
