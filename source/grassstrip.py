@@ -53,11 +53,14 @@ def threshold():
 def turn():
     panel()
     for j in range(12):
-        x=.125+min(9,j)**2*.026
-        y=-2.75+j*.5
-        patch((x-3.25)/2,y,x+2.75,.5,18)
-        patch(x-.125,y,.25,.5,25)
-        patch((x+3)/2,y,3-x,.5,18)
+        def cuts(k):
+            u=k/12
+            x=2.11*u*u*(3-2*u)
+            return (-3,x-.125,x+.125,3)
+        for i,c in enumerate((18,25,18)):
+            y=-3+j*.5
+            a,b=cuts(j),cuts(j+1)
+            loft([[(a[i],y,z),(a[i+1],y,z),(b[i+1],y+.5,z),(b[i],y+.5,z)] for z in (.072,.1)],c)
 
 
 def sock():
