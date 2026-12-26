@@ -10,6 +10,7 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Cozy Panda Family](../../showcase/pandakin-v0.1.0-contact-sheet.png) | [Models](../../portable/pandakin) | [Guide](../../docs/PANDAKIN.md) |
 | [Orchard Couriers](../../showcase/couriers-v0.1.0-contact-sheet.png) | [Models](../../portable/couriers) | [Guide](../../docs/COURIERS.md) |
 
 ## Architecture and interiors
@@ -37,6 +38,7 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Climbing Rose Garden](../../showcase/briarwalk-v0.1.0-contact-sheet.png) | [Models](../../portable/briarwalk) | [Guide](../../docs/BRIARWALK.md) |
+| [Cozy Bamboo Panda Habitat](../../showcase/pandapark-v0.1.0-contact-sheet.png) | [Models](../../portable/pandapark) | [Guide](../../docs/PANDAPARK.md) |
 | [Trained Orchard Trees](../../showcase/fruitforms-v0.1.0-contact-sheet.png) | [Models](../../portable/fruitforms) | [Guide](../../docs/FRUITFORMS.md) |
 
 ## Public services and utilities

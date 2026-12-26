@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Cozy Bamboo Panda Habitat, Cozy Panda Family, Panda Refuge Sprites, Pomegranate Orchard, Pomegranate Juice Workshop, Pomegranate Press Sprites, Modular Mini Golf Greens, Mini Golf Course Obstacles, Mini Golf Sprites.
+
 - Added Medieval Banquet Pavilion, Royal Feast Service, Banquet Sprites, Voxel Obsidian Sanctum, Voxel Magma Constructs, Obsidian Encounter Sprites.
 
 - Added Cozy Chicken Run, Cozy Barnyard Flock, Chicken Run Sprites, Kiwi Vine Pergolas, Orchard Packing Line, Kiwi Harvest Sprites.

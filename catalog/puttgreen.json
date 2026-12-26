@@ -1,0 +1,434 @@
+{
+  "puttgreen.bend": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.25506,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          2,
+          0.12,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Banked dogleg from Modular Mini Golf Greens",
+    "dimensions_m": [
+      2.0,
+      0.25506,
+      2.0
+    ],
+    "file": "portable/puttgreen/bend.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Banked dogleg",
+    "pivot": "ground",
+    "preview": "previews/puttgreen/bend.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f67651c43518f6d0989351aa34d61776908fa68a175b9101af1553c8f2d96302",
+    "sockets_m": {},
+    "source": "source/puttgreen.py#bend",
+    "style": "stylized-low-poly",
+    "subcategory": "bend",
+    "tags": [
+      "diagonal",
+      "bank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "sports",
+      "golf"
+    ],
+    "triangles": 160,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "puttgreen.bridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.49217,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          2,
+          0.12,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hump bridge from Modular Mini Golf Greens",
+    "dimensions_m": [
+      2.0,
+      0.49217,
+      2.0
+    ],
+    "file": "portable/puttgreen/bridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hump bridge",
+    "pivot": "ground",
+    "preview": "previews/puttgreen/bridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e897a0252b640488b7def84895469d3263f2d9b72b832211e47d679fe949d3ee",
+    "sockets_m": {},
+    "source": "source/puttgreen.py#bridge",
+    "style": "stylized-low-poly",
+    "subcategory": "bridge",
+    "tags": [
+      "arched",
+      "boards"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "sports",
+      "golf"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "puttgreen.cup": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.286,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          2,
+          0.12,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flag finish from Modular Mini Golf Greens",
+    "dimensions_m": [
+      2.0,
+      1.286,
+      2.0
+    ],
+    "file": "portable/puttgreen/cup.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flag finish",
+    "pivot": "ground",
+    "preview": "previews/puttgreen/cup.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2902e6b6f34844f579bf0b1a4a7cd567ad4ac696fb61025504b896ea60b5ce47",
+    "sockets_m": {},
+    "source": "source/puttgreen.py#cup",
+    "style": "stylized-low-poly",
+    "subcategory": "cup",
+    "tags": [
+      "cup",
+      "marking"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "sports",
+      "golf"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "puttgreen.slalom": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.324,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          2,
+          0.12,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bumper slalom from Modular Mini Golf Greens",
+    "dimensions_m": [
+      2.0,
+      0.324,
+      2.0
+    ],
+    "file": "portable/puttgreen/slalom.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bumper slalom",
+    "pivot": "ground",
+    "preview": "previews/puttgreen/slalom.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ce6746cecfb8bef9595453e19b4798fd5e6efe29584e38af7301921d59b952a6",
+    "sockets_m": {},
+    "source": "source/puttgreen.py#slalom",
+    "style": "stylized-low-poly",
+    "subcategory": "slalom",
+    "tags": [
+      "offset",
+      "discs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "sports",
+      "golf"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "puttgreen.straight": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.249,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          2,
+          0.12,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Arrow straight from Modular Mini Golf Greens",
+    "dimensions_m": [
+      2.0,
+      0.249,
+      2.0
+    ],
+    "file": "portable/puttgreen/straight.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Arrow straight",
+    "pivot": "ground",
+    "preview": "previews/puttgreen/straight.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ce62600c01f9a59d7adf1010f21c6f5b7f7258e2347c29050a380a878462a0b4",
+    "sockets_m": {},
+    "source": "source/puttgreen.py#straight",
+    "style": "stylized-low-poly",
+    "subcategory": "straight",
+    "tags": [
+      "aim",
+      "line"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "sports",
+      "golf"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "puttgreen.tee": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.249,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          2,
+          0.12,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tee mat from Modular Mini Golf Greens",
+    "dimensions_m": [
+      2.0,
+      0.249,
+      2.0
+    ],
+    "file": "portable/puttgreen/tee.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tee mat",
+    "pivot": "ground",
+    "preview": "previews/puttgreen/tee.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a535b951203b367ce0be0724edc0d314c81843922304635cd59d5fbfd960a3d3",
+    "sockets_m": {},
+    "source": "source/puttgreen.py#tee",
+    "style": "stylized-low-poly",
+    "subcategory": "tee",
+    "tags": [
+      "start",
+      "markers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "sports",
+      "golf"
+    ],
+    "triangles": 294,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

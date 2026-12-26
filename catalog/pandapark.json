@@ -1,0 +1,434 @@
+{
+  "pandapark.bridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.35761,
+        0.0,
+        -0.61361
+      ],
+      [
+        1.35761,
+        1.463,
+        0.61361
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.305,
+          0
+        ],
+        "size": [
+          2.612,
+          0.61,
+          1.13
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sagging play bridge from Cozy Bamboo Panda Habitat",
+    "dimensions_m": [
+      2.71522,
+      1.463,
+      1.22722
+    ],
+    "file": "portable/pandapark/bridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sagging play bridge",
+    "pivot": "ground",
+    "preview": "previews/pandapark/bridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "22c709bf576f23a9f4d8f92bf9427c3cd413708ea16304f146c320792ef076bd",
+    "sockets_m": {},
+    "source": "source/pandapark.py#bridge",
+    "style": "stylized-low-poly",
+    "subcategory": "bridge",
+    "tags": [
+      "rope",
+      "sides"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "bamboo",
+      "panda"
+    ],
+    "triangles": 1172,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pandapark.feeder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.483,
+        0,
+        -0.45948
+      ],
+      [
+        0.483,
+        1.79101,
+        0.45995
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.625,
+          0
+        ],
+        "size": [
+          0.887,
+          1.25,
+          0.887
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bamboo forage barrel from Cozy Bamboo Panda Habitat",
+    "dimensions_m": [
+      0.966,
+      1.79101,
+      0.91943
+    ],
+    "file": "portable/pandapark/feeder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bamboo forage barrel",
+    "pivot": "ground",
+    "preview": "previews/pandapark/feeder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "82099290560bf4293a45e85da78065d32579534865a9f2b7e59b5cd816699939",
+    "sockets_m": {},
+    "source": "source/pandapark.py#feeder",
+    "style": "stylized-low-poly",
+    "subcategory": "feeder",
+    "tags": [
+      "cut",
+      "stalks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "bamboo",
+      "panda"
+    ],
+    "triangles": 316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pandapark.grove": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.04654,
+        0,
+        -0.92647
+      ],
+      [
+        1.037,
+        3.40161,
+        0.92647
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.148,
+          0
+        ],
+        "size": [
+          1.72,
+          0.296,
+          1.72
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bamboo grove from Cozy Bamboo Panda Habitat",
+    "dimensions_m": [
+      2.08354,
+      3.40161,
+      1.85294
+    ],
+    "file": "portable/pandapark/grove.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bamboo grove",
+    "pivot": "ground",
+    "preview": "previews/pandapark/grove.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d594887dab6ae35ea60024189a97f506230a0890e13ca87c7a9325478194c982",
+    "sockets_m": {},
+    "source": "source/pandapark.py#grove",
+    "style": "stylized-low-poly",
+    "subcategory": "grove",
+    "tags": [
+      "three",
+      "crowns"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "bamboo",
+      "panda"
+    ],
+    "triangles": 962,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pandapark.shelter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2144,
+        0.0,
+        -0.944
+      ],
+      [
+        1.2144,
+        2.2004,
+        0.944
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8065,
+          0
+        ],
+        "size": [
+          1.949,
+          1.613,
+          1.423
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Panda shade hut from Cozy Bamboo Panda Habitat",
+    "dimensions_m": [
+      2.4288,
+      2.2004,
+      1.888
+    ],
+    "file": "portable/pandapark/shelter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Panda shade hut",
+    "pivot": "ground",
+    "preview": "previews/pandapark/shelter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "47a7a74ba551babb7ff105a3672d4cf71c9a9e4d61151d14ba1f83d46f5bff0b",
+    "sockets_m": {},
+    "source": "source/pandapark.py#shelter",
+    "style": "stylized-low-poly",
+    "subcategory": "shelter",
+    "tags": [
+      "cane",
+      "roof"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "bamboo",
+      "panda"
+    ],
+    "triangles": 584,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pandapark.swing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.31614,
+        0.0,
+        -0.5215
+      ],
+      [
+        1.31614,
+        1.975,
+        0.5215
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4225,
+          0
+        ],
+        "size": [
+          2.379,
+          0.845,
+          0.943
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Slung panda bed from Cozy Bamboo Panda Habitat",
+    "dimensions_m": [
+      2.63228,
+      1.975,
+      1.043
+    ],
+    "file": "portable/pandapark/swing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Slung panda bed",
+    "pivot": "ground",
+    "preview": "previews/pandapark/swing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cb96b7e157f85cf0f28fd5a3d3a5e51c54e663cea6ee8c2afaea60010785b324",
+    "sockets_m": {},
+    "source": "source/pandapark.py#swing",
+    "style": "stylized-low-poly",
+    "subcategory": "swing",
+    "tags": [
+      "woven",
+      "sling"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "bamboo",
+      "panda"
+    ],
+    "triangles": 496,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pandapark.tower": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0835,
+        0.0,
+        -0.824
+      ],
+      [
+        1.0835,
+        2.161,
+        0.824
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.847,
+          0
+        ],
+        "size": [
+          1.881,
+          1.694,
+          1.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Climbing shelves from Cozy Bamboo Panda Habitat",
+    "dimensions_m": [
+      2.167,
+      2.161,
+      1.648
+    ],
+    "file": "portable/pandapark/tower.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Climbing shelves",
+    "pivot": "ground",
+    "preview": "previews/pandapark/tower.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6771422c65b0fb381208484a08ec433a70058231013a10018a2dd78096fe02ab",
+    "sockets_m": {},
+    "source": "source/pandapark.py#tower",
+    "style": "stylized-low-poly",
+    "subcategory": "tower",
+    "tags": [
+      "staggered",
+      "deck"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "bamboo",
+      "panda"
+    ],
+    "triangles": 848,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

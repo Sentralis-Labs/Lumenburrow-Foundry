@@ -112,6 +112,12 @@ feasttent
 feastware
 slagvault
 slaggolem
+pandapark
+pandakin
+redcrown
+rubypress
+puttgreen
+puttgate
 dunemouth
 coalcoil
 resinrow
@@ -400,6 +406,9 @@ peckyard
 kiwirun
 cupcheer
 ventpulse
+pandachew
+rubyjuice
+puttshot
 saltspur
 scentstall
 skyplume
@@ -557,6 +566,9 @@ COLLECTIONS = {
     "kiwirun": ("kiwirun.json", "0.1.0"),
     "cupcheer": ("cupcheer.json", "0.1.0"),
     "ventpulse": ("ventpulse.json", "0.1.0"),
+    "pandachew": ("pandachew.json", "0.1.0"),
+    "rubyjuice": ("rubyjuice.json", "0.1.0"),
+    "puttshot": ("puttshot.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -660,6 +672,12 @@ COLLECTIONS = {
     "feastware": ("feastware.json", "0.1.0"),
     "slagvault": ("slagvault.json", "0.1.0"),
     "slaggolem": ("slaggolem.json", "0.1.0"),
+    "pandapark": ("pandapark.json", "0.1.0"),
+    "pandakin": ("pandakin.json", "0.1.0"),
+    "redcrown": ("redcrown.json", "0.1.0"),
+    "rubypress": ("rubypress.json", "0.1.0"),
+    "puttgreen": ("puttgreen.json", "0.1.0"),
+    "puttgate": ("puttgate.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -2144,6 +2162,18 @@ def audit(base):
         path = f"portable/ventpulse/{filename}.png"
         png(path, (width,32))
         claim(files, path, "ventpulse " + filename)
+    for filename,width in (("atlas",512),("nibble",256)):
+        path = f"portable/pandachew/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "pandachew " + filename)
+    for filename,width in (("atlas",512),("squeeze",256)):
+        path = f"portable/rubyjuice/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "rubyjuice " + filename)
+    for filename,width in (("atlas",512),("putting",256)):
+        path = f"portable/puttshot/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "puttshot " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

@@ -1,0 +1,434 @@
+{
+  "puttgate.castle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.858,
+        0,
+        -0.33002
+      ],
+      [
+        0.858,
+        1.571,
+        0.33002
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.548,
+          0
+        ],
+        "size": [
+          1.58,
+          1.096,
+          0.596
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin turret castle from Mini Golf Course Obstacles",
+    "dimensions_m": [
+      1.716,
+      1.571,
+      0.66004
+    ],
+    "file": "portable/puttgate/castle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin turret castle",
+    "pivot": "ground",
+    "preview": "previews/puttgate/castle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "013b203b36010e0bf8a4458c085d4bb733c9fa0f4da05b3fcc9499a0ebf13f11",
+    "sockets_m": {},
+    "source": "source/puttgate.py#castle",
+    "style": "stylized-low-poly",
+    "subcategory": "castle",
+    "tags": [
+      "round",
+      "towers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "sports",
+      "golf"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "puttgate.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8195,
+        0.0,
+        -0.248
+      ],
+      [
+        0.8195,
+        1.1715,
+        0.248
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.57,
+          0
+        ],
+        "size": [
+          1.448,
+          1.14,
+          0.351
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hanging gate from Mini Golf Course Obstacles",
+    "dimensions_m": [
+      1.639,
+      1.1715,
+      0.496
+    ],
+    "file": "portable/puttgate/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hanging gate",
+    "pivot": "ground",
+    "preview": "previews/puttgate/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "afe690835d74d4dcfa2542e3becb3325d9f4543b68c3702bcaf2ce540da1c546",
+    "sockets_m": {},
+    "source": "source/puttgate.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "brass",
+      "teeth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "sports",
+      "golf"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "puttgate.loop": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.73824,
+        0.0,
+        -0.908
+      ],
+      [
+        0.7229,
+        1.74095,
+        0.908
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7665,
+          0
+        ],
+        "size": [
+          1.175,
+          1.533,
+          1.729
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Loop track from Mini Golf Course Obstacles",
+    "dimensions_m": [
+      1.46114,
+      1.74095,
+      1.816
+    ],
+    "file": "portable/puttgate/loop.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Loop track",
+    "pivot": "ground",
+    "preview": "previews/puttgate/loop.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0e61a94a7cd463f8eb545a7f5bbde7f679cf6fe84e64433aaaac6682601ab3cc",
+    "sockets_m": {},
+    "source": "source/puttgate.py#loop",
+    "style": "stylized-low-poly",
+    "subcategory": "loop",
+    "tags": [
+      "spiral",
+      "rail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "sports",
+      "golf"
+    ],
+    "triangles": 1176,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "puttgate.rotor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.99157,
+        0,
+        -0.75871
+      ],
+      [
+        0.34507,
+        0.793,
+        0.75871
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3255,
+          0
+        ],
+        "size": [
+          1.56,
+          0.651,
+          1.456
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spinner stand from Mini Golf Course Obstacles",
+    "dimensions_m": [
+      1.33664,
+      0.793,
+      1.51742
+    ],
+    "file": "portable/puttgate/rotor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spinner stand",
+    "pivot": "ground",
+    "preview": "previews/puttgate/rotor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "97be6f89e3f3b3a944621cdb2f6ed115717b57bef8e7a8c49d9593d9fa4900e2",
+    "sockets_m": {},
+    "source": "source/puttgate.py#rotor",
+    "style": "stylized-low-poly",
+    "subcategory": "rotor",
+    "tags": [
+      "three",
+      "paddles"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "sports",
+      "golf"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "puttgate.tunnel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.623,
+        0.0,
+        -0.7905
+      ],
+      [
+        0.623,
+        0.71408,
+        0.7905
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.306,
+          0
+        ],
+        "size": [
+          1.205,
+          0.612,
+          1.521
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ribbed tunnel from Mini Golf Course Obstacles",
+    "dimensions_m": [
+      1.246,
+      0.71408,
+      1.581
+    ],
+    "file": "portable/puttgate/tunnel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ribbed tunnel",
+    "pivot": "ground",
+    "preview": "previews/puttgate/tunnel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1d1da96203a8c26d584316f21d38c9a2d564a4c6f73f7f7c68daebfc2e039be6",
+    "sockets_m": {},
+    "source": "source/puttgate.py#tunnel",
+    "style": "stylized-low-poly",
+    "subcategory": "tunnel",
+    "tags": [
+      "arched",
+      "cover"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "sports",
+      "golf"
+    ],
+    "triangles": 388,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "puttgate.windmill": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.74369,
+        0.0,
+        -0.60582
+      ],
+      [
+        0.74369,
+        1.891,
+        0.813
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7465,
+          0
+        ],
+        "size": [
+          1.092,
+          1.493,
+          0.99
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sail windmill from Mini Golf Course Obstacles",
+    "dimensions_m": [
+      1.48738,
+      1.891,
+      1.41882
+    ],
+    "file": "portable/puttgate/windmill.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sail windmill",
+    "pivot": "ground",
+    "preview": "previews/puttgate/windmill.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "89cf2cf59cd76059d8a0932cbce101b27f71f4cdfa3d427dd40ce1c89b856d96",
+    "sockets_m": {},
+    "source": "source/puttgate.py#windmill",
+    "style": "stylized-low-poly",
+    "subcategory": "windmill",
+    "tags": [
+      "cross",
+      "rotor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "sports",
+      "golf"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
