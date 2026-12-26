@@ -115,7 +115,7 @@ for index, name in enumerate(["bubble","hiss","jet","ripple","mineral","splash",
         else:
             for j in range(3):
                 t=a+j*2*pi/3
-                star(16+round(8*cos(t)),16+round(8*sin(t)),4 if j==0 else 2,(foam,mint,gold)[j])
+                star(16+round(8*cos(t)),16+round(8*sin(t)),4 if j==0 else 2,(deep,water,gold)[j])
     animate(0)
     bounds = cell.getbbox()
     if not bounds or min(bounds[:2]) < 2 or max(bounds[2:]) > 30:
