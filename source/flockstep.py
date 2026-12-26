@@ -38,13 +38,13 @@ for index, name in enumerate(["scoop","parade","preen","flutter","chick","hatch"
             poly([point(t+j*pi/n,r if j%2==0 else max(1,r//2),u,v) for j in range(2*n)],c)
         shell,peach,salmon,berry,inkpot,clay,moss,sea,foam="#fff4cf","#ffb78a","#ff6a67","#a82c50","#38233a","#ab5d40","#578f58","#25899e","#66e2ca"
         def eye(u,v):
-            disc(u,v,2,inkpot);rect(u,v-1,1,1,shell)
+            disc(u,v,3,shell);disc(u,v,2,inkpot);rect(u,v-1,1,1,shell)
         def wave():
             for u in range(4,27):
                 v=22+round(2*sin(u*.61+a))
                 rect(u,v,1,3,sea);rect(u,v,1,1,foam)
         def head(u,v):
-            disc(u,v,4,peach);eye(u+1,v-1);rect(u+3,v+1,4,3,inkpot)
+            disc(u,v,4,peach);eye(u+1,v-1);rect(u+3,v+1,4,3,berry)
         if index<4:
             for k in (-1,1):
                 u=11+k*(x if index==1 else 2)
@@ -69,7 +69,7 @@ for index, name in enumerate(["scoop","parade","preen","flutter","chick","hatch"
         elif index==5:
             head(15+x,12+y)
             poly([(6,13),(12,18),(16,14),(21,18),(26,13),(22,25),(10,25)],shell)
-            rect(9,21,5,2,peach)
+            line([(6,13),(10,25),(22,25),(26,13)],clay);rect(9,21,5,2,peach)
         elif index==6:
             oval(5+x,13+y,15,10,salmon);head(18+x,11+y);wave()
         elif index==7:
