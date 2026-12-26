@@ -63,7 +63,7 @@ for index, name in enumerate(["bee","entry","comb","timber","planks","roof","gab
         hexagon(16,18,4,leaf)
     elif name=="shelf":
         rect(4,24,24,4,bark)
-        for x,y in [(8,10),(8,20),(16,6),(16,15),(16,24),(24,10),(24,20)]:
+        for x,y in [(8,10),(8,20),(16,8),(16,15),(16,24),(24,10),(24,20)]:
             hexagon(x,y,5,gold)
             hexagon(x,y,3,leaf if x==16 and y==15 else bark)
     elif name=="bed":
