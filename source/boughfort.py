@@ -99,11 +99,14 @@ def trunk():
     for s in (-1,1):
         for j in range(4):
             a=4+j*2
-            x=a-2 if s==1 else -a
+            x=a-2 if s==1 else -a-2
             cell(x,-2,17+3*j,4,4,4,18)
         cell(5 if s==1 else -12,-6,23,7,5,3,25)
         cell(6 if s==1 else -11,-7,26,5,6,2,26)
     cell(-12,-4,30,24,8,2,17)
+    for x in (-4,2):
+        cell(x,-9,30,2,5,2,18)
+        cell(x,4,30,2,5,2,18)
 
 
 items={

@@ -54,6 +54,8 @@ jobs:
                   assert all(a.bounds[2][1]<=.375 or a.bounds[2][0]>=2.625 or a.bounds[0][0]>=.875 or a.bounds[0][1]<=-.875 or a.bounds[1][0]>=.875 or a.bounds[1][1]<=-.875 for a in p)
               else:
                   assert max(q[2] for a in p for q in a.points)==4
+                  for y in (-1,1):
+                      assert any(a.bounds[2][1]==4 and a.bounds[1][0]<y<a.bounds[1][1] for a in p)
               assert len(islands(p))==1,(fn.__name__,islands(p))
               assert abs(g.items[fn][-1][1])-max(abs(q[1]) for a in p for q in a.points)>.71
           print("Verified connected parts and approach clearance")
