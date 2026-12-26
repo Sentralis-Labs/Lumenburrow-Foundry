@@ -30,7 +30,7 @@ for index, name in enumerate(["turbine","vertical","station","landing","relay","
         rect(13,21,6,8,safety);rect(10,22,12,3,deck);rect(13,26,6,3,hull)
     def spin(f):
         from math import sin,cos,pi
-        base();rect(15,12,3,11,paint)
+        rect(13,24,6,5,safety);rect(10,24,12,2,deck);rect(13,27,6,2,hull);rect(15,12,3,12,paint)
         for j in range(3):
             a=(j*2+f/4)*pi/3-pi/2
             u,v=round(16+9*cos(a)),round(12+9*sin(a))
