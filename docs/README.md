@@ -4,6 +4,7 @@ Browse by [art style](../styles/) or [collection title](../COLLECTIONS.md) to se
 
 | I want to… | Start here |
 | --- | --- |
+| Play a starter scene | [2D cargo puzzle](../starters/dispatch2d/) · [3D tug challenge](../starters/dispatch3d/) |
 | Build a market scene | [Medieval Market Props](CINDERFAIR.md) |
 | Furnish a cottage | [Cottage Furniture and Hearth](OAKREST.md) |
 | Lay out a tiled path | [Meadow Path Tiles](OLDROAD.md) |

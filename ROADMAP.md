@@ -12,7 +12,7 @@ Explore [Painted](styles/painted/), [Retro](styles/retro/) and [Cartoon](styles/
 | Spaceport workshop | [Service equipment](docs/BOTBAY.md) and [robot crew](docs/PORTBOTS.md) | [Charging and tools](docs/BOTCHARGE.md) |
 | Office tower | [Modular exterior](docs/GLASSRISE.md) and [lobby](docs/ATRIUMDESK.md) | [Lift and security](docs/LIFTLIGHT.md) |
 
-Follow the playable Godot starter scenes in [2D](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/1557) and [3D](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/1558).
+Play the [2D cargo puzzle](starters/dispatch2d/) or drive the [3D spaceport tug](starters/dispatch3d/) in Godot 4.8.
 
 ## Completed milestones
 

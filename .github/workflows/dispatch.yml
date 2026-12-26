@@ -1,0 +1,55 @@
+name: Orbital Dispatch
+on:
+  pull_request:
+    paths: ['starters/**','tools/dispatch.py','tools/review_png.py','portable/orbit*/**','catalog/orbit*.json','LICENSE','LICENSING.md','.github/workflows/dispatch.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  play:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Package and play in Godot 4.8
+        env:
+          LIBGL_ALWAYS_SOFTWARE: '1'
+        run: |
+          set -eo pipefail
+          engine=Godot_v4.8-stable_linux.x86_64
+          curl -fsSL --connect-timeout 15 --max-time 90 --retry 2 "https://github.com/godotengine/godot/releases/download/4.8-stable/$engine.zip" -o "$RUNNER_TEMP/engine.zip"
+          echo "3b56f9fe8f0ea24c9af9ed820d6f7897664aef4aa0fba5fa8cfc2ed6022782bba1a7a1ca69b940e680b0e942b3e154c651db1609c9eb9c96f31f2fad8352193b  $RUNNER_TEMP/engine.zip" | sha512sum -c -
+          unzip -q "$RUNNER_TEMP/engine.zip" -d "$RUNNER_TEMP"
+          "$RUNNER_TEMP/$engine" --headless --version | grep -Fx '4.8.stable.official.6b1d9928d'
+          python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
+          for mode in 2d 3d; do
+            python3 tools/dispatch.py "$mode"
+            cd build
+            sha256sum -c "dispatch$mode-v0.1.0.zip.sha256"
+            unzip -q "dispatch$mode-v0.1.0.zip" -d "play$mode"
+            timeout 90 "$RUNNER_TEMP/$engine" --headless --path "play$mode" --import 2>&1 | tee import.log
+            timeout 90 xvfb-run -a "$RUNNER_TEMP/$engine" --audio-driver Dummy --path "play$mode" -- --verify 2>&1 | tee play.log
+            grep -q 'DISPATCH PLAYTHROUGH OK' play.log
+            if grep -q 'ERROR:' play.log import.log; then exit 1; fi
+            cd ..
+            PYTHONPATH="$RUNNER_TEMP/imaging" python3 - "$mode" <<'PY'
+          from pathlib import Path
+          import sys
+          from tools.review_png import compact,check
+          mode=sys.argv[1]
+          path=Path("build")/("dispatch"+mode+"-v0.1.0-showcase.png")
+          path.write_bytes(compact(Path("build/play"+mode+"/review.png").read_bytes()))
+          check(path)
+          PY
+          done
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: orbital-dispatch-v0.1.0
+          retention-days: 3
+          if-no-files-found: error
+          path: |
+            build/*.zip
+            build/*.sha256
+            build/*-showcase.png
