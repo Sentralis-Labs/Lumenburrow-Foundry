@@ -71,6 +71,7 @@ for index, name in enumerate(["press","ram","rollers","hopper","controls","skip"
         rect(7,14,10,2,cyan)
         for y in (13,19):rect(23,y,3,3,gold)
     elif name=="washer":
+        rect(5,3,22,26,steel)
         rect(6,4,20,24,cream)
         rect(6,5,20,5,steel)
         rect(19,6,5,3,cyan)
@@ -78,7 +79,7 @@ for index, name in enumerate(["press","ram","rollers","hopper","controls","skip"
         oval(12,14,8,8,aqua)
     elif name=="radio":
         rect(9,6,14,10,iron)
-        rect(12,8,8,6,cream)
+        rect(12,8,8,6,steel)
         rect(25,4,2,10,steel)
         rect(3,12,26,14,rust)
         for x in (5,9,13):rect(x,14,2,10,iron)
