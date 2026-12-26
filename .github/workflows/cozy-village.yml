@@ -13,6 +13,11 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -m engines.roblox.village.build
+      - name: Stage isolated Studio sample
+        run: |
+          python3 -m engines.roblox.village.sample
+          cd build/village/sample
+          sha256sum Library.glb Village.rbxmx > SHA256SUMS
       - name: Render inventory and village
         run: |
           sudo apt-get update -qq
@@ -28,7 +33,7 @@ jobs:
           cmake -S "$RUNNER_TEMP/luau" -B "$RUNNER_TEMP/compiler" -DLUAU_BUILD_TESTS=OFF
           cmake --build "$RUNNER_TEMP/compiler" --target Luau.Compile.CLI Luau.Repl.CLI -j 3
           "$RUNNER_TEMP/compiler/luau" engines/roblox/village/errands_test.luau
-          "$RUNNER_TEMP/compiler/luau-compile" build/village/*.luau > /dev/null
+          "$RUNNER_TEMP/compiler/luau-compile" build/village/*.luau build/village/sample/*.luau > /dev/null
       - name: Record candidate hashes
         working-directory: build/village
         run: sha256sum Library.glb Village.rbxmx manifest.json layout.json individual/*.glb > SHA256SUMS
