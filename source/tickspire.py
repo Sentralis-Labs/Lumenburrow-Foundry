@@ -12,30 +12,31 @@ title="Voxel Clock Tower Modules"
 category="structure"
 
 
-def frame():
-    for x in (-11,8):
-        for y in (-11,8):
-            cell(x,y,0,3,3,24,17)
-            for j in (1,19):cell(x,y-1,j,3,5,3,18)
+def frame(posts=True):
+    if posts:
+        for x in (-11,8):
+            for y in (-11,8):
+                cell(x,y,4,3,3,15,17)
+                for j in (2,19):cell(x-1,y-1,j,5,5,2,18)
     cell(-12,-12,22,24,24,2,27)
     cell(-11,-11,21,22,22,1,26)
 
 
 def arch():
-    frame()
+    frame(False)
     for x in (-12,8):
-        cell(x,-10,0,4,20,21,18)
+        cell(x,-10,2,4,20,19,18)
         for i in range(5):
-            cell(x,-11,4*i,4,1,3,19)
+            cell(x,-11,4*i+2,4,1,3,19)
         cell(x,-12,0,4,24,2,17)
-    cell(-9,-10,18,18,20,4,19)
+    cell(-8,-10,18,16,20,4,19)
     cell(-2,-11,18,4,2,3,26)
 
 
 def closed():
     frame()
     cell(-12,-12,0,24,24,2,27)
-    cell(-9,-9,1,18,18,21,17)
+    cell(-8,-9,2,16,18,19,17)
 
 
 def dial():
@@ -53,12 +54,12 @@ def dial():
 def bell():
     frame()
     cell(-12,-12,0,24,24,2,27)
-    cell(-1,-1,5,2,2,16,16)
+    cell(-1,-1,6,2,2,2,16)
     for i in range(4):
         r=7-i
         cell(-r,-r,7+i*3,2*r,2*r,3,25 if i==0 else 26)
     cell(-2,-2,4,4,4,3,25)
-    cell(-3,-3,11,6,6,10,25)
+    cell(-3,-3,19,6,6,2,25)
 
 
 def weights():
