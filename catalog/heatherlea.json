@@ -1,0 +1,590 @@
+{
+  "heatherlea.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.277
+      ],
+      [
+        2.0,
+        3.30604,
+        0.3496
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.646,
+          1.164,
+          0
+        ],
+        "size": [
+          0.708,
+          2.328,
+          0.512
+        ]
+      },
+      {
+        "center": [
+          1.646,
+          1.164,
+          0
+        ],
+        "size": [
+          0.708,
+          2.328,
+          0.512
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.584,
+          0
+        ],
+        "size": [
+          4,
+          0.513,
+          0.564
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Croft entry from Cozy Croft Pastures",
+    "dimensions_m": [
+      4.0,
+      3.30604,
+      0.6266
+    ],
+    "file": "portable/heatherlea/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Croft entry",
+    "pivot": "ground",
+    "preview": "previews/heatherlea/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6ce45ff09d299848e1ac866106a93031c7e1db2e154b2c6536a36146b78e9f01",
+    "sockets_m": {},
+    "source": "source/heatherlea.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "wide",
+      "arch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "highland",
+      "pasture"
+    ],
+    "triangles": 424,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "heatherlea.byre": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.288
+      ],
+      [
+        2.0,
+        2.6235,
+        2.158
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.672,
+          0
+        ],
+        "size": [
+          4,
+          1.344,
+          0.512
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.524,
+          0.925
+        ],
+        "size": [
+          3.993,
+          0.196,
+          2.426
+        ]
+      },
+      {
+        "center": [
+          -1.727,
+          1.212,
+          1.825
+        ],
+        "size": [
+          0.237,
+          2.424,
+          0.221
+        ]
+      },
+      {
+        "center": [
+          1.727,
+          1.212,
+          1.825
+        ],
+        "size": [
+          0.237,
+          2.424,
+          0.221
+        ]
+      },
+      {
+        "center": [
+          -1.727,
+          1.885,
+          0
+        ],
+        "size": [
+          0.237,
+          1.082,
+          0.221
+        ]
+      },
+      {
+        "center": [
+          1.727,
+          1.885,
+          0
+        ],
+        "size": [
+          0.237,
+          1.082,
+          0.221
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rain shelter from Cozy Croft Pastures",
+    "dimensions_m": [
+      4.0,
+      2.6235,
+      2.446
+    ],
+    "file": "portable/heatherlea/byre.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rain shelter",
+    "pivot": "ground",
+    "preview": "previews/heatherlea/byre.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6a14b5ce5c5c11b9f3c19a8e33bf7966138d6c1ff4d823c0048b990ab10d46c2",
+    "sockets_m": {},
+    "source": "source/heatherlea.py#byre",
+    "style": "stylized-low-poly",
+    "subcategory": "byre",
+    "tags": [
+      "covered",
+      "wall"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "highland",
+      "pasture"
+    ],
+    "triangles": 672,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "heatherlea.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0435
+      ],
+      [
+        2.0,
+        2.735,
+        0.256
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.425,
+          0
+        ],
+        "size": [
+          3.738,
+          0.171,
+          0.181
+        ]
+      },
+      {
+        "center": [
+          -1.721,
+          1.842,
+          0
+        ],
+        "size": [
+          0.177,
+          0.996,
+          0.177
+        ]
+      },
+      {
+        "center": [
+          1.721,
+          1.842,
+          0
+        ],
+        "size": [
+          0.177,
+          0.996,
+          0.177
+        ]
+      },
+      {
+        "center": [
+          -1.723,
+          0.672,
+          0
+        ],
+        "size": [
+          0.554,
+          1.344,
+          0.512
+        ]
+      },
+      {
+        "center": [
+          1.723,
+          0.672,
+          0
+        ],
+        "size": [
+          0.554,
+          1.344,
+          0.512
+        ]
+      },
+      {
+        "center": [
+          -1.484,
+          0.646,
+          -1.145
+        ],
+        "size": [
+          0.166,
+          1.292,
+          1.779
+        ]
+      },
+      {
+        "center": [
+          1.484,
+          0.646,
+          -1.145
+        ],
+        "size": [
+          0.166,
+          1.292,
+          1.779
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin open gates from Cozy Croft Pastures",
+    "dimensions_m": [
+      4.0,
+      2.735,
+      2.2995
+    ],
+    "file": "portable/heatherlea/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin open gates",
+    "pivot": "ground",
+    "preview": "previews/heatherlea/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9b3d2301a475b22c8510c9e05d8dbbddcc9d6fac06699c36ff2bdd1ad2c5c746",
+    "sockets_m": {},
+    "source": "source/heatherlea.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "folded",
+      "rails"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "highland",
+      "pasture"
+    ],
+    "triangles": 560,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "heatherlea.hay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.048,
+        0.0,
+        -0.6244
+      ],
+      [
+        1.048,
+        1.715,
+        0.6244
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7275,
+          0
+        ],
+        "size": [
+          2.08,
+          1.455,
+          1.095
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hay cradle from Cozy Croft Pastures",
+    "dimensions_m": [
+      2.096,
+      1.715,
+      1.2488
+    ],
+    "file": "portable/heatherlea/hay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hay cradle",
+    "pivot": "ground",
+    "preview": "previews/heatherlea/hay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "da98422539c24b6a3ee05519eb5e840aba668952b225818070de6855d9d6b0b0",
+    "sockets_m": {},
+    "source": "source/heatherlea.py#hay",
+    "style": "stylized-low-poly",
+    "subcategory": "hay",
+    "tags": [
+      "feed",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "highland",
+      "pasture"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "heatherlea.trough": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.225,
+        0.0,
+        -0.459
+      ],
+      [
+        1.225,
+        0.863,
+        0.459
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4315,
+          0
+        ],
+        "size": [
+          2.45,
+          0.863,
+          0.891
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spring trough from Cozy Croft Pastures",
+    "dimensions_m": [
+      2.45,
+      0.863,
+      0.918
+    ],
+    "file": "portable/heatherlea/trough.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spring trough",
+    "pivot": "ground",
+    "preview": "previews/heatherlea/trough.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6dc297f8b579e61a6a82879d1ebcc91f3c5586fe577bc0ad5a2ac2a666928618",
+    "sockets_m": {},
+    "source": "source/heatherlea.py#trough",
+    "style": "stylized-low-poly",
+    "subcategory": "trough",
+    "tags": [
+      "water",
+      "basin"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "highland",
+      "pasture"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "heatherlea.wall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.256
+      ],
+      [
+        2.0,
+        1.225,
+        0.29036
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.549,
+          0
+        ],
+        "size": [
+          4,
+          1.098,
+          0.512
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Moss cap dyke from Cozy Croft Pastures",
+    "dimensions_m": [
+      4.0,
+      1.225,
+      0.54636
+    ],
+    "file": "portable/heatherlea/wall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Moss cap dyke",
+    "pivot": "ground",
+    "preview": "previews/heatherlea/wall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bb66aca1c7d9e5f1c24d1e4b77c15d590a343e3cfaa99bd9b7c43ec3e1821376",
+    "sockets_m": {},
+    "source": "source/heatherlea.py#wall",
+    "style": "stylized-low-poly",
+    "subcategory": "wall",
+    "tags": [
+      "stone",
+      "boundary"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "highland",
+      "pasture"
+    ],
+    "triangles": 674,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -264,6 +264,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cartoon Candy Creatures](showcase/trufflekin-v0.1.0-contact-sheet.png) · [Models](portable/trufflekin) · [Demo](previews/trufflekin/trufflekin-v0.1.0-preview.png) · [Guide](docs/TRUFFLEKIN.md)
 
+[Cartoon Cloud Ports](showcase/cloudstead-v0.1.0-contact-sheet.png) · [Models](portable/cloudstead) · [Demo](previews/cloudstead/cloudstead-v0.1.0-preview.png) · [Guide](docs/CLOUDSTEAD.md)
+
 [Cartoon Fruit Parade](showcase/fruitmarch-v0.1.0-contact-sheet.png) · [Models](portable/fruitmarch) · [Demo](previews/fruitmarch/fruitmarch-v0.1.0-preview.png) · [Guide](docs/FRUITMARCH.md)
 
 [Cartoon Hockey Animals](showcase/puckclub-v0.1.0-contact-sheet.png) · [Models](portable/puckclub) · [Demo](previews/puckclub/puckclub-v0.1.0-preview.png) · [Guide](docs/PUCKCLUB.md)
@@ -273,6 +275,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Cartoon Monster Classroom](showcase/deskfang-v0.1.0-contact-sheet.png) · [Models](portable/deskfang) · [Demo](previews/deskfang/deskfang-v0.1.0-preview.png) · [Guide](docs/DESKFANG.md)
 
 [Cartoon Monster Students](showcase/pupilpod-v0.1.0-contact-sheet.png) · [Models](portable/pupilpod) · [Demo](previews/pupilpod/pupilpod-v0.1.0-preview.png) · [Guide](docs/PUPILPOD.md)
+
+[Cartoon Sky Whales](showcase/mistfluke-v0.1.0-contact-sheet.png) · [Models](portable/mistfluke) · [Demo](previews/mistfluke/mistfluke-v0.1.0-preview.png) · [Guide](docs/MISTFLUKE.md)
 
 [Cartoon Street Food Trucks](showcase/foodwheels-v0.1.0-contact-sheet.png) · [Models](portable/foodwheels) · [Demo](previews/foodwheels/foodwheels-v0.1.0-preview.png) · [Guide](docs/FOODWHEELS.md)
 
@@ -471,6 +475,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Cozy Cat Familiars](showcase/purrward-v0.1.0-contact-sheet.png) · [Models](portable/purrward) · [Demo](previews/purrward/purrward-v0.1.0-preview.png) · [Guide](docs/PURRWARD.md)
 
 [Cozy Chicken Run](showcase/cluckyard-v0.1.0-contact-sheet.png) · [Models](portable/cluckyard) · [Demo](previews/cluckyard/cluckyard-v0.1.0-preview.png) · [Guide](docs/CLUCKYARD.md)
+
+[Cozy Croft Pastures](showcase/heatherlea-v0.1.0-contact-sheet.png) · [Models](portable/heatherlea) · [Demo](previews/heatherlea/heatherlea-v0.1.0-preview.png) · [Guide](docs/HEATHERLEA.md)
+
+[Cozy Highland Cattle](showcase/brackenfold-v0.1.0-contact-sheet.png) · [Models](portable/brackenfold) · [Demo](previews/brackenfold/brackenfold-v0.1.0-preview.png) · [Guide](docs/BRACKENFOLD.md)
 
 [Cozy Jam Kitchen](showcase/jamleaf-v0.1.0-contact-sheet.png) · [Models](portable/jamleaf) · [Demo](previews/jamleaf/jamleaf-v0.1.0-preview.png) · [Guide](docs/JAMLEAF.md)
 
@@ -841,6 +849,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Herbalist Shopfront](showcase/hyssopgate-v0.1.0-contact-sheet.png) · [Models](portable/hyssopgate) · [Demo](previews/hyssopgate/hyssopgate-v0.1.0-preview.png) · [Guide](docs/HYSSOPGATE.md)
 
 [Highland Coffee Garden](showcase/cherryslope-v0.1.0-contact-sheet.png) · [Models](portable/cherryslope) · [Demo](previews/cherryslope/cherryslope-v0.1.0-preview.png) · [Guide](docs/CHERRYSLOPE.md)
+
+[Highland Pasture Sprites](showcase/moorbell-v0.1.0-contact-sheet.png) · [Sprites](portable/moorbell) · [Godot render](previews/moorbell/moorbell-v0.1.0-showcase.png) · [Setup](docs/MOORBELL.md)
 
 [Hillside Caravan Tents](showcase/hearthstride-v0.1.0-contact-sheet.png) · [Models](portable/hearthstride) · [Demo](previews/hearthstride/hearthstride-v0.1.0-preview.png) · [Guide](docs/HEARTHSTRIDE.md)
 
@@ -1715,6 +1725,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Ski Station Boarding Platform](showcase/updrift-v0.1.0-contact-sheet.png) · [Models](portable/updrift) · [Demo](previews/updrift/updrift-v0.1.0-preview.png) · [Guide](docs/UPDRIFT.md)
 
 [Sky Island Bridge Tiles](showcase/skychain-v0.1.0-contact-sheet.png) · [Tiles](portable/skychain) · [Godot render](previews/skychain/skychain-v0.1.0-showcase.png) · [Setup](docs/SKYCHAIN.md)
+
+[Sky Whale Sprites](showcase/breezepod-v0.1.0-contact-sheet.png) · [Sprites](portable/breezepod) · [Godot render](previews/breezepod/breezepod-v0.1.0-showcase.png) · [Setup](docs/BREEZEPOD.md)
 
 [Sled Dog Mail Sprites](showcase/pawpost-v0.1.0-contact-sheet.png) · [Sprites](portable/pawpost) · [Godot render](previews/pawpost/pawpost-v0.1.0-showcase.png) · [Setup](docs/PAWPOST.md)
 

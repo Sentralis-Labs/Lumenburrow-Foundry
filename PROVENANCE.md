@@ -565,3 +565,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Painted Coastal Sailing Fleet | source/saltwing.py, source/mesh.py | Original AI-assisted Painted Coastal Sailing Fleet artwork. No third-party material. |
 | Painted Harbor Quays | source/tidecourt.py, source/mesh.py | Original AI-assisted Painted Harbor Quays artwork. No third-party material. |
 | Coastal Sailing Sprites | source/tradegust.py | Original AI-assisted Coastal Sailing Sprites artwork. No third-party material. The tack loop extends the sloop and the atlas combines the individual sprites. |
+| Cartoon Sky Whales | source/mistfluke.py, source/mesh.py | Original AI-assisted Cartoon Sky Whales artwork. No third-party material. |
+| Cartoon Cloud Ports | source/cloudstead.py, source/mesh.py | Original AI-assisted Cartoon Cloud Ports artwork. No third-party material. |
+| Sky Whale Sprites | source/breezepod.py | Original AI-assisted Sky Whale Sprites artwork. No third-party material. The swim loop extends the whale and the atlas combines the individual sprites. |
+| Cozy Highland Cattle | source/brackenfold.py, source/mesh.py | Original AI-assisted Cozy Highland Cattle artwork. No third-party material. |
+| Cozy Croft Pastures | source/heatherlea.py, source/mesh.py | Original AI-assisted Cozy Croft Pastures artwork. No third-party material. |
+| Highland Pasture Sprites | source/moorbell.py | Original AI-assisted Highland Pasture Sprites artwork. No third-party material. The graze loop extends the cow and the atlas combines the individual sprites. |
