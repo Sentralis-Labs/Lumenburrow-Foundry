@@ -1,0 +1,13 @@
+# Gondola Landing Sprites · 0.1.0
+
+[Contact sheet](../showcase/lagoontide-v0.1.0-contact-sheet.png) · [Native and 4×](../previews/lagoontide/lagoontide-v0.1.0-showcase.png) · [Catalog](../catalog/lagoontide.json)
+
+Use the 16 transparent 32 px illustrations individually or as one 512 × 32 atlas. Use the ground pivot at (16, 28) with nearest-neighbor filtering. The boat animation uses eight frames. For centered Sprite2D nodes set offset to Vector2(0,-12). Inspect the region field for exact offsets.
+
+Godot 4.8 settings are nearest sampling, region clipping, lossless import and no mipmaps. The hosted fixture compares source pixels with imported regions and checks nearest scale against the native render on two background colors. The [source](../source/lagoontide.py) uses integer drawing commands. The atlas is excluded from the inventory count.
+
+## Foundry Pixel · Gondola Landing Sprites animation
+
+[Frame capture](../previews/lagoontide/lagoontide-rocking-v0.1.0-showcase.png) · [Animation](../portable/lagoontide/rocking.png)
+
+Slice rocking.png into eight columns of 32 px. Loop at 8 fps in place of the still boat, with the same ground anchor. Count the boat once.

@@ -1,0 +1,756 @@
+{
+  "houndwag.bone": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bone",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/houndwag/bone.png",
+    "license": "CC0-1.0",
+    "name": "Bone",
+    "preview": "portable/houndwag/bone.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9e379560eb42a66a38070330c81d310701a14c1d4fa700c63a60c4d11903f3e1",
+    "source": "source/houndwag.py",
+    "style": "pixel-art",
+    "subcategory": "bone",
+    "tags": [
+      "hound",
+      "kennel",
+      "castle",
+      "bone"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hound",
+      "kennel"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "houndwag.bowl": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bowl",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/houndwag/bowl.png",
+    "license": "CC0-1.0",
+    "name": "Bowl",
+    "preview": "portable/houndwag/bowl.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6383396888fb013cf5c5ed882e811b5034d172e59c6175a0c8071bcf69939d81",
+    "source": "source/houndwag.py",
+    "style": "pixel-art",
+    "subcategory": "bowl",
+    "tags": [
+      "hound",
+      "kennel",
+      "castle",
+      "bowl"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hound",
+      "kennel"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "houndwag.collar": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art collar",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/houndwag/collar.png",
+    "license": "CC0-1.0",
+    "name": "Collar",
+    "preview": "portable/houndwag/collar.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "bba0d6fc8490b73a660cb8458739bf8b95edbe7872260823bd7a951986f43171",
+    "source": "source/houndwag.py",
+    "style": "pixel-art",
+    "subcategory": "collar",
+    "tags": [
+      "hound",
+      "kennel",
+      "castle",
+      "collar"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hound",
+      "kennel"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "houndwag.dog": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "wag": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/houndwag/wagging.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art dog",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/houndwag/dog.png",
+    "license": "CC0-1.0",
+    "name": "Dog",
+    "preview": "portable/houndwag/dog.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "463c0c540972553d961b2fdf2ac4ba84005e9d4ae6bfe853826f248329eb5419",
+    "source": "source/houndwag.py",
+    "style": "pixel-art",
+    "subcategory": "dog",
+    "tags": [
+      "hound",
+      "kennel",
+      "castle",
+      "dog"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hound",
+      "kennel"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "houndwag.gate": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art gate",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/houndwag/gate.png",
+    "license": "CC0-1.0",
+    "name": "Gate",
+    "preview": "portable/houndwag/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "257b2600c98250c040c8d7aaed9aa42b7f526f50ddea65a8b473a223d03575d3",
+    "source": "source/houndwag.py",
+    "style": "pixel-art",
+    "subcategory": "gate",
+    "tags": [
+      "hound",
+      "kennel",
+      "castle",
+      "gate"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hound",
+      "kennel"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "houndwag.hurdle": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art hurdle",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/houndwag/hurdle.png",
+    "license": "CC0-1.0",
+    "name": "Hurdle",
+    "preview": "portable/houndwag/hurdle.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "99d54cfc967b01d0c6ee88a4a6804b7ad4e450e2028310d030f7f24853dd3094",
+    "source": "source/houndwag.py",
+    "style": "pixel-art",
+    "subcategory": "hurdle",
+    "tags": [
+      "hound",
+      "kennel",
+      "castle",
+      "hurdle"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hound",
+      "kennel"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "houndwag.lodge": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art lodge",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/houndwag/lodge.png",
+    "license": "CC0-1.0",
+    "name": "Lodge",
+    "preview": "portable/houndwag/lodge.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "db21211cb612a3431e70e7042514cc29296cda2e81273ebc0332281bf71ab1f3",
+    "source": "source/houndwag.py",
+    "style": "pixel-art",
+    "subcategory": "lodge",
+    "tags": [
+      "hound",
+      "kennel",
+      "castle",
+      "lodge"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hound",
+      "kennel"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "houndwag.mastiff": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art mastiff",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/houndwag/mastiff.png",
+    "license": "CC0-1.0",
+    "name": "Mastiff",
+    "preview": "portable/houndwag/mastiff.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "bf8d919faf37b2ffed7173d4a4b9a822f74f42b9a2895ab55bf9fe139e34749c",
+    "source": "source/houndwag.py",
+    "style": "pixel-art",
+    "subcategory": "mastiff",
+    "tags": [
+      "hound",
+      "kennel",
+      "castle",
+      "mastiff"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hound",
+      "kennel"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "houndwag.puppy": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art puppy",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/houndwag/puppy.png",
+    "license": "CC0-1.0",
+    "name": "Puppy",
+    "preview": "portable/houndwag/puppy.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "77d538d2cdbd2e2a050693641863a5f9a990206ca7b265e26ad0f93f8d6721d1",
+    "source": "source/houndwag.py",
+    "style": "pixel-art",
+    "subcategory": "puppy",
+    "tags": [
+      "hound",
+      "kennel",
+      "castle",
+      "puppy"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hound",
+      "kennel"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "houndwag.rail": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art rail",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/houndwag/rail.png",
+    "license": "CC0-1.0",
+    "name": "Rail",
+    "preview": "portable/houndwag/rail.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "11d30949b96694253e611a5824dea88d185475293a6b5700af56a49a1a5f197a",
+    "source": "source/houndwag.py",
+    "style": "pixel-art",
+    "subcategory": "rail",
+    "tags": [
+      "hound",
+      "kennel",
+      "castle",
+      "rail"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hound",
+      "kennel"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "houndwag.runner": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art runner",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/houndwag/runner.png",
+    "license": "CC0-1.0",
+    "name": "Runner",
+    "preview": "portable/houndwag/runner.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "151aa835334cc132c803ab6f453824542229b84911bf0b61b9cdda70c9fe83dc",
+    "source": "source/houndwag.py",
+    "style": "pixel-art",
+    "subcategory": "runner",
+    "tags": [
+      "hound",
+      "kennel",
+      "castle",
+      "runner"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hound",
+      "kennel"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "houndwag.shepherd": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art shepherd",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/houndwag/shepherd.png",
+    "license": "CC0-1.0",
+    "name": "Shepherd",
+    "preview": "portable/houndwag/shepherd.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "284b585576126bb97f2bc7f8f14382fd2c89e56e04a152a6d3d34d3bd01fc299",
+    "source": "source/houndwag.py",
+    "style": "pixel-art",
+    "subcategory": "shepherd",
+    "tags": [
+      "hound",
+      "kennel",
+      "castle",
+      "shepherd"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hound",
+      "kennel"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "houndwag.spaniel": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art spaniel",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/houndwag/spaniel.png",
+    "license": "CC0-1.0",
+    "name": "Spaniel",
+    "preview": "portable/houndwag/spaniel.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4fee613fb985d518969a0d10eb686b27caa8e04db2293d9c485277245458aab5",
+    "source": "source/houndwag.py",
+    "style": "pixel-art",
+    "subcategory": "spaniel",
+    "tags": [
+      "hound",
+      "kennel",
+      "castle",
+      "spaniel"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hound",
+      "kennel"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "houndwag.tag": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tag",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/houndwag/tag.png",
+    "license": "CC0-1.0",
+    "name": "Tag",
+    "preview": "portable/houndwag/tag.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9d4ec829eff56ebe6834d3e2229587c79724d12a0a92d1b0e181778c48e45825",
+    "source": "source/houndwag.py",
+    "style": "pixel-art",
+    "subcategory": "tag",
+    "tags": [
+      "hound",
+      "kennel",
+      "castle",
+      "tag"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hound",
+      "kennel"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "houndwag.tracker": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tracker",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/houndwag/tracker.png",
+    "license": "CC0-1.0",
+    "name": "Tracker",
+    "preview": "portable/houndwag/tracker.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "47575603b287810eb2228feeab8fa160a22bc58882d5b22ad5e1c6c6a4fed347",
+    "source": "source/houndwag.py",
+    "style": "pixel-art",
+    "subcategory": "tracker",
+    "tags": [
+      "hound",
+      "kennel",
+      "castle",
+      "tracker"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hound",
+      "kennel"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "houndwag.whistle": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art whistle",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/houndwag/whistle.png",
+    "license": "CC0-1.0",
+    "name": "Whistle",
+    "preview": "portable/houndwag/whistle.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "901286b9d656394156ea72a9fb3f152fa4c28a20f08ae631ef7bcdb4204539e9",
+    "source": "source/houndwag.py",
+    "style": "pixel-art",
+    "subcategory": "whistle",
+    "tags": [
+      "hound",
+      "kennel",
+      "castle",
+      "whistle"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "hound",
+      "kennel"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

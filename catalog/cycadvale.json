@@ -1,0 +1,433 @@
+{
+  "cycadvale.cycad": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.375,
+        0.0,
+        -1.375
+      ],
+      [
+        1.375,
+        2.0,
+        1.375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.625,
+          0
+        ],
+        "size": [
+          1.25,
+          1.25,
+          1.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cycad cone from Voxel Cycad Valley",
+    "dimensions_m": [
+      2.75,
+      2.0,
+      2.75
+    ],
+    "file": "portable/cycadvale/cycad.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cycad cone",
+    "pivot": "ground",
+    "preview": "previews/cycadvale/cycad.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "32fe1faefe5d606553f2bcaeea799d5c0fb438fcad187f199b8d438ba0fe4f6b",
+    "sockets_m": {},
+    "source": "source/cycadvale.py#cycad",
+    "style": "stylized-low-poly",
+    "subcategory": "cycad",
+    "tags": [
+      "radial",
+      "crown"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "cycad",
+      "dinosaur"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cycadvale.fern": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.375,
+        0.0,
+        -1.375
+      ],
+      [
+        1.375,
+        3.25,
+        1.375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3125,
+          0
+        ],
+        "size": [
+          1.18,
+          2.625,
+          1.18
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tree fern from Voxel Cycad Valley",
+    "dimensions_m": [
+      2.75,
+      3.25,
+      2.75
+    ],
+    "file": "portable/cycadvale/fern.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tree fern",
+    "pivot": "ground",
+    "preview": "previews/cycadvale/fern.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "95ec582bbae02a100818e0c44c3cf0180463ab892a1db6085a586140240fcfbc",
+    "sockets_m": {},
+    "source": "source/cycadvale.py#fern",
+    "style": "stylized-low-poly",
+    "subcategory": "fern",
+    "tags": [
+      "drooping",
+      "fronds"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "cycad",
+      "dinosaur"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cycadvale.log": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.75,
+        0.0,
+        -0.5
+      ],
+      [
+        1.75,
+        1.5,
+        0.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5,
+          0
+        ],
+        "size": [
+          3,
+          1,
+          1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Petrified trunk from Voxel Cycad Valley",
+    "dimensions_m": [
+      3.5,
+      1.5,
+      1.0
+    ],
+    "file": "portable/cycadvale/log.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Petrified trunk",
+    "pivot": "ground",
+    "preview": "previews/cycadvale/log.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e50c0fcedb1b49147b6848dbd6f0be6a7848f5f4e5ad9dace904e5f9156dca2b",
+    "sockets_m": {},
+    "source": "source/cycadvale.py#log",
+    "style": "stylized-low-poly",
+    "subcategory": "log",
+    "tags": [
+      "ringed",
+      "ends"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "cycad",
+      "dinosaur"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cycadvale.nest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.875
+      ],
+      [
+        1.0,
+        1.0,
+        0.875
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.375,
+          0
+        ],
+        "size": [
+          2,
+          0.75,
+          1.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Speckled clutch from Voxel Cycad Valley",
+    "dimensions_m": [
+      2.0,
+      1.0,
+      1.75
+    ],
+    "file": "portable/cycadvale/nest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Speckled clutch",
+    "pivot": "ground",
+    "preview": "previews/cycadvale/nest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "06e8761a89c870394e9f4d6618421fb847a1eee19819dd366c9c0a6918c69d06",
+    "sockets_m": {},
+    "source": "source/cycadvale.py#nest",
+    "style": "stylized-low-poly",
+    "subcategory": "nest",
+    "tags": [
+      "three",
+      "eggs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "cycad",
+      "dinosaur"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cycadvale.prints": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.25,
+        0.0,
+        -1.25
+      ],
+      [
+        1.25,
+        0.375,
+        1.25
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.125,
+          0
+        ],
+        "size": [
+          2.5,
+          0.25,
+          2.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Three toe tracks from Voxel Cycad Valley",
+    "dimensions_m": [
+      2.5,
+      0.375,
+      2.5
+    ],
+    "file": "portable/cycadvale/prints.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Three toe tracks",
+    "pivot": "ground",
+    "preview": "previews/cycadvale/prints.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "542b6edaa5528b3f544106d914183bc50e54cf7d6abf126ebd9611388d699c3f",
+    "sockets_m": {},
+    "source": "source/cycadvale.py#prints",
+    "style": "stylized-low-poly",
+    "subcategory": "prints",
+    "tags": [
+      "mud",
+      "impressions"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "cycad",
+      "dinosaur"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cycadvale.spring": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.25,
+        0.0,
+        -1.25
+      ],
+      [
+        1.25,
+        2.0,
+        1.25
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1875,
+          0
+        ],
+        "size": [
+          2.5,
+          0.375,
+          2.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Basalt spring from Voxel Cycad Valley",
+    "dimensions_m": [
+      2.5,
+      2.0,
+      2.5
+    ],
+    "file": "portable/cycadvale/spring.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Basalt spring",
+    "pivot": "ground",
+    "preview": "previews/cycadvale/spring.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "90e11161219924b21f74c19d13680f633d5abf36abd382c4ce5d96517a4f3ca2",
+    "sockets_m": {},
+    "source": "source/cycadvale.py#spring",
+    "style": "stylized-low-poly",
+    "subcategory": "spring",
+    "tags": [
+      "cascade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "cycad",
+      "dinosaur"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

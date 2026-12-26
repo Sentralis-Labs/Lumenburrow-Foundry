@@ -12,8 +12,10 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | --- | --- | --- |
 | [Airport Passenger and Staff Sprites](../../showcase/gatecrowd-v0.1.0-contact-sheet.png) | [Sprites](../../portable/gatecrowd) | [Guide](../../docs/GATECROWD.md) |
 | [Antarctic Expedition Sprites](../../showcase/snowmarch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/snowmarch) | [Guide](../../docs/SNOWMARCH.md) |
+| [Castle Kennel Sprites](../../showcase/houndwag-v0.1.0-contact-sheet.png) | [Sprites](../../portable/houndwag) | [Guide](../../docs/HOUNDWAG.md) |
 | [Choir School Character Sprites](../../showcase/chimecrew-v0.1.0-contact-sheet.png) | [Sprites](../../portable/chimecrew) | [Guide](../../docs/CHIMECREW.md) |
 | [Coral Reef Wildlife Sprites](../../showcase/atollight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/atollight) | [Guide](../../docs/ATOLLIGHT.md) |
+| [Cycad Valley Sprites](../../showcase/cycadhatch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cycadhatch) | [Guide](../../docs/CYCADHATCH.md) |
 | [Fish Market Worker Animations](../../showcase/quaybeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/quaybeat) | [Guide](../../docs/QUAYBEAT.md) |
 | [Flying Animal Animations](../../showcase/meadowflight-v0.1.0-contact-sheet.png) | [Sprite strips](../../portable/meadowflight) | [Guide](../../docs/MEADOWFLIGHT.md) |
 | [Forest Floor Creature Sprites](../../showcase/leafscurry-v0.1.0-contact-sheet.png) | [Sprites](../../portable/leafscurry) | [Guide](../../docs/LEAFSCURRY.md) |
@@ -341,6 +343,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Canal Watch Sprites](../../showcase/canalwatch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/canalwatch) | [Guide](../../docs/CANALWATCH.md) |
 | [Diving and Salvage Sprites](../../showcase/driftbit-v0.1.0-contact-sheet.png) | [Sprites](../../portable/driftbit) | [Guide](../../docs/DRIFTBIT.md) |
 | [Fishing Camp Sprites](../../showcase/weircatch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/weircatch) | [Guide](../../docs/WEIRCATCH.md) |
+| [Gondola Landing Sprites](../../showcase/lagoontide-v0.1.0-contact-sheet.png) | [Sprites](../../portable/lagoontide) | [Guide](../../docs/LAGOONTIDE.md) |
 | [Harbor Vehicle Sprites](../../showcase/harborfive-v0.1.0-contact-sheet.png) | [Sprites](../../portable/harborfive) | [Guide](../../docs/HARBORFIVE.md) |
 | [Mosaic Bath Tiles](../../showcase/mintpool-v0.1.0-contact-sheet.png) | [Mosaic baths](../../portable/mintpool) | [Guide](../../docs/MINTPOOL.md) |
 | [Pirate Island Sprites](../../showcase/redpennant-v0.1.0-contact-sheet.png) | [Sprites](../../portable/redpennant) | [Guide](../../docs/REDPENNANT.md) |

@@ -254,6 +254,12 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Castle Gatehouse Mechanisms](showcase/wolfbar-v0.1.0-contact-sheet.png) · [Models](portable/wolfbar) · [Demo](previews/wolfbar/wolfbar-v0.1.0-preview.png) · [Guide](docs/WOLFBAR.md)
 
+[Castle Hound Kennels](showcase/houndyard-v0.1.0-contact-sheet.png) · [Models](portable/houndyard) · [Demo](previews/houndyard/houndyard-v0.1.0-preview.png) · [Guide](docs/HOUNDYARD.md)
+
+[Castle Hounds](showcase/houndpack-v0.1.0-contact-sheet.png) · [Models](portable/houndpack) · [Demo](previews/houndpack/houndpack-v0.1.0-preview.png) · [Guide](docs/HOUNDPACK.md)
+
+[Castle Kennel Sprites](showcase/houndwag-v0.1.0-contact-sheet.png) · [Sprites](portable/houndwag) · [Godot render](previews/houndwag/houndwag-v0.1.0-showcase.png) · [Setup](docs/HOUNDWAG.md)
+
 [Castle Kitchen Equipment](showcase/redwick-v0.1.0-contact-sheet.png) · [Models](portable/redwick) · [Demo](previews/redwick/redwick-v0.1.0-preview.png) · [Guide](docs/REDWICK.md)
 
 [Castle Moat Walls](showcase/ditchward-v0.1.0-contact-sheet.png) · [Models](portable/ditchward) · [Demo](previews/ditchward/ditchward-v0.1.0-preview.png) · [Guide](docs/DITCHWARD.md)
@@ -439,6 +445,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Crystal Light Puzzle](showcase/rayvault-v0.1.0-contact-sheet.png) · [Models](portable/rayvault) · [Demo](previews/rayvault/rayvault-v0.1.0-preview.png) · [Guide](docs/RAYVAULT.md)
 
 [Crystal Shelves and Cave Roots](showcase/prismhush-v0.1.0-contact-sheet.png) · [Models](portable/prismhush) · [Demo](previews/prismhush/prismhush-v0.1.0-preview.png) · [Guide](docs/PRISMHUSH.md)
+
+[Cycad Valley Sprites](showcase/cycadhatch-v0.1.0-contact-sheet.png) · [Sprites](portable/cycadhatch) · [Godot render](previews/cycadhatch/cycadhatch-v0.1.0-showcase.png) · [Setup](docs/CYCADHATCH.md)
 
 [Cypress Swamp Plants](showcase/kneewater-v0.1.0-contact-sheet.png) · [Models](portable/kneewater) · [Demo](previews/kneewater/kneewater-v0.1.0-preview.png) · [Guide](docs/KNEEWATER.md)
 
@@ -704,6 +712,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Goblin Metal Workshop](showcase/coppersnout-v0.1.0-contact-sheet.png) · [Models](portable/coppersnout) · [Demo](previews/coppersnout/coppersnout-v0.1.0-preview.png) · [Guide](docs/COPPERSNOUT.md)
 
+[Gondola Landing Sprites](showcase/lagoontide-v0.1.0-contact-sheet.png) · [Sprites](portable/lagoontide) · [Godot render](previews/lagoontide/lagoontide-v0.1.0-showcase.png) · [Setup](docs/LAGOONTIDE.md)
+
 [Gothic Church Walls and Windows](showcase/ogeefall-v0.1.0-contact-sheet.png) · [Models](portable/ogeefall) · [Demo](previews/ogeefall/ogeefall-v0.1.0-preview.png) · [Guide](docs/OGEEFALL.md)
 
 [Gothic Stone Waterspouts](showcase/rainmaw-v0.1.0-contact-sheet.png) · [Models](portable/rainmaw) · [Demo](previews/rainmaw/rainmaw-v0.1.0-preview.png) · [Guide](docs/RAINMAW.md)
@@ -829,6 +839,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Kiwi Vine Pergolas](showcase/kiwivine-v0.1.0-contact-sheet.png) · [Models](portable/kiwivine) · [Demo](previews/kiwivine/kiwivine-v0.1.0-preview.png) · [Guide](docs/KIWIVINE.md)
 
 ## L
+
+[Lagoon Gondola Landing](showcase/lagoonwalk-v0.1.0-contact-sheet.png) · [Models](portable/lagoonwalk) · [Demo](previews/lagoonwalk/lagoonwalk-v0.1.0-preview.png) · [Guide](docs/LAGOONWALK.md)
+
+[Lagoon Gondolas and Rowing Gear](showcase/lagoonboat-v0.1.0-contact-sheet.png) · [Models](portable/lagoonboat) · [Demo](previews/lagoonboat/lagoonboat-v0.1.0-preview.png) · [Guide](docs/LAGOONBOAT.md)
 
 [Lakeside Pavilion](showcase/reedspire-v0.1.0-contact-sheet.png) · [Models](portable/reedspire) · [Demo](previews/reedspire/reedspire-v0.1.0-preview.png) · [Guide](docs/REEDSPIRE.md)
 
@@ -1723,6 +1737,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Voxel Crypt Reliquary](showcase/burial-v0.1.0-contact-sheet.png) · [Models](portable/burial) · [Demo](previews/burial/burial-v0.1.0-preview.png) · [Guide](docs/BURIAL.md)
 
 [Voxel Crypt Turntable](showcase/crossrotor-v0.1.0-contact-sheet.png) · [Models](portable/crossrotor) · [Demo](previews/crossrotor/crossrotor-v0.1.0-preview.png) · [Guide](docs/CROSSROTOR.md)
+
+[Voxel Cycad Valley](showcase/cycadvale-v0.1.0-contact-sheet.png) · [Models](portable/cycadvale) · [Demo](previews/cycadvale/cycadvale-v0.1.0-preview.png) · [Guide](docs/CYCADVALE.md)
+
+[Voxel Dinosaurs](showcase/blockdino-v0.1.0-contact-sheet.png) · [Models](portable/blockdino) · [Demo](previews/blockdino/blockdino-v0.1.0-preview.png) · [Guide](docs/BLOCKDINO.md)
 
 [Voxel Flight Preparation Equipment](showcase/windcrew-v0.1.0-contact-sheet.png) · [Models](portable/windcrew) · [Demo](previews/windcrew/windcrew-v0.1.0-preview.png) · [Guide](docs/WINDCREW.md)
 

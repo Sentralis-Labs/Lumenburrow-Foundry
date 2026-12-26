@@ -1,0 +1,434 @@
+{
+  "lagoonboat.canopy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.37328,
+        0.0,
+        -0.777
+      ],
+      [
+        2.37884,
+        1.6565,
+        0.76967
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7475,
+          0
+        ],
+        "size": [
+          3.996,
+          1.495,
+          1.271
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Canopied water taxi from Lagoon Gondolas and Rowing Gear",
+    "dimensions_m": [
+      4.75212,
+      1.6565,
+      1.54667
+    ],
+    "file": "portable/lagoonboat/canopy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Canopied water taxi",
+    "pivot": "ground",
+    "preview": "previews/lagoonboat/canopy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4c4094f1b3c9db1b649be2709d187ce956dfc20e9960ea4d90675fdd54f69f56",
+    "sockets_m": {},
+    "source": "source/lagoonboat.py#canopy",
+    "style": "stylized-low-poly",
+    "subcategory": "canopy",
+    "tags": [
+      "lagoon",
+      "stripes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "lagoon",
+      "gondola"
+    ],
+    "triangles": 928,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lagoonboat.forks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.653,
+        0.0,
+        -0.311
+      ],
+      [
+        0.653,
+        1.41149,
+        0.311
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4755,
+          0
+        ],
+        "size": [
+          1.275,
+          0.951,
+          0.558
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rowlock stand from Lagoon Gondolas and Rowing Gear",
+    "dimensions_m": [
+      1.306,
+      1.41149,
+      0.622
+    ],
+    "file": "portable/lagoonboat/forks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rowlock stand",
+    "pivot": "ground",
+    "preview": "previews/lagoonboat/forks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2abae40df4aba0c2b76aa68d1acbba799b8ffd93c2b8318055a1701a15628eb4",
+    "sockets_m": {},
+    "source": "source/lagoonboat.py#forks",
+    "style": "stylized-low-poly",
+    "subcategory": "forks",
+    "tags": [
+      "carved",
+      "forks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "lagoon",
+      "gondola"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lagoonboat.gondola": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.66767,
+        0.0,
+        -0.612
+      ],
+      [
+        2.933,
+        1.4473,
+        0.60467
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2115,
+          0
+        ],
+        "size": [
+          4.224,
+          0.423,
+          0.941
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Passenger gondola from Lagoon Gondolas and Rowing Gear",
+    "dimensions_m": [
+      5.60067,
+      1.4473,
+      1.21667
+    ],
+    "file": "portable/lagoonboat/gondola.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Passenger gondola",
+    "pivot": "ground",
+    "preview": "previews/lagoonboat/gondola.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a69f26e14fc75efde3c7e19c277ec73938b484565d83ad802e35ec0949be883c",
+    "sockets_m": {},
+    "source": "source/lagoonboat.py#gondola",
+    "style": "stylized-low-poly",
+    "subcategory": "gondola",
+    "tags": [
+      "prow",
+      "comb"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "lagoon",
+      "gondola"
+    ],
+    "triangles": 628,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lagoonboat.oars": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2455,
+        0.0,
+        -0.3795
+      ],
+      [
+        1.2455,
+        0.9165,
+        0.3795
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4455,
+          0
+        ],
+        "size": [
+          1.819,
+          0.891,
+          0.615
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Oar bench from Lagoon Gondolas and Rowing Gear",
+    "dimensions_m": [
+      2.491,
+      0.9165,
+      0.759
+    ],
+    "file": "portable/lagoonboat/oars.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Oar bench",
+    "pivot": "ground",
+    "preview": "previews/lagoonboat/oars.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b0db55e2ff28d50f5a65b526824b0a57f6c1276c228974ae63ab677716bea14c",
+    "sockets_m": {},
+    "source": "source/lagoonboat.py#oars",
+    "style": "stylized-low-poly",
+    "subcategory": "oars",
+    "tags": [
+      "paired",
+      "blades"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "lagoon",
+      "gondola"
+    ],
+    "triangles": 140,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lagoonboat.seat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.571,
+        0.0,
+        -0.392
+      ],
+      [
+        0.571,
+        1.13221,
+        0.36
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4895,
+          0
+        ],
+        "size": [
+          1.091,
+          0.979,
+          0.728
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gondola seat from Lagoon Gondolas and Rowing Gear",
+    "dimensions_m": [
+      1.142,
+      1.13221,
+      0.752
+    ],
+    "file": "portable/lagoonboat/seat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gondola seat",
+    "pivot": "ground",
+    "preview": "previews/lagoonboat/seat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a6815d0673b2525ed8ddd1d30c21e36de9c6d72823c33564d86a2310449f3316",
+    "sockets_m": {},
+    "source": "source/lagoonboat.py#seat",
+    "style": "stylized-low-poly",
+    "subcategory": "seat",
+    "tags": [
+      "velvet",
+      "cushion"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "lagoon",
+      "gondola"
+    ],
+    "triangles": 244,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lagoonboat.skiff": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.96145,
+        0.0,
+        -0.826
+      ],
+      [
+        1.965,
+        0.849,
+        0.81867
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3495,
+          0
+        ],
+        "size": [
+          3.39,
+          0.699,
+          1.192
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Freight skiff from Lagoon Gondolas and Rowing Gear",
+    "dimensions_m": [
+      3.92645,
+      0.849,
+      1.64467
+    ],
+    "file": "portable/lagoonboat/skiff.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Freight skiff",
+    "pivot": "ground",
+    "preview": "previews/lagoonboat/skiff.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b03195116a51c7fa867933ab16c78f7ba58e02f5897761edd383862c590296b0",
+    "sockets_m": {},
+    "source": "source/lagoonboat.py#skiff",
+    "style": "stylized-low-poly",
+    "subcategory": "skiff",
+    "tags": [
+      "lashed",
+      "crates"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "lagoon",
+      "gondola"
+    ],
+    "triangles": 604,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

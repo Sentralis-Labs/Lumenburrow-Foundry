@@ -1,0 +1,756 @@
+{
+  "lagoontide.anchor": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art anchor",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lagoontide/anchor.png",
+    "license": "CC0-1.0",
+    "name": "Anchor",
+    "preview": "portable/lagoontide/anchor.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "fdc584e29cec08648610d95dc0c0a6da7202bb28732574c0a5975ace63613927",
+    "source": "source/lagoontide.py",
+    "style": "pixel-art",
+    "subcategory": "anchor",
+    "tags": [
+      "lagoon",
+      "gondola",
+      "canal",
+      "anchor"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lagoon",
+      "gondola"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lagoontide.bench": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bench",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lagoontide/bench.png",
+    "license": "CC0-1.0",
+    "name": "Bench",
+    "preview": "portable/lagoontide/bench.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7109d3689a59ea2628fc364828d450c459e421fc844d7f2fce0c9164d7c6decd",
+    "source": "source/lagoontide.py",
+    "style": "pixel-art",
+    "subcategory": "bench",
+    "tags": [
+      "lagoon",
+      "gondola",
+      "canal",
+      "bench"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lagoon",
+      "gondola"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lagoontide.boat": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "rock": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/lagoontide/rocking.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art boat",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lagoontide/boat.png",
+    "license": "CC0-1.0",
+    "name": "Boat",
+    "preview": "portable/lagoontide/boat.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "26255bc31e9cb2d380125b11209216f905fc4698b795d837db0237130e526dfb",
+    "source": "source/lagoontide.py",
+    "style": "pixel-art",
+    "subcategory": "boat",
+    "tags": [
+      "lagoon",
+      "gondola",
+      "canal",
+      "boat"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lagoon",
+      "gondola"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "lagoontide.bridge": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bridge",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lagoontide/bridge.png",
+    "license": "CC0-1.0",
+    "name": "Bridge",
+    "preview": "portable/lagoontide/bridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "fef5dfc4d6f17025147f04acbb79b4a2c2271c1db18bff25019b3e207c5f0203",
+    "source": "source/lagoontide.py",
+    "style": "pixel-art",
+    "subcategory": "bridge",
+    "tags": [
+      "lagoon",
+      "gondola",
+      "canal",
+      "bridge"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lagoon",
+      "gondola"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lagoontide.fork": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art fork",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lagoontide/fork.png",
+    "license": "CC0-1.0",
+    "name": "Fork",
+    "preview": "portable/lagoontide/fork.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9e8acc753fea9867597d9cf2ea8602232acbed6462ca9be66e811093d521656c",
+    "source": "source/lagoontide.py",
+    "style": "pixel-art",
+    "subcategory": "fork",
+    "tags": [
+      "lagoon",
+      "gondola",
+      "canal",
+      "fork"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lagoon",
+      "gondola"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lagoontide.jetty": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art jetty",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lagoontide/jetty.png",
+    "license": "CC0-1.0",
+    "name": "Jetty",
+    "preview": "portable/lagoontide/jetty.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "5d4314c9de24441a772d2628295f86107f78a2f84d0f6c0e6cf6737e497cf2e6",
+    "source": "source/lagoontide.py",
+    "style": "pixel-art",
+    "subcategory": "jetty",
+    "tags": [
+      "lagoon",
+      "gondola",
+      "canal",
+      "jetty"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lagoon",
+      "gondola"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lagoontide.lamp": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art lamp",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lagoontide/lamp.png",
+    "license": "CC0-1.0",
+    "name": "Lamp",
+    "preview": "portable/lagoontide/lamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "14f14d8b85c33e0bff553d71ae80ae335b1c7dadddeb9d4a5ff17280658a84bb",
+    "source": "source/lagoontide.py",
+    "style": "pixel-art",
+    "subcategory": "lamp",
+    "tags": [
+      "lagoon",
+      "gondola",
+      "canal",
+      "lamp"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lagoon",
+      "gondola"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lagoontide.oar": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art oar",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lagoontide/oar.png",
+    "license": "CC0-1.0",
+    "name": "Oar",
+    "preview": "portable/lagoontide/oar.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "64dcc49620685cc9e1b0ccb56240a1bcb7132d8b113522c9f1fe63f183da8207",
+    "source": "source/lagoontide.py",
+    "style": "pixel-art",
+    "subcategory": "oar",
+    "tags": [
+      "lagoon",
+      "gondola",
+      "canal",
+      "oar"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lagoon",
+      "gondola"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lagoontide.pontoon": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art pontoon",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lagoontide/pontoon.png",
+    "license": "CC0-1.0",
+    "name": "Pontoon",
+    "preview": "portable/lagoontide/pontoon.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "0deb7f0e576248286a91eccc478e7f942b7140ab00671b31c897f46c12dfb329",
+    "source": "source/lagoontide.py",
+    "style": "pixel-art",
+    "subcategory": "pontoon",
+    "tags": [
+      "lagoon",
+      "gondola",
+      "canal",
+      "pontoon"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lagoon",
+      "gondola"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lagoontide.posts": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art posts",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lagoontide/posts.png",
+    "license": "CC0-1.0",
+    "name": "Posts",
+    "preview": "portable/lagoontide/posts.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "10551e62f9d2c1e0d2edb74fe70bdd7fe0eeee7aa915f59ebbf1d72024fd0580",
+    "source": "source/lagoontide.py",
+    "style": "pixel-art",
+    "subcategory": "posts",
+    "tags": [
+      "lagoon",
+      "gondola",
+      "canal",
+      "posts"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lagoon",
+      "gondola"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lagoontide.seat": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art seat",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lagoontide/seat.png",
+    "license": "CC0-1.0",
+    "name": "Seat",
+    "preview": "portable/lagoontide/seat.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "35644d2b2154ff5b23bfaaadc8d7d353dc9629456e25ead23151f699f50570c4",
+    "source": "source/lagoontide.py",
+    "style": "pixel-art",
+    "subcategory": "seat",
+    "tags": [
+      "lagoon",
+      "gondola",
+      "canal",
+      "seat"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lagoon",
+      "gondola"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lagoontide.shelter": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art shelter",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lagoontide/shelter.png",
+    "license": "CC0-1.0",
+    "name": "Shelter",
+    "preview": "portable/lagoontide/shelter.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "48a03c1887db1a044b31dcb6eb4fed4787b234b0bfb7090bcd586c55e1a9967a",
+    "source": "source/lagoontide.py",
+    "style": "pixel-art",
+    "subcategory": "shelter",
+    "tags": [
+      "lagoon",
+      "gondola",
+      "canal",
+      "shelter"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lagoon",
+      "gondola"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lagoontide.skiff": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art skiff",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lagoontide/skiff.png",
+    "license": "CC0-1.0",
+    "name": "Skiff",
+    "preview": "portable/lagoontide/skiff.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6e1fad9d26b5747dbcfe32912c4da06ec9f478f3d4e56338b48c40f8c14640b3",
+    "source": "source/lagoontide.py",
+    "style": "pixel-art",
+    "subcategory": "skiff",
+    "tags": [
+      "lagoon",
+      "gondola",
+      "canal",
+      "skiff"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lagoon",
+      "gondola"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lagoontide.steps": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art steps",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lagoontide/steps.png",
+    "license": "CC0-1.0",
+    "name": "Steps",
+    "preview": "portable/lagoontide/steps.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "015df71ec8a87aa457258fcca2bd870217fd563d91f96f082615c0c63f202a05",
+    "source": "source/lagoontide.py",
+    "style": "pixel-art",
+    "subcategory": "steps",
+    "tags": [
+      "lagoon",
+      "gondola",
+      "canal",
+      "steps"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lagoon",
+      "gondola"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lagoontide.taxi": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art taxi",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lagoontide/taxi.png",
+    "license": "CC0-1.0",
+    "name": "Taxi",
+    "preview": "portable/lagoontide/taxi.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a4f07e0dffad0e28a3f2f37ff0d744e9e060598bcb58fde2ad63ceaf6124b177",
+    "source": "source/lagoontide.py",
+    "style": "pixel-art",
+    "subcategory": "taxi",
+    "tags": [
+      "lagoon",
+      "gondola",
+      "canal",
+      "taxi"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lagoon",
+      "gondola"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lagoontide.ticket": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art ticket",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lagoontide/ticket.png",
+    "license": "CC0-1.0",
+    "name": "Ticket",
+    "preview": "portable/lagoontide/ticket.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a0e9d79a17961ab54df77a6e1d996f67bce2ea3a98c1b4185ef9a0670607f7a5",
+    "source": "source/lagoontide.py",
+    "style": "pixel-art",
+    "subcategory": "ticket",
+    "tags": [
+      "lagoon",
+      "gondola",
+      "canal",
+      "ticket"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "lagoon",
+      "gondola"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}
