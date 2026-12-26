@@ -118,6 +118,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Bamboo Forest Gateway](showcase/cloudculm-v0.1.0-contact-sheet.png) · [Models](portable/cloudculm) · [Demo](previews/cloudculm/cloudculm-v0.1.0-preview.png) · [Guide](docs/CLOUDCULM.md)
 
+[Banquet Sprites](showcase/cupcheer-v0.1.0-contact-sheet.png) · [Sprites](portable/cupcheer) · [Godot render](previews/cupcheer/cupcheer-v0.1.0-showcase.png) · [Setup](docs/CUPCHEER.md)
+
 [Barber Shop Equipment](showcase/bladeclub-v0.1.0-contact-sheet.png) · [Models](portable/bladeclub) · [Demo](previews/bladeclub/bladeclub-v0.1.0-preview.png) · [Guide](docs/BLADECLUB.md)
 
 [Basalt Cavern Formations](showcase/riftmouth-v0.1.0-contact-sheet.png) · [Models](portable/riftmouth) · [Demo](previews/riftmouth/riftmouth-v0.1.0-preview.png) · [Guide](docs/RIFTMOUTH.md)
@@ -936,6 +938,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Medieval Attic Structure](showcase/beambay-v0.1.0-contact-sheet.png) · [Models](portable/beambay) · [Demo](previews/beambay/beambay-v0.1.0-preview.png) · [Guide](docs/BEAMBAY.md)
 
+[Medieval Banquet Pavilion](showcase/feasttent-v0.1.0-contact-sheet.png) · [Models](portable/feasttent) · [Demo](previews/feasttent/feasttent-v0.1.0-preview.png) · [Guide](docs/FEASTTENT.md)
+
 [Medieval Causeway and Gate](showcase/tollstone-v0.1.0-contact-sheet.png) · [Models](portable/tollstone) · [Demo](previews/tollstone/tollstone-v0.1.0-preview.png) · [Guide](docs/TOLLSTONE.md)
 
 [Medieval Chandler Workshop](showcase/waxworks-v0.1.0-contact-sheet.png) · [Models](portable/waxworks) · [Demo](previews/waxworks/waxworks-v0.1.0-preview.png) · [Guide](docs/WAXWORKS.md)
@@ -1158,6 +1162,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Oasis Irrigation Channels](showcase/ringrill-v0.1.0-contact-sheet.png) · [Models](portable/ringrill) · [Demo](previews/ringrill/ringrill-v0.1.0-preview.png) · [Guide](docs/RINGRILL.md)
 
+[Obsidian Encounter Sprites](showcase/ventpulse-v0.1.0-contact-sheet.png) · [Sprites](portable/ventpulse) · [Godot render](previews/ventpulse/ventpulse-v0.1.0-showcase.png) · [Setup](docs/VENTPULSE.md)
+
 [Old City Storefront Sprites](showcase/rowrise-v0.1.0-contact-sheet.png) · [Sprites](portable/rowrise) · [Godot render](previews/rowrise/rowrise-v0.1.0-showcase.png) · [Setup](docs/ROWRISE.md)
 
 [Olive Grove and Harvest Tools](showcase/olivefold-v0.1.0-contact-sheet.png) · [Models](portable/olivefold) · [Demo](previews/olivefold/olivefold-v0.1.0-preview.png) · [Guide](docs/OLIVEFOLD.md)
@@ -1375,6 +1381,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Rose Embroidery Workshop](showcase/rosethread-v0.1.0-contact-sheet.png) · [Models](portable/rosethread) · [Demo](previews/rosethread/rosethread-v0.1.0-preview.png) · [Guide](docs/ROSETHREAD.md)
 
 [Royal Chariot Workshop](showcase/reinwake-v0.1.0-contact-sheet.png) · [Models](portable/reinwake) · [Demo](previews/reinwake/reinwake-v0.1.0-preview.png) · [Guide](docs/REINWAKE.md)
+
+[Royal Feast Service](showcase/feastware-v0.1.0-contact-sheet.png) · [Models](portable/feastware) · [Demo](previews/feastware/feastware-v0.1.0-preview.png) · [Guide](docs/FEASTWARE.md)
 
 [Royal Jeweler’s Workshop](showcase/gemwright-v0.1.0-contact-sheet.png) · [Models](portable/gemwright) · [Demo](previews/gemwright/gemwright-v0.1.0-preview.png) · [Guide](docs/GEMWRIGHT.md)
 
@@ -1707,6 +1715,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Voxel Hive Guardians](showcase/waxguard-v0.1.0-contact-sheet.png) · [Models](portable/waxguard) · [Demo](previews/waxguard/waxguard-v0.1.0-preview.png) · [Guide](docs/WAXGUARD.md)
 
 [Voxel Ice Palace](showcase/rimehall-v0.1.0-contact-sheet.png) · [Models](portable/rimehall) · [Demo](previews/rimehall/rimehall-v0.1.0-preview.png) · [Guide](docs/RIMEHALL.md)
+
+[Voxel Magma Constructs](showcase/slaggolem-v0.1.0-contact-sheet.png) · [Models](portable/slaggolem) · [Demo](previews/slaggolem/slaggolem-v0.1.0-preview.png) · [Guide](docs/SLAGGOLEM.md)
+
+[Voxel Obsidian Sanctum](showcase/slagvault-v0.1.0-contact-sheet.png) · [Models](portable/slagvault) · [Demo](previews/slagvault/slagvault-v0.1.0-preview.png) · [Guide](docs/SLAGVAULT.md)
 
 [Voxel Ore Tram](showcase/oretram-v0.1.0-contact-sheet.png) · [Models](portable/oretram) · [Demo](previews/oretram/oretram-v0.1.0-preview.png) · [Guide](docs/ORETRAM.md)
 

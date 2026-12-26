@@ -1,0 +1,434 @@
+{
+  "slaggolem.crab": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.5
+      ],
+      [
+        1.0,
+        1.125,
+        1.25
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.47,
+          0
+        ],
+        "size": [
+          1.75,
+          0.94,
+          1.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pincer scuttler from Voxel Magma Constructs",
+    "dimensions_m": [
+      2.0,
+      1.125,
+      1.75
+    ],
+    "file": "portable/slaggolem/crab.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pincer scuttler",
+    "pivot": "ground",
+    "preview": "previews/slaggolem/crab.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bdac44028811989533ae82289169497e731077774220ad9bec18968bc33f162f",
+    "sockets_m": {},
+    "source": "source/slaggolem.py#crab",
+    "style": "stylized-low-poly",
+    "subcategory": "crab",
+    "tags": [
+      "fork",
+      "claws"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "lava",
+      "sanctum"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slaggolem.guard": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.25,
+        0.0,
+        -0.375
+      ],
+      [
+        1.25,
+        2.375,
+        0.5
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.125,
+          0
+        ],
+        "size": [
+          2,
+          2.25,
+          0.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Forge sentinel from Voxel Magma Constructs",
+    "dimensions_m": [
+      2.5,
+      2.375,
+      0.875
+    ],
+    "file": "portable/slaggolem/guard.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Forge sentinel",
+    "pivot": "ground",
+    "preview": "previews/slaggolem/guard.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4c9267b2041a2daca65ab0877e860af08016d880fa83e4721858c27d4ace6034",
+    "sockets_m": {},
+    "source": "source/slaggolem.py#guard",
+    "style": "stylized-low-poly",
+    "subcategory": "guard",
+    "tags": [
+      "iron",
+      "fists"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "lava",
+      "sanctum"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slaggolem.hound": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.375,
+        0.0,
+        -1.75
+      ],
+      [
+        0.375,
+        2.0,
+        1.5
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.75,
+          0
+        ],
+        "size": [
+          0.75,
+          1.5,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cinder hound from Voxel Magma Constructs",
+    "dimensions_m": [
+      0.75,
+      2.0,
+      3.25
+    ],
+    "file": "portable/slaggolem/hound.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cinder hound",
+    "pivot": "ground",
+    "preview": "previews/slaggolem/hound.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "23b76159517457f7998679ef4179c181ebcdb200c29aeca0e8c37c61a05f446b",
+    "sockets_m": {},
+    "source": "source/slaggolem.py#hound",
+    "style": "stylized-low-poly",
+    "subcategory": "hound",
+    "tags": [
+      "spine",
+      "ridge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "lava",
+      "sanctum"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slaggolem.tortoise": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.625
+      ],
+      [
+        0.75,
+        2.0,
+        1.25
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.75,
+          0
+        ],
+        "size": [
+          1.5,
+          1.5,
+          1.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Kiln tortoise from Voxel Magma Constructs",
+    "dimensions_m": [
+      1.5,
+      2.0,
+      1.875
+    ],
+    "file": "portable/slaggolem/tortoise.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Kiln tortoise",
+    "pivot": "ground",
+    "preview": "previews/slaggolem/tortoise.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b6f132f29f5f7129ba1ceb687dc50430ee00b28131e50e58d2db54ad653d8a7d",
+    "sockets_m": {},
+    "source": "source/slaggolem.py#tortoise",
+    "style": "stylized-low-poly",
+    "subcategory": "tortoise",
+    "tags": [
+      "shell",
+      "vents"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "lava",
+      "sanctum"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slaggolem.watcher": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.25,
+        0.0,
+        -0.625
+      ],
+      [
+        1.25,
+        2.625,
+        0.875
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0,
+          0
+        ],
+        "size": [
+          1.25,
+          2,
+          1.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Watcher flame from Voxel Magma Constructs",
+    "dimensions_m": [
+      2.5,
+      2.625,
+      1.5
+    ],
+    "file": "portable/slaggolem/watcher.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Watcher flame",
+    "pivot": "ground",
+    "preview": "previews/slaggolem/watcher.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f505f1c314b287b28478c2752b48779c88b0a3d030c1d601de7a49128a843f4c",
+    "sockets_m": {},
+    "source": "source/slaggolem.py#watcher",
+    "style": "stylized-low-poly",
+    "subcategory": "watcher",
+    "tags": [
+      "single",
+      "eye"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "lava",
+      "sanctum"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slaggolem.wyrm": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.625
+      ],
+      [
+        0.75,
+        2.625,
+        0.75
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.125,
+          0
+        ],
+        "size": [
+          1.25,
+          2.25,
+          1.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Coiled fire wyrm from Voxel Magma Constructs",
+    "dimensions_m": [
+      1.5,
+      2.625,
+      1.375
+    ],
+    "file": "portable/slaggolem/wyrm.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Coiled fire wyrm",
+    "pivot": "ground",
+    "preview": "previews/slaggolem/wyrm.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "caf31aded9a157098cefc1f862302880b914e2710a8d9ad817bd1153662bda38",
+    "sockets_m": {},
+    "source": "source/slaggolem.py#wyrm",
+    "style": "stylized-low-poly",
+    "subcategory": "wyrm",
+    "tags": [
+      "flared",
+      "hood"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "lava",
+      "sanctum"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

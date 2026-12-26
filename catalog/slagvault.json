@@ -1,0 +1,494 @@
+{
+  "slagvault.altar": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.25,
+        0.0,
+        -0.875
+      ],
+      [
+        1.25,
+        3.0,
+        0.875
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.75,
+          0
+        ],
+        "size": [
+          2.25,
+          1.5,
+          1.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shard altar from Voxel Obsidian Sanctum",
+    "dimensions_m": [
+      2.5,
+      3.0,
+      1.75
+    ],
+    "file": "portable/slagvault/altar.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shard altar",
+    "pivot": "ground",
+    "preview": "previews/slagvault/altar.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c90690a4f5dd84fa32c80040b5b9979b857f9651d5323b2bff1736fb1a22f52c",
+    "sockets_m": {},
+    "source": "source/slagvault.py#altar",
+    "style": "stylized-low-poly",
+    "subcategory": "altar",
+    "tags": [
+      "split",
+      "horns"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "lava",
+      "sanctum"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slagvault.crack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.5,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.25,
+          0
+        ],
+        "size": [
+          3,
+          0.5,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lava fissure from Voxel Obsidian Sanctum",
+    "dimensions_m": [
+      3.0,
+      0.5,
+      3.0
+    ],
+    "file": "portable/slagvault/crack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lava fissure",
+    "pivot": "ground",
+    "preview": "previews/slagvault/crack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ccb92b2623c5a558ee12aa33fc23fc2bf8b8d2f19b09bcded386274759f1920e",
+    "sockets_m": {},
+    "source": "source/slagvault.py#crack",
+    "style": "stylized-low-poly",
+    "subcategory": "crack",
+    "tags": [
+      "jagged",
+      "stone"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "lava",
+      "sanctum"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slagvault.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.25
+      ],
+      [
+        1.5,
+        3.5,
+        0.75
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          3,
+          3,
+          0.87
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sealed fire gate from Voxel Obsidian Sanctum",
+    "dimensions_m": [
+      3.0,
+      3.5,
+      1.0
+    ],
+    "file": "portable/slagvault/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sealed fire gate",
+    "pivot": "ground",
+    "preview": "previews/slagvault/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e8ec120f08e93fe6b1e5b22723973fbc748f832c8303e59b093ac48fb7e3bed9",
+    "sockets_m": {},
+    "source": "source/slagvault.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "crystal",
+      "lock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "lava",
+      "sanctum"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slagvault.spikes": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.5
+      ],
+      [
+        1.5,
+        3.5,
+        0.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.125,
+          0
+        ],
+        "size": [
+          3,
+          2.25,
+          1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Magma palisade from Voxel Obsidian Sanctum",
+    "dimensions_m": [
+      3.0,
+      3.5,
+      1.0
+    ],
+    "file": "portable/slagvault/spikes.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Magma palisade",
+    "pivot": "ground",
+    "preview": "previews/slagvault/spikes.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d1e9835d84822472d2557c2986faf60b60906c21b8775128a42457d3b1c2245d",
+    "sockets_m": {},
+    "source": "source/slagvault.py#spikes",
+    "style": "stylized-low-poly",
+    "subcategory": "spikes",
+    "tags": [
+      "glowing",
+      "spires"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "lava",
+      "sanctum"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slagvault.steps": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.625,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.125,
+          1.25
+        ],
+        "size": [
+          3,
+          0.25,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.25,
+          0.75
+        ],
+        "size": [
+          3,
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.375,
+          0.25
+        ],
+        "size": [
+          3,
+          0.75,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.5,
+          -0.25
+        ],
+        "size": [
+          3,
+          1.0,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.625,
+          -0.75
+        ],
+        "size": [
+          3,
+          1.25,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.75,
+          -1.25
+        ],
+        "size": [
+          3,
+          1.5,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ember stairs from Voxel Obsidian Sanctum",
+    "dimensions_m": [
+      3.0,
+      1.625,
+      3.0
+    ],
+    "file": "portable/slagvault/steps.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ember stairs",
+    "pivot": "ground",
+    "preview": "previews/slagvault/steps.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f9b7ab545b42187548a12c71f7f63b93485de8649835e47b922874dc3d73e5f4",
+    "sockets_m": {},
+    "source": "source/slagvault.py#steps",
+    "style": "stylized-low-poly",
+    "subcategory": "steps",
+    "tags": [
+      "six",
+      "risers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "lava",
+      "sanctum"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slagvault.vent": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.25,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.25,
+          0
+        ],
+        "size": [
+          3,
+          0.5,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grated lava vent from Voxel Obsidian Sanctum",
+    "dimensions_m": [
+      3.0,
+      1.25,
+      3.0
+    ],
+    "file": "portable/slagvault/vent.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grated lava vent",
+    "pivot": "ground",
+    "preview": "previews/slagvault/vent.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fdd1efad5f87b2eab8469485fe4bf9d1d6ab438db722384ef9b752f31e417210",
+    "sockets_m": {},
+    "source": "source/slagvault.py#vent",
+    "style": "stylized-low-poly",
+    "subcategory": "vent",
+    "tags": [
+      "hot",
+      "bars"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "lava",
+      "sanctum"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

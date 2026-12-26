@@ -1,0 +1,542 @@
+{
+  "feasttent.canopy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.456,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.389,
+          1.153,
+          -1.371
+        ],
+        "size": [
+          0.191,
+          2.306,
+          0.191
+        ]
+      },
+      {
+        "center": [
+          -1.389,
+          1.153,
+          1.371
+        ],
+        "size": [
+          0.191,
+          2.306,
+          0.191
+        ]
+      },
+      {
+        "center": [
+          1.389,
+          1.153,
+          -1.371
+        ],
+        "size": [
+          0.191,
+          2.306,
+          0.191
+        ]
+      },
+      {
+        "center": [
+          1.389,
+          1.153,
+          1.371
+        ],
+        "size": [
+          0.191,
+          2.306,
+          0.191
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.806,
+          0
+        ],
+        "size": [
+          3,
+          1.002,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Striped canopy from Medieval Banquet Pavilion",
+    "dimensions_m": [
+      3.0,
+      3.456,
+      3.0
+    ],
+    "file": "portable/feasttent/canopy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Striped canopy",
+    "pivot": "ground",
+    "preview": "previews/feasttent/canopy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "137a24218393034c0c3f0c578f30d434735d2ac91794141f8d1047a484de94c4",
+    "sockets_m": {},
+    "source": "source/feasttent.py#canopy",
+    "style": "stylized-low-poly",
+    "subcategory": "canopy",
+    "tags": [
+      "open",
+      "bay"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "banquet",
+      "medieval"
+    ],
+    "triangles": 580,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "feasttent.dais": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.746
+      ],
+      [
+        1.5,
+        0.384,
+        0.774
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1835,
+          0
+        ],
+        "size": [
+          3,
+          0.367,
+          1.488
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Runner dais from Medieval Banquet Pavilion",
+    "dimensions_m": [
+      3.0,
+      0.384,
+      1.52
+    ],
+    "file": "portable/feasttent/dais.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Runner dais",
+    "pivot": "ground",
+    "preview": "previews/feasttent/dais.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2bc961ad6388f77fde46232fd7eb59639db68616e232228cbe4dbcf18f3096d5",
+    "sockets_m": {},
+    "source": "source/feasttent.py#dais",
+    "style": "stylized-low-poly",
+    "subcategory": "dais",
+    "tags": [
+      "paired",
+      "lozenges"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "banquet",
+      "medieval"
+    ],
+    "triangles": 84,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "feasttent.endbay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.456,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.389,
+          1.153,
+          -1.371
+        ],
+        "size": [
+          0.191,
+          2.306,
+          0.191
+        ]
+      },
+      {
+        "center": [
+          -1.389,
+          1.153,
+          1.371
+        ],
+        "size": [
+          0.191,
+          2.306,
+          0.191
+        ]
+      },
+      {
+        "center": [
+          1.389,
+          1.153,
+          -1.371
+        ],
+        "size": [
+          0.191,
+          2.306,
+          0.191
+        ]
+      },
+      {
+        "center": [
+          1.389,
+          1.153,
+          1.371
+        ],
+        "size": [
+          0.191,
+          2.306,
+          0.191
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.806,
+          0
+        ],
+        "size": [
+          3,
+          1.002,
+          3
+        ]
+      },
+      {
+        "center": [
+          1.387,
+          1.153,
+          0
+        ],
+        "size": [
+          0.151,
+          2.306,
+          2.488
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Closed gable bay from Medieval Banquet Pavilion",
+    "dimensions_m": [
+      3.0,
+      3.456,
+      3.0
+    ],
+    "file": "portable/feasttent/endbay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Closed gable bay",
+    "pivot": "ground",
+    "preview": "previews/feasttent/endbay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a7b0690deb430b448ade2772552b6a122af3a4307491ce95aaba1ef91fe3ae1e",
+    "sockets_m": {},
+    "source": "source/feasttent.py#endbay",
+    "style": "stylized-low-poly",
+    "subcategory": "endbay",
+    "tags": [
+      "heraldic",
+      "end"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "banquet",
+      "medieval"
+    ],
+    "triangles": 720,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "feasttent.firecup": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.549,
+        0,
+        -0.52213
+      ],
+      [
+        0.549,
+        1.85,
+        0.52213
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.743,
+          0
+        ],
+        "size": [
+          0.641,
+          1.486,
+          0.688
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Candle bowl from Medieval Banquet Pavilion",
+    "dimensions_m": [
+      1.098,
+      1.85,
+      1.04426
+    ],
+    "file": "portable/feasttent/firecup.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Candle bowl",
+    "pivot": "ground",
+    "preview": "previews/feasttent/firecup.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f925ebe721240e78185b2bbcade63eafa80af2cd73620e26d9480d12c3ac736a",
+    "sockets_m": {},
+    "source": "source/feasttent.py#firecup",
+    "style": "stylized-low-poly",
+    "subcategory": "firecup",
+    "tags": [
+      "nine",
+      "flames"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "banquet",
+      "medieval"
+    ],
+    "triangles": 476,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "feasttent.herald": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2635
+      ],
+      [
+        1.5,
+        2.381,
+        0.2635
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1455,
+          0
+        ],
+        "size": [
+          2.952,
+          2.291,
+          0.351
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Banner screen from Medieval Banquet Pavilion",
+    "dimensions_m": [
+      3.0,
+      2.381,
+      0.527
+    ],
+    "file": "portable/feasttent/herald.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Banner screen",
+    "pivot": "ground",
+    "preview": "previews/feasttent/herald.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d368152f9c0fb26722ef713b13fb7ac670b2ee7151e96c1fa727efabca1d589a",
+    "sockets_m": {},
+    "source": "source/feasttent.py#herald",
+    "style": "stylized-low-poly",
+    "subcategory": "herald",
+    "tags": [
+      "three",
+      "diamonds"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "banquet",
+      "medieval"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "feasttent.trestle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.6305
+      ],
+      [
+        1.5,
+        0.937,
+        0.677
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4485,
+          0
+        ],
+        "size": [
+          2.977,
+          0.897,
+          1.168
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "High table from Medieval Banquet Pavilion",
+    "dimensions_m": [
+      3.0,
+      0.937,
+      1.3075
+    ],
+    "file": "portable/feasttent/trestle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "High table",
+    "pivot": "ground",
+    "preview": "previews/feasttent/trestle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "12327694ef8e748a9b6f53f2a83d90e57a5d4dc044388ab21d712e46420dc50e",
+    "sockets_m": {},
+    "source": "source/feasttent.py#trestle",
+    "style": "stylized-low-poly",
+    "subcategory": "trestle",
+    "tags": [
+      "crossed",
+      "braces"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "banquet",
+      "medieval"
+    ],
+    "triangles": 176,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -60,6 +60,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Banquet Sprites](../../showcase/cupcheer-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cupcheer) | [Guide](../../docs/CUPCHEER.md) |
 | [Field Camp Scout Sprites](../../showcase/marchtent-v0.1.0-contact-sheet.png) | [Sprites](../../portable/marchtent) | [Guide](../../docs/MARCHTENT.md) |
 | [Medieval Masonry Sprites](../../showcase/ashhoist-v0.1.0-contact-sheet.png) | [Sprites](../../portable/ashhoist) | [Guide](../../docs/ASHHOIST.md) |
 | [Medieval Toll Road Sprites](../../showcase/tariffway-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tariffway) | [Guide](../../docs/TARIFFWAY.md) |
@@ -127,6 +128,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Kiln Workshop Sprites](../../showcase/emberling-v0.1.0-contact-sheet.png) | [Sprites](../../portable/emberling) | [Guide](../../docs/EMBERLING.md) |
 | [Mirror Puzzle Sprites](../../showcase/prismveil-v0.1.0-contact-sheet.png) | [Sprites](../../portable/prismveil) | [Guide](../../docs/PRISMVEIL.md) |
 | [Mushroom Cave Garden Sprites](../../showcase/duskcap-v0.1.0-contact-sheet.png) | [Sprites](../../portable/duskcap) | [Guide](../../docs/DUSKCAP.md) |
+| [Obsidian Encounter Sprites](../../showcase/ventpulse-v0.1.0-contact-sheet.png) | [Sprites](../../portable/ventpulse) | [Guide](../../docs/VENTPULSE.md) |
 | [Rune Archive Sprites](../../showcase/runespark-v0.1.0-contact-sheet.png) | [Sprites](../../portable/runespark) | [Guide](../../docs/RUNESPARK.md) |
 | [Snail Caravan Sprites](../../showcase/shellstride-v0.1.0-contact-sheet.png) | [Sprites](../../portable/shellstride) | [Guide](../../docs/SHELLSTRIDE.md) |
 | [Spider Cave Sprites](../../showcase/webglen-v0.1.0-contact-sheet.png) | [Sprites](../../portable/webglen) | [Guide](../../docs/WEBGLEN.md) |

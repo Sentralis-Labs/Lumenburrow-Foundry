@@ -1,0 +1,756 @@
+{
+  "cupcheer.crown": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art crown",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/cupcheer/crown.png",
+    "license": "CC0-1.0",
+    "name": "Crown",
+    "preview": "portable/cupcheer/crown.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b6286a42cdc6d27c4ff65432460d90b01428d52e8b791c26809c04575b9c4859",
+    "source": "source/cupcheer.py",
+    "style": "pixel-art",
+    "subcategory": "crown",
+    "tags": [
+      "banquet",
+      "medieval",
+      "feast",
+      "crown"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banquet",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "cupcheer.dais": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art dais",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/cupcheer/dais.png",
+    "license": "CC0-1.0",
+    "name": "Dais",
+    "preview": "portable/cupcheer/dais.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "8fd74655888300924380976644205a9d1b72dab255e18dcdf366a3168e48b1b7",
+    "source": "source/cupcheer.py",
+    "style": "pixel-art",
+    "subcategory": "dais",
+    "tags": [
+      "banquet",
+      "medieval",
+      "feast",
+      "dais"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banquet",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "cupcheer.ewer": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art ewer",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/cupcheer/ewer.png",
+    "license": "CC0-1.0",
+    "name": "Ewer",
+    "preview": "portable/cupcheer/ewer.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1f0e79f2840b467b9ecb36f4698ae74bf0e4b7f25ce0753cf1fc398b7353717c",
+    "source": "source/cupcheer.py",
+    "style": "pixel-art",
+    "subcategory": "ewer",
+    "tags": [
+      "banquet",
+      "medieval",
+      "feast",
+      "ewer"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banquet",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "cupcheer.fire": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art fire",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/cupcheer/fire.png",
+    "license": "CC0-1.0",
+    "name": "Fire",
+    "preview": "portable/cupcheer/fire.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "55f516a20469c3e22ce51b93e158608dd4e108ca1504bb9ee79ea46d371d0434",
+    "source": "source/cupcheer.py",
+    "style": "pixel-art",
+    "subcategory": "fire",
+    "tags": [
+      "banquet",
+      "medieval",
+      "feast",
+      "fire"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banquet",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "cupcheer.goblet": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "toast": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/cupcheer/cheers.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art goblet",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/cupcheer/goblet.png",
+    "license": "CC0-1.0",
+    "name": "Goblet",
+    "preview": "portable/cupcheer/goblet.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6b259804594b9adf3d749c9cab861d8a52f0c9b205fef482b18b0495e82a94d4",
+    "source": "source/cupcheer.py",
+    "style": "pixel-art",
+    "subcategory": "goblet",
+    "tags": [
+      "banquet",
+      "medieval",
+      "feast",
+      "goblet"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banquet",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "cupcheer.grapes": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art grapes",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/cupcheer/grapes.png",
+    "license": "CC0-1.0",
+    "name": "Grapes",
+    "preview": "portable/cupcheer/grapes.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b96e04d70e2aa7988c26c41936a4beffe4ff47009a89765d128d51162394bf60",
+    "source": "source/cupcheer.py",
+    "style": "pixel-art",
+    "subcategory": "grapes",
+    "tags": [
+      "banquet",
+      "medieval",
+      "feast",
+      "grapes"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banquet",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "cupcheer.invite": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art invite",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/cupcheer/invite.png",
+    "license": "CC0-1.0",
+    "name": "Invite",
+    "preview": "portable/cupcheer/invite.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "09f821bb8d360b49ad100413032d33088eb6d9b9c81ad28bfab5db0312aee2c3",
+    "source": "source/cupcheer.py",
+    "style": "pixel-art",
+    "subcategory": "invite",
+    "tags": [
+      "banquet",
+      "medieval",
+      "feast",
+      "invite"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banquet",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "cupcheer.napkin": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art napkin",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/cupcheer/napkin.png",
+    "license": "CC0-1.0",
+    "name": "Napkin",
+    "preview": "portable/cupcheer/napkin.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "0d89e1b5e97ac24d2b24fdd8149c0034e96c1cf608ddf50c26fdfe0604b30750",
+    "source": "source/cupcheer.py",
+    "style": "pixel-art",
+    "subcategory": "napkin",
+    "tags": [
+      "banquet",
+      "medieval",
+      "feast",
+      "napkin"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banquet",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "cupcheer.pie": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art pie",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/cupcheer/pie.png",
+    "license": "CC0-1.0",
+    "name": "Pie",
+    "preview": "portable/cupcheer/pie.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "bbedb82d6fa70a48303898e59af36215552945a1c8c09b5fba3dd3d67c96fa8d",
+    "source": "source/cupcheer.py",
+    "style": "pixel-art",
+    "subcategory": "pie",
+    "tags": [
+      "banquet",
+      "medieval",
+      "feast",
+      "pie"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banquet",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "cupcheer.roast": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art roast",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/cupcheer/roast.png",
+    "license": "CC0-1.0",
+    "name": "Roast",
+    "preview": "portable/cupcheer/roast.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6babfcd3794bf6cb101e5881d5467607a8959bd78bef96312fe8b6a7d252d4bf",
+    "source": "source/cupcheer.py",
+    "style": "pixel-art",
+    "subcategory": "roast",
+    "tags": [
+      "banquet",
+      "medieval",
+      "feast",
+      "roast"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banquet",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "cupcheer.screen": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art screen",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/cupcheer/screen.png",
+    "license": "CC0-1.0",
+    "name": "Screen",
+    "preview": "portable/cupcheer/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "310f6ab9823254f8935c9ed3bb5e7765d9aa8041fb75ee9f5dd0763b4f50b486",
+    "source": "source/cupcheer.py",
+    "style": "pixel-art",
+    "subcategory": "screen",
+    "tags": [
+      "banquet",
+      "medieval",
+      "feast",
+      "screen"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banquet",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "cupcheer.ship": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art ship",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/cupcheer/ship.png",
+    "license": "CC0-1.0",
+    "name": "Ship",
+    "preview": "portable/cupcheer/ship.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "636a35737b16140dbaf12831bbb76025bcf55a437f4c8c71c1fe80f602087689",
+    "source": "source/cupcheer.py",
+    "style": "pixel-art",
+    "subcategory": "ship",
+    "tags": [
+      "banquet",
+      "medieval",
+      "feast",
+      "ship"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banquet",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "cupcheer.table": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art table",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/cupcheer/table.png",
+    "license": "CC0-1.0",
+    "name": "Table",
+    "preview": "portable/cupcheer/table.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "66623a383fbd50ca4a9143ace90604411aeb3085e51d3acb69e54bf637f48f26",
+    "source": "source/cupcheer.py",
+    "style": "pixel-art",
+    "subcategory": "table",
+    "tags": [
+      "banquet",
+      "medieval",
+      "feast",
+      "table"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banquet",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "cupcheer.tent": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tent",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/cupcheer/tent.png",
+    "license": "CC0-1.0",
+    "name": "Tent",
+    "preview": "portable/cupcheer/tent.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "424d97ff6fe01fed384d546afe9457d90b6b27a948f50c13a367c205df272c10",
+    "source": "source/cupcheer.py",
+    "style": "pixel-art",
+    "subcategory": "tent",
+    "tags": [
+      "banquet",
+      "medieval",
+      "feast",
+      "tent"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banquet",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "cupcheer.tower": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tower",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/cupcheer/tower.png",
+    "license": "CC0-1.0",
+    "name": "Tower",
+    "preview": "portable/cupcheer/tower.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3750be9410402a075d7d6fa8f54967ed0a5ace3cf7b40779fd69461a9a1fedca",
+    "source": "source/cupcheer.py",
+    "style": "pixel-art",
+    "subcategory": "tower",
+    "tags": [
+      "banquet",
+      "medieval",
+      "feast",
+      "tower"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banquet",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "cupcheer.tray": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tray",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/cupcheer/tray.png",
+    "license": "CC0-1.0",
+    "name": "Tray",
+    "preview": "portable/cupcheer/tray.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a0ac8d74f6fce7ebed551d526c7119ff040f6a4f969d9734b4d25bb8a75c8fab",
+    "source": "source/cupcheer.py",
+    "style": "pixel-art",
+    "subcategory": "tray",
+    "tags": [
+      "banquet",
+      "medieval",
+      "feast",
+      "tray"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "banquet",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}
