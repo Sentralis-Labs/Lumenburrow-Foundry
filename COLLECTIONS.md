@@ -74,6 +74,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Apple Orchard and Cider Equipment](showcase/summergold-v0.1.0-contact-sheet.png) · [Models](portable/summergold) · [Demo](previews/summergold/summergold-v0.1.0-preview.png) · [Guide](docs/SUMMERGOLD.md)
 
+[Aquarium Coral Ridge Tiles](showcase/reefwall-v0.1.0-contact-sheet.png) · [Tiles](portable/reefwall) · [Godot render](previews/reefwall/reefwall-v0.1.0-showcase.png) · [Setup](docs/REEFWALL.md)
+
 [Aquatic Cave Animals](showcase/nacregill-v0.1.0-contact-sheet.png) · [Models](portable/nacregill) · [Demo](previews/nacregill/nacregill-v0.1.0-preview.png) · [Guide](docs/NACREGILL.md)
 
 [Aquatic Inventory Icons](showcase/saltmarsh-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/saltmarsh) · [Godot render](previews/saltmarsh/saltmarsh-v0.1.0-showcase.png) · [Setup](docs/SALTMARSH.md)
@@ -1044,6 +1046,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Lighthouse Keeper’s Workshop](showcase/wickglass-v0.1.0-contact-sheet.png) · [Models](portable/wickglass) · [Demo](previews/wickglass/wickglass-v0.1.0-preview.png) · [Guide](docs/WICKGLASS.md)
 
+[Lily Pond Crossing Tiles](showcase/lotuswalk-v0.1.0-contact-sheet.png) · [Tiles](portable/lotuswalk) · [Godot render](previews/lotuswalk/lotuswalk-v0.1.0-showcase.png) · [Setup](docs/LOTUSWALK.md)
+
 [Limestone Cave Roost](showcase/batspire-v0.1.0-contact-sheet.png) · [Models](portable/batspire) · [Demo](previews/batspire/batspire-v0.1.0-preview.png) · [Guide](docs/BATSPIRE.md)
 
 [Limestone Cutting Equipment](showcase/cutstone-v0.1.0-contact-sheet.png) · [Models](portable/cutstone) · [Demo](previews/cutstone/cutstone-v0.1.0-preview.png) · [Guide](docs/CUTSTONE.md)
@@ -1698,6 +1702,12 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Retro Roller Skaters](showcase/glidesquad-v0.1.0-contact-sheet.png) · [Models](portable/glidesquad) · [Demo](previews/glidesquad/glidesquad-v0.1.0-preview.png) · [Guide](docs/GLIDESQUAD.md)
 
+[Retro Solar Power Station](showcase/sunstation-v0.1.0-contact-sheet.png) · [Models](portable/sunstation) · [Demo](previews/sunstation/sunstation-v0.1.0-preview.png) · [Guide](docs/SUNSTATION.md)
+
+[Retro Solar Service Robots](showcase/voltcrew-v0.1.0-contact-sheet.png) · [Models](portable/voltcrew) · [Demo](previews/voltcrew/voltcrew-v0.1.0-preview.png) · [Guide](docs/VOLTCREW.md)
+
+[Retro Solar Utility Fleet](showcase/sunconvoy-v0.1.0-contact-sheet.png) · [Models](portable/sunconvoy) · [Demo](previews/sunconvoy/sunconvoy-v0.1.0-preview.png) · [Guide](docs/SUNCONVOY.md)
+
 [Retro Space Science Exhibits](showcase/orbitshow-v0.1.0-contact-sheet.png) · [Models](portable/orbitshow) · [Demo](previews/orbitshow/orbitshow-v0.1.0-preview.png) · [Guide](docs/ORBITSHOW.md)
 
 [Retro Spaceport Robots](showcase/portbots-v0.1.0-contact-sheet.png) · [Models](portable/portbots) · [Demo](previews/portbots/portbots-v0.1.0-preview.png) · [Guide](docs/PORTBOTS.md)
@@ -1886,6 +1896,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Ski Station Boarding Platform](showcase/updrift-v0.1.0-contact-sheet.png) · [Models](portable/updrift) · [Demo](previews/updrift/updrift-v0.1.0-preview.png) · [Guide](docs/UPDRIFT.md)
 
+[Sky Harbor Catwalk Tiles](showcase/skyplank-v0.1.0-contact-sheet.png) · [Tiles](portable/skyplank) · [Godot render](previews/skyplank/skyplank-v0.1.0-showcase.png) · [Setup](docs/SKYPLANK.md)
+
 [Sky Harbor Sprites](showcase/quayspin-v0.1.0-contact-sheet.png) · [Sprites](portable/quayspin) · [Godot render](previews/quayspin/quayspin-v0.1.0-showcase.png) · [Setup](docs/QUAYSPIN.md)
 
 [Sky Island Bridge Tiles](showcase/skychain-v0.1.0-contact-sheet.png) · [Tiles](portable/skychain) · [Godot render](previews/skychain/skychain-v0.1.0-showcase.png) · [Setup](docs/SKYCHAIN.md)
@@ -1909,6 +1921,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Snowy Sauna Cabin](showcase/emberbirch-v0.1.0-contact-sheet.png) · [Models](portable/emberbirch) · [Demo](previews/emberbirch/emberbirch-v0.1.0-preview.png) · [Guide](docs/EMBERBIRCH.md)
 
 [Snowy Street Tiles](showcase/driftlane-v0.1.0-contact-sheet.png) · [Snowy streets](portable/driftlane) · [Godot render](previews/driftlane/driftlane-v0.1.0-showcase.png) · [Setup](docs/DRIFTLANE.md)
+
+[Solar Power Station Sprites](showcase/sunpulse-v0.1.0-contact-sheet.png) · [Sprites](portable/sunpulse) · [Godot render](previews/sunpulse/sunpulse-v0.1.0-showcase.png) · [Setup](docs/SUNPULSE.md)
+
+[Solar Station Busbar Tiles](showcase/sunbus-v0.1.0-contact-sheet.png) · [Tiles](portable/sunbus) · [Godot render](previews/sunbus/sunbus-v0.1.0-showcase.png) · [Setup](docs/SUNBUS.md)
 
 [Sound Cave Creatures](showcase/pingkin-v0.1.0-contact-sheet.png) · [Models](portable/pingkin) · [Demo](previews/pingkin/pingkin-v0.1.0-preview.png) · [Guide](docs/PINGKIN.md)
 

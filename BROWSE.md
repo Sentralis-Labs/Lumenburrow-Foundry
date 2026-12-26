@@ -6,8 +6,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [65](#animals-and-characters-3d) | [40](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [90](#architecture-and-interiors-3d) | [13](#architecture-and-interiors-2d) |
+| [Animals and characters](#animals-and-characters) | [66](#animals-and-characters-3d) | [40](#animals-and-characters-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [90](#architecture-and-interiors-3d) | [14](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [25](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [32](#caves-and-mining-3d) | [9](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [69](#crafts-and-workshops-3d) | [27](#crafts-and-workshops-2d) |
@@ -16,12 +16,12 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Landscapes and trails](#landscapes-and-trails) | [36](#landscapes-and-trails-3d) | [19](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [39](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [30](#music-and-festivals-3d) | [10](#music-and-festivals-2d) |
-| [Plants and gardens](#plants-and-gardens) | [43](#plants-and-gardens-3d) | [11](#plants-and-gardens-2d) |
-| [Public services and utilities](#public-services-and-utilities) | [53](#public-services-and-utilities-3d) | [14](#public-services-and-utilities-2d) |
-| [Roads and transportation](#roads-and-transportation) | [56](#roads-and-transportation-3d) | [15](#roads-and-transportation-2d) |
+| [Plants and gardens](#plants-and-gardens) | [43](#plants-and-gardens-3d) | [12](#plants-and-gardens-2d) |
+| [Public services and utilities](#public-services-and-utilities) | [54](#public-services-and-utilities-3d) | [16](#public-services-and-utilities-2d) |
+| [Roads and transportation](#roads-and-transportation) | [57](#roads-and-transportation-3d) | [15](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [43](#shops-and-hospitality-3d) | [15](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [38](#sports-and-recreation-3d) | [19](#sports-and-recreation-2d) |
-| [Waterways and seafaring](#waterways-and-seafaring) | [47](#waterways-and-seafaring-3d) | [27](#waterways-and-seafaring-2d) |
+| [Waterways and seafaring](#waterways-and-seafaring) | [47](#waterways-and-seafaring-3d) | [28](#waterways-and-seafaring-2d) |
 
 ## Animals and characters
 
@@ -80,6 +80,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Polar Wildlife](showcase/floeherd-v0.1.0-contact-sheet.png) | [Models](portable/floeherd) | [Guide](docs/FLOEHERD.md) |
 | [Retro Laser Tag Players](showcase/tagteam-v0.1.0-contact-sheet.png) | [Models](portable/tagteam) | [Guide](docs/TAGTEAM.md) |
 | [Retro Roller Skaters](showcase/glidesquad-v0.1.0-contact-sheet.png) | [Models](portable/glidesquad) | [Guide](docs/GLIDESQUAD.md) |
+| [Retro Solar Service Robots](showcase/voltcrew-v0.1.0-contact-sheet.png) | [Models](portable/voltcrew) | [Guide](docs/VOLTCREW.md) |
 | [Retro Spaceport Robots](showcase/portbots-v0.1.0-contact-sheet.png) | [Models](portable/portbots) | [Guide](docs/PORTBOTS.md) |
 | [Retro Street Couriers](showcase/dashcrew-v0.1.0-contact-sheet.png) | [Models](portable/dashcrew) | [Guide](docs/DASHCREW.md) |
 | [River Birds](showcase/reedmere-v0.1.0-contact-sheet.png) | [Models](portable/reedmere) | [Guide](docs/REEDMERE.md) |
@@ -265,6 +266,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Palace Ornament Sprites](showcase/friezegold-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/friezegold) | [Guide](docs/FRIEZEGOLD.md) |
 | [Peacock Palace Sprites](showcase/plumefan-v0.1.0-contact-sheet.png) | [Sprites](portable/plumefan) | [Guide](docs/PLUMEFAN.md) |
 | [Scriptorium Mosaic Tiles](showcase/quillpath-v0.1.0-contact-sheet.png) | [Tiles](portable/quillpath) | [Guide](docs/QUILLPATH.md) |
+| [Sky Harbor Catwalk Tiles](showcase/skyplank-v0.1.0-contact-sheet.png) | [Tiles](portable/skyplank) | [Guide](docs/SKYPLANK.md) |
 | [Terracotta Roof Tiles](showcase/russetrow-v0.1.0-contact-sheet.png) | [Roof tiles](portable/russetrow) | [Guide](docs/RUSSETROW.md) |
 | [Thatched Cottage Sprites](showcase/reedgable-v0.1.0-contact-sheet.png) | [Sprites](portable/reedgable) | [Guide](docs/REEDGABLE.md) |
 | [Workshop Floor and Rug Tiles](showcase/loomfloor-v0.1.0-contact-sheet.png) | [Floor tiles](portable/loomfloor) | [Guide](docs/LOOMFLOOR.md) |
@@ -1028,6 +1030,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Fairy Garden Weather Effects](showcase/leafloop-v0.1.0-contact-sheet.png) | [Sprites](portable/leafloop) | [Guide](docs/LEAFLOOP.md) |
 | [Formal Garden Hedge Tiles](showcase/mazeglen-v0.1.0-contact-sheet.png) | [Hedge maze tiles](portable/mazeglen) | [Guide](docs/MAZEGLEN.md) |
 | [Garden Prop Sprites](showcase/seedplot-v0.1.0-contact-sheet.png) | [Garden sprites](portable/seedplot) | [Guide](docs/SEEDPLOT.md) |
+| [Lily Pond Crossing Tiles](showcase/lotuswalk-v0.1.0-contact-sheet.png) | [Tiles](portable/lotuswalk) | [Guide](docs/LOTUSWALK.md) |
 | [Rain Garden Sprites](showcase/rainpocket-v0.1.0-contact-sheet.png) | [Sprites](portable/rainpocket) | [Guide](docs/RAINPOCKET.md) |
 | [Wisteria Garden Sprites](showcase/violetbay-v0.1.0-contact-sheet.png) | [Sprites](portable/violetbay) | [Guide](docs/VIOLETBAY.md) |
 
@@ -1074,6 +1077,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Prehistoric Specimen Mounts](showcase/bonemount-v0.1.0-contact-sheet.png) | [Models](portable/bonemount) | [Guide](docs/BONEMOUNT.md) |
 | [Public Park Furniture](showcase/eastbank-v0.1.0-contact-sheet.png) | [Models](portable/eastbank) | [Guide](docs/EASTBANK.md) |
 | [Public Records Office](showcase/docketrow-v0.1.0-contact-sheet.png) | [Models](portable/docketrow) | [Guide](docs/DOCKETROW.md) |
+| [Retro Solar Power Station](showcase/sunstation-v0.1.0-contact-sheet.png) | [Models](portable/sunstation) | [Guide](docs/SUNSTATION.md) |
 | [Retro Space Science Exhibits](showcase/orbitshow-v0.1.0-contact-sheet.png) | [Models](portable/orbitshow) | [Guide](docs/ORBITSHOW.md) |
 | [Roof Maintenance Equipment](showcase/liftline-v0.1.0-contact-sheet.png) | [Models](portable/liftline) | [Guide](docs/LIFTLINE.md) |
 | [Schoolhouse Furniture](showcase/chalkwick-v0.1.0-contact-sheet.png) | [Models](portable/chalkwick) | [Guide](docs/CHALKWICK.md) |
@@ -1115,6 +1119,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Natural History Museum Sprites](showcase/fossilview-v0.1.0-contact-sheet.png) | [Sprites](portable/fossilview) | [Guide](docs/FOSSILVIEW.md) |
 | [Neon Circuit Tiles](showcase/voltrail-v0.1.0-contact-sheet.png) | [Tiles](portable/voltrail) | [Guide](docs/VOLTRAIL.md) |
 | [Sewer Animations](showcase/sluicedrop-v0.1.0-contact-sheet.png) | [Sprites](portable/sluicedrop) | [Guide](docs/SLUICEDROP.md) |
+| [Solar Power Station Sprites](showcase/sunpulse-v0.1.0-contact-sheet.png) | [Sprites](portable/sunpulse) | [Guide](docs/SUNPULSE.md) |
+| [Solar Station Busbar Tiles](showcase/sunbus-v0.1.0-contact-sheet.png) | [Tiles](portable/sunbus) | [Guide](docs/SUNBUS.md) |
 | [Television News Sprites](showcase/newsline-v0.1.0-contact-sheet.png) | [Sprites](portable/newsline) | [Guide](docs/NEWSLINE.md) |
 | [Urban Recycling Sprites](showcase/sortables-v0.1.0-contact-sheet.png) | [Sprites](portable/sortables) | [Guide](docs/SORTABLES.md) |
 
@@ -1163,6 +1169,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Retro Lunar Rovers](showcase/moonbuggy-v0.1.0-contact-sheet.png) | [Models](portable/moonbuggy) | [Guide](docs/MOONBUGGY.md) |
 | [Retro Orbital Shuttle Fleet](showcase/orbitfleet-v0.1.0-contact-sheet.png) | [Models](portable/orbitfleet) | [Guide](docs/ORBITFLEET.md) |
 | [Retro Orbital Terminal](showcase/orbitgate-v0.1.0-contact-sheet.png) | [Models](portable/orbitgate) | [Guide](docs/ORBITGATE.md) |
+| [Retro Solar Utility Fleet](showcase/sunconvoy-v0.1.0-contact-sheet.png) | [Models](portable/sunconvoy) | [Guide](docs/SUNCONVOY.md) |
 | [Road Repair and Utility Covers](showcase/curbcraft-v0.1.0-contact-sheet.png) | [Models](portable/curbcraft) | [Guide](docs/CURBCRAFT.md) |
 | [Roadside Timber Equipment](showcase/boghitch-v0.1.0-contact-sheet.png) | [Models](portable/boghitch) | [Guide](docs/BOGHITCH.md) |
 | [Rural Airfield Modules](showcase/grassstrip-v0.1.0-contact-sheet.png) | [Models](portable/grassstrip) | [Guide](docs/GRASSSTRIP.md) |
@@ -1430,6 +1437,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Aquarium Coral Ridge Tiles](showcase/reefwall-v0.1.0-contact-sheet.png) | [Tiles](portable/reefwall) | [Guide](docs/REEFWALL.md) |
 | [Bayou Field Station Sprites](showcase/fenlit-v0.1.0-contact-sheet.png) | [Sprites](portable/fenlit) | [Guide](docs/FENLIT.md) |
 | [Canal and Towboat Sprites](showcase/canalwick-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/canalwick) | [Guide](docs/CANALWICK.md) |
 | [Canal Towpath Tiles](showcase/towbank-v0.1.0-contact-sheet.png) | [Canal towpaths](portable/towbank) | [Guide](docs/TOWBANK.md) |

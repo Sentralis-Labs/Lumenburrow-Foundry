@@ -1,0 +1,756 @@
+{
+  "sunpulse.array": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art array",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunpulse/array.png",
+    "license": "CC0-1.0",
+    "name": "Array",
+    "preview": "portable/sunpulse/array.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "dbc083a3781f15e169b0eab95aa2334fecc7b3572d977fed9bb2b3a27e7b109c",
+    "source": "source/sunpulse.py",
+    "style": "pixel-art",
+    "subcategory": "array",
+    "tags": [
+      "power",
+      "solar",
+      "energy",
+      "array"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "power",
+      "solar"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "sunpulse.bike": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bike",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunpulse/bike.png",
+    "license": "CC0-1.0",
+    "name": "Bike",
+    "preview": "portable/sunpulse/bike.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7b6d861cba3c1dfb6202ad2e2090caffb3ca921f7de521b11f0f170d73814dc7",
+    "source": "source/sunpulse.py",
+    "style": "pixel-art",
+    "subcategory": "bike",
+    "tags": [
+      "power",
+      "solar",
+      "energy",
+      "bike"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "power",
+      "solar"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "sunpulse.cell": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "charge": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/sunpulse/charging.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art cell",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunpulse/cell.png",
+    "license": "CC0-1.0",
+    "name": "Cell",
+    "preview": "portable/sunpulse/cell.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "fc2401586ac902ab08ca99b45c535722be17c0eb4104549f67a5651eb07ffca6",
+    "source": "source/sunpulse.py",
+    "style": "pixel-art",
+    "subcategory": "cell",
+    "tags": [
+      "power",
+      "solar",
+      "energy",
+      "cell"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "power",
+      "solar"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "sunpulse.drone": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art drone",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunpulse/drone.png",
+    "license": "CC0-1.0",
+    "name": "Drone",
+    "preview": "portable/sunpulse/drone.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "82f4ba0edd2ab42ba57a74bf099883bd25d89d64b80da1aeb3b07f4975a32670",
+    "source": "source/sunpulse.py",
+    "style": "pixel-art",
+    "subcategory": "drone",
+    "tags": [
+      "power",
+      "solar",
+      "energy",
+      "drone"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "power",
+      "solar"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "sunpulse.flash": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art flash",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunpulse/flash.png",
+    "license": "CC0-1.0",
+    "name": "Flash",
+    "preview": "portable/sunpulse/flash.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1d44dc29225f2e4753c7fa1eaf8a041386f9f9e58d4f5db7a4d95c19e251825d",
+    "source": "source/sunpulse.py",
+    "style": "pixel-art",
+    "subcategory": "flash",
+    "tags": [
+      "power",
+      "solar",
+      "energy",
+      "flash"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "power",
+      "solar"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "sunpulse.fuse": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art fuse",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunpulse/fuse.png",
+    "license": "CC0-1.0",
+    "name": "Fuse",
+    "preview": "portable/sunpulse/fuse.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4d08730e621fac6895bf0856e851d85067a9b7deb38ec35d2cf5d24d484a9ef0",
+    "source": "source/sunpulse.py",
+    "style": "pixel-art",
+    "subcategory": "fuse",
+    "tags": [
+      "power",
+      "solar",
+      "energy",
+      "fuse"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "power",
+      "solar"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "sunpulse.inverter": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art inverter",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunpulse/inverter.png",
+    "license": "CC0-1.0",
+    "name": "Inverter",
+    "preview": "portable/sunpulse/inverter.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a37e34e89167130f1fef7a0e38f70cd0e265dbf6a3046e41610899f14f0a013a",
+    "source": "source/sunpulse.py",
+    "style": "pixel-art",
+    "subcategory": "inverter",
+    "tags": [
+      "power",
+      "solar",
+      "energy",
+      "inverter"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "power",
+      "solar"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "sunpulse.meter": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art meter",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunpulse/meter.png",
+    "license": "CC0-1.0",
+    "name": "Meter",
+    "preview": "portable/sunpulse/meter.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3bd005198a6050187498bdc94d114ecfebbdec9483849c1a7a33d42e626063fa",
+    "source": "source/sunpulse.py",
+    "style": "pixel-art",
+    "subcategory": "meter",
+    "tags": [
+      "power",
+      "solar",
+      "energy",
+      "meter"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "power",
+      "solar"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "sunpulse.panel": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art panel",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunpulse/panel.png",
+    "license": "CC0-1.0",
+    "name": "Panel",
+    "preview": "portable/sunpulse/panel.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "13be372579ecffdf0d33d170e836e439cdc9d5aca251b386bd11bb52d70463d9",
+    "source": "source/sunpulse.py",
+    "style": "pixel-art",
+    "subcategory": "panel",
+    "tags": [
+      "power",
+      "solar",
+      "energy",
+      "panel"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "power",
+      "solar"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "sunpulse.plug": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art plug",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunpulse/plug.png",
+    "license": "CC0-1.0",
+    "name": "Plug",
+    "preview": "portable/sunpulse/plug.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "5688252857b3d625bd56d1fa58afc46a490b0d35513c919d2c43a24e146188bb",
+    "source": "source/sunpulse.py",
+    "style": "pixel-art",
+    "subcategory": "plug",
+    "tags": [
+      "power",
+      "solar",
+      "energy",
+      "plug"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "power",
+      "solar"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "sunpulse.relay": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art relay",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunpulse/relay.png",
+    "license": "CC0-1.0",
+    "name": "Relay",
+    "preview": "portable/sunpulse/relay.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7946d9063e062d8756c5365ad48e01f8aa8ccae8ea0d3f78966175bb6ed657cc",
+    "source": "source/sunpulse.py",
+    "style": "pixel-art",
+    "subcategory": "relay",
+    "tags": [
+      "power",
+      "solar",
+      "energy",
+      "relay"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "power",
+      "solar"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "sunpulse.spider": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art spider",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunpulse/spider.png",
+    "license": "CC0-1.0",
+    "name": "Spider",
+    "preview": "portable/sunpulse/spider.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "07173983004e969181457617ad8b06a50995b649816791c5969eb0c76a9a8245",
+    "source": "source/sunpulse.py",
+    "style": "pixel-art",
+    "subcategory": "spider",
+    "tags": [
+      "power",
+      "solar",
+      "energy",
+      "spider"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "power",
+      "solar"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "sunpulse.sunlight": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art sunlight",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunpulse/sunlight.png",
+    "license": "CC0-1.0",
+    "name": "Sunlight",
+    "preview": "portable/sunpulse/sunlight.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "dc5db2e3e0989b9ff5eae26dd706cad7868da75008b32d3516aa9cb17c0850ee",
+    "source": "source/sunpulse.py",
+    "style": "pixel-art",
+    "subcategory": "sunlight",
+    "tags": [
+      "power",
+      "solar",
+      "energy",
+      "sunlight"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "power",
+      "solar"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "sunpulse.sweeper": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art sweeper",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunpulse/sweeper.png",
+    "license": "CC0-1.0",
+    "name": "Sweeper",
+    "preview": "portable/sunpulse/sweeper.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "2f3292f68be4fe103dd41e2f0ab97a8516a8e95ee6c52f9ca767bdb551661b3e",
+    "source": "source/sunpulse.py",
+    "style": "pixel-art",
+    "subcategory": "sweeper",
+    "tags": [
+      "power",
+      "solar",
+      "energy",
+      "sweeper"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "power",
+      "solar"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "sunpulse.tool": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tool",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunpulse/tool.png",
+    "license": "CC0-1.0",
+    "name": "Tool",
+    "preview": "portable/sunpulse/tool.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "48bb047defe083be786cf86e624ee31306c3c7a078a0eeb822920c573beb5303",
+    "source": "source/sunpulse.py",
+    "style": "pixel-art",
+    "subcategory": "tool",
+    "tags": [
+      "power",
+      "solar",
+      "energy",
+      "tool"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "power",
+      "solar"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "sunpulse.van": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art van",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunpulse/van.png",
+    "license": "CC0-1.0",
+    "name": "Van",
+    "preview": "portable/sunpulse/van.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b8f18b8fae0eb0c0bd9227fcc1b61e4a3d8507d417f2cf45301c1e1c8c830c21",
+    "source": "source/sunpulse.py",
+    "style": "pixel-art",
+    "subcategory": "van",
+    "tags": [
+      "power",
+      "solar",
+      "energy",
+      "van"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "power",
+      "solar"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

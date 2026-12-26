@@ -25,6 +25,7 @@ Stepped forms, saturated stripes and high contrast controls evoke analog electro
 | [Retro Lunar Rovers](../../showcase/moonbuggy-v0.1.0-contact-sheet.png) | [Models](../../portable/moonbuggy) | [Guide](../../docs/MOONBUGGY.md) |
 | [Retro Orbital Shuttle Fleet](../../showcase/orbitfleet-v0.1.0-contact-sheet.png) | [Models](../../portable/orbitfleet) | [Guide](../../docs/ORBITFLEET.md) |
 | [Retro Orbital Terminal](../../showcase/orbitgate-v0.1.0-contact-sheet.png) | [Models](../../portable/orbitgate) | [Guide](../../docs/ORBITGATE.md) |
+| [Retro Solar Utility Fleet](../../showcase/sunconvoy-v0.1.0-contact-sheet.png) | [Models](../../portable/sunconvoy) | [Guide](../../docs/SUNCONVOY.md) |
 
 ## Crafts and workshops
 
@@ -39,6 +40,7 @@ Stepped forms, saturated stripes and high contrast controls evoke analog electro
 | --- | --- | --- |
 | [Retro Laser Tag Players](../../showcase/tagteam-v0.1.0-contact-sheet.png) | [Models](../../portable/tagteam) | [Guide](../../docs/TAGTEAM.md) |
 | [Retro Roller Skaters](../../showcase/glidesquad-v0.1.0-contact-sheet.png) | [Models](../../portable/glidesquad) | [Guide](../../docs/GLIDESQUAD.md) |
+| [Retro Solar Service Robots](../../showcase/voltcrew-v0.1.0-contact-sheet.png) | [Models](../../portable/voltcrew) | [Guide](../../docs/VOLTCREW.md) |
 | [Retro Spaceport Robots](../../showcase/portbots-v0.1.0-contact-sheet.png) | [Models](../../portable/portbots) | [Guide](../../docs/PORTBOTS.md) |
 | [Retro Street Couriers](../../showcase/dashcrew-v0.1.0-contact-sheet.png) | [Models](../../portable/dashcrew) | [Guide](../../docs/DASHCREW.md) |
 
@@ -74,4 +76,5 @@ Stepped forms, saturated stripes and high contrast controls evoke analog electro
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Retro Solar Power Station](../../showcase/sunstation-v0.1.0-contact-sheet.png) | [Models](../../portable/sunstation) | [Guide](../../docs/SUNSTATION.md) |
 | [Retro Space Science Exhibits](../../showcase/orbitshow-v0.1.0-contact-sheet.png) | [Models](../../portable/orbitshow) | [Guide](../../docs/ORBITSHOW.md) |

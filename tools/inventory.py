@@ -245,6 +245,9 @@ reefhall
 finpool
 lilygig
 croakcrew
+sunstation
+voltcrew
+sunconvoy
 dunemouth
 coalcoil
 resinrow
@@ -643,6 +646,11 @@ quayspin
 swanbow
 tankview
 reedjam
+sunpulse
+skyplank
+reefwall
+lotuswalk
+sunbus
 saltspur
 scentstall
 skyplume
@@ -910,6 +918,11 @@ COLLECTIONS = {
     "swanbow": ("swanbow.json", "0.1.0"),
     "tankview": ("tankview.json", "0.1.0"),
     "reedjam": ("reedjam.json", "0.1.0"),
+    "sunpulse": ("sunpulse.json", "0.1.0"),
+    "skyplank": ("skyplank.json", "0.1.0"),
+    "reefwall": ("reefwall.json", "0.1.0"),
+    "lotuswalk": ("lotuswalk.json", "0.1.0"),
+    "sunbus": ("sunbus.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -1146,6 +1159,9 @@ COLLECTIONS = {
     "finpool": ("finpool.json", "0.1.0"),
     "lilygig": ("lilygig.json", "0.1.0"),
     "croakcrew": ("croakcrew.json", "0.1.0"),
+    "sunstation": ("sunstation.json", "0.1.0"),
+    "voltcrew": ("voltcrew.json", "0.1.0"),
+    "sunconvoy": ("sunconvoy.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -3010,6 +3026,18 @@ def audit(base):
         path = f"portable/reedjam/{filename}.png"
         png(path, (width,32))
         claim(files, path, "reedjam " + filename)
+    for filename,width in (("atlas",512),("charging",256)):
+        path = f"portable/sunpulse/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "sunpulse " + filename)
+    png("portable/skyplank/atlas.png", (512,32))
+    claim(files, "portable/skyplank/atlas.png", "skyplank atlas")
+    png("portable/reefwall/atlas.png", (512,32))
+    claim(files, "portable/reefwall/atlas.png", "reefwall atlas")
+    png("portable/lotuswalk/atlas.png", (512,32))
+    claim(files, "portable/lotuswalk/atlas.png", "lotuswalk atlas")
+    png("portable/sunbus/atlas.png", (512,32))
+    claim(files, "portable/sunbus/atlas.png", "sunbus atlas")
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

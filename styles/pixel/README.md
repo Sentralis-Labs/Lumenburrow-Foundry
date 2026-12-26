@@ -67,6 +67,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Palace Ornament Sprites](../../showcase/friezegold-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/friezegold) | [Guide](../../docs/FRIEZEGOLD.md) |
 | [Peacock Palace Sprites](../../showcase/plumefan-v0.1.0-contact-sheet.png) | [Sprites](../../portable/plumefan) | [Guide](../../docs/PLUMEFAN.md) |
 | [Scriptorium Mosaic Tiles](../../showcase/quillpath-v0.1.0-contact-sheet.png) | [Tiles](../../portable/quillpath) | [Guide](../../docs/QUILLPATH.md) |
+| [Sky Harbor Catwalk Tiles](../../showcase/skyplank-v0.1.0-contact-sheet.png) | [Tiles](../../portable/skyplank) | [Guide](../../docs/SKYPLANK.md) |
 | [Terracotta Roof Tiles](../../showcase/russetrow-v0.1.0-contact-sheet.png) | [Roof tiles](../../portable/russetrow) | [Guide](../../docs/RUSSETROW.md) |
 | [Thatched Cottage Sprites](../../showcase/reedgable-v0.1.0-contact-sheet.png) | [Sprites](../../portable/reedgable) | [Guide](../../docs/REEDGABLE.md) |
 | [Workshop Floor and Rug Tiles](../../showcase/loomfloor-v0.1.0-contact-sheet.png) | [Floor tiles](../../portable/loomfloor) | [Guide](../../docs/LOOMFLOOR.md) |
@@ -326,6 +327,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Fairy Garden Weather Effects](../../showcase/leafloop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/leafloop) | [Guide](../../docs/LEAFLOOP.md) |
 | [Formal Garden Hedge Tiles](../../showcase/mazeglen-v0.1.0-contact-sheet.png) | [Hedge maze tiles](../../portable/mazeglen) | [Guide](../../docs/MAZEGLEN.md) |
 | [Garden Prop Sprites](../../showcase/seedplot-v0.1.0-contact-sheet.png) | [Garden sprites](../../portable/seedplot) | [Guide](../../docs/SEEDPLOT.md) |
+| [Lily Pond Crossing Tiles](../../showcase/lotuswalk-v0.1.0-contact-sheet.png) | [Tiles](../../portable/lotuswalk) | [Guide](../../docs/LOTUSWALK.md) |
 | [Rain Garden Sprites](../../showcase/rainpocket-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rainpocket) | [Guide](../../docs/RAINPOCKET.md) |
 | [Wisteria Garden Sprites](../../showcase/violetbay-v0.1.0-contact-sheet.png) | [Sprites](../../portable/violetbay) | [Guide](../../docs/VIOLETBAY.md) |
 
@@ -347,6 +349,8 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Natural History Museum Sprites](../../showcase/fossilview-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fossilview) | [Guide](../../docs/FOSSILVIEW.md) |
 | [Neon Circuit Tiles](../../showcase/voltrail-v0.1.0-contact-sheet.png) | [Tiles](../../portable/voltrail) | [Guide](../../docs/VOLTRAIL.md) |
 | [Sewer Animations](../../showcase/sluicedrop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sluicedrop) | [Guide](../../docs/SLUICEDROP.md) |
+| [Solar Power Station Sprites](../../showcase/sunpulse-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sunpulse) | [Guide](../../docs/SUNPULSE.md) |
+| [Solar Station Busbar Tiles](../../showcase/sunbus-v0.1.0-contact-sheet.png) | [Tiles](../../portable/sunbus) | [Guide](../../docs/SUNBUS.md) |
 | [Television News Sprites](../../showcase/newsline-v0.1.0-contact-sheet.png) | [Sprites](../../portable/newsline) | [Guide](../../docs/NEWSLINE.md) |
 | [Urban Recycling Sprites](../../showcase/sortables-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sortables) | [Guide](../../docs/SORTABLES.md) |
 
@@ -426,6 +430,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Aquarium Coral Ridge Tiles](../../showcase/reefwall-v0.1.0-contact-sheet.png) | [Tiles](../../portable/reefwall) | [Guide](../../docs/REEFWALL.md) |
 | [Bayou Field Station Sprites](../../showcase/fenlit-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fenlit) | [Guide](../../docs/FENLIT.md) |
 | [Canal and Towboat Sprites](../../showcase/canalwick-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/canalwick) | [Guide](../../docs/CANALWICK.md) |
 | [Canal Towpath Tiles](../../showcase/towbank-v0.1.0-contact-sheet.png) | [Canal towpaths](../../portable/towbank) | [Guide](../../docs/TOWBANK.md) |
