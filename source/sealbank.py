@@ -19,6 +19,11 @@ def oval(x,y,z,w,d,h,c,n=8):
 
 
 
+def detail(x,y,z,w,d,h,c):
+    loft([[(x+w*r*cos(i*2*pi/5),y+d*r*sin(i*2*pi/5),z+t*h) for i in range(5)]
+          for t,r in ((-1,.29),(0,1),(.91,.43))],c)
+
+
 def seal(t,head,tail,fins,c,d,spots):
     x,y,z=head
     oval(0,0,.153*t,.246*t,.346*t,.153*t,c,11)
@@ -26,19 +31,19 @@ def seal(t,head,tail,fins,c,d,spots):
     rod((0,-.174*t,.174*t),head,.119*t,c,9)
     oval(x,y,z,.171*t,.161*t,.147*t,c,9)
     for s in (-1,1):
-        oval(x+s*.092*t,y-.116*t,z+.023*t,.027*t,.026*t,.034*t,16)
-        oval(x+s*.089*t,y-.139*t,z+.036*t,.009*t,.008*t,.009*t,37,6)
-        oval(x+s*.039*t,y-.141*t,z-.023*t,.061*t,.054*t,.047*t,d,7)
+        detail(x+s*.092*t,y-.116*t,z+.023*t,.027*t,.026*t,.034*t,16)
+        detail(x+s*.089*t,y-.139*t,z+.036*t,.009*t,.008*t,.009*t,37)
+        detail(x+s*.039*t,y-.141*t,z-.023*t,.061*t,.054*t,.047*t,d)
         for j in range(2):
             rod((x+s*.067*t,y-.168*t,z-.025*t),(x+s*.157*t,y-.201*t,z-(.017+.033*j)*t),.004*t,21,4)
         a,b,h=fins[0 if s<0 else 1]
         rod((s*.161*t,-.119*t,.156*t),(s*a,b,h),.058*t,c,7)
-        oval(s*a,b,h,.059*t,.112*t,.049*t,c,7)
+        oval(s*a,b,h,.059*t,.112*t,.049*t,c,6)
         rod((0,.193*t,.143*t),(s*.072*t,.39*t,tail),.079*t,c,7)
-        oval(s*.084*t,.422*t,tail,.074*t,.126*t,.042*t,c,7)
+        oval(s*.084*t,.422*t,tail,.074*t,.126*t,.042*t,c,6)
         for j in range(spots):
-            oval(s*(.153+j*.014)*t,(.168-.114*j)*t,.239*t,.036*t,.054*t,.029*t,d,6)
-    oval(x,y-.19*t,z,.036*t,.027*t,.027*t,16,7)
+            detail(s*(.153+j*.014)*t,(.168-.114*j)*t,.239*t,.036*t,.054*t,.029*t,d)
+    detail(x,y-.19*t,z,.036*t,.027*t,.027*t,16)
 
 
 def pup():
