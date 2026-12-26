@@ -60,3 +60,10 @@ Block shapes and stepped silhouettes built on a grid. The forge uses 6.25 cm cel
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Voxel Dinosaurs](../../showcase/blockdino-v0.1.0-contact-sheet.png) | [Models](../../portable/blockdino) | [Guide](../../docs/BLOCKDINO.md) |
+
+## Waterways and seafaring
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Voxel Deep Sea Explorers](../../showcase/depthcrew-v0.1.0-contact-sheet.png) | [Models](../../portable/depthcrew) | [Guide](../../docs/DEPTHCREW.md) |
+| [Voxel Sunken City](../../showcase/brinegrid-v0.1.0-contact-sheet.png) | [Models](../../portable/brinegrid) | [Guide](../../docs/BRINEGRID.md) |

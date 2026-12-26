@@ -1,0 +1,481 @@
+{
+  "mossden.cot": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.5555
+      ],
+      [
+        1.5,
+        2.951,
+        1.26034
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.379,
+          -0.123
+        ],
+        "size": [
+          3,
+          2.758,
+          0.463
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.388,
+          0.644
+        ],
+        "size": [
+          2.557,
+          0.776,
+          1.215
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Burrow cot from Cozy Rabbit Burrow",
+    "dimensions_m": [
+      3.0,
+      2.951,
+      1.81584
+    ],
+    "file": "portable/mossden/cot.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Burrow cot",
+    "pivot": "ground",
+    "preview": "previews/mossden/cot.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "45cbb86dd1e79814c86ab3f0642ec588f2fb3d42caf5264ae6f74153f08d38b9",
+    "sockets_m": {},
+    "source": "source/mossden.py#cot",
+    "style": "stylized-low-poly",
+    "subcategory": "cot",
+    "tags": [
+      "sleeping",
+      "nook"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "rabbit",
+      "burrow"
+    ],
+    "triangles": 1014,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mossden.entry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.5555
+      ],
+      [
+        1.5,
+        2.951,
+        0.5555
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.25,
+          1.264,
+          0
+        ],
+        "size": [
+          0.5,
+          2.528,
+          0.858
+        ]
+      },
+      {
+        "center": [
+          1.25,
+          1.264,
+          0
+        ],
+        "size": [
+          0.5,
+          2.528,
+          0.858
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.474,
+          0
+        ],
+        "size": [
+          2.036,
+          0.796,
+          0.904
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Turf arch from Cozy Rabbit Burrow",
+    "dimensions_m": [
+      3.0,
+      2.951,
+      1.111
+    ],
+    "file": "portable/mossden/entry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Turf arch",
+    "pivot": "ground",
+    "preview": "previews/mossden/entry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d9c850d3f6f6ddc771b9ae99beca60281165ad3b5375e8ab5ad0f5210edc6e2f",
+    "sockets_m": {},
+    "source": "source/mossden.py#entry",
+    "style": "stylized-low-poly",
+    "subcategory": "entry",
+    "tags": [
+      "open",
+      "doorway"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "rabbit",
+      "burrow"
+    ],
+    "triangles": 1154,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mossden.hearth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.5555
+      ],
+      [
+        1.5,
+        2.951,
+        0.9045
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3845,
+          0
+        ],
+        "size": [
+          3,
+          2.769,
+          1.106
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Root hearth from Cozy Rabbit Burrow",
+    "dimensions_m": [
+      3.0,
+      2.951,
+      1.46
+    ],
+    "file": "portable/mossden/hearth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Root hearth",
+    "pivot": "ground",
+    "preview": "previews/mossden/hearth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "46e1e35dce6f7f41452799faaf95399fae3ddda4b28c8d0d267abee2fff333d7",
+    "sockets_m": {},
+    "source": "source/mossden.py#hearth",
+    "style": "stylized-low-poly",
+    "subcategory": "hearth",
+    "tags": [
+      "fireplace"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "rabbit",
+      "burrow"
+    ],
+    "triangles": 1018,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mossden.hooks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.5555
+      ],
+      [
+        1.5,
+        2.951,
+        0.844
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.376,
+          -0.123
+        ],
+        "size": [
+          3,
+          2.752,
+          0.472
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.343,
+          0.448
+        ],
+        "size": [
+          2.148,
+          0.686,
+          0.792
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Boot bench from Cozy Rabbit Burrow",
+    "dimensions_m": [
+      3.0,
+      2.951,
+      1.3995
+    ],
+    "file": "portable/mossden/hooks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Boot bench",
+    "pivot": "ground",
+    "preview": "previews/mossden/hooks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "814751fe4224548877e5e9f3f997d2b1775ddb5a7d0278a69b13a6d838742a4a",
+    "sockets_m": {},
+    "source": "source/mossden.py#hooks",
+    "style": "stylized-low-poly",
+    "subcategory": "hooks",
+    "tags": [
+      "peg",
+      "rail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "rabbit",
+      "burrow"
+    ],
+    "triangles": 1252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mossden.pantry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.5555
+      ],
+      [
+        1.5,
+        2.951,
+        0.6585
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3835,
+          0
+        ],
+        "size": [
+          3,
+          2.767,
+          0.941
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Preserve pantry from Cozy Rabbit Burrow",
+    "dimensions_m": [
+      3.0,
+      2.951,
+      1.214
+    ],
+    "file": "portable/mossden/pantry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Preserve pantry",
+    "pivot": "ground",
+    "preview": "previews/mossden/pantry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2d9e7cea7eae11e71073ed8dcadc0ec58436535c23a625eb60fe60a3451b1510",
+    "sockets_m": {},
+    "source": "source/mossden.py#pantry",
+    "style": "stylized-low-poly",
+    "subcategory": "pantry",
+    "tags": [
+      "jar",
+      "shelves"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "rabbit",
+      "burrow"
+    ],
+    "triangles": 1218,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mossden.window": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.5555
+      ],
+      [
+        1.5,
+        2.951,
+        0.6415
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.377,
+          0
+        ],
+        "size": [
+          3,
+          2.754,
+          0.831
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Herb window from Cozy Rabbit Burrow",
+    "dimensions_m": [
+      3.0,
+      2.951,
+      1.197
+    ],
+    "file": "portable/mossden/window.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Herb window",
+    "pivot": "ground",
+    "preview": "previews/mossden/window.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2186bae832ca4265d04f22d9493c12a0fb022bf92bbc3c73ffdb27cdc2081fcd",
+    "sockets_m": {},
+    "source": "source/mossden.py#window",
+    "style": "stylized-low-poly",
+    "subcategory": "window",
+    "tags": [
+      "round",
+      "sill"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "rabbit",
+      "burrow"
+    ],
+    "triangles": 1094,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

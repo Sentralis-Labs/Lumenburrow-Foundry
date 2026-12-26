@@ -469,3 +469,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Painted Peacock Palace | source/plumegate.py, source/mesh.py | Original AI-assisted Painted Peacock Palace artwork. No third-party material. |
 | Painted Palace Birds | source/plumebird.py, source/mesh.py | Original AI-assisted Painted Palace Birds artwork. No third-party material. |
 | Peacock Palace Sprites | source/plumefan.py | Original AI-assisted Peacock Palace Sprites artwork. No third-party material. The display loop extends the peacock and the atlas combines the individual sprites. |
+| Voxel Sunken City | source/brinegrid.py, source/mesh.py | Original AI-assisted Voxel Sunken City artwork. No third-party material. |
+| Voxel Deep Sea Explorers | source/depthcrew.py, source/mesh.py | Original AI-assisted Voxel Deep Sea Explorers artwork. No third-party material. |
+| Sunken City Sprites | source/sonarring.py | Original AI-assisted Sunken City Sprites artwork. No third-party material. The pulse loop extends the sonar and the atlas combines the individual sprites. |
+| Cozy Rabbit Burrow | source/mossden.py, source/mesh.py | Original AI-assisted Cozy Rabbit Burrow artwork. No third-party material. |
+| Cozy Rabbit Family | source/cloverkin.py, source/mesh.py | Original AI-assisted Cozy Rabbit Family artwork. No third-party material. |
+| Rabbit Burrow Sprites | source/burrowwink.py | Original AI-assisted Rabbit Burrow Sprites artwork. No third-party material. The twitch loop extends the rabbit and the atlas combines the individual sprites. |

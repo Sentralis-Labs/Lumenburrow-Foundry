@@ -440,6 +440,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cozy Peach Orchard](showcase/blushrow-v0.1.0-contact-sheet.png) · [Models](portable/blushrow) · [Demo](previews/blushrow/blushrow-v0.1.0-preview.png) · [Guide](docs/BLUSHROW.md)
 
+[Cozy Rabbit Burrow](showcase/mossden-v0.1.0-contact-sheet.png) · [Models](portable/mossden) · [Demo](previews/mossden/mossden-v0.1.0-preview.png) · [Guide](docs/MOSSDEN.md)
+
+[Cozy Rabbit Family](showcase/cloverkin-v0.1.0-contact-sheet.png) · [Models](portable/cloverkin) · [Demo](previews/cloverkin/cloverkin-v0.1.0-preview.png) · [Guide](docs/CLOVERKIN.md)
+
 [Crafting Tool Icons](showcase/guild-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/guild) · [Godot render](previews/guild/guild-v0.1.0-showcase.png) · [Setup](docs/GUILD.md)
 
 [Cranberry Harvest Beds](showcase/rubyfen-v0.1.0-contact-sheet.png) · [Models](portable/rubyfen) · [Demo](previews/rubyfen/rubyfen-v0.1.0-preview.png) · [Guide](docs/RUBYFEN.md)
@@ -1364,6 +1368,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 ## R
 
+[Rabbit Burrow Sprites](showcase/burrowwink-v0.1.0-contact-sheet.png) · [Sprites](portable/burrowwink) · [Godot render](previews/burrowwink/burrowwink-v0.1.0-showcase.png) · [Setup](docs/BURROWWINK.md)
+
 [Rail Tunnel Modules](showcase/deepbore-v0.1.0-contact-sheet.png) · [Models](portable/deepbore) · [Demo](previews/deepbore/deepbore-v0.1.0-preview.png) · [Guide](docs/DEEPBORE.md)
 
 [Railway Tracks and Signals](showcase/branchpin-v0.1.0-contact-sheet.png) · [Models](portable/branchpin) · [Demo](previews/branchpin/branchpin-v0.1.0-preview.png) · [Guide](docs/BRANCHPIN.md)
@@ -1626,6 +1632,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Sun Dial Tomb Puzzle](showcase/flarelock-v0.1.0-contact-sheet.png) · [Models](portable/flarelock) · [Demo](previews/flarelock/flarelock-v0.1.0-preview.png) · [Guide](docs/FLARELOCK.md)
 
+[Sunken City Sprites](showcase/sonarring-v0.1.0-contact-sheet.png) · [Sprites](portable/sonarring) · [Godot render](previews/sonarring/sonarring-v0.1.0-showcase.png) · [Setup](docs/SONARRING.md)
+
 [Sunken Lane and Farm Gates](showcase/bunlane-v0.1.0-contact-sheet.png) · [Models](portable/bunlane) · [Demo](previews/bunlane/bunlane-v0.1.0-preview.png) · [Guide](docs/BUNLANE.md)
 
 [Sunken Shipwreck Modules](showcase/brinebreak-v0.1.0-contact-sheet.png) · [Models](portable/brinebreak) · [Demo](previews/brinebreak/brinebreak-v0.1.0-preview.png) · [Guide](docs/BRINEBREAK.md)
@@ -1794,6 +1802,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Voxel Cycad Valley](showcase/cycadvale-v0.1.0-contact-sheet.png) · [Models](portable/cycadvale) · [Demo](previews/cycadvale/cycadvale-v0.1.0-preview.png) · [Guide](docs/CYCADVALE.md)
 
+[Voxel Deep Sea Explorers](showcase/depthcrew-v0.1.0-contact-sheet.png) · [Models](portable/depthcrew) · [Demo](previews/depthcrew/depthcrew-v0.1.0-preview.png) · [Guide](docs/DEPTHCREW.md)
+
 [Voxel Dinosaurs](showcase/blockdino-v0.1.0-contact-sheet.png) · [Models](portable/blockdino) · [Demo](previews/blockdino/blockdino-v0.1.0-preview.png) · [Guide](docs/BLOCKDINO.md)
 
 [Voxel Flight Preparation Equipment](showcase/windcrew-v0.1.0-contact-sheet.png) · [Models](portable/windcrew) · [Demo](previews/windcrew/windcrew-v0.1.0-preview.png) · [Guide](docs/WINDCREW.md)
@@ -1819,6 +1829,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Voxel Rune Decoding Equipment](showcase/keyglyph-v0.1.0-contact-sheet.png) · [Models](portable/keyglyph) · [Demo](previews/keyglyph/keyglyph-v0.1.0-preview.png) · [Guide](docs/KEYGLYPH.md)
 
 [Voxel Sandstone Aqueduct](showcase/highwater-v0.1.0-contact-sheet.png) · [Models](portable/highwater) · [Demo](previews/highwater/highwater-v0.1.0-preview.png) · [Guide](docs/HIGHWATER.md)
+
+[Voxel Sunken City](showcase/brinegrid-v0.1.0-contact-sheet.png) · [Models](portable/brinegrid) · [Demo](previews/brinegrid/brinegrid-v0.1.0-preview.png) · [Guide](docs/BRINEGRID.md)
 
 [Voxel Waterworks Equipment](showcase/siltworks-v0.1.0-contact-sheet.png) · [Models](portable/siltworks) · [Demo](previews/siltworks/siltworks-v0.1.0-preview.png) · [Guide](docs/SILTWORKS.md)
 

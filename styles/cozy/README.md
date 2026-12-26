@@ -11,12 +11,14 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Cozy Panda Family](../../showcase/pandakin-v0.1.0-contact-sheet.png) | [Models](../../portable/pandakin) | [Guide](../../docs/PANDAKIN.md) |
+| [Cozy Rabbit Family](../../showcase/cloverkin-v0.1.0-contact-sheet.png) | [Models](../../portable/cloverkin) | [Guide](../../docs/CLOVERKIN.md) |
 | [Orchard Couriers](../../showcase/couriers-v0.1.0-contact-sheet.png) | [Models](../../portable/couriers) | [Guide](../../docs/COURIERS.md) |
 
 ## Architecture and interiors
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Cozy Rabbit Burrow](../../showcase/mossden-v0.1.0-contact-sheet.png) | [Models](../../portable/mossden) | [Guide](../../docs/MOSSDEN.md) |
 | [Lock Keeper Cottage](../../showcase/lockhouse-v0.1.0-contact-sheet.png) | [Models](../../portable/lockhouse) | [Guide](../../docs/LOCKHOUSE.md) |
 | [Lock Keeper Furnishings](../../showcase/watchroom-v0.1.0-contact-sheet.png) | [Models](../../portable/watchroom) | [Guide](../../docs/WATCHROOM.md) |
 
