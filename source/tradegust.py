@@ -30,7 +30,7 @@ for index, name in enumerate(["sloop","brig","raft","dhow","pier","winch","ancho
         poly([(3,y),(29,y),(23,y+6),(8,y+6)],navy)
         rect(5,y+1,21,2,wood)
         rect(9,y+4,14,1,sun)
-    def tack(f):
+    def underway(f):
         y=19+[0,1,1,1,0,-1,-1,-1][f]
         hull(y)
         rect(15,y-16,2,17,soil)
@@ -40,7 +40,7 @@ for index, name in enumerate(["sloop","brig","raft","dhow","pier","winch","ancho
         rect(12,y-7,3,3,red)
         for x in range(3,29):
             rect(x,26+(x+f)%8//4,1,2,sea if (x+f)%8<6 else foam)
-    if name=="sloop": tack(0)
+    if name=="sloop": underway(0)
     elif name=="brig":
         hull(21)
         for x in (9,21):
@@ -151,7 +151,7 @@ unique=set()
 for frame in range(8):
     cell=Image.new("RGBA",(32,32))
     draw=ImageDraw.Draw(cell)
-    tack(frame)
+    underway(frame)
     bounds=cell.getbbox()
     assert min(bounds[:2])>=1 and max(bounds[2:])<=31,(frame,bounds)
     if frame==0: assert cell.tobytes()==Image.open(out/'sloop.png').tobytes()
@@ -159,7 +159,7 @@ for frame in range(8):
     tack.paste(cell,(32*frame,0))
 assert len(unique)==8
 tack.save(out/"tack.png")
-records["tradegust.sloop"]["animations"]={"tack":dict(file="portable/tradegust/tack.png",region=[0,0,256,32],frames=8,fps=8,loop=True,anchor=[16,28])}
+records["tradegust.sloop"]["animations"]={"underway":dict(file="portable/tradegust/tack.png",region=[0,0,256,32],frames=8,fps=8,loop=True,anchor=[16,28])}
 atlas.save(out/"atlas.png")
 (out/"tradegust.json").write_text(json.dumps(records,indent=2,sort_keys=True)+"\n")
 sheet=Image.new("RGB",(960,1030),"#38263e")
