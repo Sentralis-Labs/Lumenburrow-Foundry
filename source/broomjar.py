@@ -49,13 +49,13 @@ for index, name in enumerate(["kettle","hat","dream","guard","basket","chase","k
             rect(x,20,7,1,cream)
     if name=="kettle":simmer(0)
     elif name=="hat":
-        cat(coal)
+        cat(cape)
         poly([(9,10),(18,2),(22,10)],plumrose)
-        rect(4,9,24,3,cape)
+        rect(4,9,24,3,coal)
         rect(14,8,5,4,honey)
     elif name=="dream":
         oval(3,17,26,11,plumrose)
-        cat(ink,True)
+        cat(wood,True)
     elif name=="guard":
         cat(wood)
         rect(8,22,16,4,teal)
@@ -69,7 +69,7 @@ for index, name in enumerate(["kettle","hat","dream","guard","basket","chase","k
         cat(soil)
         oval(21,3,7,7,brew)
         oval(22,3,4,4,mint)
-        oval(19,11,7,10,rose)
+        oval(22,12,6,11,rose)
     elif name=="kitten":
         cat(coal)
         for j in range(3):rect(4+j,21+3*j,22,3,plumrose if j%2 else berry)
