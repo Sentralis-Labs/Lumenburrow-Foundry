@@ -1,0 +1,470 @@
+{
+  "pouryard.barrier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.25,
+        0.0,
+        -0.4375
+      ],
+      [
+        1.25,
+        1.625,
+        0.4375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8125,
+          0
+        ],
+        "size": [
+          2.5,
+          1.625,
+          0.379
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hazard barricade from Voxel Building Site Equipment",
+    "dimensions_m": [
+      2.5,
+      1.625,
+      0.875
+    ],
+    "file": "portable/pouryard/barrier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hazard barricade",
+    "pivot": "ground",
+    "preview": "previews/pouryard/barrier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9d31d2c56553994072b4e172bffe2e2da683c2e78a274db865322ebbd2f08ab3",
+    "sockets_m": {},
+    "source": "source/pouryard.py#barrier",
+    "style": "stylized-low-poly",
+    "subcategory": "barrier",
+    "tags": [
+      "temporary",
+      "fence"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "industrial",
+      "construction"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pouryard.forms": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3125,
+        0.0,
+        -0.875
+      ],
+      [
+        1.3125,
+        0.625,
+        0.875
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.25,
+          0
+        ],
+        "size": [
+          2.625,
+          0.5,
+          1.625
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Slab formwork from Voxel Building Site Equipment",
+    "dimensions_m": [
+      2.625,
+      0.625,
+      1.75
+    ],
+    "file": "portable/pouryard/forms.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Slab formwork",
+    "pivot": "ground",
+    "preview": "previews/pouryard/forms.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "122aad44dfb1268745ed33abea0be62542cc81ab3b80a0aa410d2ed594899a5f",
+    "sockets_m": {},
+    "source": "source/pouryard.py#forms",
+    "style": "stylized-low-poly",
+    "subcategory": "forms",
+    "tags": [
+      "rebar",
+      "cage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "industrial",
+      "construction"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pouryard.gantry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.1875,
+        0.0,
+        -0.75
+      ],
+      [
+        2.1875,
+        3.75,
+        0.75
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.75,
+          1.625,
+          0
+        ],
+        "size": [
+          0.5,
+          3.25,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          1.75,
+          1.625,
+          0
+        ],
+        "size": [
+          0.5,
+          3.25,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.5,
+          0
+        ],
+        "size": [
+          4.25,
+          0.5,
+          0.63
+        ]
+      },
+      {
+        "center": [
+          -0.5625,
+          2.875,
+          0
+        ],
+        "size": [
+          0.625,
+          0.75,
+          0.375
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Portable lifting gantry from Voxel Building Site Equipment",
+    "dimensions_m": [
+      4.375,
+      3.75,
+      1.5
+    ],
+    "file": "portable/pouryard/gantry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Portable lifting gantry",
+    "pivot": "ground",
+    "preview": "previews/pouryard/gantry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4fca9aee6803e7219469026ffe074d85418ab08634ee5cbca7c921c502a58fb4",
+    "sockets_m": {},
+    "source": "source/pouryard.py#gantry",
+    "style": "stylized-low-poly",
+    "subcategory": "gantry",
+    "tags": [
+      "hook",
+      "frame"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "industrial",
+      "construction"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pouryard.mixer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.875,
+        0.0,
+        -0.625
+      ],
+      [
+        0.75,
+        1.625,
+        0.75
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8125,
+          0
+        ],
+        "size": [
+          1.64,
+          1.625,
+          1.288
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Concrete drum mixer from Voxel Building Site Equipment",
+    "dimensions_m": [
+      1.625,
+      1.625,
+      1.375
+    ],
+    "file": "portable/pouryard/mixer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Concrete drum mixer",
+    "pivot": "ground",
+    "preview": "previews/pouryard/mixer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "71321cc3c43e86c44afb1b7607b0d82a9497fbf7753fb8c393d192534e7eecb9",
+    "sockets_m": {},
+    "source": "source/pouryard.py#mixer",
+    "style": "stylized-low-poly",
+    "subcategory": "mixer",
+    "tags": [
+      "cement",
+      "drum"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "industrial",
+      "construction"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pouryard.pallet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9375,
+        0.0,
+        -0.6875
+      ],
+      [
+        0.9375,
+        1.125,
+        0.6875
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5625,
+          0
+        ],
+        "size": [
+          1.875,
+          1.125,
+          1.375
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cement bag pallet from Voxel Building Site Equipment",
+    "dimensions_m": [
+      1.875,
+      1.125,
+      1.375
+    ],
+    "file": "portable/pouryard/pallet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cement bag pallet",
+    "pivot": "ground",
+    "preview": "previews/pouryard/pallet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "45f784bffeffecf97bee0606ca702e38df31b9cb7bf641091a260c505762cab8",
+    "sockets_m": {},
+    "source": "source/pouryard.py#pallet",
+    "style": "stylized-low-poly",
+    "subcategory": "pallet",
+    "tags": [
+      "sacks",
+      "pallet"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "industrial",
+      "construction"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pouryard.skip": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.125,
+        0.0,
+        -0.875
+      ],
+      [
+        1.125,
+        1.25,
+        0.875
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.602,
+          0
+        ],
+        "size": [
+          2.25,
+          1.204,
+          1.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Concrete rubble skip from Voxel Building Site Equipment",
+    "dimensions_m": [
+      2.25,
+      1.25,
+      1.75
+    ],
+    "file": "portable/pouryard/skip.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Concrete rubble skip",
+    "pivot": "ground",
+    "preview": "previews/pouryard/skip.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a55ca346646af06016662fd7a76cfdbf7b928b10003e02c6d6169a872141002d",
+    "sockets_m": {},
+    "source": "source/pouryard.py#skip",
+    "style": "stylized-low-poly",
+    "subcategory": "skip",
+    "tags": [
+      "debris",
+      "container"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "industrial",
+      "construction"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

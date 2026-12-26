@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Retro Roadside Motel, Retro Motel Room Furniture, Roadside Motel Sprites, Voxel Construction Machines, Voxel Building Site Equipment, Construction Site Sprites.
+
 - Added Fantasy Guild Walk Cycles, Reef Swimming Animations, Dungeon Spirit Animations.
 
 - Added Cozy Alpaca Pasture, Cozy Alpaca Herd, Alpaca Pasture Sprites, Cozy Witch Kitchen, Cozy Cat Familiars, Witch Kitchen Sprites.

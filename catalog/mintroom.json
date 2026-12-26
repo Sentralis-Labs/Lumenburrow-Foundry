@@ -1,0 +1,458 @@
+{
+  "mintroom.clock": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.298,
+        0.0,
+        -0.034
+      ],
+      [
+        0.298,
+        0.596,
+        0.145
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.298,
+          0
+        ],
+        "size": [
+          0.596,
+          0.596,
+          0.124
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Round wall clock from Retro Motel Room Furniture",
+    "dimensions_m": [
+      0.596,
+      0.596,
+      0.179
+    ],
+    "file": "portable/mintroom/clock.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Round wall clock",
+    "pivot": "ground",
+    "preview": "previews/mintroom/clock.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "208483d40f63cbf30f5d58177b38705f231c0b5e60e14c360fc83469abacbfce",
+    "sockets_m": {},
+    "source": "source/mintroom.py#clock",
+    "style": "stylized-low-poly",
+    "subcategory": "clock",
+    "tags": [
+      "time",
+      "dial"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "roadside",
+      "motel"
+    ],
+    "triangles": 332,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mintroom.double": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8905,
+        0.0,
+        -1.0625
+      ],
+      [
+        0.8905,
+        1.158,
+        1.0485
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.307,
+          0
+        ],
+        "size": [
+          1.655,
+          0.614,
+          2.054
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.886,
+          -0.988
+        ],
+        "size": [
+          1.781,
+          0.544,
+          0.162
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Striped double bed from Retro Motel Room Furniture",
+    "dimensions_m": [
+      1.781,
+      1.158,
+      2.111
+    ],
+    "file": "portable/mintroom/double.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Striped double bed",
+    "pivot": "ground",
+    "preview": "previews/mintroom/double.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d9421ebe1e1be3e76c13e9eef6bd64bfc74d2f87696e9c537dd0d19f71387da9",
+    "sockets_m": {},
+    "source": "source/mintroom.py#double",
+    "style": "stylized-low-poly",
+    "subcategory": "double",
+    "tags": [
+      "linen",
+      "pillows"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "roadside",
+      "motel"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mintroom.lounge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.405,
+        0,
+        -0.366
+      ],
+      [
+        0.405,
+        1.0205,
+        0.3755
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.51,
+          0
+        ],
+        "size": [
+          0.791,
+          1.02,
+          0.69
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Coral tub chair from Retro Motel Room Furniture",
+    "dimensions_m": [
+      0.81,
+      1.0205,
+      0.7415
+    ],
+    "file": "portable/mintroom/lounge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Coral tub chair",
+    "pivot": "ground",
+    "preview": "previews/mintroom/lounge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fda48d083351730f81b10ffdfc279d05dba6c7e596151eaafa4818bca96ac21e",
+    "sockets_m": {},
+    "source": "source/mintroom.py#lounge",
+    "style": "stylized-low-poly",
+    "subcategory": "lounge",
+    "tags": [
+      "lounge",
+      "seat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "roadside",
+      "motel"
+    ],
+    "triangles": 304,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mintroom.luggage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.467,
+        0.0,
+        -0.304
+      ],
+      [
+        0.467,
+        0.588,
+        0.304
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.294,
+          0
+        ],
+        "size": [
+          0.934,
+          0.588,
+          0.574
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Folding luggage stand from Retro Motel Room Furniture",
+    "dimensions_m": [
+      0.934,
+      0.588,
+      0.608
+    ],
+    "file": "portable/mintroom/luggage.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Folding luggage stand",
+    "pivot": "ground",
+    "preview": "previews/mintroom/luggage.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ab2d47c51e9caeea85eafecaa92f66ab9637c09a1862a1130a270869ad60722c",
+    "sockets_m": {},
+    "source": "source/mintroom.py#luggage",
+    "style": "stylized-low-poly",
+    "subcategory": "luggage",
+    "tags": [
+      "suitcase",
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "roadside",
+      "motel"
+    ],
+    "triangles": 268,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mintroom.television": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4635,
+        0,
+        -0.2375
+      ],
+      [
+        0.4635,
+        1.23136,
+        0.318
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.438,
+          0
+        ],
+        "size": [
+          0.927,
+          0.876,
+          0.521
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rabbit ear television from Retro Motel Room Furniture",
+    "dimensions_m": [
+      0.927,
+      1.23136,
+      0.5555
+    ],
+    "file": "portable/mintroom/television.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rabbit ear television",
+    "pivot": "ground",
+    "preview": "previews/mintroom/television.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a1aca75e9163cb510b5746312ddb5dfa682ddfa5531b42eaf791d77611a74777",
+    "sockets_m": {},
+    "source": "source/mintroom.py#television",
+    "style": "stylized-low-poly",
+    "subcategory": "television",
+    "tags": [
+      "crt",
+      "antenna"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "roadside",
+      "motel"
+    ],
+    "triangles": 392,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mintroom.vanity": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6985,
+        0,
+        -0.287
+      ],
+      [
+        0.6985,
+        1.599,
+        0.3165
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.396,
+          0
+        ],
+        "size": [
+          1.397,
+          0.792,
+          0.574
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.195,
+          -0.204
+        ],
+        "size": [
+          0.879,
+          0.806,
+          0.108
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bulb mirror vanity from Retro Motel Room Furniture",
+    "dimensions_m": [
+      1.397,
+      1.599,
+      0.6035
+    ],
+    "file": "portable/mintroom/vanity.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bulb mirror vanity",
+    "pivot": "ground",
+    "preview": "previews/mintroom/vanity.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7915bfaed9b9d22542485e76471665b3cb18c8c06ebb57f359fea3568e73ddfb",
+    "sockets_m": {},
+    "source": "source/mintroom.py#vanity",
+    "style": "stylized-low-poly",
+    "subcategory": "vanity",
+    "tags": [
+      "makeup",
+      "desk"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "roadside",
+      "motel"
+    ],
+    "triangles": 364,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -7,10 +7,10 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
 | [Animals and characters](#animals-and-characters) | [42](#animals-and-characters-3d) | [33](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [79](#architecture-and-interiors-3d) | [11](#architecture-and-interiors-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [80](#architecture-and-interiors-3d) | [11](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [24](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [31](#caves-and-mining-3d) | [8](#caves-and-mining-2d) |
-| [Crafts and workshops](#crafts-and-workshops) | [65](#crafts-and-workshops-3d) | [16](#crafts-and-workshops-2d) |
+| [Crafts and workshops](#crafts-and-workshops) | [66](#crafts-and-workshops-3d) | [17](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [66](#fantasy-and-magic-3d) | [31](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [90](#farms-and-food-production-3d) | [30](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [36](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
@@ -18,8 +18,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Music and festivals](#music-and-festivals) | [25](#music-and-festivals-3d) | [5](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [43](#plants-and-gardens-3d) | [10](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [48](#public-services-and-utilities-3d) | [11](#public-services-and-utilities-2d) |
-| [Roads and transportation](#roads-and-transportation) | [49](#roads-and-transportation-3d) | [14](#roads-and-transportation-2d) |
-| [Shops and hospitality](#shops-and-hospitality) | [40](#shops-and-hospitality-3d) | [11](#shops-and-hospitality-2d) |
+| [Roads and transportation](#roads-and-transportation) | [50](#roads-and-transportation-3d) | [14](#roads-and-transportation-2d) |
+| [Shops and hospitality](#shops-and-hospitality) | [41](#shops-and-hospitality-3d) | [12](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [34](#sports-and-recreation-3d) | [12](#sports-and-recreation-2d) |
 | [Waterways and seafaring](#waterways-and-seafaring) | [44](#waterways-and-seafaring-3d) | [19](#waterways-and-seafaring-2d) |
 
@@ -191,6 +191,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Patterned Serving Dishes](showcase/delfbloom-v0.1.0-contact-sheet.png) | [Models](portable/delfbloom) | [Guide](docs/DELFBLOOM.md) |
 | [Porch and Door Fittings](showcase/rowanstep-v0.1.0-contact-sheet.png) | [Models](portable/rowanstep) | [Guide](docs/ROWANSTEP.md) |
 | [Retro Lunar Outpost](showcase/lunardome-v0.1.0-contact-sheet.png) | [Models](portable/lunardome) | [Guide](docs/LUNARDOME.md) |
+| [Retro Roadside Motel](showcase/motorcourt-v0.1.0-contact-sheet.png) | [Models](portable/motorcourt) | [Guide](docs/MOTORCOURT.md) |
 | [Romanesque Cloister Modules](showcase/dawnclose-v0.1.0-contact-sheet.png) | [Models](portable/dawnclose) | [Guide](docs/DAWNCLOSE.md) |
 | [Sandstone Temple Entrance](showcase/dayvault-v0.1.0-contact-sheet.png) | [Models](portable/dayvault) | [Guide](docs/DAYVAULT.md) |
 | [Shopping Mall Concourse](showcase/mallbay-v0.1.0-contact-sheet.png) | [Models](portable/mallbay) | [Guide](docs/MALLBAY.md) |
@@ -403,6 +404,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Thatching and Weaving Tools](showcase/rushbraid-v0.1.0-contact-sheet.png) | [Models](portable/rushbraid) | [Guide](docs/RUSHBRAID.md) |
 | [Victorian Sewing Room](showcase/velvetpin-v0.1.0-contact-sheet.png) | [Models](portable/velvetpin) | [Guide](docs/VELVETPIN.md) |
 | [Village Pottery Shop](showcase/ochrecoil-v0.1.0-contact-sheet.png) | [Models](portable/ochrecoil) | [Guide](docs/OCHRECOIL.md) |
+| [Voxel Building Site Equipment](showcase/pouryard-v0.1.0-contact-sheet.png) | [Models](portable/pouryard) | [Guide](docs/POURYARD.md) |
 | [Voxel Forge Equipment](showcase/embergrid-v0.1.0-contact-sheet.png) | [Models](portable/embergrid) | [Guide](docs/EMBERGRID.md) |
 | [Watch Repair Workshop](showcase/pivotreed-v0.1.0-contact-sheet.png) | [Models](portable/pivotreed) | [Guide](docs/PIVOTREED.md) |
 | [Water Powered Paper Mill](showcase/feltstream-v0.1.0-contact-sheet.png) | [Models](portable/feltstream) | [Guide](docs/FELTSTREAM.md) |
@@ -424,6 +426,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Candle Maker Sprites](showcase/waxlight-v0.1.0-contact-sheet.png) | [Sprites](portable/waxlight) | [Guide](docs/WAXLIGHT.md) |
 | [Carpet Market Sprites](showcase/knotmart-v0.1.0-contact-sheet.png) | [Sprites](portable/knotmart) | [Guide](docs/KNOTMART.md) |
 | [Clock Mechanism Animations](showcase/tickspin-v0.1.0-contact-sheet.png) | [Sprites](portable/tickspin) | [Guide](docs/TICKSPIN.md) |
+| [Construction Site Sprites](showcase/pourcrew-v0.1.0-contact-sheet.png) | [Sprites](portable/pourcrew) | [Guide](docs/POURCREW.md) |
 | [Cooperage Sprites](showcase/hooptap-v0.1.0-contact-sheet.png) | [Sprites](portable/hooptap) | [Guide](docs/HOOPTAP.md) |
 | [Embroidery Workshop Sprites](showcase/silkstitch-v0.1.0-contact-sheet.png) | [Sprites](portable/silkstitch) | [Guide](docs/SILKSTITCH.md) |
 | [Forge Shift Sprites](showcase/forgeshift-v0.1.0-contact-sheet.png) | [Sprites](portable/forgeshift) | [Guide](docs/FORGESHIFT.md) |
@@ -1070,6 +1073,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Treetop Cable Cars](showcase/catkinrail-v0.1.0-contact-sheet.png) | [Models](portable/catkinrail) | [Guide](docs/CATKINRAIL.md) |
 | [Urban Bus Terminal](showcase/rainline-v0.1.0-contact-sheet.png) | [Models](portable/rainline) | [Guide](docs/RAINLINE.md) |
 | [Voxel Balloon Landing Field](showcase/skyrally-v0.1.0-contact-sheet.png) | [Models](portable/skyrally) | [Guide](docs/SKYRALLY.md) |
+| [Voxel Construction Machines](showcase/blockfleet-v0.1.0-contact-sheet.png) | [Models](portable/blockfleet) | [Guide](docs/BLOCKFLEET.md) |
 | [Voxel Flight Preparation Equipment](showcase/windcrew-v0.1.0-contact-sheet.png) | [Models](portable/windcrew) | [Guide](docs/WINDCREW.md) |
 | [Voxel Ore Tram](showcase/oretram-v0.1.0-contact-sheet.png) | [Models](portable/oretram) | [Guide](docs/ORETRAM.md) |
 
@@ -1137,6 +1141,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Noodle Bar Counter](showcase/redladle-v0.1.0-contact-sheet.png) | [Models](portable/redladle) | [Guide](docs/REDLADLE.md) |
 | [Noodle Shop Kitchen](showcase/stockrail-v0.1.0-contact-sheet.png) | [Models](portable/stockrail) | [Guide](docs/STOCKRAIL.md) |
 | [Pastry Shop Displays](showcase/nouvelle-v0.1.0-contact-sheet.png) | [Models](portable/nouvelle) | [Guide](docs/NOUVELLE.md) |
+| [Retro Motel Room Furniture](showcase/mintroom-v0.1.0-contact-sheet.png) | [Models](portable/mintroom) | [Guide](docs/MINTROOM.md) |
 | [Retro Video Rental Store](showcase/tapestore-v0.1.0-contact-sheet.png) | [Models](portable/tapestore) | [Guide](docs/TAPESTORE.md) |
 | [Roadside Diner Exterior](showcase/jetmalt-v0.1.0-contact-sheet.png) | [Models](portable/jetmalt) | [Guide](docs/JETMALT.md) |
 | [Shoe and Leather Market Stall](showcase/hidefair-v0.1.0-contact-sheet.png) | [Models](portable/hidefair) | [Guide](docs/HIDEFAIR.md) |
@@ -1163,6 +1168,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Mushroom Inn Sprites](showcase/hearthcap-v0.1.0-contact-sheet.png) | [Sprites](portable/hearthcap) | [Guide](docs/HEARTHCAP.md) |
 | [Noodle Bar Sprites](showcase/slurprow-v0.1.0-contact-sheet.png) | [Sprites](portable/slurprow) | [Guide](docs/SLURPROW.md) |
 | [Old City Storefront Sprites](showcase/rowrise-v0.1.0-contact-sheet.png) | [Sprites](portable/rowrise) | [Guide](docs/ROWRISE.md) |
+| [Roadside Motel Sprites](showcase/nightkey-v0.1.0-contact-sheet.png) | [Sprites](portable/nightkey) | [Guide](docs/NIGHTKEY.md) |
 | [Spice Market Sprites](showcase/cloverow-v0.1.0-contact-sheet.png) | [Sprites](portable/cloverow) | [Guide](docs/CLOVEROW.md) |
 | [Street Food Festival Sprites](showcase/curbflip-v0.1.0-contact-sheet.png) | [Sprites](portable/curbflip) | [Guide](docs/CURBFLIP.md) |
 | [Windup Toy Sprites](showcase/tickshop-v0.1.0-contact-sheet.png) | [Sprites](portable/tickshop) | [Guide](docs/TICKSHOP.md) |
