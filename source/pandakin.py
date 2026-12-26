@@ -11,7 +11,7 @@ category="animal"
 
 
 def roundel(x,y,z,r,h,c):
-    pot(x,y,z-h,[(0,.519*r),(.515*h,.933*r),(1.135*h,r),(1.754*h,.747*r),(2*h,.367*r)],c,9)
+    pot(x,y,z-h,[(0,.519*r),(.515*h,.933*r),(1.135*h,r),(1.754*h,.747*r),(2*h,.367*r)],c,9 if r>.24 else 6 if r>.06 else 5)
 
 
 def face(y,z,r,sleep=False):
