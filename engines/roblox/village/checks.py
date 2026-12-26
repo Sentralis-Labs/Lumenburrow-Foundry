@@ -54,7 +54,7 @@ def fit_entry(data, rows):
         if key == "lockhouse.entry":
             assert ["village.door",x,y+floor,z,yaw,"",room] in rows
     frame["threshold"] = [2*half, floor, .20]
-    width, gap = 1.28, .01
+    width, gap = round(2*half-.026,5), .01
     height = top-floor-2*gap
     dx,dy,depth = leaf["dimensions_m"]
     assert abs(dx-1.26)<1e-5 and abs(dy-2.10)<1e-5
@@ -73,11 +73,17 @@ def fit_entry(data, rows):
     points = list(struct.iter_unpack("<fff",raw[start:start+stream["byteLength"]]))
     points.extend((s*dx/2,0,t*.0375) for s in (-1,1) for t in (-1,1))
     # During a quarter turn, each X projection is bounded above by
-    # its radius and below by the smaller of its two endpoint values.
+    # its radius. At the hinge use a plane tilted past the front of
+    # the jamb (Z <= .165) so hardware swinging out can pass beside it.
     clearance = half
     for x,y,z in points:
         a,b = x*width/dx + width/2, pin-z
-        clearance = min(clearance,half+width/2-hypot(a,b),half-width/2+min(a,b))
+        # Minimum of u*cos(theta)+v*sin(theta) is at an endpoint
+        # if either coefficient is nonnegative.
+        u,v = a-.05*b,b+.05*a
+        assert max(u,v) >= 0
+        left_gap = half-width/2 + .05*(pin-.165) + min(u,v)
+        clearance = min(clearance,half+width/2-hypot(a,b),left_gap)
         assert .0099 <= y*height/dy+gap <= top-floor-.0099
     assert clearance > .001, clearance
-    print(f"Door fit {width:.3f} x {height:.3f} m, minimum lateral swing clearance {clearance*1000:.2f} mm")
+    print(f"Door fit {width:.3f} x {height:.3f} m, conservative swing clearance bound {clearance*1000:.2f} mm")
