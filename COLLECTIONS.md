@@ -516,9 +516,13 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cozy Flower Fairy Cottages](showcase/budhome-v0.1.0-contact-sheet.png) · [Models](portable/budhome) · [Demo](previews/budhome/budhome-v0.1.0-preview.png) · [Guide](docs/BUDHOME.md)
 
+[Cozy Frog Band](showcase/croakcrew-v0.1.0-contact-sheet.png) · [Models](portable/croakcrew) · [Demo](previews/croakcrew/croakcrew-v0.1.0-preview.png) · [Guide](docs/CROAKCREW.md)
+
 [Cozy Highland Cattle](showcase/brackenfold-v0.1.0-contact-sheet.png) · [Models](portable/brackenfold) · [Demo](previews/brackenfold/brackenfold-v0.1.0-preview.png) · [Guide](docs/BRACKENFOLD.md)
 
 [Cozy Jam Kitchen](showcase/jamleaf-v0.1.0-contact-sheet.png) · [Models](portable/jamleaf) · [Demo](previews/jamleaf/jamleaf-v0.1.0-preview.png) · [Guide](docs/JAMLEAF.md)
+
+[Cozy Lily Pond Bandstand](showcase/lilygig-v0.1.0-contact-sheet.png) · [Models](portable/lilygig) · [Demo](previews/lilygig/lilygig-v0.1.0-preview.png) · [Guide](docs/LILYGIG.md)
 
 [Cozy Mouse Tradesfolk](showcase/crumbfolk-v0.1.0-contact-sheet.png) · [Models](portable/crumbfolk) · [Demo](previews/crumbfolk/crumbfolk-v0.1.0-preview.png) · [Guide](docs/CRUMBFOLK.md)
 
@@ -797,6 +801,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Fossil Beds and Amber](showcase/relicshale-v0.1.0-contact-sheet.png) · [Models](portable/relicshale) · [Demo](previews/relicshale/relicshale-v0.1.0-preview.png) · [Guide](docs/RELICSHALE.md)
 
 [Fossil Excavation Camp](showcase/stratacamp-v0.1.0-contact-sheet.png) · [Models](portable/stratacamp) · [Demo](previews/stratacamp/stratacamp-v0.1.0-preview.png) · [Guide](docs/STRATACAMP.md)
+
+[Frog Band Sprites](showcase/reedjam-v0.1.0-contact-sheet.png) · [Sprites](portable/reedjam) · [Godot render](previews/reedjam/reedjam-v0.1.0-showcase.png) · [Setup](docs/REEDJAM.md)
 
 [Frost Court Sprites](showcase/icespell-v0.1.0-contact-sheet.png) · [Sprites](portable/icespell) · [Godot render](previews/icespell/icespell-v0.1.0-showcase.png) · [Setup](docs/ICESPELL.md)
 
@@ -1224,6 +1230,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Modern Grain Farm Vehicles](showcase/fieldgear-v0.1.0-contact-sheet.png) · [Models](portable/fieldgear) · [Demo](previews/fieldgear/fieldgear-v0.1.0-preview.png) · [Guide](docs/FIELDGEAR.md)
 
+[Modern Public Aquarium](showcase/reefhall-v0.1.0-contact-sheet.png) · [Models](portable/reefhall) · [Demo](previews/reefhall/reefhall-v0.1.0-preview.png) · [Guide](docs/REEFHALL.md)
+
 [Modern Warehouse Lift Fleet](showcase/forkhaul-v0.1.0-contact-sheet.png) · [Models](portable/forkhaul) · [Demo](previews/forkhaul/forkhaul-v0.1.0-preview.png) · [Guide](docs/FORKHAUL.md)
 
 [Modern Warehouse Pallet Loads](showcase/crateyard-v0.1.0-contact-sheet.png) · [Models](portable/crateyard) · [Demo](previews/crateyard/crateyard-v0.1.0-preview.png) · [Guide](docs/CRATEYARD.md)
@@ -1500,6 +1508,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Painted Scarab Vault](showcase/sunglyph-v0.1.0-contact-sheet.png) · [Models](portable/sunglyph) · [Demo](previews/sunglyph/sunglyph-v0.1.0-preview.png) · [Guide](docs/SUNGLYPH.md)
 
+[Painted Swan Ballet Dancers](showcase/swanstep-v0.1.0-contact-sheet.png) · [Models](portable/swanstep) · [Demo](previews/swanstep/swanstep-v0.1.0-preview.png) · [Guide](docs/SWANSTEP.md)
+
+[Painted Swan Ballet Stage](showcase/swanstage-v0.1.0-contact-sheet.png) · [Models](portable/swanstage) · [Demo](previews/swanstage/swanstage-v0.1.0-preview.png) · [Guide](docs/SWANSTAGE.md)
+
 [Painted Tournament Knights](showcase/crestguard-v0.1.0-contact-sheet.png) · [Models](portable/crestguard) · [Demo](previews/crestguard/crestguard-v0.1.0-preview.png) · [Guide](docs/CRESTGUARD.md)
 
 [Painted Tournament Mounts](showcase/crestmount-v0.1.0-contact-sheet.png) · [Models](portable/crestmount) · [Demo](previews/crestmount/crestmount-v0.1.0-preview.png) · [Guide](docs/CRESTMOUNT.md)
@@ -1591,6 +1603,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Prison Escape Sprites](showcase/wardkey-v0.1.0-contact-sheet.png) · [Sprites](portable/wardkey) · [Godot render](previews/wardkey/wardkey-v0.1.0-showcase.png) · [Setup](docs/WARDKEY.md)
 
 [Protected Cycle Lane Modules](showcase/mintway-v0.1.0-contact-sheet.png) · [Models](portable/mintway) · [Demo](previews/mintway/mintway-v0.1.0-preview.png) · [Guide](docs/MINTWAY.md)
+
+[Public Aquarium Sprites](showcase/tankview-v0.1.0-contact-sheet.png) · [Sprites](portable/tankview) · [Godot render](previews/tankview/tankview-v0.1.0-showcase.png) · [Setup](docs/TANKVIEW.md)
 
 [Public Park Furniture](showcase/eastbank-v0.1.0-contact-sheet.png) · [Models](portable/eastbank) · [Demo](previews/eastbank/eastbank-v0.1.0-preview.png) · [Guide](docs/EASTBANK.md)
 
@@ -1958,6 +1972,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Sunken Shipwreck Modules](showcase/brinebreak-v0.1.0-contact-sheet.png) · [Models](portable/brinebreak) · [Demo](previews/brinebreak/brinebreak-v0.1.0-preview.png) · [Guide](docs/BRINEBREAK.md)
 
+[Swan Ballet Sprites](showcase/swanbow-v0.1.0-contact-sheet.png) · [Sprites](portable/swanbow) · [Godot render](previews/swanbow/swanbow-v0.1.0-showcase.png) · [Setup](docs/SWANBOW.md)
+
 ## T
 
 [Tailor’s Fitting Room](showcase/hemshop-v0.1.0-contact-sheet.png) · [Models](portable/hemshop) · [Demo](previews/hemshop/hemshop-v0.1.0-preview.png) · [Guide](docs/HEMSHOP.md)
@@ -2053,6 +2069,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Treetop Rope Bridge Tiles](showcase/canopycord-v0.1.0-contact-sheet.png) · [Tiles](portable/canopycord) · [Godot render](previews/canopycord/canopycord-v0.1.0-showcase.png) · [Setup](docs/CANOPYCORD.md)
 
 [Treetop Signal Station](showcase/branchwake-v0.1.0-contact-sheet.png) · [Models](portable/branchwake) · [Demo](previews/branchwake/branchwake-v0.1.0-preview.png) · [Guide](docs/BRANCHWAKE.md)
+
+[Tropical Aquarium Fish](showcase/finpool-v0.1.0-contact-sheet.png) · [Models](portable/finpool) · [Demo](previews/finpool/finpool-v0.1.0-preview.png) · [Guide](docs/FINPOOL.md)
 
 [Tropical Reef and Sea Life](showcase/ribbonbay-v0.1.0-contact-sheet.png) · [Models](portable/ribbonbay) · [Demo](previews/ribbonbay/ribbonbay-v0.1.0-preview.png) · [Guide](docs/RIBBONBAY.md)
 

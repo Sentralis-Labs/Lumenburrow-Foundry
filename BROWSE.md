@@ -6,8 +6,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [62](#animals-and-characters-3d) | [39](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [89](#architecture-and-interiors-3d) | [13](#architecture-and-interiors-2d) |
+| [Animals and characters](#animals-and-characters) | [65](#animals-and-characters-3d) | [40](#animals-and-characters-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [90](#architecture-and-interiors-3d) | [13](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [25](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [32](#caves-and-mining-3d) | [9](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [69](#crafts-and-workshops-3d) | [27](#crafts-and-workshops-2d) |
@@ -15,7 +15,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Farms and food production](#farms-and-food-production) | [93](#farms-and-food-production-3d) | [35](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [36](#landscapes-and-trails-3d) | [19](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [39](#maps-and-inventory-icons-2d) |
-| [Music and festivals](#music-and-festivals) | [28](#music-and-festivals-3d) | [8](#music-and-festivals-2d) |
+| [Music and festivals](#music-and-festivals) | [30](#music-and-festivals-3d) | [10](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [43](#plants-and-gardens-3d) | [11](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [53](#public-services-and-utilities-3d) | [14](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [56](#roads-and-transportation-3d) | [15](#roads-and-transportation-2d) |
@@ -51,6 +51,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cozy Cat Familiars](showcase/purrward-v0.1.0-contact-sheet.png) | [Models](portable/purrward) | [Guide](docs/PURRWARD.md) |
 | [Cozy Fairy Couriers](showcase/seedwing-v0.1.0-contact-sheet.png) | [Models](portable/seedwing) | [Guide](docs/SEEDWING.md) |
 | [Cozy Festival Ghosts](showcase/sheetfolk-v0.1.0-contact-sheet.png) | [Models](portable/sheetfolk) | [Guide](docs/SHEETFOLK.md) |
+| [Cozy Frog Band](showcase/croakcrew-v0.1.0-contact-sheet.png) | [Models](portable/croakcrew) | [Guide](docs/CROAKCREW.md) |
 | [Cozy Highland Cattle](showcase/brackenfold-v0.1.0-contact-sheet.png) | [Models](portable/brackenfold) | [Guide](docs/BRACKENFOLD.md) |
 | [Cozy Mouse Tradesfolk](showcase/crumbfolk-v0.1.0-contact-sheet.png) | [Models](portable/crumbfolk) | [Guide](docs/CRUMBFOLK.md) |
 | [Cozy Panda Family](showcase/pandakin-v0.1.0-contact-sheet.png) | [Models](portable/pandakin) | [Guide](docs/PANDAKIN.md) |
@@ -73,6 +74,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Painted Palace Birds](showcase/plumebird-v0.1.0-contact-sheet.png) | [Models](portable/plumebird) | [Guide](docs/PLUMEBIRD.md) |
 | [Painted Rainforest Primates](showcase/vinekin-v0.1.0-contact-sheet.png) | [Models](portable/vinekin) | [Guide](docs/VINEKIN.md) |
 | [Painted Royal Scribes](showcase/vellumkin-v0.1.0-contact-sheet.png) | [Models](portable/vellumkin) | [Guide](docs/VELLUMKIN.md) |
+| [Painted Swan Ballet Dancers](showcase/swanstep-v0.1.0-contact-sheet.png) | [Models](portable/swanstep) | [Guide](docs/SWANSTEP.md) |
 | [Painted Tournament Knights](showcase/crestguard-v0.1.0-contact-sheet.png) | [Models](portable/crestguard) | [Guide](docs/CRESTGUARD.md) |
 | [Painted Tournament Mounts](showcase/crestmount-v0.1.0-contact-sheet.png) | [Models](portable/crestmount) | [Guide](docs/CRESTMOUNT.md) |
 | [Polar Wildlife](showcase/floeherd-v0.1.0-contact-sheet.png) | [Models](portable/floeherd) | [Guide](docs/FLOEHERD.md) |
@@ -87,6 +89,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Savanna Herd Animals](showcase/plainstride-v0.1.0-contact-sheet.png) | [Models](portable/plainstride) | [Guide](docs/PLAINSTRIDE.md) |
 | [Savanna Predators and Birds](showcase/grasshunt-v0.1.0-contact-sheet.png) | [Models](portable/grasshunt) | [Guide](docs/GRASSHUNT.md) |
 | [Southern Ocean Wildlife](showcase/australis-v0.1.0-contact-sheet.png) | [Models](portable/australis) | [Guide](docs/AUSTRALIS.md) |
+| [Tropical Aquarium Fish](showcase/finpool-v0.1.0-contact-sheet.png) | [Models](portable/finpool) | [Guide](docs/FINPOOL.md) |
 | [Voxel Clockwork Birds](showcase/brassbeak-v0.1.0-contact-sheet.png) | [Models](portable/brassbeak) | [Guide](docs/BRASSBEAK.md) |
 | [Voxel Dinosaurs](showcase/blockdino-v0.1.0-contact-sheet.png) | [Models](portable/blockdino) | [Guide](docs/BLOCKDINO.md) |
 | [Voxel Owl Guards](showcase/hootwatch-v0.1.0-contact-sheet.png) | [Models](portable/hootwatch) | [Guide](docs/HOOTWATCH.md) |
@@ -128,6 +131,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Mountain Courier Walk Cycles](showcase/ridgepost-v0.1.0-contact-sheet.png) | [Sprites](portable/ridgepost) | [Guide](docs/RIDGEPOST.md) |
 | [Panda Refuge Sprites](showcase/pandachew-v0.1.0-contact-sheet.png) | [Sprites](portable/pandachew) | [Guide](docs/PANDACHEW.md) |
 | [Pond Wildlife Sprites](showcase/willripple-v0.1.0-contact-sheet.png) | [Sprites](portable/willripple) | [Guide](docs/WILLRIPPLE.md) |
+| [Public Aquarium Sprites](showcase/tankview-v0.1.0-contact-sheet.png) | [Sprites](portable/tankview) | [Guide](docs/TANKVIEW.md) |
 | [Rabbit Burrow Sprites](showcase/burrowwink-v0.1.0-contact-sheet.png) | [Sprites](portable/burrowwink) | [Guide](docs/BURROWWINK.md) |
 | [Rainforest Canopy Animal Sprites](showcase/limbcrest-v0.1.0-contact-sheet.png) | [Sprites](portable/limbcrest) | [Guide](docs/LIMBCREST.md) |
 | [Rainforest Wildlife Animations](showcase/boughbeat-v0.1.0-contact-sheet.png) | [Sprites](portable/boughbeat) | [Guide](docs/BOUGHBEAT.md) |
@@ -198,6 +202,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Memorial Vault Architecture](showcase/vesperhall-v0.1.0-contact-sheet.png) | [Models](portable/vesperhall) | [Guide](docs/VESPERHALL.md) |
 | [Merchant Stairway Furnishings](showcase/walnutrise-v0.1.0-contact-sheet.png) | [Models](portable/walnutrise) | [Guide](docs/WALNUTRISE.md) |
 | [Modern Bathroom Fixtures](showcase/mistfern-v0.1.0-contact-sheet.png) | [Models](portable/mistfern) | [Guide](docs/MISTFERN.md) |
+| [Modern Public Aquarium](showcase/reefhall-v0.1.0-contact-sheet.png) | [Models](portable/reefhall) | [Guide](docs/REEFHALL.md) |
 | [Modular Adobe Facades](showcase/ochrewell-v0.1.0-contact-sheet.png) | [Models](portable/ochrewell) | [Guide](docs/OCHREWELL.md) |
 | [Modular Apartment Kitchen](showcase/havenflat-v0.1.0-contact-sheet.png) | [Models](portable/havenflat) | [Guide](docs/HAVENFLAT.md) |
 | [Modular Astronomical Observatory](showcase/astralock-v0.1.0-contact-sheet.png) | [Models](portable/astralock) | [Guide](docs/ASTRALOCK.md) |
@@ -908,6 +913,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cinema Auditorium Seating](showcase/staraisle-v0.1.0-contact-sheet.png) | [Models](portable/staraisle) | [Guide](docs/STARAISLE.md) |
 | [Circus Performance Props](showcase/vaultsilk-v0.1.0-contact-sheet.png) | [Models](portable/vaultsilk) | [Guide](docs/VAULTSILK.md) |
 | [Circus Tent and Ticket Wagon](showcase/giltstripe-v0.1.0-contact-sheet.png) | [Models](portable/giltstripe) | [Guide](docs/GILTSTRIPE.md) |
+| [Cozy Lily Pond Bandstand](showcase/lilygig-v0.1.0-contact-sheet.png) | [Models](portable/lilygig) | [Guide](docs/LILYGIG.md) |
 | [Cozy Pumpkin Festival](showcase/gourdglow-v0.1.0-contact-sheet.png) | [Models](portable/gourdglow) | [Guide](docs/GOURDGLOW.md) |
 | [Festival Games and Puppet Stage](showcase/pennypop-v0.1.0-contact-sheet.png) | [Models](portable/pennypop) | [Guide](docs/PENNYPOP.md) |
 | [Festival Mask Workshop](showcase/maskfire-v0.1.0-contact-sheet.png) | [Models](portable/maskfire) | [Guide](docs/MASKFIRE.md) |
@@ -923,6 +929,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Music Rehearsal Room](showcase/chordstead-v0.1.0-contact-sheet.png) | [Models](portable/chordstead) | [Guide](docs/CHORDSTEAD.md) |
 | [Outdoor Concert Stage](showcase/pulsepark-v0.1.0-contact-sheet.png) | [Models](portable/pulsepark) | [Guide](docs/PULSEPARK.md) |
 | [Painted Court Musicians](showcase/courtband-v0.1.0-contact-sheet.png) | [Models](portable/courtband) | [Guide](docs/COURTBAND.md) |
+| [Painted Swan Ballet Stage](showcase/swanstage-v0.1.0-contact-sheet.png) | [Models](portable/swanstage) | [Guide](docs/SWANSTAGE.md) |
 | [Record Store Fixtures](showcase/groovefold-v0.1.0-contact-sheet.png) | [Models](portable/groovefold) | [Guide](docs/GROOVEFOLD.md) |
 | [Recording Studio Equipment](showcase/velvetake-v0.1.0-contact-sheet.png) | [Models](portable/velvetake) | [Guide](docs/VELVETAKE.md) |
 | [Retro Planetarium Theater](showcase/skyseat-v0.1.0-contact-sheet.png) | [Models](portable/skyseat) | [Guide](docs/SKYSEAT.md) |
@@ -942,11 +949,13 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Carousel and Carnival Sprites](showcase/coronetfair-v0.1.0-contact-sheet.png) | [Sprites](portable/coronetfair) | [Guide](docs/CORONETFAIR.md) |
 | [Court Musician Sprites](showcase/harpbeat-v0.1.0-contact-sheet.png) | [Sprites](portable/harpbeat) | [Guide](docs/HARPBEAT.md) |
 | [Festival Stall and Mask Sprites](showcase/moontide-v0.1.0-contact-sheet.png) | [Sprites](portable/moontide) | [Guide](docs/MOONTIDE.md) |
+| [Frog Band Sprites](showcase/reedjam-v0.1.0-contact-sheet.png) | [Sprites](portable/reedjam) | [Guide](docs/REEDJAM.md) |
 | [Illusion Show Sprites](showcase/hatpop-v0.1.0-contact-sheet.png) | [Sprites](portable/hatpop) | [Guide](docs/HATPOP.md) |
 | [Kite Festival Sprites](showcase/hillwind-v0.1.0-contact-sheet.png) | [Sprites](portable/hillwind) | [Guide](docs/HILLWIND.md) |
 | [Lantern Festival Sprites](showcase/foxwake-v0.1.0-contact-sheet.png) | [Sprites](portable/foxwake) | [Guide](docs/FOXWAKE.md) |
 | [Orchestra Animations](showcase/pitpulse-v0.1.0-contact-sheet.png) | [Sprites](portable/pitpulse) | [Guide](docs/PITPULSE.md) |
 | [Pumpkin Festival Sprites](showcase/spookfair-v0.1.0-contact-sheet.png) | [Sprites](portable/spookfair) | [Guide](docs/SPOOKFAIR.md) |
+| [Swan Ballet Sprites](showcase/swanbow-v0.1.0-contact-sheet.png) | [Sprites](portable/swanbow) | [Guide](docs/SWANBOW.md) |
 
 [Back to subjects](#browse-by-subject)
 

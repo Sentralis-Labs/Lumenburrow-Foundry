@@ -1,0 +1,756 @@
+{
+  "swanbow.bow": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bow",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/swanbow/bow.png",
+    "license": "CC0-1.0",
+    "name": "Bow",
+    "preview": "portable/swanbow/bow.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4f193cf292cc05765e664c97753baec1361ee7cc5d607343da43dfcc8b7cae68",
+    "source": "source/swanbow.py",
+    "style": "pixel-art",
+    "subcategory": "bow",
+    "tags": [
+      "ballet",
+      "swan",
+      "dance",
+      "bow"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "ballet",
+      "swan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "swanbow.chord": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art chord",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/swanbow/chord.png",
+    "license": "CC0-1.0",
+    "name": "Chord",
+    "preview": "portable/swanbow/chord.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1a6911971eecaaedbe994d8fbcda3271be3e7dddf393af28533b55b53245e0e8",
+    "source": "source/swanbow.py",
+    "style": "pixel-art",
+    "subcategory": "chord",
+    "tags": [
+      "ballet",
+      "swan",
+      "dance",
+      "chord"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "ballet",
+      "swan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "swanbow.curtain": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art curtain",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/swanbow/curtain.png",
+    "license": "CC0-1.0",
+    "name": "Curtain",
+    "preview": "portable/swanbow/curtain.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "5f34ca93c84b32904d18278ccbdbbe40ef21847c71939a2ac83f12a9dad4c7a8",
+    "source": "source/swanbow.py",
+    "style": "pixel-art",
+    "subcategory": "curtain",
+    "tags": [
+      "ballet",
+      "swan",
+      "dance",
+      "curtain"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "ballet",
+      "swan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "swanbow.fan": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "waving": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/swanbow/flutter.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art fan",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/swanbow/fan.png",
+    "license": "CC0-1.0",
+    "name": "Fan",
+    "preview": "portable/swanbow/fan.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c295a83711b50df65bc0f78731cc4e78eb8b0715b250ace6f2b25a2e286a68a9",
+    "source": "source/swanbow.py",
+    "style": "pixel-art",
+    "subcategory": "fan",
+    "tags": [
+      "ballet",
+      "swan",
+      "dance",
+      "fan"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "ballet",
+      "swan"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "swanbow.feather": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art feather",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/swanbow/feather.png",
+    "license": "CC0-1.0",
+    "name": "Feather",
+    "preview": "portable/swanbow/feather.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "e434f4f86f8e49c1c0dfb5cd6ef44b68c61c9d6a137ad6c03074095c833459ac",
+    "source": "source/swanbow.py",
+    "style": "pixel-art",
+    "subcategory": "feather",
+    "tags": [
+      "ballet",
+      "swan",
+      "dance",
+      "feather"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "ballet",
+      "swan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "swanbow.harp": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art harp",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/swanbow/harp.png",
+    "license": "CC0-1.0",
+    "name": "Harp",
+    "preview": "portable/swanbow/harp.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "45f32d4920eff8dc09e8111567e062854c6a54292a7c57d09812ecae26e30f2d",
+    "source": "source/swanbow.py",
+    "style": "pixel-art",
+    "subcategory": "harp",
+    "tags": [
+      "ballet",
+      "swan",
+      "dance",
+      "harp"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "ballet",
+      "swan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "swanbow.lake": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art lake",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/swanbow/lake.png",
+    "license": "CC0-1.0",
+    "name": "Lake",
+    "preview": "portable/swanbow/lake.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f4240c27c0cce93db574903f5b622ed750502fb05da66d9dd41575dfbdd0c50c",
+    "source": "source/swanbow.py",
+    "style": "pixel-art",
+    "subcategory": "lake",
+    "tags": [
+      "ballet",
+      "swan",
+      "dance",
+      "lake"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "ballet",
+      "swan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "swanbow.lamp": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art lamp",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/swanbow/lamp.png",
+    "license": "CC0-1.0",
+    "name": "Lamp",
+    "preview": "portable/swanbow/lamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "98badf103ed097ee4de0bff2fc1851efd3b843cfd232db2db307c948e9556f9a",
+    "source": "source/swanbow.py",
+    "style": "pixel-art",
+    "subcategory": "lamp",
+    "tags": [
+      "ballet",
+      "swan",
+      "dance",
+      "lamp"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "ballet",
+      "swan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "swanbow.program": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art program",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/swanbow/program.png",
+    "license": "CC0-1.0",
+    "name": "Program",
+    "preview": "portable/swanbow/program.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d8bbdbc7d284f5318bd5b2b30e9b0fad999da20b3552ed9f8ccc06f471546d82",
+    "source": "source/swanbow.py",
+    "style": "pixel-art",
+    "subcategory": "program",
+    "tags": [
+      "ballet",
+      "swan",
+      "dance",
+      "program"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "ballet",
+      "swan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "swanbow.rose": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art rose",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/swanbow/rose.png",
+    "license": "CC0-1.0",
+    "name": "Rose",
+    "preview": "portable/swanbow/rose.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c45cc14bfd1c199a18a16241046b8752950c3edc941758285b2d49bd5aaaf90d",
+    "source": "source/swanbow.py",
+    "style": "pixel-art",
+    "subcategory": "rose",
+    "tags": [
+      "ballet",
+      "swan",
+      "dance",
+      "rose"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "ballet",
+      "swan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "swanbow.slipper": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art slipper",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/swanbow/slipper.png",
+    "license": "CC0-1.0",
+    "name": "Slipper",
+    "preview": "portable/swanbow/slipper.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9d16ebefa61e50fae4ce36507274e42813bd99734d5703b2b3cea8da244433d5",
+    "source": "source/swanbow.py",
+    "style": "pixel-art",
+    "subcategory": "slipper",
+    "tags": [
+      "ballet",
+      "swan",
+      "dance",
+      "slipper"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "ballet",
+      "swan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "swanbow.stand": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art stand",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/swanbow/stand.png",
+    "license": "CC0-1.0",
+    "name": "Stand",
+    "preview": "portable/swanbow/stand.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "09f858e9bcd7af6dae0ebbba145d6ecf4fa62be7f2d3a2dbe91e2d6bf9095bf3",
+    "source": "source/swanbow.py",
+    "style": "pixel-art",
+    "subcategory": "stand",
+    "tags": [
+      "ballet",
+      "swan",
+      "dance",
+      "stand"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "ballet",
+      "swan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "swanbow.swan": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art swan",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/swanbow/swan.png",
+    "license": "CC0-1.0",
+    "name": "Swan",
+    "preview": "portable/swanbow/swan.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6969016890f235066f11f7f01e582798ae83b1225676fa3821790398da35ce6a",
+    "source": "source/swanbow.py",
+    "style": "pixel-art",
+    "subcategory": "swan",
+    "tags": [
+      "ballet",
+      "swan",
+      "dance",
+      "swan"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "ballet",
+      "swan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "swanbow.tiara": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tiara",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/swanbow/tiara.png",
+    "license": "CC0-1.0",
+    "name": "Tiara",
+    "preview": "portable/swanbow/tiara.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6d8385c8c3993f3a20f4c267a9542cc1726d0515b1b68debce5d96d45abe1d74",
+    "source": "source/swanbow.py",
+    "style": "pixel-art",
+    "subcategory": "tiara",
+    "tags": [
+      "ballet",
+      "swan",
+      "dance",
+      "tiara"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "ballet",
+      "swan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "swanbow.tutu": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tutu",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/swanbow/tutu.png",
+    "license": "CC0-1.0",
+    "name": "Tutu",
+    "preview": "portable/swanbow/tutu.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6bfd2a72e4cea4e69cbe12c8ace27bf4c65d3bc08e44eac4333f9498b5c3319b",
+    "source": "source/swanbow.py",
+    "style": "pixel-art",
+    "subcategory": "tutu",
+    "tags": [
+      "ballet",
+      "swan",
+      "dance",
+      "tutu"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "ballet",
+      "swan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "swanbow.wand": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art wand",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/swanbow/wand.png",
+    "license": "CC0-1.0",
+    "name": "Wand",
+    "preview": "portable/swanbow/wand.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "623f781b159e6d50112a10ad4abb2f0a082bf1e0d2eb5a4cc808e3d82e591a16",
+    "source": "source/swanbow.py",
+    "style": "pixel-art",
+    "subcategory": "wand",
+    "tags": [
+      "ballet",
+      "swan",
+      "dance",
+      "wand"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "ballet",
+      "swan"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

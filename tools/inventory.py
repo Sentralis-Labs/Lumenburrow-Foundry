@@ -239,6 +239,12 @@ prismyard
 tagteam
 windquay
 cloudsail
+swanstage
+swanstep
+reefhall
+finpool
+lilygig
+croakcrew
 dunemouth
 coalcoil
 resinrow
@@ -634,6 +640,9 @@ patchrail
 dinospoor
 beamgrid
 quayspin
+swanbow
+tankview
+reedjam
 saltspur
 scentstall
 skyplume
@@ -898,6 +907,9 @@ COLLECTIONS = {
     "dinospoor": ("dinospoor.json", "0.1.0"),
     "beamgrid": ("beamgrid.json", "0.1.0"),
     "quayspin": ("quayspin.json", "0.1.0"),
+    "swanbow": ("swanbow.json", "0.1.0"),
+    "tankview": ("tankview.json", "0.1.0"),
+    "reedjam": ("reedjam.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -1128,6 +1140,12 @@ COLLECTIONS = {
     "tagteam": ("tagteam.json", "0.1.0"),
     "windquay": ("windquay.json", "0.1.0"),
     "cloudsail": ("cloudsail.json", "0.1.0"),
+    "swanstage": ("swanstage.json", "0.1.0"),
+    "swanstep": ("swanstep.json", "0.1.0"),
+    "reefhall": ("reefhall.json", "0.1.0"),
+    "finpool": ("finpool.json", "0.1.0"),
+    "lilygig": ("lilygig.json", "0.1.0"),
+    "croakcrew": ("croakcrew.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -2980,6 +2998,18 @@ def audit(base):
         path = f"portable/quayspin/{filename}.png"
         png(path, (width,32))
         claim(files, path, "quayspin " + filename)
+    for filename,width in (("atlas",512),("flutter",256)):
+        path = f"portable/swanbow/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "swanbow " + filename)
+    for filename,width in (("atlas",512),("bubbling",256)):
+        path = f"portable/tankview/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "tankview " + filename)
+    for filename,width in (("atlas",512),("singing",256)):
+        path = f"portable/reedjam/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "reedjam " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
