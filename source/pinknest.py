@@ -32,7 +32,7 @@ for index, name in enumerate(["flamingo","chick","nest","egg","feather","bill","
         x,y=round(4*cos(a)),round(2*sin(a))
         for s in (-1,1):
             u,v=12+s*x,26+min(0,s*y)
-            line([(12,17),(11+s*x//2,21),(u,v),(u+4,v)],maroon,1)
+            line([(12,17),(11+s*x//2,21),(u,v),(u+4,v)],maroon if s==1 else coral,1)
         oval(5,12,14,8,salmon);oval(6,13,9,4,coral)
         line([(17,15),(20,12),(17,8),(20,6+y)],salmon,3)
         oval(18,5+y,6,5,blush);rect(21,6+y,2,2,jet)
