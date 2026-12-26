@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Retro Asteroid Refinery, Retro Asteroid Tug Fleet, Asteroid Refinery Sprites, Cartoon Racing Dragons, Cartoon Dragon Racecourse, Dragon Race Sprites, Cozy Badger Bakers, Cozy Woodland Bakehouse, Badger Bakery Sprites.
+
 - Added Emergency Crew Walk Cycles, Medieval Craft Animations, Harbor Machinery Animations.
 
 - Added City Emergency Transport, Hospital Imaging Equipment, Emergency Department Sprites, Painted Falconry Birds, Painted Castle Mews, Castle Falconry Sprites.

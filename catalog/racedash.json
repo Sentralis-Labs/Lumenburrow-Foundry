@@ -1,0 +1,756 @@
+{
+  "racedash.bolt": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bolt",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/racedash/bolt.png",
+    "license": "CC0-1.0",
+    "name": "Bolt",
+    "preview": "portable/racedash/bolt.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "2784b13981f14d1b9a0618c0906cb4055d181aa91defa80f171782902016ff40",
+    "source": "source/racedash.py",
+    "style": "pixel-art",
+    "subcategory": "bolt",
+    "tags": [
+      "cartoon",
+      "dragon",
+      "racing",
+      "bolt"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cartoon",
+      "dragon"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "racedash.boost": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art boost",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/racedash/boost.png",
+    "license": "CC0-1.0",
+    "name": "Boost",
+    "preview": "portable/racedash/boost.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "cbd91028e0f3f0451a2d09daa542c8f29a47b341b896c2aefce49a70df2f3c08",
+    "source": "source/racedash.py",
+    "style": "pixel-art",
+    "subcategory": "boost",
+    "tags": [
+      "cartoon",
+      "dragon",
+      "racing",
+      "boost"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cartoon",
+      "dragon"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "racedash.crown": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art crown",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/racedash/crown.png",
+    "license": "CC0-1.0",
+    "name": "Crown",
+    "preview": "portable/racedash/crown.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "530a367abc897356a4f3cdd9ae7e0c511d1b902cd2fd8e64d4c032b10f846489",
+    "source": "source/racedash.py",
+    "style": "pixel-art",
+    "subcategory": "crown",
+    "tags": [
+      "cartoon",
+      "dragon",
+      "racing",
+      "crown"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cartoon",
+      "dragon"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "racedash.cup": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art cup",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/racedash/cup.png",
+    "license": "CC0-1.0",
+    "name": "Cup",
+    "preview": "portable/racedash/cup.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "2607823f4ab18d7ac11c7a98dd4233f34ac261c46851a82290750123e0475863",
+    "source": "source/racedash.py",
+    "style": "pixel-art",
+    "subcategory": "cup",
+    "tags": [
+      "cartoon",
+      "dragon",
+      "racing",
+      "cup"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cartoon",
+      "dragon"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "racedash.dragon": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "fly": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/racedash/race.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art dragon",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/racedash/dragon.png",
+    "license": "CC0-1.0",
+    "name": "Dragon",
+    "preview": "portable/racedash/dragon.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "22e5a83ef51e83b72576f1bbf3b19f02c94751a130e343820cd4642ac2fa8201",
+    "source": "source/racedash.py",
+    "style": "pixel-art",
+    "subcategory": "dragon",
+    "tags": [
+      "cartoon",
+      "dragon",
+      "racing",
+      "dragon"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cartoon",
+      "dragon"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "racedash.fin": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art fin",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/racedash/fin.png",
+    "license": "CC0-1.0",
+    "name": "Fin",
+    "preview": "portable/racedash/fin.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "868118bd292e944e1209af7ee928507404f818f656886c0862ee60d4fca2d671",
+    "source": "source/racedash.py",
+    "style": "pixel-art",
+    "subcategory": "fin",
+    "tags": [
+      "cartoon",
+      "dragon",
+      "racing",
+      "fin"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cartoon",
+      "dragon"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "racedash.flags": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art flags",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/racedash/flags.png",
+    "license": "CC0-1.0",
+    "name": "Flags",
+    "preview": "portable/racedash/flags.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "cf647d861b3da2b7e729eb86ae51b64cf468ffcc6878c828228b6220a3b840ad",
+    "source": "source/racedash.py",
+    "style": "pixel-art",
+    "subcategory": "flags",
+    "tags": [
+      "cartoon",
+      "dragon",
+      "racing",
+      "flags"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cartoon",
+      "dragon"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "racedash.map": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art map",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/racedash/map.png",
+    "license": "CC0-1.0",
+    "name": "Map",
+    "preview": "portable/racedash/map.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7adcc4ea0e7f9397b647f9c8ae6a2976018dd4d1645c9694e35ba214f40e1a84",
+    "source": "source/racedash.py",
+    "style": "pixel-art",
+    "subcategory": "map",
+    "tags": [
+      "cartoon",
+      "dragon",
+      "racing",
+      "map"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cartoon",
+      "dragon"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "racedash.medal": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art medal",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/racedash/medal.png",
+    "license": "CC0-1.0",
+    "name": "Medal",
+    "preview": "portable/racedash/medal.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "29547e02213b7194d0d49ac9b1d5b89d544a3d51dab9cf1ea44873f4b8d5f85f",
+    "source": "source/racedash.py",
+    "style": "pixel-art",
+    "subcategory": "medal",
+    "tags": [
+      "cartoon",
+      "dragon",
+      "racing",
+      "medal"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cartoon",
+      "dragon"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "racedash.ring": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art ring",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/racedash/ring.png",
+    "license": "CC0-1.0",
+    "name": "Ring",
+    "preview": "portable/racedash/ring.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "de2f98ae76f4354a9c4457a5aa7e4912a89d6fe5ed66c7f1334409a23d67fd4e",
+    "source": "source/racedash.py",
+    "style": "pixel-art",
+    "subcategory": "ring",
+    "tags": [
+      "cartoon",
+      "dragon",
+      "racing",
+      "ring"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cartoon",
+      "dragon"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "racedash.sprout": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art sprout",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/racedash/sprout.png",
+    "license": "CC0-1.0",
+    "name": "Sprout",
+    "preview": "portable/racedash/sprout.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a0ce200ef688f60bc73436e6d76654018804c34e2eac0bd626390f1f1b89390a",
+    "source": "source/racedash.py",
+    "style": "pixel-art",
+    "subcategory": "sprout",
+    "tags": [
+      "cartoon",
+      "dragon",
+      "racing",
+      "sprout"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cartoon",
+      "dragon"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "racedash.star": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art star",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/racedash/star.png",
+    "license": "CC0-1.0",
+    "name": "Star",
+    "preview": "portable/racedash/star.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "2d4d9e7bbdf90e78e05c69f5ca66491ddf81bd1dad598da1ef26f8225d37e24b",
+    "source": "source/racedash.py",
+    "style": "pixel-art",
+    "subcategory": "star",
+    "tags": [
+      "cartoon",
+      "dragon",
+      "racing",
+      "star"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cartoon",
+      "dragon"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "racedash.start": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art start",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/racedash/start.png",
+    "license": "CC0-1.0",
+    "name": "Start",
+    "preview": "portable/racedash/start.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3a1d1eed91b04f270cd3a2983f86466bea8a97300c2b8aa9d5e3bded83191890",
+    "source": "source/racedash.py",
+    "style": "pixel-art",
+    "subcategory": "start",
+    "tags": [
+      "cartoon",
+      "dragon",
+      "racing",
+      "start"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cartoon",
+      "dragon"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "racedash.timer": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art timer",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/racedash/timer.png",
+    "license": "CC0-1.0",
+    "name": "Timer",
+    "preview": "portable/racedash/timer.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d49750dedd2bb513121c174185382e6f7d4cdf21f49a71b92ec2f89cc97816b0",
+    "source": "source/racedash.py",
+    "style": "pixel-art",
+    "subcategory": "timer",
+    "tags": [
+      "cartoon",
+      "dragon",
+      "racing",
+      "timer"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cartoon",
+      "dragon"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "racedash.tunnel": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tunnel",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/racedash/tunnel.png",
+    "license": "CC0-1.0",
+    "name": "Tunnel",
+    "preview": "portable/racedash/tunnel.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "5344750280673b573eb80d40a6f0676790f4e7cfaa6d8fb8e6a42fec7a76d6f2",
+    "source": "source/racedash.py",
+    "style": "pixel-art",
+    "subcategory": "tunnel",
+    "tags": [
+      "cartoon",
+      "dragon",
+      "racing",
+      "tunnel"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cartoon",
+      "dragon"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "racedash.wind": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art wind",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/racedash/wind.png",
+    "license": "CC0-1.0",
+    "name": "Wind",
+    "preview": "portable/racedash/wind.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3535e70dc990f0609e9544a5b17061c77d6bb3f708f0e4355c5c87d8967465da",
+    "source": "source/racedash.py",
+    "style": "pixel-art",
+    "subcategory": "wind",
+    "tags": [
+      "cartoon",
+      "dragon",
+      "racing",
+      "wind"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cartoon",
+      "dragon"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

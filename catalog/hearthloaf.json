@@ -1,0 +1,434 @@
+{
+  "hearthloaf.bench": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7115,
+        0.0,
+        -0.371
+      ],
+      [
+        0.7115,
+        0.784,
+        0.371
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.293,
+          0
+        ],
+        "size": [
+          1.423,
+          0.586,
+          0.742
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flour board from Cozy Woodland Bakehouse",
+    "dimensions_m": [
+      1.423,
+      0.784,
+      0.742
+    ],
+    "file": "portable/hearthloaf/bench.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flour board",
+    "pivot": "ground",
+    "preview": "previews/hearthloaf/bench.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2e024089e0867591ef277b25f975dffb74566f4a0ebe708d4c62f4e37b178660",
+    "sockets_m": {},
+    "source": "source/hearthloaf.py#bench",
+    "style": "stylized-low-poly",
+    "subcategory": "bench",
+    "tags": [
+      "dough",
+      "bench"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "badger",
+      "bakery"
+    ],
+    "triangles": 256,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearthloaf.bread": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7535,
+        0.0,
+        -0.3205
+      ],
+      [
+        0.7535,
+        1.4895,
+        0.3205
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.741,
+          0
+        ],
+        "size": [
+          1.426,
+          1.482,
+          0.589
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Loaf ladder from Cozy Woodland Bakehouse",
+    "dimensions_m": [
+      1.507,
+      1.4895,
+      0.641
+    ],
+    "file": "portable/hearthloaf/bread.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Loaf ladder",
+    "pivot": "ground",
+    "preview": "previews/hearthloaf/bread.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "346bec781f99935f92dc29d0746db09ccf8b6f0fa68caf835c6a9f47da8f55a5",
+    "sockets_m": {},
+    "source": "source/hearthloaf.py#bread",
+    "style": "stylized-low-poly",
+    "subcategory": "bread",
+    "tags": [
+      "bread",
+      "shelf"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "badger",
+      "bakery"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearthloaf.mill": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.468,
+        0.0,
+        -0.49821
+      ],
+      [
+        0.468,
+        1.333,
+        0.535
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.637,
+          0
+        ],
+        "size": [
+          0.79,
+          1.274,
+          0.763
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Acorn mill from Cozy Woodland Bakehouse",
+    "dimensions_m": [
+      0.936,
+      1.333,
+      1.03321
+    ],
+    "file": "portable/hearthloaf/mill.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Acorn mill",
+    "pivot": "ground",
+    "preview": "previews/hearthloaf/mill.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "022029b6ea6a1fd99fe5eff2edc1e11527dd88110075c00696706d1340d13f3e",
+    "sockets_m": {},
+    "source": "source/hearthloaf.py#mill",
+    "style": "stylized-low-poly",
+    "subcategory": "mill",
+    "tags": [
+      "crank",
+      "hopper"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "badger",
+      "bakery"
+    ],
+    "triangles": 230,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearthloaf.mixer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.566,
+        0.0,
+        -0.371
+      ],
+      [
+        0.566,
+        1.3435,
+        0.41977
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6355,
+          0
+        ],
+        "size": [
+          1.132,
+          1.271,
+          0.724
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mint dough mixer from Cozy Woodland Bakehouse",
+    "dimensions_m": [
+      1.132,
+      1.3435,
+      0.79077
+    ],
+    "file": "portable/hearthloaf/mixer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mint dough mixer",
+    "pivot": "ground",
+    "preview": "previews/hearthloaf/mixer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a0b477db02c18b7ebc1bb3115089e97ae958b0dfe6a9062ff98f9805d39f5f3d",
+    "sockets_m": {},
+    "source": "source/hearthloaf.py#mixer",
+    "style": "stylized-low-poly",
+    "subcategory": "mixer",
+    "tags": [
+      "stand",
+      "bowl"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "badger",
+      "bakery"
+    ],
+    "triangles": 226,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearthloaf.oven": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.771,
+        0,
+        -0.771
+      ],
+      [
+        0.771,
+        1.666,
+        0.954
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6225,
+          0
+        ],
+        "size": [
+          1.39,
+          1.245,
+          1.392
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hearth dome from Cozy Woodland Bakehouse",
+    "dimensions_m": [
+      1.542,
+      1.666,
+      1.725
+    ],
+    "file": "portable/hearthloaf/oven.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hearth dome",
+    "pivot": "ground",
+    "preview": "previews/hearthloaf/oven.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2a18408c59aa5cd7dbe2ee6de2e6e397b5c5e4c5181ff9f14955b7018a5dcd4d",
+    "sockets_m": {},
+    "source": "source/hearthloaf.py#oven",
+    "style": "stylized-low-poly",
+    "subcategory": "oven",
+    "tags": [
+      "wood",
+      "oven"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "badger",
+      "bakery"
+    ],
+    "triangles": 350,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hearthloaf.pies": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.648,
+        0.0,
+        -0.371
+      ],
+      [
+        0.648,
+        1.487,
+        0.371
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.688,
+          0
+        ],
+        "size": [
+          1.295,
+          1.376,
+          0.696
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Berry tart counter from Cozy Woodland Bakehouse",
+    "dimensions_m": [
+      1.296,
+      1.487,
+      0.742
+    ],
+    "file": "portable/hearthloaf/pies.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Berry tart counter",
+    "pivot": "ground",
+    "preview": "previews/hearthloaf/pies.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "904bc21bb56c58838e04cfe32bab62cfd087c89c7e064d524a5902ff2497c31a",
+    "sockets_m": {},
+    "source": "source/hearthloaf.py#pies",
+    "style": "stylized-low-poly",
+    "subcategory": "pies",
+    "tags": [
+      "pie",
+      "shelf"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "badger",
+      "bakery"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -1,0 +1,434 @@
+{
+  "oregate.beam": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.9425
+      ],
+      [
+        1.5,
+        2.9735,
+        0.9425
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.472,
+          0
+        ],
+        "size": [
+          1.938,
+          2.944,
+          1.287
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Laser cutter from Retro Asteroid Refinery",
+    "dimensions_m": [
+      3.0,
+      2.9735,
+      1.885
+    ],
+    "file": "portable/oregate/beam.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Laser cutter",
+    "pivot": "ground",
+    "preview": "previews/oregate/beam.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ed373620974fc59fa205540246439cab9a766fc76f6a40fb7b3e74c7c92e2a1b",
+    "sockets_m": {},
+    "source": "source/oregate.py#beam",
+    "style": "stylized-low-poly",
+    "subcategory": "beam",
+    "tags": [
+      "beam",
+      "gantry"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "asteroid",
+      "mining"
+    ],
+    "triangles": 400,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oregate.cool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.9425
+      ],
+      [
+        1.5,
+        2.717,
+        0.9425
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.343,
+          0
+        ],
+        "size": [
+          2.183,
+          2.686,
+          1.418
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin condenser from Retro Asteroid Refinery",
+    "dimensions_m": [
+      3.0,
+      2.717,
+      1.885
+    ],
+    "file": "portable/oregate/cool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin condenser",
+    "pivot": "ground",
+    "preview": "previews/oregate/cool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eefd7d9b77267e4e3c22e03c0d87558ed427e6628adbdb68db9e6edcc1847360",
+    "sockets_m": {},
+    "source": "source/oregate.py#cool",
+    "style": "stylized-low-poly",
+    "subcategory": "cool",
+    "tags": [
+      "radiator",
+      "fans"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "asteroid",
+      "mining"
+    ],
+    "triangles": 716,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oregate.crush": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.9425
+      ],
+      [
+        1.5,
+        2.568,
+        0.9425
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1935,
+          0
+        ],
+        "size": [
+          2.431,
+          2.387,
+          1.66
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ore crusher from Retro Asteroid Refinery",
+    "dimensions_m": [
+      3.0,
+      2.568,
+      1.885
+    ],
+    "file": "portable/oregate/crush.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ore crusher",
+    "pivot": "ground",
+    "preview": "previews/oregate/crush.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "26da70b7ce7f09eea5157695f420fb086ce1c6b772574bdcf7a2445e7f4288a5",
+    "sockets_m": {},
+    "source": "source/oregate.py#crush",
+    "style": "stylized-low-poly",
+    "subcategory": "crush",
+    "tags": [
+      "hopper",
+      "rollers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "asteroid",
+      "mining"
+    ],
+    "triangles": 812,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oregate.grade": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.9425
+      ],
+      [
+        1.5,
+        2.5755,
+        0.9425
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.278,
+          0
+        ],
+        "size": [
+          2.374,
+          2.556,
+          1.369
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spectral sorter from Retro Asteroid Refinery",
+    "dimensions_m": [
+      3.0,
+      2.5755,
+      1.885
+    ],
+    "file": "portable/oregate/grade.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spectral sorter",
+    "pivot": "ground",
+    "preview": "previews/oregate/grade.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "868fc25d65080f730a8f74d5d80f4d82b924675d2224baa345dd4ef0f9176256",
+    "sockets_m": {},
+    "source": "source/oregate.py#grade",
+    "style": "stylized-low-poly",
+    "subcategory": "grade",
+    "tags": [
+      "sample",
+      "tubes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "asteroid",
+      "mining"
+    ],
+    "triangles": 564,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oregate.load": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.9425
+      ],
+      [
+        1.5,
+        2.06,
+        0.9425
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.989,
+          0
+        ],
+        "size": [
+          2.501,
+          1.978,
+          1.394
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ingot conveyor from Retro Asteroid Refinery",
+    "dimensions_m": [
+      3.0,
+      2.06,
+      1.885
+    ],
+    "file": "portable/oregate/load.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ingot conveyor",
+    "pivot": "ground",
+    "preview": "previews/oregate/load.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6fe12d637f864025d5f85725178e00f03290139c0dc366218cb24ef004310322",
+    "sockets_m": {},
+    "source": "source/oregate.py#load",
+    "style": "stylized-low-poly",
+    "subcategory": "load",
+    "tags": [
+      "roller",
+      "crates"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "asteroid",
+      "mining"
+    ],
+    "triangles": 604,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "oregate.melt": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.9425
+      ],
+      [
+        1.5,
+        3.069,
+        0.9425
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.393,
+          0
+        ],
+        "size": [
+          2.293,
+          2.786,
+          1.797
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Plasma furnace from Retro Asteroid Refinery",
+    "dimensions_m": [
+      3.0,
+      3.069,
+      1.885
+    ],
+    "file": "portable/oregate/melt.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Plasma furnace",
+    "pivot": "ground",
+    "preview": "previews/oregate/melt.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "76d8e6e6a88b47c9b478daa82212db15ed65b8ce5098317591ba8ea1fddc57e8",
+    "sockets_m": {},
+    "source": "source/oregate.py#melt",
+    "style": "stylized-low-poly",
+    "subcategory": "melt",
+    "tags": [
+      "thermal",
+      "jacket"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "asteroid",
+      "mining"
+    ],
+    "triangles": 680,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

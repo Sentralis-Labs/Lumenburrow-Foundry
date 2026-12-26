@@ -1,0 +1,756 @@
+{
+  "bunbeat.apron": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art apron",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/bunbeat/apron.png",
+    "license": "CC0-1.0",
+    "name": "Apron",
+    "preview": "portable/bunbeat/apron.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4e17c9ee6e34cff3105ce673bc013e5a8fae4237df1a4e403ec8e40de8f64ffb",
+    "source": "source/bunbeat.py",
+    "style": "pixel-art",
+    "subcategory": "apron",
+    "tags": [
+      "cozy",
+      "bakery",
+      "badger",
+      "apron"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cozy",
+      "bakery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "bunbeat.baker": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "push": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/bunbeat/knead.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art baker",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/bunbeat/baker.png",
+    "license": "CC0-1.0",
+    "name": "Baker",
+    "preview": "portable/bunbeat/baker.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b32e6e1b3f6a74fca1f0f7cb242230ad6f4b2f42ecd742a524d5e94eea264fdd",
+    "source": "source/bunbeat.py",
+    "style": "pixel-art",
+    "subcategory": "baker",
+    "tags": [
+      "cozy",
+      "bakery",
+      "badger",
+      "baker"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cozy",
+      "bakery"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "bunbeat.berries": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art berries",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/bunbeat/berries.png",
+    "license": "CC0-1.0",
+    "name": "Berries",
+    "preview": "portable/bunbeat/berries.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b6aacbc804edca7c6b50f939aa45b35167ec154a58dc9a4040442d6d8d1fb4d4",
+    "source": "source/bunbeat.py",
+    "style": "pixel-art",
+    "subcategory": "berries",
+    "tags": [
+      "cozy",
+      "bakery",
+      "badger",
+      "berries"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cozy",
+      "bakery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "bunbeat.butter": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art butter",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/bunbeat/butter.png",
+    "license": "CC0-1.0",
+    "name": "Butter",
+    "preview": "portable/bunbeat/butter.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9da1aa2a3eb71fedf1f25014c2c1240d38917e4ae635c5f35c602975df05e1f0",
+    "source": "source/bunbeat.py",
+    "style": "pixel-art",
+    "subcategory": "butter",
+    "tags": [
+      "cozy",
+      "bakery",
+      "badger",
+      "butter"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cozy",
+      "bakery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "bunbeat.egg": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art egg",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/bunbeat/egg.png",
+    "license": "CC0-1.0",
+    "name": "Egg",
+    "preview": "portable/bunbeat/egg.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4e6d9657600e624ef6341b6ebcb8e0c92c135c5973718cb229d7176662ee488f",
+    "source": "source/bunbeat.py",
+    "style": "pixel-art",
+    "subcategory": "egg",
+    "tags": [
+      "cozy",
+      "bakery",
+      "badger",
+      "egg"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cozy",
+      "bakery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "bunbeat.flour": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art flour",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/bunbeat/flour.png",
+    "license": "CC0-1.0",
+    "name": "Flour",
+    "preview": "portable/bunbeat/flour.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "90281807cf5c715a19101d09d98d1b1a4ed091d07bac2da7015cfc2070a75afd",
+    "source": "source/bunbeat.py",
+    "style": "pixel-art",
+    "subcategory": "flour",
+    "tags": [
+      "cozy",
+      "bakery",
+      "badger",
+      "flour"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cozy",
+      "bakery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "bunbeat.jam": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art jam",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/bunbeat/jam.png",
+    "license": "CC0-1.0",
+    "name": "Jam",
+    "preview": "portable/bunbeat/jam.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "bd399192c3ed8a616342d38d4590cc43cdc7c3e135cfede06286aaeecf5f048b",
+    "source": "source/bunbeat.py",
+    "style": "pixel-art",
+    "subcategory": "jam",
+    "tags": [
+      "cozy",
+      "bakery",
+      "badger",
+      "jam"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cozy",
+      "bakery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "bunbeat.loaf": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art loaf",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/bunbeat/loaf.png",
+    "license": "CC0-1.0",
+    "name": "Loaf",
+    "preview": "portable/bunbeat/loaf.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6d21949bb291053eea2ae067c5a694ad96f3004f08308d9e4713c829f314fda0",
+    "source": "source/bunbeat.py",
+    "style": "pixel-art",
+    "subcategory": "loaf",
+    "tags": [
+      "cozy",
+      "bakery",
+      "badger",
+      "loaf"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cozy",
+      "bakery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "bunbeat.mill": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art mill",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/bunbeat/mill.png",
+    "license": "CC0-1.0",
+    "name": "Mill",
+    "preview": "portable/bunbeat/mill.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d62fb6790dbf73eb34fb3b920849d596c44c5fc3cdb7f9e67ff56b9d9eb6bb53",
+    "source": "source/bunbeat.py",
+    "style": "pixel-art",
+    "subcategory": "mill",
+    "tags": [
+      "cozy",
+      "bakery",
+      "badger",
+      "mill"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cozy",
+      "bakery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "bunbeat.mixer": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art mixer",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/bunbeat/mixer.png",
+    "license": "CC0-1.0",
+    "name": "Mixer",
+    "preview": "portable/bunbeat/mixer.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "528bb295df17b6a09fd344b8211cc3d039dcb509956e11817ee825dd2ad34199",
+    "source": "source/bunbeat.py",
+    "style": "pixel-art",
+    "subcategory": "mixer",
+    "tags": [
+      "cozy",
+      "bakery",
+      "badger",
+      "mixer"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cozy",
+      "bakery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "bunbeat.oven": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art oven",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/bunbeat/oven.png",
+    "license": "CC0-1.0",
+    "name": "Oven",
+    "preview": "portable/bunbeat/oven.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b207a129994290843e6b58818831cf1bddd899f9e0e25728240c3192d1362f86",
+    "source": "source/bunbeat.py",
+    "style": "pixel-art",
+    "subcategory": "oven",
+    "tags": [
+      "cozy",
+      "bakery",
+      "badger",
+      "oven"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cozy",
+      "bakery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "bunbeat.pie": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art pie",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/bunbeat/pie.png",
+    "license": "CC0-1.0",
+    "name": "Pie",
+    "preview": "portable/bunbeat/pie.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c139ebbbf8679c2e5687a34450f9ec2a1c49c7bd342bd270dbced3b9a5de6d55",
+    "source": "source/bunbeat.py",
+    "style": "pixel-art",
+    "subcategory": "pie",
+    "tags": [
+      "cozy",
+      "bakery",
+      "badger",
+      "pie"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cozy",
+      "bakery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "bunbeat.pretzel": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art pretzel",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/bunbeat/pretzel.png",
+    "license": "CC0-1.0",
+    "name": "Pretzel",
+    "preview": "portable/bunbeat/pretzel.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "95d586b69082902bb664c4e6b6ea77ff127fca988967f5a136fa88c63505eb7d",
+    "source": "source/bunbeat.py",
+    "style": "pixel-art",
+    "subcategory": "pretzel",
+    "tags": [
+      "cozy",
+      "bakery",
+      "badger",
+      "pretzel"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cozy",
+      "bakery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "bunbeat.rack": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art rack",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/bunbeat/rack.png",
+    "license": "CC0-1.0",
+    "name": "Rack",
+    "preview": "portable/bunbeat/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7fae4f6bd5cec3926beb2a83c5813c96edbebe34ec5f4ad8f7f0ec61159e6e82",
+    "source": "source/bunbeat.py",
+    "style": "pixel-art",
+    "subcategory": "rack",
+    "tags": [
+      "cozy",
+      "bakery",
+      "badger",
+      "rack"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cozy",
+      "bakery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "bunbeat.rolling": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art rolling",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/bunbeat/rolling.png",
+    "license": "CC0-1.0",
+    "name": "Rolling",
+    "preview": "portable/bunbeat/rolling.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "63f92d72ca95d5b741be346d92a5755c1bcc9f2a47407077b9700a537e4d4a73",
+    "source": "source/bunbeat.py",
+    "style": "pixel-art",
+    "subcategory": "rolling",
+    "tags": [
+      "cozy",
+      "bakery",
+      "badger",
+      "rolling"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cozy",
+      "bakery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "bunbeat.whisk": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art whisk",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/bunbeat/whisk.png",
+    "license": "CC0-1.0",
+    "name": "Whisk",
+    "preview": "portable/bunbeat/whisk.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "cb965fdd42b5390fa56a2bcb93419ede94d28c49ad4b9246ac2784f268c7fbfd",
+    "source": "source/bunbeat.py",
+    "style": "pixel-art",
+    "subcategory": "whisk",
+    "tags": [
+      "cozy",
+      "bakery",
+      "badger",
+      "whisk"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cozy",
+      "bakery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

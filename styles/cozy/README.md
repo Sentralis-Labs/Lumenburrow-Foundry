@@ -11,6 +11,7 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Cozy Alpaca Herd](../../showcase/tuftfolk-v0.1.0-contact-sheet.png) | [Models](../../portable/tuftfolk) | [Guide](../../docs/TUFTFOLK.md) |
+| [Cozy Badger Bakers](../../showcase/crumbkin-v0.1.0-contact-sheet.png) | [Models](../../portable/crumbkin) | [Guide](../../docs/CRUMBKIN.md) |
 | [Cozy Cat Familiars](../../showcase/purrward-v0.1.0-contact-sheet.png) | [Models](../../portable/purrward) | [Guide](../../docs/PURRWARD.md) |
 | [Cozy Highland Cattle](../../showcase/brackenfold-v0.1.0-contact-sheet.png) | [Models](../../portable/brackenfold) | [Guide](../../docs/BRACKENFOLD.md) |
 | [Cozy Mouse Tradesfolk](../../showcase/crumbfolk-v0.1.0-contact-sheet.png) | [Models](../../portable/crumbfolk) | [Guide](../../docs/CRUMBFOLK.md) |
@@ -71,6 +72,7 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Clockmaker Toy Shop](../../showcase/springcase-v0.1.0-contact-sheet.png) | [Models](../../portable/springcase) | [Guide](../../docs/SPRINGCASE.md) |
+| [Cozy Woodland Bakehouse](../../showcase/hearthloaf-v0.1.0-contact-sheet.png) | [Models](../../portable/hearthloaf) | [Guide](../../docs/HEARTHLOAF.md) |
 | [Village Florist Stall](../../showcase/petalshop-v0.1.0-contact-sheet.png) | [Models](../../portable/petalshop) | [Guide](../../docs/PETALSHOP.md) |
 | [Windup Toy Animals](../../showcase/cogpets-v0.1.0-contact-sheet.png) | [Models](../../portable/cogpets) | [Guide](../../docs/COGPETS.md) |
 
