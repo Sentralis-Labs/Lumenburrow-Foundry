@@ -114,6 +114,8 @@ func _draw():
 
 func verify():
     elapsed = 0.56
+    queue_redraw()
+    await get_tree().process_frame
     await capture()
     aim = 125
     press(KEY_SPACE)
