@@ -50,7 +50,7 @@ for index, name in enumerate(["bell","chimney","brine","sulfur","worm","shrimp",
             poly([(u,26),(u+2,26-h),(u+8,19),(u+7,26)],ember);rect(u+2,22-h//2,3,5,snow)
     elif name=="worm":
         for u,h in ((8,12),(15,17),(22,10)):
-            rect(u-2,26-h,5,h,snow);oval(u-4,19-h,9,10,petal);rect(u-1,20-h,3,7,crust)
+            rect(u-2,26-h,5,h,sea);rect(u-1,26-h,3,h,snow);oval(u-4,19-h,9,10,petal);rect(u-1,20-h,3,7,crust)
     elif name=="shrimp":
         oval(5,7,21,15,ember);oval(5,13,14,9,crust);oval(8,10,6,5,deep)
         poly([(16,19),(25,17),(27,26)],petal)
