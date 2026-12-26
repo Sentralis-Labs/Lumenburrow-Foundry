@@ -94,7 +94,7 @@ for index, name in enumerate(["quill","lamp","levitate","scroll","atlas","glyph"
             for k in (9,18):
                 poly([(k-1,5),(k+5,12),(k,13)],deep)
                 rect(k+1+x//2,14,3,3,ice)
-            line([(22,20),(26+x,17),(25+x,10+y)],deep,3)
+            line([(22,20),(25+x,17),(24+x,10+y)],deep,3)
         elif index==10:
             oval(7,15,18,13,sea);rect(10,13,12,5,deep)
             for j in range(3):
