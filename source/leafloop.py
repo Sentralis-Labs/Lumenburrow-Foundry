@@ -64,7 +64,7 @@ for index, name in enumerate(["dandelion","helicopter","acorn","petals","rain","
         elif index==4:
             for j in range(5):
                 z=(j*7+3*f)%24
-                line([(6+5*j,2+z),(3+5*j,6+z)],splash)
+                line([(6+5*j,2+z),(3+5*j,6+z)],splash,1)
         elif index==5:
             for j in range(3):
                 z=(j*4+f*2)%13
@@ -106,8 +106,8 @@ for index, name in enumerate(["dandelion","helicopter","acorn","petals","rain","
                 line([(k,9+j*7+round(2*sin(k*.35+j+a))) for k in range(4,28)],cloud)
             oval(9+x,12+y,7,4,leaf)
         elif index==13:
-            poly([(6+x,11+y),(16-x,7+y),(26+x,21-y),(13+x,21)],leaf)
-            line([(4+x,9+y),(25+x,21-y)],dark)
+            poly([(6+x,11+y),(16-x,7+y),(25+x,21-y),(13+x,21)],leaf)
+            line([(4+x,9+y),(24+x,21-y)],dark)
         elif index==14:
             for j in range(3):
                 u=8+7*j+round(4*sin(a+j))
