@@ -1,0 +1,434 @@
+{
+  "cluckyard.bath": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.893,
+        0,
+        -0.87746
+      ],
+      [
+        0.893,
+        0.362,
+        0.87746
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.146,
+          0
+        ],
+        "size": [
+          1.529,
+          0.292,
+          1.531
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dust bath from Cozy Chicken Run",
+    "dimensions_m": [
+      1.786,
+      0.362,
+      1.75492
+    ],
+    "file": "portable/cluckyard/bath.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dust bath",
+    "pivot": "ground",
+    "preview": "previews/cluckyard/bath.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5425306ca9e765f58cd7354b92243d10a9ce5f7644e0c025353311fc4c719c7d",
+    "sockets_m": {},
+    "source": "source/cluckyard.py#bath",
+    "style": "stylized-low-poly",
+    "subcategory": "bath",
+    "tags": [
+      "cedar",
+      "rim"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "farm",
+      "poultry"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cluckyard.coop": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.218,
+        0.0,
+        -1.019
+      ],
+      [
+        1.218,
+        2.606,
+        2.268
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.956,
+          0
+        ],
+        "size": [
+          2.081,
+          1.912,
+          1.546
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cedar henhouse from Cozy Chicken Run",
+    "dimensions_m": [
+      2.436,
+      2.606,
+      3.287
+    ],
+    "file": "portable/cluckyard/coop.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cedar henhouse",
+    "pivot": "ground",
+    "preview": "previews/cluckyard/coop.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7802f7dbb8dcc4d4d99fa2e7694b7b81772ab38f5bbb925d2dd9168b04dc3ada",
+    "sockets_m": {},
+    "source": "source/cluckyard.py#coop",
+    "style": "stylized-low-poly",
+    "subcategory": "coop",
+    "tags": [
+      "walk",
+      "ramp"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "farm",
+      "poultry"
+    ],
+    "triangles": 520,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cluckyard.drinker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.455,
+        0,
+        -0.43273
+      ],
+      [
+        0.455,
+        1.097,
+        0.43273
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3865,
+          0
+        ],
+        "size": [
+          0.704,
+          0.773,
+          0.698
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Loop handle waterer from Cozy Chicken Run",
+    "dimensions_m": [
+      0.91,
+      1.097,
+      0.86546
+    ],
+    "file": "portable/cluckyard/drinker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Loop handle waterer",
+    "pivot": "ground",
+    "preview": "previews/cluckyard/drinker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "19961515cb5724dc2bb90fd70833a300ace494aca9af2fbf45b49e92aeca5a3d",
+    "sockets_m": {},
+    "source": "source/cluckyard.py#drinker",
+    "style": "stylized-low-poly",
+    "subcategory": "drinker",
+    "tags": [
+      "cream",
+      "bell"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "farm",
+      "poultry"
+    ],
+    "triangles": 236,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cluckyard.hopper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.459,
+        0,
+        -0.459
+      ],
+      [
+        0.459,
+        1.22321,
+        0.459
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4505,
+          0
+        ],
+        "size": [
+          0.782,
+          0.901,
+          0.763
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grain hopper from Cozy Chicken Run",
+    "dimensions_m": [
+      0.918,
+      1.22321,
+      0.918
+    ],
+    "file": "portable/cluckyard/hopper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grain hopper",
+    "pivot": "ground",
+    "preview": "previews/cluckyard/hopper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "67193196d5396a4cfeaa4cf446be94ed0fa2da7738a78cd17accfc937dd96bbc",
+    "sockets_m": {},
+    "source": "source/cluckyard.py#hopper",
+    "style": "stylized-low-poly",
+    "subcategory": "hopper",
+    "tags": [
+      "mesh",
+      "guard"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "farm",
+      "poultry"
+    ],
+    "triangles": 412,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cluckyard.nests": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0025,
+        0.0,
+        -0.4265
+      ],
+      [
+        1.0025,
+        0.858,
+        0.4265
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.417,
+          0
+        ],
+        "size": [
+          1.877,
+          0.834,
+          0.742
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Triple nest shelf from Cozy Chicken Run",
+    "dimensions_m": [
+      2.005,
+      0.858,
+      0.853
+    ],
+    "file": "portable/cluckyard/nests.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Triple nest shelf",
+    "pivot": "ground",
+    "preview": "previews/cluckyard/nests.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4d96600db70cdc1d24fd016a14143337bb27f29d1e16a8de870c250ece868685",
+    "sockets_m": {},
+    "source": "source/cluckyard.py#nests",
+    "style": "stylized-low-poly",
+    "subcategory": "nests",
+    "tags": [
+      "straw",
+      "boxes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "farm",
+      "poultry"
+    ],
+    "triangles": 540,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cluckyard.roost": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.061,
+        0.0,
+        -0.679
+      ],
+      [
+        1.061,
+        1.28475,
+        0.679
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5155,
+          0
+        ],
+        "size": [
+          1.916,
+          1.031,
+          0.954
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "A frame roost from Cozy Chicken Run",
+    "dimensions_m": [
+      2.122,
+      1.28475,
+      1.358
+    ],
+    "file": "portable/cluckyard/roost.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "A frame roost",
+    "pivot": "ground",
+    "preview": "previews/cluckyard/roost.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7e3de9365b6b44952194eaa4513ccfe48ad48a0be67e1d41581b03cb99f59d33",
+    "sockets_m": {},
+    "source": "source/cluckyard.py#roost",
+    "style": "stylized-low-poly",
+    "subcategory": "roost",
+    "tags": [
+      "four",
+      "rails"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "farm",
+      "poultry"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

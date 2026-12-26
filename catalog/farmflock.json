@@ -1,0 +1,433 @@
+{
+  "farmflock.chick": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.15373,
+        0.0,
+        -0.19328
+      ],
+      [
+        0.15373,
+        0.48097,
+        0.28008
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1585,
+          0
+        ],
+        "size": [
+          0.258,
+          0.317,
+          0.316
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Downy chick from Cozy Barnyard Flock",
+    "dimensions_m": [
+      0.30746,
+      0.48097,
+      0.47336
+    ],
+    "file": "portable/farmflock/chick.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Downy chick",
+    "pivot": "ground",
+    "preview": "previews/farmflock/chick.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7f13ab206f7f597228fecd43c4e1cdbc246556f3f2026a2183c2c32e4bf3f1da",
+    "sockets_m": {},
+    "source": "source/farmflock.py#chick",
+    "style": "stylized-low-poly",
+    "subcategory": "chick",
+    "tags": [
+      "tuft"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "farm",
+      "poultry"
+    ],
+    "triangles": 364,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "farmflock.goose": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3599,
+        0.0,
+        -0.52801
+      ],
+      [
+        0.3599,
+        1.20823,
+        0.62066
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.373,
+          0
+        ],
+        "size": [
+          0.635,
+          0.746,
+          0.907
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "White goose from Cozy Barnyard Flock",
+    "dimensions_m": [
+      0.7198,
+      1.20823,
+      1.14867
+    ],
+    "file": "portable/farmflock/goose.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "White goose",
+    "pivot": "ground",
+    "preview": "previews/farmflock/goose.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f57ca6bf2f264bdea2e413263a1c2fdf5b2365d1a2d9b50ac50db77fe820c571",
+    "sockets_m": {},
+    "source": "source/farmflock.py#goose",
+    "style": "stylized-low-poly",
+    "subcategory": "goose",
+    "tags": [
+      "long",
+      "neck"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "farm",
+      "poultry"
+    ],
+    "triangles": 412,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "farmflock.hen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.31342,
+        0.0,
+        -0.41572
+      ],
+      [
+        0.31342,
+        0.76559,
+        0.43974
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.291,
+          0
+        ],
+        "size": [
+          0.529,
+          0.582,
+          0.613
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Laying hen from Cozy Barnyard Flock",
+    "dimensions_m": [
+      0.62684,
+      0.76559,
+      0.85546
+    ],
+    "file": "portable/farmflock/hen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Laying hen",
+    "pivot": "ground",
+    "preview": "previews/farmflock/hen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ffc322889a7419bd203a98b4bbab62748b1595aef6b89648f12395018d596f31",
+    "sockets_m": {},
+    "source": "source/farmflock.py#hen",
+    "style": "stylized-low-poly",
+    "subcategory": "hen",
+    "tags": [
+      "chestnut",
+      "wing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "farm",
+      "poultry"
+    ],
+    "triangles": 624,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "farmflock.mallard": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2865,
+        0.0,
+        -0.4142
+      ],
+      [
+        0.2865,
+        0.69693,
+        0.48066
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.242,
+          0
+        ],
+        "size": [
+          0.521,
+          0.484,
+          0.661
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Green head drake from Cozy Barnyard Flock",
+    "dimensions_m": [
+      0.573,
+      0.69693,
+      0.89486
+    ],
+    "file": "portable/farmflock/mallard.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Green head drake",
+    "pivot": "ground",
+    "preview": "previews/farmflock/mallard.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "822e9cd19081bbb0743e2350215b7f76be3c6948d3e5c03162968bd91a5ff2f6",
+    "sockets_m": {},
+    "source": "source/farmflock.py#mallard",
+    "style": "stylized-low-poly",
+    "subcategory": "mallard",
+    "tags": [
+      "neck",
+      "band"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "farm",
+      "poultry"
+    ],
+    "triangles": 460,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "farmflock.rooster": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.34679,
+        0.0,
+        -0.65635
+      ],
+      [
+        0.34679,
+        0.95821,
+        0.4983
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.374,
+          0
+        ],
+        "size": [
+          0.61,
+          0.748,
+          0.923
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Long tail rooster from Cozy Barnyard Flock",
+    "dimensions_m": [
+      0.69358,
+      0.95821,
+      1.15465
+    ],
+    "file": "portable/farmflock/rooster.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Long tail rooster",
+    "pivot": "ground",
+    "preview": "previews/farmflock/rooster.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "29aea8bd9abaf3a8dafd742b9afaf8393078d6c8c1f53b69b958ab211d61277d",
+    "sockets_m": {},
+    "source": "source/farmflock.py#rooster",
+    "style": "stylized-low-poly",
+    "subcategory": "rooster",
+    "tags": [
+      "arched",
+      "plumes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "farm",
+      "poultry"
+    ],
+    "triangles": 892,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "farmflock.turkey": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.67439,
+        0.0,
+        -0.47712
+      ],
+      [
+        0.67036,
+        1.21464,
+        0.53224
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4205,
+          0
+        ],
+        "size": [
+          0.874,
+          0.841,
+          0.793
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fan turkey from Cozy Barnyard Flock",
+    "dimensions_m": [
+      1.34475,
+      1.21464,
+      1.00936
+    ],
+    "file": "portable/farmflock/turkey.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fan turkey",
+    "pivot": "ground",
+    "preview": "previews/farmflock/turkey.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "196da033ed99e415a20df530d0531a8827e5c6a54219f251c25f054c4c6b9569",
+    "sockets_m": {},
+    "source": "source/farmflock.py#turkey",
+    "style": "stylized-low-poly",
+    "subcategory": "turkey",
+    "tags": [
+      "banded",
+      "feathers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "farm",
+      "poultry"
+    ],
+    "triangles": 816,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

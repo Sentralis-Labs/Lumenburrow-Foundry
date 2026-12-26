@@ -12,7 +12,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Caves and mining](#caves-and-mining) | [30](#caves-and-mining-3d) | [6](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [63](#crafts-and-workshops-3d) | [15](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [62](#fantasy-and-magic-3d) | [26](#fantasy-and-magic-2d) |
-| [Farms and food production](#farms-and-food-production) | [83](#farms-and-food-production-3d) | [25](#farms-and-food-production-2d) |
+| [Farms and food production](#farms-and-food-production) | [87](#farms-and-food-production-3d) | [27](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [35](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [35](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [25](#music-and-festivals-3d) | [5](#music-and-festivals-2d) |
@@ -524,6 +524,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Coastal Orchard Irrigation](showcase/brinepear-v0.1.0-contact-sheet.png) | [Models](portable/brinepear) | [Guide](docs/BRINEPEAR.md) |
 | [Coastal Salt Ponds](showcase/brinefold-v0.1.0-contact-sheet.png) | [Models](portable/brinefold) | [Guide](docs/BRINEFOLD.md) |
 | [Coffee Processing and Roasting](showcase/beanwheel-v0.1.0-contact-sheet.png) | [Models](portable/beanwheel) | [Guide](docs/BEANWHEEL.md) |
+| [Cozy Barnyard Flock](showcase/farmflock-v0.1.0-contact-sheet.png) | [Models](portable/farmflock) | [Guide](docs/FARMFLOCK.md) |
+| [Cozy Chicken Run](showcase/cluckyard-v0.1.0-contact-sheet.png) | [Models](portable/cluckyard) | [Guide](docs/CLUCKYARD.md) |
 | [Cozy Jam Kitchen](showcase/jamleaf-v0.1.0-contact-sheet.png) | [Models](portable/jamleaf) | [Guide](docs/JAMLEAF.md) |
 | [Cozy Peach Orchard](showcase/blushrow-v0.1.0-contact-sheet.png) | [Models](portable/blushrow) | [Guide](docs/BLUSHROW.md) |
 | [Cranberry Harvest Beds](showcase/rubyfen-v0.1.0-contact-sheet.png) | [Models](portable/rubyfen) | [Guide](docs/RUBYFEN.md) |
@@ -548,6 +550,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Hop Farm and Drying Kiln](showcase/binehill-v0.1.0-contact-sheet.png) | [Models](portable/binehill) | [Guide](docs/BINEHILL.md) |
 | [Ice Harvest Equipment](showcase/winterhaul-v0.1.0-contact-sheet.png) | [Models](portable/winterhaul) | [Guide](docs/WINTERHAUL.md) |
 | [Kitchen Garden Greenhouse](showcase/leaflight-v0.1.0-contact-sheet.png) | [Models](portable/leaflight) | [Guide](docs/LEAFLIGHT.md) |
+| [Kiwi Vine Pergolas](showcase/kiwivine-v0.1.0-contact-sheet.png) | [Models](portable/kiwivine) | [Guide](docs/KIWIVINE.md) |
 | [Lavender Fields and Harvest Tools](showcase/violetacre-v0.1.0-contact-sheet.png) | [Models](portable/violetacre) | [Guide](docs/VIOLETACRE.md) |
 | [Lemonade Kiosk](showcase/coolzest-v0.1.0-contact-sheet.png) | [Models](portable/coolzest) | [Guide](docs/COOLZEST.md) |
 | [Livestock and Field Shelter](showcase/fellbeck-v0.1.0-contact-sheet.png) | [Models](portable/fellbeck) | [Guide](docs/FELLBECK.md) |
@@ -566,6 +569,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Orchard Beekeeping Equipment](showcase/combwell-v0.1.0-contact-sheet.png) | [Models](portable/combwell) | [Guide](docs/COMBWELL.md) |
 | [Orchard Fruit Press](showcase/pomerill-v0.1.0-contact-sheet.png) | [Models](portable/pomerill) | [Guide](docs/POMERILL.md) |
 | [Orchard Grafting Workshop](showcase/graftshop-v0.1.0-contact-sheet.png) | [Models](portable/graftshop) | [Guide](docs/GRAFTSHOP.md) |
+| [Orchard Packing Line](showcase/fruitgrade-v0.1.0-contact-sheet.png) | [Models](portable/fruitgrade) | [Guide](docs/FRUITGRADE.md) |
 | [Peat Harvest Yard](showcase/turfhold-v0.1.0-contact-sheet.png) | [Models](portable/turfhold) | [Guide](docs/TURFHOLD.md) |
 | [Pickling Cellar](showcase/dillcroft-v0.1.0-contact-sheet.png) | [Models](portable/dillcroft) | [Guide](docs/DILLCROFT.md) |
 | [Rice Terrace Irrigation](showcase/stepwater-v0.1.0-contact-sheet.png) | [Models](portable/stepwater) | [Guide](docs/STEPWATER.md) |
@@ -601,6 +605,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | --- | --- | --- |
 | [Cacao Harvest Sprites](showcase/podrake-v0.1.0-contact-sheet.png) | [Sprites](portable/podrake) | [Guide](docs/PODRAKE.md) |
 | [Chestnut Harvest Sprites](showcase/burrgold-v0.1.0-contact-sheet.png) | [Sprites](portable/burrgold) | [Guide](docs/BURRGOLD.md) |
+| [Chicken Run Sprites](showcase/peckyard-v0.1.0-contact-sheet.png) | [Sprites](portable/peckyard) | [Guide](docs/PECKYARD.md) |
 | [Coffee Season Sprites](showcase/roastday-v0.1.0-contact-sheet.png) | [Sprites](portable/roastday) | [Guide](docs/ROASTDAY.md) |
 | [Cranberry Harvest Sprites](showcase/blushbog-v0.1.0-contact-sheet.png) | [Sprites](portable/blushbog) | [Guide](docs/BLUSHBOG.md) |
 | [Crop Growth Animations](showcase/hoprise-v0.1.0-contact-sheet.png) | [Sprites](portable/hoprise) | [Guide](docs/HOPRISE.md) |
@@ -610,6 +615,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Farm Worker Animations](showcase/fieldbeat-v0.1.0-contact-sheet.png) | [Sprites](portable/fieldbeat) | [Guide](docs/FIELDBEAT.md) |
 | [Farmyard Sprites](showcase/hedgefield-v0.1.0-contact-sheet.png) | [Sprites](portable/hedgefield) | [Guide](docs/HEDGEFIELD.md) |
 | [Heathland Beekeeping Sprites](showcase/briarbell-v0.1.0-contact-sheet.png) | [Sprites](portable/briarbell) | [Guide](docs/BRIARBELL.md) |
+| [Kiwi Harvest Sprites](showcase/kiwirun-v0.1.0-contact-sheet.png) | [Sprites](portable/kiwirun) | [Guide](docs/KIWIRUN.md) |
 | [Lemon Fair Sprites](showcase/summerpour-v0.1.0-contact-sheet.png) | [Sprites](portable/summerpour) | [Guide](docs/SUMMERPOUR.md) |
 | [Maple Festival Sprites](showcase/sapsong-v0.1.0-contact-sheet.png) | [Sprites](portable/sapsong) | [Guide](docs/SAPSONG.md) |
 | [Maple Syrup Making Sprites](showcase/maplesyrup-v0.1.0-contact-sheet.png) | [Sprites](portable/maplesyrup) | [Guide](docs/MAPLESYRUP.md) |

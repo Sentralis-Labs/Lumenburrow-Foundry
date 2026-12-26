@@ -141,6 +141,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | --- | --- | --- |
 | [Cacao Harvest Sprites](../../showcase/podrake-v0.1.0-contact-sheet.png) | [Sprites](../../portable/podrake) | [Guide](../../docs/PODRAKE.md) |
 | [Chestnut Harvest Sprites](../../showcase/burrgold-v0.1.0-contact-sheet.png) | [Sprites](../../portable/burrgold) | [Guide](../../docs/BURRGOLD.md) |
+| [Chicken Run Sprites](../../showcase/peckyard-v0.1.0-contact-sheet.png) | [Sprites](../../portable/peckyard) | [Guide](../../docs/PECKYARD.md) |
 | [Coffee Season Sprites](../../showcase/roastday-v0.1.0-contact-sheet.png) | [Sprites](../../portable/roastday) | [Guide](../../docs/ROASTDAY.md) |
 | [Cranberry Harvest Sprites](../../showcase/blushbog-v0.1.0-contact-sheet.png) | [Sprites](../../portable/blushbog) | [Guide](../../docs/BLUSHBOG.md) |
 | [Crop Growth Animations](../../showcase/hoprise-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hoprise) | [Guide](../../docs/HOPRISE.md) |
@@ -150,6 +151,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Farm Worker Animations](../../showcase/fieldbeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fieldbeat) | [Guide](../../docs/FIELDBEAT.md) |
 | [Farmyard Sprites](../../showcase/hedgefield-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hedgefield) | [Guide](../../docs/HEDGEFIELD.md) |
 | [Heathland Beekeeping Sprites](../../showcase/briarbell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/briarbell) | [Guide](../../docs/BRIARBELL.md) |
+| [Kiwi Harvest Sprites](../../showcase/kiwirun-v0.1.0-contact-sheet.png) | [Sprites](../../portable/kiwirun) | [Guide](../../docs/KIWIRUN.md) |
 | [Lemon Fair Sprites](../../showcase/summerpour-v0.1.0-contact-sheet.png) | [Sprites](../../portable/summerpour) | [Guide](../../docs/SUMMERPOUR.md) |
 | [Maple Festival Sprites](../../showcase/sapsong-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sapsong) | [Guide](../../docs/SAPSONG.md) |
 | [Maple Syrup Making Sprites](../../showcase/maplesyrup-v0.1.0-contact-sheet.png) | [Sprites](../../portable/maplesyrup) | [Guide](../../docs/MAPLESYRUP.md) |

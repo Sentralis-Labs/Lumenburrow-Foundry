@@ -296,6 +296,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Chestnut Orchard](showcase/burrvale-v0.1.0-contact-sheet.png) · [Models](portable/burrvale) · [Demo](previews/burrvale/burrvale-v0.1.0-preview.png) · [Guide](docs/BURRVALE.md)
 
+[Chicken Run Sprites](showcase/peckyard-v0.1.0-contact-sheet.png) · [Sprites](portable/peckyard) · [Godot render](previews/peckyard/peckyard-v0.1.0-showcase.png) · [Setup](docs/PECKYARD.md)
+
 [Choir School Character Sprites](showcase/chimecrew-v0.1.0-contact-sheet.png) · [Sprites](portable/chimecrew) · [Godot render](previews/chimecrew/chimecrew-v0.1.0-showcase.png) · [Setup](docs/CHIMECREW.md)
 
 [Choir Stalls and Pipe Organ](showcase/cantorwell-v0.1.0-contact-sheet.png) · [Models](portable/cantorwell) · [Demo](previews/cantorwell/cantorwell-v0.1.0-preview.png) · [Guide](docs/CANTORWELL.md)
@@ -405,6 +407,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Cozy Acorn Furnishings](showcase/capnook-v0.1.0-contact-sheet.png) · [Models](portable/capnook) · [Demo](previews/capnook/capnook-v0.1.0-preview.png) · [Guide](docs/CAPNOOK.md)
 
 [Cozy Acorn Hamlet](showcase/cupule-v0.1.0-contact-sheet.png) · [Models](portable/cupule) · [Demo](previews/cupule/cupule-v0.1.0-preview.png) · [Guide](docs/CUPULE.md)
+
+[Cozy Barnyard Flock](showcase/farmflock-v0.1.0-contact-sheet.png) · [Models](portable/farmflock) · [Demo](previews/farmflock/farmflock-v0.1.0-preview.png) · [Guide](docs/FARMFLOCK.md)
+
+[Cozy Chicken Run](showcase/cluckyard-v0.1.0-contact-sheet.png) · [Models](portable/cluckyard) · [Demo](previews/cluckyard/cluckyard-v0.1.0-preview.png) · [Guide](docs/CLUCKYARD.md)
 
 [Cozy Jam Kitchen](showcase/jamleaf-v0.1.0-contact-sheet.png) · [Models](portable/jamleaf) · [Demo](previews/jamleaf/jamleaf-v0.1.0-preview.png) · [Guide](docs/JAMLEAF.md)
 
@@ -812,6 +818,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Kite Maker Workshop](showcase/windshop-v0.1.0-contact-sheet.png) · [Models](portable/windshop) · [Demo](previews/windshop/windshop-v0.1.0-preview.png) · [Guide](docs/WINDSHOP.md)
 
+[Kiwi Harvest Sprites](showcase/kiwirun-v0.1.0-contact-sheet.png) · [Sprites](portable/kiwirun) · [Godot render](previews/kiwirun/kiwirun-v0.1.0-showcase.png) · [Setup](docs/KIWIRUN.md)
+
+[Kiwi Vine Pergolas](showcase/kiwivine-v0.1.0-contact-sheet.png) · [Models](portable/kiwivine) · [Demo](previews/kiwivine/kiwivine-v0.1.0-preview.png) · [Guide](docs/KIWIVINE.md)
+
 ## L
 
 [Lakeside Pavilion](showcase/reedspire-v0.1.0-contact-sheet.png) · [Models](portable/reedspire) · [Demo](previews/reedspire/reedspire-v0.1.0-preview.png) · [Guide](docs/REEDSPIRE.md)
@@ -1171,6 +1181,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Orchard Grafting Sprites](showcase/budcare-v0.1.0-contact-sheet.png) · [Sprites](portable/budcare) · [Godot render](previews/budcare/budcare-v0.1.0-showcase.png) · [Setup](docs/BUDCARE.md)
 
 [Orchard Grafting Workshop](showcase/graftshop-v0.1.0-contact-sheet.png) · [Models](portable/graftshop) · [Demo](previews/graftshop/graftshop-v0.1.0-preview.png) · [Guide](docs/GRAFTSHOP.md)
+
+[Orchard Packing Line](showcase/fruitgrade-v0.1.0-contact-sheet.png) · [Models](portable/fruitgrade) · [Demo](previews/fruitgrade/fruitgrade-v0.1.0-preview.png) · [Guide](docs/FRUITGRADE.md)
 
 [Orchard Post Office](showcase/pearbell-v0.1.0-contact-sheet.png) · [Models](portable/pearbell) · [Demo](previews/pearbell/pearbell-v0.1.0-preview.png) · [Guide](docs/PEARBELL.md)
 

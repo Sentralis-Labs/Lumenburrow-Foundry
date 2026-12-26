@@ -412,3 +412,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Illusion Theater | source/velvetmoon.py, source/mesh.py | Original AI-assisted Illusion Theater artwork. No third-party material. |
 | Stage Magician Props | source/trickbox.py, source/mesh.py | Original AI-assisted Stage Magician Props artwork. No third-party material. |
 | Illusion Show Sprites | source/hatpop.py | Original AI-assisted Illusion Show Sprites artwork. No third-party material. The reveal loop extends the hat and the atlas combines the individual sprites. |
+| Cozy Chicken Run | source/cluckyard.py, source/mesh.py | Original AI-assisted Cozy Chicken Run artwork. No third-party material. |
+| Cozy Barnyard Flock | source/farmflock.py, source/mesh.py | Original AI-assisted Cozy Barnyard Flock artwork. No third-party material. |
+| Chicken Run Sprites | source/peckyard.py | Original AI-assisted Chicken Run Sprites artwork. No third-party material. The feeding loop extends the hen and the atlas combines the individual sprites. |
+| Kiwi Vine Pergolas | source/kiwivine.py, source/mesh.py | Original AI-assisted Kiwi Vine Pergolas artwork. No third-party material. |
+| Orchard Packing Line | source/fruitgrade.py, source/mesh.py | Original AI-assisted Orchard Packing Line artwork. No third-party material. |
+| Kiwi Harvest Sprites | source/kiwirun.py | Original AI-assisted Kiwi Harvest Sprites artwork. No third-party material. The rolling loop extends the belt and the atlas combines the individual sprites. |
