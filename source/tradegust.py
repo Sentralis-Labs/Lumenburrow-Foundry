@@ -64,7 +64,7 @@ for index, name in enumerate(["sloop","brig","raft","dhow","pier","winch","ancho
     elif name=="pier":
         for x in (6,22): rect(x,5,4,23,soil)
         for y in (7,12,17,22): rect(3,y,26,4,wood)
-        for x in (6,22): oval(x-1,4,6,6,cream)
+        for x in (6,22): oval(x-1,4,6,6,sun)
     elif name=="winch":
         rect(3,23,26,5,navy)
         rect(8,6,16,16,wood)
@@ -114,7 +114,7 @@ for index, name in enumerate(["sloop","brig","raft","dhow","pier","winch","ancho
         line([(18,17),(28,27)],soil)
     elif name=="gull":
         poly([(3,5),(11,7),(15,13),(23,9),(28,10),(20,19),(13,22),(6,18)],navy)
-        poly([(3,6),(12,9),(16,16),(22,11),(27,12),(19,21),(4,24),(10,17)],cream)
+        poly([(3,6),(12,9),(16,16),(22,11),(27,12),(19,21),(4,24),(10,17)],blue)
         rect(22,13,2,2,navy)
         rect(25,15,5,2,sun)
     elif name=="net":
