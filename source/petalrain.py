@@ -54,12 +54,12 @@ for index, name in enumerate(["unfurl","flutter","pollen","bough","weeping","sho
                 t=(f+j)%8
                 rect(13+2*t,13-2*j+t,2,2,gold)
         elif index==3:
-            line([(6,26),(10,15),(22+x,10+y)],bark,3)
-            flower(21+x,10+y,4);flower(12,15,3)
+            line([(6,26),(10,15),(19+x,10+y)],bark,3)
+            flower(19+x,10+y,4);flower(12,15,3)
         elif index==4:
             rect(3,4,23,3,bark)
             for j in range(4):
-                u=7+j*6
+                u=6+j*6
                 v=u+round(3*cos(a+j))
                 line([(u,5),(v,22-j%2*4)],stem,1)
                 for k in range(3):drift((u*(2-k)+v*k)//2,10+5*k-j%2*2,j+k)
@@ -79,8 +79,8 @@ for index, name in enumerate(["unfurl","flutter","pollen","bough","weeping","sho
             rect(15,3,2,8,bark)
             oval(7+x,7,18,17,rose)
             for h in (6,22):rect(10+x,h,12,3,tile)
-            flower(16+x,15,3)
-            rect(15+2*x,24,3,4,gold)
+            flower(16+x,15+y,3)
+            rect(15+2*x,24,3,4+y//2,gold)
         elif index==9:
             oval(6,20,20,7,tile)
             line([(16,23),(13,12)],bark)
@@ -94,7 +94,7 @@ for index, name in enumerate(["unfurl","flutter","pollen","bough","weeping","sho
             draw.arc((3,10,28,30),180,360,fill=bark,width=4)
             for j in range(3):drift(7+j*8+x,6+round(2*sin(j+a)),j)
         elif index==12:
-            w=9+x
+            w=8+x
             for j in range(-3,4):
                 u=16+round(j*w/3)
                 line([(16,26),(u,6+abs(j)*2)],bark,2)
