@@ -47,7 +47,7 @@ def hoop():
     posts(29,30,3.136)
     for i in range(16):
         def point(j):
-            return (1.964*cos(pi*j/8),0,2.645+1.834*sin(pi*j/8))
+            return (2.253*cos(pi*j/8),0,2.645+2.031*sin(pi*j/8))
         rod(point(i),point(i+1),.164,22 if i%2 else 21,8)
         ball(*point(i),.178,22,5)
 
@@ -95,7 +95,7 @@ for shapes in proxies.values():
     shapes.append(proxy(0,.058,0,2.96,.116,.527))
 for n,z,h in [("start",4.177,.664),("finish",4.313,.978),("hoop",4.221,.546),("cup",4.032,.341)]:
     proxies[n].append(proxy(0,z,0,4.336 if n!="hoop" else 2.551,h,.345))
-proxies["hoop"].append(proxy(0,1.057,0,2.552,.486,.345))
+proxies["hoop"].append(proxy(0,.868,0,2.552,.486,.345))
 proxies["cup"].append(proxy(0,4.842,0,1.378,1.288,.936))
 proxies["pennant"] += [proxy(s*2.763,3.843,0,1.236,.667,.163) for s in (-1,1)]
 route=[(-10.528,0),(10.567,0)]

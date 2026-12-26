@@ -48,7 +48,8 @@ jobs:
           for fn in g.items:
               mesh.faces.clear()
               p=capture(fn)
-              assert all(a.bounds[0][0]>1.375 or a.bounds[0][1]<-1.375 or a.bounds[2][1]<2 or a.bounds[2][0]>3.4 for a in p)
+              for a in p:
+                  assert a.bounds[0][0]>1.375 or a.bounds[0][1]<-1.375 or a.bounds[2][1]<2 or a.bounds[2][0]>3.4,(fn.__name__,a.bounds)
               assert all(abs(b["center"][0])-b["size"][0]/2>1.375 or b["center"][1]+b["size"][1]/2<2 or b["center"][1]-b["size"][1]/2>3.4 for b in g.proxies[fn.__name__])
               assert len(islands(p))==1,(fn.__name__,islands(p))
               assert abs(g.items[fn][-1][1])-max(abs(q[1]) for a in p for q in a.points)>.71
