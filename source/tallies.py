@@ -53,9 +53,9 @@ for index, name in enumerate(["deposit","withdraw","exchange","balance","receipt
             disc(*point(a,8),2,jade)
         elif index==3:
             rect(15,7,3,19,oak);rect(9,24,15,3,edge)
-            line([(7,10+y),(25,10-y)],metal,3)
+            line([(8,10+y),(24,10-y)],metal,3)
             for s in (-1,1):
-                u,v=16+9*s,10-y*s
+                u,v=16+8*s,10-y*s
                 line([(u-4,v+8),(u,v),(u+4,v+8)],edge)
                 rect(u-4,v+8,9,3,metal)
             disc(16,10,3,shine);rect(15+x,4,2,2,metal)
@@ -138,7 +138,7 @@ atlas.save(out/"atlas.png")
 (out/"tallies.json").write_text(json.dumps(records,indent=2,sort_keys=True)+"\n")
 sheet=Image.new("RGB",(960,1030),"#38263e")
 pen=ImageDraw.Draw(sheet)
-font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",23)
+font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",21)
 pen.text((35,22),"Counting House Transaction Effects   •     32 px     •     v0.1.0     •     CC0 1.0",fill=light,font=font)
 for y in (310,790): pen.rectangle((0,y,959,y+239),fill=light)
 for i,key in enumerate(records):
