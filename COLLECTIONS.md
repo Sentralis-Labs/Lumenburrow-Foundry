@@ -404,6 +404,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cozy Peach Orchard](showcase/blushrow-v0.1.0-contact-sheet.png) · [Models](portable/blushrow) · [Demo](previews/blushrow/blushrow-v0.1.0-preview.png) · [Guide](docs/BLUSHROW.md)
 
+[Cozy Village Starter Kit](showcase/village-v0.1.0-contact-sheet.png) · [New models](portable/village) · [Demo](previews/village/village-v0.1.0-preview.png) · [Guide](docs/VILLAGE.md)
+
 [Crafting Tool Icons](showcase/guild-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/guild) · [Godot render](previews/guild/guild-v0.1.0-showcase.png) · [Setup](docs/GUILD.md)
 
 [Cranberry Harvest Beds](showcase/rubyfen-v0.1.0-contact-sheet.png) · [Models](portable/rubyfen) · [Demo](previews/rubyfen/rubyfen-v0.1.0-preview.png) · [Guide](docs/RUBYFEN.md)

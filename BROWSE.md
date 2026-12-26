@@ -7,7 +7,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
 | [Animals and characters](#animals-and-characters) | [22](#animals-and-characters-3d) | [27](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [72](#architecture-and-interiors-3d) | [9](#architecture-and-interiors-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [73](#architecture-and-interiors-3d) | [9](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [20](#castles-and-military-camps-3d) | [4](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [30](#caves-and-mining-3d) | [6](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [63](#crafts-and-workshops-3d) | [15](#crafts-and-workshops-2d) |
@@ -115,6 +115,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cedar Bathhouse Furniture](showcase/mistlinen-v0.1.0-contact-sheet.png) | [Models](portable/mistlinen) | [Guide](docs/MISTLINEN.md) |
 | [Compact Apartment Bedroom](showcase/larkflat-v0.1.0-contact-sheet.png) | [Models](portable/larkflat) | [Guide](docs/LARKFLAT.md) |
 | [Cottage Furniture and Hearth](showcase/oakrest-v0.1.0-contact-sheet.png) | [Six models](portable/oakrest) | [Guide](docs/OAKREST.md) |
+| [Cozy Village Starter Kit](showcase/village-v0.1.0-contact-sheet.png) | [New models](portable/village) | [Guide](docs/VILLAGE.md) |
 | [Desert Salon Pavilion](showcase/amberveil-v0.1.0-contact-sheet.png) | [Models](portable/amberveil) | [Guide](docs/AMBERVEIL.md) |
 | [Desert Terrace Furnishings](showcase/sunpalm-v0.1.0-contact-sheet.png) | [Models](portable/sunpalm) | [Guide](docs/SUNPALM.md) |
 | [Desert Wind Tower Modules](showcase/siroccourt-v0.1.0-contact-sheet.png) | [Models](portable/siroccourt) | [Guide](docs/SIROCCOURT.md) |

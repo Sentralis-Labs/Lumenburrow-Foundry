@@ -1,0 +1,933 @@
+{
+  "village.barrel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.442,
+        0,
+        -0.43092
+      ],
+      [
+        0.442,
+        1.025,
+        0.43092
+      ]
+    ],
+    "category": "prop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5,
+          0
+        ],
+        "size": [
+          0.85,
+          1,
+          0.85
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hooped barrel from Cozy Village Starter Kit",
+    "dimensions_m": [
+      0.884,
+      1.025,
+      0.86184
+    ],
+    "file": "portable/village/barrel.glb",
+    "group": "Props",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hooped barrel",
+    "pivot": "ground",
+    "preview": "previews/village/barrel.png",
+    "provenance": "Original AI-assisted Foundry geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f9e08a8945777508b780b4eb144b73800912f8dcb9fed8bb7fd771a83ac6c8a5",
+    "sockets_m": {},
+    "source": "source/village.py#barrel",
+    "style": "stylized-low-poly",
+    "subcategory": "barrel",
+    "tags": [
+      "village",
+      "barrel"
+    ],
+    "targets": [
+      "roblox"
+    ],
+    "tested": [],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "village"
+    ],
+    "triangles": 280,
+    "validation": "static geometry only",
+    "version": "0.1.0"
+  },
+  "village.basket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.347,
+        0,
+        -0.33002
+      ],
+      [
+        0.347,
+        0.68365,
+        0.33002
+      ]
+    ],
+    "category": "prop",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Harvest basket from Cozy Village Starter Kit",
+    "dimensions_m": [
+      0.694,
+      0.68365,
+      0.66004
+    ],
+    "file": "portable/village/basket.glb",
+    "group": "Props",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Harvest basket",
+    "pivot": "ground",
+    "preview": "previews/village/basket.png",
+    "provenance": "Original AI-assisted Foundry geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6c82dc75cfbb5d72863f4cb97250f82498f975404403849fc17745042b721f96",
+    "sockets_m": {},
+    "source": "source/village.py#basket",
+    "style": "stylized-low-poly",
+    "subcategory": "basket",
+    "tags": [
+      "village",
+      "basket"
+    ],
+    "targets": [
+      "roblox"
+    ],
+    "tested": [],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "village"
+    ],
+    "triangles": 484,
+    "validation": "static geometry only",
+    "version": "0.1.0"
+  },
+  "village.chimney": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.29,
+        0.0,
+        -0.285
+      ],
+      [
+        0.29,
+        2.25,
+        0.285
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Twin pot chimney from Cozy Village Starter Kit",
+    "dimensions_m": [
+      0.58,
+      2.25,
+      0.57
+    ],
+    "file": "portable/village/chimney.glb",
+    "group": "Modular Components",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin pot chimney",
+    "pivot": "ground",
+    "preview": "previews/village/chimney.png",
+    "provenance": "Original AI-assisted Foundry geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "584dfeb9fadcc2181afb202c7155c7277c62c2f5b83c0f2dff8e49e9057b497f",
+    "sockets_m": {},
+    "source": "source/village.py#chimney",
+    "style": "stylized-low-poly",
+    "subcategory": "chimney",
+    "tags": [
+      "village",
+      "chimney"
+    ],
+    "targets": [
+      "roblox"
+    ],
+    "tested": [],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "village"
+    ],
+    "triangles": 364,
+    "validation": "static geometry only",
+    "version": "0.1.0"
+  },
+  "village.crate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.506,
+        0.0,
+        -0.46955
+      ],
+      [
+        0.506,
+        0.8,
+        0.46955
+      ]
+    ],
+    "category": "prop",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4,
+          0
+        ],
+        "size": [
+          0.924,
+          0.8,
+          0.82
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Braced crate from Cozy Village Starter Kit",
+    "dimensions_m": [
+      1.012,
+      0.8,
+      0.9391
+    ],
+    "file": "portable/village/crate.glb",
+    "group": "Props",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Braced crate",
+    "pivot": "ground",
+    "preview": "previews/village/crate.png",
+    "provenance": "Original AI-assisted Foundry geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7e2cf6ef668f73cc721d320080d21d85372292dc98a60ac67149d6cad98e6930",
+    "sockets_m": {},
+    "source": "source/village.py#crate",
+    "style": "stylized-low-poly",
+    "subcategory": "crate",
+    "tags": [
+      "village",
+      "crate"
+    ],
+    "targets": [
+      "roblox"
+    ],
+    "tested": [],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "village"
+    ],
+    "triangles": 120,
+    "validation": "static geometry only",
+    "version": "0.1.0"
+  },
+  "village.door": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.63,
+        0.0,
+        -0.13
+      ],
+      [
+        0.63,
+        2.1,
+        0.13
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.05,
+          0
+        ],
+        "size": [
+          1.26,
+          2.1,
+          0.075
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Envelope front door from Cozy Village Starter Kit",
+    "dimensions_m": [
+      1.26,
+      2.1,
+      0.26
+    ],
+    "file": "portable/village/door.glb",
+    "group": "Interactive Objects",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Envelope front door",
+    "pivot": "ground",
+    "preview": "previews/village/door.png",
+    "provenance": "Original AI-assisted Foundry geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e9b897aeaaf5fed39d6419f2b567016153b9fcf579fc7d50e55a365ba886b0a3",
+    "sockets_m": {},
+    "source": "source/village.py#door",
+    "style": "stylized-low-poly",
+    "subcategory": "door",
+    "tags": [
+      "village",
+      "door"
+    ],
+    "targets": [
+      "roblox"
+    ],
+    "tested": [],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "village"
+    ],
+    "triangles": 456,
+    "validation": "static geometry only",
+    "version": "0.1.0"
+  },
+  "village.fence": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.09
+      ],
+      [
+        1.0,
+        1.16,
+        0.13
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.53,
+          0
+        ],
+        "size": [
+          2,
+          1.06,
+          0.16
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cream picket fence from Cozy Village Starter Kit",
+    "dimensions_m": [
+      2.0,
+      1.16,
+      0.22
+    ],
+    "file": "portable/village/fence.glb",
+    "group": "Modular Components",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cream picket fence",
+    "pivot": "ground",
+    "preview": "previews/village/fence.png",
+    "provenance": "Original AI-assisted Foundry geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eda0a0625c45121ec10689d05e17385de8e1a167d8b733cbfc89d388b6d04d50",
+    "sockets_m": {},
+    "source": "source/village.py#fence",
+    "style": "stylized-low-poly",
+    "subcategory": "fence",
+    "tags": [
+      "village",
+      "fence"
+    ],
+    "targets": [
+      "roblox"
+    ],
+    "tested": [],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "village"
+    ],
+    "triangles": 384,
+    "validation": "static geometry only",
+    "version": "0.1.0"
+  },
+  "village.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.98,
+        0.0,
+        -0.17996
+      ],
+      [
+        0.98,
+        1.38,
+        0.13
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.64,
+          0
+        ],
+        "size": [
+          1.96,
+          1.28,
+          0.16
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Garden swing gate from Cozy Village Starter Kit",
+    "dimensions_m": [
+      1.96,
+      1.38,
+      0.30996
+    ],
+    "file": "portable/village/gate.glb",
+    "group": "Interactive Objects",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Garden swing gate",
+    "pivot": "ground",
+    "preview": "previews/village/gate.png",
+    "provenance": "Original AI-assisted Foundry geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1c61674c66587afd3f3b6bb0c245a533426c2b10cc245ba077ca8145ad434064",
+    "sockets_m": {},
+    "source": "source/village.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "village",
+      "gate"
+    ],
+    "targets": [
+      "roblox"
+    ],
+    "tested": [],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "village"
+    ],
+    "triangles": 408,
+    "validation": "static geometry only",
+    "version": "0.1.0"
+  },
+  "village.grass": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.23744,
+        0,
+        -0.23747
+      ],
+      [
+        0.2431,
+        0.37405,
+        0.24386
+      ]
+    ],
+    "category": "vegetation",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Meadow grass tuft from Cozy Village Starter Kit",
+    "dimensions_m": [
+      0.48054,
+      0.37405,
+      0.48133
+    ],
+    "file": "portable/village/grass.glb",
+    "group": "Nature",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Meadow grass tuft",
+    "pivot": "ground",
+    "preview": "previews/village/grass.png",
+    "provenance": "Original AI-assisted Foundry geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "50f18287d09115d4a5d4356efc7fc8c116a800cf2e32d488676eed00622beda6",
+    "sockets_m": {},
+    "source": "source/village.py#grass",
+    "style": "stylized-low-poly",
+    "subcategory": "grass",
+    "tags": [
+      "village",
+      "grass"
+    ],
+    "targets": [
+      "roblox"
+    ],
+    "tested": [],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "village"
+    ],
+    "triangles": 188,
+    "validation": "static geometry only",
+    "version": "0.1.0"
+  },
+  "village.loaf": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.24,
+        0.0,
+        -0.13101
+      ],
+      [
+        0.24,
+        0.273,
+        0.13101
+      ]
+    ],
+    "category": "food",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Scored bread loaf from Cozy Village Starter Kit",
+    "dimensions_m": [
+      0.48,
+      0.273,
+      0.26202
+    ],
+    "file": "portable/village/loaf.glb",
+    "group": "Props",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Scored bread loaf",
+    "pivot": "ground",
+    "preview": "previews/village/loaf.png",
+    "provenance": "Original AI-assisted Foundry geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d7997e5abe051805b943bb781a08b00c1f26e8936249f966902955b3f22d0bd5",
+    "sockets_m": {},
+    "source": "source/village.py#loaf",
+    "style": "stylized-low-poly",
+    "subcategory": "loaf",
+    "tags": [
+      "village",
+      "loaf"
+    ],
+    "targets": [
+      "roblox"
+    ],
+    "tested": [],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "village"
+    ],
+    "triangles": 88,
+    "validation": "static geometry only",
+    "version": "0.1.0"
+  },
+  "village.oven": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.86,
+        0.0,
+        -0.72
+      ],
+      [
+        0.86,
+        2.318,
+        0.736
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.825,
+          0
+        ],
+        "size": [
+          1.59,
+          1.65,
+          1.29
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Brick bread oven from Cozy Village Starter Kit",
+    "dimensions_m": [
+      1.72,
+      2.318,
+      1.456
+    ],
+    "file": "portable/village/oven.glb",
+    "group": "Furniture",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Brick bread oven",
+    "pivot": "ground",
+    "preview": "previews/village/oven.png",
+    "provenance": "Original AI-assisted Foundry geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dd07606ead804f693d31993a55ee25ed741978d2de5f154c907c60072d771088",
+    "sockets_m": {},
+    "source": "source/village.py#oven",
+    "style": "stylized-low-poly",
+    "subcategory": "oven",
+    "tags": [
+      "village",
+      "oven"
+    ],
+    "targets": [
+      "roblox"
+    ],
+    "tested": [],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "village"
+    ],
+    "triangles": 480,
+    "validation": "static geometry only",
+    "version": "0.1.0"
+  },
+  "village.parcel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.28,
+        0.0,
+        -0.2115
+      ],
+      [
+        0.28,
+        0.389,
+        0.2115
+      ]
+    ],
+    "category": "prop",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Ribbon parcel from Cozy Village Starter Kit",
+    "dimensions_m": [
+      0.56,
+      0.389,
+      0.423
+    ],
+    "file": "portable/village/parcel.glb",
+    "group": "Props",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ribbon parcel",
+    "pivot": "ground",
+    "preview": "previews/village/parcel.png",
+    "provenance": "Original AI-assisted Foundry geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6727e1e40cfcd8974f505e95142882204e6aba095f049794aef59a5a6f5e2fbe",
+    "sockets_m": {},
+    "source": "source/village.py#parcel",
+    "style": "stylized-low-poly",
+    "subcategory": "parcel",
+    "tags": [
+      "village",
+      "parcel"
+    ],
+    "targets": [
+      "roblox"
+    ],
+    "tested": [],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "village"
+    ],
+    "triangles": 92,
+    "validation": "static geometry only",
+    "version": "0.1.0"
+  },
+  "village.path": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.08,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Honey stone paving from Cozy Village Starter Kit",
+    "dimensions_m": [
+      2.0,
+      0.08,
+      2.0
+    ],
+    "file": "portable/village/path.glb",
+    "group": "Modular Components",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Honey stone paving",
+    "pivot": "ground",
+    "preview": "previews/village/path.png",
+    "provenance": "Original AI-assisted Foundry geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "59b54e367726589eb7f172326cd3f554b8d372a5507545bcab5d2c19900403ca",
+    "sockets_m": {},
+    "source": "source/village.py#path",
+    "style": "stylized-low-poly",
+    "subcategory": "path",
+    "tags": [
+      "village",
+      "path"
+    ],
+    "targets": [
+      "roblox"
+    ],
+    "tested": [],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "village"
+    ],
+    "triangles": 120,
+    "validation": "static geometry only",
+    "version": "0.1.0"
+  },
+  "village.plaque": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.925,
+        0.0,
+        -0.044
+      ],
+      [
+        0.925,
+        0.49,
+        0.075
+      ]
+    ],
+    "category": "prop",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Brass shop plaque from Cozy Village Starter Kit",
+    "dimensions_m": [
+      1.85,
+      0.49,
+      0.119
+    ],
+    "file": "portable/village/plaque.glb",
+    "group": "Decorations",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Brass shop plaque",
+    "pivot": "ground",
+    "preview": "previews/village/plaque.png",
+    "provenance": "Original AI-assisted Foundry geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "23c4dc4487b825dc8e1cb16415491d578850503432ae705c2030873d4023c8cf",
+    "sockets_m": {},
+    "source": "source/village.py#plaque",
+    "style": "stylized-low-poly",
+    "subcategory": "plaque",
+    "tags": [
+      "village",
+      "plaque"
+    ],
+    "targets": [
+      "roblox"
+    ],
+    "tested": [],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "village"
+    ],
+    "triangles": 80,
+    "validation": "static geometry only",
+    "version": "0.1.0"
+  },
+  "village.shade": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.19,
+        0.0,
+        -0.0575
+      ],
+      [
+        1.19,
+        0.72486,
+        0.94414
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Striped shop sunshade from Cozy Village Starter Kit",
+    "dimensions_m": [
+      2.38,
+      0.72486,
+      1.00164
+    ],
+    "file": "portable/village/shade.glb",
+    "group": "Modular Components",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Striped shop sunshade",
+    "pivot": "ground",
+    "preview": "previews/village/shade.png",
+    "provenance": "Original AI-assisted Foundry geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f4570a4966c11a9be12b2b710e88a6bce3c43617a0d49e984cae38d19032afff",
+    "sockets_m": {},
+    "source": "source/village.py#shade",
+    "style": "stylized-low-poly",
+    "subcategory": "shade",
+    "tags": [
+      "village",
+      "shade"
+    ],
+    "targets": [
+      "roblox"
+    ],
+    "tested": [],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "village"
+    ],
+    "triangles": 468,
+    "validation": "static geometry only",
+    "version": "0.1.0"
+  },
+  "village.storage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.65,
+        0.0,
+        -0.39
+      ],
+      [
+        0.65,
+        0.7,
+        0.445
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.35,
+          0
+        ],
+        "size": [
+          1.3,
+          0.7,
+          0.78
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mint storage chest from Cozy Village Starter Kit",
+    "dimensions_m": [
+      1.3,
+      0.7,
+      0.835
+    ],
+    "file": "portable/village/storage.glb",
+    "group": "Interactive Objects",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mint storage chest",
+    "pivot": "ground",
+    "preview": "previews/village/storage.png",
+    "provenance": "Original AI-assisted Foundry geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cf5970fbc39221c75e5bed8a46321d0ff7b7393aec7e6ad82c6885fc8910f292",
+    "sockets_m": {},
+    "source": "source/village.py#storage",
+    "style": "stylized-low-poly",
+    "subcategory": "storage",
+    "tags": [
+      "village",
+      "storage"
+    ],
+    "targets": [
+      "roblox"
+    ],
+    "tested": [],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "village"
+    ],
+    "triangles": 96,
+    "validation": "static geometry only",
+    "version": "0.1.0"
+  }
+}

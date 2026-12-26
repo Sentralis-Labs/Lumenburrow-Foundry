@@ -81,6 +81,9 @@ return function(root)
         local prompt = Instance.new("ProximityPrompt")
         prompt.ObjectText = model.Name
         prompt.ActionText = actions[key]
+        -- Sibling proxy parts can hide a prompt. The server ray below excludes only
+        -- this model and the requesting character, and still blocks use through walls.
+        prompt.RequiresLineOfSight = false
         prompt.MaxActivationDistance = 9
         prompt.Parent = art
         sync()

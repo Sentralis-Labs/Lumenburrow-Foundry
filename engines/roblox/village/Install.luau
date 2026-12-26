@@ -85,6 +85,9 @@ local function template(key, info, source)
     for _, box in ipairs(info.collision_boxes_m) do
         block(model,"Collision",metres(table.unpack(box.size)),metres(table.unpack(box.center)))
     end
+    if key == "village.path" then
+        block(model,"Walking Surface",metres(2,.08,2),metres(0,.04,0))
+    end
     decorate(model,key,visual)
     -- PrimaryPart keeps the ground origin when cloning a model.
     visual.PivotOffset = visual.CFrame:Inverse()
@@ -127,6 +130,7 @@ return function(library)
         model:PivotTo(CFrame.new(metres(x,y,z)) * CFrame.Angles(0,math.rad(yaw),0))
         if label == "threshold" then
             model.Artwork.Size *= Vector3.new(1,1,.65)
+            model["Walking Surface"].Size *= Vector3.new(1,1,.65)
         elseif label ~= "" then
             model.Artwork.SurfaceGui.TextLabel.Text = label
         end
@@ -151,6 +155,12 @@ return function(library)
         copy:PivotTo(CFrame.identity)
         copy.Parent = archive.Buildings
     end
+    local guide = Instance.new("StringValue")
+    guide.Name = "Documentation"
+    guide.Value = "Templates are in ServerStorage. Duplicate into Demo Environment before Play. "
+        .. "Toggle Configuration.Interactions or a model's Interactive attribute. "
+        .. "Collect a letter at the red pillar, deliver to Orchard Post shelves and spend stamps at shops."
+    guide.Parent = root
     local config = folder(root,"Configuration")
     config:SetAttribute("Interactions",true)
     local scripts = folder(root,"Scripts")

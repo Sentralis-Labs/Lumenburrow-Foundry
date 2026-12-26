@@ -10,6 +10,7 @@ from tools.rights import check_record
 from tools.validate import png
 
 MODEL_FOLDERS = frozenset("""
+village
 dunetrace
 pearbell
 embergrid
@@ -527,6 +528,7 @@ COLLECTIONS = {
     "hooptap": ("hooptap.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
+    "village": ("village.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
     "embergrid": ("embergrid.json", "0.1.0"),
     "glazewick": ("glazewick.json", "0.1.0"),
