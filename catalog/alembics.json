@@ -1,0 +1,428 @@
+{
+  "alembics.balance": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.494,
+        0,
+        -0.312
+      ],
+      [
+        0.494,
+        0.913,
+        0.312
+      ]
+    ],
+    "category": "equipment",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.411,
+          0
+        ],
+        "size": [
+          0.854,
+          0.822,
+          0.447
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reagent balance from Gothic Alchemical Apparatus",
+    "dimensions_m": [
+      0.988,
+      0.913,
+      0.624
+    ],
+    "file": "portable/alembics/balance.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reagent balance",
+    "pivot": "ground",
+    "preview": "previews/alembics/balance.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c586af9afc1b105c31f99ef1aedd7baf0194ddf8fa8716f6245a66ecfcf50301",
+    "sockets_m": {},
+    "source": "source/alembics.py#balance",
+    "style": "stylized-low-poly",
+    "subcategory": "balance",
+    "tags": [
+      "scale"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "cellar",
+      "alchemy"
+    ],
+    "triangles": 304,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "alembics.centrifuge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.351,
+        0,
+        -0.39629
+      ],
+      [
+        0.40855,
+        0.68128,
+        0.38292
+      ]
+    ],
+    "category": "equipment",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.311,
+          0
+        ],
+        "size": [
+          0.712,
+          0.622,
+          0.697
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sample whirligig from Gothic Alchemical Apparatus",
+    "dimensions_m": [
+      0.75955,
+      0.68128,
+      0.77921
+    ],
+    "file": "portable/alembics/centrifuge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sample whirligig",
+    "pivot": "ground",
+    "preview": "previews/alembics/centrifuge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a5f5427b3a272eee7273cbe4cbed27f6460b8ffac133615231095c9b33c4020d",
+    "sockets_m": {},
+    "source": "source/alembics.py#centrifuge",
+    "style": "stylized-low-poly",
+    "subcategory": "centrifuge",
+    "tags": [
+      "samples"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "cellar",
+      "alchemy"
+    ],
+    "triangles": 376,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "alembics.lens": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.32851,
+        0,
+        -0.296
+      ],
+      [
+        0.32851,
+        1.013,
+        0.296
+      ]
+    ],
+    "category": "equipment",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4535,
+          0
+        ],
+        "size": [
+          0.555,
+          0.907,
+          0.336
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Aether lens from Gothic Alchemical Apparatus",
+    "dimensions_m": [
+      0.65702,
+      1.013,
+      0.592
+    ],
+    "file": "portable/alembics/lens.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Aether lens",
+    "pivot": "ground",
+    "preview": "previews/alembics/lens.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1bf18cbfaec8e4712f82fdd9a5ca2a3b0ccccf0729bb3776f54cd192101b2960",
+    "sockets_m": {},
+    "source": "source/alembics.py#lens",
+    "style": "stylized-low-poly",
+    "subcategory": "lens",
+    "tags": [
+      "lens"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "cellar",
+      "alchemy"
+    ],
+    "triangles": 290,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "alembics.mortar": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.476,
+        0,
+        -0.39195
+      ],
+      [
+        0.48603,
+        1.03138,
+        0.39195
+      ]
+    ],
+    "category": "equipment",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.298,
+          0
+        ],
+        "size": [
+          0.758,
+          0.596,
+          0.703
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crimson mortar from Gothic Alchemical Apparatus",
+    "dimensions_m": [
+      0.96203,
+      1.03138,
+      0.7839
+    ],
+    "file": "portable/alembics/mortar.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crimson mortar",
+    "pivot": "ground",
+    "preview": "previews/alembics/mortar.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9171347381cb20454d47381913c61b4e7d413af248661cf3fef9c569b9e53ee8",
+    "sockets_m": {},
+    "source": "source/alembics.py#mortar",
+    "style": "stylized-low-poly",
+    "subcategory": "mortar",
+    "tags": [
+      "pestle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "cellar",
+      "alchemy"
+    ],
+    "triangles": 278,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "alembics.still": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.392,
+        0,
+        -0.392
+      ],
+      [
+        0.4174,
+        0.876,
+        0.392
+      ]
+    ],
+    "category": "equipment",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3905,
+          0
+        ],
+        "size": [
+          0.742,
+          0.781,
+          0.626
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dual vessel still from Gothic Alchemical Apparatus",
+    "dimensions_m": [
+      0.8094,
+      0.876,
+      0.784
+    ],
+    "file": "portable/alembics/still.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dual vessel still",
+    "pivot": "ground",
+    "preview": "previews/alembics/still.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "df458eb9abbdf7a4412371cb91d8197117fe0b018699fff13a0d8382d2704aec",
+    "sockets_m": {},
+    "source": "source/alembics.py#still",
+    "style": "stylized-low-poly",
+    "subcategory": "still",
+    "tags": [
+      "distillation"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "cellar",
+      "alchemy"
+    ],
+    "triangles": 380,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "alembics.tower": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.321,
+        0,
+        -0.321
+      ],
+      [
+        0.321,
+        1.065,
+        0.321
+      ]
+    ],
+    "category": "equipment",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5095,
+          0
+        ],
+        "size": [
+          0.512,
+          1.019,
+          0.394
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Essence tower from Gothic Alchemical Apparatus",
+    "dimensions_m": [
+      0.642,
+      1.065,
+      0.642
+    ],
+    "file": "portable/alembics/tower.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Essence tower",
+    "pivot": "ground",
+    "preview": "previews/alembics/tower.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5e4270f135712050cf210336167786704df3c3a868f61e725bff202136d2b42c",
+    "sockets_m": {},
+    "source": "source/alembics.py#tower",
+    "style": "stylized-low-poly",
+    "subcategory": "tower",
+    "tags": [
+      "infusion"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "cellar",
+      "alchemy"
+    ],
+    "triangles": 374,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

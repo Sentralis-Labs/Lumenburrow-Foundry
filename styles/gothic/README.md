@@ -11,6 +11,7 @@ Pointed arches, cut stone ribs and jewel-colored insets contrast with dark weath
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Gothic Abbey Cloister](../../showcase/vaultarch-v0.1.0-contact-sheet.png) | [Models](../../portable/vaultarch) | [Guide](../../docs/VAULTARCH.md) |
+| [Gothic Alchemist Laboratory](../../showcase/vitriol-v0.1.0-contact-sheet.png) | [Models](../../portable/vitriol) | [Guide](../../docs/VITRIOL.md) |
 | [Gothic Thornwood Ruins](../../showcase/thorncourt-v0.1.0-contact-sheet.png) | [Models](../../portable/thorncourt) | [Guide](../../docs/THORNCOURT.md) |
 | [Gothic Tomb Monuments](../../showcase/vaultsleep-v0.1.0-contact-sheet.png) | [Models](../../portable/vaultsleep) | [Guide](../../docs/VAULTSLEEP.md) |
 
@@ -18,6 +19,7 @@ Pointed arches, cut stone ribs and jewel-colored insets contrast with dark weath
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Gothic Alchemical Apparatus](../../showcase/alembics-v0.1.0-contact-sheet.png) | [Models](../../portable/alembics) | [Guide](../../docs/ALEMBICS.md) |
 | [Gothic Mausoleum Wardens](../../showcase/nightwatch-v0.1.0-contact-sheet.png) | [Models](../../portable/nightwatch) | [Guide](../../docs/NIGHTWATCH.md) |
 | [Gothic Stone Gargoyles](../../showcase/vesperwing-v0.1.0-contact-sheet.png) | [Models](../../portable/vesperwing) | [Guide](../../docs/VESPERWING.md) |
 

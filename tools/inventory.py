@@ -274,6 +274,10 @@ basaltbay
 aeriecliff
 redstilt
 drycod
+vitriol
+alembics
+bridlearch
+saddletree
 dunemouth
 coalcoil
 resinrow
@@ -705,6 +709,8 @@ lanternpier
 bookmaze
 pollenbend
 coppertram
+copperwort
+shoesign
 saltspur
 scentstall
 skyplume
@@ -1005,6 +1011,8 @@ COLLECTIONS = {
     "bookmaze": ("bookmaze.json", "0.1.0"),
     "pollenbend": ("pollenbend.json", "0.1.0"),
     "coppertram": ("coppertram.json", "0.1.0"),
+    "copperwort": ("copperwort.json", "0.1.0"),
+    "shoesign": ("shoesign.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -1270,6 +1278,10 @@ COLLECTIONS = {
     "aeriecliff": ("aeriecliff.json", "0.1.0"),
     "redstilt": ("redstilt.json", "0.1.0"),
     "drycod": ("drycod.json", "0.1.0"),
+    "vitriol": ("vitriol.json", "0.1.0"),
+    "alembics": ("alembics.json", "0.1.0"),
+    "bridlearch": ("bridlearch.json", "0.1.0"),
+    "saddletree": ("saddletree.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -3242,6 +3254,14 @@ def audit(base):
     claim(files, "portable/pollenbend/atlas.png", "pollenbend atlas")
     png("portable/coppertram/atlas.png", (512,32))
     claim(files, "portable/coppertram/atlas.png", "coppertram atlas")
+    for filename,width in (("atlas",512),("bubbling",256)):
+        path = f"portable/copperwort/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "copperwort " + filename)
+    for filename,width in (("atlas",512),("swinging",256)):
+        path = f"portable/shoesign/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "shoesign " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

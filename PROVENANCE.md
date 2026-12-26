@@ -729,3 +729,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Enchanted Library Shelf Tiles | source/bookmaze.py | Original AI-assisted Enchanted Library Shelf Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
 | Wildflower Apiary Trail Tiles | source/pollenbend.py | Original AI-assisted Wildflower Apiary Trail Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
 | Streetcar Junction Tiles | source/coppertram.py | Original AI-assisted Streetcar Junction Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Gothic Alchemist Laboratory | source/vitriol.py, source/mesh.py | Original AI-assisted Gothic Alchemist Laboratory artwork. No third-party material. |
+| Gothic Alchemical Apparatus | source/alembics.py, source/mesh.py | Original AI-assisted Gothic Alchemical Apparatus artwork. No third-party material. |
+| Alchemist Cellar Sprites | source/copperwort.py | Original AI-assisted Alchemist Cellar Sprites artwork. No third-party material. The bubbling loop extends the flask and the atlas combines the individual sprites. |
+| Painted Coaching Inn Stable | source/bridlearch.py, source/mesh.py | Original AI-assisted Painted Coaching Inn Stable artwork. No third-party material. |
+| Painted Coaching Inn Tack Room | source/saddletree.py, source/mesh.py | Original AI-assisted Painted Coaching Inn Tack Room artwork. No third-party material. |
+| Coaching Inn Stable Sprites | source/shoesign.py | Original AI-assisted Coaching Inn Stable Sprites artwork. No third-party material. The swinging loop extends the sign and the atlas combines the individual sprites. |
