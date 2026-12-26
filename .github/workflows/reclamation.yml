@@ -27,12 +27,12 @@ jobs:
           mkdir -p build/reclamation/models
           cp engines/reclamation/* build/reclamation/
           cp -r portable/{ramworks,junkbin} build/reclamation/models/
-          LIBGL_ALWAYS_SOFTWARE=1 timeout 95 xvfb-run -a "$RUNNER_TEMP/$engine" --path build/reclamation --audio-driver Dummy --fixed-fps 60 --script check.gd 2>&1 | tee build/fitting.log
-          grep -q 'Verified six press cycles' build/fitting.log
-          if grep -q 'ERROR:' build/fitting.log; then exit 1; fi
+          LIBGL_ALWAYS_SOFTWARE=1 timeout 95 xvfb-run -a "$RUNNER_TEMP/$engine" --path build/reclamation --audio-driver Dummy --fixed-fps 60 --script check.gd 2>&1 | tee build/press.log
+          grep -q 'Verified six press cycles' build/press.log
+          if grep -q 'ERROR:' build/press.log; then exit 1; fi
           python3 - <<'PY'
           import base64, pathlib
-          data = base64.b64encode(pathlib.Path('build/reclamation/fitting.png').read_bytes()).decode()
+          data = base64.b64encode(pathlib.Path('build/reclamation/press.png').read_bytes()).decode()
           for i in range(0,len(data),6000):
               print("FITTING",data[i:i+6000])
           PY

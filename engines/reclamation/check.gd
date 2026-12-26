@@ -39,6 +39,10 @@ func check():
             print("Cycle failure ", i, parts, low, room.piston.position.y)
             quit(5)
             return
+        for bit in room.scraps.get_children():
+            if abs(bit.position.y - bit.mesh.size.y*.5 - room.BED) > .0001:
+                quit(9)
+                return
         room.start()
         room._physics_process(2.1)
         if room.direction != 0 or room.scraps.get_child_count():
@@ -54,7 +58,7 @@ func check():
     room.reload(0)
     await process_frame
     await RenderingServer.frame_post_draw
-    if root.get_texture().get_image().save_png("res://fitting.png") != OK:
+    if root.get_texture().get_image().save_png("res://press.png") != OK:
         quit(8)
         return
     print("Verified six press cycles, clearance, reset and debris cleanup")

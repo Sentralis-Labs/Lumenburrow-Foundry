@@ -93,12 +93,15 @@ func compress():
         bit.mesh.size.y = minf(extent.y * ratio, bit.mesh.size.y)
         bit.position = origin.lerp(target,mix)
         bit.position.y = BED + origin.y * ratio
+        if ratio * height <= .12501:
+            bit.position = target
+            bit.mesh.size = Vector3(minf(.32,extent.x),h,minf(.27,extent.z))
 
 func _physics_process(delta):
     if direction == 0:
         if broken:
             elapsed += delta
-            if elapsed > 2.0:
+            if elapsed > 2.0 and scraps.get_child_count() > 0:
                 for bit in scraps.get_children():
                     bit.free()
         return
