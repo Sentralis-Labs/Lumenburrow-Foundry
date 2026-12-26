@@ -16,7 +16,7 @@ func verify():
     background.color = Color("badabc")
     root.add_child(background)
     for row in range(16):
-        var key = "saffronwind."+["plant","sprout","bud","opening","bee","breeze","water","sluice","scissors","picking","sorting","tweezers","drying","grind","weigh","packing"][row]
+        var key = "saffronwind."+["plant","sprout","bud","opening","bee","breeze","water","sluice","scissors","plucking","sorting","tweezers","drying","grind","weigh","packing"][row]
         var rec = data[key].animations.picking
         if rec.frames!=8 or rec.region[1]!=row*32 or rec.anchor[0]!=16 or rec.anchor[1]!=28 or not rec.loop:
             quit(6)

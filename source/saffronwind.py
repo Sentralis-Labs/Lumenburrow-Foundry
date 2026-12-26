@@ -12,7 +12,7 @@ ink, wood, gold, light, red, teal, sky, shadow = colors = [
 atlas = Image.new("RGBA", (512, 32))
 records = {}
 picking=Image.new('RGBA',(256,512))
-for index, name in enumerate(["plant","sprout","bud","opening","bee","breeze","water","sluice","scissors","picking","sorting","tweezers","drying","grind","weigh","packing"]):
+for index, name in enumerate(["plant","sprout","bud","opening","bee","breeze","water","sluice","scissors","plucking","sorting","tweezers","drying","grind","weigh","packing"]):
     cell = Image.new("RGBA", (32,32))
     draw = ImageDraw.Draw(cell)
     def rect(x,y,w,h,c):
