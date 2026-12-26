@@ -1064,6 +1064,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Hillside Kite Festival](showcase/skyfair-v0.1.0-contact-sheet.png) · [Models](portable/skyfair) · [Demo](previews/skyfair/skyfair-v0.1.0-preview.png) · [Guide](docs/SKYFAIR.md)
 
+[Hillside Vineyard Row Tiles](showcase/vineline-v0.1.0-contact-sheet.png) · [Tiles](portable/vineline) · [Godot render](previews/vineline/vineline-v0.1.0-showcase.png) · [Setup](docs/VINELINE.md)
+
 [Historical Clothing Displays](showcase/garbrow-v0.1.0-contact-sheet.png) · [Models](portable/garbrow) · [Demo](previews/garbrow/garbrow-v0.1.0-preview.png) · [Guide](docs/GARBROW.md)
 
 [Honey Cottage Sprites](showcase/waxlace-v0.1.0-contact-sheet.png) · [Sprites](portable/waxlace) · [Godot render](previews/waxlace/waxlace-v0.1.0-showcase.png) · [Setup](docs/WAXLACE.md)
@@ -1087,6 +1089,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 ## I
 
 [Ice Cave Crossing](showcase/driftice-v0.1.0-contact-sheet.png) · [Models](portable/driftice) · [Demo](previews/driftice/driftice-v0.1.0-preview.png) · [Guide](docs/DRIFTICE.md)
+
+[Ice Cream Parlor Aisle Tiles](showcase/mintaisle-v0.1.0-contact-sheet.png) · [Tiles](portable/mintaisle) · [Godot render](previews/mintaisle/mintaisle-v0.1.0-showcase.png) · [Setup](docs/MINTAISLE.md)
+
+[Ice Cream Parlor Effects](showcase/sodafizz-v0.1.0-contact-sheet.png) · [Sprites](portable/sodafizz) · [Godot render](previews/sodafizz/sodafizz-v0.1.0-showcase.png) · [Setup](docs/SODAFIZZ.md)
 
 [Ice Cream Parlor Sprites](showcase/chillcone-v0.1.0-contact-sheet.png) · [Sprites](portable/chillcone) · [Godot render](previews/chillcone/chillcone-v0.1.0-showcase.png) · [Setup](docs/CHILLCONE.md)
 
@@ -1257,6 +1263,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Masonry Work Camp](showcase/mortarcamp-v0.1.0-contact-sheet.png) · [Models](portable/mortarcamp) · [Demo](previews/mortarcamp/mortarcamp-v0.1.0-preview.png) · [Guide](docs/MORTARCAMP.md)
 
 [Masquerade Ball Sprites](showcase/ribbonvalse-v0.1.0-contact-sheet.png) · [Sprites](portable/ribbonvalse) · [Godot render](previews/ribbonvalse/ribbonvalse-v0.1.0-showcase.png) · [Setup](docs/RIBBONVALSE.md)
+
+[Masquerade Carpet Tiles](showcase/rubyrunner-v0.1.0-contact-sheet.png) · [Tiles](portable/rubyrunner) · [Godot render](previews/rubyrunner/rubyrunner-v0.1.0-showcase.png) · [Setup](docs/RUBYRUNNER.md)
+
+[Masquerade Light Effects](showcase/waltzlight-v0.1.0-contact-sheet.png) · [Sprites](portable/waltzlight) · [Godot render](previews/waltzlight/waltzlight-v0.1.0-showcase.png) · [Setup](docs/WALTZLIGHT.md)
 
 [Materials Recovery Depot](showcase/recovery-v0.1.0-contact-sheet.png) · [Models](portable/recovery) · [Demo](previews/recovery/recovery-v0.1.0-preview.png) · [Guide](docs/RECOVERY.md)
 
@@ -2046,7 +2056,11 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Sheep Shearing Equipment](showcase/fleecebay-v0.1.0-contact-sheet.png) · [Models](portable/fleecebay) · [Demo](previews/fleecebay/fleecebay-v0.1.0-preview.png) · [Guide](docs/FLEECEBAY.md)
 
+[Shell Beach Inlet Tiles](showcase/tidefoam-v0.1.0-contact-sheet.png) · [Tiles](portable/tidefoam) · [Godot render](previews/tidefoam/tidefoam-v0.1.0-showcase.png) · [Setup](docs/TIDEFOAM.md)
+
 [Shell Beach Sprites](showcase/shellsprint-v0.1.0-contact-sheet.png) · [Sprites](portable/shellsprint) · [Godot render](previews/shellsprint/shellsprint-v0.1.0-showcase.png) · [Setup](docs/SHELLSPRINT.md)
+
+[Shell Beach Wildlife Animations](showcase/tidalstep-v0.1.0-contact-sheet.png) · [Sprites](portable/tidalstep) · [Godot render](previews/tidalstep/tidalstep-v0.1.0-showcase.png) · [Setup](docs/TIDALSTEP.md)
 
 [Ship Rope Finishing Tools](showcase/tarhaven-v0.1.0-contact-sheet.png) · [Models](portable/tarhaven) · [Demo](previews/tarhaven/tarhaven-v0.1.0-preview.png) · [Guide](docs/TARHAVEN.md)
 
@@ -2391,6 +2405,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Village Worker Sprites](showcase/craftfolk-v0.1.0-contact-sheet.png) · [Sprites](portable/craftfolk) · [Godot render](previews/craftfolk/craftfolk-v0.1.0-showcase.png) · [Setup](docs/CRAFTFOLK.md)
 
 [Vineyard and Tasting Equipment](showcase/vespervine-v0.1.0-contact-sheet.png) · [Models](portable/vespervine) · [Demo](previews/vespervine/vespervine-v0.1.0-preview.png) · [Guide](docs/VESPERVINE.md)
+
+[Vineyard Growth Animations](showcase/winerywind-v0.1.0-contact-sheet.png) · [Sprites](portable/winerywind) · [Godot render](previews/winerywind/winerywind-v0.1.0-showcase.png) · [Setup](docs/WINERYWIND.md)
 
 [Volcanic Lava Tunnel](showcase/cinderthroat-v0.1.0-contact-sheet.png) · [Models](portable/cinderthroat) · [Demo](previews/cinderthroat/cinderthroat-v0.1.0-preview.png) · [Guide](docs/CINDERTHROAT.md)
 

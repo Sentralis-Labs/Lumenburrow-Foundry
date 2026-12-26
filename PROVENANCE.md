@@ -801,3 +801,11 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Retro Ice Cream Parlor | source/sodaparlor.py, source/mesh.py | Original AI-assisted Retro Ice Cream Parlor artwork. No third-party material. |
 | Retro Sundae Desserts | source/scooptop.py, source/mesh.py | Original AI-assisted Retro Sundae Desserts artwork. No third-party material. |
 | Ice Cream Parlor Sprites | source/chillcone.py | Original AI-assisted Ice Cream Parlor Sprites artwork. No third-party material. The dripping loop extends the cone and the atlas combines the individual sprites. |
+| Hillside Vineyard Row Tiles | source/vineline.py | Original AI-assisted Hillside Vineyard Row Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Masquerade Carpet Tiles | source/rubyrunner.py | Original AI-assisted Masquerade Carpet Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Shell Beach Inlet Tiles | source/tidefoam.py | Original AI-assisted Shell Beach Inlet Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Ice Cream Parlor Aisle Tiles | source/mintaisle.py | Original AI-assisted Ice Cream Parlor Aisle Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Vineyard Growth Animations | source/winerywind.py | Original AI-assisted Vineyard Growth Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Masquerade Light Effects | source/waltzlight.py | Original AI-assisted Masquerade Light Effects artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Shell Beach Wildlife Animations | source/tidalstep.py | Original AI-assisted Shell Beach Wildlife Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Ice Cream Parlor Effects | source/sodafizz.py | Original AI-assisted Ice Cream Parlor Effects artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
