@@ -1,0 +1,21 @@
+name: Cozy village review
+on:
+  pull_request:
+    paths: ['engines/roblox/**', '.github/workflows/cozy-village.yml']
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 -m engines.roblox.village.build
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: cozy-village-review
+          path: build/village
+          retention-days: 3
+          if-no-files-found: error
