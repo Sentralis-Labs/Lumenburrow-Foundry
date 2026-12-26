@@ -14,7 +14,7 @@ records = {}
 for i, name in enumerate(["floor","north","east","ne","south","vertical","se","westless","west","nw","horizontal","southless","sw","eastless","northless","crossing"]):
     cell = Image.new("RGBA", (32,32))
     draw = ImageDraw.Draw(cell)
-    base,purple,light,blue,focus="#211938","#503373","#ff427c","#34edee","#ffeb96"
+    base,purple,magenta,blue,focus="#211938","#503373","#ff427c","#34edee","#ffeb96"
     for y in range(32):
         for x in range(32):
             u,v=abs(2*x-31),abs(2*y-31)
@@ -28,7 +28,7 @@ for i, name in enumerate(["floor","north","east","ne","south","vertical","se","w
 
             c=purple if inside and (x+y)%12==0 else base
             if d<=11:c=purple
-            if d<=9:c=light
+            if d<=9:c=magenta
             if d<=7:c=base
             if d<=1:c=blue
             draw.point((x,y),fill=c)
