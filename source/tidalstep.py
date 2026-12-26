@@ -48,7 +48,7 @@ for index, name in enumerate(["hermit","fiddler","shrimp","limpet","urchin","sta
             oval(17+x,7+y,10,12,peach);rect(21+x,7+y,2,6,clay)
         elif index==2:
             for j in range(6):
-                t=(.46*sin(a)+.21*cos(a))+j*.47
+                t=(.46*sin(a)+.21*cos(a))+j*.395
                 oval(12+x//2+round(8*cos(t)),11+round(8*sin(t)),9-j,9-j,hot if j%2 else peach)
             eye(14+x//2+round(8*cos((.46*sin(a)+.21*cos(a)))),11+round(8*sin((.46*sin(a)+.21*cos(a)))))
         elif index==3:
