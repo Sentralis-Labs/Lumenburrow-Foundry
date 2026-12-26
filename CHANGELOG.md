@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Archery Range Boundary Tiles, Dojo Training Lane Tiles, Skating Figure Trace Tiles, Stadium Concourse Tiles, Archery Scoring Animations, Dojo Practice Animations, Ice Skating Effects, Tournament Celebration Effects.
+
 - Added Painted Archery Green, Painted Tournament Archers, Archery Green Sprites, Voxel Dojo Modules, Voxel Martial Artists, Dojo Training Sprites, Retro Figure Skating Arena, Retro Figure Skaters, Figure Skating Sprites.
 
 - Added Quilting Stitch Path Tiles, Vampire Manor Runner Tiles, Gothic Bat Passage Tiles, Citrus Spa Stream Tiles, Quilting Workshop Animations, Vampire Manor Effects, Cavern Bat Animations, Citrus Bath Effects.
