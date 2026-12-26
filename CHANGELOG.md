@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Fjord Waterline Effects, Streetcar Transit Animations, Enchanted Bookshop Animations, Beekeeper Garden Animations, Fishing Village Jetty Tiles, Enchanted Library Shelf Tiles, Wildflower Apiary Trail Tiles, Streetcar Junction Tiles.
+
 - Added Stylized Fjord Sea Stacks, Stylized North Atlantic Seabirds, Fjord Birdwatching Sprites, Cozy Nordic Fishing Cabins, Cozy Cod Drying Yard, Nordic Fishing Village Sprites.
 
 - Added Cozy Beekeeper Cottage Modules, Cozy Beekeeper Cottage Furniture, Honey Cottage Sprites, Painted Tudor Bookshop Modules, Painted Bookseller Displays, Tudor Bookshop Sprites, Retro Electric Streetcars, Retro Street Railway Modules, Electric Streetcar Sprites.

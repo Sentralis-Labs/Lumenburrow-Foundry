@@ -7,21 +7,21 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
 | [Animals and characters](#animals-and-characters) | [71](#animals-and-characters-3d) | [41](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [97](#architecture-and-interiors-3d) | [18](#architecture-and-interiors-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [97](#architecture-and-interiors-3d) | [19](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [25](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [32](#caves-and-mining-3d) | [9](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [71](#crafts-and-workshops-3d) | [30](#crafts-and-workshops-2d) |
-| [Fantasy and magic](#fantasy-and-magic) | [70](#fantasy-and-magic-3d) | [38](#fantasy-and-magic-2d) |
+| [Fantasy and magic](#fantasy-and-magic) | [70](#fantasy-and-magic-3d) | [39](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [94](#farms-and-food-production-3d) | [35](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [39](#landscapes-and-trails-3d) | [23](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [41](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [30](#music-and-festivals-3d) | [10](#music-and-festivals-2d) |
-| [Plants and gardens](#plants-and-gardens) | [45](#plants-and-gardens-3d) | [13](#plants-and-gardens-2d) |
+| [Plants and gardens](#plants-and-gardens) | [45](#plants-and-gardens-3d) | [15](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [54](#public-services-and-utilities-3d) | [16](#public-services-and-utilities-2d) |
-| [Roads and transportation](#roads-and-transportation) | [59](#roads-and-transportation-3d) | [16](#roads-and-transportation-2d) |
+| [Roads and transportation](#roads-and-transportation) | [59](#roads-and-transportation-3d) | [18](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [45](#shops-and-hospitality-3d) | [17](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [38](#sports-and-recreation-3d) | [19](#sports-and-recreation-2d) |
-| [Waterways and seafaring](#waterways-and-seafaring) | [47](#waterways-and-seafaring-3d) | [29](#waterways-and-seafaring-2d) |
+| [Waterways and seafaring](#waterways-and-seafaring) | [47](#waterways-and-seafaring-3d) | [31](#waterways-and-seafaring-2d) |
 
 ## Animals and characters
 
@@ -274,6 +274,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Caravanserai Courtyard Tiles](showcase/courtflow-v0.1.0-contact-sheet.png) | [Tiles](portable/courtflow) | [Guide](docs/COURTFLOW.md) |
 | [Clock Tower Sprites](showcase/chimeday-v0.1.0-contact-sheet.png) | [Sprites](portable/chimeday) | [Guide](docs/CHIMEDAY.md) |
 | [Desert Village Sprites](showcase/clayvista-v0.1.0-contact-sheet.png) | [Sprites](portable/clayvista) | [Guide](docs/CLAYVISTA.md) |
+| [Enchanted Library Shelf Tiles](showcase/bookmaze-v0.1.0-contact-sheet.png) | [Tiles](portable/bookmaze) | [Guide](docs/BOOKMAZE.md) |
 | [Gothic Encaustic Floor Tiles](showcase/abbeyclay-v0.1.0-contact-sheet.png) | [Tiles](portable/abbeyclay) | [Guide](docs/ABBEYCLAY.md) |
 | [Honey Cottage Sprites](showcase/waxlace-v0.1.0-contact-sheet.png) | [Sprites](portable/waxlace) | [Guide](docs/WAXLACE.md) |
 | [Mausoleum Memorial Sprites](showcase/mourning-v0.1.0-contact-sheet.png) | [Sprites](portable/mourning) | [Guide](docs/MOURNING.md) |
@@ -628,6 +629,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Dungeon Trap Sprites](showcase/cogwrit-v0.1.0-contact-sheet.png) | [Sprites](portable/cogwrit) | [Guide](docs/COGWRIT.md) |
 | [Dwarven Foundry Sprites](showcase/slagrow-v0.1.0-contact-sheet.png) | [Sprites](portable/slagrow) | [Guide](docs/SLAGROW.md) |
 | [Emberwing Nursery Sprites](showcase/shellrock-v0.1.0-contact-sheet.png) | [Sprites](portable/shellrock) | [Guide](docs/SHELLROCK.md) |
+| [Enchanted Bookshop Animations](showcase/inkspell-v0.1.0-contact-sheet.png) | [Sprites](portable/inkspell) | [Guide](docs/INKSPELL.md) |
 | [Fairy Post Garden Path Tiles](showcase/mossletter-v0.1.0-contact-sheet.png) | [Tiles](portable/mossletter) | [Guide](docs/MOSSLETTER.md) |
 | [Fairy Post Sprites](showcase/budmail-v0.1.0-contact-sheet.png) | [Sprites](portable/budmail) | [Guide](docs/BUDMAIL.md) |
 | [Fantasy Spell Icons](showcase/starvault-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/starvault) | [Guide](docs/STARVAULT.md) |
@@ -1060,6 +1062,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | --- | --- | --- |
 | [Alien Garden Sprites](showcase/sporepop-v0.1.0-contact-sheet.png) | [Sprites](portable/sporepop) | [Guide](docs/SPOREPOP.md) |
 | [Balcony Garden Sprites](showcase/potglen-v0.1.0-contact-sheet.png) | [Sprites](portable/potglen) | [Guide](docs/POTGLEN.md) |
+| [Beekeeper Garden Animations](showcase/apiarydance-v0.1.0-contact-sheet.png) | [Sprites](portable/apiarydance) | [Guide](docs/APIARYDANCE.md) |
 | [Bonsai Garden Sprites](showcase/pinetray-v0.1.0-contact-sheet.png) | [Sprites](portable/pinetray) | [Guide](docs/PINETRAY.md) |
 | [Butterfly Garden Sprites](showcase/petalflight-v0.1.0-contact-sheet.png) | [Sprites](portable/petalflight) | [Guide](docs/PETALFLIGHT.md) |
 | [Carnivorous Bog Sprites](showcase/mawfen-v0.1.0-contact-sheet.png) | [Sprites](portable/mawfen) | [Guide](docs/MAWFEN.md) |
@@ -1070,6 +1073,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Lily Pond Crossing Tiles](showcase/lotuswalk-v0.1.0-contact-sheet.png) | [Tiles](portable/lotuswalk) | [Guide](docs/LOTUSWALK.md) |
 | [Rain Garden Sprites](showcase/rainpocket-v0.1.0-contact-sheet.png) | [Sprites](portable/rainpocket) | [Guide](docs/RAINPOCKET.md) |
 | [Thornwood Ruin Sprites](showcase/thornbud-v0.1.0-contact-sheet.png) | [Sprites](portable/thornbud) | [Guide](docs/THORNBUD.md) |
+| [Wildflower Apiary Trail Tiles](showcase/pollenbend-v0.1.0-contact-sheet.png) | [Tiles](portable/pollenbend) | [Guide](docs/POLLENBEND.md) |
 | [Wisteria Garden Sprites](showcase/violetbay-v0.1.0-contact-sheet.png) | [Sprites](portable/violetbay) | [Guide](docs/VIOLETBAY.md) |
 
 [Back to subjects](#browse-by-subject)
@@ -1254,6 +1258,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Rural Railway Station Sprites](showcase/railholt-v0.1.0-contact-sheet.png) | [Sprites](portable/railholt) | [Guide](docs/RAILHOLT.md) |
 | [Sky Harbor Sprites](showcase/quayspin-v0.1.0-contact-sheet.png) | [Sprites](portable/quayspin) | [Guide](docs/QUAYSPIN.md) |
 | [Snowbound Rail Tiles](showcase/snowcut-v0.1.0-contact-sheet.png) | [Tiles](portable/snowcut) | [Guide](docs/SNOWCUT.md) |
+| [Streetcar Junction Tiles](showcase/coppertram-v0.1.0-contact-sheet.png) | [Tiles](portable/coppertram) | [Guide](docs/COPPERTRAM.md) |
+| [Streetcar Transit Animations](showcase/trackpulse-v0.1.0-contact-sheet.png) | [Sprites](portable/trackpulse) | [Guide](docs/TRACKPULSE.md) |
 | [Urban Cycling Sprites](showcase/ridespur-v0.1.0-contact-sheet.png) | [Sprites](portable/ridespur) | [Guide](docs/RIDESPUR.md) |
 | [Woodland Courier Sprites](showcase/nutpost-v0.1.0-contact-sheet.png) | [Sprites](portable/nutpost) | [Guide](docs/NUTPOST.md) |
 
@@ -1491,6 +1497,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Deep Sea Research Sprites](showcase/divepanel-v0.1.0-contact-sheet.png) | [Sprites](portable/divepanel) | [Guide](docs/DIVEPANEL.md) |
 | [Diving and Salvage Sprites](showcase/driftbit-v0.1.0-contact-sheet.png) | [Sprites](portable/driftbit) | [Guide](docs/DRIFTBIT.md) |
 | [Fishing Camp Sprites](showcase/weircatch-v0.1.0-contact-sheet.png) | [Sprites](portable/weircatch) | [Guide](docs/WEIRCATCH.md) |
+| [Fishing Village Jetty Tiles](showcase/lanternpier-v0.1.0-contact-sheet.png) | [Tiles](portable/lanternpier) | [Guide](docs/LANTERNPIER.md) |
+| [Fjord Waterline Effects](showcase/wakefoam-v0.1.0-contact-sheet.png) | [Sprites](portable/wakefoam) | [Guide](docs/WAKEFOAM.md) |
 | [Gondola Landing Sprites](showcase/lagoontide-v0.1.0-contact-sheet.png) | [Sprites](portable/lagoontide) | [Guide](docs/LAGOONTIDE.md) |
 | [Harbor Machinery Animations](showcase/dockdance-v0.1.0-contact-sheet.png) | [Sprites](portable/dockdance) | [Guide](docs/DOCKDANCE.md) |
 | [Harbor Pontoon Tiles](showcase/ropewalk-v0.1.0-contact-sheet.png) | [Tiles](portable/ropewalk) | [Guide](docs/ROPEWALK.md) |

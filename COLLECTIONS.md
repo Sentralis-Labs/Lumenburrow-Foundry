@@ -156,6 +156,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Beaver Colony and Dam](showcase/alderchew-v0.1.0-contact-sheet.png) · [Models](portable/alderchew) · [Demo](previews/alderchew/alderchew-v0.1.0-preview.png) · [Guide](docs/ALDERCHEW.md)
 
+[Beekeeper Garden Animations](showcase/apiarydance-v0.1.0-contact-sheet.png) · [Sprites](portable/apiarydance) · [Godot render](previews/apiarydance/apiarydance-v0.1.0-showcase.png) · [Setup](docs/APIARYDANCE.md)
+
 [Bell Casting Workshop](showcase/brasswick-v0.1.0-contact-sheet.png) · [Models](portable/brasswick) · [Demo](previews/brasswick/brasswick-v0.1.0-preview.png) · [Guide](docs/BRASSWICK.md)
 
 [Bell Molds and Tuning Tools](showcase/bronzechime-v0.1.0-contact-sheet.png) · [Models](portable/bronzechime) · [Demo](previews/bronzechime/bronzechime-v0.1.0-preview.png) · [Guide](docs/BRONZECHIME.md)
@@ -712,7 +714,11 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Emergency Department Sprites](showcase/pulsegrid-v0.1.0-contact-sheet.png) · [Sprites](portable/pulsegrid) · [Godot render](previews/pulsegrid/pulsegrid-v0.1.0-showcase.png) · [Setup](docs/PULSEGRID.md)
 
+[Enchanted Bookshop Animations](showcase/inkspell-v0.1.0-contact-sheet.png) · [Sprites](portable/inkspell) · [Godot render](previews/inkspell/inkspell-v0.1.0-showcase.png) · [Setup](docs/INKSPELL.md)
+
 [Enchanted Forest Floor Icons](showcase/nightbloom-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/nightbloom) · [Godot render](previews/nightbloom/nightbloom-v0.1.0-showcase.png) · [Setup](docs/NIGHTBLOOM.md)
+
+[Enchanted Library Shelf Tiles](showcase/bookmaze-v0.1.0-contact-sheet.png) · [Tiles](portable/bookmaze) · [Godot render](previews/bookmaze/bookmaze-v0.1.0-showcase.png) · [Setup](docs/BOOKMAZE.md)
 
 [Enchanted Quest Reward Icons](showcase/mothsigil-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/mothsigil) · [Godot render](previews/mothsigil/mothsigil-v0.1.0-showcase.png) · [Setup](docs/MOTHSIGIL.md)
 
@@ -786,9 +792,13 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Fishing Camp Sprites](showcase/weircatch-v0.1.0-contact-sheet.png) · [Sprites](portable/weircatch) · [Godot render](previews/weircatch/weircatch-v0.1.0-showcase.png) · [Setup](docs/WEIRCATCH.md)
 
+[Fishing Village Jetty Tiles](showcase/lanternpier-v0.1.0-contact-sheet.png) · [Tiles](portable/lanternpier) · [Godot render](previews/lanternpier/lanternpier-v0.1.0-showcase.png) · [Setup](docs/LANTERNPIER.md)
+
 [Fishing Wharf and Boat](showcase/brinehook-v0.1.0-contact-sheet.png) · [Models](portable/brinehook) · [Demo](previews/brinehook/brinehook-v0.1.0-preview.png) · [Guide](docs/BRINEHOOK.md)
 
 [Fjord Birdwatching Sprites](showcase/puffinpin-v0.1.0-contact-sheet.png) · [Sprites](portable/puffinpin) · [Godot render](previews/puffinpin/puffinpin-v0.1.0-showcase.png) · [Setup](docs/PUFFINPIN.md)
+
+[Fjord Waterline Effects](showcase/wakefoam-v0.1.0-contact-sheet.png) · [Sprites](portable/wakefoam) · [Godot render](previews/wakefoam/wakefoam-v0.1.0-showcase.png) · [Setup](docs/WAKEFOAM.md)
 
 [Flax Fields and Harvest Tools](showcase/flaxfen-v0.1.0-contact-sheet.png) · [Models](portable/flaxfen) · [Demo](previews/flaxfen/flaxfen-v0.1.0-preview.png) · [Guide](docs/FLAXFEN.md)
 
@@ -2034,6 +2044,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Street Food Festival Sprites](showcase/curbflip-v0.1.0-contact-sheet.png) · [Sprites](portable/curbflip) · [Godot render](previews/curbflip/curbflip-v0.1.0-showcase.png) · [Setup](docs/CURBFLIP.md)
 
+[Streetcar Junction Tiles](showcase/coppertram-v0.1.0-contact-sheet.png) · [Tiles](portable/coppertram) · [Godot render](previews/coppertram/coppertram-v0.1.0-showcase.png) · [Setup](docs/COPPERTRAM.md)
+
+[Streetcar Transit Animations](showcase/trackpulse-v0.1.0-contact-sheet.png) · [Sprites](portable/trackpulse) · [Godot render](previews/trackpulse/trackpulse-v0.1.0-showcase.png) · [Setup](docs/TRACKPULSE.md)
+
 [Stylized Canyon Bazaar Stalls](showcase/spicegate-v0.1.0-contact-sheet.png) · [Models](portable/spicegate) · [Demo](previews/spicegate/spicegate-v0.1.0-preview.png) · [Guide](docs/SPICEGATE.md)
 
 [Stylized Desert Succulents](showcase/sandbloom-v0.1.0-contact-sheet.png) · [Models](portable/sandbloom) · [Demo](previews/sandbloom/sandbloom-v0.1.0-preview.png) · [Guide](docs/SANDBLOOM.md)
@@ -2347,6 +2361,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Wetland Plants and Heron](showcase/nileplume-v0.1.0-contact-sheet.png) · [Models](portable/nileplume) · [Demo](previews/nileplume/nileplume-v0.1.0-preview.png) · [Guide](docs/NILEPLUME.md)
 
 [Wetland Survey Equipment](showcase/rillmark-v0.1.0-contact-sheet.png) · [Models](portable/rillmark) · [Demo](previews/rillmark/rillmark-v0.1.0-preview.png) · [Guide](docs/RILLMARK.md)
+
+[Wildflower Apiary Trail Tiles](showcase/pollenbend-v0.1.0-contact-sheet.png) · [Tiles](portable/pollenbend) · [Godot render](previews/pollenbend/pollenbend-v0.1.0-showcase.png) · [Setup](docs/POLLENBEND.md)
 
 [Wind Pump and Cistern](showcase/kitespur-v0.1.0-contact-sheet.png) · [Models](portable/kitespur) · [Demo](previews/kitespur/kitespur-v0.1.0-preview.png) · [Guide](docs/KITESPUR.md)
 

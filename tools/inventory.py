@@ -697,6 +697,14 @@ vellumshop
 farecard
 puffinpin
 fjordflag
+wakefoam
+trackpulse
+inkspell
+apiarydance
+lanternpier
+bookmaze
+pollenbend
+coppertram
 saltspur
 scentstall
 skyplume
@@ -989,6 +997,14 @@ COLLECTIONS = {
     "farecard": ("farecard.json", "0.1.0"),
     "puffinpin": ("puffinpin.json", "0.1.0"),
     "fjordflag": ("fjordflag.json", "0.1.0"),
+    "wakefoam": ("wakefoam.json", "0.1.0"),
+    "trackpulse": ("trackpulse.json", "0.1.0"),
+    "inkspell": ("inkspell.json", "0.1.0"),
+    "apiarydance": ("apiarydance.json", "0.1.0"),
+    "lanternpier": ("lanternpier.json", "0.1.0"),
+    "bookmaze": ("bookmaze.json", "0.1.0"),
+    "pollenbend": ("pollenbend.json", "0.1.0"),
+    "coppertram": ("coppertram.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -3202,6 +3218,30 @@ def audit(base):
         path = f"portable/fjordflag/{filename}.png"
         png(path, (width,32))
         claim(files, path, "fjordflag " + filename)
+    for filename,width in (("atlas",512),("shore",256)):
+        path = f"portable/wakefoam/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "wakefoam " + filename)
+    for filename,width in (("atlas",512),("transit",256)):
+        path = f"portable/trackpulse/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "trackpulse " + filename)
+    for filename,width in (("atlas",512),("magic",256)):
+        path = f"portable/inkspell/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "inkspell " + filename)
+    for filename,width in (("atlas",512),("garden",256)):
+        path = f"portable/apiarydance/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "apiarydance " + filename)
+    png("portable/lanternpier/atlas.png", (512,32))
+    claim(files, "portable/lanternpier/atlas.png", "lanternpier atlas")
+    png("portable/bookmaze/atlas.png", (512,32))
+    claim(files, "portable/bookmaze/atlas.png", "bookmaze atlas")
+    png("portable/pollenbend/atlas.png", (512,32))
+    claim(files, "portable/pollenbend/atlas.png", "pollenbend atlas")
+    png("portable/coppertram/atlas.png", (512,32))
+    claim(files, "portable/coppertram/atlas.png", "coppertram atlas")
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
