@@ -98,7 +98,7 @@ items={
     landing:("Sunrise terrace","socket stairs",None,(-4.484,3.542,0,0)),
     hall:("Pavilion of winds","socket canopy",None,(0,3.542,0,0)),
     dais:("Bronze rail dais","socket terrace",None,(4.484,3.542,0,0)),
-    stair:("Pilgrim stairs","steps",None,(-4.484,-2.911,0,0)),
+    stair:("Pilgrim stairs","steps",None,(-4.484,-3.291,0,0)),
     arch:("Sky eye gateway","entrance",None,(0,-2.911,0,0)),
     pool:("Reflection terrace","bowl",None,(4.484,-2.911,0,0)),
 }
