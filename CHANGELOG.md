@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Retro Lunar Outpost, Retro Lunar Rovers, Lunar Survey Sprites, Cartoon Monster Classroom, Cartoon Monster Students, Monster School Sprites, Painted Peacock Palace, Painted Palace Birds, Peacock Palace Sprites.
+
 - Added Cartoon Street Food Trucks, Cartoon Street Food Vendors, Street Food Festival Sprites, Painted Alien Garden, Painted Alien Wildlife, Alien Garden Sprites.
 
 - Added Modular Glass Office Tower, Office Tower Lobby, Office Tower Sprites, Retro Robot Maintenance Bay, Retro Spaceport Robots, Spaceport Robot Sprites.

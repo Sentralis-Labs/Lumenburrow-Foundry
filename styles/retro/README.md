@@ -16,6 +16,7 @@ Stepped forms, saturated stripes and high contrast controls evoke analog electro
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Retro Lunar Rovers](../../showcase/moonbuggy-v0.1.0-contact-sheet.png) | [Models](../../portable/moonbuggy) | [Guide](../../docs/MOONBUGGY.md) |
 | [Retro Orbital Shuttle Fleet](../../showcase/orbitfleet-v0.1.0-contact-sheet.png) | [Models](../../portable/orbitfleet) | [Guide](../../docs/ORBITFLEET.md) |
 | [Retro Orbital Terminal](../../showcase/orbitgate-v0.1.0-contact-sheet.png) | [Models](../../portable/orbitgate) | [Guide](../../docs/ORBITGATE.md) |
 
@@ -30,3 +31,9 @@ Stepped forms, saturated stripes and high contrast controls evoke analog electro
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Retro Spaceport Robots](../../showcase/portbots-v0.1.0-contact-sheet.png) | [Models](../../portable/portbots) | [Guide](../../docs/PORTBOTS.md) |
+
+## Architecture and interiors
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Retro Lunar Outpost](../../showcase/lunardome-v0.1.0-contact-sheet.png) | [Models](../../portable/lunardome) | [Guide](../../docs/LUNARDOME.md) |

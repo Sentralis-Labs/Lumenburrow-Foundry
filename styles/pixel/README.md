@@ -26,6 +26,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Medieval Character Sprites](../../showcase/burrowfolk-v0.1.0-contact-sheet.png) | [Villagers](../../portable/burrowfolk) | [Guide](../../docs/BURROWFOLK.md) |
 | [Medieval Civic Map Buildings](../../showcase/charterward-v0.1.0-contact-sheet.png) | [Sprites](../../portable/charterward) | [Guide](../../docs/CHARTERWARD.md) |
 | [Mineral Spring Creature Sprites](../../showcase/rillkin-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rillkin) | [Guide](../../docs/RILLKIN.md) |
+| [Monster School Sprites](../../showcase/blinkbook-v0.1.0-contact-sheet.png) | [Sprites](../../portable/blinkbook) | [Guide](../../docs/BLINKBOOK.md) |
 | [Mountain Caravan Sprites](../../showcase/trekcrest-v0.1.0-contact-sheet.png) | [Sprites](../../portable/trekcrest) | [Guide](../../docs/TREKCREST.md) |
 | [Mountain Courier Walk Cycles](../../showcase/ridgepost-v0.1.0-contact-sheet.png) | [Sprites](../../portable/ridgepost) | [Guide](../../docs/RIDGEPOST.md) |
 | [Panda Refuge Sprites](../../showcase/pandachew-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pandachew) | [Guide](../../docs/PANDACHEW.md) |
@@ -54,6 +55,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Office Tower Sprites](../../showcase/liftlight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/liftlight) | [Guide](../../docs/LIFTLIGHT.md) |
 | [Palace Floor Tiles](../../showcase/stonecourt-v0.1.0-contact-sheet.png) | [Floor tiles](../../portable/stonecourt) | [Guide](../../docs/STONECOURT.md) |
 | [Palace Ornament Sprites](../../showcase/friezegold-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/friezegold) | [Guide](../../docs/FRIEZEGOLD.md) |
+| [Peacock Palace Sprites](../../showcase/plumefan-v0.1.0-contact-sheet.png) | [Sprites](../../portable/plumefan) | [Guide](../../docs/PLUMEFAN.md) |
 | [Terracotta Roof Tiles](../../showcase/russetrow-v0.1.0-contact-sheet.png) | [Roof tiles](../../portable/russetrow) | [Guide](../../docs/RUSSETROW.md) |
 | [Thatched Cottage Sprites](../../showcase/reedgable-v0.1.0-contact-sheet.png) | [Sprites](../../portable/reedgable) | [Guide](../../docs/REEDGABLE.md) |
 | [Workshop Floor and Rug Tiles](../../showcase/loomfloor-v0.1.0-contact-sheet.png) | [Floor tiles](../../portable/loomfloor) | [Guide](../../docs/LOOMFLOOR.md) |
@@ -217,6 +219,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Firefighting Equipment Icons](../../showcase/bellgear-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/bellgear) | [Guide](../../docs/BELLGEAR.md) |
 | [Forest Foraging Icons](../../showcase/grovebag-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/grovebag) | [Guide](../../docs/GROVEBAG.md) |
 | [Forest Trail Marker Icons](../../showcase/woodmark-v0.1.0-contact-sheet.png) | [Sprites](../../portable/woodmark) | [Guide](../../docs/WOODMARK.md) |
+| [Lunar Survey Sprites](../../showcase/lunascan-v0.1.0-contact-sheet.png) | [Sprites](../../portable/lunascan) | [Guide](../../docs/LUNASCAN.md) |
 | [Marsh Fishing Icons](../../showcase/finknot-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/finknot) | [Guide](../../docs/FINKNOT.md) |
 | [Medieval Courier Icons](../../showcase/posthorn-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/posthorn) | [Guide](../../docs/POSTHORN.md) |
 | [Medieval Trade Sign Icons](../../showcase/hearthmarks-v0.1.0-contact-sheet.png) | [Eight village trade icons and atlas](../../portable/hearthmarks) | [Guide](../../docs/HEARTHMARKS.md) |

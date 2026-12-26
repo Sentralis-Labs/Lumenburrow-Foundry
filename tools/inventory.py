@@ -137,6 +137,12 @@ foodwheels
 curbcrew
 xenobloom
 xenobeast
+lunardome
+moonbuggy
+deskfang
+pupilpod
+plumegate
+plumebird
 dunemouth
 coalcoil
 resinrow
@@ -436,6 +442,9 @@ liftlight
 botcharge
 curbflip
 sporepop
+lunascan
+blinkbook
+plumefan
 saltspur
 scentstall
 skyplume
@@ -604,6 +613,9 @@ COLLECTIONS = {
     "botcharge": ("botcharge.json", "0.1.0"),
     "curbflip": ("curbflip.json", "0.1.0"),
     "sporepop": ("sporepop.json", "0.1.0"),
+    "lunascan": ("lunascan.json", "0.1.0"),
+    "blinkbook": ("blinkbook.json", "0.1.0"),
+    "plumefan": ("plumefan.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -732,6 +744,12 @@ COLLECTIONS = {
     "curbcrew": ("curbcrew.json", "0.1.0"),
     "xenobloom": ("xenobloom.json", "0.1.0"),
     "xenobeast": ("xenobeast.json", "0.1.0"),
+    "lunardome": ("lunardome.json", "0.1.0"),
+    "moonbuggy": ("moonbuggy.json", "0.1.0"),
+    "deskfang": ("deskfang.json", "0.1.0"),
+    "pupilpod": ("pupilpod.json", "0.1.0"),
+    "plumegate": ("plumegate.json", "0.1.0"),
+    "plumebird": ("plumebird.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -2260,6 +2278,18 @@ def audit(base):
         path = f"portable/sporepop/{filename}.png"
         png(path, (width,32))
         claim(files, path, "sporepop " + filename)
+    for filename,width in (("atlas",512),("sweeping",256)):
+        path = f"portable/lunascan/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "lunascan " + filename)
+    for filename,width in (("atlas",512),("blinking",256)):
+        path = f"portable/blinkbook/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "blinkbook " + filename)
+    for filename,width in (("atlas",512),("display",256)):
+        path = f"portable/plumefan/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "plumefan " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

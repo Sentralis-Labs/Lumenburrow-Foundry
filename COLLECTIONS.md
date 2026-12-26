@@ -252,6 +252,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cartoon Fruit Parade](showcase/fruitmarch-v0.1.0-contact-sheet.png) · [Models](portable/fruitmarch) · [Demo](previews/fruitmarch/fruitmarch-v0.1.0-preview.png) · [Guide](docs/FRUITMARCH.md)
 
+[Cartoon Monster Classroom](showcase/deskfang-v0.1.0-contact-sheet.png) · [Models](portable/deskfang) · [Demo](previews/deskfang/deskfang-v0.1.0-preview.png) · [Guide](docs/DESKFANG.md)
+
+[Cartoon Monster Students](showcase/pupilpod-v0.1.0-contact-sheet.png) · [Models](portable/pupilpod) · [Demo](previews/pupilpod/pupilpod-v0.1.0-preview.png) · [Guide](docs/PUPILPOD.md)
+
 [Cartoon Street Food Trucks](showcase/foodwheels-v0.1.0-contact-sheet.png) · [Models](portable/foodwheels) · [Demo](previews/foodwheels/foodwheels-v0.1.0-preview.png) · [Guide](docs/FOODWHEELS.md)
 
 [Cartoon Street Food Vendors](showcase/curbcrew-v0.1.0-contact-sheet.png) · [Models](portable/curbcrew) · [Demo](previews/curbcrew/curbcrew-v0.1.0-preview.png) · [Guide](docs/CURBCREW.md)
@@ -900,6 +904,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Longboard Rental Shop](showcase/finwax-v0.1.0-contact-sheet.png) · [Models](portable/finwax) · [Demo](previews/finwax/finwax-v0.1.0-preview.png) · [Guide](docs/FINWAX.md)
 
+[Lunar Survey Sprites](showcase/lunascan-v0.1.0-contact-sheet.png) · [Sprites](portable/lunascan) · [Godot render](previews/lunascan/lunascan-v0.1.0-showcase.png) · [Setup](docs/LUNASCAN.md)
+
 ## M
 
 [Magic Bookbinding Workshop](showcase/vellumstar-v0.1.0-contact-sheet.png) · [Models](portable/vellumstar) · [Demo](previews/vellumstar/vellumstar-v0.1.0-preview.png) · [Guide](docs/VELLUMSTAR.md)
@@ -1106,6 +1112,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Monorail Transit Sprites](showcase/metrojet-v0.1.0-contact-sheet.png) · [Sprites](portable/metrojet) · [Godot render](previews/metrojet/metrojet-v0.1.0-showcase.png) · [Setup](docs/METROJET.md)
 
+[Monster School Sprites](showcase/blinkbook-v0.1.0-contact-sheet.png) · [Sprites](portable/blinkbook) · [Godot render](previews/blinkbook/blinkbook-v0.1.0-showcase.png) · [Setup](docs/BLINKBOOK.md)
+
 [Mosaic Bath Tiles](showcase/mintpool-v0.1.0-contact-sheet.png) · [Mosaic baths](portable/mintpool) · [Godot render](previews/mintpool/mintpool-v0.1.0-showcase.png) · [Setup](docs/MINTPOOL.md)
 
 [Mosaic Courtyard Furniture](showcase/knotcourt-v0.1.0-contact-sheet.png) · [Models](portable/knotcourt) · [Demo](previews/knotcourt/knotcourt-v0.1.0-preview.png) · [Guide](docs/KNOTCOURT.md)
@@ -1260,7 +1268,11 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Painted Cave Entrance and Mineral Reliefs](showcase/russetwall-v0.1.0-contact-sheet.png) · [Models](portable/russetwall) · [Demo](previews/russetwall/russetwall-v0.1.0-preview.png) · [Guide](docs/RUSSETWALL.md)
 
+[Painted Palace Birds](showcase/plumebird-v0.1.0-contact-sheet.png) · [Models](portable/plumebird) · [Demo](previews/plumebird/plumebird-v0.1.0-preview.png) · [Guide](docs/PLUMEBIRD.md)
+
 [Painted Palace Hall](showcase/sunbull-v0.1.0-contact-sheet.png) · [Models](portable/sunbull) · [Demo](previews/sunbull/sunbull-v0.1.0-preview.png) · [Guide](docs/SUNBULL.md)
+
+[Painted Peacock Palace](showcase/plumegate-v0.1.0-contact-sheet.png) · [Models](portable/plumegate) · [Demo](previews/plumegate/plumegate-v0.1.0-preview.png) · [Guide](docs/PLUMEGATE.md)
 
 [Painted Wildflower Ceramics](showcase/bloomware-v0.1.0-contact-sheet.png) · [Models](portable/bloomware) · [Demo](previews/bloomware/bloomware-v0.1.0-preview.png) · [Guide](docs/BLOOMWARE.md)
 
@@ -1285,6 +1297,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Patterned Serving Dishes](showcase/delfbloom-v0.1.0-contact-sheet.png) · [Models](portable/delfbloom) · [Demo](previews/delfbloom/delfbloom-v0.1.0-preview.png) · [Guide](docs/DELFBLOOM.md)
 
 [Peach Preserving Sprites](showcase/jamdrop-v0.1.0-contact-sheet.png) · [Sprites](portable/jamdrop) · [Godot render](previews/jamdrop/jamdrop-v0.1.0-showcase.png) · [Setup](docs/JAMDROP.md)
+
+[Peacock Palace Sprites](showcase/plumefan-v0.1.0-contact-sheet.png) · [Sprites](portable/plumefan) · [Godot render](previews/plumefan/plumefan-v0.1.0-showcase.png) · [Setup](docs/PLUMEFAN.md)
 
 [Peat and Log Road Tiles](showcase/peatwalk-v0.1.0-contact-sheet.png) · [Road tiles](portable/peatwalk) · [Godot render](previews/peatwalk/peatwalk-v0.1.0-showcase.png) · [Setup](docs/PEATWALK.md)
 
@@ -1379,6 +1393,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Redwood Tree Lookout](showcase/needleway-v0.1.0-contact-sheet.png) · [Models](portable/needleway) · [Demo](previews/needleway/needleway-v0.1.0-preview.png) · [Guide](docs/NEEDLEWAY.md)
 
 [Reed Boat and Ferry Landing](showcase/rushwing-v0.1.0-contact-sheet.png) · [Models](portable/rushwing) · [Demo](previews/rushwing/rushwing-v0.1.0-preview.png) · [Guide](docs/RUSHWING.md)
+
+[Retro Lunar Outpost](showcase/lunardome-v0.1.0-contact-sheet.png) · [Models](portable/lunardome) · [Demo](previews/lunardome/lunardome-v0.1.0-preview.png) · [Guide](docs/LUNARDOME.md)
+
+[Retro Lunar Rovers](showcase/moonbuggy-v0.1.0-contact-sheet.png) · [Models](portable/moonbuggy) · [Demo](previews/moonbuggy/moonbuggy-v0.1.0-preview.png) · [Guide](docs/MOONBUGGY.md)
 
 [Retro Orbital Shuttle Fleet](showcase/orbitfleet-v0.1.0-contact-sheet.png) · [Models](portable/orbitfleet) · [Demo](previews/orbitfleet/orbitfleet-v0.1.0-preview.png) · [Guide](docs/ORBITFLEET.md)
 
