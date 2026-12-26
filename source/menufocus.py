@@ -113,7 +113,7 @@ for index, name in enumerate(["play","profile","bag","quests","world","save","se
             for j in range(8):
                 u=a+j*pi/4
                 rect(14+round(8*cos(u)),14+round(8*sin(u)),4,4,gilt if j==0 else sky if j<4 else emerald)
-        rect(5+f*3,27,3,2,gilt)
+        rect(4+round(f*19/7),27,3,2,gilt)
     animate(0)
     bounds = cell.getbbox()
     if not bounds or min(bounds[:2]) < 2 or max(bounds[2:]) > 30:
