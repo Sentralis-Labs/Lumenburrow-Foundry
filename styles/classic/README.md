@@ -29,6 +29,8 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Rocky Shore Animals](../../showcase/tideclaw-v0.1.0-contact-sheet.png) | [Models](../../portable/tideclaw) | [Guide](../../docs/TIDECLAW.md) |
 | [Rooftop Animals](../../showcase/eavesfolk-v0.1.0-contact-sheet.png) | [Models](../../portable/eavesfolk) | [Guide](../../docs/EAVESFOLK.md) |
 | [Salt Cave Creatures](../../showcase/roseling-v0.1.0-contact-sheet.png) | [Models](../../portable/roseling) | [Guide](../../docs/ROSELING.md) |
+| [Savanna Herd Animals](../../showcase/plainstride-v0.1.0-contact-sheet.png) | [Models](../../portable/plainstride) | [Guide](../../docs/PLAINSTRIDE.md) |
+| [Savanna Predators and Birds](../../showcase/grasshunt-v0.1.0-contact-sheet.png) | [Models](../../portable/grasshunt) | [Guide](../../docs/GRASSHUNT.md) |
 | [Southern Ocean Wildlife](../../showcase/australis-v0.1.0-contact-sheet.png) | [Models](../../portable/australis) | [Guide](../../docs/AUSTRALIS.md) |
 | [Woodland Animal Poses](../../showcase/alderpad-v0.1.0-contact-sheet.png) | [Models](../../portable/alderpad) | [Guide](../../docs/ALDERPAD.md) |
 | [Woodland Animals](../../showcase/nutglean-v0.1.0-contact-sheet.png) | [Models](../../portable/nutglean) | [Guide](../../docs/NUTGLEAN.md) |
@@ -522,6 +524,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | --- | --- | --- |
 | [Brick Sewer Tunnels](../../showcase/siltvault-v0.1.0-contact-sheet.png) | [Models](../../portable/siltvault) | [Guide](../../docs/SILTVAULT.md) |
 | [Car Wash Tunnel](../../showcase/jetlane-v0.1.0-contact-sheet.png) | [Models](../../portable/jetlane) | [Guide](../../docs/JETLANE.md) |
+| [City Maintenance Vehicles](../../showcase/streetcare-v0.1.0-contact-sheet.png) | [Models](../../portable/streetcare) | [Guide](../../docs/STREETCARE.md) |
 | [Courtroom Furniture](../../showcase/oakcircuit-v0.1.0-contact-sheet.png) | [Models](../../portable/oakcircuit) | [Guide](../../docs/OAKCIRCUIT.md) |
 | [Courtyard Laundry Equipment](../../showcase/linenwake-v0.1.0-contact-sheet.png) | [Models](../../portable/linenwake) | [Guide](../../docs/LINENWAKE.md) |
 | [Dolphin Fountain Plaza](../../showcase/foamcourt-v0.1.0-contact-sheet.png) | [Models](../../portable/foamcourt) | [Guide](../../docs/FOAMCOURT.md) |
@@ -539,6 +542,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Medieval Infirmary Hall](../../showcase/balmward-v0.1.0-contact-sheet.png) | [Models](../../portable/balmward) | [Guide](../../docs/BALMWARD.md) |
 | [Modular Street Drainage](../../showcase/runlet-v0.1.0-contact-sheet.png) | [Models](../../portable/runlet) | [Guide](../../docs/RUNLET.md) |
 | [Mountain Rescue Hut](../../showcase/cragwatch-v0.1.0-contact-sheet.png) | [Models](../../portable/cragwatch) | [Guide](../../docs/CRAGWATCH.md) |
+| [Municipal Service Yard](../../showcase/bayworks-v0.1.0-contact-sheet.png) | [Models](../../portable/bayworks) | [Guide](../../docs/BAYWORKS.md) |
 | [Natural History Gallery](../../showcase/stratavault-v0.1.0-contact-sheet.png) | [Models](../../portable/stratavault) | [Guide](../../docs/STRATAVAULT.md) |
 | [Outside Broadcast Equipment](../../showcase/uplinkvan-v0.1.0-contact-sheet.png) | [Models](../../portable/uplinkvan) | [Guide](../../docs/UPLINKVAN.md) |
 | [Pigeon Post Equipment](../../showcase/quillrun-v0.1.0-contact-sheet.png) | [Models](../../portable/quillrun) | [Guide](../../docs/QUILLRUN.md) |

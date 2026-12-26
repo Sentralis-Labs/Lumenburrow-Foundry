@@ -1,0 +1,756 @@
+{
+  "harpbeat.bell": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bell",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/harpbeat/bell.png",
+    "license": "CC0-1.0",
+    "name": "Bell",
+    "preview": "portable/harpbeat/bell.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "dcee23d61b0ec8b1e0d101df8ab3a97c94e82cf46766b13e696e16fafbd1ec25",
+    "source": "source/harpbeat.py",
+    "style": "pixel-art",
+    "subcategory": "bell",
+    "tags": [
+      "musician",
+      "medieval",
+      "court",
+      "bell"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "musician",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "harpbeat.curtain": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art curtain",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/harpbeat/curtain.png",
+    "license": "CC0-1.0",
+    "name": "Curtain",
+    "preview": "portable/harpbeat/curtain.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f7a2e128a962763d243e464f32eadda8dbd97bb25d497d747cefcf1a672e6413",
+    "source": "source/harpbeat.py",
+    "style": "pixel-art",
+    "subcategory": "curtain",
+    "tags": [
+      "musician",
+      "medieval",
+      "court",
+      "curtain"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "musician",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "harpbeat.drummer": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "beat": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/harpbeat/drum.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art drummer",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/harpbeat/drummer.png",
+    "license": "CC0-1.0",
+    "name": "Drummer",
+    "preview": "portable/harpbeat/drummer.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "e972ac5accdcad5845a81ad662f57d35e3ab2f98b64c89f6a9456febc5e75503",
+    "source": "source/harpbeat.py",
+    "style": "pixel-art",
+    "subcategory": "drummer",
+    "tags": [
+      "musician",
+      "medieval",
+      "court",
+      "drummer"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "musician",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "harpbeat.flutes": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art flutes",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/harpbeat/flutes.png",
+    "license": "CC0-1.0",
+    "name": "Flutes",
+    "preview": "portable/harpbeat/flutes.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "2cb8065ec021ab6414b6a7a91238765dcdca170796ae4fc020a64675072944db",
+    "source": "source/harpbeat.py",
+    "style": "pixel-art",
+    "subcategory": "flutes",
+    "tags": [
+      "musician",
+      "medieval",
+      "court",
+      "flutes"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "musician",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "harpbeat.harp": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art harp",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/harpbeat/harp.png",
+    "license": "CC0-1.0",
+    "name": "Harp",
+    "preview": "portable/harpbeat/harp.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "31c7015ecef47a44d9a7144ce5e0556841462dca3a7edb2b3953631d9595678d",
+    "source": "source/harpbeat.py",
+    "style": "pixel-art",
+    "subcategory": "harp",
+    "tags": [
+      "musician",
+      "medieval",
+      "court",
+      "harp"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "musician",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "harpbeat.hat": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art hat",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/harpbeat/hat.png",
+    "license": "CC0-1.0",
+    "name": "Hat",
+    "preview": "portable/harpbeat/hat.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "70c923646c00457ae3a0029b6db71eebafdeabdad3d620b465bf0068e70af82d",
+    "source": "source/harpbeat.py",
+    "style": "pixel-art",
+    "subcategory": "hat",
+    "tags": [
+      "musician",
+      "medieval",
+      "court",
+      "hat"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "musician",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "harpbeat.herald": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art herald",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/harpbeat/herald.png",
+    "license": "CC0-1.0",
+    "name": "Herald",
+    "preview": "portable/harpbeat/herald.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "dd380148fcea1b9ad4f3a90bbc9bbc2bacb2f36b5b48a1c58a8be42114cd88b0",
+    "source": "source/harpbeat.py",
+    "style": "pixel-art",
+    "subcategory": "herald",
+    "tags": [
+      "musician",
+      "medieval",
+      "court",
+      "herald"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "musician",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "harpbeat.horn": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art horn",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/harpbeat/horn.png",
+    "license": "CC0-1.0",
+    "name": "Horn",
+    "preview": "portable/harpbeat/horn.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9b29562b6dd66f3305495640cffea2a153d64caa05ab2dbdc58932fff7104a19",
+    "source": "source/harpbeat.py",
+    "style": "pixel-art",
+    "subcategory": "horn",
+    "tags": [
+      "musician",
+      "medieval",
+      "court",
+      "horn"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "musician",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "harpbeat.lute": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art lute",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/harpbeat/lute.png",
+    "license": "CC0-1.0",
+    "name": "Lute",
+    "preview": "portable/harpbeat/lute.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "45e8676c0fef3b14a1a79b71f01c3d0fa544cef4e96ff7947f6096d1b8a54a40",
+    "source": "source/harpbeat.py",
+    "style": "pixel-art",
+    "subcategory": "lute",
+    "tags": [
+      "musician",
+      "medieval",
+      "court",
+      "lute"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "musician",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "harpbeat.lutenist": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art lutenist",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/harpbeat/lutenist.png",
+    "license": "CC0-1.0",
+    "name": "Lutenist",
+    "preview": "portable/harpbeat/lutenist.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "2c59bccc98d2c79f0a94c176c319cb5568c93e4eaf74e1fa62d7fecd2e168a21",
+    "source": "source/harpbeat.py",
+    "style": "pixel-art",
+    "subcategory": "lutenist",
+    "tags": [
+      "musician",
+      "medieval",
+      "court",
+      "lutenist"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "musician",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "harpbeat.lyrist": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art lyrist",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/harpbeat/lyrist.png",
+    "license": "CC0-1.0",
+    "name": "Lyrist",
+    "preview": "portable/harpbeat/lyrist.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d2c52797e2b6889d09b49d0c5a028eafc14b7e8a959e4a381309e0648ffa9a08",
+    "source": "source/harpbeat.py",
+    "style": "pixel-art",
+    "subcategory": "lyrist",
+    "tags": [
+      "musician",
+      "medieval",
+      "court",
+      "lyrist"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "musician",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "harpbeat.piper": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art piper",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/harpbeat/piper.png",
+    "license": "CC0-1.0",
+    "name": "Piper",
+    "preview": "portable/harpbeat/piper.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "04654c4c1a843244a651e7cf0c8e0ca486c9cbe46b2a09e3ee77e42caa4c052c",
+    "source": "source/harpbeat.py",
+    "style": "pixel-art",
+    "subcategory": "piper",
+    "tags": [
+      "musician",
+      "medieval",
+      "court",
+      "piper"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "musician",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "harpbeat.platform": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art platform",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/harpbeat/platform.png",
+    "license": "CC0-1.0",
+    "name": "Platform",
+    "preview": "portable/harpbeat/platform.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9b5396892333737b094bfac2145a29cfa885e7e64d0bf1f2b760bd72c1ee83cd",
+    "source": "source/harpbeat.py",
+    "style": "pixel-art",
+    "subcategory": "platform",
+    "tags": [
+      "musician",
+      "medieval",
+      "court",
+      "platform"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "musician",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "harpbeat.ringer": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art ringer",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/harpbeat/ringer.png",
+    "license": "CC0-1.0",
+    "name": "Ringer",
+    "preview": "portable/harpbeat/ringer.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "e1792901be359895612dc56676c748817ae64983f9f293c572c3d8be540b566f",
+    "source": "source/harpbeat.py",
+    "style": "pixel-art",
+    "subcategory": "ringer",
+    "tags": [
+      "musician",
+      "medieval",
+      "court",
+      "ringer"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "musician",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "harpbeat.standard": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art standard",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/harpbeat/standard.png",
+    "license": "CC0-1.0",
+    "name": "Standard",
+    "preview": "portable/harpbeat/standard.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3cd7ad8b2247b5abaeba4e8ebdb6656c49146982a244e8deaafdf6e3324bed92",
+    "source": "source/harpbeat.py",
+    "style": "pixel-art",
+    "subcategory": "standard",
+    "tags": [
+      "musician",
+      "medieval",
+      "court",
+      "standard"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "musician",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "harpbeat.tabour": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tabour",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/harpbeat/tabour.png",
+    "license": "CC0-1.0",
+    "name": "Tabour",
+    "preview": "portable/harpbeat/tabour.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4590b66fada8362b82f008229f668a702ce6f78835a8283d114d8028b8a76277",
+    "source": "source/harpbeat.py",
+    "style": "pixel-art",
+    "subcategory": "tabour",
+    "tags": [
+      "musician",
+      "medieval",
+      "court",
+      "tabour"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "musician",
+      "medieval"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

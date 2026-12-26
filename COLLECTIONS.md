@@ -360,6 +360,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [City Crossing Tiles](showcase/cityjoin-v0.1.0-contact-sheet.png) · [Tiles](portable/cityjoin) · [Godot render](previews/cityjoin/cityjoin-v0.1.0-showcase.png) · [Setup](docs/CITYJOIN.md)
 
+[City Maintenance Vehicles](showcase/streetcare-v0.1.0-contact-sheet.png) · [Models](portable/streetcare) · [Demo](previews/streetcare/streetcare-v0.1.0-preview.png) · [Guide](docs/STREETCARE.md)
+
 [City Parking Sprites](showcase/liftarm-v0.1.0-contact-sheet.png) · [Sprites](portable/liftarm) · [Godot render](previews/liftarm/liftarm-v0.1.0-showcase.png) · [Setup](docs/LIFTARM.md)
 
 [City Playground Equipment](showcase/kitepark-v0.1.0-contact-sheet.png) · [Models](portable/kitepark) · [Demo](previews/kitepark/kitepark-v0.1.0-preview.png) · [Guide](docs/KITEPARK.md)
@@ -433,6 +435,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Cottage Furniture and Hearth](showcase/oakrest-v0.1.0-contact-sheet.png) · [Six models](portable/oakrest) · [Interior demo](previews/oakrest/oakrest-v0.1.0-preview.png) · [Placement guide](docs/OAKREST.md)
 
 [Counterweight Door Puzzle](showcase/pawlkeep-v0.1.0-contact-sheet.png) · [Models](portable/pawlkeep) · [Demo](previews/pawlkeep/pawlkeep-v0.1.0-preview.png) · [Guide](docs/PAWLKEEP.md)
+
+[Court Musician Sprites](showcase/harpbeat-v0.1.0-contact-sheet.png) · [Sprites](portable/harpbeat) · [Godot render](previews/harpbeat/harpbeat-v0.1.0-showcase.png) · [Setup](docs/HARPBEAT.md)
 
 [Courtroom Furniture](showcase/oakcircuit-v0.1.0-contact-sheet.png) · [Models](portable/oakcircuit) · [Demo](previews/oakcircuit/oakcircuit-v0.1.0-preview.png) · [Guide](docs/OAKCIRCUIT.md)
 
@@ -1214,6 +1218,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Mulberry Orchard](showcase/berryspindle-v0.1.0-contact-sheet.png) · [Models](portable/berryspindle) · [Demo](previews/berryspindle/berryspindle-v0.1.0-preview.png) · [Guide](docs/BERRYSPINDLE.md)
 
+[Municipal Service Sprites](showcase/worklight-v0.1.0-contact-sheet.png) · [Sprites](portable/worklight) · [Godot render](previews/worklight/worklight-v0.1.0-showcase.png) · [Setup](docs/WORKLIGHT.md)
+
+[Municipal Service Yard](showcase/bayworks-v0.1.0-contact-sheet.png) · [Models](portable/bayworks) · [Demo](previews/bayworks/bayworks-v0.1.0-preview.png) · [Guide](docs/BAYWORKS.md)
+
 [Mushroom Cave Garden Sprites](showcase/duskcap-v0.1.0-contact-sheet.png) · [Sprites](portable/duskcap) · [Godot render](previews/duskcap/duskcap-v0.1.0-showcase.png) · [Setup](docs/DUSKCAP.md)
 
 [Mushroom Garden Tools](showcase/sporevale-v0.1.0-contact-sheet.png) · [Models](portable/sporevale) · [Demo](previews/sporevale/sporevale-v0.1.0-preview.png) · [Guide](docs/SPOREVALE.md)
@@ -1352,9 +1360,13 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Painted Cave Entrance and Mineral Reliefs](showcase/russetwall-v0.1.0-contact-sheet.png) · [Models](portable/russetwall) · [Demo](previews/russetwall/russetwall-v0.1.0-preview.png) · [Guide](docs/RUSSETWALL.md)
 
+[Painted Court Musicians](showcase/courtband-v0.1.0-contact-sheet.png) · [Models](portable/courtband) · [Demo](previews/courtband/courtband-v0.1.0-preview.png) · [Guide](docs/COURTBAND.md)
+
 [Painted Desert Caravan Animals](showcase/dunekin-v0.1.0-contact-sheet.png) · [Models](portable/dunekin) · [Demo](previews/dunekin/dunekin-v0.1.0-preview.png) · [Guide](docs/DUNEKIN.md)
 
 [Painted Jewel Beetles](showcase/gemcarapace-v0.1.0-contact-sheet.png) · [Models](portable/gemcarapace) · [Demo](previews/gemcarapace/gemcarapace-v0.1.0-preview.png) · [Guide](docs/GEMCARAPACE.md)
+
+[Painted Minstrel Gallery](showcase/songaisle-v0.1.0-contact-sheet.png) · [Models](portable/songaisle) · [Demo](previews/songaisle/songaisle-v0.1.0-preview.png) · [Guide](docs/SONGAISLE.md)
 
 [Painted Palace Birds](showcase/plumebird-v0.1.0-contact-sheet.png) · [Models](portable/plumebird) · [Demo](previews/plumebird/plumebird-v0.1.0-preview.png) · [Guide](docs/PLUMEBIRD.md)
 
@@ -1635,6 +1647,12 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Sandstone Temple Entrance](showcase/dayvault-v0.1.0-contact-sheet.png) · [Models](portable/dayvault) · [Demo](previews/dayvault/dayvault-v0.1.0-preview.png) · [Guide](docs/DAYVAULT.md)
 
 [Sandworm Desert Crossing](showcase/dunetrace-v0.1.0-contact-sheet.png) · [Models](portable/dunetrace) · [Demo](previews/dunetrace/dunetrace-v0.1.0-preview.png) · [Guide](docs/DUNETRACE.md)
+
+[Savanna Field Camp Sprites](showcase/thorncamp-v0.1.0-contact-sheet.png) · [Sprites](portable/thorncamp) · [Godot render](previews/thorncamp/thorncamp-v0.1.0-showcase.png) · [Setup](docs/THORNCAMP.md)
+
+[Savanna Herd Animals](showcase/plainstride-v0.1.0-contact-sheet.png) · [Models](portable/plainstride) · [Demo](previews/plainstride/plainstride-v0.1.0-preview.png) · [Guide](docs/PLAINSTRIDE.md)
+
+[Savanna Predators and Birds](showcase/grasshunt-v0.1.0-contact-sheet.png) · [Models](portable/grasshunt) · [Demo](previews/grasshunt/grasshunt-v0.1.0-preview.png) · [Guide](docs/GRASSHUNT.md)
 
 [Savanna Waterhole](showcase/ochrepool-v0.1.0-contact-sheet.png) · [Models](portable/ochrepool) · [Demo](previews/ochrepool/ochrepool-v0.1.0-preview.png) · [Guide](docs/OCHREPOOL.md)
 

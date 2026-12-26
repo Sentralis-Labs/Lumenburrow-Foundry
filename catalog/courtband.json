@@ -1,0 +1,434 @@
+{
+  "courtband.bells": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.54841,
+        0.0,
+        -0.29483
+      ],
+      [
+        0.59,
+        1.86573,
+        0.45858
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.866,
+          0
+        ],
+        "size": [
+          0.984,
+          1.732,
+          0.563
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bell ringer from Painted Court Musicians",
+    "dimensions_m": [
+      1.13841,
+      1.86573,
+      0.75341
+    ],
+    "file": "portable/courtband/bells.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bell ringer",
+    "pivot": "ground",
+    "preview": "previews/courtband/bells.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8533b7b3c853d07a0cd767b9d99264b1f9177efa8a959145071b15fc894b1dbf",
+    "sockets_m": {},
+    "source": "source/courtband.py#bells",
+    "style": "stylized-low-poly",
+    "subcategory": "bells",
+    "tags": [
+      "twin",
+      "bells"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "medieval",
+      "court"
+    ],
+    "triangles": 848,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "courtband.drum": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.43905,
+        0.0,
+        -0.29483
+      ],
+      [
+        0.43644,
+        1.93782,
+        0.72634
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.894,
+          0
+        ],
+        "size": [
+          0.748,
+          1.788,
+          0.776
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tabour drummer from Painted Court Musicians",
+    "dimensions_m": [
+      0.87549,
+      1.93782,
+      1.02117
+    ],
+    "file": "portable/courtband/drum.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tabour drummer",
+    "pivot": "ground",
+    "preview": "previews/courtband/drum.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "71be148d826af60f61cac744186c1ac54af63f9918c16a6abbf0d15de7543757",
+    "sockets_m": {},
+    "source": "source/courtband.py#drum",
+    "style": "stylized-low-poly",
+    "subcategory": "drum",
+    "tags": [
+      "drum",
+      "mallets"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "medieval",
+      "court"
+    ],
+    "triangles": 776,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "courtband.horn": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.43343,
+        0.0,
+        -0.29483
+      ],
+      [
+        0.44701,
+        2.08119,
+        1.106
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.974,
+          0
+        ],
+        "size": [
+          0.759,
+          1.948,
+          0.754
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fanfare herald from Painted Court Musicians",
+    "dimensions_m": [
+      0.88044,
+      2.08119,
+      1.40083
+    ],
+    "file": "portable/courtband/horn.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fanfare herald",
+    "pivot": "ground",
+    "preview": "previews/courtband/horn.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1e4ee6f15f9e1865cddb80b410eff9cb0fb3688914810e83109d0da38b527322",
+    "sockets_m": {},
+    "source": "source/courtband.py#horn",
+    "style": "stylized-low-poly",
+    "subcategory": "horn",
+    "tags": [
+      "brass",
+      "horn"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "medieval",
+      "court"
+    ],
+    "triangles": 852,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "courtband.lute": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.45541,
+        0.0,
+        -0.29483
+      ],
+      [
+        0.77322,
+        1.94255,
+        0.56575
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.902,
+          0
+        ],
+        "size": [
+          0.879,
+          1.804,
+          0.627
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lute minstrel from Painted Court Musicians",
+    "dimensions_m": [
+      1.22863,
+      1.94255,
+      0.86058
+    ],
+    "file": "portable/courtband/lute.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lute minstrel",
+    "pivot": "ground",
+    "preview": "previews/courtband/lute.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f0c56c889a1d309a1bbcb57a062944fe1ae358bd70143422a6648c1e7154d030",
+    "sockets_m": {},
+    "source": "source/courtband.py#lute",
+    "style": "stylized-low-poly",
+    "subcategory": "lute",
+    "tags": [
+      "string",
+      "lute"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "medieval",
+      "court"
+    ],
+    "triangles": 788,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "courtband.lyre": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.44498,
+        0.0,
+        -0.29483
+      ],
+      [
+        0.4318,
+        2.02125,
+        0.42675
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9685,
+          0
+        ],
+        "size": [
+          0.789,
+          1.937,
+          0.611
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lyre player from Painted Court Musicians",
+    "dimensions_m": [
+      0.87678,
+      2.02125,
+      0.72158
+    ],
+    "file": "portable/courtband/lyre.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lyre player",
+    "pivot": "ground",
+    "preview": "previews/courtband/lyre.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0327b74ff9f7b684a62caacec192b787cb7844742e1ad5626d3b61be6750a849",
+    "sockets_m": {},
+    "source": "source/courtband.py#lyre",
+    "style": "stylized-low-poly",
+    "subcategory": "lyre",
+    "tags": [
+      "string",
+      "frame"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "medieval",
+      "court"
+    ],
+    "triangles": 780,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "courtband.pipes": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.43311,
+        0.0,
+        -0.29483
+      ],
+      [
+        0.44343,
+        1.99262,
+        0.40875
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9405,
+          0
+        ],
+        "size": [
+          0.723,
+          1.881,
+          0.572
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reed piper from Painted Court Musicians",
+    "dimensions_m": [
+      0.87654,
+      1.99262,
+      0.70358
+    ],
+    "file": "portable/courtband/pipes.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reed piper",
+    "pivot": "ground",
+    "preview": "previews/courtband/pipes.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3483c0d1e954bc76ff208fdc4abc9d23315073f502417e62078dbded8332afab",
+    "sockets_m": {},
+    "source": "source/courtband.py#pipes",
+    "style": "stylized-low-poly",
+    "subcategory": "pipes",
+    "tags": [
+      "pan",
+      "pipes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "medieval",
+      "court"
+    ],
+    "triangles": 808,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
