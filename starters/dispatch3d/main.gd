@@ -93,7 +93,9 @@ func _ready() -> void:
     add_child(tug)
     tug.motion_mode = CharacterBody3D.MOTION_MODE_FLOATING
     collider(tug,Vector3(0,.42,0),Vector3(1.28,.84,1.82))
-    model("tug",Vector3.ZERO,.51).reparent(tug,false)
+    var vehicle := model("tug",Vector3.ZERO,.51)
+    vehicle.rotation.y = PI
+    vehicle.reparent(tug,false)
     var layer := CanvasLayer.new()
     add_child(layer)
     layer.add_child(hud)
@@ -125,7 +127,9 @@ func update_score() -> void:
 func drive(direction: Vector2, delta: float) -> void:
     if tally==3:
         return
-    tug.move_and_collide(Vector3(direction.x,0,direction.y)*delta*5)
+    var hit := tug.move_and_collide(Vector3(direction.x,0,direction.y)*delta*5)
+    if hit:
+        tug.move_and_collide(hit.get_remainder().slide(hit.get_normal()))
     for beacon in markers:
         if beacon.visible and tug.position.distance_to(beacon.position)<.91:
             beacon.hide()
@@ -157,6 +161,9 @@ func verify() -> void:
     for i in range(50): drive(Vector2.LEFT,.02)
     for i in range(100): drive(Vector2.RIGHT,.02)
     assert(tally==3)
+    var last := tug.position
+    drive(Vector2.UP,0.1)
+    assert(last==tug.position)
     reset()
     assert(tally==0 and tug.position==START and markers[0].visible)
     print("DISPATCH PLAYTHROUGH OK")

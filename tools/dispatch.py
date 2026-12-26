@@ -37,9 +37,10 @@ for pack, names in selection.items():
 (project/"manifest.json").write_text(json.dumps(manifest,indent=2,sort_keys=True)+"\n")
 out = project.parent/(name+"-v0.1.0.zip")
 with ZipFile(out,"w") as archive:
-    for file in sorted(project.rglob("*")):
-        if not file.is_file() or file.name not in {"project.godot","main.gd","main.tscn","README.md","LICENSE","LICENSING.md","manifest.json",*[Path(a["file"]).name for a in manifest["assets"].values()]}:
-            continue
+    sources = ["project.godot","main.gd","main.tscn","README.md","LICENSE","LICENSING.md","manifest.json"]
+    sources.extend(a["file"] for a in manifest["assets"].values())
+    for path in sorted(sources):
+        file = project/path
         archive.writestr(ZipInfo(file.relative_to(project).as_posix()),file.read_bytes(),compress_type=ZIP_DEFLATED)
 with ZipFile(out) as archive:
     assert archive.testzip() is None and len(archive.namelist())==7+len(manifest["assets"])

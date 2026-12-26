@@ -128,6 +128,9 @@ func verify() -> void:
     for key in [KEY_LEFT,KEY_LEFT,KEY_LEFT,KEY_DOWN,KEY_DOWN,KEY_RIGHT,KEY_RIGHT,KEY_RIGHT,KEY_RIGHT,KEY_RIGHT,KEY_RIGHT]:
         press(key)
     assert(filled()==3)
+    var last := ship
+    press(KEY_LEFT)
+    assert(ship==last)
     press(KEY_R)
     assert(filled()==0 and history.is_empty())
     print("DISPATCH PLAYTHROUGH OK")
