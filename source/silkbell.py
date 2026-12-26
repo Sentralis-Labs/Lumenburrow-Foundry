@@ -34,7 +34,9 @@ def lantern():
     drape(1.317,.487,.741,5,26,28,-.16)
     for j in range(6):
         t=pi*j/3
-        rod((.441*cos(t),.441*sin(t),1.516),(.112*cos(t),.112*sin(t),2.123),.049,27,5)
+        path=[(r*cos(t),r*sin(t),z) for r,z in ((.46,1.448),(.414,1.823),(.233,2.097),(.095,2.169))]
+        for lo,hi in zip(path,path[1:]):
+            rod(lo,hi,.038,27,5)
 
 
 def veil():
