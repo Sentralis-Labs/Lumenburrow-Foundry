@@ -27,6 +27,10 @@ def detail(x,y,z,w,d,h,c):
 def seal(t,head,tail,fins,c,d,spots):
     x,y,z=head
     oval(0,0,.153*t,.246*t,.346*t,.153*t,c,11)
+    # Fur markings follow sloping faces on the back.
+    for k in (1,4,6,10,3,8)[:2*spots]:
+        face=-11+k
+        faces[face]=(faces[face][0],d)
     oval(0,-.098*t,.126*t,.208*t,.272*t,.118*t,d,10)
     rod((0,-.174*t,.174*t),head,.119*t,c,9)
     oval(x,y,z,.171*t,.161*t,.147*t,c,9)
@@ -41,8 +45,6 @@ def seal(t,head,tail,fins,c,d,spots):
         oval(s*a,b,h,.059*t,.112*t,.049*t,c,6)
         rod((0,.193*t,.143*t),(s*.072*t,.39*t,tail),.079*t,c,7)
         oval(s*.084*t,.422*t,tail,.074*t,.126*t,.042*t,c,6)
-        for j in range(spots):
-            detail(s*(.153+j*.014)*t,(.168-.114*j)*t,.239*t,.036*t,.054*t,.029*t,d)
     detail(x,y-.19*t,z,.036*t,.027*t,.027*t,16)
 
 
