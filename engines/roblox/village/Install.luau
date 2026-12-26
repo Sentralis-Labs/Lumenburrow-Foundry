@@ -89,6 +89,17 @@ local function template(key, info, source)
     for _, box in ipairs(info.collision_boxes_m) do
         block(model,"Collision",metres(table.unpack(box.size)),metres(table.unpack(box.center)))
     end
+    if info.threshold then
+        local size = metres(table.unpack(info.threshold))
+        local sill = block(model,"Oak threshold",size,Vector3.new(0,size.Y/2,0))
+        sill.TopSurface = Enum.SurfaceType.Smooth
+        sill.BottomSurface = Enum.SurfaceType.Smooth
+        sill.Color = Color3.fromRGB(169,102,67)
+        sill.Transparency = 0
+    end
+    if info.hinge then
+        model:SetAttribute("HingeOffset",metres(table.unpack(info.hinge)))
+    end
     if key == "village.path" then
         block(model,"Walking Surface",metres(2,.08,2),metres(0,.04,0))
     end

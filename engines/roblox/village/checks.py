@@ -34,3 +34,50 @@ def coverage(rows):
         if key=="lockhouse.entry":
             assert ["village.door",x,.125,z,yaw,"",building] in rows
 
+
+
+def fit_entry(data, rows):
+    """Adapt only the Roblox templates. Portable mesh bounds remain authoritative."""
+    import json
+    import struct
+    from pathlib import Path
+    from math import hypot
+
+    frame = data["lockhouse.entry"]
+    leaf = data["village.door"]
+    left, right, lintel = frame["collision_boxes_m"]
+    half = right["center"][0] - right["size"][0]/2
+    assert abs(left["center"][0]+left["size"][0]/2+half) < 1e-6
+    top = lintel["center"][1] - lintel["size"][1]/2
+    floor = .125
+    for key,x,y,z,yaw,_,room in rows:
+        if key == "lockhouse.entry":
+            assert ["village.door",x,y+floor,z,yaw,"",room] in rows
+    frame["threshold"] = [2*half, floor, .20]
+    width, gap = 1.28, .01
+    height = top-floor-2*gap
+    dx,dy,depth = leaf["dimensions_m"]
+    assert abs(dx-1.26)<1e-5 and abs(dy-2.10)<1e-5
+    leaf["dimensions_m"] = [width,height,depth]
+    leaf["bounds_m"] = [[-width/2,gap,-depth/2],[width/2,gap+height,depth/2]]
+    leaf["collision_boxes_m"] = [dict(center=[0,gap+height/2,0],size=[width,height,.075])]
+    # Pin just outside the front brace so the hinge edge clears the jamb.
+    pin = .084
+    leaf["hinge"] = [-width/2,0,pin]
+
+    raw = Path("portable/village/door.glb").read_bytes()
+    n = struct.unpack_from("<I",raw,12)[0]
+    doc = json.loads(raw[20:20+n])
+    stream = doc["bufferViews"][0]
+    start = 28+n+stream["byteOffset"]
+    points = list(struct.iter_unpack("<fff",raw[start:start+stream["byteLength"]]))
+    points.extend((s*dx/2,0,t*.0375) for s in (-1,1) for t in (-1,1))
+    # During a quarter turn, each X projection is bounded above by
+    # its radius and below by the smaller of its two endpoint values.
+    clearance = half
+    for x,y,z in points:
+        a,b = x*width/dx + width/2, pin-z
+        clearance = min(clearance,half+width/2-hypot(a,b),half-width/2+min(a,b))
+        assert .0099 <= y*height/dy+gap <= top-floor-.0099
+    assert clearance > .001, clearance
+    print(f"Door fit {width:.3f} x {height:.3f} m, minimum lateral swing clearance {clearance*1000:.2f} mm")

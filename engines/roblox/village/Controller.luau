@@ -41,8 +41,8 @@ local function swing(model, key, opening)
     local lid = model:FindFirstChild("Lid")
     local moving = lid or model
     local closed = moving:GetPivot()
-    local radius = (key == "village.door" and .63 or .98)/.28
-    local offset = lid and CFrame.identity or CFrame.new(-radius,0,0)
+    local pin = model:GetAttribute("HingeOffset") or Vector3.new(-.98/.28,0,0)
+    local offset = lid and CFrame.identity or CFrame.new(pin)
     local angle = lid and -1.48 or -math.pi/2
     local driver = Instance.new("NumberValue")
     driver.Changed:Connect(function(value)

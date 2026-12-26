@@ -11,7 +11,7 @@ from tools.roblox_files import inspect
 from tools.validate import model
 from source.village import recipes, categories, category as default_category, sizes
 from .layout import scene
-from .checks import lanes, coverage
+from .checks import lanes, coverage, fit_entry
 
 HERE = Path(__file__).parent
 OUT = Path("build/village")
@@ -110,6 +110,7 @@ def package(records, rows):
     ET.SubElement(installer[-1].find("Properties"),"bool",name="Disabled").text = "true"
     data = {k:{p:r[p] for p in ("name","bounds_m","dimensions_m","collision_boxes_m","group")}
             for k,r in records.items()}
+    fit_entry(data, rows)
     payload = json.dumps([data,rows],separators=(",",":"))
     item(installer,"ModuleScript","Plan",'return game:GetService("HttpService"):JSONDecode([==['+payload+']==])')
     target = OUT/"Village.rbxmx"
