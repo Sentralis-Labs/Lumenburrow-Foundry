@@ -24,8 +24,8 @@ for i, name in enumerate(["heather","north","east","ne","south","vertical","se",
             if north_south:d=min(d,u)
             if east_west:d=min(d,v)
             inside=0<x<31 and 0<y<31
-            seed=(x*13+y*37+x*y*5)%103
-            c=grass if inside and seed<25 else leaf
+            seed=((x*5309 ^ y*3889 ^ (x*y*67))>>2)%103
+            c=grass if inside and seed<13 else leaf
             if inside and seed==8:c="#db82a9"
             if d<=15:
                 a,b=(y,x) if u>15 else (x,y)
