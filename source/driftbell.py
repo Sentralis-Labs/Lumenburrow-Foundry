@@ -79,7 +79,7 @@ for index, name in enumerate(["moon","box","compass","crown","friedegg","helmet"
                 rect(12+x,v,9,2,(teal,pink,lemon)[j%3])
         elif index==10:
             for j in range(6):
-                u,v=15+round(5*sin(a+j)),6+4*j
+                u,v=15+round(5*sin(a+j)),6+round(3.8*j)
                 disc(u,v,4,sea);disc(u,v,2,teal)
         elif index==11:
             stream(13,13,14,rose,1);stream(17,13,10,sea,3)
