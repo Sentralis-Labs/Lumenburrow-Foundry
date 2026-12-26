@@ -68,7 +68,7 @@ for index, name in enumerate(["flag","deck","pier","entry","window","stairs","ro
     elif name=="roof":
         rect(21,6,4,13,ink)
         poly([(3,23),(16,6),(28,23)],scarlet)
-        line([(3,23),(16,6),(28,23)],pine,4)
+        line([(5,22),(16,6),(27,22)],pine,4)
         rect(14,16,5,5,mist)
     elif name=="rack":
         for x in (3,26):rect(x,5,3,22,soil)
