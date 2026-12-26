@@ -1,0 +1,428 @@
+{
+  "junkbin.fan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.625,
+        0.0,
+        -0.5
+      ],
+      [
+        0.625,
+        1.5,
+        0.375
+      ]
+    ],
+    "category": "equipment",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.717,
+          0
+        ],
+        "size": [
+          0.84,
+          1.434,
+          0.489
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Desk fan from Voxel Salvage Appliances",
+    "dimensions_m": [
+      1.25,
+      1.5,
+      0.875
+    ],
+    "file": "portable/junkbin/fan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Desk fan",
+    "pivot": "ground",
+    "preview": "previews/junkbin/fan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d1c1ba2f6f9afbd4183b1a89a095a4407d4d625378ba5ee867f0f53bf828fd2d",
+    "sockets_m": {},
+    "source": "source/junkbin.py#fan",
+    "style": "stylized-low-poly",
+    "subcategory": "fan",
+    "tags": [
+      "ventilation"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "reclamation",
+      "industrial"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "junkbin.oven": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.5
+      ],
+      [
+        0.75,
+        1.125,
+        0.625
+      ]
+    ],
+    "category": "equipment",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4375,
+          0
+        ],
+        "size": [
+          1.5,
+          0.875,
+          1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Countertop oven from Voxel Salvage Appliances",
+    "dimensions_m": [
+      1.5,
+      1.125,
+      1.125
+    ],
+    "file": "portable/junkbin/oven.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Countertop oven",
+    "pivot": "ground",
+    "preview": "previews/junkbin/oven.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fd4aed10c576a8ab8064a23ad94e1dfb7b53d5fa45d6ea98e0e8789c93aa6d37",
+    "sockets_m": {},
+    "source": "source/junkbin.py#oven",
+    "style": "stylized-low-poly",
+    "subcategory": "oven",
+    "tags": [
+      "cooker"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "reclamation",
+      "industrial"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "junkbin.radio": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.25
+      ],
+      [
+        0.75,
+        1.375,
+        0.5
+      ]
+    ],
+    "category": "equipment",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.375,
+          0
+        ],
+        "size": [
+          1.5,
+          0.75,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Portable receiver from Voxel Salvage Appliances",
+    "dimensions_m": [
+      1.5,
+      1.375,
+      0.75
+    ],
+    "file": "portable/junkbin/radio.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Portable receiver",
+    "pivot": "ground",
+    "preview": "previews/junkbin/radio.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b904b160e7877ac6d713019b6f2840ff11d4d6e5e44d7031e3971df485a1fb07",
+    "sockets_m": {},
+    "source": "source/junkbin.py#radio",
+    "style": "stylized-low-poly",
+    "subcategory": "radio",
+    "tags": [
+      "radio"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "reclamation",
+      "industrial"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "junkbin.tv": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.625
+      ],
+      [
+        0.75,
+        1.5,
+        0.625
+      ]
+    ],
+    "category": "equipment",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5,
+          0
+        ],
+        "size": [
+          1.5,
+          1,
+          0.98
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Aerial television from Voxel Salvage Appliances",
+    "dimensions_m": [
+      1.5,
+      1.5,
+      1.25
+    ],
+    "file": "portable/junkbin/tv.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Aerial television",
+    "pivot": "ground",
+    "preview": "previews/junkbin/tv.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1896e6a14ee294ed21661134d0b5cabb16bc2e857451f2c54c747a81250ab8a4",
+    "sockets_m": {},
+    "source": "source/junkbin.py#tv",
+    "style": "stylized-low-poly",
+    "subcategory": "tv",
+    "tags": [
+      "television"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "reclamation",
+      "industrial"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "junkbin.vacuum": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.625,
+        0.0,
+        -0.5
+      ],
+      [
+        0.625,
+        1.375,
+        0.625
+      ]
+    ],
+    "category": "equipment",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.373,
+          0
+        ],
+        "size": [
+          0.91,
+          0.746,
+          0.93
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Canister vacuum from Voxel Salvage Appliances",
+    "dimensions_m": [
+      1.25,
+      1.375,
+      1.125
+    ],
+    "file": "portable/junkbin/vacuum.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Canister vacuum",
+    "pivot": "ground",
+    "preview": "previews/junkbin/vacuum.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "adbf6c92a3127c9a431bbeb8f90ef85c0d7bccd99f64e64fb997a062883090e1",
+    "sockets_m": {},
+    "source": "source/junkbin.py#vacuum",
+    "style": "stylized-low-poly",
+    "subcategory": "vacuum",
+    "tags": [
+      "cleaning"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "reclamation",
+      "industrial"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "junkbin.washer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.625,
+        0.0,
+        -0.625
+      ],
+      [
+        0.625,
+        1.375,
+        0.625
+      ]
+    ],
+    "category": "equipment",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6875,
+          0
+        ],
+        "size": [
+          1.25,
+          1.375,
+          1.125
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Front load washer from Voxel Salvage Appliances",
+    "dimensions_m": [
+      1.25,
+      1.375,
+      1.25
+    ],
+    "file": "portable/junkbin/washer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Front load washer",
+    "pivot": "ground",
+    "preview": "previews/junkbin/washer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ca2c7cc142c24982a50efdd3da0f6f40a6720ced0b78b04b193eb1f05992515c",
+    "sockets_m": {},
+    "source": "source/junkbin.py#washer",
+    "style": "stylized-low-poly",
+    "subcategory": "washer",
+    "tags": [
+      "laundry"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "reclamation",
+      "industrial"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

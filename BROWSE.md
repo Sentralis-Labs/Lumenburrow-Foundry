@@ -10,7 +10,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Architecture and interiors](#architecture-and-interiors) | [91](#architecture-and-interiors-3d) | [15](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [25](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [32](#caves-and-mining-3d) | [9](#caves-and-mining-2d) |
-| [Crafts and workshops](#crafts-and-workshops) | [69](#crafts-and-workshops-3d) | [27](#crafts-and-workshops-2d) |
+| [Crafts and workshops](#crafts-and-workshops) | [71](#crafts-and-workshops-3d) | [28](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [69](#fantasy-and-magic-3d) | [37](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [93](#farms-and-food-production-3d) | [35](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [37](#landscapes-and-trails-3d) | [20](#landscapes-and-trails-2d) |
@@ -460,6 +460,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Village Pottery Shop](showcase/ochrecoil-v0.1.0-contact-sheet.png) | [Models](portable/ochrecoil) | [Guide](docs/OCHRECOIL.md) |
 | [Voxel Building Site Equipment](showcase/pouryard-v0.1.0-contact-sheet.png) | [Models](portable/pouryard) | [Guide](docs/POURYARD.md) |
 | [Voxel Forge Equipment](showcase/embergrid-v0.1.0-contact-sheet.png) | [Models](portable/embergrid) | [Guide](docs/EMBERGRID.md) |
+| [Voxel Reclamation Machinery](showcase/ramworks-v0.1.0-contact-sheet.png) | [Models](portable/ramworks) | [Guide](docs/RAMWORKS.md) |
+| [Voxel Salvage Appliances](showcase/junkbin-v0.1.0-contact-sheet.png) | [Models](portable/junkbin) | [Guide](docs/JUNKBIN.md) |
 | [Watch Repair Workshop](showcase/pivotreed-v0.1.0-contact-sheet.png) | [Models](portable/pivotreed) | [Guide](docs/PIVOTREED.md) |
 | [Water Powered Paper Mill](showcase/feltstream-v0.1.0-contact-sheet.png) | [Models](portable/feltstream) | [Guide](docs/FELTSTREAM.md) |
 | [Water Powered Sawmill](showcase/pinekerf-v0.1.0-contact-sheet.png) | [Models](portable/pinekerf) | [Guide](docs/PINEKERF.md) |
@@ -496,6 +498,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Medieval Craft Animations](showcase/forgebeat-v0.1.0-contact-sheet.png) | [Sprites](portable/forgebeat) | [Guide](docs/FORGEBEAT.md) |
 | [Mosaic Workshop Sprites](showcase/tessera-v0.1.0-contact-sheet.png) | [Sprites](portable/tessera) | [Guide](docs/TESSERA.md) |
 | [Orbital Maintenance Robot Animations](showcase/orbitfix-v0.1.0-contact-sheet.png) | [Sprites](portable/orbitfix) | [Guide](docs/ORBITFIX.md) |
+| [Reclamation Yard Sprites](showcase/ramcycle-v0.1.0-contact-sheet.png) | [Sprites](portable/ramcycle) | [Guide](docs/RAMCYCLE.md) |
 | [Royal Mint Sprites](showcase/mintmark-v0.1.0-contact-sheet.png) | [Sprites](portable/mintmark) | [Guide](docs/MINTMARK.md) |
 | [Royal Scriptorium Sprites](showcase/inkfolio-v0.1.0-contact-sheet.png) | [Sprites](portable/inkfolio) | [Guide](docs/INKFOLIO.md) |
 | [Silk Production Sprites](showcase/loomvale-v0.1.0-contact-sheet.png) | [Sprites](portable/loomvale) | [Guide](docs/LOOMVALE.md) |

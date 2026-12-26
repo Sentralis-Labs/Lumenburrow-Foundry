@@ -1,0 +1,512 @@
+{
+  "ramworks.belt": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.875
+      ],
+      [
+        1.5,
+        1.25,
+        0.875
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5,
+          0
+        ],
+        "size": [
+          3,
+          1,
+          1.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Roller conveyor from Voxel Reclamation Machinery",
+    "dimensions_m": [
+      3.0,
+      1.25,
+      1.75
+    ],
+    "file": "portable/ramworks/belt.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Roller conveyor",
+    "pivot": "ground",
+    "preview": "previews/ramworks/belt.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6cddd775bb36f9d2a626d17eaef65ccee8a2ecd24a850dceff8e1dc8f11bea7a",
+    "sockets_m": {},
+    "source": "source/ramworks.py#belt",
+    "style": "stylized-low-poly",
+    "subcategory": "belt",
+    "tags": [
+      "belt"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "reclamation",
+      "industrial"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ramworks.feed": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.25,
+        0.0,
+        -1.125
+      ],
+      [
+        1.25,
+        2.5,
+        1.125
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.205,
+          0
+        ],
+        "size": [
+          1.81,
+          2.41,
+          1.58
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stepped hopper from Voxel Reclamation Machinery",
+    "dimensions_m": [
+      2.5,
+      2.5,
+      2.25
+    ],
+    "file": "portable/ramworks/feed.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stepped hopper",
+    "pivot": "ground",
+    "preview": "previews/ramworks/feed.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2cbeb13ceffbd422e010353288191ddd8794be570f5c48b27dbc8727c5e97e91",
+    "sockets_m": {},
+    "source": "source/ramworks.py#feed",
+    "style": "stylized-low-poly",
+    "subcategory": "feed",
+    "tags": [
+      "intake"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "reclamation",
+      "industrial"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ramworks.frame": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.625,
+        0.0,
+        -1.0
+      ],
+      [
+        1.625,
+        4.625,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1875,
+          0
+        ],
+        "size": [
+          3.25,
+          0.375,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          3,
+          0
+        ],
+        "size": [
+          3.25,
+          0.5,
+          2
+        ]
+      },
+      {
+        "center": [
+          -1.375,
+          1.5625,
+          0
+        ],
+        "size": [
+          0.5,
+          2.375,
+          1.625
+        ]
+      },
+      {
+        "center": [
+          1.375,
+          1.5625,
+          0
+        ],
+        "size": [
+          0.5,
+          2.375,
+          1.625
+        ]
+      },
+      {
+        "center": [
+          -0.625,
+          3.9375,
+          0
+        ],
+        "size": [
+          0.625,
+          1.375,
+          1
+        ]
+      },
+      {
+        "center": [
+          0.625,
+          3.9375,
+          0
+        ],
+        "size": [
+          0.625,
+          1.375,
+          1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin cylinder press from Voxel Reclamation Machinery",
+    "dimensions_m": [
+      3.25,
+      4.625,
+      2.0
+    ],
+    "file": "portable/ramworks/frame.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin cylinder press",
+    "pivot": "ground",
+    "preview": "previews/ramworks/frame.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "68a596bcc9875391bb8c8d9924c4915b5308755f573f826703216425a02866a3",
+    "sockets_m": {},
+    "source": "source/ramworks.py#frame",
+    "style": "stylized-low-poly",
+    "subcategory": "frame",
+    "tags": [
+      "frame"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "reclamation",
+      "industrial"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ramworks.panel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.5
+      ],
+      [
+        0.75,
+        2.5,
+        0.625
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.98,
+          0
+        ],
+        "size": [
+          1.43,
+          1.96,
+          0.79
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cycle console from Voxel Reclamation Machinery",
+    "dimensions_m": [
+      1.5,
+      2.5,
+      1.125
+    ],
+    "file": "portable/ramworks/panel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cycle console",
+    "pivot": "ground",
+    "preview": "previews/ramworks/panel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "248b7e09442b489f3e0be986e2f8d82602c2071acf954db184c995652d706025",
+    "sockets_m": {},
+    "source": "source/ramworks.py#panel",
+    "style": "stylized-low-poly",
+    "subcategory": "panel",
+    "tags": [
+      "controls"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "reclamation",
+      "industrial"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ramworks.piston": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.75
+      ],
+      [
+        1.0,
+        2.375,
+        0.875
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1875,
+          0
+        ],
+        "size": [
+          2,
+          0.375,
+          1.5
+        ]
+      },
+      {
+        "center": [
+          -0.625,
+          1.375,
+          0
+        ],
+        "size": [
+          0.5,
+          2,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          0.625,
+          1.375,
+          0
+        ],
+        "size": [
+          0.5,
+          2,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Striped press ram from Voxel Reclamation Machinery",
+    "dimensions_m": [
+      2.0,
+      2.375,
+      1.625
+    ],
+    "file": "portable/ramworks/piston.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Striped press ram",
+    "pivot": "ground",
+    "preview": "previews/ramworks/piston.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "67d67a6b8ce7796349e599ba630d2d71016c743dc7d531278fe33b18caaff6c3",
+    "sockets_m": {},
+    "source": "source/ramworks.py#piston",
+    "style": "stylized-low-poly",
+    "subcategory": "piston",
+    "tags": [
+      "piston"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "reclamation",
+      "industrial"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ramworks.skip": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.375,
+        0.0,
+        -1.0
+      ],
+      [
+        1.375,
+        1.5,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.735,
+          0
+        ],
+        "size": [
+          2.47,
+          1.47,
+          1.73
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Scrap skip from Voxel Reclamation Machinery",
+    "dimensions_m": [
+      2.75,
+      1.5,
+      2.0
+    ],
+    "file": "portable/ramworks/skip.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Scrap skip",
+    "pivot": "ground",
+    "preview": "previews/ramworks/skip.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f4c5e4c2a35a61ef9ccc0fb0e3816c96f33f18f8b0be705f11255476453b8fc3",
+    "sockets_m": {},
+    "source": "source/ramworks.py#skip",
+    "style": "stylized-low-poly",
+    "subcategory": "skip",
+    "tags": [
+      "bin"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "reclamation",
+      "industrial"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -129,6 +129,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Medieval Craft Animations](../../showcase/forgebeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/forgebeat) | [Guide](../../docs/FORGEBEAT.md) |
 | [Mosaic Workshop Sprites](../../showcase/tessera-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tessera) | [Guide](../../docs/TESSERA.md) |
 | [Orbital Maintenance Robot Animations](../../showcase/orbitfix-v0.1.0-contact-sheet.png) | [Sprites](../../portable/orbitfix) | [Guide](../../docs/ORBITFIX.md) |
+| [Reclamation Yard Sprites](../../showcase/ramcycle-v0.1.0-contact-sheet.png) | [Sprites](../../portable/ramcycle) | [Guide](../../docs/RAMCYCLE.md) |
 | [Royal Mint Sprites](../../showcase/mintmark-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mintmark) | [Guide](../../docs/MINTMARK.md) |
 | [Royal Scriptorium Sprites](../../showcase/inkfolio-v0.1.0-contact-sheet.png) | [Sprites](../../portable/inkfolio) | [Guide](../../docs/INKFOLIO.md) |
 | [Silk Production Sprites](../../showcase/loomvale-v0.1.0-contact-sheet.png) | [Sprites](../../portable/loomvale) | [Guide](../../docs/LOOMVALE.md) |

@@ -1668,6 +1668,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Rainforest Wildlife Sprites](showcase/verdelark-v0.1.0-contact-sheet.png) · [Sprites](portable/verdelark) · [Godot render](previews/verdelark/verdelark-v0.1.0-showcase.png) · [Setup](docs/VERDELARK.md)
 
+[Reclamation Yard Sprites](showcase/ramcycle-v0.1.0-contact-sheet.png) · [Sprites](portable/ramcycle) · [Godot render](previews/ramcycle/ramcycle-v0.1.0-showcase.png) · [Setup](docs/RAMCYCLE.md)
+
 [Record Store Fixtures](showcase/groovefold-v0.1.0-contact-sheet.png) · [Models](portable/groovefold) · [Demo](previews/groovefold/groovefold-v0.1.0-preview.png) · [Guide](docs/GROOVEFOLD.md)
 
 [Recording Studio Equipment](showcase/velvetake-v0.1.0-contact-sheet.png) · [Models](portable/velvetake) · [Demo](previews/velvetake/velvetake-v0.1.0-preview.png) · [Guide](docs/VELVETAKE.md)
@@ -2224,11 +2226,15 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Voxel Quarry Terraces](showcase/cutbank-v0.1.0-contact-sheet.png) · [Models](portable/cutbank) · [Demo](previews/cutbank/cutbank-v0.1.0-preview.png) · [Guide](docs/CUTBANK.md)
 
+[Voxel Reclamation Machinery](showcase/ramworks-v0.1.0-contact-sheet.png) · [Models](portable/ramworks) · [Demo](previews/ramworks/ramworks-v0.1.0-preview.png) · [Guide](docs/RAMWORKS.md)
+
 [Voxel Rune Archive](showcase/runehall-v0.1.0-contact-sheet.png) · [Models](portable/runehall) · [Demo](previews/runehall/runehall-v0.1.0-preview.png) · [Guide](docs/RUNEHALL.md)
 
 [Voxel Rune Decoding Equipment](showcase/keyglyph-v0.1.0-contact-sheet.png) · [Models](portable/keyglyph) · [Demo](previews/keyglyph/keyglyph-v0.1.0-preview.png) · [Guide](docs/KEYGLYPH.md)
 
 [Voxel Rune Golems](showcase/coreguard-v0.1.0-contact-sheet.png) · [Models](portable/coreguard) · [Demo](previews/coreguard/coreguard-v0.1.0-preview.png) · [Guide](docs/COREGUARD.md)
+
+[Voxel Salvage Appliances](showcase/junkbin-v0.1.0-contact-sheet.png) · [Models](portable/junkbin) · [Demo](previews/junkbin/junkbin-v0.1.0-preview.png) · [Guide](docs/JUNKBIN.md)
 
 [Voxel Sandstone Aqueduct](showcase/highwater-v0.1.0-contact-sheet.png) · [Models](portable/highwater) · [Demo](previews/highwater/highwater-v0.1.0-preview.png) · [Guide](docs/HIGHWATER.md)
 
