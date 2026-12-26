@@ -129,6 +129,10 @@ tapestore
 fruitmarch
 orbitgate
 orbitfleet
+glassrise
+atriumdesk
+botbay
+portbots
 dunemouth
 coalcoil
 resinrow
@@ -424,6 +428,8 @@ houndwag
 cycadhatch
 lagoontide
 orbitblink
+liftlight
+botcharge
 saltspur
 scentstall
 skyplume
@@ -588,6 +594,8 @@ COLLECTIONS = {
     "cycadhatch": ("cycadhatch.json", "0.1.0"),
     "lagoontide": ("lagoontide.json", "0.1.0"),
     "orbitblink": ("orbitblink.json", "0.1.0"),
+    "liftlight": ("liftlight.json", "0.1.0"),
+    "botcharge": ("botcharge.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -708,6 +716,10 @@ COLLECTIONS = {
     "fruitmarch": ("fruitmarch.json", "0.1.0"),
     "orbitgate": ("orbitgate.json", "0.1.0"),
     "orbitfleet": ("orbitfleet.json", "0.1.0"),
+    "glassrise": ("glassrise.json", "0.1.0"),
+    "atriumdesk": ("atriumdesk.json", "0.1.0"),
+    "botbay": ("botbay.json", "0.1.0"),
+    "portbots": ("portbots.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -2220,6 +2232,14 @@ def audit(base):
         path = f"portable/orbitblink/{filename}.png"
         png(path, (width,32))
         claim(files, path, "orbitblink " + filename)
+    for filename,width in (("atlas",512),("arrival",256)):
+        path = f"portable/liftlight/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "liftlight " + filename)
+    for filename,width in (("atlas",512),("charging",256)):
+        path = f"portable/botcharge/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "botcharge " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

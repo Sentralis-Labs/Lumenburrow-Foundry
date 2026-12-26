@@ -1,0 +1,434 @@
+{
+  "atriumdesk.badge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4135,
+        0.0,
+        -0.3435
+      ],
+      [
+        0.4135,
+        1.954,
+        0.461
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9355,
+          0
+        ],
+        "size": [
+          0.757,
+          1.871,
+          0.445
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Visitor kiosk from Office Tower Lobby",
+    "dimensions_m": [
+      0.827,
+      1.954,
+      0.8045
+    ],
+    "file": "portable/atriumdesk/badge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Visitor kiosk",
+    "pivot": "ground",
+    "preview": "previews/atriumdesk/badge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b661cddb0a798796fc774fa4100ac01c3a8522cbceaf3bb496a076ee7befe92b",
+    "sockets_m": {},
+    "source": "source/atriumdesk.py#badge",
+    "style": "stylized-low-poly",
+    "subcategory": "badge",
+    "tags": [
+      "badge",
+      "printer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "office",
+      "tower"
+    ],
+    "triangles": 152,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "atriumdesk.desk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.573,
+        0.0,
+        -0.527
+      ],
+      [
+        1.573,
+        1.801,
+        0.527
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5795,
+          0
+        ],
+        "size": [
+          3.05,
+          1.159,
+          0.985
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reception desk from Office Tower Lobby",
+    "dimensions_m": [
+      3.146,
+      1.801,
+      1.054
+    ],
+    "file": "portable/atriumdesk/desk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reception desk",
+    "pivot": "ground",
+    "preview": "previews/atriumdesk/desk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ca5e6ca23892b5fbc37f5f8d614e7c4f7002b0a3f16e9af4ac1b142a330b6cb7",
+    "sockets_m": {},
+    "source": "source/atriumdesk.py#desk",
+    "style": "stylized-low-poly",
+    "subcategory": "desk",
+    "tags": [
+      "oak",
+      "slats"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "office",
+      "tower"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "atriumdesk.directory": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.594,
+        0.0,
+        -0.327
+      ],
+      [
+        0.594,
+        2.3175,
+        0.327
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1425,
+          0
+        ],
+        "size": [
+          1.048,
+          2.285,
+          0.282
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Floor directory from Office Tower Lobby",
+    "dimensions_m": [
+      1.188,
+      2.3175,
+      0.654
+    ],
+    "file": "portable/atriumdesk/directory.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Floor directory",
+    "pivot": "ground",
+    "preview": "previews/atriumdesk/directory.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8f85bde034f0b327f910ff9d31539940cd4198899da40799eed506f9a41e101d",
+    "sockets_m": {},
+    "source": "source/atriumdesk.py#directory",
+    "style": "stylized-low-poly",
+    "subcategory": "directory",
+    "tags": [
+      "six",
+      "listings"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "office",
+      "tower"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "atriumdesk.lanes": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.85,
+        0.0,
+        -0.7125
+      ],
+      [
+        0.85,
+        1.163,
+        0.7125
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5685,
+          0
+        ],
+        "size": [
+          1.666,
+          1.137,
+          1.394
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Badge gate from Office Tower Lobby",
+    "dimensions_m": [
+      1.7,
+      1.163,
+      1.425
+    ],
+    "file": "portable/atriumdesk/lanes.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Badge gate",
+    "pivot": "ground",
+    "preview": "previews/atriumdesk/lanes.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "28c66e157e19d85883662b1e88eff797e38dcdb409f9644d67c2bae259c9c841",
+    "sockets_m": {},
+    "source": "source/atriumdesk.py#lanes",
+    "style": "stylized-low-poly",
+    "subcategory": "lanes",
+    "tags": [
+      "closed",
+      "panel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "office",
+      "tower"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "atriumdesk.lift": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.291,
+        0.0,
+        -0.2355
+      ],
+      [
+        1.291,
+        2.942,
+        0.35058
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.4675,
+          0
+        ],
+        "size": [
+          2.569,
+          2.935,
+          0.577
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Glass lift from Office Tower Lobby",
+    "dimensions_m": [
+      2.582,
+      2.942,
+      0.58608
+    ],
+    "file": "portable/atriumdesk/lift.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Glass lift",
+    "pivot": "ground",
+    "preview": "previews/atriumdesk/lift.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4f60a0dde42bb2176bb609d44df98b3c22f9b287ed90778a0b34b69b4cb6776e",
+    "sockets_m": {},
+    "source": "source/atriumdesk.py#lift",
+    "style": "stylized-low-poly",
+    "subcategory": "lift",
+    "tags": [
+      "up",
+      "indicator"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "office",
+      "tower"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "atriumdesk.seat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3575,
+        0.0,
+        -0.417
+      ],
+      [
+        1.3575,
+        0.9975,
+        0.417
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.442,
+          0
+        ],
+        "size": [
+          2.701,
+          0.884,
+          0.821
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lobby settee from Office Tower Lobby",
+    "dimensions_m": [
+      2.715,
+      0.9975,
+      0.834
+    ],
+    "file": "portable/atriumdesk/seat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lobby settee",
+    "pivot": "ground",
+    "preview": "previews/atriumdesk/seat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9d3f5aa4e84213b2a84c20acf88274909b89caeafb553f92c0d22cbb237211d7",
+    "sockets_m": {},
+    "source": "source/atriumdesk.py#seat",
+    "style": "stylized-low-poly",
+    "subcategory": "seat",
+    "tags": [
+      "three",
+      "cushions"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "office",
+      "tower"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

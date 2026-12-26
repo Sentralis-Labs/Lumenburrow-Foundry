@@ -1,0 +1,470 @@
+{
+  "botbay.berth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.98,
+        0.0,
+        -0.936
+      ],
+      [
+        0.98,
+        2.36,
+        0.936
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8175,
+          0
+        ],
+        "size": [
+          1.919,
+          1.635,
+          1.811
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Charging berth from Retro Robot Maintenance Bay",
+    "dimensions_m": [
+      1.96,
+      2.36,
+      1.872
+    ],
+    "file": "portable/botbay/berth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Charging berth",
+    "pivot": "ground",
+    "preview": "previews/botbay/berth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ff505aaf6ee7fa82b9fa401e0dbc355c66d474925a99a7c4fdfb724ca590ad0a",
+    "sockets_m": {},
+    "source": "source/botbay.py#berth",
+    "style": "stylized-low-poly",
+    "subcategory": "berth",
+    "tags": [
+      "contact",
+      "pins"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "robot",
+      "spaceport"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "botbay.cradle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.915,
+        0.0,
+        -0.5135
+      ],
+      [
+        0.915,
+        1.575,
+        0.5135
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.637,
+          0
+        ],
+        "size": [
+          1.778,
+          1.274,
+          0.853
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chassis cradle from Retro Robot Maintenance Bay",
+    "dimensions_m": [
+      1.83,
+      1.575,
+      1.027
+    ],
+    "file": "portable/botbay/cradle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chassis cradle",
+    "pivot": "ground",
+    "preview": "previews/botbay/cradle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a2c66075b35fdc41c0917c769620081ea708c42f4158110c0552f87b24e04b70",
+    "sockets_m": {},
+    "source": "source/botbay.py#cradle",
+    "style": "stylized-low-poly",
+    "subcategory": "cradle",
+    "tags": [
+      "rotary",
+      "clamps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "robot",
+      "spaceport"
+    ],
+    "triangles": 188,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "botbay.parts": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9945,
+        0.0,
+        -0.4485
+      ],
+      [
+        0.9945,
+        1.353,
+        0.4485
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.585,
+          0
+        ],
+        "size": [
+          1.91,
+          1.17,
+          0.814
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spare parts bench from Retro Robot Maintenance Bay",
+    "dimensions_m": [
+      1.989,
+      1.353,
+      0.897
+    ],
+    "file": "portable/botbay/parts.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spare parts bench",
+    "pivot": "ground",
+    "preview": "previews/botbay/parts.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f30c216e7c83a400f072f72f2a45baf21cc7285c987a75d1a245c86fa3c9c8ff",
+    "sockets_m": {},
+    "source": "source/botbay.py#parts",
+    "style": "stylized-low-poly",
+    "subcategory": "parts",
+    "tags": [
+      "sorted",
+      "sockets"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "robot",
+      "spaceport"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "botbay.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7025,
+        0.0,
+        -0.407
+      ],
+      [
+        0.7025,
+        1.898,
+        0.406
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9445,
+          0
+        ],
+        "size": [
+          1.386,
+          1.889,
+          0.793
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Battery shelf from Retro Robot Maintenance Bay",
+    "dimensions_m": [
+      1.405,
+      1.898,
+      0.813
+    ],
+    "file": "portable/botbay/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Battery shelf",
+    "pivot": "ground",
+    "preview": "previews/botbay/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1eacad9f3d19be670fcce81fddcee1048f407f050ed61eeebb453562c54a4cdf",
+    "sockets_m": {},
+    "source": "source/botbay.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "power",
+      "cells"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "robot",
+      "spaceport"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "botbay.scanner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.147,
+        0.0,
+        -0.452
+      ],
+      [
+        1.147,
+        2.4165,
+        0.452
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.073,
+          0
+        ],
+        "size": [
+          2.294,
+          0.146,
+          0.904
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.164,
+          0
+        ],
+        "size": [
+          2.253,
+          0.503,
+          0.623
+        ]
+      },
+      {
+        "center": [
+          -1.001,
+          1.158,
+          0
+        ],
+        "size": [
+          0.289,
+          2.316,
+          0.631
+        ]
+      },
+      {
+        "center": [
+          1.001,
+          1.158,
+          0
+        ],
+        "size": [
+          0.289,
+          2.316,
+          0.631
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inspection arch from Retro Robot Maintenance Bay",
+    "dimensions_m": [
+      2.294,
+      2.4165,
+      0.904
+    ],
+    "file": "portable/botbay/scanner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inspection arch",
+    "pivot": "ground",
+    "preview": "previews/botbay/scanner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "681fe14b92fbed63b3de17f63b97c9c363cd8097af1e445e58b81359cdc6736b",
+    "sockets_m": {},
+    "source": "source/botbay.py#scanner",
+    "style": "stylized-low-poly",
+    "subcategory": "scanner",
+    "tags": [
+      "scan",
+      "lights"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "robot",
+      "spaceport"
+    ],
+    "triangles": 316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "botbay.welder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.61504,
+        0,
+        -0.43939
+      ],
+      [
+        0.98703,
+        2.121,
+        0.43939
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7405,
+          0
+        ],
+        "size": [
+          0.89,
+          1.481,
+          0.609
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Welding arm from Retro Robot Maintenance Bay",
+    "dimensions_m": [
+      1.60207,
+      2.121,
+      0.87878
+    ],
+    "file": "portable/botbay/welder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Welding arm",
+    "pivot": "ground",
+    "preview": "previews/botbay/welder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0f291f335be5f6b682e8342a10967df73597bb341feae177b8e89ef830d8192d",
+    "sockets_m": {},
+    "source": "source/botbay.py#welder",
+    "style": "stylized-low-poly",
+    "subcategory": "welder",
+    "tags": [
+      "three",
+      "joints"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "robot",
+      "spaceport"
+    ],
+    "triangles": 400,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

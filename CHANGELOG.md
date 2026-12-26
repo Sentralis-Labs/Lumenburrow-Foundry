@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Modular Glass Office Tower, Office Tower Lobby, Office Tower Sprites, Retro Robot Maintenance Bay, Retro Spaceport Robots, Spaceport Robot Sprites.
+
 - Added Painted Wildflower Ceramics, Retro Video Rental Store, Cartoon Fruit Parade, Retro Orbital Terminal, Retro Orbital Shuttle Fleet, Orbital Terminal Sprites.
 
 - Added Castle Hound Kennels, Castle Hounds, Castle Kennel Sprites, Voxel Cycad Valley, Voxel Dinosaurs, Cycad Valley Sprites, Lagoon Gondola Landing, Lagoon Gondolas and Rowing Gear, Gondola Landing Sprites.

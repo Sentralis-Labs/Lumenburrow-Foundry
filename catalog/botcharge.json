@@ -1,0 +1,756 @@
+{
+  "botcharge.battery": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "charge": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/botcharge/charging.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art battery",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/botcharge/battery.png",
+    "license": "CC0-1.0",
+    "name": "Battery",
+    "preview": "portable/botcharge/battery.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7e1b7c89053812dba49808580e1a71636887b9fc8c4be1615069756243664850",
+    "source": "source/botcharge.py",
+    "style": "pixel-art",
+    "subcategory": "battery",
+    "tags": [
+      "robot",
+      "spaceport",
+      "maintenance",
+      "battery"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "robot",
+      "spaceport"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "botcharge.berth": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art berth",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/botcharge/berth.png",
+    "license": "CC0-1.0",
+    "name": "Berth",
+    "preview": "portable/botcharge/berth.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d0f038d5d1614ea9fcdbf750b3d3d567815f8790c812a8640aefb1f9b01d43d5",
+    "source": "source/botcharge.py",
+    "style": "pixel-art",
+    "subcategory": "berth",
+    "tags": [
+      "robot",
+      "spaceport",
+      "maintenance",
+      "berth"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "robot",
+      "spaceport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "botcharge.chip": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art chip",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/botcharge/chip.png",
+    "license": "CC0-1.0",
+    "name": "Chip",
+    "preview": "portable/botcharge/chip.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f6ef6cb6aab96864f397d7ac63f8d369fc4c8d90eecb243d6fccb33322635199",
+    "source": "source/botcharge.py",
+    "style": "pixel-art",
+    "subcategory": "chip",
+    "tags": [
+      "robot",
+      "spaceport",
+      "maintenance",
+      "chip"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "robot",
+      "spaceport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "botcharge.cradle": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art cradle",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/botcharge/cradle.png",
+    "license": "CC0-1.0",
+    "name": "Cradle",
+    "preview": "portable/botcharge/cradle.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "5177be58422ceb9867f856bfe2b5def6f0ac7280fa16fce6ee76dd74a2888578",
+    "source": "source/botcharge.py",
+    "style": "pixel-art",
+    "subcategory": "cradle",
+    "tags": [
+      "robot",
+      "spaceport",
+      "maintenance",
+      "cradle"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "robot",
+      "spaceport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "botcharge.crawler": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art crawler",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/botcharge/crawler.png",
+    "license": "CC0-1.0",
+    "name": "Crawler",
+    "preview": "portable/botcharge/crawler.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "0cd2deaa12385d2f6367e48ff9c3d933444d8c6dddb93be38b557ea8a97ef23c",
+    "source": "source/botcharge.py",
+    "style": "pixel-art",
+    "subcategory": "crawler",
+    "tags": [
+      "robot",
+      "spaceport",
+      "maintenance",
+      "crawler"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "robot",
+      "spaceport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "botcharge.guide": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art guide",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/botcharge/guide.png",
+    "license": "CC0-1.0",
+    "name": "Guide",
+    "preview": "portable/botcharge/guide.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c8efb39f08d93387452a209ba7c6e44840a5d73341be84cfd8d4fb059754e7ed",
+    "source": "source/botcharge.py",
+    "style": "pixel-art",
+    "subcategory": "guide",
+    "tags": [
+      "robot",
+      "spaceport",
+      "maintenance",
+      "guide"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "robot",
+      "spaceport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "botcharge.loader": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art loader",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/botcharge/loader.png",
+    "license": "CC0-1.0",
+    "name": "Loader",
+    "preview": "portable/botcharge/loader.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "dfce9d82ac51063b6053afed7cf5d7747ecaa80d3981e8a6556e2bf84fc970d5",
+    "source": "source/botcharge.py",
+    "style": "pixel-art",
+    "subcategory": "loader",
+    "tags": [
+      "robot",
+      "spaceport",
+      "maintenance",
+      "loader"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "robot",
+      "spaceport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "botcharge.parcel": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art parcel",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/botcharge/parcel.png",
+    "license": "CC0-1.0",
+    "name": "Parcel",
+    "preview": "portable/botcharge/parcel.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "456716c7b3081ac2b890d24ede1322b1663c746ba713466f130c7f183cfb6e68",
+    "source": "source/botcharge.py",
+    "style": "pixel-art",
+    "subcategory": "parcel",
+    "tags": [
+      "robot",
+      "spaceport",
+      "maintenance",
+      "parcel"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "robot",
+      "spaceport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "botcharge.parts": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art parts",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/botcharge/parts.png",
+    "license": "CC0-1.0",
+    "name": "Parts",
+    "preview": "portable/botcharge/parts.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d30e63265e602e229478a642a1d1be3490dcc41cf9d7122866b0e64bf12f7dfd",
+    "source": "source/botcharge.py",
+    "style": "pixel-art",
+    "subcategory": "parts",
+    "tags": [
+      "robot",
+      "spaceport",
+      "maintenance",
+      "parts"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "robot",
+      "spaceport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "botcharge.scanner": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art scanner",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/botcharge/scanner.png",
+    "license": "CC0-1.0",
+    "name": "Scanner",
+    "preview": "portable/botcharge/scanner.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1e02d8e2b6699788901fe1442b8477a6d3ac64ef69acb779ae9f1a9780f2be7b",
+    "source": "source/botcharge.py",
+    "style": "pixel-art",
+    "subcategory": "scanner",
+    "tags": [
+      "robot",
+      "spaceport",
+      "maintenance",
+      "scanner"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "robot",
+      "spaceport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "botcharge.shelf": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art shelf",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/botcharge/shelf.png",
+    "license": "CC0-1.0",
+    "name": "Shelf",
+    "preview": "portable/botcharge/shelf.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "35ca07e62237f6f2f6c343d4ba97e06b979cc120c4f8e78691c875573aad7ae6",
+    "source": "source/botcharge.py",
+    "style": "pixel-art",
+    "subcategory": "shelf",
+    "tags": [
+      "robot",
+      "spaceport",
+      "maintenance",
+      "shelf"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "robot",
+      "spaceport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "botcharge.socket": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art socket",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/botcharge/socket.png",
+    "license": "CC0-1.0",
+    "name": "Socket",
+    "preview": "portable/botcharge/socket.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "61416795e3c10c4d8c3261435d092ec8ad68bc3b9b78e516b4c15b3c9657f178",
+    "source": "source/botcharge.py",
+    "style": "pixel-art",
+    "subcategory": "socket",
+    "tags": [
+      "robot",
+      "spaceport",
+      "maintenance",
+      "socket"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "robot",
+      "spaceport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "botcharge.sweeper": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art sweeper",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/botcharge/sweeper.png",
+    "license": "CC0-1.0",
+    "name": "Sweeper",
+    "preview": "portable/botcharge/sweeper.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "20f16acdebe19f695fdb658427a0793c653fe76304a962ea2ce68325a6c8f484",
+    "source": "source/botcharge.py",
+    "style": "pixel-art",
+    "subcategory": "sweeper",
+    "tags": [
+      "robot",
+      "spaceport",
+      "maintenance",
+      "sweeper"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "robot",
+      "spaceport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "botcharge.toolbox": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art toolbox",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/botcharge/toolbox.png",
+    "license": "CC0-1.0",
+    "name": "Toolbox",
+    "preview": "portable/botcharge/toolbox.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "dfb99a805beb46012ce71d7c803f76e70592668b7cd7524c180664908e580e87",
+    "source": "source/botcharge.py",
+    "style": "pixel-art",
+    "subcategory": "toolbox",
+    "tags": [
+      "robot",
+      "spaceport",
+      "maintenance",
+      "toolbox"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "robot",
+      "spaceport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "botcharge.walker": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art walker",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/botcharge/walker.png",
+    "license": "CC0-1.0",
+    "name": "Walker",
+    "preview": "portable/botcharge/walker.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "71d5376836aa42f89c784d45a6141e3f26dc5baa3438ad93e90b7042dff5dc77",
+    "source": "source/botcharge.py",
+    "style": "pixel-art",
+    "subcategory": "walker",
+    "tags": [
+      "robot",
+      "spaceport",
+      "maintenance",
+      "walker"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "robot",
+      "spaceport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "botcharge.welder": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art welder",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/botcharge/welder.png",
+    "license": "CC0-1.0",
+    "name": "Welder",
+    "preview": "portable/botcharge/welder.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7ce3ceb959d4a1a69fc085c0f6c64dfe1fed9c20513fa76249c1f3c37fda2564",
+    "source": "source/botcharge.py",
+    "style": "pixel-art",
+    "subcategory": "welder",
+    "tags": [
+      "robot",
+      "spaceport",
+      "maintenance",
+      "welder"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "robot",
+      "spaceport"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}
