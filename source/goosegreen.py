@@ -2,6 +2,7 @@ from source.mesh import box,pot,rod,loft,palette
 from source.collision import box as proxy
 from math import cos,sin,pi
 palette.extend("222336 403745 744837 96583d c1844a e6ac64 f5e2b9 fff4dc 1e4945 2f7253 60a056 90ba50 cbd964 e58781 f68737 9b899c".split())
+palette.append('63bac5')
 theme=["cozy","meadow","goose"]
 
 def bun(x,y,z,r,h,c,n=7):
@@ -45,7 +46,7 @@ def gate():
 
 def pool():
     pot(0,0,0,[(0,.752),(.174,.826),(.208,.817)],24,16)
-    pot(0,0,.181,[(0,.782),(.039,.779)],25,16)
+    pot(0,0,.181,[(0,.782),(.039,.779)],32,16)
     for j in range(13):
         a=pi*(j/8-.25)
         rod((.771*cos(a),.771*sin(a),.186),(.775*cos(a),.775*sin(a),.299),.114,19+j%3,7)
@@ -62,7 +63,7 @@ def shelter():
         for j in range(5):
             box(.839*s,0,.112+j*.208,.092,1.496,.194,20-j%2)
         for y in (-.789,.789):
-            rod((.953*s,y,1.074),(0,y,1.558),.083,21,6)
+            rod((.953*s,y,1.048),(0,y,1.507),.058,21,6)
         for j in range(7):
             box(s*(.078+j*.152),0,1.516-.077*j,.183,1.892,.133,24+j%2)
     for j in range(5):
