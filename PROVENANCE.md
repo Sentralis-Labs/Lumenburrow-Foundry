@@ -885,3 +885,6 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Dojo Practice Animations | source/formstep.py | Original AI-assisted Dojo Practice Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
 | Ice Skating Effects | source/bladeglint.py | Original AI-assisted Ice Skating Effects artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
 | Tournament Celebration Effects | source/crowdcheer.py | Original AI-assisted Tournament Celebration Effects artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Realism Mechanical Room Fixtures | source/plantbay.py, source/mesh.py | Original AI-assisted Realism Mechanical Room Fixtures artwork. No third-party material. |
+| Miniature Hill Forts | source/keephex.py, source/mesh.py | Original AI-assisted Miniature Hill Forts artwork. No third-party material. |
+| Ink Raven Heraldry Sprites | source/crowpen.py | Original AI-assisted Ink Raven Heraldry Sprites artwork. No third-party material. The unfold loop extends the wing and the atlas combines the individual sprites. |

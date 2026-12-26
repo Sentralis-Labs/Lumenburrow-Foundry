@@ -2,9 +2,11 @@
 
 [Live progress](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/1325) · [Open assignments](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues?q=is%3Aissue+is%3Aopen) · [Browse assets](BROWSE.md)
 
-## Phase 2 · 10,000 unique assets
+## Phase 4 · 15,000 unique assets
 
-Explore [Painted](styles/painted/), [Retro](styles/retro/) and [Cartoon](styles/cartoon/). The next collections build out science fiction settings and modern cities with characters, vehicles and matching sprites.
+Explore the [Realism mechanical room](docs/PLANTBAY.md), [Miniature hill forts](docs/KEEPHEX.md) and [Ink raven heraldry](docs/CROWPEN.md). The next collections cover articulated vehicles, specialized buildings and weather. The starter kit target is twelve playable projects.
+
+## Starter scenes and related collections
 
 | Setting | Models | Sprites |
 | --- | --- | --- |
@@ -15,6 +17,10 @@ Explore [Painted](styles/painted/), [Retro](styles/retro/) and [Cartoon](styles/
 Play the [2D cargo puzzle](starters/dispatch2d/) or drive the [3D spaceport tug](starters/dispatch3d/) in Godot 4.8.
 
 ## Completed milestones
+
+The [Phase 3 audit](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/2057) covers 12,500 designs across 1,344 collections. Browse the [Gothic](styles/gothic/) and [Stylized](styles/stylized/) collections.
+
+The [Phase 2 audit](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/1815) verified 10,000 designs across 1,134 collections, including [Painted](styles/painted/), [Retro](styles/retro/) and [Cartoon](styles/cartoon/).
 
 The [Phase 1 audit](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/1541) verified 7,512 unique designs across 901 collections. Each design counts once across exports, animation frames and starter scenes. [Engine coverage](docs/RESULTS.md) distinguishes automated checks from Studio tests.
 
