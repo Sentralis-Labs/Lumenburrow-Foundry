@@ -12,6 +12,7 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | --- | --- | --- |
 | [Cozy Alpaca Herd](../../showcase/tuftfolk-v0.1.0-contact-sheet.png) | [Models](../../portable/tuftfolk) | [Guide](../../docs/TUFTFOLK.md) |
 | [Cozy Cat Familiars](../../showcase/purrward-v0.1.0-contact-sheet.png) | [Models](../../portable/purrward) | [Guide](../../docs/PURRWARD.md) |
+| [Cozy Highland Cattle](../../showcase/brackenfold-v0.1.0-contact-sheet.png) | [Models](../../portable/brackenfold) | [Guide](../../docs/BRACKENFOLD.md) |
 | [Cozy Mouse Tradesfolk](../../showcase/crumbfolk-v0.1.0-contact-sheet.png) | [Models](../../portable/crumbfolk) | [Guide](../../docs/CRUMBFOLK.md) |
 | [Cozy Panda Family](../../showcase/pandakin-v0.1.0-contact-sheet.png) | [Models](../../portable/pandakin) | [Guide](../../docs/PANDAKIN.md) |
 | [Cozy Rabbit Family](../../showcase/cloverkin-v0.1.0-contact-sheet.png) | [Models](../../portable/cloverkin) | [Guide](../../docs/CLOVERKIN.md) |
@@ -36,6 +37,7 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | [Cozy Alpaca Pasture](../../showcase/fleecemead-v0.1.0-contact-sheet.png) | [Models](../../portable/fleecemead) | [Guide](../../docs/FLEECEMEAD.md) |
 | [Cozy Barnyard Flock](../../showcase/farmflock-v0.1.0-contact-sheet.png) | [Models](../../portable/farmflock) | [Guide](../../docs/FARMFLOCK.md) |
 | [Cozy Chicken Run](../../showcase/cluckyard-v0.1.0-contact-sheet.png) | [Models](../../portable/cluckyard) | [Guide](../../docs/CLUCKYARD.md) |
+| [Cozy Croft Pastures](../../showcase/heatherlea-v0.1.0-contact-sheet.png) | [Models](../../portable/heatherlea) | [Guide](../../docs/HEATHERLEA.md) |
 | [Cozy Jam Kitchen](../../showcase/jamleaf-v0.1.0-contact-sheet.png) | [Models](../../portable/jamleaf) | [Guide](../../docs/JAMLEAF.md) |
 | [Cozy Peach Orchard](../../showcase/blushrow-v0.1.0-contact-sheet.png) | [Models](../../portable/blushrow) | [Guide](../../docs/BLUSHROW.md) |
 | [Maple Sap Collection Equipment](../../showcase/maplesap-v0.1.0-contact-sheet.png) | [Models](../../portable/maplesap) | [Guide](../../docs/MAPLESAP.md) |

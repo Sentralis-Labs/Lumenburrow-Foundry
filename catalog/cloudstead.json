@@ -1,0 +1,686 @@
+{
+  "cloudstead.balloon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.663,
+        0,
+        -2.896
+      ],
+      [
+        2.663,
+        6.514,
+        2.663
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.866,
+          0
+        ],
+        "size": [
+          4.24,
+          0.768,
+          4.24
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.741,
+          0
+        ],
+        "size": [
+          1.365,
+          1.482,
+          1.365
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.626,
+          -1.615
+        ],
+        "size": [
+          1.589,
+          0.752,
+          1.173
+        ]
+      },
+      {
+        "center": [
+          0,
+          5.214,
+          -1.615
+        ],
+        "size": [
+          2.173,
+          2.572,
+          2.173
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Balloon landing from Cartoon Cloud Ports",
+    "dimensions_m": [
+      5.326,
+      6.514,
+      5.559
+    ],
+    "file": "portable/cloudstead/balloon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Balloon landing",
+    "pivot": "ground",
+    "preview": "previews/cloudstead/balloon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "250b215dc691a0c2d2b0b82cc6b492b834068c208505090aa627adfa771231a4",
+    "sockets_m": {},
+    "source": "source/cloudstead.py#balloon",
+    "style": "stylized-low-poly",
+    "subcategory": "balloon",
+    "tags": [
+      "basket",
+      "ropes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "port",
+      "sky"
+    ],
+    "triangles": 796,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cloudstead.ring": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.663,
+        0,
+        -2.663
+      ],
+      [
+        2.663,
+        6.43,
+        2.663
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.866,
+          0
+        ],
+        "size": [
+          4.24,
+          0.768,
+          4.24
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.741,
+          0
+        ],
+        "size": [
+          1.365,
+          1.482,
+          1.365
+        ]
+      },
+      {
+        "center": [
+          -1.766,
+          3.387,
+          0
+        ],
+        "size": [
+          0.472,
+          2.274,
+          0.472
+        ]
+      },
+      {
+        "center": [
+          1.766,
+          3.387,
+          0
+        ],
+        "size": [
+          0.472,
+          2.274,
+          0.472
+        ]
+      },
+      {
+        "center": [
+          0,
+          5.742,
+          0
+        ],
+        "size": [
+          3.433,
+          1.016,
+          0.407
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rainbow boarding arch from Cartoon Cloud Ports",
+    "dimensions_m": [
+      5.326,
+      6.43,
+      5.326
+    ],
+    "file": "portable/cloudstead/ring.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rainbow boarding arch",
+    "pivot": "ground",
+    "preview": "previews/cloudstead/ring.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bee74ac4949626d2bfbdea3223fc811381335b9a70df99a5a776454d7721900a",
+    "sockets_m": {},
+    "source": "source/cloudstead.py#ring",
+    "style": "stylized-low-poly",
+    "subcategory": "ring",
+    "tags": [
+      "approach",
+      "gate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "port",
+      "sky"
+    ],
+    "triangles": 868,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cloudstead.signal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.663,
+        0,
+        -2.663
+      ],
+      [
+        2.663,
+        4.812,
+        2.663
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.866,
+          0
+        ],
+        "size": [
+          4.24,
+          0.768,
+          4.24
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.741,
+          0
+        ],
+        "size": [
+          1.365,
+          1.482,
+          1.365
+        ]
+      },
+      {
+        "center": [
+          -1.671,
+          3.523,
+          0
+        ],
+        "size": [
+          0.694,
+          2.546,
+          0.694
+        ]
+      },
+      {
+        "center": [
+          1.671,
+          3.523,
+          0
+        ],
+        "size": [
+          0.694,
+          2.546,
+          0.694
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flight signal pad from Cartoon Cloud Ports",
+    "dimensions_m": [
+      5.326,
+      4.812,
+      5.326
+    ],
+    "file": "portable/cloudstead/signal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flight signal pad",
+    "pivot": "ground",
+    "preview": "previews/cloudstead/signal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9a0e8b6bb2cb5b4c50be5641b35b35d5307fb3887cdc09f939eda6318d7d31e4",
+    "sockets_m": {},
+    "source": "source/cloudstead.py#signal",
+    "style": "stylized-low-poly",
+    "subcategory": "signal",
+    "tags": [
+      "runway",
+      "beacons"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "port",
+      "sky"
+    ],
+    "triangles": 880,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cloudstead.stop": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.663,
+        0,
+        -2.663
+      ],
+      [
+        2.663,
+        4.937,
+        2.663
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.866,
+          0
+        ],
+        "size": [
+          4.24,
+          0.768,
+          4.24
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.741,
+          0
+        ],
+        "size": [
+          1.365,
+          1.482,
+          1.365
+        ]
+      },
+      {
+        "center": [
+          -1.291,
+          3.438,
+          -1.231
+        ],
+        "size": [
+          0.182,
+          2.376,
+          0.182
+        ]
+      },
+      {
+        "center": [
+          1.291,
+          3.438,
+          -1.231
+        ],
+        "size": [
+          0.182,
+          2.376,
+          0.182
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.571,
+          -1.222
+        ],
+        "size": [
+          2.575,
+          0.642,
+          0.696
+        ]
+      },
+      {
+        "center": [
+          0,
+          4.703,
+          -1.188
+        ],
+        "size": [
+          3.367,
+          0.31,
+          1.722
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Striped waiting stand from Cartoon Cloud Ports",
+    "dimensions_m": [
+      5.326,
+      4.937,
+      5.326
+    ],
+    "file": "portable/cloudstead/stop.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Striped waiting stand",
+    "pivot": "ground",
+    "preview": "previews/cloudstead/stop.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2511d3fa5f7463c73bf9fcb716e6a661ae1d31c18baaab0d3bc6c96f68af8242",
+    "sockets_m": {},
+    "source": "source/cloudstead.py#stop",
+    "style": "stylized-low-poly",
+    "subcategory": "stop",
+    "tags": [
+      "covered",
+      "bench"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "port",
+      "sky"
+    ],
+    "triangles": 996,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cloudstead.tower": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.663,
+        0,
+        -2.817
+      ],
+      [
+        2.663,
+        6.083,
+        2.663
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.866,
+          0
+        ],
+        "size": [
+          4.24,
+          0.768,
+          4.24
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.741,
+          0
+        ],
+        "size": [
+          1.365,
+          1.482,
+          1.365
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.208,
+          -1.714
+        ],
+        "size": [
+          1.43,
+          1.916,
+          1.43
+        ]
+      },
+      {
+        "center": [
+          0,
+          4.982,
+          -1.714
+        ],
+        "size": [
+          1.796,
+          1.632,
+          1.796
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sky radio tower from Cartoon Cloud Ports",
+    "dimensions_m": [
+      5.326,
+      6.083,
+      5.48
+    ],
+    "file": "portable/cloudstead/tower.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sky radio tower",
+    "pivot": "ground",
+    "preview": "previews/cloudstead/tower.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7c59196801b3ef8ec58529294dd07e9464cb1de4851f4f266e873163d0149d0c",
+    "sockets_m": {},
+    "source": "source/cloudstead.py#tower",
+    "style": "stylized-low-poly",
+    "subcategory": "tower",
+    "tags": [
+      "control",
+      "cabin"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "port",
+      "sky"
+    ],
+    "triangles": 880,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cloudstead.windsock": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.663,
+        0,
+        -2.663
+      ],
+      [
+        2.663,
+        6.17,
+        2.663
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.866,
+          0
+        ],
+        "size": [
+          4.24,
+          0.768,
+          4.24
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.741,
+          0
+        ],
+        "size": [
+          1.365,
+          1.482,
+          1.365
+        ]
+      },
+      {
+        "center": [
+          -1.37,
+          3.616,
+          -0.618
+        ],
+        "size": [
+          0.412,
+          2.732,
+          0.412
+        ]
+      },
+      {
+        "center": [
+          0.076,
+          5.227,
+          -0.618
+        ],
+        "size": [
+          3.03,
+          0.735,
+          0.541
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wind gauge island from Cartoon Cloud Ports",
+    "dimensions_m": [
+      5.326,
+      6.17,
+      5.326
+    ],
+    "file": "portable/cloudstead/windsock.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wind gauge island",
+    "pivot": "ground",
+    "preview": "previews/cloudstead/windsock.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1672d9e9e86241ae37f45b7a98c3959dd16a53182ae78e6b43edcf8711da014e",
+    "sockets_m": {},
+    "source": "source/cloudstead.py#windsock",
+    "style": "stylized-low-poly",
+    "subcategory": "windsock",
+    "tags": [
+      "striped",
+      "windsock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "port",
+      "sky"
+    ],
+    "triangles": 840,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

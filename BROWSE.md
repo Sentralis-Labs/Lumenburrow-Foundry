@@ -6,13 +6,13 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [48](#animals-and-characters-3d) | [34](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [83](#architecture-and-interiors-3d) | [11](#architecture-and-interiors-2d) |
+| [Animals and characters](#animals-and-characters) | [50](#animals-and-characters-3d) | [35](#animals-and-characters-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [84](#architecture-and-interiors-3d) | [11](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [24](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [32](#caves-and-mining-3d) | [9](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [67](#crafts-and-workshops-3d) | [18](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [66](#fantasy-and-magic-3d) | [33](#fantasy-and-magic-2d) |
-| [Farms and food production](#farms-and-food-production) | [90](#farms-and-food-production-3d) | [30](#farms-and-food-production-2d) |
+| [Farms and food production](#farms-and-food-production) | [91](#farms-and-food-production-3d) | [31](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [36](#landscapes-and-trails-3d) | [16](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [36](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [26](#music-and-festivals-3d) | [6](#music-and-festivals-2d) |
@@ -38,12 +38,14 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cartoon Fruit Parade](showcase/fruitmarch-v0.1.0-contact-sheet.png) | [Models](portable/fruitmarch) | [Guide](docs/FRUITMARCH.md) |
 | [Cartoon Hockey Animals](showcase/puckclub-v0.1.0-contact-sheet.png) | [Models](portable/puckclub) | [Guide](docs/PUCKCLUB.md) |
 | [Cartoon Monster Students](showcase/pupilpod-v0.1.0-contact-sheet.png) | [Models](portable/pupilpod) | [Guide](docs/PUPILPOD.md) |
+| [Cartoon Sky Whales](showcase/mistfluke-v0.1.0-contact-sheet.png) | [Models](portable/mistfluke) | [Guide](docs/MISTFLUKE.md) |
 | [Cartoon Street Food Vendors](showcase/curbcrew-v0.1.0-contact-sheet.png) | [Models](portable/curbcrew) | [Guide](docs/CURBCREW.md) |
 | [Cartoon Tide Pool Friends](showcase/tinyfins-v0.1.0-contact-sheet.png) | [Models](portable/tinyfins) | [Guide](docs/TINYFINS.md) |
 | [Castle Hounds](showcase/houndpack-v0.1.0-contact-sheet.png) | [Models](portable/houndpack) | [Guide](docs/HOUNDPACK.md) |
 | [Cliff Griffin Characters](showcase/crownclaw-v0.1.0-contact-sheet.png) | [Models](portable/crownclaw) | [Guide](docs/CROWNCLAW.md) |
 | [Cozy Alpaca Herd](showcase/tuftfolk-v0.1.0-contact-sheet.png) | [Models](portable/tuftfolk) | [Guide](docs/TUFTFOLK.md) |
 | [Cozy Cat Familiars](showcase/purrward-v0.1.0-contact-sheet.png) | [Models](portable/purrward) | [Guide](docs/PURRWARD.md) |
+| [Cozy Highland Cattle](showcase/brackenfold-v0.1.0-contact-sheet.png) | [Models](portable/brackenfold) | [Guide](docs/BRACKENFOLD.md) |
 | [Cozy Mouse Tradesfolk](showcase/crumbfolk-v0.1.0-contact-sheet.png) | [Models](portable/crumbfolk) | [Guide](docs/CRUMBFOLK.md) |
 | [Cozy Panda Family](showcase/pandakin-v0.1.0-contact-sheet.png) | [Models](portable/pandakin) | [Guide](docs/PANDAKIN.md) |
 | [Cozy Rabbit Family](showcase/cloverkin-v0.1.0-contact-sheet.png) | [Models](portable/cloverkin) | [Guide](docs/CLOVERKIN.md) |
@@ -116,6 +118,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Rainforest Wildlife Sprites](showcase/verdelark-v0.1.0-contact-sheet.png) | [Sprites](portable/verdelark) | [Guide](docs/VERDELARK.md) |
 | [River Fishing Sprites](showcase/brookcast-v0.1.0-contact-sheet.png) | [Sprites](portable/brookcast) | [Guide](docs/BROOKCAST.md) |
 | [Savanna Wildlife Sprites](showcase/grasscall-v0.1.0-contact-sheet.png) | [Sprites](portable/grasscall) | [Guide](docs/GRASSCALL.md) |
+| [Sky Whale Sprites](showcase/breezepod-v0.1.0-contact-sheet.png) | [Sprites](portable/breezepod) | [Guide](docs/BREEZEPOD.md) |
 | [Sled Dog Mail Sprites](showcase/pawpost-v0.1.0-contact-sheet.png) | [Sprites](portable/pawpost) | [Guide](docs/PAWPOST.md) |
 | [Subway Passenger and Staff Sprites](showcase/rushbell-v0.1.0-contact-sheet.png) | [Sprites](portable/rushbell) | [Guide](docs/RUSHBELL.md) |
 | [Tide Pool Wildlife Sprites](showcase/tidebrim-v0.1.0-contact-sheet.png) | [Sprites](portable/tidebrim) | [Guide](docs/TIDEBRIM.md) |
@@ -145,6 +148,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Brick Apartment Exterior](showcase/brickmarch-v0.1.0-contact-sheet.png) | [Models](portable/brickmarch) | [Guide](docs/BRICKMARCH.md) |
 | [Caravanserai Courtyard Modules](showcase/sandcourt-v0.1.0-contact-sheet.png) | [Models](portable/sandcourt) | [Guide](docs/SANDCOURT.md) |
 | [Caravanserai Guest Furnishings](showcase/courtguest-v0.1.0-contact-sheet.png) | [Models](portable/courtguest) | [Guide](docs/COURTGUEST.md) |
+| [Cartoon Cloud Ports](showcase/cloudstead-v0.1.0-contact-sheet.png) | [Models](portable/cloudstead) | [Guide](docs/CLOUDSTEAD.md) |
 | [Cartoon Monster Classroom](showcase/deskfang-v0.1.0-contact-sheet.png) | [Models](portable/deskfang) | [Guide](docs/DESKFANG.md) |
 | [Cedar Bathhouse Furniture](showcase/mistlinen-v0.1.0-contact-sheet.png) | [Models](portable/mistlinen) | [Guide](docs/MISTLINEN.md) |
 | [Compact Apartment Bedroom](showcase/larkflat-v0.1.0-contact-sheet.png) | [Models](portable/larkflat) | [Guide](docs/LARKFLAT.md) |
@@ -604,6 +608,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cozy Alpaca Pasture](showcase/fleecemead-v0.1.0-contact-sheet.png) | [Models](portable/fleecemead) | [Guide](docs/FLEECEMEAD.md) |
 | [Cozy Barnyard Flock](showcase/farmflock-v0.1.0-contact-sheet.png) | [Models](portable/farmflock) | [Guide](docs/FARMFLOCK.md) |
 | [Cozy Chicken Run](showcase/cluckyard-v0.1.0-contact-sheet.png) | [Models](portable/cluckyard) | [Guide](docs/CLUCKYARD.md) |
+| [Cozy Croft Pastures](showcase/heatherlea-v0.1.0-contact-sheet.png) | [Models](portable/heatherlea) | [Guide](docs/HEATHERLEA.md) |
 | [Cozy Jam Kitchen](showcase/jamleaf-v0.1.0-contact-sheet.png) | [Models](portable/jamleaf) | [Guide](docs/JAMLEAF.md) |
 | [Cozy Peach Orchard](showcase/blushrow-v0.1.0-contact-sheet.png) | [Models](portable/blushrow) | [Guide](docs/BLUSHROW.md) |
 | [Cranberry Harvest Beds](showcase/rubyfen-v0.1.0-contact-sheet.png) | [Models](portable/rubyfen) | [Guide](docs/RUBYFEN.md) |
@@ -696,6 +701,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Farm Worker Animations](showcase/fieldbeat-v0.1.0-contact-sheet.png) | [Sprites](portable/fieldbeat) | [Guide](docs/FIELDBEAT.md) |
 | [Farmyard Sprites](showcase/hedgefield-v0.1.0-contact-sheet.png) | [Sprites](portable/hedgefield) | [Guide](docs/HEDGEFIELD.md) |
 | [Heathland Beekeeping Sprites](showcase/briarbell-v0.1.0-contact-sheet.png) | [Sprites](portable/briarbell) | [Guide](docs/BRIARBELL.md) |
+| [Highland Pasture Sprites](showcase/moorbell-v0.1.0-contact-sheet.png) | [Sprites](portable/moorbell) | [Guide](docs/MOORBELL.md) |
 | [Kiwi Harvest Sprites](showcase/kiwirun-v0.1.0-contact-sheet.png) | [Sprites](portable/kiwirun) | [Guide](docs/KIWIRUN.md) |
 | [Lemon Fair Sprites](showcase/summerpour-v0.1.0-contact-sheet.png) | [Sprites](portable/summerpour) | [Guide](docs/SUMMERPOUR.md) |
 | [Maple Festival Sprites](showcase/sapsong-v0.1.0-contact-sheet.png) | [Sprites](portable/sapsong) | [Guide](docs/SAPSONG.md) |

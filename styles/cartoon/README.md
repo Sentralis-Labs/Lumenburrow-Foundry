@@ -14,6 +14,7 @@ Exaggerated silhouettes, expressive faces and oversized shoes give static charac
 | [Cartoon Fruit Parade](../../showcase/fruitmarch-v0.1.0-contact-sheet.png) | [Models](../../portable/fruitmarch) | [Guide](../../docs/FRUITMARCH.md) |
 | [Cartoon Hockey Animals](../../showcase/puckclub-v0.1.0-contact-sheet.png) | [Models](../../portable/puckclub) | [Guide](../../docs/PUCKCLUB.md) |
 | [Cartoon Monster Students](../../showcase/pupilpod-v0.1.0-contact-sheet.png) | [Models](../../portable/pupilpod) | [Guide](../../docs/PUPILPOD.md) |
+| [Cartoon Sky Whales](../../showcase/mistfluke-v0.1.0-contact-sheet.png) | [Models](../../portable/mistfluke) | [Guide](../../docs/MISTFLUKE.md) |
 | [Cartoon Street Food Vendors](../../showcase/curbcrew-v0.1.0-contact-sheet.png) | [Models](../../portable/curbcrew) | [Guide](../../docs/CURBCREW.md) |
 | [Cartoon Tide Pool Friends](../../showcase/tinyfins-v0.1.0-contact-sheet.png) | [Models](../../portable/tinyfins) | [Guide](../../docs/TINYFINS.md) |
 
@@ -27,6 +28,7 @@ Exaggerated silhouettes, expressive faces and oversized shoes give static charac
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Cartoon Cloud Ports](../../showcase/cloudstead-v0.1.0-contact-sheet.png) | [Models](../../portable/cloudstead) | [Guide](../../docs/CLOUDSTEAD.md) |
 | [Cartoon Monster Classroom](../../showcase/deskfang-v0.1.0-contact-sheet.png) | [Models](../../portable/deskfang) | [Guide](../../docs/DESKFANG.md) |
 
 ## Caves and mining

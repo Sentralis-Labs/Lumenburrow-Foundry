@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Cartoon Sky Whales, Cartoon Cloud Ports, Sky Whale Sprites, Cozy Highland Cattle, Cozy Croft Pastures, Highland Pasture Sprites.
+
 - Added Painted Coastal Sailing Fleet, Painted Harbor Quays, Coastal Sailing Sprites.
 
 - Added Arcane Ward Animations, Waterfall and River Animations, City Signal Animations.

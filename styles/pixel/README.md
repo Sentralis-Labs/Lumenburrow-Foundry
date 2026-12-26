@@ -38,6 +38,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Rainforest Wildlife Sprites](../../showcase/verdelark-v0.1.0-contact-sheet.png) | [Sprites](../../portable/verdelark) | [Guide](../../docs/VERDELARK.md) |
 | [River Fishing Sprites](../../showcase/brookcast-v0.1.0-contact-sheet.png) | [Sprites](../../portable/brookcast) | [Guide](../../docs/BROOKCAST.md) |
 | [Savanna Wildlife Sprites](../../showcase/grasscall-v0.1.0-contact-sheet.png) | [Sprites](../../portable/grasscall) | [Guide](../../docs/GRASSCALL.md) |
+| [Sky Whale Sprites](../../showcase/breezepod-v0.1.0-contact-sheet.png) | [Sprites](../../portable/breezepod) | [Guide](../../docs/BREEZEPOD.md) |
 | [Sled Dog Mail Sprites](../../showcase/pawpost-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pawpost) | [Guide](../../docs/PAWPOST.md) |
 | [Subway Passenger and Staff Sprites](../../showcase/rushbell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rushbell) | [Guide](../../docs/RUSHBELL.md) |
 | [Tide Pool Wildlife Sprites](../../showcase/tidebrim-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tidebrim) | [Guide](../../docs/TIDEBRIM.md) |
@@ -178,6 +179,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Farm Worker Animations](../../showcase/fieldbeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fieldbeat) | [Guide](../../docs/FIELDBEAT.md) |
 | [Farmyard Sprites](../../showcase/hedgefield-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hedgefield) | [Guide](../../docs/HEDGEFIELD.md) |
 | [Heathland Beekeeping Sprites](../../showcase/briarbell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/briarbell) | [Guide](../../docs/BRIARBELL.md) |
+| [Highland Pasture Sprites](../../showcase/moorbell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/moorbell) | [Guide](../../docs/MOORBELL.md) |
 | [Kiwi Harvest Sprites](../../showcase/kiwirun-v0.1.0-contact-sheet.png) | [Sprites](../../portable/kiwirun) | [Guide](../../docs/KIWIRUN.md) |
 | [Lemon Fair Sprites](../../showcase/summerpour-v0.1.0-contact-sheet.png) | [Sprites](../../portable/summerpour) | [Guide](../../docs/SUMMERPOUR.md) |
 | [Maple Festival Sprites](../../showcase/sapsong-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sapsong) | [Guide](../../docs/SAPSONG.md) |
