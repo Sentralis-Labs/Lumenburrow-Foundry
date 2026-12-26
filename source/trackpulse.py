@@ -102,9 +102,9 @@ for index, name in enumerate(["doors","collector","request","switch","validator"
         elif index==12:
             for i,s in enumerate((-1,1)):
                 u=16+s*x
-                v=16+s*6
+                v=16+s*6+y//2
                 rect(u-6,v-1,12,3,sky if i else sea)
-                poly([(u+5*s,v-5),(u+11*s,v),(u+5*s,v+5)],buoy if i else ice)
+                poly([(u+5*s,v-5),(u+10*s,v),(u+5*s,v+5)],buoy if i else ice)
         elif index==13:
             rect(3,4,26,24,deep)
             for j in range(4):
