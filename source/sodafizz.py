@@ -65,7 +65,7 @@ for index, name in enumerate(["bubbles","pour","straw","whip","cherry","sprinkle
             oval(9,7,14,5,cola)
         elif index==7:
             cup();line([(17+x,11+y),(25+x,5+y)],steel,3)
-            oval(8+x,7+y,12,11,gold);oval(8+x,6+y,12,8,cream)
+            oval(8+x,7+y,12,11,gold);oval(7+x,5+y,14,10,pink);oval(8+x,6+y,12,8,cream)
         elif index==8:
             poly([(7,15),(24,15),(16,28)],gold)
             for j in range(3):oval(8+round(3*cos(a+j)),12-5*j,15,8,[cola,mint,pink][j])
@@ -84,7 +84,7 @@ for index, name in enumerate(["bubbles","pour","straw","whip","cherry","sprinkle
         elif index==12:
             oval(6+x,10,20,16,gold);rect(4,21,24,4,steel);rect(14+x,7+y,4,6,red);glint(12+x,13+y)
         elif index==13:
-            rect(6,7,20,8,steel);rect(9,9,14,10+f,cream)
+            rect(6,7,20,8,steel);rect(8,8,16,12+f,ice);rect(9,9,14,10+f,cream)
             for k in range(3):rect(11,11+k*3+f,9-2*k,1,steel)
         elif index==14:
             rect(3,7,26,18,steel)
