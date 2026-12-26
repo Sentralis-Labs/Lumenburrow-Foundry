@@ -29,17 +29,17 @@ for index, name in enumerate(["frog","pad","lotus","reed","mike","drum","flute",
     pond,leaf,dew,petal,honey="#286659","#8bc748","#d5e68b","#f58492","#eea53d"
     def sing(f):
         from math import sin,cos,pi
-        h=round(3+2*cos(f*pi/4))
-        oval(5,10,22,17,leaf)
-        for x in (6,18):
+        h=round(3+3*cos(f*pi/4))
+        oval(4,10,21,17,leaf)
+        for x in (5,16):
             oval(x,6,8,10,leaf)
             oval(x+1,7,6,7,cream)
             rect(x+3,9,2,4,ink)
-        oval(10,16,12,7,dew)
-        oval(12,16,8,h+1,ink)
-        x=22+round(2*sin(f*pi/4))
-        y=7-round(2*cos(f*pi/4))
-        oval(x-1,y,4,3,petal)
+        oval(9,16,12,7,dew)
+        oval(11,16,8,h+1,ink)
+        x=26+round(sin(f*pi/4))
+        y=6-round(cos(f*pi/4))
+        oval(x,y,3,3,petal)
         rect(x+2,y-3,1,4,petal)
     if name=="frog":sing(0)
     elif name=="pad":
