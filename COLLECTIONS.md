@@ -514,6 +514,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cozy Barnyard Flock](showcase/farmflock-v0.1.0-contact-sheet.png) · [Models](portable/farmflock) · [Demo](previews/farmflock/farmflock-v0.1.0-preview.png) · [Guide](docs/FARMFLOCK.md)
 
+[Cozy Beekeeper Cottage Furniture](showcase/honeynook-v0.1.0-contact-sheet.png) · [Models](portable/honeynook) · [Demo](previews/honeynook/honeynook-v0.1.0-preview.png) · [Guide](docs/HONEYNOOK.md)
+
+[Cozy Beekeeper Cottage Modules](showcase/waxcote-v0.1.0-contact-sheet.png) · [Models](portable/waxcote) · [Demo](previews/waxcote/waxcote-v0.1.0-preview.png) · [Guide](docs/WAXCOTE.md)
+
 [Cozy Cat Familiars](showcase/purrward-v0.1.0-contact-sheet.png) · [Models](portable/purrward) · [Demo](previews/purrward/purrward-v0.1.0-preview.png) · [Guide](docs/PURRWARD.md)
 
 [Cozy Chicken Run](showcase/cluckyard-v0.1.0-contact-sheet.png) · [Models](portable/cluckyard) · [Demo](previews/cluckyard/cluckyard-v0.1.0-preview.png) · [Guide](docs/CLUCKYARD.md)
@@ -681,6 +685,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Earth and Fieldstone Terrain](showcase/hillfold-v0.1.0-contact-sheet.png) · [Models](portable/hillfold) · [Demo](previews/hillfold/hillfold-v0.1.0-preview.png) · [Guide](docs/HILLFOLD.md)
 
 [Egg Market Stall](showcase/shellfair-v0.1.0-contact-sheet.png) · [Models](portable/shellfair) · [Demo](previews/shellfair/shellfair-v0.1.0-preview.png) · [Guide](docs/SHELLFAIR.md)
+
+[Electric Streetcar Sprites](showcase/farecard-v0.1.0-contact-sheet.png) · [Sprites](portable/farecard) · [Godot render](previews/farecard/farecard-v0.1.0-showcase.png) · [Setup](docs/FARECARD.md)
 
 [Electronics Repair Shop](showcase/voltrow-v0.1.0-contact-sheet.png) · [Models](portable/voltrow) · [Demo](previews/voltrow/voltrow-v0.1.0-preview.png) · [Guide](docs/VOLTROW.md)
 
@@ -977,6 +983,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Hillside Kite Festival](showcase/skyfair-v0.1.0-contact-sheet.png) · [Models](portable/skyfair) · [Demo](previews/skyfair/skyfair-v0.1.0-preview.png) · [Guide](docs/SKYFAIR.md)
 
 [Historical Clothing Displays](showcase/garbrow-v0.1.0-contact-sheet.png) · [Models](portable/garbrow) · [Demo](previews/garbrow/garbrow-v0.1.0-preview.png) · [Guide](docs/GARBROW.md)
+
+[Honey Cottage Sprites](showcase/waxlace-v0.1.0-contact-sheet.png) · [Sprites](portable/waxlace) · [Godot render](previews/waxlace/waxlace-v0.1.0-showcase.png) · [Setup](docs/WAXLACE.md)
 
 [Honey Harvest Equipment](showcase/goldskein-v0.1.0-contact-sheet.png) · [Models](portable/goldskein) · [Demo](previews/goldskein/goldskein-v0.1.0-preview.png) · [Guide](docs/GOLDSKEIN.md)
 
@@ -1514,6 +1522,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Painted Alien Wildlife](showcase/xenobeast-v0.1.0-contact-sheet.png) · [Models](portable/xenobeast) · [Demo](previews/xenobeast/xenobeast-v0.1.0-preview.png) · [Guide](docs/XENOBEAST.md)
 
+[Painted Bookseller Displays](showcase/quillcase-v0.1.0-contact-sheet.png) · [Models](portable/quillcase) · [Demo](previews/quillcase/quillcase-v0.1.0-preview.png) · [Guide](docs/QUILLCASE.md)
+
 [Painted Caravan Dye Camp](showcase/dyecamp-v0.1.0-contact-sheet.png) · [Models](portable/dyecamp) · [Demo](previews/dyecamp/dyecamp-v0.1.0-preview.png) · [Guide](docs/DYECAMP.md)
 
 [Painted Castle Mews](showcase/mewsward-v0.1.0-contact-sheet.png) · [Models](portable/mewsward) · [Demo](previews/mewsward/mewsward-v0.1.0-preview.png) · [Guide](docs/MEWSWARD.md)
@@ -1557,6 +1567,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Painted Tournament Mounts](showcase/crestmount-v0.1.0-contact-sheet.png) · [Models](portable/crestmount) · [Demo](previews/crestmount/crestmount-v0.1.0-preview.png) · [Guide](docs/CRESTMOUNT.md)
 
 [Painted Treetop Outposts](showcase/perchpost-v0.1.0-contact-sheet.png) · [Models](portable/perchpost) · [Demo](previews/perchpost/perchpost-v0.1.0-preview.png) · [Guide](docs/PERCHPOST.md)
+
+[Painted Tudor Bookshop Modules](showcase/foliofront-v0.1.0-contact-sheet.png) · [Models](portable/foliofront) · [Demo](previews/foliofront/foliofront-v0.1.0-preview.png) · [Guide](docs/FOLIOFRONT.md)
 
 [Painted Wildflower Ceramics](showcase/bloomware-v0.1.0-contact-sheet.png) · [Models](portable/bloomware) · [Demo](previews/bloomware/bloomware-v0.1.0-preview.png) · [Guide](docs/BLOOMWARE.md)
 
@@ -1710,6 +1722,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Retro Deep Sea Laboratory](showcase/trenchlab-v0.1.0-contact-sheet.png) · [Models](portable/trenchlab) · [Demo](previews/trenchlab/trenchlab-v0.1.0-preview.png) · [Guide](docs/TRENCHLAB.md)
 
+[Retro Electric Streetcars](showcase/railshift-v0.1.0-contact-sheet.png) · [Models](portable/railshift) · [Demo](previews/railshift/railshift-v0.1.0-preview.png) · [Guide](docs/RAILSHIFT.md)
+
 [Retro Industrial Walkers](showcase/ironstep-v0.1.0-contact-sheet.png) · [Models](portable/ironstep) · [Demo](previews/ironstep/ironstep-v0.1.0-preview.png) · [Guide](docs/IRONSTEP.md)
 
 [Retro Laser Tag Arena](showcase/prismyard-v0.1.0-contact-sheet.png) · [Models](portable/prismyard) · [Demo](previews/prismyard/prismyard-v0.1.0-preview.png) · [Guide](docs/PRISMYARD.md)
@@ -1753,6 +1767,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Retro Spaceport Robots](showcase/portbots-v0.1.0-contact-sheet.png) · [Models](portable/portbots) · [Demo](previews/portbots/portbots-v0.1.0-preview.png) · [Guide](docs/PORTBOTS.md)
 
 [Retro Street Couriers](showcase/dashcrew-v0.1.0-contact-sheet.png) · [Models](portable/dashcrew) · [Demo](previews/dashcrew/dashcrew-v0.1.0-preview.png) · [Guide](docs/DASHCREW.md)
+
+[Retro Street Railway Modules](showcase/tramway-v0.1.0-contact-sheet.png) · [Models](portable/tramway) · [Demo](previews/tramway/tramway-v0.1.0-preview.png) · [Guide](docs/TRAMWAY.md)
 
 [Retro Video Rental Store](showcase/tapestore-v0.1.0-contact-sheet.png) · [Models](portable/tapestore) · [Demo](previews/tapestore/tapestore-v0.1.0-preview.png) · [Guide](docs/TAPESTORE.md)
 
@@ -2147,6 +2163,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Tropical Aquarium Fish](showcase/finpool-v0.1.0-contact-sheet.png) · [Models](portable/finpool) · [Demo](previews/finpool/finpool-v0.1.0-preview.png) · [Guide](docs/FINPOOL.md)
 
 [Tropical Reef and Sea Life](showcase/ribbonbay-v0.1.0-contact-sheet.png) · [Models](portable/ribbonbay) · [Demo](previews/ribbonbay/ribbonbay-v0.1.0-preview.png) · [Guide](docs/RIBBONBAY.md)
+
+[Tudor Bookshop Sprites](showcase/vellumshop-v0.1.0-contact-sheet.png) · [Sprites](portable/vellumshop) · [Godot render](previews/vellumshop/vellumshop-v0.1.0-showcase.png) · [Setup](docs/VELLUMSHOP.md)
 
 [Turf Roof Cottage Exterior](showcase/rootbank-v0.1.0-contact-sheet.png) · [Models](portable/rootbank) · [Demo](previews/rootbank/rootbank-v0.1.0-preview.png) · [Guide](docs/ROOTBANK.md)
 

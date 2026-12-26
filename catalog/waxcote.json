@@ -1,0 +1,452 @@
+{
+  "waxcote.entry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.257
+      ],
+      [
+        1.5,
+        2.7,
+        0.37839
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.126,
+          1.129,
+          0
+        ],
+        "size": [
+          0.748,
+          2.258,
+          0.462
+        ]
+      },
+      {
+        "center": [
+          1.126,
+          1.129,
+          0
+        ],
+        "size": [
+          0.748,
+          2.258,
+          0.462
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.479,
+          0
+        ],
+        "size": [
+          3,
+          0.442,
+          0.462
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Honeybee doorway from Cozy Beekeeper Cottage Modules",
+    "dimensions_m": [
+      3.0,
+      2.7,
+      0.63539
+    ],
+    "file": "portable/waxcote/entry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Honeybee doorway",
+    "pivot": "ground",
+    "preview": "previews/waxcote/entry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c711a4701a52a0f3c2023cacb814cd0d44fbe153ec736055c8890300b917b196",
+    "sockets_m": {},
+    "source": "source/waxcote.py#entry",
+    "style": "stylized-low-poly",
+    "subcategory": "entry",
+    "tags": [
+      "entry"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "honey",
+      "cottage"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "waxcote.floor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.12,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          3,
+          0.12,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Honey oak floor from Cozy Beekeeper Cottage Modules",
+    "dimensions_m": [
+      3.0,
+      0.12,
+      3.0
+    ],
+    "file": "portable/waxcote/floor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Honey oak floor",
+    "pivot": "ground",
+    "preview": "previews/waxcote/floor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f49c8bdc745e0f8b827623d0f02e5e0e5df25a11d72eedcb3d4719e8cf8f8f36",
+    "sockets_m": {},
+    "source": "source/waxcote.py#floor",
+    "style": "stylized-low-poly",
+    "subcategory": "floor",
+    "tags": [
+      "floor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "honey",
+      "cottage"
+    ],
+    "triangles": 132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "waxcote.gable": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.0985
+      ],
+      [
+        1.5,
+        1.192,
+        0.2345
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5415,
+          0
+        ],
+        "size": [
+          3,
+          1.083,
+          0.271
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Golden gable from Cozy Beekeeper Cottage Modules",
+    "dimensions_m": [
+      3.0,
+      1.192,
+      0.333
+    ],
+    "file": "portable/waxcote/gable.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Golden gable",
+    "pivot": "ground",
+    "preview": "previews/waxcote/gable.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fd33cdc284f2c34a63711638091ece38960bfff3e5b9676539b841cef6d64e6c",
+    "sockets_m": {},
+    "source": "source/waxcote.py#gable",
+    "style": "stylized-low-poly",
+    "subcategory": "gable",
+    "tags": [
+      "gable"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "honey",
+      "cottage"
+    ],
+    "triangles": 328,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "waxcote.roof": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.811,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6255,
+          0
+        ],
+        "size": [
+          3,
+          1.251,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Green shingle roof from Cozy Beekeeper Cottage Modules",
+    "dimensions_m": [
+      3.0,
+      1.811,
+      3.0
+    ],
+    "file": "portable/waxcote/roof.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Green shingle roof",
+    "pivot": "ground",
+    "preview": "previews/waxcote/roof.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e5ca6f14d7076209c2b0f117312ba1c2eeef9396b92fe881689db6b80aa42687",
+    "sockets_m": {},
+    "source": "source/waxcote.py#roof",
+    "style": "stylized-low-poly",
+    "subcategory": "roof",
+    "tags": [
+      "roof"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "honey",
+      "cottage"
+    ],
+    "triangles": 612,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "waxcote.wall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.257
+      ],
+      [
+        1.5,
+        2.7,
+        0.257
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.35,
+          0
+        ],
+        "size": [
+          3,
+          2.7,
+          0.45
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cottage brace wall from Cozy Beekeeper Cottage Modules",
+    "dimensions_m": [
+      3.0,
+      2.7,
+      0.514
+    ],
+    "file": "portable/waxcote/wall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cottage brace wall",
+    "pivot": "ground",
+    "preview": "previews/waxcote/wall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2a1cd5648fcea3c3867e9490c439f79e2efc821ac193e8a5898beed92b393b71",
+    "sockets_m": {},
+    "source": "source/waxcote.py#wall",
+    "style": "stylized-low-poly",
+    "subcategory": "wall",
+    "tags": [
+      "wall"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "honey",
+      "cottage"
+    ],
+    "triangles": 212,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "waxcote.window": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.257
+      ],
+      [
+        1.5,
+        2.7,
+        0.45646
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.35,
+          0
+        ],
+        "size": [
+          3,
+          2.7,
+          0.474
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Comb window from Cozy Beekeeper Cottage Modules",
+    "dimensions_m": [
+      3.0,
+      2.7,
+      0.71346
+    ],
+    "file": "portable/waxcote/window.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Comb window",
+    "pivot": "ground",
+    "preview": "previews/waxcote/window.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b44663db4f425d6b1a861166792e458296c68f7469c01ad416223e1ec4e4450d",
+    "sockets_m": {},
+    "source": "source/waxcote.py#window",
+    "style": "stylized-low-poly",
+    "subcategory": "window",
+    "tags": [
+      "window"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "honey",
+      "cottage"
+    ],
+    "triangles": 676,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

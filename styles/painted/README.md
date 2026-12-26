@@ -42,6 +42,7 @@ Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use
 | [Painted Peacock Palace](../../showcase/plumegate-v0.1.0-contact-sheet.png) | [Models](../../portable/plumegate) | [Guide](../../docs/PLUMEGATE.md) |
 | [Painted Royal Scriptorium](../../showcase/quillhall-v0.1.0-contact-sheet.png) | [Models](../../portable/quillhall) | [Guide](../../docs/QUILLHALL.md) |
 | [Painted Treetop Outposts](../../showcase/perchpost-v0.1.0-contact-sheet.png) | [Models](../../portable/perchpost) | [Guide](../../docs/PERCHPOST.md) |
+| [Painted Tudor Bookshop Modules](../../showcase/foliofront-v0.1.0-contact-sheet.png) | [Models](../../portable/foliofront) | [Guide](../../docs/FOLIOFRONT.md) |
 
 ## Fantasy and magic
 
@@ -68,3 +69,9 @@ Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Painted Castle Mews](../../showcase/mewsward-v0.1.0-contact-sheet.png) | [Models](../../portable/mewsward) | [Guide](../../docs/MEWSWARD.md) |
+
+## Shops and hospitality
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Painted Bookseller Displays](../../showcase/quillcase-v0.1.0-contact-sheet.png) | [Models](../../portable/quillcase) | [Guide](../../docs/QUILLCASE.md) |

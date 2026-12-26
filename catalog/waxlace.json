@@ -1,0 +1,756 @@
+{
+  "waxlace.bed": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bed",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/waxlace/bed.png",
+    "license": "CC0-1.0",
+    "name": "Bed",
+    "preview": "portable/waxlace/bed.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "01532c7e743392af855c7bdedc9b36affbc8b88e0d1098cbc6c4b6b5e31f70b3",
+    "source": "source/waxlace.py",
+    "style": "pixel-art",
+    "subcategory": "bed",
+    "tags": [
+      "cottage",
+      "honey",
+      "furniture",
+      "bed"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cottage",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "waxlace.bee": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "buzz": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/waxlace/buzzing.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bee",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/waxlace/bee.png",
+    "license": "CC0-1.0",
+    "name": "Bee",
+    "preview": "portable/waxlace/bee.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4477e57e4de9445a97cdddaf233b1c75377e6d5df105c436763abbbf651b0dc5",
+    "source": "source/waxlace.py",
+    "style": "pixel-art",
+    "subcategory": "bee",
+    "tags": [
+      "cottage",
+      "honey",
+      "furniture",
+      "bee"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cottage",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "waxlace.candle": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art candle",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/waxlace/candle.png",
+    "license": "CC0-1.0",
+    "name": "Candle",
+    "preview": "portable/waxlace/candle.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b0dd5b2fa8ed3a0215cf04246921499a7bb49c21748d7fb72a0776a5121b1eb1",
+    "source": "source/waxlace.py",
+    "style": "pixel-art",
+    "subcategory": "candle",
+    "tags": [
+      "cottage",
+      "honey",
+      "furniture",
+      "candle"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cottage",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "waxlace.chair": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art chair",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/waxlace/chair.png",
+    "license": "CC0-1.0",
+    "name": "Chair",
+    "preview": "portable/waxlace/chair.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b1a43548aa5f41df8f66400b2bd259613721535baad6ccdb97727146370ff7eb",
+    "source": "source/waxlace.py",
+    "style": "pixel-art",
+    "subcategory": "chair",
+    "tags": [
+      "cottage",
+      "honey",
+      "furniture",
+      "chair"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cottage",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "waxlace.chest": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art chest",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/waxlace/chest.png",
+    "license": "CC0-1.0",
+    "name": "Chest",
+    "preview": "portable/waxlace/chest.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "0624e79642d47ea68d6c4dcfca9f622eea840a9c292cf64709542bf4fa4a515c",
+    "source": "source/waxlace.py",
+    "style": "pixel-art",
+    "subcategory": "chest",
+    "tags": [
+      "cottage",
+      "honey",
+      "furniture",
+      "chest"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cottage",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "waxlace.comb": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art comb",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/waxlace/comb.png",
+    "license": "CC0-1.0",
+    "name": "Comb",
+    "preview": "portable/waxlace/comb.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7c6583f15bde88a54bf7ad32e221f107fe410a9d7bd89a6d40032071ee0ee7d4",
+    "source": "source/waxlace.py",
+    "style": "pixel-art",
+    "subcategory": "comb",
+    "tags": [
+      "cottage",
+      "honey",
+      "furniture",
+      "comb"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cottage",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "waxlace.desk": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art desk",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/waxlace/desk.png",
+    "license": "CC0-1.0",
+    "name": "Desk",
+    "preview": "portable/waxlace/desk.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "64bad486ac6d126acb67b1a2830c609e56669cacce027746e715b0a00fd67941",
+    "source": "source/waxlace.py",
+    "style": "pixel-art",
+    "subcategory": "desk",
+    "tags": [
+      "cottage",
+      "honey",
+      "furniture",
+      "desk"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cottage",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "waxlace.entry": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art entry",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/waxlace/entry.png",
+    "license": "CC0-1.0",
+    "name": "Entry",
+    "preview": "portable/waxlace/entry.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "2da28f6358bfd30aa1221bb7c845d214de463ae2b9bdd254dc827a183d33d36f",
+    "source": "source/waxlace.py",
+    "style": "pixel-art",
+    "subcategory": "entry",
+    "tags": [
+      "cottage",
+      "honey",
+      "furniture",
+      "entry"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cottage",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "waxlace.gable": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art gable",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/waxlace/gable.png",
+    "license": "CC0-1.0",
+    "name": "Gable",
+    "preview": "portable/waxlace/gable.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "e1d82ae55beeb9c24df9e68d50454c446f7ddaaf6460579b00adea838d9b3b38",
+    "source": "source/waxlace.py",
+    "style": "pixel-art",
+    "subcategory": "gable",
+    "tags": [
+      "cottage",
+      "honey",
+      "furniture",
+      "gable"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cottage",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "waxlace.jar": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art jar",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/waxlace/jar.png",
+    "license": "CC0-1.0",
+    "name": "Jar",
+    "preview": "portable/waxlace/jar.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d7cdde93002e0ba3a0cd51b4f7ed8d31956c73ffde560210d0d4bea127b2cd88",
+    "source": "source/waxlace.py",
+    "style": "pixel-art",
+    "subcategory": "jar",
+    "tags": [
+      "cottage",
+      "honey",
+      "furniture",
+      "jar"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cottage",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "waxlace.lamp": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art lamp",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/waxlace/lamp.png",
+    "license": "CC0-1.0",
+    "name": "Lamp",
+    "preview": "portable/waxlace/lamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "bdfeab02fbde181412169eb5414f2cb8e58d73822066847d59bb67feb2341440",
+    "source": "source/waxlace.py",
+    "style": "pixel-art",
+    "subcategory": "lamp",
+    "tags": [
+      "cottage",
+      "honey",
+      "furniture",
+      "lamp"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cottage",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "waxlace.planks": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art planks",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/waxlace/planks.png",
+    "license": "CC0-1.0",
+    "name": "Planks",
+    "preview": "portable/waxlace/planks.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a4d237d1e59f42548c00c0f924bc2aea63516052e5d34647a7ccd3449e8755c4",
+    "source": "source/waxlace.py",
+    "style": "pixel-art",
+    "subcategory": "planks",
+    "tags": [
+      "cottage",
+      "honey",
+      "furniture",
+      "planks"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cottage",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "waxlace.quilt": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art quilt",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/waxlace/quilt.png",
+    "license": "CC0-1.0",
+    "name": "Quilt",
+    "preview": "portable/waxlace/quilt.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "db9544109b6018f7f1048862447ea1aea83522713c38154374c4b8708e4590a7",
+    "source": "source/waxlace.py",
+    "style": "pixel-art",
+    "subcategory": "quilt",
+    "tags": [
+      "cottage",
+      "honey",
+      "furniture",
+      "quilt"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cottage",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "waxlace.roof": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art roof",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/waxlace/roof.png",
+    "license": "CC0-1.0",
+    "name": "Roof",
+    "preview": "portable/waxlace/roof.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "348700feeca272315b743bb873bfd264feb0db0b83de15a08100acebe8c3a585",
+    "source": "source/waxlace.py",
+    "style": "pixel-art",
+    "subcategory": "roof",
+    "tags": [
+      "cottage",
+      "honey",
+      "furniture",
+      "roof"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cottage",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "waxlace.shelf": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art shelf",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/waxlace/shelf.png",
+    "license": "CC0-1.0",
+    "name": "Shelf",
+    "preview": "portable/waxlace/shelf.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a6d8a00a7a1e7b648963122d745c70b5925a0e660ad30f8f56fe34688b571153",
+    "source": "source/waxlace.py",
+    "style": "pixel-art",
+    "subcategory": "shelf",
+    "tags": [
+      "cottage",
+      "honey",
+      "furniture",
+      "shelf"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cottage",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "waxlace.timber": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art timber",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/waxlace/timber.png",
+    "license": "CC0-1.0",
+    "name": "Timber",
+    "preview": "portable/waxlace/timber.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6e6251e8e96d74398d4c85f9a05cf1dee50d8ce8fe05cc4108b6731df1602eb5",
+    "source": "source/waxlace.py",
+    "style": "pixel-art",
+    "subcategory": "timber",
+    "tags": [
+      "cottage",
+      "honey",
+      "furniture",
+      "timber"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cottage",
+      "honey"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

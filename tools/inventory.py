@@ -264,6 +264,12 @@ vaultsleep
 nightwatch
 spicegate
 dunekit
+waxcote
+honeynook
+foliofront
+quillcase
+railshift
+tramway
 dunemouth
 coalcoil
 resinrow
@@ -682,6 +688,9 @@ decksteel
 calcirock
 mourning
 saffronpot
+waxlace
+vellumshop
+farecard
 saltspur
 scentstall
 skyplume
@@ -969,6 +978,9 @@ COLLECTIONS = {
     "calcirock": ("calcirock.json", "0.1.0"),
     "mourning": ("mourning.json", "0.1.0"),
     "saffronpot": ("saffronpot.json", "0.1.0"),
+    "waxlace": ("waxlace.json", "0.1.0"),
+    "vellumshop": ("vellumshop.json", "0.1.0"),
+    "farecard": ("farecard.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -1224,6 +1236,12 @@ COLLECTIONS = {
     "nightwatch": ("nightwatch.json", "0.1.0"),
     "spicegate": ("spicegate.json", "0.1.0"),
     "dunekit": ("dunekit.json", "0.1.0"),
+    "waxcote": ("waxcote.json", "0.1.0"),
+    "honeynook": ("honeynook.json", "0.1.0"),
+    "foliofront": ("foliofront.json", "0.1.0"),
+    "quillcase": ("quillcase.json", "0.1.0"),
+    "railshift": ("railshift.json", "0.1.0"),
+    "tramway": ("tramway.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -3152,6 +3170,18 @@ def audit(base):
         path = f"portable/saffronpot/{filename}.png"
         png(path, (width,32))
         claim(files, path, "saffronpot " + filename)
+    for filename,width in (("atlas",512),("buzzing",256)):
+        path = f"portable/waxlace/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "waxlace " + filename)
+    for filename,width in (("atlas",512),("turning",256)):
+        path = f"portable/vellumshop/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "vellumshop " + filename)
+    for filename,width in (("atlas",512),("stamping",256)):
+        path = f"portable/farecard/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "farecard " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

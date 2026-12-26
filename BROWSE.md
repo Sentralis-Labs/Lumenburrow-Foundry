@@ -7,7 +7,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
 | [Animals and characters](#animals-and-characters) | [70](#animals-and-characters-3d) | [40](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [93](#architecture-and-interiors-3d) | [17](#architecture-and-interiors-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [96](#architecture-and-interiors-3d) | [18](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [25](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [32](#caves-and-mining-3d) | [9](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [71](#crafts-and-workshops-3d) | [30](#crafts-and-workshops-2d) |
@@ -18,8 +18,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Music and festivals](#music-and-festivals) | [30](#music-and-festivals-3d) | [10](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [45](#plants-and-gardens-3d) | [13](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [54](#public-services-and-utilities-3d) | [16](#public-services-and-utilities-2d) |
-| [Roads and transportation](#roads-and-transportation) | [57](#roads-and-transportation-3d) | [15](#roads-and-transportation-2d) |
-| [Shops and hospitality](#shops-and-hospitality) | [44](#shops-and-hospitality-3d) | [16](#shops-and-hospitality-2d) |
+| [Roads and transportation](#roads-and-transportation) | [59](#roads-and-transportation-3d) | [16](#roads-and-transportation-2d) |
+| [Shops and hospitality](#shops-and-hospitality) | [45](#shops-and-hospitality-3d) | [17](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [38](#sports-and-recreation-3d) | [19](#sports-and-recreation-2d) |
 | [Waterways and seafaring](#waterways-and-seafaring) | [47](#waterways-and-seafaring-3d) | [28](#waterways-and-seafaring-2d) |
 
@@ -178,6 +178,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cedar Bathhouse Furniture](showcase/mistlinen-v0.1.0-contact-sheet.png) | [Models](portable/mistlinen) | [Guide](docs/MISTLINEN.md) |
 | [Compact Apartment Bedroom](showcase/larkflat-v0.1.0-contact-sheet.png) | [Models](portable/larkflat) | [Guide](docs/LARKFLAT.md) |
 | [Cottage Furniture and Hearth](showcase/oakrest-v0.1.0-contact-sheet.png) | [Six models](portable/oakrest) | [Guide](docs/OAKREST.md) |
+| [Cozy Beekeeper Cottage Furniture](showcase/honeynook-v0.1.0-contact-sheet.png) | [Models](portable/honeynook) | [Guide](docs/HONEYNOOK.md) |
+| [Cozy Beekeeper Cottage Modules](showcase/waxcote-v0.1.0-contact-sheet.png) | [Models](portable/waxcote) | [Guide](docs/WAXCOTE.md) |
 | [Cozy Mouse Village](showcase/thimbleton-v0.1.0-contact-sheet.png) | [Models](portable/thimbleton) | [Guide](docs/THIMBLETON.md) |
 | [Cozy Rabbit Burrow](showcase/mossden-v0.1.0-contact-sheet.png) | [Models](portable/mossden) | [Guide](docs/MOSSDEN.md) |
 | [Desert Salon Pavilion](showcase/amberveil-v0.1.0-contact-sheet.png) | [Models](portable/amberveil) | [Guide](docs/AMBERVEIL.md) |
@@ -232,6 +234,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Painted Peacock Palace](showcase/plumegate-v0.1.0-contact-sheet.png) | [Models](portable/plumegate) | [Guide](docs/PLUMEGATE.md) |
 | [Painted Royal Scriptorium](showcase/quillhall-v0.1.0-contact-sheet.png) | [Models](portable/quillhall) | [Guide](docs/QUILLHALL.md) |
 | [Painted Treetop Outposts](showcase/perchpost-v0.1.0-contact-sheet.png) | [Models](portable/perchpost) | [Guide](docs/PERCHPOST.md) |
+| [Painted Tudor Bookshop Modules](showcase/foliofront-v0.1.0-contact-sheet.png) | [Models](portable/foliofront) | [Guide](docs/FOLIOFRONT.md) |
 | [Patterned Serving Dishes](showcase/delfbloom-v0.1.0-contact-sheet.png) | [Models](portable/delfbloom) | [Guide](docs/DELFBLOOM.md) |
 | [Porch and Door Fittings](showcase/rowanstep-v0.1.0-contact-sheet.png) | [Models](portable/rowanstep) | [Guide](docs/ROWANSTEP.md) |
 | [Retro Lunar Outpost](showcase/lunardome-v0.1.0-contact-sheet.png) | [Models](portable/lunardome) | [Guide](docs/LUNARDOME.md) |
@@ -269,6 +272,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Clock Tower Sprites](showcase/chimeday-v0.1.0-contact-sheet.png) | [Sprites](portable/chimeday) | [Guide](docs/CHIMEDAY.md) |
 | [Desert Village Sprites](showcase/clayvista-v0.1.0-contact-sheet.png) | [Sprites](portable/clayvista) | [Guide](docs/CLAYVISTA.md) |
 | [Gothic Encaustic Floor Tiles](showcase/abbeyclay-v0.1.0-contact-sheet.png) | [Tiles](portable/abbeyclay) | [Guide](docs/ABBEYCLAY.md) |
+| [Honey Cottage Sprites](showcase/waxlace-v0.1.0-contact-sheet.png) | [Sprites](portable/waxlace) | [Guide](docs/WAXLACE.md) |
 | [Mausoleum Memorial Sprites](showcase/mourning-v0.1.0-contact-sheet.png) | [Sprites](portable/mourning) | [Guide](docs/MOURNING.md) |
 | [Medieval Attic Sprites](showcase/garretglow-v0.1.0-contact-sheet.png) | [Sprites](portable/garretglow) | [Guide](docs/GARRETGLOW.md) |
 | [Office Tower Sprites](showcase/liftlight-v0.1.0-contact-sheet.png) | [Sprites](portable/liftlight) | [Guide](docs/LIFTLIGHT.md) |
@@ -1194,11 +1198,13 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Rail Tunnel Modules](showcase/deepbore-v0.1.0-contact-sheet.png) | [Models](portable/deepbore) | [Guide](docs/DEEPBORE.md) |
 | [Railway Tracks and Signals](showcase/branchpin-v0.1.0-contact-sheet.png) | [Models](portable/branchpin) | [Guide](docs/BRANCHPIN.md) |
 | [Retro Asteroid Tug Fleet](showcase/rockhaul-v0.1.0-contact-sheet.png) | [Models](portable/rockhaul) | [Guide](docs/ROCKHAUL.md) |
+| [Retro Electric Streetcars](showcase/railshift-v0.1.0-contact-sheet.png) | [Models](portable/railshift) | [Guide](docs/RAILSHIFT.md) |
 | [Retro Industrial Walkers](showcase/ironstep-v0.1.0-contact-sheet.png) | [Models](portable/ironstep) | [Guide](docs/IRONSTEP.md) |
 | [Retro Lunar Rovers](showcase/moonbuggy-v0.1.0-contact-sheet.png) | [Models](portable/moonbuggy) | [Guide](docs/MOONBUGGY.md) |
 | [Retro Orbital Shuttle Fleet](showcase/orbitfleet-v0.1.0-contact-sheet.png) | [Models](portable/orbitfleet) | [Guide](docs/ORBITFLEET.md) |
 | [Retro Orbital Terminal](showcase/orbitgate-v0.1.0-contact-sheet.png) | [Models](portable/orbitgate) | [Guide](docs/ORBITGATE.md) |
 | [Retro Solar Utility Fleet](showcase/sunconvoy-v0.1.0-contact-sheet.png) | [Models](portable/sunconvoy) | [Guide](docs/SUNCONVOY.md) |
+| [Retro Street Railway Modules](showcase/tramway-v0.1.0-contact-sheet.png) | [Models](portable/tramway) | [Guide](docs/TRAMWAY.md) |
 | [Road Repair and Utility Covers](showcase/curbcraft-v0.1.0-contact-sheet.png) | [Models](portable/curbcraft) | [Guide](docs/CURBCRAFT.md) |
 | [Roadside Timber Equipment](showcase/boghitch-v0.1.0-contact-sheet.png) | [Models](portable/boghitch) | [Guide](docs/BOGHITCH.md) |
 | [Rural Airfield Modules](showcase/grassstrip-v0.1.0-contact-sheet.png) | [Models](portable/grassstrip) | [Guide](docs/GRASSSTRIP.md) |
@@ -1233,6 +1239,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [City Crossing Tiles](showcase/cityjoin-v0.1.0-contact-sheet.png) | [Tiles](portable/cityjoin) | [Guide](docs/CITYJOIN.md) |
 | [City Parking Sprites](showcase/liftarm-v0.1.0-contact-sheet.png) | [Sprites](portable/liftarm) | [Guide](docs/LIFTARM.md) |
 | [City Sidewalk Tiles](showcase/kerbline-v0.1.0-contact-sheet.png) | [City sidewalks](portable/kerbline) | [Guide](docs/KERBLINE.md) |
+| [Electric Streetcar Sprites](showcase/farecard-v0.1.0-contact-sheet.png) | [Sprites](portable/farecard) | [Guide](docs/FARECARD.md) |
 | [Monorail Transit Sprites](showcase/metrojet-v0.1.0-contact-sheet.png) | [Sprites](portable/metrojet) | [Guide](docs/METROJET.md) |
 | [Neon Water Taxi Sprites](showcase/taxiglow-v0.1.0-contact-sheet.png) | [Sprites](portable/taxiglow) | [Guide](docs/TAXIGLOW.md) |
 | [Night Train Porter Sprites](showcase/nightporter-v0.1.0-contact-sheet.png) | [Sprites](portable/nightporter) | [Guide](docs/NIGHTPORTER.md) |
@@ -1286,6 +1293,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Newsstand and Parcel Lockers](showcase/presswalk-v0.1.0-contact-sheet.png) | [Models](portable/presswalk) | [Guide](docs/PRESSWALK.md) |
 | [Noodle Bar Counter](showcase/redladle-v0.1.0-contact-sheet.png) | [Models](portable/redladle) | [Guide](docs/REDLADLE.md) |
 | [Noodle Shop Kitchen](showcase/stockrail-v0.1.0-contact-sheet.png) | [Models](portable/stockrail) | [Guide](docs/STOCKRAIL.md) |
+| [Painted Bookseller Displays](showcase/quillcase-v0.1.0-contact-sheet.png) | [Models](portable/quillcase) | [Guide](docs/QUILLCASE.md) |
 | [Pastry Shop Displays](showcase/nouvelle-v0.1.0-contact-sheet.png) | [Models](portable/nouvelle) | [Guide](docs/NOUVELLE.md) |
 | [Retro Motel Room Furniture](showcase/mintroom-v0.1.0-contact-sheet.png) | [Models](portable/mintroom) | [Guide](docs/MINTROOM.md) |
 | [Retro Neon Night Market](showcase/nightsplice-v0.1.0-contact-sheet.png) | [Models](portable/nightsplice) | [Guide](docs/NIGHTSPLICE.md) |
@@ -1323,6 +1331,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Roadside Motel Sprites](showcase/nightkey-v0.1.0-contact-sheet.png) | [Sprites](portable/nightkey) | [Guide](docs/NIGHTKEY.md) |
 | [Spice Market Sprites](showcase/cloverow-v0.1.0-contact-sheet.png) | [Sprites](portable/cloverow) | [Guide](docs/CLOVEROW.md) |
 | [Street Food Festival Sprites](showcase/curbflip-v0.1.0-contact-sheet.png) | [Sprites](portable/curbflip) | [Guide](docs/CURBFLIP.md) |
+| [Tudor Bookshop Sprites](showcase/vellumshop-v0.1.0-contact-sheet.png) | [Sprites](portable/vellumshop) | [Guide](docs/VELLUMSHOP.md) |
 | [Windup Toy Sprites](showcase/tickshop-v0.1.0-contact-sheet.png) | [Sprites](portable/tickshop) | [Guide](docs/TICKSHOP.md) |
 
 [Back to subjects](#browse-by-subject)

@@ -63,6 +63,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Clock Tower Sprites](../../showcase/chimeday-v0.1.0-contact-sheet.png) | [Sprites](../../portable/chimeday) | [Guide](../../docs/CHIMEDAY.md) |
 | [Desert Village Sprites](../../showcase/clayvista-v0.1.0-contact-sheet.png) | [Sprites](../../portable/clayvista) | [Guide](../../docs/CLAYVISTA.md) |
 | [Gothic Encaustic Floor Tiles](../../showcase/abbeyclay-v0.1.0-contact-sheet.png) | [Tiles](../../portable/abbeyclay) | [Guide](../../docs/ABBEYCLAY.md) |
+| [Honey Cottage Sprites](../../showcase/waxlace-v0.1.0-contact-sheet.png) | [Sprites](../../portable/waxlace) | [Guide](../../docs/WAXLACE.md) |
 | [Mausoleum Memorial Sprites](../../showcase/mourning-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mourning) | [Guide](../../docs/MOURNING.md) |
 | [Medieval Attic Sprites](../../showcase/garretglow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/garretglow) | [Guide](../../docs/GARRETGLOW.md) |
 | [Office Tower Sprites](../../showcase/liftlight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/liftlight) | [Guide](../../docs/LIFTLIGHT.md) |
@@ -378,6 +379,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [City Crossing Tiles](../../showcase/cityjoin-v0.1.0-contact-sheet.png) | [Tiles](../../portable/cityjoin) | [Guide](../../docs/CITYJOIN.md) |
 | [City Parking Sprites](../../showcase/liftarm-v0.1.0-contact-sheet.png) | [Sprites](../../portable/liftarm) | [Guide](../../docs/LIFTARM.md) |
 | [City Sidewalk Tiles](../../showcase/kerbline-v0.1.0-contact-sheet.png) | [City sidewalks](../../portable/kerbline) | [Guide](../../docs/KERBLINE.md) |
+| [Electric Streetcar Sprites](../../showcase/farecard-v0.1.0-contact-sheet.png) | [Sprites](../../portable/farecard) | [Guide](../../docs/FARECARD.md) |
 | [Monorail Transit Sprites](../../showcase/metrojet-v0.1.0-contact-sheet.png) | [Sprites](../../portable/metrojet) | [Guide](../../docs/METROJET.md) |
 | [Neon Water Taxi Sprites](../../showcase/taxiglow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/taxiglow) | [Guide](../../docs/TAXIGLOW.md) |
 | [Night Train Porter Sprites](../../showcase/nightporter-v0.1.0-contact-sheet.png) | [Sprites](../../portable/nightporter) | [Guide](../../docs/NIGHTPORTER.md) |
@@ -411,6 +413,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Roadside Motel Sprites](../../showcase/nightkey-v0.1.0-contact-sheet.png) | [Sprites](../../portable/nightkey) | [Guide](../../docs/NIGHTKEY.md) |
 | [Spice Market Sprites](../../showcase/cloverow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cloverow) | [Guide](../../docs/CLOVEROW.md) |
 | [Street Food Festival Sprites](../../showcase/curbflip-v0.1.0-contact-sheet.png) | [Sprites](../../portable/curbflip) | [Guide](../../docs/CURBFLIP.md) |
+| [Tudor Bookshop Sprites](../../showcase/vellumshop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/vellumshop) | [Guide](../../docs/VELLUMSHOP.md) |
 | [Windup Toy Sprites](../../showcase/tickshop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tickshop) | [Guide](../../docs/TICKSHOP.md) |
 
 [Back to top](#pixel)

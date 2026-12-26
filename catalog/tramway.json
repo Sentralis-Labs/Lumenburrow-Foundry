@@ -1,0 +1,500 @@
+{
+  "tramway.crossing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        0.205,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1025,
+          0
+        ],
+        "size": [
+          4,
+          0.205,
+          4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Striped pedestrian crossing from Retro Street Railway Modules",
+    "dimensions_m": [
+      4.0,
+      0.205,
+      4.0
+    ],
+    "file": "portable/tramway/crossing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Striped pedestrian crossing",
+    "pivot": "ground",
+    "preview": "previews/tramway/crossing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8a0b79397145885e4d75a3aa94e44127a4cf9548b08edcddf2e14122722b1c29",
+    "sockets_m": {},
+    "source": "source/tramway.py#crossing",
+    "style": "stylized-low-poly",
+    "subcategory": "crossing",
+    "tags": [
+      "pedestrian"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "city",
+      "tram"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tramway.gantry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        5.6565,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1025,
+          0
+        ],
+        "size": [
+          4,
+          0.205,
+          4
+        ]
+      },
+      {
+        "center": [
+          -1.766,
+          2.749,
+          0
+        ],
+        "size": [
+          0.394,
+          5.088,
+          0.412
+        ]
+      },
+      {
+        "center": [
+          1.766,
+          2.749,
+          0
+        ],
+        "size": [
+          0.394,
+          5.088,
+          0.412
+        ]
+      },
+      {
+        "center": [
+          0,
+          5.392,
+          0
+        ],
+        "size": [
+          3.758,
+          0.266,
+          0.251
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Traction gantry from Retro Street Railway Modules",
+    "dimensions_m": [
+      4.0,
+      5.6565,
+      4.0
+    ],
+    "file": "portable/tramway/gantry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Traction gantry",
+    "pivot": "ground",
+    "preview": "previews/tramway/gantry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ca9507e1bb11f1e5afd0475c04040f60abf843478b40ee51437169ac4671921e",
+    "sockets_m": {},
+    "source": "source/tramway.py#gantry",
+    "style": "stylized-low-poly",
+    "subcategory": "gantry",
+    "tags": [
+      "overhead"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "city",
+      "tram"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tramway.park": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        0.311,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1025,
+          0
+        ],
+        "size": [
+          4,
+          0.205,
+          4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Planted reservation from Retro Street Railway Modules",
+    "dimensions_m": [
+      4.0,
+      0.311,
+      4.0
+    ],
+    "file": "portable/tramway/park.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Planted reservation",
+    "pivot": "ground",
+    "preview": "previews/tramway/park.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9e98325fce72e962923635c6b859bc74b58f7fb9b9045a167b20c11844f7567d",
+    "sockets_m": {},
+    "source": "source/tramway.py#park",
+    "style": "stylized-low-poly",
+    "subcategory": "park",
+    "tags": [
+      "flowers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "city",
+      "tram"
+    ],
+    "triangles": 1092,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tramway.signal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        3.6775,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1025,
+          0
+        ],
+        "size": [
+          4,
+          0.205,
+          4
+        ]
+      },
+      {
+        "center": [
+          1.694,
+          1.921,
+          0
+        ],
+        "size": [
+          0.553,
+          3.432,
+          0.513
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Three aspect signal from Retro Street Railway Modules",
+    "dimensions_m": [
+      4.0,
+      3.6775,
+      4.0
+    ],
+    "file": "portable/tramway/signal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Three aspect signal",
+    "pivot": "ground",
+    "preview": "previews/tramway/signal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5620fa243ce7c11660f5760ea6d406b09b94ff2043dda7d7e5fd3e98fc3b9fff",
+    "sockets_m": {},
+    "source": "source/tramway.py#signal",
+    "style": "stylized-low-poly",
+    "subcategory": "signal",
+    "tags": [
+      "lights"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "city",
+      "tram"
+    ],
+    "triangles": 232,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tramway.stop": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        2.958,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1025,
+          0
+        ],
+        "size": [
+          4,
+          0.205,
+          4
+        ]
+      },
+      {
+        "center": [
+          1.747,
+          0.269,
+          0
+        ],
+        "size": [
+          0.506,
+          0.128,
+          4
+        ]
+      },
+      {
+        "center": [
+          1.841,
+          1.631,
+          0
+        ],
+        "size": [
+          0.14,
+          2.596,
+          2.537
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Timetable platform from Retro Street Railway Modules",
+    "dimensions_m": [
+      4.0,
+      2.958,
+      4.0
+    ],
+    "file": "portable/tramway/stop.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Timetable platform",
+    "pivot": "ground",
+    "preview": "previews/tramway/stop.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3517d9e89922248f88112be41346591c1f1407a08fef42d6be326631888f4015",
+    "sockets_m": {},
+    "source": "source/tramway.py#stop",
+    "style": "stylized-low-poly",
+    "subcategory": "stop",
+    "tags": [
+      "station"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "city",
+      "tram"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tramway.straight": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        0.205,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1025,
+          0
+        ],
+        "size": [
+          4,
+          0.205,
+          4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sleeper track from Retro Street Railway Modules",
+    "dimensions_m": [
+      4.0,
+      0.205,
+      4.0
+    ],
+    "file": "portable/tramway/straight.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sleeper track",
+    "pivot": "ground",
+    "preview": "previews/tramway/straight.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "21a8cd33edaad57ba8b42383c2481ecc36473e36ef5bcb8284d42d323dcb7573",
+    "sockets_m": {},
+    "source": "source/tramway.py#straight",
+    "style": "stylized-low-poly",
+    "subcategory": "straight",
+    "tags": [
+      "rail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "city",
+      "tram"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
