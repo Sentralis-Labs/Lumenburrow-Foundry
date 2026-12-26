@@ -77,7 +77,7 @@ for index, name in enumerate(["fox","horseshoe","pipistrelle","longear","fruit",
                 line([(u,8),(u+2,16),(u,24)],ear if j else red)
         elif index==9:
             for j in range(3):
-                u,v=point(a+j*2*pi/3,8)
+                u,v=point(a+j*2*pi/3,7)
                 line([(u-5,v-2),(u,v+2),(u+5,v-2)],fur if j==0 else violet,3)
                 rect(u-1,v,3,4,plum)
         elif index==10:
