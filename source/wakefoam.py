@@ -45,7 +45,8 @@ for index, name in enumerate(["surge","breach","marker","plume","eddy","cascade"
                 oval(10+j*4,19-t*(7-t)//2,3,3,foam)
         elif index==1:
             h=14+y
-            poly([(11,h+7),(11+x,h),(4+x,h-4),(5+x,h-7),(15+x,h-4),(24+x,h-7),(26+x,h-5),(19+x,h),(19,h+7)],deep)
+            poly([(11,h+11),(11+x,h),(4+x,h-4),(5+x,h-7),(15+x,h-4),(24+x,h-7),(26+x,h-5),(19+x,h),(19,h+11)],deep)
+            line([(6+x,h-5),(15+x,h-3),(23+x,h-5)],sky,1)
             waves(20)
         elif index==2:
             oval(9,14+y,14,9,buoy)
@@ -74,10 +75,10 @@ for index, name in enumerate(["surge","breach","marker","plume","eddy","cascade"
             oval(13,7,6,18,soil)
             for s in (-1,1):
                 line([(16,15),(16+s*10,16+y*2)],sun)
-                oval(14+s*10,13+y*2,4,6,foam)
+                oval(14+s*10,13+y*2,4,6,sky)
                 rect(14+s*10,20+y*2,3+x//2,2,ice)
         elif index==7:
-            rect(7,10+y,18,7,foam)
+            rect(7,10+y,18,7,foam);rect(7,10+y,18,1,sky)
             for k in range(3):rect(9+k*5,11+y,3,3,deep)
             rect(11,6+y,4,5,buoy)
             poly([(3,16+y),(28,16+y),(23,22+y),(8,22+y)],deep)
@@ -104,7 +105,7 @@ for index, name in enumerate(["surge","breach","marker","plume","eddy","cascade"
             waves(23)
         elif index==12:
             line([(15,21),(15,5+y)],soil)
-            poly([(17,6+y),(26+x,17+y),(17,17+y)],foam)
+            poly([(16,6+y),(26+x,17+y),(16,17+y)],ice)
             poly([(4,18+y),(27,18+y),(21,23+y),(9,23+y)],wood)
             waves(21)
         elif index==13:
