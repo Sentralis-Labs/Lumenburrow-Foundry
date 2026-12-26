@@ -59,7 +59,9 @@ The Cozy village review job runs on a standard hosted runner. The build reads ca
 
 For another kit reuse the import and XML writers, define distinct recipes and layout rows, update the group policy, action bindings, style membership and counts, and replace the route probes. The build requires the repository source tree. The review folder stages only permanent additions for library review. Reused records retain their original catalog paths. Use individual and package_preview in manifest.json for artifact paths.
 
-The reviewed layout has 328 placements, 26,408 unique triangles and 90,600 triangles across placements. Library.glb is 3,546,408 bytes. These are geometry measurements, excluding native additions. The hosted approach check samples 984 positions using a 0.8 m wide corridor and open leaves. It does not simulate a Roblox avatar or guarantee free movement away from the tested lines. No measured frame rate, peak client memory, mobile result, Studio version or streaming compatibility is claimed.
+The reviewed layout has 328 placements, 26,458 unique triangles and 94,160 triangles across placements. Library.glb is 3,553,008 bytes. These are geometry measurements, excluding native additions. The hosted approach check samples 984 positions using a 0.8 m wide corridor and open leaves. It does not simulate a Roblox avatar or guarantee free movement away from the tested lines. The compiled Luau check covers the packaged sources. The isolated Errands test uses a mock Player and exercises duplicate mail collection, stamp limits, delivery without mail, invalid shops and three purchases. Collision, seat, lighting and movement behavior still need runtime observation. Check SHA256SUMS against the reviewed candidate before comparing versions.
+
+No measured frame rate, peak client memory, mobile result, Studio version or streaming compatibility is claimed.
 
 ## History
 
