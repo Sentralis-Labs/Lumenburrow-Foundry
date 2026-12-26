@@ -37,8 +37,8 @@ def player(c,h,stride,spread,right,left,role):
             box(x,y-.112,z+.053,.147,.353,.138,17)
             rod((x,y-.279,z+.053),(x,y-.374,z+.053),.069,c,8)
     if role=="guard":
-        box(*left,.508,.076,.771,22)
-        for s in (-1,1):box(left[0]+s*.199,left[1]-.041,left[2],.034,.029,.684,c)
+        box(left[0],left[1]-.102,left[2],.508,.076,.771,22)
+        for s in (-1,1):box(left[0]+s*.199,left[1]-.143,left[2],.034,.029,.684,c)
     if role=="relay":
         x,y,z=right
         rod((x,y,z-.212),(x,y,z+.834),.031,31,7)
@@ -46,12 +46,12 @@ def player(c,h,stride,spread,right,left,role):
     if role=="ref":
         for s in (-1,1):
             box(s*.145,-.193,h+.281,.043,.113,.321,26)
-        box(*left,.093,.064,.362,27)
+        box(left[0],left[1]-.089,left[2]+.098,.137,.066,.204,27)
     if role=="tech":
         box(0,.215,h+.254,.422,.291,.453,22)
         rod((.149,.253,h+.446),(.149,.253,h+1.029),.021,c,6)
-        box(*right,.274,.078,.286,17)
-        box(right[0],right[1]-.043,right[2],.237,.034,.214,c)
+        box(right[0],right[1]-.105,right[2],.274,.078,.286,17)
+        box(right[0],right[1]-.148,right[2],.237,.034,.214,c)
 
 
 def scout():
