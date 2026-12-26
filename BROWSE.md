@@ -6,20 +6,20 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [44](#animals-and-characters-3d) | [34](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [80](#architecture-and-interiors-3d) | [11](#architecture-and-interiors-2d) |
+| [Animals and characters](#animals-and-characters) | [46](#animals-and-characters-3d) | [34](#animals-and-characters-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [82](#architecture-and-interiors-3d) | [11](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [24](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
-| [Caves and mining](#caves-and-mining) | [31](#caves-and-mining-3d) | [9](#caves-and-mining-2d) |
-| [Crafts and workshops](#crafts-and-workshops) | [67](#crafts-and-workshops-3d) | [17](#crafts-and-workshops-2d) |
-| [Fantasy and magic](#fantasy-and-magic) | [66](#fantasy-and-magic-3d) | [31](#fantasy-and-magic-2d) |
+| [Caves and mining](#caves-and-mining) | [32](#caves-and-mining-3d) | [9](#caves-and-mining-2d) |
+| [Crafts and workshops](#crafts-and-workshops) | [67](#crafts-and-workshops-3d) | [18](#crafts-and-workshops-2d) |
+| [Fantasy and magic](#fantasy-and-magic) | [66](#fantasy-and-magic-3d) | [32](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [90](#farms-and-food-production-3d) | [30](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [36](#landscapes-and-trails-3d) | [15](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [36](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [25](#music-and-festivals-3d) | [5](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [43](#plants-and-gardens-3d) | [10](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [48](#public-services-and-utilities-3d) | [11](#public-services-and-utilities-2d) |
-| [Roads and transportation](#roads-and-transportation) | [50](#roads-and-transportation-3d) | [14](#roads-and-transportation-2d) |
-| [Shops and hospitality](#shops-and-hospitality) | [41](#shops-and-hospitality-3d) | [12](#shops-and-hospitality-2d) |
+| [Roads and transportation](#roads-and-transportation) | [51](#roads-and-transportation-3d) | [14](#roads-and-transportation-2d) |
+| [Shops and hospitality](#shops-and-hospitality) | [41](#shops-and-hospitality-3d) | [13](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [35](#sports-and-recreation-3d) | [13](#sports-and-recreation-2d) |
 | [Waterways and seafaring](#waterways-and-seafaring) | [44](#waterways-and-seafaring-3d) | [20](#waterways-and-seafaring-2d) |
 
@@ -44,6 +44,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cliff Griffin Characters](showcase/crownclaw-v0.1.0-contact-sheet.png) | [Models](portable/crownclaw) | [Guide](docs/CROWNCLAW.md) |
 | [Cozy Alpaca Herd](showcase/tuftfolk-v0.1.0-contact-sheet.png) | [Models](portable/tuftfolk) | [Guide](docs/TUFTFOLK.md) |
 | [Cozy Cat Familiars](showcase/purrward-v0.1.0-contact-sheet.png) | [Models](portable/purrward) | [Guide](docs/PURRWARD.md) |
+| [Cozy Mouse Tradesfolk](showcase/crumbfolk-v0.1.0-contact-sheet.png) | [Models](portable/crumbfolk) | [Guide](docs/CRUMBFOLK.md) |
 | [Cozy Panda Family](showcase/pandakin-v0.1.0-contact-sheet.png) | [Models](portable/pandakin) | [Guide](docs/PANDAKIN.md) |
 | [Cozy Rabbit Family](showcase/cloverkin-v0.1.0-contact-sheet.png) | [Models](portable/cloverkin) | [Guide](docs/CLOVERKIN.md) |
 | [Cozy River Otters](showcase/brookpaws-v0.1.0-contact-sheet.png) | [Models](portable/brookpaws) | [Guide](docs/BROOKPAWS.md) |
@@ -73,6 +74,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Southern Ocean Wildlife](showcase/australis-v0.1.0-contact-sheet.png) | [Models](portable/australis) | [Guide](docs/AUSTRALIS.md) |
 | [Voxel Dinosaurs](showcase/blockdino-v0.1.0-contact-sheet.png) | [Models](portable/blockdino) | [Guide](docs/BLOCKDINO.md) |
 | [Voxel Owl Guards](showcase/hootwatch-v0.1.0-contact-sheet.png) | [Models](portable/hootwatch) | [Guide](docs/HOOTWATCH.md) |
+| [Voxel Rune Golems](showcase/coreguard-v0.1.0-contact-sheet.png) | [Models](portable/coreguard) | [Guide](docs/COREGUARD.md) |
 | [Woodland Animal Poses](showcase/alderpad-v0.1.0-contact-sheet.png) | [Models](portable/alderpad) | [Guide](docs/ALDERPAD.md) |
 | [Woodland Animals](showcase/nutglean-v0.1.0-contact-sheet.png) | [Models](portable/nutglean) | [Guide](docs/NUTGLEAN.md) |
 
@@ -145,6 +147,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cedar Bathhouse Furniture](showcase/mistlinen-v0.1.0-contact-sheet.png) | [Models](portable/mistlinen) | [Guide](docs/MISTLINEN.md) |
 | [Compact Apartment Bedroom](showcase/larkflat-v0.1.0-contact-sheet.png) | [Models](portable/larkflat) | [Guide](docs/LARKFLAT.md) |
 | [Cottage Furniture and Hearth](showcase/oakrest-v0.1.0-contact-sheet.png) | [Six models](portable/oakrest) | [Guide](docs/OAKREST.md) |
+| [Cozy Mouse Village](showcase/thimbleton-v0.1.0-contact-sheet.png) | [Models](portable/thimbleton) | [Guide](docs/THIMBLETON.md) |
 | [Cozy Rabbit Burrow](showcase/mossden-v0.1.0-contact-sheet.png) | [Models](portable/mossden) | [Guide](docs/MOSSDEN.md) |
 | [Desert Salon Pavilion](showcase/amberveil-v0.1.0-contact-sheet.png) | [Models](portable/amberveil) | [Guide](docs/AMBERVEIL.md) |
 | [Desert Terrace Furnishings](showcase/sunpalm-v0.1.0-contact-sheet.png) | [Models](portable/sunpalm) | [Guide](docs/SUNPALM.md) |
@@ -195,6 +198,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Porch and Door Fittings](showcase/rowanstep-v0.1.0-contact-sheet.png) | [Models](portable/rowanstep) | [Guide](docs/ROWANSTEP.md) |
 | [Retro Lunar Outpost](showcase/lunardome-v0.1.0-contact-sheet.png) | [Models](portable/lunardome) | [Guide](docs/LUNARDOME.md) |
 | [Retro Roadside Motel](showcase/motorcourt-v0.1.0-contact-sheet.png) | [Models](portable/motorcourt) | [Guide](docs/MOTORCOURT.md) |
+| [Retro Walker Hangar](showcase/hangarbay-v0.1.0-contact-sheet.png) | [Models](portable/hangarbay) | [Guide](docs/HANGARBAY.md) |
 | [Romanesque Cloister Modules](showcase/dawnclose-v0.1.0-contact-sheet.png) | [Models](portable/dawnclose) | [Guide](docs/DAWNCLOSE.md) |
 | [Sandstone Temple Entrance](showcase/dayvault-v0.1.0-contact-sheet.png) | [Models](portable/dayvault) | [Guide](docs/DAYVAULT.md) |
 | [Shopping Mall Concourse](showcase/mallbay-v0.1.0-contact-sheet.png) | [Models](portable/mallbay) | [Guide](docs/MALLBAY.md) |
@@ -322,6 +326,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Salt Cave Mine](showcase/brinehollow-v0.1.0-contact-sheet.png) | [Models](portable/brinehollow) | [Guide](docs/BRINEHOLLOW.md) |
 | [Terraced Hot Spring Pools](showcase/miststep-v0.1.0-contact-sheet.png) | [Models](portable/miststep) | [Guide](docs/MISTSTEP.md) |
 | [Volcanic Lava Tunnel](showcase/cinderthroat-v0.1.0-contact-sheet.png) | [Models](portable/cinderthroat) | [Guide](docs/CINDERTHROAT.md) |
+| [Voxel Golem Foundry](showcase/runekeep-v0.1.0-contact-sheet.png) | [Models](portable/runekeep) | [Guide](docs/RUNEKEEP.md) |
 | [Voxel Quarry Terraces](showcase/cutbank-v0.1.0-contact-sheet.png) | [Models](portable/cutbank) | [Guide](docs/CUTBANK.md) |
 
 [Back to subjects](#browse-by-subject)
@@ -437,6 +442,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Forge Shift Sprites](showcase/forgeshift-v0.1.0-contact-sheet.png) | [Sprites](portable/forgeshift) | [Guide](docs/FORGESHIFT.md) |
 | [Fulling Yard Sprites](showcase/clothyard-v0.1.0-contact-sheet.png) | [Sprites](portable/clothyard) | [Guide](docs/CLOTHYARD.md) |
 | [Incense Merchant Sprites](showcase/scentstall-v0.1.0-contact-sheet.png) | [Sprites](portable/scentstall) | [Guide](docs/SCENTSTALL.md) |
+| [Industrial Walker Sprites](showcase/servodash-v0.1.0-contact-sheet.png) | [Sprites](portable/servodash) | [Guide](docs/SERVODASH.md) |
 | [Manuscript Illumination Icons](showcase/goldleaf-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/goldleaf) | [Guide](docs/GOLDLEAF.md) |
 | [Marble Carving Tool Icons](showcase/chiselcut-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/chiselcut) | [Guide](docs/CHISELCUT.md) |
 | [Mosaic Workshop Sprites](showcase/tessera-v0.1.0-contact-sheet.png) | [Sprites](portable/tessera) | [Guide](docs/TESSERA.md) |
@@ -555,6 +561,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Mushroom Cave Garden Sprites](showcase/duskcap-v0.1.0-contact-sheet.png) | [Sprites](portable/duskcap) | [Guide](docs/DUSKCAP.md) |
 | [Obsidian Encounter Sprites](showcase/ventpulse-v0.1.0-contact-sheet.png) | [Sprites](portable/ventpulse) | [Guide](docs/VENTPULSE.md) |
 | [Rune Archive Sprites](showcase/runespark-v0.1.0-contact-sheet.png) | [Sprites](portable/runespark) | [Guide](docs/RUNESPARK.md) |
+| [Rune Golem Sprites](showcase/runefall-v0.1.0-contact-sheet.png) | [Sprites](portable/runefall) | [Guide](docs/RUNEFALL.md) |
 | [Scarab Vault Sprites](showcase/duskseal-v0.1.0-contact-sheet.png) | [Sprites](portable/duskseal) | [Guide](docs/DUSKSEAL.md) |
 | [Sky Island Bridge Tiles](showcase/skychain-v0.1.0-contact-sheet.png) | [Tiles](portable/skychain) | [Guide](docs/SKYCHAIN.md) |
 | [Snail Caravan Sprites](showcase/shellstride-v0.1.0-contact-sheet.png) | [Sprites](portable/shellstride) | [Guide](docs/SHELLSTRIDE.md) |
@@ -1061,6 +1068,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Protected Cycle Lane Modules](showcase/mintway-v0.1.0-contact-sheet.png) | [Models](portable/mintway) | [Guide](docs/MINTWAY.md) |
 | [Rail Tunnel Modules](showcase/deepbore-v0.1.0-contact-sheet.png) | [Models](portable/deepbore) | [Guide](docs/DEEPBORE.md) |
 | [Railway Tracks and Signals](showcase/branchpin-v0.1.0-contact-sheet.png) | [Models](portable/branchpin) | [Guide](docs/BRANCHPIN.md) |
+| [Retro Industrial Walkers](showcase/ironstep-v0.1.0-contact-sheet.png) | [Models](portable/ironstep) | [Guide](docs/IRONSTEP.md) |
 | [Retro Lunar Rovers](showcase/moonbuggy-v0.1.0-contact-sheet.png) | [Models](portable/moonbuggy) | [Guide](docs/MOONBUGGY.md) |
 | [Retro Orbital Shuttle Fleet](showcase/orbitfleet-v0.1.0-contact-sheet.png) | [Models](portable/orbitfleet) | [Guide](docs/ORBITFLEET.md) |
 | [Retro Orbital Terminal](showcase/orbitgate-v0.1.0-contact-sheet.png) | [Models](portable/orbitgate) | [Guide](docs/ORBITGATE.md) |
@@ -1172,6 +1180,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Fish Market Sprites](showcase/fishyard-v0.1.0-contact-sheet.png) | [Sprites](portable/fishyard) | [Guide](docs/FISHYARD.md) |
 | [Florist Shop Sprites](showcase/roseloop-v0.1.0-contact-sheet.png) | [Sprites](portable/roseloop) | [Guide](docs/ROSELOOP.md) |
 | [Mall Shopping Sprites](showcase/mallcard-v0.1.0-contact-sheet.png) | [Sprites](portable/mallcard) | [Guide](docs/MALLCARD.md) |
+| [Mouse Village Sprites](showcase/nibblenook-v0.1.0-contact-sheet.png) | [Sprites](portable/nibblenook) | [Guide](docs/NIBBLENOOK.md) |
 | [Mushroom Inn Sprites](showcase/hearthcap-v0.1.0-contact-sheet.png) | [Sprites](portable/hearthcap) | [Guide](docs/HEARTHCAP.md) |
 | [Noodle Bar Sprites](showcase/slurprow-v0.1.0-contact-sheet.png) | [Sprites](portable/slurprow) | [Guide](docs/SLURPROW.md) |
 | [Old City Storefront Sprites](showcase/rowrise-v0.1.0-contact-sheet.png) | [Sprites](portable/rowrise) | [Guide](docs/ROWRISE.md) |

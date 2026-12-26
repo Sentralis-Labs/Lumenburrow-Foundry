@@ -109,6 +109,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Forge Shift Sprites](../../showcase/forgeshift-v0.1.0-contact-sheet.png) | [Sprites](../../portable/forgeshift) | [Guide](../../docs/FORGESHIFT.md) |
 | [Fulling Yard Sprites](../../showcase/clothyard-v0.1.0-contact-sheet.png) | [Sprites](../../portable/clothyard) | [Guide](../../docs/CLOTHYARD.md) |
 | [Incense Merchant Sprites](../../showcase/scentstall-v0.1.0-contact-sheet.png) | [Sprites](../../portable/scentstall) | [Guide](../../docs/SCENTSTALL.md) |
+| [Industrial Walker Sprites](../../showcase/servodash-v0.1.0-contact-sheet.png) | [Sprites](../../portable/servodash) | [Guide](../../docs/SERVODASH.md) |
 | [Manuscript Illumination Icons](../../showcase/goldleaf-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/goldleaf) | [Guide](../../docs/GOLDLEAF.md) |
 | [Marble Carving Tool Icons](../../showcase/chiselcut-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/chiselcut) | [Guide](../../docs/CHISELCUT.md) |
 | [Mosaic Workshop Sprites](../../showcase/tessera-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tessera) | [Guide](../../docs/TESSERA.md) |
@@ -148,6 +149,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Mushroom Cave Garden Sprites](../../showcase/duskcap-v0.1.0-contact-sheet.png) | [Sprites](../../portable/duskcap) | [Guide](../../docs/DUSKCAP.md) |
 | [Obsidian Encounter Sprites](../../showcase/ventpulse-v0.1.0-contact-sheet.png) | [Sprites](../../portable/ventpulse) | [Guide](../../docs/VENTPULSE.md) |
 | [Rune Archive Sprites](../../showcase/runespark-v0.1.0-contact-sheet.png) | [Sprites](../../portable/runespark) | [Guide](../../docs/RUNESPARK.md) |
+| [Rune Golem Sprites](../../showcase/runefall-v0.1.0-contact-sheet.png) | [Sprites](../../portable/runefall) | [Guide](../../docs/RUNEFALL.md) |
 | [Scarab Vault Sprites](../../showcase/duskseal-v0.1.0-contact-sheet.png) | [Sprites](../../portable/duskseal) | [Guide](../../docs/DUSKSEAL.md) |
 | [Sky Island Bridge Tiles](../../showcase/skychain-v0.1.0-contact-sheet.png) | [Tiles](../../portable/skychain) | [Guide](../../docs/SKYCHAIN.md) |
 | [Snail Caravan Sprites](../../showcase/shellstride-v0.1.0-contact-sheet.png) | [Sprites](../../portable/shellstride) | [Guide](../../docs/SHELLSTRIDE.md) |
@@ -337,6 +339,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Fish Market Sprites](../../showcase/fishyard-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fishyard) | [Guide](../../docs/FISHYARD.md) |
 | [Florist Shop Sprites](../../showcase/roseloop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/roseloop) | [Guide](../../docs/ROSELOOP.md) |
 | [Mall Shopping Sprites](../../showcase/mallcard-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mallcard) | [Guide](../../docs/MALLCARD.md) |
+| [Mouse Village Sprites](../../showcase/nibblenook-v0.1.0-contact-sheet.png) | [Sprites](../../portable/nibblenook) | [Guide](../../docs/NIBBLENOOK.md) |
 | [Mushroom Inn Sprites](../../showcase/hearthcap-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hearthcap) | [Guide](../../docs/HEARTHCAP.md) |
 | [Noodle Bar Sprites](../../showcase/slurprow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/slurprow) | [Guide](../../docs/SLURPROW.md) |
 | [Old City Storefront Sprites](../../showcase/rowrise-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rowrise) | [Guide](../../docs/ROWRISE.md) |

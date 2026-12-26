@@ -181,6 +181,12 @@ dunekin
 dyecamp
 frostline
 puckclub
+ironstep
+hangarbay
+thimbleton
+crumbfolk
+runekeep
+coreguard
 dunemouth
 coalcoil
 resinrow
@@ -517,6 +523,9 @@ coldrift
 bogplank
 sunkenroad
 rootrail
+servodash
+nibblenook
+runefall
 saltspur
 scentstall
 skyplume
@@ -722,6 +731,9 @@ COLLECTIONS = {
     "bogplank": ("bogplank.json", "0.1.0"),
     "sunkenroad": ("sunkenroad.json", "0.1.0"),
     "rootrail": ("rootrail.json", "0.1.0"),
+    "servodash": ("servodash.json", "0.1.0"),
+    "nibblenook": ("nibblenook.json", "0.1.0"),
+    "runefall": ("runefall.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -894,6 +906,12 @@ COLLECTIONS = {
     "dyecamp": ("dyecamp.json", "0.1.0"),
     "frostline": ("frostline.json", "0.1.0"),
     "puckclub": ("puckclub.json", "0.1.0"),
+    "ironstep": ("ironstep.json", "0.1.0"),
+    "hangarbay": ("hangarbay.json", "0.1.0"),
+    "thimbleton": ("thimbleton.json", "0.1.0"),
+    "crumbfolk": ("crumbfolk.json", "0.1.0"),
+    "runekeep": ("runekeep.json", "0.1.0"),
+    "coreguard": ("coreguard.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -2546,6 +2564,18 @@ def audit(base):
     claim(files, "portable/sunkenroad/atlas.png", "sunkenroad atlas")
     png("portable/rootrail/atlas.png", (512,32))
     claim(files, "portable/rootrail/atlas.png", "rootrail atlas")
+    for filename,width in (("atlas",512),("step",256)):
+        path = f"portable/servodash/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "servodash " + filename)
+    for filename,width in (("atlas",512),("scurry",256)):
+        path = f"portable/nibblenook/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "nibblenook " + filename)
+    for filename,width in (("atlas",512),("pulse",256)):
+        path = f"portable/runefall/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "runefall " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

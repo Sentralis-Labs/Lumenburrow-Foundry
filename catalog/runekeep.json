@@ -1,0 +1,590 @@
+{
+  "runekeep.channel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        0.375,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1875,
+          0
+        ],
+        "size": [
+          4,
+          0.375,
+          4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Molten gutter path from Voxel Golem Foundry",
+    "dimensions_m": [
+      4.0,
+      0.375,
+      4.0
+    ],
+    "file": "portable/runekeep/channel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Molten gutter path",
+    "pivot": "ground",
+    "preview": "previews/runekeep/channel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4f97ded6bcff567e52aa27186c542817c5a6d8a0139ad111ee3a992f5c1b80a3",
+    "sockets_m": {},
+    "source": "source/runekeep.py#channel",
+    "style": "stylized-low-poly",
+    "subcategory": "channel",
+    "tags": [
+      "hot",
+      "channel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "rune",
+      "dungeon"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "runekeep.cradle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        2.25,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1875,
+          0
+        ],
+        "size": [
+          4,
+          0.375,
+          4
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.625,
+          0
+        ],
+        "size": [
+          2.5,
+          0.5,
+          2.5
+        ]
+      },
+      {
+        "center": [
+          -1.125,
+          1.5,
+          -1.125
+        ],
+        "size": [
+          0.375,
+          1.5,
+          0.375
+        ]
+      },
+      {
+        "center": [
+          -1.125,
+          1.5,
+          1.125
+        ],
+        "size": [
+          0.375,
+          1.5,
+          0.375
+        ]
+      },
+      {
+        "center": [
+          1.125,
+          1.5,
+          -1.125
+        ],
+        "size": [
+          0.375,
+          1.5,
+          0.375
+        ]
+      },
+      {
+        "center": [
+          1.125,
+          1.5,
+          1.125
+        ],
+        "size": [
+          0.375,
+          1.5,
+          0.375
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Activation cradle from Voxel Golem Foundry",
+    "dimensions_m": [
+      4.0,
+      2.25,
+      4.0
+    ],
+    "file": "portable/runekeep/cradle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Activation cradle",
+    "pivot": "ground",
+    "preview": "previews/runekeep/cradle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "352f64149243a56fab6de76414876e6c02ebf2e670e6fcccb70ab6fc375d2314",
+    "sockets_m": {},
+    "source": "source/runekeep.py#cradle",
+    "style": "stylized-low-poly",
+    "subcategory": "cradle",
+    "tags": [
+      "charging",
+      "altar"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "rune",
+      "dungeon"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "runekeep.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        4.75,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1875,
+          0
+        ],
+        "size": [
+          4,
+          0.375,
+          4
+        ]
+      },
+      {
+        "center": [
+          0,
+          4.3125,
+          0
+        ],
+        "size": [
+          3,
+          0.875,
+          1.5
+        ]
+      },
+      {
+        "center": [
+          -1.75,
+          2.125,
+          0
+        ],
+        "size": [
+          0.5,
+          3.5,
+          1.125
+        ]
+      },
+      {
+        "center": [
+          1.75,
+          2.125,
+          0
+        ],
+        "size": [
+          0.5,
+          3.5,
+          1.125
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Assembly gate from Voxel Golem Foundry",
+    "dimensions_m": [
+      4.0,
+      4.75,
+      4.0
+    ],
+    "file": "portable/runekeep/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Assembly gate",
+    "pivot": "ground",
+    "preview": "previews/runekeep/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "023ebcf5ee3315dc00f88841b3555470fa12e02545a7202462303582904d4153",
+    "sockets_m": {},
+    "source": "source/runekeep.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "rune",
+      "portal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "rune",
+      "dungeon"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "runekeep.kiln": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        4.125,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1875,
+          0
+        ],
+        "size": [
+          4,
+          0.375,
+          4
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.6875,
+          -0.375
+        ],
+        "size": [
+          2.875,
+          2.625,
+          2.75
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.5625,
+          -0.625
+        ],
+        "size": [
+          1.5,
+          1.125,
+          1.5
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.5,
+          1.25
+        ],
+        "size": [
+          2,
+          0.25,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Core kiln from Voxel Golem Foundry",
+    "dimensions_m": [
+      4.0,
+      4.125,
+      4.0
+    ],
+    "file": "portable/runekeep/kiln.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Core kiln",
+    "pivot": "ground",
+    "preview": "previews/runekeep/kiln.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0cbe4af3a2ca6f2e4c61be697645031d6fcf7925910da5f9acdb77c716e90c54",
+    "sockets_m": {},
+    "source": "source/runekeep.py#kiln",
+    "style": "stylized-low-poly",
+    "subcategory": "kiln",
+    "tags": [
+      "fire",
+      "oven"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "rune",
+      "dungeon"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "runekeep.press": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        4.0,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1875,
+          0
+        ],
+        "size": [
+          4,
+          0.375,
+          4
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.1875,
+          0
+        ],
+        "size": [
+          4,
+          3.625,
+          1.85
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stone stamping press from Voxel Golem Foundry",
+    "dimensions_m": [
+      4.0,
+      4.0,
+      4.0
+    ],
+    "file": "portable/runekeep/press.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stone stamping press",
+    "pivot": "ground",
+    "preview": "previews/runekeep/press.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b74d7b0f8751e08b1282c4256cf6f5a420c3f612cf0bde100f8ea429d0189cfb",
+    "sockets_m": {},
+    "source": "source/runekeep.py#press",
+    "style": "stylized-low-poly",
+    "subcategory": "press",
+    "tags": [
+      "forge",
+      "hammer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "rune",
+      "dungeon"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "runekeep.runes": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        0.625,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1875,
+          0
+        ],
+        "size": [
+          4,
+          0.375,
+          4
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.4375,
+          0
+        ],
+        "size": [
+          2.25,
+          0.125,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Resonance inlay from Voxel Golem Foundry",
+    "dimensions_m": [
+      4.0,
+      0.625,
+      4.0
+    ],
+    "file": "portable/runekeep/runes.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Resonance inlay",
+    "pivot": "ground",
+    "preview": "previews/runekeep/runes.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d22a9776275493015fc473997ca2c388b7bfd2a9d6ebf419a286872b9bc0a3da",
+    "sockets_m": {},
+    "source": "source/runekeep.py#runes",
+    "style": "stylized-low-poly",
+    "subcategory": "runes",
+    "tags": [
+      "floor",
+      "glyph"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "rune",
+      "dungeon"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

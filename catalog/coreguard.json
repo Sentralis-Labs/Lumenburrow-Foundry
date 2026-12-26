@@ -1,0 +1,458 @@
+{
+  "coreguard.drill": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1875,
+        0.0,
+        -0.5
+      ],
+      [
+        1.1875,
+        2.625,
+        1.75
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.313,
+          0
+        ],
+        "size": [
+          2.25,
+          2.626,
+          1.125
+        ]
+      },
+      {
+        "center": [
+          -0.875,
+          1.1875,
+          1.15
+        ],
+        "size": [
+          0.625,
+          0.625,
+          1.2
+        ]
+      },
+      {
+        "center": [
+          0.875,
+          1.1875,
+          1.15
+        ],
+        "size": [
+          0.625,
+          0.625,
+          1.2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crystal borer from Voxel Rune Golems",
+    "dimensions_m": [
+      2.375,
+      2.625,
+      2.25
+    ],
+    "file": "portable/coreguard/drill.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crystal borer",
+    "pivot": "ground",
+    "preview": "previews/coreguard/drill.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e03243de7686316baec22f1453084e23d76727cf26e331deb53847810a162369",
+    "sockets_m": {},
+    "source": "source/coreguard.py#drill",
+    "style": "stylized-low-poly",
+    "subcategory": "drill",
+    "tags": [
+      "drill",
+      "arms"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "rune",
+      "dungeon"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coreguard.hammer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.375,
+        0.0,
+        -0.5
+      ],
+      [
+        1.1875,
+        3.0,
+        1.0625
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          2.562,
+          3,
+          1.624
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Forge striker from Voxel Rune Golems",
+    "dimensions_m": [
+      2.5625,
+      3.0,
+      1.5625
+    ],
+    "file": "portable/coreguard/hammer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Forge striker",
+    "pivot": "ground",
+    "preview": "previews/coreguard/hammer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3be91d47d01776659209713fe0d57fdd6f27fe43d789e5cf5ab339f0d2a497a5",
+    "sockets_m": {},
+    "source": "source/coreguard.py#hammer",
+    "style": "stylized-low-poly",
+    "subcategory": "hammer",
+    "tags": [
+      "maul",
+      "hammer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "rune",
+      "dungeon"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coreguard.mason": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.125,
+        0.0,
+        -0.4375
+      ],
+      [
+        1.125,
+        2.75,
+        1.0625
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.375,
+          0
+        ],
+        "size": [
+          2.25,
+          2.75,
+          1.564
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Brick mason from Voxel Rune Golems",
+    "dimensions_m": [
+      2.25,
+      2.75,
+      1.5
+    ],
+    "file": "portable/coreguard/mason.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Brick mason",
+    "pivot": "ground",
+    "preview": "previews/coreguard/mason.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1c5651acf88492b3895732c3f43d88efc9f51bf904162de1741db349d648ccbc",
+    "sockets_m": {},
+    "source": "source/coreguard.py#mason",
+    "style": "stylized-low-poly",
+    "subcategory": "mason",
+    "tags": [
+      "stack",
+      "labour"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "rune",
+      "dungeon"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coreguard.oracle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9375,
+        0.0,
+        -0.375
+      ],
+      [
+        0.9375,
+        3.375,
+        0.625
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.6875,
+          0
+        ],
+        "size": [
+          1.875,
+          3.375,
+          1.14
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rune oracle from Voxel Rune Golems",
+    "dimensions_m": [
+      1.875,
+      3.375,
+      1.0
+    ],
+    "file": "portable/coreguard/oracle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rune oracle",
+    "pivot": "ground",
+    "preview": "previews/coreguard/oracle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "20e000c90ff4b085aabe61d0d0395cef13e828a12558affe1f1cc524e5ee15e8",
+    "sockets_m": {},
+    "source": "source/coreguard.py#oracle",
+    "style": "stylized-low-poly",
+    "subcategory": "oracle",
+    "tags": [
+      "eye",
+      "crown"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "rune",
+      "dungeon"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coreguard.sentinel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.125,
+        0.0,
+        -0.5
+      ],
+      [
+        1.125,
+        2.875,
+        0.78125
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.4375,
+          0
+        ],
+        "size": [
+          2.25,
+          2.875,
+          1.281
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gate sentinel from Voxel Rune Golems",
+    "dimensions_m": [
+      2.25,
+      2.875,
+      1.28125
+    ],
+    "file": "portable/coreguard/sentinel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gate sentinel",
+    "pivot": "ground",
+    "preview": "previews/coreguard/sentinel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9e5dc99798ac61b5ed70cef89aea029e3b2076e1e7f6854bdbde120fccf402b9",
+    "sockets_m": {},
+    "source": "source/coreguard.py#sentinel",
+    "style": "stylized-low-poly",
+    "subcategory": "sentinel",
+    "tags": [
+      "guard",
+      "fists"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "rune",
+      "dungeon"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "coreguard.smelter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.125,
+        0.0,
+        -0.5
+      ],
+      [
+        1.125,
+        3.125,
+        1.25
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5625,
+          0
+        ],
+        "size": [
+          2.25,
+          3.125,
+          1.734
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ember smelter from Voxel Rune Golems",
+    "dimensions_m": [
+      2.25,
+      3.125,
+      1.75
+    ],
+    "file": "portable/coreguard/smelter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ember smelter",
+    "pivot": "ground",
+    "preview": "previews/coreguard/smelter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5dd1b67319d5a041bcc4586ff531bb6d895b832b00e20a0f82eb47efd53c2265",
+    "sockets_m": {},
+    "source": "source/coreguard.py#smelter",
+    "style": "stylized-low-poly",
+    "subcategory": "smelter",
+    "tags": [
+      "fire",
+      "tray"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "rune",
+      "dungeon"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

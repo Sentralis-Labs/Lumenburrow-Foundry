@@ -541,3 +541,12 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Marsh Boardwalk Tiles | source/bogplank.py | Original AI-assisted Marsh Boardwalk Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
 | Rainforest Ruin Path Tiles | source/sunkenroad.py | Original AI-assisted Rainforest Ruin Path Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
 | Mine Cart Track Tiles | source/rootrail.py | Original AI-assisted Mine Cart Track Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Retro Industrial Walkers | source/ironstep.py, source/mesh.py | Original AI-assisted Retro Industrial Walkers artwork. No third-party material. |
+| Retro Walker Hangar | source/hangarbay.py, source/mesh.py | Original AI-assisted Retro Walker Hangar artwork. No third-party material. |
+| Industrial Walker Sprites | source/servodash.py | Original AI-assisted Industrial Walker Sprites artwork. No third-party material. The step loop extends the walker and the atlas combines the individual sprites. |
+| Cozy Mouse Village | source/thimbleton.py, source/mesh.py | Original AI-assisted Cozy Mouse Village artwork. No third-party material. |
+| Cozy Mouse Tradesfolk | source/crumbfolk.py, source/mesh.py | Original AI-assisted Cozy Mouse Tradesfolk artwork. No third-party material. |
+| Mouse Village Sprites | source/nibblenook.py | Original AI-assisted Mouse Village Sprites artwork. No third-party material. The scurry loop extends the mouse and the atlas combines the individual sprites. |
+| Voxel Golem Foundry | source/runekeep.py, source/mesh.py | Original AI-assisted Voxel Golem Foundry artwork. No third-party material. |
+| Voxel Rune Golems | source/coreguard.py, source/mesh.py | Original AI-assisted Voxel Rune Golems artwork. No third-party material. |
+| Rune Golem Sprites | source/runefall.py | Original AI-assisted Rune Golem Sprites artwork. No third-party material. The pulse loop extends the sentinel and the atlas combines the individual sprites. |
