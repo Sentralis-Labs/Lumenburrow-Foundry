@@ -535,6 +535,9 @@ runefall
 worklight
 harpbeat
 thorncamp
+runeveil
+foamfall
+signalbox
 saltspur
 scentstall
 skyplume
@@ -746,6 +749,9 @@ COLLECTIONS = {
     "worklight": ("worklight.json", "0.1.0"),
     "harpbeat": ("harpbeat.json", "0.1.0"),
     "thorncamp": ("thorncamp.json", "0.1.0"),
+    "runeveil": ("runeveil.json", "0.1.0"),
+    "foamfall": ("foamfall.json", "0.1.0"),
+    "signalbox": ("signalbox.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -2606,6 +2612,18 @@ def audit(base):
         path = f"portable/thorncamp/{filename}.png"
         png(path, (width,32))
         claim(files, path, "thorncamp " + filename)
+    for filename,width in (("atlas",512),("ward",256)):
+        path = f"portable/runeveil/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "runeveil " + filename)
+    for filename,width in (("atlas",512),("current",256)):
+        path = f"portable/foamfall/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "foamfall " + filename)
+    for filename,width in (("atlas",512),("traffic",256)):
+        path = f"portable/signalbox/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "signalbox " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

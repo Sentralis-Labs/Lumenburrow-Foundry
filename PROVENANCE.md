@@ -559,3 +559,6 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Savanna Herd Animals | source/plainstride.py, source/mesh.py | Original AI-assisted Savanna Herd Animals artwork. No third-party material. |
 | Savanna Predators and Birds | source/grasshunt.py, source/mesh.py | Original AI-assisted Savanna Predators and Birds artwork. No third-party material. |
 | Savanna Field Camp Sprites | source/thorncamp.py | Original AI-assisted Savanna Field Camp Sprites artwork. No third-party material. The wave loop extends the flag and the atlas combines the individual sprites. |
+| Arcane Ward Animations | source/runeveil.py | Original AI-assisted Arcane Ward Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Waterfall and River Animations | source/foamfall.py | Original AI-assisted Waterfall and River Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| City Signal Animations | source/signalbox.py | Original AI-assisted City Signal Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
