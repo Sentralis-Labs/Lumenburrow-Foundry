@@ -924,7 +924,11 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Gothic Mausoleum Wardens](showcase/nightwatch-v0.1.0-contact-sheet.png) · [Models](portable/nightwatch) · [Demo](previews/nightwatch/nightwatch-v0.1.0-preview.png) · [Guide](docs/NIGHTWATCH.md)
 
+[Gothic Moth Sanctuary](showcase/nightspire-v0.1.0-contact-sheet.png) · [Models](portable/nightspire) · [Demo](previews/nightspire/nightspire-v0.1.0-preview.png) · [Guide](docs/NIGHTSPIRE.md)
+
 [Gothic Night Garden Plants](showcase/moonpetal-v0.1.0-contact-sheet.png) · [Models](portable/moonpetal) · [Demo](previews/moonpetal/moonpetal-v0.1.0-preview.png) · [Guide](docs/MOONPETAL.md)
+
+[Gothic Stained Glass Moths](showcase/glassmoth-v0.1.0-contact-sheet.png) · [Models](portable/glassmoth) · [Demo](previews/glassmoth/glassmoth-v0.1.0-preview.png) · [Guide](docs/GLASSMOTH.md)
 
 [Gothic Stone Gargoyles](showcase/vesperwing-v0.1.0-contact-sheet.png) · [Models](portable/vesperwing) · [Demo](previews/vesperwing/vesperwing-v0.1.0-preview.png) · [Guide](docs/VESPERWING.md)
 
@@ -1365,6 +1369,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Monorail Transit Sprites](showcase/metrojet-v0.1.0-contact-sheet.png) · [Sprites](portable/metrojet) · [Godot render](previews/metrojet/metrojet-v0.1.0-showcase.png) · [Setup](docs/METROJET.md)
 
 [Monster School Sprites](showcase/blinkbook-v0.1.0-contact-sheet.png) · [Sprites](portable/blinkbook) · [Godot render](previews/blinkbook/blinkbook-v0.1.0-showcase.png) · [Setup](docs/BLINKBOOK.md)
+
+[Moonlit Willow Fen Sprites](showcase/pondsong-v0.1.0-contact-sheet.png) · [Sprites](portable/pondsong) · [Godot render](previews/pondsong/pondsong-v0.1.0-showcase.png) · [Setup](docs/PONDSONG.md)
 
 [Mosaic Bath Tiles](showcase/mintpool-v0.1.0-contact-sheet.png) · [Mosaic baths](portable/mintpool) · [Godot render](previews/mintpool/mintpool-v0.1.0-showcase.png) · [Setup](docs/MINTPOOL.md)
 
@@ -2032,6 +2038,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Stage Magician Props](showcase/trickbox-v0.1.0-contact-sheet.png) · [Models](portable/trickbox) · [Demo](previews/trickbox/trickbox-v0.1.0-preview.png) · [Guide](docs/TRICKBOX.md)
 
+[Stained Glass Moth Sprites](showcase/wingglass-v0.1.0-contact-sheet.png) · [Sprites](portable/wingglass) · [Godot render](previews/wingglass/wingglass-v0.1.0-showcase.png) · [Setup](docs/WINGGLASS.md)
+
 [Stained Glass Workshop](showcase/glazewick-v0.1.0-contact-sheet.png) · [Models](portable/glazewick) · [Demo](previews/glazewick/glazewick-v0.1.0-preview.png) · [Guide](docs/GLAZEWICK.md)
 
 [Stained Glass Workshop Sprites](showcase/leadvine-v0.1.0-contact-sheet.png) · [Sprites](portable/leadvine) · [Native and 4×](previews/leadvine/leadvine-v0.1.0-showcase.png) · [Guide](docs/LEADVINE.md)
@@ -2068,7 +2076,11 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Stylized Geothermal Terraces](showcase/steamrim-v0.1.0-contact-sheet.png) · [Models](portable/steamrim) · [Demo](previews/steamrim/steamrim-v0.1.0-preview.png) · [Guide](docs/STEAMRIM.md)
 
+[Stylized Moonlit Willow Fen](showcase/moonfen-v0.1.0-contact-sheet.png) · [Models](portable/moonfen) · [Demo](previews/moonfen/moonfen-v0.1.0-preview.png) · [Guide](docs/MOONFEN.md)
+
 [Stylized North Atlantic Seabirds](showcase/aeriecliff-v0.1.0-contact-sheet.png) · [Models](portable/aeriecliff) · [Demo](previews/aeriecliff/aeriecliff-v0.1.0-preview.png) · [Guide](docs/AERIECLIFF.md)
+
+[Stylized Pond Amphibians](showcase/reedcall-v0.1.0-contact-sheet.png) · [Models](portable/reedcall) · [Demo](previews/reedcall/reedcall-v0.1.0-preview.png) · [Guide](docs/REEDCALL.md)
 
 [Stylized Spice Merchants](showcase/dunekit-v0.1.0-contact-sheet.png) · [Models](portable/dunekit) · [Demo](previews/dunekit/dunekit-v0.1.0-preview.png) · [Guide](docs/DUNEKIT.md)
 

@@ -278,6 +278,10 @@ vitriol
 alembics
 bridlearch
 saddletree
+moonfen
+reedcall
+nightspire
+glassmoth
 dunemouth
 coalcoil
 resinrow
@@ -711,6 +715,8 @@ pollenbend
 coppertram
 copperwort
 shoesign
+pondsong
+wingglass
 saltspur
 scentstall
 skyplume
@@ -1013,6 +1019,8 @@ COLLECTIONS = {
     "coppertram": ("coppertram.json", "0.1.0"),
     "copperwort": ("copperwort.json", "0.1.0"),
     "shoesign": ("shoesign.json", "0.1.0"),
+    "pondsong": ("pondsong.json", "0.1.0"),
+    "wingglass": ("wingglass.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -1282,6 +1290,10 @@ COLLECTIONS = {
     "alembics": ("alembics.json", "0.1.0"),
     "bridlearch": ("bridlearch.json", "0.1.0"),
     "saddletree": ("saddletree.json", "0.1.0"),
+    "moonfen": ("moonfen.json", "0.1.0"),
+    "reedcall": ("reedcall.json", "0.1.0"),
+    "nightspire": ("nightspire.json", "0.1.0"),
+    "glassmoth": ("glassmoth.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -3262,6 +3274,14 @@ def audit(base):
         path = f"portable/shoesign/{filename}.png"
         png(path, (width,32))
         claim(files, path, "shoesign " + filename)
+    for filename,width in (("atlas",512),("calling",256)):
+        path = f"portable/pondsong/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "pondsong " + filename)
+    for filename,width in (("atlas",512),("flutter",256)):
+        path = f"portable/wingglass/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "wingglass " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

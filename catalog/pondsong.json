@@ -1,0 +1,756 @@
+{
+  "pondsong.axolotl": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art axolotl",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pondsong/axolotl.png",
+    "license": "CC0-1.0",
+    "name": "Axolotl",
+    "preview": "portable/pondsong/axolotl.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9372a28863ec6597451b97ef67773de626f718ba701d43e880c89cbfda9f85b8",
+    "source": "source/pondsong.py",
+    "style": "pixel-art",
+    "subcategory": "axolotl",
+    "tags": [
+      "fen",
+      "willow",
+      "frog",
+      "axolotl"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fen",
+      "willow"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "pondsong.firefly": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art firefly",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pondsong/firefly.png",
+    "license": "CC0-1.0",
+    "name": "Firefly",
+    "preview": "portable/pondsong/firefly.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1fde4c27d06d68553dbece1087b982709dbe0e703f9624cd75c20208ae363a9c",
+    "source": "source/pondsong.py",
+    "style": "pixel-art",
+    "subcategory": "firefly",
+    "tags": [
+      "fen",
+      "willow",
+      "frog",
+      "firefly"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fen",
+      "willow"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "pondsong.frog": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "sing": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/pondsong/calling.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art frog",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pondsong/frog.png",
+    "license": "CC0-1.0",
+    "name": "Frog",
+    "preview": "portable/pondsong/frog.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "af3959e2b818dbfb411aa3d68707007584792aaf15f23761c1681d2da7390c82",
+    "source": "source/pondsong.py",
+    "style": "pixel-art",
+    "subcategory": "frog",
+    "tags": [
+      "fen",
+      "willow",
+      "frog",
+      "frog"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fen",
+      "willow"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "pondsong.lamps": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art lamps",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pondsong/lamps.png",
+    "license": "CC0-1.0",
+    "name": "Lamps",
+    "preview": "portable/pondsong/lamps.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "daa51de5db6371ed60d3f45398465af20beac89847bcf667b854d63645783880",
+    "source": "source/pondsong.py",
+    "style": "pixel-art",
+    "subcategory": "lamps",
+    "tags": [
+      "fen",
+      "willow",
+      "frog",
+      "lamps"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fen",
+      "willow"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "pondsong.lily": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art lily",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pondsong/lily.png",
+    "license": "CC0-1.0",
+    "name": "Lily",
+    "preview": "portable/pondsong/lily.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9a89842bfccee902c8aa5418779991ffb459e0de1cc163e4f62e9e65422ab467",
+    "source": "source/pondsong.py",
+    "style": "pixel-art",
+    "subcategory": "lily",
+    "tags": [
+      "fen",
+      "willow",
+      "frog",
+      "lily"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fen",
+      "willow"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "pondsong.nest": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art nest",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pondsong/nest.png",
+    "license": "CC0-1.0",
+    "name": "Nest",
+    "preview": "portable/pondsong/nest.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b0c4620d7b73450426071f6b4020f793889209565438410e0dc994a249ce7bbb",
+    "source": "source/pondsong.py",
+    "style": "pixel-art",
+    "subcategory": "nest",
+    "tags": [
+      "fen",
+      "willow",
+      "frog",
+      "nest"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fen",
+      "willow"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "pondsong.newt": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art newt",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pondsong/newt.png",
+    "license": "CC0-1.0",
+    "name": "Newt",
+    "preview": "portable/pondsong/newt.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "0004a9eea6e4e8c19e56ff35fe02cb4328fe3458c5e292f47833d952df7ec523",
+    "source": "source/pondsong.py",
+    "style": "pixel-art",
+    "subcategory": "newt",
+    "tags": [
+      "fen",
+      "willow",
+      "frog",
+      "newt"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fen",
+      "willow"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "pondsong.reeds": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art reeds",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pondsong/reeds.png",
+    "license": "CC0-1.0",
+    "name": "Reeds",
+    "preview": "portable/pondsong/reeds.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "915f3fadb1e61c20779aa4f7c8d5752ee540dccab7845dc5b55fb1d43904e095",
+    "source": "source/pondsong.py",
+    "style": "pixel-art",
+    "subcategory": "reeds",
+    "tags": [
+      "fen",
+      "willow",
+      "frog",
+      "reeds"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fen",
+      "willow"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "pondsong.ripple": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art ripple",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pondsong/ripple.png",
+    "license": "CC0-1.0",
+    "name": "Ripple",
+    "preview": "portable/pondsong/ripple.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9e9da368a02fee8c10cfd878e06caf9308fdf8aab8394dbaf4da52395b456848",
+    "source": "source/pondsong.py",
+    "style": "pixel-art",
+    "subcategory": "ripple",
+    "tags": [
+      "fen",
+      "willow",
+      "frog",
+      "ripple"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fen",
+      "willow"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "pondsong.salamander": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art salamander",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pondsong/salamander.png",
+    "license": "CC0-1.0",
+    "name": "Salamander",
+    "preview": "portable/pondsong/salamander.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "df892195997188146627098a5f69a861fa28d554818fedb6d7525a421b728b36",
+    "source": "source/pondsong.py",
+    "style": "pixel-art",
+    "subcategory": "salamander",
+    "tags": [
+      "fen",
+      "willow",
+      "frog",
+      "salamander"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fen",
+      "willow"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "pondsong.shelter": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art shelter",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pondsong/shelter.png",
+    "license": "CC0-1.0",
+    "name": "Shelter",
+    "preview": "portable/pondsong/shelter.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "e9b4821599559e26614039e5736166d58536f1b28daa9d0a4f8d9350431e4b05",
+    "source": "source/pondsong.py",
+    "style": "pixel-art",
+    "subcategory": "shelter",
+    "tags": [
+      "fen",
+      "willow",
+      "frog",
+      "shelter"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fen",
+      "willow"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "pondsong.spawn": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art spawn",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pondsong/spawn.png",
+    "license": "CC0-1.0",
+    "name": "Spawn",
+    "preview": "portable/pondsong/spawn.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d7723e1625158391f855853620b836805e988884a45b610e21957c55db151039",
+    "source": "source/pondsong.py",
+    "style": "pixel-art",
+    "subcategory": "spawn",
+    "tags": [
+      "fen",
+      "willow",
+      "frog",
+      "spawn"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fen",
+      "willow"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "pondsong.tadpole": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tadpole",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pondsong/tadpole.png",
+    "license": "CC0-1.0",
+    "name": "Tadpole",
+    "preview": "portable/pondsong/tadpole.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "688678be8c9209b2e9e3070d5c25ce8d1af8e8a9bc3cc40951fde6921e6543d3",
+    "source": "source/pondsong.py",
+    "style": "pixel-art",
+    "subcategory": "tadpole",
+    "tags": [
+      "fen",
+      "willow",
+      "frog",
+      "tadpole"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fen",
+      "willow"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "pondsong.toad": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art toad",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pondsong/toad.png",
+    "license": "CC0-1.0",
+    "name": "Toad",
+    "preview": "portable/pondsong/toad.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "de256b5da7666a57b736d2d104a7ec39b88c99b61174f8a12d1e90b86e6c8f69",
+    "source": "source/pondsong.py",
+    "style": "pixel-art",
+    "subcategory": "toad",
+    "tags": [
+      "fen",
+      "willow",
+      "frog",
+      "toad"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fen",
+      "willow"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "pondsong.treefrog": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art treefrog",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pondsong/treefrog.png",
+    "license": "CC0-1.0",
+    "name": "Treefrog",
+    "preview": "portable/pondsong/treefrog.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "5afcd1096cf5cf71c2b536ced16076f0abb5d8b160e95859d3f0fe389f9a6c48",
+    "source": "source/pondsong.py",
+    "style": "pixel-art",
+    "subcategory": "treefrog",
+    "tags": [
+      "fen",
+      "willow",
+      "frog",
+      "treefrog"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fen",
+      "willow"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "pondsong.willow": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art willow",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pondsong/willow.png",
+    "license": "CC0-1.0",
+    "name": "Willow",
+    "preview": "portable/pondsong/willow.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "da18c0fe77eb705e5d700940b9fbf44ebf20430f4fbcc58941f78cfa7b00bd5b",
+    "source": "source/pondsong.py",
+    "style": "pixel-art",
+    "subcategory": "willow",
+    "tags": [
+      "fen",
+      "willow",
+      "frog",
+      "willow"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fen",
+      "willow"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}
