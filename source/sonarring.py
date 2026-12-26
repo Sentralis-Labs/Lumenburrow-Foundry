@@ -47,6 +47,7 @@ for index, name in enumerate(["sonar","arch","wall","idol","path","mosaic","cora
             rect(x,10,5,18,slate)
             for y in (13,19,25): rect(x-1,y,7,3,deep)
         branch(19,2,peach)
+        rect(19,8,2,8,(0,0,0,0))
         rect(3,8,26,5,teal)
         for x in (5,11,17,23): rect(x,10,3,3,mint)
     elif name=="wall":
