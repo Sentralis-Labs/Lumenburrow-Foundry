@@ -53,7 +53,7 @@ for index, name in enumerate(["aegis","moon","mirror","solar","root","frost","fl
             rect(8,4,16,24,royal)
             rect(10,6,12,20,mint)
             for x in range(10,22):
-                y=6+(x+f*2)%18
+                y=6+(x+f*2)%16
                 rect(x,y,1,3,ice)
             for y in (3,26): rect(12,y,8,3,glint)
         elif name=="solar":
@@ -80,7 +80,7 @@ for index, name in enumerate(["aegis","moon","mirror","solar","root","frost","fl
             poly([(10,21),(17,12+v),(21,21),(16,26)],glint)
         elif name=="storm":
             ring(11,royal)
-            poly([(19+u,3),(7,17),(14,17),(11-v,28),(25,13),(17,13)],glint)
+            poly([(19+u,3),(7,17),(14,17),(11-v,28),(25,13),(17,13)],coral)
             star(*pt(11,a),2,lilac)
         elif name=="thorn":
             for j in range(5):
@@ -96,8 +96,8 @@ for index, name in enumerate(["aegis","moon","mirror","solar","root","frost","fl
         elif name=="feather":
             line([(6,26),(25,5)],sea,3)
             for i in range(5):
-                line([(9+i*3,22-i*3),(9+i*3+u,14-i*2)],mint,3)
-                line([(9+i*3,23-i*3),(16+i*3,23-i*3+v)],royal,2)
+                line([(9+i*3,22-i*3),(7+i*3+u//2,15-i*2)],mint,3)
+                line([(9+i*3,23-i*3),(16+i*3,24-i*3+v//2)],royal,2)
         elif name=="hourglass":
             for y in (4,26): rect(6,y,20,3,royal)
             poly([(8,7),(24,7),(8,26),(24,26)],sea)
