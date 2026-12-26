@@ -61,8 +61,8 @@ for index, name in enumerate(["puffin","gull","gannet","shag","tern","auk","arch
     elif name=="tern":
         seabird(20,14,foam,red)
         rect(16,10,8,3,dark)
-        line([(8,17),(2,13)],slate)
-        line([(8,21),(2,24)],slate)
+        line([(8,17),(3,13)],slate)
+        line([(8,21),(3,24)],slate)
     elif name=="auk":
         seabird(19,10,dark,dark)
         oval(10,19,13,7,foam)
@@ -84,9 +84,9 @@ for index, name in enumerate(["puffin","gull","gannet","shag","tern","auk","arch
         oval(6,12,20,10,slate)
         for i in range(4):line([(15,17),(7+i*5,8+i%2*4)],grass,3)
     elif name=="scope":
-        line([(5,21),(25,8)],dark,10)
+        line([(6,21),(24,9)],dark,10)
         line([(20,6),(27,16)],sea,4)
-        line([(23,4),(29,13)],slate,2)
+        line([(22,5),(28,13)],slate,2)
     elif name=="guide":
         rect(6,3,20,26,sea);rect(8,5,3,22,dark)
         line([(13,11),(18,15),(23,10)],foam)
