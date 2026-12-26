@@ -30,7 +30,7 @@ for index, name in enumerate(["skater","goalie","referee","puck","stick","net","
         j=(0,2,4,2,0,-2,-4,-2)[f]
         z=int(f%4 in (1,2))
         for s in (-1,1):
-            x=14+s*3+j*s
+            x=14+s*4+j*s
             line([(14+s*2,17+z),(x,24)],indigo if s==1 else night,3)
             rect(x-2,24,6,2,night)
             rect(x-2,26,7,1,ice)
@@ -39,8 +39,11 @@ for index, name in enumerate(["skater","goalie","referee","puck","stick","net","
         oval(10,3+z,11,10,cream)
         rect(10,3+z,11,5,indigo)
         rect(17,8+z,2,2,night)
-        line([(9,11+z),(20,16+z),(25,22+j//2),(29,22+j//2)],night,2)
+        line([(9,11+z),(20,16+z),(24,22+j//2),(28,22+j//2)],night,2)
         rect(17,13+z,5,5,lemon)
+        rect(11,4,4,2,ice)
+        rect(17,8+z,2,2,night)
+        rect(21+f%5,27,4,2,night)
     if name=="skater": stride(0)
     elif name=="goalie":
         for x in (6,17):
