@@ -272,6 +272,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cartoon Cloud Ports](showcase/cloudstead-v0.1.0-contact-sheet.png) · [Models](portable/cloudstead) · [Demo](previews/cloudstead/cloudstead-v0.1.0-preview.png) · [Guide](docs/CLOUDSTEAD.md)
 
+[Cartoon Dinosaur Safari](showcase/frillpark-v0.1.0-contact-sheet.png) · [Models](portable/frillpark) · [Demo](previews/frillpark/frillpark-v0.1.0-preview.png) · [Guide](docs/FRILLPARK.md)
+
 [Cartoon Dragon Racecourse](showcase/loopcloud-v0.1.0-contact-sheet.png) · [Models](portable/loopcloud) · [Demo](previews/loopcloud/loopcloud-v0.1.0-preview.png) · [Guide](docs/LOOPCLOUD.md)
 
 [Cartoon Fruit Parade](showcase/fruitmarch-v0.1.0-contact-sheet.png) · [Models](portable/fruitmarch) · [Demo](previews/fruitmarch/fruitmarch-v0.1.0-preview.png) · [Guide](docs/FRUITMARCH.md)
@@ -289,6 +291,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Cartoon Pirate Skiffs](showcase/bootybay-v0.1.0-contact-sheet.png) · [Models](portable/bootybay) · [Demo](previews/bootybay/bootybay-v0.1.0-preview.png) · [Guide](docs/BOOTYBAY.md)
 
 [Cartoon Racing Dragons](showcase/flaretail-v0.1.0-contact-sheet.png) · [Models](portable/flaretail) · [Demo](previews/flaretail/flaretail-v0.1.0-preview.png) · [Guide](docs/FLARETAIL.md)
+
+[Cartoon Safari Vehicles](showcase/rangerbug-v0.1.0-contact-sheet.png) · [Models](portable/rangerbug) · [Demo](previews/rangerbug/rangerbug-v0.1.0-preview.png) · [Guide](docs/RANGERBUG.md)
 
 [Cartoon Sky Whales](showcase/mistfluke-v0.1.0-contact-sheet.png) · [Models](portable/mistfluke) · [Demo](previews/mistfluke/mistfluke-v0.1.0-preview.png) · [Guide](docs/MISTFLUKE.md)
 
@@ -508,6 +512,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cozy Fairy Couriers](showcase/seedwing-v0.1.0-contact-sheet.png) · [Models](portable/seedwing) · [Demo](previews/seedwing/seedwing-v0.1.0-preview.png) · [Guide](docs/SEEDWING.md)
 
+[Cozy Festival Ghosts](showcase/sheetfolk-v0.1.0-contact-sheet.png) · [Models](portable/sheetfolk) · [Demo](previews/sheetfolk/sheetfolk-v0.1.0-preview.png) · [Guide](docs/SHEETFOLK.md)
+
 [Cozy Flower Fairy Cottages](showcase/budhome-v0.1.0-contact-sheet.png) · [Models](portable/budhome) · [Demo](previews/budhome/budhome-v0.1.0-preview.png) · [Guide](docs/BUDHOME.md)
 
 [Cozy Highland Cattle](showcase/brackenfold-v0.1.0-contact-sheet.png) · [Models](portable/brackenfold) · [Demo](previews/brackenfold/brackenfold-v0.1.0-preview.png) · [Guide](docs/BRACKENFOLD.md)
@@ -523,6 +529,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Cozy Panda Family](showcase/pandakin-v0.1.0-contact-sheet.png) · [Models](portable/pandakin) · [Demo](previews/pandakin/pandakin-v0.1.0-preview.png) · [Guide](docs/PANDAKIN.md)
 
 [Cozy Peach Orchard](showcase/blushrow-v0.1.0-contact-sheet.png) · [Models](portable/blushrow) · [Demo](previews/blushrow/blushrow-v0.1.0-preview.png) · [Guide](docs/BLUSHROW.md)
+
+[Cozy Pumpkin Festival](showcase/gourdglow-v0.1.0-contact-sheet.png) · [Models](portable/gourdglow) · [Demo](previews/gourdglow/gourdglow-v0.1.0-preview.png) · [Guide](docs/GOURDGLOW.md)
 
 [Cozy Rabbit Burrow](showcase/mossden-v0.1.0-contact-sheet.png) · [Models](portable/mossden) · [Demo](previews/mossden/mossden-v0.1.0-preview.png) · [Guide](docs/MOSSDEN.md)
 
@@ -585,6 +593,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Desert Wind Tower Modules](showcase/siroccourt-v0.1.0-contact-sheet.png) · [Models](portable/siroccourt) · [Demo](previews/siroccourt/siroccourt-v0.1.0-preview.png) · [Guide](docs/SIROCCOURT.md)
 
 [Diner Booths and Jukebox](showcase/cherryplate-v0.1.0-contact-sheet.png) · [Models](portable/cherryplate) · [Demo](previews/cherryplate/cherryplate-v0.1.0-preview.png) · [Guide](docs/CHERRYPLATE.md)
+
+[Dinosaur Safari Sprites](showcase/frillfind-v0.1.0-contact-sheet.png) · [Sprites](portable/frillfind) · [Godot render](previews/frillfind/frillfind-v0.1.0-showcase.png) · [Setup](docs/FRILLFIND.md)
 
 [Diving and Salvage Sprites](showcase/driftbit-v0.1.0-contact-sheet.png) · [Sprites](portable/driftbit) · [Godot render](previews/driftbit/driftbit-v0.1.0-showcase.png) · [Setup](docs/DRIFTBIT.md)
 
@@ -1581,6 +1591,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Public Pool and Changing Rooms](showcase/swimwick-v0.1.0-contact-sheet.png) · [Models](portable/swimwick) · [Demo](previews/swimwick/swimwick-v0.1.0-preview.png) · [Guide](docs/SWIMWICK.md)
 
 [Public Records Office](showcase/docketrow-v0.1.0-contact-sheet.png) · [Models](portable/docketrow) · [Demo](previews/docketrow/docketrow-v0.1.0-preview.png) · [Guide](docs/DOCKETROW.md)
+
+[Pumpkin Festival Sprites](showcase/spookfair-v0.1.0-contact-sheet.png) · [Sprites](portable/spookfair) · [Godot render](previews/spookfair/spookfair-v0.1.0-showcase.png) · [Setup](docs/SPOOKFAIR.md)
 
 ## Q
 

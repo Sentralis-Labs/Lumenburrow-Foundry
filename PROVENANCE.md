@@ -643,3 +643,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Scriptorium Mosaic Tiles | source/quillpath.py | Original AI-assisted Scriptorium Mosaic Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
 | Clock Tower Gear Train Tiles | source/brassmesh.py | Original AI-assisted Clock Tower Gear Train Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
 | Warehouse Aisle Tiles | source/stockpath.py | Original AI-assisted Warehouse Aisle Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Cozy Pumpkin Festival | source/gourdglow.py, source/mesh.py | Original AI-assisted Cozy Pumpkin Festival artwork. No third-party material. |
+| Cozy Festival Ghosts | source/sheetfolk.py, source/mesh.py | Original AI-assisted Cozy Festival Ghosts artwork. No third-party material. |
+| Pumpkin Festival Sprites | source/spookfair.py | Original AI-assisted Pumpkin Festival Sprites artwork. No third-party material. The flicker loop extends the lantern and the atlas combines the individual sprites. |
+| Cartoon Dinosaur Safari | source/frillpark.py, source/mesh.py | Original AI-assisted Cartoon Dinosaur Safari artwork. No third-party material. |
+| Cartoon Safari Vehicles | source/rangerbug.py, source/mesh.py | Original AI-assisted Cartoon Safari Vehicles artwork. No third-party material. |
+| Dinosaur Safari Sprites | source/frillfind.py | Original AI-assisted Dinosaur Safari Sprites artwork. No third-party material. The hatching loop extends the egg and the atlas combines the individual sprites. |

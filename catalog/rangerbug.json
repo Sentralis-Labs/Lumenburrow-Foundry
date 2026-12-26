@@ -1,0 +1,434 @@
+{
+  "rangerbug.camera": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.679,
+        0.0,
+        -0.731
+      ],
+      [
+        0.679,
+        2.058,
+        0.8025
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.381,
+          0
+        ],
+        "size": [
+          1.168,
+          0.762,
+          1.451
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wildlife camera rover from Cartoon Safari Vehicles",
+    "dimensions_m": [
+      1.358,
+      2.058,
+      1.5335
+    ],
+    "file": "portable/rangerbug/camera.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wildlife camera rover",
+    "pivot": "ground",
+    "preview": "previews/rangerbug/camera.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d02f107f2c3c34e41e88c558ec2677f69baaa54fb35e70c95cbc5212745014b1",
+    "sockets_m": {},
+    "source": "source/rangerbug.py#camera",
+    "style": "stylized-low-poly",
+    "subcategory": "camera",
+    "tags": [
+      "survey",
+      "lens"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "dinosaur",
+      "safari"
+    ],
+    "triangles": 676,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rangerbug.crane": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.913,
+        0.0,
+        -1.347
+      ],
+      [
+        0.913,
+        2.58833,
+        1.51218
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5695,
+          0
+        ],
+        "size": [
+          1.569,
+          1.139,
+          2.696
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Nest recovery crane from Cartoon Safari Vehicles",
+    "dimensions_m": [
+      1.826,
+      2.58833,
+      2.85918
+    ],
+    "file": "portable/rangerbug/crane.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Nest recovery crane",
+    "pivot": "ground",
+    "preview": "previews/rangerbug/crane.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b4a5e299a51693dc83d58db7aa7d209be3cffcd57c3b14476f1f8aa419eda359",
+    "sockets_m": {},
+    "source": "source/rangerbug.py#crane",
+    "style": "stylized-low-poly",
+    "subcategory": "crane",
+    "tags": [
+      "egg",
+      "rescue"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "dinosaur",
+      "safari"
+    ],
+    "triangles": 704,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rangerbug.quad": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.586,
+        0.0,
+        -0.708
+      ],
+      [
+        0.586,
+        0.932,
+        0.7345
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3555,
+          0
+        ],
+        "size": [
+          0.953,
+          0.711,
+          1.343
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Trail quad from Cartoon Safari Vehicles",
+    "dimensions_m": [
+      1.172,
+      0.932,
+      1.4425
+    ],
+    "file": "portable/rangerbug/quad.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Trail quad",
+    "pivot": "ground",
+    "preview": "previews/rangerbug/quad.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e298eeea147121536776870602b14cdb63336b202bd60294349fb6520505d603",
+    "sockets_m": {},
+    "source": "source/rangerbug.py#quad",
+    "style": "stylized-low-poly",
+    "subcategory": "quad",
+    "tags": [
+      "ranger",
+      "patrol"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "dinosaur",
+      "safari"
+    ],
+    "triangles": 484,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rangerbug.rescue": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.867,
+        0.0,
+        -1.282
+      ],
+      [
+        0.867,
+        1.647,
+        1.3535
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7205,
+          0
+        ],
+        "size": [
+          1.482,
+          1.441,
+          2.516
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Veterinary van from Cartoon Safari Vehicles",
+    "dimensions_m": [
+      1.734,
+      1.647,
+      2.6355
+    ],
+    "file": "portable/rangerbug/rescue.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Veterinary van",
+    "pivot": "ground",
+    "preview": "previews/rangerbug/rescue.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "75bbbb1e900db1d69b156732d1214df9d8f429fc87657b5330c7e227f68f844d",
+    "sockets_m": {},
+    "source": "source/rangerbug.py#rescue",
+    "style": "stylized-low-poly",
+    "subcategory": "rescue",
+    "tags": [
+      "animal",
+      "care"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "dinosaur",
+      "safari"
+    ],
+    "triangles": 736,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rangerbug.scout": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.792,
+        0.0,
+        -1.099
+      ],
+      [
+        0.792,
+        1.3485,
+        1.0225
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5705,
+          0
+        ],
+        "size": [
+          1.371,
+          1.141,
+          1.902
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Canopy scout from Cartoon Safari Vehicles",
+    "dimensions_m": [
+      1.584,
+      1.3485,
+      2.1215
+    ],
+    "file": "portable/rangerbug/scout.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Canopy scout",
+    "pivot": "ground",
+    "preview": "previews/rangerbug/scout.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d70c86413307f88d5c45ab7b4370a7356b15ef274e42c3c03a214a21780052ea",
+    "sockets_m": {},
+    "source": "source/rangerbug.py#scout",
+    "style": "stylized-low-poly",
+    "subcategory": "scout",
+    "tags": [
+      "tour",
+      "canopy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "dinosaur",
+      "safari"
+    ],
+    "triangles": 564,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rangerbug.tram": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.852,
+        0.0,
+        -1.705
+      ],
+      [
+        0.852,
+        1.586,
+        1.7205
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6405,
+          0
+        ],
+        "size": [
+          1.479,
+          1.281,
+          3.303
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Striped visitor tram from Cartoon Safari Vehicles",
+    "dimensions_m": [
+      1.704,
+      1.586,
+      3.4255
+    ],
+    "file": "portable/rangerbug/tram.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Striped visitor tram",
+    "pivot": "ground",
+    "preview": "previews/rangerbug/tram.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9260046fabfeccfddee11efee9c27ab980931764d59cfbb726a88d069e1fdd22",
+    "sockets_m": {},
+    "source": "source/rangerbug.py#tram",
+    "style": "stylized-low-poly",
+    "subcategory": "tram",
+    "tags": [
+      "bench",
+      "shuttle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "dinosaur",
+      "safari"
+    ],
+    "triangles": 816,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

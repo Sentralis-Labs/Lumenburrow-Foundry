@@ -11,6 +11,7 @@ Exaggerated silhouettes, expressive faces and oversized shoes give static charac
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Cartoon Candy Creatures](../../showcase/trufflekin-v0.1.0-contact-sheet.png) | [Models](../../portable/trufflekin) | [Guide](../../docs/TRUFFLEKIN.md) |
+| [Cartoon Dinosaur Safari](../../showcase/frillpark-v0.1.0-contact-sheet.png) | [Models](../../portable/frillpark) | [Guide](../../docs/FRILLPARK.md) |
 | [Cartoon Fruit Parade](../../showcase/fruitmarch-v0.1.0-contact-sheet.png) | [Models](../../portable/fruitmarch) | [Guide](../../docs/FRUITMARCH.md) |
 | [Cartoon Hockey Animals](../../showcase/puckclub-v0.1.0-contact-sheet.png) | [Models](../../portable/puckclub) | [Guide](../../docs/PUCKCLUB.md) |
 | [Cartoon Monster Students](../../showcase/pupilpod-v0.1.0-contact-sheet.png) | [Models](../../portable/pupilpod) | [Guide](../../docs/PUPILPOD.md) |
@@ -52,3 +53,9 @@ Exaggerated silhouettes, expressive faces and oversized shoes give static charac
 | --- | --- | --- |
 | [Cartoon Dragon Racecourse](../../showcase/loopcloud-v0.1.0-contact-sheet.png) | [Models](../../portable/loopcloud) | [Guide](../../docs/LOOPCLOUD.md) |
 | [Cartoon Ice Hockey Rink](../../showcase/frostline-v0.1.0-contact-sheet.png) | [Models](../../portable/frostline) | [Guide](../../docs/FROSTLINE.md) |
+
+## Roads and transportation
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Cartoon Safari Vehicles](../../showcase/rangerbug-v0.1.0-contact-sheet.png) | [Models](../../portable/rangerbug) | [Guide](../../docs/RANGERBUG.md) |

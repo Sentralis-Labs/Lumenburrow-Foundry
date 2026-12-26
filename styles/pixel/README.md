@@ -18,6 +18,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Choir School Character Sprites](../../showcase/chimecrew-v0.1.0-contact-sheet.png) | [Sprites](../../portable/chimecrew) | [Guide](../../docs/CHIMECREW.md) |
 | [Coral Reef Wildlife Sprites](../../showcase/atollight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/atollight) | [Guide](../../docs/ATOLLIGHT.md) |
 | [Cycad Valley Sprites](../../showcase/cycadhatch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cycadhatch) | [Guide](../../docs/CYCADHATCH.md) |
+| [Dinosaur Safari Sprites](../../showcase/frillfind-v0.1.0-contact-sheet.png) | [Sprites](../../portable/frillfind) | [Guide](../../docs/FRILLFIND.md) |
 | [Emergency Crew Walk Cycles](../../showcase/shiftstep-v0.1.0-contact-sheet.png) | [Sprites](../../portable/shiftstep) | [Guide](../../docs/SHIFTSTEP.md) |
 | [Fantasy Guild Walk Cycles](../../showcase/moonwork-v0.1.0-contact-sheet.png) | [Sprites](../../portable/moonwork) | [Guide](../../docs/MOONWORK.md) |
 | [Fish Market Worker Animations](../../showcase/quaybeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/quaybeat) | [Guide](../../docs/QUAYBEAT.md) |
@@ -303,6 +304,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Kite Festival Sprites](../../showcase/hillwind-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hillwind) | [Guide](../../docs/HILLWIND.md) |
 | [Lantern Festival Sprites](../../showcase/foxwake-v0.1.0-contact-sheet.png) | [Sprites](../../portable/foxwake) | [Guide](../../docs/FOXWAKE.md) |
 | [Orchestra Animations](../../showcase/pitpulse-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pitpulse) | [Guide](../../docs/PITPULSE.md) |
+| [Pumpkin Festival Sprites](../../showcase/spookfair-v0.1.0-contact-sheet.png) | [Sprites](../../portable/spookfair) | [Guide](../../docs/SPOOKFAIR.md) |
 
 [Back to top](#pixel)
 

@@ -231,6 +231,10 @@ tickspire
 brassbeak
 forkhaul
 crateyard
+gourdglow
+sheetfolk
+frillpark
+rangerbug
 dunemouth
 coalcoil
 resinrow
@@ -619,6 +623,8 @@ leafloop
 quillpath
 brassmesh
 stockpath
+spookfair
+frillfind
 saltspur
 scentstall
 skyplume
@@ -876,6 +882,8 @@ COLLECTIONS = {
     "quillpath": ("quillpath.json", "0.1.0"),
     "brassmesh": ("brassmesh.json", "0.1.0"),
     "stockpath": ("stockpath.json", "0.1.0"),
+    "spookfair": ("spookfair.json", "0.1.0"),
+    "frillfind": ("frillfind.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -1098,6 +1106,10 @@ COLLECTIONS = {
     "brassbeak": ("brassbeak.json", "0.1.0"),
     "forkhaul": ("forkhaul.json", "0.1.0"),
     "crateyard": ("crateyard.json", "0.1.0"),
+    "gourdglow": ("gourdglow.json", "0.1.0"),
+    "sheetfolk": ("sheetfolk.json", "0.1.0"),
+    "frillpark": ("frillpark.json", "0.1.0"),
+    "rangerbug": ("rangerbug.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -2928,6 +2940,14 @@ def audit(base):
     claim(files, "portable/brassmesh/atlas.png", "brassmesh atlas")
     png("portable/stockpath/atlas.png", (512,32))
     claim(files, "portable/stockpath/atlas.png", "stockpath atlas")
+    for filename,width in (("atlas",512),("flicker",256)):
+        path = f"portable/spookfair/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "spookfair " + filename)
+    for filename,width in (("atlas",512),("hatching",256)):
+        path = f"portable/frillfind/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "frillfind " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
