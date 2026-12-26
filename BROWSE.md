@@ -9,11 +9,11 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Animals and characters](#animals-and-characters) | [44](#animals-and-characters-3d) | [34](#animals-and-characters-2d) |
 | [Architecture and interiors](#architecture-and-interiors) | [80](#architecture-and-interiors-3d) | [11](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [24](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
-| [Caves and mining](#caves-and-mining) | [31](#caves-and-mining-3d) | [8](#caves-and-mining-2d) |
+| [Caves and mining](#caves-and-mining) | [31](#caves-and-mining-3d) | [9](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [67](#crafts-and-workshops-3d) | [17](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [66](#fantasy-and-magic-3d) | [31](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [90](#farms-and-food-production-3d) | [30](#farms-and-food-production-2d) |
-| [Landscapes and trails](#landscapes-and-trails) | [36](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
+| [Landscapes and trails](#landscapes-and-trails) | [36](#landscapes-and-trails-3d) | [15](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [36](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [25](#music-and-festivals-3d) | [5](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [43](#plants-and-gardens-3d) | [10](#plants-and-gardens-2d) |
@@ -21,7 +21,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Roads and transportation](#roads-and-transportation) | [50](#roads-and-transportation-3d) | [14](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [41](#shops-and-hospitality-3d) | [12](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [35](#sports-and-recreation-3d) | [13](#sports-and-recreation-2d) |
-| [Waterways and seafaring](#waterways-and-seafaring) | [44](#waterways-and-seafaring-3d) | [19](#waterways-and-seafaring-2d) |
+| [Waterways and seafaring](#waterways-and-seafaring) | [44](#waterways-and-seafaring-3d) | [20](#waterways-and-seafaring-2d) |
 
 ## Animals and characters
 
@@ -338,6 +338,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Crystal Cave Exploration Sprites](showcase/duskvein-v0.1.0-contact-sheet.png) | [Sprites](portable/duskvein) | [Guide](docs/DUSKVEIN.md) |
 | [Dungeon Poison Canal Tiles](showcase/deepweir-v0.1.0-contact-sheet.png) | [Tiles](portable/deepweir) | [Guide](docs/DEEPWEIR.md) |
 | [Glacial Cave Sprites](showcase/rimeveil-v0.1.0-contact-sheet.png) | [Sprites](portable/rimeveil) | [Guide](docs/RIMEVEIL.md) |
+| [Mine Cart Track Tiles](showcase/rootrail-v0.1.0-contact-sheet.png) | [Tiles](portable/rootrail) | [Guide](docs/ROOTRAIL.md) |
 | [Quarry Shift Sprites](showcase/pitshift-v0.1.0-contact-sheet.png) | [Sprites](portable/pitshift) | [Guide](docs/PITSHIFT.md) |
 | [Thermal Cave Animations](showcase/poolhiss-v0.1.0-contact-sheet.png) | [Sprites](portable/poolhiss) | [Guide](docs/POOLHISS.md) |
 
@@ -761,12 +762,14 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Autumn Forest Path Tiles](showcase/leafroad-v0.1.0-contact-sheet.png) | [Autumn trail tiles](portable/leafroad) | [Guide](docs/LEAFROAD.md) |
 | [Coastal Terrain Tiles](showcase/shellbay-v0.1.0-contact-sheet.png) | [Terrain tiles](portable/shellbay) | [Guide](docs/SHELLBAY.md) |
 | [Desert Trail Sprites](showcase/saltspur-v0.1.0-contact-sheet.png) | [Sprites](portable/saltspur) | [Guide](docs/SALTSPUR.md) |
+| [Glacier Crevasse Tiles](showcase/coldrift-v0.1.0-contact-sheet.png) | [Tiles](portable/coldrift) | [Guide](docs/COLDRIFT.md) |
 | [Lava Channel Tiles](showcase/riftspill-v0.1.0-contact-sheet.png) | [Lava channels](portable/riftspill) | [Guide](docs/RIFTSPILL.md) |
 | [Marble and Sand Tiles](showcase/nacreway-v0.1.0-contact-sheet.png) | [Sunken court tiles](portable/nacreway) | [Guide](docs/NACREWAY.md) |
 | [Meadow Path Tiles](showcase/oldroad-v0.1.0-contact-sheet.png) | [Terrain atlas](portable/oldroad) | [Guide](docs/OLDROAD.md) |
 | [Mountain Path and Stair Tiles](showcase/cragroute-v0.1.0-contact-sheet.png) | [Mountain trails](portable/cragroute) | [Guide](docs/CRAGROUTE.md) |
 | [Mountain Trail Sprites](showcase/taluspass-v0.1.0-contact-sheet.png) | [Sprites](portable/taluspass) | [Guide](docs/TALUSPASS.md) |
 | [Peat and Log Road Tiles](showcase/peatwalk-v0.1.0-contact-sheet.png) | [Road tiles](portable/peatwalk) | [Guide](docs/PEATWALK.md) |
+| [Rainforest Ruin Path Tiles](showcase/sunkenroad-v0.1.0-contact-sheet.png) | [Tiles](portable/sunkenroad) | [Guide](docs/SUNKENROAD.md) |
 | [Salt Flat Road Tiles](showcase/brinetrace-v0.1.0-contact-sheet.png) | [Terrain tiles](portable/brinetrace) | [Guide](docs/BRINETRACE.md) |
 | [Snowy Street Tiles](showcase/driftlane-v0.1.0-contact-sheet.png) | [Snowy streets](portable/driftlane) | [Guide](docs/DRIFTLANE.md) |
 | [Winter Weather Animations](showcase/rimepuff-v0.1.0-contact-sheet.png) | [Sprites](portable/rimepuff) | [Guide](docs/RIMEPUFF.md) |
@@ -1317,6 +1320,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Fishing Camp Sprites](showcase/weircatch-v0.1.0-contact-sheet.png) | [Sprites](portable/weircatch) | [Guide](docs/WEIRCATCH.md) |
 | [Gondola Landing Sprites](showcase/lagoontide-v0.1.0-contact-sheet.png) | [Sprites](portable/lagoontide) | [Guide](docs/LAGOONTIDE.md) |
 | [Harbor Vehicle Sprites](showcase/harborfive-v0.1.0-contact-sheet.png) | [Sprites](portable/harborfive) | [Guide](docs/HARBORFIVE.md) |
+| [Marsh Boardwalk Tiles](showcase/bogplank-v0.1.0-contact-sheet.png) | [Tiles](portable/bogplank) | [Guide](docs/BOGPLANK.md) |
 | [Mosaic Bath Tiles](showcase/mintpool-v0.1.0-contact-sheet.png) | [Mosaic baths](portable/mintpool) | [Guide](docs/MINTPOOL.md) |
 | [Neon Water Taxi Canal Tiles](showcase/lumencut-v0.1.0-contact-sheet.png) | [Tiles](portable/lumencut) | [Guide](docs/LUMENCUT.md) |
 | [Otter Creek Tiles](showcase/otterbend-v0.1.0-contact-sheet.png) | [Tiles](portable/otterbend) | [Guide](docs/OTTERBEND.md) |

@@ -90,6 +90,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Crystal Cave Exploration Sprites](../../showcase/duskvein-v0.1.0-contact-sheet.png) | [Sprites](../../portable/duskvein) | [Guide](../../docs/DUSKVEIN.md) |
 | [Dungeon Poison Canal Tiles](../../showcase/deepweir-v0.1.0-contact-sheet.png) | [Tiles](../../portable/deepweir) | [Guide](../../docs/DEEPWEIR.md) |
 | [Glacial Cave Sprites](../../showcase/rimeveil-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rimeveil) | [Guide](../../docs/RIMEVEIL.md) |
+| [Mine Cart Track Tiles](../../showcase/rootrail-v0.1.0-contact-sheet.png) | [Tiles](../../portable/rootrail) | [Guide](../../docs/ROOTRAIL.md) |
 | [Quarry Shift Sprites](../../showcase/pitshift-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pitshift) | [Guide](../../docs/PITSHIFT.md) |
 | [Thermal Cave Animations](../../showcase/poolhiss-v0.1.0-contact-sheet.png) | [Sprites](../../portable/poolhiss) | [Guide](../../docs/POOLHISS.md) |
 
@@ -202,12 +203,14 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Autumn Forest Path Tiles](../../showcase/leafroad-v0.1.0-contact-sheet.png) | [Autumn trail tiles](../../portable/leafroad) | [Guide](../../docs/LEAFROAD.md) |
 | [Coastal Terrain Tiles](../../showcase/shellbay-v0.1.0-contact-sheet.png) | [Terrain tiles](../../portable/shellbay) | [Guide](../../docs/SHELLBAY.md) |
 | [Desert Trail Sprites](../../showcase/saltspur-v0.1.0-contact-sheet.png) | [Sprites](../../portable/saltspur) | [Guide](../../docs/SALTSPUR.md) |
+| [Glacier Crevasse Tiles](../../showcase/coldrift-v0.1.0-contact-sheet.png) | [Tiles](../../portable/coldrift) | [Guide](../../docs/COLDRIFT.md) |
 | [Lava Channel Tiles](../../showcase/riftspill-v0.1.0-contact-sheet.png) | [Lava channels](../../portable/riftspill) | [Guide](../../docs/RIFTSPILL.md) |
 | [Marble and Sand Tiles](../../showcase/nacreway-v0.1.0-contact-sheet.png) | [Sunken court tiles](../../portable/nacreway) | [Guide](../../docs/NACREWAY.md) |
 | [Meadow Path Tiles](../../showcase/oldroad-v0.1.0-contact-sheet.png) | [Terrain atlas](../../portable/oldroad) | [Guide](../../docs/OLDROAD.md) |
 | [Mountain Path and Stair Tiles](../../showcase/cragroute-v0.1.0-contact-sheet.png) | [Mountain trails](../../portable/cragroute) | [Guide](../../docs/CRAGROUTE.md) |
 | [Mountain Trail Sprites](../../showcase/taluspass-v0.1.0-contact-sheet.png) | [Sprites](../../portable/taluspass) | [Guide](../../docs/TALUSPASS.md) |
 | [Peat and Log Road Tiles](../../showcase/peatwalk-v0.1.0-contact-sheet.png) | [Road tiles](../../portable/peatwalk) | [Guide](../../docs/PEATWALK.md) |
+| [Rainforest Ruin Path Tiles](../../showcase/sunkenroad-v0.1.0-contact-sheet.png) | [Tiles](../../portable/sunkenroad) | [Guide](../../docs/SUNKENROAD.md) |
 | [Salt Flat Road Tiles](../../showcase/brinetrace-v0.1.0-contact-sheet.png) | [Terrain tiles](../../portable/brinetrace) | [Guide](../../docs/BRINETRACE.md) |
 | [Snowy Street Tiles](../../showcase/driftlane-v0.1.0-contact-sheet.png) | [Snowy streets](../../portable/driftlane) | [Guide](../../docs/DRIFTLANE.md) |
 | [Winter Weather Animations](../../showcase/rimepuff-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rimepuff) | [Guide](../../docs/RIMEPUFF.md) |
@@ -377,6 +380,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Fishing Camp Sprites](../../showcase/weircatch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/weircatch) | [Guide](../../docs/WEIRCATCH.md) |
 | [Gondola Landing Sprites](../../showcase/lagoontide-v0.1.0-contact-sheet.png) | [Sprites](../../portable/lagoontide) | [Guide](../../docs/LAGOONTIDE.md) |
 | [Harbor Vehicle Sprites](../../showcase/harborfive-v0.1.0-contact-sheet.png) | [Sprites](../../portable/harborfive) | [Guide](../../docs/HARBORFIVE.md) |
+| [Marsh Boardwalk Tiles](../../showcase/bogplank-v0.1.0-contact-sheet.png) | [Tiles](../../portable/bogplank) | [Guide](../../docs/BOGPLANK.md) |
 | [Mosaic Bath Tiles](../../showcase/mintpool-v0.1.0-contact-sheet.png) | [Mosaic baths](../../portable/mintpool) | [Guide](../../docs/MINTPOOL.md) |
 | [Neon Water Taxi Canal Tiles](../../showcase/lumencut-v0.1.0-contact-sheet.png) | [Tiles](../../portable/lumencut) | [Guide](../../docs/LUMENCUT.md) |
 | [Otter Creek Tiles](../../showcase/otterbend-v0.1.0-contact-sheet.png) | [Tiles](../../portable/otterbend) | [Guide](../../docs/OTTERBEND.md) |

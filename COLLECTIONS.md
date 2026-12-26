@@ -756,6 +756,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Glacial Cave Sprites](showcase/rimeveil-v0.1.0-contact-sheet.png) · [Sprites](portable/rimeveil) · [Godot render](previews/rimeveil/rimeveil-v0.1.0-showcase.png) · [Setup](docs/RIMEVEIL.md)
 
+[Glacier Crevasse Tiles](showcase/coldrift-v0.1.0-contact-sheet.png) · [Tiles](portable/coldrift) · [Godot render](previews/coldrift/coldrift-v0.1.0-showcase.png) · [Setup](docs/COLDRIFT.md)
+
 [Glass Orangery](showcase/sunpane-v0.1.0-contact-sheet.png) · [Models](portable/sunpane) · [Demo](previews/sunpane/sunpane-v0.1.0-preview.png) · [Guide](docs/SUNPANE.md)
 
 [Glassblower Workshop and Displays](showcase/fluxhill-v0.1.0-contact-sheet.png) · [Models](portable/fluxhill) · [Demo](previews/fluxhill/fluxhill-v0.1.0-preview.png) · [Guide](docs/FLUXHILL.md)
@@ -1000,6 +1002,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Marsh Birdwatching Shelter](showcase/sedgehide-v0.1.0-contact-sheet.png) · [Models](portable/sedgehide) · [Demo](previews/sedgehide/sedgehide-v0.1.0-preview.png) · [Guide](docs/SEDGEHIDE.md)
 
+[Marsh Boardwalk Tiles](showcase/bogplank-v0.1.0-contact-sheet.png) · [Tiles](portable/bogplank) · [Godot render](previews/bogplank/bogplank-v0.1.0-showcase.png) · [Setup](docs/BOGPLANK.md)
+
 [Marsh Cargo Landing](showcase/reedquay-v0.1.0-contact-sheet.png) · [Models](portable/reedquay) · [Demo](previews/reedquay/reedquay-v0.1.0-preview.png) · [Guide](docs/REEDQUAY.md)
 
 [Marsh Fishing Icons](showcase/finknot-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/finknot) · [Godot render](previews/finknot/finknot-v0.1.0-showcase.png) · [Setup](docs/FINKNOT.md)
@@ -1081,6 +1085,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Metro Station Furniture](showcase/northline-v0.1.0-contact-sheet.png) · [Models](portable/northline) · [Demo](previews/northline/northline-v0.1.0-preview.png) · [Guide](docs/NORTHLINE.md)
 
 [Military Field Camp](showcase/campquill-v0.1.0-contact-sheet.png) · [Models](portable/campquill) · [Demo](previews/campquill/campquill-v0.1.0-preview.png) · [Guide](docs/CAMPQUILL.md)
+
+[Mine Cart Track Tiles](showcase/rootrail-v0.1.0-contact-sheet.png) · [Tiles](portable/rootrail) · [Godot render](previews/rootrail/rootrail-v0.1.0-showcase.png) · [Setup](docs/ROOTRAIL.md)
 
 [Mine Entrance and Hauling Equipment](showcase/ironvein-v0.1.0-contact-sheet.png) · [Models](portable/ironvein) · [Demo](previews/ironvein/ironvein-v0.1.0-preview.png) · [Guide](docs/IRONVEIN.md)
 
@@ -1459,6 +1465,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Rainforest Observation Platforms](showcase/vinecross-v0.1.0-contact-sheet.png) · [Models](portable/vinecross) · [Demo](previews/vinecross/vinecross-v0.1.0-preview.png) · [Guide](docs/VINECROSS.md)
 
 [Rainforest Rope Crossing](showcase/vinespan-v0.1.0-contact-sheet.png) · [Models](portable/vinespan) · [Demo](previews/vinespan/vinespan-v0.1.0-preview.png) · [Guide](docs/VINESPAN.md)
+
+[Rainforest Ruin Path Tiles](showcase/sunkenroad-v0.1.0-contact-sheet.png) · [Tiles](portable/sunkenroad) · [Godot render](previews/sunkenroad/sunkenroad-v0.1.0-showcase.png) · [Setup](docs/SUNKENROAD.md)
 
 [Rainforest Trees and Fungi](showcase/bromelvale-v0.1.0-contact-sheet.png) · [Models](portable/bromelvale) · [Demo](previews/bromelvale/bromelvale-v0.1.0-preview.png) · [Guide](docs/BROMELVALE.md)
 

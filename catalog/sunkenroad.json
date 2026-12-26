@@ -1,0 +1,738 @@
+{
+  "sunkenroad.crossing": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art crossing",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunkenroad/crossing.png",
+    "license": "CC0-1.0",
+    "name": "Crossing",
+    "preview": "portable/sunkenroad/crossing.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "42c77808870cd157412b1028f908206c582e3d187a3b514f3e44bb4633eb0a40",
+    "source": "source/sunkenroad.py",
+    "style": "pixel-art",
+    "subcategory": "crossing",
+    "tags": [
+      "moss",
+      "tile",
+      "paving",
+      "crossing"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rainforest",
+      "paving"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "sunkenroad.east": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art east",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunkenroad/east.png",
+    "license": "CC0-1.0",
+    "name": "East",
+    "preview": "portable/sunkenroad/east.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1c54eb0f7e89b054897e2fc8d70277988ae5a0b4a982734526021623ed341a9c",
+    "source": "source/sunkenroad.py",
+    "style": "pixel-art",
+    "subcategory": "east",
+    "tags": [
+      "moss",
+      "tile",
+      "paving",
+      "east"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rainforest",
+      "paving"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "sunkenroad.eastless": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art eastless",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunkenroad/eastless.png",
+    "license": "CC0-1.0",
+    "name": "Eastless",
+    "preview": "portable/sunkenroad/eastless.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6395c997521bd47087adb67a1fbcbdbbddee185a8eecd4cdbf609c93e5aef6d1",
+    "source": "source/sunkenroad.py",
+    "style": "pixel-art",
+    "subcategory": "eastless",
+    "tags": [
+      "moss",
+      "tile",
+      "paving",
+      "eastless"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rainforest",
+      "paving"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "sunkenroad.horizontal": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art horizontal",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunkenroad/horizontal.png",
+    "license": "CC0-1.0",
+    "name": "Horizontal",
+    "preview": "portable/sunkenroad/horizontal.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "49c9c9d83b8c7ae25b808a9e9f9718d35a471c7a7a52476771146fbaa8ee5d06",
+    "source": "source/sunkenroad.py",
+    "style": "pixel-art",
+    "subcategory": "horizontal",
+    "tags": [
+      "moss",
+      "tile",
+      "paving",
+      "horizontal"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rainforest",
+      "paving"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "sunkenroad.moss": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art moss",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunkenroad/moss.png",
+    "license": "CC0-1.0",
+    "name": "Moss",
+    "preview": "portable/sunkenroad/moss.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "668b283c0fad616787119120870e109fb145c05f820243bb52654ffe660654c8",
+    "source": "source/sunkenroad.py",
+    "style": "pixel-art",
+    "subcategory": "moss",
+    "tags": [
+      "moss",
+      "tile",
+      "paving",
+      "moss"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rainforest",
+      "paving"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "sunkenroad.ne": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art ne",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunkenroad/ne.png",
+    "license": "CC0-1.0",
+    "name": "Ne",
+    "preview": "portable/sunkenroad/ne.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "5802099fbc04515d156b533d374c7b8d3ab7a2e7d172003b0f548b604a1a15c8",
+    "source": "source/sunkenroad.py",
+    "style": "pixel-art",
+    "subcategory": "ne",
+    "tags": [
+      "moss",
+      "tile",
+      "paving",
+      "ne"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rainforest",
+      "paving"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "sunkenroad.north": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art north",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunkenroad/north.png",
+    "license": "CC0-1.0",
+    "name": "North",
+    "preview": "portable/sunkenroad/north.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "48fc29e97794b4dacac8bfe91e2291ed40ea12574ba425174f667bed315bae82",
+    "source": "source/sunkenroad.py",
+    "style": "pixel-art",
+    "subcategory": "north",
+    "tags": [
+      "moss",
+      "tile",
+      "paving",
+      "north"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rainforest",
+      "paving"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "sunkenroad.northless": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art northless",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunkenroad/northless.png",
+    "license": "CC0-1.0",
+    "name": "Northless",
+    "preview": "portable/sunkenroad/northless.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "18c80232b0b0cf4a2b298911bbb9edad60f328a4704d6efb0014f690971b6777",
+    "source": "source/sunkenroad.py",
+    "style": "pixel-art",
+    "subcategory": "northless",
+    "tags": [
+      "moss",
+      "tile",
+      "paving",
+      "northless"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rainforest",
+      "paving"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "sunkenroad.nw": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art nw",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunkenroad/nw.png",
+    "license": "CC0-1.0",
+    "name": "Nw",
+    "preview": "portable/sunkenroad/nw.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a1a1538fe99f71b1dd2e50f09e7716cc4e31ccc6ad9144a62a4ccc4ee5dc4dab",
+    "source": "source/sunkenroad.py",
+    "style": "pixel-art",
+    "subcategory": "nw",
+    "tags": [
+      "moss",
+      "tile",
+      "paving",
+      "nw"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rainforest",
+      "paving"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "sunkenroad.se": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art se",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunkenroad/se.png",
+    "license": "CC0-1.0",
+    "name": "Se",
+    "preview": "portable/sunkenroad/se.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f521874e90bd3ae00c0045d2ed6d51f5972eceeaf76472b98658c05fa0f418f4",
+    "source": "source/sunkenroad.py",
+    "style": "pixel-art",
+    "subcategory": "se",
+    "tags": [
+      "moss",
+      "tile",
+      "paving",
+      "se"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rainforest",
+      "paving"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "sunkenroad.south": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art south",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunkenroad/south.png",
+    "license": "CC0-1.0",
+    "name": "South",
+    "preview": "portable/sunkenroad/south.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "8bfada92cb54cb8d6fe95831feffe031803e5a1334e6359eedc20a83172158dc",
+    "source": "source/sunkenroad.py",
+    "style": "pixel-art",
+    "subcategory": "south",
+    "tags": [
+      "moss",
+      "tile",
+      "paving",
+      "south"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rainforest",
+      "paving"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "sunkenroad.southless": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art southless",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunkenroad/southless.png",
+    "license": "CC0-1.0",
+    "name": "Southless",
+    "preview": "portable/sunkenroad/southless.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6f298eee742083b29e0950fbfe1beeff8d6d794aecd740d24300b1ee70fdc969",
+    "source": "source/sunkenroad.py",
+    "style": "pixel-art",
+    "subcategory": "southless",
+    "tags": [
+      "moss",
+      "tile",
+      "paving",
+      "southless"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rainforest",
+      "paving"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "sunkenroad.sw": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art sw",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunkenroad/sw.png",
+    "license": "CC0-1.0",
+    "name": "Sw",
+    "preview": "portable/sunkenroad/sw.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1403a86692f13d2a17f3a9258815fb77972ca5da8b67c6ce80939c634e962661",
+    "source": "source/sunkenroad.py",
+    "style": "pixel-art",
+    "subcategory": "sw",
+    "tags": [
+      "moss",
+      "tile",
+      "paving",
+      "sw"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rainforest",
+      "paving"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "sunkenroad.vertical": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art vertical",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunkenroad/vertical.png",
+    "license": "CC0-1.0",
+    "name": "Vertical",
+    "preview": "portable/sunkenroad/vertical.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a270700ba85b210858c40c53e9032b8a3e500020826c57662d3653d42212cb19",
+    "source": "source/sunkenroad.py",
+    "style": "pixel-art",
+    "subcategory": "vertical",
+    "tags": [
+      "moss",
+      "tile",
+      "paving",
+      "vertical"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rainforest",
+      "paving"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "sunkenroad.west": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art west",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunkenroad/west.png",
+    "license": "CC0-1.0",
+    "name": "West",
+    "preview": "portable/sunkenroad/west.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "0ae1dedb859fed1738ec5fee19913c73ae53944a2e27b9ca95329e1dca36fa87",
+    "source": "source/sunkenroad.py",
+    "style": "pixel-art",
+    "subcategory": "west",
+    "tags": [
+      "moss",
+      "tile",
+      "paving",
+      "west"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rainforest",
+      "paving"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  },
+  "sunkenroad.westless": {
+    "anchor": [
+      16,
+      16
+    ],
+    "category": "tile",
+    "dependencies": [],
+    "description": "Pixel-art westless",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sunkenroad/westless.png",
+    "license": "CC0-1.0",
+    "name": "Westless",
+    "preview": "portable/sunkenroad/westless.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "24e4e0fb2a81880ac83d6aa74ce91d03f30594c0286eb414d312287031f1f7d7",
+    "source": "source/sunkenroad.py",
+    "style": "pixel-art",
+    "subcategory": "westless",
+    "tags": [
+      "moss",
+      "tile",
+      "paving",
+      "westless"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "rainforest",
+      "paving"
+    ],
+    "validation": "Godot atlas, nearest scaling and 256 edge joins",
+    "version": "0.1.0"
+  }
+}
