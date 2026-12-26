@@ -118,7 +118,7 @@ func verify():
         press(KEY_DOWN)
     assert(moves==8 and not flags.is_empty())
     press(KEY_R)
-    for key in [KEY_UP,KEY_RIGHT,KEY_DOWN,KEY_RIGHT]:
+    for key in [KEY_UP,KEY_RIGHT,KEY_DOWN,KEY_LEFT,KEY_UP,KEY_RIGHT,KEY_DOWN,KEY_RIGHT]:
         press(key)
     assert(flags.is_empty())
     press(KEY_R)
