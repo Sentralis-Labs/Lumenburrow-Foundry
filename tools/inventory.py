@@ -312,6 +312,10 @@ goldbay
 goldledger
 galegrid
 galefleet
+sunperch
+sunbird
+quillhouse
+quillchart
 dunemouth
 coalcoil
 resinrow
@@ -794,6 +798,8 @@ sodafizz
 bushtrail
 tallycoin
 seavolt
+hearthwing
+mapquay
 saltspur
 scentstall
 skyplume
@@ -1145,6 +1151,8 @@ COLLECTIONS = {
     "bushtrail": ("bushtrail.json", "0.1.0"),
     "tallycoin": ("tallycoin.json", "0.1.0"),
     "seavolt": ("seavolt.json", "0.1.0"),
+    "hearthwing": ("hearthwing.json", "0.1.0"),
+    "mapquay": ("mapquay.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -1448,6 +1456,10 @@ COLLECTIONS = {
     "goldledger": ("goldledger.json", "0.1.0"),
     "galegrid": ("galegrid.json", "0.1.0"),
     "galefleet": ("galefleet.json", "0.1.0"),
+    "sunperch": ("sunperch.json", "0.1.0"),
+    "sunbird": ("sunbird.json", "0.1.0"),
+    "quillhouse": ("quillhouse.json", "0.1.0"),
+    "quillchart": ("quillchart.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -3592,6 +3604,14 @@ def audit(base):
         path = f"portable/seavolt/{filename}.png"
         png(path, (width,32))
         claim(files, path, "seavolt " + filename)
+    for filename,width in (("atlas",512),("kindling",256)):
+        path = f"portable/hearthwing/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "hearthwing " + filename)
+    for filename,width in (("atlas",512),("charting",256)):
+        path = f"portable/mapquay/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "mapquay " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

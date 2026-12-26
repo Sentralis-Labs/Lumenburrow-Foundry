@@ -15,6 +15,7 @@ Exaggerated silhouettes, expressive faces and oversized shoes give static charac
 | [Cartoon Fruit Parade](../../showcase/fruitmarch-v0.1.0-contact-sheet.png) | [Models](../../portable/fruitmarch) | [Guide](../../docs/FRUITMARCH.md) |
 | [Cartoon Hockey Animals](../../showcase/puckclub-v0.1.0-contact-sheet.png) | [Models](../../portable/puckclub) | [Guide](../../docs/PUCKCLUB.md) |
 | [Cartoon Monster Students](../../showcase/pupilpod-v0.1.0-contact-sheet.png) | [Models](../../portable/pupilpod) | [Guide](../../docs/PUPILPOD.md) |
+| [Cartoon Phoenix Flock](../../showcase/sunbird-v0.1.0-contact-sheet.png) | [Models](../../portable/sunbird) | [Guide](../../docs/SUNBIRD.md) |
 | [Cartoon Pirate Fish Crew](../../showcase/finmate-v0.1.0-contact-sheet.png) | [Models](../../portable/finmate) | [Guide](../../docs/FINMATE.md) |
 | [Cartoon Racing Dragons](../../showcase/flaretail-v0.1.0-contact-sheet.png) | [Models](../../portable/flaretail) | [Guide](../../docs/FLARETAIL.md) |
 | [Cartoon Sky Whales](../../showcase/mistfluke-v0.1.0-contact-sheet.png) | [Models](../../portable/mistfluke) | [Guide](../../docs/MISTFLUKE.md) |
@@ -59,3 +60,9 @@ Exaggerated silhouettes, expressive faces and oversized shoes give static charac
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Cartoon Safari Vehicles](../../showcase/rangerbug-v0.1.0-contact-sheet.png) | [Models](../../portable/rangerbug) | [Guide](../../docs/RANGERBUG.md) |
+
+## Fantasy and magic
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Cartoon Phoenix Sanctuary](../../showcase/sunperch-v0.1.0-contact-sheet.png) | [Models](../../portable/sunperch) | [Guide](../../docs/SUNPERCH.md) |

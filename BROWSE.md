@@ -6,12 +6,12 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [78](#animals-and-characters-3d) | [46](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [103](#architecture-and-interiors-3d) | [21](#architecture-and-interiors-2d) |
+| [Animals and characters](#animals-and-characters) | [79](#animals-and-characters-3d) | [46](#animals-and-characters-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [104](#architecture-and-interiors-3d) | [22](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [25](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [32](#caves-and-mining-3d) | [9](#caves-and-mining-2d) |
-| [Crafts and workshops](#crafts-and-workshops) | [73](#crafts-and-workshops-3d) | [30](#crafts-and-workshops-2d) |
-| [Fantasy and magic](#fantasy-and-magic) | [75](#fantasy-and-magic-3d) | [46](#fantasy-and-magic-2d) |
+| [Crafts and workshops](#crafts-and-workshops) | [74](#crafts-and-workshops-3d) | [30](#crafts-and-workshops-2d) |
+| [Fantasy and magic](#fantasy-and-magic) | [76](#fantasy-and-magic-3d) | [47](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [100](#farms-and-food-production-3d) | [44](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [42](#landscapes-and-trails-3d) | [26](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [45](#maps-and-inventory-icons-2d) |
@@ -39,6 +39,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cartoon Fruit Parade](showcase/fruitmarch-v0.1.0-contact-sheet.png) | [Models](portable/fruitmarch) | [Guide](docs/FRUITMARCH.md) |
 | [Cartoon Hockey Animals](showcase/puckclub-v0.1.0-contact-sheet.png) | [Models](portable/puckclub) | [Guide](docs/PUCKCLUB.md) |
 | [Cartoon Monster Students](showcase/pupilpod-v0.1.0-contact-sheet.png) | [Models](portable/pupilpod) | [Guide](docs/PUPILPOD.md) |
+| [Cartoon Phoenix Flock](showcase/sunbird-v0.1.0-contact-sheet.png) | [Models](portable/sunbird) | [Guide](docs/SUNBIRD.md) |
 | [Cartoon Pirate Fish Crew](showcase/finmate-v0.1.0-contact-sheet.png) | [Models](portable/finmate) | [Guide](docs/FINMATE.md) |
 | [Cartoon Racing Dragons](showcase/flaretail-v0.1.0-contact-sheet.png) | [Models](portable/flaretail) | [Guide](docs/FLARETAIL.md) |
 | [Cartoon Sky Whales](showcase/mistfluke-v0.1.0-contact-sheet.png) | [Models](portable/mistfluke) | [Guide](docs/MISTFLUKE.md) |
@@ -205,6 +206,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Giant’s Hillside Cottage](showcase/mossheel-v0.1.0-contact-sheet.png) | [Models](portable/mossheel) | [Guide](docs/MOSSHEEL.md) |
 | [Gothic Abbey Cloister](showcase/vaultarch-v0.1.0-contact-sheet.png) | [Models](portable/vaultarch) | [Guide](docs/VAULTARCH.md) |
 | [Gothic Alchemist Laboratory](showcase/vitriol-v0.1.0-contact-sheet.png) | [Models](portable/vitriol) | [Guide](docs/VITRIOL.md) |
+| [Gothic Canal Map House](showcase/quillhouse-v0.1.0-contact-sheet.png) | [Models](portable/quillhouse) | [Guide](docs/QUILLHOUSE.md) |
 | [Gothic Church Walls and Windows](showcase/ogeefall-v0.1.0-contact-sheet.png) | [Models](portable/ogeefall) | [Guide](docs/OGEEFALL.md) |
 | [Gothic Drowned Archive](showcase/tidevault-v0.1.0-contact-sheet.png) | [Models](portable/tidevault) | [Guide](docs/TIDEVAULT.md) |
 | [Gothic Masquerade Ballroom](showcase/masquehall-v0.1.0-contact-sheet.png) | [Models](portable/masquehall) | [Guide](docs/MASQUEHALL.md) |
@@ -290,6 +292,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Abbey Cloister Sprites](showcase/roseglass-v0.1.0-contact-sheet.png) | [Sprites](portable/roseglass) | [Guide](docs/ROSEGLASS.md) |
 | [Alchemist Pipe Tiles](showcase/copperflow-v0.1.0-contact-sheet.png) | [Tiles](portable/copperflow) | [Guide](docs/COPPERFLOW.md) |
 | [Arched Cottage Interior Sprites](showcase/hearthvale-v0.1.0-contact-sheet.png) | [Sprites](portable/hearthvale) | [Guide](docs/HEARTHVALE.md) |
+| [Canal Map House Sprites](showcase/mapquay-v0.1.0-contact-sheet.png) | [Sprites](portable/mapquay) | [Guide](docs/MAPQUAY.md) |
 | [Caravanserai Courtyard Tiles](showcase/courtflow-v0.1.0-contact-sheet.png) | [Tiles](portable/courtflow) | [Guide](docs/COURTFLOW.md) |
 | [Clock Tower Sprites](showcase/chimeday-v0.1.0-contact-sheet.png) | [Sprites](portable/chimeday) | [Guide](docs/CHIMEDAY.md) |
 | [Desert Village Sprites](showcase/clayvista-v0.1.0-contact-sheet.png) | [Sprites](portable/clayvista) | [Guide](docs/CLAYVISTA.md) |
@@ -449,6 +452,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Gem Cutting Workshop](showcase/cutglow-v0.1.0-contact-sheet.png) | [Models](portable/cutglow) | [Guide](docs/CUTGLOW.md) |
 | [Glassblower Workshop and Displays](showcase/fluxhill-v0.1.0-contact-sheet.png) | [Models](portable/fluxhill) | [Guide](docs/FLUXHILL.md) |
 | [Glassblower Workshop and Stemware](showcase/vitrelle-v0.1.0-contact-sheet.png) | [Models](portable/vitrelle) | [Guide](docs/VITRELLE.md) |
+| [Gothic Cartographer Furniture](showcase/quillchart-v0.1.0-contact-sheet.png) | [Models](portable/quillchart) | [Guide](docs/QUILLCHART.md) |
 | [Guild Emblem Windows](showcase/prismcourt-v0.1.0-contact-sheet.png) | [Models](portable/prismcourt) | [Guide](docs/PRISMCOURT.md) |
 | [Hand Bookbinding Tools](showcase/quireford-v0.1.0-contact-sheet.png) | [Models](portable/quireford) | [Guide](docs/QUIREFORD.md) |
 | [Historical Clothing Displays](showcase/garbrow-v0.1.0-contact-sheet.png) | [Models](portable/garbrow) | [Guide](docs/GARBROW.md) |
@@ -561,6 +565,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Basalt Dungeon Bridge and Floors](showcase/nightspan-v0.1.0-contact-sheet.png) | [Models](portable/nightspan) | [Guide](docs/NIGHTSPAN.md) |
 | [Canopy Workshop and Beetle Tack](showcase/sapstitch-v0.1.0-contact-sheet.png) | [Models](portable/sapstitch) | [Guide](docs/SAPSTITCH.md) |
 | [Caravan Living Equipment](showcase/hearthstrap-v0.1.0-contact-sheet.png) | [Models](portable/hearthstrap) | [Guide](docs/HEARTHSTRAP.md) |
+| [Cartoon Phoenix Sanctuary](showcase/sunperch-v0.1.0-contact-sheet.png) | [Models](portable/sunperch) | [Guide](docs/SUNPERCH.md) |
 | [Celestial Puzzle Altar](showcase/vesperkey-v0.1.0-contact-sheet.png) | [Models](portable/vesperkey) | [Guide](docs/VESPERKEY.md) |
 | [Clockwork Guardians](showcase/tickwatch-v0.1.0-contact-sheet.png) | [Models](portable/tickwatch) | [Guide](docs/TICKWATCH.md) |
 | [Counterweight Door Puzzle](showcase/pawlkeep-v0.1.0-contact-sheet.png) | [Models](portable/pawlkeep) | [Guide](docs/PAWLKEEP.md) |
@@ -674,6 +679,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Moth Sanctuary Mosaic Tiles](showcase/wingpath-v0.1.0-contact-sheet.png) | [Tiles](portable/wingpath) | [Guide](docs/WINGPATH.md) |
 | [Mushroom Cave Garden Sprites](showcase/duskcap-v0.1.0-contact-sheet.png) | [Sprites](portable/duskcap) | [Guide](docs/DUSKCAP.md) |
 | [Obsidian Encounter Sprites](showcase/ventpulse-v0.1.0-contact-sheet.png) | [Sprites](portable/ventpulse) | [Guide](docs/VENTPULSE.md) |
+| [Phoenix Sanctuary Sprites](showcase/hearthwing-v0.1.0-contact-sheet.png) | [Sprites](portable/hearthwing) | [Guide](docs/HEARTHWING.md) |
 | [Rune Archive Sprites](showcase/runespark-v0.1.0-contact-sheet.png) | [Sprites](portable/runespark) | [Guide](docs/RUNESPARK.md) |
 | [Rune Golem Sprites](showcase/runefall-v0.1.0-contact-sheet.png) | [Sprites](portable/runefall) | [Guide](docs/RUNEFALL.md) |
 | [Scarab Vault Sprites](showcase/duskseal-v0.1.0-contact-sheet.png) | [Sprites](portable/duskseal) | [Guide](docs/DUSKSEAL.md) |

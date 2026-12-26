@@ -818,3 +818,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Voxel Offshore Wind Farm | source/galegrid.py, source/mesh.py | Original AI-assisted Voxel Offshore Wind Farm artwork. No third-party material. |
 | Voxel Offshore Service Vessels | source/galefleet.py, source/mesh.py | Original AI-assisted Voxel Offshore Service Vessels artwork. No third-party material. |
 | Offshore Wind Farm Sprites | source/seavolt.py | Original AI-assisted Offshore Wind Farm Sprites artwork. No third-party material. The spinning loop extends the turbine and the atlas combines the individual sprites. |
+| Cartoon Phoenix Sanctuary | source/sunperch.py, source/mesh.py | Original AI-assisted Cartoon Phoenix Sanctuary artwork. No third-party material. |
+| Cartoon Phoenix Flock | source/sunbird.py, source/mesh.py | Original AI-assisted Cartoon Phoenix Flock artwork. No third-party material. |
+| Phoenix Sanctuary Sprites | source/hearthwing.py | Original AI-assisted Phoenix Sanctuary Sprites artwork. No third-party material. The kindling loop extends the phoenix and the atlas combines the individual sprites. |
+| Gothic Canal Map House | source/quillhouse.py, source/mesh.py | Original AI-assisted Gothic Canal Map House artwork. No third-party material. |
+| Gothic Cartographer Furniture | source/quillchart.py, source/mesh.py | Original AI-assisted Gothic Cartographer Furniture artwork. No third-party material. |
+| Canal Map House Sprites | source/mapquay.py | Original AI-assisted Canal Map House Sprites artwork. No third-party material. The charting loop extends the globe and the atlas combines the individual sprites. |

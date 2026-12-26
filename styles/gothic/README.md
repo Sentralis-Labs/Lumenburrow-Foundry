@@ -12,6 +12,7 @@ Pointed arches, cut stone ribs and jewel-colored insets contrast with dark weath
 | --- | --- | --- |
 | [Gothic Abbey Cloister](../../showcase/vaultarch-v0.1.0-contact-sheet.png) | [Models](../../portable/vaultarch) | [Guide](../../docs/VAULTARCH.md) |
 | [Gothic Alchemist Laboratory](../../showcase/vitriol-v0.1.0-contact-sheet.png) | [Models](../../portable/vitriol) | [Guide](../../docs/VITRIOL.md) |
+| [Gothic Canal Map House](../../showcase/quillhouse-v0.1.0-contact-sheet.png) | [Models](../../portable/quillhouse) | [Guide](../../docs/QUILLHOUSE.md) |
 | [Gothic Drowned Archive](../../showcase/tidevault-v0.1.0-contact-sheet.png) | [Models](../../portable/tidevault) | [Guide](../../docs/TIDEVAULT.md) |
 | [Gothic Masquerade Ballroom](../../showcase/masquehall-v0.1.0-contact-sheet.png) | [Models](../../portable/masquehall) | [Guide](../../docs/MASQUEHALL.md) |
 | [Gothic Thornwood Ruins](../../showcase/thorncourt-v0.1.0-contact-sheet.png) | [Models](../../portable/thorncourt) | [Guide](../../docs/THORNCOURT.md) |
@@ -39,3 +40,9 @@ Pointed arches, cut stone ribs and jewel-colored insets contrast with dark weath
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Gothic Masked Dancers](../../showcase/velvetstep-v0.1.0-contact-sheet.png) | [Models](../../portable/velvetstep) | [Guide](../../docs/VELVETSTEP.md) |
+
+## Crafts and workshops
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Gothic Cartographer Furniture](../../showcase/quillchart-v0.1.0-contact-sheet.png) | [Models](../../portable/quillchart) | [Guide](../../docs/QUILLCHART.md) |
