@@ -126,6 +126,7 @@ func play(_key): pass
 func drive(direction,dt):
     if progress==3 or time<=0: return
     time=maxf(0,time-dt)
+    var before=runner.position
     var clip="walk" if direction.length()>0 else "idle"
     if player.current_animation!=clip:
         player.play(clip)
@@ -136,6 +137,10 @@ func drive(direction,dt):
         runner.position+=v*2.004*dt
         runner.position.x=clampf(runner.position.x,-8,8)
         runner.position.z=clampf(runner.position.z,-5,5)
+        for x in [-7.7,-4.1,-2.3,2.4,3.2,7.8]:
+            for z in [-2.4,0.25]:
+                if runner.position.distance_to(Vector3(x,0,z))<.49:
+                    runner.position=before
     if time>0 and runner.position.distance_to(GOALS[progress])<.81:
         stops[progress].visible=false
         progress+=1
@@ -151,12 +156,12 @@ func verify():
     drive(Vector2.ZERO,29)
     assert(time==0 and progress==0)
     reset()
-    for i in range(3):
+    for waypoint in [Vector3(0,0,2),GOALS[0],Vector3(0,0,2),Vector3(0,0,-4),GOALS[1],Vector3(6,0,-4),GOALS[2]]:
         for j in range(180):
-            if i!=progress: break
-            var d=GOALS[i]-runner.position
+            var d=waypoint-runner.position
+            if d.length()<.11 or progress==3: break
             drive(Vector2(d.x,d.z),.05)
-        assert(progress==i+1)
+    assert(progress==3)
     reset()
     assert(progress==0 and stops[0].visible)
     finish()
