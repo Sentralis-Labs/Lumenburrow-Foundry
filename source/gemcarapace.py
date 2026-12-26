@@ -1,5 +1,5 @@
 """Painted Jewel Beetles. Six fantasy guardians for the scarab vault."""
-from source.mesh import pot,rod,box,faces,palette
+from source.mesh import loft,pot,rod,box,faces,palette
 from source.collision import box as proxy
 from math import sin,cos,pi
 theme=['painted','scarab','vault']
@@ -59,9 +59,12 @@ def pincer():
 def sail():
     bug(.373,.294,20,.141)
     for s in (-1,1):
-        rod((s*.22,.041,.441),(s*.851,.536,.913),.128,21,7)
-        rod((s*.738,.454,.821),(s*.866,.548,.921),.141,26,7)
-        rod((s*.19,.133,.412),(s*.761,.769,.552),.109,23,6)
+        def shell(t,w):
+            return [(s*(.193+t*.756),.038+t*.383+y,.427+t*.577+z) for y,z in [(-w,0),(-w*.76,-.063),(w*.74,-.063),(w,0),(w*.67,.071),(0,.098),(-w*.68,.071)][::s]]
+        loft([shell(0,.063),shell(.47,.214),shell(.87,.161)],21)
+        loft([shell(.87,.161),shell(1,.059)],26)
+        rod((s*.274,.086,.553),(s*.833,.361,1.004),.024,23,6)
+        loft([[(s*(.19+t*.703),.12+t*.726+y,.409+t*.108+z) for y,z in [(-w,0),(0,-.027),(w,0),(0,.032)][::s]] for t,w in [(0,.081),(.681,.269),(1,.092)]],23)
         rod((s*.106,-.399,.434),(s*.238,-.658,.639),.025,16,5)
 
 
