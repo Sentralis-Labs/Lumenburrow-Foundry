@@ -64,7 +64,7 @@ for index, name in enumerate(["smoker","sulphur","geyser","tremor","chimney","er
                 disc(16+(j-3)*t//2,6+(t-3)**2,2,amber if j%2 else lava)
             cone(16,18,11)
         elif index==6:
-            for u,v in ((16+x,11+y),(10-x,20),(21,20-y)):
+            for u,v in ((16+x,11+y),(11-x,20),(20,20-y)):
                 disc(u,v,6,rust);disc(u,v,4,rock);rect(u-3,v-2,4,1,lava)
         elif index==7:
             poly([(4,5),(18+x,5),(10,16+y),(17,20),(9+x,26),(4,26)],slate)
