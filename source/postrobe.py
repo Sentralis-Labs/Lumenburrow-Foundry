@@ -111,8 +111,8 @@ for index, name in enumerate(["cursor","letter","apple","compass","bee","ribbon"
         rect(4,7,24,6,gilt)
         rect(14,7,4,19,cream)
     else:
-        line([(8,10),(21,10),(26,15),(26,21),(22,25),(10,25)],sky,3)
-        poly([(4,10),(13,4),(13,16)],cream)
+        line([(8,10),(21,10),(26,15),(26,21),(22,25),(10,25)],pine,3)
+        poly([(4,10),(13,4),(13,16)],scarlet)
     bounds = cell.getbbox()
     if not bounds or min(bounds[:2]) < 2 or max(bounds[2:]) > 30:
         raise ValueError(name)
