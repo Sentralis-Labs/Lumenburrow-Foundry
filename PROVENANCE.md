@@ -667,3 +667,11 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Cozy Lily Pond Bandstand | source/lilygig.py, source/mesh.py | Original AI-assisted Cozy Lily Pond Bandstand artwork. No third-party material. |
 | Cozy Frog Band | source/croakcrew.py, source/mesh.py | Original AI-assisted Cozy Frog Band artwork. No third-party material. |
 | Frog Band Sprites | source/reedjam.py | Original AI-assisted Frog Band Sprites artwork. No third-party material. The singing loop extends the frog and the atlas combines the individual sprites. |
+| Retro Solar Power Station | source/sunstation.py, source/mesh.py | Original AI-assisted Retro Solar Power Station artwork. No third-party material. |
+| Retro Solar Service Robots | source/voltcrew.py, source/mesh.py | Original AI-assisted Retro Solar Service Robots artwork. No third-party material. |
+| Solar Power Station Sprites | source/sunpulse.py | Original AI-assisted Solar Power Station Sprites artwork. No third-party material. The charging loop extends the cell and the atlas combines the individual sprites. |
+| Retro Solar Utility Fleet | source/sunconvoy.py, source/mesh.py | Original AI-assisted Retro Solar Utility Fleet artwork. No third-party material. |
+| Sky Harbor Catwalk Tiles | source/skyplank.py | Original AI-assisted Sky Harbor Catwalk Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Aquarium Coral Ridge Tiles | source/reefwall.py | Original AI-assisted Aquarium Coral Ridge Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Lily Pond Crossing Tiles | source/lotuswalk.py | Original AI-assisted Lily Pond Crossing Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Solar Station Busbar Tiles | source/sunbus.py | Original AI-assisted Solar Station Busbar Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |

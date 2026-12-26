@@ -1,0 +1,428 @@
+{
+  "sunstation.bank": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.957,
+        0.0,
+        -0.4685
+      ],
+      [
+        0.957,
+        1.85867,
+        0.4685
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8555,
+          0
+        ],
+        "size": [
+          1.911,
+          1.711,
+          0.786
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Three cell bank from Retro Solar Power Station",
+    "dimensions_m": [
+      1.914,
+      1.85867,
+      0.937
+    ],
+    "file": "portable/sunstation/bank.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Three cell bank",
+    "pivot": "ground",
+    "preview": "previews/sunstation/bank.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f0d0edffe0892f77cbd2e81b5a1f42d5d6f907239e2fa806b0877108b53637a5",
+    "sockets_m": {},
+    "source": "source/sunstation.py#bank",
+    "style": "stylized-low-poly",
+    "subcategory": "bank",
+    "tags": [
+      "storage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "energy",
+      "solar"
+    ],
+    "triangles": 612,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunstation.charger": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.85318,
+        0.0,
+        -0.4725
+      ],
+      [
+        0.85782,
+        1.588,
+        0.4725
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7645,
+          0
+        ],
+        "size": [
+          1.468,
+          1.529,
+          0.754
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dual charging point from Retro Solar Power Station",
+    "dimensions_m": [
+      1.711,
+      1.588,
+      0.945
+    ],
+    "file": "portable/sunstation/charger.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dual charging point",
+    "pivot": "ground",
+    "preview": "previews/sunstation/charger.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "31094c3daf5f1cd858f93e5e7b4a0eff780b79bad7e52dac75049d4651273622",
+    "sockets_m": {},
+    "source": "source/sunstation.py#charger",
+    "style": "stylized-low-poly",
+    "subcategory": "charger",
+    "tags": [
+      "charger"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "energy",
+      "solar"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunstation.flower": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.201,
+        0,
+        -1.201
+      ],
+      [
+        1.201,
+        1.609,
+        1.201
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.702,
+          0
+        ],
+        "size": [
+          1.357,
+          1.404,
+          1.364
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sun petal array from Retro Solar Power Station",
+    "dimensions_m": [
+      2.402,
+      1.609,
+      2.402
+    ],
+    "file": "portable/sunstation/flower.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sun petal array",
+    "pivot": "ground",
+    "preview": "previews/sunstation/flower.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "47353732228897f42126509f54e724e9025d5487da79feacb9c9be6e53b684cd",
+    "sockets_m": {},
+    "source": "source/sunstation.py#flower",
+    "style": "stylized-low-poly",
+    "subcategory": "flower",
+    "tags": [
+      "flower"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "energy",
+      "solar"
+    ],
+    "triangles": 944,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunstation.inverter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7115,
+        0.0,
+        -0.405
+      ],
+      [
+        0.7115,
+        1.3215,
+        0.53904
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6365,
+          0
+        ],
+        "size": [
+          1.428,
+          1.273,
+          0.86
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Finned inverter from Retro Solar Power Station",
+    "dimensions_m": [
+      1.423,
+      1.3215,
+      0.94404
+    ],
+    "file": "portable/sunstation/inverter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Finned inverter",
+    "pivot": "ground",
+    "preview": "previews/sunstation/inverter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f3e3f24c85ca47ea4a45e0aa38ed4ec53aff03df13a2e039edda2f0882456795",
+    "sockets_m": {},
+    "source": "source/sunstation.py#inverter",
+    "style": "stylized-low-poly",
+    "subcategory": "inverter",
+    "tags": [
+      "power"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "energy",
+      "solar"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunstation.tower": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.582,
+        0,
+        -0.55351
+      ],
+      [
+        0.582,
+        3.069,
+        0.55351
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3565,
+          0
+        ],
+        "size": [
+          0.971,
+          2.713,
+          0.969
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Solar relay tower from Retro Solar Power Station",
+    "dimensions_m": [
+      1.164,
+      3.069,
+      1.10702
+    ],
+    "file": "portable/sunstation/tower.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Solar relay tower",
+    "pivot": "ground",
+    "preview": "previews/sunstation/tower.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "85c68ccd702a084417160d6114c820b328170cbe1faf33e2b46e27d776e7dbdc",
+    "sockets_m": {},
+    "source": "source/sunstation.py#tower",
+    "style": "stylized-low-poly",
+    "subcategory": "tower",
+    "tags": [
+      "relay"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "energy",
+      "solar"
+    ],
+    "triangles": 424,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunstation.tracker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.194,
+        0,
+        -0.6745
+      ],
+      [
+        1.194,
+        1.145,
+        0.6745
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.548,
+          0
+        ],
+        "size": [
+          1.116,
+          1.096,
+          0.951
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tracking panel from Retro Solar Power Station",
+    "dimensions_m": [
+      2.388,
+      1.145,
+      1.349
+    ],
+    "file": "portable/sunstation/tracker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tracking panel",
+    "pivot": "ground",
+    "preview": "previews/sunstation/tracker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aaee10fc1cc20634ca9a946768a8346899d5fd12f251d6a7e858fa9444a1d2b4",
+    "sockets_m": {},
+    "source": "source/sunstation.py#tracker",
+    "style": "stylized-low-poly",
+    "subcategory": "tracker",
+    "tags": [
+      "collector"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "energy",
+      "solar"
+    ],
+    "triangles": 768,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

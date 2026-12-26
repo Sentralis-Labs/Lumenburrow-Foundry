@@ -1,0 +1,429 @@
+{
+  "sunconvoy.bike": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4115,
+        0.0,
+        -0.88715
+      ],
+      [
+        0.4115,
+        1.075,
+        0.88715
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4265,
+          0
+        ],
+        "size": [
+          0.576,
+          0.853,
+          1.72
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Service bike from Retro Solar Utility Fleet",
+    "dimensions_m": [
+      0.823,
+      1.075,
+      1.7743
+    ],
+    "file": "portable/sunconvoy/bike.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Service bike",
+    "pivot": "ground",
+    "preview": "previews/sunconvoy/bike.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "db7b646f5eb8129357f904dea22e13deb5d248101b1f24ebd9331422fcdce6ee",
+    "sockets_m": {},
+    "source": "source/sunconvoy.py#bike",
+    "style": "stylized-low-poly",
+    "subcategory": "bike",
+    "tags": [
+      "patrol"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "energy",
+      "solar"
+    ],
+    "triangles": 468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunconvoy.flatbed": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.801,
+        0.0,
+        -1.607
+      ],
+      [
+        0.801,
+        1.267,
+        1.6265
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.559,
+          0
+        ],
+        "size": [
+          1.455,
+          1.118,
+          3.197
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stacked panel truck from Retro Solar Utility Fleet",
+    "dimensions_m": [
+      1.602,
+      1.267,
+      3.2335
+    ],
+    "file": "portable/sunconvoy/flatbed.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stacked panel truck",
+    "pivot": "ground",
+    "preview": "previews/sunconvoy/flatbed.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8a518adb3c277da33929630f7a45e99422e4e9769c1123bb313ec4e9c1e0fc9e",
+    "sockets_m": {},
+    "source": "source/sunconvoy.py#flatbed",
+    "style": "stylized-low-poly",
+    "subcategory": "flatbed",
+    "tags": [
+      "freight"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "energy",
+      "solar"
+    ],
+    "triangles": 796,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunconvoy.flyer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.61278,
+        0.0,
+        -0.71791
+      ],
+      [
+        1.629,
+        0.9245,
+        0.8305
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4585,
+          0
+        ],
+        "size": [
+          2.632,
+          0.917,
+          1.392
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inspection flyer from Retro Solar Utility Fleet",
+    "dimensions_m": [
+      3.24178,
+      0.9245,
+      1.54841
+    ],
+    "file": "portable/sunconvoy/flyer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inspection flyer",
+    "pivot": "ground",
+    "preview": "previews/sunconvoy/flyer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7eedaecdae4e8899afc30013f347b35afa23e86277a234174fab6031b238e089",
+    "sockets_m": {},
+    "source": "source/sunconvoy.py#flyer",
+    "style": "stylized-low-poly",
+    "subcategory": "flyer",
+    "tags": [
+      "ducted",
+      "fans"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "energy",
+      "solar"
+    ],
+    "triangles": 736,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunconvoy.repair": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.675,
+        0.0,
+        -0.981
+      ],
+      [
+        0.7095,
+        1.94208,
+        0.981
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6065,
+          0
+        ],
+        "size": [
+          1.151,
+          1.213,
+          1.973
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Panel positioning cart from Retro Solar Utility Fleet",
+    "dimensions_m": [
+      1.3845,
+      1.94208,
+      1.962
+    ],
+    "file": "portable/sunconvoy/repair.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Panel positioning cart",
+    "pivot": "ground",
+    "preview": "previews/sunconvoy/repair.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f39c90fc2d20a7496aff8e17b1b6a4173dd4a8239ebc2c97b6346d2b2699214c",
+    "sockets_m": {},
+    "source": "source/sunconvoy.py#repair",
+    "style": "stylized-low-poly",
+    "subcategory": "repair",
+    "tags": [
+      "loader"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "energy",
+      "solar"
+    ],
+    "triangles": 636,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunconvoy.storage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.738,
+        0.0,
+        -1.635
+      ],
+      [
+        0.738,
+        1.056,
+        1.301
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.513,
+          0
+        ],
+        "size": [
+          1.278,
+          1.026,
+          2.634
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Battery trailer from Retro Solar Utility Fleet",
+    "dimensions_m": [
+      1.476,
+      1.056,
+      2.936
+    ],
+    "file": "portable/sunconvoy/storage.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Battery trailer",
+    "pivot": "ground",
+    "preview": "previews/sunconvoy/storage.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d3da45d1b82b43add16d1e02483ca5ffdc8413444a014c5f60675d88bd5c72d6",
+    "sockets_m": {},
+    "source": "source/sunconvoy.py#storage",
+    "style": "stylized-low-poly",
+    "subcategory": "storage",
+    "tags": [
+      "storage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "energy",
+      "solar"
+    ],
+    "triangles": 712,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunconvoy.van": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.769,
+        0.0,
+        -1.3055
+      ],
+      [
+        0.769,
+        1.48,
+        1.2705
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7115,
+          0
+        ],
+        "size": [
+          1.342,
+          1.423,
+          2.477
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Solar repair van from Retro Solar Utility Fleet",
+    "dimensions_m": [
+      1.538,
+      1.48,
+      2.576
+    ],
+    "file": "portable/sunconvoy/van.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Solar repair van",
+    "pivot": "ground",
+    "preview": "previews/sunconvoy/van.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5d6389f0a6c21a1ef84917f92688d3a21a3f817791b725a68dae7f3fa22af7dc",
+    "sockets_m": {},
+    "source": "source/sunconvoy.py#van",
+    "style": "stylized-low-poly",
+    "subcategory": "van",
+    "tags": [
+      "workshop"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "energy",
+      "solar"
+    ],
+    "triangles": 832,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

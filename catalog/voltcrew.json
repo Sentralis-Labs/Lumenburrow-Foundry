@@ -1,0 +1,429 @@
+{
+  "voltcrew.brush": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.407,
+        0.0,
+        -0.3361
+      ],
+      [
+        0.407,
+        0.5895,
+        0.59632
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2695,
+          0
+        ],
+        "size": [
+          0.672,
+          0.539,
+          0.879
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Panel sweeper from Retro Solar Service Robots",
+    "dimensions_m": [
+      0.814,
+      0.5895,
+      0.93242
+    ],
+    "file": "portable/voltcrew/brush.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Panel sweeper",
+    "pivot": "ground",
+    "preview": "previews/voltcrew/brush.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7200cdeca161f38e7ff62b14863c90fcefbe6596c26a7c7425685a72ceaf2a59",
+    "sockets_m": {},
+    "source": "source/voltcrew.py#brush",
+    "style": "stylized-low-poly",
+    "subcategory": "brush",
+    "tags": [
+      "brush"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "energy",
+      "solar"
+    ],
+    "triangles": 604,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "voltcrew.carrier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.429,
+        0.0,
+        -0.407
+      ],
+      [
+        0.429,
+        1.253,
+        0.30814
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.547,
+          0
+        ],
+        "size": [
+          0.723,
+          1.094,
+          0.613
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Charge courier from Retro Solar Service Robots",
+    "dimensions_m": [
+      0.858,
+      1.253,
+      0.71514
+    ],
+    "file": "portable/voltcrew/carrier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Charge courier",
+    "pivot": "ground",
+    "preview": "previews/voltcrew/carrier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6acb99eaf9d5d95c61b4dfcaf206437597af774660399485343a23bf22c486f4",
+    "sockets_m": {},
+    "source": "source/voltcrew.py#carrier",
+    "style": "stylized-low-poly",
+    "subcategory": "carrier",
+    "tags": [
+      "power",
+      "cells"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "energy",
+      "solar"
+    ],
+    "triangles": 316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "voltcrew.crawler": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.62742,
+        0.0,
+        -0.5516
+      ],
+      [
+        0.62742,
+        0.8175,
+        0.5516
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3825,
+          0
+        ],
+        "size": [
+          0.872,
+          0.765,
+          0.817
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inspection spider from Retro Solar Service Robots",
+    "dimensions_m": [
+      1.25484,
+      0.8175,
+      1.1032
+    ],
+    "file": "portable/voltcrew/crawler.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inspection spider",
+    "pivot": "ground",
+    "preview": "previews/voltcrew/crawler.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "906ac2fa8243cccea0d065b6c8c7d3956d8120790b58dee03386fdae2acfd9cc",
+    "sockets_m": {},
+    "source": "source/voltcrew.py#crawler",
+    "style": "stylized-low-poly",
+    "subcategory": "crawler",
+    "tags": [
+      "sensor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "energy",
+      "solar"
+    ],
+    "triangles": 436,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "voltcrew.mast": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2455,
+        0.0,
+        -0.26249
+      ],
+      [
+        0.2455,
+        1.83,
+        0.26249
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7335,
+          0
+        ],
+        "size": [
+          0.397,
+          1.467,
+          0.433
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rolling scanner from Retro Solar Service Robots",
+    "dimensions_m": [
+      0.491,
+      1.83,
+      0.52498
+    ],
+    "file": "portable/voltcrew/mast.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rolling scanner",
+    "pivot": "ground",
+    "preview": "previews/voltcrew/mast.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b3a36f5cf39aa66b99c14e7ecacd144735de0764c94c38ce1102586493ebb045",
+    "sockets_m": {},
+    "source": "source/voltcrew.py#mast",
+    "style": "stylized-low-poly",
+    "subcategory": "mast",
+    "tags": [
+      "antenna"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "energy",
+      "solar"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "voltcrew.repair": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.415,
+        0.0,
+        -0.352
+      ],
+      [
+        0.62643,
+        1.32358,
+        0.51553
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.467,
+          0
+        ],
+        "size": [
+          0.737,
+          0.934,
+          0.683
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Clamp mechanic from Retro Solar Service Robots",
+    "dimensions_m": [
+      1.04143,
+      1.32358,
+      0.86753
+    ],
+    "file": "portable/voltcrew/repair.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Clamp mechanic",
+    "pivot": "ground",
+    "preview": "previews/voltcrew/repair.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c0e21f271da91f5839b38b0582c65a81668d463afa578e52c7d5907cf4aebd35",
+    "sockets_m": {},
+    "source": "source/voltcrew.py#repair",
+    "style": "stylized-low-poly",
+    "subcategory": "repair",
+    "tags": [
+      "treads"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "energy",
+      "solar"
+    ],
+    "triangles": 304,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "voltcrew.weld": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.45,
+        0.0,
+        -0.176
+      ],
+      [
+        0.44064,
+        1.0225,
+        0.6211
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4915,
+          0
+        ],
+        "size": [
+          0.628,
+          0.983,
+          0.571
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Circuit welder from Retro Solar Service Robots",
+    "dimensions_m": [
+      0.89064,
+      1.0225,
+      0.7971
+    ],
+    "file": "portable/voltcrew/weld.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Circuit welder",
+    "pivot": "ground",
+    "preview": "previews/voltcrew/weld.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d67be54a710fd41eb78c4420e6804d0e52b11a3f985bd852bb77d9424d23bac0",
+    "sockets_m": {},
+    "source": "source/voltcrew.py#weld",
+    "style": "stylized-low-poly",
+    "subcategory": "weld",
+    "tags": [
+      "tools"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "energy",
+      "solar"
+    ],
+    "triangles": 224,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
