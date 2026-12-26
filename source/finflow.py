@@ -37,10 +37,10 @@ for index, name in enumerate(["clown","tang","banner","wrasse","parrot","puffer"
             rect(x,h,3,3,navy)
             rect(x+1,h,1,1,cream)
         if index<6:
-            color=[citrus,sea,sun,blush,lime,cream][index]
+            color=[citrus,sea,sun,blush,lime,'#eb8844'][index]
             h=[12,16,17,9,14,18][index]
             mid=16+beat
-            poly([(11,y),(3+sweep//2,mid-5),(5+sweep//2,mid),(3+sweep//2,mid+5)],navy if index==1 else color)
+            poly([(11,y),(3+sweep//2,mid-5),(5+sweep//2,mid),(3+sweep//2,mid+5)],sun if index==1 else color)
             line([(6,mid),(13,y)],color,4)
             oval(9,y-h//2,18,h,color)
             if name=="clown":
@@ -64,6 +64,7 @@ for index, name in enumerate(["clown","tang","banner","wrasse","parrot","puffer"
                 for x in (11,14):rect(x,y-3,2,5,teal)
             else:
                 for x in (13,18,23):poly([(x-2,y-6),(x,y-11),(x+2,y-6)],sun)
+                oval(13,y+1,11,6,cream)
                 rect(25,y+1,4,2,red)
             poly([(17,y),(12+sweep,y+3+beat),(17,y+3)],wood if index==0 else teal)
             eye(22,y-3)
