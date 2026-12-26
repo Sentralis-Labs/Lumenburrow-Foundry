@@ -39,6 +39,13 @@ for i, name in enumerate(["pavement","north","east","ne","south","vertical","se"
         draw.ellipse((12,12,19,19),fill=iron,outline=spark)
         for mask,box in ((1,(13,7,18,9)),(2,(22,13,24,18)),(4,(13,22,18,24)),(8,(7,13,9,18))):
             if i&mask:draw.rectangle(box,fill=spark)
+    if i==10:
+        # Flush pedestrian crossing between the rails and on both approaches.
+        for x in (9,13,17,21):
+            for a,b in ((1,9),(12,19),(22,30)):
+                draw.rectangle((x,a,x+1,b),fill=spark)
+        for y in (6,24):
+            draw.rectangle((7,y,24,y+1),fill=copper)
     bounds = cell.getbbox()
     if bounds != (0,0,32,32):
         raise ValueError(name)
