@@ -67,7 +67,7 @@ for index, name in enumerate(["egg","crack","hatch","feather","wing","tail","hal
             star(16,16,12,fire,a,7);star(16,16,8,ray,-a,5);disc(16,16,4,white)
         elif index==8:
             for j in range(3):
-                u=7+j*6
+                u=6+j*6
                 poly([(u,26),(u+3+x,9+y),(u+8+x,6+y)],redhot)
                 line([(u,24),(u+4+x,11+y)],ray)
         elif index==9:
