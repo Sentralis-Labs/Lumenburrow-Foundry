@@ -1,0 +1,434 @@
+{
+  "portbots.courier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.535,
+        0.0,
+        -0.6795
+      ],
+      [
+        0.535,
+        1.141,
+        0.7265
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5235,
+          0
+        ],
+        "size": [
+          0.924,
+          1.047,
+          1.334
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Parcel rover from Retro Spaceport Robots",
+    "dimensions_m": [
+      1.07,
+      1.141,
+      1.406
+    ],
+    "file": "portable/portbots/courier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Parcel rover",
+    "pivot": "ground",
+    "preview": "previews/portbots/courier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "737c7d6da90453cd22af21c55050675aa33703907c89dc3f718fd488866afd1a",
+    "sockets_m": {},
+    "source": "source/portbots.py#courier",
+    "style": "stylized-low-poly",
+    "subcategory": "courier",
+    "tags": [
+      "cargo",
+      "bin"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "robot",
+      "spaceport"
+    ],
+    "triangles": 472,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "portbots.guide": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.68338,
+        0.0,
+        -0.32597
+      ],
+      [
+        0.68338,
+        1.63583,
+        0.32597
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.646,
+          0
+        ],
+        "size": [
+          0.684,
+          1.292,
+          0.536
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Signal marshal from Retro Spaceport Robots",
+    "dimensions_m": [
+      1.36676,
+      1.63583,
+      0.65194
+    ],
+    "file": "portable/portbots/guide.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Signal marshal",
+    "pivot": "ground",
+    "preview": "previews/portbots/guide.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0269a95484d9e1c0bcbb3ac801994982ec082649ce6422196c180325f0d61f4b",
+    "sockets_m": {},
+    "source": "source/portbots.py#guide",
+    "style": "stylized-low-poly",
+    "subcategory": "guide",
+    "tags": [
+      "single",
+      "wheel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "robot",
+      "spaceport"
+    ],
+    "triangles": 304,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "portbots.loader": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.69526,
+        0.0,
+        -0.655
+      ],
+      [
+        0.69526,
+        1.4555,
+        1.66
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5605,
+          0
+        ],
+        "size": [
+          1.263,
+          1.121,
+          1.529
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cargo lifter from Retro Spaceport Robots",
+    "dimensions_m": [
+      1.39052,
+      1.4555,
+      2.315
+    ],
+    "file": "portable/portbots/loader.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cargo lifter",
+    "pivot": "ground",
+    "preview": "previews/portbots/loader.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "58b8689c669ce1c10eeb83c53a29add8c63aa8c8a2bc4e3ef9599461da48de0c",
+    "sockets_m": {},
+    "source": "source/portbots.py#loader",
+    "style": "stylized-low-poly",
+    "subcategory": "loader",
+    "tags": [
+      "tread",
+      "forks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "robot",
+      "spaceport"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "portbots.mechanic": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.708,
+        0.0,
+        -0.485
+      ],
+      [
+        0.708,
+        1.094,
+        0.81565
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4205,
+          0
+        ],
+        "size": [
+          1.199,
+          0.841,
+          1.129
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Repair crawler from Retro Spaceport Robots",
+    "dimensions_m": [
+      1.416,
+      1.094,
+      1.30065
+    ],
+    "file": "portable/portbots/mechanic.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Repair crawler",
+    "pivot": "ground",
+    "preview": "previews/portbots/mechanic.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4f70288ee77dba1e6446a0baba244177b7972cc8bdd243d33346aa64f06a29d5",
+    "sockets_m": {},
+    "source": "source/portbots.py#mechanic",
+    "style": "stylized-low-poly",
+    "subcategory": "mechanic",
+    "tags": [
+      "twin",
+      "pincers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "robot",
+      "spaceport"
+    ],
+    "triangles": 332,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "portbots.sentry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.534,
+        0.0,
+        -0.39659
+      ],
+      [
+        0.534,
+        2.058,
+        0.39659
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.872,
+          0
+        ],
+        "size": [
+          0.83,
+          1.744,
+          0.661
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Patrol walker from Retro Spaceport Robots",
+    "dimensions_m": [
+      1.068,
+      2.058,
+      0.79318
+    ],
+    "file": "portable/portbots/sentry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Patrol walker",
+    "pivot": "ground",
+    "preview": "previews/portbots/sentry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8db3d9f6286a778077518bbd05d443aa47993de21111cbf8a2b13442cf0e9cf3",
+    "sockets_m": {},
+    "source": "source/portbots.py#sentry",
+    "style": "stylized-low-poly",
+    "subcategory": "sentry",
+    "tags": [
+      "beacon",
+      "camera"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "robot",
+      "spaceport"
+    ],
+    "triangles": 236,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "portbots.sweeper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.613,
+        0,
+        -0.51281
+      ],
+      [
+        0.613,
+        0.706,
+        0.53869
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2915,
+          0
+        ],
+        "size": [
+          0.982,
+          0.583,
+          0.917
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Deck sweeper from Retro Spaceport Robots",
+    "dimensions_m": [
+      1.226,
+      0.706,
+      1.0515
+    ],
+    "file": "portable/portbots/sweeper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Deck sweeper",
+    "pivot": "ground",
+    "preview": "previews/portbots/sweeper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ee90cff55b5ba0fd94b500e7d2c566dac602787600e42c6a924c87cdd60f7d41",
+    "sockets_m": {},
+    "source": "source/portbots.py#sweeper",
+    "style": "stylized-low-poly",
+    "subcategory": "sweeper",
+    "tags": [
+      "rotary",
+      "brushes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "robot",
+      "spaceport"
+    ],
+    "triangles": 304,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

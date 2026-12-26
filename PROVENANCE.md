@@ -448,3 +448,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Retro Orbital Terminal | source/orbitgate.py, source/mesh.py | Original AI-assisted Retro Orbital Terminal artwork. No third-party material. |
 | Retro Orbital Shuttle Fleet | source/orbitfleet.py, source/mesh.py | Original AI-assisted Retro Orbital Shuttle Fleet artwork. No third-party material. |
 | Orbital Terminal Sprites | source/orbitblink.py | Original AI-assisted Orbital Terminal Sprites artwork. No third-party material. The beacon loop extends the signal and the atlas combines the individual sprites. |
+| Modular Glass Office Tower | source/glassrise.py, source/mesh.py | Original AI-assisted Modular Glass Office Tower artwork. No third-party material. |
+| Office Tower Lobby | source/atriumdesk.py, source/mesh.py | Original AI-assisted Office Tower Lobby artwork. No third-party material. |
+| Office Tower Sprites | source/liftlight.py | Original AI-assisted Office Tower Sprites artwork. No third-party material. The arrival loop extends the lift and the atlas combines the individual sprites. |
+| Retro Robot Maintenance Bay | source/botbay.py, source/mesh.py | Original AI-assisted Retro Robot Maintenance Bay artwork. No third-party material. |
+| Retro Spaceport Robots | source/portbots.py, source/mesh.py | Original AI-assisted Retro Spaceport Robots artwork. No third-party material. |
+| Spaceport Robot Sprites | source/botcharge.py | Original AI-assisted Spaceport Robot Sprites artwork. No third-party material. The charging loop extends the battery and the atlas combines the individual sprites. |

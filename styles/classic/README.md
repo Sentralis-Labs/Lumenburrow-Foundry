@@ -84,12 +84,14 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Modular Astronomical Observatory](../../showcase/astralock-v0.1.0-contact-sheet.png) | [Models](../../portable/astralock) | [Guide](../../docs/ASTRALOCK.md) |
 | [Modular Clock Tower](../../showcase/hourspire-v0.1.0-contact-sheet.png) | [Models](../../portable/hourspire) | [Guide](../../docs/HOURSPIRE.md) |
 | [Modular Cloister Roof and Gallery](../../showcase/vesperbay-v0.1.0-contact-sheet.png) | [Models](../../portable/vesperbay) | [Guide](../../docs/VESPERBAY.md) |
+| [Modular Glass Office Tower](../../showcase/glassrise-v0.1.0-contact-sheet.png) | [Models](../../portable/glassrise) | [Guide](../../docs/GLASSRISE.md) |
 | [Modular Guildhall Facade](../../showcase/pikehall-v0.1.0-contact-sheet.png) | [Models](../../portable/pikehall) | [Guide](../../docs/PIKEHALL.md) |
 | [Modular Mansard Rooftops](../../showcase/zincroft-v0.1.0-contact-sheet.png) | [Models](../../portable/zincroft) | [Guide](../../docs/ZINCROFT.md) |
 | [Modular Stairs and Storage](../../showcase/walnut-v0.1.0-contact-sheet.png) | [Models](../../portable/walnut) | [Guide](../../docs/WALNUT.md) |
 | [Modular Stilt House](../../showcase/rushfen-v0.1.0-contact-sheet.png) | [Models](../../portable/rushfen) | [Guide](../../docs/RUSHFEN.md) |
 | [Modular Timber Buildings](../../showcase/timbercross-v0.1.0-contact-sheet.png) | [Models](../../portable/timbercross) | [Guide](../../docs/TIMBERCROSS.md) |
 | [Mosaic Courtyard Furniture](../../showcase/knotcourt-v0.1.0-contact-sheet.png) | [Models](../../portable/knotcourt) | [Guide](../../docs/KNOTCOURT.md) |
+| [Office Tower Lobby](../../showcase/atriumdesk-v0.1.0-contact-sheet.png) | [Models](../../portable/atriumdesk) | [Guide](../../docs/ATRIUMDESK.md) |
 | [Ossuary Records Room](../../showcase/vigilwax-v0.1.0-contact-sheet.png) | [Models](../../portable/vigilwax) | [Guide](../../docs/VIGILWAX.md) |
 | [Ossuary Vaults and Sculptures](../../showcase/marrowarch-v0.1.0-contact-sheet.png) | [Models](../../portable/marrowarch) | [Guide](../../docs/MARROWARCH.md) |
 | [Outdoor Hearth Kitchen](../../showcase/kettleacre-v0.1.0-contact-sheet.png) | [Models](../../portable/kettleacre) | [Guide](../../docs/KETTLEACRE.md) |

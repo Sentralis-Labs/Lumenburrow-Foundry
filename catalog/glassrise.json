@@ -1,0 +1,470 @@
+{
+  "glassrise.corner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -4.0005
+      ],
+      [
+        2.0,
+        3.0,
+        0.2115
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          4,
+          3,
+          0.224
+        ]
+      },
+      {
+        "center": [
+          1.903,
+          1.5,
+          -2.039
+        ],
+        "size": [
+          0.194,
+          3,
+          3.922
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Glazed corner from Modular Glass Office Tower",
+    "dimensions_m": [
+      4.0,
+      3.0,
+      4.212
+    ],
+    "file": "portable/glassrise/corner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Glazed corner",
+    "pivot": "ground",
+    "preview": "previews/glassrise/corner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "79e2b077ec65364cd9cc9f1907f620d3c4639dcb026a59d088461565e0ed808d",
+    "sockets_m": {},
+    "source": "source/glassrise.py#corner",
+    "style": "stylized-low-poly",
+    "subcategory": "corner",
+    "tags": [
+      "right",
+      "return"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "office",
+      "tower"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "glassrise.curtain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.097
+      ],
+      [
+        2.0,
+        3.0,
+        0.2115
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          4,
+          3,
+          0.244
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Curtain wall from Modular Glass Office Tower",
+    "dimensions_m": [
+      4.0,
+      3.0,
+      0.3085
+    ],
+    "file": "portable/glassrise/curtain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Curtain wall",
+    "pivot": "ground",
+    "preview": "previews/glassrise/curtain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f7e18cf62bd25e0b2662c5a4ba6cf2e1b8e270817427adf4ccd0b9e0c85e6017",
+    "sockets_m": {},
+    "source": "source/glassrise.py#curtain",
+    "style": "stylized-low-poly",
+    "subcategory": "curtain",
+    "tags": [
+      "tinted",
+      "panes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "office",
+      "tower"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "glassrise.door": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.206
+      ],
+      [
+        2.0,
+        3.0,
+        1.1565
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.553,
+          1.5,
+          0
+        ],
+        "size": [
+          0.894,
+          3,
+          0.412
+        ]
+      },
+      {
+        "center": [
+          1.553,
+          1.5,
+          0
+        ],
+        "size": [
+          0.894,
+          3,
+          0.412
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.726,
+          0
+        ],
+        "size": [
+          2.212,
+          0.548,
+          0.412
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Canopy entrance from Modular Glass Office Tower",
+    "dimensions_m": [
+      4.0,
+      3.0,
+      1.3625
+    ],
+    "file": "portable/glassrise/door.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Canopy entrance",
+    "pivot": "ground",
+    "preview": "previews/glassrise/door.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a3573811372750f91263a38d46fd09c9d74f75f156932ea71dc2b17f32453c90",
+    "sockets_m": {},
+    "source": "source/glassrise.py#door",
+    "style": "stylized-low-poly",
+    "subcategory": "door",
+    "tags": [
+      "open",
+      "lobby"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "office",
+      "tower"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "glassrise.parapet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.2875
+      ],
+      [
+        2.0,
+        1.286,
+        0.2875
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5,
+          0
+        ],
+        "size": [
+          4,
+          1,
+          0.451
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Roof parapet from Modular Glass Office Tower",
+    "dimensions_m": [
+      4.0,
+      1.286,
+      0.575
+    ],
+    "file": "portable/glassrise/parapet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Roof parapet",
+    "pivot": "ground",
+    "preview": "previews/glassrise/parapet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b3ed443d946891dd2f035616c0f7b1f595b4f999ae36e1a3f07b8ac893a2ff7c",
+    "sockets_m": {},
+    "source": "source/glassrise.py#parapet",
+    "style": "stylized-low-poly",
+    "subcategory": "parapet",
+    "tags": [
+      "beacon",
+      "caps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "office",
+      "tower"
+    ],
+    "triangles": 196,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "glassrise.shade": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.097
+      ],
+      [
+        2.0,
+        3.0,
+        0.8315
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          4,
+          3,
+          0.238
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shaded bay from Modular Glass Office Tower",
+    "dimensions_m": [
+      4.0,
+      3.0,
+      0.9285
+    ],
+    "file": "portable/glassrise/shade.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shaded bay",
+    "pivot": "ground",
+    "preview": "previews/glassrise/shade.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ec89b3e9a2db401ceb0d81798180604c425581c7d8c1c70bfca3cc0f73b52eb5",
+    "sockets_m": {},
+    "source": "source/glassrise.py#shade",
+    "style": "stylized-low-poly",
+    "subcategory": "shade",
+    "tags": [
+      "solar",
+      "fins"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "office",
+      "tower"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "glassrise.vents": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.137
+      ],
+      [
+        2.0,
+        3.0,
+        0.2685
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          4,
+          3,
+          0.349
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Service louvres from Modular Glass Office Tower",
+    "dimensions_m": [
+      4.0,
+      3.0,
+      0.4055
+    ],
+    "file": "portable/glassrise/vents.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Service louvres",
+    "pivot": "ground",
+    "preview": "previews/glassrise/vents.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5350d2354773b91812400f693ba8808615053cfacdb5abab368cfb24fc9ff785",
+    "sockets_m": {},
+    "source": "source/glassrise.py#vents",
+    "style": "stylized-low-poly",
+    "subcategory": "vents",
+    "tags": [
+      "twin",
+      "vents"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "office",
+      "tower"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

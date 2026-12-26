@@ -1066,6 +1066,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Modular Garden Walkway](showcase/arborbend-v0.1.0-contact-sheet.png) · [Models](portable/arborbend) · [Demo](previews/arborbend/arborbend-v0.1.0-preview.png) · [Guide](docs/ARBORBEND.md)
 
+[Modular Glass Office Tower](showcase/glassrise-v0.1.0-contact-sheet.png) · [Models](portable/glassrise) · [Demo](previews/glassrise/glassrise-v0.1.0-preview.png) · [Guide](docs/GLASSRISE.md)
+
 [Modular Guildhall Facade](showcase/pikehall-v0.1.0-contact-sheet.png) · [Models](portable/pikehall) · [Demo](previews/pikehall/pikehall-v0.1.0-preview.png) · [Guide](docs/PIKEHALL.md)
 
 [Modular Log Roads](showcase/logspan-v0.1.0-contact-sheet.png) · [Models](portable/logspan) · [Demo](previews/logspan/logspan-v0.1.0-preview.png) · [Guide](docs/LOGSPAN.md)
@@ -1189,6 +1191,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Oasis Irrigation Channels](showcase/ringrill-v0.1.0-contact-sheet.png) · [Models](portable/ringrill) · [Demo](previews/ringrill/ringrill-v0.1.0-preview.png) · [Guide](docs/RINGRILL.md)
 
 [Obsidian Encounter Sprites](showcase/ventpulse-v0.1.0-contact-sheet.png) · [Sprites](portable/ventpulse) · [Godot render](previews/ventpulse/ventpulse-v0.1.0-showcase.png) · [Setup](docs/VENTPULSE.md)
+
+[Office Tower Lobby](showcase/atriumdesk-v0.1.0-contact-sheet.png) · [Models](portable/atriumdesk) · [Demo](previews/atriumdesk/atriumdesk-v0.1.0-preview.png) · [Guide](docs/ATRIUMDESK.md)
+
+[Office Tower Sprites](showcase/liftlight-v0.1.0-contact-sheet.png) · [Sprites](portable/liftlight) · [Godot render](previews/liftlight/liftlight-v0.1.0-showcase.png) · [Setup](docs/LIFTLIGHT.md)
 
 [Old City Storefront Sprites](showcase/rowrise-v0.1.0-contact-sheet.png) · [Sprites](portable/rowrise) · [Godot render](previews/rowrise/rowrise-v0.1.0-showcase.png) · [Setup](docs/ROWRISE.md)
 
@@ -1368,6 +1374,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Retro Orbital Terminal](showcase/orbitgate-v0.1.0-contact-sheet.png) · [Models](portable/orbitgate) · [Demo](previews/orbitgate/orbitgate-v0.1.0-preview.png) · [Guide](docs/ORBITGATE.md)
 
+[Retro Robot Maintenance Bay](showcase/botbay-v0.1.0-contact-sheet.png) · [Models](portable/botbay) · [Demo](previews/botbay/botbay-v0.1.0-preview.png) · [Guide](docs/BOTBAY.md)
+
+[Retro Spaceport Robots](showcase/portbots-v0.1.0-contact-sheet.png) · [Models](portable/portbots) · [Demo](previews/portbots/portbots-v0.1.0-preview.png) · [Guide](docs/PORTBOTS.md)
+
 [Retro Video Rental Store](showcase/tapestore-v0.1.0-contact-sheet.png) · [Models](portable/tapestore) · [Demo](previews/tapestore/tapestore-v0.1.0-preview.png) · [Guide](docs/TAPESTORE.md)
 
 [Rice Terrace Irrigation](showcase/stepwater-v0.1.0-contact-sheet.png) · [Models](portable/stepwater) · [Demo](previews/stepwater/stepwater-v0.1.0-preview.png) · [Guide](docs/STEPWATER.md)
@@ -1537,6 +1547,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Sound Puzzle Icons](showcase/humkey-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/humkey) · [Godot render](previews/humkey/humkey-v0.1.0-showcase.png) · [Setup](docs/HUMKEY.md)
 
 [Southern Ocean Wildlife](showcase/australis-v0.1.0-contact-sheet.png) · [Models](portable/australis) · [Demo](previews/australis/australis-v0.1.0-preview.png) · [Guide](docs/AUSTRALIS.md)
+
+[Spaceport Robot Sprites](showcase/botcharge-v0.1.0-contact-sheet.png) · [Sprites](portable/botcharge) · [Godot render](previews/botcharge/botcharge-v0.1.0-showcase.png) · [Setup](docs/BOTCHARGE.md)
 
 [Spice Market Sprites](showcase/cloverow-v0.1.0-contact-sheet.png) · [Sprites](portable/cloverow) · [Godot render](previews/cloverow/cloverow-v0.1.0-showcase.png) · [Setup](docs/CLOVEROW.md)
 

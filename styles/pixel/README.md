@@ -51,6 +51,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Caravanserai Courtyard Tiles](../../showcase/courtflow-v0.1.0-contact-sheet.png) | [Tiles](../../portable/courtflow) | [Guide](../../docs/COURTFLOW.md) |
 | [Desert Village Sprites](../../showcase/clayvista-v0.1.0-contact-sheet.png) | [Sprites](../../portable/clayvista) | [Guide](../../docs/CLAYVISTA.md) |
 | [Medieval Attic Sprites](../../showcase/garretglow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/garretglow) | [Guide](../../docs/GARRETGLOW.md) |
+| [Office Tower Sprites](../../showcase/liftlight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/liftlight) | [Guide](../../docs/LIFTLIGHT.md) |
 | [Palace Floor Tiles](../../showcase/stonecourt-v0.1.0-contact-sheet.png) | [Floor tiles](../../portable/stonecourt) | [Guide](../../docs/STONECOURT.md) |
 | [Palace Ornament Sprites](../../showcase/friezegold-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/friezegold) | [Guide](../../docs/FRIEZEGOLD.md) |
 | [Terracotta Roof Tiles](../../showcase/russetrow-v0.1.0-contact-sheet.png) | [Roof tiles](../../portable/russetrow) | [Guide](../../docs/RUSSETROW.md) |
@@ -101,6 +102,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Mosaic Workshop Sprites](../../showcase/tessera-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tessera) | [Guide](../../docs/TESSERA.md) |
 | [Royal Mint Sprites](../../showcase/mintmark-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mintmark) | [Guide](../../docs/MINTMARK.md) |
 | [Silk Production Sprites](../../showcase/loomvale-v0.1.0-contact-sheet.png) | [Sprites](../../portable/loomvale) | [Guide](../../docs/LOOMVALE.md) |
+| [Spaceport Robot Sprites](../../showcase/botcharge-v0.1.0-contact-sheet.png) | [Sprites](../../portable/botcharge) | [Guide](../../docs/BOTCHARGE.md) |
 | [Stained Glass Workshop Sprites](../../showcase/leadvine-v0.1.0-contact-sheet.png) | [Sprites](../../portable/leadvine) | [Guide](../../docs/LEADVINE.md) |
 | [Village Tailor Sprites](../../showcase/thimbleway-v0.1.0-contact-sheet.png) | [Sprites](../../portable/thimbleway) | [Guide](../../docs/THIMBLEWAY.md) |
 
