@@ -536,6 +536,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cozy Croft Pastures](showcase/heatherlea-v0.1.0-contact-sheet.png) · [Models](portable/heatherlea) · [Demo](previews/heatherlea/heatherlea-v0.1.0-preview.png) · [Guide](docs/HEATHERLEA.md)
 
+[Cozy Domestic Geese](showcase/downflock-v0.1.0-contact-sheet.png) · [Models](portable/downflock) · [Demo](previews/downflock/downflock-v0.1.0-preview.png) · [Guide](docs/DOWNFLOCK.md)
+
 [Cozy Fairy Couriers](showcase/seedwing-v0.1.0-contact-sheet.png) · [Models](portable/seedwing) · [Demo](previews/seedwing/seedwing-v0.1.0-preview.png) · [Guide](docs/SEEDWING.md)
 
 [Cozy Festival Ghosts](showcase/sheetfolk-v0.1.0-contact-sheet.png) · [Models](portable/sheetfolk) · [Demo](previews/sheetfolk/sheetfolk-v0.1.0-preview.png) · [Guide](docs/SHEETFOLK.md)
@@ -543,6 +545,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Cozy Flower Fairy Cottages](showcase/budhome-v0.1.0-contact-sheet.png) · [Models](portable/budhome) · [Demo](previews/budhome/budhome-v0.1.0-preview.png) · [Guide](docs/BUDHOME.md)
 
 [Cozy Frog Band](showcase/croakcrew-v0.1.0-contact-sheet.png) · [Models](portable/croakcrew) · [Demo](previews/croakcrew/croakcrew-v0.1.0-preview.png) · [Guide](docs/CROAKCREW.md)
+
+[Cozy Goose Meadow](showcase/goosegreen-v0.1.0-contact-sheet.png) · [Models](portable/goosegreen) · [Demo](previews/goosegreen/goosegreen-v0.1.0-preview.png) · [Guide](docs/GOOSEGREEN.md)
 
 [Cozy Highland Cattle](showcase/brackenfold-v0.1.0-contact-sheet.png) · [Models](portable/brackenfold) · [Demo](previews/brackenfold/brackenfold-v0.1.0-preview.png) · [Guide](docs/BRACKENFOLD.md)
 
@@ -911,6 +915,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Goblin Metal Workshop](showcase/coppersnout-v0.1.0-contact-sheet.png) · [Models](portable/coppersnout) · [Demo](previews/coppersnout/coppersnout-v0.1.0-preview.png) · [Guide](docs/COPPERSNOUT.md)
 
 [Gondola Landing Sprites](showcase/lagoontide-v0.1.0-contact-sheet.png) · [Sprites](portable/lagoontide) · [Godot render](previews/lagoontide/lagoontide-v0.1.0-showcase.png) · [Setup](docs/LAGOONTIDE.md)
+
+[Goose Meadow Sprites](showcase/flockfeed-v0.1.0-contact-sheet.png) · [Sprites](portable/flockfeed) · [Godot render](previews/flockfeed/flockfeed-v0.1.0-showcase.png) · [Setup](docs/FLOCKFEED.md)
 
 [Gothic Abbey Cloister](showcase/vaultarch-v0.1.0-contact-sheet.png) · [Models](portable/vaultarch) · [Demo](previews/vaultarch/vaultarch-v0.1.0-preview.png) · [Guide](docs/VAULTARCH.md)
 
@@ -1592,6 +1598,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Painted Royal Scriptorium](showcase/quillhall-v0.1.0-contact-sheet.png) · [Models](portable/quillhall) · [Demo](previews/quillhall/quillhall-v0.1.0-preview.png) · [Guide](docs/QUILLHALL.md)
 
+[Painted Saffron Crocus Farm](showcase/crocusrow-v0.1.0-contact-sheet.png) · [Models](portable/crocusrow) · [Demo](previews/crocusrow/crocusrow-v0.1.0-preview.png) · [Guide](docs/CROCUSROW.md)
+
+[Painted Saffron Processing Room](showcase/stigmatray-v0.1.0-contact-sheet.png) · [Models](portable/stigmatray) · [Demo](previews/stigmatray/stigmatray-v0.1.0-preview.png) · [Guide](docs/STIGMATRAY.md)
+
 [Painted Scarab Vault](showcase/sunglyph-v0.1.0-contact-sheet.png) · [Models](portable/sunglyph) · [Demo](previews/sunglyph/sunglyph-v0.1.0-preview.png) · [Guide](docs/SUNGLYPH.md)
 
 [Painted Swan Ballet Dancers](showcase/swanstep-v0.1.0-contact-sheet.png) · [Models](portable/swanstep) · [Demo](previews/swanstep/swanstep-v0.1.0-preview.png) · [Guide](docs/SWANSTEP.md)
@@ -1903,6 +1913,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 ## S
 
 [Saddle Making Equipment](showcase/reinwright-v0.1.0-contact-sheet.png) · [Models](portable/reinwright) · [Demo](previews/reinwright/reinwright-v0.1.0-preview.png) · [Guide](docs/REINWRIGHT.md)
+
+[Saffron Crocus Farm Sprites](showcase/goldpollen-v0.1.0-contact-sheet.png) · [Sprites](portable/goldpollen) · [Godot render](previews/goldpollen/goldpollen-v0.1.0-showcase.png) · [Setup](docs/GOLDPOLLEN.md)
 
 [Sail Making Loft](showcase/boltloft-v0.1.0-contact-sheet.png) · [Models](portable/boltloft) · [Demo](previews/boltloft/boltloft-v0.1.0-preview.png) · [Guide](docs/BOLTLOFT.md)
 

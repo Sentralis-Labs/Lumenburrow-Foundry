@@ -77,3 +77,10 @@ Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Painted Bookseller Displays](../../showcase/quillcase-v0.1.0-contact-sheet.png) | [Models](../../portable/quillcase) | [Guide](../../docs/QUILLCASE.md) |
+
+## Farms and food production
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Painted Saffron Crocus Farm](../../showcase/crocusrow-v0.1.0-contact-sheet.png) | [Models](../../portable/crocusrow) | [Guide](../../docs/CROCUSROW.md) |
+| [Painted Saffron Processing Room](../../showcase/stigmatray-v0.1.0-contact-sheet.png) | [Models](../../portable/stigmatray) | [Guide](../../docs/STIGMATRAY.md) |

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Painted Saffron Crocus Farm, Painted Saffron Processing Room, Saffron Crocus Farm Sprites, Cozy Goose Meadow, Cozy Domestic Geese, Goose Meadow Sprites.
+
 - Added Stylized Moonlit Willow Fen, Stylized Pond Amphibians, Moonlit Willow Fen Sprites, Gothic Moth Sanctuary, Gothic Stained Glass Moths, Stained Glass Moth Sprites.
 
 - Added Gothic Alchemist Laboratory, Gothic Alchemical Apparatus, Alchemist Cellar Sprites, Painted Coaching Inn Stable, Painted Coaching Inn Tack Room, Coaching Inn Stable Sprites.

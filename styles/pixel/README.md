@@ -213,6 +213,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Farm Machine Animations](../../showcase/gearfield-v0.1.0-contact-sheet.png) | [Sprites](../../portable/gearfield) | [Guide](../../docs/GEARFIELD.md) |
 | [Farm Worker Animations](../../showcase/fieldbeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fieldbeat) | [Guide](../../docs/FIELDBEAT.md) |
 | [Farmyard Sprites](../../showcase/hedgefield-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hedgefield) | [Guide](../../docs/HEDGEFIELD.md) |
+| [Goose Meadow Sprites](../../showcase/flockfeed-v0.1.0-contact-sheet.png) | [Sprites](../../portable/flockfeed) | [Guide](../../docs/FLOCKFEED.md) |
 | [Grain Farm Machinery Sprites](../../showcase/reelcrop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/reelcrop) | [Guide](../../docs/REELCROP.md) |
 | [Grain Field Tractor Track Tiles](../../showcase/stubblelane-v0.1.0-contact-sheet.png) | [Tiles](../../portable/stubblelane) | [Guide](../../docs/STUBBLELANE.md) |
 | [Heathland Beekeeping Sprites](../../showcase/briarbell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/briarbell) | [Guide](../../docs/BRIARBELL.md) |
@@ -234,6 +235,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Pumpkin Patch Fence Tiles](../../showcase/patchrail-v0.1.0-contact-sheet.png) | [Tiles](../../portable/patchrail) | [Guide](../../docs/PATCHRAIL.md) |
 | [Root Cellar Sprites](../../showcase/croproot-v0.1.0-contact-sheet.png) | [Sprites](../../portable/croproot) | [Guide](../../docs/CROPROOT.md) |
 | [Rooted Crop Sprites](../../showcase/bitgarden-v0.1.0-contact-sheet.png) | [Rooted crops](../../portable/bitgarden) | [Guide](../../docs/BITGARDEN.md) |
+| [Saffron Crocus Farm Sprites](../../showcase/goldpollen-v0.1.0-contact-sheet.png) | [Sprites](../../portable/goldpollen) | [Guide](../../docs/GOLDPOLLEN.md) |
 | [Vegetable Preserving Sprites](../../showcase/jarvine-v0.1.0-contact-sheet.png) | [Sprites](../../portable/jarvine) | [Guide](../../docs/JARVINE.md) |
 | [Winter Garden and Pickling Sprites](../../showcase/frostjar-v0.1.0-contact-sheet.png) | [Sprites](../../portable/frostjar) | [Guide](../../docs/FROSTJAR.md) |
 

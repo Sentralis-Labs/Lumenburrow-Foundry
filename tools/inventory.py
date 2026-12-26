@@ -282,6 +282,10 @@ moonfen
 reedcall
 nightspire
 glassmoth
+crocusrow
+stigmatray
+goosegreen
+downflock
 dunemouth
 coalcoil
 resinrow
@@ -717,6 +721,8 @@ copperwort
 shoesign
 pondsong
 wingglass
+goldpollen
+flockfeed
 saltspur
 scentstall
 skyplume
@@ -1021,6 +1027,8 @@ COLLECTIONS = {
     "shoesign": ("shoesign.json", "0.1.0"),
     "pondsong": ("pondsong.json", "0.1.0"),
     "wingglass": ("wingglass.json", "0.1.0"),
+    "goldpollen": ("goldpollen.json", "0.1.0"),
+    "flockfeed": ("flockfeed.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -1294,6 +1302,10 @@ COLLECTIONS = {
     "reedcall": ("reedcall.json", "0.1.0"),
     "nightspire": ("nightspire.json", "0.1.0"),
     "glassmoth": ("glassmoth.json", "0.1.0"),
+    "crocusrow": ("crocusrow.json", "0.1.0"),
+    "stigmatray": ("stigmatray.json", "0.1.0"),
+    "goosegreen": ("goosegreen.json", "0.1.0"),
+    "downflock": ("downflock.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -3282,6 +3294,14 @@ def audit(base):
         path = f"portable/wingglass/{filename}.png"
         png(path, (width,32))
         claim(files, path, "wingglass " + filename)
+    for filename,width in (("atlas",512),("unfolding",256)):
+        path = f"portable/goldpollen/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "goldpollen " + filename)
+    for filename,width in (("atlas",512),("honking",256)):
+        path = f"portable/flockfeed/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "flockfeed " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
