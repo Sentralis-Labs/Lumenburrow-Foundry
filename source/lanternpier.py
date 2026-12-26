@@ -28,7 +28,7 @@ for i, name in enumerate(["fjord","north","east","ne","south","vertical","se","w
 
             c=sea
             if inside and 2<x<29 and (x+2*y)%13<4 and y%7==3:c=wake
-            axis=y if u<v else x
+            axis=y if i==5 or (i!=10 and u<v) else x
             if d<=21:c=deep
             if d<=17:c=iron
             if d<=13:c=oak if axis%4==2 else pine
@@ -36,14 +36,14 @@ for i, name in enumerate(["fjord","north","east","ne","south","vertical","se","w
             if d==11 and axis%4==2:c=salt
             if d<=13 and not inside:c=pine
             draw.point((x,y),fill=c)
-    if i:
+    if i and i not in (5,10):
         draw.rectangle((8,8,23,23),fill=iron)
         for k in range(4):draw.rectangle((9,9+k*4,22,10+k*4),fill=oak)
         for x in (5,22):
             for y in (5,22):
                 draw.ellipse((x,y,x+4,y+4),fill=iron)
                 draw.rectangle((x+1,y+1,x+3,y+3),fill=salt)
-    else:
+    elif not i:
         draw.line((9,12,16,12),fill=salt)
         draw.line((14,14,22,14),fill=wake)
     bounds = cell.getbbox()
