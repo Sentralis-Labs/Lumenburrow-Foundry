@@ -562,3 +562,6 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Arcane Ward Animations | source/runeveil.py | Original AI-assisted Arcane Ward Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
 | Waterfall and River Animations | source/foamfall.py | Original AI-assisted Waterfall and River Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
 | City Signal Animations | source/signalbox.py | Original AI-assisted City Signal Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Painted Coastal Sailing Fleet | source/saltwing.py, source/mesh.py | Original AI-assisted Painted Coastal Sailing Fleet artwork. No third-party material. |
+| Painted Harbor Quays | source/tidecourt.py, source/mesh.py | Original AI-assisted Painted Harbor Quays artwork. No third-party material. |
+| Coastal Sailing Sprites | source/tradegust.py | Original AI-assisted Coastal Sailing Sprites artwork. No third-party material. The tack loop extends the sloop and the atlas combines the individual sprites. |

@@ -400,6 +400,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Coastal Redwood Forest](showcase/emberwood-v0.1.0-contact-sheet.png) · [Models](portable/emberwood) · [Demo](previews/emberwood/emberwood-v0.1.0-preview.png) · [Guide](docs/EMBERWOOD.md)
 
+[Coastal Sailing Sprites](showcase/tradegust-v0.1.0-contact-sheet.png) · [Sprites](portable/tradegust) · [Godot render](previews/tradegust/tradegust-v0.1.0-showcase.png) · [Setup](docs/TRADEGUST.md)
+
 [Coastal Salt Ponds](showcase/brinefold-v0.1.0-contact-sheet.png) · [Models](portable/brinefold) · [Demo](previews/brinefold/brinefold-v0.1.0-preview.png) · [Guide](docs/BRINEFOLD.md)
 
 [Coastal Stairs and Rock Arch](showcase/spindrift-v0.1.0-contact-sheet.png) · [Models](portable/spindrift) · [Demo](previews/spindrift/spindrift-v0.1.0-preview.png) · [Guide](docs/SPINDRIFT.md)
@@ -1364,9 +1366,13 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Painted Cave Entrance and Mineral Reliefs](showcase/russetwall-v0.1.0-contact-sheet.png) · [Models](portable/russetwall) · [Demo](previews/russetwall/russetwall-v0.1.0-preview.png) · [Guide](docs/RUSSETWALL.md)
 
+[Painted Coastal Sailing Fleet](showcase/saltwing-v0.1.0-contact-sheet.png) · [Models](portable/saltwing) · [Demo](previews/saltwing/saltwing-v0.1.0-preview.png) · [Guide](docs/SALTWING.md)
+
 [Painted Court Musicians](showcase/courtband-v0.1.0-contact-sheet.png) · [Models](portable/courtband) · [Demo](previews/courtband/courtband-v0.1.0-preview.png) · [Guide](docs/COURTBAND.md)
 
 [Painted Desert Caravan Animals](showcase/dunekin-v0.1.0-contact-sheet.png) · [Models](portable/dunekin) · [Demo](previews/dunekin/dunekin-v0.1.0-preview.png) · [Guide](docs/DUNEKIN.md)
+
+[Painted Harbor Quays](showcase/tidecourt-v0.1.0-contact-sheet.png) · [Models](portable/tidecourt) · [Demo](previews/tidecourt/tidecourt-v0.1.0-preview.png) · [Guide](docs/TIDECOURT.md)
 
 [Painted Jewel Beetles](showcase/gemcarapace-v0.1.0-contact-sheet.png) · [Models](portable/gemcarapace) · [Demo](previews/gemcarapace/gemcarapace-v0.1.0-preview.png) · [Guide](docs/GEMCARAPACE.md)
 
