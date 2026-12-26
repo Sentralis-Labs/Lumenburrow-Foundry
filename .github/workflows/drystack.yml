@@ -1,0 +1,52 @@
+name: Highland Dry Stone Wall Tiles
+on:
+  push:
+    branches: ['batch/drystack']
+  pull_request:
+    paths: ['source/drystack.py', 'engines/godot2d/**', 'engines/pixel/drystack/**', 'portable/drystack/**', 'catalog/drystack.json', 'tools/review_bundle.py', 'tools/review_png.py', 'tools/pack_drystack.py', 'tools/rights.py', 'foundry.py', 'LICENSING.md', '.github/workflows/drystack.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  atlas:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Draw connected tiles and a comparison sheet
+        run: |
+          python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 source/drystack.py
+          cp engines/pixel/drystack/*.gd engines/godot2d/project.godot build/drystack/
+      - name: Compare imported atlas regions and render both scales
+        env:
+          LIBGL_ALWAYS_SOFTWARE: '1'
+        run: |
+          engine=Godot_v4.8-stable_linux.x86_64
+          curl -fsSL --retry 3 "https://github.com/godotengine/godot/releases/download/4.8-stable/$engine.zip" -o "$RUNNER_TEMP/engine.zip"
+          echo "3b56f9fe8f0ea24c9af9ed820d6f7897664aef4aa0fba5fa8cfc2ed6022782bba1a7a1ca69b940e680b0e942b3e154c651db1609c9eb9c96f31f2fad8352193b  $RUNNER_TEMP/engine.zip" | sha512sum -c -
+          unzip -q "$RUNNER_TEMP/engine.zip" -d "$RUNNER_TEMP"
+          "$RUNNER_TEMP/$engine" --headless --path build/drystack --import
+          timeout 90 xvfb-run -a "$RUNNER_TEMP/$engine" --path build/drystack --audio-driver Dummy --resolution 1600x800 --script drystack.gd
+          test -s build/drystack/drystack-v0.1.0-showcase.png
+          "$RUNNER_TEMP/$engine" --headless --version | grep -Fx '4.8.stable.official.6b1d9928d'
+          PYTHONPATH="$RUNNER_TEMP/imaging" python3 -m tools.pack_drystack
+          (cd build/drystack && sha256sum -c *.sha256)
+          if [[ "$GITHUB_EVENT_NAME" == pull_request ]]; then
+            python3 foundry.py pack drystack.heather drystack.crossing --out build/selected-drystack
+            cmp build/drystack/drystack.json catalog/drystack.json
+            diff -qr build/drystack/package/portable/drystack portable/drystack
+          fi
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: drystack-v0.1.0-${{ github.run_id }}
+          retention-days: 3
+          if-no-files-found: error
+          path: |
+            build/drystack/showcase/*.png
+            build/drystack/*.png
+            build/drystack/drystack.json
+            build/drystack/*.zip
+            build/drystack/*.sha256

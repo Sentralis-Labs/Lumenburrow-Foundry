@@ -199,6 +199,10 @@ mistfluke
 cloudstead
 brackenfold
 heatherlea
+nightsplice
+dashcrew
+windvow
+mossward
 dunemouth
 coalcoil
 resinrow
@@ -547,6 +551,12 @@ signalbox
 tradegust
 breezepod
 moorbell
+ropewalk
+lambent
+drystack
+pawprint
+slurpstrip
+prayerchime
 saltspur
 scentstall
 skyplume
@@ -764,6 +774,12 @@ COLLECTIONS = {
     "tradegust": ("tradegust.json", "0.1.0"),
     "breezepod": ("breezepod.json", "0.1.0"),
     "moorbell": ("moorbell.json", "0.1.0"),
+    "ropewalk": ("ropewalk.json", "0.1.0"),
+    "lambent": ("lambent.json", "0.1.0"),
+    "drystack": ("drystack.json", "0.1.0"),
+    "pawprint": ("pawprint.json", "0.1.0"),
+    "slurpstrip": ("slurpstrip.json", "0.1.0"),
+    "prayerchime": ("prayerchime.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -954,6 +970,10 @@ COLLECTIONS = {
     "cloudstead": ("cloudstead.json", "0.1.0"),
     "brackenfold": ("brackenfold.json", "0.1.0"),
     "heatherlea": ("heatherlea.json", "0.1.0"),
+    "nightsplice": ("nightsplice.json", "0.1.0"),
+    "dashcrew": ("dashcrew.json", "0.1.0"),
+    "windvow": ("windvow.json", "0.1.0"),
+    "mossward": ("mossward.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -2654,6 +2674,22 @@ def audit(base):
         path = f"portable/moorbell/{filename}.png"
         png(path, (width,32))
         claim(files, path, "moorbell " + filename)
+    png("portable/ropewalk/atlas.png", (512,32))
+    claim(files, "portable/ropewalk/atlas.png", "ropewalk atlas")
+    png("portable/lambent/atlas.png", (512,32))
+    claim(files, "portable/lambent/atlas.png", "lambent atlas")
+    png("portable/drystack/atlas.png", (512,32))
+    claim(files, "portable/drystack/atlas.png", "drystack atlas")
+    png("portable/pawprint/atlas.png", (512,32))
+    claim(files, "portable/pawprint/atlas.png", "pawprint atlas")
+    for filename,width in (("atlas",512),("steam",256)):
+        path = f"portable/slurpstrip/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "slurpstrip " + filename)
+    for filename,width in (("atlas",512),("chime",256)):
+        path = f"portable/prayerchime/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "prayerchime " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

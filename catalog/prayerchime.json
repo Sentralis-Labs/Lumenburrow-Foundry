@@ -1,0 +1,756 @@
+{
+  "prayerchime.bell": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "swing": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/prayerchime/chime.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bell",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/prayerchime/bell.png",
+    "license": "CC0-1.0",
+    "name": "Bell",
+    "preview": "portable/prayerchime/bell.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c2c7dca1dfde47b52573f4e0d26d4a3b50320337d7a4c41d4598759bad4a043f",
+    "source": "source/prayerchime.py",
+    "style": "pixel-art",
+    "subcategory": "bell",
+    "tags": [
+      "cliff",
+      "monastery",
+      "guardian",
+      "bell"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cliff",
+      "monastery"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "prayerchime.crane": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art crane",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/prayerchime/crane.png",
+    "license": "CC0-1.0",
+    "name": "Crane",
+    "preview": "portable/prayerchime/crane.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "310cd33489b4aecbc8bb226f3049daf2276f6bfa7a2db1ee3dfc467ece0a6694",
+    "source": "source/prayerchime.py",
+    "style": "pixel-art",
+    "subcategory": "crane",
+    "tags": [
+      "cliff",
+      "monastery",
+      "guardian",
+      "crane"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cliff",
+      "monastery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "prayerchime.flags": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art flags",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/prayerchime/flags.png",
+    "license": "CC0-1.0",
+    "name": "Flags",
+    "preview": "portable/prayerchime/flags.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d09cc938a7883476046adc59fa8c6a5d9dd13b1564dc074cadf9b347bcbe522a",
+    "source": "source/prayerchime.py",
+    "style": "pixel-art",
+    "subcategory": "flags",
+    "tags": [
+      "cliff",
+      "monastery",
+      "guardian",
+      "flags"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cliff",
+      "monastery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "prayerchime.gate": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art gate",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/prayerchime/gate.png",
+    "license": "CC0-1.0",
+    "name": "Gate",
+    "preview": "portable/prayerchime/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "538ab27afce92adae6e128f973399890c9c8ccd0e020d8940157b3540fa7d17d",
+    "source": "source/prayerchime.py",
+    "style": "pixel-art",
+    "subcategory": "gate",
+    "tags": [
+      "cliff",
+      "monastery",
+      "guardian",
+      "gate"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cliff",
+      "monastery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "prayerchime.hare": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art hare",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/prayerchime/hare.png",
+    "license": "CC0-1.0",
+    "name": "Hare",
+    "preview": "portable/prayerchime/hare.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "17683736b38223a27fd0fb1d87e2162b677ce78cba6d70c9aefeacef708cc89f",
+    "source": "source/prayerchime.py",
+    "style": "pixel-art",
+    "subcategory": "hare",
+    "tags": [
+      "cliff",
+      "monastery",
+      "guardian",
+      "hare"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cliff",
+      "monastery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "prayerchime.incense": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art incense",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/prayerchime/incense.png",
+    "license": "CC0-1.0",
+    "name": "Incense",
+    "preview": "portable/prayerchime/incense.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "fc38352f44d7256d5bc3a40b8678b8006d52c8cf5695d5e323bf0dd05fbfa78c",
+    "source": "source/prayerchime.py",
+    "style": "pixel-art",
+    "subcategory": "incense",
+    "tags": [
+      "cliff",
+      "monastery",
+      "guardian",
+      "incense"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cliff",
+      "monastery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "prayerchime.lantern": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art lantern",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/prayerchime/lantern.png",
+    "license": "CC0-1.0",
+    "name": "Lantern",
+    "preview": "portable/prayerchime/lantern.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "405fbaa9104425d33832e44d4af4d1b8d522cce404eba566121422cebfec21fc",
+    "source": "source/prayerchime.py",
+    "style": "pixel-art",
+    "subcategory": "lantern",
+    "tags": [
+      "cliff",
+      "monastery",
+      "guardian",
+      "lantern"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cliff",
+      "monastery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "prayerchime.lion": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art lion",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/prayerchime/lion.png",
+    "license": "CC0-1.0",
+    "name": "Lion",
+    "preview": "portable/prayerchime/lion.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "58359457a42dbf6d1f6f00cec702713da55c03cb487743d7f629620fc3785414",
+    "source": "source/prayerchime.py",
+    "style": "pixel-art",
+    "subcategory": "lion",
+    "tags": [
+      "cliff",
+      "monastery",
+      "guardian",
+      "lion"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cliff",
+      "monastery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "prayerchime.lotus": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art lotus",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/prayerchime/lotus.png",
+    "license": "CC0-1.0",
+    "name": "Lotus",
+    "preview": "portable/prayerchime/lotus.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "152b376b611c19f96303493628cf42590812f395aaece4c3637a780cc256d5d1",
+    "source": "source/prayerchime.py",
+    "style": "pixel-art",
+    "subcategory": "lotus",
+    "tags": [
+      "cliff",
+      "monastery",
+      "guardian",
+      "lotus"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cliff",
+      "monastery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "prayerchime.offering": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art offering",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/prayerchime/offering.png",
+    "license": "CC0-1.0",
+    "name": "Offering",
+    "preview": "portable/prayerchime/offering.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "328898eb1687ceaaed1f88f31cb22f56388efcac579c7849845987558a2a7e61",
+    "source": "source/prayerchime.py",
+    "style": "pixel-art",
+    "subcategory": "offering",
+    "tags": [
+      "cliff",
+      "monastery",
+      "guardian",
+      "offering"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cliff",
+      "monastery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "prayerchime.peak": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art peak",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/prayerchime/peak.png",
+    "license": "CC0-1.0",
+    "name": "Peak",
+    "preview": "portable/prayerchime/peak.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "43ef31d45acbbfb63b4fe31112ddcb183b3fcde893adf73cfd79a29ce45f34f1",
+    "source": "source/prayerchime.py",
+    "style": "pixel-art",
+    "subcategory": "peak",
+    "tags": [
+      "cliff",
+      "monastery",
+      "guardian",
+      "peak"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cliff",
+      "monastery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "prayerchime.ram": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art ram",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/prayerchime/ram.png",
+    "license": "CC0-1.0",
+    "name": "Ram",
+    "preview": "portable/prayerchime/ram.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1df34c27bb117fff150d6381f6ef1840a5420f300ae3a96410dd4cf9437f2208",
+    "source": "source/prayerchime.py",
+    "style": "pixel-art",
+    "subcategory": "ram",
+    "tags": [
+      "cliff",
+      "monastery",
+      "guardian",
+      "ram"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cliff",
+      "monastery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "prayerchime.scroll": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art scroll",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/prayerchime/scroll.png",
+    "license": "CC0-1.0",
+    "name": "Scroll",
+    "preview": "portable/prayerchime/scroll.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "68cd8ff22762d432b49ae4f46580324f9abf21e2211891533be8fed395a697fd",
+    "source": "source/prayerchime.py",
+    "style": "pixel-art",
+    "subcategory": "scroll",
+    "tags": [
+      "cliff",
+      "monastery",
+      "guardian",
+      "scroll"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cliff",
+      "monastery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "prayerchime.serpent": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art serpent",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/prayerchime/serpent.png",
+    "license": "CC0-1.0",
+    "name": "Serpent",
+    "preview": "portable/prayerchime/serpent.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3154ec96a2c426fb64d57b585499c9577d17450b675a64a65823325db9cbef01",
+    "source": "source/prayerchime.py",
+    "style": "pixel-art",
+    "subcategory": "serpent",
+    "tags": [
+      "cliff",
+      "monastery",
+      "guardian",
+      "serpent"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cliff",
+      "monastery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "prayerchime.shrine": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art shrine",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/prayerchime/shrine.png",
+    "license": "CC0-1.0",
+    "name": "Shrine",
+    "preview": "portable/prayerchime/shrine.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6538670ea6d3ff9545f1d152ab9c0eaf64567eb1404673de7ea7da1f957a4e43",
+    "source": "source/prayerchime.py",
+    "style": "pixel-art",
+    "subcategory": "shrine",
+    "tags": [
+      "cliff",
+      "monastery",
+      "guardian",
+      "shrine"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cliff",
+      "monastery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "prayerchime.turtle": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art turtle",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/prayerchime/turtle.png",
+    "license": "CC0-1.0",
+    "name": "Turtle",
+    "preview": "portable/prayerchime/turtle.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9b721740e1a2b416a7e756d70a3d9e68fa8fc3e3f2cb1b6ee9470be0e7021e8b",
+    "source": "source/prayerchime.py",
+    "style": "pixel-art",
+    "subcategory": "turtle",
+    "tags": [
+      "cliff",
+      "monastery",
+      "guardian",
+      "turtle"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "cliff",
+      "monastery"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

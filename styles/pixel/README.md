@@ -132,6 +132,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Ant Dungeon Sprites](../../showcase/clayhive-v0.1.0-contact-sheet.png) | [Sprites](../../portable/clayhive) | [Guide](../../docs/CLAYHIVE.md) |
 | [Arcane Ward Animations](../../showcase/runeveil-v0.1.0-contact-sheet.png) | [Sprites](../../portable/runeveil) | [Guide](../../docs/RUNEVEIL.md) |
 | [Beanstalk Growth Animations](../../showcase/cloudbean-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cloudbean) | [Guide](../../docs/CLOUDBEAN.md) |
+| [Cliff Monastery Sprites](../../showcase/prayerchime-v0.1.0-contact-sheet.png) | [Sprites](../../portable/prayerchime) | [Guide](../../docs/PRAYERCHIME.md) |
 | [Crypt Crossing Sprites](../../showcase/cryptsigns-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cryptsigns) | [Guide](../../docs/CRYPTSIGNS.md) |
 | [Dungeon Interaction Icons](../../showcase/deepvault-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/deepvault) | [Guide](../../docs/DEEPVAULT.md) |
 | [Dungeon Light Animations](../../showcase/duskflare-v0.1.0-contact-sheet.png) | [Sprites](../../portable/duskflare) | [Guide](../../docs/DUSKFLARE.md) |
@@ -142,6 +143,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Dwarven Foundry Sprites](../../showcase/slagrow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/slagrow) | [Guide](../../docs/SLAGROW.md) |
 | [Emberwing Nursery Sprites](../../showcase/shellrock-v0.1.0-contact-sheet.png) | [Sprites](../../portable/shellrock) | [Guide](../../docs/SHELLROCK.md) |
 | [Fantasy Spell Icons](../../showcase/starvault-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/starvault) | [Guide](../../docs/STARVAULT.md) |
+| [Floating Cloud Trail Tiles](../../showcase/lambent-v0.1.0-contact-sheet.png) | [Tiles](../../portable/lambent) | [Guide](../../docs/LAMBENT.md) |
 | [Forest Apothecary Sprites](../../showcase/mossremedy-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mossremedy) | [Guide](../../docs/MOSSREMEDY.md) |
 | [Frost Court Sprites](../../showcase/icespell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/icespell) | [Guide](../../docs/ICESPELL.md) |
 | [Griffin Courier Sprites](../../showcase/skyplume-v0.1.0-contact-sheet.png) | [Sprites](../../portable/skyplume) | [Guide](../../docs/SKYPLUME.md) |
@@ -179,6 +181,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Farm Worker Animations](../../showcase/fieldbeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fieldbeat) | [Guide](../../docs/FIELDBEAT.md) |
 | [Farmyard Sprites](../../showcase/hedgefield-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hedgefield) | [Guide](../../docs/HEDGEFIELD.md) |
 | [Heathland Beekeeping Sprites](../../showcase/briarbell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/briarbell) | [Guide](../../docs/BRIARBELL.md) |
+| [Highland Dry Stone Wall Tiles](../../showcase/drystack-v0.1.0-contact-sheet.png) | [Tiles](../../portable/drystack) | [Guide](../../docs/DRYSTACK.md) |
 | [Highland Pasture Sprites](../../showcase/moorbell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/moorbell) | [Guide](../../docs/MOORBELL.md) |
 | [Kiwi Harvest Sprites](../../showcase/kiwirun-v0.1.0-contact-sheet.png) | [Sprites](../../portable/kiwirun) | [Guide](../../docs/KIWIRUN.md) |
 | [Lemon Fair Sprites](../../showcase/summerpour-v0.1.0-contact-sheet.png) | [Sprites](../../portable/summerpour) | [Guide](../../docs/SUMMERPOUR.md) |
@@ -218,6 +221,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Rainforest Ruin Path Tiles](../../showcase/sunkenroad-v0.1.0-contact-sheet.png) | [Tiles](../../portable/sunkenroad) | [Guide](../../docs/SUNKENROAD.md) |
 | [Salt Flat Road Tiles](../../showcase/brinetrace-v0.1.0-contact-sheet.png) | [Terrain tiles](../../portable/brinetrace) | [Guide](../../docs/BRINETRACE.md) |
 | [Savanna Field Camp Sprites](../../showcase/thorncamp-v0.1.0-contact-sheet.png) | [Sprites](../../portable/thorncamp) | [Guide](../../docs/THORNCAMP.md) |
+| [Savanna Game Trail Tiles](../../showcase/pawprint-v0.1.0-contact-sheet.png) | [Tiles](../../portable/pawprint) | [Guide](../../docs/PAWPRINT.md) |
 | [Snowy Street Tiles](../../showcase/driftlane-v0.1.0-contact-sheet.png) | [Snowy streets](../../portable/driftlane) | [Guide](../../docs/DRIFTLANE.md) |
 | [Winter Weather Animations](../../showcase/rimepuff-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rimepuff) | [Guide](../../docs/RIMEPUFF.md) |
 
@@ -348,6 +352,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Mall Shopping Sprites](../../showcase/mallcard-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mallcard) | [Guide](../../docs/MALLCARD.md) |
 | [Mouse Village Sprites](../../showcase/nibblenook-v0.1.0-contact-sheet.png) | [Sprites](../../portable/nibblenook) | [Guide](../../docs/NIBBLENOOK.md) |
 | [Mushroom Inn Sprites](../../showcase/hearthcap-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hearthcap) | [Guide](../../docs/HEARTHCAP.md) |
+| [Neon Night Market Sprites](../../showcase/slurpstrip-v0.1.0-contact-sheet.png) | [Sprites](../../portable/slurpstrip) | [Guide](../../docs/SLURPSTRIP.md) |
 | [Noodle Bar Sprites](../../showcase/slurprow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/slurprow) | [Guide](../../docs/SLURPROW.md) |
 | [Old City Storefront Sprites](../../showcase/rowrise-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rowrise) | [Guide](../../docs/ROWRISE.md) |
 | [Roadside Motel Sprites](../../showcase/nightkey-v0.1.0-contact-sheet.png) | [Sprites](../../portable/nightkey) | [Guide](../../docs/NIGHTKEY.md) |
@@ -390,6 +395,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Diving and Salvage Sprites](../../showcase/driftbit-v0.1.0-contact-sheet.png) | [Sprites](../../portable/driftbit) | [Guide](../../docs/DRIFTBIT.md) |
 | [Fishing Camp Sprites](../../showcase/weircatch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/weircatch) | [Guide](../../docs/WEIRCATCH.md) |
 | [Gondola Landing Sprites](../../showcase/lagoontide-v0.1.0-contact-sheet.png) | [Sprites](../../portable/lagoontide) | [Guide](../../docs/LAGOONTIDE.md) |
+| [Harbor Pontoon Tiles](../../showcase/ropewalk-v0.1.0-contact-sheet.png) | [Tiles](../../portable/ropewalk) | [Guide](../../docs/ROPEWALK.md) |
 | [Harbor Vehicle Sprites](../../showcase/harborfive-v0.1.0-contact-sheet.png) | [Sprites](../../portable/harborfive) | [Guide](../../docs/HARBORFIVE.md) |
 | [Marsh Boardwalk Tiles](../../showcase/bogplank-v0.1.0-contact-sheet.png) | [Tiles](../../portable/bogplank) | [Guide](../../docs/BOGPLANK.md) |
 | [Mosaic Bath Tiles](../../showcase/mintpool-v0.1.0-contact-sheet.png) | [Mosaic baths](../../portable/mintpool) | [Guide](../../docs/MINTPOOL.md) |

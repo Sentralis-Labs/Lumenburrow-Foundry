@@ -571,3 +571,13 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Cozy Highland Cattle | source/brackenfold.py, source/mesh.py | Original AI-assisted Cozy Highland Cattle artwork. No third-party material. |
 | Cozy Croft Pastures | source/heatherlea.py, source/mesh.py | Original AI-assisted Cozy Croft Pastures artwork. No third-party material. |
 | Highland Pasture Sprites | source/moorbell.py | Original AI-assisted Highland Pasture Sprites artwork. No third-party material. The graze loop extends the cow and the atlas combines the individual sprites. |
+| Harbor Pontoon Tiles | source/ropewalk.py | Original AI-assisted Harbor Pontoon Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Floating Cloud Trail Tiles | source/lambent.py | Original AI-assisted Floating Cloud Trail Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Highland Dry Stone Wall Tiles | source/drystack.py | Original AI-assisted Highland Dry Stone Wall Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Savanna Game Trail Tiles | source/pawprint.py | Original AI-assisted Savanna Game Trail Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Retro Neon Night Market | source/nightsplice.py, source/mesh.py | Original AI-assisted Retro Neon Night Market artwork. No third-party material. |
+| Retro Street Couriers | source/dashcrew.py, source/mesh.py | Original AI-assisted Retro Street Couriers artwork. No third-party material. |
+| Neon Night Market Sprites | source/slurpstrip.py | Original AI-assisted Neon Night Market Sprites artwork. No third-party material. The steam loop extends the noodles and the atlas combines the individual sprites. |
+| Voxel Cliff Monastery | source/windvow.py, source/mesh.py | Original AI-assisted Voxel Cliff Monastery artwork. No third-party material. |
+| Voxel Mountain Guardians | source/mossward.py, source/mesh.py | Original AI-assisted Voxel Mountain Guardians artwork. No third-party material. |
+| Cliff Monastery Sprites | source/prayerchime.py | Original AI-assisted Cliff Monastery Sprites artwork. No third-party material. The chime loop extends the bell and the atlas combines the individual sprites. |

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Harbor Pontoon Tiles, Floating Cloud Trail Tiles, Highland Dry Stone Wall Tiles, Savanna Game Trail Tiles, Retro Neon Night Market, Retro Street Couriers, Neon Night Market Sprites, Voxel Cliff Monastery, Voxel Mountain Guardians, Cliff Monastery Sprites.
+
 - Added Cartoon Sky Whales, Cartoon Cloud Ports, Sky Whale Sprites, Cozy Highland Cattle, Cozy Croft Pastures, Highland Pasture Sprites.
 
 - Added Painted Coastal Sailing Fleet, Painted Harbor Quays, Coastal Sailing Sprites.

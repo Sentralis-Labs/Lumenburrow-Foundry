@@ -1,0 +1,626 @@
+{
+  "windvow.bell": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.875,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1875,
+          0
+        ],
+        "size": [
+          3,
+          0.375,
+          3
+        ]
+      },
+      {
+        "center": [
+          -1.125,
+          1.625,
+          -0.875
+        ],
+        "size": [
+          0.4375,
+          2.5,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          1.125,
+          1.625,
+          -0.875
+        ],
+        "size": [
+          0.4375,
+          2.5,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.25,
+          -0.875
+        ],
+        "size": [
+          3,
+          0.75,
+          1.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.5625,
+          -0.875
+        ],
+        "size": [
+          1,
+          1.625,
+          1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bronze bell pavilion from Voxel Cliff Monastery",
+    "dimensions_m": [
+      3.0,
+      3.875,
+      3.0
+    ],
+    "file": "portable/windvow/bell.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bronze bell pavilion",
+    "pivot": "ground",
+    "preview": "previews/windvow/bell.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "33ad606771b7f21f7237e20772caa3d9162ca1543bbd5d960b4cca214c09c747",
+    "sockets_m": {},
+    "source": "source/windvow.py#bell",
+    "style": "stylized-low-poly",
+    "subcategory": "bell",
+    "tags": [
+      "gabled",
+      "tower"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "mountain",
+      "monastery"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windvow.bridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.875,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1875,
+          0
+        ],
+        "size": [
+          3,
+          0.375,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.0625,
+          -1.25
+        ],
+        "size": [
+          3,
+          1.375,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.0625,
+          1.25
+        ],
+        "size": [
+          3,
+          1.375,
+          0.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Vermilion crossing from Voxel Cliff Monastery",
+    "dimensions_m": [
+      3.0,
+      1.875,
+      3.0
+    ],
+    "file": "portable/windvow/bridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Vermilion crossing",
+    "pivot": "ground",
+    "preview": "previews/windvow/bridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f59c986809156ff200d4307579fa30fe70aa4de9427a67d4fc8ae8a9a8e3549a",
+    "sockets_m": {},
+    "source": "source/windvow.py#bridge",
+    "style": "stylized-low-poly",
+    "subcategory": "bridge",
+    "tags": [
+      "rail",
+      "bridge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "mountain",
+      "monastery"
+    ],
+    "triangles": 756,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windvow.flags": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        2.75,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1875,
+          0
+        ],
+        "size": [
+          3,
+          0.375,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.375,
+          -1.0625
+        ],
+        "size": [
+          3,
+          2,
+          0.375
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Votive banners from Voxel Cliff Monastery",
+    "dimensions_m": [
+      3.0,
+      2.75,
+      3.0
+    ],
+    "file": "portable/windvow/flags.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Votive banners",
+    "pivot": "ground",
+    "preview": "previews/windvow/flags.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d354086af8e7f723f549b0d6daf43ab0801238b325e52b29d15f19b9cba57592",
+    "sockets_m": {},
+    "source": "source/windvow.py#flags",
+    "style": "stylized-low-poly",
+    "subcategory": "flags",
+    "tags": [
+      "flag",
+      "court"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "mountain",
+      "monastery"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windvow.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        4.0,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1875,
+          0
+        ],
+        "size": [
+          3,
+          0.375,
+          3
+        ]
+      },
+      {
+        "center": [
+          -1.1875,
+          1.5625,
+          0
+        ],
+        "size": [
+          0.625,
+          2.375,
+          0.625
+        ]
+      },
+      {
+        "center": [
+          1.1875,
+          1.5625,
+          0
+        ],
+        "size": [
+          0.625,
+          2.375,
+          0.625
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.25,
+          0
+        ],
+        "size": [
+          3,
+          1,
+          1.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Prayer gate from Voxel Cliff Monastery",
+    "dimensions_m": [
+      3.0,
+      4.0,
+      3.0
+    ],
+    "file": "portable/windvow/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Prayer gate",
+    "pivot": "ground",
+    "preview": "previews/windvow/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6b00903f0bf9f1f3d6f7b356a3999367da18bc5e4f08c67f80751499629addd1",
+    "sockets_m": {},
+    "source": "source/windvow.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "temple",
+      "arch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "mountain",
+      "monastery"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windvow.lamps": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.875,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1875,
+          0
+        ],
+        "size": [
+          3,
+          0.375,
+          3
+        ]
+      },
+      {
+        "center": [
+          -1.125,
+          1.125,
+          -1.125
+        ],
+        "size": [
+          0.5,
+          1.5,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          -1.125,
+          1.125,
+          1.125
+        ],
+        "size": [
+          0.5,
+          1.5,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          1.125,
+          1.125,
+          -1.125
+        ],
+        "size": [
+          0.5,
+          1.5,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          1.125,
+          1.125,
+          1.125
+        ],
+        "size": [
+          0.5,
+          1.5,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lantern plaza from Voxel Cliff Monastery",
+    "dimensions_m": [
+      3.0,
+      1.875,
+      3.0
+    ],
+    "file": "portable/windvow/lamps.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lantern plaza",
+    "pivot": "ground",
+    "preview": "previews/windvow/lamps.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "adefde99519e89740a9d7f280855e9d7dede67cad5674aa6f76306a4e276ad84",
+    "sockets_m": {},
+    "source": "source/windvow.py#lamps",
+    "style": "stylized-low-poly",
+    "subcategory": "lamps",
+    "tags": [
+      "corner",
+      "lights"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "mountain",
+      "monastery"
+    ],
+    "triangles": 588,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windvow.pool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.75,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1875,
+          0
+        ],
+        "size": [
+          3,
+          0.375,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.625,
+          -0.9375
+        ],
+        "size": [
+          2.75,
+          0.5,
+          0.875
+        ]
+      },
+      {
+        "center": [
+          0.75,
+          1.3125,
+          -1.0625
+        ],
+        "size": [
+          0.5,
+          0.875,
+          0.625
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lotus basin from Voxel Cliff Monastery",
+    "dimensions_m": [
+      3.0,
+      1.75,
+      3.0
+    ],
+    "file": "portable/windvow/pool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lotus basin",
+    "pivot": "ground",
+    "preview": "previews/windvow/pool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "075bbf08fdfba18eec1163346fc8bb8c90849775a04611b17b16c86f28ee58fc",
+    "sockets_m": {},
+    "source": "source/windvow.py#pool",
+    "style": "stylized-low-poly",
+    "subcategory": "pool",
+    "tags": [
+      "flowing",
+      "spring"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "mountain",
+      "monastery"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

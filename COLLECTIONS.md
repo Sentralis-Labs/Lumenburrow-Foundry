@@ -380,6 +380,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cliff Griffin Characters](showcase/crownclaw-v0.1.0-contact-sheet.png) · [Models](portable/crownclaw) · [Demo](previews/crownclaw/crownclaw-v0.1.0-preview.png) · [Guide](docs/CROWNCLAW.md)
 
+[Cliff Monastery Sprites](showcase/prayerchime-v0.1.0-contact-sheet.png) · [Sprites](portable/prayerchime) · [Godot render](previews/prayerchime/prayerchime-v0.1.0-showcase.png) · [Setup](docs/PRAYERCHIME.md)
+
 [Cliff Railway and Station](showcase/deepfare-v0.1.0-contact-sheet.png) · [Models](portable/deepfare) · [Demo](previews/deepfare/deepfare-v0.1.0-preview.png) · [Guide](docs/DEEPFARE.md)
 
 [Climbing Rose Garden](showcase/briarwalk-v0.1.0-contact-sheet.png) · [Models](portable/briarwalk) · [Demo](previews/briarwalk/briarwalk-v0.1.0-preview.png) · [Guide](docs/BRIARWALK.md)
@@ -700,6 +702,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Floating Cloud Orchard](showcase/hushfruit-v0.1.0-contact-sheet.png) · [Models](portable/hushfruit) · [Demo](previews/hushfruit/hushfruit-v0.1.0-preview.png) · [Guide](docs/HUSHFRUIT.md)
 
+[Floating Cloud Trail Tiles](showcase/lambent-v0.1.0-contact-sheet.png) · [Tiles](portable/lambent) · [Godot render](previews/lambent/lambent-v0.1.0-showcase.png) · [Setup](docs/LAMBENT.md)
+
 [Flooded Dungeon Corridors](showcase/underflow-v0.1.0-contact-sheet.png) · [Models](portable/underflow) · [Demo](previews/underflow/underflow-v0.1.0-preview.png) · [Guide](docs/UNDERFLOW.md)
 
 [Florist Shop Sprites](showcase/roseloop-v0.1.0-contact-sheet.png) · [Sprites](portable/roseloop) · [Godot render](previews/roseloop/roseloop-v0.1.0-showcase.png) · [Setup](docs/ROSELOOP.md)
@@ -834,6 +838,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Harbor Bakery](showcase/crusthaven-v0.1.0-contact-sheet.png) · [Models](portable/crusthaven) · [Demo](previews/crusthaven/crusthaven-v0.1.0-preview.png) · [Guide](docs/CRUSTHAVEN.md)
 
+[Harbor Pontoon Tiles](showcase/ropewalk-v0.1.0-contact-sheet.png) · [Tiles](portable/ropewalk) · [Godot render](previews/ropewalk/ropewalk-v0.1.0-showcase.png) · [Setup](docs/ROPEWALK.md)
+
 [Harbor Vehicle Sprites](showcase/harborfive-v0.1.0-contact-sheet.png) · [Sprites](portable/harborfive) · [Godot render](previews/harborfive/harborfive-v0.1.0-showcase.png) · [Setup](docs/HARBORFIVE.md)
 
 [Haunted Guest Suite](showcase/crookguest-v0.1.0-contact-sheet.png) · [Models](portable/crookguest) · [Demo](previews/crookguest/crookguest-v0.1.0-preview.png) · [Guide](docs/CROOKGUEST.md)
@@ -849,6 +855,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Herbalist Shopfront](showcase/hyssopgate-v0.1.0-contact-sheet.png) · [Models](portable/hyssopgate) · [Demo](previews/hyssopgate/hyssopgate-v0.1.0-preview.png) · [Guide](docs/HYSSOPGATE.md)
 
 [Highland Coffee Garden](showcase/cherryslope-v0.1.0-contact-sheet.png) · [Models](portable/cherryslope) · [Demo](previews/cherryslope/cherryslope-v0.1.0-preview.png) · [Guide](docs/CHERRYSLOPE.md)
+
+[Highland Dry Stone Wall Tiles](showcase/drystack-v0.1.0-contact-sheet.png) · [Tiles](portable/drystack) · [Godot render](previews/drystack/drystack-v0.1.0-showcase.png) · [Setup](docs/DRYSTACK.md)
 
 [Highland Pasture Sprites](showcase/moorbell-v0.1.0-contact-sheet.png) · [Sprites](portable/moorbell) · [Godot render](previews/moorbell/moorbell-v0.1.0-showcase.png) · [Setup](docs/MOORBELL.md)
 
@@ -1272,6 +1280,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Neon Circuit Tiles](showcase/voltrail-v0.1.0-contact-sheet.png) · [Tiles](portable/voltrail) · [Godot render](previews/voltrail/voltrail-v0.1.0-showcase.png) · [Setup](docs/VOLTRAIL.md)
 
+[Neon Night Market Sprites](showcase/slurpstrip-v0.1.0-contact-sheet.png) · [Sprites](portable/slurpstrip) · [Godot render](previews/slurpstrip/slurpstrip-v0.1.0-showcase.png) · [Setup](docs/SLURPSTRIP.md)
+
 [Neon Water Taxi Canal Tiles](showcase/lumencut-v0.1.0-contact-sheet.png) · [Tiles](portable/lumencut) · [Godot render](previews/lumencut/lumencut-v0.1.0-showcase.png) · [Setup](docs/LUMENCUT.md)
 
 [Neon Water Taxi Sprites](showcase/taxiglow-v0.1.0-contact-sheet.png) · [Sprites](portable/taxiglow) · [Godot render](previews/taxiglow/taxiglow-v0.1.0-showcase.png) · [Setup](docs/TAXIGLOW.md)
@@ -1536,6 +1546,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Retro Motel Room Furniture](showcase/mintroom-v0.1.0-contact-sheet.png) · [Models](portable/mintroom) · [Demo](previews/mintroom/mintroom-v0.1.0-preview.png) · [Guide](docs/MINTROOM.md)
 
+[Retro Neon Night Market](showcase/nightsplice-v0.1.0-contact-sheet.png) · [Models](portable/nightsplice) · [Demo](previews/nightsplice/nightsplice-v0.1.0-preview.png) · [Guide](docs/NIGHTSPLICE.md)
+
 [Retro Orbital Shuttle Fleet](showcase/orbitfleet-v0.1.0-contact-sheet.png) · [Models](portable/orbitfleet) · [Demo](previews/orbitfleet/orbitfleet-v0.1.0-preview.png) · [Guide](docs/ORBITFLEET.md)
 
 [Retro Orbital Terminal](showcase/orbitgate-v0.1.0-contact-sheet.png) · [Models](portable/orbitgate) · [Demo](previews/orbitgate/orbitgate-v0.1.0-preview.png) · [Guide](docs/ORBITGATE.md)
@@ -1551,6 +1563,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Retro Roller Skaters](showcase/glidesquad-v0.1.0-contact-sheet.png) · [Models](portable/glidesquad) · [Demo](previews/glidesquad/glidesquad-v0.1.0-preview.png) · [Guide](docs/GLIDESQUAD.md)
 
 [Retro Spaceport Robots](showcase/portbots-v0.1.0-contact-sheet.png) · [Models](portable/portbots) · [Demo](previews/portbots/portbots-v0.1.0-preview.png) · [Guide](docs/PORTBOTS.md)
+
+[Retro Street Couriers](showcase/dashcrew-v0.1.0-contact-sheet.png) · [Models](portable/dashcrew) · [Demo](previews/dashcrew/dashcrew-v0.1.0-preview.png) · [Guide](docs/DASHCREW.md)
 
 [Retro Video Rental Store](showcase/tapestore-v0.1.0-contact-sheet.png) · [Models](portable/tapestore) · [Demo](previews/tapestore/tapestore-v0.1.0-preview.png) · [Guide](docs/TAPESTORE.md)
 
@@ -1669,6 +1683,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Sandworm Desert Crossing](showcase/dunetrace-v0.1.0-contact-sheet.png) · [Models](portable/dunetrace) · [Demo](previews/dunetrace/dunetrace-v0.1.0-preview.png) · [Guide](docs/DUNETRACE.md)
 
 [Savanna Field Camp Sprites](showcase/thorncamp-v0.1.0-contact-sheet.png) · [Sprites](portable/thorncamp) · [Godot render](previews/thorncamp/thorncamp-v0.1.0-showcase.png) · [Setup](docs/THORNCAMP.md)
+
+[Savanna Game Trail Tiles](showcase/pawprint-v0.1.0-contact-sheet.png) · [Tiles](portable/pawprint) · [Godot render](previews/pawprint/pawprint-v0.1.0-showcase.png) · [Setup](docs/PAWPRINT.md)
 
 [Savanna Herd Animals](showcase/plainstride-v0.1.0-contact-sheet.png) · [Models](portable/plainstride) · [Demo](previews/plainstride/plainstride-v0.1.0-preview.png) · [Guide](docs/PLAINSTRIDE.md)
 
@@ -1974,6 +1990,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Voxel Building Site Equipment](showcase/pouryard-v0.1.0-contact-sheet.png) · [Models](portable/pouryard) · [Demo](previews/pouryard/pouryard-v0.1.0-preview.png) · [Guide](docs/POURYARD.md)
 
+[Voxel Cliff Monastery](showcase/windvow-v0.1.0-contact-sheet.png) · [Models](portable/windvow) · [Demo](previews/windvow/windvow-v0.1.0-preview.png) · [Guide](docs/WINDVOW.md)
+
 [Voxel Construction Machines](showcase/blockfleet-v0.1.0-contact-sheet.png) · [Models](portable/blockfleet) · [Demo](previews/blockfleet/blockfleet-v0.1.0-preview.png) · [Guide](docs/BLOCKFLEET.md)
 
 [Voxel Crypt Reliquary](showcase/burial-v0.1.0-contact-sheet.png) · [Models](portable/burial) · [Demo](previews/burial/burial-v0.1.0-preview.png) · [Guide](docs/BURIAL.md)
@@ -1999,6 +2017,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Voxel Ice Palace](showcase/rimehall-v0.1.0-contact-sheet.png) · [Models](portable/rimehall) · [Demo](previews/rimehall/rimehall-v0.1.0-preview.png) · [Guide](docs/RIMEHALL.md)
 
 [Voxel Magma Constructs](showcase/slaggolem-v0.1.0-contact-sheet.png) · [Models](portable/slaggolem) · [Demo](previews/slaggolem/slaggolem-v0.1.0-preview.png) · [Guide](docs/SLAGGOLEM.md)
+
+[Voxel Mountain Guardians](showcase/mossward-v0.1.0-contact-sheet.png) · [Models](portable/mossward) · [Demo](previews/mossward/mossward-v0.1.0-preview.png) · [Guide](docs/MOSSWARD.md)
 
 [Voxel Obsidian Sanctum](showcase/slagvault-v0.1.0-contact-sheet.png) · [Models](portable/slagvault) · [Demo](previews/slagvault/slagvault-v0.1.0-preview.png) · [Guide](docs/SLAGVAULT.md)
 

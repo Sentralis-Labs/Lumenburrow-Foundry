@@ -1,0 +1,434 @@
+{
+  "dashcrew.board": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.77,
+        0.0,
+        -0.349
+      ],
+      [
+        0.736,
+        1.836,
+        0.41
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8685,
+          0
+        ],
+        "size": [
+          0.837,
+          1.737,
+          0.508
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hover messenger from Retro Street Couriers",
+    "dimensions_m": [
+      1.506,
+      1.836,
+      0.759
+    ],
+    "file": "portable/dashcrew/board.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hover messenger",
+    "pivot": "ground",
+    "preview": "previews/dashcrew/board.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5b83e4e08e5acad640c45316072fe28557408f438a404ebfc7ef5389bd954d12",
+    "sockets_m": {},
+    "source": "source/dashcrew.py#board",
+    "style": "stylized-low-poly",
+    "subcategory": "board",
+    "tags": [
+      "board",
+      "pilot"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "street",
+      "courier"
+    ],
+    "triangles": 800,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dashcrew.drone": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.70184,
+        0.0,
+        -0.21048
+      ],
+      [
+        0.713,
+        1.922,
+        0.65919
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.902,
+          0
+        ],
+        "size": [
+          0.733,
+          1.804,
+          0.868
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drone handler from Retro Street Couriers",
+    "dimensions_m": [
+      1.41484,
+      1.922,
+      0.86967
+    ],
+    "file": "portable/dashcrew/drone.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drone handler",
+    "pivot": "ground",
+    "preview": "previews/dashcrew/drone.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "770485a421a17e62f11aea0506b9048df4ad2c54964433d0db235997cb2a126c",
+    "sockets_m": {},
+    "source": "source/dashcrew.py#drone",
+    "style": "stylized-low-poly",
+    "subcategory": "drone",
+    "tags": [
+      "delivery",
+      "robot"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "street",
+      "courier"
+    ],
+    "triangles": 856,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dashcrew.express": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.533,
+        0.0,
+        -0.435
+      ],
+      [
+        0.4525,
+        1.77087,
+        0.66741
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8455,
+          0
+        ],
+        "size": [
+          0.589,
+          1.691,
+          0.817
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wing express from Retro Street Couriers",
+    "dimensions_m": [
+      0.9855,
+      1.77087,
+      1.10241
+    ],
+    "file": "portable/dashcrew/express.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wing express",
+    "pivot": "ground",
+    "preview": "previews/dashcrew/express.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d0c784b69dad17dbb8d688227ab3566825718313298bd2d011fc8bbdcc7240fc",
+    "sockets_m": {},
+    "source": "source/dashcrew.py#express",
+    "style": "stylized-low-poly",
+    "subcategory": "express",
+    "tags": [
+      "running",
+      "carrier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "street",
+      "courier"
+    ],
+    "triangles": 684,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dashcrew.roll": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.51,
+        0.0,
+        -0.37471
+      ],
+      [
+        0.5805,
+        1.85787,
+        0.409
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.902,
+          0
+        ],
+        "size": [
+          0.587,
+          1.804,
+          0.584
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Poster courier from Retro Street Couriers",
+    "dimensions_m": [
+      1.0905,
+      1.85787,
+      0.78371
+    ],
+    "file": "portable/dashcrew/roll.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Poster courier",
+    "pivot": "ground",
+    "preview": "previews/dashcrew/roll.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "229f3db2c20386b233c61e7ad4b70e7f9f0622fb752605680ee183a459f8f9b6",
+    "sockets_m": {},
+    "source": "source/dashcrew.py#roll",
+    "style": "stylized-low-poly",
+    "subcategory": "roll",
+    "tags": [
+      "rolled",
+      "prints"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "street",
+      "courier"
+    ],
+    "triangles": 828,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dashcrew.runner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6145,
+        0.0,
+        -0.20367
+      ],
+      [
+        0.4785,
+        1.984,
+        0.5405
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8865,
+          0
+        ],
+        "size": [
+          0.681,
+          1.773,
+          0.578
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Signature runner from Retro Street Couriers",
+    "dimensions_m": [
+      1.093,
+      1.984,
+      0.74417
+    ],
+    "file": "portable/dashcrew/runner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Signature runner",
+    "pivot": "ground",
+    "preview": "previews/dashcrew/runner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0b18223805f959d4a26c3db53f18f7be37eac7c938aa4ccb0a9a7632de522b63",
+    "sockets_m": {},
+    "source": "source/dashcrew.py#runner",
+    "style": "stylized-low-poly",
+    "subcategory": "runner",
+    "tags": [
+      "hand",
+      "scanner"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "street",
+      "courier"
+    ],
+    "triangles": 688,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "dashcrew.stack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.44471,
+        0.0,
+        -0.35
+      ],
+      [
+        0.464,
+        1.832,
+        0.6355
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9035,
+          0
+        ],
+        "size": [
+          0.686,
+          1.807,
+          0.72
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Box porter from Retro Street Couriers",
+    "dimensions_m": [
+      0.90871,
+      1.832,
+      0.9855
+    ],
+    "file": "portable/dashcrew/stack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Box porter",
+    "pivot": "ground",
+    "preview": "previews/dashcrew/stack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5e12a6a6a01749f39a99d632324917f308194dc4355d0d7555d9404859680620",
+    "sockets_m": {},
+    "source": "source/dashcrew.py#stack",
+    "style": "stylized-low-poly",
+    "subcategory": "stack",
+    "tags": [
+      "double",
+      "parcel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "street",
+      "courier"
+    ],
+    "triangles": 700,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

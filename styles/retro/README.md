@@ -11,6 +11,7 @@ Stepped forms, saturated stripes and high contrast controls evoke analog electro
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Retro Motel Room Furniture](../../showcase/mintroom-v0.1.0-contact-sheet.png) | [Models](../../portable/mintroom) | [Guide](../../docs/MINTROOM.md) |
+| [Retro Neon Night Market](../../showcase/nightsplice-v0.1.0-contact-sheet.png) | [Models](../../portable/nightsplice) | [Guide](../../docs/NIGHTSPLICE.md) |
 | [Retro Video Rental Store](../../showcase/tapestore-v0.1.0-contact-sheet.png) | [Models](../../portable/tapestore) | [Guide](../../docs/TAPESTORE.md) |
 
 ## Roads and transportation
@@ -36,6 +37,7 @@ Stepped forms, saturated stripes and high contrast controls evoke analog electro
 | --- | --- | --- |
 | [Retro Roller Skaters](../../showcase/glidesquad-v0.1.0-contact-sheet.png) | [Models](../../portable/glidesquad) | [Guide](../../docs/GLIDESQUAD.md) |
 | [Retro Spaceport Robots](../../showcase/portbots-v0.1.0-contact-sheet.png) | [Models](../../portable/portbots) | [Guide](../../docs/PORTBOTS.md) |
+| [Retro Street Couriers](../../showcase/dashcrew-v0.1.0-contact-sheet.png) | [Models](../../portable/dashcrew) | [Guide](../../docs/DASHCREW.md) |
 
 ## Architecture and interiors
 

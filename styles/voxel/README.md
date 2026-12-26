@@ -32,6 +32,7 @@ Block shapes and stepped silhouettes built on a grid. The forge uses 6.25 cm cel
 | [Voxel Hive Guardians](../../showcase/waxguard-v0.1.0-contact-sheet.png) | [Models](../../portable/waxguard) | [Guide](../../docs/WAXGUARD.md) |
 | [Voxel Ice Palace](../../showcase/rimehall-v0.1.0-contact-sheet.png) | [Models](../../portable/rimehall) | [Guide](../../docs/RIMEHALL.md) |
 | [Voxel Magma Constructs](../../showcase/slaggolem-v0.1.0-contact-sheet.png) | [Models](../../portable/slaggolem) | [Guide](../../docs/SLAGGOLEM.md) |
+| [Voxel Mountain Guardians](../../showcase/mossward-v0.1.0-contact-sheet.png) | [Models](../../portable/mossward) | [Guide](../../docs/MOSSWARD.md) |
 | [Voxel Obsidian Sanctum](../../showcase/slagvault-v0.1.0-contact-sheet.png) | [Models](../../portable/slagvault) | [Guide](../../docs/SLAGVAULT.md) |
 | [Voxel Rune Archive](../../showcase/runehall-v0.1.0-contact-sheet.png) | [Models](../../portable/runehall) | [Guide](../../docs/RUNEHALL.md) |
 | [Voxel Rune Decoding Equipment](../../showcase/keyglyph-v0.1.0-contact-sheet.png) | [Models](../../portable/keyglyph) | [Guide](../../docs/KEYGLYPH.md) |
@@ -78,3 +79,9 @@ Block shapes and stepped silhouettes built on a grid. The forge uses 6.25 cm cel
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Voxel Treetop Fortress](../../showcase/boughfort-v0.1.0-contact-sheet.png) | [Models](../../portable/boughfort) | [Guide](../../docs/BOUGHFORT.md) |
+
+## Architecture and interiors
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Voxel Cliff Monastery](../../showcase/windvow-v0.1.0-contact-sheet.png) | [Models](../../portable/windvow) | [Guide](../../docs/WINDVOW.md) |
