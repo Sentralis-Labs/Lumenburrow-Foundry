@@ -25,7 +25,7 @@ for index, name in enumerate(["petals","gate","wall","rail","basin","lamp","scre
         draw.line(p,c,width=w)
     def oval(x,y,w,h,c):
         draw.ellipse((x,y,x+w-1,y+h-1),fill=c)
-    bark,redwood,shade,rose,blush,white,tile,water="#583142","#b33a42","#ae3460","#ed7297","#ffadbf","#ffefe4","#285166","#6bcece"
+    bark,redwood,shade,rose,blush,white,tile,water="#86444a","#b33a42","#ae3460","#ed7297","#ffadbf","#ffefe4","#285166","#6bcece"
     def blossom(u,v):
         for j,(dx,dy) in enumerate([(0,-3),(3,-1),(2,2),(-2,2),(-3,-1)]):
             oval(u+dx-2,v+dy-2,5,5,blush if j%2 else rose)
