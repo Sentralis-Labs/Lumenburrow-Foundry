@@ -102,10 +102,14 @@ def baler():
 
 items={
     tractor:("Field tractor","exhaust stack",(2.492,2.842,3.87),(-7.65,4.97,0,0)),
-    combine:("Grain combine","header reel",(2.791,3.459,5.11),(0,4.97,0,0)),
+    combine:("Grain combine","header reel",None,(0,4.97,0,0)),
     tipper:("Loaded grain truck","tipper bed",(2.584,2.694,6.025),(7.65,4.97,0,0)),
-    boom:("Crop sprayer","extended boom",(2.375,3.408,4.177),(-7.65,-4.97,0,0)),
+    boom:("Crop sprayer","extended boom",None,(-7.65,-4.97,0,0)),
     cart:("Auger wagon","hopper",(2.951,3.075,3.541),(0,-4.97,0,0)),
     baler:("Round baler","pickup drum",(2.226,2.568,2.869),(7.65,-4.97,0,0)),
+}
+proxies={
+    "combine":[proxy(0,1.742,-.147,2.812,3.484,4.63),proxy(0,.819,2.89,5.632,1.168,1.285)],
+    "boom":[proxy(0,1.726,0,2.439,3.452,4.122),proxy(0,1.137,-2.243,8.199,.461,.19)],
 }
 route=[(-12.9,0),(12.9,0)]
