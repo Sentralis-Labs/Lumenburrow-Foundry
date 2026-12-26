@@ -30,6 +30,7 @@ Sweeping contours, asymmetrical forms and bright bands of color emphasize silhou
 | [Stylized North Atlantic Seabirds](../../showcase/aeriecliff-v0.1.0-contact-sheet.png) | [Models](../../portable/aeriecliff) | [Guide](../../docs/AERIECLIFF.md) |
 | [Stylized Pond Amphibians](../../showcase/reedcall-v0.1.0-contact-sheet.png) | [Models](../../portable/reedcall) | [Guide](../../docs/REEDCALL.md) |
 | [Stylized Seal Colony](../../showcase/sealbank-v0.1.0-contact-sheet.png) | [Models](../../portable/sealbank) | [Guide](../../docs/SEALBANK.md) |
+| [Stylized Shore Crabs](../../showcase/pinchwalk-v0.1.0-contact-sheet.png) | [Models](../../portable/pinchwalk) | [Guide](../../docs/PINCHWALK.md) |
 | [Stylized Spice Merchants](../../showcase/dunekit-v0.1.0-contact-sheet.png) | [Models](../../portable/dunekit) | [Guide](../../docs/DUNEKIT.md) |
 | [Stylized Thermal Spring Wildlife](../../showcase/heatfin-v0.1.0-contact-sheet.png) | [Models](../../portable/heatfin) | [Guide](../../docs/HEATFIN.md) |
 
@@ -44,3 +45,9 @@ Sweeping contours, asymmetrical forms and bright bands of color emphasize silhou
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Stylized Wind Sculptures](../../showcase/chordkite-v0.1.0-contact-sheet.png) | [Models](../../portable/chordkite) | [Guide](../../docs/CHORDKITE.md) |
+
+## Waterways and seafaring
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Stylized Shell Beach](../../showcase/spiraltide-v0.1.0-contact-sheet.png) | [Models](../../portable/spiraltide) | [Guide](../../docs/SPIRALTIDE.md) |

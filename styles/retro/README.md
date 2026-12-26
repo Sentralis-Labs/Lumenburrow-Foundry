@@ -11,6 +11,7 @@ Stepped forms, saturated stripes and high contrast controls evoke analog electro
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Retro Drive-In Cinema](../../showcase/starparking-v0.1.0-contact-sheet.png) | [Models](../../portable/starparking) | [Guide](../../docs/STARPARKING.md) |
+| [Retro Ice Cream Parlor](../../showcase/sodaparlor-v0.1.0-contact-sheet.png) | [Models](../../portable/sodaparlor) | [Guide](../../docs/SODAPARLOR.md) |
 | [Retro Motel Room Furniture](../../showcase/mintroom-v0.1.0-contact-sheet.png) | [Models](../../portable/mintroom) | [Guide](../../docs/MINTROOM.md) |
 | [Retro Neon Night Market](../../showcase/nightsplice-v0.1.0-contact-sheet.png) | [Models](../../portable/nightsplice) | [Guide](../../docs/NIGHTSPLICE.md) |
 | [Retro Video Rental Store](../../showcase/tapestore-v0.1.0-contact-sheet.png) | [Models](../../portable/tapestore) | [Guide](../../docs/TAPESTORE.md) |
@@ -82,3 +83,9 @@ Stepped forms, saturated stripes and high contrast controls evoke analog electro
 | --- | --- | --- |
 | [Retro Solar Power Station](../../showcase/sunstation-v0.1.0-contact-sheet.png) | [Models](../../portable/sunstation) | [Guide](../../docs/SUNSTATION.md) |
 | [Retro Space Science Exhibits](../../showcase/orbitshow-v0.1.0-contact-sheet.png) | [Models](../../portable/orbitshow) | [Guide](../../docs/ORBITSHOW.md) |
+
+## Farms and food production
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Retro Sundae Desserts](../../showcase/scooptop-v0.1.0-contact-sheet.png) | [Models](../../portable/scooptop) | [Guide](../../docs/SCOOPTOP.md) |

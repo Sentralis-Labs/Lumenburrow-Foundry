@@ -447,6 +447,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Drive-In Cinema Sprites](../../showcase/lotlight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/lotlight) | [Guide](../../docs/LOTLIGHT.md) |
 | [Fish Market Sprites](../../showcase/fishyard-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fishyard) | [Guide](../../docs/FISHYARD.md) |
 | [Florist Shop Sprites](../../showcase/roseloop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/roseloop) | [Guide](../../docs/ROSELOOP.md) |
+| [Ice Cream Parlor Sprites](../../showcase/chillcone-v0.1.0-contact-sheet.png) | [Sprites](../../portable/chillcone) | [Guide](../../docs/CHILLCONE.md) |
 | [Mall Shopping Sprites](../../showcase/mallcard-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mallcard) | [Guide](../../docs/MALLCARD.md) |
 | [Mouse Village Sprites](../../showcase/nibblenook-v0.1.0-contact-sheet.png) | [Sprites](../../portable/nibblenook) | [Guide](../../docs/NIBBLENOOK.md) |
 | [Mushroom Inn Sprites](../../showcase/hearthcap-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hearthcap) | [Guide](../../docs/HEARTHCAP.md) |
@@ -520,6 +521,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Reef Swimming Animations](../../showcase/finflow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/finflow) | [Guide](../../docs/FINFLOW.md) |
 | [River Otter Fishing Sprites](../../showcase/otterloot-v0.1.0-contact-sheet.png) | [Sprites](../../portable/otterloot) | [Guide](../../docs/OTTERLOOT.md) |
 | [Seafront Rental Sprites](../../showcase/surfwalk-v0.1.0-contact-sheet.png) | [Sprites](../../portable/surfwalk) | [Guide](../../docs/SURFWALK.md) |
+| [Shell Beach Sprites](../../showcase/shellsprint-v0.1.0-contact-sheet.png) | [Sprites](../../portable/shellsprint) | [Guide](../../docs/SHELLSPRINT.md) |
 | [Sunken City Sprites](../../showcase/sonarring-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sonarring) | [Guide](../../docs/SONARRING.md) |
 | [Tidal Channel Tiles](../../showcase/mudrun-v0.1.0-contact-sheet.png) | [Channel tiles](../../portable/mudrun) | [Guide](../../docs/MUDRUN.md) |
 | [Tide Pool Playground Sprites](../../showcase/saltstar-v0.1.0-contact-sheet.png) | [Sprites](../../portable/saltstar) | [Guide](../../docs/SALTSTAR.md) |
