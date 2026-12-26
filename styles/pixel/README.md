@@ -36,6 +36,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Mountain Courier Walk Cycles](../../showcase/ridgepost-v0.1.0-contact-sheet.png) | [Sprites](../../portable/ridgepost) | [Guide](../../docs/RIDGEPOST.md) |
 | [Panda Refuge Sprites](../../showcase/pandachew-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pandachew) | [Guide](../../docs/PANDACHEW.md) |
 | [Pond Wildlife Sprites](../../showcase/willripple-v0.1.0-contact-sheet.png) | [Sprites](../../portable/willripple) | [Guide](../../docs/WILLRIPPLE.md) |
+| [Public Aquarium Sprites](../../showcase/tankview-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tankview) | [Guide](../../docs/TANKVIEW.md) |
 | [Rabbit Burrow Sprites](../../showcase/burrowwink-v0.1.0-contact-sheet.png) | [Sprites](../../portable/burrowwink) | [Guide](../../docs/BURROWWINK.md) |
 | [Rainforest Canopy Animal Sprites](../../showcase/limbcrest-v0.1.0-contact-sheet.png) | [Sprites](../../portable/limbcrest) | [Guide](../../docs/LIMBCREST.md) |
 | [Rainforest Wildlife Animations](../../showcase/boughbeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/boughbeat) | [Guide](../../docs/BOUGHBEAT.md) |
@@ -302,11 +303,13 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Carousel and Carnival Sprites](../../showcase/coronetfair-v0.1.0-contact-sheet.png) | [Sprites](../../portable/coronetfair) | [Guide](../../docs/CORONETFAIR.md) |
 | [Court Musician Sprites](../../showcase/harpbeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/harpbeat) | [Guide](../../docs/HARPBEAT.md) |
 | [Festival Stall and Mask Sprites](../../showcase/moontide-v0.1.0-contact-sheet.png) | [Sprites](../../portable/moontide) | [Guide](../../docs/MOONTIDE.md) |
+| [Frog Band Sprites](../../showcase/reedjam-v0.1.0-contact-sheet.png) | [Sprites](../../portable/reedjam) | [Guide](../../docs/REEDJAM.md) |
 | [Illusion Show Sprites](../../showcase/hatpop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hatpop) | [Guide](../../docs/HATPOP.md) |
 | [Kite Festival Sprites](../../showcase/hillwind-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hillwind) | [Guide](../../docs/HILLWIND.md) |
 | [Lantern Festival Sprites](../../showcase/foxwake-v0.1.0-contact-sheet.png) | [Sprites](../../portable/foxwake) | [Guide](../../docs/FOXWAKE.md) |
 | [Orchestra Animations](../../showcase/pitpulse-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pitpulse) | [Guide](../../docs/PITPULSE.md) |
 | [Pumpkin Festival Sprites](../../showcase/spookfair-v0.1.0-contact-sheet.png) | [Sprites](../../portable/spookfair) | [Guide](../../docs/SPOOKFAIR.md) |
+| [Swan Ballet Sprites](../../showcase/swanbow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/swanbow) | [Guide](../../docs/SWANBOW.md) |
 
 [Back to top](#pixel)
 

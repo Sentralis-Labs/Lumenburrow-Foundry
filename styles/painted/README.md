@@ -30,6 +30,7 @@ Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use
 | [Painted Palace Birds](../../showcase/plumebird-v0.1.0-contact-sheet.png) | [Models](../../portable/plumebird) | [Guide](../../docs/PLUMEBIRD.md) |
 | [Painted Rainforest Primates](../../showcase/vinekin-v0.1.0-contact-sheet.png) | [Models](../../portable/vinekin) | [Guide](../../docs/VINEKIN.md) |
 | [Painted Royal Scribes](../../showcase/vellumkin-v0.1.0-contact-sheet.png) | [Models](../../portable/vellumkin) | [Guide](../../docs/VELLUMKIN.md) |
+| [Painted Swan Ballet Dancers](../../showcase/swanstep-v0.1.0-contact-sheet.png) | [Models](../../portable/swanstep) | [Guide](../../docs/SWANSTEP.md) |
 | [Painted Tournament Knights](../../showcase/crestguard-v0.1.0-contact-sheet.png) | [Models](../../portable/crestguard) | [Guide](../../docs/CRESTGUARD.md) |
 | [Painted Tournament Mounts](../../showcase/crestmount-v0.1.0-contact-sheet.png) | [Models](../../portable/crestmount) | [Guide](../../docs/CRESTMOUNT.md) |
 
@@ -53,6 +54,7 @@ Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Painted Court Musicians](../../showcase/courtband-v0.1.0-contact-sheet.png) | [Models](../../portable/courtband) | [Guide](../../docs/COURTBAND.md) |
+| [Painted Swan Ballet Stage](../../showcase/swanstage-v0.1.0-contact-sheet.png) | [Models](../../portable/swanstage) | [Guide](../../docs/SWANSTAGE.md) |
 
 ## Waterways and seafaring
 

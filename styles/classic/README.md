@@ -32,6 +32,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Savanna Herd Animals](../../showcase/plainstride-v0.1.0-contact-sheet.png) | [Models](../../portable/plainstride) | [Guide](../../docs/PLAINSTRIDE.md) |
 | [Savanna Predators and Birds](../../showcase/grasshunt-v0.1.0-contact-sheet.png) | [Models](../../portable/grasshunt) | [Guide](../../docs/GRASSHUNT.md) |
 | [Southern Ocean Wildlife](../../showcase/australis-v0.1.0-contact-sheet.png) | [Models](../../portable/australis) | [Guide](../../docs/AUSTRALIS.md) |
+| [Tropical Aquarium Fish](../../showcase/finpool-v0.1.0-contact-sheet.png) | [Models](../../portable/finpool) | [Guide](../../docs/FINPOOL.md) |
 | [Woodland Animal Poses](../../showcase/alderpad-v0.1.0-contact-sheet.png) | [Models](../../portable/alderpad) | [Guide](../../docs/ALDERPAD.md) |
 | [Woodland Animals](../../showcase/nutglean-v0.1.0-contact-sheet.png) | [Models](../../portable/nutglean) | [Guide](../../docs/NUTGLEAN.md) |
 
@@ -81,6 +82,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Memorial Vault Architecture](../../showcase/vesperhall-v0.1.0-contact-sheet.png) | [Models](../../portable/vesperhall) | [Guide](../../docs/VESPERHALL.md) |
 | [Merchant Stairway Furnishings](../../showcase/walnutrise-v0.1.0-contact-sheet.png) | [Models](../../portable/walnutrise) | [Guide](../../docs/WALNUTRISE.md) |
 | [Modern Bathroom Fixtures](../../showcase/mistfern-v0.1.0-contact-sheet.png) | [Models](../../portable/mistfern) | [Guide](../../docs/MISTFERN.md) |
+| [Modern Public Aquarium](../../showcase/reefhall-v0.1.0-contact-sheet.png) | [Models](../../portable/reefhall) | [Guide](../../docs/REEFHALL.md) |
 | [Modular Adobe Facades](../../showcase/ochrewell-v0.1.0-contact-sheet.png) | [Models](../../portable/ochrewell) | [Guide](../../docs/OCHREWELL.md) |
 | [Modular Apartment Kitchen](../../showcase/havenflat-v0.1.0-contact-sheet.png) | [Models](../../portable/havenflat) | [Guide](../../docs/HAVENFLAT.md) |
 | [Modular Astronomical Observatory](../../showcase/astralock-v0.1.0-contact-sheet.png) | [Models](../../portable/astralock) | [Guide](../../docs/ASTRALOCK.md) |

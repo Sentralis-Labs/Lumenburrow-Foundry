@@ -658,3 +658,12 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Voxel Sky Harbor | source/windquay.py, source/mesh.py | Original AI-assisted Voxel Sky Harbor artwork. No third-party material. |
 | Voxel Airship Fleet | source/cloudsail.py, source/mesh.py | Original AI-assisted Voxel Airship Fleet artwork. No third-party material. |
 | Sky Harbor Sprites | source/quayspin.py | Original AI-assisted Sky Harbor Sprites artwork. No third-party material. The turning loop extends the propeller and the atlas combines the individual sprites. |
+| Painted Swan Ballet Stage | source/swanstage.py, source/mesh.py | Original AI-assisted Painted Swan Ballet Stage artwork. No third-party material. |
+| Painted Swan Ballet Dancers | source/swanstep.py, source/mesh.py | Original AI-assisted Painted Swan Ballet Dancers artwork. No third-party material. |
+| Swan Ballet Sprites | source/swanbow.py | Original AI-assisted Swan Ballet Sprites artwork. No third-party material. The flutter loop extends the fan and the atlas combines the individual sprites. |
+| Modern Public Aquarium | source/reefhall.py, source/mesh.py | Original AI-assisted Modern Public Aquarium artwork. No third-party material. |
+| Tropical Aquarium Fish | source/finpool.py, source/mesh.py | Original AI-assisted Tropical Aquarium Fish artwork. No third-party material. |
+| Public Aquarium Sprites | source/tankview.py | Original AI-assisted Public Aquarium Sprites artwork. No third-party material. The bubbling loop extends the bubbles and the atlas combines the individual sprites. |
+| Cozy Lily Pond Bandstand | source/lilygig.py, source/mesh.py | Original AI-assisted Cozy Lily Pond Bandstand artwork. No third-party material. |
+| Cozy Frog Band | source/croakcrew.py, source/mesh.py | Original AI-assisted Cozy Frog Band artwork. No third-party material. |
+| Frog Band Sprites | source/reedjam.py | Original AI-assisted Frog Band Sprites artwork. No third-party material. The singing loop extends the frog and the atlas combines the individual sprites. |

@@ -1,0 +1,756 @@
+{
+  "tankview.angel": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art angel",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tankview/angel.png",
+    "license": "CC0-1.0",
+    "name": "Angel",
+    "preview": "portable/tankview/angel.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "90018ef536059e3155e1ce0d569eaf23c358e4c88c16eb5992d9b93c63284c0f",
+    "source": "source/tankview.py",
+    "style": "pixel-art",
+    "subcategory": "angel",
+    "tags": [
+      "aquarium",
+      "fish",
+      "exhibit",
+      "angel"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "aquarium",
+      "fish"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "tankview.bubbles": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "rise": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/tankview/bubbling.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bubbles",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tankview/bubbles.png",
+    "license": "CC0-1.0",
+    "name": "Bubbles",
+    "preview": "portable/tankview/bubbles.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d8a86c97d78174811bf717ced84fc9785980b31e5f97ec854be5269f96878de5",
+    "source": "source/tankview.py",
+    "style": "pixel-art",
+    "subcategory": "bubbles",
+    "tags": [
+      "aquarium",
+      "fish",
+      "exhibit",
+      "bubbles"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "aquarium",
+      "fish"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "tankview.clam": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art clam",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tankview/clam.png",
+    "license": "CC0-1.0",
+    "name": "Clam",
+    "preview": "portable/tankview/clam.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "57a8f266fd2859111b07d2bfbe708747f441f1cabb0238f02389aab8d3fed539",
+    "source": "source/tankview.py",
+    "style": "pixel-art",
+    "subcategory": "clam",
+    "tags": [
+      "aquarium",
+      "fish",
+      "exhibit",
+      "clam"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "aquarium",
+      "fish"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "tankview.clown": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art clown",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tankview/clown.png",
+    "license": "CC0-1.0",
+    "name": "Clown",
+    "preview": "portable/tankview/clown.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6218190a3c97e155a82ea7bd1b05fbbc5802214dd50ad5863012731ced23a403",
+    "source": "source/tankview.py",
+    "style": "pixel-art",
+    "subcategory": "clown",
+    "tags": [
+      "aquarium",
+      "fish",
+      "exhibit",
+      "clown"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "aquarium",
+      "fish"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "tankview.coral": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art coral",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tankview/coral.png",
+    "license": "CC0-1.0",
+    "name": "Coral",
+    "preview": "portable/tankview/coral.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "286ff27852c51d2eb6d267314de10a2714ec47a89bf65317830b89c896ea7183",
+    "source": "source/tankview.py",
+    "style": "pixel-art",
+    "subcategory": "coral",
+    "tags": [
+      "aquarium",
+      "fish",
+      "exhibit",
+      "coral"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "aquarium",
+      "fish"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "tankview.feed": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art feed",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tankview/feed.png",
+    "license": "CC0-1.0",
+    "name": "Feed",
+    "preview": "portable/tankview/feed.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "72fbd5e75b33bf89cc9ef11df218d6089e3f25aafc17d03f16d93fdc092725f7",
+    "source": "source/tankview.py",
+    "style": "pixel-art",
+    "subcategory": "feed",
+    "tags": [
+      "aquarium",
+      "fish",
+      "exhibit",
+      "feed"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "aquarium",
+      "fish"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "tankview.kelp": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art kelp",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tankview/kelp.png",
+    "license": "CC0-1.0",
+    "name": "Kelp",
+    "preview": "portable/tankview/kelp.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f97b2592620d66b32d4c3261bd993709737712879d88ee9ee0f15acfc52653fe",
+    "source": "source/tankview.py",
+    "style": "pixel-art",
+    "subcategory": "kelp",
+    "tags": [
+      "aquarium",
+      "fish",
+      "exhibit",
+      "kelp"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "aquarium",
+      "fish"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "tankview.lion": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art lion",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tankview/lion.png",
+    "license": "CC0-1.0",
+    "name": "Lion",
+    "preview": "portable/tankview/lion.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "fb0c8f26f54893d76481c71fedab2b5ab36442901fd11f611d645c4a743b7940",
+    "source": "source/tankview.py",
+    "style": "pixel-art",
+    "subcategory": "lion",
+    "tags": [
+      "aquarium",
+      "fish",
+      "exhibit",
+      "lion"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "aquarium",
+      "fish"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "tankview.net": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art net",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tankview/net.png",
+    "license": "CC0-1.0",
+    "name": "Net",
+    "preview": "portable/tankview/net.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "33eaef433a9a7b21d0096ff410fe60b90780ea7df22d8bfb629f0c4d22dd8060",
+    "source": "source/tankview.py",
+    "style": "pixel-art",
+    "subcategory": "net",
+    "tags": [
+      "aquarium",
+      "fish",
+      "exhibit",
+      "net"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "aquarium",
+      "fish"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "tankview.placard": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art placard",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tankview/placard.png",
+    "license": "CC0-1.0",
+    "name": "Placard",
+    "preview": "portable/tankview/placard.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d23cfd50f659470aa512f82c2938d50e4cf6f1e98dfe1cf0d80554e36d56643f",
+    "source": "source/tankview.py",
+    "style": "pixel-art",
+    "subcategory": "placard",
+    "tags": [
+      "aquarium",
+      "fish",
+      "exhibit",
+      "placard"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "aquarium",
+      "fish"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "tankview.puffer": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art puffer",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tankview/puffer.png",
+    "license": "CC0-1.0",
+    "name": "Puffer",
+    "preview": "portable/tankview/puffer.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "842bdc50bd7e3b4ff4e550216335263b4107ead3cd4db76df84596cd6c19cbf5",
+    "source": "source/tankview.py",
+    "style": "pixel-art",
+    "subcategory": "puffer",
+    "tags": [
+      "aquarium",
+      "fish",
+      "exhibit",
+      "puffer"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "aquarium",
+      "fish"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "tankview.ruin": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art ruin",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tankview/ruin.png",
+    "license": "CC0-1.0",
+    "name": "Ruin",
+    "preview": "portable/tankview/ruin.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3fa72aa7522bdd058cdeb119405a5d67b8a01c76df3945103f717b495417083a",
+    "source": "source/tankview.py",
+    "style": "pixel-art",
+    "subcategory": "ruin",
+    "tags": [
+      "aquarium",
+      "fish",
+      "exhibit",
+      "ruin"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "aquarium",
+      "fish"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "tankview.tang": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tang",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tankview/tang.png",
+    "license": "CC0-1.0",
+    "name": "Tang",
+    "preview": "portable/tankview/tang.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "19e0c1988a444d007572e219bb32b05526e4f8b2294823d6f223fdd8d1b66a43",
+    "source": "source/tankview.py",
+    "style": "pixel-art",
+    "subcategory": "tang",
+    "tags": [
+      "aquarium",
+      "fish",
+      "exhibit",
+      "tang"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "aquarium",
+      "fish"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "tankview.tank": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tank",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tankview/tank.png",
+    "license": "CC0-1.0",
+    "name": "Tank",
+    "preview": "portable/tankview/tank.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9076814f3ef32ca4459c3df1485726adb69cf51b79ffbd93cd86f161afaa7ad9",
+    "source": "source/tankview.py",
+    "style": "pixel-art",
+    "subcategory": "tank",
+    "tags": [
+      "aquarium",
+      "fish",
+      "exhibit",
+      "tank"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "aquarium",
+      "fish"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "tankview.wrasse": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art wrasse",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tankview/wrasse.png",
+    "license": "CC0-1.0",
+    "name": "Wrasse",
+    "preview": "portable/tankview/wrasse.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1872d2e96748ae2b0403d7677b0bda39cdca2cab044312a7f808f629ad247620",
+    "source": "source/tankview.py",
+    "style": "pixel-art",
+    "subcategory": "wrasse",
+    "tags": [
+      "aquarium",
+      "fish",
+      "exhibit",
+      "wrasse"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "aquarium",
+      "fish"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "tankview.wreck": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art wreck",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/tankview/wreck.png",
+    "license": "CC0-1.0",
+    "name": "Wreck",
+    "preview": "portable/tankview/wreck.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "0604da0f71f7c2cc50bad744bd5796e1276bf9f33754c999a1310f760645350a",
+    "source": "source/tankview.py",
+    "style": "pixel-art",
+    "subcategory": "wreck",
+    "tags": [
+      "aquarium",
+      "fish",
+      "exhibit",
+      "wreck"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "aquarium",
+      "fish"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

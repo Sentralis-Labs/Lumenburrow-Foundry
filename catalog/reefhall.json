@@ -1,0 +1,429 @@
+{
+  "reefhall.cavern": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2555,
+        0.0,
+        -0.613
+      ],
+      [
+        1.2555,
+        2.46,
+        0.6345
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.23,
+          0
+        ],
+        "size": [
+          2.511,
+          2.46,
+          1.224
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crystal cave tank from Modern Public Aquarium",
+    "dimensions_m": [
+      2.511,
+      2.46,
+      1.2475
+    ],
+    "file": "portable/reefhall/cavern.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crystal cave tank",
+    "pivot": "ground",
+    "preview": "previews/reefhall/cavern.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b44b9dfaeaf4924ac047b77137197ecaddb37bf1f11c6247fbf3133d8c8a8df3",
+    "sockets_m": {},
+    "source": "source/reefhall.py#cavern",
+    "style": "stylized-low-poly",
+    "subcategory": "cavern",
+    "tags": [
+      "rock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "aquarium",
+      "marine"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reefhall.kelp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9285,
+        0.0,
+        -0.613
+      ],
+      [
+        0.9285,
+        2.697,
+        0.6345
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3485,
+          0
+        ],
+        "size": [
+          1.857,
+          2.697,
+          1.224
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Kelp forest tank from Modern Public Aquarium",
+    "dimensions_m": [
+      1.857,
+      2.697,
+      1.2475
+    ],
+    "file": "portable/reefhall/kelp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Kelp forest tank",
+    "pivot": "ground",
+    "preview": "previews/reefhall/kelp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9ea22a1ea63409ba993f9d7a6a9723f90c5e20e4a5643a3eb1a785aa6fcbbf7d",
+    "sockets_m": {},
+    "source": "source/reefhall.py#kelp",
+    "style": "stylized-low-poly",
+    "subcategory": "kelp",
+    "tags": [
+      "kelp"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "aquarium",
+      "marine"
+    ],
+    "triangles": 364,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reefhall.reef": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1265,
+        0.0,
+        -0.613
+      ],
+      [
+        1.1265,
+        2.032,
+        0.6345
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.016,
+          0
+        ],
+        "size": [
+          2.253,
+          2.032,
+          1.224
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Coral reef display from Modern Public Aquarium",
+    "dimensions_m": [
+      2.253,
+      2.032,
+      1.2475
+    ],
+    "file": "portable/reefhall/reef.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Coral reef display",
+    "pivot": "ground",
+    "preview": "previews/reefhall/reef.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "06fec38405cd0a6db0f44465f71f2a0aeb31db7734c7d4addae57239a0351f50",
+    "sockets_m": {},
+    "source": "source/reefhall.py#reef",
+    "style": "stylized-low-poly",
+    "subcategory": "reef",
+    "tags": [
+      "coral"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "aquarium",
+      "marine"
+    ],
+    "triangles": 564,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reefhall.ruins": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.322,
+        0.0,
+        -0.613
+      ],
+      [
+        1.322,
+        2.391,
+        0.6345
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1955,
+          0
+        ],
+        "size": [
+          2.644,
+          2.391,
+          1.224
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sunken temple exhibit from Modern Public Aquarium",
+    "dimensions_m": [
+      2.644,
+      2.391,
+      1.2475
+    ],
+    "file": "portable/reefhall/ruins.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sunken temple exhibit",
+    "pivot": "ground",
+    "preview": "previews/reefhall/ruins.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4d8755ed6f291a22aa4d24a377fd47b9c456dafcf0f5da3fb9f65b83474007f8",
+    "sockets_m": {},
+    "source": "source/reefhall.py#ruins",
+    "style": "stylized-low-poly",
+    "subcategory": "ruins",
+    "tags": [
+      "columns"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "aquarium",
+      "marine"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reefhall.shells": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1955,
+        0.0,
+        -0.613
+      ],
+      [
+        1.1955,
+        1.934,
+        0.6345
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.967,
+          0
+        ],
+        "size": [
+          2.391,
+          1.934,
+          1.224
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pearl nursery from Modern Public Aquarium",
+    "dimensions_m": [
+      2.391,
+      1.934,
+      1.2475
+    ],
+    "file": "portable/reefhall/shells.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pearl nursery",
+    "pivot": "ground",
+    "preview": "previews/reefhall/shells.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4da1fb91898eb863a0f42eaf50210e3eb99f93e69bb24f3f431c5b4257b015ae",
+    "sockets_m": {},
+    "source": "source/reefhall.py#shells",
+    "style": "stylized-low-poly",
+    "subcategory": "shells",
+    "tags": [
+      "clam",
+      "shells"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "aquarium",
+      "marine"
+    ],
+    "triangles": 600,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reefhall.wreck": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3985,
+        0.0,
+        -0.613
+      ],
+      [
+        1.3985,
+        2.086,
+        0.6345
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.043,
+          0
+        ],
+        "size": [
+          2.797,
+          2.086,
+          1.224
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Shipwreck display from Modern Public Aquarium",
+    "dimensions_m": [
+      2.797,
+      2.086,
+      1.2475
+    ],
+    "file": "portable/reefhall/wreck.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Shipwreck display",
+    "pivot": "ground",
+    "preview": "previews/reefhall/wreck.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2a0af6a194e56e215b7c947bad5b46022cabf4ef4374ca87ac9b2d8c797f8bd8",
+    "sockets_m": {},
+    "source": "source/reefhall.py#wreck",
+    "style": "stylized-low-poly",
+    "subcategory": "wreck",
+    "tags": [
+      "treasure"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "aquarium",
+      "marine"
+    ],
+    "triangles": 340,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

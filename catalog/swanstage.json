@@ -1,0 +1,551 @@
+{
+  "swanstage.crown": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        4.127,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.125,
+          0
+        ],
+        "size": [
+          3,
+          0.25,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.478,
+          0
+        ],
+        "size": [
+          3,
+          0.84,
+          0.539
+        ]
+      },
+      {
+        "center": [
+          -1.212,
+          1.654,
+          0
+        ],
+        "size": [
+          0.566,
+          2.808,
+          0.566
+        ]
+      },
+      {
+        "center": [
+          1.212,
+          1.654,
+          0
+        ],
+        "size": [
+          0.566,
+          2.808,
+          0.566
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Royal entrance from Painted Swan Ballet Stage",
+    "dimensions_m": [
+      3.0,
+      4.127,
+      3.0
+    ],
+    "file": "portable/swanstage/crown.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Royal entrance",
+    "pivot": "ground",
+    "preview": "previews/swanstage/crown.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1f542d325f5ad896a6aa881eb7edfc06706d5d0108b532f075f9b149192eb838",
+    "sockets_m": {},
+    "source": "source/swanstage.py#crown",
+    "style": "stylized-low-poly",
+    "subcategory": "crown",
+    "tags": [
+      "arch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "ballet",
+      "swan"
+    ],
+    "triangles": 1020,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "swanstage.floor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.25,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.125,
+          0
+        ],
+        "size": [
+          3,
+          0.25,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Moonlit dance floor from Painted Swan Ballet Stage",
+    "dimensions_m": [
+      3.0,
+      0.25,
+      3.0
+    ],
+    "file": "portable/swanstage/floor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Moonlit dance floor",
+    "pivot": "ground",
+    "preview": "previews/swanstage/floor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5a07d03489c8b380b538fb2d537a6e508747d7c8e9973f3494ad1948ca80e29b",
+    "sockets_m": {},
+    "source": "source/swanstage.py#floor",
+    "style": "stylized-low-poly",
+    "subcategory": "floor",
+    "tags": [
+      "stage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "ballet",
+      "swan"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "swanstage.footlights": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.537,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.125,
+          0
+        ],
+        "size": [
+          3,
+          0.25,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.394,
+          1.281
+        ],
+        "size": [
+          2.866,
+          0.288,
+          0.358
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Orchestra edge lights from Painted Swan Ballet Stage",
+    "dimensions_m": [
+      3.0,
+      0.537,
+      3.0
+    ],
+    "file": "portable/swanstage/footlights.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Orchestra edge lights",
+    "pivot": "ground",
+    "preview": "previews/swanstage/footlights.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6afb56f9d79b303fe3cdc37051949e10c5617320e0d25db5475f2017f13a1e1c",
+    "sockets_m": {},
+    "source": "source/swanstage.py#footlights",
+    "style": "stylized-low-poly",
+    "subcategory": "footlights",
+    "tags": [
+      "lamps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "ballet",
+      "swan"
+    ],
+    "triangles": 858,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "swanstage.lake": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.278,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.125,
+          0
+        ],
+        "size": [
+          3,
+          0.25,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.764,
+          -1.288
+        ],
+        "size": [
+          3,
+          3.028,
+          0.251
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Moon lake backdrop from Painted Swan Ballet Stage",
+    "dimensions_m": [
+      3.0,
+      3.278,
+      3.0
+    ],
+    "file": "portable/swanstage/lake.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Moon lake backdrop",
+    "pivot": "ground",
+    "preview": "previews/swanstage/lake.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a62e497c12c8bb32336c14e682d5eb22345b87946e5de63b697c8658c685213b",
+    "sockets_m": {},
+    "source": "source/swanstage.py#lake",
+    "style": "stylized-low-poly",
+    "subcategory": "lake",
+    "tags": [
+      "water",
+      "stars"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "ballet",
+      "swan"
+    ],
+    "triangles": 600,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "swanstage.left": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.508,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.125,
+          0
+        ],
+        "size": [
+          3,
+          0.25,
+          3
+        ]
+      },
+      {
+        "center": [
+          -1.212,
+          1.879,
+          0
+        ],
+        "size": [
+          0.54,
+          3.258,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Velvet side drape from Painted Swan Ballet Stage",
+    "dimensions_m": [
+      3.0,
+      3.508,
+      3.0
+    ],
+    "file": "portable/swanstage/left.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Velvet side drape",
+    "pivot": "ground",
+    "preview": "previews/swanstage/left.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cd1eada31a90000d13064673dfebbecc0de73867fdda69ccee94037df06afb2f",
+    "sockets_m": {},
+    "source": "source/swanstage.py#left",
+    "style": "stylized-low-poly",
+    "subcategory": "left",
+    "tags": [
+      "left",
+      "curtain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "ballet",
+      "swan"
+    ],
+    "triangles": 596,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "swanstage.right": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.486,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.125,
+          0
+        ],
+        "size": [
+          3,
+          0.25,
+          3
+        ]
+      },
+      {
+        "center": [
+          1.201,
+          0.396,
+          0
+        ],
+        "size": [
+          0.422,
+          0.292,
+          2.183
+        ]
+      },
+      {
+        "center": [
+          1.201,
+          2.778,
+          0
+        ],
+        "size": [
+          0.413,
+          0.976,
+          2.173
+        ]
+      },
+      {
+        "center": [
+          1.201,
+          1.867,
+          1.214
+        ],
+        "size": [
+          0.56,
+          3.234,
+          0.56
+        ]
+      },
+      {
+        "center": [
+          1.201,
+          1.867,
+          -1.214
+        ],
+        "size": [
+          0.56,
+          3.234,
+          0.56
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pearl festoon wing from Painted Swan Ballet Stage",
+    "dimensions_m": [
+      3.0,
+      3.486,
+      3.0
+    ],
+    "file": "portable/swanstage/right.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pearl festoon wing",
+    "pivot": "ground",
+    "preview": "previews/swanstage/right.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fbea7fd3d48ab7ab74a456e605948884dd0a668dffb5677efe6ce79d916585e7",
+    "sockets_m": {},
+    "source": "source/swanstage.py#right",
+    "style": "stylized-low-poly",
+    "subcategory": "right",
+    "tags": [
+      "right",
+      "curtain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "ballet",
+      "swan"
+    ],
+    "triangles": 880,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
