@@ -1,0 +1,756 @@
+{
+  "leaflens.battery": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art battery",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leaflens/battery.png",
+    "license": "CC0-1.0",
+    "name": "Battery",
+    "preview": "portable/leaflens/battery.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "656c4f19fe1287ad96b497c081a25eb36f2b818a72b3b81c51f25c36932358a0",
+    "source": "source/leaflens.py",
+    "style": "pixel-art",
+    "subcategory": "battery",
+    "tags": [
+      "canopy",
+      "expedition",
+      "research",
+      "battery"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "canopy",
+      "expedition"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "leaflens.beetle": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art beetle",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leaflens/beetle.png",
+    "license": "CC0-1.0",
+    "name": "Beetle",
+    "preview": "portable/leaflens/beetle.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "55009b2280fe13afa83c66771fc764381d1a56d66b1ec087b1e7efb6b76e217e",
+    "source": "source/leaflens.py",
+    "style": "pixel-art",
+    "subcategory": "beetle",
+    "tags": [
+      "canopy",
+      "expedition",
+      "research",
+      "beetle"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "canopy",
+      "expedition"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "leaflens.binoculars": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "search": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/leaflens/scan.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art binoculars",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leaflens/binoculars.png",
+    "license": "CC0-1.0",
+    "name": "Binoculars",
+    "preview": "portable/leaflens/binoculars.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9b408d19c7d691282c9f096f5f4650eee0cd476cb955acff13b1753788dbc89e",
+    "source": "source/leaflens.py",
+    "style": "pixel-art",
+    "subcategory": "binoculars",
+    "tags": [
+      "canopy",
+      "expedition",
+      "research",
+      "binoculars"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "canopy",
+      "expedition"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "leaflens.camera": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art camera",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leaflens/camera.png",
+    "license": "CC0-1.0",
+    "name": "Camera",
+    "preview": "portable/leaflens/camera.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "05fc2dd40e5edad04fee8cbcc0669cfe81b58c7964ed8be984e90df8b2a2d557",
+    "source": "source/leaflens.py",
+    "style": "pixel-art",
+    "subcategory": "camera",
+    "tags": [
+      "canopy",
+      "expedition",
+      "research",
+      "camera"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "canopy",
+      "expedition"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "leaflens.canister": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art canister",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leaflens/canister.png",
+    "license": "CC0-1.0",
+    "name": "Canister",
+    "preview": "portable/leaflens/canister.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4de3f81c75d25efa1688fec571204cf14f83dc0d1cfe15e413bfc891c95c8ebc",
+    "source": "source/leaflens.py",
+    "style": "pixel-art",
+    "subcategory": "canister",
+    "tags": [
+      "canopy",
+      "expedition",
+      "research",
+      "canister"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "canopy",
+      "expedition"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "leaflens.compass": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art compass",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leaflens/compass.png",
+    "license": "CC0-1.0",
+    "name": "Compass",
+    "preview": "portable/leaflens/compass.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "871f0a54c0d4be90984d818261510eff7f1abc1b2b1ffb133cc3ba3bb0721850",
+    "source": "source/leaflens.py",
+    "style": "pixel-art",
+    "subcategory": "compass",
+    "tags": [
+      "canopy",
+      "expedition",
+      "research",
+      "compass"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "canopy",
+      "expedition"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "leaflens.fern": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art fern",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leaflens/fern.png",
+    "license": "CC0-1.0",
+    "name": "Fern",
+    "preview": "portable/leaflens/fern.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "20971ee81f47ac70d86ff5fb081b4775f0d6c05add9e1891be4bd067c97539e2",
+    "source": "source/leaflens.py",
+    "style": "pixel-art",
+    "subcategory": "fern",
+    "tags": [
+      "canopy",
+      "expedition",
+      "research",
+      "fern"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "canopy",
+      "expedition"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "leaflens.net": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art net",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leaflens/net.png",
+    "license": "CC0-1.0",
+    "name": "Net",
+    "preview": "portable/leaflens/net.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "431ded2a0081a4217f78f35e2399e47298aca5fb036b717b9758066584086282",
+    "source": "source/leaflens.py",
+    "style": "pixel-art",
+    "subcategory": "net",
+    "tags": [
+      "canopy",
+      "expedition",
+      "research",
+      "net"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "canopy",
+      "expedition"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "leaflens.notebook": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art notebook",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leaflens/notebook.png",
+    "license": "CC0-1.0",
+    "name": "Notebook",
+    "preview": "portable/leaflens/notebook.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b5aeecab3f55e62bc2752ddf07becf8a97e2dc486f38b5cfb07c8f6f02a253e6",
+    "source": "source/leaflens.py",
+    "style": "pixel-art",
+    "subcategory": "notebook",
+    "tags": [
+      "canopy",
+      "expedition",
+      "research",
+      "notebook"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "canopy",
+      "expedition"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "leaflens.orchid": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art orchid",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leaflens/orchid.png",
+    "license": "CC0-1.0",
+    "name": "Orchid",
+    "preview": "portable/leaflens/orchid.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "76866a35293e440733400870deeeeba447e532885c419bc43292f9eed4ed0349",
+    "source": "source/leaflens.py",
+    "style": "pixel-art",
+    "subcategory": "orchid",
+    "tags": [
+      "canopy",
+      "expedition",
+      "research",
+      "orchid"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "canopy",
+      "expedition"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "leaflens.pith": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art pith",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leaflens/pith.png",
+    "license": "CC0-1.0",
+    "name": "Pith",
+    "preview": "portable/leaflens/pith.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "838f8a8904870cf64f1a2451f4b7b3e2e2572fc0323d2864d83e3d7a1c664e5b",
+    "source": "source/leaflens.py",
+    "style": "pixel-art",
+    "subcategory": "pith",
+    "tags": [
+      "canopy",
+      "expedition",
+      "research",
+      "pith"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "canopy",
+      "expedition"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "leaflens.sample": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art sample",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leaflens/sample.png",
+    "license": "CC0-1.0",
+    "name": "Sample",
+    "preview": "portable/leaflens/sample.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "ee816dbbc73205c880928ba3ad560455bffc6650f1f62adf9add7cb527ed815d",
+    "source": "source/leaflens.py",
+    "style": "pixel-art",
+    "subcategory": "sample",
+    "tags": [
+      "canopy",
+      "expedition",
+      "research",
+      "sample"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "canopy",
+      "expedition"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "leaflens.spoor": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art spoor",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leaflens/spoor.png",
+    "license": "CC0-1.0",
+    "name": "Spoor",
+    "preview": "portable/leaflens/spoor.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a68883cd3803a8a156eb798e8a61f50c8e09b6c0d8bbbeb57c1e369ecef2cf99",
+    "source": "source/leaflens.py",
+    "style": "pixel-art",
+    "subcategory": "spoor",
+    "tags": [
+      "canopy",
+      "expedition",
+      "research",
+      "spoor"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "canopy",
+      "expedition"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "leaflens.telescope": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art telescope",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leaflens/telescope.png",
+    "license": "CC0-1.0",
+    "name": "Telescope",
+    "preview": "portable/leaflens/telescope.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1d04bbfa686b5cd189e931adb368a73de2afc89547315b7eb4fa274708bd0b45",
+    "source": "source/leaflens.py",
+    "style": "pixel-art",
+    "subcategory": "telescope",
+    "tags": [
+      "canopy",
+      "expedition",
+      "research",
+      "telescope"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "canopy",
+      "expedition"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "leaflens.tent": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tent",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leaflens/tent.png",
+    "license": "CC0-1.0",
+    "name": "Tent",
+    "preview": "portable/leaflens/tent.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "8618e23980cd4fe74762058786804f8cd24328876c2fb72096c1b2f1dbe88293",
+    "source": "source/leaflens.py",
+    "style": "pixel-art",
+    "subcategory": "tent",
+    "tags": [
+      "canopy",
+      "expedition",
+      "research",
+      "tent"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "canopy",
+      "expedition"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "leaflens.tracker": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tracker",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/leaflens/tracker.png",
+    "license": "CC0-1.0",
+    "name": "Tracker",
+    "preview": "portable/leaflens/tracker.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "82cd96ac7161c59083f6a089e1adf9bddecd943b7ddf4a42421b22fb9c1e720d",
+    "source": "source/leaflens.py",
+    "style": "pixel-art",
+    "subcategory": "tracker",
+    "tags": [
+      "canopy",
+      "expedition",
+      "research",
+      "tracker"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "canopy",
+      "expedition"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

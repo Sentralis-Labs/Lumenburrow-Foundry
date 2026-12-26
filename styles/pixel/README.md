@@ -103,6 +103,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Asteroid Ore Conveyor Tiles](../../showcase/spacebelt-v0.1.0-contact-sheet.png) | [Tiles](../../portable/spacebelt) | [Guide](../../docs/SPACEBELT.md) |
 | [Asteroid Refinery Sprites](../../showcase/stardross-v0.1.0-contact-sheet.png) | [Sprites](../../portable/stardross) | [Guide](../../docs/STARDROSS.md) |
 | [Candle Maker Sprites](../../showcase/waxlight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/waxlight) | [Guide](../../docs/WAXLIGHT.md) |
 | [Carpet Market Sprites](../../showcase/knotmart-v0.1.0-contact-sheet.png) | [Sprites](../../portable/knotmart) | [Guide](../../docs/KNOTMART.md) |
@@ -227,6 +228,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Savanna Field Camp Sprites](../../showcase/thorncamp-v0.1.0-contact-sheet.png) | [Sprites](../../portable/thorncamp) | [Guide](../../docs/THORNCAMP.md) |
 | [Savanna Game Trail Tiles](../../showcase/pawprint-v0.1.0-contact-sheet.png) | [Tiles](../../portable/pawprint) | [Guide](../../docs/PAWPRINT.md) |
 | [Snowy Street Tiles](../../showcase/driftlane-v0.1.0-contact-sheet.png) | [Snowy streets](../../portable/driftlane) | [Guide](../../docs/DRIFTLANE.md) |
+| [Treetop Rope Bridge Tiles](../../showcase/canopycord-v0.1.0-contact-sheet.png) | [Tiles](../../portable/canopycord) | [Guide](../../docs/CANOPYCORD.md) |
 | [Winter Weather Animations](../../showcase/rimepuff-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rimepuff) | [Guide](../../docs/RIMEPUFF.md) |
 
 [Back to top](#pixel)
@@ -267,6 +269,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Tavern Entertainment Icons](../../showcase/innbet-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/innbet) | [Guide](../../docs/INNBET.md) |
 | [Terrain Map Symbols](../../showcase/ridgefold-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/ridgefold) | [Guide](../../docs/RIDGEFOLD.md) |
 | [Tool Upgrade Status Icons](../../showcase/rivetkit-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/rivetkit) | [Guide](../../docs/RIVETKIT.md) |
+| [Treetop Research Sprites](../../showcase/leaflens-v0.1.0-contact-sheet.png) | [Sprites](../../portable/leaflens) | [Guide](../../docs/LEAFLENS.md) |
 | [Urban Maintenance Icons](../../showcase/ironworks-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/ironworks) | [Guide](../../docs/IRONWORKS.md) |
 | [Urban Transit Sign Icons](../../showcase/cityway-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/cityway) | [Guide](../../docs/CITYWAY.md) |
 | [Winter Pantry Icons](../../showcase/storecell-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/storecell) | [Guide](../../docs/STORECELL.md) |
@@ -375,6 +378,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Arcade Prize Sprites](../../showcase/prizepin-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/prizepin) | [Guide](../../docs/PRIZEPIN.md) |
 | [Bowling and Billiards Sprites](../../showcase/pocketlane-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pocketlane) | [Guide](../../docs/POCKETLANE.md) |
 | [Dog Agility Sprites](../../showcase/wagloop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/wagloop) | [Guide](../../docs/WAGLOOP.md) |
+| [Dragon Air Race Tiles](../../showcase/skycourse-v0.1.0-contact-sheet.png) | [Tiles](../../portable/skycourse) | [Guide](../../docs/SKYCOURSE.md) |
 | [Dragon Race Sprites](../../showcase/racedash-v0.1.0-contact-sheet.png) | [Sprites](../../portable/racedash) | [Guide](../../docs/RACEDASH.md) |
 | [Forest Adventure Park Sprites](../../showcase/cordpine-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cordpine) | [Guide](../../docs/CORDPINE.md) |
 | [Gliding Club Sprites](../../showcase/liftflag-v0.1.0-contact-sheet.png) | [Sprites](../../portable/liftflag) | [Guide](../../docs/LIFTFLAG.md) |
@@ -383,6 +387,8 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Mini Golf Sprites](../../showcase/puttshot-v0.1.0-contact-sheet.png) | [Sprites](../../portable/puttshot) | [Guide](../../docs/PUTTSHOT.md) |
 | [Roller Disco Sprites](../../showcase/glintspin-v0.1.0-contact-sheet.png) | [Sprites](../../portable/glintspin) | [Guide](../../docs/GLINTSPIN.md) |
 | [Skatepark Sprites](../../showcase/kickline-v0.1.0-contact-sheet.png) | [Sprites](../../portable/kickline) | [Guide](../../docs/KICKLINE.md) |
+| [Ski Park Piste Tiles](../../showcase/pisteturn-v0.1.0-contact-sheet.png) | [Tiles](../../portable/pisteturn) | [Guide](../../docs/PISTETURN.md) |
+| [Ski Park Sprites](../../showcase/pistesign-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pistesign) | [Guide](../../docs/PISTESIGN.md) |
 | [Squash Court Sprites](../../showcase/squashbell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/squashbell) | [Guide](../../docs/SQUASHBELL.md) |
 | [Street Basketball Sprites](../../showcase/streetshot-v0.1.0-contact-sheet.png) | [Sprites](../../portable/streetshot) | [Guide](../../docs/STREETSHOT.md) |
 | [Tennis Club Sprites](../../showcase/setclub-v0.1.0-contact-sheet.png) | [Sprites](../../portable/setclub) | [Guide](../../docs/SETCLUB.md) |

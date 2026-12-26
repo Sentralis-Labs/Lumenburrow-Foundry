@@ -599,3 +599,13 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Cozy Badger Bakers | source/crumbkin.py, source/mesh.py | Original AI-assisted Cozy Badger Bakers artwork. No third-party material. |
 | Cozy Woodland Bakehouse | source/hearthloaf.py, source/mesh.py | Original AI-assisted Cozy Woodland Bakehouse artwork. No third-party material. |
 | Badger Bakery Sprites | source/bunbeat.py | Original AI-assisted Badger Bakery Sprites artwork. No third-party material. The knead loop extends the baker and the atlas combines the individual sprites. |
+| Painted Rainforest Primates | source/vinekin.py, source/mesh.py | Original AI-assisted Painted Rainforest Primates artwork. No third-party material. |
+| Painted Treetop Outposts | source/perchpost.py, source/mesh.py | Original AI-assisted Painted Treetop Outposts artwork. No third-party material. |
+| Treetop Research Sprites | source/leaflens.py | Original AI-assisted Treetop Research Sprites artwork. No third-party material. The scan loop extends the binoculars and the atlas combines the individual sprites. |
+| Voxel Snow Groomers and Sleds | source/powdertread.py, source/mesh.py | Original AI-assisted Voxel Snow Groomers and Sleds artwork. No third-party material. |
+| Voxel Ski Park | source/poleslope.py, source/mesh.py | Original AI-assisted Voxel Ski Park artwork. No third-party material. |
+| Ski Park Sprites | source/pistesign.py | Original AI-assisted Ski Park Sprites artwork. No third-party material. The slalom loop extends the skier and the atlas combines the individual sprites. |
+| Treetop Rope Bridge Tiles | source/canopycord.py | Original AI-assisted Treetop Rope Bridge Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Ski Park Piste Tiles | source/pisteturn.py | Original AI-assisted Ski Park Piste Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Asteroid Ore Conveyor Tiles | source/spacebelt.py | Original AI-assisted Asteroid Ore Conveyor Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Dragon Air Race Tiles | source/skycourse.py | Original AI-assisted Dragon Air Race Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |

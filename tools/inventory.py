@@ -213,6 +213,10 @@ flaretail
 loopcloud
 crumbkin
 hearthloaf
+vinekin
+perchpost
+powdertread
+poleslope
 dunemouth
 coalcoil
 resinrow
@@ -575,6 +579,12 @@ dockdance
 stardross
 racedash
 bunbeat
+leaflens
+pistesign
+canopycord
+pisteturn
+spacebelt
+skycourse
 saltspur
 scentstall
 skyplume
@@ -806,6 +816,12 @@ COLLECTIONS = {
     "stardross": ("stardross.json", "0.1.0"),
     "racedash": ("racedash.json", "0.1.0"),
     "bunbeat": ("bunbeat.json", "0.1.0"),
+    "leaflens": ("leaflens.json", "0.1.0"),
+    "pistesign": ("pistesign.json", "0.1.0"),
+    "canopycord": ("canopycord.json", "0.1.0"),
+    "pisteturn": ("pisteturn.json", "0.1.0"),
+    "spacebelt": ("spacebelt.json", "0.1.0"),
+    "skycourse": ("skycourse.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -1010,6 +1026,10 @@ COLLECTIONS = {
     "loopcloud": ("loopcloud.json", "0.1.0"),
     "crumbkin": ("crumbkin.json", "0.1.0"),
     "hearthloaf": ("hearthloaf.json", "0.1.0"),
+    "vinekin": ("vinekin.json", "0.1.0"),
+    "perchpost": ("perchpost.json", "0.1.0"),
+    "powdertread": ("powdertread.json", "0.1.0"),
+    "poleslope": ("poleslope.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -2758,6 +2778,22 @@ def audit(base):
         path = f"portable/bunbeat/{filename}.png"
         png(path, (width,32))
         claim(files, path, "bunbeat " + filename)
+    for filename,width in (("atlas",512),("scan",256)):
+        path = f"portable/leaflens/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "leaflens " + filename)
+    for filename,width in (("atlas",512),("slalom",256)):
+        path = f"portable/pistesign/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "pistesign " + filename)
+    png("portable/canopycord/atlas.png", (512,32))
+    claim(files, "portable/canopycord/atlas.png", "canopycord atlas")
+    png("portable/pisteturn/atlas.png", (512,32))
+    claim(files, "portable/pisteturn/atlas.png", "pisteturn atlas")
+    png("portable/spacebelt/atlas.png", (512,32))
+    claim(files, "portable/spacebelt/atlas.png", "spacebelt atlas")
+    png("portable/skycourse/atlas.png", (512,32))
+    claim(files, "portable/skycourse/atlas.png", "skycourse atlas")
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
