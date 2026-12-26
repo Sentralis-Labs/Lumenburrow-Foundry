@@ -681,3 +681,6 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Stylized Wind Carved Mesas | source/windmesa.py, source/mesh.py | Original AI-assisted Stylized Wind Carved Mesas artwork. No third-party material. |
 | Stylized Desert Succulents | source/sandbloom.py, source/mesh.py | Original AI-assisted Stylized Desert Succulents artwork. No third-party material. |
 | Desert Mesa Sprites | source/mesasun.py | Original AI-assisted Desert Mesa Sprites artwork. No third-party material. The rolling loop extends the tumbleweed and the atlas combines the individual sprites. |
+| Cozy Courier Hat Badges | source/postpin.py, source/mesh.py | Original AI-assisted Cozy Courier Hat Badges artwork. No third-party material. |
+| Cozy Courier Parcel Toppers | source/giftwrap.py, source/mesh.py | Original AI-assisted Cozy Courier Parcel Toppers artwork. No third-party material. |
+| Courier Dressing Room Sprites | source/postrobe.py | Original AI-assisted Courier Dressing Room Sprites artwork. No third-party material. The selecting loop extends the cursor and the atlas combines the individual sprites. |

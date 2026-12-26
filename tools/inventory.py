@@ -252,6 +252,8 @@ vaultarch
 vesperwing
 windmesa
 sandbloom
+postpin
+giftwrap
 dunemouth
 coalcoil
 resinrow
@@ -657,6 +659,7 @@ lotuswalk
 sunbus
 roseglass
 mesasun
+postrobe
 saltspur
 scentstall
 skyplume
@@ -931,6 +934,7 @@ COLLECTIONS = {
     "sunbus": ("sunbus.json", "0.1.0"),
     "roseglass": ("roseglass.json", "0.1.0"),
     "mesasun": ("mesasun.json", "0.1.0"),
+    "postrobe": ("postrobe.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -1174,6 +1178,8 @@ COLLECTIONS = {
     "vesperwing": ("vesperwing.json", "0.1.0"),
     "windmesa": ("windmesa.json", "0.1.0"),
     "sandbloom": ("sandbloom.json", "0.1.0"),
+    "postpin": ("postpin.json", "0.1.0"),
+    "giftwrap": ("giftwrap.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -3058,6 +3064,10 @@ def audit(base):
         path = f"portable/mesasun/{filename}.png"
         png(path, (width,32))
         claim(files, path, "mesasun " + filename)
+    for filename,width in (("atlas",512),("selecting",256)):
+        path = f"portable/postrobe/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "postrobe " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
