@@ -74,7 +74,7 @@ for index, name in enumerate(["quill","lamp","levitate","scroll","globe","glyph"
                 line([(16,16),(16+round(9*cos(b)),16+round(9*sin(b)))],ice if j else sun)
             oval(13,13,7,7,sky)
         elif index==6:
-            rect(4,11,24,16,foam)
+            rect(4,11,24,16,wood);rect(5,12,22,14,foam)
             line([(4,11),(16,21),(27,11)],wood)
             oval(12,15,9,10,buoy)
             rect(13,3+z,6,9,deep)
@@ -90,11 +90,12 @@ for index, name in enumerate(["quill","lamp","levitate","scroll","globe","glyph"
             poly([(13,8),(20,8),(20+x,25+y),(16+x,21+y),(13+x,25+y)],sun)
         elif index==9:
             book(4,21,24,buoy)
+            oval(6,8,19,16,sky)
             oval(7,9,17,14,deep)
             for k in (9,18):
                 poly([(k-1,5),(k+5,12),(k,13)],deep)
                 rect(k+1+x//2,14,3,3,ice)
-            line([(22,20),(25+x,17),(24+x,10+y)],deep,3)
+            line([(22,20),(25+x,17),(24+x,10+y)],sky,3)
         elif index==10:
             oval(7,15,18,13,sea);rect(10,13,12,5,deep)
             for j in range(3):
@@ -102,11 +103,11 @@ for index, name in enumerate(["quill","lamp","levitate","scroll","globe","glyph"
                 oval(9+j*5,14-t,3,3,sky if j else ice)
         elif index==11:
             for v in (6,14,22):book(3,v,26,fir)
-            for k in (6,16):line([(k+z,4),(k+z-2,28)],deep,3)
+            for k in (6,16):line([(k+z,4),(k+z-2,28)],sky,3)
             for j in range(4):rect(5+z,7+j*6,10,2,wood)
         elif index==12:
             rect(10,12,12,16,sea)
-            rect(12,4+z,8,14,foam)
+            rect(12,4+z,8,9,wood)
             rect(9,3+z,14,4,fir)
             rect(9,14,14,4,sun)
             shine(16+x,22,ice)
@@ -116,7 +117,7 @@ for index, name in enumerate(["quill","lamp","levitate","scroll","globe","glyph"
             oval(13,16,6,6,deep);rect(15,20,2,5,deep)
             shine(17+x,17-y,foam)
         elif index==14:
-            for k in (4,17):rect(k,7,11,19,foam)
+            for k in (4,17):rect(k,7,11,19,wood);rect(k+1,8,9,17,foam)
             rect(15,7,2,19,fir)
             oval(8,9,16,14,deep)
             shine(16+x*2,16+y*2,ice)
