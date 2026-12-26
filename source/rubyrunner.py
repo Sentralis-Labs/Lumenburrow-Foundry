@@ -37,6 +37,7 @@ for i, name in enumerate(["marble","north","east","ne","south","vertical","se","
     if i:
         draw.polygon([(16,10),(22,16),(16,22),(10,16)],fill=velvet,outline=trim)
         draw.polygon([(12,14),(16,16),(20,14),(19,18),(13,18)],fill=trim)
+        for x in (13,17):draw.rectangle((x,16,x+1,16),fill=edge)
     bounds = cell.getbbox()
     if bounds != (0,0,32,32):
         raise ValueError(name)
