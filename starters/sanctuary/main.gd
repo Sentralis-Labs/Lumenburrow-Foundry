@@ -139,7 +139,7 @@ func route():
 
 func animate(dt):
     time+=dt
-    var t=fmod(time*.75,path.size()-1)
+    var t=minf(time*.75,path.size()-1.001) if solved else fmod(time*.75,path.size()-1)
     moth.position=path[int(t)].lerp(path[int(t)+1],fmod(t,1))+Vector3.UP*.56
     wings[0].rotation.z=sin(time*17)*.78
     wings[1].rotation.z=-wings[0].rotation.z
@@ -155,6 +155,7 @@ func play(key):
 
 func verify():
     for i in range(3): play(KEY_1)
+    animate(.74)
     await capture()
     assert(path.size()==3)
     for key in [KEY_2,KEY_2,KEY_3,KEY_3,KEY_4,KEY_4,KEY_4]: play(key)
