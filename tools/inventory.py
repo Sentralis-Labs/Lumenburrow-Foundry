@@ -260,6 +260,10 @@ steamrim
 heatfin
 thorncourt
 moonpetal
+vaultsleep
+nightwatch
+spicegate
+dunekit
 dunemouth
 coalcoil
 resinrow
@@ -676,6 +680,8 @@ abbeyclay
 loomtrim
 decksteel
 calcirock
+mourning
+saffronpot
 saltspur
 scentstall
 skyplume
@@ -961,6 +967,8 @@ COLLECTIONS = {
     "loomtrim": ("loomtrim.json", "0.1.0"),
     "decksteel": ("decksteel.json", "0.1.0"),
     "calcirock": ("calcirock.json", "0.1.0"),
+    "mourning": ("mourning.json", "0.1.0"),
+    "saffronpot": ("saffronpot.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -1212,6 +1220,10 @@ COLLECTIONS = {
     "heatfin": ("heatfin.json", "0.1.0"),
     "thorncourt": ("thorncourt.json", "0.1.0"),
     "moonpetal": ("moonpetal.json", "0.1.0"),
+    "vaultsleep": ("vaultsleep.json", "0.1.0"),
+    "nightwatch": ("nightwatch.json", "0.1.0"),
+    "spicegate": ("spicegate.json", "0.1.0"),
+    "dunekit": ("dunekit.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -3132,6 +3144,14 @@ def audit(base):
     claim(files, "portable/decksteel/atlas.png", "decksteel atlas")
     png("portable/calcirock/atlas.png", (512,32))
     claim(files, "portable/calcirock/atlas.png", "calcirock atlas")
+    for filename,width in (("atlas",512),("flickering",256)):
+        path = f"portable/mourning/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "mourning " + filename)
+    for filename,width in (("atlas",512),("pouring",256)):
+        path = f"portable/saffronpot/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "saffronpot " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

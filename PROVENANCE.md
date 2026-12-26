@@ -700,3 +700,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Cozy Patchwork Fabric Tiles | source/loomtrim.py | Original AI-assisted Cozy Patchwork Fabric Tiles artwork. No third-party material. The atlas combines sixteen freely repeatable surface designs. |
 | Retro Machine Panel Tiles | source/decksteel.py | Original AI-assisted Retro Machine Panel Tiles artwork. No third-party material. The atlas combines sixteen freely repeatable surface designs. |
 | Geothermal Mineral Surface Tiles | source/calcirock.py | Original AI-assisted Geothermal Mineral Surface Tiles artwork. No third-party material. The atlas combines sixteen freely repeatable surface designs. |
+| Gothic Tomb Monuments | source/vaultsleep.py, source/mesh.py | Original AI-assisted Gothic Tomb Monuments artwork. No third-party material. |
+| Gothic Mausoleum Wardens | source/nightwatch.py, source/mesh.py | Original AI-assisted Gothic Mausoleum Wardens artwork. No third-party material. |
+| Mausoleum Memorial Sprites | source/mourning.py | Original AI-assisted Mausoleum Memorial Sprites artwork. No third-party material. The flickering loop extends the votive and the atlas combines the individual sprites. |
+| Stylized Canyon Bazaar Stalls | source/spicegate.py, source/mesh.py | Original AI-assisted Stylized Canyon Bazaar Stalls artwork. No third-party material. |
+| Stylized Spice Merchants | source/dunekit.py, source/mesh.py | Original AI-assisted Stylized Spice Merchants artwork. No third-party material. |
+| Canyon Bazaar Sprites | source/saffronpot.py | Original AI-assisted Canyon Bazaar Sprites artwork. No third-party material. The pouring loop extends the scoop and the atlas combines the individual sprites. |

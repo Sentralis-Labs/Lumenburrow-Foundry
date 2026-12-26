@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Gothic Tomb Monuments, Gothic Mausoleum Wardens, Mausoleum Memorial Sprites, Stylized Canyon Bazaar Stalls, Stylized Spice Merchants, Canyon Bazaar Sprites.
+
 - Added Geothermal Spring Effects, Thornwood Spell Effects, Adventure Menu Focus Animations, Gothic Encaustic Floor Tiles, Cozy Patchwork Fabric Tiles, Retro Machine Panel Tiles, Geothermal Mineral Surface Tiles.
 
 - Added Stylized Geothermal Terraces, Stylized Thermal Spring Wildlife, Thermal Spring Sprites, Gothic Thornwood Ruins, Gothic Night Garden Plants, Thornwood Ruin Sprites.

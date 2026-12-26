@@ -6,12 +6,12 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [69](#animals-and-characters-3d) | [40](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [92](#architecture-and-interiors-3d) | [16](#architecture-and-interiors-2d) |
+| [Animals and characters](#animals-and-characters) | [70](#animals-and-characters-3d) | [40](#animals-and-characters-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [93](#architecture-and-interiors-3d) | [17](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [25](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [32](#caves-and-mining-3d) | [9](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [71](#crafts-and-workshops-3d) | [30](#crafts-and-workshops-2d) |
-| [Fantasy and magic](#fantasy-and-magic) | [69](#fantasy-and-magic-3d) | [38](#fantasy-and-magic-2d) |
+| [Fantasy and magic](#fantasy-and-magic) | [70](#fantasy-and-magic-3d) | [38](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [93](#farms-and-food-production-3d) | [35](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [38](#landscapes-and-trails-3d) | [23](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [41](#maps-and-inventory-icons-2d) |
@@ -19,7 +19,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Plants and gardens](#plants-and-gardens) | [45](#plants-and-gardens-3d) | [13](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [54](#public-services-and-utilities-3d) | [16](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [57](#roads-and-transportation-3d) | [15](#roads-and-transportation-2d) |
-| [Shops and hospitality](#shops-and-hospitality) | [43](#shops-and-hospitality-3d) | [15](#shops-and-hospitality-2d) |
+| [Shops and hospitality](#shops-and-hospitality) | [44](#shops-and-hospitality-3d) | [16](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [38](#sports-and-recreation-3d) | [19](#sports-and-recreation-2d) |
 | [Waterways and seafaring](#waterways-and-seafaring) | [47](#waterways-and-seafaring-3d) | [28](#waterways-and-seafaring-2d) |
 
@@ -92,6 +92,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Savanna Herd Animals](showcase/plainstride-v0.1.0-contact-sheet.png) | [Models](portable/plainstride) | [Guide](docs/PLAINSTRIDE.md) |
 | [Savanna Predators and Birds](showcase/grasshunt-v0.1.0-contact-sheet.png) | [Models](portable/grasshunt) | [Guide](docs/GRASSHUNT.md) |
 | [Southern Ocean Wildlife](showcase/australis-v0.1.0-contact-sheet.png) | [Models](portable/australis) | [Guide](docs/AUSTRALIS.md) |
+| [Stylized Spice Merchants](showcase/dunekit-v0.1.0-contact-sheet.png) | [Models](portable/dunekit) | [Guide](docs/DUNEKIT.md) |
 | [Stylized Thermal Spring Wildlife](showcase/heatfin-v0.1.0-contact-sheet.png) | [Models](portable/heatfin) | [Guide](docs/HEATFIN.md) |
 | [Tropical Aquarium Fish](showcase/finpool-v0.1.0-contact-sheet.png) | [Models](portable/finpool) | [Guide](docs/FINPOOL.md) |
 | [Voxel Clockwork Birds](showcase/brassbeak-v0.1.0-contact-sheet.png) | [Models](portable/brassbeak) | [Guide](docs/BRASSBEAK.md) |
@@ -189,6 +190,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Gothic Church Walls and Windows](showcase/ogeefall-v0.1.0-contact-sheet.png) | [Models](portable/ogeefall) | [Guide](docs/OGEEFALL.md) |
 | [Gothic Stone Waterspouts](showcase/rainmaw-v0.1.0-contact-sheet.png) | [Models](portable/rainmaw) | [Guide](docs/RAINMAW.md) |
 | [Gothic Thornwood Ruins](showcase/thorncourt-v0.1.0-contact-sheet.png) | [Models](portable/thorncourt) | [Guide](docs/THORNCOURT.md) |
+| [Gothic Tomb Monuments](showcase/vaultsleep-v0.1.0-contact-sheet.png) | [Models](portable/vaultsleep) | [Guide](docs/VAULTSLEEP.md) |
 | [Guild Council Furniture](showcase/charterbay-v0.1.0-contact-sheet.png) | [Models](portable/charterbay) | [Guide](docs/CHARTERBAY.md) |
 | [Guildhall Dining Furniture](showcase/hearthcourt-v0.1.0-contact-sheet.png) | [Models](portable/hearthcourt) | [Guide](docs/HEARTHCOURT.md) |
 | [Hillside Cottage Kitchen](showcase/nookettle-v0.1.0-contact-sheet.png) | [Models](portable/nookettle) | [Guide](docs/NOOKETTLE.md) |
@@ -267,6 +269,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Clock Tower Sprites](showcase/chimeday-v0.1.0-contact-sheet.png) | [Sprites](portable/chimeday) | [Guide](docs/CHIMEDAY.md) |
 | [Desert Village Sprites](showcase/clayvista-v0.1.0-contact-sheet.png) | [Sprites](portable/clayvista) | [Guide](docs/CLAYVISTA.md) |
 | [Gothic Encaustic Floor Tiles](showcase/abbeyclay-v0.1.0-contact-sheet.png) | [Tiles](portable/abbeyclay) | [Guide](docs/ABBEYCLAY.md) |
+| [Mausoleum Memorial Sprites](showcase/mourning-v0.1.0-contact-sheet.png) | [Sprites](portable/mourning) | [Guide](docs/MOURNING.md) |
 | [Medieval Attic Sprites](showcase/garretglow-v0.1.0-contact-sheet.png) | [Sprites](portable/garretglow) | [Guide](docs/GARRETGLOW.md) |
 | [Office Tower Sprites](showcase/liftlight-v0.1.0-contact-sheet.png) | [Sprites](portable/liftlight) | [Guide](docs/LIFTLIGHT.md) |
 | [Palace Floor Tiles](showcase/stonecourt-v0.1.0-contact-sheet.png) | [Floor tiles](portable/stonecourt) | [Guide](docs/STONECOURT.md) |
@@ -554,6 +557,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Giant Spiders and Nests](showcase/orbsilk-v0.1.0-contact-sheet.png) | [Models](portable/orbsilk) | [Guide](docs/ORBSILK.md) |
 | [Giant Tortoise Village](showcase/shellstead-v0.1.0-contact-sheet.png) | [Models](portable/shellstead) | [Guide](docs/SHELLSTEAD.md) |
 | [Goblin Metal Workshop](showcase/coppersnout-v0.1.0-contact-sheet.png) | [Models](portable/coppersnout) | [Guide](docs/COPPERSNOUT.md) |
+| [Gothic Mausoleum Wardens](showcase/nightwatch-v0.1.0-contact-sheet.png) | [Models](portable/nightwatch) | [Guide](docs/NIGHTWATCH.md) |
 | [Gothic Stone Gargoyles](showcase/vesperwing-v0.1.0-contact-sheet.png) | [Models](portable/vesperwing) | [Guide](docs/VESPERWING.md) |
 | [Griffin Courier Roost](showcase/galeperch-v0.1.0-contact-sheet.png) | [Models](portable/galeperch) | [Guide](docs/GALEPERCH.md) |
 | [Haunted Guest Suite](showcase/crookguest-v0.1.0-contact-sheet.png) | [Models](portable/crookguest) | [Guide](docs/CROOKGUEST.md) |
@@ -1289,6 +1293,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Roadside Diner Exterior](showcase/jetmalt-v0.1.0-contact-sheet.png) | [Models](portable/jetmalt) | [Guide](docs/JETMALT.md) |
 | [Shoe and Leather Market Stall](showcase/hidefair-v0.1.0-contact-sheet.png) | [Models](portable/hidefair) | [Guide](docs/HIDEFAIR.md) |
 | [Sidewalk Cafe Terrace](showcase/limebar-v0.1.0-contact-sheet.png) | [Models](portable/limebar) | [Guide](docs/LIMEBAR.md) |
+| [Stylized Canyon Bazaar Stalls](showcase/spicegate-v0.1.0-contact-sheet.png) | [Models](portable/spicegate) | [Guide](docs/SPICEGATE.md) |
 | [Village Bakery Storefront](showcase/crustwick-v0.1.0-contact-sheet.png) | [Models](portable/crustwick) | [Guide](docs/CRUSTWICK.md) |
 | [Village Cloth Shop](showcase/silkfold-v0.1.0-contact-sheet.png) | [Models](portable/silkfold) | [Guide](docs/SILKFOLD.md) |
 | [Village Florist Stall](showcase/petalshop-v0.1.0-contact-sheet.png) | [Models](portable/petalshop) | [Guide](docs/PETALSHOP.md) |
@@ -1305,6 +1310,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | --- | --- | --- |
 | [Art Deco Hotel Sprites](showcase/brassguest-v0.1.0-contact-sheet.png) | [Sprites](portable/brassguest) | [Guide](docs/BRASSGUEST.md) |
 | [Badger Bakery Sprites](showcase/bunbeat-v0.1.0-contact-sheet.png) | [Sprites](portable/bunbeat) | [Guide](docs/BUNBEAT.md) |
+| [Canyon Bazaar Sprites](showcase/saffronpot-v0.1.0-contact-sheet.png) | [Sprites](portable/saffronpot) | [Guide](docs/SAFFRONPOT.md) |
 | [Caravan Market Sprites](showcase/dunewick-v0.1.0-contact-sheet.png) | [Sprites](portable/dunewick) | [Guide](docs/DUNEWICK.md) |
 | [Fish Market Sprites](showcase/fishyard-v0.1.0-contact-sheet.png) | [Sprites](portable/fishyard) | [Guide](docs/FISHYARD.md) |
 | [Florist Shop Sprites](showcase/roseloop-v0.1.0-contact-sheet.png) | [Sprites](portable/roseloop) | [Guide](docs/ROSELOOP.md) |
