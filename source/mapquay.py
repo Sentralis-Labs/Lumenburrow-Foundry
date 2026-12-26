@@ -31,9 +31,9 @@ for index, name in enumerate(["globe","arch","compass","window","quay","roof","p
         oval(5,3,22,21,brass);oval(7,5,18,17,glass)
         for k in range(8):
             x=(2*k+2*f)%16+8
-            y=8+(k*5)%10
-            rect(x,y,2,2,paper if k%3 else lime)
-        rect(6,13,20,1,brass);rect(9+f*2,8,1,11,lime)
+            y=9+((k*7)%9)
+            if (x-15)**2+(y-13)**2<57:rect(x,y,2,2,paper if k%3 else lime)
+        rect(6,13,20,1,brass);rect(9+f*2,10 if f in (0,7) else 8,1,7 if f in (0,7) else 11,lime)
     def frame():
         for u in (4,24):rect(u,4,4,23,slate);rect(u-1,22,6,6,navy)
         rect(3,3,26,4,navy)
@@ -88,7 +88,7 @@ for index, name in enumerate(["globe","arch","compass","window","quay","roof","p
         rect(16,10,10,11,paper)
         for v in (9,19):rect(15,v,12,4,jade)
     elif name=="chart":
-        rect(5,5,22,22,paper);line([(5,16),(12,12),(14,19),(21,17),(27,23)],glass,3);oval(18,7,6,6,brass)
+        rect(4,4,24,24,brass);rect(5,5,22,22,paper);line([(5,16),(12,12),(14,19),(21,17),(27,23)],glass,3);oval(18,7,6,6,brass)
     elif name=="divider":
         line([(6,26),(16,7),(26,26)],brass,3);rect(9,17,14,2,slate);oval(12,3,8,8,navy)
     elif name=="quill":
