@@ -29,7 +29,7 @@ for i, name in enumerate(["snow","north","east","ne","south","vertical","se","we
             if inside and seed<12:c=shade
             if d<=17:
                 c=ballast if not inside or seed>27 else ice
-                if (north_south and y%8 in (2,3,4)) or (east_west and x%8 in (2,3,4)):c=tie
+                if inside and ((north_south and y%8 in (2,3,4)) or (east_west and x%8 in (2,3,4))):c=tie
                 if d in (11,13):c=rail if d==13 else glint
             elif d<=19:c=ice
             elif d<=23:c=shade
