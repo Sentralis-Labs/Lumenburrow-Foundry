@@ -38,7 +38,7 @@ for i, name in enumerate(["silt","north","east","ne","south","vertical","se","we
             if d==3:c=ray
             if d==1:c=gem
             draw.point((x,y),fill=c)
-    if i:
+    if i in (1,2,4,8,15):
         draw.polygon([(16,6),(25,16),(16,25),(6,16)],fill=edge,outline=ray)
         draw.polygon([(16,10),(20,16),(16,21),(11,16)],fill=gem)
         draw.line([(16,13),(16,17)],fill=ray,width=2)
