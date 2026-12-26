@@ -143,6 +143,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Mushroom Cave Garden Sprites](../../showcase/duskcap-v0.1.0-contact-sheet.png) | [Sprites](../../portable/duskcap) | [Guide](../../docs/DUSKCAP.md) |
 | [Obsidian Encounter Sprites](../../showcase/ventpulse-v0.1.0-contact-sheet.png) | [Sprites](../../portable/ventpulse) | [Guide](../../docs/VENTPULSE.md) |
 | [Rune Archive Sprites](../../showcase/runespark-v0.1.0-contact-sheet.png) | [Sprites](../../portable/runespark) | [Guide](../../docs/RUNESPARK.md) |
+| [Scarab Vault Sprites](../../showcase/duskseal-v0.1.0-contact-sheet.png) | [Sprites](../../portable/duskseal) | [Guide](../../docs/DUSKSEAL.md) |
 | [Sky Island Bridge Tiles](../../showcase/skychain-v0.1.0-contact-sheet.png) | [Tiles](../../portable/skychain) | [Guide](../../docs/SKYCHAIN.md) |
 | [Snail Caravan Sprites](../../showcase/shellstride-v0.1.0-contact-sheet.png) | [Sprites](../../portable/shellstride) | [Guide](../../docs/SHELLSTRIDE.md) |
 | [Spider Cave Sprites](../../showcase/webglen-v0.1.0-contact-sheet.png) | [Sprites](../../portable/webglen) | [Guide](../../docs/WEBGLEN.md) |
@@ -326,6 +327,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Caravan Market Sprites](../../showcase/dunewick-v0.1.0-contact-sheet.png) | [Sprites](../../portable/dunewick) | [Guide](../../docs/DUNEWICK.md) |
 | [Fish Market Sprites](../../showcase/fishyard-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fishyard) | [Guide](../../docs/FISHYARD.md) |
 | [Florist Shop Sprites](../../showcase/roseloop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/roseloop) | [Guide](../../docs/ROSELOOP.md) |
+| [Mall Shopping Sprites](../../showcase/mallcard-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mallcard) | [Guide](../../docs/MALLCARD.md) |
 | [Mushroom Inn Sprites](../../showcase/hearthcap-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hearthcap) | [Guide](../../docs/HEARTHCAP.md) |
 | [Noodle Bar Sprites](../../showcase/slurprow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/slurprow) | [Guide](../../docs/SLURPROW.md) |
 | [Old City Storefront Sprites](../../showcase/rowrise-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rowrise) | [Guide](../../docs/ROWRISE.md) |

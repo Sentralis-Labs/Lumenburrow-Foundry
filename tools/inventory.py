@@ -161,6 +161,10 @@ reedlodge
 brookpaws
 boughfort
 hootwatch
+sunglyph
+gemcarapace
+mallbay
+tailorline
 dunemouth
 coalcoil
 resinrow
@@ -480,6 +484,8 @@ featherpost
 lumencut
 otterbend
 leafhold
+duskseal
+mallcard
 saltspur
 scentstall
 skyplume
@@ -668,6 +674,8 @@ COLLECTIONS = {
     "lumencut": ("lumencut.json", "0.1.0"),
     "otterbend": ("otterbend.json", "0.1.0"),
     "leafhold": ("leafhold.json", "0.1.0"),
+    "duskseal": ("duskseal.json", "0.1.0"),
+    "mallcard": ("mallcard.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -820,6 +828,10 @@ COLLECTIONS = {
     "brookpaws": ("brookpaws.json", "0.1.0"),
     "boughfort": ("boughfort.json", "0.1.0"),
     "hootwatch": ("hootwatch.json", "0.1.0"),
+    "sunglyph": ("sunglyph.json", "0.1.0"),
+    "gemcarapace": ("gemcarapace.json", "0.1.0"),
+    "mallbay": ("mallbay.json", "0.1.0"),
+    "tailorline": ("tailorline.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -2412,6 +2424,14 @@ def audit(base):
     claim(files, "portable/otterbend/atlas.png", "otterbend atlas")
     png("portable/leafhold/atlas.png", (512,32))
     claim(files, "portable/leafhold/atlas.png", "leafhold atlas")
+    for filename,width in (("atlas",512),("glimmer",256)):
+        path = f"portable/duskseal/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "duskseal " + filename)
+    for filename,width in (("atlas",512),("swipe",256)):
+        path = f"portable/mallcard/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "mallcard " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
