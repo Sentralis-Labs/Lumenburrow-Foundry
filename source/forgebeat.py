@@ -54,7 +54,7 @@ for index, name in enumerate(["anvil","bellows","wheel","loom","saw","oven","spi
             line([(5,15),(27,6+v)],wood,3)
             line([(5,17),(27,25-v)],wood,3)
             rect(2,15,4,4,silver)
-            rect(22+u,14,3,5,wheat)
+            rect(16+u,14,3,5,wheat)
         elif name=="wheel":
             rect(6,23,20,5,wood)
             spoke(15,14,11)
@@ -79,9 +79,9 @@ for index, name in enumerate(["anvil","bellows","wheel","loom","saw","oven","spi
             poly([(9,23),(13+u,12+v),(17,18),(21,14-v),(22,24)],fire)
             oval(14+u,19,6,6,wheat)
         elif name=="spindle":
-            line([(16,3),(16+u,19)],oak,3)
+            line([(16,3),(16+u,20+v)],oak,3)
             oval(8+u,13+v,16,8,wood)
-            rect(13+u,17+v,6,8,cream)
+            rect(13+u,17+v,6,8,plum)
             line([(17+u,23+v),(25,27)],mint)
         elif name=="press":
             for x in (5,24):rect(x,7,3,21,oak)
@@ -126,13 +126,13 @@ for index, name in enumerate(["anvil","bellows","wheel","loom","saw","oven","spi
         elif name=="mill":
             poly([(6,28),(11,7),(21,7),(26,28)],wood)
             for i in range(4):
-                line([(16,15),orbit(16,15,11,i*pi/2)],cream if i else red,4)
+                line([(16,15),orbit(16,15,11,i*pi/2)],mint if i else red,4)
             oval(13,12,7,7,oak)
         else:
             rect(6,21,20,8,iron)
             oval(6,18,20,6,wheat)
             line([(9+u,5+v),(23+u,5+v)],oak,3)
-            for x in (10,16,22):rect(x+u,6+v,3,13,cream)
+            for x in (10,16,22):rect(x+u,6+v,3,13,red)
     animate(0)
     bounds = cell.getbbox()
     if not bounds or min(bounds[:2]) < 2 or max(bounds[2:]) > 30:
