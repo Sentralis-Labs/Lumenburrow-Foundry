@@ -51,7 +51,7 @@ for index, name in enumerate(["mirrorball","racer","glider","marshal","carver","
             for w in (-2,2): rect(foot+w,z+2,2,2,neon)
             ax,ay=[[(5,7),(24,14)],[(4,11),(27,11)],[(7,19),(23,5)],[(4,20),(21,8)],[(7,17),(25,17)],[(4,8),(25,6)]][k][s>0]
             line([(x+s*2,y+5),(ax,ay)],hue,3)
-            oval(ax-1,ay-1,3,4,cream)
+            oval(ax-1,ay-1,3,4,neon if k>=3 else cream)
         rect(x-4,y+3,9,8,hue)
         rect(x-4,y+8,9,2,ice)
         oval(x-5,y-4,11,10,skin)
