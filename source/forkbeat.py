@@ -93,7 +93,7 @@ for index, name in enumerate(["forklift","pallet","jack","carrier","rollers","sc
         line([(11,24),(16,14)],dark,6)
         rect(7,7,14,10,steel)
         rect(19,9,3,6,dark)
-        for y in (8,12,16):line([(23,12),(29,y)],stripe)
+        for y in (8,12,16):line([(23,12),(27,y)],stripe)
     elif name=="barcode":
         rect(3,7,26,18,tag)
         for x in (5,7,8,11,12,15,19,21,22,23,26):rect(x,9,1,12+x%3,dark)
