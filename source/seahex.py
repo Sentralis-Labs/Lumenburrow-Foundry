@@ -119,7 +119,7 @@ for index, name in enumerate(["compass","tide","whirl","kraken","coin","key","id
             oval(7,6+y,18,14,stone)
             rect(11,16+y,10,6,mint)
             for k in (10,18):oval(k,10+y,5,5,navy)
-            for k in (8,24):star(k+x,22-y,3,mint)
+            for k in (8,22):star(k+x,22-y,3,mint)
     animate(0)
     bounds = cell.getbbox()
     if not bounds or min(bounds[:2]) < 2 or max(bounds[2:]) > 30:
