@@ -37,6 +37,7 @@ Stepped forms, saturated stripes and high contrast controls evoke analog electro
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Retro Laser Tag Players](../../showcase/tagteam-v0.1.0-contact-sheet.png) | [Models](../../portable/tagteam) | [Guide](../../docs/TAGTEAM.md) |
 | [Retro Roller Skaters](../../showcase/glidesquad-v0.1.0-contact-sheet.png) | [Models](../../portable/glidesquad) | [Guide](../../docs/GLIDESQUAD.md) |
 | [Retro Spaceport Robots](../../showcase/portbots-v0.1.0-contact-sheet.png) | [Models](../../portable/portbots) | [Guide](../../docs/PORTBOTS.md) |
 | [Retro Street Couriers](../../showcase/dashcrew-v0.1.0-contact-sheet.png) | [Models](../../portable/dashcrew) | [Guide](../../docs/DASHCREW.md) |
@@ -53,6 +54,7 @@ Stepped forms, saturated stripes and high contrast controls evoke analog electro
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Retro Laser Tag Arena](../../showcase/prismyard-v0.1.0-contact-sheet.png) | [Models](../../portable/prismyard) | [Guide](../../docs/PRISMYARD.md) |
 | [Retro Roller Disco](../../showcase/glowrink-v0.1.0-contact-sheet.png) | [Models](../../portable/glowrink) | [Guide](../../docs/GLOWRINK.md) |
 
 ## Waterways and seafaring

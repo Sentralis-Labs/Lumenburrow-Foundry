@@ -1,0 +1,428 @@
+{
+  "cloudsail.balloon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        3.5,
+        1.0
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.542,
+          0
+        ],
+        "size": [
+          1.57,
+          3.084,
+          1.571
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Striped hot air balloon from Voxel Airship Fleet",
+    "dimensions_m": [
+      2.0,
+      3.5,
+      2.0
+    ],
+    "file": "portable/cloudsail/balloon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Striped hot air balloon",
+    "pivot": "ground",
+    "preview": "previews/cloudsail/balloon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d02f06a1b7e6f4d799f36df5332c1ead2df996053b62cafb63e11c16875025ba",
+    "sockets_m": {},
+    "source": "source/cloudsail.py#balloon",
+    "style": "stylized-low-poly",
+    "subcategory": "balloon",
+    "tags": [
+      "basket"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "airship",
+      "harbor"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cloudsail.crane": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.25,
+        0.0,
+        -1.25
+      ],
+      [
+        1.25,
+        2.0,
+        1.875
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.875,
+          0
+        ],
+        "size": [
+          1.591,
+          1.75,
+          2.497
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Salvage sky crane from Voxel Airship Fleet",
+    "dimensions_m": [
+      2.5,
+      2.0,
+      3.125
+    ],
+    "file": "portable/cloudsail/crane.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Salvage sky crane",
+    "pivot": "ground",
+    "preview": "previews/cloudsail/crane.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "22a3a0daebb644288ade9ce1aef2f637cb3596fc1d8c4d05a5b5d562be01905f",
+    "sockets_m": {},
+    "source": "source/cloudsail.py#crane",
+    "style": "stylized-low-poly",
+    "subcategory": "crane",
+    "tags": [
+      "freight"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "airship",
+      "harbor"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cloudsail.cutter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.375,
+        0.0,
+        -1.25
+      ],
+      [
+        1.375,
+        2.5,
+        1.25
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0035,
+          0
+        ],
+        "size": [
+          1.211,
+          2.007,
+          2.235
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cloud cutter from Voxel Airship Fleet",
+    "dimensions_m": [
+      2.75,
+      2.5,
+      2.5
+    ],
+    "file": "portable/cloudsail/cutter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cloud cutter",
+    "pivot": "ground",
+    "preview": "previews/cloudsail/cutter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "af50bcece5f2f14138ca67fa079fe3f10f01bda293109dcee69bd970e41585c4",
+    "sockets_m": {},
+    "source": "source/cloudsail.py#cutter",
+    "style": "stylized-low-poly",
+    "subcategory": "cutter",
+    "tags": [
+      "sail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "airship",
+      "harbor"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cloudsail.ferry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.375,
+        0.0,
+        -1.25
+      ],
+      [
+        1.375,
+        2.25,
+        1.375
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.038,
+          0
+        ],
+        "size": [
+          2.384,
+          2.076,
+          2.548
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin gasbag ferry from Voxel Airship Fleet",
+    "dimensions_m": [
+      2.75,
+      2.25,
+      2.625
+    ],
+    "file": "portable/cloudsail/ferry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin gasbag ferry",
+    "pivot": "ground",
+    "preview": "previews/cloudsail/ferry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e1ff384cd751f29f2258eaa700cb514f5a689bf0772b6b30ccd02c9fc36685f1",
+    "sockets_m": {},
+    "source": "source/cloudsail.py#ferry",
+    "style": "stylized-low-poly",
+    "subcategory": "ferry",
+    "tags": [
+      "passenger"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "airship",
+      "harbor"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cloudsail.parcel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -1.875
+      ],
+      [
+        0.75,
+        2.5,
+        1.5
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.196,
+          0
+        ],
+        "size": [
+          1.128,
+          2.392,
+          2.385
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Post blimp from Voxel Airship Fleet",
+    "dimensions_m": [
+      1.5,
+      2.5,
+      3.375
+    ],
+    "file": "portable/cloudsail/parcel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Post blimp",
+    "pivot": "ground",
+    "preview": "previews/cloudsail/parcel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "000a6e7ca8a0e7f726526c76f99980bc47a934562b10968996f95ea8d54962a2",
+    "sockets_m": {},
+    "source": "source/cloudsail.py#parcel",
+    "style": "stylized-low-poly",
+    "subcategory": "parcel",
+    "tags": [
+      "mail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "airship",
+      "harbor"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cloudsail.tug": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.375,
+        0.0,
+        -0.75
+      ],
+      [
+        1.375,
+        1.5,
+        0.875
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6485,
+          0
+        ],
+        "size": [
+          2.41,
+          1.297,
+          1.478
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin prop tug from Voxel Airship Fleet",
+    "dimensions_m": [
+      2.75,
+      1.5,
+      1.625
+    ],
+    "file": "portable/cloudsail/tug.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin prop tug",
+    "pivot": "ground",
+    "preview": "previews/cloudsail/tug.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "92a07c998b7de90ee8b294dfdc29d9304930b50522106ff135f619fead754fc2",
+    "sockets_m": {},
+    "source": "source/cloudsail.py#tug",
+    "style": "stylized-low-poly",
+    "subcategory": "tug",
+    "tags": [
+      "towing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "airship",
+      "harbor"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

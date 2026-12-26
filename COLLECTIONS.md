@@ -596,6 +596,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Dinosaur Safari Sprites](showcase/frillfind-v0.1.0-contact-sheet.png) · [Sprites](portable/frillfind) · [Godot render](previews/frillfind/frillfind-v0.1.0-showcase.png) · [Setup](docs/FRILLFIND.md)
 
+[Dinosaur Safari Trail Tiles](showcase/dinospoor-v0.1.0-contact-sheet.png) · [Tiles](portable/dinospoor) · [Godot render](previews/dinospoor/dinospoor-v0.1.0-showcase.png) · [Setup](docs/DINOSPOOR.md)
+
 [Diving and Salvage Sprites](showcase/driftbit-v0.1.0-contact-sheet.png) · [Sprites](portable/driftbit) · [Godot render](previews/driftbit/driftbit-v0.1.0-showcase.png) · [Setup](docs/DRIFTBIT.md)
 
 [Dockside Net Repair Shop](showcase/knotshore-v0.1.0-contact-sheet.png) · [Models](portable/knotshore) · [Demo](previews/knotshore/knotshore-v0.1.0-preview.png) · [Guide](docs/KNOTSHORE.md)
@@ -1009,6 +1011,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Lantern Festival Sprites](showcase/foxwake-v0.1.0-contact-sheet.png) · [Sprites](portable/foxwake) · [Godot render](previews/foxwake/foxwake-v0.1.0-showcase.png) · [Setup](docs/FOXWAKE.md)
 
 [Lantern Parade Decorations](showcase/finwake-v0.1.0-contact-sheet.png) · [Models](portable/finwake) · [Demo](previews/finwake/finwake-v0.1.0-preview.png) · [Guide](docs/FINWAKE.md)
+
+[Laser Tag Power Line Tiles](showcase/beamgrid-v0.1.0-contact-sheet.png) · [Tiles](portable/beamgrid) · [Godot render](previews/beamgrid/beamgrid-v0.1.0-showcase.png) · [Setup](docs/BEAMGRID.md)
+
+[Laser Tag Sprites](showcase/powerhit-v0.1.0-contact-sheet.png) · [Sprites](portable/powerhit) · [Godot render](previews/powerhit/powerhit-v0.1.0-showcase.png) · [Setup](docs/POWERHIT.md)
 
 [Laundromat Fixtures](showcase/spinrow-v0.1.0-contact-sheet.png) · [Models](portable/spinrow) · [Demo](previews/spinrow/spinrow-v0.1.0-preview.png) · [Guide](docs/SPINROW.md)
 
@@ -1594,6 +1600,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Pumpkin Festival Sprites](showcase/spookfair-v0.1.0-contact-sheet.png) · [Sprites](portable/spookfair) · [Godot render](previews/spookfair/spookfair-v0.1.0-showcase.png) · [Setup](docs/SPOOKFAIR.md)
 
+[Pumpkin Patch Fence Tiles](showcase/patchrail-v0.1.0-contact-sheet.png) · [Tiles](portable/patchrail) · [Godot render](previews/patchrail/patchrail-v0.1.0-showcase.png) · [Setup](docs/PATCHRAIL.md)
+
 ## Q
 
 [Quarry Shift Sprites](showcase/pitshift-v0.1.0-contact-sheet.png) · [Sprites](portable/pitshift) · [Godot render](previews/pitshift/pitshift-v0.1.0-showcase.png) · [Setup](docs/PITSHIFT.md)
@@ -1647,6 +1655,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Retro Deep Sea Laboratory](showcase/trenchlab-v0.1.0-contact-sheet.png) · [Models](portable/trenchlab) · [Demo](previews/trenchlab/trenchlab-v0.1.0-preview.png) · [Guide](docs/TRENCHLAB.md)
 
 [Retro Industrial Walkers](showcase/ironstep-v0.1.0-contact-sheet.png) · [Models](portable/ironstep) · [Demo](previews/ironstep/ironstep-v0.1.0-preview.png) · [Guide](docs/IRONSTEP.md)
+
+[Retro Laser Tag Arena](showcase/prismyard-v0.1.0-contact-sheet.png) · [Models](portable/prismyard) · [Demo](previews/prismyard/prismyard-v0.1.0-preview.png) · [Guide](docs/PRISMYARD.md)
+
+[Retro Laser Tag Players](showcase/tagteam-v0.1.0-contact-sheet.png) · [Models](portable/tagteam) · [Demo](previews/tagteam/tagteam-v0.1.0-preview.png) · [Guide](docs/TAGTEAM.md)
 
 [Retro Lunar Outpost](showcase/lunardome-v0.1.0-contact-sheet.png) · [Models](portable/lunardome) · [Demo](previews/lunardome/lunardome-v0.1.0-preview.png) · [Guide](docs/LUNARDOME.md)
 
@@ -1859,6 +1871,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Ski Park Sprites](showcase/pistesign-v0.1.0-contact-sheet.png) · [Sprites](portable/pistesign) · [Godot render](previews/pistesign/pistesign-v0.1.0-showcase.png) · [Setup](docs/PISTESIGN.md)
 
 [Ski Station Boarding Platform](showcase/updrift-v0.1.0-contact-sheet.png) · [Models](portable/updrift) · [Demo](previews/updrift/updrift-v0.1.0-preview.png) · [Guide](docs/UPDRIFT.md)
+
+[Sky Harbor Sprites](showcase/quayspin-v0.1.0-contact-sheet.png) · [Sprites](portable/quayspin) · [Godot render](previews/quayspin/quayspin-v0.1.0-showcase.png) · [Setup](docs/QUAYSPIN.md)
 
 [Sky Island Bridge Tiles](showcase/skychain-v0.1.0-contact-sheet.png) · [Tiles](portable/skychain) · [Godot render](previews/skychain/skychain-v0.1.0-showcase.png) · [Setup](docs/SKYCHAIN.md)
 
@@ -2108,6 +2122,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Volcanic Plants and Fungi](showcase/scoriawake-v0.1.0-contact-sheet.png) · [Models](portable/scoriawake) · [Demo](previews/scoriawake/scoriawake-v0.1.0-preview.png) · [Guide](docs/SCORIAWAKE.md)
 
+[Voxel Airship Fleet](showcase/cloudsail-v0.1.0-contact-sheet.png) · [Models](portable/cloudsail) · [Demo](previews/cloudsail/cloudsail-v0.1.0-preview.png) · [Guide](docs/CLOUDSAIL.md)
+
 [Voxel Amber Hive](showcase/waxvault-v0.1.0-contact-sheet.png) · [Models](portable/waxvault) · [Demo](previews/waxvault/waxvault-v0.1.0-preview.png) · [Guide](docs/WAXVAULT.md)
 
 [Voxel Balloon Landing Field](showcase/skyrally-v0.1.0-contact-sheet.png) · [Models](portable/skyrally) · [Demo](previews/skyrally/skyrally-v0.1.0-preview.png) · [Guide](docs/SKYRALLY.md)
@@ -2165,6 +2181,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Voxel Sandstone Aqueduct](showcase/highwater-v0.1.0-contact-sheet.png) · [Models](portable/highwater) · [Demo](previews/highwater/highwater-v0.1.0-preview.png) · [Guide](docs/HIGHWATER.md)
 
 [Voxel Ski Park](showcase/poleslope-v0.1.0-contact-sheet.png) · [Models](portable/poleslope) · [Demo](previews/poleslope/poleslope-v0.1.0-preview.png) · [Guide](docs/POLESLOPE.md)
+
+[Voxel Sky Harbor](showcase/windquay-v0.1.0-contact-sheet.png) · [Models](portable/windquay) · [Demo](previews/windquay/windquay-v0.1.0-preview.png) · [Guide](docs/WINDQUAY.md)
 
 [Voxel Snow Groomers and Sleds](showcase/powdertread-v0.1.0-contact-sheet.png) · [Models](portable/powdertread) · [Demo](previews/powdertread/powdertread-v0.1.0-preview.png) · [Guide](docs/POWDERTREAD.md)
 

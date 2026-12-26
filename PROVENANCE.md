@@ -649,3 +649,12 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Cartoon Dinosaur Safari | source/frillpark.py, source/mesh.py | Original AI-assisted Cartoon Dinosaur Safari artwork. No third-party material. |
 | Cartoon Safari Vehicles | source/rangerbug.py, source/mesh.py | Original AI-assisted Cartoon Safari Vehicles artwork. No third-party material. |
 | Dinosaur Safari Sprites | source/frillfind.py | Original AI-assisted Dinosaur Safari Sprites artwork. No third-party material. The hatching loop extends the egg and the atlas combines the individual sprites. |
+| Retro Laser Tag Arena | source/prismyard.py, source/mesh.py | Original AI-assisted Retro Laser Tag Arena artwork. No third-party material. |
+| Retro Laser Tag Players | source/tagteam.py, source/mesh.py | Original AI-assisted Retro Laser Tag Players artwork. No third-party material. |
+| Laser Tag Sprites | source/powerhit.py | Original AI-assisted Laser Tag Sprites artwork. No third-party material. The pulsing loop extends the target and the atlas combines the individual sprites. |
+| Pumpkin Patch Fence Tiles | source/patchrail.py | Original AI-assisted Pumpkin Patch Fence Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Dinosaur Safari Trail Tiles | source/dinospoor.py | Original AI-assisted Dinosaur Safari Trail Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Laser Tag Power Line Tiles | source/beamgrid.py | Original AI-assisted Laser Tag Power Line Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Voxel Sky Harbor | source/windquay.py, source/mesh.py | Original AI-assisted Voxel Sky Harbor artwork. No third-party material. |
+| Voxel Airship Fleet | source/cloudsail.py, source/mesh.py | Original AI-assisted Voxel Airship Fleet artwork. No third-party material. |
+| Sky Harbor Sprites | source/quayspin.py | Original AI-assisted Sky Harbor Sprites artwork. No third-party material. The turning loop extends the propeller and the atlas combines the individual sprites. |

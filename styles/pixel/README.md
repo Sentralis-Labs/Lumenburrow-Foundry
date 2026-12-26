@@ -215,6 +215,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Peach Preserving Sprites](../../showcase/jamdrop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/jamdrop) | [Guide](../../docs/JAMDROP.md) |
 | [Peat Harvest Sprites](../../showcase/moorwick-v0.1.0-contact-sheet.png) | [Sprites](../../portable/moorwick) | [Guide](../../docs/MOORWICK.md) |
 | [Pomegranate Press Sprites](../../showcase/rubyjuice-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rubyjuice) | [Guide](../../docs/RUBYJUICE.md) |
+| [Pumpkin Patch Fence Tiles](../../showcase/patchrail-v0.1.0-contact-sheet.png) | [Tiles](../../portable/patchrail) | [Guide](../../docs/PATCHRAIL.md) |
 | [Root Cellar Sprites](../../showcase/croproot-v0.1.0-contact-sheet.png) | [Sprites](../../portable/croproot) | [Guide](../../docs/CROPROOT.md) |
 | [Rooted Crop Sprites](../../showcase/bitgarden-v0.1.0-contact-sheet.png) | [Rooted crops](../../portable/bitgarden) | [Guide](../../docs/BITGARDEN.md) |
 | [Vegetable Preserving Sprites](../../showcase/jarvine-v0.1.0-contact-sheet.png) | [Sprites](../../portable/jarvine) | [Guide](../../docs/JARVINE.md) |
@@ -230,6 +231,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Autumn Forest Path Tiles](../../showcase/leafroad-v0.1.0-contact-sheet.png) | [Autumn trail tiles](../../portable/leafroad) | [Guide](../../docs/LEAFROAD.md) |
 | [Coastal Terrain Tiles](../../showcase/shellbay-v0.1.0-contact-sheet.png) | [Terrain tiles](../../portable/shellbay) | [Guide](../../docs/SHELLBAY.md) |
 | [Desert Trail Sprites](../../showcase/saltspur-v0.1.0-contact-sheet.png) | [Sprites](../../portable/saltspur) | [Guide](../../docs/SALTSPUR.md) |
+| [Dinosaur Safari Trail Tiles](../../showcase/dinospoor-v0.1.0-contact-sheet.png) | [Tiles](../../portable/dinospoor) | [Guide](../../docs/DINOSPOOR.md) |
 | [Glacier Crevasse Tiles](../../showcase/coldrift-v0.1.0-contact-sheet.png) | [Tiles](../../portable/coldrift) | [Guide](../../docs/COLDRIFT.md) |
 | [Lava Channel Tiles](../../showcase/riftspill-v0.1.0-contact-sheet.png) | [Lava channels](../../portable/riftspill) | [Guide](../../docs/RIFTSPILL.md) |
 | [Marble and Sand Tiles](../../showcase/nacreway-v0.1.0-contact-sheet.png) | [Sunken court tiles](../../portable/nacreway) | [Guide](../../docs/NACREWAY.md) |
@@ -362,6 +364,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Road Construction Vehicle Sprites](../../showcase/crewfleet-v0.1.0-contact-sheet.png) | [Sprites](../../portable/crewfleet) | [Guide](../../docs/CREWFLEET.md) |
 | [Rural Airfield Sprites](../../showcase/fieldwind-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fieldwind) | [Guide](../../docs/FIELDWIND.md) |
 | [Rural Railway Station Sprites](../../showcase/railholt-v0.1.0-contact-sheet.png) | [Sprites](../../portable/railholt) | [Guide](../../docs/RAILHOLT.md) |
+| [Sky Harbor Sprites](../../showcase/quayspin-v0.1.0-contact-sheet.png) | [Sprites](../../portable/quayspin) | [Guide](../../docs/QUAYSPIN.md) |
 | [Snowbound Rail Tiles](../../showcase/snowcut-v0.1.0-contact-sheet.png) | [Tiles](../../portable/snowcut) | [Guide](../../docs/SNOWCUT.md) |
 | [Urban Cycling Sprites](../../showcase/ridespur-v0.1.0-contact-sheet.png) | [Sprites](../../portable/ridespur) | [Guide](../../docs/RIDESPUR.md) |
 | [Woodland Courier Sprites](../../showcase/nutpost-v0.1.0-contact-sheet.png) | [Sprites](../../portable/nutpost) | [Guide](../../docs/NUTPOST.md) |
@@ -403,6 +406,8 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Gliding Club Sprites](../../showcase/liftflag-v0.1.0-contact-sheet.png) | [Sprites](../../portable/liftflag) | [Guide](../../docs/LIFTFLAG.md) |
 | [Gymnastics Competition Sprites](../../showcase/twistfloor-v0.1.0-contact-sheet.png) | [Sprites](../../portable/twistfloor) | [Guide](../../docs/TWISTFLOOR.md) |
 | [Ice Hockey Sprites](../../showcase/rinkrush-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rinkrush) | [Guide](../../docs/RINKRUSH.md) |
+| [Laser Tag Power Line Tiles](../../showcase/beamgrid-v0.1.0-contact-sheet.png) | [Tiles](../../portable/beamgrid) | [Guide](../../docs/BEAMGRID.md) |
+| [Laser Tag Sprites](../../showcase/powerhit-v0.1.0-contact-sheet.png) | [Sprites](../../portable/powerhit) | [Guide](../../docs/POWERHIT.md) |
 | [Mini Golf Sprites](../../showcase/puttshot-v0.1.0-contact-sheet.png) | [Sprites](../../portable/puttshot) | [Guide](../../docs/PUTTSHOT.md) |
 | [Roller Disco Sprites](../../showcase/glintspin-v0.1.0-contact-sheet.png) | [Sprites](../../portable/glintspin) | [Guide](../../docs/GLINTSPIN.md) |
 | [Skatepark Sprites](../../showcase/kickline-v0.1.0-contact-sheet.png) | [Sprites](../../portable/kickline) | [Guide](../../docs/KICKLINE.md) |
