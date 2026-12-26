@@ -25,7 +25,10 @@ for i, name in enumerate(["gravel","north","east","ne","south","vertical","se","
             if east_west:d=min(d,v)
             inside=0<x<31 and 0<y<31
             seed=(x*13+y*37+x*y*5)%103
-            c=stone if inside and seed<12 else dust
+            c=dust
+            if inside and (x*19+y*23+x*y*7)%83<5:c=stone
+            if inside and (x%14,y%12) in ((6,5),(7,5),(8,5),(7,6)):c=road
+            if inside and (x%14,y%12) in ((6,4),(7,4)):c=stone
             if d<=23:c=road
             if d==19:c=pink
             if d==17:c=blue
