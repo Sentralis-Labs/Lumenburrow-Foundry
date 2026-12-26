@@ -33,7 +33,7 @@ for index, name in enumerate(["chime","landing","hall","dais","stair","arch","po
         for j in range(3):
             k=u+5*j-5
             v=10+(j+f)%3
-            rect(k-1,v-2,2,5,teal)
+            line([(16+5*(j-1),6),(k,v+2)],teal,2)
             rect(k-2,v+2,4,8+j*2,gold if j%2 else sky)
             rect(k-2,v+9+j*2,4,2,bronze)
     def terrace():
