@@ -15,6 +15,11 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
+          sparse-checkout: |
+            source
+            tools
+            engines/godot2d
+            engines/pixel/coppertram
       - name: Draw connected tiles and a comparison sheet
         run: |
           python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
