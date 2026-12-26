@@ -75,6 +75,7 @@ for index, name in enumerate(["egg","fern","cycad","nest","log","tracks","spring
         rect(5,6,22,15,clay)
         rect(9,11,14,14,wood)
         for x in (10,20):
+            rect(x-1,3,5,11,soil)
             rect(x,4,3,9,cream)
             rect(x,15,2,2,ink)
         rect(15,19,3,8,cream)
@@ -108,7 +109,7 @@ for index, name in enumerate(["egg","fern","cycad","nest","log","tracks","spring
     elif name=="tooth":
         poly([(7,5),(24,5),(21,18),(11,28),(13,14)],cream)
         rect(6,5,19,6,wood)
-        line([(21,12),(19,18),(12,26)],wood)
+        line([(7,6),(13,14),(11,28),(21,18),(24,6)],wood)
     elif name=="amber":
         poly([(4,21),(9,5),(21,3),(28,19),(17,28)],wood)
         poly([(7,20),(12,7),(20,6),(25,18),(17,25)],sun)
