@@ -7,7 +7,7 @@ theme=["classic","orchard","kiwi"]
 
 
 def fruit(x,y,z,r):
-    pot(x,y,z,[(0,.58*r),(.691*r,r),(1.84*r,.861*r),(2.28*r,.514*r)],18,6)
+    pot(x,y,z,[(0,.58*r),(.691*r,r),(1.84*r,.861*r),(2.28*r,.514*r)],18,5)
 
 
 title="Kiwi Vine Pergolas"
@@ -35,9 +35,9 @@ def tunnel():
     for s in (-1,1):
         rod((1.051*s,-.831,.041),(1.072*s,-.841,2.389),.077,17,7)
         for i in range(4):
-            cluster(.835*s,-.888+i*.594,2.392,i)
-    for i in range(3):
-        cluster(-.329+i*.329,-.667+.601*i,2.402,i)
+            cluster(.816*s,-.888+i*.594,2.392,i)
+    for i in range(2):
+        cluster(-.233+i*.466,-.667+.601*i,2.402,i)
 
 
 def cordon():
