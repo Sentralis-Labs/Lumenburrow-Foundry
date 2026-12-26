@@ -851,3 +851,12 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Jellyfish Drift Animations | source/driftbell.py | Original AI-assisted Jellyfish Drift Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
 | Flamingo Lagoon Wildlife Animations | source/flockstep.py | Original AI-assisted Flamingo Lagoon Wildlife Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
 | Seaplane Flight Signals | source/skytaxi.py | Original AI-assisted Seaplane Flight Signals artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Cozy Hedgehog Sewing Den | source/quiltden.py, source/mesh.py | Original AI-assisted Cozy Hedgehog Sewing Den artwork. No third-party material. |
+| Cozy Hedgehog Quilters | source/pincurl.py, source/mesh.py | Original AI-assisted Cozy Hedgehog Quilters artwork. No third-party material. |
+| Hedgehog Quilting Sprites | source/pinwheel.py | Original AI-assisted Hedgehog Quilting Sprites artwork. No third-party material. The stitching loop extends the needle and the atlas combines the individual sprites. |
+| Gothic Vampire Manor | source/duskcourt.py, source/mesh.py | Original AI-assisted Gothic Vampire Manor artwork. No third-party material. |
+| Gothic Vampire Furnishings | source/nightvelvet.py, source/mesh.py | Original AI-assisted Gothic Vampire Furnishings artwork. No third-party material. |
+| Vampire Manor Sprites | source/fangcrest.py | Original AI-assisted Vampire Manor Sprites artwork. No third-party material. The flapping loop extends the bat and the atlas combines the individual sprites. |
+| Cartoon Capybara Spa | source/orangebath.py, source/mesh.py | Original AI-assisted Cartoon Capybara Spa artwork. No third-party material. |
+| Cartoon Spa Capybaras | source/capycove.py, source/mesh.py | Original AI-assisted Cartoon Spa Capybaras artwork. No third-party material. |
+| Capybara Spa Sprites | source/soakfruit.py | Original AI-assisted Capybara Spa Sprites artwork. No third-party material. The bathing loop extends the bather and the atlas combines the individual sprites. |

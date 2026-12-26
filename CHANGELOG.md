@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Cozy Hedgehog Sewing Den, Cozy Hedgehog Quilters, Hedgehog Quilting Sprites, Gothic Vampire Manor, Gothic Vampire Furnishings, Vampire Manor Sprites, Cartoon Capybara Spa, Cartoon Spa Capybaras, Capybara Spa Sprites.
+
 - Added Hydrothermal Rift Tiles, Jellyfish Reef Tiles, Flamingo Lagoon Channel Tiles, Seaplane Pontoon Tiles, Hydrothermal Vent Effects, Jellyfish Drift Animations, Flamingo Lagoon Wildlife Animations, Seaplane Flight Signals.
 
 - Added Stylized Hydrothermal Vent Field, Stylized Abyssal Jellyfish, Abyssal Vent Sprites, Painted Flamingo Lagoon, Painted Flamingo Flock, Flamingo Lagoon Sprites, Retro Seaplane Terminal, Retro Floatplane Fleet, Seaplane Terminal Sprites.

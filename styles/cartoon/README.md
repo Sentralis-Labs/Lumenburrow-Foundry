@@ -19,6 +19,7 @@ Exaggerated silhouettes, expressive faces and oversized shoes give static charac
 | [Cartoon Pirate Fish Crew](../../showcase/finmate-v0.1.0-contact-sheet.png) | [Models](../../portable/finmate) | [Guide](../../docs/FINMATE.md) |
 | [Cartoon Racing Dragons](../../showcase/flaretail-v0.1.0-contact-sheet.png) | [Models](../../portable/flaretail) | [Guide](../../docs/FLARETAIL.md) |
 | [Cartoon Sky Whales](../../showcase/mistfluke-v0.1.0-contact-sheet.png) | [Models](../../portable/mistfluke) | [Guide](../../docs/MISTFLUKE.md) |
+| [Cartoon Spa Capybaras](../../showcase/capycove-v0.1.0-contact-sheet.png) | [Models](../../portable/capycove) | [Guide](../../docs/CAPYCOVE.md) |
 | [Cartoon Street Food Vendors](../../showcase/curbcrew-v0.1.0-contact-sheet.png) | [Models](../../portable/curbcrew) | [Guide](../../docs/CURBCREW.md) |
 | [Cartoon Tide Pool Friends](../../showcase/tinyfins-v0.1.0-contact-sheet.png) | [Models](../../portable/tinyfins) | [Guide](../../docs/TINYFINS.md) |
 
@@ -26,6 +27,7 @@ Exaggerated silhouettes, expressive faces and oversized shoes give static charac
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Cartoon Capybara Spa](../../showcase/orangebath-v0.1.0-contact-sheet.png) | [Models](../../portable/orangebath) | [Guide](../../docs/ORANGEBATH.md) |
 | [Cartoon Street Food Trucks](../../showcase/foodwheels-v0.1.0-contact-sheet.png) | [Models](../../portable/foodwheels) | [Guide](../../docs/FOODWHEELS.md) |
 
 ## Architecture and interiors

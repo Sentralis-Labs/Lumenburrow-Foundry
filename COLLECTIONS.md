@@ -260,6 +260,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Canyon Freight Station](showcase/spanrock-v0.1.0-contact-sheet.png) · [Models](portable/spanrock) · [Demo](previews/spanrock/spanrock-v0.1.0-preview.png) · [Guide](docs/SPANROCK.md)
 
+[Capybara Spa Sprites](showcase/soakfruit-v0.1.0-contact-sheet.png) · [Sprites](portable/soakfruit) · [Godot render](previews/soakfruit/soakfruit-v0.1.0-showcase.png) · [Setup](docs/SOAKFRUIT.md)
+
 [Car Wash Sprites](showcase/washwheel-v0.1.0-contact-sheet.png) · [Sprites](portable/washwheel) · [Godot render](previews/washwheel/washwheel-v0.1.0-showcase.png) · [Setup](docs/WASHWHEEL.md)
 
 [Car Wash Tunnel](showcase/jetlane-v0.1.0-contact-sheet.png) · [Models](portable/jetlane) · [Demo](previews/jetlane/jetlane-v0.1.0-preview.png) · [Guide](docs/JETLANE.md)
@@ -294,6 +296,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cartoon Candy Creatures](showcase/trufflekin-v0.1.0-contact-sheet.png) · [Models](portable/trufflekin) · [Demo](previews/trufflekin/trufflekin-v0.1.0-preview.png) · [Guide](docs/TRUFFLEKIN.md)
 
+[Cartoon Capybara Spa](showcase/orangebath-v0.1.0-contact-sheet.png) · [Models](portable/orangebath) · [Demo](previews/orangebath/orangebath-v0.1.0-preview.png) · [Guide](docs/ORANGEBATH.md)
+
 [Cartoon Cloud Ports](showcase/cloudstead-v0.1.0-contact-sheet.png) · [Models](portable/cloudstead) · [Demo](previews/cloudstead/cloudstead-v0.1.0-preview.png) · [Guide](docs/CLOUDSTEAD.md)
 
 [Cartoon Dinosaur Safari](showcase/frillpark-v0.1.0-contact-sheet.png) · [Models](portable/frillpark) · [Demo](previews/frillpark/frillpark-v0.1.0-preview.png) · [Guide](docs/FRILLPARK.md)
@@ -323,6 +327,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Cartoon Safari Vehicles](showcase/rangerbug-v0.1.0-contact-sheet.png) · [Models](portable/rangerbug) · [Demo](previews/rangerbug/rangerbug-v0.1.0-preview.png) · [Guide](docs/RANGERBUG.md)
 
 [Cartoon Sky Whales](showcase/mistfluke-v0.1.0-contact-sheet.png) · [Models](portable/mistfluke) · [Demo](previews/mistfluke/mistfluke-v0.1.0-preview.png) · [Guide](docs/MISTFLUKE.md)
+
+[Cartoon Spa Capybaras](showcase/capycove-v0.1.0-contact-sheet.png) · [Models](portable/capycove) · [Demo](previews/capycove/capycove-v0.1.0-preview.png) · [Guide](docs/CAPYCOVE.md)
 
 [Cartoon Street Food Trucks](showcase/foodwheels-v0.1.0-contact-sheet.png) · [Models](portable/foodwheels) · [Demo](previews/foodwheels/foodwheels-v0.1.0-preview.png) · [Guide](docs/FOODWHEELS.md)
 
@@ -579,6 +585,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Cozy Frog Band](showcase/croakcrew-v0.1.0-contact-sheet.png) · [Models](portable/croakcrew) · [Demo](previews/croakcrew/croakcrew-v0.1.0-preview.png) · [Guide](docs/CROAKCREW.md)
 
 [Cozy Goose Meadow](showcase/goosegreen-v0.1.0-contact-sheet.png) · [Models](portable/goosegreen) · [Demo](previews/goosegreen/goosegreen-v0.1.0-preview.png) · [Guide](docs/GOOSEGREEN.md)
+
+[Cozy Hedgehog Quilters](showcase/pincurl-v0.1.0-contact-sheet.png) · [Models](portable/pincurl) · [Demo](previews/pincurl/pincurl-v0.1.0-preview.png) · [Guide](docs/PINCURL.md)
+
+[Cozy Hedgehog Sewing Den](showcase/quiltden-v0.1.0-contact-sheet.png) · [Models](portable/quiltden) · [Demo](previews/quiltden/quiltden-v0.1.0-preview.png) · [Guide](docs/QUILTDEN.md)
 
 [Cozy Highland Cattle](showcase/brackenfold-v0.1.0-contact-sheet.png) · [Models](portable/brackenfold) · [Demo](previews/brackenfold/brackenfold-v0.1.0-preview.png) · [Guide](docs/BRACKENFOLD.md)
 
@@ -1026,6 +1036,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Gothic Tomb Monuments](showcase/vaultsleep-v0.1.0-contact-sheet.png) · [Models](portable/vaultsleep) · [Demo](previews/vaultsleep/vaultsleep-v0.1.0-preview.png) · [Guide](docs/VAULTSLEEP.md)
 
+[Gothic Vampire Furnishings](showcase/nightvelvet-v0.1.0-contact-sheet.png) · [Models](portable/nightvelvet) · [Demo](previews/nightvelvet/nightvelvet-v0.1.0-preview.png) · [Guide](docs/NIGHTVELVET.md)
+
+[Gothic Vampire Manor](showcase/duskcourt-v0.1.0-contact-sheet.png) · [Models](portable/duskcourt) · [Demo](previews/duskcourt/duskcourt-v0.1.0-preview.png) · [Guide](docs/DUSKCOURT.md)
+
 [Grain Farm Machinery Sprites](showcase/reelcrop-v0.1.0-contact-sheet.png) · [Sprites](portable/reelcrop) · [Godot render](previews/reelcrop/reelcrop-v0.1.0-showcase.png) · [Setup](docs/REELCROP.md)
 
 [Grain Field Tractor Track Tiles](showcase/stubblelane-v0.1.0-contact-sheet.png) · [Tiles](portable/stubblelane) · [Godot render](previews/stubblelane/stubblelane-v0.1.0-showcase.png) · [Setup](docs/STUBBLELANE.md)
@@ -1081,6 +1095,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Heathland Beekeeping Sprites](showcase/briarbell-v0.1.0-contact-sheet.png) · [Sprites](portable/briarbell) · [Godot render](previews/briarbell/briarbell-v0.1.0-showcase.png) · [Setup](docs/BRIARBELL.md)
 
 [Heathland Plants and Rocks](showcase/bellheath-v0.1.0-contact-sheet.png) · [Models](portable/bellheath) · [Demo](previews/bellheath/bellheath-v0.1.0-preview.png) · [Guide](docs/BELLHEATH.md)
+
+[Hedgehog Quilting Sprites](showcase/pinwheel-v0.1.0-contact-sheet.png) · [Sprites](portable/pinwheel) · [Godot render](previews/pinwheel/pinwheel-v0.1.0-showcase.png) · [Setup](docs/PINWHEEL.md)
 
 [Herbalist Shopfront](showcase/hyssopgate-v0.1.0-contact-sheet.png) · [Models](portable/hyssopgate) · [Demo](previews/hyssopgate/hyssopgate-v0.1.0-preview.png) · [Guide](docs/HYSSOPGATE.md)
 
@@ -2459,6 +2475,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Urban Transit Sign Icons](showcase/cityway-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/cityway) · [Godot render](previews/cityway/cityway-v0.1.0-showcase.png) · [Setup](docs/CITYWAY.md)
 
 ## V
+
+[Vampire Manor Sprites](showcase/fangcrest-v0.1.0-contact-sheet.png) · [Sprites](portable/fangcrest) · [Godot render](previews/fangcrest/fangcrest-v0.1.0-showcase.png) · [Setup](docs/FANGCREST.md)
 
 [Vegetable Preserving Sprites](showcase/jarvine-v0.1.0-contact-sheet.png) · [Sprites](portable/jarvine) · [Godot render](previews/jarvine/jarvine-v0.1.0-showcase.png) · [Setup](docs/JARVINE.md)
 

@@ -322,6 +322,12 @@ pinkwater
 sievebill
 floatport
 winglake
+quiltden
+pincurl
+duskcourt
+nightvelvet
+orangebath
+capycove
 dunemouth
 coalcoil
 resinrow
@@ -827,6 +833,9 @@ heatwave
 driftbell
 flockstep
 skytaxi
+pinwheel
+fangcrest
+soakfruit
 saltspur
 scentstall
 skyplume
@@ -1201,6 +1210,9 @@ COLLECTIONS = {
     "driftbell": ("driftbell.json", "0.1.0"),
     "flockstep": ("flockstep.json", "0.1.0"),
     "skytaxi": ("skytaxi.json", "0.1.0"),
+    "pinwheel": ("pinwheel.json", "0.1.0"),
+    "fangcrest": ("fangcrest.json", "0.1.0"),
+    "soakfruit": ("soakfruit.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -1514,6 +1526,12 @@ COLLECTIONS = {
     "sievebill": ("sievebill.json", "0.1.0"),
     "floatport": ("floatport.json", "0.1.0"),
     "winglake": ("winglake.json", "0.1.0"),
+    "quiltden": ("quiltden.json", "0.1.0"),
+    "pincurl": ("pincurl.json", "0.1.0"),
+    "duskcourt": ("duskcourt.json", "0.1.0"),
+    "nightvelvet": ("nightvelvet.json", "0.1.0"),
+    "orangebath": ("orangebath.json", "0.1.0"),
+    "capycove": ("capycove.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -3732,6 +3750,18 @@ def audit(base):
         path = f"portable/skytaxi/{filename}.png"
         png(path, (width,512 if width==256 else 32))
         claim(files, path, "skytaxi " + filename)
+    for filename,width in (("atlas",512),("stitching",256)):
+        path = f"portable/pinwheel/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "pinwheel " + filename)
+    for filename,width in (("atlas",512),("flapping",256)):
+        path = f"portable/fangcrest/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "fangcrest " + filename)
+    for filename,width in (("atlas",512),("bathing",256)):
+        path = f"portable/soakfruit/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "soakfruit " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
