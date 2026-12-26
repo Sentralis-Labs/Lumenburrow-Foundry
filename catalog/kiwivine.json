@@ -1,0 +1,529 @@
+{
+  "kiwivine.cordon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2618,
+        0.0,
+        -0.40557
+      ],
+      [
+        1.303,
+        1.932,
+        0.40557
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7915,
+          0
+        ],
+        "size": [
+          2.334,
+          1.583,
+          0.237
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Double cordon from Kiwi Vine Pergolas",
+    "dimensions_m": [
+      2.5648,
+      1.932,
+      0.81114
+    ],
+    "file": "portable/kiwivine/cordon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Double cordon",
+    "pivot": "ground",
+    "preview": "previews/kiwivine/cordon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dca88cdf3bb0525d72cb5ba766d26709b1ba63125b7eedf58f788aec01a7b18c",
+    "sockets_m": {},
+    "source": "source/kiwivine.py#cordon",
+    "style": "stylized-low-poly",
+    "subcategory": "cordon",
+    "tags": [
+      "lateral",
+      "training"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "orchard",
+      "kiwi"
+    ],
+    "triangles": 820,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "kiwivine.endpost": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.4095,
+        0.0,
+        -0.786
+      ],
+      [
+        0.122,
+        2.503,
+        0.786
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1275,
+          0
+        ],
+        "size": [
+          0.206,
+          2.255,
+          0.199
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wired head post from Kiwi Vine Pergolas",
+    "dimensions_m": [
+      1.5315,
+      2.503,
+      1.572
+    ],
+    "file": "portable/kiwivine/endpost.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wired head post",
+    "pivot": "ground",
+    "preview": "previews/kiwivine/endpost.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "34b1bcc49fd415e7416a5429f069595807a78ed89eb326d2bcda498ecf2560ef",
+    "sockets_m": {},
+    "source": "source/kiwivine.py#endpost",
+    "style": "stylized-low-poly",
+    "subcategory": "endpost",
+    "tags": [
+      "anchor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "orchard",
+      "kiwi"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "kiwivine.frame": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.25,
+        0.0,
+        -1.1355
+      ],
+      [
+        1.25,
+        2.41,
+        1.1355
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.098,
+          1.078,
+          -0.909
+        ],
+        "size": [
+          0.214,
+          2.156,
+          0.202
+        ]
+      },
+      {
+        "center": [
+          -1.098,
+          1.078,
+          0.909
+        ],
+        "size": [
+          0.214,
+          2.156,
+          0.202
+        ]
+      },
+      {
+        "center": [
+          1.098,
+          1.078,
+          -0.909
+        ],
+        "size": [
+          0.214,
+          2.156,
+          0.202
+        ]
+      },
+      {
+        "center": [
+          1.098,
+          1.078,
+          0.909
+        ],
+        "size": [
+          0.214,
+          2.156,
+          0.202
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.369,
+          0
+        ],
+        "size": [
+          2.5,
+          0.44,
+          2.26
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bare pergola from Kiwi Vine Pergolas",
+    "dimensions_m": [
+      2.5,
+      2.41,
+      2.271
+    ],
+    "file": "portable/kiwivine/frame.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bare pergola",
+    "pivot": "ground",
+    "preview": "previews/kiwivine/frame.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ffa82fce06d6a88544e73801d9fe1c557356d5b2f5a06af536019e81cd0732ce",
+    "sockets_m": {},
+    "source": "source/kiwivine.py#frame",
+    "style": "stylized-low-poly",
+    "subcategory": "frame",
+    "tags": [
+      "starter",
+      "frame"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "orchard",
+      "kiwi"
+    ],
+    "triangles": 212,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "kiwivine.nursery": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.976,
+        0.0,
+        -0.3425
+      ],
+      [
+        0.976,
+        1.413,
+        0.3425
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3205,
+          0
+        ],
+        "size": [
+          1.95,
+          0.641,
+          0.672
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Kiwi nursery from Kiwi Vine Pergolas",
+    "dimensions_m": [
+      1.952,
+      1.413,
+      0.685
+    ],
+    "file": "portable/kiwivine/nursery.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Kiwi nursery",
+    "pivot": "ground",
+    "preview": "previews/kiwivine/nursery.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0cdd5498ee097e5829122d16cd66169099f32ee6f72521ee097eff83f5329412",
+    "sockets_m": {},
+    "source": "source/kiwivine.py#nursery",
+    "style": "stylized-low-poly",
+    "subcategory": "nursery",
+    "tags": [
+      "four",
+      "starts"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "orchard",
+      "kiwi"
+    ],
+    "triangles": 664,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "kiwivine.platform": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8565,
+        0.0,
+        -0.6055
+      ],
+      [
+        0.8565,
+        1.7195,
+        1.338
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.396,
+          0
+        ],
+        "size": [
+          1.651,
+          0.792,
+          1.13
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Picking stage from Kiwi Vine Pergolas",
+    "dimensions_m": [
+      1.713,
+      1.7195,
+      1.9435
+    ],
+    "file": "portable/kiwivine/platform.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Picking stage",
+    "pivot": "ground",
+    "preview": "previews/kiwivine/platform.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "12d63cb6bb8fdb77e52193d74c6d47571d7ac92f4386a2d10fe9b91dbd632958",
+    "sockets_m": {},
+    "source": "source/kiwivine.py#platform",
+    "style": "stylized-low-poly",
+    "subcategory": "platform",
+    "tags": [
+      "rear",
+      "rail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "orchard",
+      "kiwi"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "kiwivine.tunnel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.25,
+        0.0,
+        -1.29957
+      ],
+      [
+        1.25,
+        2.674,
+        1.29357
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.098,
+          1.078,
+          -0.909
+        ],
+        "size": [
+          0.214,
+          2.156,
+          0.202
+        ]
+      },
+      {
+        "center": [
+          -1.098,
+          1.078,
+          0.909
+        ],
+        "size": [
+          0.214,
+          2.156,
+          0.202
+        ]
+      },
+      {
+        "center": [
+          1.098,
+          1.078,
+          -0.909
+        ],
+        "size": [
+          0.214,
+          2.156,
+          0.202
+        ]
+      },
+      {
+        "center": [
+          1.098,
+          1.078,
+          0.909
+        ],
+        "size": [
+          0.214,
+          2.156,
+          0.202
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.369,
+          0
+        ],
+        "size": [
+          2.5,
+          0.44,
+          2.26
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fruiting pergola from Kiwi Vine Pergolas",
+    "dimensions_m": [
+      2.5,
+      2.674,
+      2.59314
+    ],
+    "file": "portable/kiwivine/tunnel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fruiting pergola",
+    "pivot": "ground",
+    "preview": "previews/kiwivine/tunnel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8e38e65e431ac1ecaaa2507394e0640d9501f4de850326613815cdb2cc3699dd",
+    "sockets_m": {},
+    "source": "source/kiwivine.py#tunnel",
+    "style": "stylized-low-poly",
+    "subcategory": "tunnel",
+    "tags": [
+      "hanging",
+      "crop"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "orchard",
+      "kiwi"
+    ],
+    "triangles": 1360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -104,6 +104,10 @@ keelcove
 chartberth
 velvetmoon
 trickbox
+cluckyard
+farmflock
+kiwivine
+fruitgrade
 dunemouth
 coalcoil
 resinrow
@@ -388,6 +392,8 @@ dripwax
 liftarm
 redpennant
 hatpop
+peckyard
+kiwirun
 saltspur
 scentstall
 skyplume
@@ -541,6 +547,8 @@ COLLECTIONS = {
     "liftarm": ("liftarm.json", "0.1.0"),
     "redpennant": ("redpennant.json", "0.1.0"),
     "hatpop": ("hatpop.json", "0.1.0"),
+    "peckyard": ("peckyard.json", "0.1.0"),
+    "kiwirun": ("kiwirun.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -636,6 +644,10 @@ COLLECTIONS = {
     "chartberth": ("chartberth.json", "0.1.0"),
     "velvetmoon": ("velvetmoon.json", "0.1.0"),
     "trickbox": ("trickbox.json", "0.1.0"),
+    "cluckyard": ("cluckyard.json", "0.1.0"),
+    "farmflock": ("farmflock.json", "0.1.0"),
+    "kiwivine": ("kiwivine.json", "0.1.0"),
+    "fruitgrade": ("fruitgrade.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -2104,6 +2116,14 @@ def audit(base):
         path = f"portable/hatpop/{filename}.png"
         png(path, (width,32))
         claim(files, path, "hatpop " + filename)
+    for filename,width in (("atlas",512),("feeding",256)):
+        path = f"portable/peckyard/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "peckyard " + filename)
+    for filename,width in (("atlas",512),("rolling",256)):
+        path = f"portable/kiwirun/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "kiwirun " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

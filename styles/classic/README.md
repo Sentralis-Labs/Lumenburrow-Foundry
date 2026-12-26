@@ -342,6 +342,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Hop Farm and Drying Kiln](../../showcase/binehill-v0.1.0-contact-sheet.png) | [Models](../../portable/binehill) | [Guide](../../docs/BINEHILL.md) |
 | [Ice Harvest Equipment](../../showcase/winterhaul-v0.1.0-contact-sheet.png) | [Models](../../portable/winterhaul) | [Guide](../../docs/WINTERHAUL.md) |
 | [Kitchen Garden Greenhouse](../../showcase/leaflight-v0.1.0-contact-sheet.png) | [Models](../../portable/leaflight) | [Guide](../../docs/LEAFLIGHT.md) |
+| [Kiwi Vine Pergolas](../../showcase/kiwivine-v0.1.0-contact-sheet.png) | [Models](../../portable/kiwivine) | [Guide](../../docs/KIWIVINE.md) |
 | [Lavender Fields and Harvest Tools](../../showcase/violetacre-v0.1.0-contact-sheet.png) | [Models](../../portable/violetacre) | [Guide](../../docs/VIOLETACRE.md) |
 | [Lemonade Kiosk](../../showcase/coolzest-v0.1.0-contact-sheet.png) | [Models](../../portable/coolzest) | [Guide](../../docs/COOLZEST.md) |
 | [Livestock and Field Shelter](../../showcase/fellbeck-v0.1.0-contact-sheet.png) | [Models](../../portable/fellbeck) | [Guide](../../docs/FELLBECK.md) |
@@ -358,6 +359,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Orchard and Vineyard Equipment](../../showcase/sunvale-v0.1.0-contact-sheet.png) | [Models](../../portable/sunvale) | [Guide](../../docs/SUNVALE.md) |
 | [Orchard Beekeeping Equipment](../../showcase/combwell-v0.1.0-contact-sheet.png) | [Models](../../portable/combwell) | [Guide](../../docs/COMBWELL.md) |
 | [Orchard Fruit Press](../../showcase/pomerill-v0.1.0-contact-sheet.png) | [Models](../../portable/pomerill) | [Guide](../../docs/POMERILL.md) |
+| [Orchard Packing Line](../../showcase/fruitgrade-v0.1.0-contact-sheet.png) | [Models](../../portable/fruitgrade) | [Guide](../../docs/FRUITGRADE.md) |
 | [Peat Harvest Yard](../../showcase/turfhold-v0.1.0-contact-sheet.png) | [Models](../../portable/turfhold) | [Guide](../../docs/TURFHOLD.md) |
 | [Pickling Cellar](../../showcase/dillcroft-v0.1.0-contact-sheet.png) | [Models](../../portable/dillcroft) | [Guide](../../docs/DILLCROFT.md) |
 | [Rice Terrace Irrigation](../../showcase/stepwater-v0.1.0-contact-sheet.png) | [Models](../../portable/stepwater) | [Guide](../../docs/STEPWATER.md) |

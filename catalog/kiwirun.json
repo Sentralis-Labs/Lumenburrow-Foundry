@@ -1,0 +1,756 @@
+{
+  "kiwirun.arch": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art arch",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/kiwirun/arch.png",
+    "license": "CC0-1.0",
+    "name": "Arch",
+    "preview": "portable/kiwirun/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "0dcffec01b0dc91e321174908c797cc38711b482ed30a1a49a02649018d10245",
+    "source": "source/kiwirun.py",
+    "style": "pixel-art",
+    "subcategory": "arch",
+    "tags": [
+      "kiwi",
+      "harvest",
+      "orchard",
+      "arch"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "kiwi",
+      "harvest"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "kiwirun.belt": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "sortfruit": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/kiwirun/rolling.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art belt",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/kiwirun/belt.png",
+    "license": "CC0-1.0",
+    "name": "Belt",
+    "preview": "portable/kiwirun/belt.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "14e4703d97b2279ea949c988496653f282457ffc8665422275830b987d0cd925",
+    "source": "source/kiwirun.py",
+    "style": "pixel-art",
+    "subcategory": "belt",
+    "tags": [
+      "kiwi",
+      "harvest",
+      "orchard",
+      "belt"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "kiwi",
+      "harvest"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "kiwirun.cart": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art cart",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/kiwirun/cart.png",
+    "license": "CC0-1.0",
+    "name": "Cart",
+    "preview": "portable/kiwirun/cart.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "644e5c5e41b5c496076ccae5710b71da41ca6e05b1681a81b9d43d2d1393b8bb",
+    "source": "source/kiwirun.py",
+    "style": "pixel-art",
+    "subcategory": "cart",
+    "tags": [
+      "kiwi",
+      "harvest",
+      "orchard",
+      "cart"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "kiwi",
+      "harvest"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "kiwirun.carton": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art carton",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/kiwirun/carton.png",
+    "license": "CC0-1.0",
+    "name": "Carton",
+    "preview": "portable/kiwirun/carton.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4cc4c0f0b2d26eb489a424dd244c76fe57aae15f659e210f43ba4223c2fa921f",
+    "source": "source/kiwirun.py",
+    "style": "pixel-art",
+    "subcategory": "carton",
+    "tags": [
+      "kiwi",
+      "harvest",
+      "orchard",
+      "carton"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "kiwi",
+      "harvest"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "kiwirun.clip": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art clip",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/kiwirun/clip.png",
+    "license": "CC0-1.0",
+    "name": "Clip",
+    "preview": "portable/kiwirun/clip.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "db8a0c6c0f79c4b50aff1a69d22c2b0da8231759b2ec73afa1a7928a68e758d0",
+    "source": "source/kiwirun.py",
+    "style": "pixel-art",
+    "subcategory": "clip",
+    "tags": [
+      "kiwi",
+      "harvest",
+      "orchard",
+      "clip"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "kiwi",
+      "harvest"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "kiwirun.cordon": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art cordon",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/kiwirun/cordon.png",
+    "license": "CC0-1.0",
+    "name": "Cordon",
+    "preview": "portable/kiwirun/cordon.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7575773ab4ea7cf831e7a07e4fad0407f0a88a6126d19d0c23e48b0f82a01d6d",
+    "source": "source/kiwirun.py",
+    "style": "pixel-art",
+    "subcategory": "cordon",
+    "tags": [
+      "kiwi",
+      "harvest",
+      "orchard",
+      "cordon"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "kiwi",
+      "harvest"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "kiwirun.crate": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art crate",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/kiwirun/crate.png",
+    "license": "CC0-1.0",
+    "name": "Crate",
+    "preview": "portable/kiwirun/crate.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "fd4e74004810a0fb05957d0dea1f019fac199c06dc29bd88ddcb1db3e9115f2e",
+    "source": "source/kiwirun.py",
+    "style": "pixel-art",
+    "subcategory": "crate",
+    "tags": [
+      "kiwi",
+      "harvest",
+      "orchard",
+      "crate"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "kiwi",
+      "harvest"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "kiwirun.fruit": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art fruit",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/kiwirun/fruit.png",
+    "license": "CC0-1.0",
+    "name": "Fruit",
+    "preview": "portable/kiwirun/fruit.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9333de02b2e4abd26d20d3483daf041c02200af5eb880981af69f918fdc1a26b",
+    "source": "source/kiwirun.py",
+    "style": "pixel-art",
+    "subcategory": "fruit",
+    "tags": [
+      "kiwi",
+      "harvest",
+      "orchard",
+      "fruit"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "kiwi",
+      "harvest"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "kiwirun.paper": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art paper",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/kiwirun/paper.png",
+    "license": "CC0-1.0",
+    "name": "Paper",
+    "preview": "portable/kiwirun/paper.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "0b4b0138898f3ea61389f1e70acdb68cfe3b87af57a18fe909973d75fc3e46df",
+    "source": "source/kiwirun.py",
+    "style": "pixel-art",
+    "subcategory": "paper",
+    "tags": [
+      "kiwi",
+      "harvest",
+      "orchard",
+      "paper"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "kiwi",
+      "harvest"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "kiwirun.platform": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art platform",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/kiwirun/platform.png",
+    "license": "CC0-1.0",
+    "name": "Platform",
+    "preview": "portable/kiwirun/platform.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3a6a82f9febdebeb96ed405c2e777cf4e19e088177565655b471680c1267dec3",
+    "source": "source/kiwirun.py",
+    "style": "pixel-art",
+    "subcategory": "platform",
+    "tags": [
+      "kiwi",
+      "harvest",
+      "orchard",
+      "platform"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "kiwi",
+      "harvest"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "kiwirun.scale": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art scale",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/kiwirun/scale.png",
+    "license": "CC0-1.0",
+    "name": "Scale",
+    "preview": "portable/kiwirun/scale.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "19be80930e863d32336da2f68cd1255f2f99e25fbe5c5153301a0de037fcb011",
+    "source": "source/kiwirun.py",
+    "style": "pixel-art",
+    "subcategory": "scale",
+    "tags": [
+      "kiwi",
+      "harvest",
+      "orchard",
+      "scale"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "kiwi",
+      "harvest"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "kiwirun.seedling": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art seedling",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/kiwirun/seedling.png",
+    "license": "CC0-1.0",
+    "name": "Seedling",
+    "preview": "portable/kiwirun/seedling.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "034074cfc4475c8ce913ed437dc7544bafa4257e35674f0419aca2dab9bd01e6",
+    "source": "source/kiwirun.py",
+    "style": "pixel-art",
+    "subcategory": "seedling",
+    "tags": [
+      "kiwi",
+      "harvest",
+      "orchard",
+      "seedling"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "kiwi",
+      "harvest"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "kiwirun.slice": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art slice",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/kiwirun/slice.png",
+    "license": "CC0-1.0",
+    "name": "Slice",
+    "preview": "portable/kiwirun/slice.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d5e14781c5f37f63d6097d5046fb5db9ad1a403de767a8cb37cadd4e929d688e",
+    "source": "source/kiwirun.py",
+    "style": "pixel-art",
+    "subcategory": "slice",
+    "tags": [
+      "kiwi",
+      "harvest",
+      "orchard",
+      "slice"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "kiwi",
+      "harvest"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "kiwirun.sorter": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art sorter",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/kiwirun/sorter.png",
+    "license": "CC0-1.0",
+    "name": "Sorter",
+    "preview": "portable/kiwirun/sorter.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b8f732a232091f3377b38301d53ec7cf3dcab8aaf759c6942d10f19b8d69a2da",
+    "source": "source/kiwirun.py",
+    "style": "pixel-art",
+    "subcategory": "sorter",
+    "tags": [
+      "kiwi",
+      "harvest",
+      "orchard",
+      "sorter"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "kiwi",
+      "harvest"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "kiwirun.tag": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tag",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/kiwirun/tag.png",
+    "license": "CC0-1.0",
+    "name": "Tag",
+    "preview": "portable/kiwirun/tag.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a2a0e6139b4b146a368e4dfa6e0f2ad4dca7c0ccb9a9d1d383a7e203df8a222f",
+    "source": "source/kiwirun.py",
+    "style": "pixel-art",
+    "subcategory": "tag",
+    "tags": [
+      "kiwi",
+      "harvest",
+      "orchard",
+      "tag"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "kiwi",
+      "harvest"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "kiwirun.vine": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art vine",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/kiwirun/vine.png",
+    "license": "CC0-1.0",
+    "name": "Vine",
+    "preview": "portable/kiwirun/vine.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "cc3dcbb594fef1f9619735fa061e577f4c6d4cb231e23149b3584a02b95ffeae",
+    "source": "source/kiwirun.py",
+    "style": "pixel-art",
+    "subcategory": "vine",
+    "tags": [
+      "kiwi",
+      "harvest",
+      "orchard",
+      "vine"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "kiwi",
+      "harvest"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

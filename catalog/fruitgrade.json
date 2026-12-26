@@ -1,0 +1,434 @@
+{
+  "fruitgrade.rollers": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.3085,
+        0.0,
+        -0.4505
+      ],
+      [
+        1.3085,
+        1.16324,
+        0.4505
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.472,
+          0
+        ],
+        "size": [
+          2.524,
+          0.944,
+          0.866
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fruit roller table from Orchard Packing Line",
+    "dimensions_m": [
+      2.617,
+      1.16324,
+      0.901
+    ],
+    "file": "portable/fruitgrade/rollers.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fruit roller table",
+    "pivot": "ground",
+    "preview": "previews/fruitgrade/rollers.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fd665ecbb8075323dd92f6387675f5854b4f6752f5ea2e4b413a828d5c39da8c",
+    "sockets_m": {},
+    "source": "source/fruitgrade.py#rollers",
+    "style": "stylized-low-poly",
+    "subcategory": "rollers",
+    "tags": [
+      "receiving",
+      "line"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "orchard",
+      "kiwi"
+    ],
+    "triangles": 780,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fruitgrade.scale": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.406,
+        0.0,
+        -0.351
+      ],
+      [
+        0.406,
+        1.18088,
+        0.351
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.369,
+          0
+        ],
+        "size": [
+          0.769,
+          0.738,
+          0.646
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dial produce scale from Orchard Packing Line",
+    "dimensions_m": [
+      0.812,
+      1.18088,
+      0.702
+    ],
+    "file": "portable/fruitgrade/scale.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dial produce scale",
+    "pivot": "ground",
+    "preview": "previews/fruitgrade/scale.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "639ca77eb359f4ba4c2b7fa0e2df8fcfddc8f09a56324dd4c7fe6396c7785a7e",
+    "sockets_m": {},
+    "source": "source/fruitgrade.py#scale",
+    "style": "stylized-low-poly",
+    "subcategory": "scale",
+    "tags": [
+      "weigh",
+      "pan"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "orchard",
+      "kiwi"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fruitgrade.sizer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.068,
+        0.0,
+        -0.4425
+      ],
+      [
+        1.068,
+        1.0995,
+        0.4425
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5215,
+          0
+        ],
+        "size": [
+          2.026,
+          1.043,
+          0.796
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Three grade sorter from Orchard Packing Line",
+    "dimensions_m": [
+      2.136,
+      1.0995,
+      0.885
+    ],
+    "file": "portable/fruitgrade/sizer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Three grade sorter",
+    "pivot": "ground",
+    "preview": "previews/fruitgrade/sizer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1b4e2996621ebfd930fd0ab28245047ad4db5cefc96e1ace2ad63f95026f78c7",
+    "sockets_m": {},
+    "source": "source/fruitgrade.py#sizer",
+    "style": "stylized-low-poly",
+    "subcategory": "sizer",
+    "tags": [
+      "sorting",
+      "bins"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "orchard",
+      "kiwi"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fruitgrade.tray": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.527,
+        0.0,
+        -0.374
+      ],
+      [
+        0.527,
+        0.31396,
+        0.374
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.127,
+          0
+        ],
+        "size": [
+          1.029,
+          0.254,
+          0.71
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Kiwi insert tray from Orchard Packing Line",
+    "dimensions_m": [
+      1.054,
+      0.31396,
+      0.748
+    ],
+    "file": "portable/fruitgrade/tray.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Kiwi insert tray",
+    "pivot": "ground",
+    "preview": "previews/fruitgrade/tray.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "90c65957bdcf392ebad3e5c80faa9b0c05754e64c76352620488b07cddd3da65",
+    "sockets_m": {},
+    "source": "source/fruitgrade.py#tray",
+    "style": "stylized-low-poly",
+    "subcategory": "tray",
+    "tags": [
+      "fruit",
+      "cups"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "orchard",
+      "kiwi"
+    ],
+    "triangles": 1020,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fruitgrade.trolley": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.887,
+        0.0,
+        -0.681
+      ],
+      [
+        0.887,
+        1.44072,
+        0.5895
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5895,
+          0
+        ],
+        "size": [
+          1.711,
+          1.179,
+          1.11
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Carton trolley from Orchard Packing Line",
+    "dimensions_m": [
+      1.774,
+      1.44072,
+      1.2705
+    ],
+    "file": "portable/fruitgrade/trolley.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Carton trolley",
+    "pivot": "ground",
+    "preview": "previews/fruitgrade/trolley.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c5dea3ccfe66299bd35583668c5ac5d6e30077e53dcf2c327411fa29460da4d6",
+    "sockets_m": {},
+    "source": "source/fruitgrade.py#trolley",
+    "style": "stylized-low-poly",
+    "subcategory": "trolley",
+    "tags": [
+      "dispatch",
+      "stack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "orchard",
+      "kiwi"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fruitgrade.wrap": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7765,
+        0.0,
+        -0.52408
+      ],
+      [
+        0.7765,
+        1.44708,
+        0.4515
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.461,
+          0
+        ],
+        "size": [
+          1.519,
+          0.922,
+          0.899
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paper roll bench from Orchard Packing Line",
+    "dimensions_m": [
+      1.553,
+      1.44708,
+      0.97558
+    ],
+    "file": "portable/fruitgrade/wrap.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paper roll bench",
+    "pivot": "ground",
+    "preview": "previews/fruitgrade/wrap.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b51a8489a5c71c6d514915d39fcf8cf7daaf01a3df3b1e6f8d7ee2938f05bafc",
+    "sockets_m": {},
+    "source": "source/fruitgrade.py#wrap",
+    "style": "stylized-low-poly",
+    "subcategory": "wrap",
+    "tags": [
+      "wrapping",
+      "table"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "orchard",
+      "kiwi"
+    ],
+    "triangles": 232,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
