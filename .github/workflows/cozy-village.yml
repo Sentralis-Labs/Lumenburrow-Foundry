@@ -1,0 +1,49 @@
+name: Cozy village review
+on:
+  pull_request:
+    paths: ['engines/roblox/**', 'source/village.py', 'catalog/village.json', 'portable/village/**', '.github/workflows/cozy-village.yml']
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 -m engines.roblox.village.build
+      - name: Stage isolated Studio sample
+        run: |
+          python3 -m engines.roblox.village.sample
+          cd build/village/sample
+          sha256sum Library.glb Village.rbxmx > SHA256SUMS
+      - name: Render inventory and village
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libegl1-mesa-dev libgl1-mesa-dri fonts-dejavu-core
+          python3 -m pip install --only-binary=:all: moderngl==5.12.0 glcontext==3.0.0 numpy==2.2.6 Pillow==11.3.0
+          python3 -m engines.roblox.village.preview
+          python3 -m engines.roblox.village.catalog
+      - name: Compile packaged Luau without Studio
+        run: |
+          git init "$RUNNER_TEMP/luau"
+          git -C "$RUNNER_TEMP/luau" fetch --depth=1 https://github.com/luau-lang/luau.git e190754565fd9aae95d81007902fe184193b0689
+          git -C "$RUNNER_TEMP/luau" checkout --detach FETCH_HEAD
+          cmake -S "$RUNNER_TEMP/luau" -B "$RUNNER_TEMP/compiler" -DLUAU_BUILD_TESTS=OFF
+          cmake --build "$RUNNER_TEMP/compiler" --target Luau.Compile.CLI Luau.Repl.CLI -j 3
+          "$RUNNER_TEMP/compiler/luau" engines/roblox/village/errands_test.luau
+          "$RUNNER_TEMP/compiler/luau-compile" build/village/*.luau build/village/sample/*.luau > /dev/null
+      - name: Record candidate hashes
+        working-directory: build/village
+        run: sha256sum Library.glb Village.rbxmx manifest.json layout.json individual/*.glb > SHA256SUMS
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: cozy-village-review
+          path: build/village
+          retention-days: 3
+          if-no-files-found: error
+      - name: Require the reviewed library bytes
+        run: |
+          cmp catalog/village.json build/village/review/catalog/village.json
+          diff -qr portable/village build/village/review/portable/village

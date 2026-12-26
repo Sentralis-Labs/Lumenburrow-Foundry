@@ -16,6 +16,7 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Cozy Village Starter Kit](../../showcase/village-v0.1.0-contact-sheet.png) | [New models](../../portable/village) | [Guide](../../docs/VILLAGE.md) |
 | [Lock Keeper Cottage](../../showcase/lockhouse-v0.1.0-contact-sheet.png) | [Models](../../portable/lockhouse) | [Guide](../../docs/LOCKHOUSE.md) |
 | [Lock Keeper Furnishings](../../showcase/watchroom-v0.1.0-contact-sheet.png) | [Models](../../portable/watchroom) | [Guide](../../docs/WATCHROOM.md) |
 

@@ -4,6 +4,7 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 
 | Collection | Original sources | Production notes |
 | --- | --- | --- |
+| Cozy Village Starter Kit | source/village.py, source/mesh.py | Original AI-assisted shop fittings, garden modules and props. The village also references 54 existing Cozy IDs under their original catalog records. |
 | Painted Cave Entrance and Mineral Reliefs | source/russetwall.py, source/mesh.py | Original AI-assisted invented mineral reliefs and a painted cave gateway. |
 | Prehistoric Winter Camp | source/ivorycamp.py, source/mesh.py | Original AI-assisted imaginary prehistoric winter shelter and camp props. |
 | Giant’s Hillside Cottage | source/mossheel.py, source/mesh.py | Original AI-assisted storybook giant cottage with woven bays and terraced foundation. |
