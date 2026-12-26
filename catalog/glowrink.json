@@ -1,0 +1,494 @@
+{
+  "glowrink.arrow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.12,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          2,
+          0.12,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Double chevron from Retro Roller Disco",
+    "dimensions_m": [
+      2.0,
+      0.12,
+      2.0
+    ],
+    "file": "portable/glowrink/arrow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Double chevron",
+    "pivot": "ground",
+    "preview": "previews/glowrink/arrow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1abe8ccaddabfa0d5b5404a91ca5cc0476c56881941862c700ff99280e9d89d3",
+    "sockets_m": {},
+    "source": "source/glowrink.py#arrow",
+    "style": "stylized-low-poly",
+    "subcategory": "arrow",
+    "tags": [
+      "direction",
+      "floor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "roller",
+      "disco"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "glowrink.corner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.8885,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          2,
+          0.12,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.504,
+          -0.9
+        ],
+        "size": [
+          2,
+          0.768,
+          0.164
+        ]
+      },
+      {
+        "center": [
+          0.9,
+          0.504,
+          0.094
+        ],
+        "size": [
+          0.164,
+          0.768,
+          1.812
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Corner rail from Retro Roller Disco",
+    "dimensions_m": [
+      2.0,
+      0.8885,
+      2.0
+    ],
+    "file": "portable/glowrink/corner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Corner rail",
+    "pivot": "ground",
+    "preview": "previews/glowrink/corner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "80f5040331f235edd409555b939ff9e55102de5e6ec4440d6c4f6fcb7aa41d52",
+    "sockets_m": {},
+    "source": "source/glowrink.py#corner",
+    "style": "stylized-low-poly",
+    "subcategory": "corner",
+    "tags": [
+      "turn",
+      "barrier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "roller",
+      "disco"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "glowrink.entry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.15,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          2,
+          0.12,
+          2
+        ]
+      },
+      {
+        "center": [
+          -0.877,
+          0.635,
+          -0.864
+        ],
+        "size": [
+          0.246,
+          1.03,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          0.877,
+          0.635,
+          -0.864
+        ],
+        "size": [
+          0.246,
+          1.03,
+          0.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Split rail from Retro Roller Disco",
+    "dimensions_m": [
+      2.0,
+      1.15,
+      2.0
+    ],
+    "file": "portable/glowrink/entry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Split rail",
+    "pivot": "ground",
+    "preview": "previews/glowrink/entry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "48ae2c0f9a05aa3fce9c6969cd9a2e296141412e86c6095f742747282837318a",
+    "sockets_m": {},
+    "source": "source/glowrink.py#entry",
+    "style": "stylized-low-poly",
+    "subcategory": "entry",
+    "tags": [
+      "access",
+      "gap"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "roller",
+      "disco"
+    ],
+    "triangles": 516,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "glowrink.pulse": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.12,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          2,
+          0.12,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Level meter from Retro Roller Disco",
+    "dimensions_m": [
+      2.0,
+      0.12,
+      2.0
+    ],
+    "file": "portable/glowrink/pulse.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Level meter",
+    "pivot": "ground",
+    "preview": "previews/glowrink/pulse.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fbf5c0fe4a6ac1e56a3edaf8bbfdd388c77110a822e49596d25df8d88b9dd8d2",
+    "sockets_m": {},
+    "source": "source/glowrink.py#pulse",
+    "style": "stylized-low-poly",
+    "subcategory": "pulse",
+    "tags": [
+      "bars",
+      "floor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "roller",
+      "disco"
+    ],
+    "triangles": 564,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "glowrink.straight": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.8885,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          2,
+          0.12,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.504,
+          -0.9
+        ],
+        "size": [
+          2,
+          0.768,
+          0.164
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cyan rail from Retro Roller Disco",
+    "dimensions_m": [
+      2.0,
+      0.8885,
+      2.0
+    ],
+    "file": "portable/glowrink/straight.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cyan rail",
+    "pivot": "ground",
+    "preview": "previews/glowrink/straight.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5c87bb52b535e8ca1d9210836d0b62669d5d1acb26b62c17e54e6c13064dde70",
+    "sockets_m": {},
+    "source": "source/glowrink.py#straight",
+    "style": "stylized-low-poly",
+    "subcategory": "straight",
+    "tags": [
+      "straight",
+      "barrier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "roller",
+      "disco"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "glowrink.target": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.12,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          2,
+          0.12,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Center spot from Retro Roller Disco",
+    "dimensions_m": [
+      2.0,
+      0.12,
+      2.0
+    ],
+    "file": "portable/glowrink/target.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Center spot",
+    "pivot": "ground",
+    "preview": "previews/glowrink/target.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e70d5e64521661b55c9c974096c43f8f81b480cb544da6858047b2159d5c2732",
+    "sockets_m": {},
+    "source": "source/glowrink.py#target",
+    "style": "stylized-low-poly",
+    "subcategory": "target",
+    "tags": [
+      "circle",
+      "floor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "roller",
+      "disco"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

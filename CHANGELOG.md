@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Retro Roller Disco, Retro Roller Skaters, Roller Disco Sprites, Painted Tournament Knights, Painted Tournament Mounts, Tournament Cavalry Sprites.
+
 - Added Voxel Sunken City, Voxel Deep Sea Explorers, Sunken City Sprites, Cozy Rabbit Burrow, Cozy Rabbit Family, Rabbit Burrow Sprites.
 
 - Added Retro Lunar Outpost, Retro Lunar Rovers, Lunar Survey Sprites, Cartoon Monster Classroom, Cartoon Monster Students, Monster School Sprites, Painted Peacock Palace, Painted Palace Birds, Peacock Palace Sprites.

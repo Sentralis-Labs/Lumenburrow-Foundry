@@ -475,3 +475,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Cozy Rabbit Burrow | source/mossden.py, source/mesh.py | Original AI-assisted Cozy Rabbit Burrow artwork. No third-party material. |
 | Cozy Rabbit Family | source/cloverkin.py, source/mesh.py | Original AI-assisted Cozy Rabbit Family artwork. No third-party material. |
 | Rabbit Burrow Sprites | source/burrowwink.py | Original AI-assisted Rabbit Burrow Sprites artwork. No third-party material. The twitch loop extends the rabbit and the atlas combines the individual sprites. |
+| Retro Roller Disco | source/glowrink.py, source/mesh.py | Original AI-assisted Retro Roller Disco artwork. No third-party material. |
+| Retro Roller Skaters | source/glidesquad.py, source/mesh.py | Original AI-assisted Retro Roller Skaters artwork. No third-party material. |
+| Roller Disco Sprites | source/glintspin.py | Original AI-assisted Roller Disco Sprites artwork. No third-party material. The spin loop extends the mirrorball and the atlas combines the individual sprites. |
+| Painted Tournament Knights | source/crestguard.py, source/mesh.py | Original AI-assisted Painted Tournament Knights artwork. No third-party material. |
+| Painted Tournament Mounts | source/crestmount.py, source/mesh.py | Original AI-assisted Painted Tournament Mounts artwork. No third-party material. |
+| Tournament Cavalry Sprites | source/listflag.py | Original AI-assisted Tournament Cavalry Sprites artwork. No third-party material. The flutter loop extends the pennant and the atlas combines the individual sprites. |

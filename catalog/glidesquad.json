@@ -1,0 +1,434 @@
+{
+  "glidesquad.balance": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.87,
+        0.0,
+        -0.4765
+      ],
+      [
+        0.531,
+        1.789,
+        0.38464
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.842,
+          0
+        ],
+        "size": [
+          0.627,
+          1.684,
+          0.596
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "One foot balance from Retro Roller Skaters",
+    "dimensions_m": [
+      1.401,
+      1.789,
+      0.86114
+    ],
+    "file": "portable/glidesquad/balance.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "One foot balance",
+    "pivot": "ground",
+    "preview": "previews/glidesquad/balance.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "25476fee0f5e182ae4480c0ecf6867e36f3535f4571cad696b7fd5bc2e9e8cb4",
+    "sockets_m": {},
+    "source": "source/glidesquad.py#balance",
+    "style": "stylized-low-poly",
+    "subcategory": "balance",
+    "tags": [
+      "raised",
+      "leg"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "roller",
+      "skater"
+    ],
+    "triangles": 1066,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "glidesquad.corner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.845,
+        0.0,
+        -0.4185
+      ],
+      [
+        0.491,
+        1.6795,
+        0.36875
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7385,
+          0
+        ],
+        "size": [
+          0.755,
+          1.477,
+          0.526
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Corner carver from Retro Roller Skaters",
+    "dimensions_m": [
+      1.336,
+      1.6795,
+      0.78725
+    ],
+    "file": "portable/glidesquad/corner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Corner carver",
+    "pivot": "ground",
+    "preview": "previews/glidesquad/corner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f7da5a73530a287f72054f382c3081f703f831f6415a605bbe06090fc9542602",
+    "sockets_m": {},
+    "source": "source/glidesquad.py#corner",
+    "style": "stylized-low-poly",
+    "subcategory": "corner",
+    "tags": [
+      "leaning",
+      "turn"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "roller",
+      "skater"
+    ],
+    "triangles": 1014,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "glidesquad.crouch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.352,
+        0.0,
+        -0.264
+      ],
+      [
+        0.365,
+        1.522,
+        0.82375
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.688,
+          0
+        ],
+        "size": [
+          0.635,
+          1.376,
+          0.715
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Low sprinter from Retro Roller Skaters",
+    "dimensions_m": [
+      0.717,
+      1.522,
+      1.08775
+    ],
+    "file": "portable/glidesquad/crouch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Low sprinter",
+    "pivot": "ground",
+    "preview": "previews/glidesquad/crouch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5fe9acd20ef528cc85ef501b819cd8f9984987caf6546ecef9abf20a9d1a4e7d",
+    "sockets_m": {},
+    "source": "source/glidesquad.py#crouch",
+    "style": "stylized-low-poly",
+    "subcategory": "crouch",
+    "tags": [
+      "tucked",
+      "stance"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "roller",
+      "skater"
+    ],
+    "triangles": 1034,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "glidesquad.glide": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.87,
+        0.0,
+        -0.2595
+      ],
+      [
+        0.872,
+        1.739,
+        0.3995
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.826,
+          0
+        ],
+        "size": [
+          0.614,
+          1.652,
+          0.432
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Headphone glider from Retro Roller Skaters",
+    "dimensions_m": [
+      1.742,
+      1.739,
+      0.659
+    ],
+    "file": "portable/glidesquad/glide.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Headphone glider",
+    "pivot": "ground",
+    "preview": "previews/glidesquad/glide.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e3daaba6f72adb086ea45f3d89544943f83d78718a9d983179fd5316553da9c3",
+    "sockets_m": {},
+    "source": "source/glidesquad.py#glide",
+    "style": "stylized-low-poly",
+    "subcategory": "glide",
+    "tags": [
+      "arms",
+      "wide"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "roller",
+      "skater"
+    ],
+    "triangles": 1034,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "glidesquad.sprint": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.493,
+        0.0,
+        -0.4985
+      ],
+      [
+        0.581,
+        1.615,
+        0.74675
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.738,
+          0
+        ],
+        "size": [
+          0.581,
+          1.476,
+          0.64
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Speed racer from Retro Roller Skaters",
+    "dimensions_m": [
+      1.074,
+      1.615,
+      1.24525
+    ],
+    "file": "portable/glidesquad/sprint.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Speed racer",
+    "pivot": "ground",
+    "preview": "previews/glidesquad/sprint.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f1ecd0baffa626dc9b201ed000b36eb4b701d269efc5150a4f08c8aa4bca3800",
+    "sockets_m": {},
+    "source": "source/glidesquad.py#sprint",
+    "style": "stylized-low-poly",
+    "subcategory": "sprint",
+    "tags": [
+      "forward",
+      "stride"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "roller",
+      "skater"
+    ],
+    "triangles": 1002,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "glidesquad.wave": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.521,
+        0.0,
+        -0.33485
+      ],
+      [
+        0.382,
+        1.956,
+        0.4085
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8205,
+          0
+        ],
+        "size": [
+          0.616,
+          1.641,
+          0.511
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Waving marshal from Retro Roller Skaters",
+    "dimensions_m": [
+      0.903,
+      1.956,
+      0.74335
+    ],
+    "file": "portable/glidesquad/wave.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Waving marshal",
+    "pivot": "ground",
+    "preview": "previews/glidesquad/wave.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e54af986e31087db2025ef5961c640238be2652b25e4014894ccc3484b6cdd39",
+    "sockets_m": {},
+    "source": "source/glidesquad.py#wave",
+    "style": "stylized-low-poly",
+    "subcategory": "wave",
+    "tags": [
+      "one",
+      "hand"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "roller",
+      "skater"
+    ],
+    "triangles": 1066,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

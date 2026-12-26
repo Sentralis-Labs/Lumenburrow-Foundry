@@ -30,6 +30,7 @@ Stepped forms, saturated stripes and high contrast controls evoke analog electro
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Retro Roller Skaters](../../showcase/glidesquad-v0.1.0-contact-sheet.png) | [Models](../../portable/glidesquad) | [Guide](../../docs/GLIDESQUAD.md) |
 | [Retro Spaceport Robots](../../showcase/portbots-v0.1.0-contact-sheet.png) | [Models](../../portable/portbots) | [Guide](../../docs/PORTBOTS.md) |
 
 ## Architecture and interiors
@@ -37,3 +38,9 @@ Stepped forms, saturated stripes and high contrast controls evoke analog electro
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Retro Lunar Outpost](../../showcase/lunardome-v0.1.0-contact-sheet.png) | [Models](../../portable/lunardome) | [Guide](../../docs/LUNARDOME.md) |
+
+## Sports and recreation
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Retro Roller Disco](../../showcase/glowrink-v0.1.0-contact-sheet.png) | [Models](../../portable/glowrink) | [Guide](../../docs/GLOWRINK.md) |

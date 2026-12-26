@@ -1278,6 +1278,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Painted Peacock Palace](showcase/plumegate-v0.1.0-contact-sheet.png) · [Models](portable/plumegate) · [Demo](previews/plumegate/plumegate-v0.1.0-preview.png) · [Guide](docs/PLUMEGATE.md)
 
+[Painted Tournament Knights](showcase/crestguard-v0.1.0-contact-sheet.png) · [Models](portable/crestguard) · [Demo](previews/crestguard/crestguard-v0.1.0-preview.png) · [Guide](docs/CRESTGUARD.md)
+
+[Painted Tournament Mounts](showcase/crestmount-v0.1.0-contact-sheet.png) · [Models](portable/crestmount) · [Demo](previews/crestmount/crestmount-v0.1.0-preview.png) · [Guide](docs/CRESTMOUNT.md)
+
 [Painted Wildflower Ceramics](showcase/bloomware-v0.1.0-contact-sheet.png) · [Models](portable/bloomware) · [Demo](previews/bloomware/bloomware-v0.1.0-preview.png) · [Guide](docs/BLOOMWARE.md)
 
 [Palace Floor Tiles](showcase/stonecourt-v0.1.0-contact-sheet.png) · [Floor tiles](portable/stonecourt) · [Godot render](previews/stonecourt/stonecourt-v0.1.0-showcase.png) · [Setup](docs/STONECOURT.md)
@@ -1410,6 +1414,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Retro Robot Maintenance Bay](showcase/botbay-v0.1.0-contact-sheet.png) · [Models](portable/botbay) · [Demo](previews/botbay/botbay-v0.1.0-preview.png) · [Guide](docs/BOTBAY.md)
 
+[Retro Roller Disco](showcase/glowrink-v0.1.0-contact-sheet.png) · [Models](portable/glowrink) · [Demo](previews/glowrink/glowrink-v0.1.0-preview.png) · [Guide](docs/GLOWRINK.md)
+
+[Retro Roller Skaters](showcase/glidesquad-v0.1.0-contact-sheet.png) · [Models](portable/glidesquad) · [Demo](previews/glidesquad/glidesquad-v0.1.0-preview.png) · [Guide](docs/GLIDESQUAD.md)
+
 [Retro Spaceport Robots](showcase/portbots-v0.1.0-contact-sheet.png) · [Models](portable/portbots) · [Demo](previews/portbots/portbots-v0.1.0-preview.png) · [Guide](docs/PORTBOTS.md)
 
 [Retro Video Rental Store](showcase/tapestore-v0.1.0-contact-sheet.png) · [Models](portable/tapestore) · [Demo](previews/tapestore/tapestore-v0.1.0-preview.png) · [Guide](docs/TAPESTORE.md)
@@ -1449,6 +1457,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Roadside Timber Equipment](showcase/boghitch-v0.1.0-contact-sheet.png) · [Models](portable/boghitch) · [Demo](previews/boghitch/boghitch-v0.1.0-preview.png) · [Guide](docs/BOGHITCH.md)
 
 [Rocky Shore Animals](showcase/tideclaw-v0.1.0-contact-sheet.png) · [Models](portable/tideclaw) · [Demo](previews/tideclaw/tideclaw-v0.1.0-preview.png) · [Guide](docs/TIDECLAW.md)
+
+[Roller Disco Sprites](showcase/glintspin-v0.1.0-contact-sheet.png) · [Sprites](portable/glintspin) · [Godot render](previews/glintspin/glintspin-v0.1.0-showcase.png) · [Setup](docs/GLINTSPIN.md)
 
 [Romanesque Cloister Modules](showcase/dawnclose-v0.1.0-contact-sheet.png) · [Models](portable/dawnclose) · [Demo](previews/dawnclose/dawnclose-v0.1.0-preview.png) · [Guide](docs/DAWNCLOSE.md)
 
@@ -1701,6 +1711,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Tool Upgrade Status Icons](showcase/rivetkit-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/rivetkit) · [Godot render](previews/rivetkit/rivetkit-v0.1.0-showcase.png) · [Setup](docs/RIVETKIT.md)
 
 [Tortoise Caravan Sprites](showcase/towild-v0.1.0-contact-sheet.png) · [Sprites](portable/towild) · [Godot render](previews/towild/towild-v0.1.0-showcase.png) · [Setup](docs/TOWILD.md)
+
+[Tournament Cavalry Sprites](showcase/listflag-v0.1.0-contact-sheet.png) · [Sprites](portable/listflag) · [Godot render](previews/listflag/listflag-v0.1.0-showcase.png) · [Setup](docs/LISTFLAG.md)
 
 [Tournament Stands and Awards](showcase/crownrow-v0.1.0-contact-sheet.png) · [Models](portable/crownrow) · [Demo](previews/crownrow/crownrow-v0.1.0-preview.png) · [Guide](docs/CROWNROW.md)
 
