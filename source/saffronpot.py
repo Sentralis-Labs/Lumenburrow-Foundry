@@ -38,7 +38,7 @@ for index, name in enumerate(["scoop","saffron","silk","pottery","dates","tea","
         rect(5,11,3,16,rust)
         rect(24,11,3,16,rust)
         rect(4,21,24,6,sand)
-        for i in range(6):rect(4+i*4,6,4,7,c if i%2 else cream)
+        for i in range(6):rect(4+i*4,6,4,7,c if i%2 else gold)
     def animal(c,d):
         poly([(7,28),(11,16),(21,16),(25,28)],d)
         rect(10,23,12,2,gold)
@@ -89,15 +89,17 @@ for index, name in enumerate(["scoop","saffron","silk","pottery","dates","tea","
     elif name=="ibis":
         animal(cream,rose)
         rect(7,5,18,5,jade)
-        poly([(15,13),(27,17),(27,22),(15,16)],ink)
+        poly([(15,13),(27,17),(27,22),(15,16)],rust)
     elif name=="hare":
-        for x in (10,18):oval(x,2,5,10,sand)
         animal(gold,jade)
+        for x in (10,18):
+            oval(x,2,5,10,sand)
+            rect(x+2,3,2,6,rose)
         rect(14,15,4,2,rose)
         jug(12,18,rose)
     elif name=="cat":
         for x in (7,17):poly([(x,10),(x+3,3),(x+7,10)],ink)
-        animal(soil,jade)
+        animal(rust,jade)
         for x in (5,21):rect(x,15,6,1,cream)
         rect(14,15,3,2,pink)
     elif name=="goat":
