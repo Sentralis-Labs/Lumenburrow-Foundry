@@ -1,0 +1,548 @@
+{
+  "basaltbay.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.339,
+        0,
+        -1.14565
+      ],
+      [
+        3.339,
+        4.14547,
+        1.19475
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -2.235,
+          1.516,
+          0
+        ],
+        "size": [
+          1.711,
+          3.032,
+          1.596
+        ]
+      },
+      {
+        "center": [
+          2.235,
+          1.516,
+          0
+        ],
+        "size": [
+          1.711,
+          3.032,
+          1.596
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.422,
+          0
+        ],
+        "size": [
+          4.869,
+          0.786,
+          1.012
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tide window from Stylized Fjord Sea Stacks",
+    "dimensions_m": [
+      6.678,
+      4.14547,
+      2.3404
+    ],
+    "file": "portable/basaltbay/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tide window",
+    "pivot": "ground",
+    "preview": "previews/basaltbay/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "35cb1e55ed489be27c80ac47280825ccf1c0c4d1f919b2a9749420d3e8e33453",
+    "sockets_m": {},
+    "source": "source/basaltbay.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "arch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "fjord",
+      "atlantic"
+    ],
+    "triangles": 1068,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "basaltbay.landing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.818,
+        0,
+        -0.99019
+      ],
+      [
+        1.818,
+        1.288,
+        0.99019
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.394,
+          0.278,
+          0
+        ],
+        "size": [
+          0.697,
+          0.556,
+          1.799
+        ]
+      },
+      {
+        "center": [
+          -0.697,
+          0.36950000000000005,
+          0
+        ],
+        "size": [
+          0.697,
+          0.7390000000000001,
+          1.799
+        ]
+      },
+      {
+        "center": [
+          0.0,
+          0.461,
+          0
+        ],
+        "size": [
+          0.697,
+          0.922,
+          1.799
+        ]
+      },
+      {
+        "center": [
+          0.697,
+          0.5525,
+          0
+        ],
+        "size": [
+          0.697,
+          1.105,
+          1.799
+        ]
+      },
+      {
+        "center": [
+          1.394,
+          0.644,
+          0
+        ],
+        "size": [
+          0.697,
+          1.288,
+          1.799
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Moss landing steps from Stylized Fjord Sea Stacks",
+    "dimensions_m": [
+      3.636,
+      1.288,
+      1.98038
+    ],
+    "file": "portable/basaltbay/landing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Moss landing steps",
+    "pivot": "ground",
+    "preview": "previews/basaltbay/landing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cf472807a45b09c4e693bf62c93b46e50f1b6b06db65d665ecb746827a4eded4",
+    "sockets_m": {},
+    "source": "source/basaltbay.py#landing",
+    "style": "stylized-low-poly",
+    "subcategory": "landing",
+    "tags": [
+      "stairs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "fjord",
+      "atlantic"
+    ],
+    "triangles": 1380,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "basaltbay.nest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.64354,
+        0,
+        -1.62599
+      ],
+      [
+        1.715,
+        2.43954,
+        1.62599
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.792,
+          0
+        ],
+        "size": [
+          2.653,
+          1.584,
+          2.689
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gull rookery crown from Stylized Fjord Sea Stacks",
+    "dimensions_m": [
+      3.35854,
+      2.43954,
+      3.25198
+    ],
+    "file": "portable/basaltbay/nest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gull rookery crown",
+    "pivot": "ground",
+    "preview": "previews/basaltbay/nest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8ddf12465ce05a4d7f8389bc4f83b1221c64b593e08fd211cc211127e4b2300c",
+    "sockets_m": {},
+    "source": "source/basaltbay.py#nest",
+    "style": "stylized-low-poly",
+    "subcategory": "nest",
+    "tags": [
+      "ledge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "fjord",
+      "atlantic"
+    ],
+    "triangles": 960,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "basaltbay.pipe": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.474,
+        0,
+        -1.27652
+      ],
+      [
+        1.474,
+        5.133,
+        1.27652
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.5405,
+          0
+        ],
+        "size": [
+          1.887,
+          5.081,
+          1.845
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Split organ spire from Stylized Fjord Sea Stacks",
+    "dimensions_m": [
+      2.948,
+      5.133,
+      2.55304
+    ],
+    "file": "portable/basaltbay/pipe.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Split organ spire",
+    "pivot": "ground",
+    "preview": "previews/basaltbay/pipe.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7ab0372d899836ed674453d44bacd8a2e594aa4c1b63aeb8d0b003a9a5e73d56",
+    "sockets_m": {},
+    "source": "source/basaltbay.py#pipe",
+    "style": "stylized-low-poly",
+    "subcategory": "pipe",
+    "tags": [
+      "pillar"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "fjord",
+      "atlantic"
+    ],
+    "triangles": 616,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "basaltbay.skerry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.769,
+        0,
+        -1.532
+      ],
+      [
+        1.769,
+        1.4128,
+        1.532
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4135,
+          0
+        ],
+        "size": [
+          2.667,
+          0.827,
+          2.409
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sea grass skerry from Stylized Fjord Sea Stacks",
+    "dimensions_m": [
+      3.538,
+      1.4128,
+      3.064
+    ],
+    "file": "portable/basaltbay/skerry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sea grass skerry",
+    "pivot": "ground",
+    "preview": "previews/basaltbay/skerry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0e15de6476d1397b3e2737137b9fedac05f17065dfbf8a7c41b15c756b99fb47",
+    "sockets_m": {},
+    "source": "source/basaltbay.py#skerry",
+    "style": "stylized-low-poly",
+    "subcategory": "skerry",
+    "tags": [
+      "reef"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "fjord",
+      "atlantic"
+    ],
+    "triangles": 760,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "basaltbay.spur": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.279,
+        0,
+        -1.14046
+      ],
+      [
+        2.207,
+        3.87089,
+        0.93014
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.62,
+          0.574,
+          -0.0
+        ],
+        "size": [
+          0.792,
+          1.148,
+          1.191
+        ]
+      },
+      {
+        "center": [
+          -0.8280000000000001,
+          1.4564543063087685,
+          -0.3167578354657029
+        ],
+        "size": [
+          0.792,
+          2.912908612617537,
+          1.191
+        ]
+      },
+      {
+        "center": [
+          -0.03600000000000003,
+          1.9349540211022402,
+          -0.5299121968700812
+        ],
+        "size": [
+          0.792,
+          3.8699080422044805,
+          1.191
+        ]
+      },
+      {
+        "center": [
+          0.7560000000000002,
+          1.7904598633120186,
+          -0.5697456853669499
+        ],
+        "size": [
+          0.792,
+          3.580919726624037,
+          1.191
+        ]
+      },
+      {
+        "center": [
+          1.548,
+          1.089115856565399,
+          -0.4232297746494853
+        ],
+        "size": [
+          0.792,
+          2.178231713130798,
+          1.191
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Broken headland from Stylized Fjord Sea Stacks",
+    "dimensions_m": [
+      4.486,
+      3.87089,
+      2.0706
+    ],
+    "file": "portable/basaltbay/spur.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Broken headland",
+    "pivot": "ground",
+    "preview": "previews/basaltbay/spur.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "16b5023f63aebf756b616b0075be5380c19a4d2196e613df0349d4e2b6d829c4",
+    "sockets_m": {},
+    "source": "source/basaltbay.py#spur",
+    "style": "stylized-low-poly",
+    "subcategory": "spur",
+    "tags": [
+      "ridge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "fjord",
+      "atlantic"
+    ],
+    "triangles": 704,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

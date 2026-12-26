@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Stylized Fjord Sea Stacks, Stylized North Atlantic Seabirds, Fjord Birdwatching Sprites, Cozy Nordic Fishing Cabins, Cozy Cod Drying Yard, Nordic Fishing Village Sprites.
+
 - Added Cozy Beekeeper Cottage Modules, Cozy Beekeeper Cottage Furniture, Honey Cottage Sprites, Painted Tudor Bookshop Modules, Painted Bookseller Displays, Tudor Bookshop Sprites, Retro Electric Streetcars, Retro Street Railway Modules, Electric Streetcar Sprites.
 
 - Added Gothic Tomb Monuments, Gothic Mausoleum Wardens, Mausoleum Memorial Sprites, Stylized Canyon Bazaar Stalls, Stylized Spice Merchants, Canyon Bazaar Sprites.

@@ -22,6 +22,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Emergency Crew Walk Cycles](../../showcase/shiftstep-v0.1.0-contact-sheet.png) | [Sprites](../../portable/shiftstep) | [Guide](../../docs/SHIFTSTEP.md) |
 | [Fantasy Guild Walk Cycles](../../showcase/moonwork-v0.1.0-contact-sheet.png) | [Sprites](../../portable/moonwork) | [Guide](../../docs/MOONWORK.md) |
 | [Fish Market Worker Animations](../../showcase/quaybeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/quaybeat) | [Guide](../../docs/QUAYBEAT.md) |
+| [Fjord Birdwatching Sprites](../../showcase/puffinpin-v0.1.0-contact-sheet.png) | [Sprites](../../portable/puffinpin) | [Guide](../../docs/PUFFINPIN.md) |
 | [Flying Animal Animations](../../showcase/meadowflight-v0.1.0-contact-sheet.png) | [Sprite strips](../../portable/meadowflight) | [Guide](../../docs/MEADOWFLIGHT.md) |
 | [Forest Floor Creature Sprites](../../showcase/leafscurry-v0.1.0-contact-sheet.png) | [Sprites](../../portable/leafscurry) | [Guide](../../docs/LEAFSCURRY.md) |
 | [Forest Insect Sprites](../../showcase/glintbug-v0.1.0-contact-sheet.png) | [Sprites](../../portable/glintbug) | [Guide](../../docs/GLINTBUG.md) |
@@ -464,6 +465,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Marsh Boardwalk Tiles](../../showcase/bogplank-v0.1.0-contact-sheet.png) | [Tiles](../../portable/bogplank) | [Guide](../../docs/BOGPLANK.md) |
 | [Mosaic Bath Tiles](../../showcase/mintpool-v0.1.0-contact-sheet.png) | [Mosaic baths](../../portable/mintpool) | [Guide](../../docs/MINTPOOL.md) |
 | [Neon Water Taxi Canal Tiles](../../showcase/lumencut-v0.1.0-contact-sheet.png) | [Tiles](../../portable/lumencut) | [Guide](../../docs/LUMENCUT.md) |
+| [Nordic Fishing Village Sprites](../../showcase/fjordflag-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fjordflag) | [Guide](../../docs/FJORDFLAG.md) |
 | [Otter Creek Tiles](../../showcase/otterbend-v0.1.0-contact-sheet.png) | [Tiles](../../portable/otterbend) | [Guide](../../docs/OTTERBEND.md) |
 | [Pirate Fish Sprites](../../showcase/finflag-v0.1.0-contact-sheet.png) | [Sprites](../../portable/finflag) | [Guide](../../docs/FINFLAG.md) |
 | [Pirate Island Sprites](../../showcase/redpennant-v0.1.0-contact-sheet.png) | [Sprites](../../portable/redpennant) | [Guide](../../docs/REDPENNANT.md) |

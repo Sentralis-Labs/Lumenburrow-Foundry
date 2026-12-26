@@ -270,6 +270,10 @@ foliofront
 quillcase
 railshift
 tramway
+basaltbay
+aeriecliff
+redstilt
+drycod
 dunemouth
 coalcoil
 resinrow
@@ -691,6 +695,8 @@ saffronpot
 waxlace
 vellumshop
 farecard
+puffinpin
+fjordflag
 saltspur
 scentstall
 skyplume
@@ -981,6 +987,8 @@ COLLECTIONS = {
     "waxlace": ("waxlace.json", "0.1.0"),
     "vellumshop": ("vellumshop.json", "0.1.0"),
     "farecard": ("farecard.json", "0.1.0"),
+    "puffinpin": ("puffinpin.json", "0.1.0"),
+    "fjordflag": ("fjordflag.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -1242,6 +1250,10 @@ COLLECTIONS = {
     "quillcase": ("quillcase.json", "0.1.0"),
     "railshift": ("railshift.json", "0.1.0"),
     "tramway": ("tramway.json", "0.1.0"),
+    "basaltbay": ("basaltbay.json", "0.1.0"),
+    "aeriecliff": ("aeriecliff.json", "0.1.0"),
+    "redstilt": ("redstilt.json", "0.1.0"),
+    "drycod": ("drycod.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -3182,6 +3194,14 @@ def audit(base):
         path = f"portable/farecard/{filename}.png"
         png(path, (width,32))
         claim(files, path, "farecard " + filename)
+    for filename,width in (("atlas",512),("blinking",256)):
+        path = f"portable/puffinpin/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "puffinpin " + filename)
+    for filename,width in (("atlas",512),("waving",256)):
+        path = f"portable/fjordflag/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "fjordflag " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

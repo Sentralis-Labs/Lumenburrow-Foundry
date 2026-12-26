@@ -32,6 +32,7 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | [Cozy Beekeeper Cottage Furniture](../../showcase/honeynook-v0.1.0-contact-sheet.png) | [Models](../../portable/honeynook) | [Guide](../../docs/HONEYNOOK.md) |
 | [Cozy Beekeeper Cottage Modules](../../showcase/waxcote-v0.1.0-contact-sheet.png) | [Models](../../portable/waxcote) | [Guide](../../docs/WAXCOTE.md) |
 | [Cozy Mouse Village](../../showcase/thimbleton-v0.1.0-contact-sheet.png) | [Models](../../portable/thimbleton) | [Guide](../../docs/THIMBLETON.md) |
+| [Cozy Nordic Fishing Cabins](../../showcase/redstilt-v0.1.0-contact-sheet.png) | [Models](../../portable/redstilt) | [Guide](../../docs/REDSTILT.md) |
 | [Cozy Rabbit Burrow](../../showcase/mossden-v0.1.0-contact-sheet.png) | [Models](../../portable/mossden) | [Guide](../../docs/MOSSDEN.md) |
 | [Lock Keeper Cottage](../../showcase/lockhouse-v0.1.0-contact-sheet.png) | [Models](../../portable/lockhouse) | [Guide](../../docs/LOCKHOUSE.md) |
 | [Lock Keeper Furnishings](../../showcase/watchroom-v0.1.0-contact-sheet.png) | [Models](../../portable/watchroom) | [Guide](../../docs/WATCHROOM.md) |
@@ -45,6 +46,7 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | [Cozy Alpaca Pasture](../../showcase/fleecemead-v0.1.0-contact-sheet.png) | [Models](../../portable/fleecemead) | [Guide](../../docs/FLEECEMEAD.md) |
 | [Cozy Barnyard Flock](../../showcase/farmflock-v0.1.0-contact-sheet.png) | [Models](../../portable/farmflock) | [Guide](../../docs/FARMFLOCK.md) |
 | [Cozy Chicken Run](../../showcase/cluckyard-v0.1.0-contact-sheet.png) | [Models](../../portable/cluckyard) | [Guide](../../docs/CLUCKYARD.md) |
+| [Cozy Cod Drying Yard](../../showcase/drycod-v0.1.0-contact-sheet.png) | [Models](../../portable/drycod) | [Guide](../../docs/DRYCOD.md) |
 | [Cozy Croft Pastures](../../showcase/heatherlea-v0.1.0-contact-sheet.png) | [Models](../../portable/heatherlea) | [Guide](../../docs/HEATHERLEA.md) |
 | [Cozy Jam Kitchen](../../showcase/jamleaf-v0.1.0-contact-sheet.png) | [Models](../../portable/jamleaf) | [Guide](../../docs/JAMLEAF.md) |
 | [Cozy Peach Orchard](../../showcase/blushrow-v0.1.0-contact-sheet.png) | [Models](../../portable/blushrow) | [Guide](../../docs/BLUSHROW.md) |
