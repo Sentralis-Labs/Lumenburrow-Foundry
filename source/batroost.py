@@ -90,7 +90,7 @@ for index, name in enumerate(["fox","horseshoe","pipistrelle","longear","fruit",
         elif index==12:
             for j in range(6):
                 disc(15+round(4*cos(a+j*.75)),6+3*j,3,teal)
-            disc(15+round(4*cos(a+3.75)),22,5,teal);disc(15+x,22+y,2,pale)
+            disc(15+round(4*cos(a+3.75)),22,5,teal);disc(15+round(4*cos(a+3.75))+x//2,22+y//2,2,pale)
         elif index==13:
             poly([(8,5),(24,5),(16,13)],violet)
             disc(16,13+f,3,teal)
