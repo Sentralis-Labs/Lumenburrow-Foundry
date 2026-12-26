@@ -72,7 +72,7 @@ items={
     spire:("Leaning berg","needle",None,(-4.515,2.832,0,0)),
     arch:("Icicle arch","bridge",None,(0,2.832,0,0)),
     ridge:("Blue ice ridge","seracs",None,(4.515,2.832,0,0)),
-    beach:("Landing steps","shore",None,(-4.515,-2.832,0,0)),
+    beach:("Landing steps","shore",None,(-4.515,-3.136,0,0)),
     hollow:("Seal refuge","lair",None,(0,-2.832,0,0)),
     drift:("Drifting pack ice","snow",None,(4.515,-2.832,0,0)),
 }
