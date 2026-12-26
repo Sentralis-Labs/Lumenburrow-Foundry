@@ -123,7 +123,9 @@ return function(library)
         local key,x,y,z,yaw,label = table.unpack(row)
         local model = templates[key]:Clone()
         model:PivotTo(CFrame.new(metres(x,y,z)) * CFrame.Angles(0,math.rad(yaw),0))
-        if label ~= "" then
+        if label == "threshold" then
+            model.Artwork.Size *= Vector3.new(1,1,.65)
+        elseif label ~= "" then
             model.Artwork.SurfaceGui.TextLabel.Text = label
         end
         local group = plan[1][key].group

@@ -15,6 +15,8 @@ jobs:
       - run: python3 -m engines.roblox.village.build
       - name: Render inventory and village
         run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libegl1-mesa-dev libgl1-mesa-dri fonts-dejavu-core
           python3 -m pip install --only-binary=:all: moderngl==5.12.0 glcontext==3.0.0 numpy==2.2.6 Pillow==11.3.0
           python3 -m engines.roblox.village.preview
       - name: Compile packaged Luau without Studio

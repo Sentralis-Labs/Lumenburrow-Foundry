@@ -20,7 +20,7 @@ def scene():
             for a, depth, h, yaw in poses if isinstance(poses, list) else [poses]:
                 local("lockhouse."+recipe.__name__, a, -depth, h, yaw)
         local("door", 0, 2.6)
-        local("plaque", -2.48, 2.76, 1.65, 0, sign)
+        local("plaque", -2.48, 2.7335, 1.65, 0, sign)
         for row in contents:
             local(*row)
 
@@ -52,8 +52,9 @@ def scene():
         place("path",x,0)
     for x in (-12,0,12):
         for sign in (-1,1):
-            for z in (2,4,6):
+            for z in (2,4):
                 place("path",x,sign*z)
+            place("path",x,sign*5.65,0,0,"threshold")
             place("cupule.lamp",x+sign*2,sign*4)
     place("pearbell.kiosk",-6,-3.69)
     place("pearbell.letters",-6.347,-2.373,.8385)
@@ -70,7 +71,7 @@ def scene():
     place("cupule.trough",6,3.35)
     place("capnook.bench",-6,3.58,0,180)
     place("briarwalk.arch",-18,0,0,90)
-    place("gate",18,0,0,90)
+    place("gate",18,0,.08,90)
     for s in (-1,1):
         for z in (2,4,6,8,10,12):
             place("fence",18,s*z,0,90)

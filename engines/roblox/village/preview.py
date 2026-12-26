@@ -45,10 +45,12 @@ meshes = {key:geometry(OUT/r["individual"]) for key,r in records.items()}
 
 def render(rows, w, h, yaw=26, pitch=26, ground=False):
     positions, colours = [], []
-    for key,x,y,z,angle,_ in rows:
+    for key,x,y,z,angle,label in rows:
         a = radians(angle)
         rotation = np.array([[cos(a),0,-sin(a)],[0,1,0],[sin(a),0,cos(a)]])
         p,n,c = meshes[key]
+        if label == "threshold":
+            p = p * [1,1,.65]
         positions.append(p@rotation+[x,y,z])
         value = .67 + .39*np.clip(n@rotation@[-.48,.78,.39],0,1) + .12*(n@rotation)[:,1]
         colours.append(np.clip(1.055*(c*value[:,None])**(1/2.4)-.055,0,1))
