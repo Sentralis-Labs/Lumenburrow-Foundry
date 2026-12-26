@@ -126,6 +126,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Gaoler Station Furnishings](../../showcase/gaolpost-v0.1.0-contact-sheet.png) | [Models](../../portable/gaolpost) | [Guide](../../docs/GAOLPOST.md) |
 | [Jousting Arena and Tents](../../showcase/tiltvale-v0.1.0-contact-sheet.png) | [Models](../../portable/tiltvale) | [Guide](../../docs/TILTVALE.md) |
 | [Masonry Work Camp](../../showcase/mortarcamp-v0.1.0-contact-sheet.png) | [Models](../../portable/mortarcamp) | [Guide](../../docs/MORTARCAMP.md) |
+| [Medieval Banquet Pavilion](../../showcase/feasttent-v0.1.0-contact-sheet.png) | [Models](../../portable/feasttent) | [Guide](../../docs/FEASTTENT.md) |
 | [Medieval Causeway and Gate](../../showcase/tollstone-v0.1.0-contact-sheet.png) | [Models](../../portable/tollstone) | [Guide](../../docs/TOLLSTONE.md) |
 | [Medieval Siege Camp](../../showcase/rookfield-v0.1.0-contact-sheet.png) | [Models](../../portable/rookfield) | [Guide](../../docs/ROOKFIELD.md) |
 | [Medieval Throne Room](../../showcase/verdantcourt-v0.1.0-contact-sheet.png) | [Models](../../portable/verdantcourt) | [Guide](../../docs/VERDANTCOURT.md) |
@@ -134,6 +135,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Modular Citadel Walls](../../showcase/crownscar-v0.1.0-contact-sheet.png) | [Models](../../portable/crownscar) | [Guide](../../docs/CROWNSCAR.md) |
 | [Mountain Guard Post](../../showcase/cairnwatch-v0.1.0-contact-sheet.png) | [Models](../../portable/cairnwatch) | [Guide](../../docs/CAIRNWATCH.md) |
 | [Royal Chariot Workshop](../../showcase/reinwake-v0.1.0-contact-sheet.png) | [Models](../../portable/reinwake) | [Guide](../../docs/REINWAKE.md) |
+| [Royal Feast Service](../../showcase/feastware-v0.1.0-contact-sheet.png) | [Models](../../portable/feastware) | [Guide](../../docs/FEASTWARE.md) |
 | [Ruined Fort Lookout](../../showcase/flintwatch-v0.1.0-contact-sheet.png) | [Models](../../portable/flintwatch) | [Guide](../../docs/FLINTWATCH.md) |
 
 [Back to top](#classic)

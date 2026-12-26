@@ -108,6 +108,10 @@ cluckyard
 farmflock
 kiwivine
 fruitgrade
+feasttent
+feastware
+slagvault
+slaggolem
 dunemouth
 coalcoil
 resinrow
@@ -394,6 +398,8 @@ redpennant
 hatpop
 peckyard
 kiwirun
+cupcheer
+ventpulse
 saltspur
 scentstall
 skyplume
@@ -549,6 +555,8 @@ COLLECTIONS = {
     "hatpop": ("hatpop.json", "0.1.0"),
     "peckyard": ("peckyard.json", "0.1.0"),
     "kiwirun": ("kiwirun.json", "0.1.0"),
+    "cupcheer": ("cupcheer.json", "0.1.0"),
+    "ventpulse": ("ventpulse.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -648,6 +656,10 @@ COLLECTIONS = {
     "farmflock": ("farmflock.json", "0.1.0"),
     "kiwivine": ("kiwivine.json", "0.1.0"),
     "fruitgrade": ("fruitgrade.json", "0.1.0"),
+    "feasttent": ("feasttent.json", "0.1.0"),
+    "feastware": ("feastware.json", "0.1.0"),
+    "slagvault": ("slagvault.json", "0.1.0"),
+    "slaggolem": ("slaggolem.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -2124,6 +2136,14 @@ def audit(base):
         path = f"portable/kiwirun/{filename}.png"
         png(path, (width,32))
         claim(files, path, "kiwirun " + filename)
+    for filename,width in (("atlas",512),("cheers",256)):
+        path = f"portable/cupcheer/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "cupcheer " + filename)
+    for filename,width in (("atlas",512),("pulse",256)):
+        path = f"portable/ventpulse/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "ventpulse " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

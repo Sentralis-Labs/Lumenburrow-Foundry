@@ -8,10 +8,10 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | --- | ---: | ---: |
 | [Animals and characters](#animals-and-characters) | [22](#animals-and-characters-3d) | [27](#animals-and-characters-2d) |
 | [Architecture and interiors](#architecture-and-interiors) | [72](#architecture-and-interiors-3d) | [9](#architecture-and-interiors-2d) |
-| [Castles and military camps](#castles-and-military-camps) | [20](#castles-and-military-camps-3d) | [4](#castles-and-military-camps-2d) |
+| [Castles and military camps](#castles-and-military-camps) | [22](#castles-and-military-camps-3d) | [5](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [30](#caves-and-mining-3d) | [6](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [63](#crafts-and-workshops-3d) | [15](#crafts-and-workshops-2d) |
-| [Fantasy and magic](#fantasy-and-magic) | [62](#fantasy-and-magic-3d) | [26](#fantasy-and-magic-2d) |
+| [Fantasy and magic](#fantasy-and-magic) | [64](#fantasy-and-magic-3d) | [27](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [87](#farms-and-food-production-3d) | [27](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [35](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [35](#maps-and-inventory-icons-2d) |
@@ -212,6 +212,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Gaoler Station Furnishings](showcase/gaolpost-v0.1.0-contact-sheet.png) | [Models](portable/gaolpost) | [Guide](docs/GAOLPOST.md) |
 | [Jousting Arena and Tents](showcase/tiltvale-v0.1.0-contact-sheet.png) | [Models](portable/tiltvale) | [Guide](docs/TILTVALE.md) |
 | [Masonry Work Camp](showcase/mortarcamp-v0.1.0-contact-sheet.png) | [Models](portable/mortarcamp) | [Guide](docs/MORTARCAMP.md) |
+| [Medieval Banquet Pavilion](showcase/feasttent-v0.1.0-contact-sheet.png) | [Models](portable/feasttent) | [Guide](docs/FEASTTENT.md) |
 | [Medieval Causeway and Gate](showcase/tollstone-v0.1.0-contact-sheet.png) | [Models](portable/tollstone) | [Guide](docs/TOLLSTONE.md) |
 | [Medieval Siege Camp](showcase/rookfield-v0.1.0-contact-sheet.png) | [Models](portable/rookfield) | [Guide](docs/ROOKFIELD.md) |
 | [Medieval Throne Room](showcase/verdantcourt-v0.1.0-contact-sheet.png) | [Models](portable/verdantcourt) | [Guide](docs/VERDANTCOURT.md) |
@@ -220,6 +221,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Modular Citadel Walls](showcase/crownscar-v0.1.0-contact-sheet.png) | [Models](portable/crownscar) | [Guide](docs/CROWNSCAR.md) |
 | [Mountain Guard Post](showcase/cairnwatch-v0.1.0-contact-sheet.png) | [Models](portable/cairnwatch) | [Guide](docs/CAIRNWATCH.md) |
 | [Royal Chariot Workshop](showcase/reinwake-v0.1.0-contact-sheet.png) | [Models](portable/reinwake) | [Guide](docs/REINWAKE.md) |
+| [Royal Feast Service](showcase/feastware-v0.1.0-contact-sheet.png) | [Models](portable/feastware) | [Guide](docs/FEASTWARE.md) |
 | [Ruined Fort Lookout](showcase/flintwatch-v0.1.0-contact-sheet.png) | [Models](portable/flintwatch) | [Guide](docs/FLINTWATCH.md) |
 
 [Back to subjects](#browse-by-subject)
@@ -230,6 +232,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Banquet Sprites](showcase/cupcheer-v0.1.0-contact-sheet.png) | [Sprites](portable/cupcheer) | [Guide](docs/CUPCHEER.md) |
 | [Field Camp Scout Sprites](showcase/marchtent-v0.1.0-contact-sheet.png) | [Sprites](portable/marchtent) | [Guide](docs/MARCHTENT.md) |
 | [Medieval Masonry Sprites](showcase/ashhoist-v0.1.0-contact-sheet.png) | [Sprites](portable/ashhoist) | [Guide](docs/ASHHOIST.md) |
 | [Medieval Toll Road Sprites](showcase/tariffway-v0.1.0-contact-sheet.png) | [Sprites](portable/tariffway) | [Guide](docs/TARIFFWAY.md) |
@@ -456,6 +459,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Voxel Frost Court Furniture](showcase/frostseat-v0.1.0-contact-sheet.png) | [Models](portable/frostseat) | [Guide](docs/FROSTSEAT.md) |
 | [Voxel Hive Guardians](showcase/waxguard-v0.1.0-contact-sheet.png) | [Models](portable/waxguard) | [Guide](docs/WAXGUARD.md) |
 | [Voxel Ice Palace](showcase/rimehall-v0.1.0-contact-sheet.png) | [Models](portable/rimehall) | [Guide](docs/RIMEHALL.md) |
+| [Voxel Magma Constructs](showcase/slaggolem-v0.1.0-contact-sheet.png) | [Models](portable/slaggolem) | [Guide](docs/SLAGGOLEM.md) |
+| [Voxel Obsidian Sanctum](showcase/slagvault-v0.1.0-contact-sheet.png) | [Models](portable/slagvault) | [Guide](docs/SLAGVAULT.md) |
 | [Voxel Rune Archive](showcase/runehall-v0.1.0-contact-sheet.png) | [Models](portable/runehall) | [Guide](docs/RUNEHALL.md) |
 | [Voxel Rune Decoding Equipment](showcase/keyglyph-v0.1.0-contact-sheet.png) | [Models](portable/keyglyph) | [Guide](docs/KEYGLYPH.md) |
 | [Webbed Cave Crossing](showcase/snareway-v0.1.0-contact-sheet.png) | [Models](portable/snareway) | [Guide](docs/SNAREWAY.md) |
@@ -491,6 +496,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Kiln Workshop Sprites](showcase/emberling-v0.1.0-contact-sheet.png) | [Sprites](portable/emberling) | [Guide](docs/EMBERLING.md) |
 | [Mirror Puzzle Sprites](showcase/prismveil-v0.1.0-contact-sheet.png) | [Sprites](portable/prismveil) | [Guide](docs/PRISMVEIL.md) |
 | [Mushroom Cave Garden Sprites](showcase/duskcap-v0.1.0-contact-sheet.png) | [Sprites](portable/duskcap) | [Guide](docs/DUSKCAP.md) |
+| [Obsidian Encounter Sprites](showcase/ventpulse-v0.1.0-contact-sheet.png) | [Sprites](portable/ventpulse) | [Guide](docs/VENTPULSE.md) |
 | [Rune Archive Sprites](showcase/runespark-v0.1.0-contact-sheet.png) | [Sprites](portable/runespark) | [Guide](docs/RUNESPARK.md) |
 | [Snail Caravan Sprites](showcase/shellstride-v0.1.0-contact-sheet.png) | [Sprites](portable/shellstride) | [Guide](docs/SHELLSTRIDE.md) |
 | [Spider Cave Sprites](showcase/webglen-v0.1.0-contact-sheet.png) | [Sprites](portable/webglen) | [Guide](docs/WEBGLEN.md) |

@@ -418,3 +418,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Kiwi Vine Pergolas | source/kiwivine.py, source/mesh.py | Original AI-assisted Kiwi Vine Pergolas artwork. No third-party material. |
 | Orchard Packing Line | source/fruitgrade.py, source/mesh.py | Original AI-assisted Orchard Packing Line artwork. No third-party material. |
 | Kiwi Harvest Sprites | source/kiwirun.py | Original AI-assisted Kiwi Harvest Sprites artwork. No third-party material. The rolling loop extends the belt and the atlas combines the individual sprites. |
+| Medieval Banquet Pavilion | source/feasttent.py, source/mesh.py | Original AI-assisted Medieval Banquet Pavilion artwork. No third-party material. |
+| Royal Feast Service | source/feastware.py, source/mesh.py | Original AI-assisted Royal Feast Service artwork. No third-party material. |
+| Banquet Sprites | source/cupcheer.py | Original AI-assisted Banquet Sprites artwork. No third-party material. The cheers loop extends the goblet and the atlas combines the individual sprites. |
+| Voxel Obsidian Sanctum | source/slagvault.py, source/mesh.py | Original AI-assisted Voxel Obsidian Sanctum artwork. No third-party material. |
+| Voxel Magma Constructs | source/slaggolem.py, source/mesh.py | Original AI-assisted Voxel Magma Constructs artwork. No third-party material. |
+| Obsidian Encounter Sprites | source/ventpulse.py | Original AI-assisted Obsidian Encounter Sprites artwork. No third-party material. The pulse loop extends the vent and the atlas combines the individual sprites. |

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Medieval Banquet Pavilion, Royal Feast Service, Banquet Sprites, Voxel Obsidian Sanctum, Voxel Magma Constructs, Obsidian Encounter Sprites.
+
 - Added Cozy Chicken Run, Cozy Barnyard Flock, Chicken Run Sprites, Kiwi Vine Pergolas, Orchard Packing Line, Kiwi Harvest Sprites.
 
 - Added Voxel Amber Hive, Voxel Hive Guardians, Amber Hive Sprites, Modular Parking Garage, Compact City Vehicles, City Parking Sprites, Pirate Island Hideout, Pirate Captain Quarters, Pirate Island Sprites, Illusion Theater, Stage Magician Props, Illusion Show Sprites.
