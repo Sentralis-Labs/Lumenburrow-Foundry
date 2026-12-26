@@ -1,5 +1,5 @@
 """Painted Falconry Birds. Raptors in static perch poses."""
-from source.mesh import pot,rod,box,faces,palette
+from source.mesh import loft,pot,rod,box,faces,palette
 from math import sin,cos,pi
 palette.extend("202139 344061 687794 b5c4cf 552e33 8d4e37 c0834c f7d898 135152 218679 61c59b edb43b 812141 b92c4c eb5846 fff1d8".split())
 
@@ -40,18 +40,22 @@ def raptor(r,h,lean,lift,span,dark,mid,light,crest=False):
         shoulder=(s*.644*r,.009,z-.244*h)
         elbow=(s*span,.047,z+lift*h)
         rod(shoulder,elbow,.362*r,dark,7)
+        def vane(x,y,z,width,depth):
+            return [(s*x,y+j*width,z+s*k*depth) for j,k in [(-1,-1),(1,-1),(1,1),(-1,1)]]
+        loft([vane(.628*r,.054,shoulder[2]-.106*h,.695*r,.189*h),
+              vane(span,.104,elbow[2]-.083*h,.862*r,.126*h)],mid)
         for i in range(5):
             start=(elbow[0]+s*(.024-i*.012),.018+i*.019,elbow[2]-.073*r)
-            end=(s*(span+.065-i*.012+max(0,lift)*.311),.127+i*.044,elbow[2]-.452*h+i*.018)
+            end=(s*(span+.047-i*.012+max(0,lift+.207)*.323),.127+i*.044,elbow[2]-(.601 if lift<0 else .374)*h+i*.018)
             rod(start,end,.175*r,mid if i%2 else dark,6)
             rod(end,(end[0]+s*.009,end[1]+.047,end[2]-.021),.159*r,light,6)
-        rod((s*.044,.04,.215),(s*.066,.281+h*.327,.104),.248*r,dark,6)
+        rod((s*.044,.04,.215),(s*.066,.235+h*.327,.104),.248*r,dark,6)
     rod((0,y-.421*r,z+.146*r),(0,y-1.025*r,z+.081*r),.213*r,27,6)
     rod((0,y-.994*r,z+.081*r),(0,y-1.054*r,z-.244*r),.137*r,16,5)
 
 
 def peregrine():
-    raptor(.149,.321,.13,-.213,.171,16,18,23)
+    raptor(.149,.321,.13,-.213,.182,16,18,23)
 
 
 def eagle():
@@ -59,7 +63,7 @@ def eagle():
 
 
 def owl():
-    raptor(.205,.329,.065,-.241,.222,20,22,31,True)
+    raptor(.205,.329,.065,-.241,.229,20,22,31,True)
 
 
 def kite():
@@ -67,7 +71,10 @@ def kite():
 
 
 def hawk():
-    raptor(.18,.408,.177,-.063,.239,17,18,31)
+    raptor(.18,.408,.177,.077,.319,17,18,31)
+
+    for j in range(3):
+        rod((-.062,-.154,.223+.042*j),(.062,-.154,.223+.042*j),.021,17,4)
 
 
 def kestrel():
