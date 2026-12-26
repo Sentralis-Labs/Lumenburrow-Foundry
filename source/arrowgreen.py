@@ -1,4 +1,4 @@
-from source.mesh import pot,rod,box,faces,palette
+from source.mesh import loft,pot,rod,box,faces,palette
 from math import sin,cos,pi
 palette.extend("202139 344061 687794 b5c4cf 552e33 8d4e37 c0834c f7d898 135152 218679 61c59b edb43b 812141 b92c4c eb5846 fff1d8".split())
 
