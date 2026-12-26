@@ -1,0 +1,477 @@
+{
+  "forkhaul.forklift": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.619,
+        0.0,
+        -1.1325
+      ],
+      [
+        0.619,
+        2.296,
+        2.37
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.133,
+          0.058
+        ],
+        "size": [
+          1.176,
+          2.266,
+          2.312
+        ]
+      },
+      {
+        "center": [
+          -0.3,
+          0.09,
+          1.8
+        ],
+        "size": [
+          0.172,
+          0.068,
+          1.14
+        ]
+      },
+      {
+        "center": [
+          0.3,
+          0.09,
+          1.8
+        ],
+        "size": [
+          0.172,
+          0.068,
+          1.14
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Counterbalance lift from Modern Warehouse Lift Fleet",
+    "dimensions_m": [
+      1.238,
+      2.296,
+      3.5025
+    ],
+    "file": "portable/forkhaul/forklift.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Counterbalance lift",
+    "pivot": "ground",
+    "preview": "previews/forkhaul/forklift.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9f86096917f9cb84ef7f0e241591c21859138106a4cd503c508246c332dde9bb",
+    "sockets_m": {},
+    "source": "source/forkhaul.py#forklift",
+    "style": "stylized-low-poly",
+    "subcategory": "forklift",
+    "tags": [
+      "mast"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "warehouse",
+      "logistics"
+    ],
+    "triangles": 528,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "forkhaul.jack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.3995,
+        0.0,
+        -0.96565
+      ],
+      [
+        0.3995,
+        1.23565,
+        0.857
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.508,
+          -0.584
+        ],
+        "size": [
+          0.795,
+          1.016,
+          0.71
+        ]
+      },
+      {
+        "center": [
+          -0.3,
+          0.09,
+          0.28700000000000003
+        ],
+        "size": [
+          0.172,
+          0.068,
+          1.14
+        ]
+      },
+      {
+        "center": [
+          0.3,
+          0.09,
+          0.28700000000000003
+        ],
+        "size": [
+          0.172,
+          0.068,
+          1.14
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hand pallet truck from Modern Warehouse Lift Fleet",
+    "dimensions_m": [
+      0.799,
+      1.23565,
+      1.82265
+    ],
+    "file": "portable/forkhaul/jack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hand pallet truck",
+    "pivot": "ground",
+    "preview": "previews/forkhaul/jack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "070043c6ea979ae2c5567250105b7fafee147feb2e2f17bbd73f574bea63300c",
+    "sockets_m": {},
+    "source": "source/forkhaul.py#jack",
+    "style": "stylized-low-poly",
+    "subcategory": "jack",
+    "tags": [
+      "handle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "warehouse",
+      "logistics"
+    ],
+    "triangles": 356,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "forkhaul.platform": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.52,
+        0.0,
+        -0.9095
+      ],
+      [
+        0.52,
+        2.374,
+        0.9095
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1805,
+          0
+        ],
+        "size": [
+          0.961,
+          2.361,
+          1.773
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Scissor platform from Modern Warehouse Lift Fleet",
+    "dimensions_m": [
+      1.04,
+      2.374,
+      1.819
+    ],
+    "file": "portable/forkhaul/platform.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Scissor platform",
+    "pivot": "ground",
+    "preview": "previews/forkhaul/platform.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "97461d289f0528b8e827930c9a9341c5c63faaef475805c0b7b75ce31d6cc37f",
+    "sockets_m": {},
+    "source": "source/forkhaul.py#platform",
+    "style": "stylized-low-poly",
+    "subcategory": "platform",
+    "tags": [
+      "guardrail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "warehouse",
+      "logistics"
+    ],
+    "triangles": 512,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "forkhaul.robot": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.503,
+        0.0,
+        -0.638
+      ],
+      [
+        0.503,
+        0.514,
+        0.676
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2245,
+          0
+        ],
+        "size": [
+          0.933,
+          0.449,
+          1.272
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Guided carrier from Modern Warehouse Lift Fleet",
+    "dimensions_m": [
+      1.006,
+      0.514,
+      1.314
+    ],
+    "file": "portable/forkhaul/robot.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Guided carrier",
+    "pivot": "ground",
+    "preview": "previews/forkhaul/robot.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "81634c3664c5610a393977c361056cfc80031a42af03393e52f3177050522edf",
+    "sockets_m": {},
+    "source": "source/forkhaul.py#robot",
+    "style": "stylized-low-poly",
+    "subcategory": "robot",
+    "tags": [
+      "sensor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "warehouse",
+      "logistics"
+    ],
+    "triangles": 436,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "forkhaul.roll": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6,
+        0.0,
+        -0.71
+      ],
+      [
+        0.6,
+        1.5285,
+        0.71
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.712,
+          0
+        ],
+        "size": [
+          1.122,
+          1.424,
+          1.394
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Roller trolley from Modern Warehouse Lift Fleet",
+    "dimensions_m": [
+      1.2,
+      1.5285,
+      1.42
+    ],
+    "file": "portable/forkhaul/roll.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Roller trolley",
+    "pivot": "ground",
+    "preview": "previews/forkhaul/roll.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c55ac81574154121ec1d83f307bdc6af7b94e17320bced3f257be7ed9967ac64",
+    "sockets_m": {},
+    "source": "source/forkhaul.py#roll",
+    "style": "stylized-low-poly",
+    "subcategory": "roll",
+    "tags": [
+      "push",
+      "bar"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "warehouse",
+      "logistics"
+    ],
+    "triangles": 592,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "forkhaul.tug": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.546,
+        0.0,
+        -1.1825
+      ],
+      [
+        0.546,
+        1.121,
+        0.8715
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5355,
+          0
+        ],
+        "size": [
+          1.033,
+          1.071,
+          1.77
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tow tractor from Modern Warehouse Lift Fleet",
+    "dimensions_m": [
+      1.092,
+      1.121,
+      2.054
+    ],
+    "file": "portable/forkhaul/tug.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tow tractor",
+    "pivot": "ground",
+    "preview": "previews/forkhaul/tug.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bddced694f3c20c84e1ab58ce4cd5a0254ba9402bdc79279a9a4accf6a82e176",
+    "sockets_m": {},
+    "source": "source/forkhaul.py#tug",
+    "style": "stylized-low-poly",
+    "subcategory": "tug",
+    "tags": [
+      "coupling"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "warehouse",
+      "logistics"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

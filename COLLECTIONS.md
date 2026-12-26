@@ -406,6 +406,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Clock Mechanism Animations](showcase/tickspin-v0.1.0-contact-sheet.png) · [Sprites](portable/tickspin) · [Godot render](previews/tickspin/tickspin-v0.1.0-showcase.png) · [Setup](docs/TICKSPIN.md)
 
+[Clock Tower Sprites](showcase/chimeday-v0.1.0-contact-sheet.png) · [Sprites](portable/chimeday) · [Godot render](previews/chimeday/chimeday-v0.1.0-showcase.png) · [Setup](docs/CHIMEDAY.md)
+
 [Clockmaker Tool Icons](showcase/hourspring-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/hourspring) · [Godot render](previews/hourspring/hourspring-v0.1.0-showcase.png) · [Setup](docs/HOURSPRING.md)
 
 [Clockmaker Toy Shop](showcase/springcase-v0.1.0-contact-sheet.png) · [Models](portable/springcase) · [Demo](previews/springcase/springcase-v0.1.0-preview.png) · [Guide](docs/SPRINGCASE.md)
@@ -1200,6 +1202,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Modern Grain Farm Vehicles](showcase/fieldgear-v0.1.0-contact-sheet.png) · [Models](portable/fieldgear) · [Demo](previews/fieldgear/fieldgear-v0.1.0-preview.png) · [Guide](docs/FIELDGEAR.md)
 
+[Modern Warehouse Lift Fleet](showcase/forkhaul-v0.1.0-contact-sheet.png) · [Models](portable/forkhaul) · [Demo](previews/forkhaul/forkhaul-v0.1.0-preview.png) · [Guide](docs/FORKHAUL.md)
+
+[Modern Warehouse Pallet Loads](showcase/crateyard-v0.1.0-contact-sheet.png) · [Models](portable/crateyard) · [Demo](previews/crateyard/crateyard-v0.1.0-preview.png) · [Guide](docs/CRATEYARD.md)
+
 [Modular Adobe Facades](showcase/ochrewell-v0.1.0-contact-sheet.png) · [Models](portable/ochrewell) · [Demo](previews/ochrewell/ochrewell-v0.1.0-preview.png) · [Guide](docs/OCHREWELL.md)
 
 [Modular Apartment Kitchen](showcase/havenflat-v0.1.0-contact-sheet.png) · [Models](portable/havenflat) · [Demo](previews/havenflat/havenflat-v0.1.0-preview.png) · [Guide](docs/HAVENFLAT.md)
@@ -1466,6 +1472,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Painted Rainforest Primates](showcase/vinekin-v0.1.0-contact-sheet.png) · [Models](portable/vinekin) · [Demo](previews/vinekin/vinekin-v0.1.0-preview.png) · [Guide](docs/VINEKIN.md)
 
+[Painted Royal Scribes](showcase/vellumkin-v0.1.0-contact-sheet.png) · [Models](portable/vellumkin) · [Demo](previews/vellumkin/vellumkin-v0.1.0-preview.png) · [Guide](docs/VELLUMKIN.md)
+
+[Painted Royal Scriptorium](showcase/quillhall-v0.1.0-contact-sheet.png) · [Models](portable/quillhall) · [Demo](previews/quillhall/quillhall-v0.1.0-preview.png) · [Guide](docs/QUILLHALL.md)
+
 [Painted Scarab Vault](showcase/sunglyph-v0.1.0-contact-sheet.png) · [Models](portable/sunglyph) · [Demo](previews/sunglyph/sunglyph-v0.1.0-preview.png) · [Guide](docs/SUNGLYPH.md)
 
 [Painted Tournament Knights](showcase/crestguard-v0.1.0-contact-sheet.png) · [Models](portable/crestguard) · [Demo](previews/crestguard/crestguard-v0.1.0-preview.png) · [Guide](docs/CRESTGUARD.md)
@@ -1719,6 +1729,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Royal Jeweler’s Workshop](showcase/gemwright-v0.1.0-contact-sheet.png) · [Models](portable/gemwright) · [Demo](previews/gemwright/gemwright-v0.1.0-preview.png) · [Guide](docs/GEMWRIGHT.md)
 
 [Royal Mint Sprites](showcase/mintmark-v0.1.0-contact-sheet.png) · [Sprites](portable/mintmark) · [Godot render](previews/mintmark/mintmark-v0.1.0-showcase.png) · [Setup](docs/MINTMARK.md)
+
+[Royal Scriptorium Sprites](showcase/inkfolio-v0.1.0-contact-sheet.png) · [Sprites](portable/inkfolio) · [Godot render](previews/inkfolio/inkfolio-v0.1.0-showcase.png) · [Setup](docs/INKFOLIO.md)
 
 [Ruined Aqueduct](showcase/vaultwater-v0.1.0-contact-sheet.png) · [Models](portable/vaultwater) · [Demo](previews/vaultwater/vaultwater-v0.1.0-preview.png) · [Guide](docs/VAULTWATER.md)
 
@@ -2082,6 +2094,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Voxel Cliff Monastery](showcase/windvow-v0.1.0-contact-sheet.png) · [Models](portable/windvow) · [Demo](previews/windvow/windvow-v0.1.0-preview.png) · [Guide](docs/WINDVOW.md)
 
+[Voxel Clock Tower Modules](showcase/tickspire-v0.1.0-contact-sheet.png) · [Models](portable/tickspire) · [Demo](previews/tickspire/tickspire-v0.1.0-preview.png) · [Guide](docs/TICKSPIRE.md)
+
+[Voxel Clockwork Birds](showcase/brassbeak-v0.1.0-contact-sheet.png) · [Models](portable/brassbeak) · [Demo](previews/brassbeak/brassbeak-v0.1.0-preview.png) · [Guide](docs/BRASSBEAK.md)
+
 [Voxel Construction Machines](showcase/blockfleet-v0.1.0-contact-sheet.png) · [Models](portable/blockfleet) · [Demo](previews/blockfleet/blockfleet-v0.1.0-preview.png) · [Guide](docs/BLOCKFLEET.md)
 
 [Voxel Crypt Reliquary](showcase/burial-v0.1.0-contact-sheet.png) · [Models](portable/burial) · [Demo](previews/burial/burial-v0.1.0-preview.png) · [Guide](docs/BURIAL.md)
@@ -2137,6 +2153,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Voxel Waterworks Equipment](showcase/siltworks-v0.1.0-contact-sheet.png) · [Models](portable/siltworks) · [Demo](previews/siltworks/siltworks-v0.1.0-preview.png) · [Guide](docs/SILTWORKS.md)
 
 ## W
+
+[Warehouse Logistics Sprites](showcase/forkbeat-v0.1.0-contact-sheet.png) · [Sprites](portable/forkbeat) · [Godot render](previews/forkbeat/forkbeat-v0.1.0-showcase.png) · [Setup](docs/FORKBEAT.md)
 
 [Watch Repair Workshop](showcase/pivotreed-v0.1.0-contact-sheet.png) · [Models](portable/pivotreed) · [Demo](previews/pivotreed/pivotreed-v0.1.0-preview.png) · [Guide](docs/PIVOTREED.md)
 
