@@ -1,0 +1,482 @@
+{
+  "fudgevault.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.52075,
+        0,
+        -0.28166
+      ],
+      [
+        1.538,
+        2.986,
+        0.388
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.252,
+          1.198,
+          0
+        ],
+        "size": [
+          0.51,
+          2.396,
+          0.503
+        ]
+      },
+      {
+        "center": [
+          1.252,
+          1.198,
+          0
+        ],
+        "size": [
+          0.51,
+          2.396,
+          0.503
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.618,
+          0
+        ],
+        "size": [
+          2.859,
+          0.549,
+          0.492
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sugar arch from Cartoon Candy Caverns",
+    "dimensions_m": [
+      3.05875,
+      2.986,
+      0.66966
+    ],
+    "file": "portable/fudgevault/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sugar arch",
+    "pivot": "ground",
+    "preview": "previews/fudgevault/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4737cd20db8c63d711171dd1850580330106f52836dd14f62a863c4c83db4444",
+    "sockets_m": {},
+    "source": "source/fudgevault.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "striped",
+      "mint"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "candy",
+      "cavern"
+    ],
+    "triangles": 996,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fudgevault.bridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.291,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.15,
+          0
+        ],
+        "size": [
+          3,
+          0.3,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.71,
+          -1.282
+        ],
+        "size": [
+          2.881,
+          0.82,
+          0.154
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.71,
+          1.282
+        ],
+        "size": [
+          2.881,
+          0.82,
+          0.154
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wafer bridge from Cartoon Candy Caverns",
+    "dimensions_m": [
+      3.0,
+      1.291,
+      3.0
+    ],
+    "file": "portable/fudgevault/bridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wafer bridge",
+    "pivot": "ground",
+    "preview": "previews/fudgevault/bridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7976687f08a635c7a6dde615e18f2611997fab448d788ed0640a666755660d23",
+    "sockets_m": {},
+    "source": "source/fudgevault.py#bridge",
+    "style": "stylized-low-poly",
+    "subcategory": "bridge",
+    "tags": [
+      "rails",
+      "cream"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "candy",
+      "cavern"
+    ],
+    "triangles": 620,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fudgevault.causeway": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.628,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.15,
+          0
+        ],
+        "size": [
+          3,
+          0.3,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Caramel causeway from Cartoon Candy Caverns",
+    "dimensions_m": [
+      3.0,
+      0.628,
+      3.0
+    ],
+    "file": "portable/fudgevault/causeway.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Caramel causeway",
+    "pivot": "ground",
+    "preview": "previews/fudgevault/causeway.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "71f7d9b5188f2ebfc4f3894a16e661ce35f12ca74cef6b232293ec715fa5d934",
+    "sockets_m": {},
+    "source": "source/fudgevault.py#causeway",
+    "style": "stylized-low-poly",
+    "subcategory": "causeway",
+    "tags": [
+      "sugar",
+      "rocks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "candy",
+      "cavern"
+    ],
+    "triangles": 572,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fudgevault.kettle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.211,
+        0,
+        -0.973
+      ],
+      [
+        1.211,
+        2.466,
+        0.973
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6165,
+          0
+        ],
+        "size": [
+          1.749,
+          1.233,
+          1.782
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Toffee kettle from Cartoon Candy Caverns",
+    "dimensions_m": [
+      2.422,
+      2.466,
+      1.946
+    ],
+    "file": "portable/fudgevault/kettle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Toffee kettle",
+    "pivot": "ground",
+    "preview": "previews/fudgevault/kettle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b2cf12ad7ca2b2616637fc221bf7d1c273e39bf39c2374065c3d794290b25cfd",
+    "sockets_m": {},
+    "source": "source/fudgevault.py#kettle",
+    "style": "stylized-low-poly",
+    "subcategory": "kettle",
+    "tags": [
+      "syrup",
+      "pot"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "candy",
+      "cavern"
+    ],
+    "triangles": 748,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fudgevault.pillars": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.901,
+        0,
+        -0.8569
+      ],
+      [
+        0.901,
+        2.687,
+        0.8569
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.881,
+          0
+        ],
+        "size": [
+          1.375,
+          1.762,
+          1.321
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Candy pillars from Cartoon Candy Caverns",
+    "dimensions_m": [
+      1.802,
+      2.687,
+      1.7138
+    ],
+    "file": "portable/fudgevault/pillars.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Candy pillars",
+    "pivot": "ground",
+    "preview": "previews/fudgevault/pillars.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2c733bdff2a75addb53b3d6a20fdb82d83f72c4661d2c372ae3fef7bcf7a422d",
+    "sockets_m": {},
+    "source": "source/fudgevault.py#pillars",
+    "style": "stylized-low-poly",
+    "subcategory": "pillars",
+    "tags": [
+      "crystal",
+      "tubes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "candy",
+      "cavern"
+    ],
+    "triangles": 576,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "fudgevault.trail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.781,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.15,
+          0
+        ],
+        "size": [
+          3,
+          0.3,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chocolate trail from Cartoon Candy Caverns",
+    "dimensions_m": [
+      3.0,
+      0.781,
+      3.0
+    ],
+    "file": "portable/fudgevault/trail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chocolate trail",
+    "pivot": "ground",
+    "preview": "previews/fudgevault/trail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "52f8014ea60c30787dd49a37027309e272aad73259b8f494e04c4b0bad43665d",
+    "sockets_m": {},
+    "source": "source/fudgevault.py#trail",
+    "style": "stylized-low-poly",
+    "subcategory": "trail",
+    "tags": [
+      "gumdrops",
+      "floor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "candy",
+      "cavern"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

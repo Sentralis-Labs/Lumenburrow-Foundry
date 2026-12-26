@@ -80,6 +80,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Candy Cavern Sprites](../../showcase/meltpot-v0.1.0-contact-sheet.png) | [Sprites](../../portable/meltpot) | [Guide](../../docs/MELTPOT.md) |
 | [Cave Pool Edge Tiles](../../showcase/grottofen-v0.1.0-contact-sheet.png) | [Cave pool tiles](../../portable/grottofen) | [Guide](../../docs/GROTTOFEN.md) |
 | [Cave Survey Sprites](../../showcase/sparglow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sparglow) | [Guide](../../docs/SPARGLOW.md) |
 | [Crystal Cave Exploration Sprites](../../showcase/duskvein-v0.1.0-contact-sheet.png) | [Sprites](../../portable/duskvein) | [Guide](../../docs/DUSKVEIN.md) |
@@ -302,6 +303,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Night Train Porter Sprites](../../showcase/nightporter-v0.1.0-contact-sheet.png) | [Sprites](../../portable/nightporter) | [Guide](../../docs/NIGHTPORTER.md) |
 | [Orbital Terminal Sprites](../../showcase/orbitblink-v0.1.0-contact-sheet.png) | [Sprites](../../portable/orbitblink) | [Guide](../../docs/ORBITBLINK.md) |
 | [Road Construction Vehicle Sprites](../../showcase/crewfleet-v0.1.0-contact-sheet.png) | [Sprites](../../portable/crewfleet) | [Guide](../../docs/CREWFLEET.md) |
+| [Rural Airfield Sprites](../../showcase/fieldwind-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fieldwind) | [Guide](../../docs/FIELDWIND.md) |
 | [Rural Railway Station Sprites](../../showcase/railholt-v0.1.0-contact-sheet.png) | [Sprites](../../portable/railholt) | [Guide](../../docs/RAILHOLT.md) |
 | [Urban Cycling Sprites](../../showcase/ridespur-v0.1.0-contact-sheet.png) | [Sprites](../../portable/ridespur) | [Guide](../../docs/RIDESPUR.md) |
 | [Woodland Courier Sprites](../../showcase/nutpost-v0.1.0-contact-sheet.png) | [Sprites](../../portable/nutpost) | [Guide](../../docs/NUTPOST.md) |

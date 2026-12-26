@@ -10,6 +10,7 @@ Exaggerated silhouettes, expressive faces and oversized shoes give static charac
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Cartoon Candy Creatures](../../showcase/trufflekin-v0.1.0-contact-sheet.png) | [Models](../../portable/trufflekin) | [Guide](../../docs/TRUFFLEKIN.md) |
 | [Cartoon Fruit Parade](../../showcase/fruitmarch-v0.1.0-contact-sheet.png) | [Models](../../portable/fruitmarch) | [Guide](../../docs/FRUITMARCH.md) |
 | [Cartoon Monster Students](../../showcase/pupilpod-v0.1.0-contact-sheet.png) | [Models](../../portable/pupilpod) | [Guide](../../docs/PUPILPOD.md) |
 | [Cartoon Street Food Vendors](../../showcase/curbcrew-v0.1.0-contact-sheet.png) | [Models](../../portable/curbcrew) | [Guide](../../docs/CURBCREW.md) |
@@ -25,3 +26,9 @@ Exaggerated silhouettes, expressive faces and oversized shoes give static charac
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Cartoon Monster Classroom](../../showcase/deskfang-v0.1.0-contact-sheet.png) | [Models](../../portable/deskfang) | [Guide](../../docs/DESKFANG.md) |
+
+## Caves and mining
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Cartoon Candy Caverns](../../showcase/fudgevault-v0.1.0-contact-sheet.png) | [Models](../../portable/fudgevault) | [Guide](../../docs/FUDGEVAULT.md) |

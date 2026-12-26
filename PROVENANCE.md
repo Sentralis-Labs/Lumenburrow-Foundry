@@ -481,3 +481,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Painted Tournament Knights | source/crestguard.py, source/mesh.py | Original AI-assisted Painted Tournament Knights artwork. No third-party material. |
 | Painted Tournament Mounts | source/crestmount.py, source/mesh.py | Original AI-assisted Painted Tournament Mounts artwork. No third-party material. |
 | Tournament Cavalry Sprites | source/listflag.py | Original AI-assisted Tournament Cavalry Sprites artwork. No third-party material. The flutter loop extends the pennant and the atlas combines the individual sprites. |
+| Cartoon Candy Caverns | source/fudgevault.py, source/mesh.py | Original AI-assisted Cartoon Candy Caverns artwork. No third-party material. |
+| Cartoon Candy Creatures | source/trufflekin.py, source/mesh.py | Original AI-assisted Cartoon Candy Creatures artwork. No third-party material. |
+| Candy Cavern Sprites | source/meltpot.py | Original AI-assisted Candy Cavern Sprites artwork. No third-party material. The bubble loop extends the cauldron and the atlas combines the individual sprites. |
+| Rural Airfield Modules | source/grassstrip.py, source/mesh.py | Original AI-assisted Rural Airfield Modules artwork. No third-party material. |
+| Bush Planes and Farm Aircraft | source/cropwings.py, source/mesh.py | Original AI-assisted Bush Planes and Farm Aircraft artwork. No third-party material. |
+| Rural Airfield Sprites | source/fieldwind.py | Original AI-assisted Rural Airfield Sprites artwork. No third-party material. The gust loop extends the windsock and the atlas combines the individual sprites. |

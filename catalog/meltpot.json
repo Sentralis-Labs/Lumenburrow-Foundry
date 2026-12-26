@@ -1,0 +1,756 @@
+{
+  "meltpot.arch": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art arch",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meltpot/arch.png",
+    "license": "CC0-1.0",
+    "name": "Arch",
+    "preview": "portable/meltpot/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "61dc810aee5c11af61fb80d1d943c41ba99d5b28916a2c33dc742acecbdf059f",
+    "source": "source/meltpot.py",
+    "style": "pixel-art",
+    "subcategory": "arch",
+    "tags": [
+      "candy",
+      "cavern",
+      "dungeon",
+      "arch"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "candy",
+      "cavern"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "meltpot.bridge": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bridge",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meltpot/bridge.png",
+    "license": "CC0-1.0",
+    "name": "Bridge",
+    "preview": "portable/meltpot/bridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "aac230e8ba255968239ff04ffca02f1fa4fdc9a98d3256056b0b8d8204bf29b1",
+    "source": "source/meltpot.py",
+    "style": "pixel-art",
+    "subcategory": "bridge",
+    "tags": [
+      "candy",
+      "cavern",
+      "dungeon",
+      "bridge"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "candy",
+      "cavern"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "meltpot.cauldron": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "brew": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/meltpot/bubble.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art cauldron",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meltpot/cauldron.png",
+    "license": "CC0-1.0",
+    "name": "Cauldron",
+    "preview": "portable/meltpot/cauldron.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "0b5afdde4b764266ee075de64f900681af8f2648539c5ba0efcfd4b8e972f287",
+    "source": "source/meltpot.py",
+    "style": "pixel-art",
+    "subcategory": "cauldron",
+    "tags": [
+      "candy",
+      "cavern",
+      "dungeon",
+      "cauldron"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "candy",
+      "cavern"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "meltpot.causeway": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art causeway",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meltpot/causeway.png",
+    "license": "CC0-1.0",
+    "name": "Causeway",
+    "preview": "portable/meltpot/causeway.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f4f273ff3072dce1945b979bcc79abaa526565d6b5e08f0336a7f54c6763b297",
+    "source": "source/meltpot.py",
+    "style": "pixel-art",
+    "subcategory": "causeway",
+    "tags": [
+      "candy",
+      "cavern",
+      "dungeon",
+      "causeway"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "candy",
+      "cavern"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "meltpot.coin": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art coin",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meltpot/coin.png",
+    "license": "CC0-1.0",
+    "name": "Coin",
+    "preview": "portable/meltpot/coin.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7b166cda2c9e73a169e42f35ddfc6a10a32c54ba706f75eb332bd477adb1ab1a",
+    "source": "source/meltpot.py",
+    "style": "pixel-art",
+    "subcategory": "coin",
+    "tags": [
+      "candy",
+      "cavern",
+      "dungeon",
+      "coin"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "candy",
+      "cavern"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "meltpot.crab": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art crab",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meltpot/crab.png",
+    "license": "CC0-1.0",
+    "name": "Crab",
+    "preview": "portable/meltpot/crab.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "22db729ff89f40ec0dd6be2921a5d38c9d9ba0f4f25d5155762e91cb6af14aa1",
+    "source": "source/meltpot.py",
+    "style": "pixel-art",
+    "subcategory": "crab",
+    "tags": [
+      "candy",
+      "cavern",
+      "dungeon",
+      "crab"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "candy",
+      "cavern"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "meltpot.crawler": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art crawler",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meltpot/crawler.png",
+    "license": "CC0-1.0",
+    "name": "Crawler",
+    "preview": "portable/meltpot/crawler.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "5cf5ae85afaa39813b7ad1893065511489e585465013a682add0a61931a17aff",
+    "source": "source/meltpot.py",
+    "style": "pixel-art",
+    "subcategory": "crawler",
+    "tags": [
+      "candy",
+      "cavern",
+      "dungeon",
+      "crawler"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "candy",
+      "cavern"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "meltpot.cupcake": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art cupcake",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meltpot/cupcake.png",
+    "license": "CC0-1.0",
+    "name": "Cupcake",
+    "preview": "portable/meltpot/cupcake.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "68f6e0565b0c191c7c09d616b63726389cb94de039ab44fb8ae35c50656ac5a1",
+    "source": "source/meltpot.py",
+    "style": "pixel-art",
+    "subcategory": "cupcake",
+    "tags": [
+      "candy",
+      "cavern",
+      "dungeon",
+      "cupcake"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "candy",
+      "cavern"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "meltpot.gum": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art gum",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meltpot/gum.png",
+    "license": "CC0-1.0",
+    "name": "Gum",
+    "preview": "portable/meltpot/gum.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "e40eda787c528edaea162dabe675722dcef1ebeddbfed1fa7e93668706ff6cc8",
+    "source": "source/meltpot.py",
+    "style": "pixel-art",
+    "subcategory": "gum",
+    "tags": [
+      "candy",
+      "cavern",
+      "dungeon",
+      "gum"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "candy",
+      "cavern"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "meltpot.jelly": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art jelly",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meltpot/jelly.png",
+    "license": "CC0-1.0",
+    "name": "Jelly",
+    "preview": "portable/meltpot/jelly.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1b2cb56a9017e402f2755cb1342a2cc60d57d3f4bf11cc6e76232610934a9afe",
+    "source": "source/meltpot.py",
+    "style": "pixel-art",
+    "subcategory": "jelly",
+    "tags": [
+      "candy",
+      "cavern",
+      "dungeon",
+      "jelly"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "candy",
+      "cavern"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "meltpot.pillar": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art pillar",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meltpot/pillar.png",
+    "license": "CC0-1.0",
+    "name": "Pillar",
+    "preview": "portable/meltpot/pillar.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7620cd6f891de10eefad6106fbf362ff4dcd6402702840ba311d30ce7ef3b007",
+    "source": "source/meltpot.py",
+    "style": "pixel-art",
+    "subcategory": "pillar",
+    "tags": [
+      "candy",
+      "cavern",
+      "dungeon",
+      "pillar"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "candy",
+      "cavern"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "meltpot.sweet": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art sweet",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meltpot/sweet.png",
+    "license": "CC0-1.0",
+    "name": "Sweet",
+    "preview": "portable/meltpot/sweet.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4b926df574526a4b10541f71eb9b925c2ddc8baf2e0a2fd614a328bac5f0b55b",
+    "source": "source/meltpot.py",
+    "style": "pixel-art",
+    "subcategory": "sweet",
+    "tags": [
+      "candy",
+      "cavern",
+      "dungeon",
+      "sweet"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "candy",
+      "cavern"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "meltpot.trail": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art trail",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meltpot/trail.png",
+    "license": "CC0-1.0",
+    "name": "Trail",
+    "preview": "portable/meltpot/trail.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "fc1db6179803c83c93afd902a561ce08e68210b22886022464dd696c56ae8470",
+    "source": "source/meltpot.py",
+    "style": "pixel-art",
+    "subcategory": "trail",
+    "tags": [
+      "candy",
+      "cavern",
+      "dungeon",
+      "trail"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "candy",
+      "cavern"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "meltpot.truffle": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art truffle",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meltpot/truffle.png",
+    "license": "CC0-1.0",
+    "name": "Truffle",
+    "preview": "portable/meltpot/truffle.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "bc7a7878bcf66526d181607a2f1e4e26fe27e3f797cba0c61686533a3cd14872",
+    "source": "source/meltpot.py",
+    "style": "pixel-art",
+    "subcategory": "truffle",
+    "tags": [
+      "candy",
+      "cavern",
+      "dungeon",
+      "truffle"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "candy",
+      "cavern"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "meltpot.twist": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art twist",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meltpot/twist.png",
+    "license": "CC0-1.0",
+    "name": "Twist",
+    "preview": "portable/meltpot/twist.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "065d1cbcd9d5933f8f7304c433bc5b1a4bcb198aefccfaa434cc879a128cd884",
+    "source": "source/meltpot.py",
+    "style": "pixel-art",
+    "subcategory": "twist",
+    "tags": [
+      "candy",
+      "cavern",
+      "dungeon",
+      "twist"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "candy",
+      "cavern"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "meltpot.wafer": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art wafer",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meltpot/wafer.png",
+    "license": "CC0-1.0",
+    "name": "Wafer",
+    "preview": "portable/meltpot/wafer.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "533570f6fe8c0d876ef1aef976c10fceda10e59e448edd1f25d90d1a7c599af4",
+    "source": "source/meltpot.py",
+    "style": "pixel-art",
+    "subcategory": "wafer",
+    "tags": [
+      "candy",
+      "cavern",
+      "dungeon",
+      "wafer"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "candy",
+      "cavern"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}
