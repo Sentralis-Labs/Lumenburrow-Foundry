@@ -680,7 +680,15 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Drain Maintenance Tools](showcase/latchtail-v0.1.0-contact-sheet.png) · [Models](portable/latchtail) · [Demo](previews/latchtail/latchtail-v0.1.0-preview.png) · [Guide](docs/LATCHTAIL.md)
 
+[Drive-In Cinema Lane Tiles](showcase/neonlane-v0.1.0-contact-sheet.png) · [Tiles](portable/neonlane) · [Godot render](previews/neonlane/neonlane-v0.1.0-showcase.png) · [Setup](docs/NEONLANE.md)
+
 [Drive-In Cinema Sprites](showcase/lotlight-v0.1.0-contact-sheet.png) · [Sprites](portable/lotlight) · [Godot render](previews/lotlight/lotlight-v0.1.0-showcase.png) · [Setup](docs/LOTLIGHT.md)
+
+[Drive-In Playback Icons](showcase/reelpad-v0.1.0-contact-sheet.png) · [Sprites](portable/reelpad) · [Godot render](previews/reelpad/reelpad-v0.1.0-showcase.png) · [Setup](docs/REELPAD.md)
+
+[Drowned Archive Canal Tiles](showcase/tidegate-v0.1.0-contact-sheet.png) · [Tiles](portable/tidegate) · [Godot render](previews/tidegate/tidegate-v0.1.0-showcase.png) · [Setup](docs/TIDEGATE.md)
+
+[Drowned Archive Puzzle Icons](showcase/tidecipher-v0.1.0-contact-sheet.png) · [Sprites](portable/tidecipher) · [Godot render](previews/tidecipher/tidecipher-v0.1.0-showcase.png) · [Setup](docs/TIDECIPHER.md)
 
 [Drowned Archive Sprites](showcase/lostpage-v0.1.0-contact-sheet.png) · [Sprites](portable/lostpage) · [Godot render](previews/lostpage/lostpage-v0.1.0-showcase.png) · [Setup](docs/LOSTPAGE.md)
 
@@ -2102,6 +2110,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Squash Racket Equipment](showcase/racketrow-v0.1.0-contact-sheet.png) · [Models](portable/racketrow) · [Demo](previews/racketrow/racketrow-v0.1.0-preview.png) · [Guide](docs/RACKETROW.md)
 
+[Squirrel Canopy Action Icons](showcase/acornhop-v0.1.0-contact-sheet.png) · [Sprites](portable/acornhop) · [Godot render](previews/acornhop/acornhop-v0.1.0-showcase.png) · [Setup](docs/ACORNHOP.md)
+
+[Squirrel Canopy Rope Tiles](showcase/oaklink-v0.1.0-contact-sheet.png) · [Tiles](portable/oaklink) · [Godot render](previews/oaklink/oaklink-v0.1.0-showcase.png) · [Setup](docs/OAKLINK.md)
+
 [Squirrel Canopy Sprites](showcase/nutcrack-v0.1.0-contact-sheet.png) · [Sprites](portable/nutcrack) · [Godot render](previews/nutcrack/nutcrack-v0.1.0-showcase.png) · [Setup](docs/NUTCRACK.md)
 
 [Stable Yard Fence Tiles](showcase/coachyard-v0.1.0-contact-sheet.png) · [Tiles](portable/coachyard) · [Godot render](previews/coachyard/coachyard-v0.1.0-showcase.png) · [Setup](docs/COACHYARD.md)
@@ -2467,6 +2479,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Wildflower Apiary Trail Tiles](showcase/pollenbend-v0.1.0-contact-sheet.png) · [Tiles](portable/pollenbend) · [Godot render](previews/pollenbend/pollenbend-v0.1.0-showcase.png) · [Setup](docs/POLLENBEND.md)
 
 [Wind Pump and Cistern](showcase/kitespur-v0.1.0-contact-sheet.png) · [Models](portable/kitespur) · [Demo](previews/kitespur/kitespur-v0.1.0-preview.png) · [Guide](docs/KITESPUR.md)
+
+[Wind Temple Music Icons](showcase/windchord-v0.1.0-contact-sheet.png) · [Sprites](portable/windchord) · [Godot render](previews/windchord/windchord-v0.1.0-showcase.png) · [Setup](docs/WINDCHORD.md)
+
+[Wind Temple Skybridge Tiles](showcase/skyspan-v0.1.0-contact-sheet.png) · [Tiles](portable/skyspan) · [Godot render](previews/skyspan/skyspan-v0.1.0-showcase.png) · [Setup](docs/SKYSPAN.md)
 
 [Wind Temple Sprites](showcase/airchord-v0.1.0-contact-sheet.png) · [Sprites](portable/airchord) · [Godot render](previews/airchord/airchord-v0.1.0-showcase.png) · [Setup](docs/AIRCHORD.md)
 

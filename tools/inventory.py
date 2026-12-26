@@ -757,6 +757,14 @@ lostpage
 airchord
 lotlight
 nutcrack
+tidegate
+skyspan
+neonlane
+oaklink
+tidecipher
+windchord
+reelpad
+acornhop
 saltspur
 scentstall
 skyplume
@@ -1085,6 +1093,14 @@ COLLECTIONS = {
     "airchord": ("airchord.json", "0.1.0"),
     "lotlight": ("lotlight.json", "0.1.0"),
     "nutcrack": ("nutcrack.json", "0.1.0"),
+    "tidegate": ("tidegate.json", "0.1.0"),
+    "skyspan": ("skyspan.json", "0.1.0"),
+    "neonlane": ("neonlane.json", "0.1.0"),
+    "oaklink": ("oaklink.json", "0.1.0"),
+    "tidecipher": ("tidecipher.json", "0.1.0"),
+    "windchord": ("windchord.json", "0.1.0"),
+    "reelpad": ("reelpad.json", "0.1.0"),
+    "acornhop": ("acornhop.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -3442,6 +3458,30 @@ def audit(base):
         path = f"portable/nutcrack/{filename}.png"
         png(path, (width,32))
         claim(files, path, "nutcrack " + filename)
+    png("portable/tidegate/atlas.png", (512,32))
+    claim(files, "portable/tidegate/atlas.png", "tidegate atlas")
+    png("portable/skyspan/atlas.png", (512,32))
+    claim(files, "portable/skyspan/atlas.png", "skyspan atlas")
+    png("portable/neonlane/atlas.png", (512,32))
+    claim(files, "portable/neonlane/atlas.png", "neonlane atlas")
+    png("portable/oaklink/atlas.png", (512,32))
+    claim(files, "portable/oaklink/atlas.png", "oaklink atlas")
+    for filename,width in (("atlas",512),("decipher",256)):
+        path = f"portable/tidecipher/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "tidecipher " + filename)
+    for filename,width in (("atlas",512),("resonate",256)):
+        path = f"portable/windchord/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "windchord " + filename)
+    for filename,width in (("atlas",512),("project",256)):
+        path = f"portable/reelpad/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "reelpad " + filename)
+    for filename,width in (("atlas",512),("prompt",256)):
+        path = f"portable/acornhop/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "acornhop " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

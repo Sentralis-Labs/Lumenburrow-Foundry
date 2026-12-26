@@ -263,6 +263,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Desert Mesa Sprites](../../showcase/mesasun-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mesasun) | [Guide](../../docs/MESASUN.md) |
 | [Desert Trail Sprites](../../showcase/saltspur-v0.1.0-contact-sheet.png) | [Sprites](../../portable/saltspur) | [Guide](../../docs/SALTSPUR.md) |
 | [Dinosaur Safari Trail Tiles](../../showcase/dinospoor-v0.1.0-contact-sheet.png) | [Tiles](../../portable/dinospoor) | [Guide](../../docs/DINOSPOOR.md) |
+| [Drowned Archive Canal Tiles](../../showcase/tidegate-v0.1.0-contact-sheet.png) | [Tiles](../../portable/tidegate) | [Guide](../../docs/TIDEGATE.md) |
 | [Geothermal Mineral Surface Tiles](../../showcase/calcirock-v0.1.0-contact-sheet.png) | [Tiles](../../portable/calcirock) | [Guide](../../docs/CALCIROCK.md) |
 | [Geothermal Spring Effects](../../showcase/steamveil-v0.1.0-contact-sheet.png) | [Sprites](../../portable/steamveil) | [Guide](../../docs/STEAMVEIL.md) |
 | [Glacier Crevasse Tiles](../../showcase/coldrift-v0.1.0-contact-sheet.png) | [Tiles](../../portable/coldrift) | [Guide](../../docs/COLDRIFT.md) |
@@ -280,6 +281,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Snowy Street Tiles](../../showcase/driftlane-v0.1.0-contact-sheet.png) | [Snowy streets](../../portable/driftlane) | [Guide](../../docs/DRIFTLANE.md) |
 | [Thermal Spring Sprites](../../showcase/hisspool-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hisspool) | [Guide](../../docs/HISSPOOL.md) |
 | [Treetop Rope Bridge Tiles](../../showcase/canopycord-v0.1.0-contact-sheet.png) | [Tiles](../../portable/canopycord) | [Guide](../../docs/CANOPYCORD.md) |
+| [Wind Temple Skybridge Tiles](../../showcase/skyspan-v0.1.0-contact-sheet.png) | [Tiles](../../portable/skyspan) | [Guide](../../docs/SKYSPAN.md) |
 | [Winter Weather Animations](../../showcase/rimepuff-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rimepuff) | [Guide](../../docs/RIMEPUFF.md) |
 
 [Back to top](#pixel)
@@ -300,6 +302,8 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Coastal Trade Flags and Emblems](../../showcase/pennquay-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/pennquay) | [Guide](../../docs/PENNQUAY.md) |
 | [Courier Dressing Room Sprites](../../showcase/postrobe-v0.1.0-contact-sheet.png) | [Sprites](../../portable/postrobe) | [Guide](../../docs/POSTROBE.md) |
 | [Crafting Tool Icons](../../showcase/guild-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/guild) | [Guide](../../docs/GUILD.md) |
+| [Drive-In Playback Icons](../../showcase/reelpad-v0.1.0-contact-sheet.png) | [Sprites](../../portable/reelpad) | [Guide](../../docs/REELPAD.md) |
+| [Drowned Archive Puzzle Icons](../../showcase/tidecipher-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tidecipher) | [Guide](../../docs/TIDECIPHER.md) |
 | [Enchanted Forest Floor Icons](../../showcase/nightbloom-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/nightbloom) | [Guide](../../docs/NIGHTBLOOM.md) |
 | [Enchanted Quest Reward Icons](../../showcase/mothsigil-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/mothsigil) | [Guide](../../docs/MOTHSIGIL.md) |
 | [Enchanted Tea Service Icons](../../showcase/teabrim-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/teabrim) | [Guide](../../docs/TEABRIM.md) |
@@ -320,6 +324,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Planetarium Sprites](../../showcase/starpass-v0.1.0-contact-sheet.png) | [Sprites](../../portable/starpass) | [Guide](../../docs/STARPASS.md) |
 | [Planetarium Star Map Tiles](../../showcase/orbitchart-v0.1.0-contact-sheet.png) | [Tiles](../../portable/orbitchart) | [Guide](../../docs/ORBITCHART.md) |
 | [Sound Puzzle Icons](../../showcase/humkey-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/humkey) | [Guide](../../docs/HUMKEY.md) |
+| [Squirrel Canopy Action Icons](../../showcase/acornhop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/acornhop) | [Guide](../../docs/ACORNHOP.md) |
 | [Sugar and Candy Icons](../../showcase/syruprow-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/syruprow) | [Guide](../../docs/SYRUPROW.md) |
 | [Tavern Entertainment Icons](../../showcase/innbet-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/innbet) | [Guide](../../docs/INNBET.md) |
 | [Terrain Map Symbols](../../showcase/ridgefold-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/ridgefold) | [Guide](../../docs/RIDGEFOLD.md) |
@@ -327,6 +332,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Treetop Research Sprites](../../showcase/leaflens-v0.1.0-contact-sheet.png) | [Sprites](../../portable/leaflens) | [Guide](../../docs/LEAFLENS.md) |
 | [Urban Maintenance Icons](../../showcase/ironworks-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/ironworks) | [Guide](../../docs/IRONWORKS.md) |
 | [Urban Transit Sign Icons](../../showcase/cityway-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/cityway) | [Guide](../../docs/CITYWAY.md) |
+| [Wind Temple Music Icons](../../showcase/windchord-v0.1.0-contact-sheet.png) | [Sprites](../../portable/windchord) | [Guide](../../docs/WINDCHORD.md) |
 | [Winter Pantry Icons](../../showcase/storecell-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/storecell) | [Guide](../../docs/STORECELL.md) |
 | [Winter Survival Icons](../../showcase/winterkeep-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/winterkeep) | [Guide](../../docs/WINTERKEEP.md) |
 
@@ -370,6 +376,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Moonlit Fen Animations](../../showcase/fenlight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fenlight) | [Guide](../../docs/FENLIGHT.md) |
 | [Moonlit Fen Channel Tiles](../../showcase/rushway-v0.1.0-contact-sheet.png) | [Tiles](../../portable/rushway) | [Guide](../../docs/RUSHWAY.md) |
 | [Rain Garden Sprites](../../showcase/rainpocket-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rainpocket) | [Guide](../../docs/RAINPOCKET.md) |
+| [Squirrel Canopy Rope Tiles](../../showcase/oaklink-v0.1.0-contact-sheet.png) | [Tiles](../../portable/oaklink) | [Guide](../../docs/OAKLINK.md) |
 | [Thornwood Ruin Sprites](../../showcase/thornbud-v0.1.0-contact-sheet.png) | [Sprites](../../portable/thornbud) | [Guide](../../docs/THORNBUD.md) |
 | [Wildflower Apiary Trail Tiles](../../showcase/pollenbend-v0.1.0-contact-sheet.png) | [Tiles](../../portable/pollenbend) | [Guide](../../docs/POLLENBEND.md) |
 | [Wisteria Garden Sprites](../../showcase/violetbay-v0.1.0-contact-sheet.png) | [Sprites](../../portable/violetbay) | [Guide](../../docs/VIOLETBAY.md) |
@@ -408,6 +415,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [City Parking Sprites](../../showcase/liftarm-v0.1.0-contact-sheet.png) | [Sprites](../../portable/liftarm) | [Guide](../../docs/LIFTARM.md) |
 | [City Sidewalk Tiles](../../showcase/kerbline-v0.1.0-contact-sheet.png) | [City sidewalks](../../portable/kerbline) | [Guide](../../docs/KERBLINE.md) |
 | [Coaching Inn Yard Animations](../../showcase/stablebell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/stablebell) | [Guide](../../docs/STABLEBELL.md) |
+| [Drive-In Cinema Lane Tiles](../../showcase/neonlane-v0.1.0-contact-sheet.png) | [Tiles](../../portable/neonlane) | [Guide](../../docs/NEONLANE.md) |
 | [Electric Streetcar Sprites](../../showcase/farecard-v0.1.0-contact-sheet.png) | [Sprites](../../portable/farecard) | [Guide](../../docs/FARECARD.md) |
 | [Monorail Transit Sprites](../../showcase/metrojet-v0.1.0-contact-sheet.png) | [Sprites](../../portable/metrojet) | [Guide](../../docs/METROJET.md) |
 | [Neon Water Taxi Sprites](../../showcase/taxiglow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/taxiglow) | [Guide](../../docs/TAXIGLOW.md) |
