@@ -563,6 +563,9 @@ slurpstrip
 prayerchime
 pulsegrid
 lureflight
+shiftstep
+forgebeat
+dockdance
 saltspur
 scentstall
 skyplume
@@ -788,6 +791,9 @@ COLLECTIONS = {
     "prayerchime": ("prayerchime.json", "0.1.0"),
     "pulsegrid": ("pulsegrid.json", "0.1.0"),
     "lureflight": ("lureflight.json", "0.1.0"),
+    "shiftstep": ("shiftstep.json", "0.1.0"),
+    "forgebeat": ("forgebeat.json", "0.1.0"),
+    "dockdance": ("dockdance.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -2710,6 +2716,18 @@ def audit(base):
         path = f"portable/lureflight/{filename}.png"
         png(path, (width,32))
         claim(files, path, "lureflight " + filename)
+    for filename,width in (("atlas",512),("walk",256)):
+        path = f"portable/shiftstep/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "shiftstep " + filename)
+    for filename,width in (("atlas",512),("work",256)):
+        path = f"portable/forgebeat/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "forgebeat " + filename)
+    for filename,width in (("atlas",512),("operate",256)):
+        path = f"portable/dockdance/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "dockdance " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
