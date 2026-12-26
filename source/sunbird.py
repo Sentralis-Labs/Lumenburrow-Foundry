@@ -27,7 +27,7 @@ category="animal"
 
 def firebird(scale,neck,reach,rise,tail,crest,c,d):
     def pt(x,y,z):return x*scale,y*scale,z*scale
-    def bead(x,y,z,r,t,n=6):ball(*pt(x,y,z),r*scale,t,n)
+    def bead(x,y,z,r,t,n=5):ball(*pt(x,y,z),r*scale,t,n)
     def shaft(p,q,r,t):rod(pt(*p),pt(*q),r*scale,t,5)
     def plume(p,q,r,t):
         x,y,z=p
@@ -47,7 +47,7 @@ def firebird(scale,neck,reach,rise,tail,crest,c,d):
         for k in range(4):
             tip=(s*(reach-k*.051),-.041+k*.082,.345+rise-.065*k)
             shaft((s*.177,.012,.34),tip,.05,c if k%2 else d)
-            bead(*tip,.049,22 if k==0 else d,5)
+            if k==0:bead(*tip,.049,22,5)
     for k in range(3):
         plume((0,.154,.329),((k-1)*.135,tail+.106*(k%2),.477+.187*(k%2)),.079,d if k%2 else c)
     for j in range(crest):
