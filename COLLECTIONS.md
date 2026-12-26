@@ -96,6 +96,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Art Deco Hotel Sprites](showcase/brassguest-v0.1.0-contact-sheet.png) · [Sprites](portable/brassguest) · [Godot render](previews/brassguest/brassguest-v0.1.0-showcase.png) · [Setup](docs/BRASSGUEST.md)
 
+[Asteroid Refinery Sprites](showcase/stardross-v0.1.0-contact-sheet.png) · [Sprites](portable/stardross) · [Godot render](previews/stardross/stardross-v0.1.0-showcase.png) · [Setup](docs/STARDROSS.md)
+
 [Astronomy Instrument Icons](showcase/orbitglass-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/orbitglass) · [Godot render](previews/orbitglass/orbitglass-v0.1.0-showcase.png) · [Setup](docs/ORBITGLASS.md)
 
 [Attic Framing and Furnishings](showcase/peakrest-v0.1.0-contact-sheet.png) · [Models](portable/peakrest) · [Demo](previews/peakrest/peakrest-v0.1.0-preview.png) · [Guide](docs/PEAKREST.md)
@@ -111,6 +113,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Autumn Street Sprites](showcase/autumngate-v0.1.0-contact-sheet.png) · [Sprites](portable/autumngate) · [Godot render](previews/autumngate/autumngate-v0.1.0-showcase.png) · [Setup](docs/AUTUMNGATE.md)
 
 ## B
+
+[Badger Bakery Sprites](showcase/bunbeat-v0.1.0-contact-sheet.png) · [Sprites](portable/bunbeat) · [Godot render](previews/bunbeat/bunbeat-v0.1.0-showcase.png) · [Setup](docs/BUNBEAT.md)
 
 [Bakehouse Hearth and Tools](showcase/crustmere-v0.1.0-contact-sheet.png) · [Models](portable/crustmere) · [Demo](previews/crustmere/crustmere-v0.1.0-preview.png) · [Guide](docs/CRUSTMERE.md)
 
@@ -266,6 +270,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cartoon Cloud Ports](showcase/cloudstead-v0.1.0-contact-sheet.png) · [Models](portable/cloudstead) · [Demo](previews/cloudstead/cloudstead-v0.1.0-preview.png) · [Guide](docs/CLOUDSTEAD.md)
 
+[Cartoon Dragon Racecourse](showcase/loopcloud-v0.1.0-contact-sheet.png) · [Models](portable/loopcloud) · [Demo](previews/loopcloud/loopcloud-v0.1.0-preview.png) · [Guide](docs/LOOPCLOUD.md)
+
 [Cartoon Fruit Parade](showcase/fruitmarch-v0.1.0-contact-sheet.png) · [Models](portable/fruitmarch) · [Demo](previews/fruitmarch/fruitmarch-v0.1.0-preview.png) · [Guide](docs/FRUITMARCH.md)
 
 [Cartoon Hockey Animals](showcase/puckclub-v0.1.0-contact-sheet.png) · [Models](portable/puckclub) · [Demo](previews/puckclub/puckclub-v0.1.0-preview.png) · [Guide](docs/PUCKCLUB.md)
@@ -275,6 +281,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Cartoon Monster Classroom](showcase/deskfang-v0.1.0-contact-sheet.png) · [Models](portable/deskfang) · [Demo](previews/deskfang/deskfang-v0.1.0-preview.png) · [Guide](docs/DESKFANG.md)
 
 [Cartoon Monster Students](showcase/pupilpod-v0.1.0-contact-sheet.png) · [Models](portable/pupilpod) · [Demo](previews/pupilpod/pupilpod-v0.1.0-preview.png) · [Guide](docs/PUPILPOD.md)
+
+[Cartoon Racing Dragons](showcase/flaretail-v0.1.0-contact-sheet.png) · [Models](portable/flaretail) · [Demo](previews/flaretail/flaretail-v0.1.0-preview.png) · [Guide](docs/FLARETAIL.md)
 
 [Cartoon Sky Whales](showcase/mistfluke-v0.1.0-contact-sheet.png) · [Models](portable/mistfluke) · [Demo](previews/mistfluke/mistfluke-v0.1.0-preview.png) · [Guide](docs/MISTFLUKE.md)
 
@@ -474,6 +482,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cozy Alpaca Pasture](showcase/fleecemead-v0.1.0-contact-sheet.png) · [Models](portable/fleecemead) · [Demo](previews/fleecemead/fleecemead-v0.1.0-preview.png) · [Guide](docs/FLEECEMEAD.md)
 
+[Cozy Badger Bakers](showcase/crumbkin-v0.1.0-contact-sheet.png) · [Models](portable/crumbkin) · [Demo](previews/crumbkin/crumbkin-v0.1.0-preview.png) · [Guide](docs/CRUMBKIN.md)
+
 [Cozy Bamboo Panda Habitat](showcase/pandapark-v0.1.0-contact-sheet.png) · [Models](portable/pandapark) · [Demo](previews/pandapark/pandapark-v0.1.0-preview.png) · [Guide](docs/PANDAPARK.md)
 
 [Cozy Barnyard Flock](showcase/farmflock-v0.1.0-contact-sheet.png) · [Models](portable/farmflock) · [Demo](previews/farmflock/farmflock-v0.1.0-preview.png) · [Guide](docs/FARMFLOCK.md)
@@ -505,6 +515,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Cozy River Otters](showcase/brookpaws-v0.1.0-contact-sheet.png) · [Models](portable/brookpaws) · [Demo](previews/brookpaws/brookpaws-v0.1.0-preview.png) · [Guide](docs/BROOKPAWS.md)
 
 [Cozy Witch Kitchen](showcase/moonbrew-v0.1.0-contact-sheet.png) · [Models](portable/moonbrew) · [Demo](previews/moonbrew/moonbrew-v0.1.0-preview.png) · [Guide](docs/MOONBREW.md)
+
+[Cozy Woodland Bakehouse](showcase/hearthloaf-v0.1.0-contact-sheet.png) · [Models](portable/hearthloaf) · [Demo](previews/hearthloaf/hearthloaf-v0.1.0-preview.png) · [Guide](docs/HEARTHLOAF.md)
 
 [Crafting Tool Icons](showcase/guild-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/guild) · [Godot render](previews/guild/guild-v0.1.0-showcase.png) · [Setup](docs/GUILD.md)
 
@@ -575,6 +587,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Dragon Fruit Orchard](showcase/pitaya-v0.1.0-contact-sheet.png) · [Models](portable/pitaya) · [Demo](previews/pitaya/pitaya-v0.1.0-preview.png) · [Guide](docs/PITAYA.md)
 
 [Dragon Prow Longship](showcase/wavewyrm-v0.1.0-contact-sheet.png) · [Models](portable/wavewyrm) · [Demo](previews/wavewyrm/wavewyrm-v0.1.0-preview.png) · [Guide](docs/WAVEWYRM.md)
+
+[Dragon Race Sprites](showcase/racedash-v0.1.0-contact-sheet.png) · [Sprites](portable/racedash) · [Godot render](previews/racedash/racedash-v0.1.0-showcase.png) · [Setup](docs/RACEDASH.md)
 
 [Drain Maintenance Tools](showcase/latchtail-v0.1.0-contact-sheet.png) · [Models](portable/latchtail) · [Demo](previews/latchtail/latchtail-v0.1.0-preview.png) · [Guide](docs/LATCHTAIL.md)
 
@@ -1553,6 +1567,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Reed Boat and Ferry Landing](showcase/rushwing-v0.1.0-contact-sheet.png) · [Models](portable/rushwing) · [Demo](previews/rushwing/rushwing-v0.1.0-preview.png) · [Guide](docs/RUSHWING.md)
 
 [Reef Swimming Animations](showcase/finflow-v0.1.0-contact-sheet.png) · [Sprites](portable/finflow) · [Godot render](previews/finflow/finflow-v0.1.0-showcase.png) · [Setup](docs/FINFLOW.md)
+
+[Retro Asteroid Refinery](showcase/oregate-v0.1.0-contact-sheet.png) · [Models](portable/oregate) · [Demo](previews/oregate/oregate-v0.1.0-preview.png) · [Guide](docs/OREGATE.md)
+
+[Retro Asteroid Tug Fleet](showcase/rockhaul-v0.1.0-contact-sheet.png) · [Models](portable/rockhaul) · [Demo](previews/rockhaul/rockhaul-v0.1.0-preview.png) · [Guide](docs/ROCKHAUL.md)
 
 [Retro Deep Sea Laboratory](showcase/trenchlab-v0.1.0-contact-sheet.png) · [Models](portable/trenchlab) · [Demo](previews/trenchlab/trenchlab-v0.1.0-preview.png) · [Guide](docs/TRENCHLAB.md)
 

@@ -103,6 +103,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Asteroid Refinery Sprites](../../showcase/stardross-v0.1.0-contact-sheet.png) | [Sprites](../../portable/stardross) | [Guide](../../docs/STARDROSS.md) |
 | [Candle Maker Sprites](../../showcase/waxlight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/waxlight) | [Guide](../../docs/WAXLIGHT.md) |
 | [Carpet Market Sprites](../../showcase/knotmart-v0.1.0-contact-sheet.png) | [Sprites](../../portable/knotmart) | [Guide](../../docs/KNOTMART.md) |
 | [Clock Mechanism Animations](../../showcase/tickspin-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tickspin) | [Guide](../../docs/TICKSPIN.md) |
@@ -350,6 +351,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Art Deco Hotel Sprites](../../showcase/brassguest-v0.1.0-contact-sheet.png) | [Sprites](../../portable/brassguest) | [Guide](../../docs/BRASSGUEST.md) |
+| [Badger Bakery Sprites](../../showcase/bunbeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/bunbeat) | [Guide](../../docs/BUNBEAT.md) |
 | [Caravan Market Sprites](../../showcase/dunewick-v0.1.0-contact-sheet.png) | [Sprites](../../portable/dunewick) | [Guide](../../docs/DUNEWICK.md) |
 | [Fish Market Sprites](../../showcase/fishyard-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fishyard) | [Guide](../../docs/FISHYARD.md) |
 | [Florist Shop Sprites](../../showcase/roseloop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/roseloop) | [Guide](../../docs/ROSELOOP.md) |
@@ -373,6 +375,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Arcade Prize Sprites](../../showcase/prizepin-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/prizepin) | [Guide](../../docs/PRIZEPIN.md) |
 | [Bowling and Billiards Sprites](../../showcase/pocketlane-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pocketlane) | [Guide](../../docs/POCKETLANE.md) |
 | [Dog Agility Sprites](../../showcase/wagloop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/wagloop) | [Guide](../../docs/WAGLOOP.md) |
+| [Dragon Race Sprites](../../showcase/racedash-v0.1.0-contact-sheet.png) | [Sprites](../../portable/racedash) | [Guide](../../docs/RACEDASH.md) |
 | [Forest Adventure Park Sprites](../../showcase/cordpine-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cordpine) | [Guide](../../docs/CORDPINE.md) |
 | [Gliding Club Sprites](../../showcase/liftflag-v0.1.0-contact-sheet.png) | [Sprites](../../portable/liftflag) | [Guide](../../docs/LIFTFLAG.md) |
 | [Gymnastics Competition Sprites](../../showcase/twistfloor-v0.1.0-contact-sheet.png) | [Sprites](../../portable/twistfloor) | [Guide](../../docs/TWISTFLOOR.md) |

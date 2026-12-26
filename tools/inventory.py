@@ -207,6 +207,12 @@ sirenline
 scanbay
 highstoop
 mewsward
+oregate
+rockhaul
+flaretail
+loopcloud
+crumbkin
+hearthloaf
 dunemouth
 coalcoil
 resinrow
@@ -566,6 +572,9 @@ lureflight
 shiftstep
 forgebeat
 dockdance
+stardross
+racedash
+bunbeat
 saltspur
 scentstall
 skyplume
@@ -794,6 +803,9 @@ COLLECTIONS = {
     "shiftstep": ("shiftstep.json", "0.1.0"),
     "forgebeat": ("forgebeat.json", "0.1.0"),
     "dockdance": ("dockdance.json", "0.1.0"),
+    "stardross": ("stardross.json", "0.1.0"),
+    "racedash": ("racedash.json", "0.1.0"),
+    "bunbeat": ("bunbeat.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -992,6 +1004,12 @@ COLLECTIONS = {
     "scanbay": ("scanbay.json", "0.1.0"),
     "highstoop": ("highstoop.json", "0.1.0"),
     "mewsward": ("mewsward.json", "0.1.0"),
+    "oregate": ("oregate.json", "0.1.0"),
+    "rockhaul": ("rockhaul.json", "0.1.0"),
+    "flaretail": ("flaretail.json", "0.1.0"),
+    "loopcloud": ("loopcloud.json", "0.1.0"),
+    "crumbkin": ("crumbkin.json", "0.1.0"),
+    "hearthloaf": ("hearthloaf.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -2728,6 +2746,18 @@ def audit(base):
         path = f"portable/dockdance/{filename}.png"
         png(path, (width,512 if width==256 else 32))
         claim(files, path, "dockdance " + filename)
+    for filename,width in (("atlas",512),("thrust",256)):
+        path = f"portable/stardross/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "stardross " + filename)
+    for filename,width in (("atlas",512),("race",256)):
+        path = f"portable/racedash/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "racedash " + filename)
+    for filename,width in (("atlas",512),("knead",256)):
+        path = f"portable/bunbeat/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "bunbeat " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

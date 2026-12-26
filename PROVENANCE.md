@@ -590,3 +590,12 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Emergency Crew Walk Cycles | source/shiftstep.py | Original AI-assisted Emergency Crew Walk Cycles artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
 | Medieval Craft Animations | source/forgebeat.py | Original AI-assisted Medieval Craft Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
 | Harbor Machinery Animations | source/dockdance.py | Original AI-assisted Harbor Machinery Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Retro Asteroid Refinery | source/oregate.py, source/mesh.py | Original AI-assisted Retro Asteroid Refinery artwork. No third-party material. |
+| Retro Asteroid Tug Fleet | source/rockhaul.py, source/mesh.py | Original AI-assisted Retro Asteroid Tug Fleet artwork. No third-party material. |
+| Asteroid Refinery Sprites | source/stardross.py | Original AI-assisted Asteroid Refinery Sprites artwork. No third-party material. The thrust loop extends the tug and the atlas combines the individual sprites. |
+| Cartoon Racing Dragons | source/flaretail.py, source/mesh.py | Original AI-assisted Cartoon Racing Dragons artwork. No third-party material. |
+| Cartoon Dragon Racecourse | source/loopcloud.py, source/mesh.py | Original AI-assisted Cartoon Dragon Racecourse artwork. No third-party material. |
+| Dragon Race Sprites | source/racedash.py | Original AI-assisted Dragon Race Sprites artwork. No third-party material. The race loop extends the dragon and the atlas combines the individual sprites. |
+| Cozy Badger Bakers | source/crumbkin.py, source/mesh.py | Original AI-assisted Cozy Badger Bakers artwork. No third-party material. |
+| Cozy Woodland Bakehouse | source/hearthloaf.py, source/mesh.py | Original AI-assisted Cozy Woodland Bakehouse artwork. No third-party material. |
+| Badger Bakery Sprites | source/bunbeat.py | Original AI-assisted Badger Bakery Sprites artwork. No third-party material. The knead loop extends the baker and the atlas combines the individual sprites. |

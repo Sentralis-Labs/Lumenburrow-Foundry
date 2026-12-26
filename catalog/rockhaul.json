@@ -1,0 +1,434 @@
+{
+  "rockhaul.clamp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.54,
+        0,
+        -1.438
+      ],
+      [
+        1.54,
+        1.367,
+        2.346
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.623,
+          0
+        ],
+        "size": [
+          2.628,
+          1.246,
+          2.792
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pincer tug from Retro Asteroid Tug Fleet",
+    "dimensions_m": [
+      3.08,
+      1.367,
+      3.784
+    ],
+    "file": "portable/rockhaul/clamp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pincer tug",
+    "pivot": "ground",
+    "preview": "previews/rockhaul/clamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8f57fdcf6c1823f1f2c18b03a6629a7aed10a851ff883468e1d0673d4ebcfa75",
+    "sockets_m": {},
+    "source": "source/rockhaul.py#clamp",
+    "style": "stylized-low-poly",
+    "subcategory": "clamp",
+    "tags": [
+      "gripper",
+      "arms"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "asteroid",
+      "mining"
+    ],
+    "triangles": 528,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rockhaul.drill": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.40225,
+        0,
+        -1.864
+      ],
+      [
+        1.40225,
+        1.5,
+        2.656
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.656,
+          0
+        ],
+        "size": [
+          2.041,
+          1.312,
+          3.309
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bore runner from Retro Asteroid Tug Fleet",
+    "dimensions_m": [
+      2.8045,
+      1.5,
+      4.52
+    ],
+    "file": "portable/rockhaul/drill.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bore runner",
+    "pivot": "ground",
+    "preview": "previews/rockhaul/drill.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2d85198c9913ea96d05a7dace2944ba6c2eb99f6bb234f4dc2b357d63e59b2d4",
+    "sockets_m": {},
+    "source": "source/rockhaul.py#drill",
+    "style": "stylized-low-poly",
+    "subcategory": "drill",
+    "tags": [
+      "spiral",
+      "drill"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "asteroid",
+      "mining"
+    ],
+    "triangles": 728,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rockhaul.freight": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5045,
+        0,
+        -2.43
+      ],
+      [
+        1.5045,
+        1.377,
+        1.936
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6045,
+          0
+        ],
+        "size": [
+          2.895,
+          1.209,
+          3.887
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Container mule from Retro Asteroid Tug Fleet",
+    "dimensions_m": [
+      3.009,
+      1.377,
+      4.366
+    ],
+    "file": "portable/rockhaul/freight.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Container mule",
+    "pivot": "ground",
+    "preview": "previews/rockhaul/freight.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bed6ef8cd116de4df5c5007ffe122d9777ce82be9aac449f8b31049b2358cfed",
+    "sockets_m": {},
+    "source": "source/rockhaul.py#freight",
+    "style": "stylized-low-poly",
+    "subcategory": "freight",
+    "tags": [
+      "side",
+      "racks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "asteroid",
+      "mining"
+    ],
+    "triangles": 724,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rockhaul.probe": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.1585,
+        0,
+        -1.238
+      ],
+      [
+        2.1585,
+        1.741,
+        0.86854
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.622,
+          0
+        ],
+        "size": [
+          1.131,
+          1.244,
+          1.781
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Solar prospector from Retro Asteroid Tug Fleet",
+    "dimensions_m": [
+      4.317,
+      1.741,
+      2.10654
+    ],
+    "file": "portable/rockhaul/probe.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Solar prospector",
+    "pivot": "ground",
+    "preview": "previews/rockhaul/probe.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ef69e952c4a4f2bb33a8be6e3be1b94a27470d47612514167d29a5ad348643bd",
+    "sockets_m": {},
+    "source": "source/rockhaul.py#probe",
+    "style": "stylized-low-poly",
+    "subcategory": "probe",
+    "tags": [
+      "wing",
+      "arrays"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "asteroid",
+      "mining"
+    ],
+    "triangles": 746,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rockhaul.salvage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.814,
+        0,
+        -1.626
+      ],
+      [
+        1.814,
+        1.561,
+        1.18045
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5755,
+          0
+        ],
+        "size": [
+          2.554,
+          1.151,
+          2.347
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Scrap retriever from Retro Asteroid Tug Fleet",
+    "dimensions_m": [
+      3.628,
+      1.561,
+      2.80645
+    ],
+    "file": "portable/rockhaul/salvage.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Scrap retriever",
+    "pivot": "ground",
+    "preview": "previews/rockhaul/salvage.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "84c7bf2d57bab1bd98e3b7b304cb8ffc004c39660f27b4f7608d229eccf60aa6",
+    "sockets_m": {},
+    "source": "source/rockhaul.py#salvage",
+    "style": "stylized-low-poly",
+    "subcategory": "salvage",
+    "tags": [
+      "magnet",
+      "pods"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "asteroid",
+      "mining"
+    ],
+    "triangles": 768,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rockhaul.tank": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.55203,
+        0,
+        -1.877
+      ],
+      [
+        1.55203,
+        1.634,
+        1.38364
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6945,
+          0
+        ],
+        "size": [
+          2.874,
+          1.389,
+          2.862
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ice hauler from Retro Asteroid Tug Fleet",
+    "dimensions_m": [
+      3.10406,
+      1.634,
+      3.26064
+    ],
+    "file": "portable/rockhaul/tank.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ice hauler",
+    "pivot": "ground",
+    "preview": "previews/rockhaul/tank.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "deec819074987b783d1699f7e3e453f06a7d254d89f718a60fecc5e5d5821721",
+    "sockets_m": {},
+    "source": "source/rockhaul.py#tank",
+    "style": "stylized-low-poly",
+    "subcategory": "tank",
+    "tags": [
+      "paired",
+      "tanks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "asteroid",
+      "mining"
+    ],
+    "triangles": 668,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
