@@ -62,6 +62,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Caravanserai Courtyard Tiles](../../showcase/courtflow-v0.1.0-contact-sheet.png) | [Tiles](../../portable/courtflow) | [Guide](../../docs/COURTFLOW.md) |
 | [Clock Tower Sprites](../../showcase/chimeday-v0.1.0-contact-sheet.png) | [Sprites](../../portable/chimeday) | [Guide](../../docs/CHIMEDAY.md) |
 | [Desert Village Sprites](../../showcase/clayvista-v0.1.0-contact-sheet.png) | [Sprites](../../portable/clayvista) | [Guide](../../docs/CLAYVISTA.md) |
+| [Gothic Encaustic Floor Tiles](../../showcase/abbeyclay-v0.1.0-contact-sheet.png) | [Tiles](../../portable/abbeyclay) | [Guide](../../docs/ABBEYCLAY.md) |
 | [Medieval Attic Sprites](../../showcase/garretglow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/garretglow) | [Guide](../../docs/GARRETGLOW.md) |
 | [Office Tower Sprites](../../showcase/liftlight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/liftlight) | [Guide](../../docs/LIFTLIGHT.md) |
 | [Palace Floor Tiles](../../showcase/stonecourt-v0.1.0-contact-sheet.png) | [Floor tiles](../../portable/stonecourt) | [Guide](../../docs/STONECOURT.md) |
@@ -119,6 +120,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Clockwork Workshop Animations](../../showcase/springtask-v0.1.0-contact-sheet.png) | [Sprites](../../portable/springtask) | [Guide](../../docs/SPRINGTASK.md) |
 | [Construction Site Sprites](../../showcase/pourcrew-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pourcrew) | [Guide](../../docs/POURCREW.md) |
 | [Cooperage Sprites](../../showcase/hooptap-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hooptap) | [Guide](../../docs/HOOPTAP.md) |
+| [Cozy Patchwork Fabric Tiles](../../showcase/loomtrim-v0.1.0-contact-sheet.png) | [Tiles](../../portable/loomtrim) | [Guide](../../docs/LOOMTRIM.md) |
 | [Embroidery Workshop Sprites](../../showcase/silkstitch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/silkstitch) | [Guide](../../docs/SILKSTITCH.md) |
 | [Forge Shift Sprites](../../showcase/forgeshift-v0.1.0-contact-sheet.png) | [Sprites](../../portable/forgeshift) | [Guide](../../docs/FORGESHIFT.md) |
 | [Fulling Yard Sprites](../../showcase/clothyard-v0.1.0-contact-sheet.png) | [Sprites](../../portable/clothyard) | [Guide](../../docs/CLOTHYARD.md) |
@@ -130,6 +132,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Mosaic Workshop Sprites](../../showcase/tessera-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tessera) | [Guide](../../docs/TESSERA.md) |
 | [Orbital Maintenance Robot Animations](../../showcase/orbitfix-v0.1.0-contact-sheet.png) | [Sprites](../../portable/orbitfix) | [Guide](../../docs/ORBITFIX.md) |
 | [Reclamation Yard Sprites](../../showcase/ramcycle-v0.1.0-contact-sheet.png) | [Sprites](../../portable/ramcycle) | [Guide](../../docs/RAMCYCLE.md) |
+| [Retro Machine Panel Tiles](../../showcase/decksteel-v0.1.0-contact-sheet.png) | [Tiles](../../portable/decksteel) | [Guide](../../docs/DECKSTEEL.md) |
 | [Royal Mint Sprites](../../showcase/mintmark-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mintmark) | [Guide](../../docs/MINTMARK.md) |
 | [Royal Scriptorium Sprites](../../showcase/inkfolio-v0.1.0-contact-sheet.png) | [Sprites](../../portable/inkfolio) | [Guide](../../docs/INKFOLIO.md) |
 | [Silk Production Sprites](../../showcase/loomvale-v0.1.0-contact-sheet.png) | [Sprites](../../portable/loomvale) | [Guide](../../docs/LOOMVALE.md) |
@@ -179,6 +182,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Sky Island Bridge Tiles](../../showcase/skychain-v0.1.0-contact-sheet.png) | [Tiles](../../portable/skychain) | [Guide](../../docs/SKYCHAIN.md) |
 | [Snail Caravan Sprites](../../showcase/shellstride-v0.1.0-contact-sheet.png) | [Sprites](../../portable/shellstride) | [Guide](../../docs/SHELLSTRIDE.md) |
 | [Spider Cave Sprites](../../showcase/webglen-v0.1.0-contact-sheet.png) | [Sprites](../../portable/webglen) | [Guide](../../docs/WEBGLEN.md) |
+| [Thornwood Spell Effects](../../showcase/wildcurse-v0.1.0-contact-sheet.png) | [Sprites](../../portable/wildcurse) | [Guide](../../docs/WILDCURSE.md) |
 | [Tortoise Caravan Sprites](../../showcase/towild-v0.1.0-contact-sheet.png) | [Sprites](../../portable/towild) | [Guide](../../docs/TOWILD.md) |
 | [Treasure Reveal Animations](../../showcase/cacheglow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cacheglow) | [Guide](../../docs/CACHEGLOW.md) |
 | [Witch Kitchen Sprites](../../showcase/broomjar-v0.1.0-contact-sheet.png) | [Sprites](../../portable/broomjar) | [Guide](../../docs/BROOMJAR.md) |
@@ -237,6 +241,8 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Desert Mesa Sprites](../../showcase/mesasun-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mesasun) | [Guide](../../docs/MESASUN.md) |
 | [Desert Trail Sprites](../../showcase/saltspur-v0.1.0-contact-sheet.png) | [Sprites](../../portable/saltspur) | [Guide](../../docs/SALTSPUR.md) |
 | [Dinosaur Safari Trail Tiles](../../showcase/dinospoor-v0.1.0-contact-sheet.png) | [Tiles](../../portable/dinospoor) | [Guide](../../docs/DINOSPOOR.md) |
+| [Geothermal Mineral Surface Tiles](../../showcase/calcirock-v0.1.0-contact-sheet.png) | [Tiles](../../portable/calcirock) | [Guide](../../docs/CALCIROCK.md) |
+| [Geothermal Spring Effects](../../showcase/steamveil-v0.1.0-contact-sheet.png) | [Sprites](../../portable/steamveil) | [Guide](../../docs/STEAMVEIL.md) |
 | [Glacier Crevasse Tiles](../../showcase/coldrift-v0.1.0-contact-sheet.png) | [Tiles](../../portable/coldrift) | [Guide](../../docs/COLDRIFT.md) |
 | [Lava Channel Tiles](../../showcase/riftspill-v0.1.0-contact-sheet.png) | [Lava channels](../../portable/riftspill) | [Guide](../../docs/RIFTSPILL.md) |
 | [Marble and Sand Tiles](../../showcase/nacreway-v0.1.0-contact-sheet.png) | [Sunken court tiles](../../portable/nacreway) | [Guide](../../docs/NACREWAY.md) |
@@ -260,6 +266,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Adventure Gear and Armor Icons](../../showcase/runeplate-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/runeplate) | [Guide](../../docs/RUNEPLATE.md) |
+| [Adventure Menu Focus Animations](../../showcase/menufocus-v0.1.0-contact-sheet.png) | [Sprites](../../portable/menufocus) | [Guide](../../docs/MENUFOCUS.md) |
 | [Airmail and Navigation Icons](../../showcase/skymark-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/skymark) | [Guide](../../docs/SKYMARK.md) |
 | [Alchemy Ingredient Icons](../../showcase/glasshouse-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/glasshouse) | [Guide](../../docs/GLASSHOUSE.md) |
 | [Alpine Rescue Icons](../../showcase/alpenguard-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/alpenguard) | [Guide](../../docs/ALPENGUARD.md) |

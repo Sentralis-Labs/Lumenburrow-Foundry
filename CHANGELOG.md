@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Geothermal Spring Effects, Thornwood Spell Effects, Adventure Menu Focus Animations, Gothic Encaustic Floor Tiles, Cozy Patchwork Fabric Tiles, Retro Machine Panel Tiles, Geothermal Mineral Surface Tiles.
+
 - Added Stylized Geothermal Terraces, Stylized Thermal Spring Wildlife, Thermal Spring Sprites, Gothic Thornwood Ruins, Gothic Night Garden Plants, Thornwood Ruin Sprites.
 
 - Added Voxel Reclamation Machinery, Voxel Salvage Appliances, Reclamation Yard Sprites.

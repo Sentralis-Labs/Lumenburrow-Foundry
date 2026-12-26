@@ -1,0 +1,1026 @@
+{
+  "menufocus.audio": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "focus": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/menufocus/focus.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          224,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art audio",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/menufocus/audio.png",
+    "license": "CC0-1.0",
+    "name": "Audio",
+    "preview": "portable/menufocus/audio.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b0010260f1db897d206b1af9e164c950f2a45902e0038368ccc9d714891dffba",
+    "source": "source/menufocus.py",
+    "style": "pixel-art",
+    "subcategory": "audio",
+    "tags": [
+      "interface",
+      "menu",
+      "controls",
+      "audio"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "interface",
+      "menu"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "menufocus.bag": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "focus": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/menufocus/focus.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          64,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bag",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/menufocus/bag.png",
+    "license": "CC0-1.0",
+    "name": "Bag",
+    "preview": "portable/menufocus/bag.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "aa2a9ac51eb2b8989a3e57b4ea43a6d4646e4c519b6d8377a0d33e646b86d23b",
+    "source": "source/menufocus.py",
+    "style": "pixel-art",
+    "subcategory": "bag",
+    "tags": [
+      "interface",
+      "menu",
+      "controls",
+      "bag"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "interface",
+      "menu"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "menufocus.display": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "focus": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/menufocus/focus.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          256,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art display",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/menufocus/display.png",
+    "license": "CC0-1.0",
+    "name": "Display",
+    "preview": "portable/menufocus/display.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1b225b3b9e10e28f0a8b98fb02f698029d798c43ef2471c89424b7c78646920d",
+    "source": "source/menufocus.py",
+    "style": "pixel-art",
+    "subcategory": "display",
+    "tags": [
+      "interface",
+      "menu",
+      "controls",
+      "display"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "interface",
+      "menu"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "menufocus.exit": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "focus": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/menufocus/focus.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          448,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art exit",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/menufocus/exit.png",
+    "license": "CC0-1.0",
+    "name": "Exit",
+    "preview": "portable/menufocus/exit.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "62be378d049de4660e6115063138b56bde1352fcbd753cd5bea5ae79dea2be6e",
+    "source": "source/menufocus.py",
+    "style": "pixel-art",
+    "subcategory": "exit",
+    "tags": [
+      "interface",
+      "menu",
+      "controls",
+      "exit"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "interface",
+      "menu"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "menufocus.journal": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "focus": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/menufocus/focus.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          416,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art journal",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/menufocus/journal.png",
+    "license": "CC0-1.0",
+    "name": "Journal",
+    "preview": "portable/menufocus/journal.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "02892ef3a1d30597bc4e2bd596eb8aae233928d54636a08b8e8510e8220978c2",
+    "source": "source/menufocus.py",
+    "style": "pixel-art",
+    "subcategory": "journal",
+    "tags": [
+      "interface",
+      "menu",
+      "controls",
+      "journal"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "interface",
+      "menu"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "menufocus.keybind": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "focus": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/menufocus/focus.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          320,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art keybind",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/menufocus/keybind.png",
+    "license": "CC0-1.0",
+    "name": "Keybind",
+    "preview": "portable/menufocus/keybind.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f7365d09d3cea138ff403d0350648c4e44bc32049ebfcc319c88e3b8e07ae55f",
+    "source": "source/menufocus.py",
+    "style": "pixel-art",
+    "subcategory": "keybind",
+    "tags": [
+      "interface",
+      "menu",
+      "controls",
+      "keybind"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "interface",
+      "menu"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "menufocus.language": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "focus": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/menufocus/focus.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          288,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art language",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/menufocus/language.png",
+    "license": "CC0-1.0",
+    "name": "Language",
+    "preview": "portable/menufocus/language.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "399596e7cc82809a91f61718f9c2453d8d7c409e04023a52cdb7743d4ee86991",
+    "source": "source/menufocus.py",
+    "style": "pixel-art",
+    "subcategory": "language",
+    "tags": [
+      "interface",
+      "menu",
+      "controls",
+      "language"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "interface",
+      "menu"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "menufocus.loading": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "focus": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/menufocus/focus.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          480,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art loading",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/menufocus/loading.png",
+    "license": "CC0-1.0",
+    "name": "Loading",
+    "preview": "portable/menufocus/loading.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "2d1fc3650592d63a240cca54fb0c223653355ab6465f85c4c555fed688709814",
+    "source": "source/menufocus.py",
+    "style": "pixel-art",
+    "subcategory": "loading",
+    "tags": [
+      "interface",
+      "menu",
+      "controls",
+      "loading"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "interface",
+      "menu"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "menufocus.mailbox": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "focus": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/menufocus/focus.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          384,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art mailbox",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/menufocus/mailbox.png",
+    "license": "CC0-1.0",
+    "name": "Mailbox",
+    "preview": "portable/menufocus/mailbox.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "68dc9dc94f70c33eb983a9f4e3d511a89f4d9793c6ec3ed0e853eb8451f875d7",
+    "source": "source/menufocus.py",
+    "style": "pixel-art",
+    "subcategory": "mailbox",
+    "tags": [
+      "interface",
+      "menu",
+      "controls",
+      "mailbox"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "interface",
+      "menu"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "menufocus.play": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "focus": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/menufocus/focus.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art play",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/menufocus/play.png",
+    "license": "CC0-1.0",
+    "name": "Play",
+    "preview": "portable/menufocus/play.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "63c277ec727670220bef66038fe4a7a7cc885f4fbd30a26aec5ab9d21ea4e783",
+    "source": "source/menufocus.py",
+    "style": "pixel-art",
+    "subcategory": "play",
+    "tags": [
+      "interface",
+      "menu",
+      "controls",
+      "play"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "interface",
+      "menu"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "menufocus.profile": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "focus": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/menufocus/focus.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          32,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art profile",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/menufocus/profile.png",
+    "license": "CC0-1.0",
+    "name": "Profile",
+    "preview": "portable/menufocus/profile.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1514fe981bfca19f63f87ac5a84be6de63b9ae5e66979c72a06d5c5b22234fd7",
+    "source": "source/menufocus.py",
+    "style": "pixel-art",
+    "subcategory": "profile",
+    "tags": [
+      "interface",
+      "menu",
+      "controls",
+      "profile"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "interface",
+      "menu"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "menufocus.quests": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "focus": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/menufocus/focus.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          96,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art quests",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/menufocus/quests.png",
+    "license": "CC0-1.0",
+    "name": "Quests",
+    "preview": "portable/menufocus/quests.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "bdb61b2519490358f585cfcfc8ff7d718e0254d641b9daa324cb98e6678a4bf8",
+    "source": "source/menufocus.py",
+    "style": "pixel-art",
+    "subcategory": "quests",
+    "tags": [
+      "interface",
+      "menu",
+      "controls",
+      "quests"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "interface",
+      "menu"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "menufocus.save": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "focus": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/menufocus/focus.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          160,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art save",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/menufocus/save.png",
+    "license": "CC0-1.0",
+    "name": "Save",
+    "preview": "portable/menufocus/save.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "36b5c65fd3b5c864b4523eed3f74b2a60106cacec036fb1fda77ade0cfd19886",
+    "source": "source/menufocus.py",
+    "style": "pixel-art",
+    "subcategory": "save",
+    "tags": [
+      "interface",
+      "menu",
+      "controls",
+      "save"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "interface",
+      "menu"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "menufocus.settings": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "focus": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/menufocus/focus.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          192,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art settings",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/menufocus/settings.png",
+    "license": "CC0-1.0",
+    "name": "Settings",
+    "preview": "portable/menufocus/settings.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f3821d439e0278d002c89a6e743df04529d400455526db535906e112f82c03d2",
+    "source": "source/menufocus.py",
+    "style": "pixel-art",
+    "subcategory": "settings",
+    "tags": [
+      "interface",
+      "menu",
+      "controls",
+      "settings"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "interface",
+      "menu"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "menufocus.trophy": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "focus": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/menufocus/focus.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          352,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art trophy",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/menufocus/trophy.png",
+    "license": "CC0-1.0",
+    "name": "Trophy",
+    "preview": "portable/menufocus/trophy.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "771a29f40ea2abd7c51b076df2dc9b95d4f57d64afe0bed19f7a95a80139004f",
+    "source": "source/menufocus.py",
+    "style": "pixel-art",
+    "subcategory": "trophy",
+    "tags": [
+      "interface",
+      "menu",
+      "controls",
+      "trophy"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "interface",
+      "menu"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "menufocus.world": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "focus": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/menufocus/focus.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          128,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art world",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/menufocus/world.png",
+    "license": "CC0-1.0",
+    "name": "World",
+    "preview": "portable/menufocus/world.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "09ab05894d62c414a1e15183e3891e19c5855b8f27d5ac72836cfcee346b0e15",
+    "source": "source/menufocus.py",
+    "style": "pixel-art",
+    "subcategory": "world",
+    "tags": [
+      "interface",
+      "menu",
+      "controls",
+      "world"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "interface",
+      "menu"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  }
+}

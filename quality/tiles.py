@@ -8,7 +8,8 @@ from quality.visual import borders, open_image
 CARDINAL = set("cragroute driftlane riftspill towbank mazeglen peatwalk brinetrace "
                "mintpool kerbline mudrun floodstep leafroad".split())
 CORNERS = {"shellbay","grottofen","nacreway"}
-SPECIAL = {"loomfloor":196, "russetrow":178, "stonecourt":512}
+FREE = {"stonecourt", "abbeyclay", "loomtrim", "decksteel", "calcirock"}
+SPECIAL = {"loomfloor":196, "russetrow":178, **dict.fromkeys(FREE, 512)}
 
 
 def labels(pack, i, record):
@@ -18,7 +19,7 @@ def labels(pack, i, record):
     if pack in CORNERS or pack=="frostpass":
         a,b,c,d = record["corners"] if pack=="frostpass" else [(i >> j)&1 for j in range(4)]
         return (a,b),(b,c),(d,c),(a,d)
-    if pack=="stonecourt":
+    if pack in FREE:
         return (0,0,0,0)
     if pack in ("loomfloor","russetrow"):
         x,y = (i%3,i//3) if i<9 else (1,1)

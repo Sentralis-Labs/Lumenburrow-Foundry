@@ -7,14 +7,14 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
 | [Animals and characters](#animals-and-characters) | [69](#animals-and-characters-3d) | [40](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [92](#architecture-and-interiors-3d) | [15](#architecture-and-interiors-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [92](#architecture-and-interiors-3d) | [16](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [25](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [32](#caves-and-mining-3d) | [9](#caves-and-mining-2d) |
-| [Crafts and workshops](#crafts-and-workshops) | [71](#crafts-and-workshops-3d) | [28](#crafts-and-workshops-2d) |
-| [Fantasy and magic](#fantasy-and-magic) | [69](#fantasy-and-magic-3d) | [37](#fantasy-and-magic-2d) |
+| [Crafts and workshops](#crafts-and-workshops) | [71](#crafts-and-workshops-3d) | [30](#crafts-and-workshops-2d) |
+| [Fantasy and magic](#fantasy-and-magic) | [69](#fantasy-and-magic-3d) | [38](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [93](#farms-and-food-production-3d) | [35](#farms-and-food-production-2d) |
-| [Landscapes and trails](#landscapes-and-trails) | [38](#landscapes-and-trails-3d) | [21](#landscapes-and-trails-2d) |
-| [Maps and inventory icons](#maps-and-inventory-icons) | — | [40](#maps-and-inventory-icons-2d) |
+| [Landscapes and trails](#landscapes-and-trails) | [38](#landscapes-and-trails-3d) | [23](#landscapes-and-trails-2d) |
+| [Maps and inventory icons](#maps-and-inventory-icons) | — | [41](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [30](#music-and-festivals-3d) | [10](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [45](#plants-and-gardens-3d) | [13](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [54](#public-services-and-utilities-3d) | [16](#public-services-and-utilities-2d) |
@@ -266,6 +266,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Caravanserai Courtyard Tiles](showcase/courtflow-v0.1.0-contact-sheet.png) | [Tiles](portable/courtflow) | [Guide](docs/COURTFLOW.md) |
 | [Clock Tower Sprites](showcase/chimeday-v0.1.0-contact-sheet.png) | [Sprites](portable/chimeday) | [Guide](docs/CHIMEDAY.md) |
 | [Desert Village Sprites](showcase/clayvista-v0.1.0-contact-sheet.png) | [Sprites](portable/clayvista) | [Guide](docs/CLAYVISTA.md) |
+| [Gothic Encaustic Floor Tiles](showcase/abbeyclay-v0.1.0-contact-sheet.png) | [Tiles](portable/abbeyclay) | [Guide](docs/ABBEYCLAY.md) |
 | [Medieval Attic Sprites](showcase/garretglow-v0.1.0-contact-sheet.png) | [Sprites](portable/garretglow) | [Guide](docs/GARRETGLOW.md) |
 | [Office Tower Sprites](showcase/liftlight-v0.1.0-contact-sheet.png) | [Sprites](portable/liftlight) | [Guide](docs/LIFTLIGHT.md) |
 | [Palace Floor Tiles](showcase/stonecourt-v0.1.0-contact-sheet.png) | [Floor tiles](portable/stonecourt) | [Guide](docs/STONECOURT.md) |
@@ -490,6 +491,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Clockwork Workshop Animations](showcase/springtask-v0.1.0-contact-sheet.png) | [Sprites](portable/springtask) | [Guide](docs/SPRINGTASK.md) |
 | [Construction Site Sprites](showcase/pourcrew-v0.1.0-contact-sheet.png) | [Sprites](portable/pourcrew) | [Guide](docs/POURCREW.md) |
 | [Cooperage Sprites](showcase/hooptap-v0.1.0-contact-sheet.png) | [Sprites](portable/hooptap) | [Guide](docs/HOOPTAP.md) |
+| [Cozy Patchwork Fabric Tiles](showcase/loomtrim-v0.1.0-contact-sheet.png) | [Tiles](portable/loomtrim) | [Guide](docs/LOOMTRIM.md) |
 | [Embroidery Workshop Sprites](showcase/silkstitch-v0.1.0-contact-sheet.png) | [Sprites](portable/silkstitch) | [Guide](docs/SILKSTITCH.md) |
 | [Forge Shift Sprites](showcase/forgeshift-v0.1.0-contact-sheet.png) | [Sprites](portable/forgeshift) | [Guide](docs/FORGESHIFT.md) |
 | [Fulling Yard Sprites](showcase/clothyard-v0.1.0-contact-sheet.png) | [Sprites](portable/clothyard) | [Guide](docs/CLOTHYARD.md) |
@@ -501,6 +503,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Mosaic Workshop Sprites](showcase/tessera-v0.1.0-contact-sheet.png) | [Sprites](portable/tessera) | [Guide](docs/TESSERA.md) |
 | [Orbital Maintenance Robot Animations](showcase/orbitfix-v0.1.0-contact-sheet.png) | [Sprites](portable/orbitfix) | [Guide](docs/ORBITFIX.md) |
 | [Reclamation Yard Sprites](showcase/ramcycle-v0.1.0-contact-sheet.png) | [Sprites](portable/ramcycle) | [Guide](docs/RAMCYCLE.md) |
+| [Retro Machine Panel Tiles](showcase/decksteel-v0.1.0-contact-sheet.png) | [Tiles](portable/decksteel) | [Guide](docs/DECKSTEEL.md) |
 | [Royal Mint Sprites](showcase/mintmark-v0.1.0-contact-sheet.png) | [Sprites](portable/mintmark) | [Guide](docs/MINTMARK.md) |
 | [Royal Scriptorium Sprites](showcase/inkfolio-v0.1.0-contact-sheet.png) | [Sprites](portable/inkfolio) | [Guide](docs/INKFOLIO.md) |
 | [Silk Production Sprites](showcase/loomvale-v0.1.0-contact-sheet.png) | [Sprites](portable/loomvale) | [Guide](docs/LOOMVALE.md) |
@@ -632,6 +635,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Sky Island Bridge Tiles](showcase/skychain-v0.1.0-contact-sheet.png) | [Tiles](portable/skychain) | [Guide](docs/SKYCHAIN.md) |
 | [Snail Caravan Sprites](showcase/shellstride-v0.1.0-contact-sheet.png) | [Sprites](portable/shellstride) | [Guide](docs/SHELLSTRIDE.md) |
 | [Spider Cave Sprites](showcase/webglen-v0.1.0-contact-sheet.png) | [Sprites](portable/webglen) | [Guide](docs/WEBGLEN.md) |
+| [Thornwood Spell Effects](showcase/wildcurse-v0.1.0-contact-sheet.png) | [Sprites](portable/wildcurse) | [Guide](docs/WILDCURSE.md) |
 | [Tortoise Caravan Sprites](showcase/towild-v0.1.0-contact-sheet.png) | [Sprites](portable/towild) | [Guide](docs/TOWILD.md) |
 | [Treasure Reveal Animations](showcase/cacheglow-v0.1.0-contact-sheet.png) | [Sprites](portable/cacheglow) | [Guide](docs/CACHEGLOW.md) |
 | [Witch Kitchen Sprites](showcase/broomjar-v0.1.0-contact-sheet.png) | [Sprites](portable/broomjar) | [Guide](docs/BROOMJAR.md) |
@@ -847,6 +851,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Desert Mesa Sprites](showcase/mesasun-v0.1.0-contact-sheet.png) | [Sprites](portable/mesasun) | [Guide](docs/MESASUN.md) |
 | [Desert Trail Sprites](showcase/saltspur-v0.1.0-contact-sheet.png) | [Sprites](portable/saltspur) | [Guide](docs/SALTSPUR.md) |
 | [Dinosaur Safari Trail Tiles](showcase/dinospoor-v0.1.0-contact-sheet.png) | [Tiles](portable/dinospoor) | [Guide](docs/DINOSPOOR.md) |
+| [Geothermal Mineral Surface Tiles](showcase/calcirock-v0.1.0-contact-sheet.png) | [Tiles](portable/calcirock) | [Guide](docs/CALCIROCK.md) |
+| [Geothermal Spring Effects](showcase/steamveil-v0.1.0-contact-sheet.png) | [Sprites](portable/steamveil) | [Guide](docs/STEAMVEIL.md) |
 | [Glacier Crevasse Tiles](showcase/coldrift-v0.1.0-contact-sheet.png) | [Tiles](portable/coldrift) | [Guide](docs/COLDRIFT.md) |
 | [Lava Channel Tiles](showcase/riftspill-v0.1.0-contact-sheet.png) | [Lava channels](portable/riftspill) | [Guide](docs/RIFTSPILL.md) |
 | [Marble and Sand Tiles](showcase/nacreway-v0.1.0-contact-sheet.png) | [Sunken court tiles](portable/nacreway) | [Guide](docs/NACREWAY.md) |
@@ -874,6 +880,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Adventure Gear and Armor Icons](showcase/runeplate-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/runeplate) | [Guide](docs/RUNEPLATE.md) |
+| [Adventure Menu Focus Animations](showcase/menufocus-v0.1.0-contact-sheet.png) | [Sprites](portable/menufocus) | [Guide](docs/MENUFOCUS.md) |
 | [Airmail and Navigation Icons](showcase/skymark-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/skymark) | [Guide](docs/SKYMARK.md) |
 | [Alchemy Ingredient Icons](showcase/glasshouse-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/glasshouse) | [Guide](docs/GLASSHOUSE.md) |
 | [Alpine Rescue Icons](showcase/alpenguard-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/alpenguard) | [Guide](docs/ALPENGUARD.md) |

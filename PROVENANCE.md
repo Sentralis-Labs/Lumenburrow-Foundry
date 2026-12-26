@@ -693,3 +693,10 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Gothic Thornwood Ruins | source/thorncourt.py, source/mesh.py | Original AI-assisted Gothic Thornwood Ruins artwork. No third-party material. |
 | Gothic Night Garden Plants | source/moonpetal.py, source/mesh.py | Original AI-assisted Gothic Night Garden Plants artwork. No third-party material. |
 | Thornwood Ruin Sprites | source/thornbud.py | Original AI-assisted Thornwood Ruin Sprites artwork. No third-party material. The flowering loop extends the moonflower and the atlas combines the individual sprites. |
+| Geothermal Spring Effects | source/steamveil.py | Original AI-assisted Geothermal Spring Effects artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Thornwood Spell Effects | source/wildcurse.py | Original AI-assisted Thornwood Spell Effects artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Adventure Menu Focus Animations | source/menufocus.py | Original AI-assisted Adventure Menu Focus Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Gothic Encaustic Floor Tiles | source/abbeyclay.py | Original AI-assisted Gothic Encaustic Floor Tiles artwork. No third-party material. The atlas combines sixteen freely repeatable surface designs. |
+| Cozy Patchwork Fabric Tiles | source/loomtrim.py | Original AI-assisted Cozy Patchwork Fabric Tiles artwork. No third-party material. The atlas combines sixteen freely repeatable surface designs. |
+| Retro Machine Panel Tiles | source/decksteel.py | Original AI-assisted Retro Machine Panel Tiles artwork. No third-party material. The atlas combines sixteen freely repeatable surface designs. |
+| Geothermal Mineral Surface Tiles | source/calcirock.py | Original AI-assisted Geothermal Mineral Surface Tiles artwork. No third-party material. The atlas combines sixteen freely repeatable surface designs. |
