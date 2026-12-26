@@ -65,7 +65,10 @@ for index, name in enumerate(["rabbit","lop","lookout","digger","kit","gatherer"
         face(12,12,honey)
         for x in (4,15): oval(x,22,8,5,bark)
     elif name=="kit":
-        for x in (9,18): oval(x,5,6,10,linen)
+        for x in (9,18):
+            oval(x-1,4,8,12,honey)
+            oval(x,5,6,10,linen)
+        oval(7,10,19,15,honey)
         face(16,11,linen)
         rect(6,21,20,7,toffee)
         rect(4,20,24,3,honey)
