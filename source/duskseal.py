@@ -32,13 +32,13 @@ for index, name in enumerate(["sunstone","crown","jaws","glider","lantern","shie
         oval(8,8,16,16,night)
         poly([(16,8),(22,16),(16,24),(10,16)],jade)
         poly([(16,8),(16,21),(10,16)],mint)
-        x,y=[(5,15),(7,10),(11,7),(16,5),(21,7),(24,10),(26,15),(24,21)][f]
+        x,y=[(5,15),(8,8),(16,5),(23,8),(26,15),(23,23),(16,26),(8,23)][f]
         rect(x-3,y,7,1,cream)
         rect(x,y-3,1,7,cream)
         rect(x-1,y-1,3,3,"#ffffff")
     def scarab(c):
         for y in (12,17,22):
-            line([(4,y+2),(6,y-1),(25,y-1),(27,y+2)],night,2)
+            line([(4,y+2),(6,y-1),(25,y-1),(27,y+2)],bronze,2)
         oval(8,9,16,19,night)
         oval(9,12,14,14,c)
         rect(15,12,2,14,night)
