@@ -12,6 +12,7 @@ Sweeping contours, asymmetrical forms and bright bands of color emphasize silhou
 | --- | --- | --- |
 | [Stylized Fjord Sea Stacks](../../showcase/basaltbay-v0.1.0-contact-sheet.png) | [Models](../../portable/basaltbay) | [Guide](../../docs/BASALTBAY.md) |
 | [Stylized Geothermal Terraces](../../showcase/steamrim-v0.1.0-contact-sheet.png) | [Models](../../portable/steamrim) | [Guide](../../docs/STEAMRIM.md) |
+| [Stylized Iceberg Coast](../../showcase/bluefloe-v0.1.0-contact-sheet.png) | [Models](../../portable/bluefloe) | [Guide](../../docs/BLUEFLOE.md) |
 | [Stylized Moonlit Willow Fen](../../showcase/moonfen-v0.1.0-contact-sheet.png) | [Models](../../portable/moonfen) | [Guide](../../docs/MOONFEN.md) |
 | [Stylized Wind Carved Mesas](../../showcase/windmesa-v0.1.0-contact-sheet.png) | [Models](../../portable/windmesa) | [Guide](../../docs/WINDMESA.md) |
 
@@ -27,6 +28,7 @@ Sweeping contours, asymmetrical forms and bright bands of color emphasize silhou
 | --- | --- | --- |
 | [Stylized North Atlantic Seabirds](../../showcase/aeriecliff-v0.1.0-contact-sheet.png) | [Models](../../portable/aeriecliff) | [Guide](../../docs/AERIECLIFF.md) |
 | [Stylized Pond Amphibians](../../showcase/reedcall-v0.1.0-contact-sheet.png) | [Models](../../portable/reedcall) | [Guide](../../docs/REEDCALL.md) |
+| [Stylized Seal Colony](../../showcase/sealbank-v0.1.0-contact-sheet.png) | [Models](../../portable/sealbank) | [Guide](../../docs/SEALBANK.md) |
 | [Stylized Spice Merchants](../../showcase/dunekit-v0.1.0-contact-sheet.png) | [Models](../../portable/dunekit) | [Guide](../../docs/DUNEKIT.md) |
 | [Stylized Thermal Spring Wildlife](../../showcase/heatfin-v0.1.0-contact-sheet.png) | [Models](../../portable/heatfin) | [Guide](../../docs/HEATFIN.md) |
 
