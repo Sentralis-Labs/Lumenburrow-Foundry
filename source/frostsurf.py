@@ -51,12 +51,12 @@ for index, name in enumerate(["aurora","blizzard","crack","calve","drift","icicl
                 rect(4+j,h,1,8,mint);rect(4+j,h+6,1,3,ice)
         elif index==1:
             for j in range(12):
-                u=4+(j*11-3*f)%22;v=5+(j*7+2*f)%21
+                u=4+(j*9-3*f)%22;v=5+(j*5+2*f)%21
                 line([(u,v),(u+3,v-2)],blue if j%3 else ice)
         elif index==2:
             sheet()
             line([(15,5),(18,11),(11,15),(17,18),(16,24)],sea,2)
-            line([(11,15),(10-x,17+y),(6-x,19+y)],blue)
+            line([(11,15),(10-x,17+y),(8-x,19+y)],blue)
         elif index==3:
             poly([(4,25),(4,6),(11,6),(14,24)],blue)
             poly([(9,6),(14,4),(17,19),(10,23)],ice)
@@ -102,7 +102,7 @@ for index, name in enumerate(["aurora","blizzard","crack","calve","drift","icicl
             face(16,15)
             for s in (-1,1):
                 for j in range(2):
-                    line([(16+s*3,18),(16+s*(10+x),15+y+6*j)],night,1)
+                    line([(16+s*3,18),(16+s*(10+x),15+y+6*j)],ice,1)
         elif index==12:
             face(12,19)
             for j in range(3):
