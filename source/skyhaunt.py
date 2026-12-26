@@ -83,11 +83,12 @@ for index, name in enumerate(["wisp","candle","chain","bat","mimic","knight","sk
         elif name=="knight":
             hood(veil)
             rect(6,y-7,20,6,shade)
-            rect(5,y-3,22,2,sky)
+            rect(5,y-4,22,2,sky)
             rect(14,y-9,4,7,flame)
-            for j in range(4):rect(9+j*4,y+2,2,4,navy)
+            for j in range(4):rect(9+j*4,y+2,2,4,shade)
         elif name=="skull":
             mist(cold)
+            oval(5,y-9,22,19,shade)
             oval(6,y-8,20,17,cream)
             for j in range(3):rect(11+j*4,y+6,2,4,cream)
             eyes(y-2,purple)
@@ -142,7 +143,7 @@ for index, name in enumerate(["wisp","candle","chain","bat","mimic","knight","sk
             hood(navy)
             rect(24,8+b,2,20,wood)
             poly([(26,6+b),(23,4+b),(15+d,6+b),(12+d,10+b),(21,7+b),(26,10+b)],cold)
-            rect(22,y+3,6,3,cream)
+            rect(22,y+3,6,3,purple)
     animate(0)
     bounds = cell.getbbox()
     if not bounds or min(bounds[:2]) < 2 or max(bounds[2:]) > 30:
