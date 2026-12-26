@@ -72,7 +72,7 @@ def fan():
     for i in range(-3,4):
         a=(i+.18)*.357
         end=(.682*sin(a),.051*cos(a*4),.18+.862*cos(a))
-        rod((0,0,.121),end,.052,29 if i%2 else 20,5)
+        rod((0,0,.121),end,.052,29 if i%2 else 20,4)
         tine((end[0]*.89,end[1]*.9,.166+.75*cos(a)),(end[0]+.047,end[1],end[2]+.099),.029,31)
         if i>-3:tine(old,end,.026,30)
         old=end
@@ -85,7 +85,7 @@ def blooms():
         for i in range(5):
             a=i*2*pi/5
             tine((x,y,z-.051),(x+.148*cos(a),y+.148*sin(a),z+.095),.044,30)
-        pot(x,y,z-.048,[(0,.046),(.184,.039)],22,6)
+        pot(x,y,z-.048,[(0,.046),(.184,.039)],22,4)
 
 
 items={
