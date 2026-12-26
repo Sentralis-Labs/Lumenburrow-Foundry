@@ -1,0 +1,25 @@
+name: Asset discovery
+on:
+  pull_request:
+    paths:
+      - 'discover.py'
+      - 'tests/test_discover.py'
+      - 'llms.txt'
+      - 'docs/AI.md'
+      - 'styles/*/README.md'
+      - 'collection_names.json'
+      - 'catalog/*.json'
+      - 'tools/inventory.py'
+      - '.github/workflows/discovery.yml'
+permissions:
+  contents: read
+jobs:
+  search:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tests -p test_discover.py -v
+      - run: python3 foundry.py pack cinderfair.crate wayfinding.inn --out build/selection
