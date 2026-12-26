@@ -29,7 +29,7 @@ def athlete(hips,feet,hands,slope,c,trim,skin,gear):
         knee=((fx+hip[0])/2,fy*.51+y*.49-.153,(z+lift+.261)/2)
         rod((fx,fy,lift+.213),knee,.075,17,7)
         rod(knee,hip,.096,c,7)
-        ball(knee,.099,trim)
+        ball(knee,.128,trim,7)
     pot(x,y,z-.069,[(0,.168),(.182,.192)],17,8)
     a,b=x+slope[0],y+slope[1]
     rod((x,y,z),(a,b,z+.443),.211,c,9)
@@ -39,13 +39,14 @@ def athlete(hips,feet,hands,slope,c,trim,skin,gear):
         elbow=((end[0]+shoulder[0])/2+.1*s,(end[1]+b)/2+.066,(end[2]+shoulder[2])/2-.067)
         rod(shoulder,elbow,.082,c,6)
         rod(elbow,end,.061,skin,6)
-        ball(elbow,.087,trim,5)
+        ball(elbow,.104,trim,6)
         ball(end,.084,26,6)
     h=z+.612
     ball((a,b,h),.211,skin,9)
     for s in (-1,1):
-        rod((a+.078*s,b-.146,h),(a+.078*s,b-.204,h),.033,16,6)
-    rod((a-.049,b-.194,h-.069),(a+.049,b-.194,h-.069),.014,16,5)
+        rod((a+.078*s,b-.142,h),(a+.078*s,b-.196,h),.047,26,7)
+        rod((a+.078*s,b-.186,h),(a+.078*s,b-.21,h),.028,16,6)
+    rod((a-.049,b-.177,h-.074),(a+.049,b-.177,h-.069),.014,16,5)
     pot(a,b,h+.048,[(0,.221),(.094,.215),(.182,.111)],trim,9)
     if gear=="visor":
         box(a,b-.162,h+.073,.384,.243,.056,16)
