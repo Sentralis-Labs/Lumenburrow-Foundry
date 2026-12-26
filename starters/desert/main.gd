@@ -31,16 +31,17 @@ func _ready() -> void:
     env.environment.background_color = Color("100d26")
     env.environment.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
     env.environment.ambient_light_color = Color("f1e3ff")
-    env.environment.ambient_light_energy = 0.85
+    env.environment.ambient_light_energy = 0.32
     add_child(env)
     var light := DirectionalLight3D.new()
     add_child(light)
     light.rotation_degrees = Vector3(-55,-32,0)
+    light.light_energy = 0.38
     light.shadow_enabled = true
     var camera := Camera3D.new()
     add_child(camera)
     camera.projection = Camera3D.PROJECTION_ORTHOGONAL
-    camera.size = 14.3
+    camera.size = 16.8
     camera.position = Vector3(0,20,12)
     camera.look_at(Vector3.ZERO)
     camera.current = true
@@ -82,17 +83,17 @@ func point(v):
     return Vector3(v.x*2.6,0,v.y*2.2)
 
 func build():
-    tile(self,Vector3(0,-.23,0),Vector3(21,.44,13),"ba6743")
+    tile(self,Vector3(0,-.23,0),Vector3(21,.44,13.15),"ba6743")
     for x in range(-3,4):
         for y in range(-2,3):
-            tile(self,point(Vector2i(x,y)),Vector3(2.54,.07,2.14),"ebac64" if (x+y)%2==0 else "e49e5e")
+            tile(self,point(Vector2i(x,y)),Vector3(2.54,.07,2.14),"e6ae71" if (x+y)%2==0 else "d28c52")
     for i in range(3):
         model(["needle","hoodoo","fin"][i],point(LAND[i]),.57)
         for offset in [Vector2i.RIGHT,Vector2i.DOWN]:
             var pos=LAND[i]+offset
             sites[pos]=tile(self,point(pos)+Vector3.UP*.08,Vector3(1.18,.086,1.18),"39587f")
     for j in range(3):
-        model(["cap","shelf","arch"][j],Vector3(j*6-6,0,-6.5),.59)
+        model(["cap","shelf","arch"][j],Vector3(j*6-6,0,-6.04),.41)
     probe=Node3D.new()
     add_child(probe)
     tile(probe,Vector3(0,.23,0),Vector3(.75,.33,.75),"26364c")
