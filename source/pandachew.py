@@ -36,7 +36,7 @@ for index, name in enumerate(["panda","sleep","climb","reach","play","walk","gro
     def chew(f):
         head(15,11,9)
         oval(8,18,15,10,cream)
-        a=[24,23,21,19,18,20,22,23][f]
+        a=[25,23,21,19,18,20,22,24][f]
         line([(6,a),(24,11+f%2)],moss,3)
         line([(22,13),(27,9+f%3)],sage,2)
         oval(6,18,6,6,fur)
