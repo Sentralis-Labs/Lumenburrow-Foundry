@@ -100,7 +100,7 @@ for index, name in enumerate(["clock","tower","bell","weights","gallery","arch",
         rect(11,16,7,5,gold)
         y=5 if name=="heron" else 9
         rect(10,y,9,11,stone)
-        rect(10,y,9,7,pearl)
+        rect(10,y,9,7,glow)
         rect(12,y+1,3,3,night)
         rect(3 if name=="heron" else 6,y+4,8 if name=="heron" else 5,3,gold)
         if name=="duck":
