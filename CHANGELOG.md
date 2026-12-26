@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Gothic Alchemist Laboratory, Gothic Alchemical Apparatus, Alchemist Cellar Sprites, Painted Coaching Inn Stable, Painted Coaching Inn Tack Room, Coaching Inn Stable Sprites.
+
 - Added Fjord Waterline Effects, Streetcar Transit Animations, Enchanted Bookshop Animations, Beekeeper Garden Animations, Fishing Village Jetty Tiles, Enchanted Library Shelf Tiles, Wildflower Apiary Trail Tiles, Streetcar Junction Tiles.
 
 - Added Stylized Fjord Sea Stacks, Stylized North Atlantic Seabirds, Fjord Birdwatching Sprites, Cozy Nordic Fishing Cabins, Cozy Cod Drying Yard, Nordic Fishing Village Sprites.

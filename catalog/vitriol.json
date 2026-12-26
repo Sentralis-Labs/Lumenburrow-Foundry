@@ -1,0 +1,500 @@
+{
+  "vitriol.bench": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.6655
+      ],
+      [
+        1.5,
+        2.713,
+        0.624
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.48,
+          0
+        ],
+        "size": [
+          3,
+          0.96,
+          1.212
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.552,
+          -0.553
+        ],
+        "size": [
+          2.767,
+          1.184,
+          0.149
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.226,
+          -0.487
+        ],
+        "size": [
+          2.91,
+          0.132,
+          0.349
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin station workbench from Gothic Alchemist Laboratory",
+    "dimensions_m": [
+      3.0,
+      2.713,
+      1.2895
+    ],
+    "file": "portable/vitriol/bench.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin station workbench",
+    "pivot": "ground",
+    "preview": "previews/vitriol/bench.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "989633f0a46f105495e43c97ce83239a317c0454459e7fe5565dc9760676c2cc",
+    "sockets_m": {},
+    "source": "source/vitriol.py#bench",
+    "style": "stylized-low-poly",
+    "subcategory": "bench",
+    "tags": [
+      "bench"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "cellar",
+      "alchemy"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vitriol.flue": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.8275
+      ],
+      [
+        1.5,
+        3.281,
+        0.8275
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.6305,
+          0
+        ],
+        "size": [
+          3,
+          3.261,
+          1.293
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stone fume hearth from Gothic Alchemist Laboratory",
+    "dimensions_m": [
+      3.0,
+      3.281,
+      1.655
+    ],
+    "file": "portable/vitriol/flue.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stone fume hearth",
+    "pivot": "ground",
+    "preview": "previews/vitriol/flue.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d03c30a986f45202dbef8c44f626a8353d546d1274047913a5f5678845677103",
+    "sockets_m": {},
+    "source": "source/vitriol.py#flue",
+    "style": "stylized-low-poly",
+    "subcategory": "flue",
+    "tags": [
+      "hearth"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "cellar",
+      "alchemy"
+    ],
+    "triangles": 392,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vitriol.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.50268
+      ],
+      [
+        1.5,
+        3.96597,
+        0.50268
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.277,
+          1.228,
+          0
+        ],
+        "size": [
+          0.446,
+          2.456,
+          0.804
+        ]
+      },
+      {
+        "center": [
+          1.277,
+          1.228,
+          0
+        ],
+        "size": [
+          0.446,
+          2.456,
+          0.804
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.101,
+          0
+        ],
+        "size": [
+          2.77,
+          1.278,
+          0.746
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mercury passage from Gothic Alchemist Laboratory",
+    "dimensions_m": [
+      3.0,
+      3.96597,
+      1.00536
+    ],
+    "file": "portable/vitriol/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mercury passage",
+    "pivot": "ground",
+    "preview": "previews/vitriol/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b8454fda82789cdad50eb6799b6ce5ff3f7bef1f46ab6485020c523fa1d12842",
+    "sockets_m": {},
+    "source": "source/vitriol.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "portal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "cellar",
+      "alchemy"
+    ],
+    "triangles": 688,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vitriol.niche": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.44702
+      ],
+      [
+        1.5,
+        3.4445,
+        0.44702
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.676,
+          0
+        ],
+        "size": [
+          3,
+          3.352,
+          0.791
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reagent recess from Gothic Alchemist Laboratory",
+    "dimensions_m": [
+      3.0,
+      3.4445,
+      0.89404
+    ],
+    "file": "portable/vitriol/niche.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reagent recess",
+    "pivot": "ground",
+    "preview": "previews/vitriol/niche.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2382786b08d95418ed923590e4d71798c22eb6ffa2ee4e74c9a7739c7bdd29ca",
+    "sockets_m": {},
+    "source": "source/vitriol.py#niche",
+    "style": "stylized-low-poly",
+    "subcategory": "niche",
+    "tags": [
+      "shelves"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "cellar",
+      "alchemy"
+    ],
+    "triangles": 696,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vitriol.tiles": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.19,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.0715,
+          0
+        ],
+        "size": [
+          3,
+          0.143,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Transmutation inlay from Gothic Alchemist Laboratory",
+    "dimensions_m": [
+      3.0,
+      0.19,
+      3.0
+    ],
+    "file": "portable/vitriol/tiles.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Transmutation inlay",
+    "pivot": "ground",
+    "preview": "previews/vitriol/tiles.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4379ba92b41cccb5c74ace1eb3f52b42ec403f148726cc9955c78f9ba65a00ce",
+    "sockets_m": {},
+    "source": "source/vitriol.py#tiles",
+    "style": "stylized-low-poly",
+    "subcategory": "tiles",
+    "tags": [
+      "floor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "cellar",
+      "alchemy"
+    ],
+    "triangles": 588,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vitriol.vault": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.391,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.277,
+          1.228,
+          0
+        ],
+        "size": [
+          0.446,
+          2.456,
+          0.804
+        ]
+      },
+      {
+        "center": [
+          1.277,
+          1.228,
+          0
+        ],
+        "size": [
+          0.446,
+          2.456,
+          0.804
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.849,
+          0
+        ],
+        "size": [
+          2.981,
+          1.024,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cross rib vault from Gothic Alchemist Laboratory",
+    "dimensions_m": [
+      3.0,
+      3.391,
+      3.0
+    ],
+    "file": "portable/vitriol/vault.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cross rib vault",
+    "pivot": "ground",
+    "preview": "previews/vitriol/vault.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3c5541910466dfe730e22171700e5b50585b59a513b246e09df6e7d1427c3284",
+    "sockets_m": {},
+    "source": "source/vitriol.py#vault",
+    "style": "stylized-low-poly",
+    "subcategory": "vault",
+    "tags": [
+      "arch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "cellar",
+      "alchemy"
+    ],
+    "triangles": 620,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

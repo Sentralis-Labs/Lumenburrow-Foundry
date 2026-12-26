@@ -36,6 +36,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Airship Boarding Tower](showcase/bellmoor-v0.1.0-contact-sheet.png) · [Models](portable/bellmoor) · [Demo](previews/bellmoor/bellmoor-v0.1.0-preview.png) · [Guide](docs/BELLMOOR.md)
 
+[Alchemist Cellar Sprites](showcase/copperwort-v0.1.0-contact-sheet.png) · [Sprites](portable/copperwort) · [Godot render](previews/copperwort/copperwort-v0.1.0-showcase.png) · [Setup](docs/COPPERWORT.md)
+
 [Alchemy Ingredient Icons](showcase/glasshouse-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/glasshouse) · [Godot render](previews/glasshouse/glasshouse-v0.1.0-showcase.png) · [Setup](docs/GLASSHOUSE.md)
 
 [Alchemy Plant Growth Animations](showcase/rootspell-v0.1.0-contact-sheet.png) · [Sprites](portable/rootspell) · [Godot render](previews/rootspell/rootspell-v0.1.0-showcase.png) · [Setup](docs/ROOTSPELL.md)
@@ -437,6 +439,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Cloud Candy Shop](showcase/puffwhirl-v0.1.0-contact-sheet.png) · [Models](portable/puffwhirl) · [Demo](previews/puffwhirl/puffwhirl-v0.1.0-preview.png) · [Guide](docs/PUFFWHIRL.md)
 
 [Coach Station Equipment](showcase/foxrelay-v0.1.0-contact-sheet.png) · [Models](portable/foxrelay) · [Demo](previews/foxrelay/foxrelay-v0.1.0-preview.png) · [Guide](docs/FOXRELAY.md)
+
+[Coaching Inn Stable Sprites](showcase/shoesign-v0.1.0-contact-sheet.png) · [Sprites](portable/shoesign) · [Godot render](previews/shoesign/shoesign-v0.1.0-showcase.png) · [Setup](docs/SHOESIGN.md)
 
 [Coastal Cliff Habitats](showcase/skerry-v0.1.0-contact-sheet.png) · [Models](portable/skerry) · [Demo](previews/skerry/skerry-v0.1.0-preview.png) · [Guide](docs/SKERRY.md)
 
@@ -909,6 +913,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Gondola Landing Sprites](showcase/lagoontide-v0.1.0-contact-sheet.png) · [Sprites](portable/lagoontide) · [Godot render](previews/lagoontide/lagoontide-v0.1.0-showcase.png) · [Setup](docs/LAGOONTIDE.md)
 
 [Gothic Abbey Cloister](showcase/vaultarch-v0.1.0-contact-sheet.png) · [Models](portable/vaultarch) · [Demo](previews/vaultarch/vaultarch-v0.1.0-preview.png) · [Guide](docs/VAULTARCH.md)
+
+[Gothic Alchemical Apparatus](showcase/alembics-v0.1.0-contact-sheet.png) · [Models](portable/alembics) · [Demo](previews/alembics/alembics-v0.1.0-preview.png) · [Guide](docs/ALEMBICS.md)
+
+[Gothic Alchemist Laboratory](showcase/vitriol-v0.1.0-contact-sheet.png) · [Models](portable/vitriol) · [Demo](previews/vitriol/vitriol-v0.1.0-preview.png) · [Guide](docs/VITRIOL.md)
 
 [Gothic Church Walls and Windows](showcase/ogeefall-v0.1.0-contact-sheet.png) · [Models](portable/ogeefall) · [Demo](previews/ogeefall/ogeefall-v0.1.0-preview.png) · [Guide](docs/OGEEFALL.md)
 
@@ -1547,6 +1555,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Painted Castle Mews](showcase/mewsward-v0.1.0-contact-sheet.png) · [Models](portable/mewsward) · [Demo](previews/mewsward/mewsward-v0.1.0-preview.png) · [Guide](docs/MEWSWARD.md)
 
 [Painted Cave Entrance and Mineral Reliefs](showcase/russetwall-v0.1.0-contact-sheet.png) · [Models](portable/russetwall) · [Demo](previews/russetwall/russetwall-v0.1.0-preview.png) · [Guide](docs/RUSSETWALL.md)
+
+[Painted Coaching Inn Stable](showcase/bridlearch-v0.1.0-contact-sheet.png) · [Models](portable/bridlearch) · [Demo](previews/bridlearch/bridlearch-v0.1.0-preview.png) · [Guide](docs/BRIDLEARCH.md)
+
+[Painted Coaching Inn Tack Room](showcase/saddletree-v0.1.0-contact-sheet.png) · [Models](portable/saddletree) · [Demo](previews/saddletree/saddletree-v0.1.0-preview.png) · [Guide](docs/SADDLETREE.md)
 
 [Painted Coastal Sailing Fleet](showcase/saltwing-v0.1.0-contact-sheet.png) · [Models](portable/saltwing) · [Demo](previews/saltwing/saltwing-v0.1.0-preview.png) · [Guide](docs/SALTWING.md)
 

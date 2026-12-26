@@ -153,6 +153,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Acorn Village Sprites](../../showcase/nutwhirl-v0.1.0-contact-sheet.png) | [Sprites](../../portable/nutwhirl) | [Guide](../../docs/NUTWHIRL.md) |
+| [Alchemist Cellar Sprites](../../showcase/copperwort-v0.1.0-contact-sheet.png) | [Sprites](../../portable/copperwort) | [Guide](../../docs/COPPERWORT.md) |
 | [Alchemy Plant Growth Animations](../../showcase/rootspell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rootspell) | [Guide](../../docs/ROOTSPELL.md) |
 | [Amber Hive Sprites](../../showcase/dripwax-v0.1.0-contact-sheet.png) | [Sprites](../../portable/dripwax) | [Guide](../../docs/DRIPWAX.md) |
 | [Ant Dungeon Sprites](../../showcase/clayhive-v0.1.0-contact-sheet.png) | [Sprites](../../portable/clayhive) | [Guide](../../docs/CLAYHIVE.md) |
@@ -409,6 +410,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Badger Bakery Sprites](../../showcase/bunbeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/bunbeat) | [Guide](../../docs/BUNBEAT.md) |
 | [Canyon Bazaar Sprites](../../showcase/saffronpot-v0.1.0-contact-sheet.png) | [Sprites](../../portable/saffronpot) | [Guide](../../docs/SAFFRONPOT.md) |
 | [Caravan Market Sprites](../../showcase/dunewick-v0.1.0-contact-sheet.png) | [Sprites](../../portable/dunewick) | [Guide](../../docs/DUNEWICK.md) |
+| [Coaching Inn Stable Sprites](../../showcase/shoesign-v0.1.0-contact-sheet.png) | [Sprites](../../portable/shoesign) | [Guide](../../docs/SHOESIGN.md) |
 | [Fish Market Sprites](../../showcase/fishyard-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fishyard) | [Guide](../../docs/FISHYARD.md) |
 | [Florist Shop Sprites](../../showcase/roseloop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/roseloop) | [Guide](../../docs/ROSELOOP.md) |
 | [Mall Shopping Sprites](../../showcase/mallcard-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mallcard) | [Guide](../../docs/MALLCARD.md) |

@@ -11,6 +11,7 @@ Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Painted Caravan Dye Camp](../../showcase/dyecamp-v0.1.0-contact-sheet.png) | [Models](../../portable/dyecamp) | [Guide](../../docs/DYECAMP.md) |
+| [Painted Coaching Inn Tack Room](../../showcase/saddletree-v0.1.0-contact-sheet.png) | [Models](../../portable/saddletree) | [Guide](../../docs/SADDLETREE.md) |
 | [Painted Wildflower Ceramics](../../showcase/bloomware-v0.1.0-contact-sheet.png) | [Models](../../portable/bloomware) | [Guide](../../docs/BLOOMWARE.md) |
 
 ## Plants and gardens
@@ -38,6 +39,7 @@ Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Painted Coaching Inn Stable](../../showcase/bridlearch-v0.1.0-contact-sheet.png) | [Models](../../portable/bridlearch) | [Guide](../../docs/BRIDLEARCH.md) |
 | [Painted Minstrel Gallery](../../showcase/songaisle-v0.1.0-contact-sheet.png) | [Models](../../portable/songaisle) | [Guide](../../docs/SONGAISLE.md) |
 | [Painted Peacock Palace](../../showcase/plumegate-v0.1.0-contact-sheet.png) | [Models](../../portable/plumegate) | [Guide](../../docs/PLUMEGATE.md) |
 | [Painted Royal Scriptorium](../../showcase/quillhall-v0.1.0-contact-sheet.png) | [Models](../../portable/quillhall) | [Guide](../../docs/QUILLHALL.md) |
