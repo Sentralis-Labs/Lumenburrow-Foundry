@@ -487,3 +487,8 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Rural Airfield Modules | source/grassstrip.py, source/mesh.py | Original AI-assisted Rural Airfield Modules artwork. No third-party material. |
 | Bush Planes and Farm Aircraft | source/cropwings.py, source/mesh.py | Original AI-assisted Bush Planes and Farm Aircraft artwork. No third-party material. |
 | Rural Airfield Sprites | source/fieldwind.py | Original AI-assisted Rural Airfield Sprites artwork. No third-party material. The gust loop extends the windsock and the atlas combines the individual sprites. |
+| Neon Circuit Tiles | source/voltrail.py | Original AI-assisted Neon Circuit Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Orchard Cart Track Tiles | source/berrylane.py | Original AI-assisted Orchard Cart Track Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Snowbound Rail Tiles | source/snowcut.py | Original AI-assisted Snowbound Rail Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Dungeon Poison Canal Tiles | source/deepweir.py | Original AI-assisted Dungeon Poison Canal Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Sky Island Bridge Tiles | source/skychain.py | Original AI-assisted Sky Island Bridge Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |

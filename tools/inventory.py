@@ -463,6 +463,11 @@ glintspin
 listflag
 meltpot
 fieldwind
+voltrail
+berrylane
+snowcut
+deepweir
+skychain
 saltspur
 scentstall
 skyplume
@@ -640,6 +645,11 @@ COLLECTIONS = {
     "listflag": ("listflag.json", "0.1.0"),
     "meltpot": ("meltpot.json", "0.1.0"),
     "fieldwind": ("fieldwind.json", "0.1.0"),
+    "voltrail": ("voltrail.json", "0.1.0"),
+    "berrylane": ("berrylane.json", "0.1.0"),
+    "snowcut": ("snowcut.json", "0.1.0"),
+    "deepweir": ("deepweir.json", "0.1.0"),
+    "skychain": ("skychain.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -2350,6 +2360,16 @@ def audit(base):
         path = f"portable/fieldwind/{filename}.png"
         png(path, (width,32))
         claim(files, path, "fieldwind " + filename)
+    png("portable/voltrail/atlas.png", (512,32))
+    claim(files, "portable/voltrail/atlas.png", "voltrail atlas")
+    png("portable/berrylane/atlas.png", (512,32))
+    claim(files, "portable/berrylane/atlas.png", "berrylane atlas")
+    png("portable/snowcut/atlas.png", (512,32))
+    claim(files, "portable/snowcut/atlas.png", "snowcut atlas")
+    png("portable/deepweir/atlas.png", (512,32))
+    claim(files, "portable/deepweir/atlas.png", "deepweir atlas")
+    png("portable/skychain/atlas.png", (512,32))
+    claim(files, "portable/skychain/atlas.png", "skychain atlas")
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

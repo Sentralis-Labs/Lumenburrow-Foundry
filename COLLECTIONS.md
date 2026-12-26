@@ -540,6 +540,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Dungeon Mechanism Icons](showcase/latchwell-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/latchwell) · [Godot render](previews/latchwell/latchwell-v0.1.0-showcase.png) · [Setup](docs/LATCHWELL.md)
 
+[Dungeon Poison Canal Tiles](showcase/deepweir-v0.1.0-contact-sheet.png) · [Sprites](portable/deepweir) · [Godot render](previews/deepweir/deepweir-v0.1.0-showcase.png) · [Setup](docs/DEEPWEIR.md)
+
 [Dungeon Scriptorium Furniture](showcase/gloamleaf-v0.1.0-contact-sheet.png) · [Models](portable/gloamleaf) · [Demo](previews/gloamleaf/gloamleaf-v0.1.0-preview.png) · [Guide](docs/GLOAMLEAF.md)
 
 [Dungeon Sluice Gates](showcase/underspill-v0.1.0-contact-sheet.png) · [Models](portable/underspill) · [Demo](previews/underspill/underspill-v0.1.0-preview.png) · [Guide](docs/UNDERSPILL.md)
@@ -1190,6 +1192,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Neighborhood Cinema](showcase/luxrow-v0.1.0-contact-sheet.png) · [Models](portable/luxrow) · [Demo](previews/luxrow/luxrow-v0.1.0-preview.png) · [Guide](docs/LUXROW.md)
 
+[Neon Circuit Tiles](showcase/voltrail-v0.1.0-contact-sheet.png) · [Sprites](portable/voltrail) · [Godot render](previews/voltrail/voltrail-v0.1.0-showcase.png) · [Setup](docs/VOLTRAIL.md)
+
 [Nesting Seabirds and Coastal Plants](showcase/skerryfolk-v0.1.0-contact-sheet.png) · [Models](portable/skerryfolk) · [Demo](previews/skerryfolk/skerryfolk-v0.1.0-preview.png) · [Guide](docs/SKERRYFOLK.md)
 
 [Net Maker’s Cottage](showcase/brinecot-v0.1.0-contact-sheet.png) · [Models](portable/brinecot) · [Demo](previews/brinecot/brinecot-v0.1.0-preview.png) · [Guide](docs/BRINECOT.md)
@@ -1237,6 +1241,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Orchard and Vineyard Equipment](showcase/sunvale-v0.1.0-contact-sheet.png) · [Models](portable/sunvale) · [Demo](previews/sunvale/sunvale-v0.1.0-preview.png) · [Guide](docs/SUNVALE.md)
 
 [Orchard Beekeeping Equipment](showcase/combwell-v0.1.0-contact-sheet.png) · [Models](portable/combwell) · [Demo](previews/combwell/combwell-v0.1.0-preview.png) · [Guide](docs/COMBWELL.md)
+
+[Orchard Cart Track Tiles](showcase/berrylane-v0.1.0-contact-sheet.png) · [Sprites](portable/berrylane) · [Godot render](previews/berrylane/berrylane-v0.1.0-showcase.png) · [Setup](docs/BERRYLANE.md)
 
 [Orchard Couriers](showcase/couriers-v0.1.0-contact-sheet.png) · [Models](portable/couriers) · [Guide](docs/COURIERS.md)
 
@@ -1582,11 +1588,15 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Ski Station Boarding Platform](showcase/updrift-v0.1.0-contact-sheet.png) · [Models](portable/updrift) · [Demo](previews/updrift/updrift-v0.1.0-preview.png) · [Guide](docs/UPDRIFT.md)
 
+[Sky Island Bridge Tiles](showcase/skychain-v0.1.0-contact-sheet.png) · [Sprites](portable/skychain) · [Godot render](previews/skychain/skychain-v0.1.0-showcase.png) · [Setup](docs/SKYCHAIN.md)
+
 [Sled Dog Mail Sprites](showcase/pawpost-v0.1.0-contact-sheet.png) · [Sprites](portable/pawpost) · [Godot render](previews/pawpost/pawpost-v0.1.0-showcase.png) · [Setup](docs/PAWPOST.md)
 
 [Snail Caravan Camp](showcase/mossrein-v0.1.0-contact-sheet.png) · [Models](portable/mossrein) · [Demo](previews/mossrein/mossrein-v0.1.0-preview.png) · [Guide](docs/MOSSREIN.md)
 
 [Snail Caravan Sprites](showcase/shellstride-v0.1.0-contact-sheet.png) · [Sprites](portable/shellstride) · [Godot render](previews/shellstride/shellstride-v0.1.0-showcase.png) · [Setup](docs/SHELLSTRIDE.md)
+
+[Snowbound Rail Tiles](showcase/snowcut-v0.1.0-contact-sheet.png) · [Sprites](portable/snowcut) · [Godot render](previews/snowcut/snowcut-v0.1.0-showcase.png) · [Setup](docs/SNOWCUT.md)
 
 [Snowbound Rescue Shelter](showcase/driftward-v0.1.0-contact-sheet.png) · [Models](portable/driftward) · [Demo](previews/driftward/driftward-v0.1.0-preview.png) · [Guide](docs/DRIFTWARD.md)
 

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Neon Circuit Tiles, Orchard Cart Track Tiles, Snowbound Rail Tiles, Dungeon Poison Canal Tiles, Sky Island Bridge Tiles.
+
 - Added Cartoon Candy Caverns, Cartoon Candy Creatures, Candy Cavern Sprites, Rural Airfield Modules, Bush Planes and Farm Aircraft, Rural Airfield Sprites.
 
 - Added Retro Roller Disco, Retro Roller Skaters, Roller Disco Sprites, Painted Tournament Knights, Painted Tournament Mounts, Tournament Cavalry Sprites.
