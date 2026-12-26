@@ -11,7 +11,7 @@ ink, wood, gold, light, red, teal, sky, shadow = colors = [
     "#d54242", "#198587", "#75e9df", "#423456"]
 atlas = Image.new("RGBA", (512, 32))
 records = {}
-for index, name in enumerate(["frog","toad","tree","newt","salamander","axolotl","willow","reeds","shelter","lily","lamps","nest","spawn","tadpole","firefly","ripple"]):
+for index, name in enumerate(["frog","toad","treefrog","newt","salamander","axolotl","willow","reeds","shelter","lily","lamps","nest","spawn","tadpole","firefly","ripple"]):
     cell = Image.new("RGBA", (32,32))
     draw = ImageDraw.Draw(cell)
     def rect(x,y,w,h,c):
@@ -54,7 +54,7 @@ for index, name in enumerate(["frog","toad","tree","newt","salamander","axolotl"
         froghead(iris,lime)
         for u in (10,15,20):rect(u,11,2,2,indigo)
         rect(11,17,10,5,blue)
-    elif name=="tree":
+    elif name=="treefrog":
         froghead(blue,coral)
         for u in (8,21):rect(u,17,3,6,glow)
     elif name=="newt":

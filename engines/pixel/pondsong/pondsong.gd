@@ -9,7 +9,7 @@ func verify():
         quit(1)
         return
     var opaque = 0
-    var names = ["frog","toad","tree","newt","salamander","axolotl","willow","reeds","shelter","lily","lamps","nest","spawn","tadpole","firefly","ripple"]
+    var names = ["frog","toad","treefrog","newt","salamander","axolotl","willow","reeds","shelter","lily","lamps","nest","spawn","tadpole","firefly","ripple"]
     var atlas = texture.get_image()
     for i in range(16):
         var original = Image.load_from_file("res://" + names[i] + ".png")
