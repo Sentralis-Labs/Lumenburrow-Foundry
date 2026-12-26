@@ -562,6 +562,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cozy Highland Cattle](showcase/brackenfold-v0.1.0-contact-sheet.png) · [Models](portable/brackenfold) · [Demo](previews/brackenfold/brackenfold-v0.1.0-preview.png) · [Guide](docs/BRACKENFOLD.md)
 
+[Cozy Hillside Grape Trellises](showcase/vinebend-v0.1.0-contact-sheet.png) · [Models](portable/vinebend) · [Demo](previews/vinebend/vinebend-v0.1.0-preview.png) · [Guide](docs/VINEBEND.md)
+
 [Cozy Jam Kitchen](showcase/jamleaf-v0.1.0-contact-sheet.png) · [Models](portable/jamleaf) · [Demo](previews/jamleaf/jamleaf-v0.1.0-preview.png) · [Guide](docs/JAMLEAF.md)
 
 [Cozy Lily Pond Bandstand](showcase/lilygig-v0.1.0-contact-sheet.png) · [Models](portable/lilygig) · [Demo](previews/lilygig/lilygig-v0.1.0-preview.png) · [Guide](docs/LILYGIG.md)
@@ -585,6 +587,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Cozy Rabbit Burrow](showcase/mossden-v0.1.0-contact-sheet.png) · [Models](portable/mossden) · [Demo](previews/mossden/mossden-v0.1.0-preview.png) · [Guide](docs/MOSSDEN.md)
 
 [Cozy Rabbit Family](showcase/cloverkin-v0.1.0-contact-sheet.png) · [Models](portable/cloverkin) · [Demo](previews/cloverkin/cloverkin-v0.1.0-preview.png) · [Guide](docs/CLOVERKIN.md)
+
+[Cozy Raisin Drying Yard](showcase/raisinrack-v0.1.0-contact-sheet.png) · [Models](portable/raisinrack) · [Demo](previews/raisinrack/raisinrack-v0.1.0-preview.png) · [Guide](docs/RAISINRACK.md)
 
 [Cozy Red Squirrels](showcase/tufttail-v0.1.0-contact-sheet.png) · [Models](portable/tufttail) · [Demo](previews/tufttail/tufttail-v0.1.0-preview.png) · [Guide](docs/TUFTTAIL.md)
 
@@ -966,6 +970,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Gothic Encaustic Floor Tiles](showcase/abbeyclay-v0.1.0-contact-sheet.png) · [Tiles](portable/abbeyclay) · [Godot render](previews/abbeyclay/abbeyclay-v0.1.0-showcase.png) · [Setup](docs/ABBEYCLAY.md)
 
+[Gothic Masked Dancers](showcase/velvetstep-v0.1.0-contact-sheet.png) · [Models](portable/velvetstep) · [Demo](previews/velvetstep/velvetstep-v0.1.0-preview.png) · [Guide](docs/VELVETSTEP.md)
+
+[Gothic Masquerade Ballroom](showcase/masquehall-v0.1.0-contact-sheet.png) · [Models](portable/masquehall) · [Demo](previews/masquehall/masquehall-v0.1.0-preview.png) · [Guide](docs/MASQUEHALL.md)
+
 [Gothic Mausoleum Wardens](showcase/nightwatch-v0.1.0-contact-sheet.png) · [Models](portable/nightwatch) · [Demo](previews/nightwatch/nightwatch-v0.1.0-preview.png) · [Guide](docs/NIGHTWATCH.md)
 
 [Gothic Moth Sanctuary](showcase/nightspire-v0.1.0-contact-sheet.png) · [Models](portable/nightspire) · [Demo](previews/nightspire/nightspire-v0.1.0-preview.png) · [Guide](docs/NIGHTSPIRE.md)
@@ -991,6 +999,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Grain Storage Equipment](showcase/chafford-v0.1.0-contact-sheet.png) · [Models](portable/chafford) · [Demo](previews/chafford/chafford-v0.1.0-preview.png) · [Guide](docs/CHAFFORD.md)
 
 [Grain Threshing Yard](showcase/oatsway-v0.1.0-contact-sheet.png) · [Models](portable/oatsway) · [Demo](previews/oatsway/oatsway-v0.1.0-preview.png) · [Guide](docs/OATSWAY.md)
+
+[Grape Harvest Sprites](showcase/sungrape-v0.1.0-contact-sheet.png) · [Sprites](portable/sungrape) · [Godot render](previews/sungrape/sungrape-v0.1.0-showcase.png) · [Setup](docs/SUNGRAPE.md)
 
 [Griffin Courier Roost](showcase/galeperch-v0.1.0-contact-sheet.png) · [Models](portable/galeperch) · [Demo](previews/galeperch/galeperch-v0.1.0-preview.png) · [Guide](docs/GALEPERCH.md)
 
@@ -1243,6 +1253,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Marsh Wildlife Sprites](showcase/miredawn-v0.1.0-contact-sheet.png) · [Sprites](portable/miredawn) · [Godot render](previews/miredawn/miredawn-v0.1.0-showcase.png) · [Setup](docs/MIREDAWN.md)
 
 [Masonry Work Camp](showcase/mortarcamp-v0.1.0-contact-sheet.png) · [Models](portable/mortarcamp) · [Demo](previews/mortarcamp/mortarcamp-v0.1.0-preview.png) · [Guide](docs/MORTARCAMP.md)
+
+[Masquerade Ball Sprites](showcase/ribbonvalse-v0.1.0-contact-sheet.png) · [Sprites](portable/ribbonvalse) · [Godot render](previews/ribbonvalse/ribbonvalse-v0.1.0-showcase.png) · [Setup](docs/RIBBONVALSE.md)
 
 [Materials Recovery Depot](showcase/recovery-v0.1.0-contact-sheet.png) · [Models](portable/recovery) · [Demo](previews/recovery/recovery-v0.1.0-preview.png) · [Guide](docs/RECOVERY.md)
 

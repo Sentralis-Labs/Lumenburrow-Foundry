@@ -51,8 +51,10 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | [Cozy Cod Drying Yard](../../showcase/drycod-v0.1.0-contact-sheet.png) | [Models](../../portable/drycod) | [Guide](../../docs/DRYCOD.md) |
 | [Cozy Croft Pastures](../../showcase/heatherlea-v0.1.0-contact-sheet.png) | [Models](../../portable/heatherlea) | [Guide](../../docs/HEATHERLEA.md) |
 | [Cozy Goose Meadow](../../showcase/goosegreen-v0.1.0-contact-sheet.png) | [Models](../../portable/goosegreen) | [Guide](../../docs/GOOSEGREEN.md) |
+| [Cozy Hillside Grape Trellises](../../showcase/vinebend-v0.1.0-contact-sheet.png) | [Models](../../portable/vinebend) | [Guide](../../docs/VINEBEND.md) |
 | [Cozy Jam Kitchen](../../showcase/jamleaf-v0.1.0-contact-sheet.png) | [Models](../../portable/jamleaf) | [Guide](../../docs/JAMLEAF.md) |
 | [Cozy Peach Orchard](../../showcase/blushrow-v0.1.0-contact-sheet.png) | [Models](../../portable/blushrow) | [Guide](../../docs/BLUSHROW.md) |
+| [Cozy Raisin Drying Yard](../../showcase/raisinrack-v0.1.0-contact-sheet.png) | [Models](../../portable/raisinrack) | [Guide](../../docs/RAISINRACK.md) |
 | [Maple Sap Collection Equipment](../../showcase/maplesap-v0.1.0-contact-sheet.png) | [Models](../../portable/maplesap) | [Guide](../../docs/MAPLESAP.md) |
 | [Orchard Grafting Workshop](../../showcase/graftshop-v0.1.0-contact-sheet.png) | [Models](../../portable/graftshop) | [Guide](../../docs/GRAFTSHOP.md) |
 

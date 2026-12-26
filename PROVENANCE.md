@@ -789,3 +789,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Wind Temple Music Icons | source/windchord.py | Original AI-assisted Wind Temple Music Icons artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
 | Drive-In Playback Icons | source/reelpad.py | Original AI-assisted Drive-In Playback Icons artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
 | Squirrel Canopy Action Icons | source/acornhop.py | Original AI-assisted Squirrel Canopy Action Icons artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Cozy Hillside Grape Trellises | source/vinebend.py, source/mesh.py | Original AI-assisted Cozy Hillside Grape Trellises artwork. No third-party material. |
+| Cozy Raisin Drying Yard | source/raisinrack.py, source/mesh.py | Original AI-assisted Cozy Raisin Drying Yard artwork. No third-party material. |
+| Grape Harvest Sprites | source/sungrape.py | Original AI-assisted Grape Harvest Sprites artwork. No third-party material. The ripening loop extends the grapes and the atlas combines the individual sprites. |
+| Gothic Masquerade Ballroom | source/masquehall.py, source/mesh.py | Original AI-assisted Gothic Masquerade Ballroom artwork. No third-party material. |
+| Gothic Masked Dancers | source/velvetstep.py, source/mesh.py | Original AI-assisted Gothic Masked Dancers artwork. No third-party material. |
+| Masquerade Ball Sprites | source/ribbonvalse.py | Original AI-assisted Masquerade Ball Sprites artwork. No third-party material. The waltzing loop extends the dancer and the atlas combines the individual sprites. |

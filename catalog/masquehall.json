@@ -1,0 +1,452 @@
+{
+  "masquehall.balcony": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.195
+      ],
+      [
+        1.5,
+        1.603,
+        0.195
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6085,
+          0
+        ],
+        "size": [
+          3,
+          1.217,
+          0.38
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Balcony balustrade from Gothic Masquerade Ballroom",
+    "dimensions_m": [
+      3.0,
+      1.603,
+      0.39
+    ],
+    "file": "portable/masquehall/balcony.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Balcony balustrade",
+    "pivot": "ground",
+    "preview": "previews/masquehall/balcony.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6e30d4fbbc28d3440b535fe0c5e1ff826b887d25f0f054919cd1592452dcddeb",
+    "sockets_m": {},
+    "source": "source/masquehall.py#balcony",
+    "style": "stylized-low-poly",
+    "subcategory": "balcony",
+    "tags": [
+      "railing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "masquerade",
+      "ballroom"
+    ],
+    "triangles": 794,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "masquehall.curtain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2995
+      ],
+      [
+        1.5,
+        3.44,
+        0.609
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.194,
+          1.072,
+          0.084
+        ],
+        "size": [
+          0.612,
+          2.144,
+          0.759
+        ]
+      },
+      {
+        "center": [
+          1.194,
+          1.072,
+          0.084
+        ],
+        "size": [
+          0.612,
+          2.144,
+          0.759
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.795,
+          0.118
+        ],
+        "size": [
+          3,
+          1.302,
+          0.834
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ruby curtain arch from Gothic Masquerade Ballroom",
+    "dimensions_m": [
+      3.0,
+      3.44,
+      0.9085
+    ],
+    "file": "portable/masquehall/curtain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ruby curtain arch",
+    "pivot": "ground",
+    "preview": "previews/masquehall/curtain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ec22af9fe9d77be26d8b942ed0f74525fed0b8f2d94246a01453225349ede6af",
+    "sockets_m": {},
+    "source": "source/masquehall.py#curtain",
+    "style": "stylized-low-poly",
+    "subcategory": "curtain",
+    "tags": [
+      "entry"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "masquerade",
+      "ballroom"
+    ],
+    "triangles": 728,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "masquehall.mirror": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2995
+      ],
+      [
+        1.5,
+        3.44,
+        0.334
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.72,
+          0
+        ],
+        "size": [
+          3,
+          3.44,
+          0.523
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gilt mirror gallery from Gothic Masquerade Ballroom",
+    "dimensions_m": [
+      3.0,
+      3.44,
+      0.6335
+    ],
+    "file": "portable/masquehall/mirror.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gilt mirror gallery",
+    "pivot": "ground",
+    "preview": "previews/masquehall/mirror.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7fb516e4b97ce12eaa0294ea49426ac247d4d6a659816618a0567c7a40a859ef",
+    "sockets_m": {},
+    "source": "source/masquehall.py#mirror",
+    "style": "stylized-low-poly",
+    "subcategory": "mirror",
+    "tags": [
+      "mirror"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "masquerade",
+      "ballroom"
+    ],
+    "triangles": 812,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "masquehall.mosaic": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.128,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          3,
+          0.12,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Midnight star mosaic from Gothic Masquerade Ballroom",
+    "dimensions_m": [
+      3.0,
+      0.128,
+      3.0
+    ],
+    "file": "portable/masquehall/mosaic.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Midnight star mosaic",
+    "pivot": "ground",
+    "preview": "previews/masquehall/mosaic.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "962cae7273ed06db6a5ea82d1d1b04f9794fa3e7ca654a010553d8108b568f3c",
+    "sockets_m": {},
+    "source": "source/masquehall.py#mosaic",
+    "style": "stylized-low-poly",
+    "subcategory": "mosaic",
+    "tags": [
+      "mosaic"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "masquerade",
+      "ballroom"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "masquehall.niche": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2995
+      ],
+      [
+        1.5,
+        3.44,
+        0.42397
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.72,
+          0
+        ],
+        "size": [
+          3,
+          3.44,
+          0.633
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Seven candle alcove from Gothic Masquerade Ballroom",
+    "dimensions_m": [
+      3.0,
+      3.44,
+      0.72347
+    ],
+    "file": "portable/masquehall/niche.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Seven candle alcove",
+    "pivot": "ground",
+    "preview": "previews/masquehall/niche.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3e53e7ef4c37cf4fae522a43bcbb0cc1686a75d09801c881d2d3449ed09be2c1",
+    "sockets_m": {},
+    "source": "source/masquehall.py#niche",
+    "style": "stylized-low-poly",
+    "subcategory": "niche",
+    "tags": [
+      "alcove"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "masquerade",
+      "ballroom"
+    ],
+    "triangles": 868,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "masquehall.parquet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.12,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          3,
+          0.12,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rosewood parquet from Gothic Masquerade Ballroom",
+    "dimensions_m": [
+      3.0,
+      0.12,
+      3.0
+    ],
+    "file": "portable/masquehall/parquet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rosewood parquet",
+    "pivot": "ground",
+    "preview": "previews/masquehall/parquet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9062f35973ddd27fbb5f6e8299e310f204fa7639a69a135f40f0857ea16ec130",
+    "sockets_m": {},
+    "source": "source/masquehall.py#parquet",
+    "style": "stylized-low-poly",
+    "subcategory": "parquet",
+    "tags": [
+      "parquet"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "masquerade",
+      "ballroom"
+    ],
+    "triangles": 876,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

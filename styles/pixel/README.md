@@ -226,6 +226,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Goose Meadow Trail Tiles](../../showcase/grassrun-v0.1.0-contact-sheet.png) | [Tiles](../../portable/grassrun) | [Guide](../../docs/GRASSRUN.md) |
 | [Grain Farm Machinery Sprites](../../showcase/reelcrop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/reelcrop) | [Guide](../../docs/REELCROP.md) |
 | [Grain Field Tractor Track Tiles](../../showcase/stubblelane-v0.1.0-contact-sheet.png) | [Tiles](../../portable/stubblelane) | [Guide](../../docs/STUBBLELANE.md) |
+| [Grape Harvest Sprites](../../showcase/sungrape-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sungrape) | [Guide](../../docs/SUNGRAPE.md) |
 | [Heathland Beekeeping Sprites](../../showcase/briarbell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/briarbell) | [Guide](../../docs/BRIARBELL.md) |
 | [Highland Dry Stone Wall Tiles](../../showcase/drystack-v0.1.0-contact-sheet.png) | [Tiles](../../portable/drystack) | [Guide](../../docs/DRYSTACK.md) |
 | [Highland Pasture Sprites](../../showcase/moorbell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/moorbell) | [Guide](../../docs/MOORBELL.md) |
@@ -349,6 +350,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Illusion Show Sprites](../../showcase/hatpop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hatpop) | [Guide](../../docs/HATPOP.md) |
 | [Kite Festival Sprites](../../showcase/hillwind-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hillwind) | [Guide](../../docs/HILLWIND.md) |
 | [Lantern Festival Sprites](../../showcase/foxwake-v0.1.0-contact-sheet.png) | [Sprites](../../portable/foxwake) | [Guide](../../docs/FOXWAKE.md) |
+| [Masquerade Ball Sprites](../../showcase/ribbonvalse-v0.1.0-contact-sheet.png) | [Sprites](../../portable/ribbonvalse) | [Guide](../../docs/RIBBONVALSE.md) |
 | [Orchestra Animations](../../showcase/pitpulse-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pitpulse) | [Guide](../../docs/PITPULSE.md) |
 | [Pumpkin Festival Sprites](../../showcase/spookfair-v0.1.0-contact-sheet.png) | [Sprites](../../portable/spookfair) | [Guide](../../docs/SPOOKFAIR.md) |
 | [Swan Ballet Sprites](../../showcase/swanbow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/swanbow) | [Guide](../../docs/SWANBOW.md) |
