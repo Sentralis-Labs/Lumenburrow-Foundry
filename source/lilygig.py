@@ -35,7 +35,7 @@ def light():
     pad(.479)
     rod((0,0,.152),(0,0,1.447),.071,24,8)
     for s in (-1,1):
-        rod((0,0,.729),(s*.39,.092,1.089),.11,26,7)
+        loft([[(s*x+r*cos(t),.05+w*sin(t),z) for t in [k*pi/3 for k in range(6)]] for x,r,w,z in [(.046,.042,.062,.725),(.252,.13,.165,.937),(.421,.01,.016,1.134)]],26)
     lotus(0,0,1.395,.433)
     bun(0,0,1.829,.243,.255,36,9)
 
@@ -56,7 +56,7 @@ def seat():
     bun(0,0,.681,.584,.136,26,10)
     for j in range(5):
         a=pi*j/4
-        rod((.436*cos(a),.436*sin(a),.633),(.651*cos(a),.651*sin(a),1.177),.166,29,7)
+        loft([[(radius*cos(a)-w*cos(t)*sin(a)+d*sin(t)*cos(a),radius*sin(a)+w*cos(t)*cos(a)+d*sin(t)*sin(a),z) for t in [-k*pi/4 for k in range(8)]] for radius,w,d,z in [(.404,.084,.077,.651),(.581,.254,.111,1.015),(.671,.141,.072,1.282),(.684,.036,.043,1.354)]],34+j%2)
 
 
 def harp():
