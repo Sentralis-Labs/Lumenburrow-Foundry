@@ -868,7 +868,11 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Fjord Waterline Effects](showcase/wakefoam-v0.1.0-contact-sheet.png) · [Sprites](portable/wakefoam) · [Godot render](previews/wakefoam/wakefoam-v0.1.0-showcase.png) · [Setup](docs/WAKEFOAM.md)
 
+[Flamingo Lagoon Channel Tiles](showcase/mudflat-v0.1.0-contact-sheet.png) · [Tiles](portable/mudflat) · [Godot render](previews/mudflat/mudflat-v0.1.0-showcase.png) · [Setup](docs/MUDFLAT.md)
+
 [Flamingo Lagoon Sprites](showcase/pinknest-v0.1.0-contact-sheet.png) · [Sprites](portable/pinknest) · [Godot render](previews/pinknest/pinknest-v0.1.0-showcase.png) · [Setup](docs/PINKNEST.md)
+
+[Flamingo Lagoon Wildlife Animations](showcase/flockstep-v0.1.0-contact-sheet.png) · [Sprites](portable/flockstep) · [Godot render](previews/flockstep/flockstep-v0.1.0-showcase.png) · [Setup](docs/FLOCKSTEP.md)
 
 [Flax Fields and Harvest Tools](showcase/flaxfen-v0.1.0-contact-sheet.png) · [Models](portable/flaxfen) · [Demo](previews/flaxfen/flaxfen-v0.1.0-preview.png) · [Guide](docs/FLAXFEN.md)
 
@@ -1118,6 +1122,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Hotel Guest Suite Furniture](showcase/velvetkey-v0.1.0-contact-sheet.png) · [Models](portable/velvetkey) · [Demo](previews/velvetkey/velvetkey-v0.1.0-preview.png) · [Guide](docs/VELVETKEY.md)
 
+[Hydrothermal Rift Tiles](showcase/hotrift-v0.1.0-contact-sheet.png) · [Tiles](portable/hotrift) · [Godot render](previews/hotrift/hotrift-v0.1.0-showcase.png) · [Setup](docs/HOTRIFT.md)
+
+[Hydrothermal Vent Effects](showcase/heatwave-v0.1.0-contact-sheet.png) · [Sprites](portable/heatwave) · [Godot render](previews/heatwave/heatwave-v0.1.0-showcase.png) · [Setup](docs/HEATWAVE.md)
+
 ## I
 
 [Ice Cave Crossing](showcase/driftice-v0.1.0-contact-sheet.png) · [Models](portable/driftice) · [Demo](previews/driftice/driftice-v0.1.0-preview.png) · [Guide](docs/DRIFTICE.md)
@@ -1153,6 +1161,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Infirmary Ward Furniture](showcase/wardlinen-v0.1.0-contact-sheet.png) · [Models](portable/wardlinen) · [Demo](previews/wardlinen/wardlinen-v0.1.0-preview.png) · [Guide](docs/WARDLINEN.md)
 
 ## J
+
+[Jellyfish Drift Animations](showcase/driftbell-v0.1.0-contact-sheet.png) · [Sprites](portable/driftbell) · [Godot render](previews/driftbell/driftbell-v0.1.0-showcase.png) · [Setup](docs/DRIFTBELL.md)
+
+[Jellyfish Reef Tiles](showcase/bellreef-v0.1.0-contact-sheet.png) · [Tiles](portable/bellreef) · [Godot render](previews/bellreef/bellreef-v0.1.0-showcase.png) · [Setup](docs/BELLREEF.md)
 
 [Jousting Arena and Tents](showcase/tiltvale-v0.1.0-contact-sheet.png) · [Models](portable/tiltvale) · [Demo](previews/tiltvale/tiltvale-v0.1.0-preview.png) · [Guide](docs/TILTVALE.md)
 
@@ -2105,6 +2117,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Scriptorium Mosaic Tiles](showcase/quillpath-v0.1.0-contact-sheet.png) · [Tiles](portable/quillpath) · [Godot render](previews/quillpath/quillpath-v0.1.0-showcase.png) · [Setup](docs/QUILLPATH.md)
 
 [Seafront Rental Sprites](showcase/surfwalk-v0.1.0-contact-sheet.png) · [Sprites](portable/surfwalk) · [Godot render](previews/surfwalk/surfwalk-v0.1.0-showcase.png) · [Setup](docs/SURFWALK.md)
+
+[Seaplane Flight Signals](showcase/skytaxi-v0.1.0-contact-sheet.png) · [Sprites](portable/skytaxi) · [Godot render](previews/skytaxi/skytaxi-v0.1.0-showcase.png) · [Setup](docs/SKYTAXI.md)
+
+[Seaplane Pontoon Tiles](showcase/piersign-v0.1.0-contact-sheet.png) · [Tiles](portable/piersign) · [Godot render](previews/piersign/piersign-v0.1.0-showcase.png) · [Setup](docs/PIERSIGN.md)
 
 [Seaplane Terminal Sprites](showcase/airsign-v0.1.0-contact-sheet.png) · [Sprites](portable/airsign) · [Godot render](previews/airsign/airsign-v0.1.0-showcase.png) · [Setup](docs/AIRSIGN.md)
 

@@ -1,0 +1,1026 @@
+{
+  "skytaxi.altitude": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "signaling": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/skytaxi/signaling.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          352,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art altitude",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/skytaxi/altitude.png",
+    "license": "CC0-1.0",
+    "name": "Altitude",
+    "preview": "portable/skytaxi/altitude.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "ab95fce86feb365c5ad82a2ed41b1b2bcc0b96c17abcde834be2e3eadcf54ad2",
+    "source": "source/skytaxi.py",
+    "style": "pixel-art",
+    "subcategory": "altitude",
+    "tags": [
+      "seaplane",
+      "terminal",
+      "signal",
+      "altitude"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "seaplane",
+      "terminal"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "skytaxi.approach": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "signaling": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/skytaxi/signaling.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          128,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art approach",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/skytaxi/approach.png",
+    "license": "CC0-1.0",
+    "name": "Approach",
+    "preview": "portable/skytaxi/approach.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3c7b82294070017e8517f39e31a8396f0b4e41ed8359ecc24f5764593fe60a08",
+    "source": "source/skytaxi.py",
+    "style": "pixel-art",
+    "subcategory": "approach",
+    "tags": [
+      "seaplane",
+      "terminal",
+      "signal",
+      "approach"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "seaplane",
+      "terminal"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "skytaxi.contact": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "signaling": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/skytaxi/signaling.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          320,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art contact",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/skytaxi/contact.png",
+    "license": "CC0-1.0",
+    "name": "Contact",
+    "preview": "portable/skytaxi/contact.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "2c8dd4bcbeb02ae89a366eabfea17173cb1b6e33a54c82582532df3a993ef053",
+    "source": "source/skytaxi.py",
+    "style": "pixel-art",
+    "subcategory": "contact",
+    "tags": [
+      "seaplane",
+      "terminal",
+      "signal",
+      "contact"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "seaplane",
+      "terminal"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "skytaxi.depart": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "signaling": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/skytaxi/signaling.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          192,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art depart",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/skytaxi/depart.png",
+    "license": "CC0-1.0",
+    "name": "Depart",
+    "preview": "portable/skytaxi/depart.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "29420be1add10a66b84addc5f2cd5d687e4564d603efd9723ffdd165516f68f0",
+    "source": "source/skytaxi.py",
+    "style": "pixel-art",
+    "subcategory": "depart",
+    "tags": [
+      "seaplane",
+      "terminal",
+      "signal",
+      "depart"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "seaplane",
+      "terminal"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "skytaxi.distress": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "signaling": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/skytaxi/signaling.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          480,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art distress",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/skytaxi/distress.png",
+    "license": "CC0-1.0",
+    "name": "Distress",
+    "preview": "portable/skytaxi/distress.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "274d0afc4e68e22d8a156b60195abe77e941f076d884d38bbf4cb4e2b0f348bf",
+    "source": "source/skytaxi.py",
+    "style": "pixel-art",
+    "subcategory": "distress",
+    "tags": [
+      "seaplane",
+      "terminal",
+      "signal",
+      "distress"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "seaplane",
+      "terminal"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "skytaxi.fuel": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "signaling": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/skytaxi/signaling.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          256,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art fuel",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/skytaxi/fuel.png",
+    "license": "CC0-1.0",
+    "name": "Fuel",
+    "preview": "portable/skytaxi/fuel.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f716fcd22c82f808e9ebc81904536e60f1049bd786c7ff7b95a16ba5fde08e58",
+    "source": "source/skytaxi.py",
+    "style": "pixel-art",
+    "subcategory": "fuel",
+    "tags": [
+      "seaplane",
+      "terminal",
+      "signal",
+      "fuel"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "seaplane",
+      "terminal"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "skytaxi.heading": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "signaling": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/skytaxi/signaling.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          416,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art heading",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/skytaxi/heading.png",
+    "license": "CC0-1.0",
+    "name": "Heading",
+    "preview": "portable/skytaxi/heading.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "135e47785254b38b4af7101d2141182f7bfa20411bf3bd23d13e08e715659c0a",
+    "source": "source/skytaxi.py",
+    "style": "pixel-art",
+    "subcategory": "heading",
+    "tags": [
+      "seaplane",
+      "terminal",
+      "signal",
+      "heading"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "seaplane",
+      "terminal"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "skytaxi.hold": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "signaling": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/skytaxi/signaling.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          160,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art hold",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/skytaxi/hold.png",
+    "license": "CC0-1.0",
+    "name": "Hold",
+    "preview": "portable/skytaxi/hold.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "e2a9e1ba2f75d0c922bb29ca670ebc047f6a77aafac296573681b715136a41ca",
+    "source": "source/skytaxi.py",
+    "style": "pixel-art",
+    "subcategory": "hold",
+    "tags": [
+      "seaplane",
+      "terminal",
+      "signal",
+      "hold"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "seaplane",
+      "terminal"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "skytaxi.horizon": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "signaling": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/skytaxi/signaling.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          384,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art horizon",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/skytaxi/horizon.png",
+    "license": "CC0-1.0",
+    "name": "Horizon",
+    "preview": "portable/skytaxi/horizon.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "5832446d03a5b799f4519147f1620558774d134a39a6c1a244cc07c74d92710b",
+    "source": "source/skytaxi.py",
+    "style": "pixel-art",
+    "subcategory": "horizon",
+    "tags": [
+      "seaplane",
+      "terminal",
+      "signal",
+      "horizon"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "seaplane",
+      "terminal"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "skytaxi.landing": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "signaling": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/skytaxi/signaling.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          448,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art landing",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/skytaxi/landing.png",
+    "license": "CC0-1.0",
+    "name": "Landing",
+    "preview": "portable/skytaxi/landing.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "479e67646320a8d4fc6676f991c6a4222508f419f6358ed1585fb5c17c9bbc14",
+    "source": "source/skytaxi.py",
+    "style": "pixel-art",
+    "subcategory": "landing",
+    "tags": [
+      "seaplane",
+      "terminal",
+      "signal",
+      "landing"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "seaplane",
+      "terminal"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "skytaxi.left": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "signaling": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/skytaxi/signaling.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          64,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art left",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/skytaxi/left.png",
+    "license": "CC0-1.0",
+    "name": "Left",
+    "preview": "portable/skytaxi/left.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "270123d7b03d6c770a77e775b772e58ccbc1254b49fafe717afa3362c0509786",
+    "source": "source/skytaxi.py",
+    "style": "pixel-art",
+    "subcategory": "left",
+    "tags": [
+      "seaplane",
+      "terminal",
+      "signal",
+      "left"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "seaplane",
+      "terminal"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "skytaxi.right": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "signaling": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/skytaxi/signaling.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          96,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art right",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/skytaxi/right.png",
+    "license": "CC0-1.0",
+    "name": "Right",
+    "preview": "portable/skytaxi/right.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4dc8d771aa46bb8bc1b7be167d9eeb33b97f9c6b0b2f7ba2380f37d9dd250839",
+    "source": "source/skytaxi.py",
+    "style": "pixel-art",
+    "subcategory": "right",
+    "tags": [
+      "seaplane",
+      "terminal",
+      "signal",
+      "right"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "seaplane",
+      "terminal"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "skytaxi.slow": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "signaling": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/skytaxi/signaling.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          224,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art slow",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/skytaxi/slow.png",
+    "license": "CC0-1.0",
+    "name": "Slow",
+    "preview": "portable/skytaxi/slow.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "5f7cb7b6ee71ff73c282630d9f17dde5d947ed8e7aff12157bc48125e94c7804",
+    "source": "source/skytaxi.py",
+    "style": "pixel-art",
+    "subcategory": "slow",
+    "tags": [
+      "seaplane",
+      "terminal",
+      "signal",
+      "slow"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "seaplane",
+      "terminal"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "skytaxi.start": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "signaling": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/skytaxi/signaling.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art start",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/skytaxi/start.png",
+    "license": "CC0-1.0",
+    "name": "Start",
+    "preview": "portable/skytaxi/start.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "620efaefeaabceb235da618d16049edf7a9cdb0f41a35eb159d9caae7e78e662",
+    "source": "source/skytaxi.py",
+    "style": "pixel-art",
+    "subcategory": "start",
+    "tags": [
+      "seaplane",
+      "terminal",
+      "signal",
+      "start"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "seaplane",
+      "terminal"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "skytaxi.stop": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "signaling": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/skytaxi/signaling.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          32,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art stop",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/skytaxi/stop.png",
+    "license": "CC0-1.0",
+    "name": "Stop",
+    "preview": "portable/skytaxi/stop.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a91549a9d7c82129f21feef3e516dadc1975854148c1bbab2e7cb7f04d19932c",
+    "source": "source/skytaxi.py",
+    "style": "pixel-art",
+    "subcategory": "stop",
+    "tags": [
+      "seaplane",
+      "terminal",
+      "signal",
+      "stop"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "seaplane",
+      "terminal"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "skytaxi.weather": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "signaling": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/skytaxi/signaling.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          288,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art weather",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/skytaxi/weather.png",
+    "license": "CC0-1.0",
+    "name": "Weather",
+    "preview": "portable/skytaxi/weather.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b7b078c7c63e8b902d14512e2d27f701e737135c5c2454bcef1474c98f505113",
+    "source": "source/skytaxi.py",
+    "style": "pixel-art",
+    "subcategory": "weather",
+    "tags": [
+      "seaplane",
+      "terminal",
+      "signal",
+      "weather"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "seaplane",
+      "terminal"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  }
+}

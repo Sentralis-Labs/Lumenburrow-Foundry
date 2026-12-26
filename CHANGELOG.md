@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Hydrothermal Rift Tiles, Jellyfish Reef Tiles, Flamingo Lagoon Channel Tiles, Seaplane Pontoon Tiles, Hydrothermal Vent Effects, Jellyfish Drift Animations, Flamingo Lagoon Wildlife Animations, Seaplane Flight Signals.
+
 - Added Stylized Hydrothermal Vent Field, Stylized Abyssal Jellyfish, Abyssal Vent Sprites, Painted Flamingo Lagoon, Painted Flamingo Flock, Flamingo Lagoon Sprites, Retro Seaplane Terminal, Retro Floatplane Fleet, Seaplane Terminal Sprites.
 
 - Added Eucalyptus Bush Track Tiles, Counting House Mosaic Tiles, Offshore Wind Cable Tiles, Phoenix Sanctuary Ember Tiles, Canal Survey Chart Tiles, Eucalyptus Woodland Wildlife Animations, Counting House Transaction Effects, Wind Farm Operations Animations, Phoenix Rebirth Effects, Canal Survey Marker Animations.
