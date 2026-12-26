@@ -761,3 +761,11 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Painted Blossom Courtyard | source/petalwalk.py, source/mesh.py | Original AI-assisted Painted Blossom Courtyard artwork. No third-party material. |
 | Painted Flowering Cherry Trees | source/pinkbough.py, source/mesh.py | Original AI-assisted Painted Flowering Cherry Trees artwork. No third-party material. |
 | Cherry Courtyard Sprites | source/pinkwind.py | Original AI-assisted Cherry Courtyard Sprites artwork. No third-party material. The drifting loop extends the petals and the atlas combines the individual sprites. |
+| Saffron Harvest Animations | source/saffronwind.py | Original AI-assisted Saffron Harvest Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Goose Flock Animations | source/meadowmarch.py | Original AI-assisted Goose Flock Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Polar Shore Effects | source/frostsurf.py | Original AI-assisted Polar Shore Effects artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Cherry Garden Animations | source/petalrain.py | Original AI-assisted Cherry Garden Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Crocus Irrigation Tiles | source/crocusspring.py | Original AI-assisted Crocus Irrigation Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Goose Meadow Trail Tiles | source/grassrun.py | Original AI-assisted Goose Meadow Trail Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Polar Ice Fracture Tiles | source/icefault.py | Original AI-assisted Polar Ice Fracture Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Cherry Garden Stepping Stone Tiles | source/cherrystone.py | Original AI-assisted Cherry Garden Stepping Stone Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |

@@ -1,0 +1,1026 @@
+{
+  "meadowmarch.dive": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "flocking": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/meadowmarch/flocking.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          256,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art dive",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meadowmarch/dive.png",
+    "license": "CC0-1.0",
+    "name": "Dive",
+    "preview": "portable/meadowmarch/dive.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6bb65145991361c628805680a24e3d525d73d407439c3c62bd6acf12086b0819",
+    "source": "source/meadowmarch.py",
+    "style": "pixel-art",
+    "subcategory": "dive",
+    "tags": [
+      "goose",
+      "pond",
+      "flock",
+      "dive"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "goose",
+      "pond"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "meadowmarch.flight": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "flocking": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/meadowmarch/flocking.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          352,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art flight",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meadowmarch/flight.png",
+    "license": "CC0-1.0",
+    "name": "Flight",
+    "preview": "portable/meadowmarch/flight.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4a223a46c2897a99e1e735449450d2e5fd71a8e02fdd832c680a61dcd825bbd1",
+    "source": "source/meadowmarch.py",
+    "style": "pixel-art",
+    "subcategory": "flight",
+    "tags": [
+      "goose",
+      "pond",
+      "flock",
+      "flight"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "goose",
+      "pond"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "meadowmarch.formation": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "flocking": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/meadowmarch/flocking.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          416,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art formation",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meadowmarch/formation.png",
+    "license": "CC0-1.0",
+    "name": "Formation",
+    "preview": "portable/meadowmarch/formation.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "5cf5f2cb317cfa840378e72b8e416cf2ff8462200cb02d32d69298561a8dc486",
+    "source": "source/meadowmarch.py",
+    "style": "pixel-art",
+    "subcategory": "formation",
+    "tags": [
+      "goose",
+      "pond",
+      "flock",
+      "formation"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "goose",
+      "pond"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "meadowmarch.glide": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "flocking": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/meadowmarch/flocking.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          384,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art glide",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meadowmarch/glide.png",
+    "license": "CC0-1.0",
+    "name": "Glide",
+    "preview": "portable/meadowmarch/glide.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "095f3661dac060aa457e7ac95fc9248ce070d7704dd4fdec38c5702a6817efa3",
+    "source": "source/meadowmarch.py",
+    "style": "pixel-art",
+    "subcategory": "glide",
+    "tags": [
+      "goose",
+      "pond",
+      "flock",
+      "glide"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "goose",
+      "pond"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "meadowmarch.hatching": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "flocking": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/meadowmarch/flocking.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art hatching",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meadowmarch/hatching.png",
+    "license": "CC0-1.0",
+    "name": "Hatching",
+    "preview": "portable/meadowmarch/hatching.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "bb6770e711cbcd8489593b086dc1be745e1e3e342c4991926b336cff4c7fbc46",
+    "source": "source/meadowmarch.py",
+    "style": "pixel-art",
+    "subcategory": "hatching",
+    "tags": [
+      "goose",
+      "pond",
+      "flock",
+      "hatching"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "goose",
+      "pond"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "meadowmarch.nest": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "flocking": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/meadowmarch/flocking.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          448,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art nest",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meadowmarch/nest.png",
+    "license": "CC0-1.0",
+    "name": "Nest",
+    "preview": "portable/meadowmarch/nest.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "0aa585b5eff28951af7d3e2178539f00d512212d30d8cb7326eb641030dcc679",
+    "source": "source/meadowmarch.py",
+    "style": "pixel-art",
+    "subcategory": "nest",
+    "tags": [
+      "goose",
+      "pond",
+      "flock",
+      "nest"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "goose",
+      "pond"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "meadowmarch.peck": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "flocking": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/meadowmarch/flocking.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          96,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art peck",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meadowmarch/peck.png",
+    "license": "CC0-1.0",
+    "name": "Peck",
+    "preview": "portable/meadowmarch/peck.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7a325fbe7684fecadd8683fa7bcac42221be340dc925b7e4cc17317886128693",
+    "source": "source/meadowmarch.py",
+    "style": "pixel-art",
+    "subcategory": "peck",
+    "tags": [
+      "goose",
+      "pond",
+      "flock",
+      "peck"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "goose",
+      "pond"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "meadowmarch.preen": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "flocking": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/meadowmarch/flocking.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          128,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art preen",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meadowmarch/preen.png",
+    "license": "CC0-1.0",
+    "name": "Preen",
+    "preview": "portable/meadowmarch/preen.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3a161864ed954d1c7f0f5441595fcb8d2c81de5cf344b54687ea501b434d5678",
+    "source": "source/meadowmarch.py",
+    "style": "pixel-art",
+    "subcategory": "preen",
+    "tags": [
+      "goose",
+      "pond",
+      "flock",
+      "preen"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "goose",
+      "pond"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "meadowmarch.run": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "flocking": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/meadowmarch/flocking.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          64,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art run",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meadowmarch/run.png",
+    "license": "CC0-1.0",
+    "name": "Run",
+    "preview": "portable/meadowmarch/run.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a910b5cffdb55bcc3754f1155f25846d97d587b6e4b377adcd8c86100f20a80c",
+    "source": "source/meadowmarch.py",
+    "style": "pixel-art",
+    "subcategory": "run",
+    "tags": [
+      "goose",
+      "pond",
+      "flock",
+      "run"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "goose",
+      "pond"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "meadowmarch.sip": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "flocking": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/meadowmarch/flocking.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          160,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art sip",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meadowmarch/sip.png",
+    "license": "CC0-1.0",
+    "name": "Sip",
+    "preview": "portable/meadowmarch/sip.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "821c577091c6048dd0904cee1d8b928c788a2ba8ed4e03ac45f368df6985da56",
+    "source": "source/meadowmarch.py",
+    "style": "pixel-art",
+    "subcategory": "sip",
+    "tags": [
+      "goose",
+      "pond",
+      "flock",
+      "sip"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "goose",
+      "pond"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "meadowmarch.sleep": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "flocking": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/meadowmarch/flocking.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          480,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art sleep",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meadowmarch/sleep.png",
+    "license": "CC0-1.0",
+    "name": "Sleep",
+    "preview": "portable/meadowmarch/sleep.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "cc54772db394282465647c22a896e3a50d0fdfc9c1674c714a003a996a9d1f95",
+    "source": "source/meadowmarch.py",
+    "style": "pixel-art",
+    "subcategory": "sleep",
+    "tags": [
+      "goose",
+      "pond",
+      "flock",
+      "sleep"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "goose",
+      "pond"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "meadowmarch.splash": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "flocking": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/meadowmarch/flocking.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          224,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art splash",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meadowmarch/splash.png",
+    "license": "CC0-1.0",
+    "name": "Splash",
+    "preview": "portable/meadowmarch/splash.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "fd0ae4db3bf80511502d7535ef90e558a9b81c7ddf273f9f3e49813676927536",
+    "source": "source/meadowmarch.py",
+    "style": "pixel-art",
+    "subcategory": "splash",
+    "tags": [
+      "goose",
+      "pond",
+      "flock",
+      "splash"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "goose",
+      "pond"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "meadowmarch.stretch": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "flocking": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/meadowmarch/flocking.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          288,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art stretch",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meadowmarch/stretch.png",
+    "license": "CC0-1.0",
+    "name": "Stretch",
+    "preview": "portable/meadowmarch/stretch.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9cd4ed4ba6c6cff475ae61f0363d4b0925b46e4432231320163d8560eca22a1b",
+    "source": "source/meadowmarch.py",
+    "style": "pixel-art",
+    "subcategory": "stretch",
+    "tags": [
+      "goose",
+      "pond",
+      "flock",
+      "stretch"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "goose",
+      "pond"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "meadowmarch.swim": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "flocking": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/meadowmarch/flocking.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          192,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art swim",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meadowmarch/swim.png",
+    "license": "CC0-1.0",
+    "name": "Swim",
+    "preview": "portable/meadowmarch/swim.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "718b5f3ed162864f2379956a1befe253897197ededb6a12d7702fad01afdb0cb",
+    "source": "source/meadowmarch.py",
+    "style": "pixel-art",
+    "subcategory": "swim",
+    "tags": [
+      "goose",
+      "pond",
+      "flock",
+      "swim"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "goose",
+      "pond"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "meadowmarch.takeoff": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "flocking": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/meadowmarch/flocking.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          320,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art takeoff",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meadowmarch/takeoff.png",
+    "license": "CC0-1.0",
+    "name": "Takeoff",
+    "preview": "portable/meadowmarch/takeoff.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "43ba54df26e413cc0ef09ac8cada782489ac0c1f77cbb36627c9429e4259e9b2",
+    "source": "source/meadowmarch.py",
+    "style": "pixel-art",
+    "subcategory": "takeoff",
+    "tags": [
+      "goose",
+      "pond",
+      "flock",
+      "takeoff"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "goose",
+      "pond"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "meadowmarch.waddle": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "flocking": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/meadowmarch/flocking.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          32,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art waddle",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/meadowmarch/waddle.png",
+    "license": "CC0-1.0",
+    "name": "Waddle",
+    "preview": "portable/meadowmarch/waddle.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a16892a6418f75cd680b3e69b6d6ab5f06af7f6518753b3e1c3d9f3e373c0f77",
+    "source": "source/meadowmarch.py",
+    "style": "pixel-art",
+    "subcategory": "waddle",
+    "tags": [
+      "goose",
+      "pond",
+      "flock",
+      "waddle"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "goose",
+      "pond"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  }
+}
