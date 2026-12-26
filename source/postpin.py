@@ -9,7 +9,7 @@ def bun(x,y,z,r,h,c,n=7):
 
 
 title="Cozy Courier Hat Badges"
-category="prop"
+category="equipment"
 
 
 def disc(x,y,z,r,c,n=10):
