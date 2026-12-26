@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Voxel Reclamation Machinery, Voxel Salvage Appliances, Reclamation Yard Sprites.
+
 - Added Cozy Courier Hat Badges, Cozy Courier Parcel Toppers, Courier Dressing Room Sprites.
 
 - Added Gothic Abbey Cloister, Gothic Stone Gargoyles, Abbey Cloister Sprites, Stylized Wind Carved Mesas, Stylized Desert Succulents, Desert Mesa Sprites.

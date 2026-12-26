@@ -1,0 +1,54 @@
+name: Reclamation press
+on:
+  pull_request:
+    paths: ['engines/reclamation/**','portable/ramworks/**','portable/junkbin/**','.github/workflows/reclamation.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  collection:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 16
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Exercise press travel, collision and reset in Godot 4.8 stable
+        run: |
+          python3 -m tools.collection keelcove build
+          engine=Godot_v4.8-stable_linux.x86_64
+          curl -fsSL --connect-timeout 15 --max-time 90 --retry 2 "https://github.com/godotengine/godot/releases/download/4.8-stable/$engine.zip" -o "$RUNNER_TEMP/engine.zip"
+          echo "3b56f9fe8f0ea24c9af9ed820d6f7897664aef4aa0fba5fa8cfc2ed6022782bba1a7a1ca69b940e680b0e942b3e154c651db1609c9eb9c96f31f2fad8352193b  $RUNNER_TEMP/engine.zip" | sha512sum -c -
+          unzip -q "$RUNNER_TEMP/engine.zip" -d "$RUNNER_TEMP"
+          "$RUNNER_TEMP/$engine" --headless --version | grep -Fx '4.8.stable.official.6b1d9928d'
+          set -o pipefail
+          mkdir -p build/reclamation/models
+          cp engines/reclamation/* build/reclamation/
+          cp -r portable/{ramworks,junkbin} build/reclamation/models/
+          LIBGL_ALWAYS_SOFTWARE=1 timeout 95 xvfb-run -a "$RUNNER_TEMP/$engine" --path build/reclamation --audio-driver Dummy --fixed-fps 60 --script check.gd 2>&1 | tee build/press.log
+          grep -q 'Verified six press cycles' build/press.log
+          if grep -q 'ERROR:' build/press.log; then exit 1; fi
+          python3 - <<'PY'
+          import base64, pathlib
+          data = base64.b64encode(pathlib.Path('build/reclamation/press.png').read_bytes()).decode()
+          for i in range(0,len(data),6000):
+              print("FITTING",data[i:i+6000])
+          PY
+          mkdir build/reclamation/catalog
+          cp catalog/{ramworks,junkbin}.json build/reclamation/catalog/
+          cp LICENSING.md build/reclamation/
+          mv build/reclamation/check.gd build/check.gd
+          cp LICENSE build/reclamation/
+          echo "Voxel Reclamation Machinery and Voxel Salvage Appliances by Lumenburrow Foundry. Original CC0-1.0 art. MIT code." > build/reclamation/NOTICE.txt
+          python3 - <<'PY'
+          from pathlib import Path
+          import json,hashlib
+          root=Path('build/reclamation')
+          files={p.relative_to(root).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(root.rglob('*')) if p.is_file()}
+          (root/'manifest.json').write_text(json.dumps(dict(version='0.1.0',assets='CC0-1.0',code='MIT',provenance='Original Foundry art. See catalog for source recipes.',engine='4.8.stable.official.6b1d9928d',sha256=files),indent=2))
+          PY
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: reclamation-press-v0.1.0
+          path: build/reclamation
+          retention-days: 3
