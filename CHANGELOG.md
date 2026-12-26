@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Retro Industrial Walkers, Retro Walker Hangar, Industrial Walker Sprites, Cozy Mouse Village, Cozy Mouse Tradesfolk, Mouse Village Sprites, Voxel Golem Foundry, Voxel Rune Golems, Rune Golem Sprites.
+
 - Added Glacier Crevasse Tiles, Marsh Boardwalk Tiles, Rainforest Ruin Path Tiles, Mine Cart Track Tiles.
 
 - Added Painted Desert Caravan Animals, Painted Caravan Dye Camp, Camel Caravan Sprites, Cartoon Ice Hockey Rink, Cartoon Hockey Animals, Ice Hockey Sprites.

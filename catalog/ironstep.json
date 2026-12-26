@@ -1,0 +1,470 @@
+{
+  "ironstep.drill": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.18292,
+        0.0,
+        -0.9915
+      ],
+      [
+        1.572,
+        2.496,
+        1.1355
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.23,
+          0
+        ],
+        "size": [
+          3.112,
+          2.46,
+          2.237
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Core drilling walker from Retro Industrial Walkers",
+    "dimensions_m": [
+      2.75492,
+      2.496,
+      2.127
+    ],
+    "file": "portable/ironstep/drill.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Core drilling walker",
+    "pivot": "ground",
+    "preview": "previews/ironstep/drill.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bcb3250de1f561619d139aff52497efc888601165450e409da85b6d0f564a67a",
+    "sockets_m": {},
+    "source": "source/ironstep.py#drill",
+    "style": "stylized-low-poly",
+    "subcategory": "drill",
+    "tags": [
+      "drill",
+      "auger"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "industrial",
+      "walker"
+    ],
+    "triangles": 912,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ironstep.lift": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.08081,
+        0.0,
+        -0.5545
+      ],
+      [
+        1.08081,
+        2.707,
+        2.114
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.316,
+          0
+        ],
+        "size": [
+          2.112,
+          2.632,
+          1.31
+        ]
+      },
+      {
+        "center": [
+          -0.93,
+          0.942,
+          1.379
+        ],
+        "size": [
+          0.278,
+          0.981,
+          1.468
+        ]
+      },
+      {
+        "center": [
+          0.93,
+          0.942,
+          1.379
+        ],
+        "size": [
+          0.278,
+          0.981,
+          1.468
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cargo fork walker from Retro Industrial Walkers",
+    "dimensions_m": [
+      2.16162,
+      2.707,
+      2.6685
+    ],
+    "file": "portable/ironstep/lift.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cargo fork walker",
+    "pivot": "ground",
+    "preview": "previews/ironstep/lift.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6ead7e0a855f3ee3fa80e81789d90379da81a63c96ac832c8e49ab4ee06e0bb3",
+    "sockets_m": {},
+    "source": "source/ironstep.py#lift",
+    "style": "stylized-low-poly",
+    "subcategory": "lift",
+    "tags": [
+      "loader",
+      "fork"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "industrial",
+      "walker"
+    ],
+    "triangles": 604,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ironstep.repair": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.38623,
+        0.0,
+        -0.7465
+      ],
+      [
+        1.38623,
+        2.749,
+        1.22877
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.327,
+          0
+        ],
+        "size": [
+          2.614,
+          2.654,
+          1.592
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pincer mechanic from Retro Industrial Walkers",
+    "dimensions_m": [
+      2.77246,
+      2.749,
+      1.97527
+    ],
+    "file": "portable/ironstep/repair.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pincer mechanic",
+    "pivot": "ground",
+    "preview": "previews/ironstep/repair.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "821cc98222eaff1bd0674c61865fedd390f2ece6ac4418c9b696c7282125be8e",
+    "sockets_m": {},
+    "source": "source/ironstep.py#repair",
+    "style": "stylized-low-poly",
+    "subcategory": "repair",
+    "tags": [
+      "twin",
+      "wrench"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "industrial",
+      "walker"
+    ],
+    "triangles": 784,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ironstep.survey": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.075,
+        0.0,
+        -0.5545
+      ],
+      [
+        1.075,
+        3.787,
+        0.6575
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.8945,
+          0
+        ],
+        "size": [
+          1.731,
+          3.789,
+          1.151
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Survey stilt walker from Retro Industrial Walkers",
+    "dimensions_m": [
+      2.15,
+      3.787,
+      1.212
+    ],
+    "file": "portable/ironstep/survey.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Survey stilt walker",
+    "pivot": "ground",
+    "preview": "previews/ironstep/survey.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "480c64bbb8ecbe462647fecdcc023868ec8a60402f77c5b515259b8626d4ea55",
+    "sockets_m": {},
+    "source": "source/ironstep.py#survey",
+    "style": "stylized-low-poly",
+    "subcategory": "survey",
+    "tags": [
+      "range",
+      "finder"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "industrial",
+      "walker"
+    ],
+    "triangles": 668,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ironstep.sweep": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.346,
+        0.0,
+        -0.85
+      ],
+      [
+        1.346,
+        2.49,
+        1.604
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.219,
+          -0.092
+        ],
+        "size": [
+          1.929,
+          2.438,
+          1.489
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.329,
+          1.114
+        ],
+        "size": [
+          2.692,
+          0.541,
+          0.98
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Brush walker from Retro Industrial Walkers",
+    "dimensions_m": [
+      2.692,
+      2.49,
+      2.454
+    ],
+    "file": "portable/ironstep/sweep.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Brush walker",
+    "pivot": "ground",
+    "preview": "previews/ironstep/sweep.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "403d8d8ad98ff9b3a831991f43aaf9f8496aacfe4bf82bd57f2b99465e4c949b",
+    "sockets_m": {},
+    "source": "source/ironstep.py#sweep",
+    "style": "stylized-low-poly",
+    "subcategory": "sweep",
+    "tags": [
+      "sweeper",
+      "brushes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "industrial",
+      "walker"
+    ],
+    "triangles": 744,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "ironstep.tanker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.299,
+        0.0,
+        -1.12385
+      ],
+      [
+        1.299,
+        2.88199,
+        1.1945
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.418,
+          0
+        ],
+        "size": [
+          2.521,
+          2.836,
+          2.321
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Coolant carrier from Retro Industrial Walkers",
+    "dimensions_m": [
+      2.598,
+      2.88199,
+      2.31835
+    ],
+    "file": "portable/ironstep/tanker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Coolant carrier",
+    "pivot": "ground",
+    "preview": "previews/ironstep/tanker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2f8f9d37e3c82ddd2d40b94ef9c7859c67cafe2e18af299dfeed82a7193d3c95",
+    "sockets_m": {},
+    "source": "source/ironstep.py#tanker",
+    "style": "stylized-low-poly",
+    "subcategory": "tanker",
+    "tags": [
+      "tanker",
+      "coolant"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "industrial",
+      "walker"
+    ],
+    "triangles": 988,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

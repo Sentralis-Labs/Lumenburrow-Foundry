@@ -464,6 +464,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cozy Jam Kitchen](showcase/jamleaf-v0.1.0-contact-sheet.png) · [Models](portable/jamleaf) · [Demo](previews/jamleaf/jamleaf-v0.1.0-preview.png) · [Guide](docs/JAMLEAF.md)
 
+[Cozy Mouse Tradesfolk](showcase/crumbfolk-v0.1.0-contact-sheet.png) · [Models](portable/crumbfolk) · [Demo](previews/crumbfolk/crumbfolk-v0.1.0-preview.png) · [Guide](docs/CRUMBFOLK.md)
+
+[Cozy Mouse Village](showcase/thimbleton-v0.1.0-contact-sheet.png) · [Models](portable/thimbleton) · [Demo](previews/thimbleton/thimbleton-v0.1.0-preview.png) · [Guide](docs/THIMBLETON.md)
+
 [Cozy Otter Fishing Camp](showcase/reedlodge-v0.1.0-contact-sheet.png) · [Models](portable/reedlodge) · [Demo](previews/reedlodge/reedlodge-v0.1.0-preview.png) · [Guide](docs/REEDLODGE.md)
 
 [Cozy Panda Family](showcase/pandakin-v0.1.0-contact-sheet.png) · [Models](portable/pandakin) · [Demo](previews/pandakin/pandakin-v0.1.0-preview.png) · [Guide](docs/PANDAKIN.md)
@@ -874,6 +878,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Indoor Squash Court](showcase/squashway-v0.1.0-contact-sheet.png) · [Models](portable/squashway) · [Demo](previews/squashway/squashway-v0.1.0-preview.png) · [Guide](docs/SQUASHWAY.md)
 
+[Industrial Walker Sprites](showcase/servodash-v0.1.0-contact-sheet.png) · [Sprites](portable/servodash) · [Godot render](previews/servodash/servodash-v0.1.0-showcase.png) · [Setup](docs/SERVODASH.md)
+
 [Infirmary Inventory Sprites](showcase/wardglow-v0.1.0-contact-sheet.png) · [Sprites](portable/wardglow) · [Godot render](previews/wardglow/wardglow-v0.1.0-showcase.png) · [Setup](docs/WARDGLOW.md)
 
 [Infirmary Ward Furniture](showcase/wardlinen-v0.1.0-contact-sheet.png) · [Models](portable/wardlinen) · [Demo](previews/wardlinen/wardlinen-v0.1.0-preview.png) · [Guide](docs/WARDLINEN.md)
@@ -1204,6 +1210,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Mountain Trail Sprites](showcase/taluspass-v0.1.0-contact-sheet.png) · [Sprites](portable/taluspass) · [Godot render](previews/taluspass/taluspass-v0.1.0-showcase.png) · [Setup](docs/TALUSPASS.md)
 
+[Mouse Village Sprites](showcase/nibblenook-v0.1.0-contact-sheet.png) · [Sprites](portable/nibblenook) · [Godot render](previews/nibblenook/nibblenook-v0.1.0-showcase.png) · [Setup](docs/NIBBLENOOK.md)
+
 [Mulberry Orchard](showcase/berryspindle-v0.1.0-contact-sheet.png) · [Models](portable/berryspindle) · [Demo](previews/berryspindle/berryspindle-v0.1.0-preview.png) · [Guide](docs/BERRYSPINDLE.md)
 
 [Mushroom Cave Garden Sprites](showcase/duskcap-v0.1.0-contact-sheet.png) · [Sprites](portable/duskcap) · [Godot render](previews/duskcap/duskcap-v0.1.0-showcase.png) · [Setup](docs/DUSKCAP.md)
@@ -1488,6 +1496,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Retro Deep Sea Laboratory](showcase/trenchlab-v0.1.0-contact-sheet.png) · [Models](portable/trenchlab) · [Demo](previews/trenchlab/trenchlab-v0.1.0-preview.png) · [Guide](docs/TRENCHLAB.md)
 
+[Retro Industrial Walkers](showcase/ironstep-v0.1.0-contact-sheet.png) · [Models](portable/ironstep) · [Demo](previews/ironstep/ironstep-v0.1.0-preview.png) · [Guide](docs/IRONSTEP.md)
+
 [Retro Lunar Outpost](showcase/lunardome-v0.1.0-contact-sheet.png) · [Models](portable/lunardome) · [Demo](previews/lunardome/lunardome-v0.1.0-preview.png) · [Guide](docs/LUNARDOME.md)
 
 [Retro Lunar Rovers](showcase/moonbuggy-v0.1.0-contact-sheet.png) · [Models](portable/moonbuggy) · [Demo](previews/moonbuggy/moonbuggy-v0.1.0-preview.png) · [Guide](docs/MOONBUGGY.md)
@@ -1511,6 +1521,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Retro Spaceport Robots](showcase/portbots-v0.1.0-contact-sheet.png) · [Models](portable/portbots) · [Demo](previews/portbots/portbots-v0.1.0-preview.png) · [Guide](docs/PORTBOTS.md)
 
 [Retro Video Rental Store](showcase/tapestore-v0.1.0-contact-sheet.png) · [Models](portable/tapestore) · [Demo](previews/tapestore/tapestore-v0.1.0-preview.png) · [Guide](docs/TAPESTORE.md)
+
+[Retro Walker Hangar](showcase/hangarbay-v0.1.0-contact-sheet.png) · [Models](portable/hangarbay) · [Demo](previews/hangarbay/hangarbay-v0.1.0-preview.png) · [Guide](docs/HANGARBAY.md)
 
 [Rice Terrace Irrigation](showcase/stepwater-v0.1.0-contact-sheet.png) · [Models](portable/stepwater) · [Demo](previews/stepwater/stepwater-v0.1.0-preview.png) · [Guide](docs/STEPWATER.md)
 
@@ -1585,6 +1597,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Ruined Fort Lookout](showcase/flintwatch-v0.1.0-contact-sheet.png) · [Models](portable/flintwatch) · [Demo](previews/flintwatch/flintwatch-v0.1.0-preview.png) · [Guide](docs/FLINTWATCH.md)
 
 [Rune Archive Sprites](showcase/runespark-v0.1.0-contact-sheet.png) · [Sprites](portable/runespark) · [Godot render](previews/runespark/runespark-v0.1.0-showcase.png) · [Setup](docs/RUNESPARK.md)
+
+[Rune Golem Sprites](showcase/runefall-v0.1.0-contact-sheet.png) · [Sprites](portable/runefall) · [Godot render](previews/runefall/runefall-v0.1.0-showcase.png) · [Setup](docs/RUNEFALL.md)
 
 [Rural Airfield Modules](showcase/grassstrip-v0.1.0-contact-sheet.png) · [Models](portable/grassstrip) · [Demo](previews/grassstrip/grassstrip-v0.1.0-preview.png) · [Guide](docs/GRASSSTRIP.md)
 
@@ -1938,6 +1952,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Voxel Frost Court Furniture](showcase/frostseat-v0.1.0-contact-sheet.png) · [Models](portable/frostseat) · [Demo](previews/frostseat/frostseat-v0.1.0-preview.png) · [Guide](docs/FROSTSEAT.md)
 
+[Voxel Golem Foundry](showcase/runekeep-v0.1.0-contact-sheet.png) · [Models](portable/runekeep) · [Demo](previews/runekeep/runekeep-v0.1.0-preview.png) · [Guide](docs/RUNEKEEP.md)
+
 [Voxel Hive Guardians](showcase/waxguard-v0.1.0-contact-sheet.png) · [Models](portable/waxguard) · [Demo](previews/waxguard/waxguard-v0.1.0-preview.png) · [Guide](docs/WAXGUARD.md)
 
 [Voxel Ice Palace](showcase/rimehall-v0.1.0-contact-sheet.png) · [Models](portable/rimehall) · [Demo](previews/rimehall/rimehall-v0.1.0-preview.png) · [Guide](docs/RIMEHALL.md)
@@ -1955,6 +1971,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Voxel Rune Archive](showcase/runehall-v0.1.0-contact-sheet.png) · [Models](portable/runehall) · [Demo](previews/runehall/runehall-v0.1.0-preview.png) · [Guide](docs/RUNEHALL.md)
 
 [Voxel Rune Decoding Equipment](showcase/keyglyph-v0.1.0-contact-sheet.png) · [Models](portable/keyglyph) · [Demo](previews/keyglyph/keyglyph-v0.1.0-preview.png) · [Guide](docs/KEYGLYPH.md)
+
+[Voxel Rune Golems](showcase/coreguard-v0.1.0-contact-sheet.png) · [Models](portable/coreguard) · [Demo](previews/coreguard/coreguard-v0.1.0-preview.png) · [Guide](docs/COREGUARD.md)
 
 [Voxel Sandstone Aqueduct](showcase/highwater-v0.1.0-contact-sheet.png) · [Models](portable/highwater) · [Demo](previews/highwater/highwater-v0.1.0-preview.png) · [Guide](docs/HIGHWATER.md)
 

@@ -1,0 +1,662 @@
+{
+  "hangarbay.charge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.0,
+        0.0,
+        -3.0
+      ],
+      [
+        3.0,
+        2.79757,
+        3.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          6,
+          0.16,
+          6
+        ]
+      },
+      {
+        "center": [
+          -2.518,
+          1.523,
+          -1.32
+        ],
+        "size": [
+          0.893,
+          2.726,
+          1.63
+        ]
+      },
+      {
+        "center": [
+          2.518,
+          1.523,
+          -1.32
+        ],
+        "size": [
+          0.893,
+          2.726,
+          1.63
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin power banks from Retro Walker Hangar",
+    "dimensions_m": [
+      6.0,
+      2.79757,
+      6.0
+    ],
+    "file": "portable/hangarbay/charge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin power banks",
+    "pivot": "ground",
+    "preview": "previews/hangarbay/charge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ea29820388202a03c02b0f74412efdb0f3ca49ca78c29a4a26e952b333b32e1c",
+    "sockets_m": {},
+    "source": "source/hangarbay.py#charge",
+    "style": "stylized-low-poly",
+    "subcategory": "charge",
+    "tags": [
+      "charge",
+      "bay"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "industrial",
+      "walker"
+    ],
+    "triangles": 1164,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hangarbay.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.0,
+        0.0,
+        -3.0
+      ],
+      [
+        3.0,
+        3.317,
+        3.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          6,
+          0.16,
+          6
+        ]
+      },
+      {
+        "center": [
+          -2.511,
+          0.543,
+          0
+        ],
+        "size": [
+          0.707,
+          0.766,
+          6
+        ]
+      },
+      {
+        "center": [
+          2.511,
+          0.543,
+          0
+        ],
+        "size": [
+          0.707,
+          0.766,
+          6
+        ]
+      },
+      {
+        "center": [
+          -2.511,
+          2.123,
+          -1.942
+        ],
+        "size": [
+          0.55,
+          2.394,
+          0.662
+        ]
+      },
+      {
+        "center": [
+          2.511,
+          2.123,
+          -1.942
+        ],
+        "size": [
+          0.55,
+          2.394,
+          0.662
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Departure signals from Retro Walker Hangar",
+    "dimensions_m": [
+      6.0,
+      3.317,
+      6.0
+    ],
+    "file": "portable/hangarbay/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Departure signals",
+    "pivot": "ground",
+    "preview": "previews/hangarbay/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2661a328f0ef34a18294af73f199df182e505302be9e96b5b62698b89a804e1c",
+    "sockets_m": {},
+    "source": "source/hangarbay.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "dispatch",
+      "lights"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "industrial",
+      "walker"
+    ],
+    "triangles": 1012,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hangarbay.lift": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.0,
+        0.0,
+        -3.0
+      ],
+      [
+        3.0,
+        4.0555,
+        3.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          6,
+          0.16,
+          6
+        ]
+      },
+      {
+        "center": [
+          -2.515,
+          2.116,
+          -0.549
+        ],
+        "size": [
+          0.913,
+          3.912,
+          1.225
+        ]
+      },
+      {
+        "center": [
+          2.515,
+          2.116,
+          -0.549
+        ],
+        "size": [
+          0.913,
+          3.912,
+          1.225
+        ]
+      },
+      {
+        "center": [
+          -2.515,
+          1.97,
+          1.13
+        ],
+        "size": [
+          0.457,
+          2.011,
+          1.741
+        ]
+      },
+      {
+        "center": [
+          2.515,
+          1.97,
+          1.13
+        ],
+        "size": [
+          0.457,
+          2.011,
+          1.741
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Service hoists from Retro Walker Hangar",
+    "dimensions_m": [
+      6.0,
+      4.0555,
+      6.0
+    ],
+    "file": "portable/hangarbay/lift.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Service hoists",
+    "pivot": "ground",
+    "preview": "previews/hangarbay/lift.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f8fb284a9455479c9ff191ecf5a9eebbeeb137c1a88f82e9d86eef85a9719fb6",
+    "sockets_m": {},
+    "source": "source/hangarbay.py#lift",
+    "style": "stylized-low-poly",
+    "subcategory": "lift",
+    "tags": [
+      "cable",
+      "winch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "industrial",
+      "walker"
+    ],
+    "triangles": 1036,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hangarbay.pad": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.0,
+        0.0,
+        -3.0
+      ],
+      [
+        3.0,
+        0.164,
+        3.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          6,
+          0.16,
+          6
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Landing pad from Retro Walker Hangar",
+    "dimensions_m": [
+      6.0,
+      0.164,
+      6.0
+    ],
+    "file": "portable/hangarbay/pad.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Landing pad",
+    "pivot": "ground",
+    "preview": "previews/hangarbay/pad.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cc7d2e3836504189723159ba0659bd802a491abc89470e6d652c9ff44a3f24bf",
+    "sockets_m": {},
+    "source": "source/hangarbay.py#pad",
+    "style": "stylized-low-poly",
+    "subcategory": "pad",
+    "tags": [
+      "flat",
+      "deck"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "industrial",
+      "walker"
+    ],
+    "triangles": 684,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hangarbay.portal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.0,
+        0.0,
+        -3.0
+      ],
+      [
+        3.0,
+        5.0335,
+        3.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          6,
+          0.16,
+          6
+        ]
+      },
+      {
+        "center": [
+          0,
+          4.729,
+          0
+        ],
+        "size": [
+          4.14,
+          0.617,
+          1.39
+        ]
+      },
+      {
+        "center": [
+          -2.534,
+          2.47,
+          0
+        ],
+        "size": [
+          0.914,
+          4.62,
+          1.21
+        ]
+      },
+      {
+        "center": [
+          2.534,
+          2.47,
+          0
+        ],
+        "size": [
+          0.914,
+          4.62,
+          1.21
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hangar portal from Retro Walker Hangar",
+    "dimensions_m": [
+      6.0,
+      5.0335,
+      6.0
+    ],
+    "file": "portable/hangarbay/portal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hangar portal",
+    "pivot": "ground",
+    "preview": "previews/hangarbay/portal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "200ca39839190bb30efb7b2ce5404b033e29ee8cd2de94e1f612c3fe46415e99",
+    "sockets_m": {},
+    "source": "source/hangarbay.py#portal",
+    "style": "stylized-low-poly",
+    "subcategory": "portal",
+    "tags": [
+      "entry",
+      "clearance"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "industrial",
+      "walker"
+    ],
+    "triangles": 972,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hangarbay.wash": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -3.0,
+        0.0,
+        -3.0
+      ],
+      [
+        3.0,
+        3.5615,
+        3.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          6,
+          0.16,
+          6
+        ]
+      },
+      {
+        "center": [
+          -2.4,
+          1.842,
+          -1.953
+        ],
+        "size": [
+          0.916,
+          3.364,
+          0.744
+        ]
+      },
+      {
+        "center": [
+          -2.4,
+          1.842,
+          1.953
+        ],
+        "size": [
+          0.916,
+          3.364,
+          0.744
+        ]
+      },
+      {
+        "center": [
+          2.4,
+          1.842,
+          -1.953
+        ],
+        "size": [
+          0.916,
+          3.364,
+          0.744
+        ]
+      },
+      {
+        "center": [
+          2.4,
+          1.842,
+          1.953
+        ],
+        "size": [
+          0.916,
+          3.364,
+          0.744
+        ]
+      },
+      {
+        "center": [
+          -2.536,
+          3.456,
+          0
+        ],
+        "size": [
+          0.517,
+          0.211,
+          3.16
+        ]
+      },
+      {
+        "center": [
+          2.536,
+          3.456,
+          0
+        ],
+        "size": [
+          0.517,
+          0.211,
+          3.16
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wash nozzles from Retro Walker Hangar",
+    "dimensions_m": [
+      6.0,
+      3.5615,
+      6.0
+    ],
+    "file": "portable/hangarbay/wash.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wash nozzles",
+    "pivot": "ground",
+    "preview": "previews/hangarbay/wash.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "13083771e189b8ccb02ed30ad11f51102ccc8a4146d40299be0d7c23356b55e2",
+    "sockets_m": {},
+    "source": "source/hangarbay.py#wash",
+    "style": "stylized-low-poly",
+    "subcategory": "wash",
+    "tags": [
+      "cleaning",
+      "bay"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "industrial",
+      "walker"
+    ],
+    "triangles": 1204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

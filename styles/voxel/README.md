@@ -10,6 +10,7 @@ Block shapes and stepped silhouettes built on a grid. The forge uses 6.25 cm cel
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Voxel Golem Foundry](../../showcase/runekeep-v0.1.0-contact-sheet.png) | [Models](../../portable/runekeep) | [Guide](../../docs/RUNEKEEP.md) |
 | [Voxel Quarry Terraces](../../showcase/cutbank-v0.1.0-contact-sheet.png) | [Models](../../portable/cutbank) | [Guide](../../docs/CUTBANK.md) |
 
 ## Crafts and workshops
@@ -63,6 +64,7 @@ Block shapes and stepped silhouettes built on a grid. The forge uses 6.25 cm cel
 | --- | --- | --- |
 | [Voxel Dinosaurs](../../showcase/blockdino-v0.1.0-contact-sheet.png) | [Models](../../portable/blockdino) | [Guide](../../docs/BLOCKDINO.md) |
 | [Voxel Owl Guards](../../showcase/hootwatch-v0.1.0-contact-sheet.png) | [Models](../../portable/hootwatch) | [Guide](../../docs/HOOTWATCH.md) |
+| [Voxel Rune Golems](../../showcase/coreguard-v0.1.0-contact-sheet.png) | [Models](../../portable/coreguard) | [Guide](../../docs/COREGUARD.md) |
 
 ## Waterways and seafaring
 
