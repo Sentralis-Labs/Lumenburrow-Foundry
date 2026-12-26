@@ -30,7 +30,7 @@ for index, name in enumerate(["boil","fumes","condense","dissolve","stir","scale
         from math import sin,cos,pi
         a=f*pi/4
         x,y=round(3*cos(a)),round(3*sin(a))
-        iron,gold,mint,sea,hot,violet,ice="#39273f","#ffa74a","#76ffc9","#199793","#f43858","#974cbf","#edfaff"
+        iron,gold,mint,sea,hot,violet,ice="#66517d","#ffa74a","#76ffc9","#199793","#f43858","#974cbf","#edfaff"
         def vessel():
             oval(5,11,22,18,iron);oval(7,13,18,14,sea)
             rect(12,6,8,9,sea);rect(10,5,12,3,gold)
@@ -42,7 +42,7 @@ for index, name in enumerate(["boil","fumes","condense","dissolve","stir","scale
             vessel()
             for j in range(4):
                 k=(f+2*j)%8
-                oval(11+j*3,23-k*2,3,3,mint if j%2 else ice)
+                oval(12+j*2,23-k*2,3,3,mint if j%2 else ice)
         elif index==1:
             oval(4,16,24,12,iron);rect(3,15,26,3,gold)
             for j in range(3):
@@ -55,7 +55,7 @@ for index, name in enumerate(["boil","fumes","condense","dissolve","stir","scale
             vessel()
             for j in range(6):
                 t=(j+f)%8
-                rect(11+j*2,10+2*t,4-t//3,4-t//3,ice if j%2 else violet)
+                rect(12+j,10+2*t,4-t//3,4-t//3,ice if j%2 else violet)
         elif index==4:
             oval(4,11,24,18,iron);oval(5,10,22,11,violet)
             line([(16-x,14-y),(16,15),(21,16)],mint)
