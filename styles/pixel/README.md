@@ -27,6 +27,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Forest Floor Creature Sprites](../../showcase/leafscurry-v0.1.0-contact-sheet.png) | [Sprites](../../portable/leafscurry) | [Guide](../../docs/LEAFSCURRY.md) |
 | [Forest Insect Sprites](../../showcase/glintbug-v0.1.0-contact-sheet.png) | [Sprites](../../portable/glintbug) | [Guide](../../docs/GLINTBUG.md) |
 | [Glowing Cave Creature Sprites](../../showcase/glimclick-v0.1.0-contact-sheet.png) | [Sprites](../../portable/glimclick) | [Guide](../../docs/GLIMCLICK.md) |
+| [Goose Flock Animations](../../showcase/meadowmarch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/meadowmarch) | [Guide](../../docs/MEADOWMARCH.md) |
 | [Lobster Landing and Tide Pool Sprites](../../showcase/shoretin-v0.1.0-contact-sheet.png) | [Sprites](../../portable/shoretin) | [Guide](../../docs/SHORETIN.md) |
 | [Marsh Wildlife Sprites](../../showcase/miredawn-v0.1.0-contact-sheet.png) | [Sprites](../../portable/miredawn) | [Guide](../../docs/MIREDAWN.md) |
 | [Medieval Character Sprites](../../showcase/burrowfolk-v0.1.0-contact-sheet.png) | [Villagers](../../portable/burrowfolk) | [Guide](../../docs/BURROWFOLK.md) |
@@ -211,6 +212,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Chicken Run Sprites](../../showcase/peckyard-v0.1.0-contact-sheet.png) | [Sprites](../../portable/peckyard) | [Guide](../../docs/PECKYARD.md) |
 | [Coffee Season Sprites](../../showcase/roastday-v0.1.0-contact-sheet.png) | [Sprites](../../portable/roastday) | [Guide](../../docs/ROASTDAY.md) |
 | [Cranberry Harvest Sprites](../../showcase/blushbog-v0.1.0-contact-sheet.png) | [Sprites](../../portable/blushbog) | [Guide](../../docs/BLUSHBOG.md) |
+| [Crocus Irrigation Tiles](../../showcase/crocusspring-v0.1.0-contact-sheet.png) | [Tiles](../../portable/crocusspring) | [Guide](../../docs/CROCUSSPRING.md) |
 | [Crop Growth Animations](../../showcase/hoprise-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hoprise) | [Guide](../../docs/HOPRISE.md) |
 | [Dragon Fruit Harvest Sprites](../../showcase/pitayapick-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pitayapick) | [Guide](../../docs/PITAYAPICK.md) |
 | [Farm Animal Feeding Animations](../../showcase/pasturetide-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pasturetide) | [Guide](../../docs/PASTURETIDE.md) |
@@ -218,6 +220,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Farm Worker Animations](../../showcase/fieldbeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fieldbeat) | [Guide](../../docs/FIELDBEAT.md) |
 | [Farmyard Sprites](../../showcase/hedgefield-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hedgefield) | [Guide](../../docs/HEDGEFIELD.md) |
 | [Goose Meadow Sprites](../../showcase/flockfeed-v0.1.0-contact-sheet.png) | [Sprites](../../portable/flockfeed) | [Guide](../../docs/FLOCKFEED.md) |
+| [Goose Meadow Trail Tiles](../../showcase/grassrun-v0.1.0-contact-sheet.png) | [Tiles](../../portable/grassrun) | [Guide](../../docs/GRASSRUN.md) |
 | [Grain Farm Machinery Sprites](../../showcase/reelcrop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/reelcrop) | [Guide](../../docs/REELCROP.md) |
 | [Grain Field Tractor Track Tiles](../../showcase/stubblelane-v0.1.0-contact-sheet.png) | [Tiles](../../portable/stubblelane) | [Guide](../../docs/STUBBLELANE.md) |
 | [Heathland Beekeeping Sprites](../../showcase/briarbell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/briarbell) | [Guide](../../docs/BRIARBELL.md) |
@@ -240,6 +243,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Root Cellar Sprites](../../showcase/croproot-v0.1.0-contact-sheet.png) | [Sprites](../../portable/croproot) | [Guide](../../docs/CROPROOT.md) |
 | [Rooted Crop Sprites](../../showcase/bitgarden-v0.1.0-contact-sheet.png) | [Rooted crops](../../portable/bitgarden) | [Guide](../../docs/BITGARDEN.md) |
 | [Saffron Crocus Farm Sprites](../../showcase/goldpollen-v0.1.0-contact-sheet.png) | [Sprites](../../portable/goldpollen) | [Guide](../../docs/GOLDPOLLEN.md) |
+| [Saffron Harvest Animations](../../showcase/saffronwind-v0.1.0-contact-sheet.png) | [Sprites](../../portable/saffronwind) | [Guide](../../docs/SAFFRONWIND.md) |
 | [Stable Yard Fence Tiles](../../showcase/coachyard-v0.1.0-contact-sheet.png) | [Tiles](../../portable/coachyard) | [Guide](../../docs/COACHYARD.md) |
 | [Vegetable Preserving Sprites](../../showcase/jarvine-v0.1.0-contact-sheet.png) | [Sprites](../../portable/jarvine) | [Guide](../../docs/JARVINE.md) |
 | [Winter Garden and Pickling Sprites](../../showcase/frostjar-v0.1.0-contact-sheet.png) | [Sprites](../../portable/frostjar) | [Guide](../../docs/FROSTJAR.md) |
@@ -265,6 +269,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Mountain Path and Stair Tiles](../../showcase/cragroute-v0.1.0-contact-sheet.png) | [Mountain trails](../../portable/cragroute) | [Guide](../../docs/CRAGROUTE.md) |
 | [Mountain Trail Sprites](../../showcase/taluspass-v0.1.0-contact-sheet.png) | [Sprites](../../portable/taluspass) | [Guide](../../docs/TALUSPASS.md) |
 | [Peat and Log Road Tiles](../../showcase/peatwalk-v0.1.0-contact-sheet.png) | [Road tiles](../../portable/peatwalk) | [Guide](../../docs/PEATWALK.md) |
+| [Polar Ice Fracture Tiles](../../showcase/icefault-v0.1.0-contact-sheet.png) | [Tiles](../../portable/icefault) | [Guide](../../docs/ICEFAULT.md) |
 | [Rainforest Ruin Path Tiles](../../showcase/sunkenroad-v0.1.0-contact-sheet.png) | [Tiles](../../portable/sunkenroad) | [Guide](../../docs/SUNKENROAD.md) |
 | [Salt Flat Road Tiles](../../showcase/brinetrace-v0.1.0-contact-sheet.png) | [Terrain tiles](../../portable/brinetrace) | [Guide](../../docs/BRINETRACE.md) |
 | [Savanna Field Camp Sprites](../../showcase/thorncamp-v0.1.0-contact-sheet.png) | [Sprites](../../portable/thorncamp) | [Guide](../../docs/THORNCAMP.md) |
@@ -352,6 +357,8 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Butterfly Garden Sprites](../../showcase/petalflight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/petalflight) | [Guide](../../docs/PETALFLIGHT.md) |
 | [Carnivorous Bog Sprites](../../showcase/mawfen-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mawfen) | [Guide](../../docs/MAWFEN.md) |
 | [Cherry Courtyard Sprites](../../showcase/pinkwind-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pinkwind) | [Guide](../../docs/PINKWIND.md) |
+| [Cherry Garden Animations](../../showcase/petalrain-v0.1.0-contact-sheet.png) | [Sprites](../../portable/petalrain) | [Guide](../../docs/PETALRAIN.md) |
+| [Cherry Garden Stepping Stone Tiles](../../showcase/cherrystone-v0.1.0-contact-sheet.png) | [Tiles](../../portable/cherrystone) | [Guide](../../docs/CHERRYSTONE.md) |
 | [Coppice Craft Sprites](../../showcase/hurdles-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hurdles) | [Guide](../../docs/HURDLES.md) |
 | [Fairy Garden Weather Effects](../../showcase/leafloop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/leafloop) | [Guide](../../docs/LEAFLOOP.md) |
 | [Formal Garden Hedge Tiles](../../showcase/mazeglen-v0.1.0-contact-sheet.png) | [Hedge maze tiles](../../portable/mazeglen) | [Guide](../../docs/MAZEGLEN.md) |
@@ -495,6 +502,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Pirate Island Sprites](../../showcase/redpennant-v0.1.0-contact-sheet.png) | [Sprites](../../portable/redpennant) | [Guide](../../docs/REDPENNANT.md) |
 | [Pirate Skiff Channel Tiles](../../showcase/reefrun-v0.1.0-contact-sheet.png) | [Tiles](../../portable/reefrun) | [Guide](../../docs/REEFRUN.md) |
 | [Pirate Treasure Effects](../../showcase/seahex-v0.1.0-contact-sheet.png) | [Sprites](../../portable/seahex) | [Guide](../../docs/SEAHEX.md) |
+| [Polar Shore Effects](../../showcase/frostsurf-v0.1.0-contact-sheet.png) | [Sprites](../../portable/frostsurf) | [Guide](../../docs/FROSTSURF.md) |
 | [Reef Swimming Animations](../../showcase/finflow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/finflow) | [Guide](../../docs/FINFLOW.md) |
 | [River Otter Fishing Sprites](../../showcase/otterloot-v0.1.0-contact-sheet.png) | [Sprites](../../portable/otterloot) | [Guide](../../docs/OTTERLOOT.md) |
 | [Seafront Rental Sprites](../../showcase/surfwalk-v0.1.0-contact-sheet.png) | [Sprites](../../portable/surfwalk) | [Guide](../../docs/SURFWALK.md) |

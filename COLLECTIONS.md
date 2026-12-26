@@ -374,6 +374,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cherry Courtyard Sprites](showcase/pinkwind-v0.1.0-contact-sheet.png) · [Sprites](portable/pinkwind) · [Godot render](previews/pinkwind/pinkwind-v0.1.0-showcase.png) · [Setup](docs/PINKWIND.md)
 
+[Cherry Garden Animations](showcase/petalrain-v0.1.0-contact-sheet.png) · [Sprites](portable/petalrain) · [Godot render](previews/petalrain/petalrain-v0.1.0-showcase.png) · [Setup](docs/PETALRAIN.md)
+
+[Cherry Garden Stepping Stone Tiles](showcase/cherrystone-v0.1.0-contact-sheet.png) · [Tiles](portable/cherrystone) · [Godot render](previews/cherrystone/cherrystone-v0.1.0-showcase.png) · [Setup](docs/CHERRYSTONE.md)
+
 [Chestnut Drying House and Stall](showcase/nuthearth-v0.1.0-contact-sheet.png) · [Models](portable/nuthearth) · [Demo](previews/nuthearth/nuthearth-v0.1.0-preview.png) · [Guide](docs/NUTHEARTH.md)
 
 [Chestnut Harvest Sprites](showcase/burrgold-v0.1.0-contact-sheet.png) · [Sprites](portable/burrgold) · [Godot render](previews/burrgold/burrgold-v0.1.0-showcase.png) · [Setup](docs/BURRGOLD.md)
@@ -595,6 +599,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Cranberry Harvest Sprites](showcase/blushbog-v0.1.0-contact-sheet.png) · [Sprites](portable/blushbog) · [Godot render](previews/blushbog/blushbog-v0.1.0-showcase.png) · [Setup](docs/BLUSHBOG.md)
 
 [Cranberry Packing Shed](showcase/crimsoncrate-v0.1.0-contact-sheet.png) · [Models](portable/crimsoncrate) · [Demo](previews/crimsoncrate/crimsoncrate-v0.1.0-preview.png) · [Guide](docs/CRIMSONCRATE.md)
+
+[Crocus Irrigation Tiles](showcase/crocusspring-v0.1.0-contact-sheet.png) · [Tiles](portable/crocusspring) · [Godot render](previews/crocusspring/crocusspring-v0.1.0-showcase.png) · [Setup](docs/CROCUSSPRING.md)
 
 [Crop Growth Animations](showcase/hoprise-v0.1.0-contact-sheet.png) · [Sprites](portable/hoprise) · [Godot render](previews/hoprise/hoprise-v0.1.0-showcase.png) · [Setup](docs/HOPRISE.md)
 
@@ -924,7 +930,11 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Gondola Landing Sprites](showcase/lagoontide-v0.1.0-contact-sheet.png) · [Sprites](portable/lagoontide) · [Godot render](previews/lagoontide/lagoontide-v0.1.0-showcase.png) · [Setup](docs/LAGOONTIDE.md)
 
+[Goose Flock Animations](showcase/meadowmarch-v0.1.0-contact-sheet.png) · [Sprites](portable/meadowmarch) · [Godot render](previews/meadowmarch/meadowmarch-v0.1.0-showcase.png) · [Setup](docs/MEADOWMARCH.md)
+
 [Goose Meadow Sprites](showcase/flockfeed-v0.1.0-contact-sheet.png) · [Sprites](portable/flockfeed) · [Godot render](previews/flockfeed/flockfeed-v0.1.0-showcase.png) · [Setup](docs/FLOCKFEED.md)
+
+[Goose Meadow Trail Tiles](showcase/grassrun-v0.1.0-contact-sheet.png) · [Tiles](portable/grassrun) · [Godot render](previews/grassrun/grassrun-v0.1.0-showcase.png) · [Setup](docs/GRASSRUN.md)
 
 [Gothic Abbey Cloister](showcase/vaultarch-v0.1.0-contact-sheet.png) · [Models](portable/vaultarch) · [Demo](previews/vaultarch/vaultarch-v0.1.0-preview.png) · [Guide](docs/VAULTARCH.md)
 
@@ -1696,6 +1706,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Planetarium Star Map Tiles](showcase/orbitchart-v0.1.0-contact-sheet.png) · [Tiles](portable/orbitchart) · [Godot render](previews/orbitchart/orbitchart-v0.1.0-showcase.png) · [Setup](docs/ORBITCHART.md)
 
+[Polar Ice Fracture Tiles](showcase/icefault-v0.1.0-contact-sheet.png) · [Tiles](portable/icefault) · [Godot render](previews/icefault/icefault-v0.1.0-showcase.png) · [Setup](docs/ICEFAULT.md)
+
+[Polar Shore Effects](showcase/frostsurf-v0.1.0-contact-sheet.png) · [Sprites](portable/frostsurf) · [Godot render](previews/frostsurf/frostsurf-v0.1.0-showcase.png) · [Setup](docs/FROSTSURF.md)
+
 [Polar Wildlife](showcase/floeherd-v0.1.0-contact-sheet.png) · [Models](portable/floeherd) · [Demo](previews/floeherd/floeherd-v0.1.0-preview.png) · [Guide](docs/FLOEHERD.md)
 
 [Pomegranate Juice Workshop](showcase/rubypress-v0.1.0-contact-sheet.png) · [Models](portable/rubypress) · [Demo](previews/rubypress/rubypress-v0.1.0-preview.png) · [Guide](docs/RUBYPRESS.md)
@@ -1937,6 +1951,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Saddle Making Equipment](showcase/reinwright-v0.1.0-contact-sheet.png) · [Models](portable/reinwright) · [Demo](previews/reinwright/reinwright-v0.1.0-preview.png) · [Guide](docs/REINWRIGHT.md)
 
 [Saffron Crocus Farm Sprites](showcase/goldpollen-v0.1.0-contact-sheet.png) · [Sprites](portable/goldpollen) · [Godot render](previews/goldpollen/goldpollen-v0.1.0-showcase.png) · [Setup](docs/GOLDPOLLEN.md)
+
+[Saffron Harvest Animations](showcase/saffronwind-v0.1.0-contact-sheet.png) · [Sprites](portable/saffronwind) · [Godot render](previews/saffronwind/saffronwind-v0.1.0-showcase.png) · [Setup](docs/SAFFRONWIND.md)
 
 [Sail Making Loft](showcase/boltloft-v0.1.0-contact-sheet.png) · [Models](portable/boltloft) · [Demo](previews/boltloft/boltloft-v0.1.0-preview.png) · [Guide](docs/BOLTLOFT.md)
 

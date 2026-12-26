@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Saffron Harvest Animations, Goose Flock Animations, Polar Shore Effects, Cherry Garden Animations, Crocus Irrigation Tiles, Goose Meadow Trail Tiles, Polar Ice Fracture Tiles, Cherry Garden Stepping Stone Tiles.
+
 - Added Stylized Iceberg Coast, Stylized Seal Colony, Iceberg Coast Sprites, Painted Blossom Courtyard, Painted Flowering Cherry Trees, Cherry Courtyard Sprites.
 
 - Added Alchemist Reaction Effects, Coaching Inn Yard Animations, Moonlit Fen Animations, Moth Sanctuary Effects, Alchemist Pipe Tiles, Stable Yard Fence Tiles, Moonlit Fen Channel Tiles, Moth Sanctuary Mosaic Tiles.

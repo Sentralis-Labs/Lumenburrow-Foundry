@@ -737,6 +737,14 @@ rushway
 wingpath
 sealwake
 pinkwind
+saffronwind
+meadowmarch
+frostsurf
+petalrain
+crocusspring
+grassrun
+icefault
+cherrystone
 saltspur
 scentstall
 skyplume
@@ -1053,6 +1061,14 @@ COLLECTIONS = {
     "wingpath": ("wingpath.json", "0.1.0"),
     "sealwake": ("sealwake.json", "0.1.0"),
     "pinkwind": ("pinkwind.json", "0.1.0"),
+    "saffronwind": ("saffronwind.json", "0.1.0"),
+    "meadowmarch": ("meadowmarch.json", "0.1.0"),
+    "frostsurf": ("frostsurf.json", "0.1.0"),
+    "petalrain": ("petalrain.json", "0.1.0"),
+    "crocusspring": ("crocusspring.json", "0.1.0"),
+    "grassrun": ("grassrun.json", "0.1.0"),
+    "icefault": ("icefault.json", "0.1.0"),
+    "cherrystone": ("cherrystone.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -3362,6 +3378,30 @@ def audit(base):
         path = f"portable/pinkwind/{filename}.png"
         png(path, (width,32))
         claim(files, path, "pinkwind " + filename)
+    for filename,width in (("atlas",512),("picking",256)):
+        path = f"portable/saffronwind/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "saffronwind " + filename)
+    for filename,width in (("atlas",512),("flocking",256)):
+        path = f"portable/meadowmarch/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "meadowmarch " + filename)
+    for filename,width in (("atlas",512),("polar",256)):
+        path = f"portable/frostsurf/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "frostsurf " + filename)
+    for filename,width in (("atlas",512),("spring",256)):
+        path = f"portable/petalrain/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "petalrain " + filename)
+    png("portable/crocusspring/atlas.png", (512,32))
+    claim(files, "portable/crocusspring/atlas.png", "crocusspring atlas")
+    png("portable/grassrun/atlas.png", (512,32))
+    claim(files, "portable/grassrun/atlas.png", "grassrun atlas")
+    png("portable/icefault/atlas.png", (512,32))
+    claim(files, "portable/icefault/atlas.png", "icefault atlas")
+    png("portable/cherrystone/atlas.png", (512,32))
+    claim(files, "portable/cherrystone/atlas.png", "cherrystone atlas")
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
