@@ -118,6 +118,7 @@ for index, name in enumerate(["cocoon","larva","emerge","luna","antenna","dust",
                 b=a+j*pi/2
                 rune(16+round(10*cos(b)),16+round(11*sin(b)),2,glass if j%2 else gold)
             rune(16,16,5+x,rose)
+            rune(16,16+y,1,ivory)
     animate(0)
     bounds = cell.getbbox()
     if not bounds or min(bounds[:2]) < 2 or max(bounds[2:]) > 30:
