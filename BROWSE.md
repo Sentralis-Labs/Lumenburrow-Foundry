@@ -6,22 +6,22 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [76](#animals-and-characters-3d) | [44](#animals-and-characters-2d) |
+| [Animals and characters](#animals-and-characters) | [77](#animals-and-characters-3d) | [44](#animals-and-characters-2d) |
 | [Architecture and interiors](#architecture-and-interiors) | [102](#architecture-and-interiors-3d) | [20](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [25](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [32](#caves-and-mining-3d) | [9](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [72](#crafts-and-workshops-3d) | [30](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [75](#fantasy-and-magic-3d) | [46](#fantasy-and-magic-2d) |
-| [Farms and food production](#farms-and-food-production) | [99](#farms-and-food-production-3d) | [42](#farms-and-food-production-2d) |
+| [Farms and food production](#farms-and-food-production) | [100](#farms-and-food-production-3d) | [42](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [42](#landscapes-and-trails-3d) | [26](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [45](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [30](#music-and-festivals-3d) | [11](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [47](#plants-and-gardens-3d) | [21](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [54](#public-services-and-utilities-3d) | [16](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [60](#roads-and-transportation-3d) | [20](#roads-and-transportation-2d) |
-| [Shops and hospitality](#shops-and-hospitality) | [46](#shops-and-hospitality-3d) | [19](#shops-and-hospitality-2d) |
+| [Shops and hospitality](#shops-and-hospitality) | [47](#shops-and-hospitality-3d) | [20](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [38](#sports-and-recreation-3d) | [19](#sports-and-recreation-2d) |
-| [Waterways and seafaring](#waterways-and-seafaring) | [47](#waterways-and-seafaring-3d) | [33](#waterways-and-seafaring-2d) |
+| [Waterways and seafaring](#waterways-and-seafaring) | [48](#waterways-and-seafaring-3d) | [34](#waterways-and-seafaring-2d) |
 
 ## Animals and characters
 
@@ -98,6 +98,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Stylized North Atlantic Seabirds](showcase/aeriecliff-v0.1.0-contact-sheet.png) | [Models](portable/aeriecliff) | [Guide](docs/AERIECLIFF.md) |
 | [Stylized Pond Amphibians](showcase/reedcall-v0.1.0-contact-sheet.png) | [Models](portable/reedcall) | [Guide](docs/REEDCALL.md) |
 | [Stylized Seal Colony](showcase/sealbank-v0.1.0-contact-sheet.png) | [Models](portable/sealbank) | [Guide](docs/SEALBANK.md) |
+| [Stylized Shore Crabs](showcase/pinchwalk-v0.1.0-contact-sheet.png) | [Models](portable/pinchwalk) | [Guide](docs/PINCHWALK.md) |
 | [Stylized Spice Merchants](showcase/dunekit-v0.1.0-contact-sheet.png) | [Models](portable/dunekit) | [Guide](docs/DUNEKIT.md) |
 | [Stylized Thermal Spring Wildlife](showcase/heatfin-v0.1.0-contact-sheet.png) | [Models](portable/heatfin) | [Guide](docs/HEATFIN.md) |
 | [Tropical Aquarium Fish](showcase/finpool-v0.1.0-contact-sheet.png) | [Models](portable/finpool) | [Guide](docs/FINPOOL.md) |
@@ -767,6 +768,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Pickling Cellar](showcase/dillcroft-v0.1.0-contact-sheet.png) | [Models](portable/dillcroft) | [Guide](docs/DILLCROFT.md) |
 | [Pomegranate Juice Workshop](showcase/rubypress-v0.1.0-contact-sheet.png) | [Models](portable/rubypress) | [Guide](docs/RUBYPRESS.md) |
 | [Pomegranate Orchard](showcase/redcrown-v0.1.0-contact-sheet.png) | [Models](portable/redcrown) | [Guide](docs/REDCROWN.md) |
+| [Retro Sundae Desserts](showcase/scooptop-v0.1.0-contact-sheet.png) | [Models](portable/scooptop) | [Guide](docs/SCOOPTOP.md) |
 | [Rice Terrace Irrigation](showcase/stepwater-v0.1.0-contact-sheet.png) | [Models](portable/stepwater) | [Guide](docs/STEPWATER.md) |
 | [Rice Terraces and Harvest Sled](showcase/paddygold-v0.1.0-contact-sheet.png) | [Models](portable/paddygold) | [Guide](docs/PADDYGOLD.md) |
 | [Root Vegetable Harvest](showcase/ridgecrop-v0.1.0-contact-sheet.png) | [Models](portable/ridgecrop) | [Guide](docs/RIDGECROP.md) |
@@ -1368,6 +1370,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Painted Bookseller Displays](showcase/quillcase-v0.1.0-contact-sheet.png) | [Models](portable/quillcase) | [Guide](docs/QUILLCASE.md) |
 | [Pastry Shop Displays](showcase/nouvelle-v0.1.0-contact-sheet.png) | [Models](portable/nouvelle) | [Guide](docs/NOUVELLE.md) |
 | [Retro Drive-In Cinema](showcase/starparking-v0.1.0-contact-sheet.png) | [Models](portable/starparking) | [Guide](docs/STARPARKING.md) |
+| [Retro Ice Cream Parlor](showcase/sodaparlor-v0.1.0-contact-sheet.png) | [Models](portable/sodaparlor) | [Guide](docs/SODAPARLOR.md) |
 | [Retro Motel Room Furniture](showcase/mintroom-v0.1.0-contact-sheet.png) | [Models](portable/mintroom) | [Guide](docs/MINTROOM.md) |
 | [Retro Neon Night Market](showcase/nightsplice-v0.1.0-contact-sheet.png) | [Models](portable/nightsplice) | [Guide](docs/NIGHTSPLICE.md) |
 | [Retro Video Rental Store](showcase/tapestore-v0.1.0-contact-sheet.png) | [Models](portable/tapestore) | [Guide](docs/TAPESTORE.md) |
@@ -1397,6 +1400,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Drive-In Cinema Sprites](showcase/lotlight-v0.1.0-contact-sheet.png) | [Sprites](portable/lotlight) | [Guide](docs/LOTLIGHT.md) |
 | [Fish Market Sprites](showcase/fishyard-v0.1.0-contact-sheet.png) | [Sprites](portable/fishyard) | [Guide](docs/FISHYARD.md) |
 | [Florist Shop Sprites](showcase/roseloop-v0.1.0-contact-sheet.png) | [Sprites](portable/roseloop) | [Guide](docs/ROSELOOP.md) |
+| [Ice Cream Parlor Sprites](showcase/chillcone-v0.1.0-contact-sheet.png) | [Sprites](portable/chillcone) | [Guide](docs/CHILLCONE.md) |
 | [Mall Shopping Sprites](showcase/mallcard-v0.1.0-contact-sheet.png) | [Sprites](portable/mallcard) | [Guide](docs/MALLCARD.md) |
 | [Mouse Village Sprites](showcase/nibblenook-v0.1.0-contact-sheet.png) | [Sprites](portable/nibblenook) | [Guide](docs/NIBBLENOOK.md) |
 | [Mushroom Inn Sprites](showcase/hearthcap-v0.1.0-contact-sheet.png) | [Sprites](portable/hearthcap) | [Guide](docs/HEARTHCAP.md) |
@@ -1533,6 +1537,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Ship Rope Finishing Tools](showcase/tarhaven-v0.1.0-contact-sheet.png) | [Models](portable/tarhaven) | [Guide](docs/TARHAVEN.md) |
 | [Ship Supply Shop](showcase/tallowquay-v0.1.0-contact-sheet.png) | [Models](portable/tallowquay) | [Guide](docs/TALLOWQUAY.md) |
 | [Shipbuilding Yard](showcase/ribshore-v0.1.0-contact-sheet.png) | [Models](portable/ribshore) | [Guide](docs/RIBSHORE.md) |
+| [Stylized Shell Beach](showcase/spiraltide-v0.1.0-contact-sheet.png) | [Models](portable/spiraltide) | [Guide](docs/SPIRALTIDE.md) |
 | [Sunken Shipwreck Modules](showcase/brinebreak-v0.1.0-contact-sheet.png) | [Models](portable/brinebreak) | [Guide](docs/BRINEBREAK.md) |
 | [Tidal Channel Modules](showcase/ebbcut-v0.1.0-contact-sheet.png) | [Models](portable/ebbcut) | [Guide](docs/EBBCUT.md) |
 | [Tidal Restoration Nursery](showcase/propbank-v0.1.0-contact-sheet.png) | [Models](portable/propbank) | [Guide](docs/PROPBANK.md) |
@@ -1581,6 +1586,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Reef Swimming Animations](showcase/finflow-v0.1.0-contact-sheet.png) | [Sprites](portable/finflow) | [Guide](docs/FINFLOW.md) |
 | [River Otter Fishing Sprites](showcase/otterloot-v0.1.0-contact-sheet.png) | [Sprites](portable/otterloot) | [Guide](docs/OTTERLOOT.md) |
 | [Seafront Rental Sprites](showcase/surfwalk-v0.1.0-contact-sheet.png) | [Sprites](portable/surfwalk) | [Guide](docs/SURFWALK.md) |
+| [Shell Beach Sprites](showcase/shellsprint-v0.1.0-contact-sheet.png) | [Sprites](portable/shellsprint) | [Guide](docs/SHELLSPRINT.md) |
 | [Sunken City Sprites](showcase/sonarring-v0.1.0-contact-sheet.png) | [Sprites](portable/sonarring) | [Guide](docs/SONARRING.md) |
 | [Tidal Channel Tiles](showcase/mudrun-v0.1.0-contact-sheet.png) | [Channel tiles](portable/mudrun) | [Guide](docs/MUDRUN.md) |
 | [Tide Pool Playground Sprites](showcase/saltstar-v0.1.0-contact-sheet.png) | [Sprites](portable/saltstar) | [Guide](docs/SALTSTAR.md) |

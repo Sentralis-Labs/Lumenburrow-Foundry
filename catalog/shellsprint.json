@@ -1,0 +1,756 @@
+{
+  "shellsprint.conch": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art conch",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shellsprint/conch.png",
+    "license": "CC0-1.0",
+    "name": "Conch",
+    "preview": "portable/shellsprint/conch.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "5f1e99918b7d4f2fa6bf6177b419e7e61f475e122fc7b11072a5b4d9b3661936",
+    "source": "source/shellsprint.py",
+    "style": "pixel-art",
+    "subcategory": "conch",
+    "tags": [
+      "shore",
+      "shell",
+      "crab",
+      "conch"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "shore",
+      "shell"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "shellsprint.crab": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "scuttle": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/shellsprint/scuttling.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art crab",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shellsprint/crab.png",
+    "license": "CC0-1.0",
+    "name": "Crab",
+    "preview": "portable/shellsprint/crab.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "97b8cc045cae4dc54124c0c4b744bb8286fc64a7f51303a9c546f3ead026856b",
+    "source": "source/shellsprint.py",
+    "style": "pixel-art",
+    "subcategory": "crab",
+    "tags": [
+      "shore",
+      "shell",
+      "crab",
+      "crab"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "shore",
+      "shell"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "shellsprint.crystal": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art crystal",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shellsprint/crystal.png",
+    "license": "CC0-1.0",
+    "name": "Crystal",
+    "preview": "portable/shellsprint/crystal.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "48b0ee5866dede3301bebded1d9a19c53f24194e9be591449c0ed9065ac22fe5",
+    "source": "source/shellsprint.py",
+    "style": "pixel-art",
+    "subcategory": "crystal",
+    "tags": [
+      "shore",
+      "shell",
+      "crab",
+      "crystal"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "shore",
+      "shell"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "shellsprint.decorator": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art decorator",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shellsprint/decorator.png",
+    "license": "CC0-1.0",
+    "name": "Decorator",
+    "preview": "portable/shellsprint/decorator.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "2305de5f179978811a13886b93eca0506f6ceb9600e139a7f3bc7ee29e0cfc00",
+    "source": "source/shellsprint.py",
+    "style": "pixel-art",
+    "subcategory": "decorator",
+    "tags": [
+      "shore",
+      "shell",
+      "crab",
+      "decorator"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "shore",
+      "shell"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "shellsprint.fiddler": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art fiddler",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shellsprint/fiddler.png",
+    "license": "CC0-1.0",
+    "name": "Fiddler",
+    "preview": "portable/shellsprint/fiddler.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "2b6ee23fd0a2560c35b7c15c262a10e3f37b7839ab7315c47e70ab62971e5b22",
+    "source": "source/shellsprint.py",
+    "style": "pixel-art",
+    "subcategory": "fiddler",
+    "tags": [
+      "shore",
+      "shell",
+      "crab",
+      "fiddler"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "shore",
+      "shell"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "shellsprint.fluted": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art fluted",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shellsprint/fluted.png",
+    "license": "CC0-1.0",
+    "name": "Fluted",
+    "preview": "portable/shellsprint/fluted.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7d3505cce713da62c8f5949373c2452c32e7cc24e8a0ed50bbc9e94f1d4fec4e",
+    "source": "source/shellsprint.py",
+    "style": "pixel-art",
+    "subcategory": "fluted",
+    "tags": [
+      "shore",
+      "shell",
+      "crab",
+      "fluted"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "shore",
+      "shell"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "shellsprint.hermit": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art hermit",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shellsprint/hermit.png",
+    "license": "CC0-1.0",
+    "name": "Hermit",
+    "preview": "portable/shellsprint/hermit.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "98881ca6f081bf5032d0f6f717e6654192658ac868f3ca25ab4415c863ac1e1f",
+    "source": "source/shellsprint.py",
+    "style": "pixel-art",
+    "subcategory": "hermit",
+    "tags": [
+      "shore",
+      "shell",
+      "crab",
+      "hermit"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "shore",
+      "shell"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "shellsprint.kelp": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art kelp",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shellsprint/kelp.png",
+    "license": "CC0-1.0",
+    "name": "Kelp",
+    "preview": "portable/shellsprint/kelp.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "e695a3c174044db8b589e489b2117ae061739e585315e86e2233625f33aae0b3",
+    "source": "source/shellsprint.py",
+    "style": "pixel-art",
+    "subcategory": "kelp",
+    "tags": [
+      "shore",
+      "shell",
+      "crab",
+      "kelp"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "shore",
+      "shell"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "shellsprint.pearl": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art pearl",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shellsprint/pearl.png",
+    "license": "CC0-1.0",
+    "name": "Pearl",
+    "preview": "portable/shellsprint/pearl.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1ae5369a429f7ca4f2230a528237bc9414d507ace531239493471c59d22c99e5",
+    "source": "source/shellsprint.py",
+    "style": "pixel-art",
+    "subcategory": "pearl",
+    "tags": [
+      "shore",
+      "shell",
+      "crab",
+      "pearl"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "shore",
+      "shell"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "shellsprint.pool": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art pool",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shellsprint/pool.png",
+    "license": "CC0-1.0",
+    "name": "Pool",
+    "preview": "portable/shellsprint/pool.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "24f1aafbcc5b285809508c968451b929cd2e173d22e037a2b5a05224ec79c11a",
+    "source": "source/shellsprint.py",
+    "style": "pixel-art",
+    "subcategory": "pool",
+    "tags": [
+      "shore",
+      "shell",
+      "crab",
+      "pool"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "shore",
+      "shell"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "shellsprint.scallop": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art scallop",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shellsprint/scallop.png",
+    "license": "CC0-1.0",
+    "name": "Scallop",
+    "preview": "portable/shellsprint/scallop.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "53720ef2460baada8529dae9a3468ba0d7a9f8a7bc7850ce76d86638324852ce",
+    "source": "source/shellsprint.py",
+    "style": "pixel-art",
+    "subcategory": "scallop",
+    "tags": [
+      "shore",
+      "shell",
+      "crab",
+      "scallop"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "shore",
+      "shell"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "shellsprint.spider": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art spider",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shellsprint/spider.png",
+    "license": "CC0-1.0",
+    "name": "Spider",
+    "preview": "portable/shellsprint/spider.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "041bf0f870cefadcbe6636bf5022f0f9cbac89b5789939d2e30b230b2e645680",
+    "source": "source/shellsprint.py",
+    "style": "pixel-art",
+    "subcategory": "spider",
+    "tags": [
+      "shore",
+      "shell",
+      "crab",
+      "spider"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "shore",
+      "shell"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "shellsprint.spiral": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art spiral",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shellsprint/spiral.png",
+    "license": "CC0-1.0",
+    "name": "Spiral",
+    "preview": "portable/shellsprint/spiral.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "224024ac9ff4171ea082aab79de66beee4dfd286d8f253e554534aaef5b412a4",
+    "source": "source/shellsprint.py",
+    "style": "pixel-art",
+    "subcategory": "spiral",
+    "tags": [
+      "shore",
+      "shell",
+      "crab",
+      "spiral"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "shore",
+      "shell"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "shellsprint.stacks": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art stacks",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shellsprint/stacks.png",
+    "license": "CC0-1.0",
+    "name": "Stacks",
+    "preview": "portable/shellsprint/stacks.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "86131d6d7a6dd6efb5c856a453035bf95e79ebba30b7aa91713594cb4d1ee635",
+    "source": "source/shellsprint.py",
+    "style": "pixel-art",
+    "subcategory": "stacks",
+    "tags": [
+      "shore",
+      "shell",
+      "crab",
+      "stacks"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "shore",
+      "shell"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "shellsprint.star": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art star",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shellsprint/star.png",
+    "license": "CC0-1.0",
+    "name": "Star",
+    "preview": "portable/shellsprint/star.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "642f5607ff5340bb69156f3984b16f52fec663fd97ad3853162c902e2ee1a0ef",
+    "source": "source/shellsprint.py",
+    "style": "pixel-art",
+    "subcategory": "star",
+    "tags": [
+      "shore",
+      "shell",
+      "crab",
+      "star"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "shore",
+      "shell"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "shellsprint.swimmer": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art swimmer",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shellsprint/swimmer.png",
+    "license": "CC0-1.0",
+    "name": "Swimmer",
+    "preview": "portable/shellsprint/swimmer.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "0918b37bfd166546c9d942b843f85079f54a13979a495d1c1fccdf82b9dfcd5e",
+    "source": "source/shellsprint.py",
+    "style": "pixel-art",
+    "subcategory": "swimmer",
+    "tags": [
+      "shore",
+      "shell",
+      "crab",
+      "swimmer"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "shore",
+      "shell"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

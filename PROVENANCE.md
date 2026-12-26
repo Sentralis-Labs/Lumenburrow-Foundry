@@ -795,3 +795,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Gothic Masquerade Ballroom | source/masquehall.py, source/mesh.py | Original AI-assisted Gothic Masquerade Ballroom artwork. No third-party material. |
 | Gothic Masked Dancers | source/velvetstep.py, source/mesh.py | Original AI-assisted Gothic Masked Dancers artwork. No third-party material. |
 | Masquerade Ball Sprites | source/ribbonvalse.py | Original AI-assisted Masquerade Ball Sprites artwork. No third-party material. The waltzing loop extends the dancer and the atlas combines the individual sprites. |
+| Stylized Shell Beach | source/spiraltide.py, source/mesh.py | Original AI-assisted Stylized Shell Beach artwork. No third-party material. |
+| Stylized Shore Crabs | source/pinchwalk.py, source/mesh.py | Original AI-assisted Stylized Shore Crabs artwork. No third-party material. |
+| Shell Beach Sprites | source/shellsprint.py | Original AI-assisted Shell Beach Sprites artwork. No third-party material. The scuttling loop extends the crab and the atlas combines the individual sprites. |
+| Retro Ice Cream Parlor | source/sodaparlor.py, source/mesh.py | Original AI-assisted Retro Ice Cream Parlor artwork. No third-party material. |
+| Retro Sundae Desserts | source/scooptop.py, source/mesh.py | Original AI-assisted Retro Sundae Desserts artwork. No third-party material. |
+| Ice Cream Parlor Sprites | source/chillcone.py | Original AI-assisted Ice Cream Parlor Sprites artwork. No third-party material. The dripping loop extends the cone and the atlas combines the individual sprites. |

@@ -1088,6 +1088,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Ice Cave Crossing](showcase/driftice-v0.1.0-contact-sheet.png) · [Models](portable/driftice) · [Demo](previews/driftice/driftice-v0.1.0-preview.png) · [Guide](docs/DRIFTICE.md)
 
+[Ice Cream Parlor Sprites](showcase/chillcone-v0.1.0-contact-sheet.png) · [Sprites](portable/chillcone) · [Godot render](previews/chillcone/chillcone-v0.1.0-showcase.png) · [Setup](docs/CHILLCONE.md)
+
 [Ice Harvest Equipment](showcase/winterhaul-v0.1.0-contact-sheet.png) · [Models](portable/winterhaul) · [Demo](previews/winterhaul/winterhaul-v0.1.0-preview.png) · [Guide](docs/WINTERHAUL.md)
 
 [Ice Hockey Sprites](showcase/rinkrush-v0.1.0-contact-sheet.png) · [Sprites](portable/rinkrush) · [Godot render](previews/rinkrush/rinkrush-v0.1.0-showcase.png) · [Setup](docs/RINKRUSH.md)
@@ -1842,6 +1844,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Retro Electric Streetcars](showcase/railshift-v0.1.0-contact-sheet.png) · [Models](portable/railshift) · [Demo](previews/railshift/railshift-v0.1.0-preview.png) · [Guide](docs/RAILSHIFT.md)
 
+[Retro Ice Cream Parlor](showcase/sodaparlor-v0.1.0-contact-sheet.png) · [Models](portable/sodaparlor) · [Demo](previews/sodaparlor/sodaparlor-v0.1.0-preview.png) · [Guide](docs/SODAPARLOR.md)
+
 [Retro Industrial Walkers](showcase/ironstep-v0.1.0-contact-sheet.png) · [Models](portable/ironstep) · [Demo](previews/ironstep/ironstep-v0.1.0-preview.png) · [Guide](docs/IRONSTEP.md)
 
 [Retro Laser Tag Arena](showcase/prismyard-v0.1.0-contact-sheet.png) · [Models](portable/prismyard) · [Demo](previews/prismyard/prismyard-v0.1.0-preview.png) · [Guide](docs/PRISMYARD.md)
@@ -1887,6 +1891,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Retro Street Couriers](showcase/dashcrew-v0.1.0-contact-sheet.png) · [Models](portable/dashcrew) · [Demo](previews/dashcrew/dashcrew-v0.1.0-preview.png) · [Guide](docs/DASHCREW.md)
 
 [Retro Street Railway Modules](showcase/tramway-v0.1.0-contact-sheet.png) · [Models](portable/tramway) · [Demo](previews/tramway/tramway-v0.1.0-preview.png) · [Guide](docs/TRAMWAY.md)
+
+[Retro Sundae Desserts](showcase/scooptop-v0.1.0-contact-sheet.png) · [Models](portable/scooptop) · [Demo](previews/scooptop/scooptop-v0.1.0-preview.png) · [Guide](docs/SCOOPTOP.md)
 
 [Retro Video Rental Store](showcase/tapestore-v0.1.0-contact-sheet.png) · [Models](portable/tapestore) · [Demo](previews/tapestore/tapestore-v0.1.0-preview.png) · [Guide](docs/TAPESTORE.md)
 
@@ -2040,6 +2046,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Sheep Shearing Equipment](showcase/fleecebay-v0.1.0-contact-sheet.png) · [Models](portable/fleecebay) · [Demo](previews/fleecebay/fleecebay-v0.1.0-preview.png) · [Guide](docs/FLEECEBAY.md)
 
+[Shell Beach Sprites](showcase/shellsprint-v0.1.0-contact-sheet.png) · [Sprites](portable/shellsprint) · [Godot render](previews/shellsprint/shellsprint-v0.1.0-showcase.png) · [Setup](docs/SHELLSPRINT.md)
+
 [Ship Rope Finishing Tools](showcase/tarhaven-v0.1.0-contact-sheet.png) · [Models](portable/tarhaven) · [Demo](previews/tarhaven/tarhaven-v0.1.0-preview.png) · [Guide](docs/TARHAVEN.md)
 
 [Ship Supply Shop](showcase/tallowquay-v0.1.0-contact-sheet.png) · [Models](portable/tallowquay) · [Demo](previews/tallowquay/tallowquay-v0.1.0-preview.png) · [Guide](docs/TALLOWQUAY.md)
@@ -2179,6 +2187,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Stylized Pond Amphibians](showcase/reedcall-v0.1.0-contact-sheet.png) · [Models](portable/reedcall) · [Demo](previews/reedcall/reedcall-v0.1.0-preview.png) · [Guide](docs/REEDCALL.md)
 
 [Stylized Seal Colony](showcase/sealbank-v0.1.0-contact-sheet.png) · [Models](portable/sealbank) · [Demo](previews/sealbank/sealbank-v0.1.0-preview.png) · [Guide](docs/SEALBANK.md)
+
+[Stylized Shell Beach](showcase/spiraltide-v0.1.0-contact-sheet.png) · [Models](portable/spiraltide) · [Demo](previews/spiraltide/spiraltide-v0.1.0-preview.png) · [Guide](docs/SPIRALTIDE.md)
+
+[Stylized Shore Crabs](showcase/pinchwalk-v0.1.0-contact-sheet.png) · [Models](portable/pinchwalk) · [Demo](previews/pinchwalk/pinchwalk-v0.1.0-preview.png) · [Guide](docs/PINCHWALK.md)
 
 [Stylized Spice Merchants](showcase/dunekit-v0.1.0-contact-sheet.png) · [Models](portable/dunekit) · [Demo](previews/dunekit/dunekit-v0.1.0-preview.png) · [Guide](docs/DUNEKIT.md)
 

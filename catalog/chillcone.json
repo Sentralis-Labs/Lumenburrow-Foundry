@@ -1,0 +1,756 @@
+{
+  "chillcone.booth": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art booth",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chillcone/booth.png",
+    "license": "CC0-1.0",
+    "name": "Booth",
+    "preview": "portable/chillcone/booth.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1e26be41500aea92ade88630d9e99fa71d2d6b840e547cd403f9d55678bfdd7d",
+    "source": "source/chillcone.py",
+    "style": "pixel-art",
+    "subcategory": "booth",
+    "tags": [
+      "retro",
+      "dessert",
+      "parlor",
+      "booth"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "retro",
+      "dessert"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "chillcone.case": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art case",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chillcone/case.png",
+    "license": "CC0-1.0",
+    "name": "Case",
+    "preview": "portable/chillcone/case.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3d5f991e14f3b83cb1c974e6dbf6c9ea644de0a0fe5741fd3a11b63694b503ee",
+    "source": "source/chillcone.py",
+    "style": "pixel-art",
+    "subcategory": "case",
+    "tags": [
+      "retro",
+      "dessert",
+      "parlor",
+      "case"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "retro",
+      "dessert"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "chillcone.cherries": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art cherries",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chillcone/cherries.png",
+    "license": "CC0-1.0",
+    "name": "Cherries",
+    "preview": "portable/chillcone/cherries.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "2f0f1d54ce190599a71ec55841f58b80c6d4ae4288d43afc47d9cda842669640",
+    "source": "source/chillcone.py",
+    "style": "pixel-art",
+    "subcategory": "cherries",
+    "tags": [
+      "retro",
+      "dessert",
+      "parlor",
+      "cherries"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "retro",
+      "dessert"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "chillcone.cone": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "melt": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/chillcone/dripping.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art cone",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chillcone/cone.png",
+    "license": "CC0-1.0",
+    "name": "Cone",
+    "preview": "portable/chillcone/cone.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a26a7cbbae060d95750a9571f393a8ffa70ef30bb2d69404f54ebda3b8bfdf0b",
+    "source": "source/chillcone.py",
+    "style": "pixel-art",
+    "subcategory": "cone",
+    "tags": [
+      "retro",
+      "dessert",
+      "parlor",
+      "cone"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "retro",
+      "dessert"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "chillcone.counter": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art counter",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chillcone/counter.png",
+    "license": "CC0-1.0",
+    "name": "Counter",
+    "preview": "portable/chillcone/counter.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "76d1062e8601a21aa1f44dc6ed8382008dec822d46717c923dd8fdb43c3fd1ee",
+    "source": "source/chillcone.py",
+    "style": "pixel-art",
+    "subcategory": "counter",
+    "tags": [
+      "retro",
+      "dessert",
+      "parlor",
+      "counter"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "retro",
+      "dessert"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "chillcone.floatcup": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art floatcup",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chillcone/floatcup.png",
+    "license": "CC0-1.0",
+    "name": "Floatcup",
+    "preview": "portable/chillcone/floatcup.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d7d94702f415057d4b1ab4581bf2684d84e23c88c4d49f6c68a71e8fd097471c",
+    "source": "source/chillcone.py",
+    "style": "pixel-art",
+    "subcategory": "floatcup",
+    "tags": [
+      "retro",
+      "dessert",
+      "parlor",
+      "floatcup"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "retro",
+      "dessert"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "chillcone.fountain": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art fountain",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chillcone/fountain.png",
+    "license": "CC0-1.0",
+    "name": "Fountain",
+    "preview": "portable/chillcone/fountain.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c1e1cdb3333285da4753e2167427af33daa8e1442874984c345c7b3089956fea",
+    "source": "source/chillcone.py",
+    "style": "pixel-art",
+    "subcategory": "fountain",
+    "tags": [
+      "retro",
+      "dessert",
+      "parlor",
+      "fountain"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "retro",
+      "dessert"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "chillcone.menu": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art menu",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chillcone/menu.png",
+    "license": "CC0-1.0",
+    "name": "Menu",
+    "preview": "portable/chillcone/menu.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "57f22cef8e40f7e5aa00f866d0f025257e0e894989a85717154f385ddac2e491",
+    "source": "source/chillcone.py",
+    "style": "pixel-art",
+    "subcategory": "menu",
+    "tags": [
+      "retro",
+      "dessert",
+      "parlor",
+      "menu"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "retro",
+      "dessert"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "chillcone.parfait": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art parfait",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chillcone/parfait.png",
+    "license": "CC0-1.0",
+    "name": "Parfait",
+    "preview": "portable/chillcone/parfait.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d441c22d09c02e2167e9ab29182b79acba5aa7498b29730d5cf684223b710e47",
+    "source": "source/chillcone.py",
+    "style": "pixel-art",
+    "subcategory": "parfait",
+    "tags": [
+      "retro",
+      "dessert",
+      "parlor",
+      "parfait"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "retro",
+      "dessert"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "chillcone.sign": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art sign",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chillcone/sign.png",
+    "license": "CC0-1.0",
+    "name": "Sign",
+    "preview": "portable/chillcone/sign.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "2bbd3a8558d6f89c721008230a3a9b37c294d306977292412f1f2fbe58ea19a4",
+    "source": "source/chillcone.py",
+    "style": "pixel-art",
+    "subcategory": "sign",
+    "tags": [
+      "retro",
+      "dessert",
+      "parlor",
+      "sign"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "retro",
+      "dessert"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "chillcone.split": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art split",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chillcone/split.png",
+    "license": "CC0-1.0",
+    "name": "Split",
+    "preview": "portable/chillcone/split.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "db8fcb4fac870e0e57b3d7d9af4fef9650f39b3f9cb9926155c2ef95b16c51a7",
+    "source": "source/chillcone.py",
+    "style": "pixel-art",
+    "subcategory": "split",
+    "tags": [
+      "retro",
+      "dessert",
+      "parlor",
+      "split"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "retro",
+      "dessert"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "chillcone.spoon": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art spoon",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chillcone/spoon.png",
+    "license": "CC0-1.0",
+    "name": "Spoon",
+    "preview": "portable/chillcone/spoon.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "ab202918aa78da2640e6f15bf7023bf636ea73e65ae3c61883b0c96fe65bef3f",
+    "source": "source/chillcone.py",
+    "style": "pixel-art",
+    "subcategory": "spoon",
+    "tags": [
+      "retro",
+      "dessert",
+      "parlor",
+      "spoon"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "retro",
+      "dessert"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "chillcone.stool": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art stool",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chillcone/stool.png",
+    "license": "CC0-1.0",
+    "name": "Stool",
+    "preview": "portable/chillcone/stool.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "157d185fc95272bb9eec4653db0d608d9225a6d89ad68859c0f620f8784da8fa",
+    "source": "source/chillcone.py",
+    "style": "pixel-art",
+    "subcategory": "stool",
+    "tags": [
+      "retro",
+      "dessert",
+      "parlor",
+      "stool"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "retro",
+      "dessert"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "chillcone.sundae": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art sundae",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chillcone/sundae.png",
+    "license": "CC0-1.0",
+    "name": "Sundae",
+    "preview": "portable/chillcone/sundae.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "40c12cd9224ed3f711ca4c4cc516aed793990474f96dc4dc0fa764352d78164f",
+    "source": "source/chillcone.py",
+    "style": "pixel-art",
+    "subcategory": "sundae",
+    "tags": [
+      "retro",
+      "dessert",
+      "parlor",
+      "sundae"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "retro",
+      "dessert"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "chillcone.twist": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art twist",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chillcone/twist.png",
+    "license": "CC0-1.0",
+    "name": "Twist",
+    "preview": "portable/chillcone/twist.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "997d983c179ea8a3aaa2c5a661f032525898a4787218b640a820a0950fe4f6ad",
+    "source": "source/chillcone.py",
+    "style": "pixel-art",
+    "subcategory": "twist",
+    "tags": [
+      "retro",
+      "dessert",
+      "parlor",
+      "twist"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "retro",
+      "dessert"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "chillcone.waffle": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art waffle",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/chillcone/waffle.png",
+    "license": "CC0-1.0",
+    "name": "Waffle",
+    "preview": "portable/chillcone/waffle.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "eedb62710b2afe69bf11027739e20f464129664202a64472c88dc49e28b3927e",
+    "source": "source/chillcone.py",
+    "style": "pixel-art",
+    "subcategory": "waffle",
+    "tags": [
+      "retro",
+      "dessert",
+      "parlor",
+      "waffle"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "retro",
+      "dessert"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

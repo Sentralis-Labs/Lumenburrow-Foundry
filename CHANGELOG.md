@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Stylized Shell Beach, Stylized Shore Crabs, Shell Beach Sprites, Retro Ice Cream Parlor, Retro Sundae Desserts, Ice Cream Parlor Sprites.
+
 - Added Cozy Hillside Grape Trellises, Cozy Raisin Drying Yard, Grape Harvest Sprites, Gothic Masquerade Ballroom, Gothic Masked Dancers, Masquerade Ball Sprites.
 
 - Added Drowned Archive Canal Tiles, Wind Temple Skybridge Tiles, Drive-In Cinema Lane Tiles, Squirrel Canopy Rope Tiles, Drowned Archive Puzzle Icons, Wind Temple Music Icons, Drive-In Playback Icons, Squirrel Canopy Action Icons.

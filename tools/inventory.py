@@ -302,6 +302,10 @@ vinebend
 raisinrack
 masquehall
 velvetstep
+spiraltide
+pinchwalk
+sodaparlor
+scooptop
 dunemouth
 coalcoil
 resinrow
@@ -771,6 +775,8 @@ reelpad
 acornhop
 sungrape
 ribbonvalse
+shellsprint
+chillcone
 saltspur
 scentstall
 skyplume
@@ -1109,6 +1115,8 @@ COLLECTIONS = {
     "acornhop": ("acornhop.json", "0.1.0"),
     "sungrape": ("sungrape.json", "0.1.0"),
     "ribbonvalse": ("ribbonvalse.json", "0.1.0"),
+    "shellsprint": ("shellsprint.json", "0.1.0"),
+    "chillcone": ("chillcone.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -1402,6 +1410,10 @@ COLLECTIONS = {
     "raisinrack": ("raisinrack.json", "0.1.0"),
     "masquehall": ("masquehall.json", "0.1.0"),
     "velvetstep": ("velvetstep.json", "0.1.0"),
+    "spiraltide": ("spiraltide.json", "0.1.0"),
+    "pinchwalk": ("pinchwalk.json", "0.1.0"),
+    "sodaparlor": ("sodaparlor.json", "0.1.0"),
+    "scooptop": ("scooptop.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -3502,6 +3514,14 @@ def audit(base):
         path = f"portable/ribbonvalse/{filename}.png"
         png(path, (width,32))
         claim(files, path, "ribbonvalse " + filename)
+    for filename,width in (("atlas",512),("scuttling",256)):
+        path = f"portable/shellsprint/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "shellsprint " + filename)
+    for filename,width in (("atlas",512),("dripping",256)):
+        path = f"portable/chillcone/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "chillcone " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
