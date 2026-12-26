@@ -18,9 +18,21 @@ def scene():
 
         for recipe, (_, _, _, poses) in items.items():
             for a, depth, h, yaw in poses if isinstance(poses, list) else [poses]:
+                if sign == "GARDEN SHED":
+                    if abs(a) == 2.5:
+                        continue
+                    if abs(a) == 3.85:
+                        a = 1.35 if a > 0 else -1.35
                 local("lockhouse."+recipe.__name__, a, -depth, h, yaw)
         local("door", 0, 2.6)
-        local("plaque", -2.48, 2.7335, 1.65, 0, sign)
+        if sign == "GARDEN SHED":
+            local("plaque", -1.4835, 1.25, 1.65, -90, sign)
+        else:
+            local("plaque", -2.48, 2.7335, 1.65, 0, sign)
+        if sign in ("BAKERY","GENERAL STORE"):
+            local("shade",2.5,2.72,1.96)
+        if sign == "BAKERY":
+            local("chimney",-2.6,-1.81,2.443)
         for row in contents:
             local(*row)
 
@@ -45,8 +57,11 @@ def scene():
         ("capnook.bed",-2.83,-1.14), ("capnook.table",2.36,-1.2),
         ("capnook.seat",2.36,.08,.125,180), ("storage",-2.57,1.74)],-1)
     room(12,9,"GARDEN SHED",[
-        ("graftshop.bench",2.3,-1.88), ("graftshop.rack",-2.58,-1.88),
-        ("graftshop.carrier",2.52,1.46), ("blushrow.ladder",-2.4,1.28)],-1)
+        ("graftshop.bench",0,-1.88), ("graftshop.rack",-.91,.13,.125,90),
+        ("graftshop.carrier",.92,-.83,.125,-90)],-1)
+    place("blushrow.ladder",14.4,9)
+    place("graftshop.trench",15.38,7.5)
+    place("blushrow.tree",9,9)
 
     for x in range(-22,23,2):
         place("path",x,0)
@@ -83,9 +98,21 @@ def scene():
         place("briarwalk.espalier",6,s*13)
         place("briarwalk.obelisk",-18,3*s)
         place("briarwalk.planter",-14.6,4*s)
-        place("briarwalk.standard",15,4*s)
+        place("briarwalk.standard",16.45,4*s)
         place("blushrow.potting",20,3*s)
     place("graftshop.trench",15,13)
     place("blushrow.sling",20,8)
+    for x,z in [(-14.45,-5.59),(-2.42,-5.58),(2.52,-5.58),(9.53,-5.58),
+                (-9.45,5.48),(-2.5,5.53),(2.51,5.53),(14.83,5.7)]:
+        place("briarwalk.bank",x,z,0,180 if z>0 else 0)
+    for x,z in [(-21,3),(-21,-3),(-7.3,3.6),(-4.76,3.6),(4.6,3.3),(7.37,3.3),
+                (15.2,-4.5),(-15,4.7),(-4.68,-6.4),(16.82,8.7)]:
+        place("grass",x,z)
+        place("grass",x+.29,z+.34,0,90)
+    place("petalshop.awning",14.72,-3.08)
+    place("petalshop.counter",14.72,-3.092)
+    place("briarwalk.arch",0,-4.17)
+    place("briarwalk.standard",-3.45,3.95)
+    place("briarwalk.standard",3.43,4.15)
     return rows
 

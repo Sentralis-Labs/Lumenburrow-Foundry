@@ -96,7 +96,7 @@ draw = ImageDraw.Draw(sheet)
 def font(size):
     return ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",size)
 
-draw.text((32,30),"Cozy Village Starter Kit    /    67 models",fill="#245150",font=font(46))
+draw.text((32,30),"Cozy Village Starter Kit    /    69 models",fill="#245150",font=font(46))
 for i,(key,r) in enumerate(records.items()):
     img = render([(key,0,0,0,0,"")],640,480)
     img.save(images/(key+".png"))

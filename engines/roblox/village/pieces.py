@@ -121,7 +121,28 @@ def plaque():
         rod((s*.8,-.055,.245),(s*.8,-.075,.245),.036,26,8)
 
 
+def chimney():
+    for i in range(9):
+        box(0,0,.106+i*.212,.46,.45,.212,24 if i%3 else 18)
+    for z in (1.42,1.9):
+        box(0,0,z,.58,.57,.105,19)
+    for x in (-.138,.138):
+        pot(x,0,1.95,[(0,.103),(.21,.089),(.24,.113),(.3,.113),(.3,.076),(.155,.074)],17,10)
+
+
+def shade():
+    for s in (-1,1):
+        rod((s*1.04,0,.035),(s*1.04,-.843,.32),.043,17)
+    for i in range(-4,5):
+        x = i*.26
+        col = 22 if i%2 else 20
+        rod((x,0,.592),(x,-.9,.293),.14,col,10)
+        box(x,-.883,.128,.258,.063,.256,col)
+    box(0,0,.519,2.38,.115,.148,17)
+
+
 recipes = {
+    chimney: "Twin pot chimney", shade: "Striped shop sunshade",
     door: "Envelope front door", gate: "Garden swing gate", fence: "Cream picket fence",
     path: "Honey stone paving", grass: "Meadow grass tuft", parcel: "Ribbon parcel",
     basket: "Harvest basket", crate: "Braced crate", barrel: "Hooped barrel",

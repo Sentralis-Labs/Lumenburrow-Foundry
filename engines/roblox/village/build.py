@@ -11,6 +11,7 @@ from tools.roblox_files import inspect
 from tools.validate import model
 from .pieces import recipes
 from .layout import scene
+from .checks import lanes, coverage
 
 HERE = Path(__file__).parent
 OUT = Path("build/village")
@@ -23,7 +24,7 @@ def supplement(recipe, name):
     data, bounds, count = mesh.export(recipe.__name__)
     dims = [round(b-a,5) for a,b in zip(*bounds)]
     boxes = []
-    if recipe.__name__ not in ("grass","parcel","loaf","plaque","basket","path"):
+    if recipe.__name__ not in ("grass","parcel","loaf","plaque","basket","path","chimney","shade"):
         boxes.append(dict(center=[(a+b)/2 for a,b in zip(*bounds)],size=dims))
     file = OUT/"individual"/(key+".glb")
     file.write_bytes(data)
@@ -92,9 +93,9 @@ def package(records, rows):
 
 def group(key):
     pack, part = key.split(".")
-    if part in ("door","gate","storage","drop","lamp","seat","bench_interactive","counter") or key=="capnook.bench":
+    if part in ("door","gate","storage","drop","lamp","seat","counter") or key=="capnook.bench":
         return "Interactive Objects"
-    if pack=="lockhouse" or part in ("path","fence"):
+    if pack=="lockhouse" or part in ("path","fence","chimney","shade"):
         return "Modular Components"
     if part in ("kiosk","awning"):
         return "Buildings"
@@ -128,12 +129,15 @@ def main():
     for recipe,name in recipes.items():
         key,row = supplement(recipe,name)
         records[key] = row
-    assert len(records)==len({r["sha256"] for r in records.values()})==67
+    assert len(records)==len({r["sha256"] for r in records.values()})==69
     assert set(records)=={r[0] for r in rows}
     assert len({tuple(r) for r in rows})==len(rows)
     for key,r in records.items():
         r["group"] = group(key)
+        r["package_preview"] = "previews/"+key+".png"
         r["individual"] = "individual/"+key+".glb"
+    coverage(rows)
+    lanes(records,rows)
     combine(records)
     package(records,rows)
     for file in ("LICENSE","LICENSING.md",HERE/"README.md"):
