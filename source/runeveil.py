@@ -44,7 +44,7 @@ for index, name in enumerate(["aegis","moon","mirror","solar","root","frost","fl
             poly([(6,6),(16,4),(26,6),(24,20),(16,28),(8,20)],sea)
             poly([(9,9),(16,7),(23,9),(21,19),(16,24),(11,19)],dark)
             star(16,15,5+u//2,mint)
-            star(*pt(12,a),2,ice)
+            star(*pt(11,a),2,ice)
         elif name=="moon":
             oval(5,5,22,22,lilac)
             oval(11,4,17,17,dark)
@@ -59,7 +59,7 @@ for index, name in enumerate(["aegis","moon","mirror","solar","root","frost","fl
         elif name=="solar":
             for j in range(7):
                 t=j*2*pi/7+a
-                line([pt(8,t),pt(13,t)],glint,2)
+                line([pt(8,t),pt(12,t)],glint,2)
             oval(9,9,15,15,coral)
             star(16,16,5,glint)
         elif name=="root":
@@ -80,12 +80,12 @@ for index, name in enumerate(["aegis","moon","mirror","solar","root","frost","fl
             poly([(10,21),(17,12+v),(21,21),(16,26)],glint)
         elif name=="storm":
             ring(11,royal)
-            poly([(19+u,3),(7,17),(14,17),(11-v,29),(25,13),(17,13)],glint)
-            star(*pt(12,a),2,lilac)
+            poly([(19+u,3),(7,17),(14,17),(11-v,28),(25,13),(17,13)],glint)
+            star(*pt(11,a),2,lilac)
         elif name=="thorn":
             for j in range(5):
                 t=a+j*2*pi/5
-                poly([pt(7,t-.4),pt(13,t+.22),pt(6,t+.4)],sea)
+                poly([pt(7,t-.4),pt(12,t+.22),pt(6,t+.4)],sea)
             ring(9,mint)
             rect(13,13,7,7,royal)
         elif name=="eye":
@@ -125,7 +125,7 @@ for index, name in enumerate(["aegis","moon","mirror","solar","root","frost","fl
             for s in (-1,1):
                 poly([(16,26),(16+s*12,13+u),(16+s*10,23)],sea)
                 poly([(16,24),(16+s*7,8+v),(16+s*9,18)],lilac)
-            poly([(16,4+u),(21,17),(16,24),(11,17)],royal)
+            poly([(16,5+u),(21,17),(16,24),(11,17)],royal)
             star(16,16+v,3,glint)
     animate(0)
     bounds = cell.getbbox()
