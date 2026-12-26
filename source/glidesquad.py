@@ -1,7 +1,6 @@
 """Retro Roller Skaters. Static athletes with quad skates."""
 from source.mesh import box,rod,loft,pot,palette
 from math import sin,cos,pi
-theme=["retro","roller","disco"]
 palette.extend("161229 28234b 433681 6c51b1 9b78d2 ebb4ed 16638b 16aec5 55eeee 9effed fce6b7 ffba5a fa686a e1397a 8d255a 595879".split())
 palette.extend("753d2f ab6141 da9467 f9c08b".split())
 title="Retro Roller Skaters"
