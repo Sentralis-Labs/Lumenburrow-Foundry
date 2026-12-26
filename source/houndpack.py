@@ -26,7 +26,7 @@ def head(y,z,r,c,ear,length,prick=False):
 def torso(a,b,h,w,c):
     rod((0,a,h),(0,b,h),w,c,10)
     rod((0,a-.022,h),(0,a+.074,h),w*1.081,29,9)
-    box(0,a-.021,h-w,.083,.067,.077,31)
+    box(0,a-.021,max(h-w,.04),.083,.067,.077,31)
 
 
 def feet(x,y,h,r,c,offset=0):
@@ -86,7 +86,7 @@ def shepherd():
 
 
 def rest():
-    torso(-.184,.34,.177,.178,22)
+    torso(-.184,.34,.201,.178,22)
     for x in (-.117,.117):
         rod((x,-.171,.094),(x,-.594,.079),.076,21,8)
         box(x,-.579,.06,.149,.211,.12,23)
