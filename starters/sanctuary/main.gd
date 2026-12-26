@@ -109,7 +109,13 @@ func build():
     moth=Node3D.new()
     add_child(moth)
     for s in [-1,1]:
-        wings.append(tile(moth,Vector3(.19*s,0,0),Vector3(.37,.12,.48),"ffc8de"))
+        var wing=Node3D.new()
+        moth.add_child(wing)
+        wings.append(wing)
+        tile(wing,Vector3(.228*s,0,-.116),Vector3(.412,.066,.287),"a94784").rotation.y=s*.4
+        tile(wing,Vector3(.167*s,.012,.148),Vector3(.26,.063,.207),"ed9666").rotation.y=-s*.42
+        tile(wing,Vector3(.29*s,.049,-.133),Vector3(.102,.036,.114),"ffdb95")
+        tile(moth,Vector3(.081*s,0,-.291),Vector3(.033,.054,.192),"ffcf93").rotation.y=-s*.54
     tile(moth,Vector3.ZERO,Vector3(.12,.19,.53),"fbe994")
     hint.text="Keys 1–4   Rotate lanterns clockwise     •     Reach the shrine via all four     •     R   Reset"
 
