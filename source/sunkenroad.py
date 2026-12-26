@@ -41,7 +41,7 @@ for i, name in enumerate(["moss","north","east","ne","south","vertical","se","we
                     if not inside:c=stone
                 elif inside and seed<39:c=deep
             draw.point((x,y),fill=c)
-    for x,y in ((3,27),(27,4)):
+    for x,y in ((4,26),(26,5)):
         draw.polygon([(x-2,y-3),(x+2,y),(x+2,y+3),(x-1,y+1)],fill=lime)
         draw.line((x+3,y-2,x-1,y+2),fill=leaf,width=2)
     if i.bit_count() in (1,3,4):
