@@ -32,6 +32,7 @@ for index, name in enumerate(["mouse","baker","smith","tailor","clerk","spool","
         line([(12,18),(6,22+phase),(3,17+phase)],pink,2)
         for s in (-1,1):
             x=15+s*4+phase*s
+            line([(15+s*3,19),(x+1,23)],chestnut,2)
             rect(x,22+(s*phase>0),5,3,chestnut)
         oval(9,11+y,14,12,button)
         oval(13,7+y,14,12,biscuit)
@@ -53,14 +54,15 @@ for index, name in enumerate(["mouse","baker","smith","tailor","clerk","spool","
             for x in (8,13,18): oval(x,3,7,8,cream)
             rect(7,21,18,5,biscuit)
         elif name=="smith":
-            rect(23,12,3,16,chestnut)
-            rect(19,8,10,6,teal)
+            rect(25,12,3,16,chestnut)
+            rect(22,8,8,6,teal)
         elif name=="tailor":
             line([(22,28),(26,6)],cream)
             oval(23,3,6,6,red)
             rect(6,19,6,8,berryred)
         else:
             rect(10,5,12,6,button)
+            rect(9,19,15,10,soil)
             rect(10,20,13,8,cream)
             line([(10,20),(16,24),(22,20)],chestnut,1)
     elif name in ("spool","cup","acorn","thimble","cellar"):
