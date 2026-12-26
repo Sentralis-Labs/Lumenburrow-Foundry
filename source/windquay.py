@@ -43,11 +43,12 @@ def gangway():
 def archway():
     deck()
     for x in (-11,9):
-        cell(x,-2,2,2,4,18,27)
+        cell(x,-2,2,2,4,13,27)
+        cell(x,-2,17,2,4,3,27)
         cell(x,-3,15,2,6,2,26)
     cell(-12,-2,20,24,4,2,28)
-    cell(-6,-3,21,12,6,3,26)
-    for x in range(-5,6,2):cell(x,-4,22,1,1,1,27)
+    cell(-6,-3,22,12,6,2,26)
+    for x in range(-5,6,2):cell(x,-4,23,1,1,1,27)
 
 
 def mast():
@@ -63,7 +64,7 @@ def mast():
 def goods():
     deck()
     for x,y,h in [(6,3,6),(5,-6,4),(-12,-10,7)]:
-        cell(x,y,2,6,6,h,33)
+        for offset,width in [(0,1),(2,2),(5,1)]:cell(x+offset,y,2,width,6,h,33)
         for dx in (1,4):cell(x+dx,y-1,2,1,7,h+1,26)
     cell(7,4,9,4,4,4,23)
 
