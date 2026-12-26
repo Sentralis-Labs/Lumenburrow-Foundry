@@ -82,7 +82,7 @@ for index, name in enumerate(["spiral","twirl","arc","spray","sparkle","trail","
             for j in range(3):
                 u=8+8*j
                 poly([(u,6),(u-4+x//2,25),(u+4+x//2,25)],(rose,plum,blue)[j])
-                disc(u,6,3,gilt)
+                disc(u,7+y,3,gilt)
         elif index==11:
             for j in range(3):
                 u,v=16+(x,y,-x)[j],10+j*6
