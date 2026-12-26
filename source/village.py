@@ -151,3 +151,20 @@ recipes = {
 }
 
 
+
+# The component tracer resolves source.<pack>.items by permanent recipe name.
+# Place the supplemental pieces on a study grid independent of the furnished demo.
+title = "Cozy Village Starter Kit"
+theme = ["cozy", "village"]
+categories = {"grass":"vegetation", "loaf":"food", "basket":"prop", "barrel":"prop",
+              "crate":"prop", "parcel":"prop", "plaque":"prop", "storage":"furniture",
+              "oven":"furniture"}
+category = "structure"
+sizes = {
+    door:(1.26,2.1,.075), gate:(1.96,1.28,.16), fence:(2,1.06,.16),
+    barrel:(.85,1,.85), crate:(.924,.8,.82), storage:(1.3,.7,.78),
+    oven:(1.59,1.65,1.29),
+}
+items = {fn:(name, "village "+fn.__name__, sizes.get(fn), ((i%5-2)*3,i//5*3,0,0))
+         for i,(fn,name) in enumerate(recipes.items())}
+route = [(-7,-2),(7,-2)]

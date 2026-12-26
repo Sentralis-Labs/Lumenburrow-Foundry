@@ -1,7 +1,7 @@
 name: Cozy village review
 on:
   pull_request:
-    paths: ['engines/roblox/**', '.github/workflows/cozy-village.yml']
+    paths: ['engines/roblox/**', 'source/village.py', 'catalog/village.json', 'portable/village/**', '.github/workflows/cozy-village.yml']
 permissions:
   contents: read
 jobs:

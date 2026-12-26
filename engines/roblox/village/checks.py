@@ -4,7 +4,7 @@ from math import cos, radians, sin
 
 def lanes(records, rows):
     solids = []
-    for key,x,y,z,yaw,_ in rows:
+    for key,x,y,z,yaw,_,building in rows:
         if key in {"village.door","village.gate","lockhouse.floor"}:
             continue
         a = radians(yaw)
@@ -29,8 +29,8 @@ def coverage(rows):
     assert ids.count("lockhouse.entry")==ids.count("village.door")==6
     assert ids.count("lockhouse.floor")==32
     assert ids.count("lockhouse.roof")==16
-    assert len({r[-1] for r in rows if r[0]=="village.plaque"})==6
-    for key,x,y,z,yaw,_ in rows:
+    assert len({r[5] for r in rows if r[0]=="village.plaque"})==6
+    for key,x,y,z,yaw,_,building in rows:
         if key=="lockhouse.entry":
-            assert ["village.door",x,.125,z,yaw,""] in rows
+            assert ["village.door",x,.125,z,yaw,"",building] in rows
 

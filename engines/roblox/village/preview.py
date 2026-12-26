@@ -43,7 +43,7 @@ meshes = {key:geometry(OUT/r["individual"]) for key,r in records.items()}
 
 def render(rows, w, h, yaw=26, pitch=26, ground=False):
     positions, colours = [], []
-    for key,x,y,z,angle,label in rows:
+    for key,x,y,z,angle,label,_ in rows:
         a = radians(angle)
         rotation = np.array([[cos(a),0,-sin(a)],[0,1,0],[sin(a),0,cos(a)]])
         p,n,c = meshes[key]
@@ -88,7 +88,7 @@ def font(size):
 
 draw.text((32,30),"Cozy Village Starter Kit    /    69 models",fill="#245150",font=font(46))
 for i,(key,r) in enumerate(records.items()):
-    img = render([(key,0,0,0,0,"")],640,480)
+    img = render([(key,0,0,0,0,"","")],640,480)
     img.save(images/(key+".png"))
     x,y = i%7*340,i//7*295+130
     sheet.paste(img.resize((320,240)),(x+10,y))

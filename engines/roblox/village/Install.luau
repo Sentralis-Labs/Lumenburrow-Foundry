@@ -119,8 +119,10 @@ return function(library)
     meadow.Transparency = 0
     meadow.Color = Color3.fromRGB(143,174,102)
     meadow.Material = Enum.Material.Grass
+    local buildings = folder(demo,"Buildings")
+    local rooms = {}
     for _, row in ipairs(plan[2]) do
-        local key,x,y,z,yaw,label = table.unpack(row)
+        local key,x,y,z,yaw,label,building = table.unpack(row)
         local model = templates[key]:Clone()
         model:PivotTo(CFrame.new(metres(x,y,z)) * CFrame.Angles(0,math.rad(yaw),0))
         if label == "threshold" then
@@ -129,7 +131,25 @@ return function(library)
             model.Artwork.SurfaceGui.TextLabel.Text = label
         end
         local group = plan[1][key].group
-        model.Parent = demo:FindFirstChild(group) or folder(demo,group)
+        local parent = demo
+        if building ~= "" then
+            if not rooms[building] then
+                local room = Instance.new("Model")
+                room.Name = building
+                room.Parent = buildings
+                rooms[building] = room
+            end
+            parent = rooms[building]
+            if key == "lockhouse.entry" then
+                parent.WorldPivot = model:GetPivot() * CFrame.new(metres(0,0,-2.6))
+            end
+        end
+        model.Parent = parent:FindFirstChild(group) or folder(parent,group)
+    end
+    for _, room in pairs(rooms) do
+        local copy = room:Clone()
+        copy:PivotTo(CFrame.identity)
+        copy.Parent = archive.Buildings
     end
     local config = folder(root,"Configuration")
     config:SetAttribute("Interactions",true)

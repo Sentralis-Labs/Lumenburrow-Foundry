@@ -24,7 +24,7 @@ Use the original catalog IDs, hashes, dimensions, collision boxes, version and r
 
 ## New pieces
 
-The 15 original IDs in the village namespace come from pieces.py. Door, gate, fence, path, grass, parcel, basket, crate, barrel, storage, loaf, oven and plaque fill gaps in the original sets. A twin pot chimney and striped shade distinguish the bakery and shop. The 69 inventory entries count each mesh once. All artwork is CC0-1.0. Keep LICENSE with MIT scripts and recipes.
+The 15 original IDs in the village namespace come from source/village.py. Door, gate, fence, path, grass, parcel, basket, crate, barrel, storage, loaf, oven and plaque fill gaps in the original sets. A twin pot chimney and striped shade distinguish the bakery and shop. The 69 inventory entries count each mesh once. All artwork is CC0-1.0. Keep LICENSE with MIT scripts and recipes.
 
 ## Installation candidate
 
@@ -47,11 +47,11 @@ Keep Studio closed until session approval. A small import review can use lockhou
 
 ## Customization
 
-- Duplicate templates into Demo Environment before starting Play. They keep their FoundryId, collision geometry and ground pivot. Use the Move tool on the Model. The artwork is noncolliding. Transparent boxes provide static blocking. Adjust these boxes when changing silhouettes.
+- Duplicate templates into Demo Environment before starting Play. Buildings includes six furnished assemblies with centre pivots. Individual pieces keep their FoundryId, collision geometry and ground pivot. Use the Move tool on the Model. The artwork is noncolliding. Transparent boxes provide static blocking. Adjust these boxes when changing silhouettes.
 - Set Configuration.Interactions or an individual model's Interactive attribute to false to disable prompts and seats. Open passages first or move their leaves aside for a static scene. Edit the PointLight under Artwork → Bulb to change colour, range or brightness. Edit plaque text under Artwork → SurfaceGui → TextLabel.
 - The server validates enabled state, character health, proximity, line of sight and cooldown. Doors and gates turn around their left edges. Chest lids lift about the back edge. Anchored parts move during a short tween with no free physics joints or idle animation loop. Leave swing areas clear. Closing does not detect obstructions.
 - The red pillar grants one pending letter. Deliver to the Orchard cubbies for one stamp, up to 99. A florist counter, cupboard or oven trades a stamp for roses, jam or bread. Errands.luau stores demo attributes on the Player for this session only. No persistent inventory, currency service or remote dependency is included.
-- Dimensions in layout.json are metres. Rows give ID, X, Y, Z, yaw in degrees and label. Positive Z faces the street before rotation. The conversion uses 0.28 m per stud. Floor bays measure 2.5 m, paths 2 m and threshold tiles 1.3 m deep. Room floors and leaves start 0.125 m above ground at the walking surface. Use a 0.5 m planning grid and align the finer fixtures to their mounting coordinates.
+- Dimensions in layout.json are metres. Rows give ID, X, Y, Z, yaw in degrees, label and building name. Positive Z faces the street before rotation. The conversion uses 0.28 m per stud. Floor bays measure 2.5 m, paths 2 m and threshold tiles 1.3 m deep. Room floors and leaves start 0.125 m above ground at the walking surface. Use a 0.5 m planning grid and align the finer fixtures to their mounting coordinates.
 
 ## Rebuild and evidence
 
@@ -59,7 +59,7 @@ The Cozy village review job runs on a standard hosted runner. The build reads ca
 
 For another kit reuse the import and XML writers, define distinct recipes and layout rows, update the group policy, action bindings, style membership and counts, and replace the route probes. The build requires the repository source tree. The review folder stages only permanent additions for library review. Reused records retain their original catalog paths. Use individual and package_preview in manifest.json for artifact paths.
 
-The reviewed layout has 328 placements, 26,468 unique triangles and 90,660 triangles across placements. Library.glb is 3,554,328 bytes. These are geometry measurements, excluding native additions. The hosted approach check samples 984 positions using a 0.8 m wide corridor and open leaves. It does not simulate a Roblox avatar or guarantee free movement away from the tested lines. No measured frame rate, peak client memory, mobile result, Studio version or streaming compatibility is claimed.
+The reviewed layout has 328 placements, 26,408 unique triangles and 90,600 triangles across placements. Library.glb is 3,546,408 bytes. These are geometry measurements, excluding native additions. The hosted approach check samples 984 positions using a 0.8 m wide corridor and open leaves. It does not simulate a Roblox avatar or guarantee free movement away from the tested lines. No measured frame rate, peak client memory, mobile result, Studio version or streaming compatibility is claimed.
 
 ## History
 

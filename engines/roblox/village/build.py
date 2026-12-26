@@ -9,7 +9,7 @@ from pathlib import Path
 from source import mesh
 from tools.roblox_files import inspect
 from tools.validate import model
-from .pieces import recipes
+from source.village import recipes, categories, category as default_category, sizes
 from .layout import scene
 from .checks import lanes, coverage
 
@@ -24,18 +24,17 @@ def supplement(recipe, name):
     data, bounds, count = mesh.export(recipe.__name__)
     dims = [round(b-a,5) for a,b in zip(*bounds)]
     boxes = []
-    if recipe.__name__ not in ("grass","parcel","loaf","plaque","basket","path","chimney","shade"):
-        boxes.append(dict(center=[(a+b)/2 for a,b in zip(*bounds)],size=dims))
+    if recipe in sizes:
+        size = sizes[recipe]
+        boxes.append(dict(center=[0,size[1]/2,0],size=size))
     file = OUT/"individual"/(key+".glb")
     file.write_bytes(data)
-    category = {"grass":"vegetation", "loaf":"food", "basket":"prop", "barrel":"prop",
-                "crate":"prop", "parcel":"prop", "plaque":"prop", "storage":"furniture",
-                "oven":"furniture"}.get(recipe.__name__,"structure")
+    category = categories.get(recipe.__name__, default_category)
     row = dict(file=str(file), subcategory=recipe.__name__, name=name, category=category,
                sha256=sha256(data).hexdigest(), bounds_m=bounds, dimensions_m=dims,
                triangles=count, collision_boxes_m=boxes, pivot="ground", scale_m=1,
                license="CC0-1.0", provenance="Original AI-assisted Foundry geometry",
-               source="engines/roblox/village/pieces.py#"+recipe.__name__,version="0.1.0")
+               source="source/village.py#"+recipe.__name__,version="0.1.0")
     model(row)
     return key, row
 
@@ -174,6 +173,7 @@ def main():
     for file in ("LICENSE","LICENSING.md",HERE/"README.md"):
         shutil.copy(file,OUT)
     shutil.copytree(HERE,OUT/"source",ignore=shutil.ignore_patterns("__pycache__"))
+    shutil.copy("source/village.py",OUT/"source")
     (OUT/"layout.json").write_text(json.dumps(rows,indent=2))
     stats = dict(unique=len(records),placements=len(rows),uniqueTriangles=sum(r["triangles"] for r in records.values()),
                  placedTriangles=sum(records[r[0]]["triangles"] for r in rows),

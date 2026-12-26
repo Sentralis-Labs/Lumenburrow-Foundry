@@ -5,16 +5,16 @@ from source.lockhouse import items
 def scene():
     rows = []
 
-    def place(key, x, z, y=0, yaw=0, label=""):
+    def place(key, x, z, y=0, yaw=0, label="", building=""):
         if "." not in key:
             key = "village." + key
-        rows.append([key, x, y, z, yaw, label])
+        rows.append([key, x, y, z, yaw, label, building])
 
     def room(x, z, sign, contents, facing=1):
         turn = 0 if facing == 1 else 180
 
         def local(key, a, b, height=.125, angle=0, label=""):
-            place(key, x+facing*a, z+facing*b, height, turn+angle, label)
+            place(key, x+facing*a, z+facing*b, height, turn+angle, label, sign.title())
 
         for recipe, (_, _, _, poses) in items.items():
             for a, depth, h, yaw in poses if isinstance(poses, list) else [poses]:
