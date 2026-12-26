@@ -15,7 +15,8 @@ category="structure"
 
 def coral(x,y,z,c):
     cell(x,y,z,1,2,6,c)
-    cell(x-1,y,z+2,3,1,1,c)
+    cell(x-1,y,z+2,1,1,1,c)
+    cell(x+1,y,z+2,1,1,1,c)
     cell(x-1,y,z+3,1,1,2,c+1)
     cell(x+1,y,z+3,1,1,4,c+1)
     cell(x,y,z+6,1,2,1,c+2)
@@ -75,7 +76,7 @@ def wreck():
         for i,h in enumerate((4,8,11,6)):
             cell(x,-9+5*i,5,4,3,h,21)
             cell(x+1,-9+5*i,h+5,2,2,1,24)
-    coral(-9,8,5,26)
+    coral(-9,6,12,26)
 
 
 def statue():
@@ -88,7 +89,7 @@ def statue():
         cell(s*3-1,-5,19,2,1,2,25)
         cell(s*5-1,-4,24,2,8,3,23)
         cell(s*6-2,-2,10,4,4,4,22)
-        cell(s*7-1,-2,14,2,4,5,23)
+        cell(-8 if s<0 else 6,-2,14,2,4,5,23)
     cell(-2,-5,17,4,1,1,16)
     for i in range(3):
         cell(-1,-4,8+i*3,2,1,2,29)
