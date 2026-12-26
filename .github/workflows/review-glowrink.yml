@@ -49,9 +49,12 @@ jobs:
               mesh.faces.clear()
               p=capture(fn)
               assert all(abs(max(s*q[k] for a in p for q in a.points)-1)<1e-6 for s in (-1,1) for k in (0,1))
-              assert all(abs(a.bounds[2][1]-.12)<1e-6 for a in p if a.bounds[2][0]<.12 and a.bounds[2][0]>.04)
+              surface=[a for a in p if abs(a.bounds[2][0]-.08)<1e-6]
+              assert all(abs(a.bounds[2][1]-.12)<1e-6 for a in surface)
+              assert abs(sum((a.bounds[0][1]-a.bounds[0][0])*(a.bounds[1][1]-a.bounds[1][0]) for a in surface)-4)<1e-6
+              assert all(a.bounds[2][1]<=.120001 or a.bounds[2][0]>=.119999 for a in p)
               if fn==g.entry:
-                  assert all(a.bounds[2][1]<=.12 or a.bounds[0][0]>=.74 or a.bounds[0][1]<=-.74 for a in p)
+                  assert all(a.bounds[2][1]<=.120001 or a.bounds[0][0]>=.74 or a.bounds[0][1]<=-.74 for a in p)
               assert len(islands(p))==1,(fn.__name__,islands(p))
               assert abs(g.items[fn][-1][1])-max(abs(q[1]) for a in p for q in a.points)>.71
           print("Verified connected parts and approach clearance")
