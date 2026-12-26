@@ -9,10 +9,10 @@ Choose a style to see its collections by subject. Each folder links to the origi
 | [<img src="../previews/market.png" width="180" alt="Medieval Market Props">](classic/) | **[Classic](classic/)** | 628 | Low-poly 3D models with faceted shapes and vertex colors. |
 | [<img src="../previews/pearbell/pearbell-v0.1.0-preview.png" width="180" alt="Orchard Post Office">](cozy/) | **[Cozy](cozy/)** | 29 | Rounded forms, soft colors and recurring details for small, welcoming spaces. |
 | [<img src="../previews/embergrid/embergrid-v0.1.0-preview.png" width="180" alt="Voxel Forge Equipment">](voxel/) | **[Voxel](voxel/)** | 24 | Block shapes and stepped silhouettes built on a grid. The forge uses 6.25 cm cells. |
-| [<img src="../showcase/leadvine-v0.1.0-contact-sheet.png" width="180" alt="Stained Glass Workshop Sprites">](pixel/) | **[Pixel](pixel/)** | 261 | Pixel art for 2D scenes, maps, inventory screens and animations. |
+| [<img src="../showcase/leadvine-v0.1.0-contact-sheet.png" width="180" alt="Stained Glass Workshop Sprites">](pixel/) | **[Pixel](pixel/)** | 263 | Pixel art for 2D scenes, maps, inventory screens and animations. |
 | [<img src="../previews/bloomware/bloomware-v0.1.0-preview.png" width="180" alt="Painted Wildflower Ceramics">](painted/) | **[Painted](painted/)** | 9 | Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use vertex colors. |
-| [<img src="../previews/tapestore/tapestore-v0.1.0-preview.png" width="180" alt="Retro Video Rental Store">](retro/) | **[Retro](retro/)** | 11 | Stepped forms, saturated stripes and high contrast controls evoke analog electronics. |
-| [<img src="../previews/fruitmarch/fruitmarch-v0.1.0-preview.png" width="180" alt="Cartoon Fruit Parade">](cartoon/) | **[Cartoon](cartoon/)** | 7 | Exaggerated silhouettes, expressive faces and oversized shoes give static characters a playful pose. |
+| [<img src="../previews/tapestore/tapestore-v0.1.0-preview.png" width="180" alt="Retro Video Rental Store">](retro/) | **[Retro](retro/)** | 13 | Stepped forms, saturated stripes and high contrast controls evoke analog electronics. |
+| [<img src="../previews/fruitmarch/fruitmarch-v0.1.0-preview.png" width="180" alt="Cartoon Fruit Parade">](cartoon/) | **[Cartoon](cartoon/)** | 9 | Exaggerated silhouettes, expressive faces and oversized shoes give static characters a playful pose. |
 
 ## Planned styles
 

@@ -46,3 +46,10 @@ Stepped forms, saturated stripes and high contrast controls evoke analog electro
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Retro Roller Disco](../../showcase/glowrink-v0.1.0-contact-sheet.png) | [Models](../../portable/glowrink) | [Guide](../../docs/GLOWRINK.md) |
+
+## Waterways and seafaring
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Retro Deep Sea Laboratory](../../showcase/trenchlab-v0.1.0-contact-sheet.png) | [Models](../../portable/trenchlab) | [Guide](../../docs/TRENCHLAB.md) |
+| [Retro Research Submersibles](../../showcase/finpod-v0.1.0-contact-sheet.png) | [Models](../../portable/finpod) | [Guide](../../docs/FINPOD.md) |

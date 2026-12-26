@@ -1,0 +1,662 @@
+{
+  "trenchlab.arm": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.69704,
+        0,
+        -0.5811
+      ],
+      [
+        1.02004,
+        2.127,
+        0.5811
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.843,
+          0
+        ],
+        "size": [
+          1.243,
+          1.686,
+          0.789
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Specimen crane from Retro Deep Sea Laboratory",
+    "dimensions_m": [
+      1.71708,
+      2.127,
+      1.1622
+    ],
+    "file": "portable/trenchlab/arm.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Specimen crane",
+    "pivot": "ground",
+    "preview": "previews/trenchlab/arm.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f40b17232ab6714dde3f8a26305f7c302c03750c84f3133d640df812d26f169e",
+    "sockets_m": {},
+    "source": "source/trenchlab.py#arm",
+    "style": "stylized-low-poly",
+    "subcategory": "arm",
+    "tags": [
+      "claw",
+      "arm"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "undersea",
+      "research"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trenchlab.lock": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.7275
+      ],
+      [
+        2.0,
+        3.325,
+        1.7275
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.15,
+          0
+        ],
+        "size": [
+          4,
+          0.3,
+          3.32
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.663,
+          -1.476
+        ],
+        "size": [
+          4,
+          2.726,
+          0.536
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.663,
+          1.476
+        ],
+        "size": [
+          4,
+          2.726,
+          0.536
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.105,
+          0
+        ],
+        "size": [
+          4,
+          0.411,
+          2.416
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Transfer lock from Retro Deep Sea Laboratory",
+    "dimensions_m": [
+      4.0,
+      3.325,
+      3.455
+    ],
+    "file": "portable/trenchlab/lock.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Transfer lock",
+    "pivot": "ground",
+    "preview": "previews/trenchlab/lock.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "47e1a4f223cd24fa29182102bc5b075fa5351ebcaafd89169ea5ceb7523e9c26",
+    "sockets_m": {},
+    "source": "source/trenchlab.py#lock",
+    "style": "stylized-low-poly",
+    "subcategory": "lock",
+    "tags": [
+      "bulkhead",
+      "lamps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "undersea",
+      "research"
+    ],
+    "triangles": 780,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trenchlab.passage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.71
+      ],
+      [
+        2.0,
+        3.325,
+        1.71
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.15,
+          0
+        ],
+        "size": [
+          4,
+          0.3,
+          3.32
+        ]
+      },
+      {
+        "center": [
+          -0.9395,
+          0.798,
+          -1.438
+        ],
+        "size": [
+          1.647,
+          0.996,
+          0.177
+        ]
+      },
+      {
+        "center": [
+          -0.9395,
+          0.798,
+          1.438
+        ],
+        "size": [
+          1.647,
+          0.996,
+          0.177
+        ]
+      },
+      {
+        "center": [
+          0.9395,
+          0.798,
+          -1.438
+        ],
+        "size": [
+          1.647,
+          0.996,
+          0.177
+        ]
+      },
+      {
+        "center": [
+          0.9395,
+          0.798,
+          1.438
+        ],
+        "size": [
+          1.647,
+          0.996,
+          0.177
+        ]
+      },
+      {
+        "center": [
+          -1.879,
+          1.812,
+          -1.478
+        ],
+        "size": [
+          0.232,
+          3.024,
+          0.464
+        ]
+      },
+      {
+        "center": [
+          -1.879,
+          1.812,
+          1.478
+        ],
+        "size": [
+          0.232,
+          3.024,
+          0.464
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.812,
+          -1.478
+        ],
+        "size": [
+          0.232,
+          3.024,
+          0.464
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.812,
+          1.478
+        ],
+        "size": [
+          0.232,
+          3.024,
+          0.464
+        ]
+      },
+      {
+        "center": [
+          1.879,
+          1.812,
+          -1.478
+        ],
+        "size": [
+          0.232,
+          3.024,
+          0.464
+        ]
+      },
+      {
+        "center": [
+          1.879,
+          1.812,
+          1.478
+        ],
+        "size": [
+          0.232,
+          3.024,
+          0.464
+        ]
+      },
+      {
+        "center": [
+          -1.879,
+          3.177,
+          0
+        ],
+        "size": [
+          0.232,
+          0.296,
+          2.492
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.177,
+          0
+        ],
+        "size": [
+          0.232,
+          0.296,
+          2.492
+        ]
+      },
+      {
+        "center": [
+          1.879,
+          3.177,
+          0
+        ],
+        "size": [
+          0.232,
+          0.296,
+          2.492
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flooded walkway from Retro Deep Sea Laboratory",
+    "dimensions_m": [
+      4.0,
+      3.325,
+      3.42
+    ],
+    "file": "portable/trenchlab/passage.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flooded walkway",
+    "pivot": "ground",
+    "preview": "previews/trenchlab/passage.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7c965c068e309e15957e871446e13c05a92ea900a160ce888eb5011fe3c4d0ed",
+    "sockets_m": {},
+    "source": "source/trenchlab.py#passage",
+    "style": "stylized-low-poly",
+    "subcategory": "passage",
+    "tags": [
+      "exposed",
+      "ribs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "undersea",
+      "research"
+    ],
+    "triangles": 424,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trenchlab.sampler": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.907,
+        0.0,
+        -0.5765
+      ],
+      [
+        0.907,
+        2.08683,
+        0.5765
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.906,
+          0
+        ],
+        "size": [
+          1.796,
+          1.812,
+          0.807
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sampling bottles from Retro Deep Sea Laboratory",
+    "dimensions_m": [
+      1.814,
+      2.08683,
+      1.153
+    ],
+    "file": "portable/trenchlab/sampler.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sampling bottles",
+    "pivot": "ground",
+    "preview": "previews/trenchlab/sampler.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "55cf1e41d6779a30b601b76931e89ae0426f5c161efa0e52a471acb6a1c3ec70",
+    "sockets_m": {},
+    "source": "source/trenchlab.py#sampler",
+    "style": "stylized-low-poly",
+    "subcategory": "sampler",
+    "tags": [
+      "water",
+      "tanks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "undersea",
+      "research"
+    ],
+    "triangles": 592,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trenchlab.sonar": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.782,
+        0,
+        -0.782
+      ],
+      [
+        0.782,
+        2.824,
+        0.782
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.343,
+          0
+        ],
+        "size": [
+          1.06,
+          2.686,
+          1.06
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dock sonar from Retro Deep Sea Laboratory",
+    "dimensions_m": [
+      1.564,
+      2.824,
+      1.564
+    ],
+    "file": "portable/trenchlab/sonar.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dock sonar",
+    "pivot": "ground",
+    "preview": "previews/trenchlab/sonar.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6777230221191c43b914c7158c3c7988e2529b85bd1865988c4f99de287e17cf",
+    "sockets_m": {},
+    "source": "source/trenchlab.py#sonar",
+    "style": "stylized-low-poly",
+    "subcategory": "sonar",
+    "tags": [
+      "beacon",
+      "ring"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "undersea",
+      "research"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "trenchlab.tube": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.71278
+      ],
+      [
+        2.0,
+        3.325,
+        1.71278
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.15,
+          0
+        ],
+        "size": [
+          4,
+          0.3,
+          3.32
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.663,
+          -1.476
+        ],
+        "size": [
+          4,
+          2.726,
+          0.536
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.663,
+          1.476
+        ],
+        "size": [
+          4,
+          2.726,
+          0.536
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.105,
+          0
+        ],
+        "size": [
+          4,
+          0.411,
+          2.416
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Porthole tunnel from Retro Deep Sea Laboratory",
+    "dimensions_m": [
+      4.0,
+      3.325,
+      3.42556
+    ],
+    "file": "portable/trenchlab/tube.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Porthole tunnel",
+    "pivot": "ground",
+    "preview": "previews/trenchlab/tube.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "598974de02027a28f036939a14cda89d472428736994a8304f3a76d66acd3b38",
+    "sockets_m": {},
+    "source": "source/trenchlab.py#tube",
+    "style": "stylized-low-poly",
+    "subcategory": "tube",
+    "tags": [
+      "pressure",
+      "passage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "undersea",
+      "research"
+    ],
+    "triangles": 1132,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

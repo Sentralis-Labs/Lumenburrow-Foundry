@@ -1,0 +1,494 @@
+{
+  "finpod.buoy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.933,
+        0.0,
+        -0.89895
+      ],
+      [
+        0.933,
+        2.70848,
+        0.89895
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.191,
+          0
+        ],
+        "size": [
+          1.594,
+          2.382,
+          1.594
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bathysphere from Retro Research Submersibles",
+    "dimensions_m": [
+      1.866,
+      2.70848,
+      1.7979
+    ],
+    "file": "portable/finpod/buoy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bathysphere",
+    "pivot": "ground",
+    "preview": "previews/finpod/buoy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2686b2e12cc9684a50b93f68d013e6c9ec7a00ea2901c519a24e957ce25087a9",
+    "sockets_m": {},
+    "source": "source/finpod.py#buoy",
+    "style": "stylized-low-poly",
+    "subcategory": "buoy",
+    "tags": [
+      "round",
+      "descent"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "undersea",
+      "research"
+    ],
+    "triangles": 712,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "finpod.cargo": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.099,
+        0.0,
+        -1.03794
+      ],
+      [
+        1.983,
+        1.8765,
+        1.03794
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.848,
+          0
+        ],
+        "size": [
+          3.921,
+          1.696,
+          1.867
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Trench freighter from Retro Research Submersibles",
+    "dimensions_m": [
+      4.082,
+      1.8765,
+      2.07588
+    ],
+    "file": "portable/finpod/cargo.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Trench freighter",
+    "pivot": "ground",
+    "preview": "previews/finpod/cargo.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aa885544374dce49c2b2358a6273309ba72d3f0d705c13e972350b7546bd48fc",
+    "sockets_m": {},
+    "source": "source/finpod.py#cargo",
+    "style": "stylized-low-poly",
+    "subcategory": "cargo",
+    "tags": [
+      "cargo",
+      "sled"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "undersea",
+      "research"
+    ],
+    "triangles": 460,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "finpod.claw": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.44822,
+        0.0,
+        -1.15552
+      ],
+      [
+        2.13577,
+        1.771,
+        1.14923
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.865,
+          0
+        ],
+        "size": [
+          2.578,
+          1.73,
+          1.354
+        ]
+      },
+      {
+        "center": [
+          1.267,
+          0.71,
+          -0.898
+        ],
+        "size": [
+          1.642,
+          0.573,
+          0.316
+        ]
+      },
+      {
+        "center": [
+          1.267,
+          0.71,
+          0.898
+        ],
+        "size": [
+          1.642,
+          0.573,
+          0.316
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Salvage crab from Retro Research Submersibles",
+    "dimensions_m": [
+      3.58399,
+      1.771,
+      2.30475
+    ],
+    "file": "portable/finpod/claw.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Salvage crab",
+    "pivot": "ground",
+    "preview": "previews/finpod/claw.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ba3351a3b022301a09b8ae01891119f3cad8a243a7a16aee61cdcf19a6b9bc0b",
+    "sockets_m": {},
+    "source": "source/finpod.py#claw",
+    "style": "stylized-low-poly",
+    "subcategory": "claw",
+    "tags": [
+      "manipulator",
+      "arms"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "undersea",
+      "research"
+    ],
+    "triangles": 704,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "finpod.ray": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.93657,
+        0.0,
+        -1.955
+      ],
+      [
+        1.79365,
+        1.90399,
+        1.955
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.816,
+          0
+        ],
+        "size": [
+          3.411,
+          1.632,
+          1.246
+        ]
+      },
+      {
+        "center": [
+          -0.623,
+          1.277,
+          -1.289
+        ],
+        "size": [
+          1.403,
+          0.282,
+          1.332
+        ]
+      },
+      {
+        "center": [
+          -0.623,
+          1.277,
+          1.289
+        ],
+        "size": [
+          1.403,
+          0.282,
+          1.332
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Manta mapper from Retro Research Submersibles",
+    "dimensions_m": [
+      3.73022,
+      1.90399,
+      3.91
+    ],
+    "file": "portable/finpod/ray.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Manta mapper",
+    "pivot": "ground",
+    "preview": "previews/finpod/ray.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "39c958de2351b9edaf62eb84d49daeade23d842d478d6f206f2cb4d20f85b994",
+    "sockets_m": {},
+    "source": "source/finpod.py#ray",
+    "style": "stylized-low-poly",
+    "subcategory": "ray",
+    "tags": [
+      "wide",
+      "fins"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "undersea",
+      "research"
+    ],
+    "triangles": 624,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "finpod.relay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.6867,
+        0.0,
+        -1.20719
+      ],
+      [
+        1.56222,
+        3.073,
+        1.20719
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.859,
+          0
+        ],
+        "size": [
+          3.023,
+          1.718,
+          1.418
+        ]
+      },
+      {
+        "center": [
+          -0.283,
+          2.214,
+          0
+        ],
+        "size": [
+          1.029,
+          0.992,
+          1.029
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Acoustic relay from Retro Research Submersibles",
+    "dimensions_m": [
+      3.24892,
+      3.073,
+      2.41438
+    ],
+    "file": "portable/finpod/relay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Acoustic relay",
+    "pivot": "ground",
+    "preview": "previews/finpod/relay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d8058948c1cebe1d91a448985036eb002fe3f0c6187842cacbbb9971bb622a76",
+    "sockets_m": {},
+    "source": "source/finpod.py#relay",
+    "style": "stylized-low-poly",
+    "subcategory": "relay",
+    "tags": [
+      "dish",
+      "antenna"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "undersea",
+      "research"
+    ],
+    "triangles": 688,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "finpod.survey": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.697,
+        0.0,
+        -0.92141
+      ],
+      [
+        1.57176,
+        2.28427,
+        0.92141
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.981,
+          0
+        ],
+        "size": [
+          2.959,
+          1.962,
+          1.586
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sunbeam survey pod from Retro Research Submersibles",
+    "dimensions_m": [
+      3.26876,
+      2.28427,
+      1.84282
+    ],
+    "file": "portable/finpod/survey.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sunbeam survey pod",
+    "pivot": "ground",
+    "preview": "previews/finpod/survey.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4339f95814e020a390ad39833ea368a64c3a13ae5f7b931d0d31b4c5e42eafcd",
+    "sockets_m": {},
+    "source": "source/finpod.py#survey",
+    "style": "stylized-low-poly",
+    "subcategory": "survey",
+    "tags": [
+      "observation",
+      "lights"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "undersea",
+      "research"
+    ],
+    "triangles": 864,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -1,0 +1,482 @@
+{
+  "shellcove.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.693,
+        0,
+        -0.38708
+      ],
+      [
+        1.693,
+        3.76535,
+        0.57084
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.286,
+          1.089,
+          0
+        ],
+        "size": [
+          0.719,
+          2.178,
+          0.756
+        ]
+      },
+      {
+        "center": [
+          1.286,
+          1.089,
+          0
+        ],
+        "size": [
+          0.719,
+          2.178,
+          0.756
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.49,
+          0
+        ],
+        "size": [
+          3.05,
+          0.61,
+          0.444
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Scallop gate from Cartoon Tide Pool Playground",
+    "dimensions_m": [
+      3.386,
+      3.76535,
+      0.95792
+    ],
+    "file": "portable/shellcove/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Scallop gate",
+    "pivot": "ground",
+    "preview": "previews/shellcove/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1d5a9759e799e32e4b6d40c706fe5de41e4ffc6cb96d691be646203c402621b3",
+    "sockets_m": {},
+    "source": "source/shellcove.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "shell",
+      "entrance"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "tide",
+      "pool"
+    ],
+    "triangles": 1202,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shellcove.coral": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.84747,
+        0,
+        -0.4796
+      ],
+      [
+        0.865,
+        2.052,
+        0.4796
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7885,
+          0
+        ],
+        "size": [
+          1.477,
+          1.577,
+          0.633
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Candy coral from Cartoon Tide Pool Playground",
+    "dimensions_m": [
+      1.71247,
+      2.052,
+      0.9592
+    ],
+    "file": "portable/shellcove/coral.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Candy coral",
+    "pivot": "ground",
+    "preview": "previews/shellcove/coral.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ee9d96715c19e3d153c81186a4d91e6db75de42f77cc5a8363bade2665d1b374",
+    "sockets_m": {},
+    "source": "source/shellcove.py#coral",
+    "style": "stylized-low-poly",
+    "subcategory": "coral",
+    "tags": [
+      "tipped",
+      "branches"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "tide",
+      "pool"
+    ],
+    "triangles": 980,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shellcove.fountain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.233,
+        0,
+        -1.20209
+      ],
+      [
+        1.233,
+        1.669,
+        1.20209
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.25,
+          0
+        ],
+        "size": [
+          2.256,
+          0.5,
+          2.256
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.042,
+          0
+        ],
+        "size": [
+          0.678,
+          1.084,
+          0.678
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Splash crown from Cartoon Tide Pool Playground",
+    "dimensions_m": [
+      2.466,
+      1.669,
+      2.40418
+    ],
+    "file": "portable/shellcove/fountain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Splash crown",
+    "pivot": "ground",
+    "preview": "previews/shellcove/fountain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ab4a934611fdd580ea1cd729778a99633d25771ffb33cb13bdcd550d7b0b4283",
+    "sockets_m": {},
+    "source": "source/shellcove.py#fountain",
+    "style": "stylized-low-poly",
+    "subcategory": "fountain",
+    "tags": [
+      "water",
+      "spray"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "tide",
+      "pool"
+    ],
+    "triangles": 1354,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shellcove.path": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.2
+      ],
+      [
+        1.5,
+        0.379,
+        1.2
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.15,
+          0
+        ],
+        "size": [
+          3,
+          0.3,
+          2.4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sandy stepping path from Cartoon Tide Pool Playground",
+    "dimensions_m": [
+      3.0,
+      0.379,
+      2.4
+    ],
+    "file": "portable/shellcove/path.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sandy stepping path",
+    "pivot": "ground",
+    "preview": "previews/shellcove/path.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7d18d030bacd3f15392983e56c1ebb048feb4574bf2414f85637bbc4c293450c",
+    "sockets_m": {},
+    "source": "source/shellcove.py#path",
+    "style": "stylized-low-poly",
+    "subcategory": "path",
+    "tags": [
+      "shallow",
+      "stones"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "tide",
+      "pool"
+    ],
+    "triangles": 964,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shellcove.seat": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.00121,
+        0,
+        -0.704
+      ],
+      [
+        1.00121,
+        1.50316,
+        0.704
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.276,
+          0
+        ],
+        "size": [
+          1.362,
+          0.552,
+          1.238
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.957,
+          -0.461
+        ],
+        "size": [
+          1.553,
+          0.81,
+          0.272
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fan shell seat from Cartoon Tide Pool Playground",
+    "dimensions_m": [
+      2.00242,
+      1.50316,
+      1.408
+    ],
+    "file": "portable/shellcove/seat.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fan shell seat",
+    "pivot": "ground",
+    "preview": "previews/shellcove/seat.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2f31aa79246803b36d13bae22e004641580abda87467a895c0ef2998e5196ca5",
+    "sockets_m": {},
+    "source": "source/shellcove.py#seat",
+    "style": "stylized-low-poly",
+    "subcategory": "seat",
+    "tags": [
+      "bench",
+      "cushion"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "tide",
+      "pool"
+    ],
+    "triangles": 838,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "shellcove.shell": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.43031,
+        0,
+        -1.021
+      ],
+      [
+        1.43031,
+        1.98094,
+        1.021
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7095,
+          0
+        ],
+        "size": [
+          2.021,
+          1.419,
+          1.689
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pearl treasure from Cartoon Tide Pool Playground",
+    "dimensions_m": [
+      2.86062,
+      1.98094,
+      2.042
+    ],
+    "file": "portable/shellcove/shell.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pearl treasure",
+    "pivot": "ground",
+    "preview": "previews/shellcove/shell.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "46f1c0210f1071ac658f8c3d4cf2cb8f6a5c24072f20ee86f13d38e1c9ebb10b",
+    "sockets_m": {},
+    "source": "source/shellcove.py#shell",
+    "style": "stylized-low-poly",
+    "subcategory": "shell",
+    "tags": [
+      "open",
+      "shell"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "tide",
+      "pool"
+    ],
+    "triangles": 914,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

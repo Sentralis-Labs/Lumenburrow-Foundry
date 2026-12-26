@@ -1,0 +1,756 @@
+{
+  "saltstar.bubble": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "bubbles": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/saltstar/pop.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bubble",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/saltstar/bubble.png",
+    "license": "CC0-1.0",
+    "name": "Bubble",
+    "preview": "portable/saltstar/bubble.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "720e80885fb8c8032017487157d434fbabbcbd1a52b521c19c01894f85754562",
+    "source": "source/saltstar.py",
+    "style": "pixel-art",
+    "subcategory": "bubble",
+    "tags": [
+      "tide",
+      "sea",
+      "playground",
+      "bubble"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tide",
+      "sea"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "saltstar.conch": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art conch",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/saltstar/conch.png",
+    "license": "CC0-1.0",
+    "name": "Conch",
+    "preview": "portable/saltstar/conch.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d6b1dcafcaaf5eec6138131a3ea69b179e0c9235cbda15687af3e7a68fa3222a",
+    "source": "source/saltstar.py",
+    "style": "pixel-art",
+    "subcategory": "conch",
+    "tags": [
+      "tide",
+      "sea",
+      "playground",
+      "conch"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tide",
+      "sea"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "saltstar.coral": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art coral",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/saltstar/coral.png",
+    "license": "CC0-1.0",
+    "name": "Coral",
+    "preview": "portable/saltstar/coral.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4159ca196ef7575547f7b61c257cc0d6955034cf3e49fbfd8406af6c8dfd5880",
+    "source": "source/saltstar.py",
+    "style": "pixel-art",
+    "subcategory": "coral",
+    "tags": [
+      "tide",
+      "sea",
+      "playground",
+      "coral"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tide",
+      "sea"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "saltstar.crab": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art crab",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/saltstar/crab.png",
+    "license": "CC0-1.0",
+    "name": "Crab",
+    "preview": "portable/saltstar/crab.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "0278cad8be814359bc89c9139ce645456e34d6ad10c57360c84eca5d82ef41b5",
+    "source": "source/saltstar.py",
+    "style": "pixel-art",
+    "subcategory": "crab",
+    "tags": [
+      "tide",
+      "sea",
+      "playground",
+      "crab"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tide",
+      "sea"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "saltstar.fountain": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art fountain",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/saltstar/fountain.png",
+    "license": "CC0-1.0",
+    "name": "Fountain",
+    "preview": "portable/saltstar/fountain.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1ca1e03ec9e3cbe3d86461edf8a2867249e0b94e33ac95d28ac2b5f332b6fe84",
+    "source": "source/saltstar.py",
+    "style": "pixel-art",
+    "subcategory": "fountain",
+    "tags": [
+      "tide",
+      "sea",
+      "playground",
+      "fountain"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tide",
+      "sea"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "saltstar.gate": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art gate",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/saltstar/gate.png",
+    "license": "CC0-1.0",
+    "name": "Gate",
+    "preview": "portable/saltstar/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b29faf3e9b8d88fd5bbc39365caa637b1646750beaa45339caf6066d24a677c6",
+    "source": "source/saltstar.py",
+    "style": "pixel-art",
+    "subcategory": "gate",
+    "tags": [
+      "tide",
+      "sea",
+      "playground",
+      "gate"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tide",
+      "sea"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "saltstar.hermit": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art hermit",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/saltstar/hermit.png",
+    "license": "CC0-1.0",
+    "name": "Hermit",
+    "preview": "portable/saltstar/hermit.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "ef79a6ef43ba736754b9b1e11a436b4b687891424446bf74ea8a4b965d7ea428",
+    "source": "source/saltstar.py",
+    "style": "pixel-art",
+    "subcategory": "hermit",
+    "tags": [
+      "tide",
+      "sea",
+      "playground",
+      "hermit"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tide",
+      "sea"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "saltstar.octopus": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art octopus",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/saltstar/octopus.png",
+    "license": "CC0-1.0",
+    "name": "Octopus",
+    "preview": "portable/saltstar/octopus.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "aa30b9427cf805c9be7070f92c35873b7c6976cf259fcc622f16c3da758533a7",
+    "source": "source/saltstar.py",
+    "style": "pixel-art",
+    "subcategory": "octopus",
+    "tags": [
+      "tide",
+      "sea",
+      "playground",
+      "octopus"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tide",
+      "sea"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "saltstar.pail": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art pail",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/saltstar/pail.png",
+    "license": "CC0-1.0",
+    "name": "Pail",
+    "preview": "portable/saltstar/pail.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "26ea73c82e32b5c73f284e490b60064c35f414a655cb77ea6fa8f7324b19207b",
+    "source": "source/saltstar.py",
+    "style": "pixel-art",
+    "subcategory": "pail",
+    "tags": [
+      "tide",
+      "sea",
+      "playground",
+      "pail"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tide",
+      "sea"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "saltstar.path": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art path",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/saltstar/path.png",
+    "license": "CC0-1.0",
+    "name": "Path",
+    "preview": "portable/saltstar/path.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "fef22367b04189378085c96590007743d47bfe7acd3adc29ac6df8af554813b2",
+    "source": "source/saltstar.py",
+    "style": "pixel-art",
+    "subcategory": "path",
+    "tags": [
+      "tide",
+      "sea",
+      "playground",
+      "path"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tide",
+      "sea"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "saltstar.pearl": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art pearl",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/saltstar/pearl.png",
+    "license": "CC0-1.0",
+    "name": "Pearl",
+    "preview": "portable/saltstar/pearl.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "afeb24ef4f479e3749ac4216e3f865bc0d34c24fa240d9117f4c469d6a0e8357",
+    "source": "source/saltstar.py",
+    "style": "pixel-art",
+    "subcategory": "pearl",
+    "tags": [
+      "tide",
+      "sea",
+      "playground",
+      "pearl"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tide",
+      "sea"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "saltstar.puffer": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art puffer",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/saltstar/puffer.png",
+    "license": "CC0-1.0",
+    "name": "Puffer",
+    "preview": "portable/saltstar/puffer.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "39f51f8b789a82479b6d3c5815e62546cc502069b9b65aefd241c3d55acd1a6d",
+    "source": "source/saltstar.py",
+    "style": "pixel-art",
+    "subcategory": "puffer",
+    "tags": [
+      "tide",
+      "sea",
+      "playground",
+      "puffer"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tide",
+      "sea"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "saltstar.ray": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art ray",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/saltstar/ray.png",
+    "license": "CC0-1.0",
+    "name": "Ray",
+    "preview": "portable/saltstar/ray.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4159f0b5c3ebe74016068237fdba02ef156e9e15327a8eb3990d6f2611ec2f2e",
+    "source": "source/saltstar.py",
+    "style": "pixel-art",
+    "subcategory": "ray",
+    "tags": [
+      "tide",
+      "sea",
+      "playground",
+      "ray"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tide",
+      "sea"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "saltstar.shell": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art shell",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/saltstar/shell.png",
+    "license": "CC0-1.0",
+    "name": "Shell",
+    "preview": "portable/saltstar/shell.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "48c22e9bf78294314f6fc1022f39bc286a1cdc015c0bf7ec0d0ef1bfbc1c5caa",
+    "source": "source/saltstar.py",
+    "style": "pixel-art",
+    "subcategory": "shell",
+    "tags": [
+      "tide",
+      "sea",
+      "playground",
+      "shell"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tide",
+      "sea"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "saltstar.spade": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art spade",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/saltstar/spade.png",
+    "license": "CC0-1.0",
+    "name": "Spade",
+    "preview": "portable/saltstar/spade.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1586b95de4fd55edad617dd08e47385d89600915ce3f5f09e1b1dd6e8da8ad37",
+    "source": "source/saltstar.py",
+    "style": "pixel-art",
+    "subcategory": "spade",
+    "tags": [
+      "tide",
+      "sea",
+      "playground",
+      "spade"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tide",
+      "sea"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "saltstar.star": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art star",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/saltstar/star.png",
+    "license": "CC0-1.0",
+    "name": "Star",
+    "preview": "portable/saltstar/star.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6c550858654cb35377c3d058e873ba24db3b761090dd2e26e914d04da5f96bd5",
+    "source": "source/saltstar.py",
+    "style": "pixel-art",
+    "subcategory": "star",
+    "tags": [
+      "tide",
+      "sea",
+      "playground",
+      "star"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "tide",
+      "sea"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

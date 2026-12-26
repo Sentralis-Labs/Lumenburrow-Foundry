@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Retro Deep Sea Laboratory, Retro Research Submersibles, Deep Sea Research Sprites, Cartoon Tide Pool Playground, Cartoon Tide Pool Friends, Tide Pool Playground Sprites.
+
 - Added Painted Scarab Vault, Painted Jewel Beetles, Scarab Vault Sprites, Shopping Mall Concourse, Modern Fashion Boutique, Mall Shopping Sprites.
 
 - Added Voxel Treetop Fortress, Voxel Owl Guards, Treetop Fortress Sprites, Neon Water Taxi Canal Tiles, Otter Creek Tiles, Owl Fortress Wall Tiles.

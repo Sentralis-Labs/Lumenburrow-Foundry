@@ -510,3 +510,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Shopping Mall Concourse | source/mallbay.py, source/mesh.py | Original AI-assisted Shopping Mall Concourse artwork. No third-party material. |
 | Modern Fashion Boutique | source/tailorline.py, source/mesh.py | Original AI-assisted Modern Fashion Boutique artwork. No third-party material. |
 | Mall Shopping Sprites | source/mallcard.py | Original AI-assisted Mall Shopping Sprites artwork. No third-party material. The swipe loop extends the terminal and the atlas combines the individual sprites. |
+| Retro Deep Sea Laboratory | source/trenchlab.py, source/mesh.py | Original AI-assisted Retro Deep Sea Laboratory artwork. No third-party material. |
+| Retro Research Submersibles | source/finpod.py, source/mesh.py | Original AI-assisted Retro Research Submersibles artwork. No third-party material. |
+| Deep Sea Research Sprites | source/divepanel.py | Original AI-assisted Deep Sea Research Sprites artwork. No third-party material. The sweep loop extends the sonar and the atlas combines the individual sprites. |
+| Cartoon Tide Pool Playground | source/shellcove.py, source/mesh.py | Original AI-assisted Cartoon Tide Pool Playground artwork. No third-party material. |
+| Cartoon Tide Pool Friends | source/tinyfins.py, source/mesh.py | Original AI-assisted Cartoon Tide Pool Friends artwork. No third-party material. |
+| Tide Pool Playground Sprites | source/saltstar.py | Original AI-assisted Tide Pool Playground Sprites artwork. No third-party material. The pop loop extends the bubble and the atlas combines the individual sprites. |
