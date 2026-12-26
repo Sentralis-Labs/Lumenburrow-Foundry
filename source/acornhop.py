@@ -63,12 +63,12 @@ for index, name in enumerate(["jump","glide","climb","swing","dash","hide","snif
         elif index==8:
             acorn(16,12+y);line([(7,16),(12,21),(20,21),(25,16)],cream)
         elif index==9:
-            acorn(16,15+y);rect(7,16,18,6,root);rect(6,15,20,2,nut)
+            acorn(16,12+y);rect(7,16,18,6,root);rect(6,15,20,2,nut)
         elif index==10:
-            acorn(16,15);line([(17,11),(14,15),(17,16),(14,21)],shade)
+            acorn(16,15);line([(17,11),(14,15),(17,16),(14,21)],cream,1)
         elif index==11:
-            acorn(14,15+y)
-            for u,v in [(17,17),(19,14),(19,20)]:oval(u-2,v+y-2,5,5,shade)
+            acorn(13,15+y)
+            for u,v in [(17,17),(19,14),(20,20)]:oval(u-2,v+y-2,4,4,shade)
             rect(21,12+y,2,2,cream);rect(19,17+y,2,2,nut)
         elif index==12:
             rect(15,11,2,10,grass);oval(7,9,9,6,grass);oval(16,6,8,7,leaf);rect(9,20,14,3,nut)
