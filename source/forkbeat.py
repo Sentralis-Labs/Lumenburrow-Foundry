@@ -131,7 +131,7 @@ for index, name in enumerate(["forklift","pallet","jack","carrier","rollers","sc
 
 
 
-raise=Image.new("RGBA",(256,32))
+hoisting=Image.new("RGBA",(256,32))
 unique=set()
 for frame in range(8):
     cell=Image.new("RGBA",(32,32))
@@ -141,10 +141,10 @@ for frame in range(8):
     assert min(bounds[:2])>=1 and max(bounds[2:])<=31,(frame,bounds)
     if frame==0: assert cell.tobytes()==Image.open(out/'forklift.png').tobytes()
     unique.add(cell.tobytes())
-    raise.paste(cell,(32*frame,0))
+    hoisting.paste(cell,(32*frame,0))
 assert len(unique)==8
-raise.save(out/"raise.png")
-records["forkbeat.forklift"]["animations"]={"hoist":dict(file="portable/forkbeat/raise.png",region=[0,0,256,32],frames=8,fps=8,loop=True,anchor=[16,28])}
+hoisting.save(out/"hoisting.png")
+records["forkbeat.forklift"]["animations"]={"hoist":dict(file="portable/forkbeat/hoisting.png",region=[0,0,256,32],frames=8,fps=8,loop=True,anchor=[16,28])}
 atlas.save(out/"atlas.png")
 (out/"forkbeat.json").write_text(json.dumps(records,indent=2,sort_keys=True)+"\n")
 sheet=Image.new("RGB",(960,1030),"#38263e")

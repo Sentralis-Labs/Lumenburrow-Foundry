@@ -30,7 +30,7 @@ jobs:
           unzip -q "$RUNNER_TEMP/engine.zip" -d "$RUNNER_TEMP"
           "$RUNNER_TEMP/$engine" --headless --path build/forkbeat --import
           timeout 90 xvfb-run -a "$RUNNER_TEMP/$engine" --path build/forkbeat --audio-driver Dummy --resolution 1600x800 --script forkbeat.gd
-          timeout 90 xvfb-run -a "$RUNNER_TEMP/$engine" --path build/forkbeat --audio-driver Dummy --resolution 768x384 --script raise.gd
+          timeout 90 xvfb-run -a "$RUNNER_TEMP/$engine" --path build/forkbeat --audio-driver Dummy --resolution 768x384 --script hoisting.gd
           test -s build/forkbeat/forkbeat-v0.1.0-showcase.png
           "$RUNNER_TEMP/$engine" --headless --version | grep -Fx '4.8.stable.official.6b1d9928d'
           PYTHONPATH="$RUNNER_TEMP/imaging" python3 -m tools.pack_forkbeat

@@ -25,9 +25,9 @@ for record in icons.values():
     if "animations" in record:
         record["validation"] += ", Godot loop signals and rendered frames"
     shutil.copyfile(path, dest / path.name)
-png(root / "raise.png", (256, 32))
-png(root / "forkbeat-raise-v0.1.0-showcase.png", (768,384))
-shutil.copyfile(root / "raise.png", dest / "raise.png")
+png(root / "hoisting.png", (256, 32))
+png(root / "forkbeat-hoisting-v0.1.0-showcase.png", (768,384))
+shutil.copyfile(root / "hoisting.png", dest / "hoisting.png")
 png(root / "atlas.png", (512, 32))
 png(root / "forkbeat-v0.1.0-showcase.png", (1600, 800))
 png(root / "forkbeat-v0.1.0-contact-sheet.png", (960, 1030))
@@ -36,7 +36,7 @@ shutil.copyfile("LICENSING.md", folder / "LICENSING.md")
 catalog.write_text(json.dumps(icons,indent=2,sort_keys=True)+"\n")
 shutil.copyfile(catalog, folder / "manifest.json")
 target = root / "forkbeat-v0.1.0.zip"
-write_pack(folder, "forkbeat", "0.1.0", icons, {"portable/forkbeat/atlas.png": list(icons), "portable/forkbeat/raise.png": ["forkbeat.forklift"]})
+write_pack(folder, "forkbeat", "0.1.0", icons, {"portable/forkbeat/atlas.png": list(icons), "portable/forkbeat/hoisting.png": ["forkbeat.forklift"]})
 archive(folder, target)
 target.with_suffix(".zip.sha256").write_text(f"{digest(target.read_bytes())}  {target.name}\n")
 print("Verified sixteen items and the atlas in", target)
