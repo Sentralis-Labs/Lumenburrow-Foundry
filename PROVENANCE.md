@@ -860,3 +860,11 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Cartoon Capybara Spa | source/orangebath.py, source/mesh.py | Original AI-assisted Cartoon Capybara Spa artwork. No third-party material. |
 | Cartoon Spa Capybaras | source/capycove.py, source/mesh.py | Original AI-assisted Cartoon Spa Capybaras artwork. No third-party material. |
 | Capybara Spa Sprites | source/soakfruit.py | Original AI-assisted Capybara Spa Sprites artwork. No third-party material. The bathing loop extends the bather and the atlas combines the individual sprites. |
+| Quilting Stitch Path Tiles | source/threadway.py | Original AI-assisted Quilting Stitch Path Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Vampire Manor Runner Tiles | source/garnetrun.py | Original AI-assisted Vampire Manor Runner Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Gothic Bat Passage Tiles | source/wingpipe.py | Original AI-assisted Gothic Bat Passage Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Citrus Spa Stream Tiles | source/bathrun.py | Original AI-assisted Citrus Spa Stream Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Quilting Workshop Animations | source/quiltplay.py | Original AI-assisted Quilting Workshop Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Vampire Manor Effects | source/veillight.py | Original AI-assisted Vampire Manor Effects artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Cavern Bat Animations | source/batroost.py | Original AI-assisted Cavern Bat Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Citrus Bath Effects | source/spafoam.py | Original AI-assisted Citrus Bath Effects artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |

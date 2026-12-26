@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Quilting Stitch Path Tiles, Vampire Manor Runner Tiles, Gothic Bat Passage Tiles, Citrus Spa Stream Tiles, Quilting Workshop Animations, Vampire Manor Effects, Cavern Bat Animations, Citrus Bath Effects.
+
 - Added Cozy Hedgehog Sewing Den, Cozy Hedgehog Quilters, Hedgehog Quilting Sprites, Gothic Vampire Manor, Gothic Vampire Furnishings, Vampire Manor Sprites, Cartoon Capybara Spa, Cartoon Spa Capybaras, Capybara Spa Sprites.
 
 - Added Hydrothermal Rift Tiles, Jellyfish Reef Tiles, Flamingo Lagoon Channel Tiles, Seaplane Pontoon Tiles, Hydrothermal Vent Effects, Jellyfish Drift Animations, Flamingo Lagoon Wildlife Animations, Seaplane Flight Signals.
