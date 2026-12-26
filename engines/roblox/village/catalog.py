@@ -5,6 +5,7 @@ from pathlib import Path
 from PIL import Image
 from .build import OUT
 from tools.review_png import compact, check
+from quality.report import MODEL_TYPES
 
 records = json.loads((OUT/"manifest.json").read_text())["assets"]
 stage = OUT/"review"
@@ -14,6 +15,7 @@ new = {}
 for key,r in records.items():
     if not key.startswith("village."):
         continue
+    assert r["category"] in MODEL_TYPES, key
     part = r["subcategory"]
     file = "portable/village/"+part+".glb"
     preview = "previews/village/"+part+".png"

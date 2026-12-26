@@ -169,8 +169,8 @@ recipes = {
 # Place the supplemental pieces on a study grid independent of the furnished demo.
 title = "Cozy Village Starter Kit"
 theme = ["cozy", "village"]
-categories = {"grass":"vegetation", "loaf":"food", "basket":"prop", "barrel":"prop",
-              "crate":"prop", "parcel":"prop", "plaque":"prop", "storage":"furniture",
+categories = {"grass":"vegetation", "loaf":"food", "basket":"storage", "barrel":"storage",
+              "crate":"storage", "parcel":"equipment", "plaque":"signage", "storage":"furniture",
               "oven":"furniture"}
 category = "structure"
 sizes = {
