@@ -36,8 +36,8 @@ def parcel():
     for x in (-3,2):
         for y in (-5,4):cell(x,y,4,1,1,7,17)
     envelope(0,14,6,10,24)
-    cell(-1,9,15,2,4,5,23)
-    cell(-4,9,13,8,4,1,23)
+    cell(-1,12,14,2,3,6,23)
+    cell(-4,12,13,8,3,1,23)
 
 
 def ferry():
@@ -47,7 +47,7 @@ def ferry():
         for y in (-7,-3,1,5):cell(x,y,6,1,2,2,27)
     cell(-5,-9,8,10,18,1,26)
     for x in (-7,7):
-        cell(-8 if x<0 else 5,-2,7,3,4,2,18)
+        cell(-8 if x<0 else 5,-2,7,3,4,1,18)
         envelope(x,12,4,8,29)
 
 
@@ -64,7 +64,7 @@ def cutter():
 def balloon():
     hull(4,4,34)
     for x in (-3,2):
-        for y in (-3,2):cell(x,y,4,1,1,8,33)
+        for y in (-3,2):cell(x,y,4,1,1,7,33)
     for j,r in enumerate([4,6,7,8,8,7,6,4]):
         cell(-r,-r,11+2*j,2*r,2*r,2,[25,26,21,24][j%4])
     cell(-2,-2,27,4,4,1,26)
@@ -94,7 +94,7 @@ def crane():
     cell(0,-14,8,1,1,6,16)
     cell(-1,-15,6,3,3,2,34)
     for x in (-6,6):
-        cell(-6 if x<0 else 4,1,2,2,3,2,18)
+        cell(-7 if x<0 else 4,1,2,3,3,2,18)
         cell(x-1,2,4,2,2,7,17)
         cell(x-4,0,11,8,6,1,30)
 
