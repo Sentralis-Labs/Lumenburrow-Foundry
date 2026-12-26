@@ -93,7 +93,7 @@ for index, name in enumerate(["smoker","sulphur","geyser","tremor","chimney","er
                 disc(u+1,9+j*3,6-j,slate)
         elif index==14:
             for j in range(5):star(*point(a+j*1.257,9),3,amber if j%2 else lava)
-            star(16,16,6,hot,-a)
+            star(16,16,6,rust,-a);star(16,16,4,hot,-a)
         else:
             for j in range(16):
                 rect(5+j*8%21,5+(j*11+f*3)%20,2,2,slate if j%3 else rust)
