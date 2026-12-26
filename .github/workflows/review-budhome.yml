@@ -48,7 +48,8 @@ jobs:
           for fn in g.items:
               mesh.faces.clear()
               p=capture(fn)
-              assert any(abs(a.bounds[0][1]-.419)<1e-6 and abs(a.bounds[2][1]-.994)<1e-6 for a in p)\n              assert len(islands(p))==1,(fn.__name__,islands(p))
+              assert any(abs(a.bounds[0][1]-.419)<1e-6 and abs(a.bounds[2][1]-.994)<1e-6 for a in p)
+              assert len(islands(p))==1,(fn.__name__,islands(p))
               assert abs(g.items[fn][-1][1])-max(abs(q[1]) for a in p for q in a.points)>.71
           print("Verified connected parts and approach clearance")
           PY
