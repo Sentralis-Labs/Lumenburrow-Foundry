@@ -36,7 +36,7 @@ for index, name in enumerate(["bloom","fan","tendril","bell","rosette","bulbs","
             oval(x,7+d//2,7,12,rose)
             rect(x+2,9+d//2,3,4,pink)
         for j in range(3):
-            rect(9+j*6,3+(2*j+7-f)%6,2,2,cream)
+            rect(8+j*6+(f//4),2+(2*j+7-f)%8,2,2,cream)
     if name=="bloom": sprout(0)
     elif name=="fan":
         for i in range(-2,3):
