@@ -49,13 +49,6 @@ jobs:
               mesh.faces.clear()
               p=capture(fn)
               assert all(abs(v*8-round(v*8))<1e-6 for a in p for q in a.points for v in q)
-              if False:
-                  assert all(max(q[0]*s for a in p for q in a.points)==1.5 for s in (-1,1))
-                  if fn==g.arch:
-                      assert all(a.bounds[2][0]>=2.25 or a.bounds[0][0]>=1 or a.bounds[0][1]<=-1 for a in p)
-                  if fn in (g.path,g.mosaic,g.wreck):
-                      assert all(max(q[1]*s for a in p for q in a.points)==1.5 for s in (-1,1))
-                      assert all(a.bounds[2][1]<=.375 or a.bounds[0][0]>=.75 or a.bounds[0][1]<=-.75 for a in p)
               assert len(islands(p))==1,(fn.__name__,islands(p))
               assert abs(g.items[fn][-1][1])-max(abs(q[1]) for a in p for q in a.points)>.71
           print("Verified connected parts and approach clearance")

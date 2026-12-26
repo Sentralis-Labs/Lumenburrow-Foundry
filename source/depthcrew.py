@@ -10,6 +10,7 @@ def cell(x,y,z,w,d,h,c):
 
 title="Voxel Deep Sea Explorers"
 category="vehicle"
+categories={"diver":"animal","lifter":"structure"}
 
 
 def scout():
@@ -106,7 +107,7 @@ def lifter():
         cell(x,-4,7,2,8,1,28)
     cell(-6,-6,11,12,12,2,18)
     for x in (-8,5):
-        cell(x,-7,12,3,14,4,22)
+        cell(x,-7,13,3,14,3,22)
         cell(x,-5,16,3,10,1,24)
     cell(-4,-3,13,8,6,2,19)
     cell(-1,-1,15,2,2,4,17)
