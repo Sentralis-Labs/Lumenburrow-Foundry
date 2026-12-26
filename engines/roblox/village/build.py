@@ -28,7 +28,10 @@ def supplement(recipe, name):
         boxes.append(dict(center=[(a+b)/2 for a,b in zip(*bounds)],size=dims))
     file = OUT/"individual"/(key+".glb")
     file.write_bytes(data)
-    row = dict(file=str(file), subcategory=recipe.__name__, name=name, category="structure",
+    category = {"grass":"vegetation", "loaf":"food", "basket":"prop", "barrel":"prop",
+                "crate":"prop", "parcel":"prop", "plaque":"prop", "storage":"furniture",
+                "oven":"furniture"}.get(recipe.__name__,"structure")
+    row = dict(file=str(file), subcategory=recipe.__name__, name=name, category=category,
                sha256=sha256(data).hexdigest(), bounds_m=bounds, dimensions_m=dims,
                triangles=count, collision_boxes_m=boxes, pivot="ground", scale_m=1,
                license="CC0-1.0", provenance="Original AI-assisted Foundry geometry",
@@ -43,7 +46,7 @@ def combine(records):
     doc = dict(asset=dict(version="2.0"),scene=0,scenes=[dict(nodes=[])],
                nodes=[],meshes=[],bufferViews=[],accessors=[])
     for i,(key,row) in enumerate(records.items()):
-        raw = Path(row["file"]).read_bytes()
+        raw = (OUT/row["individual"]).read_bytes()
         n = struct.unpack_from("<I",raw,12)[0]
         src = json.loads(raw[20:20+n])
         doc["materials"] = src["materials"]
@@ -65,6 +68,30 @@ def combine(records):
     doc["buffers"] = [dict(byteLength=len(binary))]
     payload = mesh.chunk(b"JSON",json.dumps(doc).encode())+mesh.chunk(b"BIN\0",binary)
     (OUT/"Library.glb").write_bytes(struct.pack("<4sII",b"glTF",2,len(payload)+12)+payload)
+
+
+def verify_library(records):
+    """Resolve emitted accessor slices independently, including offsets after merging."""
+    raw = (OUT/"Library.glb").read_bytes()
+    magic,version,total,n,kind = struct.unpack_from("<4sIII4s", raw)
+    assert (magic,version,total,kind) == (b"glTF",2,len(raw),b"JSON")
+    doc = json.loads(raw[20:20+n])
+    assert len(doc["nodes"]) == len(records) == len(doc["meshes"])
+    assert len(raw)-28-n == doc["buffers"][0]["byteLength"]
+    for i,(key,record) in enumerate(records.items()):
+        node = doc["nodes"][i]
+        assert node["name"] == key.replace(".","_") and node["mesh"] == i
+        original = (OUT/record["individual"]).read_bytes()
+        m = struct.unpack_from("<I",original,12)[0]
+        src = json.loads(original[20:20+m])
+        for field,index in doc["meshes"][i]["primitives"][0]["attributes"].items():
+            acc = doc["accessors"][index]
+            view = doc["bufferViews"][acc["bufferView"]]
+            offset = 28+n+view["byteOffset"]
+            old_index = src["meshes"][0]["primitives"][0]["attributes"][field]
+            old = src["bufferViews"][src["accessors"][old_index]["bufferView"]]
+            start = 28+m+old["byteOffset"]
+            assert raw[offset:offset+view["byteLength"]] == original[start:start+old["byteLength"]], key
 
 
 def package(records, rows):
@@ -135,11 +162,14 @@ def main():
     assert len({tuple(r) for r in rows})==len(rows)
     for key,r in records.items():
         r["group"] = group(key)
+        if key.startswith("village."):
+            r["file"] = "portable/village/"+r["subcategory"]+".glb"
         r["package_preview"] = "previews/"+key+".png"
         r["individual"] = "individual/"+key+".glb"
     coverage(rows)
     lanes(records,rows)
     combine(records)
+    verify_library(records)
     package(records,rows)
     for file in ("LICENSE","LICENSING.md",HERE/"README.md"):
         shutil.copy(file,OUT)

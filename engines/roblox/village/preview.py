@@ -1,6 +1,4 @@
 """Hosted orthographic review of the emitted vertex colours and placements."""
-import base64
-import io
 import json
 import struct
 from math import sin,cos,radians
@@ -83,14 +81,6 @@ def render(rows, w, h, yaw=26, pitch=26, ground=False):
     return image.resize((w,h),Image.Resampling.LANCZOS)
 
 
-def proof(img, name, width):
-    stream = io.BytesIO()
-    img.resize((width,round(img.height*width/img.width))).save(stream,"JPEG",quality=76)
-    data = base64.b64encode(stream.getvalue()).decode()
-    for start in range(0,len(data),3000):
-        print("PROOF-"+name+" "+data[start:start+3000])
-
-
 sheet = Image.new("RGB",(7*340,130+10*295),"#f9f3df")
 draw = ImageDraw.Draw(sheet)
 def font(size):
@@ -105,12 +95,10 @@ for i,(key,r) in enumerate(records.items()):
     draw.text((x+170,y+239),r["name"],fill="#412934",anchor="mt",font=font(19))
     draw.text((x+170,y+265),key,fill="#446660",anchor="mt",font=font(15))
 sheet.save(OUT/"inventory.png")
-proof(sheet,"inventory",980)
+
 for label,angle,elev in [("village",17,38),("rear",202,32),("interiors",0,72)]:
     rows = layout
     if label=="interiors":
         rows = [r for r in rows if r[0] not in ("lockhouse.roof","lockhouse.gable")]
     img = render(rows,1920,1152,angle,elev,True)
     img.save(OUT/(label+".png"))
-    proof(img,label,850)
-
