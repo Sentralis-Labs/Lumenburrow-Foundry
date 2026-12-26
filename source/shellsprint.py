@@ -33,7 +33,7 @@ for index, name in enumerate(["crab","fiddler","swimmer","decorator","spider","h
             for j in range(3):
                 u=16+s*(5+3*j)+x
                 line([(16+x+s*4,18),(u,18+j),(u+s,25-(f+j+(s+1))%3)],rock)
-            u=16+s*10+x
+            u=16+s*9+x
             line([(16+x,19),(u,15+y)],shell,3)
             oval(u-3,9+y,6,7,shell);rect(u-3,6+y,2,5,coral);rect(u+1,7+y,2,4,coral)
         oval(8+x,13,16,10,shell);rect(12+x,20,8,2,coral)
@@ -57,7 +57,7 @@ for index, name in enumerate(["crab","fiddler","swimmer","decorator","spider","h
         for u in range(8,23,4):oval(u,6+u%3,5,5,aqua)
     elif name=="spider":
         for s in (-1,1):
-            for k in (5,9,13):line([(16,16),(16+s*k,7+k//2),(16+s*(k-1),26)],coral)
+            for k in (5,9,12):line([(16,16),(16+s*k,7+k//2),(16+s*(k-1),26)],coral)
         oval(10,8,12,14,shell)
         for u in (12,18):rect(u,7,2,6,ink)
     elif name=="hermit":
@@ -70,7 +70,7 @@ for index, name in enumerate(["crab","fiddler","swimmer","decorator","spider","h
         for u in (11,15,19):rect(u,8,2,7,shell)
     elif name=="scallop":
         beach()
-        for u in range(4,29,4):
+        for u in range(5,28,4):
             line([(16,23),(u,6+abs(u-16)//2)],coral if u%8 else shell,4)
         oval(11,16,10,10,foam)
     elif name=="spiral":
