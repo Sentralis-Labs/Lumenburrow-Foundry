@@ -24,8 +24,8 @@ for i, name in enumerate(["scrub","north","east","ne","south","vertical","se","w
             if north_south:d=min(d,u)
             if east_west:d=min(d,v)
             inside=0<x<31 and 0<y<31
-            seed=(x*13+y*37+x*y*5)%103
-            c=reeds if inside and seed<32 else ochre
+            seed=((x*5309 ^ y*3889 ^ (x*y*137))>>2)%103
+            c=reeds if inside and seed<11 else ochre
             if d<=19:
                 c=sand if d<=15 else dirt
                 if inside and seed<12:c=dirt if d<17 else ochre
@@ -35,7 +35,7 @@ for i, name in enumerate(["scrub","north","east","ne","south","vertical","se","w
         for x,y in [(3,4),(26,26),(26,4),(3,26)]:
             draw.line((x-1,y-1,x+1,y+2,x+3,y-2),fill=shade)
             draw.line((x+1,y+1,x+1,y-2),fill=sand)
-        for x,y in [(12,18),(20,11)]:
+        for x,y in ([(16,16)] if i.bit_count()>2 else [(12,18),(20,11)]):
             draw.ellipse((x-2,y,x+2,y+3),fill=shade)
             for dx in (-3,0,3):
                 j=y-4+abs(dx)//2
