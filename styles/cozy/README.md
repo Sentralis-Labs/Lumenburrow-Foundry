@@ -13,6 +13,8 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | [Cozy Alpaca Herd](../../showcase/tuftfolk-v0.1.0-contact-sheet.png) | [Models](../../portable/tuftfolk) | [Guide](../../docs/TUFTFOLK.md) |
 | [Cozy Badger Bakers](../../showcase/crumbkin-v0.1.0-contact-sheet.png) | [Models](../../portable/crumbkin) | [Guide](../../docs/CRUMBKIN.md) |
 | [Cozy Cat Familiars](../../showcase/purrward-v0.1.0-contact-sheet.png) | [Models](../../portable/purrward) | [Guide](../../docs/PURRWARD.md) |
+| [Cozy Courier Hat Badges](../../showcase/postpin-v0.1.0-contact-sheet.png) | [Models](../../portable/postpin) | [Guide](../../docs/POSTPIN.md) |
+| [Cozy Courier Parcel Toppers](../../showcase/giftwrap-v0.1.0-contact-sheet.png) | [Models](../../portable/giftwrap) | [Guide](../../docs/GIFTWRAP.md) |
 | [Cozy Fairy Couriers](../../showcase/seedwing-v0.1.0-contact-sheet.png) | [Models](../../portable/seedwing) | [Guide](../../docs/SEEDWING.md) |
 | [Cozy Festival Ghosts](../../showcase/sheetfolk-v0.1.0-contact-sheet.png) | [Models](../../portable/sheetfolk) | [Guide](../../docs/SHEETFOLK.md) |
 | [Cozy Frog Band](../../showcase/croakcrew-v0.1.0-contact-sheet.png) | [Models](../../portable/croakcrew) | [Guide](../../docs/CROAKCREW.md) |

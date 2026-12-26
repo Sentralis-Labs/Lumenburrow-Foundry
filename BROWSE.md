@@ -6,7 +6,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [66](#animals-and-characters-3d) | [40](#animals-and-characters-2d) |
+| [Animals and characters](#animals-and-characters) | [68](#animals-and-characters-3d) | [40](#animals-and-characters-2d) |
 | [Architecture and interiors](#architecture-and-interiors) | [91](#architecture-and-interiors-3d) | [15](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [25](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [32](#caves-and-mining-3d) | [9](#caves-and-mining-2d) |
@@ -14,7 +14,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Fantasy and magic](#fantasy-and-magic) | [69](#fantasy-and-magic-3d) | [37](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [93](#farms-and-food-production-3d) | [35](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [37](#landscapes-and-trails-3d) | [20](#landscapes-and-trails-2d) |
-| [Maps and inventory icons](#maps-and-inventory-icons) | — | [39](#maps-and-inventory-icons-2d) |
+| [Maps and inventory icons](#maps-and-inventory-icons) | — | [40](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [30](#music-and-festivals-3d) | [10](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [44](#plants-and-gardens-3d) | [12](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [54](#public-services-and-utilities-3d) | [16](#public-services-and-utilities-2d) |
@@ -49,6 +49,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cozy Alpaca Herd](showcase/tuftfolk-v0.1.0-contact-sheet.png) | [Models](portable/tuftfolk) | [Guide](docs/TUFTFOLK.md) |
 | [Cozy Badger Bakers](showcase/crumbkin-v0.1.0-contact-sheet.png) | [Models](portable/crumbkin) | [Guide](docs/CRUMBKIN.md) |
 | [Cozy Cat Familiars](showcase/purrward-v0.1.0-contact-sheet.png) | [Models](portable/purrward) | [Guide](docs/PURRWARD.md) |
+| [Cozy Courier Hat Badges](showcase/postpin-v0.1.0-contact-sheet.png) | [Models](portable/postpin) | [Guide](docs/POSTPIN.md) |
+| [Cozy Courier Parcel Toppers](showcase/giftwrap-v0.1.0-contact-sheet.png) | [Models](portable/giftwrap) | [Guide](docs/GIFTWRAP.md) |
 | [Cozy Fairy Couriers](showcase/seedwing-v0.1.0-contact-sheet.png) | [Models](portable/seedwing) | [Guide](docs/SEEDWING.md) |
 | [Cozy Festival Ghosts](showcase/sheetfolk-v0.1.0-contact-sheet.png) | [Models](portable/sheetfolk) | [Guide](docs/SHEETFOLK.md) |
 | [Cozy Frog Band](showcase/croakcrew-v0.1.0-contact-sheet.png) | [Models](portable/croakcrew) | [Guide](docs/CROAKCREW.md) |
@@ -873,6 +875,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cave Hazard Markers](showcase/cairnview-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/cairnview) | [Guide](docs/CAIRNVIEW.md) |
 | [Clockmaker Tool Icons](showcase/hourspring-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/hourspring) | [Guide](docs/HOURSPRING.md) |
 | [Coastal Trade Flags and Emblems](showcase/pennquay-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/pennquay) | [Guide](docs/PENNQUAY.md) |
+| [Courier Dressing Room Sprites](showcase/postrobe-v0.1.0-contact-sheet.png) | [Sprites](portable/postrobe) | [Guide](docs/POSTROBE.md) |
 | [Crafting Tool Icons](showcase/guild-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/guild) | [Guide](docs/GUILD.md) |
 | [Enchanted Forest Floor Icons](showcase/nightbloom-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/nightbloom) | [Guide](docs/NIGHTBLOOM.md) |
 | [Enchanted Quest Reward Icons](showcase/mothsigil-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/mothsigil) | [Guide](docs/MOTHSIGIL.md) |

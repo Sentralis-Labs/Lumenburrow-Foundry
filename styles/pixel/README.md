@@ -266,6 +266,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Cave Hazard Markers](../../showcase/cairnview-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/cairnview) | [Guide](../../docs/CAIRNVIEW.md) |
 | [Clockmaker Tool Icons](../../showcase/hourspring-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/hourspring) | [Guide](../../docs/HOURSPRING.md) |
 | [Coastal Trade Flags and Emblems](../../showcase/pennquay-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/pennquay) | [Guide](../../docs/PENNQUAY.md) |
+| [Courier Dressing Room Sprites](../../showcase/postrobe-v0.1.0-contact-sheet.png) | [Sprites](../../portable/postrobe) | [Guide](../../docs/POSTROBE.md) |
 | [Crafting Tool Icons](../../showcase/guild-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/guild) | [Guide](../../docs/GUILD.md) |
 | [Enchanted Forest Floor Icons](../../showcase/nightbloom-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/nightbloom) | [Guide](../../docs/NIGHTBLOOM.md) |
 | [Enchanted Quest Reward Icons](../../showcase/mothsigil-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/mothsigil) | [Guide](../../docs/MOTHSIGIL.md) |

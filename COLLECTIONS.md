@@ -480,6 +480,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Counterweight Door Puzzle](showcase/pawlkeep-v0.1.0-contact-sheet.png) · [Models](portable/pawlkeep) · [Demo](previews/pawlkeep/pawlkeep-v0.1.0-preview.png) · [Guide](docs/PAWLKEEP.md)
 
+[Courier Dressing Room Sprites](showcase/postrobe-v0.1.0-contact-sheet.png) · [Sprites](portable/postrobe) · [Godot render](previews/postrobe/postrobe-v0.1.0-showcase.png) · [Setup](docs/POSTROBE.md)
+
 [Court Musician Sprites](showcase/harpbeat-v0.1.0-contact-sheet.png) · [Sprites](portable/harpbeat) · [Godot render](previews/harpbeat/harpbeat-v0.1.0-showcase.png) · [Setup](docs/HARPBEAT.md)
 
 [Courtroom Furniture](showcase/oakcircuit-v0.1.0-contact-sheet.png) · [Models](portable/oakcircuit) · [Demo](previews/oakcircuit/oakcircuit-v0.1.0-preview.png) · [Guide](docs/OAKCIRCUIT.md)
@@ -511,6 +513,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Cozy Cat Familiars](showcase/purrward-v0.1.0-contact-sheet.png) · [Models](portable/purrward) · [Demo](previews/purrward/purrward-v0.1.0-preview.png) · [Guide](docs/PURRWARD.md)
 
 [Cozy Chicken Run](showcase/cluckyard-v0.1.0-contact-sheet.png) · [Models](portable/cluckyard) · [Demo](previews/cluckyard/cluckyard-v0.1.0-preview.png) · [Guide](docs/CLUCKYARD.md)
+
+[Cozy Courier Hat Badges](showcase/postpin-v0.1.0-contact-sheet.png) · [Models](portable/postpin) · [Demo](previews/postpin/postpin-v0.1.0-preview.png) · [Guide](docs/POSTPIN.md)
+
+[Cozy Courier Parcel Toppers](showcase/giftwrap-v0.1.0-contact-sheet.png) · [Models](portable/giftwrap) · [Demo](previews/giftwrap/giftwrap-v0.1.0-preview.png) · [Guide](docs/GIFTWRAP.md)
 
 [Cozy Croft Pastures](showcase/heatherlea-v0.1.0-contact-sheet.png) · [Models](portable/heatherlea) · [Demo](previews/heatherlea/heatherlea-v0.1.0-preview.png) · [Guide](docs/HEATHERLEA.md)
 
