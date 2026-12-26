@@ -44,7 +44,7 @@ for index, name in enumerate(["puffin","gull","gannet","shag","tern","auk","arch
         line([(18,19),(x,y)],c,6)
         oval(x-4,y-4,8,8,c)
         rect(x+1,y-2,2,2,ink if c!=dark else sun)
-        poly([(x+3,y),(29,y+2),(x+3,y+3)],b)
+        poly([(x+2,y),(29,y+2),(x+2,y+3)],b)
         for i in (12,18):rect(i,24,2,4,wood)
     def stack(x,y,w,h):
         rect(x,y,w,h,dark)
@@ -58,10 +58,10 @@ for index, name in enumerate(["puffin","gull","gannet","shag","tern","auk","arch
         rect(3,17,5,3,dark)
     elif name=="shag":
         seabird(21,8,dark,wood)
-        line([(21,6),(24,3)],dark)
+        line([(21,6),(24,3)],sea);line([(18,12),(15,18),(8,18)],sea,2);rect(22,6,2,2,sun)
     elif name=="tern":
         seabird(20,14,foam,red)
-        rect(16,10,8,3,dark)
+        rect(16,10,8,2,dark);rect(21,12,2,2,dark)
         line([(8,17),(3,13)],slate)
         line([(8,21),(3,24)],slate)
     elif name=="auk":
