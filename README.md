@@ -1,8 +1,10 @@
 # Lumenburrow Foundry
 
-Free low-poly 3D models and pixel art from Sentralis Labs. Original game assets are **CC0 1.0** and code is **MIT**.
+Free game assets for Godot 2D and 3D. Browse low-poly GLB models, modular buildings, pixel art sprites, tilesets and PNG icons. Original Foundry assets are **CC0 1.0** and code is **MIT**.
 
 **[Browse by style](styles/)** · [Subject and format](BROWSE.md) · [A–Z index](COLLECTIONS.md) · [Download assets](portable/) · [Explore source files](source/)
+
+**AI agents and tools** · [Quick index](llms.txt) · [Search as JSON](docs/AI.md) · [Collection keys](collection_names.json)
 
 [![Medieval Market Props](previews/market.png)](docs/CINDERFAIR.md)
 

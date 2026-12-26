@@ -1,6 +1,8 @@
 # Contributing to Lumenburrow Foundry
 
-Found a problem with an asset? [Open an issue](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/new) with the asset ID or file link, the engine and version you used, and what you expected to happen. A screenshot helps with visual issues.
+[Community guidelines](CODE_OF_CONDUCT.md) · [Private security reports](SECURITY.md) · [Accessibility](ACCESSIBILITY.md)
+
+Found a problem with an asset? [Open an issue](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/new/choose) with the asset ID or file link, the engine and version you used, and what you expected to happen. A screenshot helps with visual issues.
 
 ## Suggest a collection
 

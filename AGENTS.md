@@ -1,5 +1,7 @@
 # Foundry contributor instructions
 
+For asset lookup, start with [the retrieval guide](docs/AI.md) or run `python3 discover.py --help`. Use permanent IDs and the catalog’s exact paths and test evidence.
+
 Stay in this repository. Work on development branches and open pull requests. Never push directly to main. Keep private implementation details, credentials and proprietary art out of contributions.
 
 Read CONTRIBUTING.md and the relevant collection guide before editing. Follow the descriptive naming convention in CONTRIBUTING.md. Register new titles in collection_names.json and list them alphabetically by title in COLLECTIONS.md and by subject and format in BROWSE.md. Add each collection to its art style folder under styles/ and update the style count. Keep the README concise and focused on using assets. Preserve permanent IDs and source recipes. Record only engine versions actually tested against the current bytes.
