@@ -16,7 +16,7 @@ func verify():
     background.color = Color("badabc")
     root.add_child(background)
     for row in range(16):
-        var key = "inkspell."+["quill","lamp","levitate","scroll","atlas","glyph","seal","lens","bookmark","familiar","inkwell","ladder","scrollcase","lock","portal","dust"][row]
+        var key = "inkspell."+["quill","lamp","levitate","scroll","globe","glyph","seal","lens","bookmark","familiar","inkwell","ladder","scrollcase","lock","portal","dust"][row]
         var rec = data[key].animations.magic
         if rec.frames!=8 or rec.region[1]!=row*32 or rec.anchor[0]!=16 or rec.anchor[1]!=28 or not rec.loop:
             quit(6)
