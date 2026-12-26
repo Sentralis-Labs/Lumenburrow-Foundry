@@ -12,7 +12,7 @@ palette.extend("7c493c c67c58 efb086".split())
 
 
 def gem(x,y,z,r,c):
-    pot(x,y,z-r,[(0,.33*r),(.9*r,r),(1.664*r,.764*r),(2*r,.344*r)],c,7)
+    pot(x,y,z-r,[(0,.33*r),(.9*r,r),(1.664*r,.764*r),(2*r,.344*r)],c,6)
 
 
 def guest(cloth,trim,skin,style,step,left,right):
@@ -27,7 +27,7 @@ def guest(cloth,trim,skin,style,step,left,right):
         if style=="moon":
             pot(0,0,.448,[(0,.414),(.251,.261)],34,10)
         if style=="rose":
-            for j in range(4):gem(0,-.177-j*.039,.933-j*.156,.081,27)
+            for j in range(3):gem(0,-.177-j*.039,.933-j*.156,.081,27)
     else:
         pot(0,0,.697,[(0,.285),(.218,.206),(.333,.143)],cloth,9)
         for s in (-1,1):
