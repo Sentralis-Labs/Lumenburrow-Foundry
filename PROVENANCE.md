@@ -637,3 +637,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Modern Warehouse Lift Fleet | source/forkhaul.py, source/mesh.py | Original AI-assisted Modern Warehouse Lift Fleet artwork. No third-party material. |
 | Modern Warehouse Pallet Loads | source/crateyard.py, source/mesh.py | Original AI-assisted Modern Warehouse Pallet Loads artwork. No third-party material. |
 | Warehouse Logistics Sprites | source/forkbeat.py | Original AI-assisted Warehouse Logistics Sprites artwork. No third-party material. The hoisting loop extends the forklift and the atlas combines the individual sprites. |
+| Pirate Treasure Effects | source/seahex.py | Original AI-assisted Pirate Treasure Effects artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Clockwork Workshop Animations | source/springtask.py | Original AI-assisted Clockwork Workshop Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Fairy Garden Weather Effects | source/leafloop.py | Original AI-assisted Fairy Garden Weather Effects artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Scriptorium Mosaic Tiles | source/quillpath.py | Original AI-assisted Scriptorium Mosaic Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Clock Tower Gear Train Tiles | source/brassmesh.py | Original AI-assisted Clock Tower Gear Train Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Warehouse Aisle Tiles | source/stockpath.py | Original AI-assisted Warehouse Aisle Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
