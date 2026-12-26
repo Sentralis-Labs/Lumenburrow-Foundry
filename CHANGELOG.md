@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Eucalyptus Bush Track Tiles, Counting House Mosaic Tiles, Offshore Wind Cable Tiles, Phoenix Sanctuary Ember Tiles, Canal Survey Chart Tiles, Eucalyptus Woodland Wildlife Animations, Counting House Transaction Effects, Wind Farm Operations Animations, Phoenix Rebirth Effects, Canal Survey Marker Animations.
+
 - Added Cartoon Phoenix Sanctuary, Cartoon Phoenix Flock, Phoenix Sanctuary Sprites, Gothic Canal Map House, Gothic Cartographer Furniture, Canal Map House Sprites.
 
 - Added Cozy Eucalyptus Woodland, Cozy Australian Wildlife, Eucalyptus Woodland Sprites, Painted Medieval Counting House, Painted Money Changer Furniture, Medieval Counting House Sprites, Voxel Offshore Wind Farm, Voxel Offshore Service Vessels, Offshore Wind Farm Sprites.

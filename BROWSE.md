@@ -6,18 +6,18 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [79](#animals-and-characters-3d) | [46](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [104](#architecture-and-interiors-3d) | [22](#architecture-and-interiors-2d) |
+| [Animals and characters](#animals-and-characters) | [79](#animals-and-characters-3d) | [47](#animals-and-characters-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [104](#architecture-and-interiors-3d) | [23](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [25](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [32](#caves-and-mining-3d) | [9](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [74](#crafts-and-workshops-3d) | [30](#crafts-and-workshops-2d) |
-| [Fantasy and magic](#fantasy-and-magic) | [76](#fantasy-and-magic-3d) | [47](#fantasy-and-magic-2d) |
+| [Fantasy and magic](#fantasy-and-magic) | [76](#fantasy-and-magic-3d) | [49](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [100](#farms-and-food-production-3d) | [44](#farms-and-food-production-2d) |
-| [Landscapes and trails](#landscapes-and-trails) | [42](#landscapes-and-trails-3d) | [26](#landscapes-and-trails-2d) |
-| [Maps and inventory icons](#maps-and-inventory-icons) | — | [45](#maps-and-inventory-icons-2d) |
+| [Landscapes and trails](#landscapes-and-trails) | [42](#landscapes-and-trails-3d) | [27](#landscapes-and-trails-2d) |
+| [Maps and inventory icons](#maps-and-inventory-icons) | — | [48](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [30](#music-and-festivals-3d) | [12](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [48](#plants-and-gardens-3d) | [21](#plants-and-gardens-2d) |
-| [Public services and utilities](#public-services-and-utilities) | [55](#public-services-and-utilities-3d) | [17](#public-services-and-utilities-2d) |
+| [Public services and utilities](#public-services-and-utilities) | [55](#public-services-and-utilities-3d) | [19](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [60](#roads-and-transportation-3d) | [20](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [47](#shops-and-hospitality-3d) | [23](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [38](#sports-and-recreation-3d) | [19](#sports-and-recreation-2d) |
@@ -130,6 +130,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Dinosaur Safari Sprites](showcase/frillfind-v0.1.0-contact-sheet.png) | [Sprites](portable/frillfind) | [Guide](docs/FRILLFIND.md) |
 | [Emergency Crew Walk Cycles](showcase/shiftstep-v0.1.0-contact-sheet.png) | [Sprites](portable/shiftstep) | [Guide](docs/SHIFTSTEP.md) |
 | [Eucalyptus Woodland Sprites](showcase/bushtrail-v0.1.0-contact-sheet.png) | [Sprites](portable/bushtrail) | [Guide](docs/BUSHTRAIL.md) |
+| [Eucalyptus Woodland Wildlife Animations](showcase/bushdance-v0.1.0-contact-sheet.png) | [Sprites](portable/bushdance) | [Guide](docs/BUSHDANCE.md) |
 | [Fantasy Guild Walk Cycles](showcase/moonwork-v0.1.0-contact-sheet.png) | [Sprites](portable/moonwork) | [Guide](docs/MOONWORK.md) |
 | [Fish Market Worker Animations](showcase/quaybeat-v0.1.0-contact-sheet.png) | [Sprites](portable/quaybeat) | [Guide](docs/QUAYBEAT.md) |
 | [Fjord Birdwatching Sprites](showcase/puffinpin-v0.1.0-contact-sheet.png) | [Sprites](portable/puffinpin) | [Guide](docs/PUFFINPIN.md) |
@@ -295,6 +296,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Canal Map House Sprites](showcase/mapquay-v0.1.0-contact-sheet.png) | [Sprites](portable/mapquay) | [Guide](docs/MAPQUAY.md) |
 | [Caravanserai Courtyard Tiles](showcase/courtflow-v0.1.0-contact-sheet.png) | [Tiles](portable/courtflow) | [Guide](docs/COURTFLOW.md) |
 | [Clock Tower Sprites](showcase/chimeday-v0.1.0-contact-sheet.png) | [Sprites](portable/chimeday) | [Guide](docs/CHIMEDAY.md) |
+| [Counting House Mosaic Tiles](showcase/vaultband-v0.1.0-contact-sheet.png) | [Tiles](portable/vaultband) | [Guide](docs/VAULTBAND.md) |
 | [Desert Village Sprites](showcase/clayvista-v0.1.0-contact-sheet.png) | [Sprites](portable/clayvista) | [Guide](docs/CLAYVISTA.md) |
 | [Enchanted Library Shelf Tiles](showcase/bookmaze-v0.1.0-contact-sheet.png) | [Tiles](portable/bookmaze) | [Guide](docs/BOOKMAZE.md) |
 | [Gothic Encaustic Floor Tiles](showcase/abbeyclay-v0.1.0-contact-sheet.png) | [Tiles](portable/abbeyclay) | [Guide](docs/ABBEYCLAY.md) |
@@ -679,6 +681,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Moth Sanctuary Mosaic Tiles](showcase/wingpath-v0.1.0-contact-sheet.png) | [Tiles](portable/wingpath) | [Guide](docs/WINGPATH.md) |
 | [Mushroom Cave Garden Sprites](showcase/duskcap-v0.1.0-contact-sheet.png) | [Sprites](portable/duskcap) | [Guide](docs/DUSKCAP.md) |
 | [Obsidian Encounter Sprites](showcase/ventpulse-v0.1.0-contact-sheet.png) | [Sprites](portable/ventpulse) | [Guide](docs/VENTPULSE.md) |
+| [Phoenix Rebirth Effects](showcase/fireplume-v0.1.0-contact-sheet.png) | [Sprites](portable/fireplume) | [Guide](docs/FIREPLUME.md) |
+| [Phoenix Sanctuary Ember Tiles](showcase/coalflight-v0.1.0-contact-sheet.png) | [Tiles](portable/coalflight) | [Guide](docs/COALFLIGHT.md) |
 | [Phoenix Sanctuary Sprites](showcase/hearthwing-v0.1.0-contact-sheet.png) | [Sprites](portable/hearthwing) | [Guide](docs/HEARTHWING.md) |
 | [Rune Archive Sprites](showcase/runespark-v0.1.0-contact-sheet.png) | [Sprites](portable/runespark) | [Guide](docs/RUNESPARK.md) |
 | [Rune Golem Sprites](showcase/runefall-v0.1.0-contact-sheet.png) | [Sprites](portable/runefall) | [Guide](docs/RUNEFALL.md) |
@@ -925,6 +929,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Desert Trail Sprites](showcase/saltspur-v0.1.0-contact-sheet.png) | [Sprites](portable/saltspur) | [Guide](docs/SALTSPUR.md) |
 | [Dinosaur Safari Trail Tiles](showcase/dinospoor-v0.1.0-contact-sheet.png) | [Tiles](portable/dinospoor) | [Guide](docs/DINOSPOOR.md) |
 | [Drowned Archive Canal Tiles](showcase/tidegate-v0.1.0-contact-sheet.png) | [Tiles](portable/tidegate) | [Guide](docs/TIDEGATE.md) |
+| [Eucalyptus Bush Track Tiles](showcase/gumtrail-v0.1.0-contact-sheet.png) | [Tiles](portable/gumtrail) | [Guide](docs/GUMTRAIL.md) |
 | [Geothermal Mineral Surface Tiles](showcase/calcirock-v0.1.0-contact-sheet.png) | [Tiles](portable/calcirock) | [Guide](docs/CALCIROCK.md) |
 | [Geothermal Spring Effects](showcase/steamveil-v0.1.0-contact-sheet.png) | [Sprites](portable/steamveil) | [Guide](docs/STEAMVEIL.md) |
 | [Glacier Crevasse Tiles](showcase/coldrift-v0.1.0-contact-sheet.png) | [Tiles](portable/coldrift) | [Guide](docs/COLDRIFT.md) |
@@ -962,9 +967,12 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Alpine Rescue Icons](showcase/alpenguard-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/alpenguard) | [Guide](docs/ALPENGUARD.md) |
 | [Aquatic Inventory Icons](showcase/saltmarsh-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/saltmarsh) | [Guide](docs/SALTMARSH.md) |
 | [Astronomy Instrument Icons](showcase/orbitglass-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/orbitglass) | [Guide](docs/ORBITGLASS.md) |
+| [Canal Survey Chart Tiles](showcase/inking-v0.1.0-contact-sheet.png) | [Tiles](portable/inking) | [Guide](docs/INKING.md) |
+| [Canal Survey Marker Animations](showcase/mapmarks-v0.1.0-contact-sheet.png) | [Sprites](portable/mapmarks) | [Guide](docs/MAPMARKS.md) |
 | [Cave Hazard Markers](showcase/cairnview-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/cairnview) | [Guide](docs/CAIRNVIEW.md) |
 | [Clockmaker Tool Icons](showcase/hourspring-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/hourspring) | [Guide](docs/HOURSPRING.md) |
 | [Coastal Trade Flags and Emblems](showcase/pennquay-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/pennquay) | [Guide](docs/PENNQUAY.md) |
+| [Counting House Transaction Effects](showcase/tallies-v0.1.0-contact-sheet.png) | [Sprites](portable/tallies) | [Guide](docs/TALLIES.md) |
 | [Courier Dressing Room Sprites](showcase/postrobe-v0.1.0-contact-sheet.png) | [Sprites](portable/postrobe) | [Guide](docs/POSTROBE.md) |
 | [Crafting Tool Icons](showcase/guild-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/guild) | [Guide](docs/GUILD.md) |
 | [Drive-In Playback Icons](showcase/reelpad-v0.1.0-contact-sheet.png) | [Sprites](portable/reelpad) | [Guide](docs/REELPAD.md) |
@@ -1237,12 +1245,14 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Municipal Service Sprites](showcase/worklight-v0.1.0-contact-sheet.png) | [Sprites](portable/worklight) | [Guide](docs/WORKLIGHT.md) |
 | [Natural History Museum Sprites](showcase/fossilview-v0.1.0-contact-sheet.png) | [Sprites](portable/fossilview) | [Guide](docs/FOSSILVIEW.md) |
 | [Neon Circuit Tiles](showcase/voltrail-v0.1.0-contact-sheet.png) | [Tiles](portable/voltrail) | [Guide](docs/VOLTRAIL.md) |
+| [Offshore Wind Cable Tiles](showcase/seaexport-v0.1.0-contact-sheet.png) | [Tiles](portable/seaexport) | [Guide](docs/SEAEXPORT.md) |
 | [Offshore Wind Farm Sprites](showcase/seavolt-v0.1.0-contact-sheet.png) | [Sprites](portable/seavolt) | [Guide](docs/SEAVOLT.md) |
 | [Sewer Animations](showcase/sluicedrop-v0.1.0-contact-sheet.png) | [Sprites](portable/sluicedrop) | [Guide](docs/SLUICEDROP.md) |
 | [Solar Power Station Sprites](showcase/sunpulse-v0.1.0-contact-sheet.png) | [Sprites](portable/sunpulse) | [Guide](docs/SUNPULSE.md) |
 | [Solar Station Busbar Tiles](showcase/sunbus-v0.1.0-contact-sheet.png) | [Tiles](portable/sunbus) | [Guide](docs/SUNBUS.md) |
 | [Television News Sprites](showcase/newsline-v0.1.0-contact-sheet.png) | [Sprites](portable/newsline) | [Guide](docs/NEWSLINE.md) |
 | [Urban Recycling Sprites](showcase/sortables-v0.1.0-contact-sheet.png) | [Sprites](portable/sortables) | [Guide](docs/SORTABLES.md) |
+| [Wind Farm Operations Animations](showcase/windwatch-v0.1.0-contact-sheet.png) | [Sprites](portable/windwatch) | [Guide](docs/WINDWATCH.md) |
 
 [Back to subjects](#browse-by-subject)
 
