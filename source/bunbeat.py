@@ -28,7 +28,7 @@ for index, name in enumerate(["baker","loaf","pie","jam","mill","oven","rolling"
     slate,fur,apron,wheat,cherry,ash,icing="#404057","#827785","#277965","#efa750","#d94760","#aba1a0","#fff5de"
     def push(f):
         y=[0,1,2,3,3,2,1,0][f]
-        x=[-1,0,1,1,1,0,-1,-1][f]
+        x=[0,1,2,1,0,-1,-2,-1][f]
         rect(8,11+y,16,12,apron)
         for a in (6,20):oval(a,3+y,7,7,slate)
         oval(6,4+y,21,13,icing)
