@@ -11,7 +11,7 @@ ink, wood, gold, light, red, teal, sky, shadow = colors = [
     "#d54242", "#198587", "#75e9df", "#423456"]
 atlas = Image.new("RGBA", (512, 32))
 records = {}
-for index, name in enumerate(["cell","panel","array","relay","plug","inverter","chargevan","bike","sweeper","spider","drone","meter","sunlight","fuse","tool","flash"]):
+for index, name in enumerate(["cell","panel","array","relay","plug","inverter","van","bike","sweeper","spider","drone","meter","sunlight","fuse","tool","flash"]):
     cell = Image.new("RGBA", (32,32))
     draw = ImageDraw.Draw(cell)
     def rect(x,y,w,h,c):
@@ -57,7 +57,7 @@ for index, name in enumerate(["cell","panel","array","relay","plug","inverter","
         for j in range(6):rect(5+j*4,5,2,10,uv)
         rect(3,12,26,14,baseplate)
         for j in range(3):oval(5+8*j,15,6,6,core)
-    elif name=="chargevan":
+    elif name=="van":
         rect(3,12,25,11,coral)
         rect(11,8,17,8,coral)
         rect(4,13,7,5,teal)
@@ -102,7 +102,7 @@ for index, name in enumerate(["cell","panel","array","relay","plug","inverter","
     elif name=="tool":
         line([(6,25),(21,10)],uv,6)
         oval(13,3,15,15,baseplate)
-        poly([(21,3),(19,11),(27,10),(27,3)],cream)
+        poly([(21,2),(19,11),(28,10),(28,2)],(0,0,0,0))
     else:
         poly([(17,3),(6,18),(15,18),(11,29),(27,12),(18,12),(23,3)],core)
     bounds = cell.getbbox()
