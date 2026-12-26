@@ -30,12 +30,12 @@ for index, name in enumerate(["seal","pup","bask","lookout","wave","flippers","s
         rect(3,22,26,6,sea);rect(3,22,9,2,ice);rect(19,22,10,2,foam)
     def plunge(f):
         h=[10,8,6,7,10,14,17,15][f]
-        u=[9,11,14,16,18,21,19,14][f]
+        u=[15,16,17,19,20,21,19,16][f]
         oval(5,h+4,18,9,slate)
         oval(u-4,h,10,10,fur);rect(u+2,h+3,2,2,night)
         rect(u+5,h+6,3,2,night)
         poly([(14,h+7),(6,h+10),(11,h+11)],night)
-        for i in range(3):rect(4+i*4,20-(i+f)%4,2,2,ice)
+        for i in range(3):rect(3+i*2,21-(i+f)%4,2,2,ice)
         water()
     def face(u,v,c):
         oval(u-7,v-6,15,14,c)
