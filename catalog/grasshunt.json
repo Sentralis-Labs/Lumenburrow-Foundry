@@ -1,0 +1,434 @@
+{
+  "grasshunt.crane": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.21001,
+        0.0,
+        -0.38585
+      ],
+      [
+        0.21001,
+        1.41475,
+        0.56151
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5985,
+          0
+        ],
+        "size": [
+          0.394,
+          1.197,
+          0.748
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crowned crane from Savanna Predators and Birds",
+    "dimensions_m": [
+      0.42002,
+      1.41475,
+      0.94736
+    ],
+    "file": "portable/grasshunt/crane.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crowned crane",
+    "pivot": "ground",
+    "preview": "previews/grasshunt/crane.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0edcec3fd90d6e5656de1f0d86a8e2adaacf2731a212e3b0e4406542b013e513",
+    "sockets_m": {},
+    "source": "source/grasshunt.py#crane",
+    "style": "stylized-low-poly",
+    "subcategory": "crane",
+    "tags": [
+      "wading",
+      "bird"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "savanna",
+      "wildlife"
+    ],
+    "triangles": 676,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "grasshunt.eagle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.00916,
+        0.0,
+        -0.56456
+      ],
+      [
+        1.00916,
+        0.8134,
+        0.38272
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.408,
+          0
+        ],
+        "size": [
+          0.541,
+          0.816,
+          0.758
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Displaying eagle from Savanna Predators and Birds",
+    "dimensions_m": [
+      2.01832,
+      0.8134,
+      0.94728
+    ],
+    "file": "portable/grasshunt/eagle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Displaying eagle",
+    "pivot": "ground",
+    "preview": "previews/grasshunt/eagle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4503ab130e1c081ecb6f806fc8b36968c7e646311d2cf12919252895feff2ea5",
+    "sockets_m": {},
+    "source": "source/grasshunt.py#eagle",
+    "style": "stylized-low-poly",
+    "subcategory": "eagle",
+    "tags": [
+      "raptor",
+      "wings"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "savanna",
+      "wildlife"
+    ],
+    "triangles": 780,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "grasshunt.hyena": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.27,
+        0,
+        -0.86642
+      ],
+      [
+        0.27,
+        1.05182,
+        0.99345
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.503,
+          0
+        ],
+        "size": [
+          0.562,
+          1.006,
+          1.516
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spotted hyena from Savanna Predators and Birds",
+    "dimensions_m": [
+      0.54,
+      1.05182,
+      1.85987
+    ],
+    "file": "portable/grasshunt/hyena.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spotted hyena",
+    "pivot": "ground",
+    "preview": "previews/grasshunt/hyena.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d2077071f6549f630adbf9001a40841f802f8c6cac970dc2775dd0ff9c1575ae",
+    "sockets_m": {},
+    "source": "source/grasshunt.py#hyena",
+    "style": "stylized-low-poly",
+    "subcategory": "hyena",
+    "tags": [
+      "carnivore",
+      "scavenger"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "savanna",
+      "wildlife"
+    ],
+    "triangles": 1096,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "grasshunt.jackal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.16682,
+        0,
+        -0.77131
+      ],
+      [
+        0.16682,
+        0.921,
+        0.6662
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.433,
+          0
+        ],
+        "size": [
+          0.327,
+          0.866,
+          1.036
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Black backed jackal from Savanna Predators and Birds",
+    "dimensions_m": [
+      0.33364,
+      0.921,
+      1.43751
+    ],
+    "file": "portable/grasshunt/jackal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Black backed jackal",
+    "pivot": "ground",
+    "preview": "previews/grasshunt/jackal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0108badd1d4f4c47a5392f8db64a66ba64eb75b54c1eaa2706f9c2c5ef513fdf",
+    "sockets_m": {},
+    "source": "source/grasshunt.py#jackal",
+    "style": "stylized-low-poly",
+    "subcategory": "jackal",
+    "tags": [
+      "canid",
+      "hunter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "savanna",
+      "wildlife"
+    ],
+    "triangles": 736,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "grasshunt.lion": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.44899,
+        0,
+        -1.09659
+      ],
+      [
+        0.44899,
+        1.45855,
+        1.41767
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7105,
+          0
+        ],
+        "size": [
+          0.892,
+          1.421,
+          1.926
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Maned lion from Savanna Predators and Birds",
+    "dimensions_m": [
+      0.89798,
+      1.45855,
+      2.51426
+    ],
+    "file": "portable/grasshunt/lion.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Maned lion",
+    "pivot": "ground",
+    "preview": "previews/grasshunt/lion.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8b27b1e4136771dd345592d97d7bcea10a459a1f4a9be27c4c67caae558b2852",
+    "sockets_m": {},
+    "source": "source/grasshunt.py#lion",
+    "style": "stylized-low-poly",
+    "subcategory": "lion",
+    "tags": [
+      "pride",
+      "cat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "savanna",
+      "wildlife"
+    ],
+    "triangles": 872,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "grasshunt.ostrich": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.50279,
+        0.0,
+        -0.89649
+      ],
+      [
+        0.50279,
+        2.44227,
+        0.89829
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9155,
+          0
+        ],
+        "size": [
+          0.958,
+          1.831,
+          1.547
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Plume tailed ostrich from Savanna Predators and Birds",
+    "dimensions_m": [
+      1.00558,
+      2.44227,
+      1.79478
+    ],
+    "file": "portable/grasshunt/ostrich.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Plume tailed ostrich",
+    "pivot": "ground",
+    "preview": "previews/grasshunt/ostrich.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "47b542029c65a23cd46f82d4ae99c208ceacefcd5e8a427181c96d23f2065071",
+    "sockets_m": {},
+    "source": "source/grasshunt.py#ostrich",
+    "style": "stylized-low-poly",
+    "subcategory": "ostrich",
+    "tags": [
+      "runner",
+      "bird"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "savanna",
+      "wildlife"
+    ],
+    "triangles": 592,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

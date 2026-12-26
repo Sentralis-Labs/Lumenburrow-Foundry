@@ -1,0 +1,554 @@
+{
+  "bayworks.apron": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -4.0,
+        0.0,
+        -4.0
+      ],
+      [
+        4.0,
+        0.127,
+        4.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          8,
+          0.12,
+          8
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dispatch apron from Municipal Service Yard",
+    "dimensions_m": [
+      8.0,
+      0.127,
+      8.0
+    ],
+    "file": "portable/bayworks/apron.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dispatch apron",
+    "pivot": "ground",
+    "preview": "previews/bayworks/apron.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "847cbfbf1b55bc19d6aa7644f6373f7ad4acdcaf8ab73549aeead3172a6d4028",
+    "sockets_m": {},
+    "source": "source/bayworks.py#apron",
+    "style": "stylized-low-poly",
+    "subcategory": "apron",
+    "tags": [
+      "arrows",
+      "road"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "municipal",
+      "maintenance"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bayworks.bins": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -4.0,
+        0.0,
+        -4.0
+      ],
+      [
+        4.0,
+        1.56,
+        4.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          8,
+          0.12,
+          8
+        ]
+      },
+      {
+        "center": [
+          3.035,
+          0.812,
+          0
+        ],
+        "size": [
+          1.687,
+          1.384,
+          7.108
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sorting containers from Municipal Service Yard",
+    "dimensions_m": [
+      8.0,
+      1.56,
+      8.0
+    ],
+    "file": "portable/bayworks/bins.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sorting containers",
+    "pivot": "ground",
+    "preview": "previews/bayworks/bins.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "48082f136871ff054f931eac4018981ce6500dfd600e6e90bb45ed79d5966f78",
+    "sockets_m": {},
+    "source": "source/bayworks.py#bins",
+    "style": "stylized-low-poly",
+    "subcategory": "bins",
+    "tags": [
+      "waste",
+      "depot"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "municipal",
+      "maintenance"
+    ],
+    "triangles": 528,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bayworks.booth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -4.0,
+        0.0,
+        -4.0
+      ],
+      [
+        4.0,
+        2.9535,
+        4.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          8,
+          0.12,
+          8
+        ]
+      },
+      {
+        "center": [
+          -3.014,
+          1.537,
+          0
+        ],
+        "size": [
+          1.843,
+          2.834,
+          2.972
+        ]
+      },
+      {
+        "center": [
+          -2.218,
+          1.023,
+          2.044
+        ],
+        "size": [
+          0.348,
+          1.806,
+          0.419
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Yard control booth from Municipal Service Yard",
+    "dimensions_m": [
+      8.0,
+      2.9535,
+      8.0
+    ],
+    "file": "portable/bayworks/booth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Yard control booth",
+    "pivot": "ground",
+    "preview": "previews/bayworks/booth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "360b658d6143f5ba7fdefecdbcccc3492aa092743f95ad3c2973c697c9301ba5",
+    "sockets_m": {},
+    "source": "source/bayworks.py#booth",
+    "style": "stylized-low-poly",
+    "subcategory": "booth",
+    "tags": [
+      "gate",
+      "pass"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "municipal",
+      "maintenance"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bayworks.fill": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -4.0,
+        0.0,
+        -4.0
+      ],
+      [
+        4.0,
+        3.866,
+        4.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          8,
+          0.12,
+          8
+        ]
+      },
+      {
+        "center": [
+          -3.042,
+          1.645,
+          -1.147
+        ],
+        "size": [
+          1.771,
+          3.05,
+          1.771
+        ]
+      },
+      {
+        "center": [
+          -3.042,
+          2.571,
+          1.772
+        ],
+        "size": [
+          0.365,
+          2.632,
+          0.365
+        ]
+      },
+      {
+        "center": [
+          -3.042,
+          0.221,
+          1.783
+        ],
+        "size": [
+          1.673,
+          0.202,
+          1.744
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Water draw station from Municipal Service Yard",
+    "dimensions_m": [
+      8.0,
+      3.866,
+      8.0
+    ],
+    "file": "portable/bayworks/fill.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Water draw station",
+    "pivot": "ground",
+    "preview": "previews/bayworks/fill.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9c8fe7f2ce59acd3c999ac689d4b18e8bf9b0d213b500663eb4496e606bbcb2e",
+    "sockets_m": {},
+    "source": "source/bayworks.py#fill",
+    "style": "stylized-low-poly",
+    "subcategory": "fill",
+    "tags": [
+      "tanker",
+      "hose"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "municipal",
+      "maintenance"
+    ],
+    "triangles": 704,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bayworks.inspection": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -4.0,
+        0.0,
+        -4.0
+      ],
+      [
+        4.0,
+        4.9375,
+        4.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          8,
+          0.12,
+          8
+        ]
+      },
+      {
+        "center": [
+          0,
+          4.651,
+          0
+        ],
+        "size": [
+          7.884,
+          0.557,
+          2.426
+        ]
+      },
+      {
+        "center": [
+          -3.426,
+          2.247,
+          0
+        ],
+        "size": [
+          0.694,
+          4.254,
+          2.127
+        ]
+      },
+      {
+        "center": [
+          3.426,
+          2.247,
+          0
+        ],
+        "size": [
+          0.694,
+          4.254,
+          2.127
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inspection canopy from Municipal Service Yard",
+    "dimensions_m": [
+      8.0,
+      4.9375,
+      8.0
+    ],
+    "file": "portable/bayworks/inspection.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inspection canopy",
+    "pivot": "ground",
+    "preview": "previews/bayworks/inspection.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f2ab104be3ec6042fb54b1555909ba5d61992c04be5bf0d9ba36476efbaf64b3",
+    "sockets_m": {},
+    "source": "source/bayworks.py#inspection",
+    "style": "stylized-low-poly",
+    "subcategory": "inspection",
+    "tags": [
+      "open",
+      "lane"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "municipal",
+      "maintenance"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bayworks.spread": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -4.0,
+        0.0,
+        -4.0
+      ],
+      [
+        4.0,
+        3.27,
+        4.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          8,
+          0.12,
+          8
+        ]
+      },
+      {
+        "center": [
+          3.017,
+          1.695,
+          0
+        ],
+        "size": [
+          1.914,
+          3.15,
+          3.333
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rock salt hopper from Municipal Service Yard",
+    "dimensions_m": [
+      8.0,
+      3.27,
+      8.0
+    ],
+    "file": "portable/bayworks/spread.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rock salt hopper",
+    "pivot": "ground",
+    "preview": "previews/bayworks/spread.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d28bf97a4b21ab1d81ba8f4ce6506abee16a35c62c2a4f1e0e56017f8b842d7a",
+    "sockets_m": {},
+    "source": "source/bayworks.py#spread",
+    "style": "stylized-low-poly",
+    "subcategory": "spread",
+    "tags": [
+      "deicer",
+      "storage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "municipal",
+      "maintenance"
+    ],
+    "triangles": 404,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

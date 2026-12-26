@@ -550,3 +550,12 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Voxel Golem Foundry | source/runekeep.py, source/mesh.py | Original AI-assisted Voxel Golem Foundry artwork. No third-party material. |
 | Voxel Rune Golems | source/coreguard.py, source/mesh.py | Original AI-assisted Voxel Rune Golems artwork. No third-party material. |
 | Rune Golem Sprites | source/runefall.py | Original AI-assisted Rune Golem Sprites artwork. No third-party material. The pulse loop extends the sentinel and the atlas combines the individual sprites. |
+| City Maintenance Vehicles | source/streetcare.py, source/mesh.py | Original AI-assisted City Maintenance Vehicles artwork. No third-party material. |
+| Municipal Service Yard | source/bayworks.py, source/mesh.py | Original AI-assisted Municipal Service Yard artwork. No third-party material. |
+| Municipal Service Sprites | source/worklight.py | Original AI-assisted Municipal Service Sprites artwork. No third-party material. The sweep loop extends the sweeper and the atlas combines the individual sprites. |
+| Painted Court Musicians | source/courtband.py, source/mesh.py | Original AI-assisted Painted Court Musicians artwork. No third-party material. |
+| Painted Minstrel Gallery | source/songaisle.py, source/mesh.py | Original AI-assisted Painted Minstrel Gallery artwork. No third-party material. |
+| Court Musician Sprites | source/harpbeat.py | Original AI-assisted Court Musician Sprites artwork. No third-party material. The drum loop extends the drummer and the atlas combines the individual sprites. |
+| Savanna Herd Animals | source/plainstride.py, source/mesh.py | Original AI-assisted Savanna Herd Animals artwork. No third-party material. |
+| Savanna Predators and Birds | source/grasshunt.py, source/mesh.py | Original AI-assisted Savanna Predators and Birds artwork. No third-party material. |
+| Savanna Field Camp Sprites | source/thorncamp.py | Original AI-assisted Savanna Field Camp Sprites artwork. No third-party material. The wave loop extends the flag and the atlas combines the individual sprites. |

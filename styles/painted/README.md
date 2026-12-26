@@ -34,6 +34,7 @@ Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Painted Minstrel Gallery](../../showcase/songaisle-v0.1.0-contact-sheet.png) | [Models](../../portable/songaisle) | [Guide](../../docs/SONGAISLE.md) |
 | [Painted Peacock Palace](../../showcase/plumegate-v0.1.0-contact-sheet.png) | [Models](../../portable/plumegate) | [Guide](../../docs/PLUMEGATE.md) |
 
 ## Fantasy and magic
@@ -41,3 +42,9 @@ Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Painted Scarab Vault](../../showcase/sunglyph-v0.1.0-contact-sheet.png) | [Models](../../portable/sunglyph) | [Guide](../../docs/SUNGLYPH.md) |
+
+## Music and festivals
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Painted Court Musicians](../../showcase/courtband-v0.1.0-contact-sheet.png) | [Models](../../portable/courtband) | [Guide](../../docs/COURTBAND.md) |

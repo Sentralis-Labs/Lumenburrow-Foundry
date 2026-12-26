@@ -1,0 +1,458 @@
+{
+  "streetcare.bucket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1235,
+        0.0,
+        -3.099
+      ],
+      [
+        1.1235,
+        2.8095,
+        2.939
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3755,
+          0
+        ],
+        "size": [
+          2.188,
+          2.751,
+          5.779
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Utility bucket truck from City Maintenance Vehicles",
+    "dimensions_m": [
+      2.247,
+      2.8095,
+      6.038
+    ],
+    "file": "portable/streetcare/bucket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Utility bucket truck",
+    "pivot": "ground",
+    "preview": "previews/streetcare/bucket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e8ad5af70aef87bd90105517c7f40f2c4a96f6693414c5e6546bb21da1bd785a",
+    "sockets_m": {},
+    "source": "source/streetcare.py#bucket",
+    "style": "stylized-low-poly",
+    "subcategory": "bucket",
+    "tags": [
+      "lift",
+      "basket"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "municipal",
+      "maintenance"
+    ],
+    "triangles": 712,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "streetcare.plough": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.421,
+        0.0,
+        -2.7375
+      ],
+      [
+        1.421,
+        2.74,
+        3.717
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.361,
+          0
+        ],
+        "size": [
+          2.257,
+          2.722,
+          5.51
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.595,
+          3.322
+        ],
+        "size": [
+          2.842,
+          1.03,
+          0.651
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Salt and plough truck from City Maintenance Vehicles",
+    "dimensions_m": [
+      2.842,
+      2.74,
+      6.4545
+    ],
+    "file": "portable/streetcare/plough.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Salt and plough truck",
+    "pivot": "ground",
+    "preview": "previews/streetcare/plough.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4cc6c542c9bb4621386314c1764420bcd59cd64881eed833040ca2bfcb758b4e",
+    "sockets_m": {},
+    "source": "source/streetcare.py#plough",
+    "style": "stylized-low-poly",
+    "subcategory": "plough",
+    "tags": [
+      "snow",
+      "blade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "municipal",
+      "maintenance"
+    ],
+    "triangles": 692,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "streetcare.refuse": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1985,
+        0.0,
+        -3.658
+      ],
+      [
+        1.1985,
+        2.8585,
+        3.5455
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.4205,
+          0
+        ],
+        "size": [
+          2.37,
+          2.841,
+          6.974
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rear loading refuse truck from City Maintenance Vehicles",
+    "dimensions_m": [
+      2.397,
+      2.8585,
+      7.2035
+    ],
+    "file": "portable/streetcare/refuse.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rear loading refuse truck",
+    "pivot": "ground",
+    "preview": "previews/streetcare/refuse.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5cd74ce6d19e29dc8c5e1e84a68f740dda87bf54a2f7efa5813f6b9ab9f2fed6",
+    "sockets_m": {},
+    "source": "source/streetcare.py#refuse",
+    "style": "stylized-low-poly",
+    "subcategory": "refuse",
+    "tags": [
+      "sanitation",
+      "compactor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "municipal",
+      "maintenance"
+    ],
+    "triangles": 844,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "streetcare.sweeper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.162,
+        0.0,
+        -1.9015
+      ],
+      [
+        1.162,
+        2.616,
+        2.75763
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.264,
+          0
+        ],
+        "size": [
+          1.814,
+          2.528,
+          3.761
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.217,
+          2.323
+        ],
+        "size": [
+          2.31,
+          0.421,
+          0.925
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Kerb sweeper from City Maintenance Vehicles",
+    "dimensions_m": [
+      2.324,
+      2.616,
+      4.65913
+    ],
+    "file": "portable/streetcare/sweeper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Kerb sweeper",
+    "pivot": "ground",
+    "preview": "previews/streetcare/sweeper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9c8fafb5df2ff97da6220b36390b464fa51887e914e8dab643a8f3b9ea71f6ec",
+    "sockets_m": {},
+    "source": "source/streetcare.py#sweeper",
+    "style": "stylized-low-poly",
+    "subcategory": "sweeper",
+    "tags": [
+      "rotary",
+      "broom"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "municipal",
+      "maintenance"
+    ],
+    "triangles": 832,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "streetcare.tow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.098,
+        0.0,
+        -2.784
+      ],
+      [
+        1.098,
+        2.694,
+        2.874
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.307,
+          0
+        ],
+        "size": [
+          2.142,
+          2.614,
+          5.573
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Recovery wrecker from City Maintenance Vehicles",
+    "dimensions_m": [
+      2.196,
+      2.694,
+      5.658
+    ],
+    "file": "portable/streetcare/tow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Recovery wrecker",
+    "pivot": "ground",
+    "preview": "previews/streetcare/tow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "39f503576a86e8cb2441783a1cce3f2a6a2ac9a0c3f8998ff0dbc56f49b65c93",
+    "sockets_m": {},
+    "source": "source/streetcare.py#tow",
+    "style": "stylized-low-poly",
+    "subcategory": "tow",
+    "tags": [
+      "tow",
+      "cable"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "municipal",
+      "maintenance"
+    ],
+    "triangles": 700,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "streetcare.water": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.235,
+        0.0,
+        -3.1595
+      ],
+      [
+        1.235,
+        2.768,
+        3.2495
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.352,
+          0
+        ],
+        "size": [
+          2.292,
+          2.704,
+          6.303
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Watering tanker from City Maintenance Vehicles",
+    "dimensions_m": [
+      2.47,
+      2.768,
+      6.409
+    ],
+    "file": "portable/streetcare/water.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Watering tanker",
+    "pivot": "ground",
+    "preview": "previews/streetcare/water.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3379cadc8e5891ecbe8da13c835a5abb4a3a56ab6109a6b6bc9b52589de8b344",
+    "sockets_m": {},
+    "source": "source/streetcare.py#water",
+    "style": "stylized-low-poly",
+    "subcategory": "water",
+    "tags": [
+      "sprayer",
+      "tank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "municipal",
+      "maintenance"
+    ],
+    "triangles": 820,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

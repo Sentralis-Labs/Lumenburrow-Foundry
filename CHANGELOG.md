@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added City Maintenance Vehicles, Municipal Service Yard, Municipal Service Sprites, Painted Court Musicians, Painted Minstrel Gallery, Court Musician Sprites, Savanna Herd Animals, Savanna Predators and Birds, Savanna Field Camp Sprites.
+
 - Added Retro Industrial Walkers, Retro Walker Hangar, Industrial Walker Sprites, Cozy Mouse Village, Cozy Mouse Tradesfolk, Mouse Village Sprites, Voxel Golem Foundry, Voxel Rune Golems, Rune Golem Sprites.
 
 - Added Glacier Crevasse Tiles, Marsh Boardwalk Tiles, Rainforest Ruin Path Tiles, Mine Cart Track Tiles.

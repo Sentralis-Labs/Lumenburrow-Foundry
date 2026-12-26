@@ -214,6 +214,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Peat and Log Road Tiles](../../showcase/peatwalk-v0.1.0-contact-sheet.png) | [Road tiles](../../portable/peatwalk) | [Guide](../../docs/PEATWALK.md) |
 | [Rainforest Ruin Path Tiles](../../showcase/sunkenroad-v0.1.0-contact-sheet.png) | [Tiles](../../portable/sunkenroad) | [Guide](../../docs/SUNKENROAD.md) |
 | [Salt Flat Road Tiles](../../showcase/brinetrace-v0.1.0-contact-sheet.png) | [Terrain tiles](../../portable/brinetrace) | [Guide](../../docs/BRINETRACE.md) |
+| [Savanna Field Camp Sprites](../../showcase/thorncamp-v0.1.0-contact-sheet.png) | [Sprites](../../portable/thorncamp) | [Guide](../../docs/THORNCAMP.md) |
 | [Snowy Street Tiles](../../showcase/driftlane-v0.1.0-contact-sheet.png) | [Snowy streets](../../portable/driftlane) | [Guide](../../docs/DRIFTLANE.md) |
 | [Winter Weather Animations](../../showcase/rimepuff-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rimepuff) | [Guide](../../docs/RIMEPUFF.md) |
 
@@ -267,6 +268,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Carousel and Carnival Sprites](../../showcase/coronetfair-v0.1.0-contact-sheet.png) | [Sprites](../../portable/coronetfair) | [Guide](../../docs/CORONETFAIR.md) |
+| [Court Musician Sprites](../../showcase/harpbeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/harpbeat) | [Guide](../../docs/HARPBEAT.md) |
 | [Festival Stall and Mask Sprites](../../showcase/moontide-v0.1.0-contact-sheet.png) | [Sprites](../../portable/moontide) | [Guide](../../docs/MOONTIDE.md) |
 | [Illusion Show Sprites](../../showcase/hatpop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hatpop) | [Guide](../../docs/HATPOP.md) |
 | [Kite Festival Sprites](../../showcase/hillwind-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hillwind) | [Guide](../../docs/HILLWIND.md) |
@@ -301,6 +303,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Civic Office Icons](../../showcase/civicdesk-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/civicdesk) | [Guide](../../docs/CIVICDESK.md) |
 | [Courtroom Staff and Furniture Sprites](../../showcase/writdesk-v0.1.0-contact-sheet.png) | [Sprites](../../portable/writdesk) | [Guide](../../docs/WRITDESK.md) |
 | [Infirmary Inventory Sprites](../../showcase/wardglow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/wardglow) | [Guide](../../docs/WARDGLOW.md) |
+| [Municipal Service Sprites](../../showcase/worklight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/worklight) | [Guide](../../docs/WORKLIGHT.md) |
 | [Natural History Museum Sprites](../../showcase/fossilview-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fossilview) | [Guide](../../docs/FOSSILVIEW.md) |
 | [Neon Circuit Tiles](../../showcase/voltrail-v0.1.0-contact-sheet.png) | [Tiles](../../portable/voltrail) | [Guide](../../docs/VOLTRAIL.md) |
 | [Sewer Animations](../../showcase/sluicedrop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sluicedrop) | [Guide](../../docs/SLUICEDROP.md) |
