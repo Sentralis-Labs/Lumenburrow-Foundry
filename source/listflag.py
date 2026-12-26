@@ -73,7 +73,7 @@ for index, name in enumerate(["pennant","lancer","guard","banner","maul","duelis
     elif name in ("horse","unicorn","stag","ram","runner","boar"):
         k=["horse","unicorn","stag","ram","runner","boar"].index(name)
         c=[wood,cream,"#cc8951",cream,green,iron][k]
-        for x in ((12,17) if k==4 else (7,20)): rect(x,21,3,7,soil)
+        for x in ((12,17) if k==4 else (7,20)): rect(x,21,3,7,wood if k in (1,2,3,4) else soil)
         oval(4,12,20,12,c)
         rect(10,12,7,8,ruby)
         rect(10,17,7,2,sun)
@@ -91,8 +91,8 @@ for index, name in enumerate(["pennant","lancer","guard","banner","maul","duelis
             oval(3,12,5,12,green)
         elif k==2:
             for x in (16,22):
-                line([(x+2,9),(x,4),(x,2)],soil,2)
-                rect(x+1,4,4,2,soil)
+                line([(x+2,9),(x,4),(x,2)],brass,2)
+                rect(x+1,4,4,2,brass)
         elif k==3:
             oval(13,7,10,10,brass)
             oval(15,9,6,6,wood)
@@ -102,7 +102,8 @@ for index, name in enumerate(["pennant","lancer","guard","banner","maul","duelis
             poly([(9,16),(2,6),(9,10),(12,7)],fir)
         else:
             rect(23,18,6,5,pink)
-            rect(22,17,2,6,cream)
+            rect(21,17,3,5,brass)
+            rect(22,16,2,5,cream)
             poly([(13,15),(16,8),(19,14)],ink)
     elif name=="cup":
         oval(3,5,26,13,wood)
