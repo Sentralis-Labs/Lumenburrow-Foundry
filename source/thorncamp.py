@@ -33,8 +33,8 @@ for index, name in enumerate(["flag","blind","canopy","rover","binoculars","came
         for j in range(20):
             y=round(8+.15*j*sin(f*pi/4-.31*j))
             rect(7+j,y,1,12,flame)
-            rect(7+j,y+4,1,4,cream)
-            if j in (5,6): rect(7+j,y,1,12,cream)
+            rect(7+j,y+2+j//3,1,3,cream)
+            if j in (2,3): rect(7+j,y+7,1,3,shade)
     if name=="flag": flutter(0)
     elif name=="blind":
         rect(4,10,24,16,olive)
