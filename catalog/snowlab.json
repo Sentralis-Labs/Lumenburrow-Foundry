@@ -1,0 +1,452 @@
+{
+  "snowlab.bay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2055
+      ],
+      [
+        1.5,
+        3.0,
+        0.386
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          3,
+          3,
+          0.493
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Instrument service bay from Realism Alpine Weather Station Modules",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      0.5915
+    ],
+    "file": "portable/snowlab/bay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Instrument service bay",
+    "pivot": "ground",
+    "preview": "previews/snowlab/bay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ea689237ea732ad278fef9870d389c559a793b1b2eac1709213ba1c709f5d3ba",
+    "sockets_m": {},
+    "source": "source/snowlab.py#bay",
+    "style": "stylized-low-poly",
+    "subcategory": "bay",
+    "tags": [
+      "instruments"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "alpine",
+      "weather"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "snowlab.entrance": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2055
+      ],
+      [
+        1.5,
+        3.0,
+        0.447
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.101,
+          1.176,
+          0
+        ],
+        "size": [
+          0.798,
+          2.352,
+          0.368
+        ]
+      },
+      {
+        "center": [
+          1.101,
+          1.176,
+          0
+        ],
+        "size": [
+          0.798,
+          2.352,
+          0.368
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.676,
+          0
+        ],
+        "size": [
+          3,
+          0.648,
+          0.361
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sheltered access portal from Realism Alpine Weather Station Modules",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      0.6525
+    ],
+    "file": "portable/snowlab/entrance.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sheltered access portal",
+    "pivot": "ground",
+    "preview": "previews/snowlab/entrance.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0466b5a73ffab5cbbc2ab0b7de98d92420100c21e690f02bbc0fe89001483c29",
+    "sockets_m": {},
+    "source": "source/snowlab.py#entrance",
+    "style": "stylized-low-poly",
+    "subcategory": "entrance",
+    "tags": [
+      "entrance"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "alpine",
+      "weather"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "snowlab.insulated": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2055
+      ],
+      [
+        1.5,
+        3.0,
+        0.211
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          3,
+          3,
+          0.367
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Insulated panel wall from Realism Alpine Weather Station Modules",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      0.4165
+    ],
+    "file": "portable/snowlab/insulated.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Insulated panel wall",
+    "pivot": "ground",
+    "preview": "previews/snowlab/insulated.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c137a80021c12a96a6348b02a37728f433c2de372e3a04a650f577a59e75ae11",
+    "sockets_m": {},
+    "source": "source/snowlab.py#insulated",
+    "style": "stylized-low-poly",
+    "subcategory": "insulated",
+    "tags": [
+      "insulation"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "alpine",
+      "weather"
+    ],
+    "triangles": 424,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "snowlab.intake": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2055
+      ],
+      [
+        1.5,
+        3.0,
+        0.5245
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          3,
+          3,
+          0.554
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Louvered air intake from Realism Alpine Weather Station Modules",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      0.73
+    ],
+    "file": "portable/snowlab/intake.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Louvered air intake",
+    "pivot": "ground",
+    "preview": "previews/snowlab/intake.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1663302f395fba78a0ca57ad8a0932c44e96b11bdb3a9ccc12146077efd592ba",
+    "sockets_m": {},
+    "source": "source/snowlab.py#intake",
+    "style": "stylized-low-poly",
+    "subcategory": "intake",
+    "tags": [
+      "intake"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "alpine",
+      "weather"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "snowlab.lookout": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2055
+      ],
+      [
+        1.5,
+        3.0,
+        0.2765
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          3,
+          3,
+          0.352
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Triple observation window from Realism Alpine Weather Station Modules",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      0.482
+    ],
+    "file": "portable/snowlab/lookout.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Triple observation window",
+    "pivot": "ground",
+    "preview": "previews/snowlab/lookout.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "47d1d7baa1093a063fd4db25d5552369c815c863de0580cdb68602dc29ee6b95",
+    "sockets_m": {},
+    "source": "source/snowlab.py#lookout",
+    "style": "stylized-low-poly",
+    "subcategory": "lookout",
+    "tags": [
+      "window"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "alpine",
+      "weather"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "snowlab.roof": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.968,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.139,
+          0
+        ],
+        "size": [
+          3,
+          0.278,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Vented roof panel from Realism Alpine Weather Station Modules",
+    "dimensions_m": [
+      3.0,
+      0.968,
+      3.0
+    ],
+    "file": "portable/snowlab/roof.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Vented roof panel",
+    "pivot": "ground",
+    "preview": "previews/snowlab/roof.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dcb64ec7401fec0dc280d46457981c6ca87fecd8e0314c6f99c7d0dc4590149c",
+    "sockets_m": {},
+    "source": "source/snowlab.py#roof",
+    "style": "stylized-low-poly",
+    "subcategory": "roof",
+    "tags": [
+      "roof"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "alpine",
+      "weather"
+    ],
+    "triangles": 292,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

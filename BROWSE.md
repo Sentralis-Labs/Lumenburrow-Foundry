@@ -7,17 +7,17 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
 | [Animals and characters](#animals-and-characters) | [86](#animals-and-characters-3d) | [52](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [106](#architecture-and-interiors-3d) | [24](#architecture-and-interiors-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [107](#architecture-and-interiors-3d) | [24](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [26](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [33](#caves-and-mining-3d) | [12](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [75](#crafts-and-workshops-3d) | [33](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [77](#fantasy-and-magic-3d) | [51](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [100](#farms-and-food-production-3d) | [44](#farms-and-food-production-2d) |
-| [Landscapes and trails](#landscapes-and-trails) | [42](#landscapes-and-trails-3d) | [28](#landscapes-and-trails-2d) |
+| [Landscapes and trails](#landscapes-and-trails) | [42](#landscapes-and-trails-3d) | [29](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [50](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [30](#music-and-festivals-3d) | [12](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [49](#plants-and-gardens-3d) | [21](#plants-and-gardens-2d) |
-| [Public services and utilities](#public-services-and-utilities) | [56](#public-services-and-utilities-3d) | [19](#public-services-and-utilities-2d) |
+| [Public services and utilities](#public-services-and-utilities) | [57](#public-services-and-utilities-3d) | [19](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [64](#roads-and-transportation-3d) | [23](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [48](#shops-and-hospitality-3d) | [25](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [40](#sports-and-recreation-3d) | [30](#sports-and-recreation-2d) |
@@ -274,6 +274,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Painted Tudor Bookshop Modules](showcase/foliofront-v0.1.0-contact-sheet.png) | [Models](portable/foliofront) | [Guide](docs/FOLIOFRONT.md) |
 | [Patterned Serving Dishes](showcase/delfbloom-v0.1.0-contact-sheet.png) | [Models](portable/delfbloom) | [Guide](docs/DELFBLOOM.md) |
 | [Porch and Door Fittings](showcase/rowanstep-v0.1.0-contact-sheet.png) | [Models](portable/rowanstep) | [Guide](docs/ROWANSTEP.md) |
+| [Realism Alpine Weather Station Modules](showcase/snowlab-v0.1.0-contact-sheet.png) | [Models](portable/snowlab) | [Guide](docs/SNOWLAB.md) |
 | [Retro Lunar Outpost](showcase/lunardome-v0.1.0-contact-sheet.png) | [Models](portable/lunardome) | [Guide](docs/LUNARDOME.md) |
 | [Retro Roadside Motel](showcase/motorcourt-v0.1.0-contact-sheet.png) | [Models](portable/motorcourt) | [Guide](docs/MOTORCOURT.md) |
 | [Retro Walker Hangar](showcase/hangarbay-v0.1.0-contact-sheet.png) | [Models](portable/hangarbay) | [Guide](docs/HANGARBAY.md) |
@@ -961,6 +962,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Geothermal Mineral Surface Tiles](showcase/calcirock-v0.1.0-contact-sheet.png) | [Tiles](portable/calcirock) | [Guide](docs/CALCIROCK.md) |
 | [Geothermal Spring Effects](showcase/steamveil-v0.1.0-contact-sheet.png) | [Sprites](portable/steamveil) | [Guide](docs/STEAMVEIL.md) |
 | [Glacier Crevasse Tiles](showcase/coldrift-v0.1.0-contact-sheet.png) | [Tiles](portable/coldrift) | [Guide](docs/COLDRIFT.md) |
+| [Ink Mountain Storm Animations](showcase/squallink-v0.1.0-contact-sheet.png) | [Sprites](portable/squallink) | [Guide](docs/SQUALLINK.md) |
 | [Lava Channel Tiles](showcase/riftspill-v0.1.0-contact-sheet.png) | [Lava channels](portable/riftspill) | [Guide](docs/RIFTSPILL.md) |
 | [Marble and Sand Tiles](showcase/nacreway-v0.1.0-contact-sheet.png) | [Sunken court tiles](portable/nacreway) | [Guide](docs/NACREWAY.md) |
 | [Meadow Path Tiles](showcase/oldroad-v0.1.0-contact-sheet.png) | [Terrain atlas](portable/oldroad) | [Guide](docs/OLDROAD.md) |
@@ -1234,6 +1236,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Prehistoric Specimen Mounts](showcase/bonemount-v0.1.0-contact-sheet.png) | [Models](portable/bonemount) | [Guide](docs/BONEMOUNT.md) |
 | [Public Park Furniture](showcase/eastbank-v0.1.0-contact-sheet.png) | [Models](portable/eastbank) | [Guide](docs/EASTBANK.md) |
 | [Public Records Office](showcase/docketrow-v0.1.0-contact-sheet.png) | [Models](portable/docketrow) | [Guide](docs/DOCKETROW.md) |
+| [Realism Field Weather Instruments](showcase/galeprobe-v0.1.0-contact-sheet.png) | [Models](portable/galeprobe) | [Guide](docs/GALEPROBE.md) |
 | [Realism Mechanical Room Fixtures](showcase/plantbay-v0.1.0-contact-sheet.png) | [Models](portable/plantbay) | [Guide](docs/PLANTBAY.md) |
 | [Retro Solar Power Station](showcase/sunstation-v0.1.0-contact-sheet.png) | [Models](portable/sunstation) | [Guide](docs/SUNSTATION.md) |
 | [Retro Space Science Exhibits](showcase/orbitshow-v0.1.0-contact-sheet.png) | [Models](portable/orbitshow) | [Guide](docs/ORBITSHOW.md) |

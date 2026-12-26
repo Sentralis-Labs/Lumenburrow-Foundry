@@ -1202,6 +1202,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Infirmary Ward Furniture](showcase/wardlinen-v0.1.0-contact-sheet.png) · [Models](portable/wardlinen) · [Demo](previews/wardlinen/wardlinen-v0.1.0-preview.png) · [Guide](docs/WARDLINEN.md)
 
+[Ink Mountain Storm Animations](showcase/squallink-v0.1.0-contact-sheet.png) · [Sprites](portable/squallink) · [Godot render](previews/squallink/squallink-v0.1.0-showcase.png) · [Setup](docs/SQUALLINK.md)
+
 [Ink Raven Heraldry Sprites](showcase/crowpen-v0.1.0-contact-sheet.png) · [Sprites](portable/crowpen) · [Godot render](previews/crowpen/crowpen-v0.1.0-showcase.png) · [Setup](docs/CROWPEN.md)
 
 ## J
@@ -1945,6 +1947,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Rainforest Wildlife Animations](showcase/boughbeat-v0.1.0-contact-sheet.png) · [Sprites](portable/boughbeat) · [Godot render](previews/boughbeat/boughbeat-v0.1.0-showcase.png) · [Setup](docs/BOUGHBEAT.md)
 
 [Rainforest Wildlife Sprites](showcase/verdelark-v0.1.0-contact-sheet.png) · [Sprites](portable/verdelark) · [Godot render](previews/verdelark/verdelark-v0.1.0-showcase.png) · [Setup](docs/VERDELARK.md)
+
+[Realism Alpine Weather Station Modules](showcase/snowlab-v0.1.0-contact-sheet.png) · [Models](portable/snowlab) · [Demo](previews/snowlab/snowlab-v0.1.0-preview.png) · [Guide](docs/SNOWLAB.md)
+
+[Realism Field Weather Instruments](showcase/galeprobe-v0.1.0-contact-sheet.png) · [Models](portable/galeprobe) · [Demo](previews/galeprobe/galeprobe-v0.1.0-preview.png) · [Guide](docs/GALEPROBE.md)
 
 [Realism Material Handling Fleet](showcase/yardlift-v0.1.0-contact-sheet.png) · [Models](portable/yardlift) · [Demo](previews/yardlift/yardlift-v0.1.0-preview.png) · [Guide](docs/YARDLIFT.md)
 

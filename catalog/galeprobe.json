@@ -1,0 +1,428 @@
+{
+  "galeprobe.cups": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.316,
+        0,
+        -0.4289
+      ],
+      [
+        0.45524,
+        2.00724,
+        0.42385
+      ]
+    ],
+    "category": "equipment",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.997,
+          0
+        ],
+        "size": [
+          0.314,
+          1.994,
+          0.321
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cup anemometer from Realism Field Weather Instruments",
+    "dimensions_m": [
+      0.77124,
+      2.00724,
+      0.85275
+    ],
+    "file": "portable/galeprobe/cups.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cup anemometer",
+    "pivot": "ground",
+    "preview": "previews/galeprobe/cups.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e5f080604e6bae35df07143b3b6957d457826fdbce55ef58413db758a0ee2cc7",
+    "sockets_m": {},
+    "source": "source/galeprobe.py#cups",
+    "style": "stylized-low-poly",
+    "subcategory": "cups",
+    "tags": [
+      "wind"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "alpine",
+      "weather"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "galeprobe.depth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.316,
+        0,
+        -0.30053
+      ],
+      [
+        0.604,
+        2.2325,
+        0.30053
+      ]
+    ],
+    "category": "equipment",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.092,
+          0
+        ],
+        "size": [
+          0.359,
+          2.184,
+          0.326
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Snow depth sounder from Realism Field Weather Instruments",
+    "dimensions_m": [
+      0.92,
+      2.2325,
+      0.60106
+    ],
+    "file": "portable/galeprobe/depth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Snow depth sounder",
+    "pivot": "ground",
+    "preview": "previews/galeprobe/depth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ebe34dea63dc64a007d464e2c39277c7d7cef107ab35d8a30cb74d7e177f02f1",
+    "sockets_m": {},
+    "source": "source/galeprobe.py#depth",
+    "style": "stylized-low-poly",
+    "subcategory": "depth",
+    "tags": [
+      "snow"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "alpine",
+      "weather"
+    ],
+    "triangles": 388,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "galeprobe.gauge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.316,
+        0,
+        -0.30053
+      ],
+      [
+        0.316,
+        1.168,
+        0.30053
+      ]
+    ],
+    "category": "equipment",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.574,
+          0
+        ],
+        "size": [
+          0.374,
+          1.148,
+          0.363
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rain collector from Realism Field Weather Instruments",
+    "dimensions_m": [
+      0.632,
+      1.168,
+      0.60106
+    ],
+    "file": "portable/galeprobe/gauge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rain collector",
+    "pivot": "ground",
+    "preview": "previews/galeprobe/gauge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "406a3b6a6ba44444721d64e73058059c6f9460fe98827cb13e728a23e5456b8b",
+    "sockets_m": {},
+    "source": "source/galeprobe.py#gauge",
+    "style": "stylized-low-poly",
+    "subcategory": "gauge",
+    "tags": [
+      "rain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "alpine",
+      "weather"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "galeprobe.screen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.394,
+        0,
+        -0.309
+      ],
+      [
+        0.394,
+        2.0115,
+        0.309
+      ]
+    ],
+    "category": "equipment",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.992,
+          0
+        ],
+        "size": [
+          0.479,
+          1.984,
+          0.411
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Thermometer screen from Realism Field Weather Instruments",
+    "dimensions_m": [
+      0.788,
+      2.0115,
+      0.618
+    ],
+    "file": "portable/galeprobe/screen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Thermometer screen",
+    "pivot": "ground",
+    "preview": "previews/galeprobe/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5d6ea6f4f2e5d783c79804399205377ccc2b66c48973dc92284d45c5f5e15cd0",
+    "sockets_m": {},
+    "source": "source/galeprobe.py#screen",
+    "style": "stylized-low-poly",
+    "subcategory": "screen",
+    "tags": [
+      "temperature"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "alpine",
+      "weather"
+    ],
+    "triangles": 364,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "galeprobe.sunmeter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.316,
+        0,
+        -0.30053
+      ],
+      [
+        0.316,
+        1.269,
+        0.30053
+      ]
+    ],
+    "category": "equipment",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6005,
+          0
+        ],
+        "size": [
+          0.414,
+          1.201,
+          0.382
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Solar irradiance sensor from Realism Field Weather Instruments",
+    "dimensions_m": [
+      0.632,
+      1.269,
+      0.60106
+    ],
+    "file": "portable/galeprobe/sunmeter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Solar irradiance sensor",
+    "pivot": "ground",
+    "preview": "previews/galeprobe/sunmeter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bb3eae96daa79a9e69434c1abee0617b80fd5cd9afb3a39a79dc3b71af36f804",
+    "sockets_m": {},
+    "source": "source/galeprobe.py#sunmeter",
+    "style": "stylized-low-poly",
+    "subcategory": "sunmeter",
+    "tags": [
+      "radiation"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "alpine",
+      "weather"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "galeprobe.vane": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.57,
+        0,
+        -0.30053
+      ],
+      [
+        0.59372,
+        2.125,
+        0.30053
+      ]
+    ],
+    "category": "equipment",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0135,
+          0
+        ],
+        "size": [
+          0.319,
+          2.027,
+          0.315
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Directional wind vane from Realism Field Weather Instruments",
+    "dimensions_m": [
+      1.16372,
+      2.125,
+      0.60106
+    ],
+    "file": "portable/galeprobe/vane.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Directional wind vane",
+    "pivot": "ground",
+    "preview": "previews/galeprobe/vane.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "006c08112da7b32a971cbb12262b2fb2ae564335f42099a99217a05a023df950",
+    "sockets_m": {},
+    "source": "source/galeprobe.py#vane",
+    "style": "stylized-low-poly",
+    "subcategory": "vane",
+    "tags": [
+      "direction"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "alpine",
+      "weather"
+    ],
+    "triangles": 356,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

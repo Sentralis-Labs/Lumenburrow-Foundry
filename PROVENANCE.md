@@ -891,3 +891,6 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Realism Telehandler Articulation Kit | source/liftjaw.py, source/mesh.py | Original AI-assisted Realism Telehandler Articulation Kit artwork. No third-party material. |
 | Realism Material Handling Fleet | source/yardlift.py, source/mesh.py | Original AI-assisted Realism Material Handling Fleet artwork. No third-party material. |
 | Handling Equipment Control Sprites | source/liftpanel.py | Original AI-assisted Handling Equipment Control Sprites artwork. No third-party material. The hoisting loop extends the load and the atlas combines the individual sprites. |
+| Realism Alpine Weather Station Modules | source/snowlab.py, source/mesh.py | Original AI-assisted Realism Alpine Weather Station Modules artwork. No third-party material. |
+| Realism Field Weather Instruments | source/galeprobe.py, source/mesh.py | Original AI-assisted Realism Field Weather Instruments artwork. No third-party material. |
+| Ink Mountain Storm Animations | source/squallink.py | Original AI-assisted Ink Mountain Storm Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
