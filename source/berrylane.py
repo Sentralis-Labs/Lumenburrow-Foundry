@@ -26,7 +26,7 @@ for i, name in enumerate(["grass","north","east","ne","south","vertical","se","w
             inside=0<x<31 and 0<y<31
             seed=(x*13+y*37+x*y*5)%103
             c=lawn
-            if inside and seed<24:c=leaf if seed<10 else bud
+            if inside and (x**3+y**3+71*x+157*y+11*x*y)%97<9:c=leaf if seed<42 else bud
             if d<=15:
                 c=sand
                 if (north_south and u in (7,9)) or (east_west and v in (7,9)):c=rut
@@ -35,7 +35,7 @@ for i, name in enumerate(["grass","north","east","ne","south","vertical","se","w
             elif d<=19:c=edge
             elif d<=21:c=leaf
             draw.point((x,y),fill=c)
-    for x,y in [(3,3),(27,26)]:
+    for x,y in ([(3,3),(27,26)] if i else []):
         draw.rectangle((x-1,y+1,x+1,y+2),fill=leaf)
         draw.rectangle((x,y-1,x+1,y+1),fill=petal)
         draw.line((x-1,y,x+2,y),fill=petal)
