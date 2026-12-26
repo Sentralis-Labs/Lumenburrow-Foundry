@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Gothic Abbey Cloister, Gothic Stone Gargoyles, Abbey Cloister Sprites, Stylized Wind Carved Mesas, Stylized Desert Succulents, Desert Mesa Sprites.
+
 - Added Retro Solar Power Station, Retro Solar Service Robots, Solar Power Station Sprites, Retro Solar Utility Fleet, Sky Harbor Catwalk Tiles, Aquarium Coral Ridge Tiles, Lily Pond Crossing Tiles, Solar Station Busbar Tiles.
 
 - Added Painted Swan Ballet Stage, Painted Swan Ballet Dancers, Swan Ballet Sprites, Modern Public Aquarium, Tropical Aquarium Fish, Public Aquarium Sprites, Cozy Lily Pond Bandstand, Cozy Frog Band, Frog Band Sprites.

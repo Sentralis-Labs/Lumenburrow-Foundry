@@ -1,5 +1,19 @@
 # Stylized
 
-Planned for phase 3 of the [Foundry roadmap](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/1325). No collections are available in this style yet.
+[All styles](../README.md) · [All subjects](../../BROWSE.md) · [A–Z index](../../COLLECTIONS.md)
 
-[Browse available styles](../README.md) · [Browse by subject](../../BROWSE.md)
+Sweeping contours, asymmetrical forms and bright bands of color emphasize silhouettes across a scene.
+
+[![Stylized Wind Carved Mesas](../../previews/windmesa/windmesa-v0.1.0-preview.png)](../../previews/windmesa/windmesa-v0.1.0-preview.png)
+
+## Landscapes and trails
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Stylized Wind Carved Mesas](../../showcase/windmesa-v0.1.0-contact-sheet.png) | [Models](../../portable/windmesa) | [Guide](../../docs/WINDMESA.md) |
+
+## Plants and gardens
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Stylized Desert Succulents](../../showcase/sandbloom-v0.1.0-contact-sheet.png) | [Models](../../portable/sandbloom) | [Guide](../../docs/SANDBLOOM.md) |

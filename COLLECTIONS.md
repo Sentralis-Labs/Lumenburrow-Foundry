@@ -14,6 +14,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Abbey Candle Chapel](showcase/wickhall-v0.1.0-contact-sheet.png) · [Models](portable/wickhall) · [Demo](previews/wickhall/wickhall-v0.1.0-preview.png) · [Guide](docs/WICKHALL.md)
 
+[Abbey Cloister Sprites](showcase/roseglass-v0.1.0-contact-sheet.png) · [Sprites](portable/roseglass) · [Godot render](previews/roseglass/roseglass-v0.1.0-showcase.png) · [Setup](docs/ROSEGLASS.md)
+
 [Abbey Herb Garden](showcase/rosechapel-v0.1.0-contact-sheet.png) · [Models](portable/rosechapel) · [Demo](previews/rosechapel/rosechapel-v0.1.0-preview.png) · [Guide](docs/ROSECHAPEL.md)
 
 [Abbey Scriptorium](showcase/giltleaf-v0.1.0-contact-sheet.png) · [Models](portable/giltleaf) · [Demo](previews/giltleaf/giltleaf-v0.1.0-preview.png) · [Guide](docs/GILTLEAF.md)
@@ -584,6 +586,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Desert Market and Well](showcase/dunepalm-v0.1.0-contact-sheet.png) · [Models](portable/dunepalm) · [Demo](previews/dunepalm/dunepalm-v0.1.0-preview.png) · [Guide](docs/DUNEPALM.md)
 
+[Desert Mesa Sprites](showcase/mesasun-v0.1.0-contact-sheet.png) · [Sprites](portable/mesasun) · [Godot render](previews/mesasun/mesasun-v0.1.0-showcase.png) · [Setup](docs/MESASUN.md)
+
 [Desert Salon Pavilion](showcase/amberveil-v0.1.0-contact-sheet.png) · [Models](portable/amberveil) · [Demo](previews/amberveil/amberveil-v0.1.0-preview.png) · [Guide](docs/AMBERVEIL.md)
 
 [Desert Shrubs and Flowers](showcase/dustbloom-v0.1.0-contact-sheet.png) · [Models](portable/dustbloom) · [Demo](previews/dustbloom/dustbloom-v0.1.0-preview.png) · [Guide](docs/DUSTBLOOM.md)
@@ -866,7 +870,11 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Gondola Landing Sprites](showcase/lagoontide-v0.1.0-contact-sheet.png) · [Sprites](portable/lagoontide) · [Godot render](previews/lagoontide/lagoontide-v0.1.0-showcase.png) · [Setup](docs/LAGOONTIDE.md)
 
+[Gothic Abbey Cloister](showcase/vaultarch-v0.1.0-contact-sheet.png) · [Models](portable/vaultarch) · [Demo](previews/vaultarch/vaultarch-v0.1.0-preview.png) · [Guide](docs/VAULTARCH.md)
+
 [Gothic Church Walls and Windows](showcase/ogeefall-v0.1.0-contact-sheet.png) · [Models](portable/ogeefall) · [Demo](previews/ogeefall/ogeefall-v0.1.0-preview.png) · [Guide](docs/OGEEFALL.md)
+
+[Gothic Stone Gargoyles](showcase/vesperwing-v0.1.0-contact-sheet.png) · [Models](portable/vesperwing) · [Demo](previews/vesperwing/vesperwing-v0.1.0-preview.png) · [Guide](docs/VESPERWING.md)
 
 [Gothic Stone Waterspouts](showcase/rainmaw-v0.1.0-contact-sheet.png) · [Models](portable/rainmaw) · [Demo](previews/rainmaw/rainmaw-v0.1.0-preview.png) · [Guide](docs/RAINMAW.md)
 
@@ -1969,6 +1977,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Street Basketball Sprites](showcase/streetshot-v0.1.0-contact-sheet.png) · [Sprites](portable/streetshot) · [Godot render](previews/streetshot/streetshot-v0.1.0-showcase.png) · [Setup](docs/STREETSHOT.md)
 
 [Street Food Festival Sprites](showcase/curbflip-v0.1.0-contact-sheet.png) · [Sprites](portable/curbflip) · [Godot render](previews/curbflip/curbflip-v0.1.0-showcase.png) · [Setup](docs/CURBFLIP.md)
+
+[Stylized Desert Succulents](showcase/sandbloom-v0.1.0-contact-sheet.png) · [Models](portable/sandbloom) · [Demo](previews/sandbloom/sandbloom-v0.1.0-preview.png) · [Guide](docs/SANDBLOOM.md)
+
+[Stylized Wind Carved Mesas](showcase/windmesa-v0.1.0-contact-sheet.png) · [Models](portable/windmesa) · [Demo](previews/windmesa/windmesa-v0.1.0-preview.png) · [Guide](docs/WINDMESA.md)
 
 [Subway Passenger and Staff Sprites](showcase/rushbell-v0.1.0-contact-sheet.png) · [Sprites](portable/rushbell) · [Godot render](previews/rushbell/rushbell-v0.1.0-showcase.png) · [Setup](docs/RUSHBELL.md)
 

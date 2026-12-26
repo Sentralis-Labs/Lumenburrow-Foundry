@@ -1,5 +1,19 @@
 # Gothic
 
-Planned for phase 3 of the [Foundry roadmap](https://github.com/Sentralis-Labs/Lumenburrow-Foundry/issues/1325). No collections are available in this style yet.
+[All styles](../README.md) · [All subjects](../../BROWSE.md) · [A–Z index](../../COLLECTIONS.md)
 
-[Browse available styles](../README.md) · [Browse by subject](../../BROWSE.md)
+Pointed arches, cut stone ribs and jewel-colored insets contrast with dark weathered masonry.
+
+[![Gothic Abbey Cloister](../../previews/vaultarch/vaultarch-v0.1.0-preview.png)](../../previews/vaultarch/vaultarch-v0.1.0-preview.png)
+
+## Architecture and interiors
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Gothic Abbey Cloister](../../showcase/vaultarch-v0.1.0-contact-sheet.png) | [Models](../../portable/vaultarch) | [Guide](../../docs/VAULTARCH.md) |
+
+## Fantasy and magic
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Gothic Stone Gargoyles](../../showcase/vesperwing-v0.1.0-contact-sheet.png) | [Models](../../portable/vesperwing) | [Guide](../../docs/VESPERWING.md) |

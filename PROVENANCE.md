@@ -675,3 +675,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Aquarium Coral Ridge Tiles | source/reefwall.py | Original AI-assisted Aquarium Coral Ridge Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
 | Lily Pond Crossing Tiles | source/lotuswalk.py | Original AI-assisted Lily Pond Crossing Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
 | Solar Station Busbar Tiles | source/sunbus.py | Original AI-assisted Solar Station Busbar Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Gothic Abbey Cloister | source/vaultarch.py, source/mesh.py | Original AI-assisted Gothic Abbey Cloister artwork. No third-party material. |
+| Gothic Stone Gargoyles | source/vesperwing.py, source/mesh.py | Original AI-assisted Gothic Stone Gargoyles artwork. No third-party material. |
+| Abbey Cloister Sprites | source/roseglass.py | Original AI-assisted Abbey Cloister Sprites artwork. No third-party material. The glowing loop extends the rose and the atlas combines the individual sprites. |
+| Stylized Wind Carved Mesas | source/windmesa.py, source/mesh.py | Original AI-assisted Stylized Wind Carved Mesas artwork. No third-party material. |
+| Stylized Desert Succulents | source/sandbloom.py, source/mesh.py | Original AI-assisted Stylized Desert Succulents artwork. No third-party material. |
+| Desert Mesa Sprites | source/mesasun.py | Original AI-assisted Desert Mesa Sprites artwork. No third-party material. The rolling loop extends the tumbleweed and the atlas combines the individual sprites. |

@@ -1,0 +1,536 @@
+{
+  "windmesa.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.26679,
+        0.0,
+        -0.721
+      ],
+      [
+        2.31321,
+        3.233,
+        0.761
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.53,
+          1.241,
+          0
+        ],
+        "size": [
+          1.19,
+          2.482,
+          1.179
+        ]
+      },
+      {
+        "center": [
+          1.53,
+          1.241,
+          0
+        ],
+        "size": [
+          1.19,
+          2.482,
+          1.179
+        ]
+      },
+      {
+        "center": [
+          0.037,
+          2.857,
+          0
+        ],
+        "size": [
+          3.94,
+          0.75,
+          1.181
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wind tunnel arch from Stylized Wind Carved Mesas",
+    "dimensions_m": [
+      4.58,
+      3.233,
+      1.482
+    ],
+    "file": "portable/windmesa/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wind tunnel arch",
+    "pivot": "ground",
+    "preview": "previews/windmesa/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "06c35f719955b8800a516034f937c5fb0d4367771343f2a639bbe5457830b28e",
+    "sockets_m": {},
+    "source": "source/windmesa.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "bridge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "mesa",
+      "desert"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windmesa.cap": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.51008,
+        0.0,
+        -1.06732
+      ],
+      [
+        1.63139,
+        2.553,
+        1.13877
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2765,
+          0
+        ],
+        "size": [
+          2.316,
+          2.553,
+          1.731
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sunlit table rock from Stylized Wind Carved Mesas",
+    "dimensions_m": [
+      3.14147,
+      2.553,
+      2.20609
+    ],
+    "file": "portable/windmesa/cap.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sunlit table rock",
+    "pivot": "ground",
+    "preview": "previews/windmesa/cap.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "95f7ecf45ed5bf5272b7e445fec7aa6b944df775d5dcdd79eabfaad499341664",
+    "sockets_m": {},
+    "source": "source/windmesa.py#cap",
+    "style": "stylized-low-poly",
+    "subcategory": "cap",
+    "tags": [
+      "plateau"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "mesa",
+      "desert"
+    ],
+    "triangles": 176,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windmesa.fin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.03787,
+        0.0,
+        -0.94693
+      ],
+      [
+        1.87558,
+        3.297,
+        0.88768
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.48,
+          0.597,
+          0
+        ],
+        "size": [
+          0.839,
+          1.194,
+          1.083
+        ]
+      },
+      {
+        "center": [
+          -0.641,
+          0.94,
+          0
+        ],
+        "size": [
+          0.839,
+          1.88,
+          1.083
+        ]
+      },
+      {
+        "center": [
+          0.19799999999999995,
+          1.283,
+          0
+        ],
+        "size": [
+          0.839,
+          2.566,
+          1.083
+        ]
+      },
+      {
+        "center": [
+          1.037,
+          1.6260000000000001,
+          0
+        ],
+        "size": [
+          0.839,
+          3.2520000000000002,
+          1.083
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sawtooth ridge from Stylized Wind Carved Mesas",
+    "dimensions_m": [
+      3.91345,
+      3.297,
+      1.83461
+    ],
+    "file": "portable/windmesa/fin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sawtooth ridge",
+    "pivot": "ground",
+    "preview": "previews/windmesa/fin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "300ef2a1bb20f9e957b3926f4c4c2817f121c6075c02aaa31f1c15dae76229ec",
+    "sockets_m": {},
+    "source": "source/windmesa.py#fin",
+    "style": "stylized-low-poly",
+    "subcategory": "fin",
+    "tags": [
+      "erosion"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "mesa",
+      "desert"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windmesa.hoodoo": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.77742,
+        0.0,
+        -1.03358
+      ],
+      [
+        1.26609,
+        3.525,
+        1.10278
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.135,
+          1.376,
+          0
+        ],
+        "size": [
+          1.131,
+          2.752,
+          0.982
+        ]
+      },
+      {
+        "center": [
+          -0.32,
+          3.138,
+          0
+        ],
+        "size": [
+          2.381,
+          0.774,
+          1.73
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mushroom hoodoo from Stylized Wind Carved Mesas",
+    "dimensions_m": [
+      3.04351,
+      3.525,
+      2.13636
+    ],
+    "file": "portable/windmesa/hoodoo.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mushroom hoodoo",
+    "pivot": "ground",
+    "preview": "previews/windmesa/hoodoo.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "656df28238a27654769233c2173da11b1f13bf97607ca6693870a65df2a388da",
+    "sockets_m": {},
+    "source": "source/windmesa.py#hoodoo",
+    "style": "stylized-low-poly",
+    "subcategory": "hoodoo",
+    "tags": [
+      "capstone"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "mesa",
+      "desert"
+    ],
+    "triangles": 208,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windmesa.needle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.22202,
+        0.0,
+        -0.90975
+      ],
+      [
+        1.13369,
+        4.231,
+        0.97306
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.02,
+          0
+        ],
+        "size": [
+          1.664,
+          2.04,
+          1.268
+        ]
+      },
+      {
+        "center": [
+          0.514,
+          3.018,
+          0
+        ],
+        "size": [
+          0.756,
+          1.956,
+          0.69
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Leaning twin needles from Stylized Wind Carved Mesas",
+    "dimensions_m": [
+      2.35571,
+      4.231,
+      1.88281
+    ],
+    "file": "portable/windmesa/needle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Leaning twin needles",
+    "pivot": "ground",
+    "preview": "previews/windmesa/needle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "88c8cda921eda1e22c0872bd9a8b7592e5765d425bc10968b68bddc6264c1d5f",
+    "sockets_m": {},
+    "source": "source/windmesa.py#needle",
+    "style": "stylized-low-poly",
+    "subcategory": "needle",
+    "tags": [
+      "spire"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "mesa",
+      "desert"
+    ],
+    "triangles": 202,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windmesa.shelf": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.44019,
+        0.0,
+        -1.30279
+      ],
+      [
+        1.69181,
+        1.925,
+        1.31762
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0.074,
+          0.34,
+          -0.0
+        ],
+        "size": [
+          2.656,
+          0.68,
+          2.08
+        ]
+      },
+      {
+        "center": [
+          0.375,
+          0.9610000000000001,
+          -0.251
+        ],
+        "size": [
+          2.146,
+          0.68,
+          1.69
+        ]
+      },
+      {
+        "center": [
+          0.6759999999999999,
+          1.582,
+          -0.502
+        ],
+        "size": [
+          1.6360000000000001,
+          0.68,
+          1.3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Painted shelf terraces from Stylized Wind Carved Mesas",
+    "dimensions_m": [
+      3.132,
+      1.925,
+      2.62041
+    ],
+    "file": "portable/windmesa/shelf.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Painted shelf terraces",
+    "pivot": "ground",
+    "preview": "previews/windmesa/shelf.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "45a7492dcf04f9588126a4b6617559a17932af273cc3b155c433c1e41435281a",
+    "sockets_m": {},
+    "source": "source/windmesa.py#shelf",
+    "style": "stylized-low-poly",
+    "subcategory": "shelf",
+    "tags": [
+      "terrace"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "mesa",
+      "desert"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

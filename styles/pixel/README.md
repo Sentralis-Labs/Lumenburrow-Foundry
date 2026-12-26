@@ -57,6 +57,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Abbey Cloister Sprites](../../showcase/roseglass-v0.1.0-contact-sheet.png) | [Sprites](../../portable/roseglass) | [Guide](../../docs/ROSEGLASS.md) |
 | [Arched Cottage Interior Sprites](../../showcase/hearthvale-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hearthvale) | [Guide](../../docs/HEARTHVALE.md) |
 | [Caravanserai Courtyard Tiles](../../showcase/courtflow-v0.1.0-contact-sheet.png) | [Tiles](../../portable/courtflow) | [Guide](../../docs/COURTFLOW.md) |
 | [Clock Tower Sprites](../../showcase/chimeday-v0.1.0-contact-sheet.png) | [Sprites](../../portable/chimeday) | [Guide](../../docs/CHIMEDAY.md) |
@@ -232,6 +233,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Alpine Terrain Tiles](../../showcase/frostpass-v0.1.0-contact-sheet.png) | [Terrain atlas](../../portable/frostpass) | [Guide](../../docs/FROSTPASS.md) |
 | [Autumn Forest Path Tiles](../../showcase/leafroad-v0.1.0-contact-sheet.png) | [Autumn trail tiles](../../portable/leafroad) | [Guide](../../docs/LEAFROAD.md) |
 | [Coastal Terrain Tiles](../../showcase/shellbay-v0.1.0-contact-sheet.png) | [Terrain tiles](../../portable/shellbay) | [Guide](../../docs/SHELLBAY.md) |
+| [Desert Mesa Sprites](../../showcase/mesasun-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mesasun) | [Guide](../../docs/MESASUN.md) |
 | [Desert Trail Sprites](../../showcase/saltspur-v0.1.0-contact-sheet.png) | [Sprites](../../portable/saltspur) | [Guide](../../docs/SALTSPUR.md) |
 | [Dinosaur Safari Trail Tiles](../../showcase/dinospoor-v0.1.0-contact-sheet.png) | [Tiles](../../portable/dinospoor) | [Guide](../../docs/DINOSPOOR.md) |
 | [Glacier Crevasse Tiles](../../showcase/coldrift-v0.1.0-contact-sheet.png) | [Tiles](../../portable/coldrift) | [Guide](../../docs/COLDRIFT.md) |

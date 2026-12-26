@@ -248,6 +248,10 @@ croakcrew
 sunstation
 voltcrew
 sunconvoy
+vaultarch
+vesperwing
+windmesa
+sandbloom
 dunemouth
 coalcoil
 resinrow
@@ -651,6 +655,8 @@ skyplank
 reefwall
 lotuswalk
 sunbus
+roseglass
+mesasun
 saltspur
 scentstall
 skyplume
@@ -923,6 +929,8 @@ COLLECTIONS = {
     "reefwall": ("reefwall.json", "0.1.0"),
     "lotuswalk": ("lotuswalk.json", "0.1.0"),
     "sunbus": ("sunbus.json", "0.1.0"),
+    "roseglass": ("roseglass.json", "0.1.0"),
+    "mesasun": ("mesasun.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -1162,6 +1170,10 @@ COLLECTIONS = {
     "sunstation": ("sunstation.json", "0.1.0"),
     "voltcrew": ("voltcrew.json", "0.1.0"),
     "sunconvoy": ("sunconvoy.json", "0.1.0"),
+    "vaultarch": ("vaultarch.json", "0.1.0"),
+    "vesperwing": ("vesperwing.json", "0.1.0"),
+    "windmesa": ("windmesa.json", "0.1.0"),
+    "sandbloom": ("sandbloom.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -3038,6 +3050,14 @@ def audit(base):
     claim(files, "portable/lotuswalk/atlas.png", "lotuswalk atlas")
     png("portable/sunbus/atlas.png", (512,32))
     claim(files, "portable/sunbus/atlas.png", "sunbus atlas")
+    for filename,width in (("atlas",512),("glowing",256)):
+        path = f"portable/roseglass/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "roseglass " + filename)
+    for filename,width in (("atlas",512),("rolling",256)):
+        path = f"portable/mesasun/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "mesasun " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
