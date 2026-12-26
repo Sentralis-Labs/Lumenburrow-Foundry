@@ -101,8 +101,10 @@ def repair():
 def plow():
     coach(4.136,24,3)
     box(0,-2.236,.524,1.573,.438,.307,31)
-    for s in (-1,1):
-        rod((s*1.319,-2.22,.537),(0,-2.801,.537),.371,28,4)
+    blade=[(-1.319,-2.438),(0,-3.076),(1.319,-2.438),(1.319,-2.095),(0,-2.394),(-1.319,-2.095)]
+    for z,h,c in ((.229,.091,31),(.32,.46,28)):
+        for side in (0,1):
+            loft([[(blade[i][0],blade[i][1],k) for i in (side,side+1,4-side,5-side)] for k in (z,z+h)],c)
     pole(2.744)
     for x in (-.811,.811):pot(x,-1.67,2.677,[(0,.144),(.224,.146)],27,7)
 
@@ -113,6 +115,8 @@ items={
     openair:("Open sightseeing tram","tour",(2.121,1.516,5.192),(3.527,4.336,0,0)),
     post:("Mail shuttle","parcel",(2.139,2.646,5.055),(-3.527,-4.336,0,0)),
     repair:("Overhead repair car","maintenance",(2.062,2.402,5.699),(0,-4.336,0,0)),
-    plow:("Winter clearing car","snow",(2.156,2.611,4.367),(3.527,-4.336,0,0)),
+    plow:("Winter clearing car","snow",None,(3.527,-4.336,0,0)),
 }
+from source.collision import box as proxy
+proxies={"plow":[proxy(0,1.3055,0,2.156,2.611,4.367),proxy(0,.51,2.571,2.593,.542,.782)]}
 route=[(-5.53,0),(5.61,0)]
