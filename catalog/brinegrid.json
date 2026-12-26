@@ -1,0 +1,638 @@
+{
+  "brinegrid.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.5
+      ],
+      [
+        1.5,
+        3.75,
+        0.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.25,
+          1.125,
+          0
+        ],
+        "size": [
+          0.5,
+          2.25,
+          0.875
+        ]
+      },
+      {
+        "center": [
+          1.25,
+          1.125,
+          0
+        ],
+        "size": [
+          0.5,
+          2.25,
+          0.875
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.5625,
+          0
+        ],
+        "size": [
+          3,
+          0.625,
+          0.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tidal arch from Voxel Sunken City",
+    "dimensions_m": [
+      3.0,
+      3.75,
+      1.0
+    ],
+    "file": "portable/brinegrid/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tidal arch",
+    "pivot": "ground",
+    "preview": "previews/brinegrid/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9ba323d32137d8f8d1ed4185bbc28024f6b3ee4f1a309d5806937bdcc04aae69",
+    "sockets_m": {},
+    "source": "source/brinegrid.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "coral",
+      "doorway"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "sunken",
+      "salvage"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinegrid.mosaic": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.375,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1875,
+          0
+        ],
+        "size": [
+          3,
+          0.375,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Current mosaic from Voxel Sunken City",
+    "dimensions_m": [
+      3.0,
+      0.375,
+      3.0
+    ],
+    "file": "portable/brinegrid/mosaic.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Current mosaic",
+    "pivot": "ground",
+    "preview": "previews/brinegrid/mosaic.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9982c202a79d3e5f24a60129e3c603ce950514e8f460abf317fe49a8274b9ef6",
+    "sockets_m": {},
+    "source": "source/brinegrid.py#mosaic",
+    "style": "stylized-low-poly",
+    "subcategory": "mosaic",
+    "tags": [
+      "zigzag",
+      "floor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "sunken",
+      "salvage"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinegrid.path": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.25,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1875,
+          0
+        ],
+        "size": [
+          3,
+          0.375,
+          3
+        ]
+      },
+      {
+        "center": [
+          -1.1875,
+          0.8125,
+          0.875
+        ],
+        "size": [
+          0.375,
+          0.875,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          -0.9375,
+          0.8125,
+          -0.625
+        ],
+        "size": [
+          0.375,
+          0.875,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          1.0625,
+          0.8125,
+          -1.0
+        ],
+        "size": [
+          0.375,
+          0.875,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          1.1875,
+          0.8125,
+          0.25
+        ],
+        "size": [
+          0.375,
+          0.875,
+          0.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Coral path from Voxel Sunken City",
+    "dimensions_m": [
+      3.0,
+      1.25,
+      3.0
+    ],
+    "file": "portable/brinegrid/path.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Coral path",
+    "pivot": "ground",
+    "preview": "previews/brinegrid/path.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5e5a0d64166e41643f1e72adc320ba8c6bcc96ddb35c54aa73c0fb79010c9246",
+    "sockets_m": {},
+    "source": "source/brinegrid.py#path",
+    "style": "stylized-low-poly",
+    "subcategory": "path",
+    "tags": [
+      "branch",
+      "floor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "sunken",
+      "salvage"
+    ],
+    "triangles": 516,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinegrid.statue": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.75
+      ],
+      [
+        1.5,
+        3.375,
+        0.75
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.25,
+          0
+        ],
+        "size": [
+          3,
+          0.5,
+          1.5
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.8125,
+          0
+        ],
+        "size": [
+          1.625,
+          2.625,
+          1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reef sentinel from Voxel Sunken City",
+    "dimensions_m": [
+      3.0,
+      3.375,
+      1.5
+    ],
+    "file": "portable/brinegrid/statue.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reef sentinel",
+    "pivot": "ground",
+    "preview": "previews/brinegrid/statue.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "110ad85fa732e47512ae6274619cddb735a8006ef8900e84a8f58869837a3ad0",
+    "sockets_m": {},
+    "source": "source/brinegrid.py#statue",
+    "style": "stylized-low-poly",
+    "subcategory": "statue",
+    "tags": [
+      "idol",
+      "statue"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "sunken",
+      "salvage"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinegrid.wall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.375
+      ],
+      [
+        1.5,
+        3.375,
+        0.375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.985,
+          0
+        ],
+        "size": [
+          3,
+          1.97,
+          0.672
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Broken colonnade from Voxel Sunken City",
+    "dimensions_m": [
+      3.0,
+      3.375,
+      0.75
+    ],
+    "file": "portable/brinegrid/wall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Broken colonnade",
+    "pivot": "ground",
+    "preview": "previews/brinegrid/wall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "59e95251721fa5e5d23c378b126c8632ead07b6faab5ada3c978980715998c77",
+    "sockets_m": {},
+    "source": "source/brinegrid.py#wall",
+    "style": "stylized-low-poly",
+    "subcategory": "wall",
+    "tags": [
+      "ruin",
+      "wall"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "sunken",
+      "salvage"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "brinegrid.wreck": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        2.375,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1875,
+          0
+        ],
+        "size": [
+          3,
+          0.375,
+          3
+        ]
+      },
+      {
+        "center": [
+          -1.125,
+          0.5,
+          0
+        ],
+        "size": [
+          0.5,
+          0.25,
+          2.5
+        ]
+      },
+      {
+        "center": [
+          1.125,
+          0.5,
+          0
+        ],
+        "size": [
+          0.5,
+          0.25,
+          2.5
+        ]
+      },
+      {
+        "center": [
+          -1.125,
+          0.875,
+          0.9375
+        ],
+        "size": [
+          0.5,
+          0.5,
+          0.375
+        ]
+      },
+      {
+        "center": [
+          -1.125,
+          1.125,
+          0.3125
+        ],
+        "size": [
+          0.5,
+          1.0,
+          0.375
+        ]
+      },
+      {
+        "center": [
+          -1.125,
+          1.3125,
+          -0.3125
+        ],
+        "size": [
+          0.5,
+          1.375,
+          0.375
+        ]
+      },
+      {
+        "center": [
+          -1.125,
+          1.0,
+          -0.9375
+        ],
+        "size": [
+          0.5,
+          0.75,
+          0.375
+        ]
+      },
+      {
+        "center": [
+          1.125,
+          0.875,
+          0.9375
+        ],
+        "size": [
+          0.5,
+          0.5,
+          0.375
+        ]
+      },
+      {
+        "center": [
+          1.125,
+          1.125,
+          0.3125
+        ],
+        "size": [
+          0.5,
+          1.0,
+          0.375
+        ]
+      },
+      {
+        "center": [
+          1.125,
+          1.3125,
+          -0.3125
+        ],
+        "size": [
+          0.5,
+          1.375,
+          0.375
+        ]
+      },
+      {
+        "center": [
+          1.125,
+          1.0,
+          -0.9375
+        ],
+        "size": [
+          0.5,
+          0.75,
+          0.375
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fallen arcade from Voxel Sunken City",
+    "dimensions_m": [
+      3.0,
+      2.375,
+      3.0
+    ],
+    "file": "portable/brinegrid/wreck.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fallen arcade",
+    "pivot": "ground",
+    "preview": "previews/brinegrid/wreck.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "015492df71acdf89ba42f11759b068d9c9b825c8f495d94d3e8c24c93422c374",
+    "sockets_m": {},
+    "source": "source/brinegrid.py#wreck",
+    "style": "stylized-low-poly",
+    "subcategory": "wreck",
+    "tags": [
+      "broken",
+      "walkway"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "sunken",
+      "salvage"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

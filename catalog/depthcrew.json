@@ -1,0 +1,434 @@
+{
+  "depthcrew.bell": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.875,
+        0.0,
+        -1.0
+      ],
+      [
+        0.875,
+        2.25,
+        1.0
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9325,
+          0
+        ],
+        "size": [
+          1.639,
+          1.865,
+          1.683
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Diving bell from Voxel Deep Sea Explorers",
+    "dimensions_m": [
+      1.75,
+      2.25,
+      2.0
+    ],
+    "file": "portable/depthcrew/bell.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Diving bell",
+    "pivot": "ground",
+    "preview": "previews/depthcrew/bell.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "36573be8cce517adbff50984e3163144a02a1e8dcb6fafc7fa7cfdc195a0d524",
+    "sockets_m": {},
+    "source": "source/depthcrew.py#bell",
+    "style": "stylized-low-poly",
+    "subcategory": "bell",
+    "tags": [
+      "porthole",
+      "lift"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "sunken",
+      "salvage"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "depthcrew.crawler": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.25,
+        1.5,
+        1.0
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.627,
+          0
+        ],
+        "size": [
+          2.68,
+          1.254,
+          1.728
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Claw crawler from Voxel Deep Sea Explorers",
+    "dimensions_m": [
+      3.25,
+      1.5,
+      2.0
+    ],
+    "file": "portable/depthcrew/crawler.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Claw crawler",
+    "pivot": "ground",
+    "preview": "previews/depthcrew/crawler.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "36467ab14cad73d2a8d53826b943f700600ecec728ce7e60a6a5fc7bb3146cf2",
+    "sockets_m": {},
+    "source": "source/depthcrew.py#crawler",
+    "style": "stylized-low-poly",
+    "subcategory": "crawler",
+    "tags": [
+      "remote",
+      "tracks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "sunken",
+      "salvage"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "depthcrew.diver": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.625,
+        0.0,
+        -0.75
+      ],
+      [
+        0.875,
+        2.0,
+        0.625
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9655,
+          0
+        ],
+        "size": [
+          1.053,
+          1.931,
+          0.837
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Torch diver from Voxel Deep Sea Explorers",
+    "dimensions_m": [
+      1.5,
+      2.0,
+      1.375
+    ],
+    "file": "portable/depthcrew/diver.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Torch diver",
+    "pivot": "ground",
+    "preview": "previews/depthcrew/diver.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9ada2a179e809ab32bd5dfad57f6676ee5d28bc47efbaef890c3abc45f80614d",
+    "sockets_m": {},
+    "source": "source/depthcrew.py#diver",
+    "style": "stylized-low-poly",
+    "subcategory": "diver",
+    "tags": [
+      "static",
+      "suit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "sunken",
+      "salvage"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "depthcrew.drone": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.75
+      ],
+      [
+        1.0,
+        1.625,
+        0.875
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4715,
+          0
+        ],
+        "size": [
+          1.843,
+          0.943,
+          1.394
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sonar drone from Voxel Deep Sea Explorers",
+    "dimensions_m": [
+      2.0,
+      1.625,
+      1.625
+    ],
+    "file": "portable/depthcrew/drone.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sonar drone",
+    "pivot": "ground",
+    "preview": "previews/depthcrew/drone.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4a301b6c62263f1fe51bd39041aae540629e956145b2159343b0b1495431d774",
+    "sockets_m": {},
+    "source": "source/depthcrew.py#drone",
+    "style": "stylized-low-poly",
+    "subcategory": "drone",
+    "tags": [
+      "survey",
+      "floats"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "sunken",
+      "salvage"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "depthcrew.lifter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.875
+      ],
+      [
+        1.0,
+        2.5,
+        0.875
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.055,
+          0
+        ],
+        "size": [
+          1.711,
+          2.11,
+          1.543
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Recovery cage from Voxel Deep Sea Explorers",
+    "dimensions_m": [
+      2.0,
+      2.5,
+      1.75
+    ],
+    "file": "portable/depthcrew/lifter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Recovery cage",
+    "pivot": "ground",
+    "preview": "previews/depthcrew/lifter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "48e98848e9da4efae87ca2f0d74f93b3122edd2fe2ab17319e764ce6880595d4",
+    "sockets_m": {},
+    "source": "source/depthcrew.py#lifter",
+    "style": "stylized-low-poly",
+    "subcategory": "lifter",
+    "tags": [
+      "salvage",
+      "crate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "sunken",
+      "salvage"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "depthcrew.scout": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.375,
+        0.0,
+        -0.75
+      ],
+      [
+        1.625,
+        1.875,
+        0.75
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.66,
+          0
+        ],
+        "size": [
+          2.42,
+          1.32,
+          1.119
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Survey submarine from Voxel Deep Sea Explorers",
+    "dimensions_m": [
+      3.0,
+      1.875,
+      1.5
+    ],
+    "file": "portable/depthcrew/scout.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Survey submarine",
+    "pivot": "ground",
+    "preview": "previews/depthcrew/scout.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4820ae612375386f045d085b671608857e80c1c6f9ab2dd48b177cdd15be1397",
+    "sockets_m": {},
+    "source": "source/depthcrew.py#scout",
+    "style": "stylized-low-poly",
+    "subcategory": "scout",
+    "tags": [
+      "periscope",
+      "propeller"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "sunken",
+      "salvage"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -143,6 +143,10 @@ deskfang
 pupilpod
 plumegate
 plumebird
+brinegrid
+depthcrew
+mossden
+cloverkin
 dunemouth
 coalcoil
 resinrow
@@ -445,6 +449,8 @@ sporepop
 lunascan
 blinkbook
 plumefan
+sonarring
+burrowwink
 saltspur
 scentstall
 skyplume
@@ -616,6 +622,8 @@ COLLECTIONS = {
     "lunascan": ("lunascan.json", "0.1.0"),
     "blinkbook": ("blinkbook.json", "0.1.0"),
     "plumefan": ("plumefan.json", "0.1.0"),
+    "sonarring": ("sonarring.json", "0.1.0"),
+    "burrowwink": ("burrowwink.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -750,6 +758,10 @@ COLLECTIONS = {
     "pupilpod": ("pupilpod.json", "0.1.0"),
     "plumegate": ("plumegate.json", "0.1.0"),
     "plumebird": ("plumebird.json", "0.1.0"),
+    "brinegrid": ("brinegrid.json", "0.1.0"),
+    "depthcrew": ("depthcrew.json", "0.1.0"),
+    "mossden": ("mossden.json", "0.1.0"),
+    "cloverkin": ("cloverkin.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -2290,6 +2302,14 @@ def audit(base):
         path = f"portable/plumefan/{filename}.png"
         png(path, (width,32))
         claim(files, path, "plumefan " + filename)
+    for filename,width in (("atlas",512),("pulse",256)):
+        path = f"portable/sonarring/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "sonarring " + filename)
+    for filename,width in (("atlas",512),("twitch",256)):
+        path = f"portable/burrowwink/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "burrowwink " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

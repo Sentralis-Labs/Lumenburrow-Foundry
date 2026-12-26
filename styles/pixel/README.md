@@ -31,6 +31,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Mountain Courier Walk Cycles](../../showcase/ridgepost-v0.1.0-contact-sheet.png) | [Sprites](../../portable/ridgepost) | [Guide](../../docs/RIDGEPOST.md) |
 | [Panda Refuge Sprites](../../showcase/pandachew-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pandachew) | [Guide](../../docs/PANDACHEW.md) |
 | [Pond Wildlife Sprites](../../showcase/willripple-v0.1.0-contact-sheet.png) | [Sprites](../../portable/willripple) | [Guide](../../docs/WILLRIPPLE.md) |
+| [Rabbit Burrow Sprites](../../showcase/burrowwink-v0.1.0-contact-sheet.png) | [Sprites](../../portable/burrowwink) | [Guide](../../docs/BURROWWINK.md) |
 | [Rainforest Canopy Animal Sprites](../../showcase/limbcrest-v0.1.0-contact-sheet.png) | [Sprites](../../portable/limbcrest) | [Guide](../../docs/LIMBCREST.md) |
 | [Rainforest Wildlife Sprites](../../showcase/verdelark-v0.1.0-contact-sheet.png) | [Sprites](../../portable/verdelark) | [Guide](../../docs/VERDELARK.md) |
 | [River Fishing Sprites](../../showcase/brookcast-v0.1.0-contact-sheet.png) | [Sprites](../../portable/brookcast) | [Guide](../../docs/BROOKCAST.md) |
@@ -356,6 +357,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Mosaic Bath Tiles](../../showcase/mintpool-v0.1.0-contact-sheet.png) | [Mosaic baths](../../portable/mintpool) | [Guide](../../docs/MINTPOOL.md) |
 | [Pirate Island Sprites](../../showcase/redpennant-v0.1.0-contact-sheet.png) | [Sprites](../../portable/redpennant) | [Guide](../../docs/REDPENNANT.md) |
 | [Seafront Rental Sprites](../../showcase/surfwalk-v0.1.0-contact-sheet.png) | [Sprites](../../portable/surfwalk) | [Guide](../../docs/SURFWALK.md) |
+| [Sunken City Sprites](../../showcase/sonarring-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sonarring) | [Guide](../../docs/SONARRING.md) |
 | [Tidal Channel Tiles](../../showcase/mudrun-v0.1.0-contact-sheet.png) | [Channel tiles](../../portable/mudrun) | [Guide](../../docs/MUDRUN.md) |
 
 [Back to top](#pixel)
