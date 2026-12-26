@@ -81,8 +81,10 @@ items={
     berth:("Charging berth","contact pins",(1.919,1.635,1.811),(-3.337,2.067,0,0)),
     cradle:("Chassis cradle","rotary clamps",(1.778,1.274,.853),(.037,2.053,0,0)),
     welder:("Welding arm","three joints",(.89,1.481,.609),(3.31,1.998,0,0)),
-    scanner:("Inspection arch","scan lights",(2.285,2.378,.719),(-3.46,-2.128,0,0)),
+    scanner:("Inspection arch","scan lights",None,(-3.46,-2.128,0,0)),
     rack:("Battery shelf","power cells",(1.386,1.889,.793),(.105,-2.014,0,0)),
     parts:("Spare parts bench","sorted sockets",(1.91,1.17,.814),(3.473,-2.121,0,0)),
 }
+proxies={"scanner":[proxy(0,.073,0,2.294,.146,.904),proxy(0,2.164,0,2.253,.503,.623)]+[
+    proxy(s*1.001,1.158,0,.289,2.316,.631) for s in (-1,1)]}
 route=[(-5.25,0),(5.313,0)]
