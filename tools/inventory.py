@@ -723,6 +723,14 @@ pondsong
 wingglass
 goldpollen
 flockfeed
+retortfire
+stablebell
+fenlight
+silkhalo
+copperflow
+coachyard
+rushway
+wingpath
 saltspur
 scentstall
 skyplume
@@ -1029,6 +1037,14 @@ COLLECTIONS = {
     "wingglass": ("wingglass.json", "0.1.0"),
     "goldpollen": ("goldpollen.json", "0.1.0"),
     "flockfeed": ("flockfeed.json", "0.1.0"),
+    "retortfire": ("retortfire.json", "0.1.0"),
+    "stablebell": ("stablebell.json", "0.1.0"),
+    "fenlight": ("fenlight.json", "0.1.0"),
+    "silkhalo": ("silkhalo.json", "0.1.0"),
+    "copperflow": ("copperflow.json", "0.1.0"),
+    "coachyard": ("coachyard.json", "0.1.0"),
+    "rushway": ("rushway.json", "0.1.0"),
+    "wingpath": ("wingpath.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -3302,6 +3318,30 @@ def audit(base):
         path = f"portable/flockfeed/{filename}.png"
         png(path, (width,32))
         claim(files, path, "flockfeed " + filename)
+    for filename,width in (("atlas",512),("reaction",256)):
+        path = f"portable/retortfire/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "retortfire " + filename)
+    for filename,width in (("atlas",512),("courtyard",256)):
+        path = f"portable/stablebell/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "stablebell " + filename)
+    for filename,width in (("atlas",512),("marsh",256)):
+        path = f"portable/fenlight/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "fenlight " + filename)
+    for filename,width in (("atlas",512),("silken",256)):
+        path = f"portable/silkhalo/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "silkhalo " + filename)
+    png("portable/copperflow/atlas.png", (512,32))
+    claim(files, "portable/copperflow/atlas.png", "copperflow atlas")
+    png("portable/coachyard/atlas.png", (512,32))
+    claim(files, "portable/coachyard/atlas.png", "coachyard atlas")
+    png("portable/rushway/atlas.png", (512,32))
+    claim(files, "portable/rushway/atlas.png", "rushway atlas")
+    png("portable/wingpath/atlas.png", (512,32))
+    claim(files, "portable/wingpath/atlas.png", "wingpath atlas")
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

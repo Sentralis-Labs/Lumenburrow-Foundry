@@ -747,3 +747,11 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Cozy Goose Meadow | source/goosegreen.py, source/mesh.py | Original AI-assisted Cozy Goose Meadow artwork. No third-party material. |
 | Cozy Domestic Geese | source/downflock.py, source/mesh.py | Original AI-assisted Cozy Domestic Geese artwork. No third-party material. |
 | Goose Meadow Sprites | source/flockfeed.py | Original AI-assisted Goose Meadow Sprites artwork. No third-party material. The honking loop extends the goose and the atlas combines the individual sprites. |
+| Alchemist Reaction Effects | source/retortfire.py | Original AI-assisted Alchemist Reaction Effects artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Coaching Inn Yard Animations | source/stablebell.py | Original AI-assisted Coaching Inn Yard Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Moonlit Fen Animations | source/fenlight.py | Original AI-assisted Moonlit Fen Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Moth Sanctuary Effects | source/silkhalo.py | Original AI-assisted Moth Sanctuary Effects artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Alchemist Pipe Tiles | source/copperflow.py | Original AI-assisted Alchemist Pipe Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Stable Yard Fence Tiles | source/coachyard.py | Original AI-assisted Stable Yard Fence Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Moonlit Fen Channel Tiles | source/rushway.py | Original AI-assisted Moonlit Fen Channel Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Moth Sanctuary Mosaic Tiles | source/wingpath.py | Original AI-assisted Moth Sanctuary Mosaic Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |

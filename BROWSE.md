@@ -7,18 +7,18 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
 | [Animals and characters](#animals-and-characters) | [73](#animals-and-characters-3d) | [42](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [99](#architecture-and-interiors-3d) | [19](#architecture-and-interiors-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [99](#architecture-and-interiors-3d) | [20](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [25](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [32](#caves-and-mining-3d) | [9](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [72](#crafts-and-workshops-3d) | [30](#crafts-and-workshops-2d) |
-| [Fantasy and magic](#fantasy-and-magic) | [73](#fantasy-and-magic-3d) | [41](#fantasy-and-magic-2d) |
-| [Farms and food production](#farms-and-food-production) | [97](#farms-and-food-production-3d) | [37](#farms-and-food-production-2d) |
+| [Fantasy and magic](#fantasy-and-magic) | [73](#fantasy-and-magic-3d) | [44](#fantasy-and-magic-2d) |
+| [Farms and food production](#farms-and-food-production) | [97](#farms-and-food-production-3d) | [38](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [40](#landscapes-and-trails-3d) | [23](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [41](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [30](#music-and-festivals-3d) | [10](#music-and-festivals-2d) |
-| [Plants and gardens](#plants-and-gardens) | [45](#plants-and-gardens-3d) | [15](#plants-and-gardens-2d) |
+| [Plants and gardens](#plants-and-gardens) | [45](#plants-and-gardens-3d) | [17](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [54](#public-services-and-utilities-3d) | [16](#public-services-and-utilities-2d) |
-| [Roads and transportation](#roads-and-transportation) | [59](#roads-and-transportation-3d) | [18](#roads-and-transportation-2d) |
+| [Roads and transportation](#roads-and-transportation) | [59](#roads-and-transportation-3d) | [19](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [45](#shops-and-hospitality-3d) | [18](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [38](#sports-and-recreation-3d) | [19](#sports-and-recreation-2d) |
 | [Waterways and seafaring](#waterways-and-seafaring) | [47](#waterways-and-seafaring-3d) | [31](#waterways-and-seafaring-2d) |
@@ -275,6 +275,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Abbey Cloister Sprites](showcase/roseglass-v0.1.0-contact-sheet.png) | [Sprites](portable/roseglass) | [Guide](docs/ROSEGLASS.md) |
+| [Alchemist Pipe Tiles](showcase/copperflow-v0.1.0-contact-sheet.png) | [Tiles](portable/copperflow) | [Guide](docs/COPPERFLOW.md) |
 | [Arched Cottage Interior Sprites](showcase/hearthvale-v0.1.0-contact-sheet.png) | [Sprites](portable/hearthvale) | [Guide](docs/HEARTHVALE.md) |
 | [Caravanserai Courtyard Tiles](showcase/courtflow-v0.1.0-contact-sheet.png) | [Tiles](portable/courtflow) | [Guide](docs/COURTFLOW.md) |
 | [Clock Tower Sprites](showcase/chimeday-v0.1.0-contact-sheet.png) | [Sprites](portable/chimeday) | [Guide](docs/CHIMEDAY.md) |
@@ -624,6 +625,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | --- | --- | --- |
 | [Acorn Village Sprites](showcase/nutwhirl-v0.1.0-contact-sheet.png) | [Sprites](portable/nutwhirl) | [Guide](docs/NUTWHIRL.md) |
 | [Alchemist Cellar Sprites](showcase/copperwort-v0.1.0-contact-sheet.png) | [Sprites](portable/copperwort) | [Guide](docs/COPPERWORT.md) |
+| [Alchemist Reaction Effects](showcase/retortfire-v0.1.0-contact-sheet.png) | [Sprites](portable/retortfire) | [Guide](docs/RETORTFIRE.md) |
 | [Alchemy Plant Growth Animations](showcase/rootspell-v0.1.0-contact-sheet.png) | [Sprites](portable/rootspell) | [Guide](docs/ROOTSPELL.md) |
 | [Amber Hive Sprites](showcase/dripwax-v0.1.0-contact-sheet.png) | [Sprites](portable/dripwax) | [Guide](docs/DRIPWAX.md) |
 | [Ant Dungeon Sprites](showcase/clayhive-v0.1.0-contact-sheet.png) | [Sprites](portable/clayhive) | [Guide](docs/CLAYHIVE.md) |
@@ -650,6 +652,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Haunted Guest Suite Sprites](showcase/fangroom-v0.1.0-contact-sheet.png) | [Sprites](portable/fangroom) | [Guide](docs/FANGROOM.md) |
 | [Kiln Workshop Sprites](showcase/emberling-v0.1.0-contact-sheet.png) | [Sprites](portable/emberling) | [Guide](docs/EMBERLING.md) |
 | [Mirror Puzzle Sprites](showcase/prismveil-v0.1.0-contact-sheet.png) | [Sprites](portable/prismveil) | [Guide](docs/PRISMVEIL.md) |
+| [Moth Sanctuary Effects](showcase/silkhalo-v0.1.0-contact-sheet.png) | [Sprites](portable/silkhalo) | [Guide](docs/SILKHALO.md) |
+| [Moth Sanctuary Mosaic Tiles](showcase/wingpath-v0.1.0-contact-sheet.png) | [Tiles](portable/wingpath) | [Guide](docs/WINGPATH.md) |
 | [Mushroom Cave Garden Sprites](showcase/duskcap-v0.1.0-contact-sheet.png) | [Sprites](portable/duskcap) | [Guide](docs/DUSKCAP.md) |
 | [Obsidian Encounter Sprites](showcase/ventpulse-v0.1.0-contact-sheet.png) | [Sprites](portable/ventpulse) | [Guide](docs/VENTPULSE.md) |
 | [Rune Archive Sprites](showcase/runespark-v0.1.0-contact-sheet.png) | [Sprites](portable/runespark) | [Guide](docs/RUNESPARK.md) |
@@ -815,6 +819,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Root Cellar Sprites](showcase/croproot-v0.1.0-contact-sheet.png) | [Sprites](portable/croproot) | [Guide](docs/CROPROOT.md) |
 | [Rooted Crop Sprites](showcase/bitgarden-v0.1.0-contact-sheet.png) | [Rooted crops](portable/bitgarden) | [Guide](docs/BITGARDEN.md) |
 | [Saffron Crocus Farm Sprites](showcase/goldpollen-v0.1.0-contact-sheet.png) | [Sprites](portable/goldpollen) | [Guide](docs/GOLDPOLLEN.md) |
+| [Stable Yard Fence Tiles](showcase/coachyard-v0.1.0-contact-sheet.png) | [Tiles](portable/coachyard) | [Guide](docs/COACHYARD.md) |
 | [Vegetable Preserving Sprites](showcase/jarvine-v0.1.0-contact-sheet.png) | [Sprites](portable/jarvine) | [Guide](docs/JARVINE.md) |
 | [Winter Garden and Pickling Sprites](showcase/frostjar-v0.1.0-contact-sheet.png) | [Sprites](portable/frostjar) | [Guide](docs/FROSTJAR.md) |
 
@@ -1088,6 +1093,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Formal Garden Hedge Tiles](showcase/mazeglen-v0.1.0-contact-sheet.png) | [Hedge maze tiles](portable/mazeglen) | [Guide](docs/MAZEGLEN.md) |
 | [Garden Prop Sprites](showcase/seedplot-v0.1.0-contact-sheet.png) | [Garden sprites](portable/seedplot) | [Guide](docs/SEEDPLOT.md) |
 | [Lily Pond Crossing Tiles](showcase/lotuswalk-v0.1.0-contact-sheet.png) | [Tiles](portable/lotuswalk) | [Guide](docs/LOTUSWALK.md) |
+| [Moonlit Fen Animations](showcase/fenlight-v0.1.0-contact-sheet.png) | [Sprites](portable/fenlight) | [Guide](docs/FENLIGHT.md) |
+| [Moonlit Fen Channel Tiles](showcase/rushway-v0.1.0-contact-sheet.png) | [Tiles](portable/rushway) | [Guide](docs/RUSHWAY.md) |
 | [Rain Garden Sprites](showcase/rainpocket-v0.1.0-contact-sheet.png) | [Sprites](portable/rainpocket) | [Guide](docs/RAINPOCKET.md) |
 | [Thornwood Ruin Sprites](showcase/thornbud-v0.1.0-contact-sheet.png) | [Sprites](portable/thornbud) | [Guide](docs/THORNBUD.md) |
 | [Wildflower Apiary Trail Tiles](showcase/pollenbend-v0.1.0-contact-sheet.png) | [Tiles](portable/pollenbend) | [Guide](docs/POLLENBEND.md) |
@@ -1265,6 +1272,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [City Crossing Tiles](showcase/cityjoin-v0.1.0-contact-sheet.png) | [Tiles](portable/cityjoin) | [Guide](docs/CITYJOIN.md) |
 | [City Parking Sprites](showcase/liftarm-v0.1.0-contact-sheet.png) | [Sprites](portable/liftarm) | [Guide](docs/LIFTARM.md) |
 | [City Sidewalk Tiles](showcase/kerbline-v0.1.0-contact-sheet.png) | [City sidewalks](portable/kerbline) | [Guide](docs/KERBLINE.md) |
+| [Coaching Inn Yard Animations](showcase/stablebell-v0.1.0-contact-sheet.png) | [Sprites](portable/stablebell) | [Guide](docs/STABLEBELL.md) |
 | [Electric Streetcar Sprites](showcase/farecard-v0.1.0-contact-sheet.png) | [Sprites](portable/farecard) | [Guide](docs/FARECARD.md) |
 | [Monorail Transit Sprites](showcase/metrojet-v0.1.0-contact-sheet.png) | [Sprites](portable/metrojet) | [Guide](docs/METROJET.md) |
 | [Neon Water Taxi Sprites](showcase/taxiglow-v0.1.0-contact-sheet.png) | [Sprites](portable/taxiglow) | [Guide](docs/TAXIGLOW.md) |
