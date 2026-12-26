@@ -26,7 +26,7 @@ jobs:
           unzip -q "$RUNNER_TEMP/engine.zip" -d "$RUNNER_TEMP"
           "$RUNNER_TEMP/$engine" --headless --version | grep -Fx '4.8.stable.official.6b1d9928d'
           python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/imaging" Pillow==11.3.0
-          for mode in 2d; do
+          for mode in 2d 3d; do
             python3 tools/dispatch.py "$mode"
             cd build
             sha256sum -c "dispatch$mode-v0.1.0.zip.sha256"
