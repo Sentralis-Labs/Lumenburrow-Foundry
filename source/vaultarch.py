@@ -12,8 +12,9 @@ def pinnacle(x,y,z,r,h):
 
 def lancet(x,y,z,r,h,c,d=.079):
     for s in (-1,1):
-        for j in range(6):
-            t,u=j*pi/18,(j+1)*pi/18
+        count=4 if r<.5 else 6
+        for j in range(count):
+            t,u=j*pi/(3*count),(j+1)*pi/(3*count)
             def edge(a,k):
                 return (x+s*(r*(2*cos(a)-1)+k*(1-a*3/pi)),z+h*sin(a)/sin(pi/3)+k*sin(a))
             points=[edge(t,0),edge(u,0),edge(u,.198*r),edge(t,.198*r)]
@@ -29,7 +30,7 @@ def floor():
         box(j*.5-1.25,0,.141,.5,2.214,.038,19+j%2)
 
 
-def bay():
+def bay(inner=True):
     floor()
     for s in (-1,1):
         x=s*1.231
@@ -37,7 +38,7 @@ def bay():
         for y in (-.178,.178):rod((x,y,.385),(x,y,2.475),.066,21,7)
         pinnacle(x,0,2.527,.221,1.078)
     lancet(0,0,2.509,1.119,1.337,20,.173)
-    lancet(0,-.164,2.51,1.057,1.241,18,.072)
+    if inner:lancet(0,-.164,2.51,1.057,1.241,18,.072)
     pinnacle(0,0,3.918,.151,.643)
 
 
@@ -54,7 +55,7 @@ def rail():
 
 
 def screen():
-    bay()
+    bay(False)
     box(0,.083,1.291,2.217,.092,2.262,33)
     for x in (-.713,0,.713):
         box(x,.014,.89,.614,.064,1.46,34 if x else 26)
