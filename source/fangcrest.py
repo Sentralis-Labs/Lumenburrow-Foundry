@@ -30,8 +30,8 @@ for index, name in enumerate(["bat","fang","casket","clasp","mirror","goblet","b
         from math import cos,sin,pi
         x,y=round(2*cos(f*pi/4)),round(4*sin(f*pi/4))
         for s in (-1,1):
-            poly([(16,14+x),(16+s*8,9+y),(16+s*13,12+y),(16+s*10,20+y),(16+s*8,16+x),(16+s*6,21+x),(16,18+x)],violet)
-            line([(16,16+x),(16+s*8,9+y),(16+s*13,12+y)],ash)
+            poly([(16,14+x),(16+s*8,9+y),(16+s*12,12+y),(16+s*10,20+y),(16+s*8,16+x),(16+s*6,21+x),(16,18+x)],violet)
+            line([(16,16+x),(16+s*8,9+y),(16+s*12,12+y)],ash)
         oval(12,10+x,8,13,night)
         for u in (13,17):rect(u,13+x,2,2,ruby)
     if name=="bat":wings(0)
