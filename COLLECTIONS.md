@@ -24,6 +24,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Adventure Gear and Armor Icons](showcase/runeplate-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/runeplate) · [Godot render](previews/runeplate/runeplate-v0.1.0-showcase.png) · [Setup](docs/RUNEPLATE.md)
 
+[Adventure Menu Focus Animations](showcase/menufocus-v0.1.0-contact-sheet.png) · [Sprites](portable/menufocus) · [Godot render](previews/menufocus/menufocus-v0.1.0-showcase.png) · [Setup](docs/MENUFOCUS.md)
+
 [Airmail and Navigation Icons](showcase/skymark-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/skymark) · [Godot render](previews/skymark/skymark-v0.1.0-showcase.png) · [Setup](docs/SKYMARK.md)
 
 [Airport Baggage Handling](showcase/loopport-v0.1.0-contact-sheet.png) · [Models](portable/loopport) · [Demo](previews/loopport/loopport-v0.1.0-preview.png) · [Guide](docs/LOOPPORT.md)
@@ -542,6 +544,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cozy Panda Family](showcase/pandakin-v0.1.0-contact-sheet.png) · [Models](portable/pandakin) · [Demo](previews/pandakin/pandakin-v0.1.0-preview.png) · [Guide](docs/PANDAKIN.md)
 
+[Cozy Patchwork Fabric Tiles](showcase/loomtrim-v0.1.0-contact-sheet.png) · [Tiles](portable/loomtrim) · [Godot render](previews/loomtrim/loomtrim-v0.1.0-showcase.png) · [Setup](docs/LOOMTRIM.md)
+
 [Cozy Peach Orchard](showcase/blushrow-v0.1.0-contact-sheet.png) · [Models](portable/blushrow) · [Demo](previews/blushrow/blushrow-v0.1.0-preview.png) · [Guide](docs/BLUSHROW.md)
 
 [Cozy Pumpkin Festival](showcase/gourdglow-v0.1.0-contact-sheet.png) · [Models](portable/gourdglow) · [Demo](previews/gourdglow/gourdglow-v0.1.0-preview.png) · [Guide](docs/GOURDGLOW.md)
@@ -838,7 +842,11 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Geothermal Cave Formations](showcase/mistpipe-v0.1.0-contact-sheet.png) · [Models](portable/mistpipe) · [Demo](previews/mistpipe/mistpipe-v0.1.0-preview.png) · [Guide](docs/MISTPIPE.md)
 
+[Geothermal Mineral Surface Tiles](showcase/calcirock-v0.1.0-contact-sheet.png) · [Tiles](portable/calcirock) · [Godot render](previews/calcirock/calcirock-v0.1.0-showcase.png) · [Setup](docs/CALCIROCK.md)
+
 [Geothermal Power Machinery](showcase/heatworn-v0.1.0-contact-sheet.png) · [Models](portable/heatworn) · [Demo](previews/heatworn/heatworn-v0.1.0-preview.png) · [Guide](docs/HEATWORN.md)
+
+[Geothermal Spring Effects](showcase/steamveil-v0.1.0-contact-sheet.png) · [Sprites](portable/steamveil) · [Godot render](previews/steamveil/steamveil-v0.1.0-showcase.png) · [Setup](docs/STEAMVEIL.md)
 
 [Giant Ant Colony Creatures](showcase/leafraid-v0.1.0-contact-sheet.png) · [Models](portable/leafraid) · [Demo](previews/leafraid/leafraid-v0.1.0-preview.png) · [Guide](docs/LEAFRAID.md)
 
@@ -879,6 +887,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Gothic Abbey Cloister](showcase/vaultarch-v0.1.0-contact-sheet.png) · [Models](portable/vaultarch) · [Demo](previews/vaultarch/vaultarch-v0.1.0-preview.png) · [Guide](docs/VAULTARCH.md)
 
 [Gothic Church Walls and Windows](showcase/ogeefall-v0.1.0-contact-sheet.png) · [Models](portable/ogeefall) · [Demo](previews/ogeefall/ogeefall-v0.1.0-preview.png) · [Guide](docs/OGEEFALL.md)
+
+[Gothic Encaustic Floor Tiles](showcase/abbeyclay-v0.1.0-contact-sheet.png) · [Tiles](portable/abbeyclay) · [Godot render](previews/abbeyclay/abbeyclay-v0.1.0-showcase.png) · [Setup](docs/ABBEYCLAY.md)
 
 [Gothic Night Garden Plants](showcase/moonpetal-v0.1.0-contact-sheet.png) · [Models](portable/moonpetal) · [Demo](previews/moonpetal/moonpetal-v0.1.0-preview.png) · [Guide](docs/MOONPETAL.md)
 
@@ -1702,6 +1712,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Retro Lunar Rovers](showcase/moonbuggy-v0.1.0-contact-sheet.png) · [Models](portable/moonbuggy) · [Demo](previews/moonbuggy/moonbuggy-v0.1.0-preview.png) · [Guide](docs/MOONBUGGY.md)
 
+[Retro Machine Panel Tiles](showcase/decksteel-v0.1.0-contact-sheet.png) · [Tiles](portable/decksteel) · [Godot render](previews/decksteel/decksteel-v0.1.0-showcase.png) · [Setup](docs/DECKSTEEL.md)
+
 [Retro Motel Room Furniture](showcase/mintroom-v0.1.0-contact-sheet.png) · [Models](portable/mintroom) · [Demo](previews/mintroom/mintroom-v0.1.0-preview.png) · [Guide](docs/MINTROOM.md)
 
 [Retro Neon Night Market](showcase/nightsplice-v0.1.0-contact-sheet.png) · [Models](portable/nightsplice) · [Demo](previews/nightsplice/nightsplice-v0.1.0-preview.png) · [Guide](docs/NIGHTSPLICE.md)
@@ -2069,6 +2081,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Thermal Spring Sprites](showcase/hisspool-v0.1.0-contact-sheet.png) · [Sprites](portable/hisspool) · [Godot render](previews/hisspool/hisspool-v0.1.0-showcase.png) · [Setup](docs/HISSPOOL.md)
 
 [Thornwood Ruin Sprites](showcase/thornbud-v0.1.0-contact-sheet.png) · [Sprites](portable/thornbud) · [Godot render](previews/thornbud/thornbud-v0.1.0-showcase.png) · [Setup](docs/THORNBUD.md)
+
+[Thornwood Spell Effects](showcase/wildcurse-v0.1.0-contact-sheet.png) · [Sprites](portable/wildcurse) · [Godot render](previews/wildcurse/wildcurse-v0.1.0-showcase.png) · [Setup](docs/WILDCURSE.md)
 
 [Tidal Channel Modules](showcase/ebbcut-v0.1.0-contact-sheet.png) · [Models](portable/ebbcut) · [Demo](previews/ebbcut/ebbcut-v0.1.0-preview.png) · [Guide](docs/EBBCUT.md)
 

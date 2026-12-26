@@ -669,6 +669,13 @@ postrobe
 ramcycle
 hisspool
 thornbud
+steamveil
+wildcurse
+menufocus
+abbeyclay
+loomtrim
+decksteel
+calcirock
 saltspur
 scentstall
 skyplume
@@ -947,6 +954,13 @@ COLLECTIONS = {
     "ramcycle": ("ramcycle.json", "0.1.0"),
     "hisspool": ("hisspool.json", "0.1.0"),
     "thornbud": ("thornbud.json", "0.1.0"),
+    "steamveil": ("steamveil.json", "0.1.0"),
+    "wildcurse": ("wildcurse.json", "0.1.0"),
+    "menufocus": ("menufocus.json", "0.1.0"),
+    "abbeyclay": ("abbeyclay.json", "0.1.0"),
+    "loomtrim": ("loomtrim.json", "0.1.0"),
+    "decksteel": ("decksteel.json", "0.1.0"),
+    "calcirock": ("calcirock.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -3098,6 +3112,26 @@ def audit(base):
         path = f"portable/thornbud/{filename}.png"
         png(path, (width,32))
         claim(files, path, "thornbud " + filename)
+    for filename,width in (("atlas",512),("venting",256)):
+        path = f"portable/steamveil/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "steamveil " + filename)
+    for filename,width in (("atlas",512),("enchant",256)):
+        path = f"portable/wildcurse/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "wildcurse " + filename)
+    for filename,width in (("atlas",512),("focus",256)):
+        path = f"portable/menufocus/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "menufocus " + filename)
+    png("portable/abbeyclay/atlas.png", (512,32))
+    claim(files, "portable/abbeyclay/atlas.png", "abbeyclay atlas")
+    png("portable/loomtrim/atlas.png", (512,32))
+    claim(files, "portable/loomtrim/atlas.png", "loomtrim atlas")
+    png("portable/decksteel/atlas.png", (512,32))
+    claim(files, "portable/decksteel/atlas.png", "decksteel atlas")
+    png("portable/calcirock/atlas.png", (512,32))
+    claim(files, "portable/calcirock/atlas.png", "calcirock atlas")
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
