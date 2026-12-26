@@ -52,6 +52,7 @@ for index, name in enumerate(["forage","hive","wreath","spinner","press","drip",
             oval(13,20,6,9,deep)
             bee(8+z,8+y)
         elif index==2:
+            draw.ellipse((6,6,26,26),outline=sea,width=2)
             for j in range(7):
                 b=j*2*pi/7
                 oval(13+round(10*cos(b)),13+round(10*sin(b)),6,6,sea if j%2 else sage)
@@ -72,8 +73,8 @@ for index, name in enumerate(["forage","hive","wreath","spinner","press","drip",
         elif index==5:
             rect(4,5,24,5,wood)
             rect(7,8,18,4,sun)
-            oval(13,10+f*2,6,7,sun)
-            oval(6,24,20,5,sky)
+            oval(13,10+min(12,f*2),6,7 if f<6 else 13-f,sun)
+            oval(6-f//3,24,20+2*(f//3),5,sky)
         elif index==6:
             rect(11,14,10,13,foam)
             rect(15,10,2,6,deep)
@@ -86,9 +87,10 @@ for index, name in enumerate(["forage","hive","wreath","spinner","press","drip",
             rect(20,19,6,7,wood)
             for j in range(3):
                 t=(j*3+f)%8
-                oval(18+round(3*sin(t)),12-t,4+t//3,4+t//3,ice if j else sage)
+                oval(18+round(3*sin(t)),12-t,4+t//3,4+t//3,"#77959a" if j else sage)
         elif index==8:
             line([(16,28),(16+x,14)],sea,3)
+            line([(10,20),(16+x,16)],sea)
             oval(5,18,11,6,sage)
             flower(16+x,11+y,5)
         elif index==9:
@@ -114,7 +116,7 @@ for index, name in enumerate(["forage","hive","wreath","spinner","press","drip",
             for s in (-1,1):
                 for j in range(4):
                     t=(f+2*j)%8
-                    rect(15+s*(3+t),12-t*(7-t)//2,2,3,ice if j else teal)
+                    rect(15+s*(3+t),12-t*(7-t)//2,2,3,"#57a7cf" if j else teal)
         elif index==13:
             rect(14,11,4,18,wood)
             for j in range(4):
@@ -131,7 +133,7 @@ for index, name in enumerate(["forage","hive","wreath","spinner","press","drip",
             oval(11+x,14,4,4,soil)
         else:
             for s in (-1,1):
-                w=4+z
+                w=11-z
                 u=16-w if s==-1 else 16
                 oval(u,6+y,w,13,sky)
                 oval(u,17+y,w,7,buoy)
