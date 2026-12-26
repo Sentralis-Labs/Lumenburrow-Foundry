@@ -65,7 +65,7 @@ for index, name in enumerate(["bell","lantern","gate","flags","lion","crane","ha
     elif name=="crane":
         line([(13,15),(16,27)],tile,3)
         poly([(3,6),(14,13),(23,5),(19,19),(10,22)],marble)
-        rect(18,8,4,10,cream)
+        rect(18,8,4,10,ash)
         rect(18,5,7,5,red)
         rect(23,8,7,2,brass)
     elif name=="hare":
@@ -89,7 +89,7 @@ for index, name in enumerate(["bell","lantern","gate","flags","lion","crane","ha
         rect(12,20,8,5,tile)
         for x in (11,18):rect(x,15,3,3,rain)
     elif name=="serpent":
-        oval(4,20,24,8,tile)
+        oval(4,20,24,8,rain)
         line([(16,21),(20,17),(14,9)],rain,5)
         oval(7,3,17,11,rain)
         for x in (10,18):rect(x,6,3,3,sun)
