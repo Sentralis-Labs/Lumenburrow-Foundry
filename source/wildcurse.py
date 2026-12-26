@@ -111,9 +111,11 @@ for index, name in enumerate(["lance","bloom","seal","lantern","thorns","crow","
             ring(6,night)
             spark(16+x,16+y)
         else:
-            oval(6,6,20,20,moon)
+            oval(6,6,20,20,tan)
             oval(7+x,7+y,18,18,black)
-            spark(16-3*x,16-3*y,3)
+            starx,stary=16-3*x,16-3*y
+            rect(starx-1,stary-1,3,3,hot)
+            spark(starx,stary,3)
     animate(0)
     bounds = cell.getbbox()
     if not bounds or min(bounds[:2]) < 2 or max(bounds[2:]) > 30:
