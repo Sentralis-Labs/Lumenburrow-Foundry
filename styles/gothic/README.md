@@ -17,6 +17,7 @@ Pointed arches, cut stone ribs and jewel-colored insets contrast with dark weath
 | [Gothic Masquerade Ballroom](../../showcase/masquehall-v0.1.0-contact-sheet.png) | [Models](../../portable/masquehall) | [Guide](../../docs/MASQUEHALL.md) |
 | [Gothic Thornwood Ruins](../../showcase/thorncourt-v0.1.0-contact-sheet.png) | [Models](../../portable/thorncourt) | [Guide](../../docs/THORNCOURT.md) |
 | [Gothic Tomb Monuments](../../showcase/vaultsleep-v0.1.0-contact-sheet.png) | [Models](../../portable/vaultsleep) | [Guide](../../docs/VAULTSLEEP.md) |
+| [Gothic Vampire Manor](../../showcase/duskcourt-v0.1.0-contact-sheet.png) | [Models](../../portable/duskcourt) | [Guide](../../docs/DUSKCOURT.md) |
 
 ## Fantasy and magic
 
@@ -28,6 +29,7 @@ Pointed arches, cut stone ribs and jewel-colored insets contrast with dark weath
 | [Gothic Moth Sanctuary](../../showcase/nightspire-v0.1.0-contact-sheet.png) | [Models](../../portable/nightspire) | [Guide](../../docs/NIGHTSPIRE.md) |
 | [Gothic Stained Glass Moths](../../showcase/glassmoth-v0.1.0-contact-sheet.png) | [Models](../../portable/glassmoth) | [Guide](../../docs/GLASSMOTH.md) |
 | [Gothic Stone Gargoyles](../../showcase/vesperwing-v0.1.0-contact-sheet.png) | [Models](../../portable/vesperwing) | [Guide](../../docs/VESPERWING.md) |
+| [Gothic Vampire Furnishings](../../showcase/nightvelvet-v0.1.0-contact-sheet.png) | [Models](../../portable/nightvelvet) | [Guide](../../docs/NIGHTVELVET.md) |
 
 ## Plants and gardens
 

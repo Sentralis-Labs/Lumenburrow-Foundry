@@ -20,6 +20,7 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | [Cozy Fairy Couriers](../../showcase/seedwing-v0.1.0-contact-sheet.png) | [Models](../../portable/seedwing) | [Guide](../../docs/SEEDWING.md) |
 | [Cozy Festival Ghosts](../../showcase/sheetfolk-v0.1.0-contact-sheet.png) | [Models](../../portable/sheetfolk) | [Guide](../../docs/SHEETFOLK.md) |
 | [Cozy Frog Band](../../showcase/croakcrew-v0.1.0-contact-sheet.png) | [Models](../../portable/croakcrew) | [Guide](../../docs/CROAKCREW.md) |
+| [Cozy Hedgehog Quilters](../../showcase/pincurl-v0.1.0-contact-sheet.png) | [Models](../../portable/pincurl) | [Guide](../../docs/PINCURL.md) |
 | [Cozy Highland Cattle](../../showcase/brackenfold-v0.1.0-contact-sheet.png) | [Models](../../portable/brackenfold) | [Guide](../../docs/BRACKENFOLD.md) |
 | [Cozy Mouse Tradesfolk](../../showcase/crumbfolk-v0.1.0-contact-sheet.png) | [Models](../../portable/crumbfolk) | [Guide](../../docs/CRUMBFOLK.md) |
 | [Cozy Panda Family](../../showcase/pandakin-v0.1.0-contact-sheet.png) | [Models](../../portable/pandakin) | [Guide](../../docs/PANDAKIN.md) |
@@ -114,3 +115,9 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | --- | --- | --- |
 | [Cozy Lily Pond Bandstand](../../showcase/lilygig-v0.1.0-contact-sheet.png) | [Models](../../portable/lilygig) | [Guide](../../docs/LILYGIG.md) |
 | [Cozy Pumpkin Festival](../../showcase/gourdglow-v0.1.0-contact-sheet.png) | [Models](../../portable/gourdglow) | [Guide](../../docs/GOURDGLOW.md) |
+
+## Crafts and workshops
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Cozy Hedgehog Sewing Den](../../showcase/quiltden-v0.1.0-contact-sheet.png) | [Models](../../portable/quiltden) | [Guide](../../docs/QUILTDEN.md) |

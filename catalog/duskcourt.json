@@ -1,0 +1,464 @@
+{
+  "duskcourt.balcony": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.748
+      ],
+      [
+        2.0,
+        1.952,
+        0.74845
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.137,
+          0
+        ],
+        "size": [
+          4,
+          0.274,
+          1.496
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.744,
+          0.551
+        ],
+        "size": [
+          4,
+          0.94,
+          0.313
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Night balcony from Gothic Vampire Manor",
+    "dimensions_m": [
+      4.0,
+      1.952,
+      1.49645
+    ],
+    "file": "portable/duskcourt/balcony.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Night balcony",
+    "pivot": "ground",
+    "preview": "previews/duskcourt/balcony.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ff154c9f4eb6f80a94eb9ccda50dec6af057371f03f3087f5186d722c1b9df5a",
+    "sockets_m": {},
+    "source": "source/duskcourt.py#balcony",
+    "style": "stylized-low-poly",
+    "subcategory": "balcony",
+    "tags": [
+      "balcony"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "vampire",
+      "manor"
+    ],
+    "triangles": 660,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "duskcourt.checker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        0.2165,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.10825,
+          0
+        ],
+        "size": [
+          4,
+          0.2165,
+          4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bloodstone parquet from Gothic Vampire Manor",
+    "dimensions_m": [
+      4.0,
+      0.2165,
+      4.0
+    ],
+    "file": "portable/duskcourt/checker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bloodstone parquet",
+    "pivot": "ground",
+    "preview": "previews/duskcourt/checker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1bcea1dd2e6e82237a3767c23e81c0355e01a2278344fcf9eacd2df5f3493b62",
+    "sockets_m": {},
+    "source": "source/duskcourt.py#checker",
+    "style": "stylized-low-poly",
+    "subcategory": "checker",
+    "tags": [
+      "floor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "vampire",
+      "manor"
+    ],
+    "triangles": 804,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "duskcourt.portico": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.2985
+      ],
+      [
+        2.0,
+        4.226,
+        0.473
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.646,
+          1.206,
+          0
+        ],
+        "size": [
+          0.708,
+          2.412,
+          0.563
+        ]
+      },
+      {
+        "center": [
+          1.646,
+          1.206,
+          0
+        ],
+        "size": [
+          0.708,
+          2.412,
+          0.563
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.319,
+          0
+        ],
+        "size": [
+          4,
+          1.814,
+          0.577
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Garnet portal from Gothic Vampire Manor",
+    "dimensions_m": [
+      4.0,
+      4.226,
+      0.7715
+    ],
+    "file": "portable/duskcourt/portico.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Garnet portal",
+    "pivot": "ground",
+    "preview": "previews/duskcourt/portico.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7ca5bdfafb84f40d8eae56f75cd33ddd2c277c06a4da68cf7d8abb7c65b92387",
+    "sockets_m": {},
+    "source": "source/duskcourt.py#portico",
+    "style": "stylized-low-poly",
+    "subcategory": "portico",
+    "tags": [
+      "door"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "vampire",
+      "manor"
+    ],
+    "triangles": 728,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "duskcourt.rose": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.2985
+      ],
+      [
+        2.0,
+        4.226,
+        0.469
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.113,
+          0
+        ],
+        "size": [
+          4,
+          4.226,
+          0.628
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crimson glass wheel from Gothic Vampire Manor",
+    "dimensions_m": [
+      4.0,
+      4.226,
+      0.7675
+    ],
+    "file": "portable/duskcourt/rose.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crimson glass wheel",
+    "pivot": "ground",
+    "preview": "previews/duskcourt/rose.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c8e428554a31b94dbf4541d1717cc1bfe95e76dacfdc2f8650f1a8d53cd89848",
+    "sockets_m": {},
+    "source": "source/duskcourt.py#rose",
+    "style": "stylized-low-poly",
+    "subcategory": "rose",
+    "tags": [
+      "rose"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "vampire",
+      "manor"
+    ],
+    "triangles": 1376,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "duskcourt.shutters": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.2985
+      ],
+      [
+        2.0,
+        4.226,
+        0.469
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.113,
+          0
+        ],
+        "size": [
+          4,
+          4.226,
+          0.612
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sun shutters from Gothic Vampire Manor",
+    "dimensions_m": [
+      4.0,
+      4.226,
+      0.7675
+    ],
+    "file": "portable/duskcourt/shutters.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sun shutters",
+    "pivot": "ground",
+    "preview": "previews/duskcourt/shutters.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0fe413c3aca449482b647808ade3cb2aff75ba49c2a603a3d20ae1f81d5493c9",
+    "sockets_m": {},
+    "source": "source/duskcourt.py#shutters",
+    "style": "stylized-low-poly",
+    "subcategory": "shutters",
+    "tags": [
+      "shutter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "vampire",
+      "manor"
+    ],
+    "triangles": 724,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "duskcourt.veil": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.2985
+      ],
+      [
+        2.0,
+        4.226,
+        0.469
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.113,
+          0
+        ],
+        "size": [
+          4,
+          4.226,
+          0.637
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Audience drapery from Gothic Vampire Manor",
+    "dimensions_m": [
+      4.0,
+      4.226,
+      0.7675
+    ],
+    "file": "portable/duskcourt/veil.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Audience drapery",
+    "pivot": "ground",
+    "preview": "previews/duskcourt/veil.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b70929d3404c37b5582132383eabb2cc14bfab43c868392738ba29410da1e94f",
+    "sockets_m": {},
+    "source": "source/duskcourt.py#veil",
+    "style": "stylized-low-poly",
+    "subcategory": "veil",
+    "tags": [
+      "curtain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "vampire",
+      "manor"
+    ],
+    "triangles": 1346,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

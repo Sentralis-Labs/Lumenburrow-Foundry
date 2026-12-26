@@ -13,6 +13,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Airport Passenger and Staff Sprites](../../showcase/gatecrowd-v0.1.0-contact-sheet.png) | [Sprites](../../portable/gatecrowd) | [Guide](../../docs/GATECROWD.md) |
 | [Antarctic Expedition Sprites](../../showcase/snowmarch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/snowmarch) | [Guide](../../docs/SNOWMARCH.md) |
 | [Camel Caravan Sprites](../../showcase/tasselrun-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tasselrun) | [Guide](../../docs/TASSELRUN.md) |
+| [Capybara Spa Sprites](../../showcase/soakfruit-v0.1.0-contact-sheet.png) | [Sprites](../../portable/soakfruit) | [Guide](../../docs/SOAKFRUIT.md) |
 | [Castle Falconry Sprites](../../showcase/lureflight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/lureflight) | [Guide](../../docs/LUREFLIGHT.md) |
 | [Castle Kennel Sprites](../../showcase/houndwag-v0.1.0-contact-sheet.png) | [Sprites](../../portable/houndwag) | [Guide](../../docs/HOUNDWAG.md) |
 | [Choir School Character Sprites](../../showcase/chimecrew-v0.1.0-contact-sheet.png) | [Sprites](../../portable/chimecrew) | [Guide](../../docs/CHIMECREW.md) |
@@ -143,6 +144,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Embroidery Workshop Sprites](../../showcase/silkstitch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/silkstitch) | [Guide](../../docs/SILKSTITCH.md) |
 | [Forge Shift Sprites](../../showcase/forgeshift-v0.1.0-contact-sheet.png) | [Sprites](../../portable/forgeshift) | [Guide](../../docs/FORGESHIFT.md) |
 | [Fulling Yard Sprites](../../showcase/clothyard-v0.1.0-contact-sheet.png) | [Sprites](../../portable/clothyard) | [Guide](../../docs/CLOTHYARD.md) |
+| [Hedgehog Quilting Sprites](../../showcase/pinwheel-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pinwheel) | [Guide](../../docs/PINWHEEL.md) |
 | [Incense Merchant Sprites](../../showcase/scentstall-v0.1.0-contact-sheet.png) | [Sprites](../../portable/scentstall) | [Guide](../../docs/SCENTSTALL.md) |
 | [Industrial Walker Sprites](../../showcase/servodash-v0.1.0-contact-sheet.png) | [Sprites](../../portable/servodash) | [Guide](../../docs/SERVODASH.md) |
 | [Manuscript Illumination Icons](../../showcase/goldleaf-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/goldleaf) | [Guide](../../docs/GOLDLEAF.md) |
@@ -214,6 +216,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Thornwood Spell Effects](../../showcase/wildcurse-v0.1.0-contact-sheet.png) | [Sprites](../../portable/wildcurse) | [Guide](../../docs/WILDCURSE.md) |
 | [Tortoise Caravan Sprites](../../showcase/towild-v0.1.0-contact-sheet.png) | [Sprites](../../portable/towild) | [Guide](../../docs/TOWILD.md) |
 | [Treasure Reveal Animations](../../showcase/cacheglow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cacheglow) | [Guide](../../docs/CACHEGLOW.md) |
+| [Vampire Manor Sprites](../../showcase/fangcrest-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fangcrest) | [Guide](../../docs/FANGCREST.md) |
 | [Wind Temple Sprites](../../showcase/airchord-v0.1.0-contact-sheet.png) | [Sprites](../../portable/airchord) | [Guide](../../docs/AIRCHORD.md) |
 | [Witch Kitchen Sprites](../../showcase/broomjar-v0.1.0-contact-sheet.png) | [Sprites](../../portable/broomjar) | [Guide](../../docs/BROOMJAR.md) |
 
