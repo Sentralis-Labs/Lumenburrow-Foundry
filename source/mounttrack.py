@@ -37,7 +37,7 @@ for i, name in enumerate(["scree","north","east","ne","south","vertical","se","w
             if d<=9:c=sun
             if inside and d<8 and seed<13:c=shade
             draw.point((x,y),fill=c)
-    if i:
+    if i in (1,2,4,8,15):
         draw.polygon([(9,20),(14,12),(17,16),(20,10),(24,20)],fill=earth)
         draw.polygon([(17,15),(20,10),(22,15)],fill=snow)
     bounds = cell.getbbox()
