@@ -50,7 +50,7 @@ for index, name in enumerate(["lemur","tarsier","gibbon","tamarin","toucan","par
             if index==3:oval(5+x,5+y,22,18,russet)
             for k in (7,20):
                 oval(k+x,7+y,5,6,c)
-                rect(k+x,20+y,4,4,dark)
+                rect(k+x+(1 if k==7 else -1),19+y,4,4,dark)
             oval(8+x,6+y,16,13,c)
             oval(10+x,9+y,12,10,pearl if index==0 else russet)
             for k in (12,19):
@@ -62,7 +62,10 @@ for index, name in enumerate(["lemur","tarsier","gibbon","tamarin","toucan","par
             c=[dark,fire,jade,wood][index-4]
             if index==6:
                 for k in (10,14):line([(15,16+y),(k+x,28)],jade,3)
-            else:rect(4,23,24,3,wood)
+            else:
+                rect(4,23,24,3,wood)
+                for foot in (12,16):line([(foot,17+y),(foot,23)],dark)
+                y=min(y,1)
             oval(8,9+y,13,14,c)
             oval(10,5+y,13,12,c)
             if index==7:
@@ -96,7 +99,9 @@ for index, name in enumerate(["lemur","tarsier","gibbon","tamarin","toucan","par
             for k in (11,18):rect(k+x,8+y,2,2,dark)
         elif index==11:
             for s in (-1,1):
-                for t in (-1,1):oval(13+8*s,13+7*t+s*x,5,6,fern)
+                for t in (-1,1):
+                    line([(16,16),(15+8*s,16+7*t+s*x)],jade,4)
+                    oval(13+8*s,13+7*t+s*x,5,6,fern)
             oval(12,3+y//2,8,8,fern)
             oval(7,7,18,19,jade)
             oval(10+x//2,10+y//2,12,13,fern)
@@ -106,7 +111,7 @@ for index, name in enumerate(["lemur","tarsier","gibbon","tamarin","toucan","par
                 for k in (10,18):
                     p=16+s*(9+x)
                     poly([(16,15),(p,k+y-4),(p,k+y+3),(16,19)],sky if index==15 else gold if k==10 else fire)
-                    rect(p-1,k+y,2,2,pearl)
+                    rect(p-1,k+y,2,2,dark if index==15 else pearl)
             rect(14,6,4,21 if index==15 else 16,dark)
             oval(12,5,8,7,jade)
         else:
