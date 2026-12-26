@@ -46,9 +46,9 @@ for index, name in enumerate(["bud","tendril","leaf","trellis","blossom","cluste
         if index==0:
             oval(4,22,23,5,bark);vine(15+x,17-f);oval(13+x,11-f,5,7,pulp)
         elif index==1:
-            for j in range(25):
-                t=j*.37+a
-                rect(14+round((12-j*.39)*cos(t)),14+round((12-j*.39)*sin(t)),3,3,leaf if j<15 else lime)
+            for j in range(48):
+                t=j*.19+a
+                rect(14+round((12-j*.21)*cos(t)),14+round((12-j*.21)*sin(t)),3,3,leaf if j<15 else lime)
         elif index==2:
             poly([(16+x,5+y),(20,12),(26,9),(24,18),(27,19),(16,25),(5,18),(7,10),(12,13)],leaf)
             line([(16,27),(16+x,8+y)],lime)
@@ -60,7 +60,8 @@ for index, name in enumerate(["bud","tendril","leaf","trellis","blossom","cluste
             vine(15,13)
             for j in range(5):
                 t=j*pi*.4+a
-                oval(12+round(6*cos(t)),10+round(6*sin(t)),7,7,foam)
+                u,v=12+round(6*cos(t)),10+round(6*sin(t))
+                oval(u-1,v-1,9,9,pulp);oval(u,v,7,7,foam)
             oval(12,10,7,7,rind)
         elif index==5:
             vine(15+x,9);bunch(15+x,12+y)
