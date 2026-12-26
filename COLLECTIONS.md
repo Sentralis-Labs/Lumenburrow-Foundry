@@ -566,6 +566,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Dungeon Sluice Gates](showcase/underspill-v0.1.0-contact-sheet.png) · [Models](portable/underspill) · [Demo](previews/underspill/underspill-v0.1.0-preview.png) · [Guide](docs/UNDERSPILL.md)
 
+[Dungeon Spirit Animations](showcase/skyhaunt-v0.1.0-contact-sheet.png) · [Sprites](portable/skyhaunt) · [Godot render](previews/skyhaunt/skyhaunt-v0.1.0-showcase.png) · [Setup](docs/SKYHAUNT.md)
+
 [Dungeon Trap Sprites](showcase/cogwrit-v0.1.0-contact-sheet.png) · [Sprites](portable/cogwrit) · [Godot render](previews/cogwrit/cogwrit-v0.1.0-showcase.png) · [Setup](docs/COGWRIT.md)
 
 [Dwarven Foundry Sprites](showcase/slagrow-v0.1.0-contact-sheet.png) · [Sprites](portable/slagrow) · [Godot render](previews/slagrow/slagrow-v0.1.0-showcase.png) · [Setup](docs/SLAGROW.md)
@@ -605,6 +607,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Falconry Shelter and Equipment](showcase/jessvale-v0.1.0-contact-sheet.png) · [Models](portable/jessvale) · [Demo](previews/jessvale/jessvale-v0.1.0-preview.png) · [Guide](docs/JESSVALE.md)
 
 [Fantasy Apothecary Furniture](showcase/asterhall-v0.1.0-contact-sheet.png) · [Models](portable/asterhall) · [Demo](previews/asterhall/asterhall-v0.1.0-preview.png) · [Guide](docs/ASTERHALL.md)
+
+[Fantasy Guild Walk Cycles](showcase/moonwork-v0.1.0-contact-sheet.png) · [Sprites](portable/moonwork) · [Godot render](previews/moonwork/moonwork-v0.1.0-showcase.png) · [Setup](docs/MOONWORK.md)
 
 [Fantasy Herb Garden](showcase/violetwell-v0.1.0-contact-sheet.png) · [Models](portable/violetwell) · [Demo](previews/violetwell/violetwell-v0.1.0-preview.png) · [Guide](docs/VIOLETWELL.md)
 
@@ -1457,6 +1461,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Redwood Tree Lookout](showcase/needleway-v0.1.0-contact-sheet.png) · [Models](portable/needleway) · [Demo](previews/needleway/needleway-v0.1.0-preview.png) · [Guide](docs/NEEDLEWAY.md)
 
 [Reed Boat and Ferry Landing](showcase/rushwing-v0.1.0-contact-sheet.png) · [Models](portable/rushwing) · [Demo](previews/rushwing/rushwing-v0.1.0-preview.png) · [Guide](docs/RUSHWING.md)
+
+[Reef Swimming Animations](showcase/finflow-v0.1.0-contact-sheet.png) · [Sprites](portable/finflow) · [Godot render](previews/finflow/finflow-v0.1.0-showcase.png) · [Setup](docs/FINFLOW.md)
 
 [Retro Deep Sea Laboratory](showcase/trenchlab-v0.1.0-contact-sheet.png) · [Models](portable/trenchlab) · [Demo](previews/trenchlab/trenchlab-v0.1.0-preview.png) · [Guide](docs/TRENCHLAB.md)
 

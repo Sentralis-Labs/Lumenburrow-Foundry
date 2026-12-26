@@ -16,6 +16,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Choir School Character Sprites](../../showcase/chimecrew-v0.1.0-contact-sheet.png) | [Sprites](../../portable/chimecrew) | [Guide](../../docs/CHIMECREW.md) |
 | [Coral Reef Wildlife Sprites](../../showcase/atollight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/atollight) | [Guide](../../docs/ATOLLIGHT.md) |
 | [Cycad Valley Sprites](../../showcase/cycadhatch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cycadhatch) | [Guide](../../docs/CYCADHATCH.md) |
+| [Fantasy Guild Walk Cycles](../../showcase/moonwork-v0.1.0-contact-sheet.png) | [Sprites](../../portable/moonwork) | [Guide](../../docs/MOONWORK.md) |
 | [Fish Market Worker Animations](../../showcase/quaybeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/quaybeat) | [Guide](../../docs/QUAYBEAT.md) |
 | [Flying Animal Animations](../../showcase/meadowflight-v0.1.0-contact-sheet.png) | [Sprite strips](../../portable/meadowflight) | [Guide](../../docs/MEADOWFLIGHT.md) |
 | [Forest Floor Creature Sprites](../../showcase/leafscurry-v0.1.0-contact-sheet.png) | [Sprites](../../portable/leafscurry) | [Guide](../../docs/LEAFSCURRY.md) |
@@ -130,6 +131,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Dungeon Light Animations](../../showcase/duskflare-v0.1.0-contact-sheet.png) | [Sprites](../../portable/duskflare) | [Guide](../../docs/DUSKFLARE.md) |
 | [Dungeon Machinery Sprites](../../showcase/darkchain-v0.1.0-contact-sheet.png) | [Sprites](../../portable/darkchain) | [Guide](../../docs/DARKCHAIN.md) |
 | [Dungeon Mechanism Icons](../../showcase/latchwell-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/latchwell) | [Guide](../../docs/LATCHWELL.md) |
+| [Dungeon Spirit Animations](../../showcase/skyhaunt-v0.1.0-contact-sheet.png) | [Sprites](../../portable/skyhaunt) | [Guide](../../docs/SKYHAUNT.md) |
 | [Dungeon Trap Sprites](../../showcase/cogwrit-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cogwrit) | [Guide](../../docs/COGWRIT.md) |
 | [Dwarven Foundry Sprites](../../showcase/slagrow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/slagrow) | [Guide](../../docs/SLAGROW.md) |
 | [Emberwing Nursery Sprites](../../showcase/shellrock-v0.1.0-contact-sheet.png) | [Sprites](../../portable/shellrock) | [Guide](../../docs/SHELLROCK.md) |
@@ -375,6 +377,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Neon Water Taxi Canal Tiles](../../showcase/lumencut-v0.1.0-contact-sheet.png) | [Tiles](../../portable/lumencut) | [Guide](../../docs/LUMENCUT.md) |
 | [Otter Creek Tiles](../../showcase/otterbend-v0.1.0-contact-sheet.png) | [Tiles](../../portable/otterbend) | [Guide](../../docs/OTTERBEND.md) |
 | [Pirate Island Sprites](../../showcase/redpennant-v0.1.0-contact-sheet.png) | [Sprites](../../portable/redpennant) | [Guide](../../docs/REDPENNANT.md) |
+| [Reef Swimming Animations](../../showcase/finflow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/finflow) | [Guide](../../docs/FINFLOW.md) |
 | [River Otter Fishing Sprites](../../showcase/otterloot-v0.1.0-contact-sheet.png) | [Sprites](../../portable/otterloot) | [Guide](../../docs/OTTERLOOT.md) |
 | [Seafront Rental Sprites](../../showcase/surfwalk-v0.1.0-contact-sheet.png) | [Sprites](../../portable/surfwalk) | [Guide](../../docs/SURFWALK.md) |
 | [Sunken City Sprites](../../showcase/sonarring-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sonarring) | [Guide](../../docs/SONARRING.md) |

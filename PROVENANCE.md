@@ -522,3 +522,6 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Cozy Witch Kitchen | source/moonbrew.py, source/mesh.py | Original AI-assisted Cozy Witch Kitchen artwork. No third-party material. |
 | Cozy Cat Familiars | source/purrward.py, source/mesh.py | Original AI-assisted Cozy Cat Familiars artwork. No third-party material. |
 | Witch Kitchen Sprites | source/broomjar.py | Original AI-assisted Witch Kitchen Sprites artwork. No third-party material. The simmering loop extends the kettle and the atlas combines the individual sprites. |
+| Fantasy Guild Walk Cycles | source/moonwork.py | Original AI-assisted Fantasy Guild Walk Cycles artwork. No third-party material. Each character has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Reef Swimming Animations | source/finflow.py | Original AI-assisted Reef Swimming Animations artwork. No third-party material. Each character has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Dungeon Spirit Animations | source/skyhaunt.py | Original AI-assisted Dungeon Spirit Animations artwork. No third-party material. Each character has an original eight-frame loop. Both sheets are derived from the same recipes. |
