@@ -284,6 +284,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cartoon Monster Students](showcase/pupilpod-v0.1.0-contact-sheet.png) · [Models](portable/pupilpod) · [Demo](previews/pupilpod/pupilpod-v0.1.0-preview.png) · [Guide](docs/PUPILPOD.md)
 
+[Cartoon Pirate Fish Crew](showcase/finmate-v0.1.0-contact-sheet.png) · [Models](portable/finmate) · [Demo](previews/finmate/finmate-v0.1.0-preview.png) · [Guide](docs/FINMATE.md)
+
+[Cartoon Pirate Skiffs](showcase/bootybay-v0.1.0-contact-sheet.png) · [Models](portable/bootybay) · [Demo](previews/bootybay/bootybay-v0.1.0-preview.png) · [Guide](docs/BOOTYBAY.md)
+
 [Cartoon Racing Dragons](showcase/flaretail-v0.1.0-contact-sheet.png) · [Models](portable/flaretail) · [Demo](previews/flaretail/flaretail-v0.1.0-preview.png) · [Guide](docs/FLARETAIL.md)
 
 [Cartoon Sky Whales](showcase/mistfluke-v0.1.0-contact-sheet.png) · [Models](portable/mistfluke) · [Demo](previews/mistfluke/mistfluke-v0.1.0-preview.png) · [Guide](docs/MISTFLUKE.md)
@@ -666,6 +670,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 ## F
 
+[Fairy Post Garden Path Tiles](showcase/mossletter-v0.1.0-contact-sheet.png) · [Tiles](portable/mossletter) · [Godot render](previews/mossletter/mossletter-v0.1.0-showcase.png) · [Setup](docs/MOSSLETTER.md)
+
 [Fairy Post Sprites](showcase/budmail-v0.1.0-contact-sheet.png) · [Sprites](portable/budmail) · [Godot render](previews/budmail/budmail-v0.1.0-showcase.png) · [Setup](docs/BUDMAIL.md)
 
 [Falconry Shelter and Equipment](showcase/jessvale-v0.1.0-contact-sheet.png) · [Models](portable/jessvale) · [Demo](previews/jessvale/jessvale-v0.1.0-preview.png) · [Guide](docs/JESSVALE.md)
@@ -837,6 +843,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Gothic Stone Waterspouts](showcase/rainmaw-v0.1.0-contact-sheet.png) · [Models](portable/rainmaw) · [Demo](previews/rainmaw/rainmaw-v0.1.0-preview.png) · [Guide](docs/RAINMAW.md)
 
 [Grain Farm Machinery Sprites](showcase/reelcrop-v0.1.0-contact-sheet.png) · [Sprites](portable/reelcrop) · [Godot render](previews/reelcrop/reelcrop-v0.1.0-showcase.png) · [Setup](docs/REELCROP.md)
+
+[Grain Field Tractor Track Tiles](showcase/stubblelane-v0.1.0-contact-sheet.png) · [Tiles](portable/stubblelane) · [Godot render](previews/stubblelane/stubblelane-v0.1.0-showcase.png) · [Setup](docs/STUBBLELANE.md)
 
 [Grain Mill and Sails](showcase/oatwatch-v0.1.0-contact-sheet.png) · [Models](portable/oatwatch) · [Demo](previews/oatwatch/oatwatch-v0.1.0-preview.png) · [Guide](docs/OATWATCH.md)
 
@@ -1510,11 +1518,17 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Pirate Captain Quarters](showcase/chartberth-v0.1.0-contact-sheet.png) · [Models](portable/chartberth) · [Demo](previews/chartberth/chartberth-v0.1.0-preview.png) · [Guide](docs/CHARTBERTH.md)
 
+[Pirate Fish Sprites](showcase/finflag-v0.1.0-contact-sheet.png) · [Sprites](portable/finflag) · [Godot render](previews/finflag/finflag-v0.1.0-showcase.png) · [Setup](docs/FINFLAG.md)
+
 [Pirate Island Hideout](showcase/keelcove-v0.1.0-contact-sheet.png) · [Models](portable/keelcove) · [Demo](previews/keelcove/keelcove-v0.1.0-preview.png) · [Guide](docs/KEELCOVE.md)
 
 [Pirate Island Sprites](showcase/redpennant-v0.1.0-contact-sheet.png) · [Sprites](portable/redpennant) · [Godot render](previews/redpennant/redpennant-v0.1.0-showcase.png) · [Setup](docs/REDPENNANT.md)
 
+[Pirate Skiff Channel Tiles](showcase/reefrun-v0.1.0-contact-sheet.png) · [Tiles](portable/reefrun) · [Godot render](previews/reefrun/reefrun-v0.1.0-showcase.png) · [Setup](docs/REEFRUN.md)
+
 [Planetarium Sprites](showcase/starpass-v0.1.0-contact-sheet.png) · [Sprites](portable/starpass) · [Godot render](previews/starpass/starpass-v0.1.0-showcase.png) · [Setup](docs/STARPASS.md)
+
+[Planetarium Star Map Tiles](showcase/orbitchart-v0.1.0-contact-sheet.png) · [Tiles](portable/orbitchart) · [Godot render](previews/orbitchart/orbitchart-v0.1.0-showcase.png) · [Setup](docs/ORBITCHART.md)
 
 [Polar Wildlife](showcase/floeherd-v0.1.0-contact-sheet.png) · [Models](portable/floeherd) · [Demo](previews/floeherd/floeherd-v0.1.0-preview.png) · [Guide](docs/FLOEHERD.md)
 
