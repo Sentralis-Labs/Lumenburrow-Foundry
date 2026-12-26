@@ -26,7 +26,11 @@ for i, name in enumerate(["paving","north","east","ne","south","vertical","se","
             inside=0<x<31 and 0<y<31
             seed=(x*13+y*37+x*y*5)%103
             c=slab
-            if inside and x%8>0 and y%8>0:c=stone
+            if inside:
+                joint=(x+4*((y//8)%2))%16
+                if joint and y%8:c=stone
+                if joint in (2,3,4) and y%8==2:c=amber
+                if joint>=12 and y%8==6:c=night
             if d<=23:c=night
             if d in (17,19):c=teal
             if d==13:c=pink
