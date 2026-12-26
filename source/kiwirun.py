@@ -72,7 +72,7 @@ for index, name in enumerate(["belt","slice","vine","arch","cordon","seedling","
         for x in (5,13,21): oval(x,6,6,9,soil)
         for y in (15,21): rect(4,y,24,3,soil)
     elif name=="scale":
-        rect(14,13,4,13,iron)
+        rect(14,13,4,13,sun)
         oval(7,3,18,18,steel)
         oval(10,6,12,12,cream)
         line([(16,13),(20,8)],red,2)
