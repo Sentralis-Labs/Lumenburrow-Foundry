@@ -37,6 +37,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Pond Wildlife Sprites](../../showcase/willripple-v0.1.0-contact-sheet.png) | [Sprites](../../portable/willripple) | [Guide](../../docs/WILLRIPPLE.md) |
 | [Rabbit Burrow Sprites](../../showcase/burrowwink-v0.1.0-contact-sheet.png) | [Sprites](../../portable/burrowwink) | [Guide](../../docs/BURROWWINK.md) |
 | [Rainforest Canopy Animal Sprites](../../showcase/limbcrest-v0.1.0-contact-sheet.png) | [Sprites](../../portable/limbcrest) | [Guide](../../docs/LIMBCREST.md) |
+| [Rainforest Wildlife Animations](../../showcase/boughbeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/boughbeat) | [Guide](../../docs/BOUGHBEAT.md) |
 | [Rainforest Wildlife Sprites](../../showcase/verdelark-v0.1.0-contact-sheet.png) | [Sprites](../../portable/verdelark) | [Guide](../../docs/VERDELARK.md) |
 | [River Fishing Sprites](../../showcase/brookcast-v0.1.0-contact-sheet.png) | [Sprites](../../portable/brookcast) | [Guide](../../docs/BROOKCAST.md) |
 | [Savanna Wildlife Sprites](../../showcase/grasscall-v0.1.0-contact-sheet.png) | [Sprites](../../portable/grasscall) | [Guide](../../docs/GRASSCALL.md) |
@@ -119,6 +120,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Marble Carving Tool Icons](../../showcase/chiselcut-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/chiselcut) | [Guide](../../docs/CHISELCUT.md) |
 | [Medieval Craft Animations](../../showcase/forgebeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/forgebeat) | [Guide](../../docs/FORGEBEAT.md) |
 | [Mosaic Workshop Sprites](../../showcase/tessera-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tessera) | [Guide](../../docs/TESSERA.md) |
+| [Orbital Maintenance Robot Animations](../../showcase/orbitfix-v0.1.0-contact-sheet.png) | [Sprites](../../portable/orbitfix) | [Guide](../../docs/ORBITFIX.md) |
 | [Royal Mint Sprites](../../showcase/mintmark-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mintmark) | [Guide](../../docs/MINTMARK.md) |
 | [Silk Production Sprites](../../showcase/loomvale-v0.1.0-contact-sheet.png) | [Sprites](../../portable/loomvale) | [Guide](../../docs/LOOMVALE.md) |
 | [Spaceport Robot Sprites](../../showcase/botcharge-v0.1.0-contact-sheet.png) | [Sprites](../../portable/botcharge) | [Guide](../../docs/BOTCHARGE.md) |
@@ -185,6 +187,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Farm Machine Animations](../../showcase/gearfield-v0.1.0-contact-sheet.png) | [Sprites](../../portable/gearfield) | [Guide](../../docs/GEARFIELD.md) |
 | [Farm Worker Animations](../../showcase/fieldbeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fieldbeat) | [Guide](../../docs/FIELDBEAT.md) |
 | [Farmyard Sprites](../../showcase/hedgefield-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hedgefield) | [Guide](../../docs/HEDGEFIELD.md) |
+| [Grain Farm Machinery Sprites](../../showcase/reelcrop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/reelcrop) | [Guide](../../docs/REELCROP.md) |
 | [Heathland Beekeeping Sprites](../../showcase/briarbell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/briarbell) | [Guide](../../docs/BRIARBELL.md) |
 | [Highland Dry Stone Wall Tiles](../../showcase/drystack-v0.1.0-contact-sheet.png) | [Tiles](../../portable/drystack) | [Guide](../../docs/DRYSTACK.md) |
 | [Highland Pasture Sprites](../../showcase/moorbell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/moorbell) | [Guide](../../docs/MOORBELL.md) |
@@ -287,6 +290,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Illusion Show Sprites](../../showcase/hatpop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hatpop) | [Guide](../../docs/HATPOP.md) |
 | [Kite Festival Sprites](../../showcase/hillwind-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hillwind) | [Guide](../../docs/HILLWIND.md) |
 | [Lantern Festival Sprites](../../showcase/foxwake-v0.1.0-contact-sheet.png) | [Sprites](../../portable/foxwake) | [Guide](../../docs/FOXWAKE.md) |
+| [Orchestra Animations](../../showcase/pitpulse-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pitpulse) | [Guide](../../docs/PITPULSE.md) |
 
 [Back to top](#pixel)
 

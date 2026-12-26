@@ -1,0 +1,1026 @@
+{
+  "orbitfix.antenna": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "service": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/orbitfix/service.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          192,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art antenna",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/orbitfix/antenna.png",
+    "license": "CC0-1.0",
+    "name": "Antenna",
+    "preview": "portable/orbitfix/antenna.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "59f3dd675da2e529bf4b93dbeab4a09fa129d2f5d1a3d9a946c859bc43b73d18",
+    "source": "source/orbitfix.py",
+    "style": "pixel-art",
+    "subcategory": "antenna",
+    "tags": [
+      "orbital",
+      "robot",
+      "maintenance",
+      "antenna"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "orbital",
+      "robot"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "orbitfix.battery": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "service": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/orbitfix/service.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          288,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art battery",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/orbitfix/battery.png",
+    "license": "CC0-1.0",
+    "name": "Battery",
+    "preview": "portable/orbitfix/battery.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "97b9dacb5f3fa10da679fbc038f4492859b90baddc74a8e70ad870cd06211c1f",
+    "source": "source/orbitfix.py",
+    "style": "pixel-art",
+    "subcategory": "battery",
+    "tags": [
+      "orbital",
+      "robot",
+      "maintenance",
+      "battery"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "orbital",
+      "robot"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "orbitfix.beacon": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "service": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/orbitfix/service.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          480,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art beacon",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/orbitfix/beacon.png",
+    "license": "CC0-1.0",
+    "name": "Beacon",
+    "preview": "portable/orbitfix/beacon.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "8229b2f9dfc8c3b7356ff232e8be1a42725db7db81351e1cd7a0284f0facc5ed",
+    "source": "source/orbitfix.py",
+    "style": "pixel-art",
+    "subcategory": "beacon",
+    "tags": [
+      "orbital",
+      "robot",
+      "maintenance",
+      "beacon"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "orbital",
+      "robot"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "orbitfix.brush": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "service": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/orbitfix/service.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          416,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art brush",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/orbitfix/brush.png",
+    "license": "CC0-1.0",
+    "name": "Brush",
+    "preview": "portable/orbitfix/brush.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "dca7d6fb09914b18c10788872e7ac9b33f76ace3c4d727602375e8efd693a5fa",
+    "source": "source/orbitfix.py",
+    "style": "pixel-art",
+    "subcategory": "brush",
+    "tags": [
+      "orbital",
+      "robot",
+      "maintenance",
+      "brush"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "orbital",
+      "robot"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "orbitfix.cable": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "service": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/orbitfix/service.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          352,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art cable",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/orbitfix/cable.png",
+    "license": "CC0-1.0",
+    "name": "Cable",
+    "preview": "portable/orbitfix/cable.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c7ec440a42aa67e211453a22d8e15df0190cbe53eb44392984a4ec6573e4ee2a",
+    "source": "source/orbitfix.py",
+    "style": "pixel-art",
+    "subcategory": "cable",
+    "tags": [
+      "orbital",
+      "robot",
+      "maintenance",
+      "cable"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "orbital",
+      "robot"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "orbitfix.cargo": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "service": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/orbitfix/service.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          256,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art cargo",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/orbitfix/cargo.png",
+    "license": "CC0-1.0",
+    "name": "Cargo",
+    "preview": "portable/orbitfix/cargo.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "ffc46faad6c9b3e230466f7ac86c82bafa52df50631c427e6fd0c86c8022f677",
+    "source": "source/orbitfix.py",
+    "style": "pixel-art",
+    "subcategory": "cargo",
+    "tags": [
+      "orbital",
+      "robot",
+      "maintenance",
+      "cargo"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "orbital",
+      "robot"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "orbitfix.clamp": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "service": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/orbitfix/service.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          64,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art clamp",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/orbitfix/clamp.png",
+    "license": "CC0-1.0",
+    "name": "Clamp",
+    "preview": "portable/orbitfix/clamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "15fc8fd9f03ece4b90a0d30fb5efe4193ef3549a178005eff88108a79de0a849",
+    "source": "source/orbitfix.py",
+    "style": "pixel-art",
+    "subcategory": "clamp",
+    "tags": [
+      "orbital",
+      "robot",
+      "maintenance",
+      "clamp"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "orbital",
+      "robot"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "orbitfix.coolant": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "service": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/orbitfix/service.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          320,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art coolant",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/orbitfix/coolant.png",
+    "license": "CC0-1.0",
+    "name": "Coolant",
+    "preview": "portable/orbitfix/coolant.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f35c5eab1fa8c3ba80d0821707741c2fc6bc48695dad3acc2b3c5293dd5ac32d",
+    "source": "source/orbitfix.py",
+    "style": "pixel-art",
+    "subcategory": "coolant",
+    "tags": [
+      "orbital",
+      "robot",
+      "maintenance",
+      "coolant"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "orbital",
+      "robot"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "orbitfix.drill": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "service": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/orbitfix/service.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          32,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art drill",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/orbitfix/drill.png",
+    "license": "CC0-1.0",
+    "name": "Drill",
+    "preview": "portable/orbitfix/drill.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "97f99bc2b5f645e60a64f05cb2e5e70fcca6c2097f39d8d8df5a23ba8963a51c",
+    "source": "source/orbitfix.py",
+    "style": "pixel-art",
+    "subcategory": "drill",
+    "tags": [
+      "orbital",
+      "robot",
+      "maintenance",
+      "drill"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "orbital",
+      "robot"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "orbitfix.paint": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "service": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/orbitfix/service.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          384,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art paint",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/orbitfix/paint.png",
+    "license": "CC0-1.0",
+    "name": "Paint",
+    "preview": "portable/orbitfix/paint.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "65d3bc1635e283468358825c3623035b79f8079935c56ef62fdf7a104168178d",
+    "source": "source/orbitfix.py",
+    "style": "pixel-art",
+    "subcategory": "paint",
+    "tags": [
+      "orbital",
+      "robot",
+      "maintenance",
+      "paint"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "orbital",
+      "robot"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "orbitfix.polish": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "service": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/orbitfix/service.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          96,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art polish",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/orbitfix/polish.png",
+    "license": "CC0-1.0",
+    "name": "Polish",
+    "preview": "portable/orbitfix/polish.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6fe6c92a0b9b529824aff83cb8628c22573317224aabaa19f034d2d116f268ca",
+    "source": "source/orbitfix.py",
+    "style": "pixel-art",
+    "subcategory": "polish",
+    "tags": [
+      "orbital",
+      "robot",
+      "maintenance",
+      "polish"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "orbital",
+      "robot"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "orbitfix.probe": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "service": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/orbitfix/service.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          224,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art probe",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/orbitfix/probe.png",
+    "license": "CC0-1.0",
+    "name": "Probe",
+    "preview": "portable/orbitfix/probe.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3852778ce0396a92e27d79beef5afcc0328ac0c30fba1cad3030efb78396d941",
+    "source": "source/orbitfix.py",
+    "style": "pixel-art",
+    "subcategory": "probe",
+    "tags": [
+      "orbital",
+      "robot",
+      "maintenance",
+      "probe"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "orbital",
+      "robot"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "orbitfix.radar": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "service": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/orbitfix/service.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          128,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art radar",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/orbitfix/radar.png",
+    "license": "CC0-1.0",
+    "name": "Radar",
+    "preview": "portable/orbitfix/radar.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a014d616e1922747be6e9ec1658185234864d87684efa47a283a4f56143881e0",
+    "source": "source/orbitfix.py",
+    "style": "pixel-art",
+    "subcategory": "radar",
+    "tags": [
+      "orbital",
+      "robot",
+      "maintenance",
+      "radar"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "orbital",
+      "robot"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "orbitfix.relay": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "service": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/orbitfix/service.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          160,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art relay",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/orbitfix/relay.png",
+    "license": "CC0-1.0",
+    "name": "Relay",
+    "preview": "portable/orbitfix/relay.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "53c13a8803aa3ceac4d17ffa67f615864a389c104cfac0aa40cfd1d20fc8f59a",
+    "source": "source/orbitfix.py",
+    "style": "pixel-art",
+    "subcategory": "relay",
+    "tags": [
+      "orbital",
+      "robot",
+      "maintenance",
+      "relay"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "orbital",
+      "robot"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "orbitfix.vacuum": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "service": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/orbitfix/service.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          448,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art vacuum",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/orbitfix/vacuum.png",
+    "license": "CC0-1.0",
+    "name": "Vacuum",
+    "preview": "portable/orbitfix/vacuum.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4a47eb991c80e0e7d288ee231ad34a6f836aa8246f88c7ccb9ededdbd65ff531",
+    "source": "source/orbitfix.py",
+    "style": "pixel-art",
+    "subcategory": "vacuum",
+    "tags": [
+      "orbital",
+      "robot",
+      "maintenance",
+      "vacuum"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "orbital",
+      "robot"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "orbitfix.weld": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "service": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/orbitfix/service.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art weld",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/orbitfix/weld.png",
+    "license": "CC0-1.0",
+    "name": "Weld",
+    "preview": "portable/orbitfix/weld.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "ea4d22502e3bcf7a5fab4c5b09308284cb55d8e4c01cef7a6570e31a5cc7cb5c",
+    "source": "source/orbitfix.py",
+    "style": "pixel-art",
+    "subcategory": "weld",
+    "tags": [
+      "orbital",
+      "robot",
+      "maintenance",
+      "weld"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "orbital",
+      "robot"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  }
+}

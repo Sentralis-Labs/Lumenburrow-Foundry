@@ -217,6 +217,8 @@ vinekin
 perchpost
 powdertread
 poleslope
+fieldgear
+grainrise
 dunemouth
 coalcoil
 resinrow
@@ -585,6 +587,10 @@ canopycord
 pisteturn
 spacebelt
 skycourse
+reelcrop
+boughbeat
+pitpulse
+orbitfix
 saltspur
 scentstall
 skyplume
@@ -822,6 +828,10 @@ COLLECTIONS = {
     "pisteturn": ("pisteturn.json", "0.1.0"),
     "spacebelt": ("spacebelt.json", "0.1.0"),
     "skycourse": ("skycourse.json", "0.1.0"),
+    "reelcrop": ("reelcrop.json", "0.1.0"),
+    "boughbeat": ("boughbeat.json", "0.1.0"),
+    "pitpulse": ("pitpulse.json", "0.1.0"),
+    "orbitfix": ("orbitfix.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -1030,6 +1040,8 @@ COLLECTIONS = {
     "perchpost": ("perchpost.json", "0.1.0"),
     "powdertread": ("powdertread.json", "0.1.0"),
     "poleslope": ("poleslope.json", "0.1.0"),
+    "fieldgear": ("fieldgear.json", "0.1.0"),
+    "grainrise": ("grainrise.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -2794,6 +2806,22 @@ def audit(base):
     claim(files, "portable/spacebelt/atlas.png", "spacebelt atlas")
     png("portable/skycourse/atlas.png", (512,32))
     claim(files, "portable/skycourse/atlas.png", "skycourse atlas")
+    for filename,width in (("atlas",512),("reap",256)):
+        path = f"portable/reelcrop/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "reelcrop " + filename)
+    for filename,width in (("atlas",512),("move",256)):
+        path = f"portable/boughbeat/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "boughbeat " + filename)
+    for filename,width in (("atlas",512),("play",256)):
+        path = f"portable/pitpulse/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "pitpulse " + filename)
+    for filename,width in (("atlas",512),("service",256)):
+        path = f"portable/orbitfix/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "orbitfix " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
