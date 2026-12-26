@@ -42,12 +42,12 @@ for index, name in enumerate(["bubbles","pour","straw","whip","cherry","sprinkle
         if index==0:
             cup()
             for j in range(5):
-                u,v=8+3*j,4+(f*2+5*j)%12
+                u,v=8+3*j,4+(f*2+5*j)%13
                 oval(u,v,5,5,ice);oval(u+1,v+1,3,3,mint)
         elif index==1:
             cup()
             rect(9,4,14,4,steel);rect(14,7,4,8,cola)
-            for j in range(4):oval(7+5*j,9+(f+3*j)%7,4,4,gold)
+            for j in range(4):oval(7+5*j,9+(f+3*j)%8,4,4,gold)
         elif index==2:
             line([(14,17),(20+x,6+y),(25+x,6+y)],red,3);cup()
         elif index==3:
