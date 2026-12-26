@@ -43,9 +43,10 @@ for index, name in enumerate(["frog","tadpole","ripple","cattail","lily","gnat",
             for u in (8,19):
                 oval(u,h-3,6,7,leaf);rect(u+2,h-2,2,3,deep)
             oval(6,h,21,11,reed);oval(8,h,16,8,leaf)
+            for u in (10,20):rect(u,h-2,3,3,deep)
             oval(11,h+5,10,6+x,moon)
         elif index==1:
-            line([(4+j,16+round(4*sin(j*.5+a))) for j in range(18)],dusk,3)
+            line([(4+j,16+round(4*sin(j*.5+a))) for j in range(16)]+[(20,16+y)],dusk,3)
             oval(16,10+y,12,11,deep);rect(23,13+y,2,2,moon)
         elif index==2:
             for j in (0,4):
@@ -66,9 +67,12 @@ for index, name in enumerate(["frog","tadpole","ripple","cattail","lily","gnat",
         elif index==5:
             for j in range(6):
                 b=a+j*1.047
-                spark(16+round((6+j)*cos(b)),16+round(8*sin(2*b+j)),1+j%2)
+                u=16+round((6+j)*cos(b));v=16+round(8*sin(2*b+j))
+                oval(u-2,v-2,5,5,reed)
+                spark(u,v,1+j%2)
         elif index==6:
             lake()
+            line([(11,24),(12,15),(19,11),(16+x,6+y),(22+x,6+y)],water,5)
             line([(11,24),(12,15),(19,11),(16+x,6+y),(22+x,6+y)],moon,3)
             rect(21+x,7+y,6,2,glow);oval(5,12,13,7,dusk)
         elif index==7:
@@ -110,7 +114,7 @@ for index, name in enumerate(["frog","tadpole","ripple","cattail","lily","gnat",
         elif index==14:
             for s in (-1,1):
                 for t in (-1,1):
-                    poly([(16,15+y),(16+s*(9+x),15+t*6+y),(16+s*7,15+t*2+y)],moon)
+                    poly([(16,15+y),(16+s*(9+x),15+t*6+y),(16+s*7,15+t*2+y)],dusk)
             rect(15,9+y,3,17,water);oval(12,6+y,8,6,glow)
         else:
             for j in range(6):
