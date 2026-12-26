@@ -73,7 +73,8 @@ for index, name in enumerate(["forage","hive","wreath","spinner","press","drip",
         elif index==5:
             rect(4,5,24,5,wood)
             rect(7,8,18,4,sun)
-            oval(13,10+min(12,f*2),6,7 if f<6 else 13-f,sun)
+            if f<7:oval(13,10+f*2,6,7,sun)
+            else:oval(10,22,12,4,sun)
             oval(6-f//3,24,20+2*(f//3),5,sky)
         elif index==6:
             rect(11,14,10,13,foam)
