@@ -27,7 +27,7 @@ for index, name in enumerate(["lift","wall","corner","shade","entry","vents","ro
         draw.ellipse((x,y,x+w-1,y+h-1),fill=c)
     steel,glass,slate,ivory,blue="#879aab","#74c2ca","#23394d","#fff8dc","#276487"
     def arrive(f):
-        gap=[0,0,1,3,5,7,6,3][f]
+        gap=[0,0,1,3,5,7,6,2][f]
         rect(4,4,24,24,slate)
         rect(7,11,18,16,ivory)
         for x in (7,17+gap):
