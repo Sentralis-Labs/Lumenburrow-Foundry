@@ -6,12 +6,12 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [42](#animals-and-characters-3d) | [32](#animals-and-characters-2d) |
+| [Animals and characters](#animals-and-characters) | [42](#animals-and-characters-3d) | [33](#animals-and-characters-2d) |
 | [Architecture and interiors](#architecture-and-interiors) | [79](#architecture-and-interiors-3d) | [11](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [24](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [31](#caves-and-mining-3d) | [8](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [65](#crafts-and-workshops-3d) | [16](#crafts-and-workshops-2d) |
-| [Fantasy and magic](#fantasy-and-magic) | [66](#fantasy-and-magic-3d) | [30](#fantasy-and-magic-2d) |
+| [Fantasy and magic](#fantasy-and-magic) | [66](#fantasy-and-magic-3d) | [31](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [90](#farms-and-food-production-3d) | [30](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [36](#landscapes-and-trails-3d) | [13](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [36](#maps-and-inventory-icons-2d) |
@@ -21,7 +21,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Roads and transportation](#roads-and-transportation) | [49](#roads-and-transportation-3d) | [14](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [40](#shops-and-hospitality-3d) | [11](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [34](#sports-and-recreation-3d) | [12](#sports-and-recreation-2d) |
-| [Waterways and seafaring](#waterways-and-seafaring) | [44](#waterways-and-seafaring-3d) | [18](#waterways-and-seafaring-2d) |
+| [Waterways and seafaring](#waterways-and-seafaring) | [44](#waterways-and-seafaring-3d) | [19](#waterways-and-seafaring-2d) |
 
 ## Animals and characters
 
@@ -88,6 +88,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Choir School Character Sprites](showcase/chimecrew-v0.1.0-contact-sheet.png) | [Sprites](portable/chimecrew) | [Guide](docs/CHIMECREW.md) |
 | [Coral Reef Wildlife Sprites](showcase/atollight-v0.1.0-contact-sheet.png) | [Sprites](portable/atollight) | [Guide](docs/ATOLLIGHT.md) |
 | [Cycad Valley Sprites](showcase/cycadhatch-v0.1.0-contact-sheet.png) | [Sprites](portable/cycadhatch) | [Guide](docs/CYCADHATCH.md) |
+| [Fantasy Guild Walk Cycles](showcase/moonwork-v0.1.0-contact-sheet.png) | [Sprites](portable/moonwork) | [Guide](docs/MOONWORK.md) |
 | [Fish Market Worker Animations](showcase/quaybeat-v0.1.0-contact-sheet.png) | [Sprites](portable/quaybeat) | [Guide](docs/QUAYBEAT.md) |
 | [Flying Animal Animations](showcase/meadowflight-v0.1.0-contact-sheet.png) | [Sprite strips](portable/meadowflight) | [Guide](docs/MEADOWFLIGHT.md) |
 | [Forest Floor Creature Sprites](showcase/leafscurry-v0.1.0-contact-sheet.png) | [Sprites](portable/leafscurry) | [Guide](docs/LEAFSCURRY.md) |
@@ -532,6 +533,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Dungeon Light Animations](showcase/duskflare-v0.1.0-contact-sheet.png) | [Sprites](portable/duskflare) | [Guide](docs/DUSKFLARE.md) |
 | [Dungeon Machinery Sprites](showcase/darkchain-v0.1.0-contact-sheet.png) | [Sprites](portable/darkchain) | [Guide](docs/DARKCHAIN.md) |
 | [Dungeon Mechanism Icons](showcase/latchwell-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/latchwell) | [Guide](docs/LATCHWELL.md) |
+| [Dungeon Spirit Animations](showcase/skyhaunt-v0.1.0-contact-sheet.png) | [Sprites](portable/skyhaunt) | [Guide](docs/SKYHAUNT.md) |
 | [Dungeon Trap Sprites](showcase/cogwrit-v0.1.0-contact-sheet.png) | [Sprites](portable/cogwrit) | [Guide](docs/COGWRIT.md) |
 | [Dwarven Foundry Sprites](showcase/slagrow-v0.1.0-contact-sheet.png) | [Sprites](portable/slagrow) | [Guide](docs/SLAGROW.md) |
 | [Emberwing Nursery Sprites](showcase/shellrock-v0.1.0-contact-sheet.png) | [Sprites](portable/shellrock) | [Guide](docs/SHELLROCK.md) |
@@ -1307,6 +1309,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Neon Water Taxi Canal Tiles](showcase/lumencut-v0.1.0-contact-sheet.png) | [Tiles](portable/lumencut) | [Guide](docs/LUMENCUT.md) |
 | [Otter Creek Tiles](showcase/otterbend-v0.1.0-contact-sheet.png) | [Tiles](portable/otterbend) | [Guide](docs/OTTERBEND.md) |
 | [Pirate Island Sprites](showcase/redpennant-v0.1.0-contact-sheet.png) | [Sprites](portable/redpennant) | [Guide](docs/REDPENNANT.md) |
+| [Reef Swimming Animations](showcase/finflow-v0.1.0-contact-sheet.png) | [Sprites](portable/finflow) | [Guide](docs/FINFLOW.md) |
 | [River Otter Fishing Sprites](showcase/otterloot-v0.1.0-contact-sheet.png) | [Sprites](portable/otterloot) | [Guide](docs/OTTERLOOT.md) |
 | [Seafront Rental Sprites](showcase/surfwalk-v0.1.0-contact-sheet.png) | [Sprites](portable/surfwalk) | [Guide](docs/SURFWALK.md) |
 | [Sunken City Sprites](showcase/sonarring-v0.1.0-contact-sheet.png) | [Sprites](portable/sonarring) | [Guide](docs/SONARRING.md) |

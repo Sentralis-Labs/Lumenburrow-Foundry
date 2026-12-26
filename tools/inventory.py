@@ -498,6 +498,9 @@ divepanel
 saltstar
 softskein
 broomjar
+moonwork
+finflow
+skyhaunt
 saltspur
 scentstall
 skyplume
@@ -692,6 +695,9 @@ COLLECTIONS = {
     "saltstar": ("saltstar.json", "0.1.0"),
     "softskein": ("softskein.json", "0.1.0"),
     "broomjar": ("broomjar.json", "0.1.0"),
+    "moonwork": ("moonwork.json", "0.1.0"),
+    "finflow": ("finflow.json", "0.1.0"),
+    "skyhaunt": ("skyhaunt.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -2472,6 +2478,18 @@ def audit(base):
         path = f"portable/broomjar/{filename}.png"
         png(path, (width,32))
         claim(files, path, "broomjar " + filename)
+    for filename,width in (("atlas",512),("stride",256)):
+        path = f"portable/moonwork/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "moonwork " + filename)
+    for filename,width in (("atlas",512),("swim",256)):
+        path = f"portable/finflow/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "finflow " + filename)
+    for filename,width in (("atlas",512),("haunt",256)):
+        path = f"portable/skyhaunt/{filename}.png"
+        png(path, (width,512 if width==256 else 32))
+        claim(files, path, "skyhaunt " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

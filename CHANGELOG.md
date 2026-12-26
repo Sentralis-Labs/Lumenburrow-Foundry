@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Fantasy Guild Walk Cycles, Reef Swimming Animations, Dungeon Spirit Animations.
+
 - Added Cozy Alpaca Pasture, Cozy Alpaca Herd, Alpaca Pasture Sprites, Cozy Witch Kitchen, Cozy Cat Familiars, Witch Kitchen Sprites.
 
 - Added Retro Deep Sea Laboratory, Retro Research Submersibles, Deep Sea Research Sprites, Cartoon Tide Pool Playground, Cartoon Tide Pool Friends, Tide Pool Playground Sprites.

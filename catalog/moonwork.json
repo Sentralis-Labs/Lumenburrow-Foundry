@@ -1,0 +1,1026 @@
+{
+  "moonwork.archer": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "stride": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/moonwork/stride.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          32,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art archer",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/moonwork/archer.png",
+    "license": "CC0-1.0",
+    "name": "Archer",
+    "preview": "portable/moonwork/archer.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7907ce017796599311c77444c419142a701c7501421f01a049f63d79e553add2",
+    "source": "source/moonwork.py",
+    "style": "pixel-art",
+    "subcategory": "archer",
+    "tags": [
+      "fantasy",
+      "guild",
+      "walk",
+      "archer"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fantasy",
+      "guild"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "moonwork.bard": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "stride": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/moonwork/stride.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          128,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bard",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/moonwork/bard.png",
+    "license": "CC0-1.0",
+    "name": "Bard",
+    "preview": "portable/moonwork/bard.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1d8dfc2bb8808705b7dd24730076ca2166fdb3e90e4e5eb876f7a7ea835b9472",
+    "source": "source/moonwork.py",
+    "style": "pixel-art",
+    "subcategory": "bard",
+    "tags": [
+      "fantasy",
+      "guild",
+      "walk",
+      "bard"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fantasy",
+      "guild"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "moonwork.cook": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "stride": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/moonwork/stride.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          288,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art cook",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/moonwork/cook.png",
+    "license": "CC0-1.0",
+    "name": "Cook",
+    "preview": "portable/moonwork/cook.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7956f2147a0a2fde736003449c1aa5d0b1d97a2f454516e360609662bb48303a",
+    "source": "source/moonwork.py",
+    "style": "pixel-art",
+    "subcategory": "cook",
+    "tags": [
+      "fantasy",
+      "guild",
+      "walk",
+      "cook"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fantasy",
+      "guild"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "moonwork.courier": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "stride": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/moonwork/stride.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          320,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art courier",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/moonwork/courier.png",
+    "license": "CC0-1.0",
+    "name": "Courier",
+    "preview": "portable/moonwork/courier.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "12f65850a5967a750421256e4ddaf5e6063fa4f56286b6584f2432796246fee8",
+    "source": "source/moonwork.py",
+    "style": "pixel-art",
+    "subcategory": "courier",
+    "tags": [
+      "fantasy",
+      "guild",
+      "walk",
+      "courier"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fantasy",
+      "guild"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "moonwork.druid": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "stride": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/moonwork/stride.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          448,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art druid",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/moonwork/druid.png",
+    "license": "CC0-1.0",
+    "name": "Druid",
+    "preview": "portable/moonwork/druid.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b18397e93a45f7544012ff9c91392af9bf21314fae0203a5ec914291f5e770ec",
+    "source": "source/moonwork.py",
+    "style": "pixel-art",
+    "subcategory": "druid",
+    "tags": [
+      "fantasy",
+      "guild",
+      "walk",
+      "druid"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fantasy",
+      "guild"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "moonwork.guard": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "stride": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/moonwork/stride.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          352,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art guard",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/moonwork/guard.png",
+    "license": "CC0-1.0",
+    "name": "Guard",
+    "preview": "portable/moonwork/guard.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6985714910c5f6f9156b8a434baf3e6bf8a79ad6a4889871d052157d9f1ca8f4",
+    "source": "source/moonwork.py",
+    "style": "pixel-art",
+    "subcategory": "guard",
+    "tags": [
+      "fantasy",
+      "guild",
+      "walk",
+      "guard"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fantasy",
+      "guild"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "moonwork.jester": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "stride": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/moonwork/stride.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          480,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art jester",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/moonwork/jester.png",
+    "license": "CC0-1.0",
+    "name": "Jester",
+    "preview": "portable/moonwork/jester.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c42ecb934f65b249f35b50cb80f7857a6b6f0f3de3afed26c3160af73855e7e4",
+    "source": "source/moonwork.py",
+    "style": "pixel-art",
+    "subcategory": "jester",
+    "tags": [
+      "fantasy",
+      "guild",
+      "walk",
+      "jester"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fantasy",
+      "guild"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "moonwork.knight": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "stride": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/moonwork/stride.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art knight",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/moonwork/knight.png",
+    "license": "CC0-1.0",
+    "name": "Knight",
+    "preview": "portable/moonwork/knight.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "73f564965170e24e40f6bac4028814cc56c13ed9b1f580026dfe9bb96ba3d733",
+    "source": "source/moonwork.py",
+    "style": "pixel-art",
+    "subcategory": "knight",
+    "tags": [
+      "fantasy",
+      "guild",
+      "walk",
+      "knight"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fantasy",
+      "guild"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "moonwork.mage": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "stride": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/moonwork/stride.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          96,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art mage",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/moonwork/mage.png",
+    "license": "CC0-1.0",
+    "name": "Mage",
+    "preview": "portable/moonwork/mage.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b35735a920c520b4ce674f35e28205477ffcae7b8872967197c428ae6200d4b8",
+    "source": "source/moonwork.py",
+    "style": "pixel-art",
+    "subcategory": "mage",
+    "tags": [
+      "fantasy",
+      "guild",
+      "walk",
+      "mage"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fantasy",
+      "guild"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "moonwork.miner": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "stride": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/moonwork/stride.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          256,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art miner",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/moonwork/miner.png",
+    "license": "CC0-1.0",
+    "name": "Miner",
+    "preview": "portable/moonwork/miner.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9d88287f8bc4069820338441b2f92328d70d320d1a49923ff02425e4ee5087ab",
+    "source": "source/moonwork.py",
+    "style": "pixel-art",
+    "subcategory": "miner",
+    "tags": [
+      "fantasy",
+      "guild",
+      "walk",
+      "miner"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fantasy",
+      "guild"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "moonwork.monk": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "stride": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/moonwork/stride.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          416,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art monk",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/moonwork/monk.png",
+    "license": "CC0-1.0",
+    "name": "Monk",
+    "preview": "portable/moonwork/monk.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "116c7d243a53533bb3263729d32e1a10a6806716fe44fabe00a9aac5f0fd4b3d",
+    "source": "source/moonwork.py",
+    "style": "pixel-art",
+    "subcategory": "monk",
+    "tags": [
+      "fantasy",
+      "guild",
+      "walk",
+      "monk"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fantasy",
+      "guild"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "moonwork.pirate": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "stride": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/moonwork/stride.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          384,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art pirate",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/moonwork/pirate.png",
+    "license": "CC0-1.0",
+    "name": "Pirate",
+    "preview": "portable/moonwork/pirate.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "cad4bdcb505d7c7b69addcb81a48b8367e6f17b38ccde09b849b75a5bbb796f0",
+    "source": "source/moonwork.py",
+    "style": "pixel-art",
+    "subcategory": "pirate",
+    "tags": [
+      "fantasy",
+      "guild",
+      "walk",
+      "pirate"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fantasy",
+      "guild"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "moonwork.priest": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "stride": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/moonwork/stride.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          192,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art priest",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/moonwork/priest.png",
+    "license": "CC0-1.0",
+    "name": "Priest",
+    "preview": "portable/moonwork/priest.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "11c87651cfa1e7ad8c8fd402d62ea550b919d964f96a884160b9f917d283f883",
+    "source": "source/moonwork.py",
+    "style": "pixel-art",
+    "subcategory": "priest",
+    "tags": [
+      "fantasy",
+      "guild",
+      "walk",
+      "priest"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fantasy",
+      "guild"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "moonwork.rogue": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "stride": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/moonwork/stride.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          224,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art rogue",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/moonwork/rogue.png",
+    "license": "CC0-1.0",
+    "name": "Rogue",
+    "preview": "portable/moonwork/rogue.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3b417a71746e738bb639ffd75325b4081a894be0a04b16457ba61408d95f4fe2",
+    "source": "source/moonwork.py",
+    "style": "pixel-art",
+    "subcategory": "rogue",
+    "tags": [
+      "fantasy",
+      "guild",
+      "walk",
+      "rogue"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fantasy",
+      "guild"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "moonwork.smith": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "stride": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/moonwork/stride.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          160,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art smith",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/moonwork/smith.png",
+    "license": "CC0-1.0",
+    "name": "Smith",
+    "preview": "portable/moonwork/smith.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d88f3eeaeac890af9cb579a0171ba022f932ffebf3e5981c2ce545e2794e4afc",
+    "source": "source/moonwork.py",
+    "style": "pixel-art",
+    "subcategory": "smith",
+    "tags": [
+      "fantasy",
+      "guild",
+      "walk",
+      "smith"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fantasy",
+      "guild"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "moonwork.witch": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "stride": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/moonwork/stride.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          64,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art witch",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/moonwork/witch.png",
+    "license": "CC0-1.0",
+    "name": "Witch",
+    "preview": "portable/moonwork/witch.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c33526db494d7745579f742f517a4ce81fc7e8777e7354b7770c6e98d8410807",
+    "source": "source/moonwork.py",
+    "style": "pixel-art",
+    "subcategory": "witch",
+    "tags": [
+      "fantasy",
+      "guild",
+      "walk",
+      "witch"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "fantasy",
+      "guild"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  }
+}
