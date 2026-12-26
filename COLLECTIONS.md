@@ -586,7 +586,11 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cozy Rabbit Family](showcase/cloverkin-v0.1.0-contact-sheet.png) · [Models](portable/cloverkin) · [Demo](previews/cloverkin/cloverkin-v0.1.0-preview.png) · [Guide](docs/CLOVERKIN.md)
 
+[Cozy Red Squirrels](showcase/tufttail-v0.1.0-contact-sheet.png) · [Models](portable/tufttail) · [Demo](previews/tufttail/tufttail-v0.1.0-preview.png) · [Guide](docs/TUFTTAIL.md)
+
 [Cozy River Otters](showcase/brookpaws-v0.1.0-contact-sheet.png) · [Models](portable/brookpaws) · [Demo](previews/brookpaws/brookpaws-v0.1.0-preview.png) · [Guide](docs/BROOKPAWS.md)
+
+[Cozy Squirrel Canopy](showcase/nutbridge-v0.1.0-contact-sheet.png) · [Models](portable/nutbridge) · [Demo](previews/nutbridge/nutbridge-v0.1.0-preview.png) · [Guide](docs/NUTBRIDGE.md)
 
 [Cozy Witch Kitchen](showcase/moonbrew-v0.1.0-contact-sheet.png) · [Models](portable/moonbrew) · [Demo](previews/moonbrew/moonbrew-v0.1.0-preview.png) · [Guide](docs/MOONBREW.md)
 
@@ -675,6 +679,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Dragon Race Sprites](showcase/racedash-v0.1.0-contact-sheet.png) · [Sprites](portable/racedash) · [Godot render](previews/racedash/racedash-v0.1.0-showcase.png) · [Setup](docs/RACEDASH.md)
 
 [Drain Maintenance Tools](showcase/latchtail-v0.1.0-contact-sheet.png) · [Models](portable/latchtail) · [Demo](previews/latchtail/latchtail-v0.1.0-preview.png) · [Guide](docs/LATCHTAIL.md)
+
+[Drive-In Cinema Sprites](showcase/lotlight-v0.1.0-contact-sheet.png) · [Sprites](portable/lotlight) · [Godot render](previews/lotlight/lotlight-v0.1.0-showcase.png) · [Setup](docs/LOTLIGHT.md)
 
 [Drowned Archive Sprites](showcase/lostpage-v0.1.0-contact-sheet.png) · [Sprites](portable/lostpage) · [Godot render](previews/lostpage/lostpage-v0.1.0-showcase.png) · [Setup](docs/LOSTPAGE.md)
 
@@ -1810,6 +1816,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Retro Deep Sea Laboratory](showcase/trenchlab-v0.1.0-contact-sheet.png) · [Models](portable/trenchlab) · [Demo](previews/trenchlab/trenchlab-v0.1.0-preview.png) · [Guide](docs/TRENCHLAB.md)
 
+[Retro Drive-In Cars](showcase/tailchrome-v0.1.0-contact-sheet.png) · [Models](portable/tailchrome) · [Demo](previews/tailchrome/tailchrome-v0.1.0-preview.png) · [Guide](docs/TAILCHROME.md)
+
+[Retro Drive-In Cinema](showcase/starparking-v0.1.0-contact-sheet.png) · [Models](portable/starparking) · [Demo](previews/starparking/starparking-v0.1.0-preview.png) · [Guide](docs/STARPARKING.md)
+
 [Retro Electric Streetcars](showcase/railshift-v0.1.0-contact-sheet.png) · [Models](portable/railshift) · [Demo](previews/railshift/railshift-v0.1.0-preview.png) · [Guide](docs/RAILSHIFT.md)
 
 [Retro Industrial Walkers](showcase/ironstep-v0.1.0-contact-sheet.png) · [Models](portable/ironstep) · [Demo](previews/ironstep/ironstep-v0.1.0-preview.png) · [Guide](docs/IRONSTEP.md)
@@ -2091,6 +2101,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Squash Court Sprites](showcase/squashbell-v0.1.0-contact-sheet.png) · [Sprites](portable/squashbell) · [Godot render](previews/squashbell/squashbell-v0.1.0-showcase.png) · [Setup](docs/SQUASHBELL.md)
 
 [Squash Racket Equipment](showcase/racketrow-v0.1.0-contact-sheet.png) · [Models](portable/racketrow) · [Demo](previews/racketrow/racketrow-v0.1.0-preview.png) · [Guide](docs/RACKETROW.md)
+
+[Squirrel Canopy Sprites](showcase/nutcrack-v0.1.0-contact-sheet.png) · [Sprites](portable/nutcrack) · [Godot render](previews/nutcrack/nutcrack-v0.1.0-showcase.png) · [Setup](docs/NUTCRACK.md)
 
 [Stable Yard Fence Tiles](showcase/coachyard-v0.1.0-contact-sheet.png) · [Tiles](portable/coachyard) · [Godot render](previews/coachyard/coachyard-v0.1.0-showcase.png) · [Setup](docs/COACHYARD.md)
 

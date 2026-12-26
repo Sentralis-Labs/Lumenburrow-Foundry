@@ -48,6 +48,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Savanna Wildlife Sprites](../../showcase/grasscall-v0.1.0-contact-sheet.png) | [Sprites](../../portable/grasscall) | [Guide](../../docs/GRASSCALL.md) |
 | [Sky Whale Sprites](../../showcase/breezepod-v0.1.0-contact-sheet.png) | [Sprites](../../portable/breezepod) | [Guide](../../docs/BREEZEPOD.md) |
 | [Sled Dog Mail Sprites](../../showcase/pawpost-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pawpost) | [Guide](../../docs/PAWPOST.md) |
+| [Squirrel Canopy Sprites](../../showcase/nutcrack-v0.1.0-contact-sheet.png) | [Sprites](../../portable/nutcrack) | [Guide](../../docs/NUTCRACK.md) |
 | [Subway Passenger and Staff Sprites](../../showcase/rushbell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rushbell) | [Guide](../../docs/RUSHBELL.md) |
 | [Tide Pool Wildlife Sprites](../../showcase/tidebrim-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tidebrim) | [Guide](../../docs/TIDEBRIM.md) |
 | [Tomb Guardian Sprites](../../showcase/sunward-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sunward) | [Guide](../../docs/SUNWARD.md) |
@@ -433,6 +434,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Canyon Bazaar Sprites](../../showcase/saffronpot-v0.1.0-contact-sheet.png) | [Sprites](../../portable/saffronpot) | [Guide](../../docs/SAFFRONPOT.md) |
 | [Caravan Market Sprites](../../showcase/dunewick-v0.1.0-contact-sheet.png) | [Sprites](../../portable/dunewick) | [Guide](../../docs/DUNEWICK.md) |
 | [Coaching Inn Stable Sprites](../../showcase/shoesign-v0.1.0-contact-sheet.png) | [Sprites](../../portable/shoesign) | [Guide](../../docs/SHOESIGN.md) |
+| [Drive-In Cinema Sprites](../../showcase/lotlight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/lotlight) | [Guide](../../docs/LOTLIGHT.md) |
 | [Fish Market Sprites](../../showcase/fishyard-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fishyard) | [Guide](../../docs/FISHYARD.md) |
 | [Florist Shop Sprites](../../showcase/roseloop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/roseloop) | [Guide](../../docs/ROSELOOP.md) |
 | [Mall Shopping Sprites](../../showcase/mallcard-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mallcard) | [Guide](../../docs/MALLCARD.md) |

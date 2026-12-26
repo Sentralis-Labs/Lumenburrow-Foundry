@@ -10,6 +10,7 @@ Stepped forms, saturated stripes and high contrast controls evoke analog electro
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Retro Drive-In Cinema](../../showcase/starparking-v0.1.0-contact-sheet.png) | [Models](../../portable/starparking) | [Guide](../../docs/STARPARKING.md) |
 | [Retro Motel Room Furniture](../../showcase/mintroom-v0.1.0-contact-sheet.png) | [Models](../../portable/mintroom) | [Guide](../../docs/MINTROOM.md) |
 | [Retro Neon Night Market](../../showcase/nightsplice-v0.1.0-contact-sheet.png) | [Models](../../portable/nightsplice) | [Guide](../../docs/NIGHTSPLICE.md) |
 | [Retro Video Rental Store](../../showcase/tapestore-v0.1.0-contact-sheet.png) | [Models](../../portable/tapestore) | [Guide](../../docs/TAPESTORE.md) |
@@ -21,6 +22,7 @@ Stepped forms, saturated stripes and high contrast controls evoke analog electro
 | [Neon Canal Fleet](../../showcase/wakejet-v0.1.0-contact-sheet.png) | [Models](../../portable/wakejet) | [Guide](../../docs/WAKEJET.md) |
 | [Neon Water Taxi Stations](../../showcase/nightquay-v0.1.0-contact-sheet.png) | [Models](../../portable/nightquay) | [Guide](../../docs/NIGHTQUAY.md) |
 | [Retro Asteroid Tug Fleet](../../showcase/rockhaul-v0.1.0-contact-sheet.png) | [Models](../../portable/rockhaul) | [Guide](../../docs/ROCKHAUL.md) |
+| [Retro Drive-In Cars](../../showcase/tailchrome-v0.1.0-contact-sheet.png) | [Models](../../portable/tailchrome) | [Guide](../../docs/TAILCHROME.md) |
 | [Retro Electric Streetcars](../../showcase/railshift-v0.1.0-contact-sheet.png) | [Models](../../portable/railshift) | [Guide](../../docs/RAILSHIFT.md) |
 | [Retro Industrial Walkers](../../showcase/ironstep-v0.1.0-contact-sheet.png) | [Models](../../portable/ironstep) | [Guide](../../docs/IRONSTEP.md) |
 | [Retro Lunar Rovers](../../showcase/moonbuggy-v0.1.0-contact-sheet.png) | [Models](../../portable/moonbuggy) | [Guide](../../docs/MOONBUGGY.md) |

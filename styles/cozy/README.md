@@ -23,6 +23,7 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | [Cozy Mouse Tradesfolk](../../showcase/crumbfolk-v0.1.0-contact-sheet.png) | [Models](../../portable/crumbfolk) | [Guide](../../docs/CRUMBFOLK.md) |
 | [Cozy Panda Family](../../showcase/pandakin-v0.1.0-contact-sheet.png) | [Models](../../portable/pandakin) | [Guide](../../docs/PANDAKIN.md) |
 | [Cozy Rabbit Family](../../showcase/cloverkin-v0.1.0-contact-sheet.png) | [Models](../../portable/cloverkin) | [Guide](../../docs/CLOVERKIN.md) |
+| [Cozy Red Squirrels](../../showcase/tufttail-v0.1.0-contact-sheet.png) | [Models](../../portable/tufttail) | [Guide](../../docs/TUFTTAIL.md) |
 | [Cozy River Otters](../../showcase/brookpaws-v0.1.0-contact-sheet.png) | [Models](../../portable/brookpaws) | [Guide](../../docs/BROOKPAWS.md) |
 | [Orchard Couriers](../../showcase/couriers-v0.1.0-contact-sheet.png) | [Models](../../portable/couriers) | [Guide](../../docs/COURIERS.md) |
 
@@ -61,6 +62,7 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | --- | --- | --- |
 | [Climbing Rose Garden](../../showcase/briarwalk-v0.1.0-contact-sheet.png) | [Models](../../portable/briarwalk) | [Guide](../../docs/BRIARWALK.md) |
 | [Cozy Bamboo Panda Habitat](../../showcase/pandapark-v0.1.0-contact-sheet.png) | [Models](../../portable/pandapark) | [Guide](../../docs/PANDAPARK.md) |
+| [Cozy Squirrel Canopy](../../showcase/nutbridge-v0.1.0-contact-sheet.png) | [Models](../../portable/nutbridge) | [Guide](../../docs/NUTBRIDGE.md) |
 | [Trained Orchard Trees](../../showcase/fruitforms-v0.1.0-contact-sheet.png) | [Models](../../portable/fruitforms) | [Guide](../../docs/FRUITFORMS.md) |
 
 ## Public services and utilities

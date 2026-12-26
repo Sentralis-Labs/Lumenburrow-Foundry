@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Retro Drive-In Cinema, Retro Drive-In Cars, Drive-In Cinema Sprites, Cozy Squirrel Canopy, Cozy Red Squirrels, Squirrel Canopy Sprites.
+
 - Added Gothic Drowned Archive, Gothic Archive Relics, Drowned Archive Sprites, Stylized Wind Temple Terraces, Stylized Wind Sculptures, Wind Temple Sprites.
 
 - Added Saffron Harvest Animations, Goose Flock Animations, Polar Shore Effects, Cherry Garden Animations, Crocus Irrigation Tiles, Goose Meadow Trail Tiles, Polar Ice Fracture Tiles, Cherry Garden Stepping Stone Tiles.

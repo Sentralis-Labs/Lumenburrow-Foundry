@@ -775,3 +775,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Stylized Wind Temple Terraces | source/skycarve.py, source/mesh.py | Original AI-assisted Stylized Wind Temple Terraces artwork. No third-party material. |
 | Stylized Wind Sculptures | source/chordkite.py, source/mesh.py | Original AI-assisted Stylized Wind Sculptures artwork. No third-party material. |
 | Wind Temple Sprites | source/airchord.py | Original AI-assisted Wind Temple Sprites artwork. No third-party material. The swaying loop extends the chime and the atlas combines the individual sprites. |
+| Retro Drive-In Cinema | source/starparking.py, source/mesh.py | Original AI-assisted Retro Drive-In Cinema artwork. No third-party material. |
+| Retro Drive-In Cars | source/tailchrome.py, source/mesh.py | Original AI-assisted Retro Drive-In Cars artwork. No third-party material. |
+| Drive-In Cinema Sprites | source/lotlight.py | Original AI-assisted Drive-In Cinema Sprites artwork. No third-party material. The flicker loop extends the screen and the atlas combines the individual sprites. |
+| Cozy Squirrel Canopy | source/nutbridge.py, source/mesh.py | Original AI-assisted Cozy Squirrel Canopy artwork. No third-party material. |
+| Cozy Red Squirrels | source/tufttail.py, source/mesh.py | Original AI-assisted Cozy Red Squirrels artwork. No third-party material. |
+| Squirrel Canopy Sprites | source/nutcrack.py | Original AI-assisted Squirrel Canopy Sprites artwork. No third-party material. The nibbling loop extends the squirrel and the atlas combines the individual sprites. |
