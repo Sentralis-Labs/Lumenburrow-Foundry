@@ -50,7 +50,7 @@ for index, name in enumerate(["dandelion","helicopter","acorn","petals","rain","
             oval(12+x,10+y,6,6,pollen)
         elif index==1:
             for s in (-1,1):
-                line([(16,16+y),(16+s*(8+x),7-s*x+y)],leaf,4)
+                line([(16,16+y),(16+s*(8+x),8-s*x+y)],leaf,4)
             oval(12,15+y,8,8,clay)
         elif index==2:
             bed()
@@ -63,8 +63,8 @@ for index, name in enumerate(["dandelion","helicopter","acorn","petals","rain","
                 oval(4+5*j+round(2*cos(a+j)),4+z,5,4,petal)
         elif index==4:
             for j in range(5):
-                z=(j*7+3*f)%21
-                line([(6+5*j,3+z),(3+5*j,8+z)],splash)
+                z=(j*7+3*f)%24
+                line([(6+5*j,2+z),(3+5*j,6+z)],splash)
         elif index==5:
             for j in range(3):
                 z=(j*4+f*2)%13
@@ -80,7 +80,7 @@ for index, name in enumerate(["dandelion","helicopter","acorn","petals","rain","
                 draw.arc((3+i*2,6+i*2,28-i*2,31-i*2),180,360,fill=c,width=2)
             oval(3,16,9,6,cloud)
             oval(19,16,10,6,cloud)
-            spark(15+x,7+y,3,creamwhite)
+            spark(15+x,8+y,3,creamwhite)
         elif index==8:
             for i in range(3):
                 line([(15+x,5),(7+i*8+x,20+y)],pollen,2)
