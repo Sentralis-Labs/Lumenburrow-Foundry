@@ -9,7 +9,7 @@ def bun(x,y,z,r,h,c,n=7):
 
 
 title="Cozy Courier Parcel Toppers"
-category="prop"
+category="equipment"
 
 
 def pad(w,d,c):

@@ -55,7 +55,7 @@ jobs:
       - name: Compare committed catalog and GLBs
         if: github.event_name == 'pull_request'
         run: |
-          python3 foundry.py pack postpin.bee postpin.compass --out build/selected-postpin
+          python3 foundry.py pack postpin.rail postpin.letter --out build/selected-postpin
           cmp build/postpin/postpin.json catalog/postpin.json
           diff -qr build/postpin/package/portable/postpin portable/postpin
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
