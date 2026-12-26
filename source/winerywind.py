@@ -88,7 +88,7 @@ for index, name in enumerate(["bud","tendril","leaf","trellis","blossom","cluste
             vine(15,11);bunch(16+x,10+y)
             line([(25,21),(21,23+y),(13+x,23+y)],rind,3)
         elif index==12:
-            bunch(16+x,6+y);tray()
+            bunch(16+x,8+y);tray()
         elif index==13:
             bunch(15,9)
             for u in range(4,28):
