@@ -59,7 +59,7 @@ for index, name in enumerate(["slice","bubble","steam","shower","ripple","ladle"
             oval(5,22,22,5,sea)
         elif index==3:
             oval(7,5,18,7,juice)
-            for j in range(5):rect(7+4*j,12+(j*7+f*2)%12,2,4,sea)
+            for j in range(5):rect(7+4*j,12+(j*7+f*2)%11,2,4,sea)
         elif index==4:
             for j in range(2):
                 r=3+(j*5+f)%10
