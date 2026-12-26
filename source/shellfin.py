@@ -11,6 +11,7 @@ palette.extend("12204b 183774 235ba0 269fc4 4dd8d6 befff0 9f55bd 5f387c".split()
 def shade(x,y,z,layers,tones,n=8):
     start=len(faces)
     pot(x,y,z,layers,tones[0],n)
+    faces[start+1]=(faces[start+1][0],tones[-1])
     for j,c in enumerate(tones):
         for i in range(n):
             k=start+2+j*n+i
