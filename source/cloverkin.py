@@ -13,7 +13,7 @@ category="animal"
 
 
 def head(y,z,r,c,spread,lift,sleep=False):
-    bun(0,y,z,r,.899*r,c,10)
+    bun(0,y,z,r,.899*r,c,9)
     for s in (-1,1):
         # Long tapered ears with a separate pink inner stripe.
         dx=spread*(1 if s>0 else .74)
@@ -21,20 +21,20 @@ def head(y,z,r,c,spread,lift,sleep=False):
         def stalk(t,d):
             return (s*r*(.372+dx*t),y+r*(.23*t-d),z+r*(.517+dz*t))
         rod(stalk(0,0),stalk(1,0),r*.24,c,7)
-        bun(*stalk(1,0),r*.236,r*.24,c,6)
+        bun(*stalk(1,0),r*.236,r*.24,c,5)
         rod(stalk(.116,.185),stalk(.953,.185),r*.105,29,6)
         if sleep:
             rod((s*.231*r,y-.912*r,z),(s*.566*r,y-.789*r,z+.085*r),.039*r,16,5)
         else:
             bun(s*.409*r,y-.853*r,z+.066*r,.117*r,.158*r,16,6)
-            bun(s*.443*r,y-.942*r,z+.117*r,.039*r,.048*r,23,5)
-        bun(.145*r*s,y-.911*r,z-.178*r,r*.176,r*.146,23,6)
+            bun(s*.443*r,y-.942*r,z+.117*r,.039*r,.048*r,23,4)
+        bun(.145*r*s,y-.911*r,z-.178*r,r*.176,r*.146,23,5)
     bun(0,y-1.081*r,z-.106*r,.101*r,.081*r,29,6)
 
 
 def hind(x,y,r,c):
     for s in (-1,1):
-        bun(x*s,y,.56*r,r,.56*r,c,7)
+        bun(x*s,y,.56*r,r,.56*r,c,6)
 
 
 def nibble():
@@ -94,7 +94,7 @@ def gather():
         rod((s*.207,0,.486),(s*.247,-.262,.423),.068,21,6)
     pot(0,-.311,.175,[(0,.174),(.218,.254),(.254,.261)],19,9)
     for x,y in [(-.114,-.301),(.107,-.269),(0,-.429)]:
-        bun(x,y,.454,.096,.106,29,6)
+        bun(x,y,.454,.096,.106,29,5)
         rod((x,y,.531),(x+.038,y,.619),.016,25,5)
 
 
