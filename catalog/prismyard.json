@@ -1,0 +1,560 @@
+{
+  "prismyard.corner": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.272
+      ],
+      [
+        1.5,
+        1.934,
+        1.274
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.967,
+          -0.998
+        ],
+        "size": [
+          3,
+          1.934,
+          0.548
+        ]
+      },
+      {
+        "center": [
+          1.25,
+          0.967,
+          0.251
+        ],
+        "size": [
+          0.5,
+          1.934,
+          2.046
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Return corner from Retro Laser Tag Arena",
+    "dimensions_m": [
+      3.0,
+      1.934,
+      2.546
+    ],
+    "file": "portable/prismyard/corner.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Return corner",
+    "pivot": "ground",
+    "preview": "previews/prismyard/corner.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "042cbbf6ff2d4196de759fae7c2fd8a34a3720b3e18ae7136e138cfda890003c",
+    "sockets_m": {},
+    "source": "source/prismyard.py#corner",
+    "style": "stylized-low-poly",
+    "subcategory": "corner",
+    "tags": [
+      "cover"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "arena",
+      "laser"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "prismyard.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.3815
+      ],
+      [
+        1.5,
+        2.835,
+        0.393
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.25,
+          1.176,
+          0
+        ],
+        "size": [
+          0.5,
+          2.352,
+          0.762
+        ]
+      },
+      {
+        "center": [
+          1.25,
+          1.176,
+          0
+        ],
+        "size": [
+          0.5,
+          2.352,
+          0.762
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.5935,
+          0
+        ],
+        "size": [
+          3,
+          0.483,
+          0.763
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Team start gate from Retro Laser Tag Arena",
+    "dimensions_m": [
+      3.0,
+      2.835,
+      0.7745
+    ],
+    "file": "portable/prismyard/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Team start gate",
+    "pivot": "ground",
+    "preview": "previews/prismyard/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a76ab7325b3a2d145c91442e0d90f9d8b5977980958733d23cbec39aa93cd2a1",
+    "sockets_m": {},
+    "source": "source/prismyard.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "entry"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "arena",
+      "laser"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "prismyard.score": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.31
+      ],
+      [
+        1.5,
+        3.299,
+        0.331
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.196,
+          1.1225,
+          0
+        ],
+        "size": [
+          0.398,
+          2.245,
+          0.616
+        ]
+      },
+      {
+        "center": [
+          1.196,
+          1.1225,
+          0
+        ],
+        "size": [
+          0.398,
+          2.245,
+          0.616
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.772,
+          0
+        ],
+        "size": [
+          3,
+          1.054,
+          0.662
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Team scoreboard from Retro Laser Tag Arena",
+    "dimensions_m": [
+      3.0,
+      3.299,
+      0.641
+    ],
+    "file": "portable/prismyard/score.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Team scoreboard",
+    "pivot": "ground",
+    "preview": "previews/prismyard/score.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "514a81c99d45541eb0234b9d17eb6be55b14cd19ac6469e753dae265ba4e1803",
+    "sockets_m": {},
+    "source": "source/prismyard.py#score",
+    "style": "stylized-low-poly",
+    "subcategory": "score",
+    "tags": [
+      "points"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "arena",
+      "laser"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "prismyard.slot": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.229
+      ],
+      [
+        1.5,
+        2.293,
+        0.229
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4785,
+          0
+        ],
+        "size": [
+          3,
+          0.957,
+          0.458
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.9485,
+          0
+        ],
+        "size": [
+          3,
+          0.689,
+          0.458
+        ]
+      },
+      {
+        "center": [
+          -1.127,
+          1.2805,
+          0
+        ],
+        "size": [
+          0.746,
+          0.647,
+          0.458
+        ]
+      },
+      {
+        "center": [
+          1.127,
+          1.2805,
+          0
+        ],
+        "size": [
+          0.746,
+          0.647,
+          0.458
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Observation slit from Retro Laser Tag Arena",
+    "dimensions_m": [
+      3.0,
+      2.293,
+      0.458
+    ],
+    "file": "portable/prismyard/slot.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Observation slit",
+    "pivot": "ground",
+    "preview": "previews/prismyard/slot.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7831508f031c6d1f13ae08adf953b8f9dc2fb986f1faa08e37774f2920b65eb5",
+    "sockets_m": {},
+    "source": "source/prismyard.py#slot",
+    "style": "stylized-low-poly",
+    "subcategory": "slot",
+    "tags": [
+      "window"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "arena",
+      "laser"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "prismyard.step": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.3245
+      ],
+      [
+        1.5,
+        1.71,
+        0.3245
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1,
+          0.357,
+          0
+        ],
+        "size": [
+          1,
+          0.714,
+          0.649
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.606,
+          0
+        ],
+        "size": [
+          1,
+          1.212,
+          0.649
+        ]
+      },
+      {
+        "center": [
+          1,
+          0.855,
+          0
+        ],
+        "size": [
+          1,
+          1.71,
+          0.649
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stepped cover from Retro Laser Tag Arena",
+    "dimensions_m": [
+      3.0,
+      1.71,
+      0.649
+    ],
+    "file": "portable/prismyard/step.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stepped cover",
+    "pivot": "ground",
+    "preview": "previews/prismyard/step.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b599c8c3453a611ae39dd8ea0fe92a708524e9b4d548e3e2f898b689a61b26bd",
+    "sockets_m": {},
+    "source": "source/prismyard.py#step",
+    "style": "stylized-low-poly",
+    "subcategory": "step",
+    "tags": [
+      "shield"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "arena",
+      "laser"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "prismyard.target": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.3585
+      ],
+      [
+        1.5,
+        2.319,
+        0.573
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.376,
+          0
+        ],
+        "size": [
+          3,
+          0.752,
+          0.717
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.5355,
+          0.125
+        ],
+        "size": [
+          1.411,
+          1.567,
+          0.894
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Beacon target from Retro Laser Tag Arena",
+    "dimensions_m": [
+      3.0,
+      2.319,
+      0.9315
+    ],
+    "file": "portable/prismyard/target.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Beacon target",
+    "pivot": "ground",
+    "preview": "previews/prismyard/target.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "903dc461a410e0bb15fb6f8aa96ee6274dadc38d48f7d4974a70ef7a8f687043",
+    "sockets_m": {},
+    "source": "source/prismyard.py#target",
+    "style": "stylized-low-poly",
+    "subcategory": "target",
+    "tags": [
+      "bonus"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "arena",
+      "laser"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

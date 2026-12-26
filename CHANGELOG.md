@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Retro Laser Tag Arena, Retro Laser Tag Players, Laser Tag Sprites, Pumpkin Patch Fence Tiles, Dinosaur Safari Trail Tiles, Laser Tag Power Line Tiles, Voxel Sky Harbor, Voxel Airship Fleet, Sky Harbor Sprites.
+
 - Added Cozy Pumpkin Festival, Cozy Festival Ghosts, Pumpkin Festival Sprites, Cartoon Dinosaur Safari, Cartoon Safari Vehicles, Dinosaur Safari Sprites.
 
 - Added Pirate Treasure Effects, Clockwork Workshop Animations, Fairy Garden Weather Effects, Scriptorium Mosaic Tiles, Clock Tower Gear Train Tiles, Warehouse Aisle Tiles.

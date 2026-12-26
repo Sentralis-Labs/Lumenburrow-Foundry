@@ -1,0 +1,620 @@
+{
+  "windquay.archway": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.0,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0.0,
+          0.125,
+          0.0
+        ],
+        "size": [
+          3.0,
+          0.25,
+          3.0
+        ]
+      },
+      {
+        "center": [
+          0.0,
+          2.75,
+          0.0
+        ],
+        "size": [
+          3.0,
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          -1.25,
+          1.375,
+          0.0
+        ],
+        "size": [
+          0.25,
+          2.25,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          1.25,
+          1.375,
+          0.0
+        ],
+        "size": [
+          0.25,
+          2.25,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Boarding arch from Voxel Sky Harbor",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      3.0
+    ],
+    "file": "portable/windquay/archway.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Boarding arch",
+    "pivot": "ground",
+    "preview": "previews/windquay/archway.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1b98ed410ae3a1a481f67801a3b1b65f4a51dbb32ebe7ca4fc1e30ccee06e27c",
+    "sockets_m": {},
+    "source": "source/windquay.py#archway",
+    "style": "stylized-low-poly",
+    "subcategory": "archway",
+    "tags": [
+      "entry"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "airship",
+      "harbor"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windquay.beacon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.0,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0.0,
+          0.125,
+          0.0
+        ],
+        "size": [
+          3.0,
+          0.25,
+          3.0
+        ]
+      },
+      {
+        "center": [
+          -1.1875,
+          1.625,
+          -0.8125
+        ],
+        "size": [
+          0.625,
+          2.75,
+          0.625
+        ]
+      },
+      {
+        "center": [
+          1.1875,
+          1.625,
+          -0.8125
+        ],
+        "size": [
+          0.625,
+          2.75,
+          0.625
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Guiding lights from Voxel Sky Harbor",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      3.0
+    ],
+    "file": "portable/windquay/beacon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Guiding lights",
+    "pivot": "ground",
+    "preview": "previews/windquay/beacon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a26522695f4084ee7c46373febdcb2b58bc75674bcab296e7037afb31dac5e06",
+    "sockets_m": {},
+    "source": "source/windquay.py#beacon",
+    "style": "stylized-low-poly",
+    "subcategory": "beacon",
+    "tags": [
+      "signal"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "airship",
+      "harbor"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windquay.crossing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.75,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0.0,
+          0.125,
+          0.0
+        ],
+        "size": [
+          3.0,
+          0.25,
+          3.0
+        ]
+      },
+      {
+        "center": [
+          -1.25,
+          0.5,
+          1.25
+        ],
+        "size": [
+          0.25,
+          0.5,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          -1.25,
+          0.5,
+          -1.25
+        ],
+        "size": [
+          0.25,
+          0.5,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          1.25,
+          0.5,
+          1.25
+        ],
+        "size": [
+          0.25,
+          0.5,
+          0.25
+        ]
+      },
+      {
+        "center": [
+          1.25,
+          0.5,
+          -1.25
+        ],
+        "size": [
+          0.25,
+          0.5,
+          0.25
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Four way landing from Voxel Sky Harbor",
+    "dimensions_m": [
+      3.0,
+      0.75,
+      3.0
+    ],
+    "file": "portable/windquay/crossing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Four way landing",
+    "pivot": "ground",
+    "preview": "previews/windquay/crossing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bab92ed8b20a8751d1876c872386f10e7283c7e1ae35c3b8f2165ccb40d7754b",
+    "sockets_m": {},
+    "source": "source/windquay.py#crossing",
+    "style": "stylized-low-poly",
+    "subcategory": "crossing",
+    "tags": [
+      "dock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "airship",
+      "harbor"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windquay.gangway": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.375,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0.0,
+          0.125,
+          0.0
+        ],
+        "size": [
+          3.0,
+          0.25,
+          3.0
+        ]
+      },
+      {
+        "center": [
+          -1.375,
+          0.8125,
+          0.0
+        ],
+        "size": [
+          0.25,
+          1.125,
+          2.75
+        ]
+      },
+      {
+        "center": [
+          1.375,
+          0.8125,
+          0.0
+        ],
+        "size": [
+          0.25,
+          1.125,
+          2.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin rail gangway from Voxel Sky Harbor",
+    "dimensions_m": [
+      3.0,
+      1.375,
+      3.0
+    ],
+    "file": "portable/windquay/gangway.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin rail gangway",
+    "pivot": "ground",
+    "preview": "previews/windquay/gangway.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c91e2be08fdc5f2c677db9790f6ee7ab4dd6c93d0f43db7b6627e9b8a2824333",
+    "sockets_m": {},
+    "source": "source/windquay.py#gangway",
+    "style": "stylized-low-poly",
+    "subcategory": "gangway",
+    "tags": [
+      "bridge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "airship",
+      "harbor"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windquay.goods": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.625,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0.0,
+          0.125,
+          0.0
+        ],
+        "size": [
+          3.0,
+          0.25,
+          3.0
+        ]
+      },
+      {
+        "center": [
+          1.125,
+          0.9375,
+          -0.6875
+        ],
+        "size": [
+          0.75,
+          1.375,
+          0.875
+        ]
+      },
+      {
+        "center": [
+          1.0,
+          0.5625,
+          0.4375
+        ],
+        "size": [
+          0.75,
+          0.625,
+          0.875
+        ]
+      },
+      {
+        "center": [
+          -1.125,
+          0.75,
+          0.9375
+        ],
+        "size": [
+          0.75,
+          1.0,
+          0.875
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Freight landing from Voxel Sky Harbor",
+    "dimensions_m": [
+      3.0,
+      1.625,
+      3.0
+    ],
+    "file": "portable/windquay/goods.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Freight landing",
+    "pivot": "ground",
+    "preview": "previews/windquay/goods.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0ef33026add033358d1b6f8726f11a82ab57f903d375bac8d7d604946f605ab1",
+    "sockets_m": {},
+    "source": "source/windquay.py#goods",
+    "style": "stylized-low-poly",
+    "subcategory": "goods",
+    "tags": [
+      "cargo"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "airship",
+      "harbor"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windquay.mast": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.625,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0.0,
+          0.125,
+          0.0
+        ],
+        "size": [
+          3.0,
+          0.25,
+          3.0
+        ]
+      },
+      {
+        "center": [
+          -1.375,
+          0.8125,
+          0.0
+        ],
+        "size": [
+          0.25,
+          1.125,
+          2.75
+        ]
+      },
+      {
+        "center": [
+          1.25,
+          1.9375,
+          0.0
+        ],
+        "size": [
+          0.5,
+          3.375,
+          0.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Windsock platform from Voxel Sky Harbor",
+    "dimensions_m": [
+      3.0,
+      3.625,
+      3.0
+    ],
+    "file": "portable/windquay/mast.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Windsock platform",
+    "pivot": "ground",
+    "preview": "previews/windquay/mast.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "59e1571e07282e19f3f292870f21c0b1248c23eff528cee91c4dd0c48f36fae8",
+    "sockets_m": {},
+    "source": "source/windquay.py#mast",
+    "style": "stylized-low-poly",
+    "subcategory": "mast",
+    "tags": [
+      "wind"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "airship",
+      "harbor"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

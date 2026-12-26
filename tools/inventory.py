@@ -235,6 +235,10 @@ gourdglow
 sheetfolk
 frillpark
 rangerbug
+prismyard
+tagteam
+windquay
+cloudsail
 dunemouth
 coalcoil
 resinrow
@@ -625,6 +629,11 @@ brassmesh
 stockpath
 spookfair
 frillfind
+powerhit
+patchrail
+dinospoor
+beamgrid
+quayspin
 saltspur
 scentstall
 skyplume
@@ -884,6 +893,11 @@ COLLECTIONS = {
     "stockpath": ("stockpath.json", "0.1.0"),
     "spookfair": ("spookfair.json", "0.1.0"),
     "frillfind": ("frillfind.json", "0.1.0"),
+    "powerhit": ("powerhit.json", "0.1.0"),
+    "patchrail": ("patchrail.json", "0.1.0"),
+    "dinospoor": ("dinospoor.json", "0.1.0"),
+    "beamgrid": ("beamgrid.json", "0.1.0"),
+    "quayspin": ("quayspin.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -1110,6 +1124,10 @@ COLLECTIONS = {
     "sheetfolk": ("sheetfolk.json", "0.1.0"),
     "frillpark": ("frillpark.json", "0.1.0"),
     "rangerbug": ("rangerbug.json", "0.1.0"),
+    "prismyard": ("prismyard.json", "0.1.0"),
+    "tagteam": ("tagteam.json", "0.1.0"),
+    "windquay": ("windquay.json", "0.1.0"),
+    "cloudsail": ("cloudsail.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -2948,6 +2966,20 @@ def audit(base):
         path = f"portable/frillfind/{filename}.png"
         png(path, (width,32))
         claim(files, path, "frillfind " + filename)
+    for filename,width in (("atlas",512),("pulsing",256)):
+        path = f"portable/powerhit/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "powerhit " + filename)
+    png("portable/patchrail/atlas.png", (512,32))
+    claim(files, "portable/patchrail/atlas.png", "patchrail atlas")
+    png("portable/dinospoor/atlas.png", (512,32))
+    claim(files, "portable/dinospoor/atlas.png", "dinospoor atlas")
+    png("portable/beamgrid/atlas.png", (512,32))
+    claim(files, "portable/beamgrid/atlas.png", "beamgrid atlas")
+    for filename,width in (("atlas",512),("turning",256)):
+        path = f"portable/quayspin/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "quayspin " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
