@@ -537,3 +537,7 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Cartoon Ice Hockey Rink | source/frostline.py, source/mesh.py | Original AI-assisted Cartoon Ice Hockey Rink artwork. No third-party material. |
 | Cartoon Hockey Animals | source/puckclub.py, source/mesh.py | Original AI-assisted Cartoon Hockey Animals artwork. No third-party material. |
 | Ice Hockey Sprites | source/rinkrush.py | Original AI-assisted Ice Hockey Sprites artwork. No third-party material. The glide loop extends the skater and the atlas combines the individual sprites. |
+| Glacier Crevasse Tiles | source/coldrift.py | Original AI-assisted Glacier Crevasse Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Marsh Boardwalk Tiles | source/bogplank.py | Original AI-assisted Marsh Boardwalk Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Rainforest Ruin Path Tiles | source/sunkenroad.py | Original AI-assisted Rainforest Ruin Path Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Mine Cart Track Tiles | source/rootrail.py | Original AI-assisted Mine Cart Track Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |

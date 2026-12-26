@@ -513,6 +513,10 @@ nightkey
 pourcrew
 tasselrun
 rinkrush
+coldrift
+bogplank
+sunkenroad
+rootrail
 saltspur
 scentstall
 skyplume
@@ -714,6 +718,10 @@ COLLECTIONS = {
     "pourcrew": ("pourcrew.json", "0.1.0"),
     "tasselrun": ("tasselrun.json", "0.1.0"),
     "rinkrush": ("rinkrush.json", "0.1.0"),
+    "coldrift": ("coldrift.json", "0.1.0"),
+    "bogplank": ("bogplank.json", "0.1.0"),
+    "sunkenroad": ("sunkenroad.json", "0.1.0"),
+    "rootrail": ("rootrail.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -2530,6 +2538,14 @@ def audit(base):
         path = f"portable/rinkrush/{filename}.png"
         png(path, (width,32))
         claim(files, path, "rinkrush " + filename)
+    png("portable/coldrift/atlas.png", (512,32))
+    claim(files, "portable/coldrift/atlas.png", "coldrift atlas")
+    png("portable/bogplank/atlas.png", (512,32))
+    claim(files, "portable/bogplank/atlas.png", "bogplank atlas")
+    png("portable/sunkenroad/atlas.png", (512,32))
+    claim(files, "portable/sunkenroad/atlas.png", "sunkenroad atlas")
+    png("portable/rootrail/atlas.png", (512,32))
+    claim(files, "portable/rootrail/atlas.png", "rootrail atlas")
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

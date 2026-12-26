@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Glacier Crevasse Tiles, Marsh Boardwalk Tiles, Rainforest Ruin Path Tiles, Mine Cart Track Tiles.
+
 - Added Painted Desert Caravan Animals, Painted Caravan Dye Camp, Camel Caravan Sprites, Cartoon Ice Hockey Rink, Cartoon Hockey Animals, Ice Hockey Sprites.
 
 - Added Retro Roadside Motel, Retro Motel Room Furniture, Roadside Motel Sprites, Voxel Construction Machines, Voxel Building Site Equipment, Construction Site Sprites.
