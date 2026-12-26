@@ -14,6 +14,7 @@ Exaggerated silhouettes, expressive faces and oversized shoes give static charac
 | [Cartoon Fruit Parade](../../showcase/fruitmarch-v0.1.0-contact-sheet.png) | [Models](../../portable/fruitmarch) | [Guide](../../docs/FRUITMARCH.md) |
 | [Cartoon Hockey Animals](../../showcase/puckclub-v0.1.0-contact-sheet.png) | [Models](../../portable/puckclub) | [Guide](../../docs/PUCKCLUB.md) |
 | [Cartoon Monster Students](../../showcase/pupilpod-v0.1.0-contact-sheet.png) | [Models](../../portable/pupilpod) | [Guide](../../docs/PUPILPOD.md) |
+| [Cartoon Pirate Fish Crew](../../showcase/finmate-v0.1.0-contact-sheet.png) | [Models](../../portable/finmate) | [Guide](../../docs/FINMATE.md) |
 | [Cartoon Racing Dragons](../../showcase/flaretail-v0.1.0-contact-sheet.png) | [Models](../../portable/flaretail) | [Guide](../../docs/FLARETAIL.md) |
 | [Cartoon Sky Whales](../../showcase/mistfluke-v0.1.0-contact-sheet.png) | [Models](../../portable/mistfluke) | [Guide](../../docs/MISTFLUKE.md) |
 | [Cartoon Street Food Vendors](../../showcase/curbcrew-v0.1.0-contact-sheet.png) | [Models](../../portable/curbcrew) | [Guide](../../docs/CURBCREW.md) |
@@ -42,6 +43,7 @@ Exaggerated silhouettes, expressive faces and oversized shoes give static charac
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Cartoon Pirate Skiffs](../../showcase/bootybay-v0.1.0-contact-sheet.png) | [Models](../../portable/bootybay) | [Guide](../../docs/BOOTYBAY.md) |
 | [Cartoon Tide Pool Playground](../../showcase/shellcove-v0.1.0-contact-sheet.png) | [Models](../../portable/shellcove) | [Guide](../../docs/SHELLCOVE.md) |
 
 ## Sports and recreation

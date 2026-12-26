@@ -149,6 +149,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Dungeon Trap Sprites](../../showcase/cogwrit-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cogwrit) | [Guide](../../docs/COGWRIT.md) |
 | [Dwarven Foundry Sprites](../../showcase/slagrow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/slagrow) | [Guide](../../docs/SLAGROW.md) |
 | [Emberwing Nursery Sprites](../../showcase/shellrock-v0.1.0-contact-sheet.png) | [Sprites](../../portable/shellrock) | [Guide](../../docs/SHELLROCK.md) |
+| [Fairy Post Garden Path Tiles](../../showcase/mossletter-v0.1.0-contact-sheet.png) | [Tiles](../../portable/mossletter) | [Guide](../../docs/MOSSLETTER.md) |
 | [Fairy Post Sprites](../../showcase/budmail-v0.1.0-contact-sheet.png) | [Sprites](../../portable/budmail) | [Guide](../../docs/BUDMAIL.md) |
 | [Fantasy Spell Icons](../../showcase/starvault-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/starvault) | [Guide](../../docs/STARVAULT.md) |
 | [Floating Cloud Trail Tiles](../../showcase/lambent-v0.1.0-contact-sheet.png) | [Tiles](../../portable/lambent) | [Guide](../../docs/LAMBENT.md) |
@@ -189,6 +190,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Farm Worker Animations](../../showcase/fieldbeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fieldbeat) | [Guide](../../docs/FIELDBEAT.md) |
 | [Farmyard Sprites](../../showcase/hedgefield-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hedgefield) | [Guide](../../docs/HEDGEFIELD.md) |
 | [Grain Farm Machinery Sprites](../../showcase/reelcrop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/reelcrop) | [Guide](../../docs/REELCROP.md) |
+| [Grain Field Tractor Track Tiles](../../showcase/stubblelane-v0.1.0-contact-sheet.png) | [Tiles](../../portable/stubblelane) | [Guide](../../docs/STUBBLELANE.md) |
 | [Heathland Beekeeping Sprites](../../showcase/briarbell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/briarbell) | [Guide](../../docs/BRIARBELL.md) |
 | [Highland Dry Stone Wall Tiles](../../showcase/drystack-v0.1.0-contact-sheet.png) | [Tiles](../../portable/drystack) | [Guide](../../docs/DRYSTACK.md) |
 | [Highland Pasture Sprites](../../showcase/moorbell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/moorbell) | [Guide](../../docs/MOORBELL.md) |
@@ -269,6 +271,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Overworld Map Icons](../../showcase/castleward-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/castleward) | [Guide](../../docs/CASTLEWARD.md) |
 | [Pantry Food Icons](../../showcase/pantry-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/pantry) | [Guide](../../docs/PANTRY.md) |
 | [Planetarium Sprites](../../showcase/starpass-v0.1.0-contact-sheet.png) | [Sprites](../../portable/starpass) | [Guide](../../docs/STARPASS.md) |
+| [Planetarium Star Map Tiles](../../showcase/orbitchart-v0.1.0-contact-sheet.png) | [Tiles](../../portable/orbitchart) | [Guide](../../docs/ORBITCHART.md) |
 | [Sound Puzzle Icons](../../showcase/humkey-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/humkey) | [Guide](../../docs/HUMKEY.md) |
 | [Sugar and Candy Icons](../../showcase/syruprow-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/syruprow) | [Guide](../../docs/SYRUPROW.md) |
 | [Tavern Entertainment Icons](../../showcase/innbet-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/innbet) | [Guide](../../docs/INNBET.md) |
@@ -421,7 +424,9 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Mosaic Bath Tiles](../../showcase/mintpool-v0.1.0-contact-sheet.png) | [Mosaic baths](../../portable/mintpool) | [Guide](../../docs/MINTPOOL.md) |
 | [Neon Water Taxi Canal Tiles](../../showcase/lumencut-v0.1.0-contact-sheet.png) | [Tiles](../../portable/lumencut) | [Guide](../../docs/LUMENCUT.md) |
 | [Otter Creek Tiles](../../showcase/otterbend-v0.1.0-contact-sheet.png) | [Tiles](../../portable/otterbend) | [Guide](../../docs/OTTERBEND.md) |
+| [Pirate Fish Sprites](../../showcase/finflag-v0.1.0-contact-sheet.png) | [Sprites](../../portable/finflag) | [Guide](../../docs/FINFLAG.md) |
 | [Pirate Island Sprites](../../showcase/redpennant-v0.1.0-contact-sheet.png) | [Sprites](../../portable/redpennant) | [Guide](../../docs/REDPENNANT.md) |
+| [Pirate Skiff Channel Tiles](../../showcase/reefrun-v0.1.0-contact-sheet.png) | [Tiles](../../portable/reefrun) | [Guide](../../docs/REEFRUN.md) |
 | [Reef Swimming Animations](../../showcase/finflow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/finflow) | [Guide](../../docs/FINFLOW.md) |
 | [River Otter Fishing Sprites](../../showcase/otterloot-v0.1.0-contact-sheet.png) | [Sprites](../../portable/otterloot) | [Guide](../../docs/OTTERLOOT.md) |
 | [Seafront Rental Sprites](../../showcase/surfwalk-v0.1.0-contact-sheet.png) | [Sprites](../../portable/surfwalk) | [Guide](../../docs/SURFWALK.md) |

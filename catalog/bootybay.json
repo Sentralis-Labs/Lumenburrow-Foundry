@@ -1,0 +1,551 @@
+{
+  "bootybay.chest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.249,
+        0,
+        -2.017
+      ],
+      [
+        1.249,
+        1.4725,
+        2.017
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.37,
+          0
+        ],
+        "size": [
+          2.102,
+          0.74,
+          3.648
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.11,
+          -1.228
+        ],
+        "size": [
+          1.298,
+          0.74,
+          0.681
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.11,
+          1.228
+        ],
+        "size": [
+          1.298,
+          0.74,
+          0.681
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Treasure lighter from Cartoon Pirate Skiffs",
+    "dimensions_m": [
+      2.498,
+      1.4725,
+      4.034
+    ],
+    "file": "portable/bootybay/chest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Treasure lighter",
+    "pivot": "ground",
+    "preview": "previews/bootybay/chest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1111f57489e306d6d4b2b4e7ba957cf4c47483af34f237281916035eb4b6594e",
+    "sockets_m": {},
+    "source": "source/bootybay.py#chest",
+    "style": "stylized-low-poly",
+    "subcategory": "chest",
+    "tags": [
+      "gold",
+      "cargo"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "pirate",
+      "fish"
+    ],
+    "triangles": 728,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bootybay.galley": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.1505,
+        0,
+        -2.094
+      ],
+      [
+        2.1505,
+        1.523,
+        2.094
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.37,
+          0
+        ],
+        "size": [
+          2.102,
+          0.74,
+          3.648
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.106,
+          1.733
+        ],
+        "size": [
+          0.39,
+          0.732,
+          0.51
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Oar galley from Cartoon Pirate Skiffs",
+    "dimensions_m": [
+      4.301,
+      1.523,
+      4.188
+    ],
+    "file": "portable/bootybay/galley.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Oar galley",
+    "pivot": "ground",
+    "preview": "previews/bootybay/galley.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fc5736ca15b36fb8574526fd40f09d2168b581ff70b50080c45ffbdf27f647bd",
+    "sockets_m": {},
+    "source": "source/bootybay.py#galley",
+    "style": "stylized-low-poly",
+    "subcategory": "galley",
+    "tags": [
+      "figurehead"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "pirate",
+      "fish"
+    ],
+    "triangles": 820,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bootybay.lamp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.113,
+        0,
+        -2.049
+      ],
+      [
+        1.113,
+        2.183,
+        2.049
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.37,
+          0
+        ],
+        "size": [
+          2.102,
+          0.74,
+          3.648
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.41,
+          -1.234
+        ],
+        "size": [
+          0.571,
+          1.34,
+          0.628
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.41,
+          1.234
+        ],
+        "size": [
+          0.571,
+          1.34,
+          0.628
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lantern boat from Cartoon Pirate Skiffs",
+    "dimensions_m": [
+      2.226,
+      2.183,
+      4.098
+    ],
+    "file": "portable/bootybay/lamp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lantern boat",
+    "pivot": "ground",
+    "preview": "previews/bootybay/lamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d46193af2944df40b158276ac057b420b21ccb43704ee606c08cc0a21a1df9b4",
+    "sockets_m": {},
+    "source": "source/bootybay.py#lamp",
+    "style": "stylized-low-poly",
+    "subcategory": "lamp",
+    "tags": [
+      "navigation",
+      "lamps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "pirate",
+      "fish"
+    ],
+    "triangles": 824,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bootybay.lookout": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.182,
+        0,
+        -2.147
+      ],
+      [
+        1.182,
+        3.491,
+        2.147
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.37,
+          0
+        ],
+        "size": [
+          2.102,
+          0.74,
+          3.648
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.103,
+          -1.29
+        ],
+        "size": [
+          0.684,
+          2.726,
+          0.498
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Watch boat from Cartoon Pirate Skiffs",
+    "dimensions_m": [
+      2.364,
+      3.491,
+      4.294
+    ],
+    "file": "portable/bootybay/lookout.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Watch boat",
+    "pivot": "ground",
+    "preview": "previews/bootybay/lookout.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "92a330788e1a3b91d53272cddb372a95345e417f3820cb91719ec2f9476de9a4",
+    "sockets_m": {},
+    "source": "source/bootybay.py#lookout",
+    "style": "stylized-low-poly",
+    "subcategory": "lookout",
+    "tags": [
+      "crow",
+      "nest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "pirate",
+      "fish"
+    ],
+    "triangles": 786,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bootybay.paddler": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.584,
+        0,
+        -2.232
+      ],
+      [
+        1.584,
+        1.825,
+        2.232
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.37,
+          0
+        ],
+        "size": [
+          2.102,
+          0.74,
+          3.648
+        ]
+      },
+      {
+        "center": [
+          -1.324,
+          0.569,
+          -0.162
+        ],
+        "size": [
+          0.49,
+          0.996,
+          1.016
+        ]
+      },
+      {
+        "center": [
+          1.324,
+          0.569,
+          -0.162
+        ],
+        "size": [
+          0.49,
+          0.996,
+          1.016
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.277,
+          -1.308
+        ],
+        "size": [
+          0.602,
+          1.074,
+          0.602
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paddle tug from Cartoon Pirate Skiffs",
+    "dimensions_m": [
+      3.168,
+      1.825,
+      4.464
+    ],
+    "file": "portable/bootybay/paddler.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paddle tug",
+    "pivot": "ground",
+    "preview": "previews/bootybay/paddler.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cbb698a30958b277ea8e33a52bc0ca7492cc5f40aaa956269c40d9693d540246",
+    "sockets_m": {},
+    "source": "source/bootybay.py#paddler",
+    "style": "stylized-low-poly",
+    "subcategory": "paddler",
+    "tags": [
+      "steamer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "pirate",
+      "fish"
+    ],
+    "triangles": 948,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bootybay.sloop": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.137,
+        0,
+        -2.161
+      ],
+      [
+        1.137,
+        3.463,
+        2.161
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.37,
+          0
+        ],
+        "size": [
+          2.102,
+          0.74,
+          3.648
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.1,
+          -1.283
+        ],
+        "size": [
+          1.898,
+          2.72,
+          0.402
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Striped sloop from Cartoon Pirate Skiffs",
+    "dimensions_m": [
+      2.274,
+      3.463,
+      4.322
+    ],
+    "file": "portable/bootybay/sloop.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Striped sloop",
+    "pivot": "ground",
+    "preview": "previews/bootybay/sloop.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f8990cf2e36060f1c31134a161b80e620bb115a6a64ecf804d990b76865686e9",
+    "sockets_m": {},
+    "source": "source/bootybay.py#sloop",
+    "style": "stylized-low-poly",
+    "subcategory": "sloop",
+    "tags": [
+      "sail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "pirate",
+      "fish"
+    ],
+    "triangles": 716,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

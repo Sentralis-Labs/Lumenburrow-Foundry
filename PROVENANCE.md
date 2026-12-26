@@ -621,3 +621,10 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Retro Planetarium Theater | source/skyseat.py, source/mesh.py | Original AI-assisted Retro Planetarium Theater artwork. No third-party material. |
 | Retro Space Science Exhibits | source/orbitshow.py, source/mesh.py | Original AI-assisted Retro Space Science Exhibits artwork. No third-party material. |
 | Planetarium Sprites | source/starpass.py | Original AI-assisted Planetarium Sprites artwork. No third-party material. The orbit loop extends the satellite and the atlas combines the individual sprites. |
+| Cartoon Pirate Fish Crew | source/finmate.py, source/mesh.py | Original AI-assisted Cartoon Pirate Fish Crew artwork. No third-party material. |
+| Cartoon Pirate Skiffs | source/bootybay.py, source/mesh.py | Original AI-assisted Cartoon Pirate Skiffs artwork. No third-party material. |
+| Pirate Fish Sprites | source/finflag.py | Original AI-assisted Pirate Fish Sprites artwork. No third-party material. The salute loop extends the captain and the atlas combines the individual sprites. |
+| Grain Field Tractor Track Tiles | source/stubblelane.py | Original AI-assisted Grain Field Tractor Track Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Fairy Post Garden Path Tiles | source/mossletter.py | Original AI-assisted Fairy Post Garden Path Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Planetarium Star Map Tiles | source/orbitchart.py | Original AI-assisted Planetarium Star Map Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Pirate Skiff Channel Tiles | source/reefrun.py | Original AI-assisted Pirate Skiff Channel Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |

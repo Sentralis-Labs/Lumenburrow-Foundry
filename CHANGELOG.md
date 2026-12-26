@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Cartoon Pirate Fish Crew, Cartoon Pirate Skiffs, Pirate Fish Sprites, Grain Field Tractor Track Tiles, Fairy Post Garden Path Tiles, Planetarium Star Map Tiles, Pirate Skiff Channel Tiles.
+
 - Added Cozy Flower Fairy Cottages, Cozy Fairy Couriers, Fairy Post Sprites, Retro Planetarium Theater, Retro Space Science Exhibits, Planetarium Sprites.
 
 - Added Modern Grain Farm Vehicles, Modern Grain Elevator Yard, Grain Farm Machinery Sprites, Rainforest Wildlife Animations, Orchestra Animations, Orbital Maintenance Robot Animations.
