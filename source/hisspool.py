@@ -71,6 +71,8 @@ for index, name in enumerate(["geyser","terraces","cones","twins","basalt","cros
         for i in (6,14,22):line([(i,24),(i+3,17),(i-1,12),(i+2,5)],mint,3)
     elif name=="newt":
         line([(5,22),(17,21),(24,15),(18,10)],blue,5)
+        oval(12,13,8,10,jade)
+        for x in (9,19):rect(x,17,4,3,mint)
         for y in (6,10,14):rect(4,y,21,2,coral)
         oval(8,5,13,12,jade)
         for x in (10,17):rect(x,9,2,3,ink)
@@ -79,9 +81,10 @@ for index, name in enumerate(["geyser","terraces","cones","twins","basalt","cros
         oval(4,8,17,16,ochre)
         oval(7,11,11,10,cream)
         oval(10,13,6,6,clay)
-        for x in (22,26):
+        for x in (21,26):
             rect(x,11,2,12,jade)
-            rect(x-1,9,4,4,blue)
+            rect(x-1,9,4,4,mint)
+            rect(x,10,2,2,ink)
     elif name=="crab":
         for y in (15,19,23):rect(5,y,22,2,clay)
         oval(7,11,18,13,coral)
