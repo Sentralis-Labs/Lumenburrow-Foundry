@@ -136,9 +136,9 @@ for index, name in enumerate(["crane","lock","tide","hoist","spool","drawbridge"
             line([(16,11),(16+u*3,11+v*2)],amber,3)
             oval(13,8,6,6,white)
         else:
-            rect(14+u,3,3,18+v,steel)
+            rect(14+u,3,3,20+v,steel)
             rect(9+u,12+v,13,3,amber)
-            line([(7+u,18+v),(15+u,24+v),(24+u,18+v)],night,4)
+            line([(8+u,17+v),(15+u,22+v),(23+u,17+v)],night,4)
             waves(23)
     animate(0)
     bounds = cell.getbbox()
