@@ -1,5 +1,5 @@
 """Cartoon Street Food Trucks. Six serving vehicles with rooftop signs."""
-from source.mesh import pot,rod,box,palette
+from source.mesh import pot,rod,box,palette,loft
 from math import sin,cos,pi
 palette.extend("201530 592448 9e2949 e1374a ff795e ffaf31 ffe64e fff9d7 194d47 15964e 96d835 31d9ce 333183 7450bb ed559a ffc4bf".split())
 theme=["cartoon","street","food"]
@@ -41,10 +41,12 @@ def truck(c):
 
 def taco():
     truck(19)
-    for y in (-.064,.187):
-        rod((.626,y,3.262),(.626,y-.123,3.262),.659,21,10)
+    for y in (-.127,.236):
+        loft([[(.626+.861*cos(i*pi/10),d,2.634+.732*sin(i*pi/10)) for i in range(11)] for d in (y,y-.123)],21)
+    for x in (.295,1.029):
+        box(x,-.875,1.629,.428,.221,.286,25)
     for i in range(5):
-        puff(.193+i*.212,-.063,3.835-.033*(2-i)**2,.173,.226,26)
+        puff(.193+i*.212,-.063,3.298-.061*(2-i)**2,.173,.226,26)
 
 
 def burger():
@@ -58,6 +60,7 @@ def burger():
 def ice():
     wheels(.469,.488,.304)
     rod((-.954,-.106,.266),(-.954,.108,.266),.266,16,10)
+    rod((-.954,-.145,.266),(-.954,.141,.266),.129,23,8)
     box(.383,0,.701,1.379,1.071,.726,27)
     box(.383,0,1.072,1.469,1.168,.139,23)
     rod((-.951,0,.251),(-.233,0,.746),.071,17,7)
@@ -79,6 +82,8 @@ def pretzel():
             def knot(k):
                 return s*.267+.326*cos(k*pi/5),.45,2.498+.318*sin(k*pi/5)
             rod(knot(i),knot(i+1),.074,21,6)
+    for s in (-1,1):
+        rod((s*.443,.423,2.672),(-s*.312,.398,2.113),.063,21,6)
     rod((1.021,0,.612),(1.716,0,.497),.081,16,7)
 
 
