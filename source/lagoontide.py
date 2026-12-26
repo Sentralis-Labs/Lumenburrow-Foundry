@@ -30,6 +30,7 @@ for index, name in enumerate(["boat","skiff","taxi","bench","fork","seat","ponto
         y=[18,17,16,15,16,17,18,19][f]
         a=[0,1,2,1,0,-1,-2,-1][f]
         poly([(3,y-a),(8,y+3),(24,y+3),(28,y+a),(23,y+7),(9,y+7)],night)
+        line([(3,y-a),(8,y+3),(24,y+3),(28,y+a)],sun,1)
         line([(25,y+2),(27,y+a-6)],sky)
         rect(12,y-3,3,7,red)
         rect(12,y+1,8,3,red)
@@ -37,6 +38,7 @@ for index, name in enumerate(["boat","skiff","taxi","bench","fork","seat","ponto
     if name=="boat": rock(0)
     elif name=="skiff":
         poly([(3,17),(28,17),(24,24),(8,24)],soil)
+        rect(3,17,26,2,wood)
         for x in (7,16):
             rect(x,10,8,8,wood)
             rect(x+2,10,2,8,sun)
@@ -44,6 +46,7 @@ for index, name in enumerate(["boat","skiff","taxi","bench","fork","seat","ponto
         for x in (9,21): rect(x,8,2,13,wood)
         for i in range(5): rect(6+4*i,7,4,5,sea if i%2 else ivory)
         poly([(3,17),(10,20),(21,20),(28,17),(23,25),(8,25)],night)
+        line([(3,17),(10,20),(21,20),(28,17)],sun,1)
     elif name=="bench":
         for x in (7,22): rect(x,14,3,11,wood)
         rect(4,13,24,5,soil)
@@ -61,6 +64,7 @@ for index, name in enumerate(["boat","skiff","taxi","bench","fork","seat","ponto
     elif name=="pontoon":
         rect(3,18,26,6,wood)
         for x in (6,22):
+            rect(x-1,4,6,24,soil)
             rect(x,5,4,22,red)
             for y in (7,14,21): rect(x,y,4,3,ivory)
     elif name=="steps":
