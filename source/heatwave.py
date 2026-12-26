@@ -96,7 +96,7 @@ for index, name in enumerate(["smoker","sulphur","geyser","tremor","chimney","er
             star(16,16,6,hot,-a)
         else:
             for j in range(16):
-                rect(5+j*7%21,5+(j*11+f*3)%21,2,2,slate if j%3 else rust)
+                rect(5+j*8%21,5+(j*11+f*3)%20,2,2,slate if j%3 else rust)
             rect(5,26,22,2,rock)
     animate(0)
     bounds = cell.getbbox()
