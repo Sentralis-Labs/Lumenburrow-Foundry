@@ -741,3 +741,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Gothic Moth Sanctuary | source/nightspire.py, source/mesh.py | Original AI-assisted Gothic Moth Sanctuary artwork. No third-party material. |
 | Gothic Stained Glass Moths | source/glassmoth.py, source/mesh.py | Original AI-assisted Gothic Stained Glass Moths artwork. No third-party material. |
 | Stained Glass Moth Sprites | source/wingglass.py | Original AI-assisted Stained Glass Moth Sprites artwork. No third-party material. The flutter loop extends the moth and the atlas combines the individual sprites. |
+| Painted Saffron Crocus Farm | source/crocusrow.py, source/mesh.py | Original AI-assisted Painted Saffron Crocus Farm artwork. No third-party material. |
+| Painted Saffron Processing Room | source/stigmatray.py, source/mesh.py | Original AI-assisted Painted Saffron Processing Room artwork. No third-party material. |
+| Saffron Crocus Farm Sprites | source/goldpollen.py | Original AI-assisted Saffron Crocus Farm Sprites artwork. No third-party material. The unfolding loop extends the crocus and the atlas combines the individual sprites. |
+| Cozy Goose Meadow | source/goosegreen.py, source/mesh.py | Original AI-assisted Cozy Goose Meadow artwork. No third-party material. |
+| Cozy Domestic Geese | source/downflock.py, source/mesh.py | Original AI-assisted Cozy Domestic Geese artwork. No third-party material. |
+| Goose Meadow Sprites | source/flockfeed.py | Original AI-assisted Goose Meadow Sprites artwork. No third-party material. The honking loop extends the goose and the atlas combines the individual sprites. |

@@ -1,0 +1,428 @@
+{
+  "downflock.call": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.21234,
+        0.0,
+        -0.37129
+      ],
+      [
+        0.21234,
+        0.898,
+        0.41905
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.416,
+          0
+        ],
+        "size": [
+          0.341,
+          0.832,
+          0.399
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Calling sentinel from Cozy Domestic Geese",
+    "dimensions_m": [
+      0.42468,
+      0.898,
+      0.79034
+    ],
+    "file": "portable/downflock/call.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Calling sentinel",
+    "pivot": "ground",
+    "preview": "previews/downflock/call.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7df41816787160e55a41f4a1f0e33c5f44b56b9c2191c5224480097e73a8a14b",
+    "sockets_m": {},
+    "source": "source/downflock.py#call",
+    "style": "stylized-low-poly",
+    "subcategory": "call",
+    "tags": [
+      "lookout"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "meadow",
+      "goose"
+    ],
+    "triangles": 732,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "downflock.graze": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.1996,
+        0.0,
+        -0.34901
+      ],
+      [
+        0.1996,
+        0.43037,
+        0.53713
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.197,
+          0
+        ],
+        "size": [
+          0.331,
+          0.394,
+          0.512
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Grazing goose from Cozy Domestic Geese",
+    "dimensions_m": [
+      0.3992,
+      0.43037,
+      0.88614
+    ],
+    "file": "portable/downflock/graze.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Grazing goose",
+    "pivot": "ground",
+    "preview": "previews/downflock/graze.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d24259355448b12913c51c48757fcb80bff44165e1a65a328685b2c3a163a9d8",
+    "sockets_m": {},
+    "source": "source/downflock.py#graze",
+    "style": "stylized-low-poly",
+    "subcategory": "graze",
+    "tags": [
+      "forage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "meadow",
+      "goose"
+    ],
+    "triangles": 712,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "downflock.hatch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.11042,
+        0.0,
+        -0.19307
+      ],
+      [
+        0.11042,
+        0.29988,
+        0.20207
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.139,
+          0
+        ],
+        "size": [
+          0.196,
+          0.278,
+          0.292
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Downy gosling from Cozy Domestic Geese",
+    "dimensions_m": [
+      0.22084,
+      0.29988,
+      0.39514
+    ],
+    "file": "portable/downflock/hatch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Downy gosling",
+    "pivot": "ground",
+    "preview": "previews/downflock/hatch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5db343cb1c83f595e592184cfd897394f07cb72dfd9ed58db0151e9b00b81339",
+    "sockets_m": {},
+    "source": "source/downflock.py#hatch",
+    "style": "stylized-low-poly",
+    "subcategory": "hatch",
+    "tags": [
+      "chick"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "meadow",
+      "goose"
+    ],
+    "triangles": 712,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "downflock.rest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.19748,
+        0.0,
+        -0.3453
+      ],
+      [
+        0.27179,
+        0.43642,
+        0.27428
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.17,
+          0
+        ],
+        "size": [
+          0.352,
+          0.34,
+          0.413
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Settled hen from Cozy Domestic Geese",
+    "dimensions_m": [
+      0.46927,
+      0.43642,
+      0.61958
+    ],
+    "file": "portable/downflock/rest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Settled hen",
+    "pivot": "ground",
+    "preview": "previews/downflock/rest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1ca534fd3ce669eca7adc4b992ad0ed51aa4d9a1cf6b1f8b3fa38361fce86410",
+    "sockets_m": {},
+    "source": "source/downflock.py#rest",
+    "style": "stylized-low-poly",
+    "subcategory": "rest",
+    "tags": [
+      "resting"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "meadow",
+      "goose"
+    ],
+    "triangles": 712,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "downflock.stretch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.63775,
+        0.0,
+        -0.37129
+      ],
+      [
+        0.63775,
+        0.76525,
+        0.45182
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3405,
+          0
+        ],
+        "size": [
+          0.373,
+          0.681,
+          0.452
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flight stretch from Cozy Domestic Geese",
+    "dimensions_m": [
+      1.2755,
+      0.76525,
+      0.82311
+    ],
+    "file": "portable/downflock/stretch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flight stretch",
+    "pivot": "ground",
+    "preview": "previews/downflock/stretch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "712aff213b19cdb318ae32b4afc4aac8c28b4524e823f4514b010ad8ca038c25",
+    "sockets_m": {},
+    "source": "source/downflock.py#stretch",
+    "style": "stylized-low-poly",
+    "subcategory": "stretch",
+    "tags": [
+      "wings"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "meadow",
+      "goose"
+    ],
+    "triangles": 792,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "downflock.stride": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.18898,
+        0.0,
+        -0.33045
+      ],
+      [
+        0.18898,
+        0.63666,
+        0.48696
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.293,
+          0
+        ],
+        "size": [
+          0.313,
+          0.586,
+          0.442
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Marching gander from Cozy Domestic Geese",
+    "dimensions_m": [
+      0.37796,
+      0.63666,
+      0.81741
+    ],
+    "file": "portable/downflock/stride.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Marching gander",
+    "pivot": "ground",
+    "preview": "previews/downflock/stride.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e647464e07384a3c76061fedd3c8fa8121ad18251c8e888fe96be3dc6b7f7594",
+    "sockets_m": {},
+    "source": "source/downflock.py#stride",
+    "style": "stylized-low-poly",
+    "subcategory": "stride",
+    "tags": [
+      "walking"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "meadow",
+      "goose"
+    ],
+    "triangles": 712,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

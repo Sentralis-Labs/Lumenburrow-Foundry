@@ -15,6 +15,7 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | [Cozy Cat Familiars](../../showcase/purrward-v0.1.0-contact-sheet.png) | [Models](../../portable/purrward) | [Guide](../../docs/PURRWARD.md) |
 | [Cozy Courier Hat Badges](../../showcase/postpin-v0.1.0-contact-sheet.png) | [Models](../../portable/postpin) | [Guide](../../docs/POSTPIN.md) |
 | [Cozy Courier Parcel Toppers](../../showcase/giftwrap-v0.1.0-contact-sheet.png) | [Models](../../portable/giftwrap) | [Guide](../../docs/GIFTWRAP.md) |
+| [Cozy Domestic Geese](../../showcase/downflock-v0.1.0-contact-sheet.png) | [Models](../../portable/downflock) | [Guide](../../docs/DOWNFLOCK.md) |
 | [Cozy Fairy Couriers](../../showcase/seedwing-v0.1.0-contact-sheet.png) | [Models](../../portable/seedwing) | [Guide](../../docs/SEEDWING.md) |
 | [Cozy Festival Ghosts](../../showcase/sheetfolk-v0.1.0-contact-sheet.png) | [Models](../../portable/sheetfolk) | [Guide](../../docs/SHEETFOLK.md) |
 | [Cozy Frog Band](../../showcase/croakcrew-v0.1.0-contact-sheet.png) | [Models](../../portable/croakcrew) | [Guide](../../docs/CROAKCREW.md) |
@@ -48,6 +49,7 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 | [Cozy Chicken Run](../../showcase/cluckyard-v0.1.0-contact-sheet.png) | [Models](../../portable/cluckyard) | [Guide](../../docs/CLUCKYARD.md) |
 | [Cozy Cod Drying Yard](../../showcase/drycod-v0.1.0-contact-sheet.png) | [Models](../../portable/drycod) | [Guide](../../docs/DRYCOD.md) |
 | [Cozy Croft Pastures](../../showcase/heatherlea-v0.1.0-contact-sheet.png) | [Models](../../portable/heatherlea) | [Guide](../../docs/HEATHERLEA.md) |
+| [Cozy Goose Meadow](../../showcase/goosegreen-v0.1.0-contact-sheet.png) | [Models](../../portable/goosegreen) | [Guide](../../docs/GOOSEGREEN.md) |
 | [Cozy Jam Kitchen](../../showcase/jamleaf-v0.1.0-contact-sheet.png) | [Models](../../portable/jamleaf) | [Guide](../../docs/JAMLEAF.md) |
 | [Cozy Peach Orchard](../../showcase/blushrow-v0.1.0-contact-sheet.png) | [Models](../../portable/blushrow) | [Guide](../../docs/BLUSHROW.md) |
 | [Maple Sap Collection Equipment](../../showcase/maplesap-v0.1.0-contact-sheet.png) | [Models](../../portable/maplesap) | [Guide](../../docs/MAPLESAP.md) |

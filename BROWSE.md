@@ -6,13 +6,13 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [72](#animals-and-characters-3d) | [42](#animals-and-characters-2d) |
+| [Animals and characters](#animals-and-characters) | [73](#animals-and-characters-3d) | [42](#animals-and-characters-2d) |
 | [Architecture and interiors](#architecture-and-interiors) | [99](#architecture-and-interiors-3d) | [19](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [25](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [32](#caves-and-mining-3d) | [9](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [72](#crafts-and-workshops-3d) | [30](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [73](#fantasy-and-magic-3d) | [41](#fantasy-and-magic-2d) |
-| [Farms and food production](#farms-and-food-production) | [94](#farms-and-food-production-3d) | [35](#farms-and-food-production-2d) |
+| [Farms and food production](#farms-and-food-production) | [97](#farms-and-food-production-3d) | [37](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [40](#landscapes-and-trails-3d) | [23](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [41](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [30](#music-and-festivals-3d) | [10](#music-and-festivals-2d) |
@@ -51,6 +51,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cozy Cat Familiars](showcase/purrward-v0.1.0-contact-sheet.png) | [Models](portable/purrward) | [Guide](docs/PURRWARD.md) |
 | [Cozy Courier Hat Badges](showcase/postpin-v0.1.0-contact-sheet.png) | [Models](portable/postpin) | [Guide](docs/POSTPIN.md) |
 | [Cozy Courier Parcel Toppers](showcase/giftwrap-v0.1.0-contact-sheet.png) | [Models](portable/giftwrap) | [Guide](docs/GIFTWRAP.md) |
+| [Cozy Domestic Geese](showcase/downflock-v0.1.0-contact-sheet.png) | [Models](portable/downflock) | [Guide](docs/DOWNFLOCK.md) |
 | [Cozy Fairy Couriers](showcase/seedwing-v0.1.0-contact-sheet.png) | [Models](portable/seedwing) | [Guide](docs/SEEDWING.md) |
 | [Cozy Festival Ghosts](showcase/sheetfolk-v0.1.0-contact-sheet.png) | [Models](portable/sheetfolk) | [Guide](docs/SHEETFOLK.md) |
 | [Cozy Frog Band](showcase/croakcrew-v0.1.0-contact-sheet.png) | [Models](portable/croakcrew) | [Guide](docs/CROAKCREW.md) |
@@ -695,6 +696,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cozy Chicken Run](showcase/cluckyard-v0.1.0-contact-sheet.png) | [Models](portable/cluckyard) | [Guide](docs/CLUCKYARD.md) |
 | [Cozy Cod Drying Yard](showcase/drycod-v0.1.0-contact-sheet.png) | [Models](portable/drycod) | [Guide](docs/DRYCOD.md) |
 | [Cozy Croft Pastures](showcase/heatherlea-v0.1.0-contact-sheet.png) | [Models](portable/heatherlea) | [Guide](docs/HEATHERLEA.md) |
+| [Cozy Goose Meadow](showcase/goosegreen-v0.1.0-contact-sheet.png) | [Models](portable/goosegreen) | [Guide](docs/GOOSEGREEN.md) |
 | [Cozy Jam Kitchen](showcase/jamleaf-v0.1.0-contact-sheet.png) | [Models](portable/jamleaf) | [Guide](docs/JAMLEAF.md) |
 | [Cozy Peach Orchard](showcase/blushrow-v0.1.0-contact-sheet.png) | [Models](portable/blushrow) | [Guide](docs/BLUSHROW.md) |
 | [Cranberry Harvest Beds](showcase/rubyfen-v0.1.0-contact-sheet.png) | [Models](portable/rubyfen) | [Guide](docs/RUBYFEN.md) |
@@ -741,6 +743,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Orchard Fruit Press](showcase/pomerill-v0.1.0-contact-sheet.png) | [Models](portable/pomerill) | [Guide](docs/POMERILL.md) |
 | [Orchard Grafting Workshop](showcase/graftshop-v0.1.0-contact-sheet.png) | [Models](portable/graftshop) | [Guide](docs/GRAFTSHOP.md) |
 | [Orchard Packing Line](showcase/fruitgrade-v0.1.0-contact-sheet.png) | [Models](portable/fruitgrade) | [Guide](docs/FRUITGRADE.md) |
+| [Painted Saffron Crocus Farm](showcase/crocusrow-v0.1.0-contact-sheet.png) | [Models](portable/crocusrow) | [Guide](docs/CROCUSROW.md) |
+| [Painted Saffron Processing Room](showcase/stigmatray-v0.1.0-contact-sheet.png) | [Models](portable/stigmatray) | [Guide](docs/STIGMATRAY.md) |
 | [Peat Harvest Yard](showcase/turfhold-v0.1.0-contact-sheet.png) | [Models](portable/turfhold) | [Guide](docs/TURFHOLD.md) |
 | [Pickling Cellar](showcase/dillcroft-v0.1.0-contact-sheet.png) | [Models](portable/dillcroft) | [Guide](docs/DILLCROFT.md) |
 | [Pomegranate Juice Workshop](showcase/rubypress-v0.1.0-contact-sheet.png) | [Models](portable/rubypress) | [Guide](docs/RUBYPRESS.md) |
@@ -788,6 +792,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Farm Machine Animations](showcase/gearfield-v0.1.0-contact-sheet.png) | [Sprites](portable/gearfield) | [Guide](docs/GEARFIELD.md) |
 | [Farm Worker Animations](showcase/fieldbeat-v0.1.0-contact-sheet.png) | [Sprites](portable/fieldbeat) | [Guide](docs/FIELDBEAT.md) |
 | [Farmyard Sprites](showcase/hedgefield-v0.1.0-contact-sheet.png) | [Sprites](portable/hedgefield) | [Guide](docs/HEDGEFIELD.md) |
+| [Goose Meadow Sprites](showcase/flockfeed-v0.1.0-contact-sheet.png) | [Sprites](portable/flockfeed) | [Guide](docs/FLOCKFEED.md) |
 | [Grain Farm Machinery Sprites](showcase/reelcrop-v0.1.0-contact-sheet.png) | [Sprites](portable/reelcrop) | [Guide](docs/REELCROP.md) |
 | [Grain Field Tractor Track Tiles](showcase/stubblelane-v0.1.0-contact-sheet.png) | [Tiles](portable/stubblelane) | [Guide](docs/STUBBLELANE.md) |
 | [Heathland Beekeeping Sprites](showcase/briarbell-v0.1.0-contact-sheet.png) | [Sprites](portable/briarbell) | [Guide](docs/BRIARBELL.md) |
@@ -809,6 +814,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Pumpkin Patch Fence Tiles](showcase/patchrail-v0.1.0-contact-sheet.png) | [Tiles](portable/patchrail) | [Guide](docs/PATCHRAIL.md) |
 | [Root Cellar Sprites](showcase/croproot-v0.1.0-contact-sheet.png) | [Sprites](portable/croproot) | [Guide](docs/CROPROOT.md) |
 | [Rooted Crop Sprites](showcase/bitgarden-v0.1.0-contact-sheet.png) | [Rooted crops](portable/bitgarden) | [Guide](docs/BITGARDEN.md) |
+| [Saffron Crocus Farm Sprites](showcase/goldpollen-v0.1.0-contact-sheet.png) | [Sprites](portable/goldpollen) | [Guide](docs/GOLDPOLLEN.md) |
 | [Vegetable Preserving Sprites](showcase/jarvine-v0.1.0-contact-sheet.png) | [Sprites](portable/jarvine) | [Guide](docs/JARVINE.md) |
 | [Winter Garden and Pickling Sprites](showcase/frostjar-v0.1.0-contact-sheet.png) | [Sprites](portable/frostjar) | [Guide](docs/FROSTJAR.md) |
 
