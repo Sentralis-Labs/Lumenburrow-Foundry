@@ -30,12 +30,12 @@ for index, name in enumerate(["walker","fork","auger","scan","claw","tank","swee
         stride=(0,2,4,2,0,-2,-4,-2)
         h=f%2
         for s in (-1,1):
-            k=11 if s<0 else 19
-            x=k+s*stride[f]
+            k=10 if s<0 else 20
+            x=k+s*(1+stride[f]//2)
             y=26-(2 if s*stride[(f+2)%8]>0 else 0)
             line([(k,15),(k+2,19+h),(x,y)],slate,4)
             rect(k,17+h,5,4,gold)
-            rect(x-3,y-1,8,4,steel)
+            rect(x-2,y-1,6,4,steel if s<0 else cyan)
         rect(7,5+h,18,12,orange)
         rect(6,5+h,20,3,ivory)
         rect(10,8+h,15,6,night)
