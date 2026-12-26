@@ -97,7 +97,12 @@ for index, name in enumerate(["spiral","twirl","arc","spray","sparkle","trail","
             for j in range(5):disc(*point(a+.37*j,9),1+j%4,teal if j!=3 else plum)
             streak(12+x,24,blue)
         else:
-            star(16,16,12,plum,a,7);star(16,16,8,rose,-a,5);disc(16,16,4,gilt)
+            for j in range(3):
+                u,v=point(a+j*2*pi/3,9)
+                line([(16,16),(u,v)],teal,2)
+                star(u,v,4,rose if j==0 else blue,a)
+            poly([(16,8),(21,16),(16,24),(11,16)],plum)
+            star(16,16,5,frost)
     animate(0)
     bounds = cell.getbbox()
     if not bounds or min(bounds[:2]) < 2 or max(bounds[2:]) > 30:
