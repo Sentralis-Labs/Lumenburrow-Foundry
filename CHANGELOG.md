@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Stylized Hydrothermal Vent Field, Stylized Abyssal Jellyfish, Abyssal Vent Sprites, Painted Flamingo Lagoon, Painted Flamingo Flock, Flamingo Lagoon Sprites, Retro Seaplane Terminal, Retro Floatplane Fleet, Seaplane Terminal Sprites.
+
 - Added Eucalyptus Bush Track Tiles, Counting House Mosaic Tiles, Offshore Wind Cable Tiles, Phoenix Sanctuary Ember Tiles, Canal Survey Chart Tiles, Eucalyptus Woodland Wildlife Animations, Counting House Transaction Effects, Wind Farm Operations Animations, Phoenix Rebirth Effects, Canal Survey Marker Animations.
 
 - Added Cartoon Phoenix Sanctuary, Cartoon Phoenix Flock, Phoenix Sanctuary Sprites, Gothic Canal Map House, Gothic Cartographer Furniture, Canal Map House Sprites.

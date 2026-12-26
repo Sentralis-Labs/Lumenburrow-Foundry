@@ -1,0 +1,452 @@
+{
+  "floatport.canopy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.458,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.229,
+          0
+        ],
+        "size": [
+          3,
+          0.458,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Terminal canopy from Retro Seaplane Terminal",
+    "dimensions_m": [
+      3.0,
+      0.458,
+      3.0
+    ],
+    "file": "portable/floatport/canopy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Terminal canopy",
+    "pivot": "ground",
+    "preview": "previews/floatport/canopy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "acd55c353b126454a9cca94a0139da522232d1aea8efc78fdd13ab75982854e7",
+    "sockets_m": {},
+    "source": "source/floatport.py#canopy",
+    "style": "stylized-low-poly",
+    "subcategory": "canopy",
+    "tags": [
+      "canopy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "seaplane",
+      "lake"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "floatport.counter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.371
+      ],
+      [
+        1.5,
+        2.772,
+        0.491
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.386,
+          0
+        ],
+        "size": [
+          3,
+          2.772,
+          0.636
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Check in bay from Retro Seaplane Terminal",
+    "dimensions_m": [
+      3.0,
+      2.772,
+      0.862
+    ],
+    "file": "portable/floatport/counter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Check in bay",
+    "pivot": "ground",
+    "preview": "previews/floatport/counter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f9b3f0e195e28e0303ac955bc8bfb8a412604c9fd51a1e23cd876ab0a269abe9",
+    "sockets_m": {},
+    "source": "source/floatport.py#counter",
+    "style": "stylized-low-poly",
+    "subcategory": "counter",
+    "tags": [
+      "counter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "seaplane",
+      "lake"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "floatport.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2605
+      ],
+      [
+        1.5,
+        2.772,
+        0.29164
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.356,
+          1.197,
+          0
+        ],
+        "size": [
+          0.288,
+          2.394,
+          0.44
+        ]
+      },
+      {
+        "center": [
+          1.356,
+          1.197,
+          0
+        ],
+        "size": [
+          0.288,
+          2.394,
+          0.44
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.583,
+          0
+        ],
+        "size": [
+          3,
+          0.378,
+          0.478
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Departure gate from Retro Seaplane Terminal",
+    "dimensions_m": [
+      3.0,
+      2.772,
+      0.55214
+    ],
+    "file": "portable/floatport/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Departure gate",
+    "pivot": "ground",
+    "preview": "previews/floatport/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bb34bd6ec316e25707df5c0ea77f1b25e5edd1451f11c7bd60bf4575c6d7dbc2",
+    "sockets_m": {},
+    "source": "source/floatport.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "gate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "seaplane",
+      "lake"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "floatport.pier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.419,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2095,
+          0
+        ],
+        "size": [
+          3,
+          0.419,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pontoon deck from Retro Seaplane Terminal",
+    "dimensions_m": [
+      3.0,
+      0.419,
+      3.0
+    ],
+    "file": "portable/floatport/pier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pontoon deck",
+    "pivot": "ground",
+    "preview": "previews/floatport/pier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9724bd3c6a59973b7d35a0b78761028d4d63efe850156b26922eb3c046e1f10c",
+    "sockets_m": {},
+    "source": "source/floatport.py#pier",
+    "style": "stylized-low-poly",
+    "subcategory": "pier",
+    "tags": [
+      "deck"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "seaplane",
+      "lake"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "floatport.screen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2605
+      ],
+      [
+        1.5,
+        2.772,
+        0.265
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.386,
+          0
+        ],
+        "size": [
+          3,
+          2.772,
+          0.446
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Route board wall from Retro Seaplane Terminal",
+    "dimensions_m": [
+      3.0,
+      2.772,
+      0.5255
+    ],
+    "file": "portable/floatport/screen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Route board wall",
+    "pivot": "ground",
+    "preview": "previews/floatport/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "806d8b6f826128fc837e303a04d9fe1bcdb728d3fe23186ea4f4353e134e7a4f",
+    "sockets_m": {},
+    "source": "source/floatport.py#screen",
+    "style": "stylized-low-poly",
+    "subcategory": "screen",
+    "tags": [
+      "board"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "seaplane",
+      "lake"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "floatport.window": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2605
+      ],
+      [
+        1.5,
+        2.772,
+        0.3115
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.386,
+          0
+        ],
+        "size": [
+          3,
+          2.772,
+          0.44
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lake panorama window from Retro Seaplane Terminal",
+    "dimensions_m": [
+      3.0,
+      2.772,
+      0.572
+    ],
+    "file": "portable/floatport/window.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lake panorama window",
+    "pivot": "ground",
+    "preview": "previews/floatport/window.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "03372083ea548ea9e3d30b5228f247153946fe2a89084df0195049bdc2e30e75",
+    "sockets_m": {},
+    "source": "source/floatport.py#window",
+    "style": "stylized-low-poly",
+    "subcategory": "window",
+    "tags": [
+      "window"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "seaplane",
+      "lake"
+    ],
+    "triangles": 188,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
