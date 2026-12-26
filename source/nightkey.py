@@ -57,7 +57,7 @@ for index, name in enumerate(["vacancy","key","hanger","bell","ice","linen","cup
     elif name=="ice":
         rect(6,12,20,16,sea)
         for x,y in ((6,6),(17,4),(13,9)):
-            rect(x,y,9,9,foam)
+            rect(x,y,9,9,mint)
             rect(x+1,y+1,5,2,cream)
         rect(5,14,22,4,mint)
         rect(9,19,3,7,foam)
@@ -76,7 +76,7 @@ for index, name in enumerate(["vacancy","key","hanger","bell","ice","linen","cup
         oval(3,12,26,16,sea)
         oval(3,10,26,15,mint)
         oval(8,13,16,8,foam)
-        for x,y in ((5,6),(12,3),(21,5)): oval(x,y,5,5,cream)
+        for x,y in ((5,6),(12,3),(21,5)): oval(x,y,5,5,sea)
     elif name=="dryer":
         rect(10,13,6,15,red)
         oval(4,5,18,15,coral)
@@ -105,12 +105,12 @@ for index, name in enumerate(["vacancy","key","hanger","bell","ice","linen","cup
     elif name=="pool":
         for y in (18,23): line([(3,y),(9,y+3),(16,y),(22,y+3),(28,y)],mint,3)
         for x in (6,19): line([(x,10),(x,6),(x+5,6),(x+5,21)],sea,3)
-        for y in (11,16): rect(11,y,14,2,foam)
+        for y in (11,16): rect(11,y,14,2,navy)
     elif name=="shower":
         line([(5,27),(5,6),(18,6),(18,11)],mint,4)
         oval(11,9,15,8,sea)
         for x in (13,18,23):
-            for y in (18,24): rect(x,y,2,4,foam)
+            for y in (18,24): rect(x,y,2,4,sea)
     elif name=="parking":
         rect(14,18,4,11,navy)
         rect(6,3,20,20,sea)
@@ -120,8 +120,8 @@ for index, name in enumerate(["vacancy","key","hanger","bell","ice","linen","cup
     else:
         rect(3,7,26,18,wine)
         rect(5,9,22,14,coral)
-        line([(8,16),(24,16)],cream,3)
-        line([(18,11),(24,16),(18,21)],cream,3)
+        rect(8,15,16,3,navy)
+        line([(18,11),(24,16),(18,21)],navy,3)
     bounds = cell.getbbox()
     if not bounds or min(bounds[:2]) < 2 or max(bounds[2:]) > 30:
         raise ValueError(name)
