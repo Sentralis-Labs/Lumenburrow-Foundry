@@ -23,3 +23,10 @@ Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Painted Alien Wildlife](../../showcase/xenobeast-v0.1.0-contact-sheet.png) | [Models](../../portable/xenobeast) | [Guide](../../docs/XENOBEAST.md) |
+| [Painted Palace Birds](../../showcase/plumebird-v0.1.0-contact-sheet.png) | [Models](../../portable/plumebird) | [Guide](../../docs/PLUMEBIRD.md) |
+
+## Architecture and interiors
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Painted Peacock Palace](../../showcase/plumegate-v0.1.0-contact-sheet.png) | [Models](../../portable/plumegate) | [Guide](../../docs/PLUMEGATE.md) |

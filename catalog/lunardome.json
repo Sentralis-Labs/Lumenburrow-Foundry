@@ -1,0 +1,434 @@
+{
+  "lunardome.beacon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0445,
+        0,
+        -0.746
+      ],
+      [
+        1.0445,
+        3.676,
+        0.746
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.455,
+          0
+        ],
+        "size": [
+          0.986,
+          2.91,
+          0.988
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Landing beacon from Retro Lunar Outpost",
+    "dimensions_m": [
+      2.089,
+      3.676,
+      1.492
+    ],
+    "file": "portable/lunardome/beacon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Landing beacon",
+    "pivot": "ground",
+    "preview": "previews/lunardome/beacon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3c0b9053fdefe9c4b4347b3beb6dc5b8de31cbf7c31138940aa605cb741d0c20",
+    "sockets_m": {},
+    "source": "source/lunardome.py#beacon",
+    "style": "stylized-low-poly",
+    "subcategory": "beacon",
+    "tags": [
+      "light",
+      "tower"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "lunar",
+      "survey"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lunardome.dish": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.319,
+        0,
+        -0.79794
+      ],
+      [
+        1.319,
+        3.04988,
+        1.28867
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0895,
+          0
+        ],
+        "size": [
+          1.26,
+          2.179,
+          1.218
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tracking dish from Retro Lunar Outpost",
+    "dimensions_m": [
+      2.638,
+      3.04988,
+      2.08661
+    ],
+    "file": "portable/lunardome/dish.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tracking dish",
+    "pivot": "ground",
+    "preview": "previews/lunardome/dish.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e87542d85cbe5922fdcb90c333eae852268c90bae695afc176767f752eed8542",
+    "sockets_m": {},
+    "source": "source/lunardome.py#dish",
+    "style": "stylized-low-poly",
+    "subcategory": "dish",
+    "tags": [
+      "antenna",
+      "receiver"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "lunar",
+      "survey"
+    ],
+    "triangles": 356,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lunardome.dome": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.64,
+        0,
+        -1.64
+      ],
+      [
+        1.64,
+        2.707,
+        1.9865
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2485,
+          0
+        ],
+        "size": [
+          2.92,
+          2.497,
+          3.04
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Research dome from Retro Lunar Outpost",
+    "dimensions_m": [
+      3.28,
+      2.707,
+      3.6265
+    ],
+    "file": "portable/lunardome/dome.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Research dome",
+    "pivot": "ground",
+    "preview": "previews/lunardome/dome.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0b4daf7b5b59bf0d5f20c1f40eaa8aabe2de5549747fbf3d529dc7cdf79b05fe",
+    "sockets_m": {},
+    "source": "source/lunardome.py#dome",
+    "style": "stylized-low-poly",
+    "subcategory": "dome",
+    "tags": [
+      "sealed",
+      "lab"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "lunar",
+      "survey"
+    ],
+    "triangles": 764,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lunardome.lock": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1315,
+        0.0,
+        -0.68
+      ],
+      [
+        1.1315,
+        2.183,
+        0.9555
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0035,
+          0
+        ],
+        "size": [
+          2.123,
+          2.007,
+          1.434
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sample lock from Retro Lunar Outpost",
+    "dimensions_m": [
+      2.263,
+      2.183,
+      1.6355
+    ],
+    "file": "portable/lunardome/lock.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sample lock",
+    "pivot": "ground",
+    "preview": "previews/lunardome/lock.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "41b6c648a8bca70e40dd0ba53b18ea4225f338fe3631f803daacb5e1154126ad",
+    "sockets_m": {},
+    "source": "source/lunardome.py#lock",
+    "style": "stylized-low-poly",
+    "subcategory": "lock",
+    "tags": [
+      "round",
+      "hatch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "lunar",
+      "survey"
+    ],
+    "triangles": 312,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lunardome.oxygen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.412,
+        0.0,
+        -0.761
+      ],
+      [
+        1.412,
+        2.826,
+        0.798
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.31,
+          0
+        ],
+        "size": [
+          2.71,
+          2.62,
+          1.345
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Oxygen farm from Retro Lunar Outpost",
+    "dimensions_m": [
+      2.824,
+      2.826,
+      1.559
+    ],
+    "file": "portable/lunardome/oxygen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Oxygen farm",
+    "pivot": "ground",
+    "preview": "previews/lunardome/oxygen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9347f52e22f0958c51e460070f10ea25d919048cdf239c3cd189b24ba216415f",
+    "sockets_m": {},
+    "source": "source/lunardome.py#oxygen",
+    "style": "stylized-low-poly",
+    "subcategory": "oxygen",
+    "tags": [
+      "tanks",
+      "gas"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "lunar",
+      "survey"
+    ],
+    "triangles": 724,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "lunardome.solar": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.022,
+        0.0,
+        -0.8725
+      ],
+      [
+        2.022,
+        1.943,
+        0.8725
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7715,
+          0
+        ],
+        "size": [
+          1.136,
+          1.543,
+          1.026
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Solar field from Retro Lunar Outpost",
+    "dimensions_m": [
+      4.044,
+      1.943,
+      1.745
+    ],
+    "file": "portable/lunardome/solar.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Solar field",
+    "pivot": "ground",
+    "preview": "previews/lunardome/solar.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b572f2541a4e41087d72f905c151edddfa93fa9f47aedb455d8f91a0a1ca6d57",
+    "sockets_m": {},
+    "source": "source/lunardome.py#solar",
+    "style": "stylized-low-poly",
+    "subcategory": "solar",
+    "tags": [
+      "power",
+      "panels"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "lunar",
+      "survey"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

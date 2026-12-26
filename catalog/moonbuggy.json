@@ -1,0 +1,434 @@
+{
+  "moonbuggy.drill": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.40262,
+        0.0,
+        -0.975
+      ],
+      [
+        2.07,
+        2.886,
+        0.975
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.896,
+          0
+        ],
+        "size": [
+          2.84,
+          1.792,
+          1.502
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Core driller from Retro Lunar Rovers",
+    "dimensions_m": [
+      3.47262,
+      2.886,
+      1.95
+    ],
+    "file": "portable/moonbuggy/drill.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Core driller",
+    "pivot": "ground",
+    "preview": "previews/moonbuggy/drill.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7ed2fda367379939ae9e911d02198431c0ebff34b05a1c1ebe1c2cc2508e06de",
+    "sockets_m": {},
+    "source": "source/moonbuggy.py#drill",
+    "style": "stylized-low-poly",
+    "subcategory": "drill",
+    "tags": [
+      "auger",
+      "mast"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "lunar",
+      "survey"
+    ],
+    "triangles": 744,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moonbuggy.plow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.321,
+        0.0,
+        -1.147
+      ],
+      [
+        1.65649,
+        1.922,
+        1.147
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7625,
+          0
+        ],
+        "size": [
+          3.458,
+          1.525,
+          1.921
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Regolith plow from Retro Lunar Rovers",
+    "dimensions_m": [
+      3.97749,
+      1.922,
+      2.294
+    ],
+    "file": "portable/moonbuggy/plow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Regolith plow",
+    "pivot": "ground",
+    "preview": "previews/moonbuggy/plow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a47a324cf40aae34a6364f9ebff8d9c1a6b945efb2491651ccd0e0bfc5726e38",
+    "sockets_m": {},
+    "source": "source/moonbuggy.py#plow",
+    "style": "stylized-low-poly",
+    "subcategory": "plow",
+    "tags": [
+      "blade",
+      "scraper"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "lunar",
+      "survey"
+    ],
+    "triangles": 796,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moonbuggy.relay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.28277,
+        0.0,
+        -0.901
+      ],
+      [
+        1.28277,
+        2.777,
+        0.901
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6935,
+          0
+        ],
+        "size": [
+          2.211,
+          1.387,
+          1.397
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Signal relay from Retro Lunar Rovers",
+    "dimensions_m": [
+      2.56554,
+      2.777,
+      1.802
+    ],
+    "file": "portable/moonbuggy/relay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Signal relay",
+    "pivot": "ground",
+    "preview": "previews/moonbuggy/relay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7b597c3311b271528aaef01972fc9a1acb861700993ac3bb5ed9dbd686fd4cb0",
+    "sockets_m": {},
+    "source": "source/moonbuggy.py#relay",
+    "style": "stylized-low-poly",
+    "subcategory": "relay",
+    "tags": [
+      "remote",
+      "dish"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "lunar",
+      "survey"
+    ],
+    "triangles": 656,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moonbuggy.rescue": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.80659,
+        0.0,
+        -1.056
+      ],
+      [
+        1.80659,
+        2.301,
+        1.056
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0055,
+          0
+        ],
+        "size": [
+          3.288,
+          2.011,
+          1.69
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rescue carrier from Retro Lunar Rovers",
+    "dimensions_m": [
+      3.61318,
+      2.301,
+      2.112
+    ],
+    "file": "portable/moonbuggy/rescue.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rescue carrier",
+    "pivot": "ground",
+    "preview": "previews/moonbuggy/rescue.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e453b861e6c32ba46def7a812ac99778ae60dd729ee4143a19dc209512bc1aa7",
+    "sockets_m": {},
+    "source": "source/moonbuggy.py#rescue",
+    "style": "stylized-low-poly",
+    "subcategory": "rescue",
+    "tags": [
+      "crew",
+      "transport"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "lunar",
+      "survey"
+    ],
+    "triangles": 616,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moonbuggy.scout": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.08765,
+        0.0,
+        -0.859
+      ],
+      [
+        1.08765,
+        2.028,
+        0.859
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.504,
+          0
+        ],
+        "size": [
+          2.083,
+          1.008,
+          1.477
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flag scout from Retro Lunar Rovers",
+    "dimensions_m": [
+      2.1753,
+      2.028,
+      1.718
+    ],
+    "file": "portable/moonbuggy/scout.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flag scout",
+    "pivot": "ground",
+    "preview": "previews/moonbuggy/scout.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3ae68ee5277c9c8ccae4409718721b212f414543d5c296f7652780d4d1b22a86",
+    "sockets_m": {},
+    "source": "source/moonbuggy.py#scout",
+    "style": "stylized-low-poly",
+    "subcategory": "scout",
+    "tags": [
+      "open",
+      "seat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "lunar",
+      "survey"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "moonbuggy.tanker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.76469,
+        0.0,
+        -1.034
+      ],
+      [
+        1.76469,
+        2.117,
+        1.034
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.948,
+          0
+        ],
+        "size": [
+          3.206,
+          1.896,
+          1.74
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Coolant tanker from Retro Lunar Rovers",
+    "dimensions_m": [
+      3.52938,
+      2.117,
+      2.068
+    ],
+    "file": "portable/moonbuggy/tanker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Coolant tanker",
+    "pivot": "ground",
+    "preview": "previews/moonbuggy/tanker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6c89d7009eaed07bfe8d770d91ae31441a149743930070fdcb2e99f0d1939023",
+    "sockets_m": {},
+    "source": "source/moonbuggy.py#tanker",
+    "style": "stylized-low-poly",
+    "subcategory": "tanker",
+    "tags": [
+      "six",
+      "wheels"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "lunar",
+      "survey"
+    ],
+    "triangles": 868,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

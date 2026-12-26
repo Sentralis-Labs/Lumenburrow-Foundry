@@ -460,3 +460,12 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Painted Alien Garden | source/xenobloom.py, source/mesh.py | Original AI-assisted Painted Alien Garden artwork. No third-party material. |
 | Painted Alien Wildlife | source/xenobeast.py, source/mesh.py | Original AI-assisted Painted Alien Wildlife artwork. No third-party material. |
 | Alien Garden Sprites | source/sporepop.py | Original AI-assisted Alien Garden Sprites artwork. No third-party material. The opening loop extends the bloom and the atlas combines the individual sprites. |
+| Retro Lunar Outpost | source/lunardome.py, source/mesh.py | Original AI-assisted Retro Lunar Outpost artwork. No third-party material. |
+| Retro Lunar Rovers | source/moonbuggy.py, source/mesh.py | Original AI-assisted Retro Lunar Rovers artwork. No third-party material. |
+| Lunar Survey Sprites | source/lunascan.py | Original AI-assisted Lunar Survey Sprites artwork. No third-party material. The sweeping loop extends the scanner and the atlas combines the individual sprites. |
+| Cartoon Monster Classroom | source/deskfang.py, source/mesh.py | Original AI-assisted Cartoon Monster Classroom artwork. No third-party material. |
+| Cartoon Monster Students | source/pupilpod.py, source/mesh.py | Original AI-assisted Cartoon Monster Students artwork. No third-party material. |
+| Monster School Sprites | source/blinkbook.py | Original AI-assisted Monster School Sprites artwork. No third-party material. The blinking loop extends the book and the atlas combines the individual sprites. |
+| Painted Peacock Palace | source/plumegate.py, source/mesh.py | Original AI-assisted Painted Peacock Palace artwork. No third-party material. |
+| Painted Palace Birds | source/plumebird.py, source/mesh.py | Original AI-assisted Painted Palace Birds artwork. No third-party material. |
+| Peacock Palace Sprites | source/plumefan.py | Original AI-assisted Peacock Palace Sprites artwork. No third-party material. The display loop extends the peacock and the atlas combines the individual sprites. |

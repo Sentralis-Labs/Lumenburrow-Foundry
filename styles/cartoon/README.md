@@ -11,6 +11,7 @@ Exaggerated silhouettes, expressive faces and oversized shoes give static charac
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Cartoon Fruit Parade](../../showcase/fruitmarch-v0.1.0-contact-sheet.png) | [Models](../../portable/fruitmarch) | [Guide](../../docs/FRUITMARCH.md) |
+| [Cartoon Monster Students](../../showcase/pupilpod-v0.1.0-contact-sheet.png) | [Models](../../portable/pupilpod) | [Guide](../../docs/PUPILPOD.md) |
 | [Cartoon Street Food Vendors](../../showcase/curbcrew-v0.1.0-contact-sheet.png) | [Models](../../portable/curbcrew) | [Guide](../../docs/CURBCREW.md) |
 
 ## Shops and hospitality
@@ -18,3 +19,9 @@ Exaggerated silhouettes, expressive faces and oversized shoes give static charac
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Cartoon Street Food Trucks](../../showcase/foodwheels-v0.1.0-contact-sheet.png) | [Models](../../portable/foodwheels) | [Guide](../../docs/FOODWHEELS.md) |
+
+## Architecture and interiors
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Cartoon Monster Classroom](../../showcase/deskfang-v0.1.0-contact-sheet.png) | [Models](../../portable/deskfang) | [Guide](../../docs/DESKFANG.md) |
