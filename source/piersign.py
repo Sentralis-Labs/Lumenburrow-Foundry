@@ -28,7 +28,7 @@ for i, name in enumerate(["lake","north","east","ne","south","vertical","se","we
             c=water
             if inside and (y*2+x//6)%13==0:c=wake
             if d<=19:c=pile
-            if d<=15:c=planks if (x if u>v else y)%4 else pile
+            if d<=15:c=planks if inside and (x if u>v else y)%4 else pile
             if d==13:c=flare
             if d<=1:c=stripe
             draw.point((x,y),fill=c)
