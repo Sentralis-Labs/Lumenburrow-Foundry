@@ -69,7 +69,7 @@ for index, name in enumerate(["load","boom","reach","retract","basket","fork","l
         rect(14,11,4,9,shine);rect(14,22,4,3,shine)
     elif name=="tilt":
         line([(6,7),(12,25),(27,19)],edge,4)
-        arrow(19,9,1,0,body)
+        arrow(17,9,1,0,body)
     elif name=="ground":
         arrow(16,11,0,1,go);rect(4,24,24,4,edge)
     elif name=="stabilizer":
