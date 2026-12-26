@@ -268,6 +268,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cartoon Street Food Vendors](showcase/curbcrew-v0.1.0-contact-sheet.png) · [Models](portable/curbcrew) · [Demo](previews/curbcrew/curbcrew-v0.1.0-preview.png) · [Guide](docs/CURBCREW.md)
 
+[Cartoon Tide Pool Friends](showcase/tinyfins-v0.1.0-contact-sheet.png) · [Models](portable/tinyfins) · [Demo](previews/tinyfins/tinyfins-v0.1.0-preview.png) · [Guide](docs/TINYFINS.md)
+
+[Cartoon Tide Pool Playground](showcase/shellcove-v0.1.0-contact-sheet.png) · [Models](portable/shellcove) · [Demo](previews/shellcove/shellcove-v0.1.0-preview.png) · [Guide](docs/SHELLCOVE.md)
+
 [Carved Moorland Megaliths](showcase/greywold-v0.1.0-contact-sheet.png) · [Models](portable/greywold) · [Demo](previews/greywold/greywold-v0.1.0-preview.png) · [Guide](docs/GREYWOLD.md)
 
 [Castle Drawbridge Machinery](showcase/latchspan-v0.1.0-contact-sheet.png) · [Models](portable/latchspan) · [Demo](previews/latchspan/latchspan-v0.1.0-preview.png) · [Guide](docs/LATCHSPAN.md)
@@ -485,6 +489,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Dairy Washroom and Butter Churn](showcase/scaldbeck-v0.1.0-contact-sheet.png) · [Models](portable/scaldbeck) · [Demo](previews/scaldbeck/scaldbeck-v0.1.0-preview.png) · [Guide](docs/SCALDBECK.md)
 
 [Date Palm Oasis](showcase/dateloom-v0.1.0-contact-sheet.png) · [Models](portable/dateloom) · [Demo](previews/dateloom/dateloom-v0.1.0-preview.png) · [Guide](docs/DATELOOM.md)
+
+[Deep Sea Research Sprites](showcase/divepanel-v0.1.0-contact-sheet.png) · [Sprites](portable/divepanel) · [Godot render](previews/divepanel/divepanel-v0.1.0-showcase.png) · [Setup](docs/DIVEPANEL.md)
 
 [Desert Caravan Equipment](showcase/saffronway-v0.1.0-contact-sheet.png) · [Models](portable/saffronway) · [Demo](previews/saffronway/saffronway-v0.1.0-preview.png) · [Guide](docs/SAFFRONWAY.md)
 
@@ -1442,6 +1448,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Reed Boat and Ferry Landing](showcase/rushwing-v0.1.0-contact-sheet.png) · [Models](portable/rushwing) · [Demo](previews/rushwing/rushwing-v0.1.0-preview.png) · [Guide](docs/RUSHWING.md)
 
+[Retro Deep Sea Laboratory](showcase/trenchlab-v0.1.0-contact-sheet.png) · [Models](portable/trenchlab) · [Demo](previews/trenchlab/trenchlab-v0.1.0-preview.png) · [Guide](docs/TRENCHLAB.md)
+
 [Retro Lunar Outpost](showcase/lunardome-v0.1.0-contact-sheet.png) · [Models](portable/lunardome) · [Demo](previews/lunardome/lunardome-v0.1.0-preview.png) · [Guide](docs/LUNARDOME.md)
 
 [Retro Lunar Rovers](showcase/moonbuggy-v0.1.0-contact-sheet.png) · [Models](portable/moonbuggy) · [Demo](previews/moonbuggy/moonbuggy-v0.1.0-preview.png) · [Guide](docs/MOONBUGGY.md)
@@ -1449,6 +1457,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Retro Orbital Shuttle Fleet](showcase/orbitfleet-v0.1.0-contact-sheet.png) · [Models](portable/orbitfleet) · [Demo](previews/orbitfleet/orbitfleet-v0.1.0-preview.png) · [Guide](docs/ORBITFLEET.md)
 
 [Retro Orbital Terminal](showcase/orbitgate-v0.1.0-contact-sheet.png) · [Models](portable/orbitgate) · [Demo](previews/orbitgate/orbitgate-v0.1.0-preview.png) · [Guide](docs/ORBITGATE.md)
+
+[Retro Research Submersibles](showcase/finpod-v0.1.0-contact-sheet.png) · [Models](portable/finpod) · [Demo](previews/finpod/finpod-v0.1.0-preview.png) · [Guide](docs/FINPOD.md)
 
 [Retro Robot Maintenance Bay](showcase/botbay-v0.1.0-contact-sheet.png) · [Models](portable/botbay) · [Demo](previews/botbay/botbay-v0.1.0-preview.png) · [Guide](docs/BOTBAY.md)
 
@@ -1753,6 +1763,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Tidal Channel Tiles](showcase/mudrun-v0.1.0-contact-sheet.png) · [Channel tiles](portable/mudrun) · [Godot render](previews/mudrun/mudrun-v0.1.0-showcase.png) · [Setup](docs/MUDRUN.md)
 
 [Tidal Restoration Nursery](showcase/propbank-v0.1.0-contact-sheet.png) · [Models](portable/propbank) · [Demo](previews/propbank/propbank-v0.1.0-preview.png) · [Guide](docs/PROPBANK.md)
+
+[Tide Pool Playground Sprites](showcase/saltstar-v0.1.0-contact-sheet.png) · [Sprites](portable/saltstar) · [Godot render](previews/saltstar/saltstar-v0.1.0-showcase.png) · [Setup](docs/SALTSTAR.md)
 
 [Tide Pool Wildlife Sprites](showcase/tidebrim-v0.1.0-contact-sheet.png) · [Sprites](portable/tidebrim) · [Godot render](previews/tidebrim/tidebrim-v0.1.0-showcase.png) · [Setup](docs/TIDEBRIM.md)
 

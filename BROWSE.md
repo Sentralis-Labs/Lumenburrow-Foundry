@@ -6,7 +6,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [39](#animals-and-characters-3d) | [32](#animals-and-characters-2d) |
+| [Animals and characters](#animals-and-characters) | [40](#animals-and-characters-3d) | [32](#animals-and-characters-2d) |
 | [Architecture and interiors](#architecture-and-interiors) | [79](#architecture-and-interiors-3d) | [11](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [24](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [31](#caves-and-mining-3d) | [8](#caves-and-mining-2d) |
@@ -21,7 +21,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Roads and transportation](#roads-and-transportation) | [49](#roads-and-transportation-3d) | [14](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [40](#shops-and-hospitality-3d) | [11](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [34](#sports-and-recreation-3d) | [12](#sports-and-recreation-2d) |
-| [Waterways and seafaring](#waterways-and-seafaring) | [41](#waterways-and-seafaring-3d) | [16](#waterways-and-seafaring-2d) |
+| [Waterways and seafaring](#waterways-and-seafaring) | [44](#waterways-and-seafaring-3d) | [18](#waterways-and-seafaring-2d) |
 
 ## Animals and characters
 
@@ -38,6 +38,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cartoon Fruit Parade](showcase/fruitmarch-v0.1.0-contact-sheet.png) | [Models](portable/fruitmarch) | [Guide](docs/FRUITMARCH.md) |
 | [Cartoon Monster Students](showcase/pupilpod-v0.1.0-contact-sheet.png) | [Models](portable/pupilpod) | [Guide](docs/PUPILPOD.md) |
 | [Cartoon Street Food Vendors](showcase/curbcrew-v0.1.0-contact-sheet.png) | [Models](portable/curbcrew) | [Guide](docs/CURBCREW.md) |
+| [Cartoon Tide Pool Friends](showcase/tinyfins-v0.1.0-contact-sheet.png) | [Models](portable/tinyfins) | [Guide](docs/TINYFINS.md) |
 | [Castle Hounds](showcase/houndpack-v0.1.0-contact-sheet.png) | [Models](portable/houndpack) | [Guide](docs/HOUNDPACK.md) |
 | [Cliff Griffin Characters](showcase/crownclaw-v0.1.0-contact-sheet.png) | [Models](portable/crownclaw) | [Guide](docs/CROWNCLAW.md) |
 | [Cozy Panda Family](showcase/pandakin-v0.1.0-contact-sheet.png) | [Models](portable/pandakin) | [Guide](docs/PANDAKIN.md) |
@@ -1239,6 +1240,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Canal Narrowboat Exterior](showcase/rushcabin-v0.1.0-contact-sheet.png) | [Models](portable/rushcabin) | [Guide](docs/RUSHCABIN.md) |
 | [Canal Towpath Modules](showcase/lockbend-v0.1.0-contact-sheet.png) | [Models](portable/lockbend) | [Guide](docs/LOCKBEND.md) |
 | [Canal Walls and Stairs](showcase/tidemark-v0.1.0-contact-sheet.png) | [Models](portable/tidemark) | [Guide](docs/TIDEMARK.md) |
+| [Cartoon Tide Pool Playground](showcase/shellcove-v0.1.0-contact-sheet.png) | [Models](portable/shellcove) | [Guide](docs/SHELLCOVE.md) |
 | [Cold Water Kelp Forest](showcase/goldcurrent-v0.1.0-contact-sheet.png) | [Models](portable/goldcurrent) | [Guide](docs/GOLDCURRENT.md) |
 | [Covered Ferry Landing](showcase/bellreach-v0.1.0-contact-sheet.png) | [Models](portable/bellreach) | [Guide](docs/BELLREACH.md) |
 | [Cozy Otter Fishing Camp](showcase/reedlodge-v0.1.0-contact-sheet.png) | [Models](portable/reedlodge) | [Guide](docs/REEDLODGE.md) |
@@ -1260,6 +1262,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Pirate Island Hideout](showcase/keelcove-v0.1.0-contact-sheet.png) | [Models](portable/keelcove) | [Guide](docs/KEELCOVE.md) |
 | [Quay Steps and Mooring Gear](showcase/tiderise-v0.1.0-contact-sheet.png) | [Models](portable/tiderise) | [Guide](docs/TIDERISE.md) |
 | [Reed Boat and Ferry Landing](showcase/rushwing-v0.1.0-contact-sheet.png) | [Models](portable/rushwing) | [Guide](docs/RUSHWING.md) |
+| [Retro Deep Sea Laboratory](showcase/trenchlab-v0.1.0-contact-sheet.png) | [Models](portable/trenchlab) | [Guide](docs/TRENCHLAB.md) |
+| [Retro Research Submersibles](showcase/finpod-v0.1.0-contact-sheet.png) | [Models](portable/finpod) | [Guide](docs/FINPOD.md) |
 | [River Boathouse and Pontoon](showcase/oarholt-v0.1.0-contact-sheet.png) | [Models](portable/oarholt) | [Guide](docs/OARHOLT.md) |
 | [Rural Bridge and Drainage Modules](showcase/runstone-v0.1.0-contact-sheet.png) | [Models](portable/runstone) | [Guide](docs/RUNSTONE.md) |
 | [Ship Rope Finishing Tools](showcase/tarhaven-v0.1.0-contact-sheet.png) | [Models](portable/tarhaven) | [Guide](docs/TARHAVEN.md) |
@@ -1288,6 +1292,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Canal and Towboat Sprites](showcase/canalwick-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/canalwick) | [Guide](docs/CANALWICK.md) |
 | [Canal Towpath Tiles](showcase/towbank-v0.1.0-contact-sheet.png) | [Canal towpaths](portable/towbank) | [Guide](docs/TOWBANK.md) |
 | [Canal Watch Sprites](showcase/canalwatch-v0.1.0-contact-sheet.png) | [Sprites](portable/canalwatch) | [Guide](docs/CANALWATCH.md) |
+| [Deep Sea Research Sprites](showcase/divepanel-v0.1.0-contact-sheet.png) | [Sprites](portable/divepanel) | [Guide](docs/DIVEPANEL.md) |
 | [Diving and Salvage Sprites](showcase/driftbit-v0.1.0-contact-sheet.png) | [Sprites](portable/driftbit) | [Guide](docs/DRIFTBIT.md) |
 | [Fishing Camp Sprites](showcase/weircatch-v0.1.0-contact-sheet.png) | [Sprites](portable/weircatch) | [Guide](docs/WEIRCATCH.md) |
 | [Gondola Landing Sprites](showcase/lagoontide-v0.1.0-contact-sheet.png) | [Sprites](portable/lagoontide) | [Guide](docs/LAGOONTIDE.md) |
@@ -1300,5 +1305,6 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Seafront Rental Sprites](showcase/surfwalk-v0.1.0-contact-sheet.png) | [Sprites](portable/surfwalk) | [Guide](docs/SURFWALK.md) |
 | [Sunken City Sprites](showcase/sonarring-v0.1.0-contact-sheet.png) | [Sprites](portable/sonarring) | [Guide](docs/SONARRING.md) |
 | [Tidal Channel Tiles](showcase/mudrun-v0.1.0-contact-sheet.png) | [Channel tiles](portable/mudrun) | [Guide](docs/MUDRUN.md) |
+| [Tide Pool Playground Sprites](showcase/saltstar-v0.1.0-contact-sheet.png) | [Sprites](portable/saltstar) | [Guide](docs/SALTSTAR.md) |
 
 [Back to subjects](#browse-by-subject)

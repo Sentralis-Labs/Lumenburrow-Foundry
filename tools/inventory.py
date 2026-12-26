@@ -165,6 +165,10 @@ sunglyph
 gemcarapace
 mallbay
 tailorline
+trenchlab
+finpod
+shellcove
+tinyfins
 dunemouth
 coalcoil
 resinrow
@@ -486,6 +490,8 @@ otterbend
 leafhold
 duskseal
 mallcard
+divepanel
+saltstar
 saltspur
 scentstall
 skyplume
@@ -676,6 +682,8 @@ COLLECTIONS = {
     "leafhold": ("leafhold.json", "0.1.0"),
     "duskseal": ("duskseal.json", "0.1.0"),
     "mallcard": ("mallcard.json", "0.1.0"),
+    "divepanel": ("divepanel.json", "0.1.0"),
+    "saltstar": ("saltstar.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -832,6 +840,10 @@ COLLECTIONS = {
     "gemcarapace": ("gemcarapace.json", "0.1.0"),
     "mallbay": ("mallbay.json", "0.1.0"),
     "tailorline": ("tailorline.json", "0.1.0"),
+    "trenchlab": ("trenchlab.json", "0.1.0"),
+    "finpod": ("finpod.json", "0.1.0"),
+    "shellcove": ("shellcove.json", "0.1.0"),
+    "tinyfins": ("tinyfins.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -2432,6 +2444,14 @@ def audit(base):
         path = f"portable/mallcard/{filename}.png"
         png(path, (width,32))
         claim(files, path, "mallcard " + filename)
+    for filename,width in (("atlas",512),("sweep",256)):
+        path = f"portable/divepanel/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "divepanel " + filename)
+    for filename,width in (("atlas",512),("pop",256)):
+        path = f"portable/saltstar/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "saltstar " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
