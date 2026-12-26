@@ -143,7 +143,7 @@ atlas.save(out/"atlas.png")
 (out/"bushdance.json").write_text(json.dumps(records,indent=2,sort_keys=True)+"\n")
 sheet=Image.new("RGB",(960,1030),"#38263e")
 pen=ImageDraw.Draw(sheet)
-font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",23)
+font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",21)
 pen.text((35,22),"Eucalyptus Woodland Wildlife Animations   •     32 px     •     v0.1.0     •     CC0 1.0",fill=light,font=font)
 for y in (310,790): pen.rectangle((0,y,959,y+239),fill=light)
 for i,key in enumerate(records):
