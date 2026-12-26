@@ -59,13 +59,13 @@ func _ready():
     var lamp = DirectionalLight3D.new()
     add_child(lamp)
     lamp.rotation_degrees = Vector3(-32, -25, 0)
-    lamp.light_energy = 1.55
+    lamp.light_energy = 1.04
     var env = Environment.new()
     env.background_mode = Environment.BG_COLOR
     env.background_color = Color("314044")
     env.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
     env.ambient_light_color = Color.WHITE
-    env.ambient_light_energy = 0.65
+    env.ambient_light_energy = 0.48
     camera.environment = env
 
 func _unhandled_key_input(event):

@@ -37,11 +37,18 @@ jobs:
               print("FITTING",data[i:i+6000])
           PY
           mkdir build/dressing/catalog
-          cp catalog/couriers.json build/dressing/catalog/
+          cp catalog/{couriers,postpin,giftwrap}.json build/dressing/catalog/
           cp LICENSING.md build/dressing/
-          rm build/dressing/check.gd
+          mv build/dressing/check.gd build/check.gd
           cp LICENSE build/dressing/
           echo "Orchard Couriers, Cozy Courier Hat Badges and Cozy Courier Parcel Toppers by Lumenburrow Foundry. Original CC0-1.0 art. MIT code." > build/dressing/NOTICE.txt
+          python3 - <<'PY'
+          from pathlib import Path
+          import json,hashlib
+          root=Path('build/dressing')
+          files={p.relative_to(root).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(root.rglob('*')) if p.is_file()}
+          (root/'manifest.json').write_text(json.dumps(dict(version='0.1.0',assets='CC0-1.0',code='MIT',provenance='Original Foundry art. See catalog for source recipes.',engine='4.8.stable.official.6b1d9928d',sha256=files),indent=2))
+          PY
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
         with:
           name: courier-fitting-v0.1.0
