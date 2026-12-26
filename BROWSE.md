@@ -6,12 +6,12 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [83](#animals-and-characters-3d) | [51](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [105](#architecture-and-interiors-3d) | [23](#architecture-and-interiors-2d) |
+| [Animals and characters](#animals-and-characters) | [83](#animals-and-characters-3d) | [52](#animals-and-characters-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [105](#architecture-and-interiors-3d) | [24](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [25](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
-| [Caves and mining](#caves-and-mining) | [33](#caves-and-mining-3d) | [11](#caves-and-mining-2d) |
-| [Crafts and workshops](#crafts-and-workshops) | [75](#crafts-and-workshops-3d) | [31](#crafts-and-workshops-2d) |
-| [Fantasy and magic](#fantasy-and-magic) | [77](#fantasy-and-magic-3d) | [50](#fantasy-and-magic-2d) |
+| [Caves and mining](#caves-and-mining) | [33](#caves-and-mining-3d) | [12](#caves-and-mining-2d) |
+| [Crafts and workshops](#crafts-and-workshops) | [75](#crafts-and-workshops-3d) | [33](#crafts-and-workshops-2d) |
+| [Fantasy and magic](#fantasy-and-magic) | [77](#fantasy-and-magic-3d) | [51](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [100](#farms-and-food-production-3d) | [44](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [42](#landscapes-and-trails-3d) | [28](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [48](#maps-and-inventory-icons-2d) |
@@ -19,7 +19,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Plants and gardens](#plants-and-gardens) | [49](#plants-and-gardens-3d) | [21](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [55](#public-services-and-utilities-3d) | [19](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [62](#roads-and-transportation-3d) | [23](#roads-and-transportation-2d) |
-| [Shops and hospitality](#shops-and-hospitality) | [48](#shops-and-hospitality-3d) | [23](#shops-and-hospitality-2d) |
+| [Shops and hospitality](#shops-and-hospitality) | [48](#shops-and-hospitality-3d) | [25](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [38](#sports-and-recreation-3d) | [19](#sports-and-recreation-2d) |
 | [Waterways and seafaring](#waterways-and-seafaring) | [49](#waterways-and-seafaring-3d) | [37](#waterways-and-seafaring-2d) |
 
@@ -129,6 +129,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Capybara Spa Sprites](showcase/soakfruit-v0.1.0-contact-sheet.png) | [Sprites](portable/soakfruit) | [Guide](docs/SOAKFRUIT.md) |
 | [Castle Falconry Sprites](showcase/lureflight-v0.1.0-contact-sheet.png) | [Sprites](portable/lureflight) | [Guide](docs/LUREFLIGHT.md) |
 | [Castle Kennel Sprites](showcase/houndwag-v0.1.0-contact-sheet.png) | [Sprites](portable/houndwag) | [Guide](docs/HOUNDWAG.md) |
+| [Cavern Bat Animations](showcase/batroost-v0.1.0-contact-sheet.png) | [Sprites](portable/batroost) | [Guide](docs/BATROOST.md) |
 | [Choir School Character Sprites](showcase/chimecrew-v0.1.0-contact-sheet.png) | [Sprites](portable/chimecrew) | [Guide](docs/CHIMECREW.md) |
 | [Coral Reef Wildlife Sprites](showcase/atollight-v0.1.0-contact-sheet.png) | [Sprites](portable/atollight) | [Guide](docs/ATOLLIGHT.md) |
 | [Cycad Valley Sprites](showcase/cycadhatch-v0.1.0-contact-sheet.png) | [Sprites](portable/cycadhatch) | [Guide](docs/CYCADHATCH.md) |
@@ -321,6 +322,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Sky Harbor Catwalk Tiles](showcase/skyplank-v0.1.0-contact-sheet.png) | [Tiles](portable/skyplank) | [Guide](docs/SKYPLANK.md) |
 | [Terracotta Roof Tiles](showcase/russetrow-v0.1.0-contact-sheet.png) | [Roof tiles](portable/russetrow) | [Guide](docs/RUSSETROW.md) |
 | [Thatched Cottage Sprites](showcase/reedgable-v0.1.0-contact-sheet.png) | [Sprites](portable/reedgable) | [Guide](docs/REEDGABLE.md) |
+| [Vampire Manor Runner Tiles](showcase/garnetrun-v0.1.0-contact-sheet.png) | [Tiles](portable/garnetrun) | [Guide](docs/GARNETRUN.md) |
 | [Workshop Floor and Rug Tiles](showcase/loomfloor-v0.1.0-contact-sheet.png) | [Floor tiles](portable/loomfloor) | [Guide](docs/LOOMFLOOR.md) |
 
 [Back to subjects](#browse-by-subject)
@@ -434,6 +436,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Crystal Cave Exploration Sprites](showcase/duskvein-v0.1.0-contact-sheet.png) | [Sprites](portable/duskvein) | [Guide](docs/DUSKVEIN.md) |
 | [Dungeon Poison Canal Tiles](showcase/deepweir-v0.1.0-contact-sheet.png) | [Tiles](portable/deepweir) | [Guide](docs/DEEPWEIR.md) |
 | [Glacial Cave Sprites](showcase/rimeveil-v0.1.0-contact-sheet.png) | [Sprites](portable/rimeveil) | [Guide](docs/RIMEVEIL.md) |
+| [Gothic Bat Passage Tiles](showcase/wingpipe-v0.1.0-contact-sheet.png) | [Tiles](portable/wingpipe) | [Guide](docs/WINGPIPE.md) |
 | [Hydrothermal Rift Tiles](showcase/hotrift-v0.1.0-contact-sheet.png) | [Tiles](portable/hotrift) | [Guide](docs/HOTRIFT.md) |
 | [Hydrothermal Vent Effects](showcase/heatwave-v0.1.0-contact-sheet.png) | [Sprites](portable/heatwave) | [Guide](docs/HEATWAVE.md) |
 | [Mine Cart Track Tiles](showcase/rootrail-v0.1.0-contact-sheet.png) | [Tiles](portable/rootrail) | [Guide](docs/ROOTRAIL.md) |
@@ -555,6 +558,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Medieval Craft Animations](showcase/forgebeat-v0.1.0-contact-sheet.png) | [Sprites](portable/forgebeat) | [Guide](docs/FORGEBEAT.md) |
 | [Mosaic Workshop Sprites](showcase/tessera-v0.1.0-contact-sheet.png) | [Sprites](portable/tessera) | [Guide](docs/TESSERA.md) |
 | [Orbital Maintenance Robot Animations](showcase/orbitfix-v0.1.0-contact-sheet.png) | [Sprites](portable/orbitfix) | [Guide](docs/ORBITFIX.md) |
+| [Quilting Stitch Path Tiles](showcase/threadway-v0.1.0-contact-sheet.png) | [Tiles](portable/threadway) | [Guide](docs/THREADWAY.md) |
+| [Quilting Workshop Animations](showcase/quiltplay-v0.1.0-contact-sheet.png) | [Sprites](portable/quiltplay) | [Guide](docs/QUILTPLAY.md) |
 | [Reclamation Yard Sprites](showcase/ramcycle-v0.1.0-contact-sheet.png) | [Sprites](portable/ramcycle) | [Guide](docs/RAMCYCLE.md) |
 | [Retro Machine Panel Tiles](showcase/decksteel-v0.1.0-contact-sheet.png) | [Tiles](portable/decksteel) | [Guide](docs/DECKSTEEL.md) |
 | [Royal Mint Sprites](showcase/mintmark-v0.1.0-contact-sheet.png) | [Sprites](portable/mintmark) | [Guide](docs/MINTMARK.md) |
@@ -709,6 +714,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Thornwood Spell Effects](showcase/wildcurse-v0.1.0-contact-sheet.png) | [Sprites](portable/wildcurse) | [Guide](docs/WILDCURSE.md) |
 | [Tortoise Caravan Sprites](showcase/towild-v0.1.0-contact-sheet.png) | [Sprites](portable/towild) | [Guide](docs/TOWILD.md) |
 | [Treasure Reveal Animations](showcase/cacheglow-v0.1.0-contact-sheet.png) | [Sprites](portable/cacheglow) | [Guide](docs/CACHEGLOW.md) |
+| [Vampire Manor Effects](showcase/veillight-v0.1.0-contact-sheet.png) | [Sprites](portable/veillight) | [Guide](docs/VEILLIGHT.md) |
 | [Vampire Manor Sprites](showcase/fangcrest-v0.1.0-contact-sheet.png) | [Sprites](portable/fangcrest) | [Guide](docs/FANGCREST.md) |
 | [Wind Temple Sprites](showcase/airchord-v0.1.0-contact-sheet.png) | [Sprites](portable/airchord) | [Guide](docs/AIRCHORD.md) |
 | [Witch Kitchen Sprites](showcase/broomjar-v0.1.0-contact-sheet.png) | [Sprites](portable/broomjar) | [Guide](docs/BROOMJAR.md) |
@@ -1448,6 +1454,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Badger Bakery Sprites](showcase/bunbeat-v0.1.0-contact-sheet.png) | [Sprites](portable/bunbeat) | [Guide](docs/BUNBEAT.md) |
 | [Canyon Bazaar Sprites](showcase/saffronpot-v0.1.0-contact-sheet.png) | [Sprites](portable/saffronpot) | [Guide](docs/SAFFRONPOT.md) |
 | [Caravan Market Sprites](showcase/dunewick-v0.1.0-contact-sheet.png) | [Sprites](portable/dunewick) | [Guide](docs/DUNEWICK.md) |
+| [Citrus Bath Effects](showcase/spafoam-v0.1.0-contact-sheet.png) | [Sprites](portable/spafoam) | [Guide](docs/SPAFOAM.md) |
+| [Citrus Spa Stream Tiles](showcase/bathrun-v0.1.0-contact-sheet.png) | [Tiles](portable/bathrun) | [Guide](docs/BATHRUN.md) |
 | [Coaching Inn Stable Sprites](showcase/shoesign-v0.1.0-contact-sheet.png) | [Sprites](portable/shoesign) | [Guide](docs/SHOESIGN.md) |
 | [Drive-In Cinema Sprites](showcase/lotlight-v0.1.0-contact-sheet.png) | [Sprites](portable/lotlight) | [Guide](docs/LOTLIGHT.md) |
 | [Fish Market Sprites](showcase/fishyard-v0.1.0-contact-sheet.png) | [Sprites](portable/fishyard) | [Guide](docs/FISHYARD.md) |

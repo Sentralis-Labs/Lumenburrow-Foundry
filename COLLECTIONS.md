@@ -380,6 +380,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cave Vegetation](showcase/glimmerdeep-v0.1.0-contact-sheet.png) · [Models](portable/glimmerdeep) · [Demo](previews/glimmerdeep/glimmerdeep-v0.1.0-preview.png) · [Guide](docs/GLIMMERDEEP.md)
 
+[Cavern Bat Animations](showcase/batroost-v0.1.0-contact-sheet.png) · [Sprites](portable/batroost) · [Godot render](previews/batroost/batroost-v0.1.0-showcase.png) · [Setup](docs/BATROOST.md)
+
 [Cedar Bathhouse Furniture](showcase/mistlinen-v0.1.0-contact-sheet.png) · [Models](portable/mistlinen) · [Demo](previews/mistlinen/mistlinen-v0.1.0-preview.png) · [Guide](docs/MISTLINEN.md)
 
 [Celestial Puzzle Altar](showcase/vesperkey-v0.1.0-contact-sheet.png) · [Models](portable/vesperkey) · [Demo](previews/vesperkey/vesperkey-v0.1.0-preview.png) · [Guide](docs/VESPERKEY.md)
@@ -418,7 +420,11 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Circus Tent and Ticket Wagon](showcase/giltstripe-v0.1.0-contact-sheet.png) · [Models](portable/giltstripe) · [Demo](previews/giltstripe/giltstripe-v0.1.0-preview.png) · [Guide](docs/GILTSTRIPE.md)
 
+[Citrus Bath Effects](showcase/spafoam-v0.1.0-contact-sheet.png) · [Sprites](portable/spafoam) · [Godot render](previews/spafoam/spafoam-v0.1.0-showcase.png) · [Setup](docs/SPAFOAM.md)
+
 [Citrus Orchard](showcase/goldrind-v0.1.0-contact-sheet.png) · [Models](portable/goldrind) · [Demo](previews/goldrind/goldrind-v0.1.0-preview.png) · [Guide](docs/GOLDRIND.md)
+
+[Citrus Spa Stream Tiles](showcase/bathrun-v0.1.0-contact-sheet.png) · [Tiles](portable/bathrun) · [Godot render](previews/bathrun/bathrun-v0.1.0-showcase.png) · [Setup](docs/BATHRUN.md)
 
 [Citrus Terrace Furniture](showcase/solpatio-v0.1.0-contact-sheet.png) · [Models](portable/solpatio) · [Demo](previews/solpatio/solpatio-v0.1.0-preview.png) · [Guide](docs/SOLPATIO.md)
 
@@ -1005,6 +1011,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Gothic Alchemist Laboratory](showcase/vitriol-v0.1.0-contact-sheet.png) · [Models](portable/vitriol) · [Demo](previews/vitriol/vitriol-v0.1.0-preview.png) · [Guide](docs/VITRIOL.md)
 
 [Gothic Archive Relics](showcase/brineseal-v0.1.0-contact-sheet.png) · [Models](portable/brineseal) · [Demo](previews/brineseal/brineseal-v0.1.0-preview.png) · [Guide](docs/BRINESEAL.md)
+
+[Gothic Bat Passage Tiles](showcase/wingpipe-v0.1.0-contact-sheet.png) · [Tiles](portable/wingpipe) · [Godot render](previews/wingpipe/wingpipe-v0.1.0-showcase.png) · [Setup](docs/WINGPIPE.md)
 
 [Gothic Canal Map House](showcase/quillhouse-v0.1.0-contact-sheet.png) · [Models](portable/quillhouse) · [Demo](previews/quillhouse/quillhouse-v0.1.0-preview.png) · [Guide](docs/QUILLHOUSE.md)
 
@@ -1880,6 +1888,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Quay Steps and Mooring Gear](showcase/tiderise-v0.1.0-contact-sheet.png) · [Models](portable/tiderise) · [Demo](previews/tiderise/tiderise-v0.1.0-preview.png) · [Guide](docs/TIDERISE.md)
 
+[Quilting Stitch Path Tiles](showcase/threadway-v0.1.0-contact-sheet.png) · [Tiles](portable/threadway) · [Godot render](previews/threadway/threadway-v0.1.0-showcase.png) · [Setup](docs/THREADWAY.md)
+
+[Quilting Workshop Animations](showcase/quiltplay-v0.1.0-contact-sheet.png) · [Sprites](portable/quiltplay) · [Godot render](previews/quiltplay/quiltplay-v0.1.0-showcase.png) · [Setup](docs/QUILTPLAY.md)
+
 ## R
 
 [Rabbit Burrow Sprites](showcase/burrowwink-v0.1.0-contact-sheet.png) · [Sprites](portable/burrowwink) · [Godot render](previews/burrowwink/burrowwink-v0.1.0-showcase.png) · [Setup](docs/BURROWWINK.md)
@@ -2475,6 +2487,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Urban Transit Sign Icons](showcase/cityway-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/cityway) · [Godot render](previews/cityway/cityway-v0.1.0-showcase.png) · [Setup](docs/CITYWAY.md)
 
 ## V
+
+[Vampire Manor Effects](showcase/veillight-v0.1.0-contact-sheet.png) · [Sprites](portable/veillight) · [Godot render](previews/veillight/veillight-v0.1.0-showcase.png) · [Setup](docs/VEILLIGHT.md)
+
+[Vampire Manor Runner Tiles](showcase/garnetrun-v0.1.0-contact-sheet.png) · [Tiles](portable/garnetrun) · [Godot render](previews/garnetrun/garnetrun-v0.1.0-showcase.png) · [Setup](docs/GARNETRUN.md)
 
 [Vampire Manor Sprites](showcase/fangcrest-v0.1.0-contact-sheet.png) · [Sprites](portable/fangcrest) · [Godot render](previews/fangcrest/fangcrest-v0.1.0-showcase.png) · [Setup](docs/FANGCREST.md)
 

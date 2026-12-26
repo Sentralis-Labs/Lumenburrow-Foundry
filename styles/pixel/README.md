@@ -16,6 +16,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Capybara Spa Sprites](../../showcase/soakfruit-v0.1.0-contact-sheet.png) | [Sprites](../../portable/soakfruit) | [Guide](../../docs/SOAKFRUIT.md) |
 | [Castle Falconry Sprites](../../showcase/lureflight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/lureflight) | [Guide](../../docs/LUREFLIGHT.md) |
 | [Castle Kennel Sprites](../../showcase/houndwag-v0.1.0-contact-sheet.png) | [Sprites](../../portable/houndwag) | [Guide](../../docs/HOUNDWAG.md) |
+| [Cavern Bat Animations](../../showcase/batroost-v0.1.0-contact-sheet.png) | [Sprites](../../portable/batroost) | [Guide](../../docs/BATROOST.md) |
 | [Choir School Character Sprites](../../showcase/chimecrew-v0.1.0-contact-sheet.png) | [Sprites](../../portable/chimecrew) | [Guide](../../docs/CHIMECREW.md) |
 | [Coral Reef Wildlife Sprites](../../showcase/atollight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/atollight) | [Guide](../../docs/ATOLLIGHT.md) |
 | [Cycad Valley Sprites](../../showcase/cycadhatch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cycadhatch) | [Guide](../../docs/CYCADHATCH.md) |
@@ -90,6 +91,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Sky Harbor Catwalk Tiles](../../showcase/skyplank-v0.1.0-contact-sheet.png) | [Tiles](../../portable/skyplank) | [Guide](../../docs/SKYPLANK.md) |
 | [Terracotta Roof Tiles](../../showcase/russetrow-v0.1.0-contact-sheet.png) | [Roof tiles](../../portable/russetrow) | [Guide](../../docs/RUSSETROW.md) |
 | [Thatched Cottage Sprites](../../showcase/reedgable-v0.1.0-contact-sheet.png) | [Sprites](../../portable/reedgable) | [Guide](../../docs/REEDGABLE.md) |
+| [Vampire Manor Runner Tiles](../../showcase/garnetrun-v0.1.0-contact-sheet.png) | [Tiles](../../portable/garnetrun) | [Guide](../../docs/GARNETRUN.md) |
 | [Workshop Floor and Rug Tiles](../../showcase/loomfloor-v0.1.0-contact-sheet.png) | [Floor tiles](../../portable/loomfloor) | [Guide](../../docs/LOOMFLOOR.md) |
 
 [Back to top](#pixel)
@@ -119,6 +121,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Crystal Cave Exploration Sprites](../../showcase/duskvein-v0.1.0-contact-sheet.png) | [Sprites](../../portable/duskvein) | [Guide](../../docs/DUSKVEIN.md) |
 | [Dungeon Poison Canal Tiles](../../showcase/deepweir-v0.1.0-contact-sheet.png) | [Tiles](../../portable/deepweir) | [Guide](../../docs/DEEPWEIR.md) |
 | [Glacial Cave Sprites](../../showcase/rimeveil-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rimeveil) | [Guide](../../docs/RIMEVEIL.md) |
+| [Gothic Bat Passage Tiles](../../showcase/wingpipe-v0.1.0-contact-sheet.png) | [Tiles](../../portable/wingpipe) | [Guide](../../docs/WINGPIPE.md) |
 | [Hydrothermal Rift Tiles](../../showcase/hotrift-v0.1.0-contact-sheet.png) | [Tiles](../../portable/hotrift) | [Guide](../../docs/HOTRIFT.md) |
 | [Hydrothermal Vent Effects](../../showcase/heatwave-v0.1.0-contact-sheet.png) | [Sprites](../../portable/heatwave) | [Guide](../../docs/HEATWAVE.md) |
 | [Mine Cart Track Tiles](../../showcase/rootrail-v0.1.0-contact-sheet.png) | [Tiles](../../portable/rootrail) | [Guide](../../docs/ROOTRAIL.md) |
@@ -152,6 +155,8 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Medieval Craft Animations](../../showcase/forgebeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/forgebeat) | [Guide](../../docs/FORGEBEAT.md) |
 | [Mosaic Workshop Sprites](../../showcase/tessera-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tessera) | [Guide](../../docs/TESSERA.md) |
 | [Orbital Maintenance Robot Animations](../../showcase/orbitfix-v0.1.0-contact-sheet.png) | [Sprites](../../portable/orbitfix) | [Guide](../../docs/ORBITFIX.md) |
+| [Quilting Stitch Path Tiles](../../showcase/threadway-v0.1.0-contact-sheet.png) | [Tiles](../../portable/threadway) | [Guide](../../docs/THREADWAY.md) |
+| [Quilting Workshop Animations](../../showcase/quiltplay-v0.1.0-contact-sheet.png) | [Sprites](../../portable/quiltplay) | [Guide](../../docs/QUILTPLAY.md) |
 | [Reclamation Yard Sprites](../../showcase/ramcycle-v0.1.0-contact-sheet.png) | [Sprites](../../portable/ramcycle) | [Guide](../../docs/RAMCYCLE.md) |
 | [Retro Machine Panel Tiles](../../showcase/decksteel-v0.1.0-contact-sheet.png) | [Tiles](../../portable/decksteel) | [Guide](../../docs/DECKSTEEL.md) |
 | [Royal Mint Sprites](../../showcase/mintmark-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mintmark) | [Guide](../../docs/MINTMARK.md) |
@@ -216,6 +221,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Thornwood Spell Effects](../../showcase/wildcurse-v0.1.0-contact-sheet.png) | [Sprites](../../portable/wildcurse) | [Guide](../../docs/WILDCURSE.md) |
 | [Tortoise Caravan Sprites](../../showcase/towild-v0.1.0-contact-sheet.png) | [Sprites](../../portable/towild) | [Guide](../../docs/TOWILD.md) |
 | [Treasure Reveal Animations](../../showcase/cacheglow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cacheglow) | [Guide](../../docs/CACHEGLOW.md) |
+| [Vampire Manor Effects](../../showcase/veillight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/veillight) | [Guide](../../docs/VEILLIGHT.md) |
 | [Vampire Manor Sprites](../../showcase/fangcrest-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fangcrest) | [Guide](../../docs/FANGCREST.md) |
 | [Wind Temple Sprites](../../showcase/airchord-v0.1.0-contact-sheet.png) | [Sprites](../../portable/airchord) | [Guide](../../docs/AIRCHORD.md) |
 | [Witch Kitchen Sprites](../../showcase/broomjar-v0.1.0-contact-sheet.png) | [Sprites](../../portable/broomjar) | [Guide](../../docs/BROOMJAR.md) |
@@ -474,6 +480,8 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Badger Bakery Sprites](../../showcase/bunbeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/bunbeat) | [Guide](../../docs/BUNBEAT.md) |
 | [Canyon Bazaar Sprites](../../showcase/saffronpot-v0.1.0-contact-sheet.png) | [Sprites](../../portable/saffronpot) | [Guide](../../docs/SAFFRONPOT.md) |
 | [Caravan Market Sprites](../../showcase/dunewick-v0.1.0-contact-sheet.png) | [Sprites](../../portable/dunewick) | [Guide](../../docs/DUNEWICK.md) |
+| [Citrus Bath Effects](../../showcase/spafoam-v0.1.0-contact-sheet.png) | [Sprites](../../portable/spafoam) | [Guide](../../docs/SPAFOAM.md) |
+| [Citrus Spa Stream Tiles](../../showcase/bathrun-v0.1.0-contact-sheet.png) | [Tiles](../../portable/bathrun) | [Guide](../../docs/BATHRUN.md) |
 | [Coaching Inn Stable Sprites](../../showcase/shoesign-v0.1.0-contact-sheet.png) | [Sprites](../../portable/shoesign) | [Guide](../../docs/SHOESIGN.md) |
 | [Drive-In Cinema Sprites](../../showcase/lotlight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/lotlight) | [Guide](../../docs/LOTLIGHT.md) |
 | [Fish Market Sprites](../../showcase/fishyard-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fishyard) | [Guide](../../docs/FISHYARD.md) |
