@@ -36,7 +36,7 @@ for index, name in enumerate(["fox","horseshoe","pipistrelle","longear","fruit",
             oval(u-r,v-r,2*r+1,2*r+1,c)
         def star(u,v,r,c,t=0,n=4):
             poly([point(t+j*pi/n,r if j%2==0 else max(1,r//2),u,v) for j in range(2*n)],c)
-        plum,violet,fur,ear,pale,red,amber,reed,teal="#382044","#744c9b","#ad7681","#f9ad94","#ffedb3","#f7315b","#f9994c","#62c788","#168d98"
+        plum,violet,fur,ear,pale,red,amber,reed,teal="#16132f","#744c9b","#ad7681","#f9ad94","#ffedb3","#f7315b","#f9994c","#62c788","#168d98"
         def eyes(u,v):
             for k in (-2,2):rect(u+k-1,v,2,2,pale)
         if index<4:
@@ -90,7 +90,7 @@ for index, name in enumerate(["fox","horseshoe","pipistrelle","longear","fruit",
         elif index==12:
             for j in range(6):
                 disc(15+round(4*cos(a+j*.75)),6+3*j,3,teal)
-            disc(15+round(4*cos(a+3.75)),22,5,pale);disc(15+x,22+y,2,reed)
+            disc(15+round(4*cos(a+3.75)),22,5,teal);disc(15+x,22+y,2,pale)
         elif index==13:
             poly([(8,5),(24,5),(16,13)],violet)
             disc(16,13+f,3,teal)
@@ -99,8 +99,8 @@ for index, name in enumerate(["fox","horseshoe","pipistrelle","longear","fruit",
             for u in (10,16,22):disc(u,22,5,fur)
             disc(14+x,17,4,plum);rect(15+x,6+f,3,3,ear)
         else:
-            oval(7+x,10+y,17,12,pale);disc(19+x,15+y,2,red)
-            poly([(6,11-y),(12+x,16+y),(6,21-y)],ear)
+            oval(7+x,10+y,17,12,teal);disc(19+x,15+y,2,red)
+            poly([(6,11-y),(12+x,16+y),(6,21-y)],violet)
     animate(0)
     bounds = cell.getbbox()
     if not bounds or min(bounds[:2]) < 2 or max(bounds[2:]) > 30:
