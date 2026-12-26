@@ -202,6 +202,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Calf Nursery](showcase/cloverpail-v0.1.0-contact-sheet.png) · [Models](portable/cloverpail) · [Demo](previews/cloverpail/cloverpail-v0.1.0-preview.png) · [Guide](docs/CLOVERPAIL.md)
 
+[Camel Caravan Sprites](showcase/tasselrun-v0.1.0-contact-sheet.png) · [Sprites](portable/tasselrun) · [Godot render](previews/tasselrun/tasselrun-v0.1.0-showcase.png) · [Setup](docs/TASSELRUN.md)
+
 [Canal and Towboat Sprites](showcase/canalwick-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/canalwick) · [Godot render](previews/canalwick/canalwick-v0.1.0-showcase.png) · [Setup](docs/CANALWICK.md)
 
 [Canal Garden Footbridge](showcase/irisrun-v0.1.0-contact-sheet.png) · [Models](portable/irisrun) · [Demo](previews/irisrun/irisrun-v0.1.0-preview.png) · [Guide](docs/IRISRUN.md)
@@ -261,6 +263,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Cartoon Candy Creatures](showcase/trufflekin-v0.1.0-contact-sheet.png) · [Models](portable/trufflekin) · [Demo](previews/trufflekin/trufflekin-v0.1.0-preview.png) · [Guide](docs/TRUFFLEKIN.md)
 
 [Cartoon Fruit Parade](showcase/fruitmarch-v0.1.0-contact-sheet.png) · [Models](portable/fruitmarch) · [Demo](previews/fruitmarch/fruitmarch-v0.1.0-preview.png) · [Guide](docs/FRUITMARCH.md)
+
+[Cartoon Hockey Animals](showcase/puckclub-v0.1.0-contact-sheet.png) · [Models](portable/puckclub) · [Demo](previews/puckclub/puckclub-v0.1.0-preview.png) · [Guide](docs/PUCKCLUB.md)
+
+[Cartoon Ice Hockey Rink](showcase/frostline-v0.1.0-contact-sheet.png) · [Models](portable/frostline) · [Demo](previews/frostline/frostline-v0.1.0-preview.png) · [Guide](docs/FROSTLINE.md)
 
 [Cartoon Monster Classroom](showcase/deskfang-v0.1.0-contact-sheet.png) · [Models](portable/deskfang) · [Demo](previews/deskfang/deskfang-v0.1.0-preview.png) · [Guide](docs/DESKFANG.md)
 
@@ -852,6 +858,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Ice Harvest Equipment](showcase/winterhaul-v0.1.0-contact-sheet.png) · [Models](portable/winterhaul) · [Demo](previews/winterhaul/winterhaul-v0.1.0-preview.png) · [Guide](docs/WINTERHAUL.md)
 
+[Ice Hockey Sprites](showcase/rinkrush-v0.1.0-contact-sheet.png) · [Sprites](portable/rinkrush) · [Godot render](previews/rinkrush/rinkrush-v0.1.0-showcase.png) · [Setup](docs/RINKRUSH.md)
+
 [Illusion Show Sprites](showcase/hatpop-v0.1.0-contact-sheet.png) · [Sprites](portable/hatpop) · [Godot render](previews/hatpop/hatpop-v0.1.0-showcase.png) · [Setup](docs/HATPOP.md)
 
 [Illusion Theater](showcase/velvetmoon-v0.1.0-contact-sheet.png) · [Models](portable/velvetmoon) · [Demo](previews/velvetmoon/velvetmoon-v0.1.0-preview.png) · [Guide](docs/VELVETMOON.md)
@@ -1326,7 +1334,11 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Painted Alien Wildlife](showcase/xenobeast-v0.1.0-contact-sheet.png) · [Models](portable/xenobeast) · [Demo](previews/xenobeast/xenobeast-v0.1.0-preview.png) · [Guide](docs/XENOBEAST.md)
 
+[Painted Caravan Dye Camp](showcase/dyecamp-v0.1.0-contact-sheet.png) · [Models](portable/dyecamp) · [Demo](previews/dyecamp/dyecamp-v0.1.0-preview.png) · [Guide](docs/DYECAMP.md)
+
 [Painted Cave Entrance and Mineral Reliefs](showcase/russetwall-v0.1.0-contact-sheet.png) · [Models](portable/russetwall) · [Demo](previews/russetwall/russetwall-v0.1.0-preview.png) · [Guide](docs/RUSSETWALL.md)
+
+[Painted Desert Caravan Animals](showcase/dunekin-v0.1.0-contact-sheet.png) · [Models](portable/dunekin) · [Demo](previews/dunekin/dunekin-v0.1.0-preview.png) · [Guide](docs/DUNEKIN.md)
 
 [Painted Jewel Beetles](showcase/gemcarapace-v0.1.0-contact-sheet.png) · [Models](portable/gemcarapace) · [Demo](previews/gemcarapace/gemcarapace-v0.1.0-preview.png) · [Guide](docs/GEMCARAPACE.md)
 

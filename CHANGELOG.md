@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Painted Desert Caravan Animals, Painted Caravan Dye Camp, Camel Caravan Sprites, Cartoon Ice Hockey Rink, Cartoon Hockey Animals, Ice Hockey Sprites.
+
 - Added Retro Roadside Motel, Retro Motel Room Furniture, Roadside Motel Sprites, Voxel Construction Machines, Voxel Building Site Equipment, Construction Site Sprites.
 
 - Added Fantasy Guild Walk Cycles, Reef Swimming Animations, Dungeon Spirit Animations.
