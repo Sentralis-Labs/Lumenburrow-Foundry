@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Voxel Amber Hive, Voxel Hive Guardians, Amber Hive Sprites, Modular Parking Garage, Compact City Vehicles, City Parking Sprites, Pirate Island Hideout, Pirate Captain Quarters, Pirate Island Sprites, Illusion Theater, Stage Magician Props, Illusion Show Sprites.
+
 - Added a river log drive, cooperage and workshop sprites with a hammer loop.
 
 - Added a terraced lemon grove, lemonade kiosk and Pixel fair sprites with a pouring tap.

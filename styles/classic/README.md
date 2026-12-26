@@ -442,6 +442,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Fiddle Maker’s Workshop](../../showcase/bowhollow-v0.1.0-contact-sheet.png) | [Models](../../portable/bowhollow) | [Guide](../../docs/BOWHOLLOW.md) |
 | [Film Projection Booth](../../showcase/framegate-v0.1.0-contact-sheet.png) | [Models](../../portable/framegate) | [Guide](../../docs/FRAMEGATE.md) |
 | [Hillside Kite Festival](../../showcase/skyfair-v0.1.0-contact-sheet.png) | [Models](../../portable/skyfair) | [Guide](../../docs/SKYFAIR.md) |
+| [Illusion Theater](../../showcase/velvetmoon-v0.1.0-contact-sheet.png) | [Models](../../portable/velvetmoon) | [Guide](../../docs/VELVETMOON.md) |
 | [Kite Maker Workshop](../../showcase/windshop-v0.1.0-contact-sheet.png) | [Models](../../portable/windshop) | [Guide](../../docs/WINDSHOP.md) |
 | [Lantern Parade Decorations](../../showcase/finwake-v0.1.0-contact-sheet.png) | [Models](../../portable/finwake) | [Guide](../../docs/FINWAKE.md) |
 | [Mechanical Marionette Theater](../../showcase/stringbright-v0.1.0-contact-sheet.png) | [Models](../../portable/stringbright) | [Guide](../../docs/STRINGBRIGHT.md) |
@@ -451,6 +452,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Outdoor Concert Stage](../../showcase/pulsepark-v0.1.0-contact-sheet.png) | [Models](../../portable/pulsepark) | [Guide](../../docs/PULSEPARK.md) |
 | [Record Store Fixtures](../../showcase/groovefold-v0.1.0-contact-sheet.png) | [Models](../../portable/groovefold) | [Guide](../../docs/GROOVEFOLD.md) |
 | [Recording Studio Equipment](../../showcase/velvetake-v0.1.0-contact-sheet.png) | [Models](../../portable/velvetake) | [Guide](../../docs/VELVETAKE.md) |
+| [Stage Magician Props](../../showcase/trickbox-v0.1.0-contact-sheet.png) | [Models](../../portable/trickbox) | [Guide](../../docs/TRICKBOX.md) |
 | [Tavern Music Stage](../../showcase/honeystring-v0.1.0-contact-sheet.png) | [Models](../../portable/honeystring) | [Guide](../../docs/HONEYSTRING.md) |
 | [Theater Costume Room](../../showcase/plumepaint-v0.1.0-contact-sheet.png) | [Models](../../portable/plumepaint) | [Guide](../../docs/PLUMEPAINT.md) |
 | [Tournament Stands and Awards](../../showcase/crownrow-v0.1.0-contact-sheet.png) | [Models](../../portable/crownrow) | [Guide](../../docs/CROWNROW.md) |
@@ -566,12 +568,14 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [City Bikes and Repair Station](../../showcase/spokehill-v0.1.0-contact-sheet.png) | [Models](../../portable/spokehill) | [Guide](../../docs/SPOKEHILL.md) |
 | [Cliff Railway and Station](../../showcase/deepfare-v0.1.0-contact-sheet.png) | [Models](../../portable/deepfare) | [Guide](../../docs/DEEPFARE.md) |
 | [Coach Station Equipment](../../showcase/foxrelay-v0.1.0-contact-sheet.png) | [Models](../../portable/foxrelay) | [Guide](../../docs/FOXRELAY.md) |
+| [Compact City Vehicles](../../showcase/curbfleet-v0.1.0-contact-sheet.png) | [Models](../../portable/curbfleet) | [Guide](../../docs/CURBFLEET.md) |
 | [Concrete Mixing Plant](../../showcase/batchbay-v0.1.0-contact-sheet.png) | [Models](../../portable/batchbay) | [Guide](../../docs/BATCHBAY.md) |
 | [Elevated Monorail Track](../../showcase/skygirder-v0.1.0-contact-sheet.png) | [Models](../../portable/skygirder) | [Guide](../../docs/SKYGIRDER.md) |
 | [Metro Passenger Car](../../showcase/looprail-v0.1.0-contact-sheet.png) | [Models](../../portable/looprail) | [Guide](../../docs/LOOPRAIL.md) |
 | [Metro Station Furniture](../../showcase/northline-v0.1.0-contact-sheet.png) | [Models](../../portable/northline) | [Guide](../../docs/NORTHLINE.md) |
 | [Modular City Crosswalks](../../showcase/curbloop-v0.1.0-contact-sheet.png) | [Models](../../portable/curbloop) | [Guide](../../docs/CURBLOOP.md) |
 | [Modular Log Roads](../../showcase/logspan-v0.1.0-contact-sheet.png) | [Models](../../portable/logspan) | [Guide](../../docs/LOGSPAN.md) |
+| [Modular Parking Garage](../../showcase/baydeck-v0.1.0-contact-sheet.png) | [Models](../../portable/baydeck) | [Guide](../../docs/BAYDECK.md) |
 | [Monorail Passenger Cars](../../showcase/loopliner-v0.1.0-contact-sheet.png) | [Models](../../portable/loopliner) | [Guide](../../docs/LOOPLINER.md) |
 | [Mountain Freight Cableway](../../showcase/cragline-v0.1.0-contact-sheet.png) | [Models](../../portable/cragline) | [Guide](../../docs/CRAGLINE.md) |
 | [Pedestrian Signal Equipment](../../showcase/walklight-v0.1.0-contact-sheet.png) | [Models](../../portable/walklight) | [Guide](../../docs/WALKLIGHT.md) |
@@ -697,6 +701,8 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Narrowboat Cabin and Kitchen](../../showcase/cutgalley-v0.1.0-contact-sheet.png) | [Models](../../portable/cutgalley) | [Guide](../../docs/CUTGALLEY.md) |
 | [Net Maker’s Cottage](../../showcase/brinecot-v0.1.0-contact-sheet.png) | [Models](../../portable/brinecot) | [Guide](../../docs/BRINECOT.md) |
 | [Oyster Farming Equipment](../../showcase/oysterline-v0.1.0-contact-sheet.png) | [Models](../../portable/oysterline) | [Guide](../../docs/OYSTERLINE.md) |
+| [Pirate Captain Quarters](../../showcase/chartberth-v0.1.0-contact-sheet.png) | [Models](../../portable/chartberth) | [Guide](../../docs/CHARTBERTH.md) |
+| [Pirate Island Hideout](../../showcase/keelcove-v0.1.0-contact-sheet.png) | [Models](../../portable/keelcove) | [Guide](../../docs/KEELCOVE.md) |
 | [Quay Steps and Mooring Gear](../../showcase/tiderise-v0.1.0-contact-sheet.png) | [Models](../../portable/tiderise) | [Guide](../../docs/TIDERISE.md) |
 | [Reed Boat and Ferry Landing](../../showcase/rushwing-v0.1.0-contact-sheet.png) | [Models](../../portable/rushwing) | [Guide](../../docs/RUSHWING.md) |
 | [River Boathouse and Pontoon](../../showcase/oarholt-v0.1.0-contact-sheet.png) | [Models](../../portable/oarholt) | [Guide](../../docs/OARHOLT.md) |

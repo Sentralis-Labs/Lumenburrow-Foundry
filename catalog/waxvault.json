@@ -1,0 +1,481 @@
+{
+  "waxvault.bridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.5,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1875,
+          0
+        ],
+        "size": [
+          3,
+          0.375,
+          3
+        ]
+      },
+      {
+        "center": [
+          -1.3125,
+          0.9375,
+          0
+        ],
+        "size": [
+          0.375,
+          1.125,
+          3
+        ]
+      },
+      {
+        "center": [
+          1.3125,
+          0.9375,
+          0
+        ],
+        "size": [
+          0.375,
+          1.125,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Honey bridge from Voxel Amber Hive",
+    "dimensions_m": [
+      3.0,
+      1.5,
+      3.0
+    ],
+    "file": "portable/waxvault/bridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Honey bridge",
+    "pivot": "ground",
+    "preview": "previews/waxvault/bridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1a7c2c2702b06abeb681f3f524152d1967ea17455ba2c68f1189bc00a906063a",
+    "sockets_m": {},
+    "source": "source/waxvault.py#bridge",
+    "style": "stylized-low-poly",
+    "subcategory": "bridge",
+    "tags": [
+      "low",
+      "rails"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "amber",
+      "hive"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "waxvault.column": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.75
+      ],
+      [
+        0.75,
+        3.625,
+        0.75
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.8125,
+          0
+        ],
+        "size": [
+          1.5,
+          3.625,
+          1.5
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Queen pillar from Voxel Amber Hive",
+    "dimensions_m": [
+      1.5,
+      3.625,
+      1.5
+    ],
+    "file": "portable/waxvault/column.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Queen pillar",
+    "pivot": "ground",
+    "preview": "previews/waxvault/column.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3e31636ca42c6d42f6ede1aa207bfd908585dab8c5c7fe952f73298861d6e964",
+    "sockets_m": {},
+    "source": "source/waxvault.py#column",
+    "style": "stylized-low-poly",
+    "subcategory": "column",
+    "tags": [
+      "wax",
+      "lamp"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "amber",
+      "hive"
+    ],
+    "triangles": 228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "waxvault.floor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.375,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1875,
+          0
+        ],
+        "size": [
+          3,
+          0.375,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hex dais from Voxel Amber Hive",
+    "dimensions_m": [
+      3.0,
+      0.375,
+      3.0
+    ],
+    "file": "portable/waxvault/floor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hex dais",
+    "pivot": "ground",
+    "preview": "previews/waxvault/floor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b7f11de1a654582960564b00d120e4010bf0f833beea5332729e15b165067c4d",
+    "sockets_m": {},
+    "source": "source/waxvault.py#floor",
+    "style": "stylized-low-poly",
+    "subcategory": "floor",
+    "tags": [
+      "amber",
+      "inset"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "amber",
+      "hive"
+    ],
+    "triangles": 972,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "waxvault.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.375
+      ],
+      [
+        1.5,
+        3.875,
+        0.625
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.25,
+          1.1875,
+          0
+        ],
+        "size": [
+          0.5,
+          2.375,
+          0.75
+        ]
+      },
+      {
+        "center": [
+          1.25,
+          1.1875,
+          0
+        ],
+        "size": [
+          0.5,
+          2.375,
+          0.75
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.125,
+          0
+        ],
+        "size": [
+          3,
+          1.5,
+          0.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Royal wax gate from Voxel Amber Hive",
+    "dimensions_m": [
+      3.0,
+      3.875,
+      1.0
+    ],
+    "file": "portable/waxvault/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Royal wax gate",
+    "pivot": "ground",
+    "preview": "previews/waxvault/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "97fe8fc71106c28d5718eed3cc64d28906c72376c4ecc5de118c428a97f69a28",
+    "sockets_m": {},
+    "source": "source/waxvault.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "amber",
+      "lintel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "amber",
+      "hive"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "waxvault.pool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.5,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1875,
+          0
+        ],
+        "size": [
+          3,
+          0.375,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Nectar pool from Voxel Amber Hive",
+    "dimensions_m": [
+      3.0,
+      0.5,
+      3.0
+    ],
+    "file": "portable/waxvault/pool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Nectar pool",
+    "pivot": "ground",
+    "preview": "previews/waxvault/pool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4588a0663737ccbc12d933fd41aa1b039e0d9c3245cc9c5ed8da07d31bdf1b57",
+    "sockets_m": {},
+    "source": "source/waxvault.py#pool",
+    "style": "stylized-low-poly",
+    "subcategory": "pool",
+    "tags": [
+      "bubbles"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "amber",
+      "hive"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "waxvault.wall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.25
+      ],
+      [
+        1.5,
+        3.0,
+        0.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          3,
+          3,
+          0.625
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Brood wall from Voxel Amber Hive",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      0.75
+    ],
+    "file": "portable/waxvault/wall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Brood wall",
+    "pivot": "ground",
+    "preview": "previews/waxvault/wall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2af0dcc0c87006998d254fd58d12539ae303f5ac75cab7141770341b8b14e4e5",
+    "sockets_m": {},
+    "source": "source/waxvault.py#wall",
+    "style": "stylized-low-poly",
+    "subcategory": "wall",
+    "tags": [
+      "wax",
+      "cells"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "amber",
+      "hive"
+    ],
+    "triangles": 996,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

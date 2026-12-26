@@ -1,0 +1,434 @@
+{
+  "chartberth.bunk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.56527,
+        0.0,
+        -1.0583
+      ],
+      [
+        0.593,
+        1.057,
+        1.0583
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3765,
+          0
+        ],
+        "size": [
+          1.061,
+          0.753,
+          2.077
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drawer berth from Pirate Captain Quarters",
+    "dimensions_m": [
+      1.15827,
+      1.057,
+      2.1166
+    ],
+    "file": "portable/chartberth/bunk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drawer berth",
+    "pivot": "ground",
+    "preview": "previews/chartberth/bunk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3e0488fe205783b64da30e4de2ae5f4a2403f3aba63a02e1ef18a632d419daa2",
+    "sockets_m": {},
+    "source": "source/chartberth.py#bunk",
+    "style": "stylized-low-poly",
+    "subcategory": "bunk",
+    "tags": [
+      "striped",
+      "quilt"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "pirate",
+      "island"
+    ],
+    "triangles": 268,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chartberth.chair": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.407,
+        0.0,
+        -0.363
+      ],
+      [
+        0.407,
+        1.38184,
+        0.363
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.382,
+          0
+        ],
+        "size": [
+          0.745,
+          0.764,
+          0.684
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Command chair from Pirate Captain Quarters",
+    "dimensions_m": [
+      0.814,
+      1.38184,
+      0.726
+    ],
+    "file": "portable/chartberth/chair.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Command chair",
+    "pivot": "ground",
+    "preview": "previews/chartberth/chair.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c7e4a5be329f6990b67044a065a467c4394627f065f29506b5604ea1eb786d5b",
+    "sockets_m": {},
+    "source": "source/chartberth.py#chair",
+    "style": "stylized-low-poly",
+    "subcategory": "chair",
+    "tags": [
+      "velvet",
+      "back"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "pirate",
+      "island"
+    ],
+    "triangles": 212,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chartberth.chart": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9045,
+        0.0,
+        -0.492
+      ],
+      [
+        0.9045,
+        0.99213,
+        0.492
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.442,
+          0
+        ],
+        "size": [
+          1.776,
+          0.884,
+          0.964
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chart table from Pirate Captain Quarters",
+    "dimensions_m": [
+      1.809,
+      0.99213,
+      0.984
+    ],
+    "file": "portable/chartberth/chart.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chart table",
+    "pivot": "ground",
+    "preview": "previews/chartberth/chart.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "73a30a8056c3fe7009c8121795f94c6e3e001bba2d933cfb2319f9278140b652",
+    "sockets_m": {},
+    "source": "source/chartberth.py#chart",
+    "style": "stylized-low-poly",
+    "subcategory": "chart",
+    "tags": [
+      "marked",
+      "islands"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "pirate",
+      "island"
+    ],
+    "triangles": 248,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chartberth.globe": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.56889,
+        0,
+        -0.42607
+      ],
+      [
+        0.56889,
+        1.53499,
+        0.44475
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6495,
+          0
+        ],
+        "size": [
+          0.845,
+          1.299,
+          0.818
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Navigator globe from Pirate Captain Quarters",
+    "dimensions_m": [
+      1.13778,
+      1.53499,
+      0.87082
+    ],
+    "file": "portable/chartberth/globe.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Navigator globe",
+    "pivot": "ground",
+    "preview": "previews/chartberth/globe.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7db20f293359d11c1dfe8d38dc353e49919e82b7cb8118041a4247c427dcc851",
+    "sockets_m": {},
+    "source": "source/chartberth.py#globe",
+    "style": "stylized-low-poly",
+    "subcategory": "globe",
+    "tags": [
+      "brass",
+      "meridian"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "pirate",
+      "island"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chartberth.locker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5185,
+        0.0,
+        -0.311
+      ],
+      [
+        0.5185,
+        1.3725,
+        0.414
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6715,
+          0
+        ],
+        "size": [
+          0.948,
+          1.343,
+          0.582
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Captain locker from Pirate Captain Quarters",
+    "dimensions_m": [
+      1.037,
+      1.3725,
+      0.725
+    ],
+    "file": "portable/chartberth/locker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Captain locker",
+    "pivot": "ground",
+    "preview": "previews/chartberth/locker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5c86b4082b090d668202922de738f4ab70ce183581e9f67b7bfa3faf04324ae2",
+    "sockets_m": {},
+    "source": "source/chartberth.py#locker",
+    "style": "stylized-low-poly",
+    "subcategory": "locker",
+    "tags": [
+      "brass",
+      "lock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "pirate",
+      "island"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "chartberth.sextant": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4515,
+        0.0,
+        -0.2115
+      ],
+      [
+        0.4515,
+        1.0129,
+        0.2115
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.411,
+          0
+        ],
+        "size": [
+          0.817,
+          0.822,
+          0.361
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sextant stand from Pirate Captain Quarters",
+    "dimensions_m": [
+      0.903,
+      1.0129,
+      0.423
+    ],
+    "file": "portable/chartberth/sextant.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sextant stand",
+    "pivot": "ground",
+    "preview": "previews/chartberth/sextant.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "30b83cb81167d0ffe5bce2a6babb72cdc2442ce1f7309376c6f2ebea9591a77c",
+    "sockets_m": {},
+    "source": "source/chartberth.py#sextant",
+    "style": "stylized-low-poly",
+    "subcategory": "sextant",
+    "tags": [
+      "sighting",
+      "tube"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "pirate",
+      "island"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
