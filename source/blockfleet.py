@@ -53,9 +53,9 @@ def tipper():
     for s in (-1,1):
         block(8*s,5,11,2,20,7,30)
         for y in (-3,2,7,12):
-            block(9*s,y,11,1,2,7,29)
-    block(0,-4,11,16,2,10,29)
-    block(0,14,11,16,2,7,30)
+            block(9.5*s,y,11,1,2,7,29)
+    block(0,-4,11,14,2,10,29)
+    block(0,14,11,14,2,7,30)
     block(0,5,11,12,15,4,19)
     block(-1,3,15,9,9,3,20)
     block(2,8,15,6,4,2,18)
@@ -128,12 +128,12 @@ def pump():
     block(0,-2,25,4,29,2,22)
     block(0,10,23,4,4,2,28)
     block(0,-4,27,3,25,3,28)
-    block(0,8,27,3,15,2,17)
+    block(0,12,27,3,7,2,17)
     block(0,15,17,2,2,10,16)
 
 
 items={
-    tipper:("Rubble tipper","dump truck",(2.375,2.75,3.91),(-5,4.45,0,0)),
+    tipper:("Rubble tipper","dump truck",(2.5,3,3.91),(-5,4.45,0,0)),
     lifter:("Site forklift","fork lift",None,(0,4.45,0,0)),
     digger:("Crawler excavator","track bucket",None,(5,4.45,0,0)),
     dozer:("Blade bulldozer","blade crawler",None,(-5,-3.4,0,0)),
