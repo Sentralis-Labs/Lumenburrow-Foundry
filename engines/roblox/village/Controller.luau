@@ -12,25 +12,30 @@ local actions = {
     ["jamleaf.cupboard"] = "Buy jam (1 stamp)",
     ["village.oven"] = "Buy bread (1 stamp)",
 }
-local goods = {
-    ["petalshop.counter"] = "Roses",
-    ["jamleaf.cupboard"] = "Jam",
-    ["village.oven"] = "Bread",
-}
+local transact = require(script.Parent.Errands)
 
-local function transact(player, key)
-    local stamps = player:GetAttribute("VillageStamps") or 0
-    if key == "pearbell.drop" then
-        player:SetAttribute("VillageMail",true)
-    elseif key == "postroom.cubbies" and player:GetAttribute("VillageMail") then
-        player:SetAttribute("VillageMail",false)
-        player:SetAttribute("VillageStamps",math.min(99,stamps+1))
-    elseif goods[key] and stamps > 0 then
-        player:SetAttribute("VillageStamps",stamps-1)
-        player:SetAttribute("VillagePurchase",goods[key])
-    end
+local function feedback(player, message)
+    local gui = player:FindFirstChildOfClass("PlayerGui")
+    if not gui or not message then return end
+    local prior = gui:FindFirstChild("FoundryVillageNotice")
+    if prior then prior:Destroy() end
+    local panel = Instance.new("ScreenGui")
+    panel.Name = "FoundryVillageNotice"
+    local text = Instance.new("TextLabel")
+    text.Text = message
+    text.Font = Enum.Font.GothamMedium
+    text.TextWrapped = true
+    text.TextSize = 17
+    text.Size = UDim2.new(.84,0,0,66)
+    text.AnchorPoint = Vector2.new(.5,0)
+    text.Position = UDim2.fromScale(.5,.08)
+    text.BackgroundColor3 = Color3.fromRGB(39,78,73)
+    text.TextColor3 = Color3.fromRGB(255,231,180)
+    Instance.new("UICorner",text)
+    text.Parent = panel
+    panel.Parent = gui
+    game:GetService("Debris"):AddItem(panel,4)
 end
-
 local function swing(model, key, opening)
     -- Recompute the hinge in world space to allow repositioning in edit mode.
     local lid = model:FindFirstChild("Lid")
@@ -104,7 +109,7 @@ return function(root)
                 local light = art.Bulb.PointLight
                 light.Enabled = not light.Enabled
             else
-                transact(player,key)
+                feedback(player,transact(player,key))
             end
         end)
     end
@@ -112,4 +117,5 @@ return function(root)
         if obj:IsA("Model") then bind(obj) end
     end
 end
+
 

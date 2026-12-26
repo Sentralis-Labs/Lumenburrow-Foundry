@@ -134,6 +134,7 @@ return function(library)
     local config = folder(root,"Configuration")
     config:SetAttribute("Interactions",true)
     local scripts = folder(root,"Scripts")
+    script.Errands:Clone().Parent = scripts
     script.Controller:Clone().Parent = scripts
     local start = script.Start:Clone()
     start.Parent = scripts

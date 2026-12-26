@@ -4,6 +4,7 @@ import shutil
 from pathlib import Path
 from PIL import Image
 from .build import OUT
+from tools.review_png import compact, check
 
 records = json.loads((OUT/"manifest.json").read_text())["assets"]
 stage = OUT/"review"
@@ -28,8 +29,9 @@ for key,r in records.items():
              validation="static geometry only",collision="static-boxes" if r["collision_boxes_m"] else "none")
     new[key] = r
 (stage/"catalog/village.json").write_text(json.dumps(new,sort_keys=True,indent=2)+"\n")
-Image.open(OUT/"inventory.png").quantize(colors=256).save(
-    stage/"showcase/village-v0.1.0-contact-sheet.png",optimize=True)
+sheet = stage/"showcase/village-v0.1.0-contact-sheet.png"
+sheet.write_bytes(compact((OUT/"inventory.png").read_bytes()))
+check(sheet)
 for path in stage.rglob("*"):
     if not path.is_file():
         continue

@@ -77,6 +77,7 @@ def package(records, rows):
             ET.SubElement(props,"ProtectedString",name="Source").text = source
         return child
     installer = item(root,"ModuleScript","Village",(HERE/"Install.luau").read_text())
+    item(installer,"ModuleScript","Errands",(HERE/"Errands.luau").read_text())
     item(installer,"ModuleScript","Controller",(HERE/"Controller.luau").read_text())
     item(installer,"Script","Start",'require(script.Parent.Controller)(script.Parent.Parent)')
     # A Script under the installer must remain inert until cloned.
