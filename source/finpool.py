@@ -23,7 +23,7 @@ def body(l,w,h,z,tones,tail,tailh):
     for s in (-1,1):
         rod((s*w*.61,-l*.327,z+.208*h),(s*w*.937,-l*.327,z+.208*h),.018,39,8)
         rod((s*w*.911,-l*.327,z+.208*h),(s*w*.99,-l*.327,z+.208*h),.011,16,8)
-        rod((s*w*.671,-l*.157,z-.14*h),(s*w*1.69,l*.026,z-.43*h),.011,tail,6)
+        rod((s*w*.671,-l*.157,z-.14*h),(s*min(.155,w*1.69),l*.026,z-.43*h),.011,tail,6)
 
 
 def fin(y,z,length,height,c):
