@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Hillside Vineyard Row Tiles, Masquerade Carpet Tiles, Shell Beach Inlet Tiles, Ice Cream Parlor Aisle Tiles, Vineyard Growth Animations, Masquerade Light Effects, Shell Beach Wildlife Animations, Ice Cream Parlor Effects.
+
 - Added Stylized Shell Beach, Stylized Shore Crabs, Shell Beach Sprites, Retro Ice Cream Parlor, Retro Sundae Desserts, Ice Cream Parlor Sprites.
 
 - Added Cozy Hillside Grape Trellises, Cozy Raisin Drying Yard, Grape Harvest Sprites, Gothic Masquerade Ballroom, Gothic Masked Dancers, Masquerade Ball Sprites.

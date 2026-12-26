@@ -46,6 +46,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Rainforest Wildlife Sprites](../../showcase/verdelark-v0.1.0-contact-sheet.png) | [Sprites](../../portable/verdelark) | [Guide](../../docs/VERDELARK.md) |
 | [River Fishing Sprites](../../showcase/brookcast-v0.1.0-contact-sheet.png) | [Sprites](../../portable/brookcast) | [Guide](../../docs/BROOKCAST.md) |
 | [Savanna Wildlife Sprites](../../showcase/grasscall-v0.1.0-contact-sheet.png) | [Sprites](../../portable/grasscall) | [Guide](../../docs/GRASSCALL.md) |
+| [Shell Beach Wildlife Animations](../../showcase/tidalstep-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tidalstep) | [Guide](../../docs/TIDALSTEP.md) |
 | [Sky Whale Sprites](../../showcase/breezepod-v0.1.0-contact-sheet.png) | [Sprites](../../portable/breezepod) | [Guide](../../docs/BREEZEPOD.md) |
 | [Sled Dog Mail Sprites](../../showcase/pawpost-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pawpost) | [Guide](../../docs/PAWPOST.md) |
 | [Squirrel Canopy Sprites](../../showcase/nutcrack-v0.1.0-contact-sheet.png) | [Sprites](../../portable/nutcrack) | [Guide](../../docs/NUTCRACK.md) |
@@ -70,6 +71,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Enchanted Library Shelf Tiles](../../showcase/bookmaze-v0.1.0-contact-sheet.png) | [Tiles](../../portable/bookmaze) | [Guide](../../docs/BOOKMAZE.md) |
 | [Gothic Encaustic Floor Tiles](../../showcase/abbeyclay-v0.1.0-contact-sheet.png) | [Tiles](../../portable/abbeyclay) | [Guide](../../docs/ABBEYCLAY.md) |
 | [Honey Cottage Sprites](../../showcase/waxlace-v0.1.0-contact-sheet.png) | [Sprites](../../portable/waxlace) | [Guide](../../docs/WAXLACE.md) |
+| [Masquerade Carpet Tiles](../../showcase/rubyrunner-v0.1.0-contact-sheet.png) | [Tiles](../../portable/rubyrunner) | [Guide](../../docs/RUBYRUNNER.md) |
 | [Mausoleum Memorial Sprites](../../showcase/mourning-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mourning) | [Guide](../../docs/MOURNING.md) |
 | [Medieval Attic Sprites](../../showcase/garretglow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/garretglow) | [Guide](../../docs/GARRETGLOW.md) |
 | [Office Tower Sprites](../../showcase/liftlight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/liftlight) | [Guide](../../docs/LIFTLIGHT.md) |
@@ -230,6 +232,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Heathland Beekeeping Sprites](../../showcase/briarbell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/briarbell) | [Guide](../../docs/BRIARBELL.md) |
 | [Highland Dry Stone Wall Tiles](../../showcase/drystack-v0.1.0-contact-sheet.png) | [Tiles](../../portable/drystack) | [Guide](../../docs/DRYSTACK.md) |
 | [Highland Pasture Sprites](../../showcase/moorbell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/moorbell) | [Guide](../../docs/MOORBELL.md) |
+| [Hillside Vineyard Row Tiles](../../showcase/vineline-v0.1.0-contact-sheet.png) | [Tiles](../../portable/vineline) | [Guide](../../docs/VINELINE.md) |
 | [Kiwi Harvest Sprites](../../showcase/kiwirun-v0.1.0-contact-sheet.png) | [Sprites](../../portable/kiwirun) | [Guide](../../docs/KIWIRUN.md) |
 | [Lemon Fair Sprites](../../showcase/summerpour-v0.1.0-contact-sheet.png) | [Sprites](../../portable/summerpour) | [Guide](../../docs/SUMMERPOUR.md) |
 | [Maple Festival Sprites](../../showcase/sapsong-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sapsong) | [Guide](../../docs/SAPSONG.md) |
@@ -250,6 +253,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Saffron Harvest Animations](../../showcase/saffronwind-v0.1.0-contact-sheet.png) | [Sprites](../../portable/saffronwind) | [Guide](../../docs/SAFFRONWIND.md) |
 | [Stable Yard Fence Tiles](../../showcase/coachyard-v0.1.0-contact-sheet.png) | [Tiles](../../portable/coachyard) | [Guide](../../docs/COACHYARD.md) |
 | [Vegetable Preserving Sprites](../../showcase/jarvine-v0.1.0-contact-sheet.png) | [Sprites](../../portable/jarvine) | [Guide](../../docs/JARVINE.md) |
+| [Vineyard Growth Animations](../../showcase/winerywind-v0.1.0-contact-sheet.png) | [Sprites](../../portable/winerywind) | [Guide](../../docs/WINERYWIND.md) |
 | [Winter Garden and Pickling Sprites](../../showcase/frostjar-v0.1.0-contact-sheet.png) | [Sprites](../../portable/frostjar) | [Guide](../../docs/FROSTJAR.md) |
 
 [Back to top](#pixel)
@@ -351,6 +355,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Kite Festival Sprites](../../showcase/hillwind-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hillwind) | [Guide](../../docs/HILLWIND.md) |
 | [Lantern Festival Sprites](../../showcase/foxwake-v0.1.0-contact-sheet.png) | [Sprites](../../portable/foxwake) | [Guide](../../docs/FOXWAKE.md) |
 | [Masquerade Ball Sprites](../../showcase/ribbonvalse-v0.1.0-contact-sheet.png) | [Sprites](../../portable/ribbonvalse) | [Guide](../../docs/RIBBONVALSE.md) |
+| [Masquerade Light Effects](../../showcase/waltzlight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/waltzlight) | [Guide](../../docs/WALTZLIGHT.md) |
 | [Orchestra Animations](../../showcase/pitpulse-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pitpulse) | [Guide](../../docs/PITPULSE.md) |
 | [Pumpkin Festival Sprites](../../showcase/spookfair-v0.1.0-contact-sheet.png) | [Sprites](../../portable/spookfair) | [Guide](../../docs/SPOOKFAIR.md) |
 | [Swan Ballet Sprites](../../showcase/swanbow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/swanbow) | [Guide](../../docs/SWANBOW.md) |
@@ -447,6 +452,8 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Drive-In Cinema Sprites](../../showcase/lotlight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/lotlight) | [Guide](../../docs/LOTLIGHT.md) |
 | [Fish Market Sprites](../../showcase/fishyard-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fishyard) | [Guide](../../docs/FISHYARD.md) |
 | [Florist Shop Sprites](../../showcase/roseloop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/roseloop) | [Guide](../../docs/ROSELOOP.md) |
+| [Ice Cream Parlor Aisle Tiles](../../showcase/mintaisle-v0.1.0-contact-sheet.png) | [Tiles](../../portable/mintaisle) | [Guide](../../docs/MINTAISLE.md) |
+| [Ice Cream Parlor Effects](../../showcase/sodafizz-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sodafizz) | [Guide](../../docs/SODAFIZZ.md) |
 | [Ice Cream Parlor Sprites](../../showcase/chillcone-v0.1.0-contact-sheet.png) | [Sprites](../../portable/chillcone) | [Guide](../../docs/CHILLCONE.md) |
 | [Mall Shopping Sprites](../../showcase/mallcard-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mallcard) | [Guide](../../docs/MALLCARD.md) |
 | [Mouse Village Sprites](../../showcase/nibblenook-v0.1.0-contact-sheet.png) | [Sprites](../../portable/nibblenook) | [Guide](../../docs/NIBBLENOOK.md) |
@@ -521,6 +528,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Reef Swimming Animations](../../showcase/finflow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/finflow) | [Guide](../../docs/FINFLOW.md) |
 | [River Otter Fishing Sprites](../../showcase/otterloot-v0.1.0-contact-sheet.png) | [Sprites](../../portable/otterloot) | [Guide](../../docs/OTTERLOOT.md) |
 | [Seafront Rental Sprites](../../showcase/surfwalk-v0.1.0-contact-sheet.png) | [Sprites](../../portable/surfwalk) | [Guide](../../docs/SURFWALK.md) |
+| [Shell Beach Inlet Tiles](../../showcase/tidefoam-v0.1.0-contact-sheet.png) | [Tiles](../../portable/tidefoam) | [Guide](../../docs/TIDEFOAM.md) |
 | [Shell Beach Sprites](../../showcase/shellsprint-v0.1.0-contact-sheet.png) | [Sprites](../../portable/shellsprint) | [Guide](../../docs/SHELLSPRINT.md) |
 | [Sunken City Sprites](../../showcase/sonarring-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sonarring) | [Guide](../../docs/SONARRING.md) |
 | [Tidal Channel Tiles](../../showcase/mudrun-v0.1.0-contact-sheet.png) | [Channel tiles](../../portable/mudrun) | [Guide](../../docs/MUDRUN.md) |
