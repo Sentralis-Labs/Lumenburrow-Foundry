@@ -1,5 +1,5 @@
 """Painted Desert Caravan Animals. Hand-authored static pack and herd poses."""
-from source.mesh import pot,rod,box,faces,palette
+from source.mesh import pot,rod,box,loft,faces,palette
 from math import sin,cos,pi
 palette.extend("211832 342965 4b409b 8084ca 0b485c 127580 37b49b b4d69c 743828 b5572d dc8746 fff3c9 85294a cf4253 f8bc48 ffd58a".split())
 
@@ -43,10 +43,11 @@ def face(x,y,z,r,c,ear):
 
 def body(h,w,d,c):
     start=len(faces)
-    paint(0,0,h-.332,[(0,w*.61),(.311,w),(.602,w*.875),(.741,w*.482)],[[c],[c],[c,c,31,c]],10)
-    for i in range(start,len(faces)):
-        pts,col=faces[i]
-        faces[i]=([(x,y*d/w,z) for x,y,z in pts],col)
+    loft([[(w*r*cos(i*pi/5),d*r*sin(i*pi/5),h-.332+z) for i in range(10)]
+          for z,r in [(0,.61),(.311,1),(.602,.875),(.741,.482)]],c)
+    for i in (2,6):
+        k=start+22+i
+        faces[k]=(faces[k][0],31)
     rod((0,d*.78,h+.142),(.087,d+.139,h-.339),.038,c,5)
     rod((.087,d+.139,h-.339),(.103,d+.19,h-.455),.067,24,5)
 
