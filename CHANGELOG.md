@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Painted Archery Green, Painted Tournament Archers, Archery Green Sprites, Voxel Dojo Modules, Voxel Martial Artists, Dojo Training Sprites, Retro Figure Skating Arena, Retro Figure Skaters, Figure Skating Sprites.
+
 - Added Quilting Stitch Path Tiles, Vampire Manor Runner Tiles, Gothic Bat Passage Tiles, Citrus Spa Stream Tiles, Quilting Workshop Animations, Vampire Manor Effects, Cavern Bat Animations, Citrus Bath Effects.
 
 - Added Cozy Hedgehog Sewing Den, Cozy Hedgehog Quilters, Hedgehog Quilting Sprites, Gothic Vampire Manor, Gothic Vampire Furnishings, Vampire Manor Sprites, Cartoon Capybara Spa, Cartoon Spa Capybaras, Capybara Spa Sprites.

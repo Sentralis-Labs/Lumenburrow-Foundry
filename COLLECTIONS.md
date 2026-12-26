@@ -104,6 +104,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Arched Cottage Interior Sprites](showcase/hearthvale-v0.1.0-contact-sheet.png) · [Sprites](portable/hearthvale) · [Godot render](previews/hearthvale/hearthvale-v0.1.0-showcase.png) · [Setup](docs/HEARTHVALE.md)
 
+[Archery Green Sprites](showcase/bullseye-v0.1.0-contact-sheet.png) · [Sprites](portable/bullseye) · [Godot render](previews/bullseye/bullseye-v0.1.0-showcase.png) · [Setup](docs/BULLSEYE.md)
+
 [Arctic Ground Cover](showcase/tundramat-v0.1.0-contact-sheet.png) · [Models](portable/tundramat) · [Demo](previews/tundramat/tundramat-v0.1.0-preview.png) · [Guide](docs/TUNDRAMAT.md)
 
 [Art Deco Hotel Lobby](showcase/fancrest-v0.1.0-contact-sheet.png) · [Models](portable/fancrest) · [Demo](previews/fancrest/fancrest-v0.1.0-preview.png) · [Guide](docs/FANCREST.md)
@@ -706,6 +708,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Dog Sled Camp](showcase/pawstation-v0.1.0-contact-sheet.png) · [Models](portable/pawstation) · [Demo](previews/pawstation/pawstation-v0.1.0-preview.png) · [Guide](docs/PAWSTATION.md)
 
+[Dojo Training Sprites](showcase/dojostar-v0.1.0-contact-sheet.png) · [Sprites](portable/dojostar) · [Godot render](previews/dojostar/dojostar-v0.1.0-showcase.png) · [Setup](docs/DOJOSTAR.md)
+
 [Dolphin Fountain Plaza](showcase/foamcourt-v0.1.0-contact-sheet.png) · [Models](portable/foamcourt) · [Demo](previews/foamcourt/foamcourt-v0.1.0-preview.png) · [Guide](docs/FOAMCOURT.md)
 
 [Dragon Air Race Tiles](showcase/skycourse-v0.1.0-contact-sheet.png) · [Tiles](portable/skycourse) · [Godot render](previews/skycourse/skycourse-v0.1.0-showcase.png) · [Setup](docs/SKYCOURSE.md)
@@ -857,6 +861,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Fiddle Maker’s Workshop](showcase/bowhollow-v0.1.0-contact-sheet.png) · [Models](portable/bowhollow) · [Demo](previews/bowhollow/bowhollow-v0.1.0-preview.png) · [Guide](docs/BOWHOLLOW.md)
 
 [Field Camp Scout Sprites](showcase/marchtent-v0.1.0-contact-sheet.png) · [Sprites](portable/marchtent) · [Godot render](previews/marchtent/marchtent-v0.1.0-showcase.png) · [Setup](docs/MARCHTENT.md)
+
+[Figure Skating Sprites](showcase/skaterink-v0.1.0-contact-sheet.png) · [Sprites](portable/skaterink) · [Godot render](previews/skaterink/skaterink-v0.1.0-showcase.png) · [Setup](docs/SKATERINK.md)
 
 [Film Projection Booth](showcase/framegate-v0.1.0-contact-sheet.png) · [Models](portable/framegate) · [Demo](previews/framegate/framegate-v0.1.0-preview.png) · [Guide](docs/FRAMEGATE.md)
 
@@ -1706,6 +1712,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Painted Alien Wildlife](showcase/xenobeast-v0.1.0-contact-sheet.png) · [Models](portable/xenobeast) · [Demo](previews/xenobeast/xenobeast-v0.1.0-preview.png) · [Guide](docs/XENOBEAST.md)
 
+[Painted Archery Green](showcase/arrowgreen-v0.1.0-contact-sheet.png) · [Models](portable/arrowgreen) · [Demo](previews/arrowgreen/arrowgreen-v0.1.0-preview.png) · [Guide](docs/ARROWGREEN.md)
+
 [Painted Blossom Courtyard](showcase/petalwalk-v0.1.0-contact-sheet.png) · [Models](portable/petalwalk) · [Demo](previews/petalwalk/petalwalk-v0.1.0-preview.png) · [Guide](docs/PETALWALK.md)
 
 [Painted Bookseller Displays](showcase/quillcase-v0.1.0-contact-sheet.png) · [Models](portable/quillcase) · [Demo](previews/quillcase/quillcase-v0.1.0-preview.png) · [Guide](docs/QUILLCASE.md)
@@ -1765,6 +1773,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Painted Swan Ballet Dancers](showcase/swanstep-v0.1.0-contact-sheet.png) · [Models](portable/swanstep) · [Demo](previews/swanstep/swanstep-v0.1.0-preview.png) · [Guide](docs/SWANSTEP.md)
 
 [Painted Swan Ballet Stage](showcase/swanstage-v0.1.0-contact-sheet.png) · [Models](portable/swanstage) · [Demo](previews/swanstage/swanstage-v0.1.0-preview.png) · [Guide](docs/SWANSTAGE.md)
+
+[Painted Tournament Archers](showcase/yewbow-v0.1.0-contact-sheet.png) · [Models](portable/yewbow) · [Demo](previews/yewbow/yewbow-v0.1.0-preview.png) · [Guide](docs/YEWBOW.md)
 
 [Painted Tournament Knights](showcase/crestguard-v0.1.0-contact-sheet.png) · [Models](portable/crestguard) · [Demo](previews/crestguard/crestguard-v0.1.0-preview.png) · [Guide](docs/CRESTGUARD.md)
 
@@ -1945,6 +1955,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Retro Drive-In Cinema](showcase/starparking-v0.1.0-contact-sheet.png) · [Models](portable/starparking) · [Demo](previews/starparking/starparking-v0.1.0-preview.png) · [Guide](docs/STARPARKING.md)
 
 [Retro Electric Streetcars](showcase/railshift-v0.1.0-contact-sheet.png) · [Models](portable/railshift) · [Demo](previews/railshift/railshift-v0.1.0-preview.png) · [Guide](docs/RAILSHIFT.md)
+
+[Retro Figure Skaters](showcase/spiralpair-v0.1.0-contact-sheet.png) · [Models](portable/spiralpair) · [Demo](previews/spiralpair/spiralpair-v0.1.0-preview.png) · [Guide](docs/SPIRALPAIR.md)
+
+[Retro Figure Skating Arena](showcase/froststage-v0.1.0-contact-sheet.png) · [Models](portable/froststage) · [Demo](previews/froststage/froststage-v0.1.0-preview.png) · [Guide](docs/FROSTSTAGE.md)
 
 [Retro Floatplane Fleet](showcase/winglake-v0.1.0-contact-sheet.png) · [Models](portable/winglake) · [Demo](previews/winglake/winglake-v0.1.0-preview.png) · [Guide](docs/WINGLAKE.md)
 
@@ -2550,6 +2564,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Voxel Dinosaurs](showcase/blockdino-v0.1.0-contact-sheet.png) · [Models](portable/blockdino) · [Demo](previews/blockdino/blockdino-v0.1.0-preview.png) · [Guide](docs/BLOCKDINO.md)
 
+[Voxel Dojo Modules](showcase/cedarmat-v0.1.0-contact-sheet.png) · [Models](portable/cedarmat) · [Demo](previews/cedarmat/cedarmat-v0.1.0-preview.png) · [Guide](docs/CEDARMAT.md)
+
 [Voxel Flight Preparation Equipment](showcase/windcrew-v0.1.0-contact-sheet.png) · [Models](portable/windcrew) · [Demo](previews/windcrew/windcrew-v0.1.0-preview.png) · [Guide](docs/WINDCREW.md)
 
 [Voxel Forge Equipment](showcase/embergrid-v0.1.0-contact-sheet.png) · [Models](portable/embergrid) · [Demo](previews/embergrid/embergrid-v0.1.0-preview.png) · [Guide](docs/EMBERGRID.md)
@@ -2563,6 +2579,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Voxel Ice Palace](showcase/rimehall-v0.1.0-contact-sheet.png) · [Models](portable/rimehall) · [Demo](previews/rimehall/rimehall-v0.1.0-preview.png) · [Guide](docs/RIMEHALL.md)
 
 [Voxel Magma Constructs](showcase/slaggolem-v0.1.0-contact-sheet.png) · [Models](portable/slaggolem) · [Demo](previews/slaggolem/slaggolem-v0.1.0-preview.png) · [Guide](docs/SLAGGOLEM.md)
+
+[Voxel Martial Artists](showcase/blackbelt-v0.1.0-contact-sheet.png) · [Models](portable/blackbelt) · [Demo](previews/blackbelt/blackbelt-v0.1.0-preview.png) · [Guide](docs/BLACKBELT.md)
 
 [Voxel Mountain Guardians](showcase/mossward-v0.1.0-contact-sheet.png) · [Models](portable/mossward) · [Demo](previews/mossward/mossward-v0.1.0-preview.png) · [Guide](docs/MOSSWARD.md)
 

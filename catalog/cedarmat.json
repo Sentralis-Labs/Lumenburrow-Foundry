@@ -1,0 +1,452 @@
+{
+  "cedarmat.awning": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.375
+      ],
+      [
+        1.5,
+        0.875,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.351,
+          0
+        ],
+        "size": [
+          3,
+          0.702,
+          1.012
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stepped eaves from Voxel Dojo Modules",
+    "dimensions_m": [
+      3.0,
+      0.875,
+      1.375
+    ],
+    "file": "portable/cedarmat/awning.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stepped eaves",
+    "pivot": "ground",
+    "preview": "previews/cedarmat/awning.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7af0eae818de3be11a549259738aa113ce086b488914729111debd0e2c6f1674",
+    "sockets_m": {},
+    "source": "source/cedarmat.py#awning",
+    "style": "stylized-low-poly",
+    "subcategory": "awning",
+    "tags": [
+      "eaves"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "dojo",
+      "training"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cedarmat.cubbies": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.375
+      ],
+      [
+        1.5,
+        2.75,
+        0.375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.375,
+          0
+        ],
+        "size": [
+          3,
+          2.75,
+          0.625
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Belt cubbies from Voxel Dojo Modules",
+    "dimensions_m": [
+      3.0,
+      2.75,
+      0.75
+    ],
+    "file": "portable/cedarmat/cubbies.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Belt cubbies",
+    "pivot": "ground",
+    "preview": "previews/cedarmat/cubbies.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "41b42176198de56df0fdbb82b613eef9ab3fb6d3be11aa9363dbb8ee8ef9b27f",
+    "sockets_m": {},
+    "source": "source/cedarmat.py#cubbies",
+    "style": "stylized-low-poly",
+    "subcategory": "cubbies",
+    "tags": [
+      "storage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "dojo",
+      "training"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cedarmat.entry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.375
+      ],
+      [
+        1.5,
+        2.75,
+        0.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.3125,
+          1.125,
+          0
+        ],
+        "size": [
+          0.375,
+          2.25,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          1.3125,
+          1.125,
+          0
+        ],
+        "size": [
+          0.375,
+          2.25,
+          0.5
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.5,
+          0
+        ],
+        "size": [
+          3,
+          0.5,
+          0.625
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gilt lintel entrance from Voxel Dojo Modules",
+    "dimensions_m": [
+      3.0,
+      2.75,
+      0.875
+    ],
+    "file": "portable/cedarmat/entry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gilt lintel entrance",
+    "pivot": "ground",
+    "preview": "previews/cedarmat/entry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d06192715bace4b3995d1300978bd79adb546ce547a6b4ff554ebbc3cfbd6c21",
+    "sockets_m": {},
+    "source": "source/cedarmat.py#entry",
+    "style": "stylized-low-poly",
+    "subcategory": "entry",
+    "tags": [
+      "entry"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "dojo",
+      "training"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cedarmat.mats": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.25,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.125,
+          0
+        ],
+        "size": [
+          3,
+          0.25,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Training mat field from Voxel Dojo Modules",
+    "dimensions_m": [
+      3.0,
+      0.25,
+      3.0
+    ],
+    "file": "portable/cedarmat/mats.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Training mat field",
+    "pivot": "ground",
+    "preview": "previews/cedarmat/mats.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fbfba9e377c77b86d2b04ad9bd036b68e2c0d71ede161babdd27ecd6309378a7",
+    "sockets_m": {},
+    "source": "source/cedarmat.py#mats",
+    "style": "stylized-low-poly",
+    "subcategory": "mats",
+    "tags": [
+      "floor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "dojo",
+      "training"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cedarmat.paper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.375
+      ],
+      [
+        1.5,
+        2.75,
+        0.375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.375,
+          0
+        ],
+        "size": [
+          3,
+          2.75,
+          0.469
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paper screen bay from Voxel Dojo Modules",
+    "dimensions_m": [
+      3.0,
+      2.75,
+      0.75
+    ],
+    "file": "portable/cedarmat/paper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paper screen bay",
+    "pivot": "ground",
+    "preview": "previews/cedarmat/paper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ea1180d04f1c61c80b3753be38f986113d3e6f9ccd0cd57a8235422af65c9bda",
+    "sockets_m": {},
+    "source": "source/cedarmat.py#paper",
+    "style": "stylized-low-poly",
+    "subcategory": "paper",
+    "tags": [
+      "paper"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "dojo",
+      "training"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "cedarmat.sun": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.375
+      ],
+      [
+        1.5,
+        2.75,
+        0.375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.375,
+          0
+        ],
+        "size": [
+          3,
+          2.75,
+          0.481
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sunrise mural from Voxel Dojo Modules",
+    "dimensions_m": [
+      3.0,
+      2.75,
+      0.75
+    ],
+    "file": "portable/cedarmat/sun.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sunrise mural",
+    "pivot": "ground",
+    "preview": "previews/cedarmat/sun.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d8b194f44b8fdf0751f5584a9ae9ca508eca1638b15e9ce46e4ec2af5962c757",
+    "sockets_m": {},
+    "source": "source/cedarmat.py#sun",
+    "style": "stylized-low-poly",
+    "subcategory": "sun",
+    "tags": [
+      "mural"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "voxel",
+      "dojo",
+      "training"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

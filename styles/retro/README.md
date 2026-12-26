@@ -45,6 +45,7 @@ Stepped forms, saturated stripes and high contrast controls evoke analog electro
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Retro Figure Skaters](../../showcase/spiralpair-v0.1.0-contact-sheet.png) | [Models](../../portable/spiralpair) | [Guide](../../docs/SPIRALPAIR.md) |
 | [Retro Laser Tag Players](../../showcase/tagteam-v0.1.0-contact-sheet.png) | [Models](../../portable/tagteam) | [Guide](../../docs/TAGTEAM.md) |
 | [Retro Roller Skaters](../../showcase/glidesquad-v0.1.0-contact-sheet.png) | [Models](../../portable/glidesquad) | [Guide](../../docs/GLIDESQUAD.md) |
 | [Retro Solar Service Robots](../../showcase/voltcrew-v0.1.0-contact-sheet.png) | [Models](../../portable/voltcrew) | [Guide](../../docs/VOLTCREW.md) |
@@ -63,6 +64,7 @@ Stepped forms, saturated stripes and high contrast controls evoke analog electro
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Retro Figure Skating Arena](../../showcase/froststage-v0.1.0-contact-sheet.png) | [Models](../../portable/froststage) | [Guide](../../docs/FROSTSTAGE.md) |
 | [Retro Laser Tag Arena](../../showcase/prismyard-v0.1.0-contact-sheet.png) | [Models](../../portable/prismyard) | [Guide](../../docs/PRISMYARD.md) |
 | [Retro Roller Disco](../../showcase/glowrink-v0.1.0-contact-sheet.png) | [Models](../../portable/glowrink) | [Guide](../../docs/GLOWRINK.md) |
 

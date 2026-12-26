@@ -328,6 +328,12 @@ duskcourt
 nightvelvet
 orangebath
 capycove
+arrowgreen
+yewbow
+cedarmat
+blackbelt
+froststage
+spiralpair
 dunemouth
 coalcoil
 resinrow
@@ -844,6 +850,9 @@ quiltplay
 veillight
 batroost
 spafoam
+bullseye
+dojostar
+skaterink
 saltspur
 scentstall
 skyplume
@@ -1229,6 +1238,9 @@ COLLECTIONS = {
     "veillight": ("veillight.json", "0.1.0"),
     "batroost": ("batroost.json", "0.1.0"),
     "spafoam": ("spafoam.json", "0.1.0"),
+    "bullseye": ("bullseye.json", "0.1.0"),
+    "dojostar": ("dojostar.json", "0.1.0"),
+    "skaterink": ("skaterink.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -1548,6 +1560,12 @@ COLLECTIONS = {
     "nightvelvet": ("nightvelvet.json", "0.1.0"),
     "orangebath": ("orangebath.json", "0.1.0"),
     "capycove": ("capycove.json", "0.1.0"),
+    "arrowgreen": ("arrowgreen.json", "0.1.0"),
+    "yewbow": ("yewbow.json", "0.1.0"),
+    "cedarmat": ("cedarmat.json", "0.1.0"),
+    "blackbelt": ("blackbelt.json", "0.1.0"),
+    "froststage": ("froststage.json", "0.1.0"),
+    "spiralpair": ("spiralpair.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -3802,6 +3820,18 @@ def audit(base):
         path = f"portable/spafoam/{filename}.png"
         png(path, (width,512 if width==256 else 32))
         claim(files, path, "spafoam " + filename)
+    for filename,width in (("atlas",512),("scoring",256)):
+        path = f"portable/bullseye/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "bullseye " + filename)
+    for filename,width in (("atlas",512),("tumbling",256)):
+        path = f"portable/dojostar/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "dojostar " + filename)
+    for filename,width in (("atlas",512),("rotating",256)):
+        path = f"portable/skaterink/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "skaterink " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
