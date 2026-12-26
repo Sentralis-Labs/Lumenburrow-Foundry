@@ -84,7 +84,9 @@ for index, name in enumerate(["bubble","crab","hermit","ray","star","octopus","p
             y=3+abs(x-16)//3
             line([(16,24),(x,y)],grape if x%8 else lilac,4)
         oval(5,20,22,8,coral)
-        oval(10,13,12,12,cream)
+        oval(9,12,14,14,grape)
+        oval(10,13,12,12,foam)
+        oval(12,14,5,5,'#ffffff')
     elif name=="fountain":
         oval(3,17,26,11,sea)
         oval(4,16,24,8,wave)
