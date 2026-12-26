@@ -1,0 +1,452 @@
+{
+  "petalwalk.basin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.648,
+        0,
+        -0.6415
+      ],
+      [
+        0.648,
+        0.95,
+        0.6415
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.389,
+          0
+        ],
+        "size": [
+          1.118,
+          0.778,
+          1.116
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Water basin and dipper from Painted Blossom Courtyard",
+    "dimensions_m": [
+      1.296,
+      0.95,
+      1.283
+    ],
+    "file": "portable/petalwalk/basin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Water basin and dipper",
+    "pivot": "ground",
+    "preview": "previews/petalwalk/basin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "90c0cb09ace953b529d6e1761c5b242bc4634d77a94f94ebfc8b5c64f6d39953",
+    "sockets_m": {},
+    "source": "source/petalwalk.py#basin",
+    "style": "stylized-low-poly",
+    "subcategory": "basin",
+    "tags": [
+      "garden"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "cherry",
+      "courtyard"
+    ],
+    "triangles": 208,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "petalwalk.beacon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.494,
+        0,
+        -0.494
+      ],
+      [
+        0.494,
+        2.191,
+        0.494
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.011,
+          0
+        ],
+        "size": [
+          0.494,
+          2.022,
+          0.492
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Octagonal stone lamp from Painted Blossom Courtyard",
+    "dimensions_m": [
+      0.988,
+      2.191,
+      0.988
+    ],
+    "file": "portable/petalwalk/beacon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Octagonal stone lamp",
+    "pivot": "ground",
+    "preview": "previews/petalwalk/beacon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f22cd02816c1bda43a06b87f280fc01c760009d9ab40b9e5098d9d78abf65ea5",
+    "sockets_m": {},
+    "source": "source/petalwalk.py#beacon",
+    "style": "stylized-low-poly",
+    "subcategory": "beacon",
+    "tags": [
+      "lantern"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "cherry",
+      "courtyard"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "petalwalk.gate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.81308
+      ],
+      [
+        2.0,
+        3.3964,
+        0.81308
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.458,
+          1.142,
+          0
+        ],
+        "size": [
+          0.294,
+          2.284,
+          0.318
+        ]
+      },
+      {
+        "center": [
+          1.458,
+          1.142,
+          0
+        ],
+        "size": [
+          0.294,
+          2.284,
+          0.318
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.767,
+          0
+        ],
+        "size": [
+          4,
+          0.815,
+          0.969
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Blossom gate from Painted Blossom Courtyard",
+    "dimensions_m": [
+      4.0,
+      3.3964,
+      1.62616
+    ],
+    "file": "portable/petalwalk/gate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Blossom gate",
+    "pivot": "ground",
+    "preview": "previews/petalwalk/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "06c2c747e092b7e2cb2453d49955abcb23e161f6857b62411e2b28319baa4109",
+    "sockets_m": {},
+    "source": "source/petalwalk.py#gate",
+    "style": "stylized-low-poly",
+    "subcategory": "gate",
+    "tags": [
+      "entrance"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "cherry",
+      "courtyard"
+    ],
+    "triangles": 1052,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "petalwalk.rail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.1655
+      ],
+      [
+        2.0,
+        1.176,
+        0.1655
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.568,
+          0
+        ],
+        "size": [
+          4,
+          1.136,
+          0.201
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Vermilion balustrade from Painted Blossom Courtyard",
+    "dimensions_m": [
+      4.0,
+      1.176,
+      0.331
+    ],
+    "file": "portable/petalwalk/rail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Vermilion balustrade",
+    "pivot": "ground",
+    "preview": "previews/petalwalk/rail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "88cb7b91bf783db2b53b9cb11532cfec6cfe1f26ee6faa18803829c2efad0aa5",
+    "sockets_m": {},
+    "source": "source/petalwalk.py#rail",
+    "style": "stylized-low-poly",
+    "subcategory": "rail",
+    "tags": [
+      "fence"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "cherry",
+      "courtyard"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "petalwalk.screen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.093,
+        0.0,
+        -0.3825
+      ],
+      [
+        1.093,
+        1.867,
+        0.3825
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9235,
+          0
+        ],
+        "size": [
+          2.051,
+          1.847,
+          0.281
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cherry lattice from Painted Blossom Courtyard",
+    "dimensions_m": [
+      2.186,
+      1.867,
+      0.765
+    ],
+    "file": "portable/petalwalk/screen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cherry lattice",
+    "pivot": "ground",
+    "preview": "previews/petalwalk/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d60fc88d46c240d28a8982086b92cd9212909b5e77da355a40d4c4c5982970b2",
+    "sockets_m": {},
+    "source": "source/petalwalk.py#screen",
+    "style": "stylized-low-poly",
+    "subcategory": "screen",
+    "tags": [
+      "divider"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "cherry",
+      "courtyard"
+    ],
+    "triangles": 452,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "petalwalk.wall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -0.279
+      ],
+      [
+        2.0,
+        1.9085,
+        0.279
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9455,
+          0
+        ],
+        "size": [
+          4,
+          1.891,
+          0.283
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tiled plaster wall from Painted Blossom Courtyard",
+    "dimensions_m": [
+      4.0,
+      1.9085,
+      0.558
+    ],
+    "file": "portable/petalwalk/wall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tiled plaster wall",
+    "pivot": "ground",
+    "preview": "previews/petalwalk/wall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5969f8555f72bf7785ec39f32bdae7e2e5f6cba1cd74afa9138eda6ec085540c",
+    "sockets_m": {},
+    "source": "source/petalwalk.py#wall",
+    "style": "stylized-low-poly",
+    "subcategory": "wall",
+    "tags": [
+      "boundary"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "cherry",
+      "courtyard"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -372,6 +372,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Cheese Press and Dairy Tools](showcase/curdwell-v0.1.0-contact-sheet.png) · [Models](portable/curdwell) · [Demo](previews/curdwell/curdwell-v0.1.0-preview.png) · [Guide](docs/CURDWELL.md)
 
+[Cherry Courtyard Sprites](showcase/pinkwind-v0.1.0-contact-sheet.png) · [Sprites](portable/pinkwind) · [Godot render](previews/pinkwind/pinkwind-v0.1.0-showcase.png) · [Setup](docs/PINKWIND.md)
+
 [Chestnut Drying House and Stall](showcase/nuthearth-v0.1.0-contact-sheet.png) · [Models](portable/nuthearth) · [Demo](previews/nuthearth/nuthearth-v0.1.0-preview.png) · [Guide](docs/NUTHEARTH.md)
 
 [Chestnut Harvest Sprites](showcase/burrgold-v0.1.0-contact-sheet.png) · [Sprites](portable/burrgold) · [Godot render](previews/burrgold/burrgold-v0.1.0-showcase.png) · [Setup](docs/BURRGOLD.md)
@@ -1050,6 +1052,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Ice Hockey Sprites](showcase/rinkrush-v0.1.0-contact-sheet.png) · [Sprites](portable/rinkrush) · [Godot render](previews/rinkrush/rinkrush-v0.1.0-showcase.png) · [Setup](docs/RINKRUSH.md)
 
+[Iceberg Coast Sprites](showcase/sealwake-v0.1.0-contact-sheet.png) · [Sprites](portable/sealwake) · [Godot render](previews/sealwake/sealwake-v0.1.0-showcase.png) · [Setup](docs/SEALWAKE.md)
+
 [Illusion Show Sprites](showcase/hatpop-v0.1.0-contact-sheet.png) · [Sprites](portable/hatpop) · [Godot render](previews/hatpop/hatpop-v0.1.0-showcase.png) · [Setup](docs/HATPOP.md)
 
 [Illusion Theater](showcase/velvetmoon-v0.1.0-contact-sheet.png) · [Models](portable/velvetmoon) · [Demo](previews/velvetmoon/velvetmoon-v0.1.0-preview.png) · [Guide](docs/VELVETMOON.md)
@@ -1574,6 +1578,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Painted Alien Wildlife](showcase/xenobeast-v0.1.0-contact-sheet.png) · [Models](portable/xenobeast) · [Demo](previews/xenobeast/xenobeast-v0.1.0-preview.png) · [Guide](docs/XENOBEAST.md)
 
+[Painted Blossom Courtyard](showcase/petalwalk-v0.1.0-contact-sheet.png) · [Models](portable/petalwalk) · [Demo](previews/petalwalk/petalwalk-v0.1.0-preview.png) · [Guide](docs/PETALWALK.md)
+
 [Painted Bookseller Displays](showcase/quillcase-v0.1.0-contact-sheet.png) · [Models](portable/quillcase) · [Demo](previews/quillcase/quillcase-v0.1.0-preview.png) · [Guide](docs/QUILLCASE.md)
 
 [Painted Caravan Dye Camp](showcase/dyecamp-v0.1.0-contact-sheet.png) · [Models](portable/dyecamp) · [Demo](previews/dyecamp/dyecamp-v0.1.0-preview.png) · [Guide](docs/DYECAMP.md)
@@ -1593,6 +1599,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Painted Desert Caravan Animals](showcase/dunekin-v0.1.0-contact-sheet.png) · [Models](portable/dunekin) · [Demo](previews/dunekin/dunekin-v0.1.0-preview.png) · [Guide](docs/DUNEKIN.md)
 
 [Painted Falconry Birds](showcase/highstoop-v0.1.0-contact-sheet.png) · [Models](portable/highstoop) · [Demo](previews/highstoop/highstoop-v0.1.0-preview.png) · [Guide](docs/HIGHSTOOP.md)
+
+[Painted Flowering Cherry Trees](showcase/pinkbough-v0.1.0-contact-sheet.png) · [Models](portable/pinkbough) · [Demo](previews/pinkbough/pinkbough-v0.1.0-preview.png) · [Guide](docs/PINKBOUGH.md)
 
 [Painted Harbor Quays](showcase/tidecourt-v0.1.0-contact-sheet.png) · [Models](portable/tidecourt) · [Demo](previews/tidecourt/tidecourt-v0.1.0-preview.png) · [Guide](docs/TIDECOURT.md)
 
@@ -2104,11 +2112,15 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Stylized Geothermal Terraces](showcase/steamrim-v0.1.0-contact-sheet.png) · [Models](portable/steamrim) · [Demo](previews/steamrim/steamrim-v0.1.0-preview.png) · [Guide](docs/STEAMRIM.md)
 
+[Stylized Iceberg Coast](showcase/bluefloe-v0.1.0-contact-sheet.png) · [Models](portable/bluefloe) · [Demo](previews/bluefloe/bluefloe-v0.1.0-preview.png) · [Guide](docs/BLUEFLOE.md)
+
 [Stylized Moonlit Willow Fen](showcase/moonfen-v0.1.0-contact-sheet.png) · [Models](portable/moonfen) · [Demo](previews/moonfen/moonfen-v0.1.0-preview.png) · [Guide](docs/MOONFEN.md)
 
 [Stylized North Atlantic Seabirds](showcase/aeriecliff-v0.1.0-contact-sheet.png) · [Models](portable/aeriecliff) · [Demo](previews/aeriecliff/aeriecliff-v0.1.0-preview.png) · [Guide](docs/AERIECLIFF.md)
 
 [Stylized Pond Amphibians](showcase/reedcall-v0.1.0-contact-sheet.png) · [Models](portable/reedcall) · [Demo](previews/reedcall/reedcall-v0.1.0-preview.png) · [Guide](docs/REEDCALL.md)
+
+[Stylized Seal Colony](showcase/sealbank-v0.1.0-contact-sheet.png) · [Models](portable/sealbank) · [Demo](previews/sealbank/sealbank-v0.1.0-preview.png) · [Guide](docs/SEALBANK.md)
 
 [Stylized Spice Merchants](showcase/dunekit-v0.1.0-contact-sheet.png) · [Models](portable/dunekit) · [Demo](previews/dunekit/dunekit-v0.1.0-preview.png) · [Guide](docs/DUNEKIT.md)
 

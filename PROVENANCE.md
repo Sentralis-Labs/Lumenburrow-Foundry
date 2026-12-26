@@ -755,3 +755,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Stable Yard Fence Tiles | source/coachyard.py | Original AI-assisted Stable Yard Fence Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
 | Moonlit Fen Channel Tiles | source/rushway.py | Original AI-assisted Moonlit Fen Channel Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
 | Moth Sanctuary Mosaic Tiles | source/wingpath.py | Original AI-assisted Moth Sanctuary Mosaic Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Stylized Iceberg Coast | source/bluefloe.py, source/mesh.py | Original AI-assisted Stylized Iceberg Coast artwork. No third-party material. |
+| Stylized Seal Colony | source/sealbank.py, source/mesh.py | Original AI-assisted Stylized Seal Colony artwork. No third-party material. |
+| Iceberg Coast Sprites | source/sealwake.py | Original AI-assisted Iceberg Coast Sprites artwork. No third-party material. The diving loop extends the seal and the atlas combines the individual sprites. |
+| Painted Blossom Courtyard | source/petalwalk.py, source/mesh.py | Original AI-assisted Painted Blossom Courtyard artwork. No third-party material. |
+| Painted Flowering Cherry Trees | source/pinkbough.py, source/mesh.py | Original AI-assisted Painted Flowering Cherry Trees artwork. No third-party material. |
+| Cherry Courtyard Sprites | source/pinkwind.py | Original AI-assisted Cherry Courtyard Sprites artwork. No third-party material. The drifting loop extends the petals and the atlas combines the individual sprites. |

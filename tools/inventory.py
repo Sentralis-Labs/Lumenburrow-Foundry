@@ -286,6 +286,10 @@ crocusrow
 stigmatray
 goosegreen
 downflock
+bluefloe
+sealbank
+petalwalk
+pinkbough
 dunemouth
 coalcoil
 resinrow
@@ -731,6 +735,8 @@ copperflow
 coachyard
 rushway
 wingpath
+sealwake
+pinkwind
 saltspur
 scentstall
 skyplume
@@ -1045,6 +1051,8 @@ COLLECTIONS = {
     "coachyard": ("coachyard.json", "0.1.0"),
     "rushway": ("rushway.json", "0.1.0"),
     "wingpath": ("wingpath.json", "0.1.0"),
+    "sealwake": ("sealwake.json", "0.1.0"),
+    "pinkwind": ("pinkwind.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -1322,6 +1330,10 @@ COLLECTIONS = {
     "stigmatray": ("stigmatray.json", "0.1.0"),
     "goosegreen": ("goosegreen.json", "0.1.0"),
     "downflock": ("downflock.json", "0.1.0"),
+    "bluefloe": ("bluefloe.json", "0.1.0"),
+    "sealbank": ("sealbank.json", "0.1.0"),
+    "petalwalk": ("petalwalk.json", "0.1.0"),
+    "pinkbough": ("pinkbough.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -3342,6 +3354,14 @@ def audit(base):
     claim(files, "portable/rushway/atlas.png", "rushway atlas")
     png("portable/wingpath/atlas.png", (512,32))
     claim(files, "portable/wingpath/atlas.png", "wingpath atlas")
+    for filename,width in (("atlas",512),("diving",256)):
+        path = f"portable/sealwake/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "sealwake " + filename)
+    for filename,width in (("atlas",512),("drifting",256)):
+        path = f"portable/pinkwind/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "pinkwind " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

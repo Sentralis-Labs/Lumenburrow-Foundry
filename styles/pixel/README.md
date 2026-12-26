@@ -351,6 +351,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Bonsai Garden Sprites](../../showcase/pinetray-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pinetray) | [Guide](../../docs/PINETRAY.md) |
 | [Butterfly Garden Sprites](../../showcase/petalflight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/petalflight) | [Guide](../../docs/PETALFLIGHT.md) |
 | [Carnivorous Bog Sprites](../../showcase/mawfen-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mawfen) | [Guide](../../docs/MAWFEN.md) |
+| [Cherry Courtyard Sprites](../../showcase/pinkwind-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pinkwind) | [Guide](../../docs/PINKWIND.md) |
 | [Coppice Craft Sprites](../../showcase/hurdles-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hurdles) | [Guide](../../docs/HURDLES.md) |
 | [Fairy Garden Weather Effects](../../showcase/leafloop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/leafloop) | [Guide](../../docs/LEAFLOOP.md) |
 | [Formal Garden Hedge Tiles](../../showcase/mazeglen-v0.1.0-contact-sheet.png) | [Hedge maze tiles](../../portable/mazeglen) | [Guide](../../docs/MAZEGLEN.md) |
@@ -484,6 +485,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Harbor Machinery Animations](../../showcase/dockdance-v0.1.0-contact-sheet.png) | [Sprites](../../portable/dockdance) | [Guide](../../docs/DOCKDANCE.md) |
 | [Harbor Pontoon Tiles](../../showcase/ropewalk-v0.1.0-contact-sheet.png) | [Tiles](../../portable/ropewalk) | [Guide](../../docs/ROPEWALK.md) |
 | [Harbor Vehicle Sprites](../../showcase/harborfive-v0.1.0-contact-sheet.png) | [Sprites](../../portable/harborfive) | [Guide](../../docs/HARBORFIVE.md) |
+| [Iceberg Coast Sprites](../../showcase/sealwake-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sealwake) | [Guide](../../docs/SEALWAKE.md) |
 | [Marsh Boardwalk Tiles](../../showcase/bogplank-v0.1.0-contact-sheet.png) | [Tiles](../../portable/bogplank) | [Guide](../../docs/BOGPLANK.md) |
 | [Mosaic Bath Tiles](../../showcase/mintpool-v0.1.0-contact-sheet.png) | [Mosaic baths](../../portable/mintpool) | [Guide](../../docs/MINTPOOL.md) |
 | [Neon Water Taxi Canal Tiles](../../showcase/lumencut-v0.1.0-contact-sheet.png) | [Tiles](../../portable/lumencut) | [Guide](../../docs/LUMENCUT.md) |

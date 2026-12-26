@@ -19,6 +19,7 @@ Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Painted Alien Garden](../../showcase/xenobloom-v0.1.0-contact-sheet.png) | [Models](../../portable/xenobloom) | [Guide](../../docs/XENOBLOOM.md) |
+| [Painted Flowering Cherry Trees](../../showcase/pinkbough-v0.1.0-contact-sheet.png) | [Models](../../portable/pinkbough) | [Guide](../../docs/PINKBOUGH.md) |
 
 ## Animals and characters
 
@@ -39,6 +40,7 @@ Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Painted Blossom Courtyard](../../showcase/petalwalk-v0.1.0-contact-sheet.png) | [Models](../../portable/petalwalk) | [Guide](../../docs/PETALWALK.md) |
 | [Painted Coaching Inn Stable](../../showcase/bridlearch-v0.1.0-contact-sheet.png) | [Models](../../portable/bridlearch) | [Guide](../../docs/BRIDLEARCH.md) |
 | [Painted Minstrel Gallery](../../showcase/songaisle-v0.1.0-contact-sheet.png) | [Models](../../portable/songaisle) | [Guide](../../docs/SONGAISLE.md) |
 | [Painted Peacock Palace](../../showcase/plumegate-v0.1.0-contact-sheet.png) | [Models](../../portable/plumegate) | [Guide](../../docs/PLUMEGATE.md) |

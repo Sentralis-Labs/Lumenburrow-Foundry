@@ -1,0 +1,560 @@
+{
+  "bluefloe.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.1424,
+        0,
+        -1.46234
+      ],
+      [
+        2.1424,
+        2.325,
+        1.46234
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.21,
+          0
+        ],
+        "size": [
+          3.512,
+          0.42,
+          2.308
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.011,
+          0
+        ],
+        "size": [
+          2.667,
+          0.541,
+          0.502
+        ]
+      },
+      {
+        "center": [
+          -1.374,
+          1.08,
+          0
+        ],
+        "size": [
+          0.73,
+          1.32,
+          0.683
+        ]
+      },
+      {
+        "center": [
+          1.374,
+          1.08,
+          0
+        ],
+        "size": [
+          0.73,
+          1.32,
+          0.683
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Icicle arch from Stylized Iceberg Coast",
+    "dimensions_m": [
+      4.2848,
+      2.325,
+      2.92468
+    ],
+    "file": "portable/bluefloe/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Icicle arch",
+    "pivot": "ground",
+    "preview": "previews/bluefloe/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3a2278de8d54d32040963803a129f47d8ef136cd750305aac95fa2bf1d1f1d8a",
+    "sockets_m": {},
+    "source": "source/bluefloe.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "bridge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "iceberg",
+      "polar"
+    ],
+    "triangles": 428,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bluefloe.beach": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.47145,
+        0,
+        -1.62224
+      ],
+      [
+        1.47145,
+        0.42,
+        2.205
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.21,
+          0
+        ],
+        "size": [
+          2.376,
+          0.42,
+          2.74
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.173,
+          1.491
+        ],
+        "size": [
+          1.424,
+          0.346,
+          0.242
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.119,
+          1.737
+        ],
+        "size": [
+          1.178,
+          0.238,
+          0.242
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.06499999999999999,
+          1.983
+        ],
+        "size": [
+          0.9319999999999999,
+          0.12999999999999998,
+          0.242
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Landing steps from Stylized Iceberg Coast",
+    "dimensions_m": [
+      2.9429,
+      0.42,
+      3.82724
+    ],
+    "file": "portable/bluefloe/beach.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Landing steps",
+    "pivot": "ground",
+    "preview": "previews/bluefloe/beach.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2e37c9ee7a26979904186165e784730b203760398e2dc048c4f6c80482ea11e6",
+    "sockets_m": {},
+    "source": "source/bluefloe.py#beach",
+    "style": "stylized-low-poly",
+    "subcategory": "beach",
+    "tags": [
+      "shore"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "iceberg",
+      "polar"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bluefloe.drift": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.55823,
+        0,
+        -1.39016
+      ],
+      [
+        1.72951,
+        0.572,
+        1.39016
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.21,
+          0
+        ],
+        "size": [
+          2.789,
+          0.42,
+          2.291
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drifting pack ice from Stylized Iceberg Coast",
+    "dimensions_m": [
+      3.28774,
+      0.572,
+      2.78032
+    ],
+    "file": "portable/bluefloe/drift.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drifting pack ice",
+    "pivot": "ground",
+    "preview": "previews/bluefloe/drift.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ac8afb5c816b41e1f9b59806bda1e0e62b2901eee6f99e866f8b34e960082511",
+    "sockets_m": {},
+    "source": "source/bluefloe.py#drift",
+    "style": "stylized-low-poly",
+    "subcategory": "drift",
+    "tags": [
+      "snow"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "iceberg",
+      "polar"
+    ],
+    "triangles": 232,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bluefloe.hollow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.87928,
+        0,
+        -1.71129
+      ],
+      [
+        1.87928,
+        1.7735,
+        1.71129
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.21,
+          0
+        ],
+        "size": [
+          3.036,
+          0.42,
+          2.783
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.632,
+          -0.188
+        ],
+        "size": [
+          2.665,
+          0.39,
+          1.481
+        ]
+      },
+      {
+        "center": [
+          -1.26,
+          0.928,
+          0
+        ],
+        "size": [
+          0.559,
+          1.016,
+          1.625
+        ]
+      },
+      {
+        "center": [
+          1.26,
+          0.928,
+          0
+        ],
+        "size": [
+          0.559,
+          1.016,
+          1.625
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Seal refuge from Stylized Iceberg Coast",
+    "dimensions_m": [
+      3.75856,
+      1.7735,
+      3.42258
+    ],
+    "file": "portable/bluefloe/hollow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Seal refuge",
+    "pivot": "ground",
+    "preview": "previews/bluefloe/hollow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "403357902741a8bb44e2fd8cc073f8672afd0382d61a02b5ff117476e85a8666",
+    "sockets_m": {},
+    "source": "source/bluefloe.py#hollow",
+    "style": "stylized-low-poly",
+    "subcategory": "hollow",
+    "tags": [
+      "lair"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "iceberg",
+      "polar"
+    ],
+    "triangles": 516,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bluefloe.ridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.00477,
+        0,
+        -1.63139
+      ],
+      [
+        2.00477,
+        1.6434,
+        1.63139
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.21,
+          0
+        ],
+        "size": [
+          3.29,
+          0.42,
+          2.793
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.842,
+          -1.041
+        ],
+        "size": [
+          2.933,
+          0.844,
+          0.524
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Blue ice ridge from Stylized Iceberg Coast",
+    "dimensions_m": [
+      4.00954,
+      1.6434,
+      3.26278
+    ],
+    "file": "portable/bluefloe/ridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Blue ice ridge",
+    "pivot": "ground",
+    "preview": "previews/bluefloe/ridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ee612f34b43a27d4b1b21189e0c4fbfe489afeb22bf729486924fe752d377f62",
+    "sockets_m": {},
+    "source": "source/bluefloe.py#ridge",
+    "style": "stylized-low-poly",
+    "subcategory": "ridge",
+    "tags": [
+      "seracs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "iceberg",
+      "polar"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "bluefloe.spire": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.65754,
+        0,
+        -1.66137
+      ],
+      [
+        1.76392,
+        2.607,
+        1.66137
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.21,
+          0
+        ],
+        "size": [
+          2.831,
+          0.42,
+          2.712
+        ]
+      },
+      {
+        "center": [
+          -0.183,
+          1.239,
+          -1.11
+        ],
+        "size": [
+          1.35,
+          1.638,
+          0.621
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Leaning berg from Stylized Iceberg Coast",
+    "dimensions_m": [
+      3.42146,
+      2.607,
+      3.32274
+    ],
+    "file": "portable/bluefloe/spire.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Leaning berg",
+    "pivot": "ground",
+    "preview": "previews/bluefloe/spire.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6531cea2e2a5014309a863f0d9b92e1cea0935971a761c68da29b1222dbd1ace",
+    "sockets_m": {},
+    "source": "source/bluefloe.py#spire",
+    "style": "stylized-low-poly",
+    "subcategory": "spire",
+    "tags": [
+      "needle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "iceberg",
+      "polar"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
