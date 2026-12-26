@@ -62,11 +62,11 @@ for index, name in enumerate(["sight","bull","ring","wind","hit","miss","bonus",
         elif index==6:
             disc(16,16,10,base);disc(16,16,8,amber)
             rect(11,14,11,4,hot);rect(15,11,3,11,hot)
-            star(*point(a,10),3,cream)
+            star(*point(a,10),3,hot)
         elif index==7:
             for j in range(3):
                 u=7+j*8;v=5+(f*2+j*3)%9
-                line([(u,v),(u,24)],cream)
+                line([(u,v),(u,24)],base)
                 poly([(u-3,v),(u+3,v),(u,v+5)],hot)
         elif index==8:
             for j in range(3):star(8+j*8,16+round(5*sin(a+j)),5,amber,a+j,5)
@@ -84,7 +84,7 @@ for index, name in enumerate(["sight","bull","ring","wind","hit","miss","bonus",
         elif index==12:
             line([(4,9),(16,13+y),(27,9)],base)
             poly([(8,11),(16+x,24+y),(23,11)],field)
-            star(16+x,15+y,4,cream)
+            star(16+x,15+y,4,amber)
         elif index==13:
             target()
             line([(6,14+y),(14,21+y),(25,9+x)],field,4)
