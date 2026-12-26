@@ -31,11 +31,12 @@ func _ready() -> void:
     env.environment.background_color = Color("100d26")
     env.environment.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
     env.environment.ambient_light_color = Color("f1e3ff")
-    env.environment.ambient_light_energy = 0.85
+    env.environment.ambient_light_energy = 0.44
     add_child(env)
     var light := DirectionalLight3D.new()
     add_child(light)
     light.rotation_degrees = Vector3(-55,-32,0)
+    light.light_energy = 0.47
     light.shadow_enabled = true
     var camera := Camera3D.new()
     add_child(camera)
@@ -120,7 +121,7 @@ func _process(dt):
 
 func move(dt):
     if docked: return
-    plane.position+=plane.basis.z*dt*speed
+    plane.position+=plane.basis.z.normalized()*dt*speed
     plane.position.x=clampf(plane.position.x,-9,7.2)
     plane.position.z=clampf(plane.position.z,-5.5,5.5)
     if plane.position.distance_to(PORTS[next])<.94:
