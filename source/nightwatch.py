@@ -9,7 +9,7 @@ def orb(x,y,z,r,c,n=8):
     pot(x,y,z-r,[(0,.342*r),(.605*r,.932*r),(1.438*r,.893*r),(2*r,.301*r)],c,n)
 
 title="Gothic Mausoleum Wardens"
-category="animal"
+category="structure"
 
 
 def statue(h,cloth,helm,wide=.423):
