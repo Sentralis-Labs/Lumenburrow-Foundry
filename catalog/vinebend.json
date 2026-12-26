@@ -1,0 +1,452 @@
+{
+  "vinebend.arbor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.33845,
+        0.0,
+        -0.735
+      ],
+      [
+        1.37,
+        2.894,
+        0.87497
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.01,
+          1.123,
+          0
+        ],
+        "size": [
+          0.257,
+          2.246,
+          1.316
+        ]
+      },
+      {
+        "center": [
+          1.01,
+          1.123,
+          0
+        ],
+        "size": [
+          0.257,
+          2.246,
+          1.316
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.494,
+          0
+        ],
+        "size": [
+          2.4,
+          0.496,
+          1.366
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Walk through arbor from Cozy Hillside Grape Trellises",
+    "dimensions_m": [
+      2.70845,
+      2.894,
+      1.60997
+    ],
+    "file": "portable/vinebend/arbor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Walk through arbor",
+    "pivot": "ground",
+    "preview": "previews/vinebend/arbor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "af04b92a0b18c5fe54931d9673a4d4f47023f302d8cf4e7de8e1e70631237793",
+    "sockets_m": {},
+    "source": "source/vinebend.py#arbor",
+    "style": "stylized-low-poly",
+    "subcategory": "arbor",
+    "tags": [
+      "arbor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "vineyard",
+      "harvest"
+    ],
+    "triangles": 1376,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vinebend.cordon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1905,
+        0.0,
+        -0.31003
+      ],
+      [
+        1.1905,
+        1.775,
+        0.31154
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.88,
+          0
+        ],
+        "size": [
+          2.32,
+          1.76,
+          0.411
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Double cordon from Cozy Hillside Grape Trellises",
+    "dimensions_m": [
+      2.381,
+      1.775,
+      0.62157
+    ],
+    "file": "portable/vinebend/cordon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Double cordon",
+    "pivot": "ground",
+    "preview": "previews/vinebend/cordon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aac48707958d5bc88dfa88a408488e522f736f060072df1acfc5a4058236f47d",
+    "sockets_m": {},
+    "source": "source/vinebend.py#cordon",
+    "style": "stylized-low-poly",
+    "subcategory": "cordon",
+    "tags": [
+      "cordon"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "vineyard",
+      "harvest"
+    ],
+    "triangles": 1400,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vinebend.fan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.19535,
+        0.0,
+        -0.25543
+      ],
+      [
+        1.19367,
+        2.183,
+        0.29868
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8385,
+          0
+        ],
+        "size": [
+          2.116,
+          1.677,
+          0.348
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fan trained vine from Cozy Hillside Grape Trellises",
+    "dimensions_m": [
+      2.38902,
+      2.183,
+      0.55411
+    ],
+    "file": "portable/vinebend/fan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fan trained vine",
+    "pivot": "ground",
+    "preview": "previews/vinebend/fan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "96319e616f4366f4d458671d7255efc74e679b78bfb4061c282331ba54e770f2",
+    "sockets_m": {},
+    "source": "source/vinebend.py#fan",
+    "style": "stylized-low-poly",
+    "subcategory": "fan",
+    "tags": [
+      "fan"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "vineyard",
+      "harvest"
+    ],
+    "triangles": 1212,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vinebend.pergola": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.195,
+        0.0,
+        -0.89987
+      ],
+      [
+        1.195,
+        2.226,
+        0.89987
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0375,
+          0
+        ],
+        "size": [
+          2.32,
+          2.075,
+          1.281
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Overhead trellis from Cozy Hillside Grape Trellises",
+    "dimensions_m": [
+      2.39,
+      2.226,
+      1.79974
+    ],
+    "file": "portable/vinebend/pergola.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Overhead trellis",
+    "pivot": "ground",
+    "preview": "previews/vinebend/pergola.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c12af9d235b253ae20df34e849ced8f3b659eb9757e491233912bbbe15c9252b",
+    "sockets_m": {},
+    "source": "source/vinebend.py#pergola",
+    "style": "stylized-low-poly",
+    "subcategory": "pergola",
+    "tags": [
+      "pergola"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "vineyard",
+      "harvest"
+    ],
+    "triangles": 1432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vinebend.pruned": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1825,
+        0.0,
+        -0.12089
+      ],
+      [
+        1.1825,
+        1.32489,
+        0.13984
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.641,
+          0
+        ],
+        "size": [
+          2.322,
+          1.282,
+          0.212
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Winter pruned row from Cozy Hillside Grape Trellises",
+    "dimensions_m": [
+      2.365,
+      1.32489,
+      0.26073
+    ],
+    "file": "portable/vinebend/pruned.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Winter pruned row",
+    "pivot": "ground",
+    "preview": "previews/vinebend/pruned.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dabbe0cf88dc4a5458eed26c22dbf2f080a021e991ca067cd428a59a81f53a3f",
+    "sockets_m": {},
+    "source": "source/vinebend.py#pruned",
+    "style": "stylized-low-poly",
+    "subcategory": "pruned",
+    "tags": [
+      "pruned"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "vineyard",
+      "harvest"
+    ],
+    "triangles": 388,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vinebend.sapling": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.42376,
+        0.0,
+        -0.15989
+      ],
+      [
+        0.256,
+        1.249,
+        0.15989
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6175,
+          0
+        ],
+        "size": [
+          0.414,
+          1.235,
+          0.251
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Staked vine from Cozy Hillside Grape Trellises",
+    "dimensions_m": [
+      0.67976,
+      1.249,
+      0.31978
+    ],
+    "file": "portable/vinebend/sapling.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Staked vine",
+    "pivot": "ground",
+    "preview": "previews/vinebend/sapling.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "82295e3cec88d4aee185094fe368e7503c6c622286292c8b6ce391ddaccb49f4",
+    "sockets_m": {},
+    "source": "source/vinebend.py#sapling",
+    "style": "stylized-low-poly",
+    "subcategory": "sapling",
+    "tags": [
+      "sapling"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cozy",
+      "vineyard",
+      "harvest"
+    ],
+    "triangles": 280,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
