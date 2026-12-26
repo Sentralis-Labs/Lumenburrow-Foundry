@@ -1,0 +1,464 @@
+{
+  "sunperch.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.22997,
+        0,
+        -0.903
+      ],
+      [
+        1.233,
+        3.29502,
+        0.903
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.625,
+          0
+        ],
+        "size": [
+          1.442,
+          1.25,
+          1.441
+        ]
+      },
+      {
+        "center": [
+          -1.086,
+          1.862,
+          -0.441
+        ],
+        "size": [
+          0.28,
+          1.225,
+          0.35
+        ]
+      },
+      {
+        "center": [
+          1.086,
+          1.862,
+          -0.441
+        ],
+        "size": [
+          0.28,
+          1.225,
+          0.35
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.837,
+          -0.45
+        ],
+        "size": [
+          1.866,
+          0.42,
+          0.341
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sunrise gateway from Cartoon Phoenix Sanctuary",
+    "dimensions_m": [
+      2.46297,
+      3.29502,
+      1.806
+    ],
+    "file": "portable/sunperch/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sunrise gateway",
+    "pivot": "ground",
+    "preview": "previews/sunperch/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c8c672fc8059ee3bd036d633e9a0f76ac5911e82133772b7cadf53224ad688c4",
+    "sockets_m": {},
+    "source": "source/sunperch.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "arch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "phoenix",
+      "fire"
+    ],
+    "triangles": 524,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunperch.caldera": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.98818,
+        0,
+        -1.00746
+      ],
+      [
+        1.03501,
+        1.25,
+        1.00746
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.625,
+          0
+        ],
+        "size": [
+          1.442,
+          1.25,
+          1.441
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Volcanic crown from Cartoon Phoenix Sanctuary",
+    "dimensions_m": [
+      2.02319,
+      1.25,
+      2.01492
+    ],
+    "file": "portable/sunperch/caldera.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Volcanic crown",
+    "pivot": "ground",
+    "preview": "previews/sunperch/caldera.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cc852f26f5a8bc699e86aabcc0fe5bc39397f1a6758fd4113268c4581e6706c6",
+    "sockets_m": {},
+    "source": "source/sunperch.py#caldera",
+    "style": "stylized-low-poly",
+    "subcategory": "caldera",
+    "tags": [
+      "volcano"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "phoenix",
+      "fire"
+    ],
+    "triangles": 688,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunperch.cloud": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.033,
+        0,
+        -1.033
+      ],
+      [
+        1.033,
+        1.25,
+        1.033
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.625,
+          0
+        ],
+        "size": [
+          1.442,
+          1.25,
+          1.441
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cloud pedestal from Cartoon Phoenix Sanctuary",
+    "dimensions_m": [
+      2.066,
+      1.25,
+      2.066
+    ],
+    "file": "portable/sunperch/cloud.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cloud pedestal",
+    "pivot": "ground",
+    "preview": "previews/sunperch/cloud.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cfb48b3d34a69ebf80c7f4920423aa7e4e7ede76e65aadd79f03173b528450df",
+    "sockets_m": {},
+    "source": "source/sunperch.py#cloud",
+    "style": "stylized-low-poly",
+    "subcategory": "cloud",
+    "tags": [
+      "cloud"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "phoenix",
+      "fire"
+    ],
+    "triangles": 666,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunperch.lantern": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.903,
+        0,
+        -0.903
+      ],
+      [
+        0.903,
+        1.25,
+        0.903
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.625,
+          0
+        ],
+        "size": [
+          1.442,
+          1.25,
+          1.441
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Amber lantern from Cartoon Phoenix Sanctuary",
+    "dimensions_m": [
+      1.806,
+      1.25,
+      1.806
+    ],
+    "file": "portable/sunperch/lantern.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Amber lantern",
+    "pivot": "ground",
+    "preview": "previews/sunperch/lantern.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "304cbd8e8764a76df4c2fa76e9b99e15e592eea1eee5bd489be4dc0454c5664b",
+    "sockets_m": {},
+    "source": "source/sunperch.py#lantern",
+    "style": "stylized-low-poly",
+    "subcategory": "lantern",
+    "tags": [
+      "lantern"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "phoenix",
+      "fire"
+    ],
+    "triangles": 756,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunperch.nest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.05242,
+        0,
+        -1.0599
+      ],
+      [
+        1.05242,
+        1.25,
+        1.0599
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.625,
+          0
+        ],
+        "size": [
+          1.442,
+          1.25,
+          1.441
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Woven fire nest from Cartoon Phoenix Sanctuary",
+    "dimensions_m": [
+      2.10484,
+      1.25,
+      2.1198
+    ],
+    "file": "portable/sunperch/nest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Woven fire nest",
+    "pivot": "ground",
+    "preview": "previews/sunperch/nest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a61bdfc382a292bcb9d6cc6ed79cadb2e58972e993210c7b80fe0c4ec7fe620b",
+    "sockets_m": {},
+    "source": "source/sunperch.py#nest",
+    "style": "stylized-low-poly",
+    "subcategory": "nest",
+    "tags": [
+      "nest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "phoenix",
+      "fire"
+    ],
+    "triangles": 556,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sunperch.wings": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.48363,
+        0,
+        -0.903
+      ],
+      [
+        1.48363,
+        1.67595,
+        0.903
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.625,
+          0
+        ],
+        "size": [
+          1.442,
+          1.25,
+          1.441
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Golden wing altar from Cartoon Phoenix Sanctuary",
+    "dimensions_m": [
+      2.96726,
+      1.67595,
+      1.806
+    ],
+    "file": "portable/sunperch/wings.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Golden wing altar",
+    "pivot": "ground",
+    "preview": "previews/sunperch/wings.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7d897edde3602954614c54a83c1b905e308c81272d1a333a8357b339fcc7e83d",
+    "sockets_m": {},
+    "source": "source/sunperch.py#wings",
+    "style": "stylized-low-poly",
+    "subcategory": "wings",
+    "tags": [
+      "wings"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "cartoon",
+      "phoenix",
+      "fire"
+    ],
+    "triangles": 702,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

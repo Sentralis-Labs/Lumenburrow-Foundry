@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Cartoon Phoenix Sanctuary, Cartoon Phoenix Flock, Phoenix Sanctuary Sprites, Gothic Canal Map House, Gothic Cartographer Furniture, Canal Map House Sprites.
+
 - Added Cozy Eucalyptus Woodland, Cozy Australian Wildlife, Eucalyptus Woodland Sprites, Painted Medieval Counting House, Painted Money Changer Furniture, Medieval Counting House Sprites, Voxel Offshore Wind Farm, Voxel Offshore Service Vessels, Offshore Wind Farm Sprites.
 
 - Added Hillside Vineyard Row Tiles, Masquerade Carpet Tiles, Shell Beach Inlet Tiles, Ice Cream Parlor Aisle Tiles, Vineyard Growth Animations, Masquerade Light Effects, Shell Beach Wildlife Animations, Ice Cream Parlor Effects.

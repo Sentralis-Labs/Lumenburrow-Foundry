@@ -230,6 +230,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Canal Garden Footbridge](showcase/irisrun-v0.1.0-contact-sheet.png) · [Models](portable/irisrun) · [Demo](previews/irisrun/irisrun-v0.1.0-preview.png) · [Guide](docs/IRISRUN.md)
 
+[Canal Map House Sprites](showcase/mapquay-v0.1.0-contact-sheet.png) · [Sprites](portable/mapquay) · [Godot render](previews/mapquay/mapquay-v0.1.0-showcase.png) · [Setup](docs/MAPQUAY.md)
+
 [Canal Narrowboat Exterior](showcase/rushcabin-v0.1.0-contact-sheet.png) · [Models](portable/rushcabin) · [Demo](previews/rushcabin/rushcabin-v0.1.0-preview.png) · [Guide](docs/RUSHCABIN.md)
 
 [Canal Towpath Modules](showcase/lockbend-v0.1.0-contact-sheet.png) · [Models](portable/lockbend) · [Demo](previews/lockbend/lockbend-v0.1.0-preview.png) · [Guide](docs/LOCKBEND.md)
@@ -301,6 +303,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Cartoon Monster Classroom](showcase/deskfang-v0.1.0-contact-sheet.png) · [Models](portable/deskfang) · [Demo](previews/deskfang/deskfang-v0.1.0-preview.png) · [Guide](docs/DESKFANG.md)
 
 [Cartoon Monster Students](showcase/pupilpod-v0.1.0-contact-sheet.png) · [Models](portable/pupilpod) · [Demo](previews/pupilpod/pupilpod-v0.1.0-preview.png) · [Guide](docs/PUPILPOD.md)
+
+[Cartoon Phoenix Flock](showcase/sunbird-v0.1.0-contact-sheet.png) · [Models](portable/sunbird) · [Demo](previews/sunbird/sunbird-v0.1.0-preview.png) · [Guide](docs/SUNBIRD.md)
+
+[Cartoon Phoenix Sanctuary](showcase/sunperch-v0.1.0-contact-sheet.png) · [Models](portable/sunperch) · [Demo](previews/sunperch/sunperch-v0.1.0-preview.png) · [Guide](docs/SUNPERCH.md)
 
 [Cartoon Pirate Fish Crew](showcase/finmate-v0.1.0-contact-sheet.png) · [Models](portable/finmate) · [Demo](previews/finmate/finmate-v0.1.0-preview.png) · [Guide](docs/FINMATE.md)
 
@@ -969,6 +975,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Gothic Alchemist Laboratory](showcase/vitriol-v0.1.0-contact-sheet.png) · [Models](portable/vitriol) · [Demo](previews/vitriol/vitriol-v0.1.0-preview.png) · [Guide](docs/VITRIOL.md)
 
 [Gothic Archive Relics](showcase/brineseal-v0.1.0-contact-sheet.png) · [Models](portable/brineseal) · [Demo](previews/brineseal/brineseal-v0.1.0-preview.png) · [Guide](docs/BRINESEAL.md)
+
+[Gothic Canal Map House](showcase/quillhouse-v0.1.0-contact-sheet.png) · [Models](portable/quillhouse) · [Demo](previews/quillhouse/quillhouse-v0.1.0-preview.png) · [Guide](docs/QUILLHOUSE.md)
+
+[Gothic Cartographer Furniture](showcase/quillchart-v0.1.0-contact-sheet.png) · [Models](portable/quillchart) · [Demo](previews/quillchart/quillchart-v0.1.0-preview.png) · [Guide](docs/QUILLCHART.md)
 
 [Gothic Church Walls and Windows](showcase/ogeefall-v0.1.0-contact-sheet.png) · [Models](portable/ogeefall) · [Demo](previews/ogeefall/ogeefall-v0.1.0-preview.png) · [Guide](docs/OGEEFALL.md)
 
@@ -1741,6 +1751,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Peat Harvest Yard](showcase/turfhold-v0.1.0-contact-sheet.png) · [Models](portable/turfhold) · [Demo](previews/turfhold/turfhold-v0.1.0-preview.png) · [Guide](docs/TURFHOLD.md)
 
 [Pedestrian Signal Equipment](showcase/walklight-v0.1.0-contact-sheet.png) · [Models](portable/walklight) · [Demo](previews/walklight/walklight-v0.1.0-preview.png) · [Guide](docs/WALKLIGHT.md)
+
+[Phoenix Sanctuary Sprites](showcase/hearthwing-v0.1.0-contact-sheet.png) · [Sprites](portable/hearthwing) · [Godot render](previews/hearthwing/hearthwing-v0.1.0-showcase.png) · [Setup](docs/HEARTHWING.md)
 
 [Pickling Cellar](showcase/dillcroft-v0.1.0-contact-sheet.png) · [Models](portable/dillcroft) · [Demo](previews/dillcroft/dillcroft-v0.1.0-preview.png) · [Guide](docs/DILLCROFT.md)
 

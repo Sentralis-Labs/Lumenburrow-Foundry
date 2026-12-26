@@ -66,6 +66,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Abbey Cloister Sprites](../../showcase/roseglass-v0.1.0-contact-sheet.png) | [Sprites](../../portable/roseglass) | [Guide](../../docs/ROSEGLASS.md) |
 | [Alchemist Pipe Tiles](../../showcase/copperflow-v0.1.0-contact-sheet.png) | [Tiles](../../portable/copperflow) | [Guide](../../docs/COPPERFLOW.md) |
 | [Arched Cottage Interior Sprites](../../showcase/hearthvale-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hearthvale) | [Guide](../../docs/HEARTHVALE.md) |
+| [Canal Map House Sprites](../../showcase/mapquay-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mapquay) | [Guide](../../docs/MAPQUAY.md) |
 | [Caravanserai Courtyard Tiles](../../showcase/courtflow-v0.1.0-contact-sheet.png) | [Tiles](../../portable/courtflow) | [Guide](../../docs/COURTFLOW.md) |
 | [Clock Tower Sprites](../../showcase/chimeday-v0.1.0-contact-sheet.png) | [Sprites](../../portable/chimeday) | [Guide](../../docs/CHIMEDAY.md) |
 | [Desert Village Sprites](../../showcase/clayvista-v0.1.0-contact-sheet.png) | [Sprites](../../portable/clayvista) | [Guide](../../docs/CLAYVISTA.md) |
@@ -193,6 +194,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Moth Sanctuary Mosaic Tiles](../../showcase/wingpath-v0.1.0-contact-sheet.png) | [Tiles](../../portable/wingpath) | [Guide](../../docs/WINGPATH.md) |
 | [Mushroom Cave Garden Sprites](../../showcase/duskcap-v0.1.0-contact-sheet.png) | [Sprites](../../portable/duskcap) | [Guide](../../docs/DUSKCAP.md) |
 | [Obsidian Encounter Sprites](../../showcase/ventpulse-v0.1.0-contact-sheet.png) | [Sprites](../../portable/ventpulse) | [Guide](../../docs/VENTPULSE.md) |
+| [Phoenix Sanctuary Sprites](../../showcase/hearthwing-v0.1.0-contact-sheet.png) | [Sprites](../../portable/hearthwing) | [Guide](../../docs/HEARTHWING.md) |
 | [Rune Archive Sprites](../../showcase/runespark-v0.1.0-contact-sheet.png) | [Sprites](../../portable/runespark) | [Guide](../../docs/RUNESPARK.md) |
 | [Rune Golem Sprites](../../showcase/runefall-v0.1.0-contact-sheet.png) | [Sprites](../../portable/runefall) | [Guide](../../docs/RUNEFALL.md) |
 | [Scarab Vault Sprites](../../showcase/duskseal-v0.1.0-contact-sheet.png) | [Sprites](../../portable/duskseal) | [Guide](../../docs/DUSKSEAL.md) |

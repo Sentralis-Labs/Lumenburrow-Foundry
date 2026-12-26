@@ -1,0 +1,452 @@
+{
+  "quillhouse.baluster": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.8,
+        0.0,
+        -0.2935
+      ],
+      [
+        1.8,
+        1.937,
+        0.2935
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.583,
+          0
+        ],
+        "size": [
+          3.6,
+          1.166,
+          0.582
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Map terrace parapet from Gothic Canal Map House",
+    "dimensions_m": [
+      3.6,
+      1.937,
+      0.587
+    ],
+    "file": "portable/quillhouse/baluster.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Map terrace parapet",
+    "pivot": "ground",
+    "preview": "previews/quillhouse/baluster.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a79cc07aca0c4a75ecad5caf31129e9ab09c45e14acbf34ef4b2ad29be62a1d6",
+    "sockets_m": {},
+    "source": "source/quillhouse.py#baluster",
+    "style": "stylized-low-poly",
+    "subcategory": "baluster",
+    "tags": [
+      "baluster"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "canal",
+      "cartography"
+    ],
+    "triangles": 616,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quillhouse.canopy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.8,
+        0.0,
+        -1.8
+      ],
+      [
+        1.8,
+        2.163,
+        1.8
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.705,
+          0
+        ],
+        "size": [
+          3.6,
+          1.41,
+          3.6
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Patinated roof from Gothic Canal Map House",
+    "dimensions_m": [
+      3.6,
+      2.163,
+      3.6
+    ],
+    "file": "portable/quillhouse/canopy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Patinated roof",
+    "pivot": "ground",
+    "preview": "previews/quillhouse/canopy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0d22e0b45eb73c0a8695e2cf4afb726650884d12485394589a303aad4387bf01",
+    "sockets_m": {},
+    "source": "source/quillhouse.py#canopy",
+    "style": "stylized-low-poly",
+    "subcategory": "canopy",
+    "tags": [
+      "roof"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "canal",
+      "cartography"
+    ],
+    "triangles": 812,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quillhouse.chart": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.8,
+        0.0,
+        -0.409
+      ],
+      [
+        1.8,
+        3.76,
+        0.409
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.88,
+          0
+        ],
+        "size": [
+          3.6,
+          3.76,
+          0.623
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Compass rose wall from Gothic Canal Map House",
+    "dimensions_m": [
+      3.6,
+      3.76,
+      0.818
+    ],
+    "file": "portable/quillhouse/chart.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Compass rose wall",
+    "pivot": "ground",
+    "preview": "previews/quillhouse/chart.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "de22c29b56d65207523e919e70761c65ffeb2e2377557d7cee853c82ea81e539",
+    "sockets_m": {},
+    "source": "source/quillhouse.py#chart",
+    "style": "stylized-low-poly",
+    "subcategory": "chart",
+    "tags": [
+      "compass"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "canal",
+      "cartography"
+    ],
+    "triangles": 824,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quillhouse.quay": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.8,
+        0.0,
+        -1.8
+      ],
+      [
+        1.8,
+        0.261,
+        1.8
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.13,
+          0
+        ],
+        "size": [
+          3.6,
+          0.26,
+          3.6
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Quayside flags from Gothic Canal Map House",
+    "dimensions_m": [
+      3.6,
+      0.261,
+      3.6
+    ],
+    "file": "portable/quillhouse/quay.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Quayside flags",
+    "pivot": "ground",
+    "preview": "previews/quillhouse/quay.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a2b320013dc4a6e243d6a3deea025cdbb689d0bad6ed187fdde90708fd92b0cd",
+    "sockets_m": {},
+    "source": "source/quillhouse.py#quay",
+    "style": "stylized-low-poly",
+    "subcategory": "quay",
+    "tags": [
+      "quay"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "canal",
+      "cartography"
+    ],
+    "triangles": 324,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quillhouse.tracery": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.8,
+        0.0,
+        -0.409
+      ],
+      [
+        1.8,
+        3.76,
+        0.443
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.88,
+          0
+        ],
+        "size": [
+          3.6,
+          3.76,
+          0.657
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tide chart windows from Gothic Canal Map House",
+    "dimensions_m": [
+      3.6,
+      3.76,
+      0.852
+    ],
+    "file": "portable/quillhouse/tracery.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tide chart windows",
+    "pivot": "ground",
+    "preview": "previews/quillhouse/tracery.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "effc82c136d27d241cfcd57b674e3370dd8bbe3c8de0a2785c71fb75e26f2b95",
+    "sockets_m": {},
+    "source": "source/quillhouse.py#tracery",
+    "style": "stylized-low-poly",
+    "subcategory": "tracery",
+    "tags": [
+      "tracery"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "canal",
+      "cartography"
+    ],
+    "triangles": 900,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quillhouse.waterdoor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.8,
+        0.0,
+        -0.409
+      ],
+      [
+        1.8,
+        3.76,
+        0.46474
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.421,
+          1.084,
+          0.046
+        ],
+        "size": [
+          0.758,
+          2.168,
+          0.794
+        ]
+      },
+      {
+        "center": [
+          1.421,
+          1.084,
+          0.046
+        ],
+        "size": [
+          0.758,
+          2.168,
+          0.794
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.966,
+          0
+        ],
+        "size": [
+          3.6,
+          1.596,
+          0.592
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Canal water arch from Gothic Canal Map House",
+    "dimensions_m": [
+      3.6,
+      3.76,
+      0.87374
+    ],
+    "file": "portable/quillhouse/waterdoor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Canal water arch",
+    "pivot": "ground",
+    "preview": "previews/quillhouse/waterdoor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1caef623a55d58d01fb343e2f2f0b5dd9db0be827b6b71910972baec50c2483e",
+    "sockets_m": {},
+    "source": "source/quillhouse.py#waterdoor",
+    "style": "stylized-low-poly",
+    "subcategory": "waterdoor",
+    "tags": [
+      "arch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "canal",
+      "cartography"
+    ],
+    "triangles": 912,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
