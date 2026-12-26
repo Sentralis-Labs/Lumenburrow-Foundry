@@ -888,3 +888,6 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Realism Mechanical Room Fixtures | source/plantbay.py, source/mesh.py | Original AI-assisted Realism Mechanical Room Fixtures artwork. No third-party material. |
 | Miniature Hill Forts | source/keephex.py, source/mesh.py | Original AI-assisted Miniature Hill Forts artwork. No third-party material. |
 | Ink Raven Heraldry Sprites | source/crowpen.py | Original AI-assisted Ink Raven Heraldry Sprites artwork. No third-party material. The unfold loop extends the wing and the atlas combines the individual sprites. |
+| Realism Telehandler Articulation Kit | source/liftjaw.py, source/mesh.py | Original AI-assisted Realism Telehandler Articulation Kit artwork. No third-party material. |
+| Realism Material Handling Fleet | source/yardlift.py, source/mesh.py | Original AI-assisted Realism Material Handling Fleet artwork. No third-party material. |
+| Handling Equipment Control Sprites | source/liftpanel.py | Original AI-assisted Handling Equipment Control Sprites artwork. No third-party material. The hoisting loop extends the load and the atlas combines the individual sprites. |

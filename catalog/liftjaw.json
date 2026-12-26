@@ -1,0 +1,428 @@
+{
+  "liftjaw.arm": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.70611,
+        0.0,
+        -0.1825
+      ],
+      [
+        1.7185,
+        0.4455,
+        0.1825
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.204,
+          0
+        ],
+        "size": [
+          3.24,
+          0.408,
+          0.309
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pivot boom from Realism Telehandler Articulation Kit",
+    "dimensions_m": [
+      3.42461,
+      0.4455,
+      0.365
+    ],
+    "file": "portable/liftjaw/arm.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pivot boom",
+    "pivot": "ground",
+    "preview": "previews/liftjaw/arm.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "811d1696652b3db722c608895d5b23487a127bb738860b8343182480d06b115d",
+    "sockets_m": {},
+    "source": "source/liftjaw.py#arm",
+    "style": "stylized-low-poly",
+    "subcategory": "arm",
+    "tags": [
+      "boom"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "telehandler",
+      "lifting"
+    ],
+    "triangles": 208,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "liftjaw.basket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.56707,
+        0.0,
+        -0.8785
+      ],
+      [
+        0.7045,
+        1.2205,
+        0.8785
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.591,
+          0
+        ],
+        "size": [
+          1.084,
+          1.182,
+          1.713
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Guarded picking platform from Realism Telehandler Articulation Kit",
+    "dimensions_m": [
+      1.27157,
+      1.2205,
+      1.757
+    ],
+    "file": "portable/liftjaw/basket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Guarded picking platform",
+    "pivot": "ground",
+    "preview": "previews/liftjaw/basket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "da8dad7e7638b070c2ffc147db427275fa3f9cd6cc2b08f47f4e0a937e3794d0",
+    "sockets_m": {},
+    "source": "source/liftjaw.py#basket",
+    "style": "stylized-low-poly",
+    "subcategory": "basket",
+    "tags": [
+      "basket"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "telehandler",
+      "lifting"
+    ],
+    "triangles": 272,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "liftjaw.carrier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.8955,
+        -0.0,
+        -1.1395
+      ],
+      [
+        1.8895,
+        2.44152,
+        1.1395
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6785,
+          0
+        ],
+        "size": [
+          3.74,
+          1.357,
+          2.143
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Off road carrier from Realism Telehandler Articulation Kit",
+    "dimensions_m": [
+      3.785,
+      2.44152,
+      2.279
+    ],
+    "file": "portable/liftjaw/carrier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Off road carrier",
+    "pivot": "ground",
+    "preview": "previews/liftjaw/carrier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4cc06b519c37e4f9868f7ee14bee23fe750c621abd8764464412c6013f02a229",
+    "sockets_m": {},
+    "source": "source/liftjaw.py#carrier",
+    "style": "stylized-low-poly",
+    "subcategory": "carrier",
+    "tags": [
+      "chassis"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "telehandler",
+      "lifting"
+    ],
+    "triangles": 796,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "liftjaw.fork": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.56707,
+        0.0,
+        -0.584
+      ],
+      [
+        0.921,
+        0.802,
+        0.584
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3785,
+          0
+        ],
+        "size": [
+          0.964,
+          0.757,
+          1.123
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pallet fork carriage from Realism Telehandler Articulation Kit",
+    "dimensions_m": [
+      1.48807,
+      0.802,
+      1.168
+    ],
+    "file": "portable/liftjaw/fork.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pallet fork carriage",
+    "pivot": "ground",
+    "preview": "previews/liftjaw/fork.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "65b2924e66626c049732b284fa039c77db323ee893181437b2bd53e4b8945cf8",
+    "sockets_m": {},
+    "source": "source/liftjaw.py#fork",
+    "style": "stylized-low-poly",
+    "subcategory": "fork",
+    "tags": [
+      "fork"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "telehandler",
+      "lifting"
+    ],
+    "triangles": 164,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "liftjaw.hook": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.56707,
+        0.0,
+        -0.584
+      ],
+      [
+        0.92295,
+        1.0275,
+        0.584
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3855,
+          0
+        ],
+        "size": [
+          0.911,
+          0.771,
+          0.916
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Suspended lifting hook from Realism Telehandler Articulation Kit",
+    "dimensions_m": [
+      1.49002,
+      1.0275,
+      1.168
+    ],
+    "file": "portable/liftjaw/hook.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Suspended lifting hook",
+    "pivot": "ground",
+    "preview": "previews/liftjaw/hook.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cf9e95a95583a1cbedd0cdb961053de0a42388cd4693f3b9228faa10913e4525",
+    "sockets_m": {},
+    "source": "source/liftjaw.py#hook",
+    "style": "stylized-low-poly",
+    "subcategory": "hook",
+    "tags": [
+      "hook"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "telehandler",
+      "lifting"
+    ],
+    "triangles": 440,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "liftjaw.slide": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.456,
+        0.0,
+        -0.191
+      ],
+      [
+        1.53856,
+        0.272,
+        0.191
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1355,
+          0
+        ],
+        "size": [
+          2.914,
+          0.271,
+          0.231
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sliding inner beam from Realism Telehandler Articulation Kit",
+    "dimensions_m": [
+      2.99456,
+      0.272,
+      0.382
+    ],
+    "file": "portable/liftjaw/slide.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sliding inner beam",
+    "pivot": "ground",
+    "preview": "previews/liftjaw/slide.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d706f96336d89ccd600afe3b632b6411352f00bdd29860d822e5256813b7abc8",
+    "sockets_m": {},
+    "source": "source/liftjaw.py#slide",
+    "style": "stylized-low-poly",
+    "subcategory": "slide",
+    "tags": [
+      "extension"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "telehandler",
+      "lifting"
+    ],
+    "triangles": 164,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

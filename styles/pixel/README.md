@@ -341,6 +341,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Firefighting Equipment Icons](../../showcase/bellgear-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/bellgear) | [Guide](../../docs/BELLGEAR.md) |
 | [Forest Foraging Icons](../../showcase/grovebag-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/grovebag) | [Guide](../../docs/GROVEBAG.md) |
 | [Forest Trail Marker Icons](../../showcase/woodmark-v0.1.0-contact-sheet.png) | [Sprites](../../portable/woodmark) | [Guide](../../docs/WOODMARK.md) |
+| [Handling Equipment Control Sprites](../../showcase/liftpanel-v0.1.0-contact-sheet.png) | [Sprites](../../portable/liftpanel) | [Guide](../../docs/LIFTPANEL.md) |
 | [Lunar Survey Sprites](../../showcase/lunascan-v0.1.0-contact-sheet.png) | [Sprites](../../portable/lunascan) | [Guide](../../docs/LUNASCAN.md) |
 | [Marsh Fishing Icons](../../showcase/finknot-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/finknot) | [Guide](../../docs/FINKNOT.md) |
 | [Medieval Courier Icons](../../showcase/posthorn-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/posthorn) | [Guide](../../docs/POSTHORN.md) |

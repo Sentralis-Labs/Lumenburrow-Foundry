@@ -14,11 +14,11 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Fantasy and magic](#fantasy-and-magic) | [77](#fantasy-and-magic-3d) | [51](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [100](#farms-and-food-production-3d) | [44](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [42](#landscapes-and-trails-3d) | [28](#landscapes-and-trails-2d) |
-| [Maps and inventory icons](#maps-and-inventory-icons) | — | [49](#maps-and-inventory-icons-2d) |
+| [Maps and inventory icons](#maps-and-inventory-icons) | — | [50](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [30](#music-and-festivals-3d) | [12](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [49](#plants-and-gardens-3d) | [21](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [56](#public-services-and-utilities-3d) | [19](#public-services-and-utilities-2d) |
-| [Roads and transportation](#roads-and-transportation) | [62](#roads-and-transportation-3d) | [23](#roads-and-transportation-2d) |
+| [Roads and transportation](#roads-and-transportation) | [64](#roads-and-transportation-3d) | [23](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [48](#shops-and-hospitality-3d) | [25](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [40](#sports-and-recreation-3d) | [30](#sports-and-recreation-2d) |
 | [Waterways and seafaring](#waterways-and-seafaring) | [49](#waterways-and-seafaring-3d) | [37](#waterways-and-seafaring-2d) |
@@ -1011,6 +1011,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Firefighting Equipment Icons](showcase/bellgear-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/bellgear) | [Guide](docs/BELLGEAR.md) |
 | [Forest Foraging Icons](showcase/grovebag-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/grovebag) | [Guide](docs/GROVEBAG.md) |
 | [Forest Trail Marker Icons](showcase/woodmark-v0.1.0-contact-sheet.png) | [Sprites](portable/woodmark) | [Guide](docs/WOODMARK.md) |
+| [Handling Equipment Control Sprites](showcase/liftpanel-v0.1.0-contact-sheet.png) | [Sprites](portable/liftpanel) | [Guide](docs/LIFTPANEL.md) |
 | [Ink Raven Heraldry Sprites](showcase/crowpen-v0.1.0-contact-sheet.png) | [Sprites](portable/crowpen) | [Guide](docs/CROWPEN.md) |
 | [Lunar Survey Sprites](showcase/lunascan-v0.1.0-contact-sheet.png) | [Sprites](portable/lunascan) | [Guide](docs/LUNASCAN.md) |
 | [Marsh Fishing Icons](showcase/finknot-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/finknot) | [Guide](docs/FINKNOT.md) |
@@ -1325,6 +1326,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Protected Cycle Lane Modules](showcase/mintway-v0.1.0-contact-sheet.png) | [Models](portable/mintway) | [Guide](docs/MINTWAY.md) |
 | [Rail Tunnel Modules](showcase/deepbore-v0.1.0-contact-sheet.png) | [Models](portable/deepbore) | [Guide](docs/DEEPBORE.md) |
 | [Railway Tracks and Signals](showcase/branchpin-v0.1.0-contact-sheet.png) | [Models](portable/branchpin) | [Guide](docs/BRANCHPIN.md) |
+| [Realism Material Handling Fleet](showcase/yardlift-v0.1.0-contact-sheet.png) | [Models](portable/yardlift) | [Guide](docs/YARDLIFT.md) |
+| [Realism Telehandler Articulation Kit](showcase/liftjaw-v0.1.0-contact-sheet.png) | [Models](portable/liftjaw) | [Guide](docs/LIFTJAW.md) |
 | [Retro Asteroid Tug Fleet](showcase/rockhaul-v0.1.0-contact-sheet.png) | [Models](portable/rockhaul) | [Guide](docs/ROCKHAUL.md) |
 | [Retro Drive-In Cars](showcase/tailchrome-v0.1.0-contact-sheet.png) | [Models](portable/tailchrome) | [Guide](docs/TAILCHROME.md) |
 | [Retro Electric Streetcars](showcase/railshift-v0.1.0-contact-sheet.png) | [Models](portable/railshift) | [Guide](docs/RAILSHIFT.md) |

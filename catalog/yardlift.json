@@ -1,0 +1,428 @@
+{
+  "yardlift.dumper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.83457,
+        0.0,
+        -1.08338
+      ],
+      [
+        2.0205,
+        2.61917,
+        1.08338
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.98,
+          0
+        ],
+        "size": [
+          3.619,
+          1.96,
+          1.882
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Site dumper from Realism Material Handling Fleet",
+    "dimensions_m": [
+      3.85507,
+      2.61917,
+      2.16676
+    ],
+    "file": "portable/yardlift/dumper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Site dumper",
+    "pivot": "ground",
+    "preview": "previews/yardlift/dumper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dc1e2c0e2a79197f71be2107fad45f52f722eae8b0e51e356f67e0aa9f2a36ec",
+    "sockets_m": {},
+    "source": "source/yardlift.py#dumper",
+    "style": "stylized-low-poly",
+    "subcategory": "dumper",
+    "tags": [
+      "dumper"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "logistics",
+      "industrial"
+    ],
+    "triangles": 772,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "yardlift.forklift": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.29499,
+        0.0,
+        -0.77764
+      ],
+      [
+        2.4095,
+        2.3035,
+        0.77764
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0445,
+          0
+        ],
+        "size": [
+          2.511,
+          2.089,
+          1.337
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Counterbalance forklift from Realism Material Handling Fleet",
+    "dimensions_m": [
+      3.70449,
+      2.3035,
+      1.55528
+    ],
+    "file": "portable/yardlift/forklift.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Counterbalance forklift",
+    "pivot": "ground",
+    "preview": "previews/yardlift/forklift.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bc796df439649369b0f4fbe8baf23447d40e4222fc799595142121258e2baca8",
+    "sockets_m": {},
+    "source": "source/yardlift.py#forklift",
+    "style": "stylized-low-poly",
+    "subcategory": "forklift",
+    "tags": [
+      "forklift"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "logistics",
+      "industrial"
+    ],
+    "triangles": 724,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "yardlift.scissors": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.28998,
+        0.0,
+        -0.70404
+      ],
+      [
+        1.31189,
+        3.028,
+        0.70404
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.476,
+          0
+        ],
+        "size": [
+          2.463,
+          2.952,
+          1.214
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Scissor platform truck from Realism Material Handling Fleet",
+    "dimensions_m": [
+      2.60187,
+      3.028,
+      1.40808
+    ],
+    "file": "portable/yardlift/scissors.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Scissor platform truck",
+    "pivot": "ground",
+    "preview": "previews/yardlift/scissors.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4226d7143a64f6e0d861eff08881c0833f68b74cd64e006683557a48a4b54d31",
+    "sockets_m": {},
+    "source": "source/yardlift.py#scissors",
+    "style": "stylized-low-poly",
+    "subcategory": "scissors",
+    "tags": [
+      "platform"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "logistics",
+      "industrial"
+    ],
+    "triangles": 804,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "yardlift.straddle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.8455,
+        0.0,
+        -1.75
+      ],
+      [
+        1.8455,
+        6.09128,
+        1.988
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          2.41,
+          0
+        ],
+        "size": [
+          3.594,
+          4.82,
+          3.4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Straddle carrier from Realism Material Handling Fleet",
+    "dimensions_m": [
+      3.691,
+      6.09128,
+      3.738
+    ],
+    "file": "portable/yardlift/straddle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Straddle carrier",
+    "pivot": "ground",
+    "preview": "previews/yardlift/straddle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7e151558cfe2e6aae977716aecca7a17d2951657c4e68ec979b9a30ebd52d95b",
+    "sockets_m": {},
+    "source": "source/yardlift.py#straddle",
+    "style": "stylized-low-poly",
+    "subcategory": "straddle",
+    "tags": [
+      "straddle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "logistics",
+      "industrial"
+    ],
+    "triangles": 644,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "yardlift.sweeper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.546,
+        0.0,
+        -1.157
+      ],
+      [
+        2.108,
+        2.39122,
+        1.157
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0605,
+          0
+        ],
+        "size": [
+          3.087,
+          2.121,
+          1.513
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Yard sweeper from Realism Material Handling Fleet",
+    "dimensions_m": [
+      3.654,
+      2.39122,
+      2.314
+    ],
+    "file": "portable/yardlift/sweeper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Yard sweeper",
+    "pivot": "ground",
+    "preview": "previews/yardlift/sweeper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ebbff5328d04f33b3ff9bed6bdc365778bd6c52e2ec359b190ee25f4f724b54a",
+    "sockets_m": {},
+    "source": "source/yardlift.py#sweeper",
+    "style": "stylized-low-poly",
+    "subcategory": "sweeper",
+    "tags": [
+      "sweeper"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "logistics",
+      "industrial"
+    ],
+    "triangles": 920,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "yardlift.tractor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.606,
+        0.0,
+        -0.86377
+      ],
+      [
+        1.40873,
+        2.20879,
+        0.86377
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.902,
+          0
+        ],
+        "size": [
+          2.721,
+          1.804,
+          1.458
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tow tractor from Realism Material Handling Fleet",
+    "dimensions_m": [
+      3.01473,
+      2.20879,
+      1.72754
+    ],
+    "file": "portable/yardlift/tractor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tow tractor",
+    "pivot": "ground",
+    "preview": "previews/yardlift/tractor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "80e5b92874d920a9b5a0eddd77c13d41b52d94ee4e40d869d1548ad980e3311a",
+    "sockets_m": {},
+    "source": "source/yardlift.py#tractor",
+    "style": "stylized-low-poly",
+    "subcategory": "tractor",
+    "tags": [
+      "tractor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "logistics",
+      "industrial"
+    ],
+    "triangles": 736,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
