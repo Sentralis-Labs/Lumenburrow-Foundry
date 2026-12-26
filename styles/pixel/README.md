@@ -33,6 +33,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Medieval Civic Map Buildings](../../showcase/charterward-v0.1.0-contact-sheet.png) | [Sprites](../../portable/charterward) | [Guide](../../docs/CHARTERWARD.md) |
 | [Mineral Spring Creature Sprites](../../showcase/rillkin-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rillkin) | [Guide](../../docs/RILLKIN.md) |
 | [Monster School Sprites](../../showcase/blinkbook-v0.1.0-contact-sheet.png) | [Sprites](../../portable/blinkbook) | [Guide](../../docs/BLINKBOOK.md) |
+| [Moonlit Willow Fen Sprites](../../showcase/pondsong-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pondsong) | [Guide](../../docs/PONDSONG.md) |
 | [Mountain Caravan Sprites](../../showcase/trekcrest-v0.1.0-contact-sheet.png) | [Sprites](../../portable/trekcrest) | [Guide](../../docs/TREKCREST.md) |
 | [Mountain Courier Walk Cycles](../../showcase/ridgepost-v0.1.0-contact-sheet.png) | [Sprites](../../portable/ridgepost) | [Guide](../../docs/RIDGEPOST.md) |
 | [Panda Refuge Sprites](../../showcase/pandachew-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pandachew) | [Guide](../../docs/PANDACHEW.md) |
@@ -188,6 +189,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Sky Island Bridge Tiles](../../showcase/skychain-v0.1.0-contact-sheet.png) | [Tiles](../../portable/skychain) | [Guide](../../docs/SKYCHAIN.md) |
 | [Snail Caravan Sprites](../../showcase/shellstride-v0.1.0-contact-sheet.png) | [Sprites](../../portable/shellstride) | [Guide](../../docs/SHELLSTRIDE.md) |
 | [Spider Cave Sprites](../../showcase/webglen-v0.1.0-contact-sheet.png) | [Sprites](../../portable/webglen) | [Guide](../../docs/WEBGLEN.md) |
+| [Stained Glass Moth Sprites](../../showcase/wingglass-v0.1.0-contact-sheet.png) | [Sprites](../../portable/wingglass) | [Guide](../../docs/WINGGLASS.md) |
 | [Thornwood Spell Effects](../../showcase/wildcurse-v0.1.0-contact-sheet.png) | [Sprites](../../portable/wildcurse) | [Guide](../../docs/WILDCURSE.md) |
 | [Tortoise Caravan Sprites](../../showcase/towild-v0.1.0-contact-sheet.png) | [Sprites](../../portable/towild) | [Guide](../../docs/TOWILD.md) |
 | [Treasure Reveal Animations](../../showcase/cacheglow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cacheglow) | [Guide](../../docs/CACHEGLOW.md) |

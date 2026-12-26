@@ -21,6 +21,8 @@ Pointed arches, cut stone ribs and jewel-colored insets contrast with dark weath
 | --- | --- | --- |
 | [Gothic Alchemical Apparatus](../../showcase/alembics-v0.1.0-contact-sheet.png) | [Models](../../portable/alembics) | [Guide](../../docs/ALEMBICS.md) |
 | [Gothic Mausoleum Wardens](../../showcase/nightwatch-v0.1.0-contact-sheet.png) | [Models](../../portable/nightwatch) | [Guide](../../docs/NIGHTWATCH.md) |
+| [Gothic Moth Sanctuary](../../showcase/nightspire-v0.1.0-contact-sheet.png) | [Models](../../portable/nightspire) | [Guide](../../docs/NIGHTSPIRE.md) |
+| [Gothic Stained Glass Moths](../../showcase/glassmoth-v0.1.0-contact-sheet.png) | [Models](../../portable/glassmoth) | [Guide](../../docs/GLASSMOTH.md) |
 | [Gothic Stone Gargoyles](../../showcase/vesperwing-v0.1.0-contact-sheet.png) | [Models](../../portable/vesperwing) | [Guide](../../docs/VESPERWING.md) |
 
 ## Plants and gardens

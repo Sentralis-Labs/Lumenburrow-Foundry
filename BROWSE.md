@@ -6,14 +6,14 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [71](#animals-and-characters-3d) | [41](#animals-and-characters-2d) |
+| [Animals and characters](#animals-and-characters) | [72](#animals-and-characters-3d) | [42](#animals-and-characters-2d) |
 | [Architecture and interiors](#architecture-and-interiors) | [99](#architecture-and-interiors-3d) | [19](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [25](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [32](#caves-and-mining-3d) | [9](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [72](#crafts-and-workshops-3d) | [30](#crafts-and-workshops-2d) |
-| [Fantasy and magic](#fantasy-and-magic) | [71](#fantasy-and-magic-3d) | [40](#fantasy-and-magic-2d) |
+| [Fantasy and magic](#fantasy-and-magic) | [73](#fantasy-and-magic-3d) | [41](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [94](#farms-and-food-production-3d) | [35](#farms-and-food-production-2d) |
-| [Landscapes and trails](#landscapes-and-trails) | [39](#landscapes-and-trails-3d) | [23](#landscapes-and-trails-2d) |
+| [Landscapes and trails](#landscapes-and-trails) | [40](#landscapes-and-trails-3d) | [23](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [41](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [30](#music-and-festivals-3d) | [10](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [45](#plants-and-gardens-3d) | [15](#plants-and-gardens-2d) |
@@ -93,6 +93,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Savanna Predators and Birds](showcase/grasshunt-v0.1.0-contact-sheet.png) | [Models](portable/grasshunt) | [Guide](docs/GRASSHUNT.md) |
 | [Southern Ocean Wildlife](showcase/australis-v0.1.0-contact-sheet.png) | [Models](portable/australis) | [Guide](docs/AUSTRALIS.md) |
 | [Stylized North Atlantic Seabirds](showcase/aeriecliff-v0.1.0-contact-sheet.png) | [Models](portable/aeriecliff) | [Guide](docs/AERIECLIFF.md) |
+| [Stylized Pond Amphibians](showcase/reedcall-v0.1.0-contact-sheet.png) | [Models](portable/reedcall) | [Guide](docs/REEDCALL.md) |
 | [Stylized Spice Merchants](showcase/dunekit-v0.1.0-contact-sheet.png) | [Models](portable/dunekit) | [Guide](docs/DUNEKIT.md) |
 | [Stylized Thermal Spring Wildlife](showcase/heatfin-v0.1.0-contact-sheet.png) | [Models](portable/heatfin) | [Guide](docs/HEATFIN.md) |
 | [Tropical Aquarium Fish](showcase/finpool-v0.1.0-contact-sheet.png) | [Models](portable/finpool) | [Guide](docs/FINPOOL.md) |
@@ -134,6 +135,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Medieval Civic Map Buildings](showcase/charterward-v0.1.0-contact-sheet.png) | [Sprites](portable/charterward) | [Guide](docs/CHARTERWARD.md) |
 | [Mineral Spring Creature Sprites](showcase/rillkin-v0.1.0-contact-sheet.png) | [Sprites](portable/rillkin) | [Guide](docs/RILLKIN.md) |
 | [Monster School Sprites](showcase/blinkbook-v0.1.0-contact-sheet.png) | [Sprites](portable/blinkbook) | [Guide](docs/BLINKBOOK.md) |
+| [Moonlit Willow Fen Sprites](showcase/pondsong-v0.1.0-contact-sheet.png) | [Sprites](portable/pondsong) | [Guide](docs/PONDSONG.md) |
 | [Mountain Caravan Sprites](showcase/trekcrest-v0.1.0-contact-sheet.png) | [Sprites](portable/trekcrest) | [Guide](docs/TREKCREST.md) |
 | [Mountain Courier Walk Cycles](showcase/ridgepost-v0.1.0-contact-sheet.png) | [Sprites](portable/ridgepost) | [Guide](docs/RIDGEPOST.md) |
 | [Panda Refuge Sprites](showcase/pandachew-v0.1.0-contact-sheet.png) | [Sprites](portable/pandachew) | [Guide](docs/PANDACHEW.md) |
@@ -570,6 +572,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Goblin Metal Workshop](showcase/coppersnout-v0.1.0-contact-sheet.png) | [Models](portable/coppersnout) | [Guide](docs/COPPERSNOUT.md) |
 | [Gothic Alchemical Apparatus](showcase/alembics-v0.1.0-contact-sheet.png) | [Models](portable/alembics) | [Guide](docs/ALEMBICS.md) |
 | [Gothic Mausoleum Wardens](showcase/nightwatch-v0.1.0-contact-sheet.png) | [Models](portable/nightwatch) | [Guide](docs/NIGHTWATCH.md) |
+| [Gothic Moth Sanctuary](showcase/nightspire-v0.1.0-contact-sheet.png) | [Models](portable/nightspire) | [Guide](docs/NIGHTSPIRE.md) |
+| [Gothic Stained Glass Moths](showcase/glassmoth-v0.1.0-contact-sheet.png) | [Models](portable/glassmoth) | [Guide](docs/GLASSMOTH.md) |
 | [Gothic Stone Gargoyles](showcase/vesperwing-v0.1.0-contact-sheet.png) | [Models](portable/vesperwing) | [Guide](docs/VESPERWING.md) |
 | [Griffin Courier Roost](showcase/galeperch-v0.1.0-contact-sheet.png) | [Models](portable/galeperch) | [Guide](docs/GALEPERCH.md) |
 | [Haunted Guest Suite](showcase/crookguest-v0.1.0-contact-sheet.png) | [Models](portable/crookguest) | [Guide](docs/CROOKGUEST.md) |
@@ -653,6 +657,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Sky Island Bridge Tiles](showcase/skychain-v0.1.0-contact-sheet.png) | [Tiles](portable/skychain) | [Guide](docs/SKYCHAIN.md) |
 | [Snail Caravan Sprites](showcase/shellstride-v0.1.0-contact-sheet.png) | [Sprites](portable/shellstride) | [Guide](docs/SHELLSTRIDE.md) |
 | [Spider Cave Sprites](showcase/webglen-v0.1.0-contact-sheet.png) | [Sprites](portable/webglen) | [Guide](docs/WEBGLEN.md) |
+| [Stained Glass Moth Sprites](showcase/wingglass-v0.1.0-contact-sheet.png) | [Sprites](portable/wingglass) | [Guide](docs/WINGGLASS.md) |
 | [Thornwood Spell Effects](showcase/wildcurse-v0.1.0-contact-sheet.png) | [Sprites](portable/wildcurse) | [Guide](docs/WILDCURSE.md) |
 | [Tortoise Caravan Sprites](showcase/towild-v0.1.0-contact-sheet.png) | [Sprites](portable/towild) | [Guide](docs/TOWILD.md) |
 | [Treasure Reveal Animations](showcase/cacheglow-v0.1.0-contact-sheet.png) | [Sprites](portable/cacheglow) | [Guide](docs/CACHEGLOW.md) |
@@ -849,6 +854,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Stone Switchback Trail](showcase/shalewind-v0.1.0-contact-sheet.png) | [Models](portable/shalewind) | [Guide](docs/SHALEWIND.md) |
 | [Stylized Fjord Sea Stacks](showcase/basaltbay-v0.1.0-contact-sheet.png) | [Models](portable/basaltbay) | [Guide](docs/BASALTBAY.md) |
 | [Stylized Geothermal Terraces](showcase/steamrim-v0.1.0-contact-sheet.png) | [Models](portable/steamrim) | [Guide](docs/STEAMRIM.md) |
+| [Stylized Moonlit Willow Fen](showcase/moonfen-v0.1.0-contact-sheet.png) | [Models](portable/moonfen) | [Guide](docs/MOONFEN.md) |
 | [Stylized Wind Carved Mesas](showcase/windmesa-v0.1.0-contact-sheet.png) | [Models](portable/windmesa) | [Guide](docs/WINDMESA.md) |
 | [Sunken Lane and Farm Gates](showcase/bunlane-v0.1.0-contact-sheet.png) | [Models](portable/bunlane) | [Guide](docs/BUNLANE.md) |
 | [Treetop Signal Station](showcase/branchwake-v0.1.0-contact-sheet.png) | [Models](portable/branchwake) | [Guide](docs/BRANCHWAKE.md) |

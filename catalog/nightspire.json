@@ -1,0 +1,452 @@
+{
+  "nightspire.altar": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.716,
+        0,
+        -0.68096
+      ],
+      [
+        0.716,
+        2.0,
+        0.68096
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0,
+          0
+        ],
+        "size": [
+          1.141,
+          2,
+          1.139
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Suspended ruby perch from Gothic Moth Sanctuary",
+    "dimensions_m": [
+      1.432,
+      2.0,
+      1.36192
+    ],
+    "file": "portable/nightspire/altar.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Suspended ruby perch",
+    "pivot": "ground",
+    "preview": "previews/nightspire/altar.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "16d80c37664656adcca2b49d60dbe1771959e10479653e72c9a0013007607561",
+    "sockets_m": {},
+    "source": "source/nightspire.py#altar",
+    "style": "stylized-low-poly",
+    "subcategory": "altar",
+    "tags": [
+      "ruby"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "moth",
+      "sanctuary"
+    ],
+    "triangles": 532,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nightspire.entry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.176,
+        0,
+        -0.479
+      ],
+      [
+        2.176,
+        4.244,
+        0.479
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.697,
+          1.342,
+          0
+        ],
+        "size": [
+          0.748,
+          2.684,
+          0.743
+        ]
+      },
+      {
+        "center": [
+          1.697,
+          1.342,
+          0
+        ],
+        "size": [
+          0.748,
+          2.684,
+          0.743
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.35,
+          0
+        ],
+        "size": [
+          3.935,
+          1.332,
+          0.524
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Processional threshold from Gothic Moth Sanctuary",
+    "dimensions_m": [
+      4.352,
+      4.244,
+      0.958
+    ],
+    "file": "portable/nightspire/entry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Processional threshold",
+    "pivot": "ground",
+    "preview": "previews/nightspire/entry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "18fb04fb9933a6e04fdf8073c1541d13bdc7aac5aa05dbbf366d9c8bb4d53dfc",
+    "sockets_m": {},
+    "source": "source/nightspire.py#entry",
+    "style": "stylized-low-poly",
+    "subcategory": "entry",
+    "tags": [
+      "gate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "moth",
+      "sanctuary"
+    ],
+    "triangles": 968,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nightspire.lamp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.482,
+        0,
+        -0.482
+      ],
+      [
+        0.482,
+        3.526,
+        0.482
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.459,
+          0
+        ],
+        "size": [
+          0.774,
+          2.918,
+          0.774
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chrysalis lantern from Gothic Moth Sanctuary",
+    "dimensions_m": [
+      0.964,
+      3.526,
+      0.964
+    ],
+    "file": "portable/nightspire/lamp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chrysalis lantern",
+    "pivot": "ground",
+    "preview": "previews/nightspire/lamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6ccb9865f2933f8053d8f1f6ee01db6a60c2ea873c2b51686120e9195de2ea34",
+    "sockets_m": {},
+    "source": "source/nightspire.py#lamp",
+    "style": "stylized-low-poly",
+    "subcategory": "lamp",
+    "tags": [
+      "light"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "moth",
+      "sanctuary"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nightspire.perch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.653,
+        0,
+        -0.653
+      ],
+      [
+        0.653,
+        2.0,
+        0.653
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0,
+          0
+        ],
+        "size": [
+          1.019,
+          2,
+          0.993
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Verdigris wing perch from Gothic Moth Sanctuary",
+    "dimensions_m": [
+      1.306,
+      2.0,
+      1.306
+    ],
+    "file": "portable/nightspire/perch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Verdigris wing perch",
+    "pivot": "ground",
+    "preview": "previews/nightspire/perch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "87517be1db8ab4a40b477b04691590ffe14e5b9561f851f0afa8a2136088c268",
+    "sockets_m": {},
+    "source": "source/nightspire.py#perch",
+    "style": "stylized-low-poly",
+    "subcategory": "perch",
+    "tags": [
+      "roost"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "moth",
+      "sanctuary"
+    ],
+    "triangles": 536,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nightspire.pool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.268,
+        0,
+        -1.268
+      ],
+      [
+        1.268,
+        0.537,
+        1.268
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.134,
+          0
+        ],
+        "size": [
+          2.381,
+          0.268,
+          2.381
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Moon reflection pool from Gothic Moth Sanctuary",
+    "dimensions_m": [
+      2.536,
+      0.537,
+      2.536
+    ],
+    "file": "portable/nightspire/pool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Moon reflection pool",
+    "pivot": "ground",
+    "preview": "previews/nightspire/pool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8ba53534169c368f54228b6fbd53b7416fdd06b5c9d909a39aeda6e2ae28e5c4",
+    "sockets_m": {},
+    "source": "source/nightspire.py#pool",
+    "style": "stylized-low-poly",
+    "subcategory": "pool",
+    "tags": [
+      "pond"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "moth",
+      "sanctuary"
+    ],
+    "triangles": 864,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "nightspire.shrine": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.816,
+        0,
+        -0.653
+      ],
+      [
+        0.816,
+        3.41066,
+        0.653
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0,
+          0
+        ],
+        "size": [
+          1.247,
+          2,
+          1.193
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sapphire niche perch from Gothic Moth Sanctuary",
+    "dimensions_m": [
+      1.632,
+      3.41066,
+      1.306
+    ],
+    "file": "portable/nightspire/shrine.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sapphire niche perch",
+    "pivot": "ground",
+    "preview": "previews/nightspire/shrine.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b43d5fb0e4cd54e712a1c30c9ba4573663a8773ea4a68d17a9932d127e0b4877",
+    "sockets_m": {},
+    "source": "source/nightspire.py#shrine",
+    "style": "stylized-low-poly",
+    "subcategory": "shrine",
+    "tags": [
+      "niche"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "moth",
+      "sanctuary"
+    ],
+    "triangles": 736,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

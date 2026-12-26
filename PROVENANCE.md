@@ -735,3 +735,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Painted Coaching Inn Stable | source/bridlearch.py, source/mesh.py | Original AI-assisted Painted Coaching Inn Stable artwork. No third-party material. |
 | Painted Coaching Inn Tack Room | source/saddletree.py, source/mesh.py | Original AI-assisted Painted Coaching Inn Tack Room artwork. No third-party material. |
 | Coaching Inn Stable Sprites | source/shoesign.py | Original AI-assisted Coaching Inn Stable Sprites artwork. No third-party material. The swinging loop extends the sign and the atlas combines the individual sprites. |
+| Stylized Moonlit Willow Fen | source/moonfen.py, source/mesh.py | Original AI-assisted Stylized Moonlit Willow Fen artwork. No third-party material. |
+| Stylized Pond Amphibians | source/reedcall.py, source/mesh.py | Original AI-assisted Stylized Pond Amphibians artwork. No third-party material. |
+| Moonlit Willow Fen Sprites | source/pondsong.py | Original AI-assisted Moonlit Willow Fen Sprites artwork. No third-party material. The calling loop extends the frog and the atlas combines the individual sprites. |
+| Gothic Moth Sanctuary | source/nightspire.py, source/mesh.py | Original AI-assisted Gothic Moth Sanctuary artwork. No third-party material. |
+| Gothic Stained Glass Moths | source/glassmoth.py, source/mesh.py | Original AI-assisted Gothic Stained Glass Moths artwork. No third-party material. |
+| Stained Glass Moth Sprites | source/wingglass.py | Original AI-assisted Stained Glass Moth Sprites artwork. No third-party material. The flutter loop extends the moth and the atlas combines the individual sprites. |

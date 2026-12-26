@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Stylized Moonlit Willow Fen, Stylized Pond Amphibians, Moonlit Willow Fen Sprites, Gothic Moth Sanctuary, Gothic Stained Glass Moths, Stained Glass Moth Sprites.
+
 - Added Gothic Alchemist Laboratory, Gothic Alchemical Apparatus, Alchemist Cellar Sprites, Painted Coaching Inn Stable, Painted Coaching Inn Tack Room, Coaching Inn Stable Sprites.
 
 - Added Fjord Waterline Effects, Streetcar Transit Animations, Enchanted Bookshop Animations, Beekeeper Garden Animations, Fishing Village Jetty Tiles, Enchanted Library Shelf Tiles, Wildflower Apiary Trail Tiles, Streetcar Junction Tiles.
