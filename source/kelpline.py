@@ -36,7 +36,7 @@ for i, name in enumerate(["sand","north","east","ne","south","vertical","se","we
             if d<12:c=deep
             if d<10 and inside and seed<9:c=foam
             draw.point((x,y),fill=c)
-    if i:
+    if i in (1,2,4,8,15):
         for u in [12,16,20]:
             draw.line([(16,21),(u,17),(u+1,12)],fill=leaf,width=2)
         draw.line([(12,16),(10,14)],fill=sun,width=2)
