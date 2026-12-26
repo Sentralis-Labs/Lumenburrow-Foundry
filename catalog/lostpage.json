@@ -1,0 +1,756 @@
+{
+  "lostpage.chain": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art chain",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lostpage/chain.png",
+    "license": "CC0-1.0",
+    "name": "Chain",
+    "preview": "portable/lostpage/chain.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "24b0cf5e399f3029cdd9de15b9df9c4d7d3e412ad83f2ef2326a4aae488ce5e4",
+    "source": "source/lostpage.py",
+    "style": "pixel-art",
+    "subcategory": "chain",
+    "tags": [
+      "gothic",
+      "archive",
+      "relic",
+      "chain"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "archive"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lostpage.dial": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art dial",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lostpage/dial.png",
+    "license": "CC0-1.0",
+    "name": "Dial",
+    "preview": "portable/lostpage/dial.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "e4d02fbb3611f5edf4b86276967831b6657fd6959762cc2c6fcc7c6f19f06463",
+    "source": "source/lostpage.py",
+    "style": "pixel-art",
+    "subcategory": "dial",
+    "tags": [
+      "gothic",
+      "archive",
+      "relic",
+      "dial"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "archive"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lostpage.folio": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "surface": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/lostpage/surfacing.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art folio",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lostpage/folio.png",
+    "license": "CC0-1.0",
+    "name": "Folio",
+    "preview": "portable/lostpage/folio.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "db9039d669c9a8022adca3aa37ebd39cd98b7b9037ba4485d34e484690d6cddd",
+    "source": "source/lostpage.py",
+    "style": "pixel-art",
+    "subcategory": "folio",
+    "tags": [
+      "gothic",
+      "archive",
+      "relic",
+      "folio"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "archive"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "lostpage.font": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art font",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lostpage/font.png",
+    "license": "CC0-1.0",
+    "name": "Font",
+    "preview": "portable/lostpage/font.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "eb75d6575fe99b2d09668e1deaa518990be5d17336ce2e678cd799af4ebc6a39",
+    "source": "source/lostpage.py",
+    "style": "pixel-art",
+    "subcategory": "font",
+    "tags": [
+      "gothic",
+      "archive",
+      "relic",
+      "font"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "archive"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lostpage.inkwell": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art inkwell",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lostpage/inkwell.png",
+    "license": "CC0-1.0",
+    "name": "Inkwell",
+    "preview": "portable/lostpage/inkwell.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "0a1f90dcd9da2a319ddebff20e27cdcc8e6004f457846b761cb318b1a72ccfa5",
+    "source": "source/lostpage.py",
+    "style": "pixel-art",
+    "subcategory": "inkwell",
+    "tags": [
+      "gothic",
+      "archive",
+      "relic",
+      "inkwell"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "archive"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lostpage.key": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art key",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lostpage/key.png",
+    "license": "CC0-1.0",
+    "name": "Key",
+    "preview": "portable/lostpage/key.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "151e40663e8f67bc6e0456371a2f7a8cf5d5c73bfe587bc380cfd1b0b0b594b1",
+    "source": "source/lostpage.py",
+    "style": "pixel-art",
+    "subcategory": "key",
+    "tags": [
+      "gothic",
+      "archive",
+      "relic",
+      "key"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "archive"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lostpage.passage": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art passage",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lostpage/passage.png",
+    "license": "CC0-1.0",
+    "name": "Passage",
+    "preview": "portable/lostpage/passage.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "cc4b0865acc46a157985b75b0d29ba7dc17d57274b85f63bc90b2de49005a981",
+    "source": "source/lostpage.py",
+    "style": "pixel-art",
+    "subcategory": "passage",
+    "tags": [
+      "gothic",
+      "archive",
+      "relic",
+      "passage"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "archive"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lostpage.quill": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art quill",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lostpage/quill.png",
+    "license": "CC0-1.0",
+    "name": "Quill",
+    "preview": "portable/lostpage/quill.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "885755266d638dd946e8763988069299ce824d095608aac6a322d5df9ea067c2",
+    "source": "source/lostpage.py",
+    "style": "pixel-art",
+    "subcategory": "quill",
+    "tags": [
+      "gothic",
+      "archive",
+      "relic",
+      "quill"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "archive"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lostpage.rails": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art rails",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lostpage/rails.png",
+    "license": "CC0-1.0",
+    "name": "Rails",
+    "preview": "portable/lostpage/rails.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "41a97a8fc0892e17b4f028804a67969426f8e07fabe7cee52f04a6838a7ca3c9",
+    "source": "source/lostpage.py",
+    "style": "pixel-art",
+    "subcategory": "rails",
+    "tags": [
+      "gothic",
+      "archive",
+      "relic",
+      "rails"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "archive"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lostpage.reading": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art reading",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lostpage/reading.png",
+    "license": "CC0-1.0",
+    "name": "Reading",
+    "preview": "portable/lostpage/reading.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d80c4138070312af072ad411234a2c0b3d8d8118688d4082c6eed405ad9d9280",
+    "source": "source/lostpage.py",
+    "style": "pixel-art",
+    "subcategory": "reading",
+    "tags": [
+      "gothic",
+      "archive",
+      "relic",
+      "reading"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "archive"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lostpage.reliquary": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art reliquary",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lostpage/reliquary.png",
+    "license": "CC0-1.0",
+    "name": "Reliquary",
+    "preview": "portable/lostpage/reliquary.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "22119f5d9dbcb58dc0c9f2d5728e678fc7771ad7a245aa1a947e65e441e63abf",
+    "source": "source/lostpage.py",
+    "style": "pixel-art",
+    "subcategory": "reliquary",
+    "tags": [
+      "gothic",
+      "archive",
+      "relic",
+      "reliquary"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "archive"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lostpage.scroll": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art scroll",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lostpage/scroll.png",
+    "license": "CC0-1.0",
+    "name": "Scroll",
+    "preview": "portable/lostpage/scroll.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f258f2c67bf85b3cae2f404c05cd95cd306cc6652671b3b29cb689bca9b60945",
+    "source": "source/lostpage.py",
+    "style": "pixel-art",
+    "subcategory": "scroll",
+    "tags": [
+      "gothic",
+      "archive",
+      "relic",
+      "scroll"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "archive"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lostpage.seal": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art seal",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lostpage/seal.png",
+    "license": "CC0-1.0",
+    "name": "Seal",
+    "preview": "portable/lostpage/seal.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "fe32458ccd7420549a94d3d18d8f733f6ad6bad8341d829008761324d76cf55f",
+    "source": "source/lostpage.py",
+    "style": "pixel-art",
+    "subcategory": "seal",
+    "tags": [
+      "gothic",
+      "archive",
+      "relic",
+      "seal"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "archive"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lostpage.stacks": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art stacks",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lostpage/stacks.png",
+    "license": "CC0-1.0",
+    "name": "Stacks",
+    "preview": "portable/lostpage/stacks.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "250096e8aea3deeef878f035369821fd5d205e7c905ab1a0625c637628326b67",
+    "source": "source/lostpage.py",
+    "style": "pixel-art",
+    "subcategory": "stacks",
+    "tags": [
+      "gothic",
+      "archive",
+      "relic",
+      "stacks"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "archive"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lostpage.tube": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tube",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lostpage/tube.png",
+    "license": "CC0-1.0",
+    "name": "Tube",
+    "preview": "portable/lostpage/tube.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "544467c5a506c23625ab454d818b62c97fa6266a2928656723a2b17a4a84549d",
+    "source": "source/lostpage.py",
+    "style": "pixel-art",
+    "subcategory": "tube",
+    "tags": [
+      "gothic",
+      "archive",
+      "relic",
+      "tube"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "archive"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lostpage.vessel": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art vessel",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lostpage/vessel.png",
+    "license": "CC0-1.0",
+    "name": "Vessel",
+    "preview": "portable/lostpage/vessel.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "5cef14cc42e48499319d15ac7191ccf8c1074e1cc98ca68ea23cc5c0838e4df3",
+    "source": "source/lostpage.py",
+    "style": "pixel-art",
+    "subcategory": "vessel",
+    "tags": [
+      "gothic",
+      "archive",
+      "relic",
+      "vessel"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "gothic",
+      "archive"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

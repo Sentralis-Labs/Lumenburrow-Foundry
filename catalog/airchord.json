@@ -1,0 +1,756 @@
+{
+  "airchord.arch": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art arch",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/airchord/arch.png",
+    "license": "CC0-1.0",
+    "name": "Arch",
+    "preview": "portable/airchord/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1ba0ab47e96576a882c060f324579cfc811ba7ed014d35a4cf1dc204ad200f29",
+    "source": "source/airchord.py",
+    "style": "pixel-art",
+    "subcategory": "arch",
+    "tags": [
+      "wind",
+      "temple",
+      "sky",
+      "arch"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "wind",
+      "temple"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "airchord.bell": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bell",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/airchord/bell.png",
+    "license": "CC0-1.0",
+    "name": "Bell",
+    "preview": "portable/airchord/bell.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9eeb94d079bd65b7d06c208460c6b2673a634c069af8fcb72cebd39ddbead02a",
+    "source": "source/airchord.py",
+    "style": "pixel-art",
+    "subcategory": "bell",
+    "tags": [
+      "wind",
+      "temple",
+      "sky",
+      "bell"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "wind",
+      "temple"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "airchord.breeze": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art breeze",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/airchord/breeze.png",
+    "license": "CC0-1.0",
+    "name": "Breeze",
+    "preview": "portable/airchord/breeze.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "26253efcdfc1dbbf86b28c4fa4f2054fd003b88a82c7a7e8a62428a2650b21c4",
+    "source": "source/airchord.py",
+    "style": "pixel-art",
+    "subcategory": "breeze",
+    "tags": [
+      "wind",
+      "temple",
+      "sky",
+      "breeze"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "wind",
+      "temple"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "airchord.chime": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "ring": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/airchord/swaying.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art chime",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/airchord/chime.png",
+    "license": "CC0-1.0",
+    "name": "Chime",
+    "preview": "portable/airchord/chime.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "0f02d3bd2d2eb0fec6f8885a72ad297975a5d5cdedb2b77b596f728e3bb97f4f",
+    "source": "source/airchord.py",
+    "style": "pixel-art",
+    "subcategory": "chime",
+    "tags": [
+      "wind",
+      "temple",
+      "sky",
+      "chime"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "wind",
+      "temple"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "airchord.cloud": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art cloud",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/airchord/cloud.png",
+    "license": "CC0-1.0",
+    "name": "Cloud",
+    "preview": "portable/airchord/cloud.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "078160357f7c5ab10bc2e49bcf54f81beca328931f9aefee8e836374746b1490",
+    "source": "source/airchord.py",
+    "style": "pixel-art",
+    "subcategory": "cloud",
+    "tags": [
+      "wind",
+      "temple",
+      "sky",
+      "cloud"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "wind",
+      "temple"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "airchord.dais": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art dais",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/airchord/dais.png",
+    "license": "CC0-1.0",
+    "name": "Dais",
+    "preview": "portable/airchord/dais.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a45566788cd04800295689e9d8fb54ef577cd34e2ae75b4c33e75b50a16c3455",
+    "source": "source/airchord.py",
+    "style": "pixel-art",
+    "subcategory": "dais",
+    "tags": [
+      "wind",
+      "temple",
+      "sky",
+      "dais"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "wind",
+      "temple"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "airchord.hall": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art hall",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/airchord/hall.png",
+    "license": "CC0-1.0",
+    "name": "Hall",
+    "preview": "portable/airchord/hall.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f0fcf0620807b939229aa690f2922205d7dbb891114561d21f0880f967fa285b",
+    "source": "source/airchord.py",
+    "style": "pixel-art",
+    "subcategory": "hall",
+    "tags": [
+      "wind",
+      "temple",
+      "sky",
+      "hall"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "wind",
+      "temple"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "airchord.kite": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art kite",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/airchord/kite.png",
+    "license": "CC0-1.0",
+    "name": "Kite",
+    "preview": "portable/airchord/kite.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "e91cc6ea633f065f43f62fdea70eca0e9329fb7d3b045cd4f88808cf8ca65abc",
+    "source": "source/airchord.py",
+    "style": "pixel-art",
+    "subcategory": "kite",
+    "tags": [
+      "wind",
+      "temple",
+      "sky",
+      "kite"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "wind",
+      "temple"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "airchord.landing": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art landing",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/airchord/landing.png",
+    "license": "CC0-1.0",
+    "name": "Landing",
+    "preview": "portable/airchord/landing.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "39cc130dcca5075067e4f963b7b7fa9e432e842b9b915af9456b399370baf913",
+    "source": "source/airchord.py",
+    "style": "pixel-art",
+    "subcategory": "landing",
+    "tags": [
+      "wind",
+      "temple",
+      "sky",
+      "landing"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "wind",
+      "temple"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "airchord.pool": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art pool",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/airchord/pool.png",
+    "license": "CC0-1.0",
+    "name": "Pool",
+    "preview": "portable/airchord/pool.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "ce257f59c1e81a172ec7b764919fc1075c59ea624b6e1a23f4ca39e0cd56d96b",
+    "source": "source/airchord.py",
+    "style": "pixel-art",
+    "subcategory": "pool",
+    "tags": [
+      "wind",
+      "temple",
+      "sky",
+      "pool"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "wind",
+      "temple"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "airchord.ribbons": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art ribbons",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/airchord/ribbons.png",
+    "license": "CC0-1.0",
+    "name": "Ribbons",
+    "preview": "portable/airchord/ribbons.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4295eca3ce4f2c4dc5fe8fde5e27b331c4782a80e9afaedf4935995feb524b9e",
+    "source": "source/airchord.py",
+    "style": "pixel-art",
+    "subcategory": "ribbons",
+    "tags": [
+      "wind",
+      "temple",
+      "sky",
+      "ribbons"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "wind",
+      "temple"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "airchord.socket": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art socket",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/airchord/socket.png",
+    "license": "CC0-1.0",
+    "name": "Socket",
+    "preview": "portable/airchord/socket.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f6f3daceb6c480472a8e4d346621ea84f52e17ed95010523f0f3b447555f48c6",
+    "source": "source/airchord.py",
+    "style": "pixel-art",
+    "subcategory": "socket",
+    "tags": [
+      "wind",
+      "temple",
+      "sky",
+      "socket"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "wind",
+      "temple"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "airchord.stair": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art stair",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/airchord/stair.png",
+    "license": "CC0-1.0",
+    "name": "Stair",
+    "preview": "portable/airchord/stair.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "949eae3f3e4aa610be1ff06654105ceecc8d90863a5a425969e8663e5816f0aa",
+    "source": "source/airchord.py",
+    "style": "pixel-art",
+    "subcategory": "stair",
+    "tags": [
+      "wind",
+      "temple",
+      "sky",
+      "stair"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "wind",
+      "temple"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "airchord.sun": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art sun",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/airchord/sun.png",
+    "license": "CC0-1.0",
+    "name": "Sun",
+    "preview": "portable/airchord/sun.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7c3d135169975f9532d53cbac631f9cc481f718dfb1f7e62b7ca563b18736513",
+    "source": "source/airchord.py",
+    "style": "pixel-art",
+    "subcategory": "sun",
+    "tags": [
+      "wind",
+      "temple",
+      "sky",
+      "sun"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "wind",
+      "temple"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "airchord.vane": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art vane",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/airchord/vane.png",
+    "license": "CC0-1.0",
+    "name": "Vane",
+    "preview": "portable/airchord/vane.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9699f245f7d93c4af52ac1cca0df788811f784afc120a44e0b0f784193837955",
+    "source": "source/airchord.py",
+    "style": "pixel-art",
+    "subcategory": "vane",
+    "tags": [
+      "wind",
+      "temple",
+      "sky",
+      "vane"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "wind",
+      "temple"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "airchord.wheel": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art wheel",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/airchord/wheel.png",
+    "license": "CC0-1.0",
+    "name": "Wheel",
+    "preview": "portable/airchord/wheel.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c32bc3fd52edb76bb0a3b26e1b0682339973f766907486644340d06eb8ec5668",
+    "source": "source/airchord.py",
+    "style": "pixel-art",
+    "subcategory": "wheel",
+    "tags": [
+      "wind",
+      "temple",
+      "sky",
+      "wheel"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "wind",
+      "temple"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

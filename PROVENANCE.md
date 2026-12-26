@@ -769,3 +769,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Goose Meadow Trail Tiles | source/grassrun.py | Original AI-assisted Goose Meadow Trail Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
 | Polar Ice Fracture Tiles | source/icefault.py | Original AI-assisted Polar Ice Fracture Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
 | Cherry Garden Stepping Stone Tiles | source/cherrystone.py | Original AI-assisted Cherry Garden Stepping Stone Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Gothic Drowned Archive | source/tidevault.py, source/mesh.py | Original AI-assisted Gothic Drowned Archive artwork. No third-party material. |
+| Gothic Archive Relics | source/brineseal.py, source/mesh.py | Original AI-assisted Gothic Archive Relics artwork. No third-party material. |
+| Drowned Archive Sprites | source/lostpage.py | Original AI-assisted Drowned Archive Sprites artwork. No third-party material. The surfacing loop extends the folio and the atlas combines the individual sprites. |
+| Stylized Wind Temple Terraces | source/skycarve.py, source/mesh.py | Original AI-assisted Stylized Wind Temple Terraces artwork. No third-party material. |
+| Stylized Wind Sculptures | source/chordkite.py, source/mesh.py | Original AI-assisted Stylized Wind Sculptures artwork. No third-party material. |
+| Wind Temple Sprites | source/airchord.py | Original AI-assisted Wind Temple Sprites artwork. No third-party material. The swaying loop extends the chime and the atlas combines the individual sprites. |

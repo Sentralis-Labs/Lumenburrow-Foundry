@@ -15,6 +15,7 @@ Sweeping contours, asymmetrical forms and bright bands of color emphasize silhou
 | [Stylized Iceberg Coast](../../showcase/bluefloe-v0.1.0-contact-sheet.png) | [Models](../../portable/bluefloe) | [Guide](../../docs/BLUEFLOE.md) |
 | [Stylized Moonlit Willow Fen](../../showcase/moonfen-v0.1.0-contact-sheet.png) | [Models](../../portable/moonfen) | [Guide](../../docs/MOONFEN.md) |
 | [Stylized Wind Carved Mesas](../../showcase/windmesa-v0.1.0-contact-sheet.png) | [Models](../../portable/windmesa) | [Guide](../../docs/WINDMESA.md) |
+| [Stylized Wind Temple Terraces](../../showcase/skycarve-v0.1.0-contact-sheet.png) | [Models](../../portable/skycarve) | [Guide](../../docs/SKYCARVE.md) |
 
 ## Plants and gardens
 
@@ -37,3 +38,9 @@ Sweeping contours, asymmetrical forms and bright bands of color emphasize silhou
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Stylized Canyon Bazaar Stalls](../../showcase/spicegate-v0.1.0-contact-sheet.png) | [Models](../../portable/spicegate) | [Guide](../../docs/SPICEGATE.md) |
+
+## Fantasy and magic
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Stylized Wind Sculptures](../../showcase/chordkite-v0.1.0-contact-sheet.png) | [Models](../../portable/chordkite) | [Guide](../../docs/CHORDKITE.md) |

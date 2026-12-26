@@ -290,6 +290,10 @@ bluefloe
 sealbank
 petalwalk
 pinkbough
+tidevault
+brineseal
+skycarve
+chordkite
 dunemouth
 coalcoil
 resinrow
@@ -745,6 +749,8 @@ crocusspring
 grassrun
 icefault
 cherrystone
+lostpage
+airchord
 saltspur
 scentstall
 skyplume
@@ -1069,6 +1075,8 @@ COLLECTIONS = {
     "grassrun": ("grassrun.json", "0.1.0"),
     "icefault": ("icefault.json", "0.1.0"),
     "cherrystone": ("cherrystone.json", "0.1.0"),
+    "lostpage": ("lostpage.json", "0.1.0"),
+    "airchord": ("airchord.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -1350,6 +1358,10 @@ COLLECTIONS = {
     "sealbank": ("sealbank.json", "0.1.0"),
     "petalwalk": ("petalwalk.json", "0.1.0"),
     "pinkbough": ("pinkbough.json", "0.1.0"),
+    "tidevault": ("tidevault.json", "0.1.0"),
+    "brineseal": ("brineseal.json", "0.1.0"),
+    "skycarve": ("skycarve.json", "0.1.0"),
+    "chordkite": ("chordkite.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -3402,6 +3414,14 @@ def audit(base):
     claim(files, "portable/icefault/atlas.png", "icefault atlas")
     png("portable/cherrystone/atlas.png", (512,32))
     claim(files, "portable/cherrystone/atlas.png", "cherrystone atlas")
+    for filename,width in (("atlas",512),("surfacing",256)):
+        path = f"portable/lostpage/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "lostpage " + filename)
+    for filename,width in (("atlas",512),("swaying",256)):
+        path = f"portable/airchord/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "airchord " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

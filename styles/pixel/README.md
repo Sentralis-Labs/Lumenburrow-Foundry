@@ -165,6 +165,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Beanstalk Growth Animations](../../showcase/cloudbean-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cloudbean) | [Guide](../../docs/CLOUDBEAN.md) |
 | [Cliff Monastery Sprites](../../showcase/prayerchime-v0.1.0-contact-sheet.png) | [Sprites](../../portable/prayerchime) | [Guide](../../docs/PRAYERCHIME.md) |
 | [Crypt Crossing Sprites](../../showcase/cryptsigns-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cryptsigns) | [Guide](../../docs/CRYPTSIGNS.md) |
+| [Drowned Archive Sprites](../../showcase/lostpage-v0.1.0-contact-sheet.png) | [Sprites](../../portable/lostpage) | [Guide](../../docs/LOSTPAGE.md) |
 | [Dungeon Interaction Icons](../../showcase/deepvault-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/deepvault) | [Guide](../../docs/DEEPVAULT.md) |
 | [Dungeon Light Animations](../../showcase/duskflare-v0.1.0-contact-sheet.png) | [Sprites](../../portable/duskflare) | [Guide](../../docs/DUSKFLARE.md) |
 | [Dungeon Machinery Sprites](../../showcase/darkchain-v0.1.0-contact-sheet.png) | [Sprites](../../portable/darkchain) | [Guide](../../docs/DARKCHAIN.md) |
@@ -198,6 +199,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Thornwood Spell Effects](../../showcase/wildcurse-v0.1.0-contact-sheet.png) | [Sprites](../../portable/wildcurse) | [Guide](../../docs/WILDCURSE.md) |
 | [Tortoise Caravan Sprites](../../showcase/towild-v0.1.0-contact-sheet.png) | [Sprites](../../portable/towild) | [Guide](../../docs/TOWILD.md) |
 | [Treasure Reveal Animations](../../showcase/cacheglow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cacheglow) | [Guide](../../docs/CACHEGLOW.md) |
+| [Wind Temple Sprites](../../showcase/airchord-v0.1.0-contact-sheet.png) | [Sprites](../../portable/airchord) | [Guide](../../docs/AIRCHORD.md) |
 | [Witch Kitchen Sprites](../../showcase/broomjar-v0.1.0-contact-sheet.png) | [Sprites](../../portable/broomjar) | [Guide](../../docs/BROOMJAR.md) |
 
 [Back to top](#pixel)

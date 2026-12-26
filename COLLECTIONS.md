@@ -676,6 +676,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Drain Maintenance Tools](showcase/latchtail-v0.1.0-contact-sheet.png) · [Models](portable/latchtail) · [Demo](previews/latchtail/latchtail-v0.1.0-preview.png) · [Guide](docs/LATCHTAIL.md)
 
+[Drowned Archive Sprites](showcase/lostpage-v0.1.0-contact-sheet.png) · [Sprites](portable/lostpage) · [Godot render](previews/lostpage/lostpage-v0.1.0-showcase.png) · [Setup](docs/LOSTPAGE.md)
+
 [Dry Cleaning Equipment](showcase/pressbay-v0.1.0-contact-sheet.png) · [Models](portable/pressbay) · [Demo](previews/pressbay/pressbay-v0.1.0-preview.png) · [Guide](docs/PRESSBAY.md)
 
 [Dry Dock Machinery](showcase/keelpit-v0.1.0-contact-sheet.png) · [Models](portable/keelpit) · [Demo](previews/keelpit/keelpit-v0.1.0-preview.png) · [Guide](docs/KEELPIT.md)
@@ -942,7 +944,11 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Gothic Alchemist Laboratory](showcase/vitriol-v0.1.0-contact-sheet.png) · [Models](portable/vitriol) · [Demo](previews/vitriol/vitriol-v0.1.0-preview.png) · [Guide](docs/VITRIOL.md)
 
+[Gothic Archive Relics](showcase/brineseal-v0.1.0-contact-sheet.png) · [Models](portable/brineseal) · [Demo](previews/brineseal/brineseal-v0.1.0-preview.png) · [Guide](docs/BRINESEAL.md)
+
 [Gothic Church Walls and Windows](showcase/ogeefall-v0.1.0-contact-sheet.png) · [Models](portable/ogeefall) · [Demo](previews/ogeefall/ogeefall-v0.1.0-preview.png) · [Guide](docs/OGEEFALL.md)
+
+[Gothic Drowned Archive](showcase/tidevault-v0.1.0-contact-sheet.png) · [Models](portable/tidevault) · [Demo](previews/tidevault/tidevault-v0.1.0-preview.png) · [Guide](docs/TIDEVAULT.md)
 
 [Gothic Encaustic Floor Tiles](showcase/abbeyclay-v0.1.0-contact-sheet.png) · [Tiles](portable/abbeyclay) · [Godot render](previews/abbeyclay/abbeyclay-v0.1.0-showcase.png) · [Setup](docs/ABBEYCLAY.md)
 
@@ -2144,6 +2150,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Stylized Wind Carved Mesas](showcase/windmesa-v0.1.0-contact-sheet.png) · [Models](portable/windmesa) · [Demo](previews/windmesa/windmesa-v0.1.0-preview.png) · [Guide](docs/WINDMESA.md)
 
+[Stylized Wind Sculptures](showcase/chordkite-v0.1.0-contact-sheet.png) · [Models](portable/chordkite) · [Demo](previews/chordkite/chordkite-v0.1.0-preview.png) · [Guide](docs/CHORDKITE.md)
+
+[Stylized Wind Temple Terraces](showcase/skycarve-v0.1.0-contact-sheet.png) · [Models](portable/skycarve) · [Demo](previews/skycarve/skycarve-v0.1.0-preview.png) · [Guide](docs/SKYCARVE.md)
+
 [Subway Passenger and Staff Sprites](showcase/rushbell-v0.1.0-contact-sheet.png) · [Sprites](portable/rushbell) · [Godot render](previews/rushbell/rushbell-v0.1.0-showcase.png) · [Setup](docs/RUSHBELL.md)
 
 [Sugar and Candy Icons](showcase/syruprow-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/syruprow) · [Godot render](previews/syruprow/syruprow-v0.1.0-showcase.png) · [Setup](docs/SYRUPROW.md)
@@ -2445,6 +2455,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Wildflower Apiary Trail Tiles](showcase/pollenbend-v0.1.0-contact-sheet.png) · [Tiles](portable/pollenbend) · [Godot render](previews/pollenbend/pollenbend-v0.1.0-showcase.png) · [Setup](docs/POLLENBEND.md)
 
 [Wind Pump and Cistern](showcase/kitespur-v0.1.0-contact-sheet.png) · [Models](portable/kitespur) · [Demo](previews/kitespur/kitespur-v0.1.0-preview.png) · [Guide](docs/KITESPUR.md)
+
+[Wind Temple Sprites](showcase/airchord-v0.1.0-contact-sheet.png) · [Sprites](portable/airchord) · [Godot render](previews/airchord/airchord-v0.1.0-showcase.png) · [Setup](docs/AIRCHORD.md)
 
 [Windmill Tower and Machinery](showcase/westmere-v0.1.0-contact-sheet.png) · [Models](portable/westmere) · [Demo](previews/westmere/westmere-v0.1.0-preview.png) · [Guide](docs/WESTMERE.md)
 

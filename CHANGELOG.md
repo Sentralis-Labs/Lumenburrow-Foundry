@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Gothic Drowned Archive, Gothic Archive Relics, Drowned Archive Sprites, Stylized Wind Temple Terraces, Stylized Wind Sculptures, Wind Temple Sprites.
+
 - Added Saffron Harvest Animations, Goose Flock Animations, Polar Shore Effects, Cherry Garden Animations, Crocus Irrigation Tiles, Goose Meadow Trail Tiles, Polar Ice Fracture Tiles, Cherry Garden Stepping Stone Tiles.
 
 - Added Stylized Iceberg Coast, Stylized Seal Colony, Iceberg Coast Sprites, Painted Blossom Courtyard, Painted Flowering Cherry Trees, Cherry Courtyard Sprites.
