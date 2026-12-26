@@ -91,7 +91,7 @@ for index, name in enumerate(["compass","tide","whirl","kraken","coin","key","id
             sea()
         elif index==10:
             line([(16,22),(16+x,9+y)],navy,3)
-            poly([(16+x,8+y),(27+x,13+y),(16+x,15+y)],punch)
+            poly([(16+x,8+y),(25+x,13+y),(16+x,15+y)],punch)
             sea()
         elif index==11:
             rect(13,15,6,13,wood)
