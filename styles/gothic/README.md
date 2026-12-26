@@ -12,6 +12,7 @@ Pointed arches, cut stone ribs and jewel-colored insets contrast with dark weath
 | --- | --- | --- |
 | [Gothic Abbey Cloister](../../showcase/vaultarch-v0.1.0-contact-sheet.png) | [Models](../../portable/vaultarch) | [Guide](../../docs/VAULTARCH.md) |
 | [Gothic Alchemist Laboratory](../../showcase/vitriol-v0.1.0-contact-sheet.png) | [Models](../../portable/vitriol) | [Guide](../../docs/VITRIOL.md) |
+| [Gothic Drowned Archive](../../showcase/tidevault-v0.1.0-contact-sheet.png) | [Models](../../portable/tidevault) | [Guide](../../docs/TIDEVAULT.md) |
 | [Gothic Thornwood Ruins](../../showcase/thorncourt-v0.1.0-contact-sheet.png) | [Models](../../portable/thorncourt) | [Guide](../../docs/THORNCOURT.md) |
 | [Gothic Tomb Monuments](../../showcase/vaultsleep-v0.1.0-contact-sheet.png) | [Models](../../portable/vaultsleep) | [Guide](../../docs/VAULTSLEEP.md) |
 
@@ -20,6 +21,7 @@ Pointed arches, cut stone ribs and jewel-colored insets contrast with dark weath
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Gothic Alchemical Apparatus](../../showcase/alembics-v0.1.0-contact-sheet.png) | [Models](../../portable/alembics) | [Guide](../../docs/ALEMBICS.md) |
+| [Gothic Archive Relics](../../showcase/brineseal-v0.1.0-contact-sheet.png) | [Models](../../portable/brineseal) | [Guide](../../docs/BRINESEAL.md) |
 | [Gothic Mausoleum Wardens](../../showcase/nightwatch-v0.1.0-contact-sheet.png) | [Models](../../portable/nightwatch) | [Guide](../../docs/NIGHTWATCH.md) |
 | [Gothic Moth Sanctuary](../../showcase/nightspire-v0.1.0-contact-sheet.png) | [Models](../../portable/nightspire) | [Guide](../../docs/NIGHTSPIRE.md) |
 | [Gothic Stained Glass Moths](../../showcase/glassmoth-v0.1.0-contact-sheet.png) | [Models](../../portable/glassmoth) | [Guide](../../docs/GLASSMOTH.md) |

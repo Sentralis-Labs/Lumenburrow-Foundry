@@ -1,0 +1,719 @@
+{
+  "skycarve.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.836,
+        0.0,
+        -0.8695
+      ],
+      [
+        1.836,
+        3.95537,
+        0.8695
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.325,
+          0
+        ],
+        "size": [
+          3.672,
+          0.65,
+          1.739
+        ]
+      },
+      {
+        "center": [
+          -1.325,
+          1.857,
+          0
+        ],
+        "size": [
+          0.401,
+          2.414,
+          0.386
+        ]
+      },
+      {
+        "center": [
+          1.325,
+          1.857,
+          0
+        ],
+        "size": [
+          0.401,
+          2.414,
+          0.386
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.36,
+          0
+        ],
+        "size": [
+          2.231,
+          0.602,
+          0.389
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sky eye gateway from Stylized Wind Temple Terraces",
+    "dimensions_m": [
+      3.672,
+      3.95537,
+      1.739
+    ],
+    "file": "portable/skycarve/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sky eye gateway",
+    "pivot": "ground",
+    "preview": "previews/skycarve/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "38631bf18ad41780234c0c9d0cf4f6f7d072400d7069d53826124b7bbea005c0",
+    "sockets_m": {},
+    "source": "source/skycarve.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "entrance"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "temple",
+      "wind"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skycarve.dais": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.7945,
+        0.0,
+        -1.4785
+      ],
+      [
+        1.7945,
+        1.247,
+        1.4785
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.325,
+          0
+        ],
+        "size": [
+          3.589,
+          0.65,
+          2.957
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.74,
+          0
+        ],
+        "size": [
+          1.111,
+          0.18,
+          1.111
+        ]
+      },
+      {
+        "center": [
+          -1.417,
+          0.943,
+          0
+        ],
+        "size": [
+          0.229,
+          0.586,
+          1.961
+        ]
+      },
+      {
+        "center": [
+          1.417,
+          0.943,
+          0
+        ],
+        "size": [
+          0.229,
+          0.586,
+          1.961
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bronze rail dais from Stylized Wind Temple Terraces",
+    "dimensions_m": [
+      3.589,
+      1.247,
+      2.957
+    ],
+    "file": "portable/skycarve/dais.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bronze rail dais",
+    "pivot": "ground",
+    "preview": "previews/skycarve/dais.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "79d350effe36e1159a0ddfa5c2ad482722de4e2201bdfebc20f1c6ed53df4bd9",
+    "sockets_m": {},
+    "source": "source/skycarve.py#dais",
+    "style": "stylized-low-poly",
+    "subcategory": "dais",
+    "tags": [
+      "socket",
+      "terrace"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "temple",
+      "wind"
+    ],
+    "triangles": 512,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skycarve.hall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.9085,
+        0.0,
+        -1.8635
+      ],
+      [
+        1.9085,
+        4.59,
+        1.8635
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.325,
+          0
+        ],
+        "size": [
+          3.817,
+          0.65,
+          3.727
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.74,
+          0
+        ],
+        "size": [
+          1.111,
+          0.18,
+          1.111
+        ]
+      },
+      {
+        "center": [
+          -1.427,
+          2,
+          -1.327
+        ],
+        "size": [
+          0.357,
+          2.7,
+          0.356
+        ]
+      },
+      {
+        "center": [
+          -1.427,
+          2,
+          1.327
+        ],
+        "size": [
+          0.357,
+          2.7,
+          0.356
+        ]
+      },
+      {
+        "center": [
+          1.427,
+          2,
+          -1.327
+        ],
+        "size": [
+          0.357,
+          2.7,
+          0.356
+        ]
+      },
+      {
+        "center": [
+          1.427,
+          2,
+          1.327
+        ],
+        "size": [
+          0.357,
+          2.7,
+          0.356
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.76,
+          0
+        ],
+        "size": [
+          3.797,
+          0.422,
+          3.711
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pavilion of winds from Stylized Wind Temple Terraces",
+    "dimensions_m": [
+      3.817,
+      4.59,
+      3.727
+    ],
+    "file": "portable/skycarve/hall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pavilion of winds",
+    "pivot": "ground",
+    "preview": "previews/skycarve/hall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e2b44309f5e98f0908351913841dbaa932f9c0903d7e584626712aec5daee475",
+    "sockets_m": {},
+    "source": "source/skycarve.py#hall",
+    "style": "stylized-low-poly",
+    "subcategory": "hall",
+    "tags": [
+      "socket",
+      "canopy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "temple",
+      "wind"
+    ],
+    "triangles": 704,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skycarve.landing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.69,
+        0.0,
+        -1.655
+      ],
+      [
+        1.69,
+        2.0,
+        2.363
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.325,
+          0
+        ],
+        "size": [
+          3.38,
+          0.65,
+          3.31
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.74,
+          0
+        ],
+        "size": [
+          1.111,
+          0.18,
+          1.111
+        ]
+      },
+      {
+        "center": [
+          -1.215,
+          1.302,
+          -1.103
+        ],
+        "size": [
+          0.362,
+          1.304,
+          0.371
+        ]
+      },
+      {
+        "center": [
+          1.215,
+          1.302,
+          -1.103
+        ],
+        "size": [
+          0.362,
+          1.304,
+          0.371
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.247,
+          1.776
+        ],
+        "size": [
+          1.79,
+          0.494,
+          0.24
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.16399999999999998,
+          2.019
+        ],
+        "size": [
+          1.79,
+          0.32799999999999996,
+          0.24
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.08099999999999999,
+          2.262
+        ],
+        "size": [
+          1.79,
+          0.16199999999999998,
+          0.24
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sunrise terrace from Stylized Wind Temple Terraces",
+    "dimensions_m": [
+      3.38,
+      2.0,
+      4.018
+    ],
+    "file": "portable/skycarve/landing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sunrise terrace",
+    "pivot": "ground",
+    "preview": "previews/skycarve/landing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fe953735683fc4fbf93939b09a43b3c94ceda56d6b13e44939eb3b856487bdf2",
+    "sockets_m": {},
+    "source": "source/skycarve.py#landing",
+    "style": "stylized-low-poly",
+    "subcategory": "landing",
+    "tags": [
+      "socket",
+      "stairs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "temple",
+      "wind"
+    ],
+    "triangles": 404,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skycarve.pool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.7055,
+        0.0,
+        -1.3715
+      ],
+      [
+        1.7055,
+        1.161,
+        1.3715
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.325,
+          0
+        ],
+        "size": [
+          3.411,
+          0.65,
+          2.743
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.81,
+          0
+        ],
+        "size": [
+          1.927,
+          0.32,
+          1.921
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reflection terrace from Stylized Wind Temple Terraces",
+    "dimensions_m": [
+      3.411,
+      1.161,
+      2.743
+    ],
+    "file": "portable/skycarve/pool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reflection terrace",
+    "pivot": "ground",
+    "preview": "previews/skycarve/pool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d87fc880917b5c31eeb755938fc93d6f00435bb800f474cf72ebff12347eaf04",
+    "sockets_m": {},
+    "source": "source/skycarve.py#pool",
+    "style": "stylized-low-poly",
+    "subcategory": "pool",
+    "tags": [
+      "bowl"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "temple",
+      "wind"
+    ],
+    "triangles": 376,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "skycarve.stair": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.314,
+        0.0,
+        -1.071
+      ],
+      [
+        1.314,
+        1.793,
+        2.3275
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.325,
+          0
+        ],
+        "size": [
+          2.584,
+          0.65,
+          2.142
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.271,
+          1.201
+        ],
+        "size": [
+          2.344,
+          0.542,
+          0.257
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.21800000000000003,
+          1.46
+        ],
+        "size": [
+          2.344,
+          0.43600000000000005,
+          0.257
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.16500000000000004,
+          1.719
+        ],
+        "size": [
+          2.344,
+          0.33000000000000007,
+          0.257
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.11200000000000002,
+          1.9780000000000002
+        ],
+        "size": [
+          2.344,
+          0.22400000000000003,
+          0.257
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.059000000000000025,
+          2.237
+        ],
+        "size": [
+          2.344,
+          0.11800000000000005,
+          0.257
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pilgrim stairs from Stylized Wind Temple Terraces",
+    "dimensions_m": [
+      2.628,
+      1.793,
+      3.3985
+    ],
+    "file": "portable/skycarve/stair.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pilgrim stairs",
+    "pivot": "ground",
+    "preview": "previews/skycarve/stair.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2ace918c17997368c4769a8e4a7e583ce1570c923963c18be6a8955132323558",
+    "sockets_m": {},
+    "source": "source/skycarve.py#stair",
+    "style": "stylized-low-poly",
+    "subcategory": "stair",
+    "tags": [
+      "steps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "temple",
+      "wind"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

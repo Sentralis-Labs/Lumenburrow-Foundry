@@ -7,13 +7,13 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
 | [Animals and characters](#animals-and-characters) | [74](#animals-and-characters-3d) | [43](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [100](#architecture-and-interiors-3d) | [20](#architecture-and-interiors-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [101](#architecture-and-interiors-3d) | [20](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [25](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [32](#caves-and-mining-3d) | [9](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [72](#crafts-and-workshops-3d) | [30](#crafts-and-workshops-2d) |
-| [Fantasy and magic](#fantasy-and-magic) | [73](#fantasy-and-magic-3d) | [44](#fantasy-and-magic-2d) |
+| [Fantasy and magic](#fantasy-and-magic) | [75](#fantasy-and-magic-3d) | [46](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [97](#farms-and-food-production-3d) | [41](#farms-and-food-production-2d) |
-| [Landscapes and trails](#landscapes-and-trails) | [41](#landscapes-and-trails-3d) | [24](#landscapes-and-trails-2d) |
+| [Landscapes and trails](#landscapes-and-trails) | [42](#landscapes-and-trails-3d) | [24](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [41](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [30](#music-and-festivals-3d) | [10](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [46](#plants-and-gardens-3d) | [20](#plants-and-gardens-2d) |
@@ -199,6 +199,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Gothic Abbey Cloister](showcase/vaultarch-v0.1.0-contact-sheet.png) | [Models](portable/vaultarch) | [Guide](docs/VAULTARCH.md) |
 | [Gothic Alchemist Laboratory](showcase/vitriol-v0.1.0-contact-sheet.png) | [Models](portable/vitriol) | [Guide](docs/VITRIOL.md) |
 | [Gothic Church Walls and Windows](showcase/ogeefall-v0.1.0-contact-sheet.png) | [Models](portable/ogeefall) | [Guide](docs/OGEEFALL.md) |
+| [Gothic Drowned Archive](showcase/tidevault-v0.1.0-contact-sheet.png) | [Models](portable/tidevault) | [Guide](docs/TIDEVAULT.md) |
 | [Gothic Stone Waterspouts](showcase/rainmaw-v0.1.0-contact-sheet.png) | [Models](portable/rainmaw) | [Guide](docs/RAINMAW.md) |
 | [Gothic Thornwood Ruins](showcase/thorncourt-v0.1.0-contact-sheet.png) | [Models](portable/thorncourt) | [Guide](docs/THORNCOURT.md) |
 | [Gothic Tomb Monuments](showcase/vaultsleep-v0.1.0-contact-sheet.png) | [Models](portable/vaultsleep) | [Guide](docs/VAULTSLEEP.md) |
@@ -576,6 +577,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Giant Tortoise Village](showcase/shellstead-v0.1.0-contact-sheet.png) | [Models](portable/shellstead) | [Guide](docs/SHELLSTEAD.md) |
 | [Goblin Metal Workshop](showcase/coppersnout-v0.1.0-contact-sheet.png) | [Models](portable/coppersnout) | [Guide](docs/COPPERSNOUT.md) |
 | [Gothic Alchemical Apparatus](showcase/alembics-v0.1.0-contact-sheet.png) | [Models](portable/alembics) | [Guide](docs/ALEMBICS.md) |
+| [Gothic Archive Relics](showcase/brineseal-v0.1.0-contact-sheet.png) | [Models](portable/brineseal) | [Guide](docs/BRINESEAL.md) |
 | [Gothic Mausoleum Wardens](showcase/nightwatch-v0.1.0-contact-sheet.png) | [Models](portable/nightwatch) | [Guide](docs/NIGHTWATCH.md) |
 | [Gothic Moth Sanctuary](showcase/nightspire-v0.1.0-contact-sheet.png) | [Models](portable/nightspire) | [Guide](docs/NIGHTSPIRE.md) |
 | [Gothic Stained Glass Moths](showcase/glassmoth-v0.1.0-contact-sheet.png) | [Models](portable/glassmoth) | [Guide](docs/GLASSMOTH.md) |
@@ -600,6 +602,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [River Shrine Puzzle](showcase/eelward-v0.1.0-contact-sheet.png) | [Models](portable/eelward) | [Guide](docs/EELWARD.md) |
 | [Snail Caravan Camp](showcase/mossrein-v0.1.0-contact-sheet.png) | [Models](portable/mossrein) | [Guide](docs/MOSSREIN.md) |
 | [Sound Cave Creatures](showcase/pingkin-v0.1.0-contact-sheet.png) | [Models](portable/pingkin) | [Guide](docs/PINGKIN.md) |
+| [Stylized Wind Sculptures](showcase/chordkite-v0.1.0-contact-sheet.png) | [Models](portable/chordkite) | [Guide](docs/CHORDKITE.md) |
 | [Sun Dial Tomb Puzzle](showcase/flarelock-v0.1.0-contact-sheet.png) | [Models](portable/flarelock) | [Guide](docs/FLARELOCK.md) |
 | [Underwater Market Stalls](showcase/shellbarter-v0.1.0-contact-sheet.png) | [Models](portable/shellbarter) | [Guide](docs/SHELLBARTER.md) |
 | [Underwater Shell Cottages](showcase/reefspire-v0.1.0-contact-sheet.png) | [Models](portable/reefspire) | [Guide](docs/REEFSPIRE.md) |
@@ -636,6 +639,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Beanstalk Growth Animations](showcase/cloudbean-v0.1.0-contact-sheet.png) | [Sprites](portable/cloudbean) | [Guide](docs/CLOUDBEAN.md) |
 | [Cliff Monastery Sprites](showcase/prayerchime-v0.1.0-contact-sheet.png) | [Sprites](portable/prayerchime) | [Guide](docs/PRAYERCHIME.md) |
 | [Crypt Crossing Sprites](showcase/cryptsigns-v0.1.0-contact-sheet.png) | [Sprites](portable/cryptsigns) | [Guide](docs/CRYPTSIGNS.md) |
+| [Drowned Archive Sprites](showcase/lostpage-v0.1.0-contact-sheet.png) | [Sprites](portable/lostpage) | [Guide](docs/LOSTPAGE.md) |
 | [Dungeon Interaction Icons](showcase/deepvault-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/deepvault) | [Guide](docs/DEEPVAULT.md) |
 | [Dungeon Light Animations](showcase/duskflare-v0.1.0-contact-sheet.png) | [Sprites](portable/duskflare) | [Guide](docs/DUSKFLARE.md) |
 | [Dungeon Machinery Sprites](showcase/darkchain-v0.1.0-contact-sheet.png) | [Sprites](portable/darkchain) | [Guide](docs/DARKCHAIN.md) |
@@ -669,6 +673,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Thornwood Spell Effects](showcase/wildcurse-v0.1.0-contact-sheet.png) | [Sprites](portable/wildcurse) | [Guide](docs/WILDCURSE.md) |
 | [Tortoise Caravan Sprites](showcase/towild-v0.1.0-contact-sheet.png) | [Sprites](portable/towild) | [Guide](docs/TOWILD.md) |
 | [Treasure Reveal Animations](showcase/cacheglow-v0.1.0-contact-sheet.png) | [Sprites](portable/cacheglow) | [Guide](docs/CACHEGLOW.md) |
+| [Wind Temple Sprites](showcase/airchord-v0.1.0-contact-sheet.png) | [Sprites](portable/airchord) | [Guide](docs/AIRCHORD.md) |
 | [Witch Kitchen Sprites](showcase/broomjar-v0.1.0-contact-sheet.png) | [Sprites](portable/broomjar) | [Guide](docs/BROOMJAR.md) |
 
 [Back to subjects](#browse-by-subject)
@@ -874,6 +879,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Stylized Iceberg Coast](showcase/bluefloe-v0.1.0-contact-sheet.png) | [Models](portable/bluefloe) | [Guide](docs/BLUEFLOE.md) |
 | [Stylized Moonlit Willow Fen](showcase/moonfen-v0.1.0-contact-sheet.png) | [Models](portable/moonfen) | [Guide](docs/MOONFEN.md) |
 | [Stylized Wind Carved Mesas](showcase/windmesa-v0.1.0-contact-sheet.png) | [Models](portable/windmesa) | [Guide](docs/WINDMESA.md) |
+| [Stylized Wind Temple Terraces](showcase/skycarve-v0.1.0-contact-sheet.png) | [Models](portable/skycarve) | [Guide](docs/SKYCARVE.md) |
 | [Sunken Lane and Farm Gates](showcase/bunlane-v0.1.0-contact-sheet.png) | [Models](portable/bunlane) | [Guide](docs/BUNLANE.md) |
 | [Treetop Signal Station](showcase/branchwake-v0.1.0-contact-sheet.png) | [Models](portable/branchwake) | [Guide](docs/BRANCHWAKE.md) |
 | [Voxel Cycad Valley](showcase/cycadvale-v0.1.0-contact-sheet.png) | [Models](portable/cycadvale) | [Guide](docs/CYCADVALE.md) |

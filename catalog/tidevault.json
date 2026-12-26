@@ -1,0 +1,777 @@
+{
+  "tidevault.chain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        1.9665,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.51,
+          0.26,
+          0
+        ],
+        "size": [
+          0.98,
+          0.52,
+          4
+        ]
+      },
+      {
+        "center": [
+          1.51,
+          0.26,
+          0
+        ],
+        "size": [
+          0.98,
+          0.52,
+          4
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.26,
+          0
+        ],
+        "size": [
+          2.04,
+          0.52,
+          1.86
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.96,
+          0
+        ],
+        "size": [
+          1.048,
+          0.88,
+          1.028
+        ]
+      },
+      {
+        "center": [
+          -1.515,
+          1.2269999999999999,
+          0.11
+        ],
+        "size": [
+          0.478,
+          1.414,
+          1.209
+        ]
+      },
+      {
+        "center": [
+          1.515,
+          1.2269999999999999,
+          0.11
+        ],
+        "size": [
+          0.478,
+          1.414,
+          1.209
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chain rail exhibit from Gothic Drowned Archive",
+    "dimensions_m": [
+      4.0,
+      1.9665,
+      4.0
+    ],
+    "file": "portable/tidevault/chain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chain rail exhibit",
+    "pivot": "ground",
+    "preview": "previews/tidevault/chain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "184a6a0b71c2499281074e3d077c7ec41ac6052d9cf5694be7ff2051b77fccc9",
+    "sockets_m": {},
+    "source": "source/tidevault.py#chain",
+    "style": "stylized-low-poly",
+    "subcategory": "chain",
+    "tags": [
+      "exhibit"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "archive",
+      "flooded"
+    ],
+    "triangles": 696,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tidevault.grate": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        2.036,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.51,
+          0.26,
+          0
+        ],
+        "size": [
+          0.98,
+          0.52,
+          4
+        ]
+      },
+      {
+        "center": [
+          1.51,
+          0.26,
+          0
+        ],
+        "size": [
+          0.98,
+          0.52,
+          4
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.26,
+          0
+        ],
+        "size": [
+          2.04,
+          0.52,
+          1.86
+        ]
+      },
+      {
+        "center": [
+          -1.647,
+          1.012,
+          0
+        ],
+        "size": [
+          0.193,
+          0.984,
+          3.034
+        ]
+      },
+      {
+        "center": [
+          1.647,
+          1.012,
+          0
+        ],
+        "size": [
+          0.193,
+          0.984,
+          3.034
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gilded rail passage from Gothic Drowned Archive",
+    "dimensions_m": [
+      4.0,
+      2.036,
+      4.0
+    ],
+    "file": "portable/tidevault/grate.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gilded rail passage",
+    "pivot": "ground",
+    "preview": "previews/tidevault/grate.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "64978190631ddb3f7a880a8082880fea9bcfebcf44eaa4b7610d7314aa83e351",
+    "sockets_m": {},
+    "source": "source/tidevault.py#grate",
+    "style": "stylized-low-poly",
+    "subcategory": "grate",
+    "tags": [
+      "balustrade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "archive",
+      "flooded"
+    ],
+    "triangles": 796,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tidevault.passage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        4.11072,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.51,
+          0.26,
+          0
+        ],
+        "size": [
+          0.98,
+          0.52,
+          4
+        ]
+      },
+      {
+        "center": [
+          1.51,
+          0.26,
+          0
+        ],
+        "size": [
+          0.98,
+          0.52,
+          4
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.26,
+          0
+        ],
+        "size": [
+          2.04,
+          0.52,
+          1.86
+        ]
+      },
+      {
+        "center": [
+          -1.515,
+          1.7355,
+          -1.363
+        ],
+        "size": [
+          0.39,
+          2.431,
+          0.364
+        ]
+      },
+      {
+        "center": [
+          1.515,
+          1.7355,
+          -1.363
+        ],
+        "size": [
+          0.39,
+          2.431,
+          0.364
+        ]
+      },
+      {
+        "center": [
+          -1.515,
+          1.7355,
+          1.363
+        ],
+        "size": [
+          0.39,
+          2.431,
+          0.364
+        ]
+      },
+      {
+        "center": [
+          1.515,
+          1.7355,
+          1.363
+        ],
+        "size": [
+          0.39,
+          2.431,
+          0.364
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flooded archway from Gothic Drowned Archive",
+    "dimensions_m": [
+      4.0,
+      4.11072,
+      4.0
+    ],
+    "file": "portable/tidevault/passage.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flooded archway",
+    "pivot": "ground",
+    "preview": "previews/tidevault/passage.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "05139a152102d0841e200a6e5aabf62240b83f28363315c9656297eba7329af1",
+    "sockets_m": {},
+    "source": "source/tidevault.py#passage",
+    "style": "stylized-low-poly",
+    "subcategory": "passage",
+    "tags": [
+      "gallery"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "archive",
+      "flooded"
+    ],
+    "triangles": 1172,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tidevault.reading": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        3.84678,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.51,
+          0.26,
+          0
+        ],
+        "size": [
+          0.98,
+          0.52,
+          4
+        ]
+      },
+      {
+        "center": [
+          1.51,
+          0.26,
+          0
+        ],
+        "size": [
+          0.98,
+          0.52,
+          4
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.26,
+          0
+        ],
+        "size": [
+          2.04,
+          0.52,
+          1.86
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.96,
+          0
+        ],
+        "size": [
+          1.048,
+          0.88,
+          1.028
+        ]
+      },
+      {
+        "center": [
+          -1.515,
+          1.6405,
+          -0.599
+        ],
+        "size": [
+          0.39,
+          2.241,
+          0.374
+        ]
+      },
+      {
+        "center": [
+          1.515,
+          1.6405,
+          -0.599
+        ],
+        "size": [
+          0.39,
+          2.241,
+          0.374
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Vaulted reading dais from Gothic Drowned Archive",
+    "dimensions_m": [
+      4.0,
+      3.84678,
+      4.0
+    ],
+    "file": "portable/tidevault/reading.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Vaulted reading dais",
+    "pivot": "ground",
+    "preview": "previews/tidevault/reading.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b105f7fb7898f4eec92e0039e79643e6765ed81de1b233376f2c844e90076972",
+    "sockets_m": {},
+    "source": "source/tidevault.py#reading",
+    "style": "stylized-low-poly",
+    "subcategory": "reading",
+    "tags": [
+      "display",
+      "arch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "archive",
+      "flooded"
+    ],
+    "triangles": 840,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tidevault.stacks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        2.566,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.51,
+          0.26,
+          0
+        ],
+        "size": [
+          0.98,
+          0.52,
+          4
+        ]
+      },
+      {
+        "center": [
+          1.51,
+          0.26,
+          0
+        ],
+        "size": [
+          0.98,
+          0.52,
+          4
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.26,
+          0
+        ],
+        "size": [
+          2.04,
+          0.52,
+          1.86
+        ]
+      },
+      {
+        "center": [
+          -1.515,
+          1.528,
+          -1.274
+        ],
+        "size": [
+          0.921,
+          2.016,
+          0.492
+        ]
+      },
+      {
+        "center": [
+          1.515,
+          1.528,
+          -1.274
+        ],
+        "size": [
+          0.921,
+          2.016,
+          0.492
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rescued stacks from Gothic Drowned Archive",
+    "dimensions_m": [
+      4.0,
+      2.566,
+      4.0
+    ],
+    "file": "portable/tidevault/stacks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rescued stacks",
+    "pivot": "ground",
+    "preview": "previews/tidevault/stacks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "979966fbf64a5cb7791fae146bde6a792c69dd364ad0c9c8753561d785e41b69",
+    "sockets_m": {},
+    "source": "source/tidevault.py#stacks",
+    "style": "stylized-low-poly",
+    "subcategory": "stacks",
+    "tags": [
+      "bookcases"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "archive",
+      "flooded"
+    ],
+    "triangles": 1332,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tidevault.well": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        1.4,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.51,
+          0.26,
+          0
+        ],
+        "size": [
+          0.98,
+          0.52,
+          4
+        ]
+      },
+      {
+        "center": [
+          1.51,
+          0.26,
+          0
+        ],
+        "size": [
+          0.98,
+          0.52,
+          4
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.26,
+          0
+        ],
+        "size": [
+          2.04,
+          0.52,
+          1.86
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.96,
+          0
+        ],
+        "size": [
+          1.048,
+          0.88,
+          1.028
+        ]
+      },
+      {
+        "center": [
+          -1.515,
+          0.8135,
+          -1.435
+        ],
+        "size": [
+          0.72,
+          0.587,
+          0.694
+        ]
+      },
+      {
+        "center": [
+          1.515,
+          0.8135,
+          -1.435
+        ],
+        "size": [
+          0.72,
+          0.587,
+          0.694
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Twin font plinth from Gothic Drowned Archive",
+    "dimensions_m": [
+      4.0,
+      1.4,
+      4.0
+    ],
+    "file": "portable/tidevault/well.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Twin font plinth",
+    "pivot": "ground",
+    "preview": "previews/tidevault/well.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "089417ac325ea4b449b2f22ed66e73959cb03e10acd0b40ade21737f006ce25e",
+    "sockets_m": {},
+    "source": "source/tidevault.py#well",
+    "style": "stylized-low-poly",
+    "subcategory": "well",
+    "tags": [
+      "font"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "archive",
+      "flooded"
+    ],
+    "triangles": 1352,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
