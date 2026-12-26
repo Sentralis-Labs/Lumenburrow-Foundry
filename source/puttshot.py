@@ -68,7 +68,8 @@ for index, name in enumerate(["putt","tee","bend","aim","bridge","slalom","cup",
         oval(12,10,7,7,sun)
     elif name=="loop":
         oval(5,4,22,23,red)
-        oval(9,8,14,15,sun)
+        oval(8,7,16,17,sun)
+        oval(10,9,12,13,(0,0,0,0))
         rect(3,24,26,4,soil)
     elif name=="castle":
         rect(4,17,24,5,teal)
