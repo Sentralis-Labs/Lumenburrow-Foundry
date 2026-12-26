@@ -47,11 +47,13 @@ local function decorate(model, key, visual)
     elseif key == "village.storage" then
         local lid = block(model,"Lid",metres(1.34,.092,.82),metres(0,.746,0))
         lid.Color = Color3.fromRGB(112,66,51)
+        lid.TopSurface = Enum.SurfaceType.Smooth
+        lid.BottomSurface = Enum.SurfaceType.Smooth
         lid.Transparency = 0
         lid.PivotOffset = CFrame.new(metres(0,-.046,-.41))
     elseif key == "village.plaque" then
         local gui = Instance.new("SurfaceGui")
-        gui.Face = Enum.NormalId.Back
+        gui.Face = Enum.NormalId.Front
         gui.CanvasSize = Vector2.new(640,160)
         gui.Parent = visual
         local label = Instance.new("TextLabel")
@@ -76,7 +78,9 @@ local function template(key, info, source)
     visual.Name = "Artwork"
     visual.Size = metres(table.unpack(info.dimensions_m))
     local low = metres(table.unpack(info.bounds_m[1]))
-    visual.CFrame = CFrame.new(low + visual.Size / 2)
+    -- Studio's Front/Top GLB import stores artwork facing local -Z.
+    -- Restore Foundry +Z while leaving catalog proxies in model axes.
+    visual.CFrame = CFrame.new(low + visual.Size / 2) * CFrame.Angles(0,math.pi,0)
     visual.Anchored = true
     visual.CanCollide = false
     visual.CanTouch = false
