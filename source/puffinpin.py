@@ -28,15 +28,16 @@ for index, name in enumerate(["puffin","gull","gannet","shag","tern","auk","arch
     dark,sea,slate,foam,grass="#18243e","#228484","#6584a2","#e2f3eb","#98bd51"
     def bill(f):
         x=(0,1,2,2,1,0,-1,-1)[f]
+        tuck=(0,0,0,1,2,2,1,0)[f]
         for i in (9,17):rect(i,25,6,3,wood)
-        oval(5,12,19,14,dark)
+        oval(5,12+tuck,19,14-tuck,dark)
         oval(11,14,12,12,foam)
-        oval(7+x,4,16,15,dark)
-        oval(11+x,6,11,11,foam)
-        if f in (3,4):rect(14+x,11,5,1,dark)
-        else:oval(15+x,9,3,4,dark)
-        poly([(20+x,10),(27+x,15),(20+x,17)],red)
-        rect(19+x,10,3,7,sun)
+        oval(7+x,4+tuck,16,15,dark)
+        oval(11+x,6+tuck,11,11,foam)
+        if f in (3,4):rect(14+x,11+tuck,5,1,dark)
+        else:oval(15+x,9+tuck,3,4,dark)
+        poly([(20+x,10+tuck),(27+x,15+tuck),(20+x,17+tuck)],red)
+        rect(19+x,10+tuck,3,7,sun)
     def seabird(x,y,c,b):
         oval(5,15,20,10,c)
         oval(3,16,14,6,slate)
