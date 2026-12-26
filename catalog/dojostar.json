@@ -1,0 +1,756 @@
+{
+  "dojostar.belt": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "tie": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/dojostar/tumbling.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art belt",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dojostar/belt.png",
+    "license": "CC0-1.0",
+    "name": "Belt",
+    "preview": "portable/dojostar/belt.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c6b071f6308a586faebf424355612c508967c99865517347d17bc970241f0995",
+    "source": "source/dojostar.py",
+    "style": "pixel-art",
+    "subcategory": "belt",
+    "tags": [
+      "dojo",
+      "training",
+      "sports",
+      "belt"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "dojo",
+      "training"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "dojostar.bow": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bow",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dojostar/bow.png",
+    "license": "CC0-1.0",
+    "name": "Bow",
+    "preview": "portable/dojostar/bow.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "dd8bae246da327b6af80270071a4fcca92577eb4a3f37fefecb98ff807af7584",
+    "source": "source/dojostar.py",
+    "style": "pixel-art",
+    "subcategory": "bow",
+    "tags": [
+      "dojo",
+      "training",
+      "sports",
+      "bow"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "dojo",
+      "training"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "dojostar.drum": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art drum",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dojostar/drum.png",
+    "license": "CC0-1.0",
+    "name": "Drum",
+    "preview": "portable/dojostar/drum.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "0e3caf4b2c393c1f5896f922f89066651515b650a0019276c7d714126f6c3ed5",
+    "source": "source/dojostar.py",
+    "style": "pixel-art",
+    "subcategory": "drum",
+    "tags": [
+      "dojo",
+      "training",
+      "sports",
+      "drum"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "dojo",
+      "training"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "dojostar.gate": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art gate",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dojostar/gate.png",
+    "license": "CC0-1.0",
+    "name": "Gate",
+    "preview": "portable/dojostar/gate.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "548e62fef13f18041395d22b8f5350b306093d6894ee3ce46140b7377292719f",
+    "source": "source/dojostar.py",
+    "style": "pixel-art",
+    "subcategory": "gate",
+    "tags": [
+      "dojo",
+      "training",
+      "sports",
+      "gate"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "dojo",
+      "training"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "dojostar.gi": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art gi",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dojostar/gi.png",
+    "license": "CC0-1.0",
+    "name": "Gi",
+    "preview": "portable/dojostar/gi.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a46af1a464fbf436375cd4dad9f945e677d24e003e81b658efa4b3e084d9d859",
+    "source": "source/dojostar.py",
+    "style": "pixel-art",
+    "subcategory": "gi",
+    "tags": [
+      "dojo",
+      "training",
+      "sports",
+      "gi"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "dojo",
+      "training"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "dojostar.guard": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art guard",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dojostar/guard.png",
+    "license": "CC0-1.0",
+    "name": "Guard",
+    "preview": "portable/dojostar/guard.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "2be116dbbd13968e6ae74f263db4167db670a4bdbb4b2e4d746841e76db2756b",
+    "source": "source/dojostar.py",
+    "style": "pixel-art",
+    "subcategory": "guard",
+    "tags": [
+      "dojo",
+      "training",
+      "sports",
+      "guard"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "dojo",
+      "training"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "dojostar.locker": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art locker",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dojostar/locker.png",
+    "license": "CC0-1.0",
+    "name": "Locker",
+    "preview": "portable/dojostar/locker.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d59188cc769d21656e8e7529dc196780740070596921dcbc9949fa67ee98061c",
+    "source": "source/dojostar.py",
+    "style": "pixel-art",
+    "subcategory": "locker",
+    "tags": [
+      "dojo",
+      "training",
+      "sports",
+      "locker"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "dojo",
+      "training"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "dojostar.mat": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art mat",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dojostar/mat.png",
+    "license": "CC0-1.0",
+    "name": "Mat",
+    "preview": "portable/dojostar/mat.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "ba560dbc02fe124336f6082e0b59383e1f1f18741b00f717aa05913ffab7c84b",
+    "source": "source/dojostar.py",
+    "style": "pixel-art",
+    "subcategory": "mat",
+    "tags": [
+      "dojo",
+      "training",
+      "sports",
+      "mat"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "dojo",
+      "training"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "dojostar.pad": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art pad",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dojostar/pad.png",
+    "license": "CC0-1.0",
+    "name": "Pad",
+    "preview": "portable/dojostar/pad.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3c4cebc53613ed4956e1131d00876c1874eaa12529ebdaa02a5b511b71253f84",
+    "source": "source/dojostar.py",
+    "style": "pixel-art",
+    "subcategory": "pad",
+    "tags": [
+      "dojo",
+      "training",
+      "sports",
+      "pad"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "dojo",
+      "training"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "dojostar.rank": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art rank",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dojostar/rank.png",
+    "license": "CC0-1.0",
+    "name": "Rank",
+    "preview": "portable/dojostar/rank.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9b747e82b1dfc90c0cb7163782275101e3d14d98f13522884df367824d90dc7c",
+    "source": "source/dojostar.py",
+    "style": "pixel-art",
+    "subcategory": "rank",
+    "tags": [
+      "dojo",
+      "training",
+      "sports",
+      "rank"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "dojo",
+      "training"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "dojostar.record": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art record",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dojostar/record.png",
+    "license": "CC0-1.0",
+    "name": "Record",
+    "preview": "portable/dojostar/record.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a83c80221b3c82522f136cd25e316d2f1db0e2f0b09aa46a47c06c526ce400be",
+    "source": "source/dojostar.py",
+    "style": "pixel-art",
+    "subcategory": "record",
+    "tags": [
+      "dojo",
+      "training",
+      "sports",
+      "record"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "dojo",
+      "training"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "dojostar.scroll": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art scroll",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dojostar/scroll.png",
+    "license": "CC0-1.0",
+    "name": "Scroll",
+    "preview": "portable/dojostar/scroll.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "cfac86acc68ac24ee2b71c1a1efb349d7748a1cb21f59db9f9b5847a3788a77a",
+    "source": "source/dojostar.py",
+    "style": "pixel-art",
+    "subcategory": "scroll",
+    "tags": [
+      "dojo",
+      "training",
+      "sports",
+      "scroll"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "dojo",
+      "training"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "dojostar.slipper": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art slipper",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dojostar/slipper.png",
+    "license": "CC0-1.0",
+    "name": "Slipper",
+    "preview": "portable/dojostar/slipper.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6cc942fc0bb5e57022299b6b4625357bf8fd5831e343f765bb1923618b7ebc9e",
+    "source": "source/dojostar.py",
+    "style": "pixel-art",
+    "subcategory": "slipper",
+    "tags": [
+      "dojo",
+      "training",
+      "sports",
+      "slipper"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "dojo",
+      "training"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "dojostar.sunrise": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art sunrise",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dojostar/sunrise.png",
+    "license": "CC0-1.0",
+    "name": "Sunrise",
+    "preview": "portable/dojostar/sunrise.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "dd7c131560f6567215fd3cb774d8129d971eefaae00461097c7e17f6cef5be0f",
+    "source": "source/dojostar.py",
+    "style": "pixel-art",
+    "subcategory": "sunrise",
+    "tags": [
+      "dojo",
+      "training",
+      "sports",
+      "sunrise"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "dojo",
+      "training"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "dojostar.timer": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art timer",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dojostar/timer.png",
+    "license": "CC0-1.0",
+    "name": "Timer",
+    "preview": "portable/dojostar/timer.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c3afb54ca838e841e193af5b961231d8cd739f234dbe1cc5700cc48dafafb1b2",
+    "source": "source/dojostar.py",
+    "style": "pixel-art",
+    "subcategory": "timer",
+    "tags": [
+      "dojo",
+      "training",
+      "sports",
+      "timer"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "dojo",
+      "training"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "dojostar.water": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art water",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/dojostar/water.png",
+    "license": "CC0-1.0",
+    "name": "Water",
+    "preview": "portable/dojostar/water.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "ce5a97c82b1dbecb7d29ebb78d8c3fbae9f354ae2a373220635c048520a0a1f5",
+    "source": "source/dojostar.py",
+    "style": "pixel-art",
+    "subcategory": "water",
+    "tags": [
+      "dojo",
+      "training",
+      "sports",
+      "water"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "dojo",
+      "training"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

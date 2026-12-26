@@ -6,8 +6,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [83](#animals-and-characters-3d) | [52](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [105](#architecture-and-interiors-3d) | [24](#architecture-and-interiors-2d) |
+| [Animals and characters](#animals-and-characters) | [86](#animals-and-characters-3d) | [52](#animals-and-characters-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [106](#architecture-and-interiors-3d) | [24](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [25](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [33](#caves-and-mining-3d) | [12](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [75](#crafts-and-workshops-3d) | [33](#crafts-and-workshops-2d) |
@@ -20,7 +20,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Public services and utilities](#public-services-and-utilities) | [55](#public-services-and-utilities-3d) | [19](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [62](#roads-and-transportation-3d) | [23](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [48](#shops-and-hospitality-3d) | [25](#shops-and-hospitality-2d) |
-| [Sports and recreation](#sports-and-recreation) | [38](#sports-and-recreation-3d) | [19](#sports-and-recreation-2d) |
+| [Sports and recreation](#sports-and-recreation) | [40](#sports-and-recreation-3d) | [22](#sports-and-recreation-2d) |
 | [Waterways and seafaring](#waterways-and-seafaring) | [49](#waterways-and-seafaring-3d) | [37](#waterways-and-seafaring-2d) |
 
 ## Animals and characters
@@ -85,9 +85,11 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Painted Rainforest Primates](showcase/vinekin-v0.1.0-contact-sheet.png) | [Models](portable/vinekin) | [Guide](docs/VINEKIN.md) |
 | [Painted Royal Scribes](showcase/vellumkin-v0.1.0-contact-sheet.png) | [Models](portable/vellumkin) | [Guide](docs/VELLUMKIN.md) |
 | [Painted Swan Ballet Dancers](showcase/swanstep-v0.1.0-contact-sheet.png) | [Models](portable/swanstep) | [Guide](docs/SWANSTEP.md) |
+| [Painted Tournament Archers](showcase/yewbow-v0.1.0-contact-sheet.png) | [Models](portable/yewbow) | [Guide](docs/YEWBOW.md) |
 | [Painted Tournament Knights](showcase/crestguard-v0.1.0-contact-sheet.png) | [Models](portable/crestguard) | [Guide](docs/CRESTGUARD.md) |
 | [Painted Tournament Mounts](showcase/crestmount-v0.1.0-contact-sheet.png) | [Models](portable/crestmount) | [Guide](docs/CRESTMOUNT.md) |
 | [Polar Wildlife](showcase/floeherd-v0.1.0-contact-sheet.png) | [Models](portable/floeherd) | [Guide](docs/FLOEHERD.md) |
+| [Retro Figure Skaters](showcase/spiralpair-v0.1.0-contact-sheet.png) | [Models](portable/spiralpair) | [Guide](docs/SPIRALPAIR.md) |
 | [Retro Laser Tag Players](showcase/tagteam-v0.1.0-contact-sheet.png) | [Models](portable/tagteam) | [Guide](docs/TAGTEAM.md) |
 | [Retro Roller Skaters](showcase/glidesquad-v0.1.0-contact-sheet.png) | [Models](portable/glidesquad) | [Guide](docs/GLIDESQUAD.md) |
 | [Retro Solar Service Robots](showcase/voltcrew-v0.1.0-contact-sheet.png) | [Models](portable/voltcrew) | [Guide](docs/VOLTCREW.md) |
@@ -110,6 +112,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Tropical Aquarium Fish](showcase/finpool-v0.1.0-contact-sheet.png) | [Models](portable/finpool) | [Guide](docs/FINPOOL.md) |
 | [Voxel Clockwork Birds](showcase/brassbeak-v0.1.0-contact-sheet.png) | [Models](portable/brassbeak) | [Guide](docs/BRASSBEAK.md) |
 | [Voxel Dinosaurs](showcase/blockdino-v0.1.0-contact-sheet.png) | [Models](portable/blockdino) | [Guide](docs/BLOCKDINO.md) |
+| [Voxel Martial Artists](showcase/blackbelt-v0.1.0-contact-sheet.png) | [Models](portable/blackbelt) | [Guide](docs/BLACKBELT.md) |
 | [Voxel Owl Guards](showcase/hootwatch-v0.1.0-contact-sheet.png) | [Models](portable/hootwatch) | [Guide](docs/HOOTWATCH.md) |
 | [Voxel Rune Golems](showcase/coreguard-v0.1.0-contact-sheet.png) | [Models](portable/coreguard) | [Guide](docs/COREGUARD.md) |
 | [Woodland Animal Poses](showcase/alderpad-v0.1.0-contact-sheet.png) | [Models](portable/alderpad) | [Guide](docs/ALDERPAD.md) |
@@ -287,6 +290,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Turf Roof Longhouse](showcase/hearthpine-v0.1.0-contact-sheet.png) | [Models](portable/hearthpine) | [Guide](docs/HEARTHPINE.md) |
 | [Voxel Cliff Monastery](showcase/windvow-v0.1.0-contact-sheet.png) | [Models](portable/windvow) | [Guide](docs/WINDVOW.md) |
 | [Voxel Clock Tower Modules](showcase/tickspire-v0.1.0-contact-sheet.png) | [Models](portable/tickspire) | [Guide](docs/TICKSPIRE.md) |
+| [Voxel Dojo Modules](showcase/cedarmat-v0.1.0-contact-sheet.png) | [Models](portable/cedarmat) | [Guide](docs/CEDARMAT.md) |
 | [Voxel Sky Harbor](showcase/windquay-v0.1.0-contact-sheet.png) | [Models](portable/windquay) | [Guide](docs/WINDQUAY.md) |
 | [Winter Lodge Furnishings](showcase/frosthearth-v0.1.0-contact-sheet.png) | [Models](portable/frosthearth) | [Guide](docs/FROSTHEARTH.md) |
 | [Winter Observatory Instruments](showcase/sleetstar-v0.1.0-contact-sheet.png) | [Models](portable/sleetstar) | [Guide](docs/SLEETSTAR.md) |
@@ -1508,9 +1512,11 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Modular Mini Golf Greens](showcase/puttgreen-v0.1.0-contact-sheet.png) | [Models](portable/puttgreen) | [Guide](docs/PUTTGREEN.md) |
 | [Modular Tennis Courts](showcase/bluebreak-v0.1.0-contact-sheet.png) | [Models](portable/bluebreak) | [Guide](docs/BLUEBREAK.md) |
 | [Neighborhood Cinema](showcase/luxrow-v0.1.0-contact-sheet.png) | [Models](portable/luxrow) | [Guide](docs/LUXROW.md) |
+| [Painted Archery Green](showcase/arrowgreen-v0.1.0-contact-sheet.png) | [Models](portable/arrowgreen) | [Guide](docs/ARROWGREEN.md) |
 | [Parkour Obstacles](showcase/vaultstep-v0.1.0-contact-sheet.png) | [Models](portable/vaultstep) | [Guide](docs/VAULTSTEP.md) |
 | [Pool Locker Room](showcase/lanehouse-v0.1.0-contact-sheet.png) | [Models](portable/lanehouse) | [Guide](docs/LANEHOUSE.md) |
 | [Public Pool and Changing Rooms](showcase/swimwick-v0.1.0-contact-sheet.png) | [Models](portable/swimwick) | [Guide](docs/SWIMWICK.md) |
+| [Retro Figure Skating Arena](showcase/froststage-v0.1.0-contact-sheet.png) | [Models](portable/froststage) | [Guide](docs/FROSTSTAGE.md) |
 | [Retro Laser Tag Arena](showcase/prismyard-v0.1.0-contact-sheet.png) | [Models](portable/prismyard) | [Guide](docs/PRISMYARD.md) |
 | [Retro Roller Disco](showcase/glowrink-v0.1.0-contact-sheet.png) | [Models](portable/glowrink) | [Guide](docs/GLOWRINK.md) |
 | [Riding School Jumps](showcase/canterpost-v0.1.0-contact-sheet.png) | [Models](portable/canterpost) | [Guide](docs/CANTERPOST.md) |
@@ -1534,10 +1540,13 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Arcade Prize Sprites](showcase/prizepin-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/prizepin) | [Guide](docs/PRIZEPIN.md) |
+| [Archery Green Sprites](showcase/bullseye-v0.1.0-contact-sheet.png) | [Sprites](portable/bullseye) | [Guide](docs/BULLSEYE.md) |
 | [Bowling and Billiards Sprites](showcase/pocketlane-v0.1.0-contact-sheet.png) | [Sprites](portable/pocketlane) | [Guide](docs/POCKETLANE.md) |
 | [Dog Agility Sprites](showcase/wagloop-v0.1.0-contact-sheet.png) | [Sprites](portable/wagloop) | [Guide](docs/WAGLOOP.md) |
+| [Dojo Training Sprites](showcase/dojostar-v0.1.0-contact-sheet.png) | [Sprites](portable/dojostar) | [Guide](docs/DOJOSTAR.md) |
 | [Dragon Air Race Tiles](showcase/skycourse-v0.1.0-contact-sheet.png) | [Tiles](portable/skycourse) | [Guide](docs/SKYCOURSE.md) |
 | [Dragon Race Sprites](showcase/racedash-v0.1.0-contact-sheet.png) | [Sprites](portable/racedash) | [Guide](docs/RACEDASH.md) |
+| [Figure Skating Sprites](showcase/skaterink-v0.1.0-contact-sheet.png) | [Sprites](portable/skaterink) | [Guide](docs/SKATERINK.md) |
 | [Forest Adventure Park Sprites](showcase/cordpine-v0.1.0-contact-sheet.png) | [Sprites](portable/cordpine) | [Guide](docs/CORDPINE.md) |
 | [Gliding Club Sprites](showcase/liftflag-v0.1.0-contact-sheet.png) | [Sprites](portable/liftflag) | [Guide](docs/LIFTFLAG.md) |
 | [Gymnastics Competition Sprites](showcase/twistfloor-v0.1.0-contact-sheet.png) | [Sprites](portable/twistfloor) | [Guide](docs/TWISTFLOOR.md) |

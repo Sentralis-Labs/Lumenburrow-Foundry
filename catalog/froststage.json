@@ -1,0 +1,476 @@
+{
+  "froststage.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.6,
+        0.0,
+        -0.255
+      ],
+      [
+        1.6,
+        3.1005,
+        0.299
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.441,
+          1.34,
+          0
+        ],
+        "size": [
+          0.318,
+          2.68,
+          0.439
+        ]
+      },
+      {
+        "center": [
+          1.441,
+          1.34,
+          0
+        ],
+        "size": [
+          0.318,
+          2.68,
+          0.439
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.89,
+          0
+        ],
+        "size": [
+          3.2,
+          0.421,
+          0.51
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Entrance marquee from Retro Figure Skating Arena",
+    "dimensions_m": [
+      3.2,
+      3.1005,
+      0.554
+    ],
+    "file": "portable/froststage/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Entrance marquee",
+    "pivot": "ground",
+    "preview": "previews/froststage/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a741eb03d0bdf3e8e709c2bc974875130f77dd8bc68e07e285c7394b6ccc2b76",
+    "sockets_m": {},
+    "source": "source/froststage.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "entry"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "ice",
+      "skating"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "froststage.board": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.6,
+        0.0,
+        -0.141
+      ],
+      [
+        1.6,
+        1.0995,
+        0.158
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5455,
+          0
+        ],
+        "size": [
+          3.2,
+          1.091,
+          0.226
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Neon rink boards from Retro Figure Skating Arena",
+    "dimensions_m": [
+      3.2,
+      1.0995,
+      0.299
+    ],
+    "file": "portable/froststage/board.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Neon rink boards",
+    "pivot": "ground",
+    "preview": "previews/froststage/board.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f8240eb2dc5c2c22912dea4b031f52f0aeb56d99d5b1b9dab4d6b4967d58b72d",
+    "sockets_m": {},
+    "source": "source/froststage.py#board",
+    "style": "stylized-low-poly",
+    "subcategory": "board",
+    "tags": [
+      "board"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "ice",
+      "skating"
+    ],
+    "triangles": 164,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "froststage.ice": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.6,
+        0.0,
+        -1.6
+      ],
+      [
+        1.6,
+        0.215,
+        1.6
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.101,
+          0
+        ],
+        "size": [
+          3.2,
+          0.202,
+          3.2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Circle ice panel from Retro Figure Skating Arena",
+    "dimensions_m": [
+      3.2,
+      0.215,
+      3.2
+    ],
+    "file": "portable/froststage/ice.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Circle ice panel",
+    "pivot": "ground",
+    "preview": "previews/froststage/ice.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bead8bbf3b5d68df8bc075661f1532be5899cdf61c84942bc8eb45788f79b2c3",
+    "sockets_m": {},
+    "source": "source/froststage.py#ice",
+    "style": "stylized-low-poly",
+    "subcategory": "ice",
+    "tags": [
+      "ice"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "ice",
+      "skating"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "froststage.judges": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.6,
+        0.0,
+        -0.4215
+      ],
+      [
+        1.6,
+        1.305,
+        0.4285
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.576,
+          0
+        ],
+        "size": [
+          3.2,
+          1.152,
+          0.834
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Judging desk from Retro Figure Skating Arena",
+    "dimensions_m": [
+      3.2,
+      1.305,
+      0.85
+    ],
+    "file": "portable/froststage/judges.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Judging desk",
+    "pivot": "ground",
+    "preview": "previews/froststage/judges.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9a584ace80cb6106d0adbbfd10a8542b8fb4b1374032c919e8a0d4addf3bf4ce",
+    "sockets_m": {},
+    "source": "source/froststage.py#judges",
+    "style": "stylized-low-poly",
+    "subcategory": "judges",
+    "tags": [
+      "desk"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "ice",
+      "skating"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "froststage.light": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.40783,
+        0,
+        -0.42741
+      ],
+      [
+        0.434,
+        2.89928,
+        0.42741
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.432,
+          0
+        ],
+        "size": [
+          0.461,
+          2.864,
+          0.461
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Show light column from Retro Figure Skating Arena",
+    "dimensions_m": [
+      0.84183,
+      2.89928,
+      0.85482
+    ],
+    "file": "portable/froststage/light.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Show light column",
+    "pivot": "ground",
+    "preview": "previews/froststage/light.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "58a943c0e0d27b3a25f719e10bddd48836a17c6e0a275c39e5f6d4ece5b948c0",
+    "sockets_m": {},
+    "source": "source/froststage.py#light",
+    "style": "stylized-low-poly",
+    "subcategory": "light",
+    "tags": [
+      "light"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "ice",
+      "skating"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "froststage.podium": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5945,
+        0.0,
+        -0.5675
+      ],
+      [
+        1.5945,
+        0.8365,
+        0.609
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.061,
+          0.273,
+          0
+        ],
+        "size": [
+          1.06,
+          0.546,
+          1.125
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.418,
+          0
+        ],
+        "size": [
+          1.06,
+          0.836,
+          1.125
+        ]
+      },
+      {
+        "center": [
+          1.061,
+          0.178,
+          0
+        ],
+        "size": [
+          1.06,
+          0.356,
+          1.125
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Medal rostrum from Retro Figure Skating Arena",
+    "dimensions_m": [
+      3.189,
+      0.8365,
+      1.1765
+    ],
+    "file": "portable/froststage/podium.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Medal rostrum",
+    "pivot": "ground",
+    "preview": "previews/froststage/podium.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fe8cd087d5bb99a72773f9103188b02bead8c1e14d8aba9ee8f0e36e1fdaa602",
+    "sockets_m": {},
+    "source": "source/froststage.py#podium",
+    "style": "stylized-low-poly",
+    "subcategory": "podium",
+    "tags": [
+      "podium"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "ice",
+      "skating"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

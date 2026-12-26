@@ -868,3 +868,12 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Vampire Manor Effects | source/veillight.py | Original AI-assisted Vampire Manor Effects artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
 | Cavern Bat Animations | source/batroost.py | Original AI-assisted Cavern Bat Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
 | Citrus Bath Effects | source/spafoam.py | Original AI-assisted Citrus Bath Effects artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Painted Archery Green | source/arrowgreen.py, source/mesh.py | Original AI-assisted Painted Archery Green artwork. No third-party material. |
+| Painted Tournament Archers | source/yewbow.py, source/mesh.py | Original AI-assisted Painted Tournament Archers artwork. No third-party material. |
+| Archery Green Sprites | source/bullseye.py | Original AI-assisted Archery Green Sprites artwork. No third-party material. The scoring loop extends the target and the atlas combines the individual sprites. |
+| Voxel Dojo Modules | source/cedarmat.py, source/mesh.py | Original AI-assisted Voxel Dojo Modules artwork. No third-party material. |
+| Voxel Martial Artists | source/blackbelt.py, source/mesh.py | Original AI-assisted Voxel Martial Artists artwork. No third-party material. |
+| Dojo Training Sprites | source/dojostar.py | Original AI-assisted Dojo Training Sprites artwork. No third-party material. The tumbling loop extends the belt and the atlas combines the individual sprites. |
+| Retro Figure Skating Arena | source/froststage.py, source/mesh.py | Original AI-assisted Retro Figure Skating Arena artwork. No third-party material. |
+| Retro Figure Skaters | source/spiralpair.py, source/mesh.py | Original AI-assisted Retro Figure Skaters artwork. No third-party material. |
+| Figure Skating Sprites | source/skaterink.py | Original AI-assisted Figure Skating Sprites artwork. No third-party material. The rotating loop extends the skate and the atlas combines the individual sprites. |

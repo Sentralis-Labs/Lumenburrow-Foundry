@@ -509,10 +509,13 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Arcade Prize Sprites](../../showcase/prizepin-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/prizepin) | [Guide](../../docs/PRIZEPIN.md) |
+| [Archery Green Sprites](../../showcase/bullseye-v0.1.0-contact-sheet.png) | [Sprites](../../portable/bullseye) | [Guide](../../docs/BULLSEYE.md) |
 | [Bowling and Billiards Sprites](../../showcase/pocketlane-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pocketlane) | [Guide](../../docs/POCKETLANE.md) |
 | [Dog Agility Sprites](../../showcase/wagloop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/wagloop) | [Guide](../../docs/WAGLOOP.md) |
+| [Dojo Training Sprites](../../showcase/dojostar-v0.1.0-contact-sheet.png) | [Sprites](../../portable/dojostar) | [Guide](../../docs/DOJOSTAR.md) |
 | [Dragon Air Race Tiles](../../showcase/skycourse-v0.1.0-contact-sheet.png) | [Tiles](../../portable/skycourse) | [Guide](../../docs/SKYCOURSE.md) |
 | [Dragon Race Sprites](../../showcase/racedash-v0.1.0-contact-sheet.png) | [Sprites](../../portable/racedash) | [Guide](../../docs/RACEDASH.md) |
+| [Figure Skating Sprites](../../showcase/skaterink-v0.1.0-contact-sheet.png) | [Sprites](../../portable/skaterink) | [Guide](../../docs/SKATERINK.md) |
 | [Forest Adventure Park Sprites](../../showcase/cordpine-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cordpine) | [Guide](../../docs/CORDPINE.md) |
 | [Gliding Club Sprites](../../showcase/liftflag-v0.1.0-contact-sheet.png) | [Sprites](../../portable/liftflag) | [Guide](../../docs/LIFTFLAG.md) |
 | [Gymnastics Competition Sprites](../../showcase/twistfloor-v0.1.0-contact-sheet.png) | [Sprites](../../portable/twistfloor) | [Guide](../../docs/TWISTFLOOR.md) |
