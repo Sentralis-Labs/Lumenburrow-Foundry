@@ -83,9 +83,14 @@ for index, name in enumerate(["skier","goggles","mittens","skis","lift","poles",
         rect(7,25,21,3,navy)
         for i in range(3):rect(9,7+5*i,12,3,gold)
     elif name=="finish":
-        rect(5,3,3,26,navy)
-        for x in range(5):
-            for y in range(3):rect(8+x*4,4+y*4,4,4,navy if (x+y)%2 else snow)
+        for x in (4,25):
+            rect(x,6,3,22,coat)
+            rect(x-1,24,5,4,navy)
+            for y in (15,21):rect(x,y,3,2,snow)
+        rect(3,4,26,9,navy)
+        for x in range(8):
+            for y in range(2):
+                if (x+y)%2:rect(4+x*3,5+y*3,3,3,snow)
     elif name=="board":
         line([(8,24),(23,8)],sea,10)
         for x,y in ((8,24),(23,8)): oval(x-5,y-5,10,10,sea)
