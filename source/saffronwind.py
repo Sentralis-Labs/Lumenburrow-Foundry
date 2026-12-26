@@ -52,7 +52,7 @@ for index, name in enumerate(["plant","sprout","bud","opening","bee","breeze","w
             for s in (-1,1):poly([(16+x,h+5),(16+x+9*s,h-4),(16+x+s*2,h)],sage)
         elif index==2:
             field()
-            rect(15,12,3,12,stem)
+            line([(16,24),(16+x,13+y)],stem,3)
             oval(11+x,6+y,10,13,violet)
             line([(16+x,8+y),(16+x,14+y)],rose,2)
         elif index==3:
@@ -75,7 +75,7 @@ for index, name in enumerate(["plant","sprout","bud","opening","bee","breeze","w
         elif index==6:
             for u in (4,21):rect(u,4,7,24,soil)
             rect(11,4,10,24,water)
-            for j in range(4):rect(12+2*j,5+(f*2+j*5)%16,2,5,silk)
+            for j in range(4):rect(12+2*j,5+(f*2+j*5)%16,2,5,cream)
         elif index==7:
             rect(8,5,16,23,water)
             rect(5,13+y,22,6,soil);rect(15,6+y,3,8,wood);rect(10+x,5+y,11,3,silk)
@@ -83,7 +83,7 @@ for index, name in enumerate(["plant","sprout","bud","opening","bee","breeze","w
         elif index==8:
             for j in (-1,1):
                 u=16+j*(6+x)
-                line([(u,23),(16,15),(16-j*(6+x),5+y)],teal)
+                line([(u,23),(16,15),(16-j*(6+x),5+y)],"#6ab8ac")
                 draw.ellipse((u-4,19,u+4,27),outline=wine,width=2)
             oval(14,13,5,5,sun)
         elif index==9:
@@ -94,7 +94,7 @@ for index, name in enumerate(["plant","sprout","bud","opening","bee","breeze","w
             bench()
             for j in range(6):
                 t=(f+j*3)%8
-                oval(4+j*4,6+2*t,5,6,rose if j%2 else violet)
+                oval(4+j*4,4+2*t,5,6,rose if j%2 else violet)
         elif index==11:
             bench()
             for j in (-1,1):line([(13+x,6),(16+x+j*3,15+y)],teal)
@@ -111,7 +111,7 @@ for index, name in enumerate(["plant","sprout","bud","opening","bee","breeze","w
             rect(7,18,18,3,red)
         elif index==14:
             bench()
-            rect(13,13,6,9,teal)
+            rect(13,9,6,13,teal)
             oval(6,7+y,20,8,wood)
             for j in range(4):rect(9+j*4,6+y,2,4,red)
             rect(15+x,15,2,4,sun)
