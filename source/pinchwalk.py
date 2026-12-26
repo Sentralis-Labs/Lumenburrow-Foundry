@@ -49,7 +49,7 @@ def crab(w,d,h,tone,kind):
         rod((s*.397*w,-.587*d,h),eye,.021,23,5)
         pebble(*eye,.042,.048,39,6)
         pebble(eye[0],eye[1]-.036,eye[2]+.014,.014,.016,23,5)
-        r=.14 if kind=="fiddle" and s==1 else .056 if kind=="hermit" else .079
+        r=.14 if kind=="fiddle" and s==-1 else .056 if kind=="hermit" else .079
         tip=(s*(w+.065),-d-.079,h+.019+(r-.07)*2)
         rod((s*.514*w,-.473*d,h),tip,.041,tone,6)
         claw(*tip,r,tone if kind!="swim" else 32)
