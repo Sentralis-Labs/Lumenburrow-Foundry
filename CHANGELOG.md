@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Added Realism Alpine Weather Station Modules, Realism Field Weather Instruments.
+- Added Realism Alpine Weather Station Modules, Realism Field Weather Instruments, Miniature Kingdom Food Sites, Miniature Kingdom Trade Sites, Miniature Kingdom River Crossings, Miniature Kingdom Mountain Sites, Stylized Coral Fan Gardens, Stylized Reef Rays and Skates, Stylized Pearl Diving Outpost, Gothic Submerged Cathedral Relics.
 
 - Added Realism Telehandler Articulation Kit, Realism Material Handling Fleet, Handling Equipment Control Sprites.
 
