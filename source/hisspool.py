@@ -66,7 +66,7 @@ for index, name in enumerate(["geyser","terraces","cones","twins","basalt","cros
     elif name=="sulfur":
         for x,y in [(4,13),(11,5),(18,11)]:
             poly([(x,24),(x,y+6),(x+5,y),(x+9,y+6),(x+9,24)],ochre)
-            rect(x+3,y+5,3,14,sun)
+            rect(x+3,y+5,3,19-y,sun)
     elif name=="mist":
         for i in (6,14,22):line([(i,24),(i+3,17),(i-1,12),(i+2,5)],mint,3)
     elif name=="newt":
