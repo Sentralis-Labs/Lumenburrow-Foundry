@@ -38,3 +38,7 @@ jobs:
           path: build/village
           retention-days: 3
           if-no-files-found: error
+      - name: Require the reviewed library bytes
+        run: |
+          cmp catalog/village.json build/village/review/catalog/village.json
+          diff -qr portable/village build/village/review/portable/village

@@ -1,6 +1,6 @@
 """Original Cozy additions. Coordinates are X, depth, height in metres."""
 from math import sin, cos, pi
-from source.mesh import box, pot, rod, palette
+from source.mesh import box, pot, rod, palette, face, loft
 
 palette.extend("453135 704233 a96643 dc9b57 ffe5b2 386161 76a39a b8d6bc 993740 db5242 f59f31 394250 315e46 579251 99bb53 e8da74".split())
 
@@ -48,7 +48,12 @@ def path():
 def grass():
     for i in range(9):
         x,y = .14*cos(i*2.4),.14*sin(i*2.4)
-        rod((x,y,.015),(x*1.51,y*1.51,.19+.059*(i%4)),.036,28+i%3,5)
+        rings = []
+        height = .19+.059*(i%4)
+        for bend,z,radius in [(1,.015,.042),(1.18,.56*height,.032),(1.7,height,.005)]:
+            rings.append([(x*bend+radius*cos(j*2*pi/5),y*bend+radius*sin(j*2*pi/5),z)
+                          for j in range(5)])
+        loft(rings,28+i%3)
     pot(0,0,0,[(0,.205),(.058,.176)],29)
 
 
@@ -63,10 +68,18 @@ def parcel():
 def basket():
     pot(0,0,0,[(0,.233),(.31,.34),(.32,.303),(.061,.211)],19,10)
     for h,r in [(.087,.268),(.222,.316),(.297,.341)]:
-        pot(0,0,h,[(0,r),(.021,r+.006),(.022,r-.019),(0,r-.023)],18,10)
-    arc = [(.319*cos(i*pi/9),0,.307+.352*sin(i*pi/9)) for i in range(10)]
+        # Close each narrow hoop on itself so no cap spans the basket opening.
+        profile = [(0,r),(.021,r+.006),(.022,r-.013),(0,r-.018)]
+        for i in range(10):
+            def point(j, pair):
+                z,radius = pair
+                return (radius*cos(j*pi/5),radius*sin(j*pi/5),h+z)
+            for j in range(4):
+                a,b = profile[j-1],profile[j]
+                face([point(i,a),point(i+1,a),point(i+1,b),point(i,b)],18)
+    arc = [(.319*cos(i*pi/8),0,.307+.352*sin(i*pi/8)) for i in range(9)]
     for a,b in zip(arc,arc[1:]):
-        rod(a,b,.03,17,6)
+        rod(a,b,.03,17,5)
 
 
 def crate():

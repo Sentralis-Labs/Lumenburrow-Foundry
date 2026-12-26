@@ -32,10 +32,3 @@ for key,r in records.items():
 sheet = stage/"showcase/village-v0.1.0-contact-sheet.png"
 sheet.write_bytes(compact((OUT/"inventory.png").read_bytes()))
 check(sheet)
-for path in stage.rglob("*"):
-    if not path.is_file():
-        continue
-    target = path.relative_to(stage)
-    if target.exists() and target.suffix != ".png":
-        assert target.read_bytes()==path.read_bytes(),target
-
