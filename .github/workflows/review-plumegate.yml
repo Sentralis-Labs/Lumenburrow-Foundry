@@ -50,6 +50,10 @@ jobs:
               p=capture(fn)
               assert len(islands(p))==1,(fn.__name__,islands(p))
               assert all(abs(max(s*q[0] for a in p for q in a.points)-1.5)<1e-6 for s in (-1,1))
+              assert abs(g.items[fn][-1][1])-max(abs(q[1]) for a in p for q in a.points)>.71
+              if fn==g.pavilion:
+                  wall=g.proxies['pavilion'][3]
+                  assert any(all(abs(sum(a.bounds[k])/2-sign*wall['center'][axis])<.00001 and abs(a.bounds[k][1]-a.bounds[k][0]-wall['size'][axis])<.00001 for k,axis,sign in [(0,0,1),(1,2,-1),(2,1,1)]) for a in p)
               if fn in (g.gateway,g.gallery):
                   assert all(a.bounds[2][0]>=2.24 or a.bounds[0][0]>.91 or a.bounds[0][1]<-.91 for a in p)
           print("Verified connected parts and approach clearance")
