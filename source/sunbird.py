@@ -46,8 +46,9 @@ def firebird(scale,neck,reach,rise,tail,crest,c,d):
         bead(s*.186,.016,.343,.102,c)
         for k in range(4):
             tip=(s*(reach-k*.051),-.041+k*.082,.345+rise-.065*k)
-            shaft((s*.177,.012,.34),tip,.05,c if k%2 else d)
-            if k==0:bead(*tip,.049,22,5)
+            u,v,w=tip
+            loft([[pt(s*.177+t*(u-s*.177),.012+t*(v-.012)+r*cos(a*pi/3),.34+t*(w-.34)+s*r*1.14*sin(a*pi/3)) for a in range(6)]
+                  for t,r in ((0,.053),(.562,.082),(1,.008))],c if k%2 else d)
     for k in range(3):
         plume((0,.154,.329),((k-1)*.135,tail+.106*(k%2),.477+.187*(k%2)),.079,d if k%2 else c)
     for j in range(crest):
