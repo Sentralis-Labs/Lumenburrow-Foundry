@@ -34,7 +34,7 @@ for index, name in enumerate(["drummer","lutenist","herald","piper","ringer","ly
         for x in (12,18): rect(x,10,2,2,navy)
         rect(8,6,16,3,hat)
         rect(12,3,10,4,c)
-        line([(20,6),(25,3)],silk,2)
+        line([(20,6),(25,3)],gold if hat==navy else silk,2)
     def beat(f):
         bard(ruby,ruby,skin)
         rect(8,17,16,9,oak)
@@ -44,7 +44,7 @@ for index, name in enumerate(["drummer","lutenist","herald","piper","ringer","ly
             h=(0,2,5,7,8,6,4,1)[(f+(4 if s>0 else 0))%8]
             x=16+s*10
             line([(16+s*6,15),(x,15+h//2)],ruby,3)
-            line([(x,15+h//2),(16+s*3,10+h)],gold,2)
+            line([(x,15+h//2),(16+s*5,11+h)],gold,2)
             rect(x-1,14+h//2,3,3,skin)
     if name=="drummer": beat(0)
     elif name=="lutenist":
@@ -62,7 +62,7 @@ for index, name in enumerate(["drummer","lutenist","herald","piper","ringer","ly
         for i in range(5): rect(9+i*3,14,2,11-i,gold)
         rect(9,17,14,2,oak)
     elif name=="ringer":
-        bard(ruby,jade,cream)
+        bard(ruby,jade,skin)
         for x in (5,26):
             line([(x,14),(16,18)],oak,2)
             oval(x-3,12,7,8,sun)
