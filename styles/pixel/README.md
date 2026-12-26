@@ -63,6 +63,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Clock Tower Sprites](../../showcase/chimeday-v0.1.0-contact-sheet.png) | [Sprites](../../portable/chimeday) | [Guide](../../docs/CHIMEDAY.md) |
 | [Desert Village Sprites](../../showcase/clayvista-v0.1.0-contact-sheet.png) | [Sprites](../../portable/clayvista) | [Guide](../../docs/CLAYVISTA.md) |
 | [Gothic Encaustic Floor Tiles](../../showcase/abbeyclay-v0.1.0-contact-sheet.png) | [Tiles](../../portable/abbeyclay) | [Guide](../../docs/ABBEYCLAY.md) |
+| [Mausoleum Memorial Sprites](../../showcase/mourning-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mourning) | [Guide](../../docs/MOURNING.md) |
 | [Medieval Attic Sprites](../../showcase/garretglow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/garretglow) | [Guide](../../docs/GARRETGLOW.md) |
 | [Office Tower Sprites](../../showcase/liftlight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/liftlight) | [Guide](../../docs/LIFTLIGHT.md) |
 | [Palace Floor Tiles](../../showcase/stonecourt-v0.1.0-contact-sheet.png) | [Floor tiles](../../portable/stonecourt) | [Guide](../../docs/STONECOURT.md) |
@@ -397,6 +398,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | --- | --- | --- |
 | [Art Deco Hotel Sprites](../../showcase/brassguest-v0.1.0-contact-sheet.png) | [Sprites](../../portable/brassguest) | [Guide](../../docs/BRASSGUEST.md) |
 | [Badger Bakery Sprites](../../showcase/bunbeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/bunbeat) | [Guide](../../docs/BUNBEAT.md) |
+| [Canyon Bazaar Sprites](../../showcase/saffronpot-v0.1.0-contact-sheet.png) | [Sprites](../../portable/saffronpot) | [Guide](../../docs/SAFFRONPOT.md) |
 | [Caravan Market Sprites](../../showcase/dunewick-v0.1.0-contact-sheet.png) | [Sprites](../../portable/dunewick) | [Guide](../../docs/DUNEWICK.md) |
 | [Fish Market Sprites](../../showcase/fishyard-v0.1.0-contact-sheet.png) | [Sprites](../../portable/fishyard) | [Guide](../../docs/FISHYARD.md) |
 | [Florist Shop Sprites](../../showcase/roseloop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/roseloop) | [Guide](../../docs/ROSELOOP.md) |

@@ -240,6 +240,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Canopy Workshop and Beetle Tack](showcase/sapstitch-v0.1.0-contact-sheet.png) · [Models](portable/sapstitch) · [Demo](previews/sapstitch/sapstitch-v0.1.0-preview.png) · [Guide](docs/SAPSTITCH.md)
 
+[Canyon Bazaar Sprites](showcase/saffronpot-v0.1.0-contact-sheet.png) · [Sprites](portable/saffronpot) · [Godot render](previews/saffronpot/saffronpot-v0.1.0-showcase.png) · [Setup](docs/SAFFRONPOT.md)
+
 [Canyon Freight Station](showcase/spanrock-v0.1.0-contact-sheet.png) · [Models](portable/spanrock) · [Demo](previews/spanrock/spanrock-v0.1.0-preview.png) · [Guide](docs/SPANROCK.md)
 
 [Car Wash Sprites](showcase/washwheel-v0.1.0-contact-sheet.png) · [Sprites](portable/washwheel) · [Godot render](previews/washwheel/washwheel-v0.1.0-showcase.png) · [Setup](docs/WASHWHEEL.md)
@@ -890,6 +892,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Gothic Encaustic Floor Tiles](showcase/abbeyclay-v0.1.0-contact-sheet.png) · [Tiles](portable/abbeyclay) · [Godot render](previews/abbeyclay/abbeyclay-v0.1.0-showcase.png) · [Setup](docs/ABBEYCLAY.md)
 
+[Gothic Mausoleum Wardens](showcase/nightwatch-v0.1.0-contact-sheet.png) · [Models](portable/nightwatch) · [Demo](previews/nightwatch/nightwatch-v0.1.0-preview.png) · [Guide](docs/NIGHTWATCH.md)
+
 [Gothic Night Garden Plants](showcase/moonpetal-v0.1.0-contact-sheet.png) · [Models](portable/moonpetal) · [Demo](previews/moonpetal/moonpetal-v0.1.0-preview.png) · [Guide](docs/MOONPETAL.md)
 
 [Gothic Stone Gargoyles](showcase/vesperwing-v0.1.0-contact-sheet.png) · [Models](portable/vesperwing) · [Demo](previews/vesperwing/vesperwing-v0.1.0-preview.png) · [Guide](docs/VESPERWING.md)
@@ -897,6 +901,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Gothic Stone Waterspouts](showcase/rainmaw-v0.1.0-contact-sheet.png) · [Models](portable/rainmaw) · [Demo](previews/rainmaw/rainmaw-v0.1.0-preview.png) · [Guide](docs/RAINMAW.md)
 
 [Gothic Thornwood Ruins](showcase/thorncourt-v0.1.0-contact-sheet.png) · [Models](portable/thorncourt) · [Demo](previews/thorncourt/thorncourt-v0.1.0-preview.png) · [Guide](docs/THORNCOURT.md)
+
+[Gothic Tomb Monuments](showcase/vaultsleep-v0.1.0-contact-sheet.png) · [Models](portable/vaultsleep) · [Demo](previews/vaultsleep/vaultsleep-v0.1.0-preview.png) · [Guide](docs/VAULTSLEEP.md)
 
 [Grain Farm Machinery Sprites](showcase/reelcrop-v0.1.0-contact-sheet.png) · [Sprites](portable/reelcrop) · [Godot render](previews/reelcrop/reelcrop-v0.1.0-showcase.png) · [Setup](docs/REELCROP.md)
 
@@ -1157,6 +1163,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Masonry Work Camp](showcase/mortarcamp-v0.1.0-contact-sheet.png) · [Models](portable/mortarcamp) · [Demo](previews/mortarcamp/mortarcamp-v0.1.0-preview.png) · [Guide](docs/MORTARCAMP.md)
 
 [Materials Recovery Depot](showcase/recovery-v0.1.0-contact-sheet.png) · [Models](portable/recovery) · [Demo](previews/recovery/recovery-v0.1.0-preview.png) · [Guide](docs/RECOVERY.md)
+
+[Mausoleum Memorial Sprites](showcase/mourning-v0.1.0-contact-sheet.png) · [Sprites](portable/mourning) · [Godot render](previews/mourning/mourning-v0.1.0-showcase.png) · [Setup](docs/MOURNING.md)
 
 [Meadow Path Tiles](showcase/oldroad-v0.1.0-contact-sheet.png) · [Terrain atlas](portable/oldroad) · [Godot tile demo](previews/oldroad/oldroad-v0.1.0-showcase.png) · [Tile guide](docs/OLDROAD.md)
 
@@ -2002,9 +2010,13 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Street Food Festival Sprites](showcase/curbflip-v0.1.0-contact-sheet.png) · [Sprites](portable/curbflip) · [Godot render](previews/curbflip/curbflip-v0.1.0-showcase.png) · [Setup](docs/CURBFLIP.md)
 
+[Stylized Canyon Bazaar Stalls](showcase/spicegate-v0.1.0-contact-sheet.png) · [Models](portable/spicegate) · [Demo](previews/spicegate/spicegate-v0.1.0-preview.png) · [Guide](docs/SPICEGATE.md)
+
 [Stylized Desert Succulents](showcase/sandbloom-v0.1.0-contact-sheet.png) · [Models](portable/sandbloom) · [Demo](previews/sandbloom/sandbloom-v0.1.0-preview.png) · [Guide](docs/SANDBLOOM.md)
 
 [Stylized Geothermal Terraces](showcase/steamrim-v0.1.0-contact-sheet.png) · [Models](portable/steamrim) · [Demo](previews/steamrim/steamrim-v0.1.0-preview.png) · [Guide](docs/STEAMRIM.md)
+
+[Stylized Spice Merchants](showcase/dunekit-v0.1.0-contact-sheet.png) · [Models](portable/dunekit) · [Demo](previews/dunekit/dunekit-v0.1.0-preview.png) · [Guide](docs/DUNEKIT.md)
 
 [Stylized Thermal Spring Wildlife](showcase/heatfin-v0.1.0-contact-sheet.png) · [Models](portable/heatfin) · [Demo](previews/heatfin/heatfin-v0.1.0-preview.png) · [Guide](docs/HEATFIN.md)
 

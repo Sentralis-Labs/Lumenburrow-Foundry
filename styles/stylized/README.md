@@ -23,4 +23,11 @@ Sweeping contours, asymmetrical forms and bright bands of color emphasize silhou
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Stylized Spice Merchants](../../showcase/dunekit-v0.1.0-contact-sheet.png) | [Models](../../portable/dunekit) | [Guide](../../docs/DUNEKIT.md) |
 | [Stylized Thermal Spring Wildlife](../../showcase/heatfin-v0.1.0-contact-sheet.png) | [Models](../../portable/heatfin) | [Guide](../../docs/HEATFIN.md) |
+
+## Shops and hospitality
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Stylized Canyon Bazaar Stalls](../../showcase/spicegate-v0.1.0-contact-sheet.png) | [Models](../../portable/spicegate) | [Guide](../../docs/SPICEGATE.md) |

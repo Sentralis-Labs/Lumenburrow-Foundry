@@ -1,0 +1,428 @@
+{
+  "vaultsleep.beacon": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.647,
+        0,
+        -0.647
+      ],
+      [
+        0.647,
+        2.968,
+        0.647
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.295,
+          0
+        ],
+        "size": [
+          0.864,
+          2.59,
+          0.871
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Votive lantern from Gothic Tomb Monuments",
+    "dimensions_m": [
+      1.294,
+      2.968,
+      1.294
+    ],
+    "file": "portable/vaultsleep/beacon.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Votive lantern",
+    "pivot": "ground",
+    "preview": "previews/vaultsleep/beacon.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "98534ed8ff8aba49082de4c02114f18cb3cea5de966fbb408d2131edd181d22f",
+    "sockets_m": {},
+    "source": "source/vaultsleep.py#beacon",
+    "style": "stylized-low-poly",
+    "subcategory": "beacon",
+    "tags": [
+      "lantern"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "mausoleum",
+      "memorial"
+    ],
+    "triangles": 344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultsleep.canopy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.29983,
+        0.0,
+        -0.6405
+      ],
+      [
+        1.29983,
+        4.313,
+        0.6405
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.6705,
+          0
+        ],
+        "size": [
+          2.473,
+          3.341,
+          1.24
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Canopy tomb from Gothic Tomb Monuments",
+    "dimensions_m": [
+      2.59966,
+      4.313,
+      1.281
+    ],
+    "file": "portable/vaultsleep/canopy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Canopy tomb",
+    "pivot": "ground",
+    "preview": "previews/vaultsleep/canopy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2a9244ab472e36b096f2eda1659f7a490cc19c6cba4ae3d95817b18bffa8e040",
+    "sockets_m": {},
+    "source": "source/vaultsleep.py#canopy",
+    "style": "stylized-low-poly",
+    "subcategory": "canopy",
+    "tags": [
+      "vault"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "mausoleum",
+      "memorial"
+    ],
+    "triangles": 1460,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultsleep.sleeper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.251,
+        0.0,
+        -0.6365
+      ],
+      [
+        1.251,
+        1.29646,
+        0.6365
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5235,
+          0
+        ],
+        "size": [
+          2.429,
+          1.047,
+          1.139
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Recumbent knight from Gothic Tomb Monuments",
+    "dimensions_m": [
+      2.502,
+      1.29646,
+      1.273
+    ],
+    "file": "portable/vaultsleep/sleeper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Recumbent knight",
+    "pivot": "ground",
+    "preview": "previews/vaultsleep/sleeper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1ebd9dec36ce7beb4a3a0cfb85618eb9a19b144e2319a007ed77cec71689d663",
+    "sockets_m": {},
+    "source": "source/vaultsleep.py#sleeper",
+    "style": "stylized-low-poly",
+    "subcategory": "sleeper",
+    "tags": [
+      "effigy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "mausoleum",
+      "memorial"
+    ],
+    "triangles": 652,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultsleep.spire": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.876,
+        0.0,
+        -0.85068
+      ],
+      [
+        0.876,
+        3.72,
+        0.85068
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.434,
+          0
+        ],
+        "size": [
+          1.112,
+          2.868,
+          1.112
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ribbed obelisk from Gothic Tomb Monuments",
+    "dimensions_m": [
+      1.752,
+      3.72,
+      1.70136
+    ],
+    "file": "portable/vaultsleep/spire.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ribbed obelisk",
+    "pivot": "ground",
+    "preview": "previews/vaultsleep/spire.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "09ff8bd2045cdcb1004a613b499530bc89525f54eef0c2edc1bf7706132b4a44",
+    "sockets_m": {},
+    "source": "source/vaultsleep.py#spire",
+    "style": "stylized-low-poly",
+    "subcategory": "spire",
+    "tags": [
+      "spire"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "mausoleum",
+      "memorial"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultsleep.tablet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.771,
+        0.0,
+        -0.4435
+      ],
+      [
+        0.771,
+        2.257,
+        0.4435
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9235,
+          0
+        ],
+        "size": [
+          1.413,
+          1.847,
+          0.586
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lancet headstone from Gothic Tomb Monuments",
+    "dimensions_m": [
+      1.542,
+      2.257,
+      0.887
+    ],
+    "file": "portable/vaultsleep/tablet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lancet headstone",
+    "pivot": "ground",
+    "preview": "previews/vaultsleep/tablet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a345e73243d8abc5bec66271283048b6d09b0f15b3844ba6f59dc358455a90e2",
+    "sockets_m": {},
+    "source": "source/vaultsleep.py#tablet",
+    "style": "stylized-low-poly",
+    "subcategory": "tablet",
+    "tags": [
+      "memorial"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "mausoleum",
+      "memorial"
+    ],
+    "triangles": 476,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultsleep.urn": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.78979,
+        0,
+        -0.672
+      ],
+      [
+        0.78979,
+        2.208,
+        0.672
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.943,
+          0
+        ],
+        "size": [
+          1.067,
+          1.886,
+          0.951
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Loop handle urn from Gothic Tomb Monuments",
+    "dimensions_m": [
+      1.57958,
+      2.208,
+      1.344
+    ],
+    "file": "portable/vaultsleep/urn.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Loop handle urn",
+    "pivot": "ground",
+    "preview": "previews/vaultsleep/urn.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aa1ef81e804c503d5e47e37100b93119e3d10508a548b0d131321e78c1b727bf",
+    "sockets_m": {},
+    "source": "source/vaultsleep.py#urn",
+    "style": "stylized-low-poly",
+    "subcategory": "urn",
+    "tags": [
+      "urn"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "mausoleum",
+      "memorial"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
