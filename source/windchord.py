@@ -78,7 +78,8 @@ for index, name in enumerate(["chime","lyre","whistle","fork","tempo","echo","br
         else:
             for k in range(3):oval(10+k*3,19-k*5,7,5,ivory)
             rect(21,8,2,13,amber)
-        for j in range(8):rect(7+j*2,26,2,2,amber if j==f else navy)
+        rect(7,25,18,4,jade)
+        for j in range(8):rect(8+j*2,26,2,2,amber if j==f else navy)
     animate(0)
     bounds = cell.getbbox()
     if not bounds or min(bounds[:2]) < 2 or max(bounds[2:]) > 30:
