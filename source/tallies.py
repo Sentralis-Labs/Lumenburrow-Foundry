@@ -94,7 +94,7 @@ for index, name in enumerate(["deposit","withdraw","exchange","balance","receipt
             coin(13,13,9);disc(21+x,21+y,5,berry);rect(18+x,20+y,7,2,paper)
         elif index==14:
             for j,h in enumerate((6,10,14)):rect(6+7*j,26-h,5,h,jade)
-            line([(5,16),(14,9),(18+x,11+y),(26,5)],shine)
+            line([(5,16),(14,9),(18+x,11+y),(26,5)],edge)
             poly([(20,5),(27,4),(26,11)],metal)
         else:
             rect(4,4,24,24,oak);rect(6,6,20,20,edge)
