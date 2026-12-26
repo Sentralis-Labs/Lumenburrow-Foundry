@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Voxel Treetop Fortress, Voxel Owl Guards, Treetop Fortress Sprites, Neon Water Taxi Canal Tiles, Otter Creek Tiles, Owl Fortress Wall Tiles.
+
 - Added Neon Water Taxi Stations, Neon Canal Fleet, Neon Water Taxi Sprites, Cozy Otter Fishing Camp, Cozy River Otters, River Otter Fishing Sprites.
 
 - Added Neon Circuit Tiles, Orchard Cart Track Tiles, Snowbound Rail Tiles, Dungeon Poison Canal Tiles, Sky Island Bridge Tiles.

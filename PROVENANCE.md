@@ -498,3 +498,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Cozy Otter Fishing Camp | source/reedlodge.py, source/mesh.py | Original AI-assisted Cozy Otter Fishing Camp artwork. No third-party material. |
 | Cozy River Otters | source/brookpaws.py, source/mesh.py | Original AI-assisted Cozy River Otters artwork. No third-party material. |
 | River Otter Fishing Sprites | source/otterloot.py | Original AI-assisted River Otter Fishing Sprites artwork. No third-party material. The bob loop extends the float and the atlas combines the individual sprites. |
+| Voxel Treetop Fortress | source/boughfort.py, source/mesh.py | Original AI-assisted Voxel Treetop Fortress artwork. No third-party material. |
+| Voxel Owl Guards | source/hootwatch.py, source/mesh.py | Original AI-assisted Voxel Owl Guards artwork. No third-party material. |
+| Treetop Fortress Sprites | source/featherpost.py | Original AI-assisted Treetop Fortress Sprites artwork. No third-party material. The flutter loop extends the banner and the atlas combines the individual sprites. |
+| Neon Water Taxi Canal Tiles | source/lumencut.py | Original AI-assisted Neon Water Taxi Canal Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Otter Creek Tiles | source/otterbend.py | Original AI-assisted Otter Creek Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Owl Fortress Wall Tiles | source/leafhold.py | Original AI-assisted Owl Fortress Wall Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
