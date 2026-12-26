@@ -31,11 +31,12 @@ func _ready() -> void:
     env.environment.background_color = Color("100d26")
     env.environment.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
     env.environment.ambient_light_color = Color("f1e3ff")
-    env.environment.ambient_light_energy = 0.85
+    env.environment.ambient_light_energy = 0.43
     add_child(env)
     var light := DirectionalLight3D.new()
     add_child(light)
     light.rotation_degrees = Vector3(-55,-32,0)
+    light.light_energy = 0.58
     light.shadow_enabled = true
     var camera := Camera3D.new()
     add_child(camera)
@@ -93,8 +94,15 @@ func build():
         pads.append(pad)
         var sign=model(["letter","apple","bee"][i],point+Vector3.UP*.17,1.5)
         stops.append(sign)
+    for x in [-7.7,-4.1,-2.3,2.4,3.2,7.8]:
+        for z in [-2.4,0.25]:
+            tile(self,Vector3(x,.28,z),Vector3(.21,.55,.21),"834120")
+            tile(self,Vector3(x,.74,z),Vector3(.73,.63,.77),"285f43")
+            tile(self,Vector3(x,1.16,z),Vector3(.48,.4,.52),"42894a")
     runner=model("runner",Vector3.ZERO,1)
     player=runner.find_children("*","AnimationPlayer",true,false)[0]
+    for name in ["walk","idle"]:
+        player.get_animation(name).loop_mode=Animation.LOOP_LINEAR
     hint.text="Arrow keys    Move        •        Follow the gold pads in order        •        R    Restart"
 
 func reset():
@@ -103,6 +111,7 @@ func reset():
     runner.position=Vector3(0,.02,4)
     runner.rotation.y=0
     for s in stops: s.visible=true
+    player.play('idle')
     update_route()
 
 func update_route():
@@ -130,12 +139,14 @@ func drive(direction,dt):
     if time>0 and runner.position.distance_to(GOALS[progress])<.81:
         stops[progress].visible=false
         progress+=1
+    if progress==3 or time<=0: player.play('idle')
     update_route()
 
 func _process(dt):
     if not testing: drive(Input.get_vector("ui_left","ui_right","ui_up","ui_down"),dt)
 
 func verify():
+    drive(Vector2.ZERO,0)
     await capture()
     drive(Vector2.ZERO,29)
     assert(time==0 and progress==0)
