@@ -72,6 +72,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Medieval Masonry Sprites](../../showcase/ashhoist-v0.1.0-contact-sheet.png) | [Sprites](../../portable/ashhoist) | [Guide](../../docs/ASHHOIST.md) |
 | [Medieval Toll Road Sprites](../../showcase/tariffway-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tariffway) | [Guide](../../docs/TARIFFWAY.md) |
 | [Prison Escape Sprites](../../showcase/wardkey-v0.1.0-contact-sheet.png) | [Sprites](../../portable/wardkey) | [Guide](../../docs/WARDKEY.md) |
+| [Tournament Cavalry Sprites](../../showcase/listflag-v0.1.0-contact-sheet.png) | [Sprites](../../portable/listflag) | [Guide](../../docs/LISTFLAG.md) |
 
 [Back to top](#pixel)
 
@@ -335,6 +336,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Gliding Club Sprites](../../showcase/liftflag-v0.1.0-contact-sheet.png) | [Sprites](../../portable/liftflag) | [Guide](../../docs/LIFTFLAG.md) |
 | [Gymnastics Competition Sprites](../../showcase/twistfloor-v0.1.0-contact-sheet.png) | [Sprites](../../portable/twistfloor) | [Guide](../../docs/TWISTFLOOR.md) |
 | [Mini Golf Sprites](../../showcase/puttshot-v0.1.0-contact-sheet.png) | [Sprites](../../portable/puttshot) | [Guide](../../docs/PUTTSHOT.md) |
+| [Roller Disco Sprites](../../showcase/glintspin-v0.1.0-contact-sheet.png) | [Sprites](../../portable/glintspin) | [Guide](../../docs/GLINTSPIN.md) |
 | [Skatepark Sprites](../../showcase/kickline-v0.1.0-contact-sheet.png) | [Sprites](../../portable/kickline) | [Guide](../../docs/KICKLINE.md) |
 | [Squash Court Sprites](../../showcase/squashbell-v0.1.0-contact-sheet.png) | [Sprites](../../portable/squashbell) | [Guide](../../docs/SQUASHBELL.md) |
 | [Street Basketball Sprites](../../showcase/streetshot-v0.1.0-contact-sheet.png) | [Sprites](../../portable/streetshot) | [Guide](../../docs/STREETSHOT.md) |

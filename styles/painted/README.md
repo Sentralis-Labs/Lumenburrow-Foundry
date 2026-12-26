@@ -24,6 +24,8 @@ Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use
 | --- | --- | --- |
 | [Painted Alien Wildlife](../../showcase/xenobeast-v0.1.0-contact-sheet.png) | [Models](../../portable/xenobeast) | [Guide](../../docs/XENOBEAST.md) |
 | [Painted Palace Birds](../../showcase/plumebird-v0.1.0-contact-sheet.png) | [Models](../../portable/plumebird) | [Guide](../../docs/PLUMEBIRD.md) |
+| [Painted Tournament Knights](../../showcase/crestguard-v0.1.0-contact-sheet.png) | [Models](../../portable/crestguard) | [Guide](../../docs/CRESTGUARD.md) |
+| [Painted Tournament Mounts](../../showcase/crestmount-v0.1.0-contact-sheet.png) | [Models](../../portable/crestmount) | [Guide](../../docs/CRESTMOUNT.md) |
 
 ## Architecture and interiors
 
