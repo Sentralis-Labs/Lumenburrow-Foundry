@@ -15,7 +15,7 @@ category="animal"
 
 
 def squirrel(t,h,head,tail,paws,kind):
-    def tuft(x,y,z,r,v,c,n=7):
+    def tuft(x,y,z,r,v,c,n=6):
         bun(x*t,y*t,z*t,r*t,v*t,c,n)
     def limb(a,b,r,c=33):
         rod(tuple(v*t for v in a),tuple(v*t for v in b),r*t,c,6)
@@ -27,7 +27,7 @@ def squirrel(t,h,head,tail,paws,kind):
     tuft(x,y-.072,z-.029,.066,.049,36)
     tuft(x,y-.128,z-.018,.023,.019,16)
     for s in (-1,1):
-        tuft(x+.069*s,y-.066,z+.022,.019,.024,16)
+        tuft(x+.069*s,y-.066,z+.022,.019,.024,16,5)
         limb((x+s*.059,y+.019,z+.043),(x+s*.084,y+.016,z+.149),.029,33)
         tuft(s*.071,.035,h*.633,.066,.087,33)
         limb((s*.078,.018,h*.611),(s*.092,0,.033),.037,33)
