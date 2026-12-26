@@ -25,6 +25,7 @@ Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use
 | --- | --- | --- |
 | [Painted Alien Wildlife](../../showcase/xenobeast-v0.1.0-contact-sheet.png) | [Models](../../portable/xenobeast) | [Guide](../../docs/XENOBEAST.md) |
 | [Painted Desert Caravan Animals](../../showcase/dunekin-v0.1.0-contact-sheet.png) | [Models](../../portable/dunekin) | [Guide](../../docs/DUNEKIN.md) |
+| [Painted Falconry Birds](../../showcase/highstoop-v0.1.0-contact-sheet.png) | [Models](../../portable/highstoop) | [Guide](../../docs/HIGHSTOOP.md) |
 | [Painted Jewel Beetles](../../showcase/gemcarapace-v0.1.0-contact-sheet.png) | [Models](../../portable/gemcarapace) | [Guide](../../docs/GEMCARAPACE.md) |
 | [Painted Palace Birds](../../showcase/plumebird-v0.1.0-contact-sheet.png) | [Models](../../portable/plumebird) | [Guide](../../docs/PLUMEBIRD.md) |
 | [Painted Tournament Knights](../../showcase/crestguard-v0.1.0-contact-sheet.png) | [Models](../../portable/crestguard) | [Guide](../../docs/CRESTGUARD.md) |
@@ -55,3 +56,9 @@ Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use
 | --- | --- | --- |
 | [Painted Coastal Sailing Fleet](../../showcase/saltwing-v0.1.0-contact-sheet.png) | [Models](../../portable/saltwing) | [Guide](../../docs/SALTWING.md) |
 | [Painted Harbor Quays](../../showcase/tidecourt-v0.1.0-contact-sheet.png) | [Models](../../portable/tidecourt) | [Guide](../../docs/TIDECOURT.md) |
+
+## Castles and military camps
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Painted Castle Mews](../../showcase/mewsward-v0.1.0-contact-sheet.png) | [Models](../../portable/mewsward) | [Guide](../../docs/MEWSWARD.md) |

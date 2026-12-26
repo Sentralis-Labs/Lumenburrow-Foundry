@@ -203,6 +203,10 @@ nightsplice
 dashcrew
 windvow
 mossward
+sirenline
+scanbay
+highstoop
+mewsward
 dunemouth
 coalcoil
 resinrow
@@ -557,6 +561,8 @@ drystack
 pawprint
 slurpstrip
 prayerchime
+pulsegrid
+lureflight
 saltspur
 scentstall
 skyplume
@@ -780,6 +786,8 @@ COLLECTIONS = {
     "pawprint": ("pawprint.json", "0.1.0"),
     "slurpstrip": ("slurpstrip.json", "0.1.0"),
     "prayerchime": ("prayerchime.json", "0.1.0"),
+    "pulsegrid": ("pulsegrid.json", "0.1.0"),
+    "lureflight": ("lureflight.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -974,6 +982,10 @@ COLLECTIONS = {
     "dashcrew": ("dashcrew.json", "0.1.0"),
     "windvow": ("windvow.json", "0.1.0"),
     "mossward": ("mossward.json", "0.1.0"),
+    "sirenline": ("sirenline.json", "0.1.0"),
+    "scanbay": ("scanbay.json", "0.1.0"),
+    "highstoop": ("highstoop.json", "0.1.0"),
+    "mewsward": ("mewsward.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -2690,6 +2702,14 @@ def audit(base):
         path = f"portable/prayerchime/{filename}.png"
         png(path, (width,32))
         claim(files, path, "prayerchime " + filename)
+    for filename,width in (("atlas",512),("flash",256)):
+        path = f"portable/pulsegrid/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "pulsegrid " + filename)
+    for filename,width in (("atlas",512),("flight",256)):
+        path = f"portable/lureflight/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "lureflight " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")

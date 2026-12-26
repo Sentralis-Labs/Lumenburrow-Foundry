@@ -6,9 +6,9 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [51](#animals-and-characters-3d) | [35](#animals-and-characters-2d) |
+| [Animals and characters](#animals-and-characters) | [52](#animals-and-characters-3d) | [36](#animals-and-characters-2d) |
 | [Architecture and interiors](#architecture-and-interiors) | [85](#architecture-and-interiors-3d) | [11](#architecture-and-interiors-2d) |
-| [Castles and military camps](#castles-and-military-camps) | [24](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
+| [Castles and military camps](#castles-and-military-camps) | [25](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [32](#caves-and-mining-3d) | [9](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [67](#crafts-and-workshops-3d) | [18](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [67](#fantasy-and-magic-3d) | [35](#fantasy-and-magic-2d) |
@@ -17,7 +17,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [36](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [26](#music-and-festivals-3d) | [6](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [43](#plants-and-gardens-3d) | [10](#plants-and-gardens-2d) |
-| [Public services and utilities](#public-services-and-utilities) | [50](#public-services-and-utilities-3d) | [13](#public-services-and-utilities-2d) |
+| [Public services and utilities](#public-services-and-utilities) | [52](#public-services-and-utilities-3d) | [14](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [51](#roads-and-transportation-3d) | [14](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [42](#shops-and-hospitality-3d) | [14](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [35](#sports-and-recreation-3d) | [13](#sports-and-recreation-2d) |
@@ -62,6 +62,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Pack and Herd Goats](showcase/cragbleat-v0.1.0-contact-sheet.png) | [Models](portable/cragbleat) | [Guide](docs/CRAGBLEAT.md) |
 | [Painted Alien Wildlife](showcase/xenobeast-v0.1.0-contact-sheet.png) | [Models](portable/xenobeast) | [Guide](docs/XENOBEAST.md) |
 | [Painted Desert Caravan Animals](showcase/dunekin-v0.1.0-contact-sheet.png) | [Models](portable/dunekin) | [Guide](docs/DUNEKIN.md) |
+| [Painted Falconry Birds](showcase/highstoop-v0.1.0-contact-sheet.png) | [Models](portable/highstoop) | [Guide](docs/HIGHSTOOP.md) |
 | [Painted Jewel Beetles](showcase/gemcarapace-v0.1.0-contact-sheet.png) | [Models](portable/gemcarapace) | [Guide](docs/GEMCARAPACE.md) |
 | [Painted Palace Birds](showcase/plumebird-v0.1.0-contact-sheet.png) | [Models](portable/plumebird) | [Guide](docs/PLUMEBIRD.md) |
 | [Painted Tournament Knights](showcase/crestguard-v0.1.0-contact-sheet.png) | [Models](portable/crestguard) | [Guide](docs/CRESTGUARD.md) |
@@ -94,6 +95,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Airport Passenger and Staff Sprites](showcase/gatecrowd-v0.1.0-contact-sheet.png) | [Sprites](portable/gatecrowd) | [Guide](docs/GATECROWD.md) |
 | [Antarctic Expedition Sprites](showcase/snowmarch-v0.1.0-contact-sheet.png) | [Sprites](portable/snowmarch) | [Guide](docs/SNOWMARCH.md) |
 | [Camel Caravan Sprites](showcase/tasselrun-v0.1.0-contact-sheet.png) | [Sprites](portable/tasselrun) | [Guide](docs/TASSELRUN.md) |
+| [Castle Falconry Sprites](showcase/lureflight-v0.1.0-contact-sheet.png) | [Sprites](portable/lureflight) | [Guide](docs/LUREFLIGHT.md) |
 | [Castle Kennel Sprites](showcase/houndwag-v0.1.0-contact-sheet.png) | [Sprites](portable/houndwag) | [Guide](docs/HOUNDWAG.md) |
 | [Choir School Character Sprites](showcase/chimecrew-v0.1.0-contact-sheet.png) | [Sprites](portable/chimecrew) | [Guide](docs/CHIMECREW.md) |
 | [Coral Reef Wildlife Sprites](showcase/atollight-v0.1.0-contact-sheet.png) | [Sprites](portable/atollight) | [Guide](docs/ATOLLIGHT.md) |
@@ -273,6 +275,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Military Field Camp](showcase/campquill-v0.1.0-contact-sheet.png) | [Models](portable/campquill) | [Guide](docs/CAMPQUILL.md) |
 | [Modular Citadel Walls](showcase/crownscar-v0.1.0-contact-sheet.png) | [Models](portable/crownscar) | [Guide](docs/CROWNSCAR.md) |
 | [Mountain Guard Post](showcase/cairnwatch-v0.1.0-contact-sheet.png) | [Models](portable/cairnwatch) | [Guide](docs/CAIRNWATCH.md) |
+| [Painted Castle Mews](showcase/mewsward-v0.1.0-contact-sheet.png) | [Models](portable/mewsward) | [Guide](docs/MEWSWARD.md) |
 | [Royal Chariot Workshop](showcase/reinwake-v0.1.0-contact-sheet.png) | [Models](portable/reinwake) | [Guide](docs/REINWAKE.md) |
 | [Royal Feast Service](showcase/feastware-v0.1.0-contact-sheet.png) | [Models](portable/feastware) | [Guide](docs/FEASTWARE.md) |
 | [Ruined Fort Lookout](showcase/flintwatch-v0.1.0-contact-sheet.png) | [Models](portable/flintwatch) | [Guide](docs/FLINTWATCH.md) |
@@ -983,6 +986,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | --- | --- | --- |
 | [Brick Sewer Tunnels](showcase/siltvault-v0.1.0-contact-sheet.png) | [Models](portable/siltvault) | [Guide](docs/SILTVAULT.md) |
 | [Car Wash Tunnel](showcase/jetlane-v0.1.0-contact-sheet.png) | [Models](portable/jetlane) | [Guide](docs/JETLANE.md) |
+| [City Emergency Transport](showcase/sirenline-v0.1.0-contact-sheet.png) | [Models](portable/sirenline) | [Guide](docs/SIRENLINE.md) |
 | [City Maintenance Vehicles](showcase/streetcare-v0.1.0-contact-sheet.png) | [Models](portable/streetcare) | [Guide](docs/STREETCARE.md) |
 | [Courtroom Furniture](showcase/oakcircuit-v0.1.0-contact-sheet.png) | [Models](portable/oakcircuit) | [Guide](docs/OAKCIRCUIT.md) |
 | [Courtyard Laundry Equipment](showcase/linenwake-v0.1.0-contact-sheet.png) | [Models](portable/linenwake) | [Guide](docs/LINENWAKE.md) |
@@ -992,6 +996,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Fire Engine and Rescue Gear](showcase/bellrun-v0.1.0-contact-sheet.png) | [Models](portable/bellrun) | [Guide](docs/BELLRUN.md) |
 | [Fire Station Interior](showcase/turncall-v0.1.0-contact-sheet.png) | [Models](portable/turncall) | [Guide](docs/TURNCALL.md) |
 | [Garden Compost Station](showcase/rotturn-v0.1.0-contact-sheet.png) | [Models](portable/rotturn) | [Guide](docs/ROTTURN.md) |
+| [Hospital Imaging Equipment](showcase/scanbay-v0.1.0-contact-sheet.png) | [Models](portable/scanbay) | [Guide](docs/SCANBAY.md) |
 | [Hospital Reception Area](showcase/bluewing-v0.1.0-contact-sheet.png) | [Models](portable/bluewing) | [Guide](docs/BLUEWING.md) |
 | [Hospital Recovery Room](showcase/dayward-v0.1.0-contact-sheet.png) | [Models](portable/dayward) | [Guide](docs/DAYWARD.md) |
 | [Infirmary Ward Furniture](showcase/wardlinen-v0.1.0-contact-sheet.png) | [Models](portable/wardlinen) | [Guide](docs/WARDLINEN.md) |
@@ -1046,6 +1051,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [City Signal Animations](showcase/signalbox-v0.1.0-contact-sheet.png) | [Sprites](portable/signalbox) | [Guide](docs/SIGNALBOX.md) |
 | [Civic Office Icons](showcase/civicdesk-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/civicdesk) | [Guide](docs/CIVICDESK.md) |
 | [Courtroom Staff and Furniture Sprites](showcase/writdesk-v0.1.0-contact-sheet.png) | [Sprites](portable/writdesk) | [Guide](docs/WRITDESK.md) |
+| [Emergency Department Sprites](showcase/pulsegrid-v0.1.0-contact-sheet.png) | [Sprites](portable/pulsegrid) | [Guide](docs/PULSEGRID.md) |
 | [Infirmary Inventory Sprites](showcase/wardglow-v0.1.0-contact-sheet.png) | [Sprites](portable/wardglow) | [Guide](docs/WARDGLOW.md) |
 | [Municipal Service Sprites](showcase/worklight-v0.1.0-contact-sheet.png) | [Sprites](portable/worklight) | [Guide](docs/WORKLIGHT.md) |
 | [Natural History Museum Sprites](showcase/fossilview-v0.1.0-contact-sheet.png) | [Sprites](portable/fossilview) | [Guide](docs/FOSSILVIEW.md) |

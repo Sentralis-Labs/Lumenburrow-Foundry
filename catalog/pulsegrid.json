@@ -1,0 +1,756 @@
+{
+  "pulsegrid.ambulance": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "alert": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/pulsegrid/flash.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art ambulance",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pulsegrid/ambulance.png",
+    "license": "CC0-1.0",
+    "name": "Ambulance",
+    "preview": "portable/pulsegrid/ambulance.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "d123cbb82a1a701242dc9318e6242d892b8a1d80c0140577e402e0c67705fa48",
+    "source": "source/pulsegrid.py",
+    "style": "pixel-art",
+    "subcategory": "ambulance",
+    "tags": [
+      "city",
+      "emergency",
+      "hospital",
+      "ambulance"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "pulsegrid.badge": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art badge",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pulsegrid/badge.png",
+    "license": "CC0-1.0",
+    "name": "Badge",
+    "preview": "portable/pulsegrid/badge.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "7059c11119d796b767a97083c8ea71858d9dd5c812d4c994d0c3ebca79ae48af",
+    "source": "source/pulsegrid.py",
+    "style": "pixel-art",
+    "subcategory": "badge",
+    "tags": [
+      "city",
+      "emergency",
+      "hospital",
+      "badge"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "pulsegrid.bed": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bed",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pulsegrid/bed.png",
+    "license": "CC0-1.0",
+    "name": "Bed",
+    "preview": "portable/pulsegrid/bed.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b5c8b7956d5c688a10c4bea3d6adabb1d58b1ee69ecec3987b088a52208e76ad",
+    "source": "source/pulsegrid.py",
+    "style": "pixel-art",
+    "subcategory": "bed",
+    "tags": [
+      "city",
+      "emergency",
+      "hospital",
+      "bed"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "pulsegrid.board": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art board",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pulsegrid/board.png",
+    "license": "CC0-1.0",
+    "name": "Board",
+    "preview": "portable/pulsegrid/board.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f398e8acfe56fde5a3f56c9c15cbc653f2f3d672b2f22c066ef4145dd29fb240",
+    "source": "source/pulsegrid.py",
+    "style": "pixel-art",
+    "subcategory": "board",
+    "tags": [
+      "city",
+      "emergency",
+      "hospital",
+      "board"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "pulsegrid.case": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art case",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pulsegrid/case.png",
+    "license": "CC0-1.0",
+    "name": "Case",
+    "preview": "portable/pulsegrid/case.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3e3525fbbe5ecf29cc9cbe633d6ca9429e1a6d5557a5ef4d59dabdc3c2182c9d",
+    "source": "source/pulsegrid.py",
+    "style": "pixel-art",
+    "subcategory": "case",
+    "tags": [
+      "city",
+      "emergency",
+      "hospital",
+      "case"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "pulsegrid.chair": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art chair",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pulsegrid/chair.png",
+    "license": "CC0-1.0",
+    "name": "Chair",
+    "preview": "portable/pulsegrid/chair.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4c2ac0d67e6e317b68ecdf11eaeea4ee925638abb5b233fe3f071846721254fc",
+    "source": "source/pulsegrid.py",
+    "style": "pixel-art",
+    "subcategory": "chair",
+    "tags": [
+      "city",
+      "emergency",
+      "hospital",
+      "chair"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "pulsegrid.chopper": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art chopper",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pulsegrid/chopper.png",
+    "license": "CC0-1.0",
+    "name": "Chopper",
+    "preview": "portable/pulsegrid/chopper.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "ea09a1594c67e2ea5df692608e20eac1ba540ba47da3b577052660cc0cdacee9",
+    "source": "source/pulsegrid.py",
+    "style": "pixel-art",
+    "subcategory": "chopper",
+    "tags": [
+      "city",
+      "emergency",
+      "hospital",
+      "chopper"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "pulsegrid.divider": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art divider",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pulsegrid/divider.png",
+    "license": "CC0-1.0",
+    "name": "Divider",
+    "preview": "portable/pulsegrid/divider.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9b6ea5256ea01ad67dfaad09e677de2e07ddf74e4262c1c1502aaf125559056e",
+    "source": "source/pulsegrid.py",
+    "style": "pixel-art",
+    "subcategory": "divider",
+    "tags": [
+      "city",
+      "emergency",
+      "hospital",
+      "divider"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "pulsegrid.entrance": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art entrance",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pulsegrid/entrance.png",
+    "license": "CC0-1.0",
+    "name": "Entrance",
+    "preview": "portable/pulsegrid/entrance.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4b0626414d0ca4021f362eecdc3051c358ef20ce5abe704745be575513db9bea",
+    "source": "source/pulsegrid.py",
+    "style": "pixel-art",
+    "subcategory": "entrance",
+    "tags": [
+      "city",
+      "emergency",
+      "hospital",
+      "entrance"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "pulsegrid.monitor": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art monitor",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pulsegrid/monitor.png",
+    "license": "CC0-1.0",
+    "name": "Monitor",
+    "preview": "portable/pulsegrid/monitor.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c674fe93fd80f2891cbb8b5d5d7637e97092c08d399a5d49a4353ae2a62ebadb",
+    "source": "source/pulsegrid.py",
+    "style": "pixel-art",
+    "subcategory": "monitor",
+    "tags": [
+      "city",
+      "emergency",
+      "hospital",
+      "monitor"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "pulsegrid.pickup": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art pickup",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pulsegrid/pickup.png",
+    "license": "CC0-1.0",
+    "name": "Pickup",
+    "preview": "portable/pulsegrid/pickup.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a5ae1b859ce5888c3c7dcf8cc12bc1256f960a8b117c081b1b939d325e6598c4",
+    "source": "source/pulsegrid.py",
+    "style": "pixel-art",
+    "subcategory": "pickup",
+    "tags": [
+      "city",
+      "emergency",
+      "hospital",
+      "pickup"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "pulsegrid.radio": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art radio",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pulsegrid/radio.png",
+    "license": "CC0-1.0",
+    "name": "Radio",
+    "preview": "portable/pulsegrid/radio.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c3fd3648a9ef2231df3a1f50c913686e899782e14d141109f18041f028b32989",
+    "source": "source/pulsegrid.py",
+    "style": "pixel-art",
+    "subcategory": "radio",
+    "tags": [
+      "city",
+      "emergency",
+      "hospital",
+      "radio"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "pulsegrid.scanner": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art scanner",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pulsegrid/scanner.png",
+    "license": "CC0-1.0",
+    "name": "Scanner",
+    "preview": "portable/pulsegrid/scanner.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a9d7d55d3c4aea71d7cda572393bb14f66ae20893cb49e3558a534ec90b6c9ad",
+    "source": "source/pulsegrid.py",
+    "style": "pixel-art",
+    "subcategory": "scanner",
+    "tags": [
+      "city",
+      "emergency",
+      "hospital",
+      "scanner"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "pulsegrid.splint": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art splint",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pulsegrid/splint.png",
+    "license": "CC0-1.0",
+    "name": "Splint",
+    "preview": "portable/pulsegrid/splint.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f7c09051d3949c74bdd830d5f620c4830aeeb0b479c1c9475fc8e93eb2278359",
+    "source": "source/pulsegrid.py",
+    "style": "pixel-art",
+    "subcategory": "splint",
+    "tags": [
+      "city",
+      "emergency",
+      "hospital",
+      "splint"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "pulsegrid.tube": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tube",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pulsegrid/tube.png",
+    "license": "CC0-1.0",
+    "name": "Tube",
+    "preview": "portable/pulsegrid/tube.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "692a32f924cd13b7a524fa09d53269665e91a74d425c465f7a0d7fa6ed2ddb81",
+    "source": "source/pulsegrid.py",
+    "style": "pixel-art",
+    "subcategory": "tube",
+    "tags": [
+      "city",
+      "emergency",
+      "hospital",
+      "tube"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "pulsegrid.vest": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art vest",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/pulsegrid/vest.png",
+    "license": "CC0-1.0",
+    "name": "Vest",
+    "preview": "portable/pulsegrid/vest.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "9c3e13660c27cb43faad9dc3464252d4a4cbcab1299fe73f4d4669848d63c557",
+    "source": "source/pulsegrid.py",
+    "style": "pixel-art",
+    "subcategory": "vest",
+    "tags": [
+      "city",
+      "emergency",
+      "hospital",
+      "vest"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

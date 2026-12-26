@@ -1,0 +1,756 @@
+{
+  "lureflight.banner": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art banner",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lureflight/banner.png",
+    "license": "CC0-1.0",
+    "name": "Banner",
+    "preview": "portable/lureflight/banner.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "f22a74c6398606cd4e5e77d2b020179895590359eb2a130e3d70023eb1587a0d",
+    "source": "source/lureflight.py",
+    "style": "pixel-art",
+    "subcategory": "banner",
+    "tags": [
+      "castle",
+      "falconry",
+      "bird",
+      "banner"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "castle",
+      "falconry"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lureflight.bath": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bath",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lureflight/bath.png",
+    "license": "CC0-1.0",
+    "name": "Bath",
+    "preview": "portable/lureflight/bath.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "8048e5d84e3c086c73da04061a774c40d6a188f34fce5886b6f00af1402c2a66",
+    "source": "source/lureflight.py",
+    "style": "pixel-art",
+    "subcategory": "bath",
+    "tags": [
+      "castle",
+      "falconry",
+      "bird",
+      "bath"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "castle",
+      "falconry"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lureflight.eagle": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art eagle",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lureflight/eagle.png",
+    "license": "CC0-1.0",
+    "name": "Eagle",
+    "preview": "portable/lureflight/eagle.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4b72f7ad8b19d82e8d5c0ead139a8e8db5bea7e2b5233270eb9e5a4955df39ea",
+    "source": "source/lureflight.py",
+    "style": "pixel-art",
+    "subcategory": "eagle",
+    "tags": [
+      "castle",
+      "falconry",
+      "bird",
+      "eagle"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "castle",
+      "falconry"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lureflight.falcon": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "flap": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/lureflight/flight.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art falcon",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lureflight/falcon.png",
+    "license": "CC0-1.0",
+    "name": "Falcon",
+    "preview": "portable/lureflight/falcon.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "db7ccd7beaeda18061e0c2793c7e8efb106e7292cba857b58201a8bdf0ee92d4",
+    "source": "source/lureflight.py",
+    "style": "pixel-art",
+    "subcategory": "falcon",
+    "tags": [
+      "castle",
+      "falconry",
+      "bird",
+      "falcon"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "castle",
+      "falconry"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "lureflight.feather": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art feather",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lureflight/feather.png",
+    "license": "CC0-1.0",
+    "name": "Feather",
+    "preview": "portable/lureflight/feather.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c5ec82ef1ceabe6b025310e077e83ffc5c24705441f84515a40d6d3704106ed3",
+    "source": "source/lureflight.py",
+    "style": "pixel-art",
+    "subcategory": "feather",
+    "tags": [
+      "castle",
+      "falconry",
+      "bird",
+      "feather"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "castle",
+      "falconry"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lureflight.glove": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art glove",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lureflight/glove.png",
+    "license": "CC0-1.0",
+    "name": "Glove",
+    "preview": "portable/lureflight/glove.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c322290b8ea4294d2a1a5acf4d06eebb7beb61e31753d0c3a5b814c7c9815380",
+    "source": "source/lureflight.py",
+    "style": "pixel-art",
+    "subcategory": "glove",
+    "tags": [
+      "castle",
+      "falconry",
+      "bird",
+      "glove"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "castle",
+      "falconry"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lureflight.hawk": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art hawk",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lureflight/hawk.png",
+    "license": "CC0-1.0",
+    "name": "Hawk",
+    "preview": "portable/lureflight/hawk.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "935d386ae5877a838ca8e1d939ccb76e54e2cfc29054a2c669876317594c5bd3",
+    "source": "source/lureflight.py",
+    "style": "pixel-art",
+    "subcategory": "hawk",
+    "tags": [
+      "castle",
+      "falconry",
+      "bird",
+      "hawk"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "castle",
+      "falconry"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lureflight.hood": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art hood",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lureflight/hood.png",
+    "license": "CC0-1.0",
+    "name": "Hood",
+    "preview": "portable/lureflight/hood.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "cd073ffb732829daf8cbde61acedb056f719ec25763194b660554c55512e06e2",
+    "source": "source/lureflight.py",
+    "style": "pixel-art",
+    "subcategory": "hood",
+    "tags": [
+      "castle",
+      "falconry",
+      "bird",
+      "hood"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "castle",
+      "falconry"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lureflight.jesses": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art jesses",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lureflight/jesses.png",
+    "license": "CC0-1.0",
+    "name": "Jesses",
+    "preview": "portable/lureflight/jesses.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "66c243cf80f125c6a09828c396e70a9dca9fd394a8a495227de2c901434a95f9",
+    "source": "source/lureflight.py",
+    "style": "pixel-art",
+    "subcategory": "jesses",
+    "tags": [
+      "castle",
+      "falconry",
+      "bird",
+      "jesses"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "castle",
+      "falconry"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lureflight.kestrel": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art kestrel",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lureflight/kestrel.png",
+    "license": "CC0-1.0",
+    "name": "Kestrel",
+    "preview": "portable/lureflight/kestrel.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "cfab4ff32303b58328e751568adb2c8c9bb23f004b4a57cad47b77a52d42f324",
+    "source": "source/lureflight.py",
+    "style": "pixel-art",
+    "subcategory": "kestrel",
+    "tags": [
+      "castle",
+      "falconry",
+      "bird",
+      "kestrel"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "castle",
+      "falconry"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lureflight.kite": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art kite",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lureflight/kite.png",
+    "license": "CC0-1.0",
+    "name": "Kite",
+    "preview": "portable/lureflight/kite.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "05850c48659eb9e7b8b36bb4c251f2e7f98aa2af7abbbf109e99a207b9987606",
+    "source": "source/lureflight.py",
+    "style": "pixel-art",
+    "subcategory": "kite",
+    "tags": [
+      "castle",
+      "falconry",
+      "bird",
+      "kite"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "castle",
+      "falconry"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lureflight.lure": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art lure",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lureflight/lure.png",
+    "license": "CC0-1.0",
+    "name": "Lure",
+    "preview": "portable/lureflight/lure.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "68425e8aab2b89cec0c18689d22c23a2e9e1d40b93d0bf9d37fec27e6bcc265a",
+    "source": "source/lureflight.py",
+    "style": "pixel-art",
+    "subcategory": "lure",
+    "tags": [
+      "castle",
+      "falconry",
+      "bird",
+      "lure"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "castle",
+      "falconry"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lureflight.mews": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art mews",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lureflight/mews.png",
+    "license": "CC0-1.0",
+    "name": "Mews",
+    "preview": "portable/lureflight/mews.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "13ac2f21c2cc0db6e470607eba9928f0c762f7015158424a8749ef45457f4bdb",
+    "source": "source/lureflight.py",
+    "style": "pixel-art",
+    "subcategory": "mews",
+    "tags": [
+      "castle",
+      "falconry",
+      "bird",
+      "mews"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "castle",
+      "falconry"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lureflight.owl": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art owl",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lureflight/owl.png",
+    "license": "CC0-1.0",
+    "name": "Owl",
+    "preview": "portable/lureflight/owl.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "1374254e3bb25f5579bc66431aaabb16a9746a23af32e9063f0198aab80fa738",
+    "source": "source/lureflight.py",
+    "style": "pixel-art",
+    "subcategory": "owl",
+    "tags": [
+      "castle",
+      "falconry",
+      "bird",
+      "owl"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "castle",
+      "falconry"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lureflight.perch": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art perch",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lureflight/perch.png",
+    "license": "CC0-1.0",
+    "name": "Perch",
+    "preview": "portable/lureflight/perch.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4f1e188e30ed4e73128525a873a8463feb03026d83b6176b9d2c5a5a6746b30a",
+    "source": "source/lureflight.py",
+    "style": "pixel-art",
+    "subcategory": "perch",
+    "tags": [
+      "castle",
+      "falconry",
+      "bird",
+      "perch"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "castle",
+      "falconry"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "lureflight.whistle": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art whistle",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/lureflight/whistle.png",
+    "license": "CC0-1.0",
+    "name": "Whistle",
+    "preview": "portable/lureflight/whistle.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "813458958da8d48ec47080449839c2803b564a5825fe51387fec8a2740add967",
+    "source": "source/lureflight.py",
+    "style": "pixel-art",
+    "subcategory": "whistle",
+    "tags": [
+      "castle",
+      "falconry",
+      "bird",
+      "whistle"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "castle",
+      "falconry"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

@@ -290,6 +290,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Castle Drawbridge Machinery](showcase/latchspan-v0.1.0-contact-sheet.png) · [Models](portable/latchspan) · [Demo](previews/latchspan/latchspan-v0.1.0-preview.png) · [Guide](docs/LATCHSPAN.md)
 
+[Castle Falconry Sprites](showcase/lureflight-v0.1.0-contact-sheet.png) · [Sprites](portable/lureflight) · [Godot render](previews/lureflight/lureflight-v0.1.0-showcase.png) · [Setup](docs/LUREFLIGHT.md)
+
 [Castle Gatehouse Mechanisms](showcase/wolfbar-v0.1.0-contact-sheet.png) · [Models](portable/wolfbar) · [Demo](previews/wolfbar/wolfbar-v0.1.0-preview.png) · [Guide](docs/WOLFBAR.md)
 
 [Castle Hound Kennels](showcase/houndyard-v0.1.0-contact-sheet.png) · [Models](portable/houndyard) · [Demo](previews/houndyard/houndyard-v0.1.0-preview.png) · [Guide](docs/HOUNDYARD.md)
@@ -365,6 +367,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [City Bikes and Repair Station](showcase/spokehill-v0.1.0-contact-sheet.png) · [Models](portable/spokehill) · [Demo](previews/spokehill/spokehill-v0.1.0-preview.png) · [Guide](docs/SPOKEHILL.md)
 
 [City Crossing Tiles](showcase/cityjoin-v0.1.0-contact-sheet.png) · [Tiles](portable/cityjoin) · [Godot render](previews/cityjoin/cityjoin-v0.1.0-showcase.png) · [Setup](docs/CITYJOIN.md)
+
+[City Emergency Transport](showcase/sirenline-v0.1.0-contact-sheet.png) · [Models](portable/sirenline) · [Demo](previews/sirenline/sirenline-v0.1.0-preview.png) · [Guide](docs/SIRENLINE.md)
 
 [City Maintenance Vehicles](showcase/streetcare-v0.1.0-contact-sheet.png) · [Models](portable/streetcare) · [Demo](previews/streetcare/streetcare-v0.1.0-preview.png) · [Guide](docs/STREETCARE.md)
 
@@ -628,6 +632,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Embroidery Workshop Sprites](showcase/silkstitch-v0.1.0-contact-sheet.png) · [Sprites](portable/silkstitch) · [Godot render](previews/silkstitch/silkstitch-v0.1.0-showcase.png) · [Setup](docs/SILKSTITCH.md)
 
+[Emergency Department Sprites](showcase/pulsegrid-v0.1.0-contact-sheet.png) · [Sprites](portable/pulsegrid) · [Godot render](previews/pulsegrid/pulsegrid-v0.1.0-showcase.png) · [Setup](docs/PULSEGRID.md)
+
 [Enchanted Forest Floor Icons](showcase/nightbloom-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/nightbloom) · [Godot render](previews/nightbloom/nightbloom-v0.1.0-showcase.png) · [Setup](docs/NIGHTBLOOM.md)
 
 [Enchanted Quest Reward Icons](showcase/mothsigil-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/mothsigil) · [Godot render](previews/mothsigil/mothsigil-v0.1.0-showcase.png) · [Setup](docs/MOTHSIGIL.md)
@@ -877,6 +883,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Hop Drying Barn](showcase/hopgarth-v0.1.0-contact-sheet.png) · [Models](portable/hopgarth) · [Demo](previews/hopgarth/hopgarth-v0.1.0-preview.png) · [Guide](docs/HOPGARTH.md)
 
 [Hop Farm and Drying Kiln](showcase/binehill-v0.1.0-contact-sheet.png) · [Models](portable/binehill) · [Demo](previews/binehill/binehill-v0.1.0-preview.png) · [Guide](docs/BINEHILL.md)
+
+[Hospital Imaging Equipment](showcase/scanbay-v0.1.0-contact-sheet.png) · [Models](portable/scanbay) · [Demo](previews/scanbay/scanbay-v0.1.0-preview.png) · [Guide](docs/SCANBAY.md)
 
 [Hospital Reception Area](showcase/bluewing-v0.1.0-contact-sheet.png) · [Models](portable/bluewing) · [Demo](previews/bluewing/bluewing-v0.1.0-preview.png) · [Guide](docs/BLUEWING.md)
 
@@ -1384,6 +1392,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Painted Caravan Dye Camp](showcase/dyecamp-v0.1.0-contact-sheet.png) · [Models](portable/dyecamp) · [Demo](previews/dyecamp/dyecamp-v0.1.0-preview.png) · [Guide](docs/DYECAMP.md)
 
+[Painted Castle Mews](showcase/mewsward-v0.1.0-contact-sheet.png) · [Models](portable/mewsward) · [Demo](previews/mewsward/mewsward-v0.1.0-preview.png) · [Guide](docs/MEWSWARD.md)
+
 [Painted Cave Entrance and Mineral Reliefs](showcase/russetwall-v0.1.0-contact-sheet.png) · [Models](portable/russetwall) · [Demo](previews/russetwall/russetwall-v0.1.0-preview.png) · [Guide](docs/RUSSETWALL.md)
 
 [Painted Coastal Sailing Fleet](showcase/saltwing-v0.1.0-contact-sheet.png) · [Models](portable/saltwing) · [Demo](previews/saltwing/saltwing-v0.1.0-preview.png) · [Guide](docs/SALTWING.md)
@@ -1391,6 +1401,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Painted Court Musicians](showcase/courtband-v0.1.0-contact-sheet.png) · [Models](portable/courtband) · [Demo](previews/courtband/courtband-v0.1.0-preview.png) · [Guide](docs/COURTBAND.md)
 
 [Painted Desert Caravan Animals](showcase/dunekin-v0.1.0-contact-sheet.png) · [Models](portable/dunekin) · [Demo](previews/dunekin/dunekin-v0.1.0-preview.png) · [Guide](docs/DUNEKIN.md)
+
+[Painted Falconry Birds](showcase/highstoop-v0.1.0-contact-sheet.png) · [Models](portable/highstoop) · [Demo](previews/highstoop/highstoop-v0.1.0-preview.png) · [Guide](docs/HIGHSTOOP.md)
 
 [Painted Harbor Quays](showcase/tidecourt-v0.1.0-contact-sheet.png) · [Models](portable/tidecourt) · [Demo](previews/tidecourt/tidecourt-v0.1.0-preview.png) · [Guide](docs/TIDECOURT.md)
 

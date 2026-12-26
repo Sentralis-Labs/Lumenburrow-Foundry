@@ -581,3 +581,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Voxel Cliff Monastery | source/windvow.py, source/mesh.py | Original AI-assisted Voxel Cliff Monastery artwork. No third-party material. |
 | Voxel Mountain Guardians | source/mossward.py, source/mesh.py | Original AI-assisted Voxel Mountain Guardians artwork. No third-party material. |
 | Cliff Monastery Sprites | source/prayerchime.py | Original AI-assisted Cliff Monastery Sprites artwork. No third-party material. The chime loop extends the bell and the atlas combines the individual sprites. |
+| City Emergency Transport | source/sirenline.py, source/mesh.py | Original AI-assisted City Emergency Transport artwork. No third-party material. |
+| Hospital Imaging Equipment | source/scanbay.py, source/mesh.py | Original AI-assisted Hospital Imaging Equipment artwork. No third-party material. |
+| Emergency Department Sprites | source/pulsegrid.py | Original AI-assisted Emergency Department Sprites artwork. No third-party material. The flash loop extends the ambulance and the atlas combines the individual sprites. |
+| Painted Falconry Birds | source/highstoop.py, source/mesh.py | Original AI-assisted Painted Falconry Birds artwork. No third-party material. |
+| Painted Castle Mews | source/mewsward.py, source/mesh.py | Original AI-assisted Painted Castle Mews artwork. No third-party material. |
+| Castle Falconry Sprites | source/lureflight.py | Original AI-assisted Castle Falconry Sprites artwork. No third-party material. The flight loop extends the falcon and the atlas combines the individual sprites. |

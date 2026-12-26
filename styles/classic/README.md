@@ -524,6 +524,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | --- | --- | --- |
 | [Brick Sewer Tunnels](../../showcase/siltvault-v0.1.0-contact-sheet.png) | [Models](../../portable/siltvault) | [Guide](../../docs/SILTVAULT.md) |
 | [Car Wash Tunnel](../../showcase/jetlane-v0.1.0-contact-sheet.png) | [Models](../../portable/jetlane) | [Guide](../../docs/JETLANE.md) |
+| [City Emergency Transport](../../showcase/sirenline-v0.1.0-contact-sheet.png) | [Models](../../portable/sirenline) | [Guide](../../docs/SIRENLINE.md) |
 | [City Maintenance Vehicles](../../showcase/streetcare-v0.1.0-contact-sheet.png) | [Models](../../portable/streetcare) | [Guide](../../docs/STREETCARE.md) |
 | [Courtroom Furniture](../../showcase/oakcircuit-v0.1.0-contact-sheet.png) | [Models](../../portable/oakcircuit) | [Guide](../../docs/OAKCIRCUIT.md) |
 | [Courtyard Laundry Equipment](../../showcase/linenwake-v0.1.0-contact-sheet.png) | [Models](../../portable/linenwake) | [Guide](../../docs/LINENWAKE.md) |
@@ -533,6 +534,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Fire Engine and Rescue Gear](../../showcase/bellrun-v0.1.0-contact-sheet.png) | [Models](../../portable/bellrun) | [Guide](../../docs/BELLRUN.md) |
 | [Fire Station Interior](../../showcase/turncall-v0.1.0-contact-sheet.png) | [Models](../../portable/turncall) | [Guide](../../docs/TURNCALL.md) |
 | [Garden Compost Station](../../showcase/rotturn-v0.1.0-contact-sheet.png) | [Models](../../portable/rotturn) | [Guide](../../docs/ROTTURN.md) |
+| [Hospital Imaging Equipment](../../showcase/scanbay-v0.1.0-contact-sheet.png) | [Models](../../portable/scanbay) | [Guide](../../docs/SCANBAY.md) |
 | [Hospital Reception Area](../../showcase/bluewing-v0.1.0-contact-sheet.png) | [Models](../../portable/bluewing) | [Guide](../../docs/BLUEWING.md) |
 | [Hospital Recovery Room](../../showcase/dayward-v0.1.0-contact-sheet.png) | [Models](../../portable/dayward) | [Guide](../../docs/DAYWARD.md) |
 | [Infirmary Ward Furniture](../../showcase/wardlinen-v0.1.0-contact-sheet.png) | [Models](../../portable/wardlinen) | [Guide](../../docs/WARDLINEN.md) |
