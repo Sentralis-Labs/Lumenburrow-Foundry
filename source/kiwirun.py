@@ -31,8 +31,8 @@ for index, name in enumerate(["belt","slice","vine","arch","cordon","seedling","
         for x in (6,22): rect(x,21,4,6,steel)
         for i in range(5): oval(5+5*i,17,3,3,cream)
         for i in range(2):
-            x=3+(f*2+10*i)%20
-            oval(x,9,7,8,wood)
+            x=4+(f*2+8*i)%16
+            oval(x,9,7,8,wood if i else soil)
             rect(x+2,10,3,2,sun)
     if name=="belt": sortfruit(0)
     elif name=="slice":
