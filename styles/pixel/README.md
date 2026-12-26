@@ -18,6 +18,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Choir School Character Sprites](../../showcase/chimecrew-v0.1.0-contact-sheet.png) | [Sprites](../../portable/chimecrew) | [Guide](../../docs/CHIMECREW.md) |
 | [Coral Reef Wildlife Sprites](../../showcase/atollight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/atollight) | [Guide](../../docs/ATOLLIGHT.md) |
 | [Cycad Valley Sprites](../../showcase/cycadhatch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cycadhatch) | [Guide](../../docs/CYCADHATCH.md) |
+| [Emergency Crew Walk Cycles](../../showcase/shiftstep-v0.1.0-contact-sheet.png) | [Sprites](../../portable/shiftstep) | [Guide](../../docs/SHIFTSTEP.md) |
 | [Fantasy Guild Walk Cycles](../../showcase/moonwork-v0.1.0-contact-sheet.png) | [Sprites](../../portable/moonwork) | [Guide](../../docs/MOONWORK.md) |
 | [Fish Market Worker Animations](../../showcase/quaybeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/quaybeat) | [Guide](../../docs/QUAYBEAT.md) |
 | [Flying Animal Animations](../../showcase/meadowflight-v0.1.0-contact-sheet.png) | [Sprite strips](../../portable/meadowflight) | [Guide](../../docs/MEADOWFLIGHT.md) |
@@ -114,6 +115,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Industrial Walker Sprites](../../showcase/servodash-v0.1.0-contact-sheet.png) | [Sprites](../../portable/servodash) | [Guide](../../docs/SERVODASH.md) |
 | [Manuscript Illumination Icons](../../showcase/goldleaf-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/goldleaf) | [Guide](../../docs/GOLDLEAF.md) |
 | [Marble Carving Tool Icons](../../showcase/chiselcut-v0.1.0-contact-sheet.png) | [Inventory sprites](../../portable/chiselcut) | [Guide](../../docs/CHISELCUT.md) |
+| [Medieval Craft Animations](../../showcase/forgebeat-v0.1.0-contact-sheet.png) | [Sprites](../../portable/forgebeat) | [Guide](../../docs/FORGEBEAT.md) |
 | [Mosaic Workshop Sprites](../../showcase/tessera-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tessera) | [Guide](../../docs/TESSERA.md) |
 | [Royal Mint Sprites](../../showcase/mintmark-v0.1.0-contact-sheet.png) | [Sprites](../../portable/mintmark) | [Guide](../../docs/MINTMARK.md) |
 | [Silk Production Sprites](../../showcase/loomvale-v0.1.0-contact-sheet.png) | [Sprites](../../portable/loomvale) | [Guide](../../docs/LOOMVALE.md) |
@@ -397,6 +399,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Diving and Salvage Sprites](../../showcase/driftbit-v0.1.0-contact-sheet.png) | [Sprites](../../portable/driftbit) | [Guide](../../docs/DRIFTBIT.md) |
 | [Fishing Camp Sprites](../../showcase/weircatch-v0.1.0-contact-sheet.png) | [Sprites](../../portable/weircatch) | [Guide](../../docs/WEIRCATCH.md) |
 | [Gondola Landing Sprites](../../showcase/lagoontide-v0.1.0-contact-sheet.png) | [Sprites](../../portable/lagoontide) | [Guide](../../docs/LAGOONTIDE.md) |
+| [Harbor Machinery Animations](../../showcase/dockdance-v0.1.0-contact-sheet.png) | [Sprites](../../portable/dockdance) | [Guide](../../docs/DOCKDANCE.md) |
 | [Harbor Pontoon Tiles](../../showcase/ropewalk-v0.1.0-contact-sheet.png) | [Tiles](../../portable/ropewalk) | [Guide](../../docs/ROPEWALK.md) |
 | [Harbor Vehicle Sprites](../../showcase/harborfive-v0.1.0-contact-sheet.png) | [Sprites](../../portable/harborfive) | [Guide](../../docs/HARBORFIVE.md) |
 | [Marsh Boardwalk Tiles](../../showcase/bogplank-v0.1.0-contact-sheet.png) | [Tiles](../../portable/bogplank) | [Guide](../../docs/BOGPLANK.md) |

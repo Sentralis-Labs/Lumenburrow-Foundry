@@ -587,3 +587,6 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Painted Falconry Birds | source/highstoop.py, source/mesh.py | Original AI-assisted Painted Falconry Birds artwork. No third-party material. |
 | Painted Castle Mews | source/mewsward.py, source/mesh.py | Original AI-assisted Painted Castle Mews artwork. No third-party material. |
 | Castle Falconry Sprites | source/lureflight.py | Original AI-assisted Castle Falconry Sprites artwork. No third-party material. The flight loop extends the falcon and the atlas combines the individual sprites. |
+| Emergency Crew Walk Cycles | source/shiftstep.py | Original AI-assisted Emergency Crew Walk Cycles artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Medieval Craft Animations | source/forgebeat.py | Original AI-assisted Medieval Craft Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |
+| Harbor Machinery Animations | source/dockdance.py | Original AI-assisted Harbor Machinery Animations artwork. No third-party material. Each design has an original eight-frame loop. Both sheets are derived from the same recipes. |

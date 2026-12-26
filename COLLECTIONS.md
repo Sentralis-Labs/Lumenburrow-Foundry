@@ -632,6 +632,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Embroidery Workshop Sprites](showcase/silkstitch-v0.1.0-contact-sheet.png) · [Sprites](portable/silkstitch) · [Godot render](previews/silkstitch/silkstitch-v0.1.0-showcase.png) · [Setup](docs/SILKSTITCH.md)
 
+[Emergency Crew Walk Cycles](showcase/shiftstep-v0.1.0-contact-sheet.png) · [Sprites](portable/shiftstep) · [Godot render](previews/shiftstep/shiftstep-v0.1.0-showcase.png) · [Setup](docs/SHIFTSTEP.md)
+
 [Emergency Department Sprites](showcase/pulsegrid-v0.1.0-contact-sheet.png) · [Sprites](portable/pulsegrid) · [Godot render](previews/pulsegrid/pulsegrid-v0.1.0-showcase.png) · [Setup](docs/PULSEGRID.md)
 
 [Enchanted Forest Floor Icons](showcase/nightbloom-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/nightbloom) · [Godot render](previews/nightbloom/nightbloom-v0.1.0-showcase.png) · [Setup](docs/NIGHTBLOOM.md)
@@ -843,6 +845,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Hand Cranked Chain Ferry](showcase/chainford-v0.1.0-contact-sheet.png) · [Models](portable/chainford) · [Demo](previews/chainford/chainford-v0.1.0-preview.png) · [Guide](docs/CHAINFORD.md)
 
 [Harbor Bakery](showcase/crusthaven-v0.1.0-contact-sheet.png) · [Models](portable/crusthaven) · [Demo](previews/crusthaven/crusthaven-v0.1.0-preview.png) · [Guide](docs/CRUSTHAVEN.md)
+
+[Harbor Machinery Animations](showcase/dockdance-v0.1.0-contact-sheet.png) · [Sprites](portable/dockdance) · [Godot render](previews/dockdance/dockdance-v0.1.0-showcase.png) · [Setup](docs/DOCKDANCE.md)
 
 [Harbor Pontoon Tiles](showcase/ropewalk-v0.1.0-contact-sheet.png) · [Tiles](portable/ropewalk) · [Godot render](previews/ropewalk/ropewalk-v0.1.0-showcase.png) · [Setup](docs/ROPEWALK.md)
 
@@ -1081,6 +1085,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Medieval Cooperage](showcase/hoopfire-v0.1.0-contact-sheet.png) · [Models](portable/hoopfire) · [Demo](previews/hoopfire/hoopfire-v0.1.0-preview.png) · [Guide](docs/HOOPFIRE.md)
 
 [Medieval Courier Icons](showcase/posthorn-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/posthorn) · [Godot render](previews/posthorn/posthorn-v0.1.0-showcase.png) · [Setup](docs/POSTHORN.md)
+
+[Medieval Craft Animations](showcase/forgebeat-v0.1.0-contact-sheet.png) · [Sprites](portable/forgebeat) · [Godot render](previews/forgebeat/forgebeat-v0.1.0-showcase.png) · [Setup](docs/FORGEBEAT.md)
 
 [Medieval Fulling Mill](showcase/fulling-v0.1.0-contact-sheet.png) · [Models](portable/fulling) · [Demo](previews/fulling/fulling-v0.1.0-preview.png) · [Guide](docs/FULLING.md)
 

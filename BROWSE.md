@@ -6,11 +6,11 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [52](#animals-and-characters-3d) | [36](#animals-and-characters-2d) |
+| [Animals and characters](#animals-and-characters) | [52](#animals-and-characters-3d) | [37](#animals-and-characters-2d) |
 | [Architecture and interiors](#architecture-and-interiors) | [85](#architecture-and-interiors-3d) | [11](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [25](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [32](#caves-and-mining-3d) | [9](#caves-and-mining-2d) |
-| [Crafts and workshops](#crafts-and-workshops) | [67](#crafts-and-workshops-3d) | [18](#crafts-and-workshops-2d) |
+| [Crafts and workshops](#crafts-and-workshops) | [67](#crafts-and-workshops-3d) | [19](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [67](#fantasy-and-magic-3d) | [35](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [91](#farms-and-food-production-3d) | [32](#farms-and-food-production-2d) |
 | [Landscapes and trails](#landscapes-and-trails) | [36](#landscapes-and-trails-3d) | [17](#landscapes-and-trails-2d) |
@@ -21,7 +21,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Roads and transportation](#roads-and-transportation) | [51](#roads-and-transportation-3d) | [14](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [42](#shops-and-hospitality-3d) | [14](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [35](#sports-and-recreation-3d) | [13](#sports-and-recreation-2d) |
-| [Waterways and seafaring](#waterways-and-seafaring) | [46](#waterways-and-seafaring-3d) | [23](#waterways-and-seafaring-2d) |
+| [Waterways and seafaring](#waterways-and-seafaring) | [46](#waterways-and-seafaring-3d) | [24](#waterways-and-seafaring-2d) |
 
 ## Animals and characters
 
@@ -100,6 +100,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Choir School Character Sprites](showcase/chimecrew-v0.1.0-contact-sheet.png) | [Sprites](portable/chimecrew) | [Guide](docs/CHIMECREW.md) |
 | [Coral Reef Wildlife Sprites](showcase/atollight-v0.1.0-contact-sheet.png) | [Sprites](portable/atollight) | [Guide](docs/ATOLLIGHT.md) |
 | [Cycad Valley Sprites](showcase/cycadhatch-v0.1.0-contact-sheet.png) | [Sprites](portable/cycadhatch) | [Guide](docs/CYCADHATCH.md) |
+| [Emergency Crew Walk Cycles](showcase/shiftstep-v0.1.0-contact-sheet.png) | [Sprites](portable/shiftstep) | [Guide](docs/SHIFTSTEP.md) |
 | [Fantasy Guild Walk Cycles](showcase/moonwork-v0.1.0-contact-sheet.png) | [Sprites](portable/moonwork) | [Guide](docs/MOONWORK.md) |
 | [Fish Market Worker Animations](showcase/quaybeat-v0.1.0-contact-sheet.png) | [Sprites](portable/quaybeat) | [Guide](docs/QUAYBEAT.md) |
 | [Flying Animal Animations](showcase/meadowflight-v0.1.0-contact-sheet.png) | [Sprite strips](portable/meadowflight) | [Guide](docs/MEADOWFLIGHT.md) |
@@ -457,6 +458,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Industrial Walker Sprites](showcase/servodash-v0.1.0-contact-sheet.png) | [Sprites](portable/servodash) | [Guide](docs/SERVODASH.md) |
 | [Manuscript Illumination Icons](showcase/goldleaf-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/goldleaf) | [Guide](docs/GOLDLEAF.md) |
 | [Marble Carving Tool Icons](showcase/chiselcut-v0.1.0-contact-sheet.png) | [Inventory sprites](portable/chiselcut) | [Guide](docs/CHISELCUT.md) |
+| [Medieval Craft Animations](showcase/forgebeat-v0.1.0-contact-sheet.png) | [Sprites](portable/forgebeat) | [Guide](docs/FORGEBEAT.md) |
 | [Mosaic Workshop Sprites](showcase/tessera-v0.1.0-contact-sheet.png) | [Sprites](portable/tessera) | [Guide](docs/TESSERA.md) |
 | [Royal Mint Sprites](showcase/mintmark-v0.1.0-contact-sheet.png) | [Sprites](portable/mintmark) | [Guide](docs/MINTMARK.md) |
 | [Silk Production Sprites](showcase/loomvale-v0.1.0-contact-sheet.png) | [Sprites](portable/loomvale) | [Guide](docs/LOOMVALE.md) |
@@ -1363,6 +1365,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Diving and Salvage Sprites](showcase/driftbit-v0.1.0-contact-sheet.png) | [Sprites](portable/driftbit) | [Guide](docs/DRIFTBIT.md) |
 | [Fishing Camp Sprites](showcase/weircatch-v0.1.0-contact-sheet.png) | [Sprites](portable/weircatch) | [Guide](docs/WEIRCATCH.md) |
 | [Gondola Landing Sprites](showcase/lagoontide-v0.1.0-contact-sheet.png) | [Sprites](portable/lagoontide) | [Guide](docs/LAGOONTIDE.md) |
+| [Harbor Machinery Animations](showcase/dockdance-v0.1.0-contact-sheet.png) | [Sprites](portable/dockdance) | [Guide](docs/DOCKDANCE.md) |
 | [Harbor Pontoon Tiles](showcase/ropewalk-v0.1.0-contact-sheet.png) | [Tiles](portable/ropewalk) | [Guide](docs/ROPEWALK.md) |
 | [Harbor Vehicle Sprites](showcase/harborfive-v0.1.0-contact-sheet.png) | [Sprites](portable/harborfive) | [Guide](docs/HARBORFIVE.md) |
 | [Marsh Boardwalk Tiles](showcase/bogplank-v0.1.0-contact-sheet.png) | [Tiles](portable/bogplank) | [Guide](docs/BOGPLANK.md) |

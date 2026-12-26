@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Emergency Crew Walk Cycles, Medieval Craft Animations, Harbor Machinery Animations.
+
 - Added City Emergency Transport, Hospital Imaging Equipment, Emergency Department Sprites, Painted Falconry Birds, Painted Castle Mews, Castle Falconry Sprites.
 
 - Added Harbor Pontoon Tiles, Floating Cloud Trail Tiles, Highland Dry Stone Wall Tiles, Savanna Game Trail Tiles, Retro Neon Night Market, Retro Street Couriers, Neon Night Market Sprites, Voxel Cliff Monastery, Voxel Mountain Guardians, Cliff Monastery Sprites.

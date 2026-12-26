@@ -1,0 +1,1026 @@
+{
+  "shiftstep.climber": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "walk": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/shiftstep/walk.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          384,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art climber",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shiftstep/climber.png",
+    "license": "CC0-1.0",
+    "name": "Climber",
+    "preview": "portable/shiftstep/climber.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "45822244b312653a9d0bd9acc126540f98ed72bafb335dbea73a9389970f254e",
+    "source": "source/shiftstep.py",
+    "style": "pixel-art",
+    "subcategory": "climber",
+    "tags": [
+      "city",
+      "emergency",
+      "crew",
+      "climber"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "shiftstep.dispatcher": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "walk": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/shiftstep/walk.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          320,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art dispatcher",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shiftstep/dispatcher.png",
+    "license": "CC0-1.0",
+    "name": "Dispatcher",
+    "preview": "portable/shiftstep/dispatcher.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "815dd160e37ffdf67295b40e4ae1560c452604bf4702031166e22ba9141aaf61",
+    "source": "source/shiftstep.py",
+    "style": "pixel-art",
+    "subcategory": "dispatcher",
+    "tags": [
+      "city",
+      "emergency",
+      "crew",
+      "dispatcher"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "shiftstep.diver": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "walk": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/shiftstep/walk.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          64,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art diver",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shiftstep/diver.png",
+    "license": "CC0-1.0",
+    "name": "Diver",
+    "preview": "portable/shiftstep/diver.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "55ed33a6f5b089b192f1a5b561f62153343b11cd7681743436073b70c702de11",
+    "source": "source/shiftstep.py",
+    "style": "pixel-art",
+    "subcategory": "diver",
+    "tags": [
+      "city",
+      "emergency",
+      "crew",
+      "diver"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "shiftstep.doctor": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "walk": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/shiftstep/walk.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          224,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art doctor",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shiftstep/doctor.png",
+    "license": "CC0-1.0",
+    "name": "Doctor",
+    "preview": "portable/shiftstep/doctor.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6393b8b161e2db9ebf31c8a84df8fc572d0bc420126dd520f57e299832197a01",
+    "source": "source/shiftstep.py",
+    "style": "pixel-art",
+    "subcategory": "doctor",
+    "tags": [
+      "city",
+      "emergency",
+      "crew",
+      "doctor"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "shiftstep.driver": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "walk": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/shiftstep/walk.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          448,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art driver",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shiftstep/driver.png",
+    "license": "CC0-1.0",
+    "name": "Driver",
+    "preview": "portable/shiftstep/driver.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "869a97a00555e2575e0b1155f02c2d0d6e6e05c0a705e8ad7a9156f5403b80df",
+    "source": "source/shiftstep.py",
+    "style": "pixel-art",
+    "subcategory": "driver",
+    "tags": [
+      "city",
+      "emergency",
+      "crew",
+      "driver"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "shiftstep.firefighter": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "walk": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/shiftstep/walk.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          32,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art firefighter",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shiftstep/firefighter.png",
+    "license": "CC0-1.0",
+    "name": "Firefighter",
+    "preview": "portable/shiftstep/firefighter.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "00b497de9653137e7fc95bb63249f5ef8d629d5ee4c02e6daea779aa48f691fb",
+    "source": "source/shiftstep.py",
+    "style": "pixel-art",
+    "subcategory": "firefighter",
+    "tags": [
+      "city",
+      "emergency",
+      "crew",
+      "firefighter"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "shiftstep.guide": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "walk": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/shiftstep/walk.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          480,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art guide",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shiftstep/guide.png",
+    "license": "CC0-1.0",
+    "name": "Guide",
+    "preview": "portable/shiftstep/guide.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "68a4024d1fb6c3f38bbddf3480ab7ca65818f3b95e616b7a2e7f82280cbe2418",
+    "source": "source/shiftstep.py",
+    "style": "pixel-art",
+    "subcategory": "guide",
+    "tags": [
+      "city",
+      "emergency",
+      "crew",
+      "guide"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "shiftstep.marshal": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "walk": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/shiftstep/walk.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          192,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art marshal",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shiftstep/marshal.png",
+    "license": "CC0-1.0",
+    "name": "Marshal",
+    "preview": "portable/shiftstep/marshal.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "05906f16c6f4b628eb1515b784018ddcbb9473f33eef9c6ef09d089cbd997391",
+    "source": "source/shiftstep.py",
+    "style": "pixel-art",
+    "subcategory": "marshal",
+    "tags": [
+      "city",
+      "emergency",
+      "crew",
+      "marshal"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "shiftstep.mechanic": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "walk": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/shiftstep/walk.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          352,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art mechanic",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shiftstep/mechanic.png",
+    "license": "CC0-1.0",
+    "name": "Mechanic",
+    "preview": "portable/shiftstep/mechanic.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "b24c8e4edf5c81a1281355677c9cd0338d6e3326b3e7d8f2282920a1285edddd",
+    "source": "source/shiftstep.py",
+    "style": "pixel-art",
+    "subcategory": "mechanic",
+    "tags": [
+      "city",
+      "emergency",
+      "crew",
+      "mechanic"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "shiftstep.medic": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "walk": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/shiftstep/walk.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art medic",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shiftstep/medic.png",
+    "license": "CC0-1.0",
+    "name": "Medic",
+    "preview": "portable/shiftstep/medic.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3db2e1a722244105869f24450156c0add1f487223455aa8ce137b3a35212e0e6",
+    "source": "source/shiftstep.py",
+    "style": "pixel-art",
+    "subcategory": "medic",
+    "tags": [
+      "city",
+      "emergency",
+      "crew",
+      "medic"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "shiftstep.nurse": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "walk": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/shiftstep/walk.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          128,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art nurse",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shiftstep/nurse.png",
+    "license": "CC0-1.0",
+    "name": "Nurse",
+    "preview": "portable/shiftstep/nurse.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6064adead184d6256157b949cab5f0d4e46967bb0d064c4eac7b683b6f3224ea",
+    "source": "source/shiftstep.py",
+    "style": "pixel-art",
+    "subcategory": "nurse",
+    "tags": [
+      "city",
+      "emergency",
+      "crew",
+      "nurse"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "shiftstep.pilot": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "walk": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/shiftstep/walk.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          96,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art pilot",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shiftstep/pilot.png",
+    "license": "CC0-1.0",
+    "name": "Pilot",
+    "preview": "portable/shiftstep/pilot.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a3c15da6843e35168e8eadfd8a47a5bba4f4f54110e31d34631e030266cfc5b5",
+    "source": "source/shiftstep.py",
+    "style": "pixel-art",
+    "subcategory": "pilot",
+    "tags": [
+      "city",
+      "emergency",
+      "crew",
+      "pilot"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "shiftstep.porter": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "walk": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/shiftstep/walk.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          256,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art porter",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shiftstep/porter.png",
+    "license": "CC0-1.0",
+    "name": "Porter",
+    "preview": "portable/shiftstep/porter.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "2d432d7f55b28a9b07707f29b9e459feba2e0c4bb8a66ed676eba38e9c40dcef",
+    "source": "source/shiftstep.py",
+    "style": "pixel-art",
+    "subcategory": "porter",
+    "tags": [
+      "city",
+      "emergency",
+      "crew",
+      "porter"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "shiftstep.ranger": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "walk": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/shiftstep/walk.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          160,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art ranger",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shiftstep/ranger.png",
+    "license": "CC0-1.0",
+    "name": "Ranger",
+    "preview": "portable/shiftstep/ranger.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4101c04aa47f77207f22490621242515669ad96863712cd88513adb7ebfbc101",
+    "source": "source/shiftstep.py",
+    "style": "pixel-art",
+    "subcategory": "ranger",
+    "tags": [
+      "city",
+      "emergency",
+      "crew",
+      "ranger"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "shiftstep.rescue": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "walk": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/shiftstep/walk.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          288,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art rescue",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shiftstep/rescue.png",
+    "license": "CC0-1.0",
+    "name": "Rescue",
+    "preview": "portable/shiftstep/rescue.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "3313b1b53b2a5465a4a6420fa20bb92bf6d1aa9402b71b06cc1f1caefc5ac2dc",
+    "source": "source/shiftstep.py",
+    "style": "pixel-art",
+    "subcategory": "rescue",
+    "tags": [
+      "city",
+      "emergency",
+      "crew",
+      "rescue"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "shiftstep.surgeon": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "walk": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/shiftstep/walk.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          416,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art surgeon",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/shiftstep/surgeon.png",
+    "license": "CC0-1.0",
+    "name": "Surgeon",
+    "preview": "portable/shiftstep/surgeon.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "c54e5a7857c6826e8d8e56c0d06b802f5af0f2e9d16201e21babcfd781f0ed7a",
+    "source": "source/shiftstep.py",
+    "style": "pixel-art",
+    "subcategory": "surgeon",
+    "tags": [
+      "city",
+      "emergency",
+      "crew",
+      "surgeon"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "city",
+      "emergency"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  }
+}
