@@ -1,0 +1,27 @@
+name: Fishing wharf fit
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/wharf-fit.yml'
+      - 'engines/roblox/wharf/**'
+      - 'catalog/brinehook.json'
+      - 'catalog/brinebell.json'
+      - 'portable/brinehook/**'
+      - 'portable/brinebell/**'
+permissions:
+  contents: read
+jobs:
+  fit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 engines/roblox/wharf/fit.py
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: fishing-wharf-fit
+          path: build/wharf-fit/
+          retention-days: 3
+          if-no-files-found: error
