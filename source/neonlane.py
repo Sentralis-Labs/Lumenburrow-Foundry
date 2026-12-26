@@ -34,6 +34,7 @@ for i, name in enumerate(["gravel","north","east","ne","south","vertical","se","
     if i.bit_count()==1:
         draw.rectangle((10,10,21,21),fill=road,outline=lemon)
         draw.line([(14,19),(14,13),(17,13),(18,14),(18,16),(14,16)],fill=lemon,width=2)
+        draw.rectangle((15,14,17,15),fill=road)
     bounds = cell.getbbox()
     if bounds != (0,0,32,32):
         raise ValueError(name)
