@@ -31,7 +31,7 @@ for index, name in enumerate(["bee","entry","comb","timber","planks","roof","gab
     def buzz(f):
         from math import cos,sin,pi
         x,y=round(3*cos(f*pi/4)),round(2*sin(f*pi/4))
-        for u in (7,15):oval(u+x,7+y-f%2*2,10,9,cream)
+        for u in (7,15):oval(u+x,8+y-f%2*2,10,9,cream)
         oval(6+x,13+y,20,11,gold)
         for u in (10,15):rect(u+x,14+y,3,9,bark)
         rect(21+x,16+y,2,3,ink)
@@ -47,7 +47,7 @@ for index, name in enumerate(["bee","entry","comb","timber","planks","roof","gab
         rect(15,6,2,4,ink)
     elif name=="comb":
         frame()
-        for x,y in [(11,13),(16,16),(21,13),(11,19),(21,19),(16,10),(16,22)]:hexagon(x,y,3,leaf)
+        for x,y in [(11,13),(16,16),(21,13),(11,19),(21,19),(16,10),(16,22)]:hexagon(x,y,2,leaf)
     elif name=="timber":
         frame()
         line([(7,8),(16,20),(24,8)],bark,3)
