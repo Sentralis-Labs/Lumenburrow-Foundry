@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Cartoon Street Food Trucks, Cartoon Street Food Vendors, Street Food Festival Sprites, Painted Alien Garden, Painted Alien Wildlife, Alien Garden Sprites.
+
 - Added Modular Glass Office Tower, Office Tower Lobby, Office Tower Sprites, Retro Robot Maintenance Bay, Retro Spaceport Robots, Spaceport Robot Sprites.
 
 - Added Painted Wildflower Ceramics, Retro Video Rental Store, Cartoon Fruit Parade, Retro Orbital Terminal, Retro Orbital Shuttle Fleet, Orbital Terminal Sprites.

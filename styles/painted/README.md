@@ -11,3 +11,15 @@ Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Painted Wildflower Ceramics](../../showcase/bloomware-v0.1.0-contact-sheet.png) | [Models](../../portable/bloomware) | [Guide](../../docs/BLOOMWARE.md) |
+
+## Plants and gardens
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Painted Alien Garden](../../showcase/xenobloom-v0.1.0-contact-sheet.png) | [Models](../../portable/xenobloom) | [Guide](../../docs/XENOBLOOM.md) |
+
+## Animals and characters
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Painted Alien Wildlife](../../showcase/xenobeast-v0.1.0-contact-sheet.png) | [Models](../../portable/xenobeast) | [Guide](../../docs/XENOBEAST.md) |

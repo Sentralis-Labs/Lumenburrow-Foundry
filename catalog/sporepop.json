@@ -1,0 +1,756 @@
+{
+  "sporepop.bell": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bell",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sporepop/bell.png",
+    "license": "CC0-1.0",
+    "name": "Bell",
+    "preview": "portable/sporepop/bell.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "sha256": "ecc10b5557c685d595e434af6b2feb4038e8ab1d7862bd9e988a5ba4b7a70990",
+    "source": "source/sporepop.py",
+    "style": "pixel-art",
+    "subcategory": "bell",
+    "tags": [
+      "alien",
+      "garden",
+      "wildlife",
+      "bell"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "alien",
+      "garden"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "sporepop.bloom": {
+    "anchor": [
+      16,
+      28
+    ],
+    "animations": {
+      "sprout": {
+        "anchor": [
+          16,
+          28
+        ],
+        "file": "portable/sporepop/opening.png",
+        "fps": 8,
+        "frames": 8,
+        "loop": true,
+        "region": [
+          0,
+          0,
+          256,
+          32
+        ]
+      }
+    },
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bloom",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sporepop/bloom.png",
+    "license": "CC0-1.0",
+    "name": "Bloom",
+    "preview": "portable/sporepop/bloom.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "sha256": "e623527f6a91ff1cd1a05921c3a1978d6470ddc0420fda3ecd14266507fe7ded",
+    "source": "source/sporepop.py",
+    "style": "pixel-art",
+    "subcategory": "bloom",
+    "tags": [
+      "alien",
+      "garden",
+      "wildlife",
+      "bloom"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "alien",
+      "garden"
+    ],
+    "validation": "Godot atlas and nearest scaling, Godot loop signals and rendered frames",
+    "version": "0.1.0"
+  },
+  "sporepop.bulbs": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art bulbs",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sporepop/bulbs.png",
+    "license": "CC0-1.0",
+    "name": "Bulbs",
+    "preview": "portable/sporepop/bulbs.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "sha256": "11282329278375100380d963a3f5f5a0c78f9e0f25b7eb8b5ea80e2ff624121f",
+    "source": "source/sporepop.py",
+    "style": "pixel-art",
+    "subcategory": "bulbs",
+    "tags": [
+      "alien",
+      "garden",
+      "wildlife",
+      "bulbs"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "alien",
+      "garden"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "sporepop.egg": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art egg",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sporepop/egg.png",
+    "license": "CC0-1.0",
+    "name": "Egg",
+    "preview": "portable/sporepop/egg.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      448,
+      0,
+      32,
+      32
+    ],
+    "sha256": "2199c5854eba0a28977de30e641a05c8a135cfaf8a2cdb841d02fefa9f056bec",
+    "source": "source/sporepop.py",
+    "style": "pixel-art",
+    "subcategory": "egg",
+    "tags": [
+      "alien",
+      "garden",
+      "wildlife",
+      "egg"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "alien",
+      "garden"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "sporepop.fan": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art fan",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sporepop/fan.png",
+    "license": "CC0-1.0",
+    "name": "Fan",
+    "preview": "portable/sporepop/fan.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "sha256": "05801ed0c43ef83ab9eb2181205df8eefa939273c3faa229de3b835e8e2af86e",
+    "source": "source/sporepop.py",
+    "style": "pixel-art",
+    "subcategory": "fan",
+    "tags": [
+      "alien",
+      "garden",
+      "wildlife",
+      "fan"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "alien",
+      "garden"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "sporepop.glider": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art glider",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sporepop/glider.png",
+    "license": "CC0-1.0",
+    "name": "Glider",
+    "preview": "portable/sporepop/glider.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      320,
+      0,
+      32,
+      32
+    ],
+    "sha256": "17eb505c8a268b17c89a6298eb17eea3593509cc0f17f8e20ce598e82caef573",
+    "source": "source/sporepop.py",
+    "style": "pixel-art",
+    "subcategory": "glider",
+    "tags": [
+      "alien",
+      "garden",
+      "wildlife",
+      "glider"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "alien",
+      "garden"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "sporepop.grazer": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art grazer",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sporepop/grazer.png",
+    "license": "CC0-1.0",
+    "name": "Grazer",
+    "preview": "portable/sporepop/grazer.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      352,
+      0,
+      32,
+      32
+    ],
+    "sha256": "6f0628fb0fd163f7c8280899eada7821707a3ef7e30049a645ce01e715aa391e",
+    "source": "source/sporepop.py",
+    "style": "pixel-art",
+    "subcategory": "grazer",
+    "tags": [
+      "alien",
+      "garden",
+      "wildlife",
+      "grazer"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "alien",
+      "garden"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "sporepop.hopper": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art hopper",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sporepop/hopper.png",
+    "license": "CC0-1.0",
+    "name": "Hopper",
+    "preview": "portable/sporepop/hopper.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      384,
+      0,
+      32,
+      32
+    ],
+    "sha256": "ddd664c610dde84ce63d8dd49fb504e0d5d3c6fc2994e67dd904a26c20e652ab",
+    "source": "source/sporepop.py",
+    "style": "pixel-art",
+    "subcategory": "hopper",
+    "tags": [
+      "alien",
+      "garden",
+      "wildlife",
+      "hopper"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "alien",
+      "garden"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "sporepop.horn": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art horn",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sporepop/horn.png",
+    "license": "CC0-1.0",
+    "name": "Horn",
+    "preview": "portable/sporepop/horn.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "sha256": "5a8a672b26e9183ef7c8882723fda472e4803a008c9747b777817fc83bd097c8",
+    "source": "source/sporepop.py",
+    "style": "pixel-art",
+    "subcategory": "horn",
+    "tags": [
+      "alien",
+      "garden",
+      "wildlife",
+      "horn"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "alien",
+      "garden"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "sporepop.rosette": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art rosette",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sporepop/rosette.png",
+    "license": "CC0-1.0",
+    "name": "Rosette",
+    "preview": "portable/sporepop/rosette.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "sha256": "228a44eabe6b3e15a963da408a4fb9b84ee08fe6e1c5376555dab3523340ef1a",
+    "source": "source/sporepop.py",
+    "style": "pixel-art",
+    "subcategory": "rosette",
+    "tags": [
+      "alien",
+      "garden",
+      "wildlife",
+      "rosette"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "alien",
+      "garden"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "sporepop.sentinel": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art sentinel",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sporepop/sentinel.png",
+    "license": "CC0-1.0",
+    "name": "Sentinel",
+    "preview": "portable/sporepop/sentinel.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      416,
+      0,
+      32,
+      32
+    ],
+    "sha256": "a5a9266b7db37672a63bf7d43ea0c39a9b3effc78804781a2082e68411ec4b29",
+    "source": "source/sporepop.py",
+    "style": "pixel-art",
+    "subcategory": "sentinel",
+    "tags": [
+      "alien",
+      "garden",
+      "wildlife",
+      "sentinel"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "alien",
+      "garden"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "sporepop.skitter": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art skitter",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sporepop/skitter.png",
+    "license": "CC0-1.0",
+    "name": "Skitter",
+    "preview": "portable/sporepop/skitter.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      256,
+      0,
+      32,
+      32
+    ],
+    "sha256": "21c791bef1942b74fefaf68198490949fa0cbcde6c1524fa15fd0b2557334658",
+    "source": "source/sporepop.py",
+    "style": "pixel-art",
+    "subcategory": "skitter",
+    "tags": [
+      "alien",
+      "garden",
+      "wildlife",
+      "skitter"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "alien",
+      "garden"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "sporepop.snail": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art snail",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sporepop/snail.png",
+    "license": "CC0-1.0",
+    "name": "Snail",
+    "preview": "portable/sporepop/snail.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      288,
+      0,
+      32,
+      32
+    ],
+    "sha256": "2241ebc90e74a1d94c8982cf07d9f7481ce4d8bd08399c7ee0dba40b7de5d19c",
+    "source": "source/sporepop.py",
+    "style": "pixel-art",
+    "subcategory": "snail",
+    "tags": [
+      "alien",
+      "garden",
+      "wildlife",
+      "snail"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "alien",
+      "garden"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "sporepop.specimen": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art specimen",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sporepop/specimen.png",
+    "license": "CC0-1.0",
+    "name": "Specimen",
+    "preview": "portable/sporepop/specimen.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      480,
+      0,
+      32,
+      32
+    ],
+    "sha256": "4e55ccc956213bafb229b68afdd09b6d33174c06058962295d8834c5ff82ef72",
+    "source": "source/sporepop.py",
+    "style": "pixel-art",
+    "subcategory": "specimen",
+    "tags": [
+      "alien",
+      "garden",
+      "wildlife",
+      "specimen"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "alien",
+      "garden"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "sporepop.spores": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art spores",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sporepop/spores.png",
+    "license": "CC0-1.0",
+    "name": "Spores",
+    "preview": "portable/sporepop/spores.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "sha256": "90ccc34880f4d201facf665481a879c2a8545755202854d3b886faf284f84805",
+    "source": "source/sporepop.py",
+    "style": "pixel-art",
+    "subcategory": "spores",
+    "tags": [
+      "alien",
+      "garden",
+      "wildlife",
+      "spores"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "alien",
+      "garden"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  },
+  "sporepop.tendril": {
+    "anchor": [
+      16,
+      28
+    ],
+    "category": "sprite",
+    "dependencies": [],
+    "description": "Pixel-art tendril",
+    "dimensions_px": [
+      32,
+      32
+    ],
+    "file": "portable/sporepop/tendril.png",
+    "license": "CC0-1.0",
+    "name": "Tendril",
+    "preview": "portable/sporepop/tendril.png",
+    "provenance": "Original AI-assisted Sentralis Labs pixel recipes",
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "sha256": "009264472f47f0902a7081be8bc887d32fd0692c3eb9435a0df3e3a9e25af525",
+    "source": "source/sporepop.py",
+    "style": "pixel-art",
+    "subcategory": "tendril",
+    "tags": [
+      "alien",
+      "garden",
+      "wildlife",
+      "tendril"
+    ],
+    "targets": [
+      "godot-2d"
+    ],
+    "tested": [
+      "godot-2d/4.8.stable.official.6b1d9928d"
+    ],
+    "theme": [
+      "alien",
+      "garden"
+    ],
+    "validation": "Godot atlas and nearest scaling",
+    "version": "0.1.0"
+  }
+}

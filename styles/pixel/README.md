@@ -255,6 +255,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Alien Garden Sprites](../../showcase/sporepop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/sporepop) | [Guide](../../docs/SPOREPOP.md) |
 | [Balcony Garden Sprites](../../showcase/potglen-v0.1.0-contact-sheet.png) | [Sprites](../../portable/potglen) | [Guide](../../docs/POTGLEN.md) |
 | [Bonsai Garden Sprites](../../showcase/pinetray-v0.1.0-contact-sheet.png) | [Sprites](../../portable/pinetray) | [Guide](../../docs/PINETRAY.md) |
 | [Butterfly Garden Sprites](../../showcase/petalflight-v0.1.0-contact-sheet.png) | [Sprites](../../portable/petalflight) | [Guide](../../docs/PETALFLIGHT.md) |
@@ -314,6 +315,7 @@ Pixel art for 2D scenes, maps, inventory screens and animations.
 | [Noodle Bar Sprites](../../showcase/slurprow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/slurprow) | [Guide](../../docs/SLURPROW.md) |
 | [Old City Storefront Sprites](../../showcase/rowrise-v0.1.0-contact-sheet.png) | [Sprites](../../portable/rowrise) | [Guide](../../docs/ROWRISE.md) |
 | [Spice Market Sprites](../../showcase/cloverow-v0.1.0-contact-sheet.png) | [Sprites](../../portable/cloverow) | [Guide](../../docs/CLOVEROW.md) |
+| [Street Food Festival Sprites](../../showcase/curbflip-v0.1.0-contact-sheet.png) | [Sprites](../../portable/curbflip) | [Guide](../../docs/CURBFLIP.md) |
 | [Windup Toy Sprites](../../showcase/tickshop-v0.1.0-contact-sheet.png) | [Sprites](../../portable/tickshop) | [Guide](../../docs/TICKSHOP.md) |
 
 [Back to top](#pixel)

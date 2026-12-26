@@ -1,0 +1,434 @@
+{
+  "xenobeast.glider": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.81042,
+        0,
+        -0.38998
+      ],
+      [
+        0.81042,
+        0.78935,
+        0.28605
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2085,
+          0
+        ],
+        "size": [
+          0.561,
+          0.417,
+          0.452
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Prism glider from Painted Alien Wildlife",
+    "dimensions_m": [
+      1.62084,
+      0.78935,
+      0.67603
+    ],
+    "file": "portable/xenobeast/glider.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Prism glider",
+    "pivot": "ground",
+    "preview": "previews/xenobeast/glider.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8ec74f56fdfce76c9ba2d9a03d1a192043318a84524226e65a8f1c61613d2708",
+    "sockets_m": {},
+    "source": "source/xenobeast.py#glider",
+    "style": "stylized-low-poly",
+    "subcategory": "glider",
+    "tags": [
+      "pollinator",
+      "wings"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "alien",
+      "wildlife"
+    ],
+    "triangles": 964,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "xenobeast.grazer": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.49,
+        0,
+        -0.49
+      ],
+      [
+        0.49,
+        2.045,
+        0.93336
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.546,
+          0
+        ],
+        "size": [
+          0.829,
+          1.092,
+          0.927
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Nectar grazer from Painted Alien Wildlife",
+    "dimensions_m": [
+      0.98,
+      2.045,
+      1.42336
+    ],
+    "file": "portable/xenobeast/grazer.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Nectar grazer",
+    "pivot": "ground",
+    "preview": "previews/xenobeast/grazer.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f3b673f3be1ffa83bcc4c2dfeab4f0318f8499cea6988ed49bc4c173e33c4f05",
+    "sockets_m": {},
+    "source": "source/xenobeast.py#grazer",
+    "style": "stylized-low-poly",
+    "subcategory": "grazer",
+    "tags": [
+      "long",
+      "neck"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "alien",
+      "wildlife"
+    ],
+    "triangles": 832,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "xenobeast.hopper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.46302,
+        0,
+        -0.30618
+      ],
+      [
+        0.486,
+        1.306,
+        0.39809
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.286,
+          0
+        ],
+        "size": [
+          0.746,
+          0.572,
+          0.56
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Plume hopper from Painted Alien Wildlife",
+    "dimensions_m": [
+      0.94902,
+      1.306,
+      0.70427
+    ],
+    "file": "portable/xenobeast/hopper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Plume hopper",
+    "pivot": "ground",
+    "preview": "previews/xenobeast/hopper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "79d9c48a1ef20743eb39e967a964b0337cba7126f0df971cda98e1d16c2a558f",
+    "sockets_m": {},
+    "source": "source/xenobeast.py#hopper",
+    "style": "stylized-low-poly",
+    "subcategory": "hopper",
+    "tags": [
+      "ear",
+      "fins"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "alien",
+      "wildlife"
+    ],
+    "triangles": 684,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "xenobeast.sentinel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5121,
+        0,
+        -0.55899
+      ],
+      [
+        0.5121,
+        1.686,
+        0.56569
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5875,
+          0
+        ],
+        "size": [
+          0.671,
+          1.175,
+          0.652
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crown sentinel from Painted Alien Wildlife",
+    "dimensions_m": [
+      1.0242,
+      1.686,
+      1.12468
+    ],
+    "file": "portable/xenobeast/sentinel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crown sentinel",
+    "pivot": "ground",
+    "preview": "previews/xenobeast/sentinel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3cb26f0131d97139ac7a2c80a88abd49c9ced3e13aa8763e184977548b227ec2",
+    "sockets_m": {},
+    "source": "source/xenobeast.py#sentinel",
+    "style": "stylized-low-poly",
+    "subcategory": "sentinel",
+    "tags": [
+      "tripod",
+      "watcher"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "alien",
+      "wildlife"
+    ],
+    "triangles": 732,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "xenobeast.skitter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.89773,
+        0,
+        -0.49799
+      ],
+      [
+        0.91244,
+        0.706,
+        0.49813
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2975,
+          0
+        ],
+        "size": [
+          0.892,
+          0.595,
+          0.794
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Star skitter from Painted Alien Wildlife",
+    "dimensions_m": [
+      1.81017,
+      0.706,
+      0.99612
+    ],
+    "file": "portable/xenobeast/skitter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Star skitter",
+    "pivot": "ground",
+    "preview": "previews/xenobeast/skitter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e9152734ae2d37d4e071a25dd1038ba70f3c9304ce09e08f42dd1f14c3f2cacb",
+    "sockets_m": {},
+    "source": "source/xenobeast.py#skitter",
+    "style": "stylized-low-poly",
+    "subcategory": "skitter",
+    "tags": [
+      "six",
+      "legs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "alien",
+      "wildlife"
+    ],
+    "triangles": 716,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "xenobeast.snail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.467,
+        0,
+        -0.47976
+      ],
+      [
+        0.467,
+        1.057,
+        0.73878
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.405,
+          0
+        ],
+        "size": [
+          0.78,
+          0.81,
+          0.874
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Turret snail from Painted Alien Wildlife",
+    "dimensions_m": [
+      0.934,
+      1.057,
+      1.21854
+    ],
+    "file": "portable/xenobeast/snail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Turret snail",
+    "pivot": "ground",
+    "preview": "previews/xenobeast/snail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b8c24e404bbc61d3f7d19b3738143b02e53570333eea84ca1b83a9784e88615f",
+    "sockets_m": {},
+    "source": "source/xenobeast.py#snail",
+    "style": "stylized-low-poly",
+    "subcategory": "snail",
+    "tags": [
+      "shell",
+      "stalks"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "alien",
+      "wildlife"
+    ],
+    "triangles": 584,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
