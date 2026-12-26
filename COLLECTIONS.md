@@ -880,9 +880,13 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Gothic Church Walls and Windows](showcase/ogeefall-v0.1.0-contact-sheet.png) · [Models](portable/ogeefall) · [Demo](previews/ogeefall/ogeefall-v0.1.0-preview.png) · [Guide](docs/OGEEFALL.md)
 
+[Gothic Night Garden Plants](showcase/moonpetal-v0.1.0-contact-sheet.png) · [Models](portable/moonpetal) · [Demo](previews/moonpetal/moonpetal-v0.1.0-preview.png) · [Guide](docs/MOONPETAL.md)
+
 [Gothic Stone Gargoyles](showcase/vesperwing-v0.1.0-contact-sheet.png) · [Models](portable/vesperwing) · [Demo](previews/vesperwing/vesperwing-v0.1.0-preview.png) · [Guide](docs/VESPERWING.md)
 
 [Gothic Stone Waterspouts](showcase/rainmaw-v0.1.0-contact-sheet.png) · [Models](portable/rainmaw) · [Demo](previews/rainmaw/rainmaw-v0.1.0-preview.png) · [Guide](docs/RAINMAW.md)
+
+[Gothic Thornwood Ruins](showcase/thorncourt-v0.1.0-contact-sheet.png) · [Models](portable/thorncourt) · [Demo](previews/thorncourt/thorncourt-v0.1.0-preview.png) · [Guide](docs/THORNCOURT.md)
 
 [Grain Farm Machinery Sprites](showcase/reelcrop-v0.1.0-contact-sheet.png) · [Sprites](portable/reelcrop) · [Godot render](previews/reelcrop/reelcrop-v0.1.0-showcase.png) · [Setup](docs/REELCROP.md)
 
@@ -1988,6 +1992,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Stylized Desert Succulents](showcase/sandbloom-v0.1.0-contact-sheet.png) · [Models](portable/sandbloom) · [Demo](previews/sandbloom/sandbloom-v0.1.0-preview.png) · [Guide](docs/SANDBLOOM.md)
 
+[Stylized Geothermal Terraces](showcase/steamrim-v0.1.0-contact-sheet.png) · [Models](portable/steamrim) · [Demo](previews/steamrim/steamrim-v0.1.0-preview.png) · [Guide](docs/STEAMRIM.md)
+
+[Stylized Thermal Spring Wildlife](showcase/heatfin-v0.1.0-contact-sheet.png) · [Models](portable/heatfin) · [Demo](previews/heatfin/heatfin-v0.1.0-preview.png) · [Guide](docs/HEATFIN.md)
+
 [Stylized Wind Carved Mesas](showcase/windmesa-v0.1.0-contact-sheet.png) · [Models](portable/windmesa) · [Demo](previews/windmesa/windmesa-v0.1.0-preview.png) · [Guide](docs/WINDMESA.md)
 
 [Subway Passenger and Staff Sprites](showcase/rushbell-v0.1.0-contact-sheet.png) · [Sprites](portable/rushbell) · [Godot render](previews/rushbell/rushbell-v0.1.0-showcase.png) · [Setup](docs/RUSHBELL.md)
@@ -2057,6 +2065,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Theater Costume Room](showcase/plumepaint-v0.1.0-contact-sheet.png) · [Models](portable/plumepaint) · [Demo](previews/plumepaint/plumepaint-v0.1.0-preview.png) · [Guide](docs/PLUMEPAINT.md)
 
 [Thermal Cave Animations](showcase/poolhiss-v0.1.0-contact-sheet.png) · [Sprites](portable/poolhiss) · [Godot render](previews/poolhiss/poolhiss-v0.1.0-showcase.png) · [Setup](docs/POOLHISS.md)
+
+[Thermal Spring Sprites](showcase/hisspool-v0.1.0-contact-sheet.png) · [Sprites](portable/hisspool) · [Godot render](previews/hisspool/hisspool-v0.1.0-showcase.png) · [Setup](docs/HISSPOOL.md)
+
+[Thornwood Ruin Sprites](showcase/thornbud-v0.1.0-contact-sheet.png) · [Sprites](portable/thornbud) · [Godot render](previews/thornbud/thornbud-v0.1.0-showcase.png) · [Setup](docs/THORNBUD.md)
 
 [Tidal Channel Modules](showcase/ebbcut-v0.1.0-contact-sheet.png) · [Models](portable/ebbcut) · [Demo](previews/ebbcut/ebbcut-v0.1.0-preview.png) · [Guide](docs/EBBCUT.md)
 

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Stylized Geothermal Terraces, Stylized Thermal Spring Wildlife, Thermal Spring Sprites, Gothic Thornwood Ruins, Gothic Night Garden Plants, Thornwood Ruin Sprites.
+
 - Added Voxel Reclamation Machinery, Voxel Salvage Appliances, Reclamation Yard Sprites.
 
 - Added Cozy Courier Hat Badges, Cozy Courier Parcel Toppers, Courier Dressing Room Sprites.

@@ -687,3 +687,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Voxel Reclamation Machinery | source/ramworks.py, source/mesh.py | Original AI-assisted Voxel Reclamation Machinery artwork. No third-party material. |
 | Voxel Salvage Appliances | source/junkbin.py, source/mesh.py | Original AI-assisted Voxel Salvage Appliances artwork. No third-party material. |
 | Reclamation Yard Sprites | source/ramcycle.py | Original AI-assisted Reclamation Yard Sprites artwork. No third-party material. The pressing loop extends the press and the atlas combines the individual sprites. |
+| Stylized Geothermal Terraces | source/steamrim.py, source/mesh.py | Original AI-assisted Stylized Geothermal Terraces artwork. No third-party material. |
+| Stylized Thermal Spring Wildlife | source/heatfin.py, source/mesh.py | Original AI-assisted Stylized Thermal Spring Wildlife artwork. No third-party material. |
+| Thermal Spring Sprites | source/hisspool.py | Original AI-assisted Thermal Spring Sprites artwork. No third-party material. The erupting loop extends the geyser and the atlas combines the individual sprites. |
+| Gothic Thornwood Ruins | source/thorncourt.py, source/mesh.py | Original AI-assisted Gothic Thornwood Ruins artwork. No third-party material. |
+| Gothic Night Garden Plants | source/moonpetal.py, source/mesh.py | Original AI-assisted Gothic Night Garden Plants artwork. No third-party material. |
+| Thornwood Ruin Sprites | source/thornbud.py | Original AI-assisted Thornwood Ruin Sprites artwork. No third-party material. The flowering loop extends the moonflower and the atlas combines the individual sprites. |

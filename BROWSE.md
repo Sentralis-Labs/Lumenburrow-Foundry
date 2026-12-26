@@ -6,17 +6,17 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [68](#animals-and-characters-3d) | [40](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [91](#architecture-and-interiors-3d) | [15](#architecture-and-interiors-2d) |
+| [Animals and characters](#animals-and-characters) | [69](#animals-and-characters-3d) | [40](#animals-and-characters-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [92](#architecture-and-interiors-3d) | [15](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [25](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [32](#caves-and-mining-3d) | [9](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [71](#crafts-and-workshops-3d) | [28](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [69](#fantasy-and-magic-3d) | [37](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [93](#farms-and-food-production-3d) | [35](#farms-and-food-production-2d) |
-| [Landscapes and trails](#landscapes-and-trails) | [37](#landscapes-and-trails-3d) | [20](#landscapes-and-trails-2d) |
+| [Landscapes and trails](#landscapes-and-trails) | [38](#landscapes-and-trails-3d) | [21](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [40](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [30](#music-and-festivals-3d) | [10](#music-and-festivals-2d) |
-| [Plants and gardens](#plants-and-gardens) | [44](#plants-and-gardens-3d) | [12](#plants-and-gardens-2d) |
+| [Plants and gardens](#plants-and-gardens) | [45](#plants-and-gardens-3d) | [13](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [54](#public-services-and-utilities-3d) | [16](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [57](#roads-and-transportation-3d) | [15](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [43](#shops-and-hospitality-3d) | [15](#shops-and-hospitality-2d) |
@@ -92,6 +92,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Savanna Herd Animals](showcase/plainstride-v0.1.0-contact-sheet.png) | [Models](portable/plainstride) | [Guide](docs/PLAINSTRIDE.md) |
 | [Savanna Predators and Birds](showcase/grasshunt-v0.1.0-contact-sheet.png) | [Models](portable/grasshunt) | [Guide](docs/GRASSHUNT.md) |
 | [Southern Ocean Wildlife](showcase/australis-v0.1.0-contact-sheet.png) | [Models](portable/australis) | [Guide](docs/AUSTRALIS.md) |
+| [Stylized Thermal Spring Wildlife](showcase/heatfin-v0.1.0-contact-sheet.png) | [Models](portable/heatfin) | [Guide](docs/HEATFIN.md) |
 | [Tropical Aquarium Fish](showcase/finpool-v0.1.0-contact-sheet.png) | [Models](portable/finpool) | [Guide](docs/FINPOOL.md) |
 | [Voxel Clockwork Birds](showcase/brassbeak-v0.1.0-contact-sheet.png) | [Models](portable/brassbeak) | [Guide](docs/BRASSBEAK.md) |
 | [Voxel Dinosaurs](showcase/blockdino-v0.1.0-contact-sheet.png) | [Models](portable/blockdino) | [Guide](docs/BLOCKDINO.md) |
@@ -187,6 +188,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Gothic Abbey Cloister](showcase/vaultarch-v0.1.0-contact-sheet.png) | [Models](portable/vaultarch) | [Guide](docs/VAULTARCH.md) |
 | [Gothic Church Walls and Windows](showcase/ogeefall-v0.1.0-contact-sheet.png) | [Models](portable/ogeefall) | [Guide](docs/OGEEFALL.md) |
 | [Gothic Stone Waterspouts](showcase/rainmaw-v0.1.0-contact-sheet.png) | [Models](portable/rainmaw) | [Guide](docs/RAINMAW.md) |
+| [Gothic Thornwood Ruins](showcase/thorncourt-v0.1.0-contact-sheet.png) | [Models](portable/thorncourt) | [Guide](docs/THORNCOURT.md) |
 | [Guild Council Furniture](showcase/charterbay-v0.1.0-contact-sheet.png) | [Models](portable/charterbay) | [Guide](docs/CHARTERBAY.md) |
 | [Guildhall Dining Furniture](showcase/hearthcourt-v0.1.0-contact-sheet.png) | [Models](portable/hearthcourt) | [Guide](docs/HEARTHCOURT.md) |
 | [Hillside Cottage Kitchen](showcase/nookettle-v0.1.0-contact-sheet.png) | [Models](portable/nookettle) | [Guide](docs/NOOKETTLE.md) |
@@ -822,6 +824,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Snowy Mountain Checkpoint](showcase/rimewatch-v0.1.0-contact-sheet.png) | [Models](portable/rimewatch) | [Guide](docs/RIMEWATCH.md) |
 | [Snowy Mountain Trail](showcase/rimeswitch-v0.1.0-contact-sheet.png) | [Models](portable/rimeswitch) | [Guide](docs/RIMESWITCH.md) |
 | [Stone Switchback Trail](showcase/shalewind-v0.1.0-contact-sheet.png) | [Models](portable/shalewind) | [Guide](docs/SHALEWIND.md) |
+| [Stylized Geothermal Terraces](showcase/steamrim-v0.1.0-contact-sheet.png) | [Models](portable/steamrim) | [Guide](docs/STEAMRIM.md) |
 | [Stylized Wind Carved Mesas](showcase/windmesa-v0.1.0-contact-sheet.png) | [Models](portable/windmesa) | [Guide](docs/WINDMESA.md) |
 | [Sunken Lane and Farm Gates](showcase/bunlane-v0.1.0-contact-sheet.png) | [Models](portable/bunlane) | [Guide](docs/BUNLANE.md) |
 | [Treetop Signal Station](showcase/branchwake-v0.1.0-contact-sheet.png) | [Models](portable/branchwake) | [Guide](docs/BRANCHWAKE.md) |
@@ -856,6 +859,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Savanna Field Camp Sprites](showcase/thorncamp-v0.1.0-contact-sheet.png) | [Sprites](portable/thorncamp) | [Guide](docs/THORNCAMP.md) |
 | [Savanna Game Trail Tiles](showcase/pawprint-v0.1.0-contact-sheet.png) | [Tiles](portable/pawprint) | [Guide](docs/PAWPRINT.md) |
 | [Snowy Street Tiles](showcase/driftlane-v0.1.0-contact-sheet.png) | [Snowy streets](portable/driftlane) | [Guide](docs/DRIFTLANE.md) |
+| [Thermal Spring Sprites](showcase/hisspool-v0.1.0-contact-sheet.png) | [Sprites](portable/hisspool) | [Guide](docs/HISSPOOL.md) |
 | [Treetop Rope Bridge Tiles](showcase/canopycord-v0.1.0-contact-sheet.png) | [Tiles](portable/canopycord) | [Guide](docs/CANOPYCORD.md) |
 | [Winter Weather Animations](showcase/rimepuff-v0.1.0-contact-sheet.png) | [Sprites](portable/rimepuff) | [Guide](docs/RIMEPUFF.md) |
 
@@ -1000,6 +1004,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Flowering Wisteria Trees](showcase/vinebell-v0.1.0-contact-sheet.png) | [Models](portable/vinebell) | [Guide](docs/VINEBELL.md) |
 | [Garden Topiary Sculptures](showcase/leafcourt-v0.1.0-contact-sheet.png) | [Models](portable/leafcourt) | [Guide](docs/LEAFCOURT.md) |
 | [Ginkgo Trees and Leaves](showcase/ginkgowalk-v0.1.0-contact-sheet.png) | [Models](portable/ginkgowalk) | [Guide](docs/GINKGOWALK.md) |
+| [Gothic Night Garden Plants](showcase/moonpetal-v0.1.0-contact-sheet.png) | [Models](portable/moonpetal) | [Guide](docs/MOONPETAL.md) |
 | [Hazel Coppice and Understory](showcase/hazelwood-v0.1.0-contact-sheet.png) | [Models](portable/hazelwood) | [Guide](docs/HAZELWOOD.md) |
 | [Heathland Plants and Rocks](showcase/bellheath-v0.1.0-contact-sheet.png) | [Models](portable/bellheath) | [Guide](docs/BELLHEATH.md) |
 | [Mangrove Shoreline](showcase/brackroot-v0.1.0-contact-sheet.png) | [Models](portable/brackroot) | [Guide](docs/BRACKROOT.md) |
@@ -1044,6 +1049,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Garden Prop Sprites](showcase/seedplot-v0.1.0-contact-sheet.png) | [Garden sprites](portable/seedplot) | [Guide](docs/SEEDPLOT.md) |
 | [Lily Pond Crossing Tiles](showcase/lotuswalk-v0.1.0-contact-sheet.png) | [Tiles](portable/lotuswalk) | [Guide](docs/LOTUSWALK.md) |
 | [Rain Garden Sprites](showcase/rainpocket-v0.1.0-contact-sheet.png) | [Sprites](portable/rainpocket) | [Guide](docs/RAINPOCKET.md) |
+| [Thornwood Ruin Sprites](showcase/thornbud-v0.1.0-contact-sheet.png) | [Sprites](portable/thornbud) | [Guide](docs/THORNBUD.md) |
 | [Wisteria Garden Sprites](showcase/violetbay-v0.1.0-contact-sheet.png) | [Sprites](portable/violetbay) | [Guide](docs/VIOLETBAY.md) |
 
 [Back to subjects](#browse-by-subject)

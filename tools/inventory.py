@@ -256,6 +256,10 @@ postpin
 giftwrap
 ramworks
 junkbin
+steamrim
+heatfin
+thorncourt
+moonpetal
 dunemouth
 coalcoil
 resinrow
@@ -663,6 +667,8 @@ roseglass
 mesasun
 postrobe
 ramcycle
+hisspool
+thornbud
 saltspur
 scentstall
 skyplume
@@ -939,6 +945,8 @@ COLLECTIONS = {
     "mesasun": ("mesasun.json", "0.1.0"),
     "postrobe": ("postrobe.json", "0.1.0"),
     "ramcycle": ("ramcycle.json", "0.1.0"),
+    "hisspool": ("hisspool.json", "0.1.0"),
+    "thornbud": ("thornbud.json", "0.1.0"),
     "saltspur": ("saltspur.json", "0.1.0"),
     "dunetrace": ("dunetrace.json", "0.1.0"),
     "pearbell": ("pearbell.json", "0.1.0"),
@@ -1186,6 +1194,10 @@ COLLECTIONS = {
     "giftwrap": ("giftwrap.json", "0.1.0"),
     "ramworks": ("ramworks.json", "0.1.0"),
     "junkbin": ("junkbin.json", "0.1.0"),
+    "steamrim": ("steamrim.json", "0.1.0"),
+    "heatfin": ("heatfin.json", "0.1.0"),
+    "thorncourt": ("thorncourt.json", "0.1.0"),
+    "moonpetal": ("moonpetal.json", "0.1.0"),
     "dunemouth": ("dunemouth.json", "0.1.0"),
     "scentstall": ("scentstall.json", "0.1.0"),
     "coalcoil": ("coalcoil.json", "0.1.0"),
@@ -3078,6 +3090,14 @@ def audit(base):
         path = f"portable/ramcycle/{filename}.png"
         png(path, (width,32))
         claim(files, path, "ramcycle " + filename)
+    for filename,width in (("atlas",512),("erupting",256)):
+        path = f"portable/hisspool/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "hisspool " + filename)
+    for filename,width in (("atlas",512),("flowering",256)):
+        path = f"portable/thornbud/{filename}.png"
+        png(path, (width,32))
+        claim(files, path, "thornbud " + filename)
     saltspur = "portable/saltspur/atlas.png"
     png(saltspur, (512,32))
     claim(files, saltspur, "saltspur atlas")
