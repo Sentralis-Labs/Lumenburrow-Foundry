@@ -19,10 +19,10 @@ def drape(z,r,h,n,c,m,twist):
         for k in range(1,5):
             a=t+twist*k
             d=u*(1+.402*sin(j+k*1.59))
-            p=(d*cos(a),d*sin(a),z*(1-k*(1-.108*(j%3))/4))
+            p=(d*cos(a),d*sin(a),(.062 if k==4 else 0)+z*(1-k*(1-.108*(j%3))/4))
             rod(last,p,r*(.099-.011*k),m if k==4 else c,5)
             last=p
-        pot(last[0],last[1],last[2],[(0,r*.04),(.068,r*.102),(.121,r*.055)],m,5)
+        pot(last[0],last[1],last[2]-.062,[(0,r*.04),(.068,r*.102),(.121,r*.055)],m,5)
 
 
 def moon():
