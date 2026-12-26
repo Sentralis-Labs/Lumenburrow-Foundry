@@ -29,6 +29,8 @@ Rounded forms, soft colors and recurring details for small, welcoming spaces.
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Cozy Beekeeper Cottage Furniture](../../showcase/honeynook-v0.1.0-contact-sheet.png) | [Models](../../portable/honeynook) | [Guide](../../docs/HONEYNOOK.md) |
+| [Cozy Beekeeper Cottage Modules](../../showcase/waxcote-v0.1.0-contact-sheet.png) | [Models](../../portable/waxcote) | [Guide](../../docs/WAXCOTE.md) |
 | [Cozy Mouse Village](../../showcase/thimbleton-v0.1.0-contact-sheet.png) | [Models](../../portable/thimbleton) | [Guide](../../docs/THIMBLETON.md) |
 | [Cozy Rabbit Burrow](../../showcase/mossden-v0.1.0-contact-sheet.png) | [Models](../../portable/mossden) | [Guide](../../docs/MOSSDEN.md) |
 | [Lock Keeper Cottage](../../showcase/lockhouse-v0.1.0-contact-sheet.png) | [Models](../../portable/lockhouse) | [Guide](../../docs/LOCKHOUSE.md) |

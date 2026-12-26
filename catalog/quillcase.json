@@ -1,0 +1,428 @@
+{
+  "quillcase.case": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.109,
+        0.0,
+        -0.3705
+      ],
+      [
+        1.109,
+        2.2815,
+        0.3705
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1325,
+          0
+        ],
+        "size": [
+          2.131,
+          2.265,
+          0.643
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Oak folio shelves from Painted Bookseller Displays",
+    "dimensions_m": [
+      2.218,
+      2.2815,
+      0.741
+    ],
+    "file": "portable/quillcase/case.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Oak folio shelves",
+    "pivot": "ground",
+    "preview": "previews/quillcase/case.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2a506ebe679a814f7e996c536b2b1090b53c99f06afe0708f9ed9d7aaba2b181",
+    "sockets_m": {},
+    "source": "source/quillcase.py#case",
+    "style": "stylized-low-poly",
+    "subcategory": "case",
+    "tags": [
+      "shelf"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "tudor",
+      "books"
+    ],
+    "triangles": 1416,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quillcase.chest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7065,
+        0.0,
+        -0.455
+      ],
+      [
+        0.7065,
+        1.308,
+        0.492
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4035,
+          0
+        ],
+        "size": [
+          1.329,
+          0.807,
+          0.818
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Travelling book chest from Painted Bookseller Displays",
+    "dimensions_m": [
+      1.413,
+      1.308,
+      0.947
+    ],
+    "file": "portable/quillcase/chest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Travelling book chest",
+    "pivot": "ground",
+    "preview": "previews/quillcase/chest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8fedce1068a3c26dba49bafeaa72fb95fb498a73043b03f96668644275ffda13",
+    "sockets_m": {},
+    "source": "source/quillcase.py#chest",
+    "style": "stylized-low-poly",
+    "subcategory": "chest",
+    "tags": [
+      "chest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "tudor",
+      "books"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quillcase.folio": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.64,
+        0,
+        -0.526
+      ],
+      [
+        0.64,
+        1.407,
+        0.676
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.693,
+          0
+        ],
+        "size": [
+          0.918,
+          1.386,
+          0.843
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Illuminated folio from Painted Bookseller Displays",
+    "dimensions_m": [
+      1.28,
+      1.407,
+      1.202
+    ],
+    "file": "portable/quillcase/folio.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Illuminated folio",
+    "pivot": "ground",
+    "preview": "previews/quillcase/folio.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dc8d0389a2bec4fd7d07f4086ca53d6c5f7024dccd23f778c3c6f35e0317a4f7",
+    "sockets_m": {},
+    "source": "source/quillcase.py#folio",
+    "style": "stylized-low-poly",
+    "subcategory": "folio",
+    "tags": [
+      "lectern"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "tudor",
+      "books"
+    ],
+    "triangles": 304,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quillcase.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.742,
+        0,
+        -0.742
+      ],
+      [
+        0.742,
+        2.04522,
+        0.742
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.936,
+          0
+        ],
+        "size": [
+          1.161,
+          1.872,
+          1.177
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Octagon book carousel from Painted Bookseller Displays",
+    "dimensions_m": [
+      1.484,
+      2.04522,
+      1.484
+    ],
+    "file": "portable/quillcase/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Octagon book carousel",
+    "pivot": "ground",
+    "preview": "previews/quillcase/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3ed416881b1f7527c4ec770c0d7f3bccbf3368a171ad89d02fab9d4150c4be5b",
+    "sockets_m": {},
+    "source": "source/quillcase.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "tudor",
+      "books"
+    ],
+    "triangles": 1264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quillcase.scrolls": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7795,
+        0.0,
+        -0.2665
+      ],
+      [
+        0.7795,
+        1.869,
+        0.2665
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.899,
+          0
+        ],
+        "size": [
+          1.435,
+          1.798,
+          0.502
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Parchment pigeonholes from Painted Bookseller Displays",
+    "dimensions_m": [
+      1.559,
+      1.869,
+      0.533
+    ],
+    "file": "portable/quillcase/scrolls.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Parchment pigeonholes",
+    "pivot": "ground",
+    "preview": "previews/quillcase/scrolls.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "540e626afdf40a882e922ce72ae3ba7e09223f98640b5f74f6e7188359b6ec6b",
+    "sockets_m": {},
+    "source": "source/quillcase.py#scrolls",
+    "style": "stylized-low-poly",
+    "subcategory": "scrolls",
+    "tags": [
+      "scroll"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "tudor",
+      "books"
+    ],
+    "triangles": 660,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "quillcase.window": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.714,
+        0.0,
+        -0.92
+      ],
+      [
+        0.714,
+        0.81602,
+        0.92
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2795,
+          0
+        ],
+        "size": [
+          1.409,
+          0.559,
+          1.802
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stepped binding display from Painted Bookseller Displays",
+    "dimensions_m": [
+      1.428,
+      0.81602,
+      1.84
+    ],
+    "file": "portable/quillcase/window.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stepped binding display",
+    "pivot": "ground",
+    "preview": "previews/quillcase/window.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9fee03f96f210f5fbb90a402ea1e5baf2a0a239e87d33808e8b0ea3a321dd1a5",
+    "sockets_m": {},
+    "source": "source/quillcase.py#window",
+    "style": "stylized-low-poly",
+    "subcategory": "window",
+    "tags": [
+      "display"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "tudor",
+      "books"
+    ],
+    "triangles": 768,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

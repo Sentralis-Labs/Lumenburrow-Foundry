@@ -1,0 +1,452 @@
+{
+  "foliofront.entry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.247
+      ],
+      [
+        1.5,
+        3.0,
+        0.46932
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.123,
+          1.155,
+          0
+        ],
+        "size": [
+          0.754,
+          2.31,
+          0.45
+        ]
+      },
+      {
+        "center": [
+          1.123,
+          1.155,
+          0
+        ],
+        "size": [
+          0.754,
+          2.31,
+          0.45
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.655,
+          0
+        ],
+        "size": [
+          3,
+          0.69,
+          0.43
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open book doorway from Painted Tudor Bookshop Modules",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      0.71632
+    ],
+    "file": "portable/foliofront/entry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open book doorway",
+    "pivot": "ground",
+    "preview": "previews/foliofront/entry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cf5c94d41b53f7a6d38127a68bf79f169717c2ad5c05a60c6602c8fb907c55c7",
+    "sockets_m": {},
+    "source": "source/foliofront.py#entry",
+    "style": "stylized-low-poly",
+    "subcategory": "entry",
+    "tags": [
+      "entry"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "tudor",
+      "books"
+    ],
+    "triangles": 356,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "foliofront.floor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.125,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.0625,
+          0
+        ],
+        "size": [
+          3,
+          0.125,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Marquetry floor from Painted Tudor Bookshop Modules",
+    "dimensions_m": [
+      3.0,
+      0.125,
+      3.0
+    ],
+    "file": "portable/foliofront/floor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Marquetry floor",
+    "pivot": "ground",
+    "preview": "previews/foliofront/floor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "32aa671f0d969dfdac433ea3deed008e02ffd776586c9a200f1fae098341bd14",
+    "sockets_m": {},
+    "source": "source/foliofront.py#floor",
+    "style": "stylized-low-poly",
+    "subcategory": "floor",
+    "tags": [
+      "floor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "tudor",
+      "books"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "foliofront.sign": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.247
+      ],
+      [
+        1.5,
+        3.0,
+        0.8085
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          3,
+          3,
+          0.493
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bookseller signboard from Painted Tudor Bookshop Modules",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      1.0555
+    ],
+    "file": "portable/foliofront/sign.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bookseller signboard",
+    "pivot": "ground",
+    "preview": "previews/foliofront/sign.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e307c95bf2d800c9bf2e742050dc626c72ac72a39bd2dcb8931a56fcef0dbf4b",
+    "sockets_m": {},
+    "source": "source/foliofront.py#sign",
+    "style": "stylized-low-poly",
+    "subcategory": "sign",
+    "tags": [
+      "sign"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "tudor",
+      "books"
+    ],
+    "triangles": 364,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "foliofront.upper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.247
+      ],
+      [
+        1.5,
+        3.0,
+        0.354
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          3,
+          3,
+          0.495
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Upper reading windows from Painted Tudor Bookshop Modules",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      0.601
+    ],
+    "file": "portable/foliofront/upper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Upper reading windows",
+    "pivot": "ground",
+    "preview": "previews/foliofront/upper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7a38c0f7ac0a91d7aadfe9f2ecaef14ff137601d916b19ddb71e354cf198d552",
+    "sockets_m": {},
+    "source": "source/foliofront.py#upper",
+    "style": "stylized-low-poly",
+    "subcategory": "upper",
+    "tags": [
+      "upper"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "tudor",
+      "books"
+    ],
+    "triangles": 368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "foliofront.wall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.247
+      ],
+      [
+        1.5,
+        3.0,
+        0.249
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          3,
+          3,
+          0.459
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Braced plaster panel from Painted Tudor Bookshop Modules",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      0.496
+    ],
+    "file": "portable/foliofront/wall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Braced plaster panel",
+    "pivot": "ground",
+    "preview": "previews/foliofront/wall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ec97fb6bc7189aa72647269547161715ada5ff5ff00d30105a2ee62217c24b4e",
+    "sockets_m": {},
+    "source": "source/foliofront.py#wall",
+    "style": "stylized-low-poly",
+    "subcategory": "wall",
+    "tags": [
+      "timber"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "tudor",
+      "books"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "foliofront.window": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.247
+      ],
+      [
+        1.5,
+        3.0,
+        0.559
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          3,
+          3,
+          0.798
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Display bay from Painted Tudor Bookshop Modules",
+    "dimensions_m": [
+      3.0,
+      3.0,
+      0.806
+    ],
+    "file": "portable/foliofront/window.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Display bay",
+    "pivot": "ground",
+    "preview": "previews/foliofront/window.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4a7c6f188f24234fdc6d7883a734da917f7420f32f178ce62951b8051a7d07f0",
+    "sockets_m": {},
+    "source": "source/foliofront.py#window",
+    "style": "stylized-low-poly",
+    "subcategory": "window",
+    "tags": [
+      "glass"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "tudor",
+      "books"
+    ],
+    "triangles": 816,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

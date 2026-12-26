@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Cozy Beekeeper Cottage Modules, Cozy Beekeeper Cottage Furniture, Honey Cottage Sprites, Painted Tudor Bookshop Modules, Painted Bookseller Displays, Tudor Bookshop Sprites, Retro Electric Streetcars, Retro Street Railway Modules, Electric Streetcar Sprites.
+
 - Added Gothic Tomb Monuments, Gothic Mausoleum Wardens, Mausoleum Memorial Sprites, Stylized Canyon Bazaar Stalls, Stylized Spice Merchants, Canyon Bazaar Sprites.
 
 - Added Geothermal Spring Effects, Thornwood Spell Effects, Adventure Menu Focus Animations, Gothic Encaustic Floor Tiles, Cozy Patchwork Fabric Tiles, Retro Machine Panel Tiles, Geothermal Mineral Surface Tiles.

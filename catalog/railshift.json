@@ -1,0 +1,440 @@
+{
+  "railshift.double": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.096,
+        0.0,
+        -3.4605
+      ],
+      [
+        1.096,
+        4.93251,
+        3.4605
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.829,
+          0
+        ],
+        "size": [
+          2.136,
+          3.658,
+          6.761
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Double deck express from Retro Electric Streetcars",
+    "dimensions_m": [
+      2.192,
+      4.93251,
+      6.921
+    ],
+    "file": "portable/railshift/double.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Double deck express",
+    "pivot": "ground",
+    "preview": "previews/railshift/double.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "725cac18b973900f10e244403abd7a65dd288070d5f2b66af9d8e7f6f5528e26",
+    "sockets_m": {},
+    "source": "source/railshift.py#double",
+    "style": "stylized-low-poly",
+    "subcategory": "double",
+    "tags": [
+      "express"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "city",
+      "tram"
+    ],
+    "triangles": 984,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "railshift.local": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.096,
+        0.0,
+        -3.0315
+      ],
+      [
+        1.096,
+        3.98051,
+        3.0315
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3395,
+          0
+        ],
+        "size": [
+          2.115,
+          2.679,
+          5.947
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crosstown car from Retro Electric Streetcars",
+    "dimensions_m": [
+      2.192,
+      3.98051,
+      6.063
+    ],
+    "file": "portable/railshift/local.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crosstown car",
+    "pivot": "ground",
+    "preview": "previews/railshift/local.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "76f1378ad1159a428867308250c7ec9b163962d269cc9c399fbf89cb2b705334",
+    "sockets_m": {},
+    "source": "source/railshift.py#local",
+    "style": "stylized-low-poly",
+    "subcategory": "local",
+    "tags": [
+      "local"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "city",
+      "tram"
+    ],
+    "triangles": 840,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "railshift.openair": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0915,
+        0.0,
+        -2.6855
+      ],
+      [
+        1.0915,
+        3.77293,
+        2.6855
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.758,
+          0
+        ],
+        "size": [
+          2.121,
+          1.516,
+          5.192
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open sightseeing tram from Retro Electric Streetcars",
+    "dimensions_m": [
+      2.183,
+      3.77293,
+      5.371
+    ],
+    "file": "portable/railshift/openair.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open sightseeing tram",
+    "pivot": "ground",
+    "preview": "previews/railshift/openair.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "76cf527fc0999151cb58504281013c8c3ab74ceb2de9e4d22ab10e74979b1de0",
+    "sockets_m": {},
+    "source": "source/railshift.py#openair",
+    "style": "stylized-low-poly",
+    "subcategory": "openair",
+    "tags": [
+      "tour"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "city",
+      "tram"
+    ],
+    "triangles": 744,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "railshift.plow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.319,
+        0.0,
+        -2.19
+      ],
+      [
+        1.319,
+        3.96351,
+        3.076
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3055,
+          0
+        ],
+        "size": [
+          2.156,
+          2.611,
+          4.367
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.51,
+          2.571
+        ],
+        "size": [
+          2.593,
+          0.542,
+          0.782
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Winter clearing car from Retro Electric Streetcars",
+    "dimensions_m": [
+      2.638,
+      3.96351,
+      5.266
+    ],
+    "file": "portable/railshift/plow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Winter clearing car",
+    "pivot": "ground",
+    "preview": "previews/railshift/plow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "50d5a24b730a0a9ec32443f994c54dcd969e4954bfa08c35075cfa439026c78c",
+    "sockets_m": {},
+    "source": "source/railshift.py#plow",
+    "style": "stylized-low-poly",
+    "subcategory": "plow",
+    "tags": [
+      "snow"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "city",
+      "tram"
+    ],
+    "triangles": 852,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "railshift.post": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.12946,
+        0.0,
+        -2.6055
+      ],
+      [
+        1.12946,
+        3.97651,
+        2.6055
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.323,
+          0
+        ],
+        "size": [
+          2.139,
+          2.646,
+          5.055
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mail shuttle from Retro Electric Streetcars",
+    "dimensions_m": [
+      2.25892,
+      3.97651,
+      5.211
+    ],
+    "file": "portable/railshift/post.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mail shuttle",
+    "pivot": "ground",
+    "preview": "previews/railshift/post.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fc48ff625e39d4ddf9865e448ee7d4017c34103c83564cb4898c49dd585946a7",
+    "sockets_m": {},
+    "source": "source/railshift.py#post",
+    "style": "stylized-low-poly",
+    "subcategory": "post",
+    "tags": [
+      "parcel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "city",
+      "tram"
+    ],
+    "triangles": 840,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "railshift.repair": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.091,
+        0.0,
+        -2.943
+      ],
+      [
+        1.091,
+        3.2385,
+        2.943
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.201,
+          0
+        ],
+        "size": [
+          2.062,
+          2.402,
+          5.699
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Overhead repair car from Retro Electric Streetcars",
+    "dimensions_m": [
+      2.182,
+      3.2385,
+      5.886
+    ],
+    "file": "portable/railshift/repair.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Overhead repair car",
+    "pivot": "ground",
+    "preview": "previews/railshift/repair.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "67404ad24082e96827caaffd312ef801d1b244dda9ab4da6f808b1d30d483ee9",
+    "sockets_m": {},
+    "source": "source/railshift.py#repair",
+    "style": "stylized-low-poly",
+    "subcategory": "repair",
+    "tags": [
+      "maintenance"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "city",
+      "tram"
+    ],
+    "triangles": 672,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

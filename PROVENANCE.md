@@ -706,3 +706,12 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Stylized Canyon Bazaar Stalls | source/spicegate.py, source/mesh.py | Original AI-assisted Stylized Canyon Bazaar Stalls artwork. No third-party material. |
 | Stylized Spice Merchants | source/dunekit.py, source/mesh.py | Original AI-assisted Stylized Spice Merchants artwork. No third-party material. |
 | Canyon Bazaar Sprites | source/saffronpot.py | Original AI-assisted Canyon Bazaar Sprites artwork. No third-party material. The pouring loop extends the scoop and the atlas combines the individual sprites. |
+| Cozy Beekeeper Cottage Modules | source/waxcote.py, source/mesh.py | Original AI-assisted Cozy Beekeeper Cottage Modules artwork. No third-party material. |
+| Cozy Beekeeper Cottage Furniture | source/honeynook.py, source/mesh.py | Original AI-assisted Cozy Beekeeper Cottage Furniture artwork. No third-party material. |
+| Honey Cottage Sprites | source/waxlace.py | Original AI-assisted Honey Cottage Sprites artwork. No third-party material. The buzzing loop extends the bee and the atlas combines the individual sprites. |
+| Painted Tudor Bookshop Modules | source/foliofront.py, source/mesh.py | Original AI-assisted Painted Tudor Bookshop Modules artwork. No third-party material. |
+| Painted Bookseller Displays | source/quillcase.py, source/mesh.py | Original AI-assisted Painted Bookseller Displays artwork. No third-party material. |
+| Tudor Bookshop Sprites | source/vellumshop.py | Original AI-assisted Tudor Bookshop Sprites artwork. No third-party material. The turning loop extends the folio and the atlas combines the individual sprites. |
+| Retro Electric Streetcars | source/railshift.py, source/mesh.py | Original AI-assisted Retro Electric Streetcars artwork. No third-party material. |
+| Retro Street Railway Modules | source/tramway.py, source/mesh.py | Original AI-assisted Retro Street Railway Modules artwork. No third-party material. |
+| Electric Streetcar Sprites | source/farecard.py | Original AI-assisted Electric Streetcar Sprites artwork. No third-party material. The stamping loop extends the ticket and the atlas combines the individual sprites. |
