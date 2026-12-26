@@ -58,7 +58,12 @@ for index, name in enumerate(["violin","cello","harp","bass","flute","clarinet",
         elif index<7:
             c=[iron,ebony,oak][index-4]
             line([(7,25),(25,7)],c,5)
-            if index!=4:
+            if index==6:
+                poly([(4,22),(10,28),(10,19)],c)
+                line([(22,10),(28,4)],ivory,2)
+                rect(19,9,4,3,iron)
+                rect(9,18,5,3,iron)
+            elif index==5:
                 poly([(3,21),(11,29),(13,19)],c)
                 line([(23,9),(27,5)],ebony,3)
             else:line([(20,5),(26,11)],shine,3)
