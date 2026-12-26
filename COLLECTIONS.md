@@ -936,6 +936,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Mail Delivery Airship](showcase/sealwind-v0.1.0-contact-sheet.png) · [Models](portable/sealwind) · [Demo](previews/sealwind/sealwind-v0.1.0-preview.png) · [Guide](docs/SEALWIND.md)
 
+[Mall Shopping Sprites](showcase/mallcard-v0.1.0-contact-sheet.png) · [Sprites](portable/mallcard) · [Godot render](previews/mallcard/mallcard-v0.1.0-showcase.png) · [Setup](docs/MALLCARD.md)
+
 [Malt House Equipment](showcase/sproutmalt-v0.1.0-contact-sheet.png) · [Models](portable/sproutmalt) · [Demo](previews/sproutmalt/sproutmalt-v0.1.0-preview.png) · [Guide](docs/SPROUTMALT.md)
 
 [Mangrove Shoreline](showcase/brackroot-v0.1.0-contact-sheet.png) · [Models](portable/brackroot) · [Demo](previews/brackroot/brackroot-v0.1.0-preview.png) · [Guide](docs/BRACKROOT.md)
@@ -1073,6 +1075,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Mobile Farrier Forge](showcase/hoofwell-v0.1.0-contact-sheet.png) · [Models](portable/hoofwell) · [Demo](previews/hoofwell/hoofwell-v0.1.0-preview.png) · [Guide](docs/HOOFWELL.md)
 
 [Modern Bathroom Fixtures](showcase/mistfern-v0.1.0-contact-sheet.png) · [Models](portable/mistfern) · [Demo](previews/mistfern/mistfern-v0.1.0-preview.png) · [Guide](docs/MISTFERN.md)
+
+[Modern Fashion Boutique](showcase/tailorline-v0.1.0-contact-sheet.png) · [Models](portable/tailorline) · [Demo](previews/tailorline/tailorline-v0.1.0-preview.png) · [Guide](docs/TAILORLINE.md)
 
 [Modular Adobe Facades](showcase/ochrewell-v0.1.0-contact-sheet.png) · [Models](portable/ochrewell) · [Demo](previews/ochrewell/ochrewell-v0.1.0-preview.png) · [Guide](docs/OCHREWELL.md)
 
@@ -1302,11 +1306,15 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Painted Cave Entrance and Mineral Reliefs](showcase/russetwall-v0.1.0-contact-sheet.png) · [Models](portable/russetwall) · [Demo](previews/russetwall/russetwall-v0.1.0-preview.png) · [Guide](docs/RUSSETWALL.md)
 
+[Painted Jewel Beetles](showcase/gemcarapace-v0.1.0-contact-sheet.png) · [Models](portable/gemcarapace) · [Demo](previews/gemcarapace/gemcarapace-v0.1.0-preview.png) · [Guide](docs/GEMCARAPACE.md)
+
 [Painted Palace Birds](showcase/plumebird-v0.1.0-contact-sheet.png) · [Models](portable/plumebird) · [Demo](previews/plumebird/plumebird-v0.1.0-preview.png) · [Guide](docs/PLUMEBIRD.md)
 
 [Painted Palace Hall](showcase/sunbull-v0.1.0-contact-sheet.png) · [Models](portable/sunbull) · [Demo](previews/sunbull/sunbull-v0.1.0-preview.png) · [Guide](docs/SUNBULL.md)
 
 [Painted Peacock Palace](showcase/plumegate-v0.1.0-contact-sheet.png) · [Models](portable/plumegate) · [Demo](previews/plumegate/plumegate-v0.1.0-preview.png) · [Guide](docs/PLUMEGATE.md)
+
+[Painted Scarab Vault](showcase/sunglyph-v0.1.0-contact-sheet.png) · [Models](portable/sunglyph) · [Demo](previews/sunglyph/sunglyph-v0.1.0-preview.png) · [Guide](docs/SUNGLYPH.md)
 
 [Painted Tournament Knights](showcase/crestguard-v0.1.0-contact-sheet.png) · [Models](portable/crestguard) · [Demo](previews/crestguard/crestguard-v0.1.0-preview.png) · [Guide](docs/CRESTGUARD.md)
 
@@ -1564,6 +1572,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Savanna Wildlife Sprites](showcase/grasscall-v0.1.0-contact-sheet.png) · [Sprites](portable/grasscall) · [Godot render](previews/grasscall/grasscall-v0.1.0-showcase.png) · [Setup](docs/GRASSCALL.md)
 
+[Scarab Vault Sprites](showcase/duskseal-v0.1.0-contact-sheet.png) · [Sprites](portable/duskseal) · [Godot render](previews/duskseal/duskseal-v0.1.0-showcase.png) · [Setup](docs/DUSKSEAL.md)
+
 [Schoolhouse Furniture](showcase/chalkwick-v0.1.0-contact-sheet.png) · [Models](portable/chalkwick) · [Demo](previews/chalkwick/chalkwick-v0.1.0-preview.png) · [Guide](docs/CHALKWICK.md)
 
 [Schoolroom Writing and Drafting Tools](showcase/waxmark-v0.1.0-contact-sheet.png) · [Models](portable/waxmark) · [Demo](previews/waxmark/waxmark-v0.1.0-preview.png) · [Guide](docs/WAXMARK.md)
@@ -1587,6 +1597,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Shoe and Leather Market Stall](showcase/hidefair-v0.1.0-contact-sheet.png) · [Models](portable/hidefair) · [Demo](previews/hidefair/hidefair-v0.1.0-preview.png) · [Guide](docs/HIDEFAIR.md)
 
 [Shoemaker’s Workshop](showcase/solewick-v0.1.0-contact-sheet.png) · [Models](portable/solewick) · [Demo](previews/solewick/solewick-v0.1.0-preview.png) · [Guide](docs/SOLEWICK.md)
+
+[Shopping Mall Concourse](showcase/mallbay-v0.1.0-contact-sheet.png) · [Models](portable/mallbay) · [Demo](previews/mallbay/mallbay-v0.1.0-preview.png) · [Guide](docs/MALLBAY.md)
 
 [Sidewalk Cafe Terrace](showcase/limebar-v0.1.0-contact-sheet.png) · [Models](portable/limebar) · [Demo](previews/limebar/limebar-v0.1.0-preview.png) · [Guide](docs/LIMEBAR.md)
 

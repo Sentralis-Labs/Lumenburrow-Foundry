@@ -23,6 +23,7 @@ Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Painted Alien Wildlife](../../showcase/xenobeast-v0.1.0-contact-sheet.png) | [Models](../../portable/xenobeast) | [Guide](../../docs/XENOBEAST.md) |
+| [Painted Jewel Beetles](../../showcase/gemcarapace-v0.1.0-contact-sheet.png) | [Models](../../portable/gemcarapace) | [Guide](../../docs/GEMCARAPACE.md) |
 | [Painted Palace Birds](../../showcase/plumebird-v0.1.0-contact-sheet.png) | [Models](../../portable/plumebird) | [Guide](../../docs/PLUMEBIRD.md) |
 | [Painted Tournament Knights](../../showcase/crestguard-v0.1.0-contact-sheet.png) | [Models](../../portable/crestguard) | [Guide](../../docs/CRESTGUARD.md) |
 | [Painted Tournament Mounts](../../showcase/crestmount-v0.1.0-contact-sheet.png) | [Models](../../portable/crestmount) | [Guide](../../docs/CRESTMOUNT.md) |
@@ -32,3 +33,9 @@ Glaze bands and floral motifs wrap faceted surfaces. Contrasting brush marks use
 | Preview | Files | Reference |
 | --- | --- | --- |
 | [Painted Peacock Palace](../../showcase/plumegate-v0.1.0-contact-sheet.png) | [Models](../../portable/plumegate) | [Guide](../../docs/PLUMEGATE.md) |
+
+## Fantasy and magic
+
+| Preview | Files | Reference |
+| --- | --- | --- |
+| [Painted Scarab Vault](../../showcase/sunglyph-v0.1.0-contact-sheet.png) | [Models](../../portable/sunglyph) | [Guide](../../docs/SUNGLYPH.md) |

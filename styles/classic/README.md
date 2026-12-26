@@ -100,6 +100,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Porch and Door Fittings](../../showcase/rowanstep-v0.1.0-contact-sheet.png) | [Models](../../portable/rowanstep) | [Guide](../../docs/ROWANSTEP.md) |
 | [Romanesque Cloister Modules](../../showcase/dawnclose-v0.1.0-contact-sheet.png) | [Models](../../portable/dawnclose) | [Guide](../../docs/DAWNCLOSE.md) |
 | [Sandstone Temple Entrance](../../showcase/dayvault-v0.1.0-contact-sheet.png) | [Models](../../portable/dayvault) | [Guide](../../docs/DAYVAULT.md) |
+| [Shopping Mall Concourse](../../showcase/mallbay-v0.1.0-contact-sheet.png) | [Models](../../portable/mallbay) | [Guide](../../docs/MALLBAY.md) |
 | [Snowy Sauna Cabin](../../showcase/emberbirch-v0.1.0-contact-sheet.png) | [Models](../../portable/emberbirch) | [Guide](../../docs/EMBERBIRCH.md) |
 | [Stone Shrine Courtyard](../../showcase/solstice-v0.1.0-contact-sheet.png) | [Models](../../portable/solstice) | [Guide](../../docs/SOLSTICE.md) |
 | [Thatched Cottage Frame](../../showcase/bowhall-v0.1.0-contact-sheet.png) | [Models](../../portable/bowhall) | [Guide](../../docs/BOWHALL.md) |
@@ -637,6 +638,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Market Canopy and Scales](../../showcase/saffron-v0.1.0-contact-sheet.png) | [Models](../../portable/saffron) | [Guide](../../docs/SAFFRON.md) |
 | [Medieval Market Props](../../previews/market.png) | [Model links](../../docs/CINDERFAIR.md) | [Catalog](../../catalog/assets.json) |
 | [Medieval Spice Market](../../showcase/emberseed-v0.1.0-contact-sheet.png) | [Models](../../portable/emberseed) | [Guide](../../docs/EMBERSEED.md) |
+| [Modern Fashion Boutique](../../showcase/tailorline-v0.1.0-contact-sheet.png) | [Models](../../portable/tailorline) | [Guide](../../docs/TAILORLINE.md) |
 | [Modular Shop Facades](../../showcase/gilden-v0.1.0-contact-sheet.png) | [Models](../../portable/gilden) | [Guide](../../docs/GILDEN.md) |
 | [Mushroom Inn Furniture](../../showcase/mottlecap-v0.1.0-contact-sheet.png) | [Models](../../portable/mottlecap) | [Guide](../../docs/MOTTLECAP.md) |
 | [Newsstand and Parcel Lockers](../../showcase/presswalk-v0.1.0-contact-sheet.png) | [Models](../../portable/presswalk) | [Guide](../../docs/PRESSWALK.md) |

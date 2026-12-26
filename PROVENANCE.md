@@ -504,3 +504,9 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Neon Water Taxi Canal Tiles | source/lumencut.py | Original AI-assisted Neon Water Taxi Canal Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
 | Otter Creek Tiles | source/otterbend.py | Original AI-assisted Otter Creek Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
 | Owl Fortress Wall Tiles | source/leafhold.py | Original AI-assisted Owl Fortress Wall Tiles artwork. No third-party material. The atlas combines 16 cardinal tile masks. |
+| Painted Scarab Vault | source/sunglyph.py, source/mesh.py | Original AI-assisted Painted Scarab Vault artwork. No third-party material. |
+| Painted Jewel Beetles | source/gemcarapace.py, source/mesh.py | Original AI-assisted Painted Jewel Beetles artwork. No third-party material. |
+| Scarab Vault Sprites | source/duskseal.py | Original AI-assisted Scarab Vault Sprites artwork. No third-party material. The glimmer loop extends the sunstone and the atlas combines the individual sprites. |
+| Shopping Mall Concourse | source/mallbay.py, source/mesh.py | Original AI-assisted Shopping Mall Concourse artwork. No third-party material. |
+| Modern Fashion Boutique | source/tailorline.py, source/mesh.py | Original AI-assisted Modern Fashion Boutique artwork. No third-party material. |
+| Mall Shopping Sprites | source/mallcard.py | Original AI-assisted Mall Shopping Sprites artwork. No third-party material. The swipe loop extends the terminal and the atlas combines the individual sprites. |

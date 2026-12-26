@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Painted Scarab Vault, Painted Jewel Beetles, Scarab Vault Sprites, Shopping Mall Concourse, Modern Fashion Boutique, Mall Shopping Sprites.
+
 - Added Voxel Treetop Fortress, Voxel Owl Guards, Treetop Fortress Sprites, Neon Water Taxi Canal Tiles, Otter Creek Tiles, Owl Fortress Wall Tiles.
 
 - Added Neon Water Taxi Stations, Neon Canal Fleet, Neon Water Taxi Sprites, Cozy Otter Fishing Camp, Cozy River Otters, River Otter Fishing Sprites.

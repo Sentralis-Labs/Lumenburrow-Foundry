@@ -1,0 +1,542 @@
+{
+  "mallbay.arrows": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        3.4145,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          4,
+          0.12,
+          4
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.999,
+          0
+        ],
+        "size": [
+          3.152,
+          0.833,
+          0.584
+        ]
+      },
+      {
+        "center": [
+          -1.788,
+          1.763,
+          0
+        ],
+        "size": [
+          0.424,
+          3.286,
+          0.566
+        ]
+      },
+      {
+        "center": [
+          1.788,
+          1.763,
+          0
+        ],
+        "size": [
+          0.424,
+          3.286,
+          0.566
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wayfinding span from Shopping Mall Concourse",
+    "dimensions_m": [
+      4.0,
+      3.4145,
+      4.0
+    ],
+    "file": "portable/mallbay/arrows.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wayfinding span",
+    "pivot": "ground",
+    "preview": "previews/mallbay/arrows.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a6d654b95ee5b1da87d53dadd6c4136313becc3b0e18114b6ab375ecca41ca5b",
+    "sockets_m": {},
+    "source": "source/mallbay.py#arrows",
+    "style": "stylized-low-poly",
+    "subcategory": "arrows",
+    "tags": [
+      "direction",
+      "arrows"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "modern",
+      "shopping"
+    ],
+    "triangles": 1108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mallbay.directory": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        1.9795,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          4,
+          0.12,
+          4
+        ]
+      },
+      {
+        "center": [
+          -1.371,
+          1.051,
+          -1.382
+        ],
+        "size": [
+          0.939,
+          1.862,
+          0.532
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Touch directory from Shopping Mall Concourse",
+    "dimensions_m": [
+      4.0,
+      1.9795,
+      4.0
+    ],
+    "file": "portable/mallbay/directory.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Touch directory",
+    "pivot": "ground",
+    "preview": "previews/mallbay/directory.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "04411268df6342a7028b38f8fdd9215497a5ff922efb2212cd3409d9feb4d7b0",
+    "sockets_m": {},
+    "source": "source/mallbay.py#directory",
+    "style": "stylized-low-poly",
+    "subcategory": "directory",
+    "tags": [
+      "map",
+      "kiosk"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "modern",
+      "shopping"
+    ],
+    "triangles": 912,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mallbay.divider": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        1.324,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          4,
+          0.12,
+          4
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.721,
+          -1.834
+        ],
+        "size": [
+          4,
+          1.202,
+          0.123
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gallery barrier from Shopping Mall Concourse",
+    "dimensions_m": [
+      4.0,
+      1.324,
+      4.0
+    ],
+    "file": "portable/mallbay/divider.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gallery barrier",
+    "pivot": "ground",
+    "preview": "previews/mallbay/divider.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "450cd0b3c50286b595f902247036ee12059fd988c6054031147a2977f8135ae1",
+    "sockets_m": {},
+    "source": "source/mallbay.py#divider",
+    "style": "stylized-low-poly",
+    "subcategory": "divider",
+    "tags": [
+      "guard",
+      "rail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "modern",
+      "shopping"
+    ],
+    "triangles": 996,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mallbay.entrance": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        3.413,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          4,
+          0.12,
+          4
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.007,
+          -1.611
+        ],
+        "size": [
+          2.724,
+          0.806,
+          0.778
+        ]
+      },
+      {
+        "center": [
+          -1.681,
+          1.763,
+          -1.669
+        ],
+        "size": [
+          0.638,
+          3.286,
+          0.662
+        ]
+      },
+      {
+        "center": [
+          1.681,
+          1.763,
+          -1.669
+        ],
+        "size": [
+          0.638,
+          3.286,
+          0.662
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open shopfront from Shopping Mall Concourse",
+    "dimensions_m": [
+      4.0,
+      3.413,
+      4.0
+    ],
+    "file": "portable/mallbay/entrance.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open shopfront",
+    "pivot": "ground",
+    "preview": "previews/mallbay/entrance.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4fe4f79b945ab3df1ff49380eb87d5d9fe80ee33d80c1facc9e4b39cefc7ca94",
+    "sockets_m": {},
+    "source": "source/mallbay.py#entrance",
+    "style": "stylized-low-poly",
+    "subcategory": "entrance",
+    "tags": [
+      "entry",
+      "opening"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "modern",
+      "shopping"
+    ],
+    "triangles": 984,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mallbay.floor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        0.12,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          4,
+          0.12,
+          4
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Porcelain floor from Shopping Mall Concourse",
+    "dimensions_m": [
+      4.0,
+      0.12,
+      4.0
+    ],
+    "file": "portable/mallbay/floor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Porcelain floor",
+    "pivot": "ground",
+    "preview": "previews/mallbay/floor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "65dd75989204a249e7ee2f74a844a568694ed1515be67dad4a8e8b4471bff87a",
+    "sockets_m": {},
+    "source": "source/mallbay.py#floor",
+    "style": "stylized-low-poly",
+    "subcategory": "floor",
+    "tags": [
+      "checker",
+      "tile"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "modern",
+      "shopping"
+    ],
+    "triangles": 780,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "mallbay.planter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -2.0,
+        0.0,
+        -2.0
+      ],
+      [
+        2.0,
+        1.30682,
+        2.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          4,
+          0.12,
+          4
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.533,
+          -1.452
+        ],
+        "size": [
+          3.338,
+          0.826,
+          0.954
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Atrium planter from Shopping Mall Concourse",
+    "dimensions_m": [
+      4.0,
+      1.30682,
+      4.0
+    ],
+    "file": "portable/mallbay/planter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Atrium planter",
+    "pivot": "ground",
+    "preview": "previews/mallbay/planter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "991b8f36f56ee395550b7738c107e7370a08ce3aa5ae83472f7f1672dc68aaf8",
+    "sockets_m": {},
+    "source": "source/mallbay.py#planter",
+    "style": "stylized-low-poly",
+    "subcategory": "planter",
+    "tags": [
+      "green",
+      "trough"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "classic",
+      "modern",
+      "shopping"
+    ],
+    "triangles": 1248,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
