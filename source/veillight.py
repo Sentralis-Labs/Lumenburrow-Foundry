@@ -63,7 +63,7 @@ for index, name in enumerate(["candles","curtain","reflection","mist","ward","po
             star(16,16,11,ruby,a,5);star(16,16,8,trim,-a,5)
         elif index==5:
             panel();oval(10,9,12,11,smoke)
-            for u in (13,18):disc(u+x,14+y,2,red)
+            for u in (13,18):disc(u+x//2,14+y//2,1,red)
             poly([(9,24),(16,19),(23,24)],ruby)
         elif index==6:
             disc(16,16,11,red);disc(16+x,16+y,9,night)
