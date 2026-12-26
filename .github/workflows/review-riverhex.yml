@@ -48,6 +48,13 @@ jobs:
           for fn in g.items:
               mesh.faces.clear()
               p=capture(fn)
+              from math import sqrt
+              pitch=.6*sqrt(3)
+              water=p[5]
+              for sign in (-1,1):
+                  edge=sorted((round(x,4),round(z,4)) for x,y,z in water.points if abs(y-sign*pitch/2)<1e-6)
+                  assert edge==[(-.17,.14),(-.17,.244),(.17,.14),(.17,.244)],(fn.__name__,edge)
+                  assert abs(max(sign*q[1] for q in p[0].points)-pitch/2)<1e-6
               assert len(islands(p))==1,(fn.__name__,islands(p))
               assert abs(g.items[fn][-1][1])-max(abs(q[1]) for a in p for q in a.points)>.71
           print("Verified connected parts and approach clearance")
