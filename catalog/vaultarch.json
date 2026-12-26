@@ -1,0 +1,632 @@
+{
+  "vaultarch.buttress": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.107
+      ],
+      [
+        1.5,
+        4.568,
+        1.107
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          3,
+          0.16,
+          2.214
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.807,
+          -0.545
+        ],
+        "size": [
+          3,
+          3.294,
+          0.536
+        ]
+      },
+      {
+        "center": [
+          -1.139,
+          1.268,
+          0.308
+        ],
+        "size": [
+          0.574,
+          2.216,
+          1.131
+        ]
+      },
+      {
+        "center": [
+          1.139,
+          1.268,
+          0.308
+        ],
+        "size": [
+          0.574,
+          2.216,
+          1.131
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stepped buttress from Gothic Abbey Cloister",
+    "dimensions_m": [
+      3.0,
+      4.568,
+      2.214
+    ],
+    "file": "portable/vaultarch/buttress.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stepped buttress",
+    "pivot": "ground",
+    "preview": "previews/vaultarch/buttress.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "71ed242aa010f625040aae2d5d2cf8b96c767b1ca7ae1ceb93b7895f840074f3",
+    "sockets_m": {},
+    "source": "source/vaultarch.py#buttress",
+    "style": "stylized-low-poly",
+    "subcategory": "buttress",
+    "tags": [
+      "wall"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "abbey",
+      "cloister"
+    ],
+    "triangles": 404,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultarch.entry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.107
+      ],
+      [
+        1.5,
+        4.561,
+        1.107
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          3,
+          0.16,
+          2.214
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.286,
+          0
+        ],
+        "size": [
+          2.976,
+          1.572,
+          0.51
+        ]
+      },
+      {
+        "center": [
+          -1.231,
+          1.33,
+          0
+        ],
+        "size": [
+          0.52,
+          2.34,
+          0.52
+        ]
+      },
+      {
+        "center": [
+          1.231,
+          1.33,
+          0
+        ],
+        "size": [
+          0.52,
+          2.34,
+          0.52
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pointed arcade from Gothic Abbey Cloister",
+    "dimensions_m": [
+      3.0,
+      4.561,
+      2.214
+    ],
+    "file": "portable/vaultarch/entry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pointed arcade",
+    "pivot": "ground",
+    "preview": "previews/vaultarch/entry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "70d1d0c659a5f7628c873baeba1ff05704cfe6d3647dec72d749e737931a8608",
+    "sockets_m": {},
+    "source": "source/vaultarch.py#entry",
+    "style": "stylized-low-poly",
+    "subcategory": "entry",
+    "tags": [
+      "arch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "abbey",
+      "cloister"
+    ],
+    "triangles": 880,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultarch.rail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.107
+      ],
+      [
+        1.5,
+        4.561,
+        1.107
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          3,
+          0.16,
+          2.214
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.286,
+          0
+        ],
+        "size": [
+          2.976,
+          1.572,
+          0.51
+        ]
+      },
+      {
+        "center": [
+          -1.231,
+          1.33,
+          0
+        ],
+        "size": [
+          0.52,
+          2.34,
+          0.52
+        ]
+      },
+      {
+        "center": [
+          1.231,
+          1.33,
+          0
+        ],
+        "size": [
+          0.52,
+          2.34,
+          0.52
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.637,
+          0
+        ],
+        "size": [
+          2.081,
+          0.954,
+          0.293
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Balustrade bay from Gothic Abbey Cloister",
+    "dimensions_m": [
+      3.0,
+      4.561,
+      2.214
+    ],
+    "file": "portable/vaultarch/rail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Balustrade bay",
+    "pivot": "ground",
+    "preview": "previews/vaultarch/rail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5ee8f6b62477a543311c16a577d1827c6098f961a8004af8b8cafe13bc16cef4",
+    "sockets_m": {},
+    "source": "source/vaultarch.py#rail",
+    "style": "stylized-low-poly",
+    "subcategory": "rail",
+    "tags": [
+      "rail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "abbey",
+      "cloister"
+    ],
+    "triangles": 1212,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultarch.rose": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.107
+      ],
+      [
+        1.5,
+        4.203,
+        1.107
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          3,
+          0.16,
+          2.214
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.714,
+          -0.062
+        ],
+        "size": [
+          3,
+          3.108,
+          0.611
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rose window wall from Gothic Abbey Cloister",
+    "dimensions_m": [
+      3.0,
+      4.203,
+      2.214
+    ],
+    "file": "portable/vaultarch/rose.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rose window wall",
+    "pivot": "ground",
+    "preview": "previews/vaultarch/rose.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "65a85444b482683583472dad4fba1c8e04ac95d7db27fc11fe56b546e04edf7f",
+    "sockets_m": {},
+    "source": "source/vaultarch.py#rose",
+    "style": "stylized-low-poly",
+    "subcategory": "rose",
+    "tags": [
+      "tracery"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "abbey",
+      "cloister"
+    ],
+    "triangles": 980,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultarch.screen": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.107
+      ],
+      [
+        1.5,
+        4.561,
+        1.107
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          3,
+          0.16,
+          2.214
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.286,
+          0
+        ],
+        "size": [
+          2.976,
+          1.572,
+          0.51
+        ]
+      },
+      {
+        "center": [
+          -1.231,
+          1.33,
+          0
+        ],
+        "size": [
+          0.52,
+          2.34,
+          0.52
+        ]
+      },
+      {
+        "center": [
+          1.231,
+          1.33,
+          0
+        ],
+        "size": [
+          0.52,
+          2.34,
+          0.52
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.291,
+          0
+        ],
+        "size": [
+          2.147,
+          2.262,
+          0.27
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Triple lancet screen from Gothic Abbey Cloister",
+    "dimensions_m": [
+      3.0,
+      4.561,
+      2.214
+    ],
+    "file": "portable/vaultarch/screen.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Triple lancet screen",
+    "pivot": "ground",
+    "preview": "previews/vaultarch/screen.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fb6052e52655409cf7bef3ed7c931c233cd4586bbce3529586b773eb0ce13300",
+    "sockets_m": {},
+    "source": "source/vaultarch.py#screen",
+    "style": "stylized-low-poly",
+    "subcategory": "screen",
+    "tags": [
+      "glass"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "abbey",
+      "cloister"
+    ],
+    "triangles": 1228,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultarch.tomb": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.107
+      ],
+      [
+        1.5,
+        3.024,
+        1.107
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          3,
+          0.16,
+          2.214
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.592,
+          -0.617
+        ],
+        "size": [
+          3,
+          2.864,
+          0.614
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.627,
+          0.182
+        ],
+        "size": [
+          2.153,
+          0.934,
+          0.994
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Memorial alcove from Gothic Abbey Cloister",
+    "dimensions_m": [
+      3.0,
+      3.024,
+      2.214
+    ],
+    "file": "portable/vaultarch/tomb.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Memorial alcove",
+    "pivot": "ground",
+    "preview": "previews/vaultarch/tomb.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "68a96012d6b14f07cd05cb04fc90b326f4f8764b2c8f28b0d4717470faefaddd",
+    "sockets_m": {},
+    "source": "source/vaultarch.py#tomb",
+    "style": "stylized-low-poly",
+    "subcategory": "tomb",
+    "tags": [
+      "tomb"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "gothic",
+      "abbey",
+      "cloister"
+    ],
+    "triangles": 392,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
