@@ -57,6 +57,8 @@ def rotor():
 
 
 def tunnel():
+    for x in (-.517,.517):
+        box(x,0,.036,.212,1.581,.072,17)
     for i in range(13):
         a=i*pi/12
         x=.517*cos(a)
