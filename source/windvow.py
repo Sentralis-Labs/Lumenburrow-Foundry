@@ -74,8 +74,8 @@ def bridge():
             cell(x,y,13,2,2,2,26)
         cell(-12,y,10,24,2,2,24)
         for i in range(6):
-            cell(i*4-10,y,5,3,2,1,23)
-            cell(i*4-9,y,6,1,2,4,23)
+            cell(i*4-11,y,5,3,2,1,23)
+            cell(i*4-10,y,6,1,2,4,23)
 
 
 def lamps():
