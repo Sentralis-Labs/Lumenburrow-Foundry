@@ -28,7 +28,7 @@ for index, name in enumerate(["falls","cascade","spray","ripple","plume","whirlp
         draw.ellipse((x,y,x+w-1,y+h-1),fill=c)
     def animate(f):
         from math import pi,sin,cos
-        deep,sea,cyan,foam,rock,mist,leaf,sand="#234075","#137b9b","#39cdd3","#e2ffff","#463552","#92ceee","#449758","#dbab6a"
+        deep,sea,cyan,foam,rock,mist,leaf,sand="#234075","#137b9b","#39cdd3","#e2ffff","#765772","#92ceee","#449758","#dbab6a"
         a=f*pi/4
         u=round(2*sin(a))
         v=round(2*cos(a))
@@ -65,7 +65,7 @@ for index, name in enumerate(["falls","cascade","spray","ripple","plume","whirlp
             wave(24,sea)
         elif name=="ripple":
             for j,c in enumerate((deep,cyan,sea)):
-                ring(16,17,3+(f+j*4)%11,c)
+                ring(16,17,3+(f+j*3)%8,c)
             oval(14,15+u,4,3,foam)
         elif name=="plume":
             oval(4,19,24,9,sea)
