@@ -1100,6 +1100,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Hand Cranked Chain Ferry](showcase/chainford-v0.1.0-contact-sheet.png) · [Models](portable/chainford) · [Demo](previews/chainford/chainford-v0.1.0-preview.png) · [Guide](docs/CHAINFORD.md)
 
+[Handling Equipment Control Sprites](showcase/liftpanel-v0.1.0-contact-sheet.png) · [Sprites](portable/liftpanel) · [Godot render](previews/liftpanel/liftpanel-v0.1.0-showcase.png) · [Setup](docs/LIFTPANEL.md)
+
 [Harbor Bakery](showcase/crusthaven-v0.1.0-contact-sheet.png) · [Models](portable/crusthaven) · [Demo](previews/crusthaven/crusthaven-v0.1.0-preview.png) · [Guide](docs/CRUSTHAVEN.md)
 
 [Harbor Machinery Animations](showcase/dockdance-v0.1.0-contact-sheet.png) · [Sprites](portable/dockdance) · [Godot render](previews/dockdance/dockdance-v0.1.0-showcase.png) · [Setup](docs/DOCKDANCE.md)
@@ -1944,7 +1946,11 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Rainforest Wildlife Sprites](showcase/verdelark-v0.1.0-contact-sheet.png) · [Sprites](portable/verdelark) · [Godot render](previews/verdelark/verdelark-v0.1.0-showcase.png) · [Setup](docs/VERDELARK.md)
 
+[Realism Material Handling Fleet](showcase/yardlift-v0.1.0-contact-sheet.png) · [Models](portable/yardlift) · [Demo](previews/yardlift/yardlift-v0.1.0-preview.png) · [Guide](docs/YARDLIFT.md)
+
 [Realism Mechanical Room Fixtures](showcase/plantbay-v0.1.0-contact-sheet.png) · [Models](portable/plantbay) · [Demo](previews/plantbay/plantbay-v0.1.0-preview.png) · [Guide](docs/PLANTBAY.md)
+
+[Realism Telehandler Articulation Kit](showcase/liftjaw-v0.1.0-contact-sheet.png) · [Models](portable/liftjaw) · [Demo](previews/liftjaw/liftjaw-v0.1.0-preview.png) · [Guide](docs/LIFTJAW.md)
 
 [Reclamation Yard Sprites](showcase/ramcycle-v0.1.0-contact-sheet.png) · [Sprites](portable/ramcycle) · [Godot render](previews/ramcycle/ramcycle-v0.1.0-showcase.png) · [Setup](docs/RAMCYCLE.md)
 
