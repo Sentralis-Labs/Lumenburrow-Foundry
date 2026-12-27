@@ -1,0 +1,570 @@
+{
+  "partswall.chute": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0095,
+        0.0,
+        -0.493
+      ],
+      [
+        1.0095,
+        2.4405,
+        0.493
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.188,
+          0
+        ],
+        "size": [
+          1.927,
+          2.376,
+          0.904
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gravity feed hoppers from Hardware Bins and Dispensers",
+    "dimensions_m": [
+      2.019,
+      2.4405,
+      0.986
+    ],
+    "file": "portable/partswall/chute.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gravity feed hoppers",
+    "pivot": "ground",
+    "preview": "previews/partswall/chute.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "04056bc790a4e43a7cdd26007e616d7c562ceb9b52c8df278a6a6f512b8123f2",
+    "sockets_m": {},
+    "source": "source/partswall.py#chute",
+    "style": "stylized-low-poly",
+    "subcategory": "chute",
+    "tags": [
+      "levers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "workshop",
+      "fasteners",
+      "storage"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "partswall.hooks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0095,
+        0.0,
+        -0.493
+      ],
+      [
+        1.0095,
+        2.4405,
+        0.493
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1935,
+          0
+        ],
+        "size": [
+          1.938,
+          2.387,
+          0.788
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hanging nut hooks from Hardware Bins and Dispensers",
+    "dimensions_m": [
+      2.019,
+      2.4405,
+      0.986
+    ],
+    "file": "portable/partswall/hooks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hanging nut hooks",
+    "pivot": "ground",
+    "preview": "previews/partswall/hooks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5bcbcc21581d95dd55522957fe2a4555b59788653504a611e517fa3f962c98e6",
+    "sockets_m": {},
+    "source": "source/partswall.py#hooks",
+    "style": "stylized-low-poly",
+    "subcategory": "hooks",
+    "tags": [
+      "wall"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "workshop",
+      "fasteners",
+      "storage"
+    ],
+    "triangles": 948,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "partswall.pockets": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0095,
+        0.0,
+        -0.493
+      ],
+      [
+        1.0095,
+        2.4405,
+        0.493
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1705,
+          0
+        ],
+        "size": [
+          1.981,
+          2.341,
+          0.817
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open bolt pockets from Hardware Bins and Dispensers",
+    "dimensions_m": [
+      2.019,
+      2.4405,
+      0.986
+    ],
+    "file": "portable/partswall/pockets.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open bolt pockets",
+    "pivot": "ground",
+    "preview": "previews/partswall/pockets.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9cead61c02c9960821e5e73482eb2b25fa1b4c7d1d7f9b52720116a9e83f16d2",
+    "sockets_m": {},
+    "source": "source/partswall.py#pockets",
+    "style": "stylized-low-poly",
+    "subcategory": "pockets",
+    "tags": [
+      "pegboard"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "workshop",
+      "fasteners",
+      "storage"
+    ],
+    "triangles": 1296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "partswall.spools": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0095,
+        0.0,
+        -0.493
+      ],
+      [
+        1.0095,
+        2.4405,
+        0.493
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1895,
+          0
+        ],
+        "size": [
+          1.974,
+          2.379,
+          0.889
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hardware strip reels from Hardware Bins and Dispensers",
+    "dimensions_m": [
+      2.019,
+      2.4405,
+      0.986
+    ],
+    "file": "portable/partswall/spools.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hardware strip reels",
+    "pivot": "ground",
+    "preview": "previews/partswall/spools.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "71895944f1ac1b79991c7b2e59c3055e0bf7732ec9afa86129d7171bbe712fa5",
+    "sockets_m": {},
+    "source": "source/partswall.py#spools",
+    "style": "stylized-low-poly",
+    "subcategory": "spools",
+    "tags": [
+      "dispensing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "workshop",
+      "fasteners",
+      "storage"
+    ],
+    "triangles": 936,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "partswall.stud": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.967,
+        0.0,
+        -0.556
+      ],
+      [
+        0.967,
+        1.813,
+        0.556
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.693,
+          0
+        ],
+        "size": [
+          1.823,
+          1.386,
+          1.016
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stud dispenser island from Hardware Bins and Dispensers",
+    "dimensions_m": [
+      1.934,
+      1.813,
+      1.112
+    ],
+    "file": "portable/partswall/stud.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stud dispenser island",
+    "pivot": "ground",
+    "preview": "previews/partswall/stud.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "99ca3bebbbdff7b2b5df62f2ac30a233cc61da162c7dfb56a24a00b8a2a20816",
+    "sockets_m": {},
+    "source": "source/partswall.py#stud",
+    "style": "stylized-low-poly",
+    "subcategory": "stud",
+    "tags": [
+      "hex"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "workshop",
+      "fasteners",
+      "storage"
+    ],
+    "triangles": 728,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "partswall.tier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.065,
+        0.0,
+        -0.762
+      ],
+      [
+        1.065,
+        1.603,
+        0.762
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.762,
+          0
+        ],
+        "size": [
+          2.012,
+          1.524,
+          1.383
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stepped sorting bins from Hardware Bins and Dispensers",
+    "dimensions_m": [
+      2.13,
+      1.603,
+      1.524
+    ],
+    "file": "portable/partswall/tier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stepped sorting bins",
+    "pivot": "ground",
+    "preview": "previews/partswall/tier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "19d640040d2236e30ca811c140f0c1571446da2baff529611351d729a4c701ab",
+    "sockets_m": {},
+    "source": "source/partswall.py#tier",
+    "style": "stylized-low-poly",
+    "subcategory": "tier",
+    "tags": [
+      "compartments"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "workshop",
+      "fasteners",
+      "storage"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "partswall.trough": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.266,
+        0.0,
+        -0.515
+      ],
+      [
+        1.266,
+        1.503,
+        0.5475
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.686,
+          0
+        ],
+        "size": [
+          2.357,
+          1.372,
+          0.951
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Long stock trough from Hardware Bins and Dispensers",
+    "dimensions_m": [
+      2.532,
+      1.503,
+      1.0625
+    ],
+    "file": "portable/partswall/trough.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Long stock trough",
+    "pivot": "ground",
+    "preview": "previews/partswall/trough.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "faff74950fb63726d902375508bfa367695a24bebe0f27a25f618c037a06bd8e",
+    "sockets_m": {},
+    "source": "source/partswall.py#trough",
+    "style": "stylized-low-poly",
+    "subcategory": "trough",
+    "tags": [
+      "rods"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "workshop",
+      "fasteners",
+      "storage"
+    ],
+    "triangles": 236,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "partswall.wheel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.876,
+        0,
+        -0.876
+      ],
+      [
+        0.876,
+        1.956,
+        0.876
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.819,
+          0
+        ],
+        "size": [
+          1.587,
+          1.638,
+          1.586
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Radial parts pan from Hardware Bins and Dispensers",
+    "dimensions_m": [
+      1.752,
+      1.956,
+      1.752
+    ],
+    "file": "portable/partswall/wheel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Radial parts pan",
+    "pivot": "ground",
+    "preview": "previews/partswall/wheel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "39077b92a577beeacfbcaabab886726f008b5af7d232252b790da780c60c7fe7",
+    "sockets_m": {},
+    "source": "source/partswall.py#wheel",
+    "style": "stylized-low-poly",
+    "subcategory": "wheel",
+    "tags": [
+      "dividers"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "workshop",
+      "fasteners",
+      "storage"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
