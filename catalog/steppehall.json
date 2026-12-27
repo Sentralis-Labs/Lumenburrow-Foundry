@@ -1,0 +1,594 @@
+{
+  "steppehall.council": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.1635
+      ],
+      [
+        1.5,
+        2.4,
+        0.282
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.131,
+          1.2,
+          0
+        ],
+        "size": [
+          0.738,
+          2.4,
+          0.419
+        ]
+      },
+      {
+        "center": [
+          1.131,
+          1.2,
+          0
+        ],
+        "size": [
+          0.738,
+          2.4,
+          0.419
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.315,
+          0
+        ],
+        "size": [
+          1.542,
+          0.17,
+          0.327
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hall entrance columns from Painted Steppe Meeting House Bays",
+    "dimensions_m": [
+      3.0,
+      2.4,
+      0.4455
+    ],
+    "file": "portable/steppehall/council.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hall entrance columns",
+    "pivot": "ground",
+    "preview": "previews/steppehall/council.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9b57c39008fde4fb34231b4bf5494d3e36f938bb5d79e4fd521d84ccd0331ef3",
+    "sockets_m": {},
+    "source": "source/steppehall.py#council",
+    "style": "stylized-low-poly",
+    "subcategory": "council",
+    "tags": [
+      "doorway"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "village",
+      "sun"
+    ],
+    "triangles": 516,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "steppehall.courtyard": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.1245,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          3,
+          0.12,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Clay gathering floor from Painted Steppe Meeting House Bays",
+    "dimensions_m": [
+      3.0,
+      0.1245,
+      3.0
+    ],
+    "file": "portable/steppehall/courtyard.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Clay gathering floor",
+    "pivot": "ground",
+    "preview": "previews/steppehall/courtyard.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c45b73ad83645e881a4bdfdb414b49fa97e6a11be0be94f099d51da0471165a5",
+    "sockets_m": {},
+    "source": "source/steppehall.py#courtyard",
+    "style": "stylized-low-poly",
+    "subcategory": "courtyard",
+    "tags": [
+      "paving"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "village",
+      "sun"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "steppehall.dish": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.378,
+        0,
+        -0.3595
+      ],
+      [
+        0.378,
+        0.672,
+        0.3595
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.336,
+          0
+        ],
+        "size": [
+          0.736,
+          0.672,
+          0.736
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ceremonial fruit stand from Painted Steppe Meeting House Bays",
+    "dimensions_m": [
+      0.756,
+      0.672,
+      0.719
+    ],
+    "file": "portable/steppehall/dish.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ceremonial fruit stand",
+    "pivot": "ground",
+    "preview": "previews/steppehall/dish.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "58d671b3055bddab405c531c972a61f1d5dc1ffd1612427106d938c9f0905317",
+    "sockets_m": {},
+    "source": "source/steppehall.py#dish",
+    "style": "stylized-low-poly",
+    "subcategory": "dish",
+    "tags": [
+      "offering"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "village",
+      "sun"
+    ],
+    "triangles": 340,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "steppehall.lattice": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.1645
+      ],
+      [
+        1.5,
+        2.4,
+        0.2275
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2,
+          0
+        ],
+        "size": [
+          3,
+          2.4,
+          0.432
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Spindle village screen from Painted Steppe Meeting House Bays",
+    "dimensions_m": [
+      3.0,
+      2.4,
+      0.392
+    ],
+    "file": "portable/steppehall/lattice.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Spindle village screen",
+    "pivot": "ground",
+    "preview": "previews/steppehall/lattice.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c53bd580dad3e8040b19cc5f10a3eedd75ec6dc8359e41bb8cf25e9d547c7aa7",
+    "sockets_m": {},
+    "source": "source/steppehall.py#lattice",
+    "style": "stylized-low-poly",
+    "subcategory": "lattice",
+    "tags": [
+      "partition"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "village",
+      "sun"
+    ],
+    "triangles": 800,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "steppehall.medallion": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.1635
+      ],
+      [
+        1.5,
+        2.4,
+        0.26415
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2,
+          0
+        ],
+        "size": [
+          3,
+          2.4,
+          0.411
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Painted sun panel from Painted Steppe Meeting House Bays",
+    "dimensions_m": [
+      3.0,
+      2.4,
+      0.42765
+    ],
+    "file": "portable/steppehall/medallion.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Painted sun panel",
+    "pivot": "ground",
+    "preview": "previews/steppehall/medallion.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "70ab1427712082c89eb84791c7f131c936a4e557e688f8e5492f778e88c79751",
+    "sockets_m": {},
+    "source": "source/steppehall.py#medallion",
+    "style": "stylized-low-poly",
+    "subcategory": "medallion",
+    "tags": [
+      "wall"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "village",
+      "sun"
+    ],
+    "triangles": 688,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "steppehall.rest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.61884,
+        0.0,
+        -0.331
+      ],
+      [
+        0.61884,
+        0.442,
+        0.331
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.221,
+          0
+        ],
+        "size": [
+          1.179,
+          0.442,
+          0.643
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lapis banded footrest from Painted Steppe Meeting House Bays",
+    "dimensions_m": [
+      1.23768,
+      0.442,
+      0.662
+    ],
+    "file": "portable/steppehall/rest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lapis banded footrest",
+    "pivot": "ground",
+    "preview": "previews/steppehall/rest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ff58306076fedd32d77aabb2351c45d30f024051c5907af1376d872e743de19c",
+    "sockets_m": {},
+    "source": "source/steppehall.py#rest",
+    "style": "stylized-low-poly",
+    "subcategory": "rest",
+    "tags": [
+      "seat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "village",
+      "sun"
+    ],
+    "triangles": 140,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "steppehall.trim": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2455
+      ],
+      [
+        1.5,
+        0.35,
+        0.275
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.175,
+          0
+        ],
+        "size": [
+          3,
+          0.35,
+          0.491
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Parapet border from Painted Steppe Meeting House Bays",
+    "dimensions_m": [
+      3.0,
+      0.35,
+      0.5205
+    ],
+    "file": "portable/steppehall/trim.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Parapet border",
+    "pivot": "ground",
+    "preview": "previews/steppehall/trim.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e200525aecd613738c7146dd6cacdac14f4b59b19f24a9870bfb93170f159171",
+    "sockets_m": {},
+    "source": "source/steppehall.py#trim",
+    "style": "stylized-low-poly",
+    "subcategory": "trim",
+    "tags": [
+      "trim"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "village",
+      "sun"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "steppehall.votive": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.289,
+        0,
+        -0.289
+      ],
+      [
+        0.289,
+        1.554,
+        0.289
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.777,
+          0
+        ],
+        "size": [
+          0.568,
+          1.554,
+          0.568
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Votive beacon from Painted Steppe Meeting House Bays",
+    "dimensions_m": [
+      0.578,
+      1.554,
+      0.578
+    ],
+    "file": "portable/steppehall/votive.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Votive beacon",
+    "pivot": "ground",
+    "preview": "previews/steppehall/votive.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "70ae98f4b647581c8f2dd746d539d253f8085b2806a1feb12c77e44b72c61d05",
+    "sockets_m": {},
+    "source": "source/steppehall.py#votive",
+    "style": "stylized-low-poly",
+    "subcategory": "votive",
+    "tags": [
+      "lantern"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "painted",
+      "village",
+      "sun"
+    ],
+    "triangles": 148,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
