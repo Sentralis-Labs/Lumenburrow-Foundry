@@ -21,7 +21,7 @@ def water():
 
 
 def hummock(x,y,w,d,h,c):
-    rings([(x,y,.218,w,d),(x,y,h-.046,w*.93,d*.91),(x,y,h,w*.673,d*.71)],c,8)
+    rings([(x,y,.218,w,d),(x,y,h-.046,w*.93,d*.91),(x,y,h,w*.673,d*.71)],c,6)
 
 
 def path():
@@ -54,9 +54,9 @@ def chain():
     for s in (-1,1):
         for i in range(3):
             x = i-.963
-            hummock(x,s*.979,.433,.391,.257,28)
+            hummock(x,s*.989,.433,.391,.257,28)
             for a in (0,1.6,3.14,4.72):
-                hummock(x+.337*cos(a),s*.979+.327*sin(a),.104,.145,.327+i*.042,26+i%2)
+                hummock(x+.337*cos(a),s*.989+.327*sin(a),.104,.145,.327+i*.042,26+i%2)
 
 
 def divide():
