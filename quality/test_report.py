@@ -12,6 +12,11 @@ class Report(unittest.TestCase):
         _, cls.key, cls.model = next(x for x in rows() if x[2]["file"].endswith(".glb"))
         _, _, cls.pixel = next(x for x in rows() if x[2]["file"].endswith(".png"))
 
+    def test_hand_tool_profile(self):
+        self.assertEqual(profile({"file": "rake.glb", "category": "tool"}), "static")
+        with self.assertRaises(KeyError):
+            profile({"file": "rake.png", "category": "tool"})
+
     def test_nested_output(self):
         import tempfile
         from pathlib import Path

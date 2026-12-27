@@ -79,7 +79,7 @@ def verify(rule, func, guidance):
     return finding(rule, "passed")
 
 MODEL_TYPES = set("furniture animal structure workshop vegetation vehicle food equipment signage "
-                  "storage pottery lighting character street rural garden agriculture".split())
+                  "storage pottery lighting character street rural garden agriculture tool".split())
 PIXEL_TYPES = {"icon": "icon", "sprite": "sprite", "character": "sprite",
                "tile": "tile", "terrain": "tile"}
 
