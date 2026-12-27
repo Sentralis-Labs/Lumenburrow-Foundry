@@ -59,9 +59,9 @@ jobs:
           path=Path("build")/(mode+"-v0.1.0-showcase.png")
           path.write_bytes(compact(Path("build/play"+mode+"/review.png").read_bytes()))
           check(path)
+          assert path.read_bytes() == (Path('showcase') / path.name).read_bytes(), 'Review the new game capture'
           PY
           done
-          for file in build/*-showcase.png; do echo "PNG $file"; base64 -w 2048 "$file"; echo; echo "ENDPNG"; done
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
         with:
           name: fieldgames-v0.1.0

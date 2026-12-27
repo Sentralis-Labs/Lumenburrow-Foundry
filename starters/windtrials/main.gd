@@ -135,8 +135,10 @@ func verify() -> void:
     assert(scores.size() == 1)
     press(KEY_R)
     for i in range(6):
-        var wanted := target_x(elapsed + 1.5) - drift()
-        advance(1.0, (wanted - aim) / 370.0)
+        var wanted := target_x(elapsed + 2.5) - drift()
+        for tick in range(120):
+            var direction := signf(wanted - aim) if absf(wanted - aim) > 3.1 else 0.0
+            advance(1.0 / 60.0, direction)
         press(KEY_SPACE)
         advance(0.5, 0)
     assert(points == 60 and scores.size() == 6)
