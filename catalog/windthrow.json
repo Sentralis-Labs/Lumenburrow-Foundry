@@ -1,0 +1,570 @@
+{
+  "windthrow.canopy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.03557,
+        0,
+        -1.17586
+      ],
+      [
+        1.224,
+        1.88394,
+        1.17586
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.845,
+          0
+        ],
+        "size": [
+          2.06,
+          1.69,
+          2.06
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fallen leaf canopy from Windfall Barriers and Hanging Limbs",
+    "dimensions_m": [
+      2.25957,
+      1.88394,
+      2.35172
+    ],
+    "file": "portable/windthrow/canopy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fallen leaf canopy",
+    "pivot": "ground",
+    "preview": "previews/windthrow/canopy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ad3db63b2206c799ca6e86e170dafc785b561e8ac95f5776b47c50a4dfe7364d",
+    "sockets_m": {},
+    "source": "source/windthrow.py#canopy",
+    "style": "stylized-low-poly",
+    "subcategory": "canopy",
+    "tags": [
+      "crown"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "woodland",
+      "habitat"
+    ],
+    "triangles": 620,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windthrow.comb": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.28452,
+        0,
+        -0.47228
+      ],
+      [
+        1.32099,
+        1.80281,
+        0.45503
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.73,
+          0
+        ],
+        "size": [
+          2.31,
+          1.46,
+          0.92
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Snapped limb comb from Windfall Barriers and Hanging Limbs",
+    "dimensions_m": [
+      2.60551,
+      1.80281,
+      0.92731
+    ],
+    "file": "portable/windthrow/comb.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Snapped limb comb",
+    "pivot": "ground",
+    "preview": "previews/windthrow/comb.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "37c0cc6116f35475882fbee69cf74b0085b6e22cd5fbf728acc06172c7fba708",
+    "sockets_m": {},
+    "source": "source/windthrow.py#comb",
+    "style": "stylized-low-poly",
+    "subcategory": "comb",
+    "tags": [
+      "snag"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "woodland",
+      "habitat"
+    ],
+    "triangles": 552,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windthrow.cross": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.39441,
+        0,
+        -0.68767
+      ],
+      [
+        1.39441,
+        1.69817,
+        0.68767
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.79,
+          0
+        ],
+        "size": [
+          2.22,
+          1.58,
+          0.86
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crossed crown snag from Windfall Barriers and Hanging Limbs",
+    "dimensions_m": [
+      2.78882,
+      1.69817,
+      1.37534
+    ],
+    "file": "portable/windthrow/cross.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crossed crown snag",
+    "pivot": "ground",
+    "preview": "previews/windthrow/cross.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c027218cd11c2d0e7a7e097eb634f1878b8713520efeca93d9a3e09422903d4f",
+    "sockets_m": {},
+    "source": "source/windthrow.py#cross",
+    "style": "stylized-low-poly",
+    "subcategory": "cross",
+    "tags": [
+      "barrier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "woodland",
+      "habitat"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windthrow.fan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.13154,
+        0,
+        -1.23215
+      ],
+      [
+        1.20636,
+        1.89649,
+        1.22749
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.78,
+          0
+        ],
+        "size": [
+          1.87,
+          1.56,
+          1.95
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Radial deadfall knot from Windfall Barriers and Hanging Limbs",
+    "dimensions_m": [
+      2.3379,
+      1.89649,
+      2.45964
+    ],
+    "file": "portable/windthrow/fan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Radial deadfall knot",
+    "pivot": "ground",
+    "preview": "previews/windthrow/fan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9ed49a942a3b73dc6a18f087a0ca64623e132bc88ce544d826f3388e182d4c9b",
+    "sockets_m": {},
+    "source": "source/windthrow.py#fan",
+    "style": "stylized-low-poly",
+    "subcategory": "fan",
+    "tags": [
+      "tangle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "woodland",
+      "habitat"
+    ],
+    "triangles": 520,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windthrow.hung": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.28318,
+        0,
+        -0.41918
+      ],
+      [
+        1.46,
+        2.50109,
+        0.46991
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.165,
+          0
+        ],
+        "size": [
+          2.21,
+          2.33,
+          0.72
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Suspended leafy bough from Windfall Barriers and Hanging Limbs",
+    "dimensions_m": [
+      2.74318,
+      2.50109,
+      0.88909
+    ],
+    "file": "portable/windthrow/hung.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Suspended leafy bough",
+    "pivot": "ground",
+    "preview": "previews/windthrow/hung.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cc1943a63c9919aff5c3d3c612b7cd3e854547076655e15a6ea9a72467c06e0d",
+    "sockets_m": {},
+    "source": "source/windthrow.py#hung",
+    "style": "stylized-low-poly",
+    "subcategory": "hung",
+    "tags": [
+      "branch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "woodland",
+      "habitat"
+    ],
+    "triangles": 448,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windthrow.jam": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.28234,
+        0,
+        -0.67326
+      ],
+      [
+        1.28234,
+        1.50621,
+        0.61263
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.72,
+          0
+        ],
+        "size": [
+          2.33,
+          1.44,
+          0.93
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Storm timber jam from Windfall Barriers and Hanging Limbs",
+    "dimensions_m": [
+      2.56468,
+      1.50621,
+      1.28589
+    ],
+    "file": "portable/windthrow/jam.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Storm timber jam",
+    "pivot": "ground",
+    "preview": "previews/windthrow/jam.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f02b95ee36fa7844a9e95bd44767b133786ab9985ec27755b2bb7d032d76ac69",
+    "sockets_m": {},
+    "source": "source/windthrow.py#jam",
+    "style": "stylized-low-poly",
+    "subcategory": "jam",
+    "tags": [
+      "pile"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "woodland",
+      "habitat"
+    ],
+    "triangles": 528,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windthrow.pinned": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.30869,
+        0,
+        -0.59373
+      ],
+      [
+        1.347,
+        1.18569,
+        0.59373
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.56,
+          0
+        ],
+        "size": [
+          2.44,
+          1.12,
+          1.08
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rock pinned trunk from Windfall Barriers and Hanging Limbs",
+    "dimensions_m": [
+      2.65569,
+      1.18569,
+      1.18746
+    ],
+    "file": "portable/windthrow/pinned.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rock pinned trunk",
+    "pivot": "ground",
+    "preview": "previews/windthrow/pinned.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4e7d5288b3c85629c3f1e2536e7f299d39322f067277e6aca7b3c958cf284187",
+    "sockets_m": {},
+    "source": "source/windthrow.py#pinned",
+    "style": "stylized-low-poly",
+    "subcategory": "pinned",
+    "tags": [
+      "stone"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "woodland",
+      "habitat"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "windthrow.shear": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.23898,
+        0,
+        -0.55798
+      ],
+      [
+        1.28236,
+        1.67563,
+        0.628
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.695,
+          0
+        ],
+        "size": [
+          2.07,
+          1.39,
+          0.96
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sheared trunk hinge from Windfall Barriers and Hanging Limbs",
+    "dimensions_m": [
+      2.52134,
+      1.67563,
+      1.18598
+    ],
+    "file": "portable/windthrow/shear.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sheared trunk hinge",
+    "pivot": "ground",
+    "preview": "previews/windthrow/shear.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6df032de413b532b7e0f470c3f64d9c3231d22cbb6d65b9d261d516e41ce058b",
+    "sockets_m": {},
+    "source": "source/windthrow.py#shear",
+    "style": "stylized-low-poly",
+    "subcategory": "shear",
+    "tags": [
+      "splinter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "forest",
+      "woodland",
+      "habitat"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

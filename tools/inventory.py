@@ -460,6 +460,22 @@ saltleaf
 dunerush
 wadernest
 tidetrack
+nursetrunk
+rootplate
+hollowden
+rotwood
+barkfall
+shelfcap
+woodholes
+windthrow
+orchdrip
+rootbasin
+graftyard
+stockrow
+frostwrap
+fruitcloak
+scioncase
+treebrace
 snowlab
 galeprobe
 grainhex
@@ -1107,6 +1123,22 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "treebrace": ("treebrace.json", "0.1.0"),
+    "scioncase": ("scioncase.json", "0.1.0"),
+    "fruitcloak": ("fruitcloak.json", "0.1.0"),
+    "frostwrap": ("frostwrap.json", "0.1.0"),
+    "stockrow": ("stockrow.json", "0.1.0"),
+    "graftyard": ("graftyard.json", "0.1.0"),
+    "rootbasin": ("rootbasin.json", "0.1.0"),
+    "orchdrip": ("orchdrip.json", "0.1.0"),
+    "windthrow": ("windthrow.json", "0.1.0"),
+    "woodholes": ("woodholes.json", "0.1.0"),
+    "shelfcap": ("shelfcap.json", "0.1.0"),
+    "barkfall": ("barkfall.json", "0.1.0"),
+    "rotwood": ("rotwood.json", "0.1.0"),
+    "hollowden": ("hollowden.json", "0.1.0"),
+    "rootplate": ("rootplate.json", "0.1.0"),
+    "nursetrunk": ("nursetrunk.json", "0.1.0"),
     "tidetrack": ("tidetrack.json", "0.1.0"),
     "wadernest": ("wadernest.json", "0.1.0"),
     "dunerush": ("dunerush.json", "0.1.0"),

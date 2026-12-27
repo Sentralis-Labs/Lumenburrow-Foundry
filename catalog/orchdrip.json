@@ -1,0 +1,577 @@
+{
+  "orchdrip.bleeder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.20543
+      ],
+      [
+        0.75,
+        1.331,
+        0.20543
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.633,
+          0
+        ],
+        "size": [
+          0.324,
+          1.266,
+          0.302
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Air bleed riser from Orchard Drip Manifolds and Row Feeds",
+    "dimensions_m": [
+      1.5,
+      1.331,
+      0.41086
+    ],
+    "file": "portable/orchdrip/bleeder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Air bleed riser",
+    "pivot": "ground",
+    "preview": "previews/orchdrip/bleeder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4dfda8a4e4a386f18a7677228ca3e8c3861b40197066a489b795622b29c1c6e1",
+    "sockets_m": {},
+    "source": "source/orchdrip.py#bleeder",
+    "style": "stylized-low-poly",
+    "subcategory": "bleeder",
+    "tags": [
+      "vent",
+      "cap"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "farm",
+      "irrigation"
+    ],
+    "triangles": 376,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orchdrip.bypass": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.1585
+      ],
+      [
+        0.75,
+        1.06056,
+        0.17671
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.484,
+          0
+        ],
+        "size": [
+          0.858,
+          0.968,
+          0.269
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Isolation bypass wheel from Orchard Drip Manifolds and Row Feeds",
+    "dimensions_m": [
+      1.5,
+      1.06056,
+      0.33521
+    ],
+    "file": "portable/orchdrip/bypass.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Isolation bypass wheel",
+    "pivot": "ground",
+    "preview": "previews/orchdrip/bypass.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1d2506c1bc5ced8f39767ed1e133aff90b9f29383a79e6e807f69cfc2f46fe6f",
+    "sockets_m": {},
+    "source": "source/orchdrip.py#bypass",
+    "style": "stylized-low-poly",
+    "subcategory": "bypass",
+    "tags": [
+      "bypass",
+      "valve"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "farm",
+      "irrigation"
+    ],
+    "triangles": 500,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orchdrip.dropper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.1585
+      ],
+      [
+        0.75,
+        1.123,
+        0.439
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.536,
+          0
+        ],
+        "size": [
+          0.847,
+          1.072,
+          0.398
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hanging twin drip heads from Orchard Drip Manifolds and Row Feeds",
+    "dimensions_m": [
+      1.5,
+      1.123,
+      0.5975
+    ],
+    "file": "portable/orchdrip/dropper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hanging twin drip heads",
+    "pivot": "ground",
+    "preview": "previews/orchdrip/dropper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c7f9e92a404f2370cb9188b76434cd0d1f43b79213342cc557a4e10fc9b36bd5",
+    "sockets_m": {},
+    "source": "source/orchdrip.py#dropper",
+    "style": "stylized-low-poly",
+    "subcategory": "dropper",
+    "tags": [
+      "sample",
+      "outlets"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "farm",
+      "irrigation"
+    ],
+    "triangles": 336,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orchdrip.filterpot": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.28151
+      ],
+      [
+        0.75,
+        1.1155,
+        0.28151
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5155,
+          0
+        ],
+        "size": [
+          0.552,
+          1.031,
+          0.518
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mesh filter housing from Orchard Drip Manifolds and Row Feeds",
+    "dimensions_m": [
+      1.5,
+      1.1155,
+      0.56302
+    ],
+    "file": "portable/orchdrip/filterpot.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mesh filter housing",
+    "pivot": "ground",
+    "preview": "previews/orchdrip/filterpot.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8d1430af4199cf8a3eda1ef7bbb14d5af309f82d9cae1b1fa7c5fb9210a8643e",
+    "sockets_m": {},
+    "source": "source/orchdrip.py#filterpot",
+    "style": "stylized-low-poly",
+    "subcategory": "filterpot",
+    "tags": [
+      "strainer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "farm",
+      "irrigation"
+    ],
+    "triangles": 388,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orchdrip.flush": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.3103
+      ],
+      [
+        0.75,
+        0.74026,
+        0.5225
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.321,
+          0
+        ],
+        "size": [
+          0.773,
+          0.642,
+          0.512
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flush return catcher from Orchard Drip Manifolds and Row Feeds",
+    "dimensions_m": [
+      1.5,
+      0.74026,
+      0.8328
+    ],
+    "file": "portable/orchdrip/flush.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flush return catcher",
+    "pivot": "ground",
+    "preview": "previews/orchdrip/flush.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "722102a78b2898192bd346b948506c7be614b7e5ecab20ce6720b953035f20af",
+    "sockets_m": {},
+    "source": "source/orchdrip.py#flush",
+    "style": "stylized-low-poly",
+    "subcategory": "flush",
+    "tags": [
+      "tail",
+      "drain"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "farm",
+      "irrigation"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orchdrip.header": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.44509
+      ],
+      [
+        0.75,
+        1.647,
+        0.44509
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7735,
+          0
+        ],
+        "size": [
+          0.78,
+          1.547,
+          0.744
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gravity feed cistern from Orchard Drip Manifolds and Row Feeds",
+    "dimensions_m": [
+      1.5,
+      1.647,
+      0.89018
+    ],
+    "file": "portable/orchdrip/header.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gravity feed cistern",
+    "pivot": "ground",
+    "preview": "previews/orchdrip/header.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "72498a5a31958d43725d2cd070254d3acfea2a1762f26e933136372e0f28d83f",
+    "sockets_m": {},
+    "source": "source/orchdrip.py#header",
+    "style": "stylized-low-poly",
+    "subcategory": "header",
+    "tags": [
+      "header",
+      "tank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "farm",
+      "irrigation"
+    ],
+    "triangles": 392,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orchdrip.manifold": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.1585
+      ],
+      [
+        0.75,
+        0.525,
+        0.50878
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.2405,
+          0
+        ],
+        "size": [
+          1.192,
+          0.481,
+          0.582
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Five port manifold from Orchard Drip Manifolds and Row Feeds",
+    "dimensions_m": [
+      1.5,
+      0.525,
+      0.66728
+    ],
+    "file": "portable/orchdrip/manifold.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Five port manifold",
+    "pivot": "ground",
+    "preview": "previews/orchdrip/manifold.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4137ef9d67a6c3cf4c909f72a1c8cad3fbf2dd489e6703e936ad34c8037e59cf",
+    "sockets_m": {},
+    "source": "source/orchdrip.py#manifold",
+    "style": "stylized-low-poly",
+    "subcategory": "manifold",
+    "tags": [
+      "row",
+      "outlet"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "farm",
+      "irrigation"
+    ],
+    "triangles": 532,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "orchdrip.meter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.75,
+        0.0,
+        -0.18231
+      ],
+      [
+        0.75,
+        1.16116,
+        0.221
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5315,
+          0
+        ],
+        "size": [
+          0.557,
+          1.063,
+          0.34
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flow indicator dial from Orchard Drip Manifolds and Row Feeds",
+    "dimensions_m": [
+      1.5,
+      1.16116,
+      0.40331
+    ],
+    "file": "portable/orchdrip/meter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flow indicator dial",
+    "pivot": "ground",
+    "preview": "previews/orchdrip/meter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0b8917e2e5cd4aac43e15fe056af5912676a7f118f3b3135e76bc4fe6b3b0527",
+    "sockets_m": {},
+    "source": "source/orchdrip.py#meter",
+    "style": "stylized-low-poly",
+    "subcategory": "meter",
+    "tags": [
+      "feed",
+      "gauge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "orchard",
+      "farm",
+      "irrigation"
+    ],
+    "triangles": 410,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -1023,3 +1023,19 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Dune Grasses and Runners | source/dunerush.py, source/mesh.py | Original AI-assisted coastal dune habitat. No third-party material. |
 | Dune Shorebirds and Nest Scrapes | source/wadernest.py, source/mesh.py | Original AI-assisted coastal dune habitat. No third-party material. |
 | Shorebird Tracks and Feeding Signs | source/tidetrack.py, source/mesh.py | Original AI-assisted coastal dune habitat. No third-party material. |
+| Giant Nurse Trunk Walks and Canopy Gaps | source/nursetrunk.py, source/mesh.py | Original AI-assisted windthrown forest habitat. No third-party material. |
+| Windthrow Root Plates and Soil Profiles | source/rootplate.py, source/mesh.py | Original AI-assisted windthrown forest habitat. No third-party material. |
+| Hollow Trunk Shelters | source/hollowden.py, source/mesh.py | Original AI-assisted windthrown forest habitat. No third-party material. |
+| Log Decay and Wet Cavities | source/rotwood.py, source/mesh.py | Original AI-assisted windthrown forest habitat. No third-party material. |
+| Bark Fragments and Insect Galleries | source/barkfall.py, source/mesh.py | Original AI-assisted windthrown forest habitat. No third-party material. |
+| Shelf Fungi and Rotting Wood Flora | source/shelfcap.py, source/mesh.py | Original AI-assisted windthrown forest habitat. No third-party material. |
+| Forest Roost Cavities and Perches | source/woodholes.py, source/mesh.py | Original AI-assisted windthrown forest habitat. No third-party material. |
+| Windfall Barriers and Hanging Limbs | source/windthrow.py, source/mesh.py | Original AI-assisted windthrown forest habitat. No third-party material. |
+| Orchard Drip Manifolds and Row Feeds | source/orchdrip.py, source/mesh.py | Original AI-assisted orchard nursery fittings. No third-party material. |
+| Orchard Root Basins and Subsoil Water Control | source/rootbasin.py, source/mesh.py | Original AI-assisted orchard nursery fittings. No third-party material. |
+| Outdoor Grafting Yard | source/graftyard.py, source/mesh.py | Original AI-assisted orchard nursery fittings. No third-party material. |
+| Nursery Spacing and Transplant Fixtures | source/stockrow.py, source/mesh.py | Original AI-assisted orchard nursery fittings. No third-party material. |
+| Winter Orchard Trunk Guards | source/frostwrap.py, source/mesh.py | Original AI-assisted orchard nursery fittings. No third-party material. |
+| Orchard Wind and Wildlife Covers | source/fruitcloak.py, source/mesh.py | Original AI-assisted orchard nursery fittings. No third-party material. |
+| Orchard Scion Storage and Records | source/scioncase.py, source/mesh.py | Original AI-assisted orchard nursery fittings. No third-party material. |
+| Orchard Limb Supports and Braces | source/treebrace.py, source/mesh.py | Original AI-assisted orchard nursery fittings. No third-party material. |
