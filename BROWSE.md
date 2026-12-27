@@ -6,17 +6,17 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [87](#animals-and-characters-3d) | [52](#animals-and-characters-2d) |
+| [Animals and characters](#animals-and-characters) | [89](#animals-and-characters-3d) | [52](#animals-and-characters-2d) |
 | [Architecture and interiors](#architecture-and-interiors) | [123](#architecture-and-interiors-3d) | [24](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [26](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [57](#caves-and-mining-3d) | [12](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [75](#crafts-and-workshops-3d) | [33](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [86](#fantasy-and-magic-3d) | [51](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [109](#farms-and-food-production-3d) | [44](#farms-and-food-production-2d) |
-| [Landscapes and trails](#landscapes-and-trails) | [51](#landscapes-and-trails-3d) | [28](#landscapes-and-trails-2d) |
+| [Landscapes and trails](#landscapes-and-trails) | [61](#landscapes-and-trails-3d) | [28](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [50](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [30](#music-and-festivals-3d) | [12](#music-and-festivals-2d) |
-| [Plants and gardens](#plants-and-gardens) | [57](#plants-and-gardens-3d) | [21](#plants-and-gardens-2d) |
+| [Plants and gardens](#plants-and-gardens) | [61](#plants-and-gardens-3d) | [21](#plants-and-gardens-2d) |
 | [Public services and utilities](#public-services-and-utilities) | [77](#public-services-and-utilities-3d) | [19](#public-services-and-utilities-2d) |
 | [Roads and transportation](#roads-and-transportation) | [66](#roads-and-transportation-3d) | [23](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [49](#shops-and-hospitality-3d) | [25](#shops-and-hospitality-2d) |
@@ -66,6 +66,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cozy Red Squirrels](showcase/tufttail-v0.1.0-contact-sheet.png) | [Models](portable/tufttail) | [Guide](docs/TUFTTAIL.md) |
 | [Cozy River Otters](showcase/brookpaws-v0.1.0-contact-sheet.png) | [Models](portable/brookpaws) | [Guide](docs/BROOKPAWS.md) |
 | [Dog Sled Camp](showcase/pawstation-v0.1.0-contact-sheet.png) | [Models](portable/pawstation) | [Guide](docs/PAWSTATION.md) |
+| [Dune Shorebirds and Nest Scrapes](showcase/wadernest-v0.1.0-contact-sheet.png) | [Models](portable/wadernest) | [Guide](docs/WADERNEST.md) |
 | [Falconry Shelter and Equipment](showcase/jessvale-v0.1.0-contact-sheet.png) | [Models](portable/jessvale) | [Guide](docs/JESSVALE.md) |
 | [Fantasy Pollinating Insects](showcase/flutterrest-v0.1.0-contact-sheet.png) | [Models](portable/flutterrest) | [Guide](docs/FLUTTERREST.md) |
 | [Fantasy Pond Amphibians](showcase/peepbank-v0.1.0-contact-sheet.png) | [Models](portable/peepbank) | [Guide](docs/PEEPBANK.md) |
@@ -101,6 +102,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Salt Cave Creatures](showcase/roseling-v0.1.0-contact-sheet.png) | [Models](portable/roseling) | [Guide](docs/ROSELING.md) |
 | [Savanna Herd Animals](showcase/plainstride-v0.1.0-contact-sheet.png) | [Models](portable/plainstride) | [Guide](docs/PLAINSTRIDE.md) |
 | [Savanna Predators and Birds](showcase/grasshunt-v0.1.0-contact-sheet.png) | [Models](portable/grasshunt) | [Guide](docs/GRASSHUNT.md) |
+| [Shorebird Tracks and Feeding Signs](showcase/tidetrack-v0.1.0-contact-sheet.png) | [Models](portable/tidetrack) | [Guide](docs/TIDETRACK.md) |
 | [Southern Ocean Wildlife](showcase/australis-v0.1.0-contact-sheet.png) | [Models](portable/australis) | [Guide](docs/AUSTRALIS.md) |
 | [Stylized Abyssal Jellyfish](showcase/silkbell-v0.1.0-contact-sheet.png) | [Models](portable/silkbell) | [Guide](docs/SILKBELL.md) |
 | [Stylized North Atlantic Seabirds](showcase/aeriecliff-v0.1.0-contact-sheet.png) | [Models](portable/aeriecliff) | [Guide](docs/AERIECLIFF.md) |
@@ -969,8 +971,12 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Coastal Stairs and Rock Arch](showcase/spindrift-v0.1.0-contact-sheet.png) | [Models](portable/spindrift) | [Guide](docs/SPINDRIFT.md) |
 | [Desert Caravan Equipment](showcase/saffronway-v0.1.0-contact-sheet.png) | [Models](portable/saffronway) | [Guide](docs/SAFFRONWAY.md) |
 | [Desert Signal Markers](showcase/sunvane-v0.1.0-contact-sheet.png) | [Models](portable/sunvane) | [Guide](docs/SUNVANE.md) |
+| [Drain Plugs and Rewetting Fixtures](showcase/moorplug-v0.1.0-contact-sheet.png) | [Models](portable/moorplug) | [Guide](docs/MOORPLUG.md) |
+| [Dune Brush Stabilizers](showcase/dunecrib-v0.1.0-contact-sheet.png) | [Models](portable/dunecrib) | [Guide](docs/DUNECRIB.md) |
 | [Earth and Fieldstone Terrain](showcase/hillfold-v0.1.0-contact-sheet.png) | [Models](portable/hillfold) | [Guide](docs/HILLFOLD.md) |
+| [Elevated Dune Access](showcase/boardrise-v0.1.0-contact-sheet.png) | [Models](portable/boardrise) | [Guide](docs/BOARDRISE.md) |
 | [Elevated Ravine Crossings](showcase/hightread-v0.1.0-contact-sheet.png) | [Models](portable/hightread) | [Guide](docs/HIGHTREAD.md) |
+| [Floating Peat Mats and Quaking Bog](showcase/fenraft-v0.1.0-contact-sheet.png) | [Models](portable/fenraft) | [Guide](docs/FENRAFT.md) |
 | [Frozen Hot Spring Terraces](showcase/opalrime-v0.1.0-contact-sheet.png) | [Models](portable/opalrime) | [Guide](docs/OPALRIME.md) |
 | [Glacial Runoff Crossings](showcase/meltarch-v0.1.0-contact-sheet.png) | [Models](portable/meltarch) | [Guide](docs/MELTARCH.md) |
 | [Hillside Caravan Tents](showcase/hearthstride-v0.1.0-contact-sheet.png) | [Models](portable/hearthstride) | [Guide](docs/HEARTHSTRIDE.md) |
@@ -980,11 +986,13 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Mountain Pass Supply Caches](showcase/ridgecache-v0.1.0-contact-sheet.png) | [Models](portable/ridgecache) | [Guide](docs/RIDGECACHE.md) |
 | [Mountain Rockfall Cribs and Catchments](showcase/talusworks-v0.1.0-contact-sheet.png) | [Models](portable/talusworks) | [Guide](docs/TALUSWORKS.md) |
 | [Open Avalanche Gallery and Snow Deflectors](showcase/snowshed-v0.1.0-contact-sheet.png) | [Models](portable/snowshed) | [Guide](docs/SNOWSHED.md) |
+| [Peat Bank Slump and Regeneration](showcase/sodbank-v0.1.0-contact-sheet.png) | [Models](portable/sodbank) | [Guide](docs/SODBANK.md) |
 | [Peat Banks and Trench Crossing](showcase/moorcut-v0.1.0-contact-sheet.png) | [Models](portable/moorcut) | [Guide](docs/MOORCUT.md) |
 | [Prehistoric Winter Camp](showcase/ivorycamp-v0.1.0-contact-sheet.png) | [Models](portable/ivorycamp) | [Guide](docs/IVORYCAMP.md) |
 | [Rainforest Rope Crossing](showcase/vinespan-v0.1.0-contact-sheet.png) | [Models](portable/vinespan) | [Guide](docs/VINESPAN.md) |
 | [Red Rock Livestock Trail](showcase/droverbell-v0.1.0-contact-sheet.png) | [Models](portable/droverbell) | [Guide](docs/DROVERBELL.md) |
 | [Redwood Tree Lookout](showcase/needleway-v0.1.0-contact-sheet.png) | [Models](portable/needleway) | [Guide](docs/NEEDLEWAY.md) |
+| [Reed Cutting and Dressing Tools](showcase/reedhook-v0.1.0-contact-sheet.png) | [Models](portable/reedhook) | [Guide](docs/REEDHOOK.md) |
 | [Riverbank Stepping Stones](showcase/rushford-v0.1.0-contact-sheet.png) | [Models](portable/rushford) | [Guide](docs/RUSHFORD.md) |
 | [Roadside Rest Stop](showcase/wayside-v0.1.0-contact-sheet.png) | [Models](portable/wayside) | [Guide](docs/WAYSIDE.md) |
 | [Ruined Aqueduct](showcase/vaultwater-v0.1.0-contact-sheet.png) | [Models](portable/vaultwater) | [Guide](docs/VAULTWATER.md) |
@@ -993,9 +1001,11 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Sandworm Desert Crossing](showcase/dunetrace-v0.1.0-contact-sheet.png) | [Models](portable/dunetrace) | [Guide](docs/DUNETRACE.md) |
 | [Savanna Waterhole](showcase/ochrepool-v0.1.0-contact-sheet.png) | [Models](portable/ochrepool) | [Guide](docs/OCHREPOOL.md) |
 | [Seaside Promenade Modules](showcase/tidestrip-v0.1.0-contact-sheet.png) | [Models](portable/tidestrip) | [Guide](docs/TIDESTRIP.md) |
+| [Seasonal Dune Hollows and Salt Pans](showcase/duneslack-v0.1.0-contact-sheet.png) | [Models](portable/duneslack) | [Guide](docs/DUNESLACK.md) |
 | [Snow Drift Barriers and Slope Retention](showcase/driftguard-v0.1.0-contact-sheet.png) | [Models](portable/driftguard) | [Guide](docs/DRIFTGUARD.md) |
 | [Snowy Mountain Checkpoint](showcase/rimewatch-v0.1.0-contact-sheet.png) | [Models](portable/rimewatch) | [Guide](docs/RIMEWATCH.md) |
 | [Snowy Mountain Trail](showcase/rimeswitch-v0.1.0-contact-sheet.png) | [Models](portable/rimeswitch) | [Guide](docs/RIMESWITCH.md) |
+| [Sphagnum Pools and Wet Hollows](showcase/poolmoss-v0.1.0-contact-sheet.png) | [Models](portable/poolmoss) | [Guide](docs/POOLMOSS.md) |
 | [Stone Switchback Trail](showcase/shalewind-v0.1.0-contact-sheet.png) | [Models](portable/shalewind) | [Guide](docs/SHALEWIND.md) |
 | [Stylized Fjord Sea Stacks](showcase/basaltbay-v0.1.0-contact-sheet.png) | [Models](portable/basaltbay) | [Guide](docs/BASALTBAY.md) |
 | [Stylized Geothermal Terraces](showcase/steamrim-v0.1.0-contact-sheet.png) | [Models](portable/steamrim) | [Guide](docs/STEAMRIM.md) |
@@ -1004,8 +1014,10 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Stylized Wind Carved Mesas](showcase/windmesa-v0.1.0-contact-sheet.png) | [Models](portable/windmesa) | [Guide](docs/WINDMESA.md) |
 | [Stylized Wind Temple Terraces](showcase/skycarve-v0.1.0-contact-sheet.png) | [Models](portable/skycarve) | [Guide](docs/SKYCARVE.md) |
 | [Sunken Lane and Farm Gates](showcase/bunlane-v0.1.0-contact-sheet.png) | [Models](portable/bunlane) | [Guide](docs/BUNLANE.md) |
+| [Thatching Reed Storage and Loading](showcase/rushbale-v0.1.0-contact-sheet.png) | [Models](portable/rushbale) | [Guide](docs/RUSHBALE.md) |
 | [Treetop Signal Station](showcase/branchwake-v0.1.0-contact-sheet.png) | [Models](portable/branchwake) | [Guide](docs/BRANCHWAKE.md) |
 | [Voxel Cycad Valley](showcase/cycadvale-v0.1.0-contact-sheet.png) | [Models](portable/cycadvale) | [Guide](docs/CYCADVALE.md) |
+| [Wind Carved Coastal Dune Faces](showcase/sandface-v0.1.0-contact-sheet.png) | [Models](portable/sandface) | [Guide](docs/SANDFACE.md) |
 | [Woodland Paths and Arches](showcase/boughway-v0.1.0-contact-sheet.png) | [Models](portable/boughway) | [Guide](docs/BOUGHWAY.md) |
 | [Woodland River Ford](showcase/dunford-v0.1.0-contact-sheet.png) | [Models](portable/dunford) | [Guide](docs/DUNFORD.md) |
 | [Woodland Stream Crossing](showcase/runwood-v0.1.0-contact-sheet.png) | [Models](portable/runwood) | [Guide](docs/RUNWOOD.md) |
@@ -1205,7 +1217,10 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Dry Grassland Plants](showcase/sunbark-v0.1.0-contact-sheet.png) | [Models](portable/sunbark) | [Guide](docs/SUNBARK.md) |
 | [Dry Woodland Root Arches and Erosion Pedestals](showcase/dryroots-v0.1.0-contact-sheet.png) | [Models](portable/dryroots) | [Guide](docs/DRYROOTS.md) |
 | [Dry Woodland Umbrella Trees and Spreading Crowns](showcase/drycrown-v0.1.0-contact-sheet.png) | [Models](portable/drycrown) | [Guide](docs/DRYCROWN.md) |
+| [Dune Grasses and Runners](showcase/dunerush-v0.1.0-contact-sheet.png) | [Models](portable/dunerush) | [Guide](docs/DUNERUSH.md) |
 | [Fantasy Herb Garden](showcase/violetwell-v0.1.0-contact-sheet.png) | [Models](portable/violetwell) | [Guide](docs/VIOLETWELL.md) |
+| [Fen Carr Shrubs and Wet Woodland](showcase/carrwood-v0.1.0-contact-sheet.png) | [Models](portable/carrwood) | [Guide](docs/CARRWOOD.md) |
+| [Fen Reeds and Sedge Beds](showcase/rushpatch-v0.1.0-contact-sheet.png) | [Models](portable/rushpatch) | [Guide](docs/RUSHPATCH.md) |
 | [Flowering Wisteria Trees](showcase/vinebell-v0.1.0-contact-sheet.png) | [Models](portable/vinebell) | [Guide](docs/VINEBELL.md) |
 | [Garden Topiary Sculptures](showcase/leafcourt-v0.1.0-contact-sheet.png) | [Models](portable/leafcourt) | [Guide](docs/LEAFCOURT.md) |
 | [Ginkgo Trees and Leaves](showcase/ginkgowalk-v0.1.0-contact-sheet.png) | [Models](portable/ginkgowalk) | [Guide](docs/GINKGOWALK.md) |
@@ -1229,6 +1244,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Riverbank Trees and Plants](showcase/oxbend-v0.1.0-contact-sheet.png) | [Models](portable/oxbend) | [Guide](docs/OXBEND.md) |
 | [Riverbank Vegetation](showcase/wispbank-v0.1.0-contact-sheet.png) | [Models](portable/wispbank) | [Guide](docs/WISPBANK.md) |
 | [Rooftop Hydroponic Greenhouse](showcase/roofsprig-v0.1.0-contact-sheet.png) | [Models](portable/roofsprig) | [Guide](docs/ROOFSPRIG.md) |
+| [Salt Tolerant Coastal Flowers](showcase/saltleaf-v0.1.0-contact-sheet.png) | [Models](portable/saltleaf) | [Guide](docs/SALTLEAF.md) |
 | [Stone Orchard Terraces](showcase/pipledge-v0.1.0-contact-sheet.png) | [Models](portable/pipledge) | [Guide](docs/PIPLEDGE.md) |
 | [Stylized Desert Succulents](showcase/sandbloom-v0.1.0-contact-sheet.png) | [Models](portable/sandbloom) | [Guide](docs/SANDBLOOM.md) |
 | [Temperate Hedgerow Plants](showcase/wrenbrake-v0.1.0-contact-sheet.png) | [Models](portable/wrenbrake) | [Guide](docs/WRENBRAKE.md) |

@@ -1,0 +1,682 @@
+{
+  "sodbank.coppice": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.79,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          -1
+        ],
+        "size": [
+          3,
+          0.36,
+          1
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.4005,
+          0.05500000000000005
+        ],
+        "size": [
+          2.821,
+          0.801,
+          1.11
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Willow stool margin from Peat Bank Slump and Regeneration",
+    "dimensions_m": [
+      3.0,
+      1.79,
+      3.0
+    ],
+    "file": "portable/sodbank/coppice.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Willow stool margin",
+    "pivot": "ground",
+    "preview": "previews/sodbank/coppice.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ea680afed32019364fefcaa30776096d12af3fb9137f1d41751a0ec1bf9c7487",
+    "sockets_m": {},
+    "source": "source/sodbank.py#coppice",
+    "style": "stylized-low-poly",
+    "subcategory": "coppice",
+    "tags": [
+      "regrowth",
+      "shoots"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "restoration",
+      "peat",
+      "bog"
+    ],
+    "triangles": 684,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sodbank.furrows": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.86104,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          -1
+        ],
+        "size": [
+          3,
+          0.36,
+          1
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.2205,
+          0.27349999999999997
+        ],
+        "size": [
+          2.821,
+          0.441,
+          1.547
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Planted peat ribs from Peat Bank Slump and Regeneration",
+    "dimensions_m": [
+      3.0,
+      0.86104,
+      3.0
+    ],
+    "file": "portable/sodbank/furrows.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Planted peat ribs",
+    "pivot": "ground",
+    "preview": "previews/sodbank/furrows.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "13866b9d19c2a705e1ee8a9602be97ede202ce7dafccf7a28d56c79378ccf836",
+    "sockets_m": {},
+    "source": "source/sodbank.py#furrows",
+    "style": "stylized-low-poly",
+    "subcategory": "furrows",
+    "tags": [
+      "sedge",
+      "rows"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "restoration",
+      "peat",
+      "bog"
+    ],
+    "triangles": 1248,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sodbank.mattress": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.13762,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          -1
+        ],
+        "size": [
+          3,
+          0.36,
+          1
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.2455,
+          0.22899999999999998
+        ],
+        "size": [
+          2.821,
+          0.491,
+          1.458
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Contour fiber mattress from Peat Bank Slump and Regeneration",
+    "dimensions_m": [
+      3.0,
+      1.13762,
+      3.0
+    ],
+    "file": "portable/sodbank/mattress.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Contour fiber mattress",
+    "pivot": "ground",
+    "preview": "previews/sodbank/mattress.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "50953a03f98c582b357aae4133e0d57db5b917b11dd79cc047b1c4b26da8262c",
+    "sockets_m": {},
+    "source": "source/sodbank.py#mattress",
+    "style": "stylized-low-poly",
+    "subcategory": "mattress",
+    "tags": [
+      "toe",
+      "rolls"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "restoration",
+      "peat",
+      "bog"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sodbank.peatfan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.41733,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          -1
+        ],
+        "size": [
+          3,
+          0.36,
+          1
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.252,
+          0.3095
+        ],
+        "size": [
+          2.821,
+          0.504,
+          1.619
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Washed peat fan from Peat Bank Slump and Regeneration",
+    "dimensions_m": [
+      3.0,
+      1.41733,
+      3.0
+    ],
+    "file": "portable/sodbank/peatfan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Washed peat fan",
+    "pivot": "ground",
+    "preview": "previews/sodbank/peatfan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2c63e9410ee6daa771a55d2795559d11cf6f5efca1b9ce4cbe830fcfdf24799a",
+    "sockets_m": {},
+    "source": "source/sodbank.py#peatfan",
+    "style": "stylized-low-poly",
+    "subcategory": "peatfan",
+    "tags": [
+      "erosion",
+      "deposits"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "restoration",
+      "peat",
+      "bog"
+    ],
+    "triangles": 984,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sodbank.rafts": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.87496,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          -1
+        ],
+        "size": [
+          3,
+          0.36,
+          1
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.251,
+          0.39
+        ],
+        "size": [
+          2.821,
+          0.502,
+          1.78
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Detached hummock ring from Peat Bank Slump and Regeneration",
+    "dimensions_m": [
+      3.0,
+      0.87496,
+      3.0
+    ],
+    "file": "portable/sodbank/rafts.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Detached hummock ring",
+    "pivot": "ground",
+    "preview": "previews/sodbank/rafts.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4c71bed18629181beaf84236efd0becbf117f9b4d294e5f15401d02e1e9ab0d0",
+    "sockets_m": {},
+    "source": "source/sodbank.py#rafts",
+    "style": "stylized-low-poly",
+    "subcategory": "rafts",
+    "tags": [
+      "scour",
+      "ring"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "restoration",
+      "peat",
+      "bog"
+    ],
+    "triangles": 904,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sodbank.slip": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.60958,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          -1
+        ],
+        "size": [
+          3,
+          0.36,
+          1
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.366,
+          0.20750000000000002
+        ],
+        "size": [
+          2.821,
+          0.732,
+          1.415
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rotated slump blocks from Peat Bank Slump and Regeneration",
+    "dimensions_m": [
+      3.0,
+      1.60958,
+      3.0
+    ],
+    "file": "portable/sodbank/slip.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rotated slump blocks",
+    "pivot": "ground",
+    "preview": "previews/sodbank/slip.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2aa37af7280801a53ce56eebbcb61ab32bdd4f43ffa119c1e5b1789dc3aef928",
+    "sockets_m": {},
+    "source": "source/sodbank.py#slip",
+    "style": "stylized-low-poly",
+    "subcategory": "slip",
+    "tags": [
+      "slip",
+      "peat"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "restoration",
+      "peat",
+      "bog"
+    ],
+    "triangles": 568,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sodbank.undercut": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.6478,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          -1
+        ],
+        "size": [
+          3,
+          0.36,
+          1
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.543,
+          -0.03999999999999998
+        ],
+        "size": [
+          2.821,
+          1.086,
+          0.92
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Exposed root lip from Peat Bank Slump and Regeneration",
+    "dimensions_m": [
+      3.0,
+      1.6478,
+      3.0
+    ],
+    "file": "portable/sodbank/undercut.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Exposed root lip",
+    "pivot": "ground",
+    "preview": "previews/sodbank/undercut.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "18e20617c8e290a4694fab6e7c02e67f16cd17bbd6fe4bd32869c26d60cf27a0",
+    "sockets_m": {},
+    "source": "source/sodbank.py#undercut",
+    "style": "stylized-low-poly",
+    "subcategory": "undercut",
+    "tags": [
+      "undercut",
+      "bank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "restoration",
+      "peat",
+      "bog"
+    ],
+    "triangles": 736,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "sodbank.wicker": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.23711,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          -1
+        ],
+        "size": [
+          3,
+          0.36,
+          1
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.398,
+          -0.017000000000000015
+        ],
+        "size": [
+          2.821,
+          0.796,
+          0.966
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rewoven bank toe from Peat Bank Slump and Regeneration",
+    "dimensions_m": [
+      3.0,
+      1.23711,
+      3.0
+    ],
+    "file": "portable/sodbank/wicker.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rewoven bank toe",
+    "pivot": "ground",
+    "preview": "previews/sodbank/wicker.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c5864661cf544adf458b12f4399c12ed15f90c4237b0cff0d2388e7b3d8dbb7b",
+    "sockets_m": {},
+    "source": "source/sodbank.py#wicker",
+    "style": "stylized-low-poly",
+    "subcategory": "wicker",
+    "tags": [
+      "stakes",
+      "woven"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "restoration",
+      "peat",
+      "bog"
+    ],
+    "triangles": 1060,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

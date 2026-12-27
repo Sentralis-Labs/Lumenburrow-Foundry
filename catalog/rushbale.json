@@ -1,0 +1,570 @@
+{
+  "rushbale.bale": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7905,
+        0.0,
+        -0.4745
+      ],
+      [
+        0.8045,
+        1.1085,
+        0.4745
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.555,
+          0
+        ],
+        "size": [
+          1.61,
+          1.11,
+          0.95
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pressed thatch blocks from Thatching Reed Storage and Loading",
+    "dimensions_m": [
+      1.595,
+      1.1085,
+      0.949
+    ],
+    "file": "portable/rushbale/bale.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pressed thatch blocks",
+    "pivot": "ground",
+    "preview": "previews/rushbale/bale.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c2f09cbd5217c4765d3a3fecdf34d7839db95252c1f6490c7f92f003fc9c1fb1",
+    "sockets_m": {},
+    "source": "source/rushbale.py#bale",
+    "style": "stylized-low-poly",
+    "subcategory": "bale",
+    "tags": [
+      "store"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "wetland",
+      "reeds"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rushbale.chute": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8474,
+        0.0,
+        -0.4128
+      ],
+      [
+        0.8454,
+        1.82467,
+        0.4128
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.915,
+          0
+        ],
+        "size": [
+          1.62,
+          1.83,
+          0.87
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sloping thatch loader from Thatching Reed Storage and Loading",
+    "dimensions_m": [
+      1.6928,
+      1.82467,
+      0.8256
+    ],
+    "file": "portable/rushbale/chute.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sloping thatch loader",
+    "pivot": "ground",
+    "preview": "previews/rushbale/chute.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ae806cdc4276a089096da5432d30acc769fbcf8e77a26165116cd2588ff129c2",
+    "sockets_m": {},
+    "source": "source/rushbale.py#chute",
+    "style": "stylized-low-poly",
+    "subcategory": "chute",
+    "tags": [
+      "chute"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "wetland",
+      "reeds"
+    ],
+    "triangles": 140,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rushbale.cover": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9045,
+        0.0,
+        -0.598
+      ],
+      [
+        0.9045,
+        1.5585,
+        0.598
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.78,
+          0
+        ],
+        "size": [
+          1.65,
+          1.56,
+          1.09
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Covered reed bay from Thatching Reed Storage and Loading",
+    "dimensions_m": [
+      1.809,
+      1.5585,
+      1.196
+    ],
+    "file": "portable/rushbale/cover.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Covered reed bay",
+    "pivot": "ground",
+    "preview": "previews/rushbale/cover.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "703440d941c7d4bb1da8a85335955aba155775c8801b7405e7128edf0ae0821b",
+    "sockets_m": {},
+    "source": "source/rushbale.py#cover",
+    "style": "stylized-low-poly",
+    "subcategory": "cover",
+    "tags": [
+      "shelter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "wetland",
+      "reeds"
+    ],
+    "triangles": 480,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rushbale.rest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.707,
+        0.0,
+        -0.4655
+      ],
+      [
+        0.739,
+        1.662,
+        0.4655
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.83,
+          0
+        ],
+        "size": [
+          1.47,
+          1.66,
+          0.91
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Two tier sheaf rack from Thatching Reed Storage and Loading",
+    "dimensions_m": [
+      1.446,
+      1.662,
+      0.931
+    ],
+    "file": "portable/rushbale/rest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Two tier sheaf rack",
+    "pivot": "ground",
+    "preview": "previews/rushbale/rest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9c21eb1575de7c67e512665a4cdd0181d34def60516a33bc69892a1639cda258",
+    "sockets_m": {},
+    "source": "source/rushbale.py#rest",
+    "style": "stylized-low-poly",
+    "subcategory": "rest",
+    "tags": [
+      "rack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "wetland",
+      "reeds"
+    ],
+    "triangles": 544,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rushbale.ring": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.474,
+        0,
+        -0.50743
+      ],
+      [
+        0.52048,
+        1.65123,
+        0.51226
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.82,
+          0
+        ],
+        "size": [
+          1,
+          1.64,
+          1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Upright reed stook from Thatching Reed Storage and Loading",
+    "dimensions_m": [
+      0.99448,
+      1.65123,
+      1.01969
+    ],
+    "file": "portable/rushbale/ring.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Upright reed stook",
+    "pivot": "ground",
+    "preview": "previews/rushbale/ring.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b6d31a2623c447143d746807f3d4ab70696558e4bd1b07d8bac86b824c836c62",
+    "sockets_m": {},
+    "source": "source/rushbale.py#ring",
+    "style": "stylized-low-poly",
+    "subcategory": "ring",
+    "tags": [
+      "straw"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "wetland",
+      "reeds"
+    ],
+    "triangles": 352,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rushbale.sled": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.847,
+        0.0,
+        -0.5235
+      ],
+      [
+        0.96211,
+        0.6445,
+        0.5235
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.325,
+          0
+        ],
+        "size": [
+          1.71,
+          0.65,
+          1.03
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reed loading skid from Thatching Reed Storage and Loading",
+    "dimensions_m": [
+      1.80911,
+      0.6445,
+      1.047
+    ],
+    "file": "portable/rushbale/sled.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reed loading skid",
+    "pivot": "ground",
+    "preview": "previews/rushbale/sled.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e8ebe7afade1dd603692f3645f31d76b2a5591eae0ae33f461f7c1a300c773fb",
+    "sockets_m": {},
+    "source": "source/rushbale.py#sled",
+    "style": "stylized-low-poly",
+    "subcategory": "sled",
+    "tags": [
+      "haul"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "wetland",
+      "reeds"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rushbale.sling": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.938,
+        0.0,
+        -0.464
+      ],
+      [
+        0.938,
+        2.071,
+        0.464
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.04,
+          0
+        ],
+        "size": [
+          1.82,
+          2.08,
+          0.72
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sheaf lifting sling from Thatching Reed Storage and Loading",
+    "dimensions_m": [
+      1.876,
+      2.071,
+      0.928
+    ],
+    "file": "portable/rushbale/sling.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sheaf lifting sling",
+    "pivot": "ground",
+    "preview": "previews/rushbale/sling.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7d45b99b7ff84052dd96827eb77526c32be522087cbf1bb4584f619d62e74384",
+    "sockets_m": {},
+    "source": "source/rushbale.py#sling",
+    "style": "stylized-low-poly",
+    "subcategory": "sling",
+    "tags": [
+      "lift"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "wetland",
+      "reeds"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rushbale.stack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.762,
+        0.0,
+        -0.5215
+      ],
+      [
+        0.762,
+        1.05752,
+        0.5215
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.535,
+          0
+        ],
+        "size": [
+          1.53,
+          1.07,
+          1.04
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pyramidal sheaf pile from Thatching Reed Storage and Loading",
+    "dimensions_m": [
+      1.524,
+      1.05752,
+      1.043
+    ],
+    "file": "portable/rushbale/stack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pyramidal sheaf pile",
+    "pivot": "ground",
+    "preview": "previews/rushbale/stack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "615efe32619ac55871febc6c634ed5fbe385fabe25260c52c5ef451322e816a7",
+    "sockets_m": {},
+    "source": "source/rushbale.py#stack",
+    "style": "stylized-low-poly",
+    "subcategory": "stack",
+    "tags": [
+      "bundle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "wetland",
+      "reeds"
+    ],
+    "triangles": 684,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

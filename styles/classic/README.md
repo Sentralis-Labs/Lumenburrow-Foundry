@@ -16,6 +16,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Castle Hounds](../../showcase/houndpack-v0.1.0-contact-sheet.png) | [Models](../../portable/houndpack) | [Guide](../../docs/HOUNDPACK.md) |
 | [Cliff Griffin Characters](../../showcase/crownclaw-v0.1.0-contact-sheet.png) | [Models](../../portable/crownclaw) | [Guide](../../docs/CROWNCLAW.md) |
 | [Dog Sled Camp](../../showcase/pawstation-v0.1.0-contact-sheet.png) | [Models](../../portable/pawstation) | [Guide](../../docs/PAWSTATION.md) |
+| [Dune Shorebirds and Nest Scrapes](../../showcase/wadernest-v0.1.0-contact-sheet.png) | [Models](../../portable/wadernest) | [Guide](../../docs/WADERNEST.md) |
 | [Falconry Shelter and Equipment](../../showcase/jessvale-v0.1.0-contact-sheet.png) | [Models](../../portable/jessvale) | [Guide](../../docs/JESSVALE.md) |
 | [Fantasy Pollinating Insects](../../showcase/flutterrest-v0.1.0-contact-sheet.png) | [Models](../../portable/flutterrest) | [Guide](../../docs/FLUTTERREST.md) |
 | [Fantasy Pond Amphibians](../../showcase/peepbank-v0.1.0-contact-sheet.png) | [Models](../../portable/peepbank) | [Guide](../../docs/PEEPBANK.md) |
@@ -31,6 +32,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Salt Cave Creatures](../../showcase/roseling-v0.1.0-contact-sheet.png) | [Models](../../portable/roseling) | [Guide](../../docs/ROSELING.md) |
 | [Savanna Herd Animals](../../showcase/plainstride-v0.1.0-contact-sheet.png) | [Models](../../portable/plainstride) | [Guide](../../docs/PLAINSTRIDE.md) |
 | [Savanna Predators and Birds](../../showcase/grasshunt-v0.1.0-contact-sheet.png) | [Models](../../portable/grasshunt) | [Guide](../../docs/GRASSHUNT.md) |
+| [Shorebird Tracks and Feeding Signs](../../showcase/tidetrack-v0.1.0-contact-sheet.png) | [Models](../../portable/tidetrack) | [Guide](../../docs/TIDETRACK.md) |
 | [Southern Ocean Wildlife](../../showcase/australis-v0.1.0-contact-sheet.png) | [Models](../../portable/australis) | [Guide](../../docs/AUSTRALIS.md) |
 | [Tropical Aquarium Fish](../../showcase/finpool-v0.1.0-contact-sheet.png) | [Models](../../portable/finpool) | [Guide](../../docs/FINPOOL.md) |
 | [Woodland Animal Poses](../../showcase/alderpad-v0.1.0-contact-sheet.png) | [Models](../../portable/alderpad) | [Guide](../../docs/ALDERPAD.md) |
@@ -474,8 +476,12 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Coastal Stairs and Rock Arch](../../showcase/spindrift-v0.1.0-contact-sheet.png) | [Models](../../portable/spindrift) | [Guide](../../docs/SPINDRIFT.md) |
 | [Desert Caravan Equipment](../../showcase/saffronway-v0.1.0-contact-sheet.png) | [Models](../../portable/saffronway) | [Guide](../../docs/SAFFRONWAY.md) |
 | [Desert Signal Markers](../../showcase/sunvane-v0.1.0-contact-sheet.png) | [Models](../../portable/sunvane) | [Guide](../../docs/SUNVANE.md) |
+| [Drain Plugs and Rewetting Fixtures](../../showcase/moorplug-v0.1.0-contact-sheet.png) | [Models](../../portable/moorplug) | [Guide](../../docs/MOORPLUG.md) |
+| [Dune Brush Stabilizers](../../showcase/dunecrib-v0.1.0-contact-sheet.png) | [Models](../../portable/dunecrib) | [Guide](../../docs/DUNECRIB.md) |
 | [Earth and Fieldstone Terrain](../../showcase/hillfold-v0.1.0-contact-sheet.png) | [Models](../../portable/hillfold) | [Guide](../../docs/HILLFOLD.md) |
+| [Elevated Dune Access](../../showcase/boardrise-v0.1.0-contact-sheet.png) | [Models](../../portable/boardrise) | [Guide](../../docs/BOARDRISE.md) |
 | [Elevated Ravine Crossings](../../showcase/hightread-v0.1.0-contact-sheet.png) | [Models](../../portable/hightread) | [Guide](../../docs/HIGHTREAD.md) |
+| [Floating Peat Mats and Quaking Bog](../../showcase/fenraft-v0.1.0-contact-sheet.png) | [Models](../../portable/fenraft) | [Guide](../../docs/FENRAFT.md) |
 | [Frozen Hot Spring Terraces](../../showcase/opalrime-v0.1.0-contact-sheet.png) | [Models](../../portable/opalrime) | [Guide](../../docs/OPALRIME.md) |
 | [Glacial Runoff Crossings](../../showcase/meltarch-v0.1.0-contact-sheet.png) | [Models](../../portable/meltarch) | [Guide](../../docs/MELTARCH.md) |
 | [Hillside Caravan Tents](../../showcase/hearthstride-v0.1.0-contact-sheet.png) | [Models](../../portable/hearthstride) | [Guide](../../docs/HEARTHSTRIDE.md) |
@@ -484,11 +490,13 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Mountain Pass Supply Caches](../../showcase/ridgecache-v0.1.0-contact-sheet.png) | [Models](../../portable/ridgecache) | [Guide](../../docs/RIDGECACHE.md) |
 | [Mountain Rockfall Cribs and Catchments](../../showcase/talusworks-v0.1.0-contact-sheet.png) | [Models](../../portable/talusworks) | [Guide](../../docs/TALUSWORKS.md) |
 | [Open Avalanche Gallery and Snow Deflectors](../../showcase/snowshed-v0.1.0-contact-sheet.png) | [Models](../../portable/snowshed) | [Guide](../../docs/SNOWSHED.md) |
+| [Peat Bank Slump and Regeneration](../../showcase/sodbank-v0.1.0-contact-sheet.png) | [Models](../../portable/sodbank) | [Guide](../../docs/SODBANK.md) |
 | [Peat Banks and Trench Crossing](../../showcase/moorcut-v0.1.0-contact-sheet.png) | [Models](../../portable/moorcut) | [Guide](../../docs/MOORCUT.md) |
 | [Prehistoric Winter Camp](../../showcase/ivorycamp-v0.1.0-contact-sheet.png) | [Models](../../portable/ivorycamp) | [Guide](../../docs/IVORYCAMP.md) |
 | [Rainforest Rope Crossing](../../showcase/vinespan-v0.1.0-contact-sheet.png) | [Models](../../portable/vinespan) | [Guide](../../docs/VINESPAN.md) |
 | [Red Rock Livestock Trail](../../showcase/droverbell-v0.1.0-contact-sheet.png) | [Models](../../portable/droverbell) | [Guide](../../docs/DROVERBELL.md) |
 | [Redwood Tree Lookout](../../showcase/needleway-v0.1.0-contact-sheet.png) | [Models](../../portable/needleway) | [Guide](../../docs/NEEDLEWAY.md) |
+| [Reed Cutting and Dressing Tools](../../showcase/reedhook-v0.1.0-contact-sheet.png) | [Models](../../portable/reedhook) | [Guide](../../docs/REEDHOOK.md) |
 | [Riverbank Stepping Stones](../../showcase/rushford-v0.1.0-contact-sheet.png) | [Models](../../portable/rushford) | [Guide](../../docs/RUSHFORD.md) |
 | [Roadside Rest Stop](../../showcase/wayside-v0.1.0-contact-sheet.png) | [Models](../../portable/wayside) | [Guide](../../docs/WAYSIDE.md) |
 | [Ruined Aqueduct](../../showcase/vaultwater-v0.1.0-contact-sheet.png) | [Models](../../portable/vaultwater) | [Guide](../../docs/VAULTWATER.md) |
@@ -497,12 +505,16 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Sandworm Desert Crossing](../../showcase/dunetrace-v0.1.0-contact-sheet.png) | [Models](../../portable/dunetrace) | [Guide](../../docs/DUNETRACE.md) |
 | [Savanna Waterhole](../../showcase/ochrepool-v0.1.0-contact-sheet.png) | [Models](../../portable/ochrepool) | [Guide](../../docs/OCHREPOOL.md) |
 | [Seaside Promenade Modules](../../showcase/tidestrip-v0.1.0-contact-sheet.png) | [Models](../../portable/tidestrip) | [Guide](../../docs/TIDESTRIP.md) |
+| [Seasonal Dune Hollows and Salt Pans](../../showcase/duneslack-v0.1.0-contact-sheet.png) | [Models](../../portable/duneslack) | [Guide](../../docs/DUNESLACK.md) |
 | [Snow Drift Barriers and Slope Retention](../../showcase/driftguard-v0.1.0-contact-sheet.png) | [Models](../../portable/driftguard) | [Guide](../../docs/DRIFTGUARD.md) |
 | [Snowy Mountain Checkpoint](../../showcase/rimewatch-v0.1.0-contact-sheet.png) | [Models](../../portable/rimewatch) | [Guide](../../docs/RIMEWATCH.md) |
 | [Snowy Mountain Trail](../../showcase/rimeswitch-v0.1.0-contact-sheet.png) | [Models](../../portable/rimeswitch) | [Guide](../../docs/RIMESWITCH.md) |
+| [Sphagnum Pools and Wet Hollows](../../showcase/poolmoss-v0.1.0-contact-sheet.png) | [Models](../../portable/poolmoss) | [Guide](../../docs/POOLMOSS.md) |
 | [Stone Switchback Trail](../../showcase/shalewind-v0.1.0-contact-sheet.png) | [Models](../../portable/shalewind) | [Guide](../../docs/SHALEWIND.md) |
 | [Sunken Lane and Farm Gates](../../showcase/bunlane-v0.1.0-contact-sheet.png) | [Models](../../portable/bunlane) | [Guide](../../docs/BUNLANE.md) |
+| [Thatching Reed Storage and Loading](../../showcase/rushbale-v0.1.0-contact-sheet.png) | [Models](../../portable/rushbale) | [Guide](../../docs/RUSHBALE.md) |
 | [Treetop Signal Station](../../showcase/branchwake-v0.1.0-contact-sheet.png) | [Models](../../portable/branchwake) | [Guide](../../docs/BRANCHWAKE.md) |
+| [Wind Carved Coastal Dune Faces](../../showcase/sandface-v0.1.0-contact-sheet.png) | [Models](../../portable/sandface) | [Guide](../../docs/SANDFACE.md) |
 | [Woodland Paths and Arches](../../showcase/boughway-v0.1.0-contact-sheet.png) | [Models](../../portable/boughway) | [Guide](../../docs/BOUGHWAY.md) |
 | [Woodland River Ford](../../showcase/dunford-v0.1.0-contact-sheet.png) | [Models](../../portable/dunford) | [Guide](../../docs/DUNFORD.md) |
 | [Woodland Stream Crossing](../../showcase/runwood-v0.1.0-contact-sheet.png) | [Models](../../portable/runwood) | [Guide](../../docs/RUNWOOD.md) |
@@ -566,7 +578,10 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Dry Grassland Plants](../../showcase/sunbark-v0.1.0-contact-sheet.png) | [Models](../../portable/sunbark) | [Guide](../../docs/SUNBARK.md) |
 | [Dry Woodland Root Arches and Erosion Pedestals](../../showcase/dryroots-v0.1.0-contact-sheet.png) | [Models](../../portable/dryroots) | [Guide](../../docs/DRYROOTS.md) |
 | [Dry Woodland Umbrella Trees and Spreading Crowns](../../showcase/drycrown-v0.1.0-contact-sheet.png) | [Models](../../portable/drycrown) | [Guide](../../docs/DRYCROWN.md) |
+| [Dune Grasses and Runners](../../showcase/dunerush-v0.1.0-contact-sheet.png) | [Models](../../portable/dunerush) | [Guide](../../docs/DUNERUSH.md) |
 | [Fantasy Herb Garden](../../showcase/violetwell-v0.1.0-contact-sheet.png) | [Models](../../portable/violetwell) | [Guide](../../docs/VIOLETWELL.md) |
+| [Fen Carr Shrubs and Wet Woodland](../../showcase/carrwood-v0.1.0-contact-sheet.png) | [Models](../../portable/carrwood) | [Guide](../../docs/CARRWOOD.md) |
+| [Fen Reeds and Sedge Beds](../../showcase/rushpatch-v0.1.0-contact-sheet.png) | [Models](../../portable/rushpatch) | [Guide](../../docs/RUSHPATCH.md) |
 | [Flowering Wisteria Trees](../../showcase/vinebell-v0.1.0-contact-sheet.png) | [Models](../../portable/vinebell) | [Guide](../../docs/VINEBELL.md) |
 | [Garden Topiary Sculptures](../../showcase/leafcourt-v0.1.0-contact-sheet.png) | [Models](../../portable/leafcourt) | [Guide](../../docs/LEAFCOURT.md) |
 | [Ginkgo Trees and Leaves](../../showcase/ginkgowalk-v0.1.0-contact-sheet.png) | [Models](../../portable/ginkgowalk) | [Guide](../../docs/GINKGOWALK.md) |
@@ -586,6 +601,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Riverbank Trees and Plants](../../showcase/oxbend-v0.1.0-contact-sheet.png) | [Models](../../portable/oxbend) | [Guide](../../docs/OXBEND.md) |
 | [Riverbank Vegetation](../../showcase/wispbank-v0.1.0-contact-sheet.png) | [Models](../../portable/wispbank) | [Guide](../../docs/WISPBANK.md) |
 | [Rooftop Hydroponic Greenhouse](../../showcase/roofsprig-v0.1.0-contact-sheet.png) | [Models](../../portable/roofsprig) | [Guide](../../docs/ROOFSPRIG.md) |
+| [Salt Tolerant Coastal Flowers](../../showcase/saltleaf-v0.1.0-contact-sheet.png) | [Models](../../portable/saltleaf) | [Guide](../../docs/SALTLEAF.md) |
 | [Stone Orchard Terraces](../../showcase/pipledge-v0.1.0-contact-sheet.png) | [Models](../../portable/pipledge) | [Guide](../../docs/PIPLEDGE.md) |
 | [Temperate Hedgerow Plants](../../showcase/wrenbrake-v0.1.0-contact-sheet.png) | [Models](../../portable/wrenbrake) | [Guide](../../docs/WRENBRAKE.md) |
 | [Terracotta Garden Props](../../showcase/rosebank-v0.1.0-contact-sheet.png) | [Models](../../portable/rosebank) | [Guide](../../docs/ROSEBANK.md) |

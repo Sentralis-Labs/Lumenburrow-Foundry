@@ -1007,3 +1007,19 @@ This continues the [provenance register](LICENSING.md) for new 3D and 2D collect
 | Dry Forest Thorny Succulents | source/thornpad.py, source/mesh.py | Original AI-assisted seasonal dry forest vegetation. No third-party material. |
 | Dry Forest Seeds and Burs | source/wingseed.py, source/mesh.py | Original AI-assisted seasonal dry forest vegetation. No third-party material. |
 | Dry Forest Pods and Capsules | source/dryfruit.py, source/mesh.py | Original AI-assisted seasonal dry forest vegetation. No third-party material. |
+| Sphagnum Pools and Wet Hollows | source/poolmoss.py, source/mesh.py | Original AI-assisted wetland scenery and reed equipment. No third-party material. |
+| Floating Peat Mats and Quaking Bog | source/fenraft.py, source/mesh.py | Original AI-assisted wetland scenery and reed equipment. No third-party material. |
+| Drain Plugs and Rewetting Fixtures | source/moorplug.py, source/mesh.py | Original AI-assisted wetland scenery and reed equipment. No third-party material. |
+| Peat Bank Slump and Regeneration | source/sodbank.py, source/mesh.py | Original AI-assisted wetland scenery and reed equipment. No third-party material. |
+| Fen Carr Shrubs and Wet Woodland | source/carrwood.py, source/mesh.py | Original AI-assisted wetland scenery and reed equipment. No third-party material. |
+| Fen Reeds and Sedge Beds | source/rushpatch.py, source/mesh.py | Original AI-assisted wetland scenery and reed equipment. No third-party material. |
+| Reed Cutting and Dressing Tools | source/reedhook.py, source/mesh.py | Original AI-assisted wetland scenery and reed equipment. No third-party material. |
+| Thatching Reed Storage and Loading | source/rushbale.py, source/mesh.py | Original AI-assisted wetland scenery and reed equipment. No third-party material. |
+| Wind Carved Coastal Dune Faces | source/sandface.py, source/mesh.py | Original AI-assisted coastal dune habitat. No third-party material. |
+| Seasonal Dune Hollows and Salt Pans | source/duneslack.py, source/mesh.py | Original AI-assisted coastal dune habitat. No third-party material. |
+| Elevated Dune Access | source/boardrise.py, source/mesh.py | Original AI-assisted coastal dune habitat. No third-party material. |
+| Dune Brush Stabilizers | source/dunecrib.py, source/mesh.py | Original AI-assisted coastal dune habitat. No third-party material. |
+| Salt Tolerant Coastal Flowers | source/saltleaf.py, source/mesh.py | Original AI-assisted coastal dune habitat. No third-party material. |
+| Dune Grasses and Runners | source/dunerush.py, source/mesh.py | Original AI-assisted coastal dune habitat. No third-party material. |
+| Dune Shorebirds and Nest Scrapes | source/wadernest.py, source/mesh.py | Original AI-assisted coastal dune habitat. No third-party material. |
+| Shorebird Tracks and Feeding Signs | source/tidetrack.py, source/mesh.py | Original AI-assisted coastal dune habitat. No third-party material. |

@@ -1,0 +1,544 @@
+{
+  "reedhook.comb": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.723,
+        0.0,
+        -0.3835
+      ],
+      [
+        0.723,
+        1.43483,
+        0.48393
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.73,
+          0
+        ],
+        "size": [
+          1.45,
+          1.46,
+          0.78
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reed stripping comb from Reed Cutting and Dressing Tools",
+    "dimensions_m": [
+      1.446,
+      1.43483,
+      0.86743
+    ],
+    "file": "portable/reedhook/comb.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reed stripping comb",
+    "pivot": "ground",
+    "preview": "previews/reedhook/comb.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "466d4a03738739d9a0cbc1253a16c34b868e55cf5ea954b7ced7e4e774f024f1",
+    "sockets_m": {},
+    "source": "source/reedhook.py#comb",
+    "style": "stylized-low-poly",
+    "subcategory": "comb",
+    "tags": [
+      "clean"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "wetland",
+      "reeds"
+    ],
+    "triangles": 436,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedhook.fan": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7745,
+        0.0,
+        -0.386
+      ],
+      [
+        0.7745,
+        1.561,
+        0.488
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.78,
+          0
+        ],
+        "size": [
+          1.53,
+          1.56,
+          0.83
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chaff winnowing frame from Reed Cutting and Dressing Tools",
+    "dimensions_m": [
+      1.549,
+      1.561,
+      0.874
+    ],
+    "file": "portable/reedhook/fan.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chaff winnowing frame",
+    "pivot": "ground",
+    "preview": "previews/reedhook/fan.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d5c54ab912739728ecd3d0b447640e30a18d3a4355d15a3a4a5967136a4ffc43",
+    "sockets_m": {},
+    "source": "source/reedhook.py#fan",
+    "style": "stylized-low-poly",
+    "subcategory": "fan",
+    "tags": [
+      "sift"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "wetland",
+      "reeds"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedhook.fork": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8455,
+        0.0,
+        -0.2595
+      ],
+      [
+        0.8293,
+        0.12679,
+        0.2595
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Marsh gathering fork from Reed Cutting and Dressing Tools",
+    "dimensions_m": [
+      1.6748,
+      0.12679,
+      0.519
+    ],
+    "file": "portable/reedhook/fork.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Marsh gathering fork",
+    "pivot": "ground",
+    "preview": "previews/reedhook/fork.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6c37fecc6dd50ca5e929adbe0b76adac05d8e0b556e2e499880c7586b181837a",
+    "sockets_m": {},
+    "source": "source/reedhook.py#fork",
+    "style": "stylized-low-poly",
+    "subcategory": "fork",
+    "tags": [
+      "gather"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "wetland",
+      "reeds"
+    ],
+    "triangles": 104,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedhook.hook": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.646,
+        0.0,
+        -0.4268
+      ],
+      [
+        0.64493,
+        0.135,
+        0.0645
+      ]
+    ],
+    "category": "structure",
+    "collision": "none",
+    "collision_boxes_m": [],
+    "dependencies": [],
+    "description": "Hooked reed knife from Reed Cutting and Dressing Tools",
+    "dimensions_m": [
+      1.29093,
+      0.135,
+      0.4913
+    ],
+    "file": "portable/reedhook/hook.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hooked reed knife",
+    "pivot": "ground",
+    "preview": "previews/reedhook/hook.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cb477acc2d164b582bfda70f9b2304c2b4f44f2aea0be3b11f8ff8fc7820209a",
+    "sockets_m": {},
+    "source": "source/reedhook.py#hook",
+    "style": "stylized-low-poly",
+    "subcategory": "hook",
+    "tags": [
+      "harvest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "wetland",
+      "reeds"
+    ],
+    "triangles": 100,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedhook.jig": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.723,
+        0.0,
+        -0.3835
+      ],
+      [
+        0.723,
+        1.386,
+        0.3835
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.695,
+          0
+        ],
+        "size": [
+          1.45,
+          1.39,
+          0.77
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stem thickness jig from Reed Cutting and Dressing Tools",
+    "dimensions_m": [
+      1.446,
+      1.386,
+      0.767
+    ],
+    "file": "portable/reedhook/jig.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stem thickness jig",
+    "pivot": "ground",
+    "preview": "previews/reedhook/jig.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e5228a914223c920304c7a46a6621b42ad0b43dc9dbb5f48fd41de0c19eb189a",
+    "sockets_m": {},
+    "source": "source/reedhook.py#jig",
+    "style": "stylized-low-poly",
+    "subcategory": "jig",
+    "tags": [
+      "grade"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "wetland",
+      "reeds"
+    ],
+    "triangles": 376,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedhook.splitter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.723,
+        0.0,
+        -0.3835
+      ],
+      [
+        0.723,
+        1.60923,
+        0.42069
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.795,
+          0
+        ],
+        "size": [
+          1.45,
+          1.59,
+          0.77
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Five strip splitter from Reed Cutting and Dressing Tools",
+    "dimensions_m": [
+      1.446,
+      1.60923,
+      0.80419
+    ],
+    "file": "portable/reedhook/splitter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Five strip splitter",
+    "pivot": "ground",
+    "preview": "previews/reedhook/splitter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "40f0886889169128d0944ee9fd4e31f3a34d94104538ebc8b88bec781096a776",
+    "sockets_m": {},
+    "source": "source/reedhook.py#splitter",
+    "style": "stylized-low-poly",
+    "subcategory": "splitter",
+    "tags": [
+      "split"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "wetland",
+      "reeds"
+    ],
+    "triangles": 260,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedhook.trim": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.723,
+        0.0,
+        -0.3835
+      ],
+      [
+        0.75829,
+        1.61407,
+        0.3835
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.815,
+          0
+        ],
+        "size": [
+          1.45,
+          1.63,
+          0.77
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bundle trimming knife from Reed Cutting and Dressing Tools",
+    "dimensions_m": [
+      1.48129,
+      1.61407,
+      0.767
+    ],
+    "file": "portable/reedhook/trim.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bundle trimming knife",
+    "pivot": "ground",
+    "preview": "previews/reedhook/trim.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "78a9e87cc3174db81c4e603d00353597f94ec9fa4dc2b38d16772ade764e3e1a",
+    "sockets_m": {},
+    "source": "source/reedhook.py#trim",
+    "style": "stylized-low-poly",
+    "subcategory": "trim",
+    "tags": [
+      "cut"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "wetland",
+      "reeds"
+    ],
+    "triangles": 164,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "reedhook.trough": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.818,
+        0.0,
+        -0.414
+      ],
+      [
+        0.85322,
+        0.6912,
+        0.414
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.33,
+          0
+        ],
+        "size": [
+          1.64,
+          0.66,
+          0.82
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stalk soaking trough from Reed Cutting and Dressing Tools",
+    "dimensions_m": [
+      1.67122,
+      0.6912,
+      0.828
+    ],
+    "file": "portable/reedhook/trough.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stalk soaking trough",
+    "pivot": "ground",
+    "preview": "previews/reedhook/trough.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "05d76d9feb119e909632f2dfdb4b41be7ef22c0ac35ebd0bba9487dec2863c77",
+    "sockets_m": {},
+    "source": "source/reedhook.py#trough",
+    "style": "stylized-low-poly",
+    "subcategory": "trough",
+    "tags": [
+      "water"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "marsh",
+      "wetland",
+      "reeds"
+    ],
+    "triangles": 184,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -776,6 +776,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Drain Maintenance Tools](showcase/latchtail-v0.1.0-contact-sheet.png) · [Models](portable/latchtail) · [Demo](previews/latchtail/latchtail-v0.1.0-preview.png) · [Guide](docs/LATCHTAIL.md)
 
+[Drain Plugs and Rewetting Fixtures](showcase/moorplug-v0.1.0-contact-sheet.png) · [Models](portable/moorplug) · [Demo](previews/moorplug/moorplug-v0.1.0-preview.png) · [Guide](docs/MOORPLUG.md)
+
 [Drill Core Sample Archive](showcase/corevault-v0.1.0-contact-sheet.png) · [Models](portable/corevault) · [Demo](previews/corevault/corevault-v0.1.0-preview.png) · [Guide](docs/COREVAULT.md)
 
 [Drive-In Cinema Lane Tiles](showcase/neonlane-v0.1.0-contact-sheet.png) · [Tiles](portable/neonlane) · [Godot render](previews/neonlane/neonlane-v0.1.0-showcase.png) · [Setup](docs/NEONLANE.md)
@@ -812,6 +814,12 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Duck Pond Farm](showcase/reednest-v0.1.0-contact-sheet.png) · [Models](portable/reednest) · [Demo](previews/reednest/reednest-v0.1.0-preview.png) · [Guide](docs/REEDNEST.md)
 
+[Dune Brush Stabilizers](showcase/dunecrib-v0.1.0-contact-sheet.png) · [Models](portable/dunecrib) · [Demo](previews/dunecrib/dunecrib-v0.1.0-preview.png) · [Guide](docs/DUNECRIB.md)
+
+[Dune Grasses and Runners](showcase/dunerush-v0.1.0-contact-sheet.png) · [Models](portable/dunerush) · [Demo](previews/dunerush/dunerush-v0.1.0-preview.png) · [Guide](docs/DUNERUSH.md)
+
+[Dune Shorebirds and Nest Scrapes](showcase/wadernest-v0.1.0-contact-sheet.png) · [Models](portable/wadernest) · [Demo](previews/wadernest/wadernest-v0.1.0-preview.png) · [Guide](docs/WADERNEST.md)
+
 [Dungeon Interaction Icons](showcase/deepvault-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/deepvault) · [Godot render](previews/deepvault/deepvault-v0.1.0-showcase.png) · [Setup](docs/DEEPVAULT.md)
 
 [Dungeon Light Animations](showcase/duskflare-v0.1.0-contact-sheet.png) · [Sprites](portable/duskflare) · [Godot render](previews/duskflare/duskflare-v0.1.0-showcase.png) · [Setup](docs/DUSKFLARE.md)
@@ -847,6 +855,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Electric Streetcar Sprites](showcase/farecard-v0.1.0-contact-sheet.png) · [Sprites](portable/farecard) · [Godot render](previews/farecard/farecard-v0.1.0-showcase.png) · [Setup](docs/FARECARD.md)
 
 [Electronics Repair Shop](showcase/voltrow-v0.1.0-contact-sheet.png) · [Models](portable/voltrow) · [Demo](previews/voltrow/voltrow-v0.1.0-preview.png) · [Guide](docs/VOLTROW.md)
+
+[Elevated Dune Access](showcase/boardrise-v0.1.0-contact-sheet.png) · [Models](portable/boardrise) · [Demo](previews/boardrise/boardrise-v0.1.0-preview.png) · [Guide](docs/BOARDRISE.md)
 
 [Elevated Monorail Track](showcase/skygirder-v0.1.0-contact-sheet.png) · [Models](portable/skygirder) · [Demo](previews/skygirder/skygirder-v0.1.0-preview.png) · [Guide](docs/SKYGIRDER.md)
 
@@ -924,6 +934,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Felt Hat Workshop](showcase/quillcap-v0.1.0-contact-sheet.png) · [Models](portable/quillcap) · [Demo](previews/quillcap/quillcap-v0.1.0-preview.png) · [Guide](docs/QUILLCAP.md)
 
+[Fen Carr Shrubs and Wet Woodland](showcase/carrwood-v0.1.0-contact-sheet.png) · [Models](portable/carrwood) · [Demo](previews/carrwood/carrwood-v0.1.0-preview.png) · [Guide](docs/CARRWOOD.md)
+
+[Fen Reeds and Sedge Beds](showcase/rushpatch-v0.1.0-contact-sheet.png) · [Models](portable/rushpatch) · [Demo](previews/rushpatch/rushpatch-v0.1.0-preview.png) · [Guide](docs/RUSHPATCH.md)
+
 [Festival Games and Puppet Stage](showcase/pennypop-v0.1.0-contact-sheet.png) · [Models](portable/pennypop) · [Demo](previews/pennypop/pennypop-v0.1.0-preview.png) · [Guide](docs/PENNYPOP.md)
 
 [Festival Mask Workshop](showcase/maskfire-v0.1.0-contact-sheet.png) · [Models](portable/maskfire) · [Demo](previews/maskfire/maskfire-v0.1.0-preview.png) · [Guide](docs/MASKFIRE.md)
@@ -973,6 +987,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Floating Cloud Orchard](showcase/hushfruit-v0.1.0-contact-sheet.png) · [Models](portable/hushfruit) · [Demo](previews/hushfruit/hushfruit-v0.1.0-preview.png) · [Guide](docs/HUSHFRUIT.md)
 
 [Floating Cloud Trail Tiles](showcase/lambent-v0.1.0-contact-sheet.png) · [Tiles](portable/lambent) · [Godot render](previews/lambent/lambent-v0.1.0-showcase.png) · [Setup](docs/LAMBENT.md)
+
+[Floating Peat Mats and Quaking Bog](showcase/fenraft-v0.1.0-contact-sheet.png) · [Models](portable/fenraft) · [Demo](previews/fenraft/fenraft-v0.1.0-preview.png) · [Guide](docs/FENRAFT.md)
 
 [Flooded Dungeon Corridors](showcase/underflow-v0.1.0-contact-sheet.png) · [Models](portable/underflow) · [Demo](previews/underflow/underflow-v0.1.0-preview.png) · [Guide](docs/UNDERFLOW.md)
 
@@ -1978,6 +1994,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Peat and Log Road Tiles](showcase/peatwalk-v0.1.0-contact-sheet.png) · [Road tiles](portable/peatwalk) · [Godot render](previews/peatwalk/peatwalk-v0.1.0-showcase.png) · [Setup](docs/PEATWALK.md)
 
+[Peat Bank Slump and Regeneration](showcase/sodbank-v0.1.0-contact-sheet.png) · [Models](portable/sodbank) · [Demo](previews/sodbank/sodbank-v0.1.0-preview.png) · [Guide](docs/SODBANK.md)
+
 [Peat Banks and Trench Crossing](showcase/moorcut-v0.1.0-contact-sheet.png) · [Models](portable/moorcut) · [Demo](previews/moorcut/moorcut-v0.1.0-preview.png) · [Guide](docs/MOORCUT.md)
 
 [Peat Harvest Sprites](showcase/moorwick-v0.1.0-contact-sheet.png) · [Sprites](portable/moorwick) · [Godot render](previews/moorwick/moorwick-v0.1.0-showcase.png) · [Setup](docs/MOORWICK.md)
@@ -2127,6 +2145,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Redwood Tree Lookout](showcase/needleway-v0.1.0-contact-sheet.png) · [Models](portable/needleway) · [Demo](previews/needleway/needleway-v0.1.0-preview.png) · [Guide](docs/NEEDLEWAY.md)
 
 [Reed Boat and Ferry Landing](showcase/rushwing-v0.1.0-contact-sheet.png) · [Models](portable/rushwing) · [Demo](previews/rushwing/rushwing-v0.1.0-preview.png) · [Guide](docs/RUSHWING.md)
+
+[Reed Cutting and Dressing Tools](showcase/reedhook-v0.1.0-contact-sheet.png) · [Models](portable/reedhook) · [Demo](previews/reedhook/reedhook-v0.1.0-preview.png) · [Guide](docs/REEDHOOK.md)
 
 [Reef Swimming Animations](showcase/finflow-v0.1.0-contact-sheet.png) · [Sprites](portable/finflow) · [Godot render](previews/finflow/finflow-v0.1.0-showcase.png) · [Setup](docs/FINFLOW.md)
 
@@ -2324,6 +2344,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Salt Flat Road Tiles](showcase/brinetrace-v0.1.0-contact-sheet.png) · [Terrain tiles](portable/brinetrace) · [Godot render](previews/brinetrace/brinetrace-v0.1.0-showcase.png) · [Setup](docs/BRINETRACE.md)
 
+[Salt Tolerant Coastal Flowers](showcase/saltleaf-v0.1.0-contact-sheet.png) · [Models](portable/saltleaf) · [Demo](previews/saltleaf/saltleaf-v0.1.0-preview.png) · [Guide](docs/SALTLEAF.md)
+
 [Salt Transport Wagon](showcase/salttrace-v0.1.0-contact-sheet.png) · [Models](portable/salttrace) · [Demo](previews/salttrace/salttrace-v0.1.0-preview.png) · [Guide](docs/SALTTRACE.md)
 
 [Salve and Lozenge Shop Fixtures](showcase/balmworks-v0.1.0-contact-sheet.png) · [Models](portable/balmworks) · [Demo](previews/balmworks/balmworks-v0.1.0-preview.png) · [Guide](docs/BALMWORKS.md)
@@ -2374,6 +2396,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Seasonal Courtyard Sun Shades](showcase/shadecloth-v0.1.0-contact-sheet.png) · [Models](portable/shadecloth) · [Demo](previews/shadecloth/shadecloth-v0.1.0-preview.png) · [Guide](docs/SHADECLOTH.md)
 
+[Seasonal Dune Hollows and Salt Pans](showcase/duneslack-v0.1.0-contact-sheet.png) · [Models](portable/duneslack) · [Demo](previews/duneslack/duneslack-v0.1.0-preview.png) · [Guide](docs/DUNESLACK.md)
+
 [Sesame Sheaves and Seed Collection](showcase/sesameyard-v0.1.0-contact-sheet.png) · [Models](portable/sesameyard) · [Demo](previews/sesameyard/sesameyard-v0.1.0-preview.png) · [Guide](docs/SESAMEYARD.md)
 
 [Sewer Animations](showcase/sluicedrop-v0.1.0-contact-sheet.png) · [Sprites](portable/sluicedrop) · [Godot render](previews/sluicedrop/sluicedrop-v0.1.0-showcase.png) · [Setup](docs/SLUICEDROP.md)
@@ -2401,6 +2425,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Shoemaker’s Workshop](showcase/solewick-v0.1.0-contact-sheet.png) · [Models](portable/solewick) · [Demo](previews/solewick/solewick-v0.1.0-preview.png) · [Guide](docs/SOLEWICK.md)
 
 [Shopping Mall Concourse](showcase/mallbay-v0.1.0-contact-sheet.png) · [Models](portable/mallbay) · [Demo](previews/mallbay/mallbay-v0.1.0-preview.png) · [Guide](docs/MALLBAY.md)
+
+[Shorebird Tracks and Feeding Signs](showcase/tidetrack-v0.1.0-contact-sheet.png) · [Models](portable/tidetrack) · [Demo](previews/tidetrack/tidetrack-v0.1.0-preview.png) · [Guide](docs/TIDETRACK.md)
 
 [Sidewalk Cafe Terrace](showcase/limebar-v0.1.0-contact-sheet.png) · [Models](portable/limebar) · [Demo](previews/limebar/limebar-v0.1.0-preview.png) · [Guide](docs/LIMEBAR.md)
 
@@ -2469,6 +2495,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Spaceport Robot Sprites](showcase/botcharge-v0.1.0-contact-sheet.png) · [Sprites](portable/botcharge) · [Godot render](previews/botcharge/botcharge-v0.1.0-showcase.png) · [Setup](docs/BOTCHARGE.md)
 
 [Speaking Archive Index](showcase/echoindex-v0.1.0-contact-sheet.png) · [Models](portable/echoindex) · [Demo](previews/echoindex/echoindex-v0.1.0-preview.png) · [Guide](docs/ECHOINDEX.md)
+
+[Sphagnum Pools and Wet Hollows](showcase/poolmoss-v0.1.0-contact-sheet.png) · [Models](portable/poolmoss) · [Demo](previews/poolmoss/poolmoss-v0.1.0-preview.png) · [Guide](docs/POOLMOSS.md)
 
 [Spice Market Sprites](showcase/cloverow-v0.1.0-contact-sheet.png) · [Sprites](portable/cloverow) · [Godot render](previews/cloverow/cloverow-v0.1.0-showcase.png) · [Setup](docs/CLOVEROW.md)
 
@@ -2631,6 +2659,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Thatched Cottage Sprites](showcase/reedgable-v0.1.0-contact-sheet.png) · [Sprites](portable/reedgable) · [Godot render](previews/reedgable/reedgable-v0.1.0-showcase.png) · [Setup](docs/REEDGABLE.md)
 
 [Thatching and Weaving Tools](showcase/rushbraid-v0.1.0-contact-sheet.png) · [Models](portable/rushbraid) · [Demo](previews/rushbraid/rushbraid-v0.1.0-preview.png) · [Guide](docs/RUSHBRAID.md)
+
+[Thatching Reed Storage and Loading](showcase/rushbale-v0.1.0-contact-sheet.png) · [Models](portable/rushbale) · [Demo](previews/rushbale/rushbale-v0.1.0-preview.png) · [Guide](docs/RUSHBALE.md)
 
 [Theater Costume Room](showcase/plumepaint-v0.1.0-contact-sheet.png) · [Models](portable/plumepaint) · [Demo](previews/plumepaint/plumepaint-v0.1.0-preview.png) · [Guide](docs/PLUMEPAINT.md)
 
@@ -2905,6 +2935,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Wetland Survey Equipment](showcase/rillmark-v0.1.0-contact-sheet.png) · [Models](portable/rillmark) · [Demo](previews/rillmark/rillmark-v0.1.0-preview.png) · [Guide](docs/RILLMARK.md)
 
 [Wildflower Apiary Trail Tiles](showcase/pollenbend-v0.1.0-contact-sheet.png) · [Tiles](portable/pollenbend) · [Godot render](previews/pollenbend/pollenbend-v0.1.0-showcase.png) · [Setup](docs/POLLENBEND.md)
+
+[Wind Carved Coastal Dune Faces](showcase/sandface-v0.1.0-contact-sheet.png) · [Models](portable/sandface) · [Demo](previews/sandface/sandface-v0.1.0-preview.png) · [Guide](docs/SANDFACE.md)
 
 [Wind Farm Operations Animations](showcase/windwatch-v0.1.0-contact-sheet.png) · [Sprites](portable/windwatch) · [Godot render](previews/windwatch/windwatch-v0.1.0-showcase.png) · [Setup](docs/WINDWATCH.md)
 
