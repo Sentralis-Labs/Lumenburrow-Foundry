@@ -16,10 +16,10 @@ title = "Voxel Trail Survey Instruments"
 def sight():
     for s in sides:
         for i in range(4):
-            block(-5+i if s<0 else 3-i,-2,i*2,2,3,3,I)
+            block(-5+i if s<0 else 3-i,-2,i*2,2,3,2,I)
     block(-2,-1,8,4,2,2,C)
     block(-1,-1,10,2,2,2,D)
-    block(-4,-1,12,8,2,2,F)
+    block(-3,-1,12,7,2,2,F)
     block(-5,-2,11,2,4,4,S)
     block(4,-2,11,2,4,4,C)
     block(6,-1,12,1,2,2,B)
@@ -43,7 +43,7 @@ def staff():
         block(-1,-1,1+i*3,2,2,3,W if i%2 else C)
         block(-1,-2,2+i*3,1,1,1,D)
     block(-2,-1,19,4,2,1,I)
-    block(-1,-2,12,6,4,1,S)
+    block(-2,-2,12,7,4,1,S)
     block(4,-2,13,1,4,2,G)
 
 
@@ -72,12 +72,12 @@ def dial():
 
 def mast():
     block(-3,-3,0,6,6,1,S)
-    block(-1,-1,1,2,2,15,I)
+    block(-1,-1,1,2,2,14,I)
     block(-2,-2,10,4,4,2,D)
-    block(-4,-1,15,9,2,1,W)
+    block(-4,-1,15,8,2,1,W)
     for i in range(3):
         block(-7+i,-1,15-i,1,2,2*i+1,C)
-    block(4,0,13,3,1,5,F)
+    block(4,0,13,2,1,5,F)
     block(6,0,12,2,1,7,F)
     block(-1,-1,16,2,2,2,G)
 
