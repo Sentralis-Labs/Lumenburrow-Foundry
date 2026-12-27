@@ -1,0 +1,572 @@
+{
+  "maptube.bundle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0235,
+        0.0,
+        -0.6365
+      ],
+      [
+        1.0235,
+        1.1105,
+        0.6365
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.443,
+          0
+        ],
+        "size": [
+          1.927,
+          0.886,
+          0.872
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Strapped dispatch pallet from Map Tube Storage and Dispatch",
+    "dimensions_m": [
+      2.047,
+      1.1105,
+      1.273
+    ],
+    "file": "portable/maptube/bundle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Strapped dispatch pallet",
+    "pivot": "ground",
+    "preview": "previews/maptube/bundle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f28bb47585fa97e4d33a8fc0ae039ff4cd2455279b454ee926c46db0c0a87605",
+    "sockets_m": {},
+    "source": "source/maptube.py#bundle",
+    "style": "stylized-low-poly",
+    "subcategory": "bundle",
+    "tags": [
+      "tube",
+      "stack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "archive",
+      "tubes",
+      "dispatch"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "maptube.caps": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0735,
+        0.0,
+        -0.523
+      ],
+      [
+        1.0735,
+        1.66,
+        0.523
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6955,
+          0
+        ],
+        "size": [
+          2.06,
+          1.391,
+          0.977
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "End cap spindles from Map Tube Storage and Dispatch",
+    "dimensions_m": [
+      2.147,
+      1.66,
+      1.046
+    ],
+    "file": "portable/maptube/caps.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "End cap spindles",
+    "pivot": "ground",
+    "preview": "previews/maptube/caps.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7857235b9d662650847e1dfcd719725871a48d182a33f60a4c22a29bd32d0900",
+    "sockets_m": {},
+    "source": "source/maptube.py#caps",
+    "style": "stylized-low-poly",
+    "subcategory": "caps",
+    "tags": [
+      "closures"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "archive",
+      "tubes",
+      "dispatch"
+    ],
+    "triangles": 560,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "maptube.chute": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.988,
+        0.0,
+        -0.63718
+      ],
+      [
+        0.988,
+        1.691,
+        0.66918
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.686,
+          0
+        ],
+        "size": [
+          1.748,
+          1.372,
+          1.193
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gravity dispatch chute from Map Tube Storage and Dispatch",
+    "dimensions_m": [
+      1.976,
+      1.691,
+      1.30636
+    ],
+    "file": "portable/maptube/chute.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gravity dispatch chute",
+    "pivot": "ground",
+    "preview": "previews/maptube/chute.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e0084965ac5bb3b94ca13fe2b060a782ccfe2f15b6a12c1b74068928e0350efe",
+    "sockets_m": {},
+    "source": "source/maptube.py#chute",
+    "style": "stylized-low-poly",
+    "subcategory": "chute",
+    "tags": [
+      "queue"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "archive",
+      "tubes",
+      "dispatch"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "maptube.comb": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6015,
+        0.0,
+        -0.703
+      ],
+      [
+        0.6015,
+        2.28682,
+        0.811
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0545,
+          0
+        ],
+        "size": [
+          1.109,
+          2.109,
+          1.294
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Horizontal roll cubbies from Map Tube Storage and Dispatch",
+    "dimensions_m": [
+      1.203,
+      2.28682,
+      1.514
+    ],
+    "file": "portable/maptube/comb.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Horizontal roll cubbies",
+    "pivot": "ground",
+    "preview": "previews/maptube/comb.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "94b3ddcac7a64bc4d9343076a7773bc3ff5ff0735d598dc2b9d3216cf44f86ec",
+    "sockets_m": {},
+    "source": "source/maptube.py#comb",
+    "style": "stylized-low-poly",
+    "subcategory": "comb",
+    "tags": [
+      "caps"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "archive",
+      "tubes",
+      "dispatch"
+    ],
+    "triangles": 644,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "maptube.cradle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0735,
+        0.0,
+        -0.523
+      ],
+      [
+        1.0735,
+        1.4245,
+        0.523
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5845,
+          0
+        ],
+        "size": [
+          2.04,
+          1.169,
+          0.993
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sleeving cradle from Map Tube Storage and Dispatch",
+    "dimensions_m": [
+      2.147,
+      1.4245,
+      1.046
+    ],
+    "file": "portable/maptube/cradle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sleeving cradle",
+    "pivot": "ground",
+    "preview": "previews/maptube/cradle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cf5c99fd319f81b53582a84ff855daf7841aa598c0e1975cb348752a9cd850e2",
+    "sockets_m": {},
+    "source": "source/maptube.py#cradle",
+    "style": "stylized-low-poly",
+    "subcategory": "cradle",
+    "tags": [
+      "insert"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "archive",
+      "tubes",
+      "dispatch"
+    ],
+    "triangles": 168,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "maptube.grid": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8335,
+        0.0,
+        -0.506
+      ],
+      [
+        0.834,
+        1.773,
+        0.506
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.738,
+          0
+        ],
+        "size": [
+          1.61,
+          1.476,
+          0.967
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Upright tube grid from Map Tube Storage and Dispatch",
+    "dimensions_m": [
+      1.6675,
+      1.773,
+      1.012
+    ],
+    "file": "portable/maptube/grid.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Upright tube grid",
+    "pivot": "ground",
+    "preview": "previews/maptube/grid.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "aefec596830e5112483d60fe3a04eb6c85670c07191af0521986bf23623d8c6b",
+    "sockets_m": {},
+    "source": "source/maptube.py#grid",
+    "style": "stylized-low-poly",
+    "subcategory": "grid",
+    "tags": [
+      "partition"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "archive",
+      "tubes",
+      "dispatch"
+    ],
+    "triangles": 764,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "maptube.returnslot": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.767,
+        0.0,
+        -0.6405
+      ],
+      [
+        0.767,
+        1.485,
+        0.753
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7135,
+          0
+        ],
+        "size": [
+          1.424,
+          1.427,
+          1.204
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Double tube return from Map Tube Storage and Dispatch",
+    "dimensions_m": [
+      1.534,
+      1.485,
+      1.3935
+    ],
+    "file": "portable/maptube/returnslot.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Double tube return",
+    "pivot": "ground",
+    "preview": "previews/maptube/returnslot.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "818ef4e646085ea253f3ee1c5c0457605196e896908734aec0f60ee072b69c16",
+    "sockets_m": {},
+    "source": "source/maptube.py#returnslot",
+    "style": "stylized-low-poly",
+    "subcategory": "returnslot",
+    "tags": [
+      "drop",
+      "ports"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "archive",
+      "tubes",
+      "dispatch"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "maptube.sleeve": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.633,
+        0,
+        -0.60202
+      ],
+      [
+        0.633,
+        1.695,
+        0.60202
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7285,
+          0
+        ],
+        "size": [
+          1.061,
+          1.457,
+          1.06
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Circular map quiver from Map Tube Storage and Dispatch",
+    "dimensions_m": [
+      1.266,
+      1.695,
+      1.20404
+    ],
+    "file": "portable/maptube/sleeve.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Circular map quiver",
+    "pivot": "ground",
+    "preview": "previews/maptube/sleeve.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7a0233fafc594b32c97d0e2c88b1f3fa3c3c29f63fa089119f405ab45adb332f",
+    "sockets_m": {},
+    "source": "source/maptube.py#sleeve",
+    "style": "stylized-low-poly",
+    "subcategory": "sleeve",
+    "tags": [
+      "sleeve"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "archive",
+      "tubes",
+      "dispatch"
+    ],
+    "triangles": 532,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

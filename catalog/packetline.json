@@ -1,0 +1,570 @@
+{
+  "packetline.bind": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.649,
+        0.0,
+        -0.364
+      ],
+      [
+        0.649,
+        1.67432,
+        0.51861
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.73,
+          0
+        ],
+        "size": [
+          1.29,
+          1.46,
+          0.73
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Binding clamp station from Document Packet Routing and Dispatch",
+    "dimensions_m": [
+      1.298,
+      1.67432,
+      0.88261
+    ],
+    "file": "portable/packetline/bind.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Binding clamp station",
+    "pivot": "ground",
+    "preview": "previews/packetline/bind.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0e02d4ba874b52a23a89d88f6c4e30c9c994cd5d71bb698dfef6e16ff8530326",
+    "sockets_m": {},
+    "source": "source/packetline.py#bind",
+    "style": "stylized-low-poly",
+    "subcategory": "bind",
+    "tags": [
+      "strap"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "archive",
+      "records",
+      "civic"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "packetline.carousel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.701,
+        0,
+        -0.701
+      ],
+      [
+        0.701,
+        1.83155,
+        0.701
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.905,
+          0
+        ],
+        "size": [
+          1.37,
+          1.81,
+          1.37
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bundle turntable from Document Packet Routing and Dispatch",
+    "dimensions_m": [
+      1.402,
+      1.83155,
+      1.402
+    ],
+    "file": "portable/packetline/carousel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bundle turntable",
+    "pivot": "ground",
+    "preview": "previews/packetline/carousel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6d9c924b061fb7273f2d46112755f8c6c91b03822ad991569192cb72f0f8b7b6",
+    "sockets_m": {},
+    "source": "source/packetline.py#carousel",
+    "style": "stylized-low-poly",
+    "subcategory": "carousel",
+    "tags": [
+      "transfer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "archive",
+      "records",
+      "civic"
+    ],
+    "triangles": 352,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "packetline.dispatch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.862,
+        0.0,
+        -0.3795
+      ],
+      [
+        0.862,
+        1.37289,
+        0.384
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.675,
+          0
+        ],
+        "size": [
+          1.72,
+          1.35,
+          0.75
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Outgoing packet bins from Document Packet Routing and Dispatch",
+    "dimensions_m": [
+      1.724,
+      1.37289,
+      0.7635
+    ],
+    "file": "portable/packetline/dispatch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Outgoing packet bins",
+    "pivot": "ground",
+    "preview": "previews/packetline/dispatch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0698af6eeb610f31e1f6eb8fb072ff4ecf0d7608411bd79276747cda68a071c7",
+    "sockets_m": {},
+    "source": "source/packetline.py#dispatch",
+    "style": "stylized-low-poly",
+    "subcategory": "dispatch",
+    "tags": [
+      "sorter"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "archive",
+      "records",
+      "civic"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "packetline.slots": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.876,
+        0.0,
+        -0.3445
+      ],
+      [
+        0.876,
+        1.772,
+        0.5015
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.88,
+          0
+        ],
+        "size": [
+          1.75,
+          1.76,
+          0.82
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Routing pigeonholes from Document Packet Routing and Dispatch",
+    "dimensions_m": [
+      1.752,
+      1.772,
+      0.846
+    ],
+    "file": "portable/packetline/slots.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Routing pigeonholes",
+    "pivot": "ground",
+    "preview": "previews/packetline/slots.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eb9dcbe5b61523dab68d9c53448ab78cf0b655e0c70a667fa568409122f633d0",
+    "sockets_m": {},
+    "source": "source/packetline.py#slots",
+    "style": "stylized-low-poly",
+    "subcategory": "slots",
+    "tags": [
+      "mail"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "archive",
+      "records",
+      "civic"
+    ],
+    "triangles": 564,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "packetline.stack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.537,
+        0.0,
+        -0.43
+      ],
+      [
+        0.537,
+        1.3885,
+        0.43
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.67,
+          0
+        ],
+        "size": [
+          1.07,
+          1.34,
+          0.85
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bundle alignment jig from Document Packet Routing and Dispatch",
+    "dimensions_m": [
+      1.074,
+      1.3885,
+      0.86
+    ],
+    "file": "portable/packetline/stack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bundle alignment jig",
+    "pivot": "ground",
+    "preview": "previews/packetline/stack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ed479ca9ddb8e7dc03ec5524d68d242469a36a84b0e24b30cca5bf34d9fe8948",
+    "sockets_m": {},
+    "source": "source/packetline.py#stack",
+    "style": "stylized-low-poly",
+    "subcategory": "stack",
+    "tags": [
+      "stack"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "archive",
+      "records",
+      "civic"
+    ],
+    "triangles": 216,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "packetline.stamp": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6655,
+        0.0,
+        -0.3725
+      ],
+      [
+        0.6655,
+        1.257,
+        0.3725
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.615,
+          0
+        ],
+        "size": [
+          1.33,
+          1.23,
+          0.74
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Routing stamp rail from Document Packet Routing and Dispatch",
+    "dimensions_m": [
+      1.331,
+      1.257,
+      0.745
+    ],
+    "file": "portable/packetline/stamp.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Routing stamp rail",
+    "pivot": "ground",
+    "preview": "previews/packetline/stamp.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1a577f959b041dba7337f6f7834f9957007d05fb566addea406b59c19b782cd8",
+    "sockets_m": {},
+    "source": "source/packetline.py#stamp",
+    "style": "stylized-low-poly",
+    "subcategory": "stamp",
+    "tags": [
+      "frank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "archive",
+      "records",
+      "civic"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "packetline.strap": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.805,
+        0.0,
+        -0.3845
+      ],
+      [
+        0.805,
+        1.59594,
+        0.3845
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.725,
+          0
+        ],
+        "size": [
+          1.6,
+          1.45,
+          0.76
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Packet band dispenser from Document Packet Routing and Dispatch",
+    "dimensions_m": [
+      1.61,
+      1.59594,
+      0.769
+    ],
+    "file": "portable/packetline/strap.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Packet band dispenser",
+    "pivot": "ground",
+    "preview": "previews/packetline/strap.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "45d104616df263449e267bfc463a81212158e8dc271a8314b1a8263813ca09b1",
+    "sockets_m": {},
+    "source": "source/packetline.py#strap",
+    "style": "stylized-low-poly",
+    "subcategory": "strap",
+    "tags": [
+      "tape"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "archive",
+      "records",
+      "civic"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "packetline.tube": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.618,
+        0.0,
+        -0.338
+      ],
+      [
+        0.618,
+        2.297,
+        0.338
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.14,
+          0
+        ],
+        "size": [
+          1.23,
+          2.28,
+          0.66
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pneumatic dispatch bank from Document Packet Routing and Dispatch",
+    "dimensions_m": [
+      1.236,
+      2.297,
+      0.676
+    ],
+    "file": "portable/packetline/tube.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pneumatic dispatch bank",
+    "pivot": "ground",
+    "preview": "previews/packetline/tube.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f41e57a637252a19a2b9e691e4674486c847e38e839b2289a181d70019b8327e",
+    "sockets_m": {},
+    "source": "source/packetline.py#tube",
+    "style": "stylized-low-poly",
+    "subcategory": "tube",
+    "tags": [
+      "tube"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "archive",
+      "records",
+      "civic"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

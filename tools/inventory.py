@@ -524,6 +524,22 @@ promptdesk
 cuebox
 roadcase
 dropcloth
+curbisle
+farebay
+coachramp
+busboard
+tickethelp
+fareline
+routeaudio
+transitbag
+vaulttrack
+stackbay
+maptube
+chartrest
+filmreader
+filmstore
+mendpaper
+packetline
 snowlab
 galeprobe
 grainhex
@@ -1171,6 +1187,22 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "packetline": ("packetline.json", "0.1.0"),
+    "mendpaper": ("mendpaper.json", "0.1.0"),
+    "filmstore": ("filmstore.json", "0.1.0"),
+    "filmreader": ("filmreader.json", "0.1.0"),
+    "chartrest": ("chartrest.json", "0.1.0"),
+    "maptube": ("maptube.json", "0.1.0"),
+    "stackbay": ("stackbay.json", "0.1.0"),
+    "vaulttrack": ("vaulttrack.json", "0.1.0"),
+    "transitbag": ("transitbag.json", "0.1.0"),
+    "routeaudio": ("routeaudio.json", "0.1.0"),
+    "fareline": ("fareline.json", "0.1.0"),
+    "tickethelp": ("tickethelp.json", "0.1.0"),
+    "busboard": ("busboard.json", "0.1.0"),
+    "coachramp": ("coachramp.json", "0.1.0"),
+    "farebay": ("farebay.json", "0.1.0"),
+    "curbisle": ("curbisle.json", "0.1.0"),
     "dropcloth": ("dropcloth.json", "0.1.0"),
     "roadcase": ("roadcase.json", "0.1.0"),
     "cuebox": ("cuebox.json", "0.1.0"),

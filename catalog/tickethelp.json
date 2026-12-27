@@ -1,0 +1,570 @@
+{
+  "tickethelp.counter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.158,
+        0.0,
+        -0.455
+      ],
+      [
+        1.158,
+        1.9785,
+        0.455
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.506,
+          0
+        ],
+        "size": [
+          2.243,
+          1.012,
+          0.811
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Split service counter from Passenger Assistance Counters",
+    "dimensions_m": [
+      2.316,
+      1.9785,
+      0.91
+    ],
+    "file": "portable/tickethelp/counter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Split service counter",
+    "pivot": "ground",
+    "preview": "previews/tickethelp/counter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b43dc6ea98d1336ec01a0d963c33209e8f03cf28764c5fc90bab380d5ffbf05b",
+    "sockets_m": {},
+    "source": "source/tickethelp.py#counter",
+    "style": "stylized-low-poly",
+    "subcategory": "counter",
+    "tags": [
+      "assistance"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "public",
+      "transit",
+      "passenger"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tickethelp.forms": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.624,
+        0.0,
+        -0.3615
+      ],
+      [
+        0.624,
+        1.0058,
+        0.3615
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.381,
+          0
+        ],
+        "size": [
+          1.142,
+          0.762,
+          0.683
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Low writing desk from Passenger Assistance Counters",
+    "dimensions_m": [
+      1.248,
+      1.0058,
+      0.723
+    ],
+    "file": "portable/tickethelp/forms.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Low writing desk",
+    "pivot": "ground",
+    "preview": "previews/tickethelp/forms.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ba4f6c80665969e4cabaeae01641abdd1644de1fc0bb9eaf6747852a81ca0b11",
+    "sockets_m": {},
+    "source": "source/tickethelp.py#forms",
+    "style": "stylized-low-poly",
+    "subcategory": "forms",
+    "tags": [
+      "forms"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "public",
+      "transit",
+      "passenger"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tickethelp.language": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.364,
+        0,
+        -0.34
+      ],
+      [
+        0.364,
+        1.7495,
+        0.34
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8265,
+          0
+        ],
+        "size": [
+          0.611,
+          1.653,
+          0.432
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Language selection panel from Passenger Assistance Counters",
+    "dimensions_m": [
+      0.728,
+      1.7495,
+      0.68
+    ],
+    "file": "portable/tickethelp/language.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Language selection panel",
+    "pivot": "ground",
+    "preview": "previews/tickethelp/language.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6fd1e8c3ff7ec4223d5f226320b6cdbf5c53c7b2426ce4289d4f3c71628ec458",
+    "sockets_m": {},
+    "source": "source/tickethelp.py#language",
+    "style": "stylized-low-poly",
+    "subcategory": "language",
+    "tags": [
+      "service"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "public",
+      "transit",
+      "passenger"
+    ],
+    "triangles": 244,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tickethelp.leaflets": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.465,
+        0.0,
+        -0.302
+      ],
+      [
+        0.465,
+        1.6955,
+        0.302
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.783,
+          0
+        ],
+        "size": [
+          0.818,
+          1.566,
+          0.506
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Route leaflet stand from Passenger Assistance Counters",
+    "dimensions_m": [
+      0.93,
+      1.6955,
+      0.604
+    ],
+    "file": "portable/tickethelp/leaflets.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Route leaflet stand",
+    "pivot": "ground",
+    "preview": "previews/tickethelp/leaflets.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "67d677a6c0e0c7299ba08a4796f89cfcd3bc7bfab61a08d56ffdf5605e2247e7",
+    "sockets_m": {},
+    "source": "source/tickethelp.py#leaflets",
+    "style": "stylized-low-poly",
+    "subcategory": "leaflets",
+    "tags": [
+      "leaflet"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "public",
+      "transit",
+      "passenger"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tickethelp.map": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.86,
+        0.0,
+        -0.2835
+      ],
+      [
+        0.86,
+        2.03,
+        0.3955
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9415,
+          0
+        ],
+        "size": [
+          1.432,
+          1.883,
+          0.437
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Raised guide map from Passenger Assistance Counters",
+    "dimensions_m": [
+      1.72,
+      2.03,
+      0.679
+    ],
+    "file": "portable/tickethelp/map.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Raised guide map",
+    "pivot": "ground",
+    "preview": "previews/tickethelp/map.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "35cde3b43fc24d486407aee579b6c3a56096b2355f6c46d167dfa83ba347b86d",
+    "sockets_m": {},
+    "source": "source/tickethelp.py#map",
+    "style": "stylized-low-poly",
+    "subcategory": "map",
+    "tags": [
+      "routes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "public",
+      "transit",
+      "passenger"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tickethelp.pencils": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.271,
+        0,
+        -0.271
+      ],
+      [
+        0.271,
+        1.49687,
+        0.271
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5585,
+          0
+        ],
+        "size": [
+          0.483,
+          1.117,
+          0.479
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Pencil supply post from Passenger Assistance Counters",
+    "dimensions_m": [
+      0.542,
+      1.49687,
+      0.542
+    ],
+    "file": "portable/tickethelp/pencils.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Pencil supply post",
+    "pivot": "ground",
+    "preview": "previews/tickethelp/pencils.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0ce42e479b1e51b296237632be3d46cc1ac8dfed404626b91d4e19b1b11002ed",
+    "sockets_m": {},
+    "source": "source/tickethelp.py#pencils",
+    "style": "stylized-low-poly",
+    "subcategory": "pencils",
+    "tags": [
+      "writing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "public",
+      "transit",
+      "passenger"
+    ],
+    "triangles": 196,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tickethelp.privacy": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4605,
+        0.0,
+        -0.363
+      ],
+      [
+        0.4605,
+        2.0805,
+        0.4375
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0095,
+          0
+        ],
+        "size": [
+          0.869,
+          2.019,
+          0.684
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Private help alcove from Passenger Assistance Counters",
+    "dimensions_m": [
+      0.921,
+      2.0805,
+      0.8005
+    ],
+    "file": "portable/tickethelp/privacy.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Private help alcove",
+    "pivot": "ground",
+    "preview": "previews/tickethelp/privacy.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e6efddb2be683dc0de9a9dce56ce5629261f72a2f3d69ddb01e26409e7d4d4e9",
+    "sockets_m": {},
+    "source": "source/tickethelp.py#privacy",
+    "style": "stylized-low-poly",
+    "subcategory": "privacy",
+    "tags": [
+      "screen"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "public",
+      "transit",
+      "passenger"
+    ],
+    "triangles": 108,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "tickethelp.tray": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.631,
+        0.0,
+        -0.631
+      ],
+      [
+        0.631,
+        1.173,
+        0.631
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.492,
+          0
+        ],
+        "size": [
+          0.957,
+          0.984,
+          0.969
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Document return carousel from Passenger Assistance Counters",
+    "dimensions_m": [
+      1.262,
+      1.173,
+      1.262
+    ],
+    "file": "portable/tickethelp/tray.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Document return carousel",
+    "pivot": "ground",
+    "preview": "previews/tickethelp/tray.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "749debc3bfd21c4cd85c4cbd8adc1878a4f1fb02ea1de2ea98330328b839d70a",
+    "sockets_m": {},
+    "source": "source/tickethelp.py#tray",
+    "style": "stylized-low-poly",
+    "subcategory": "tray",
+    "tags": [
+      "transfer"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "public",
+      "transit",
+      "passenger"
+    ],
+    "triangles": 224,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
