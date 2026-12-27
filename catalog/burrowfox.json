@@ -1,0 +1,570 @@
+{
+  "burrowfox.bed": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.06056,
+        0,
+        -0.6844
+      ],
+      [
+        1.06056,
+        0.29662,
+        0.6844
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.1,
+          0
+        ],
+        "size": [
+          1.91,
+          0.2,
+          1.21
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dry grass fox bed from Stylized Meadow Fox Dens and Habitat",
+    "dimensions_m": [
+      2.12112,
+      0.29662,
+      1.3688
+    ],
+    "file": "portable/burrowfox/bed.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dry grass fox bed",
+    "pivot": "ground",
+    "preview": "previews/burrowfox/bed.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6e4d781506bee117fae41c71359d08a29e827523880483a53b7e084287c16d47",
+    "sockets_m": {},
+    "source": "source/burrowfox.py#bed",
+    "style": "stylized-low-poly",
+    "subcategory": "bed",
+    "tags": [
+      "rest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "fox",
+      "meadow"
+    ],
+    "triangles": 492,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "burrowfox.cache": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.88208,
+        0,
+        -0.55699
+      ],
+      [
+        0.8097,
+        0.8229,
+        0.52444
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.28,
+          0
+        ],
+        "size": [
+          1.38,
+          0.56,
+          0.77
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Berry cache screen from Stylized Meadow Fox Dens and Habitat",
+    "dimensions_m": [
+      1.69178,
+      0.8229,
+      1.08143
+    ],
+    "file": "portable/burrowfox/cache.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Berry cache screen",
+    "pivot": "ground",
+    "preview": "previews/burrowfox/cache.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "99c1031313784a19489e4a9570ce38131053dcbce9d11b3dc5ef9cab475251b3",
+    "sockets_m": {},
+    "source": "source/burrowfox.py#cache",
+    "style": "stylized-low-poly",
+    "subcategory": "cache",
+    "tags": [
+      "food"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "fox",
+      "meadow"
+    ],
+    "triangles": 644,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "burrowfox.dig": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.87908,
+        0,
+        -0.50016
+      ],
+      [
+        0.86972,
+        0.413,
+        0.51564
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.12,
+          0
+        ],
+        "size": [
+          1.58,
+          0.24,
+          0.93
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Scratch and spoil patch from Stylized Meadow Fox Dens and Habitat",
+    "dimensions_m": [
+      1.7488,
+      0.413,
+      1.0158
+    ],
+    "file": "portable/burrowfox/dig.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Scratch and spoil patch",
+    "pivot": "ground",
+    "preview": "previews/burrowfox/dig.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "863abb8fb1e4e2ea7385e10cc7f9a6d25a678aa22412d81db5c069e6a3668823",
+    "sockets_m": {},
+    "source": "source/burrowfox.py#dig",
+    "style": "stylized-low-poly",
+    "subcategory": "dig",
+    "tags": [
+      "digging"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "fox",
+      "meadow"
+    ],
+    "triangles": 288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "burrowfox.hill": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.03304,
+        0,
+        -0.79691
+      ],
+      [
+        1.03304,
+        1.2811,
+        0.8293
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.43,
+          0
+        ],
+        "size": [
+          1.78,
+          0.86,
+          1.31
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Turf mound den from Stylized Meadow Fox Dens and Habitat",
+    "dimensions_m": [
+      2.06608,
+      1.2811,
+      1.62621
+    ],
+    "file": "portable/burrowfox/hill.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Turf mound den",
+    "pivot": "ground",
+    "preview": "previews/burrowfox/hill.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cf6b18a9bd71543c84829e12d96c95f084b80e0d0b42dafd0dc49d4cd590e07c",
+    "sockets_m": {},
+    "source": "source/burrowfox.py#hill",
+    "style": "stylized-low-poly",
+    "subcategory": "hill",
+    "tags": [
+      "burrow"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "fox",
+      "meadow"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "burrowfox.lookout": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.96406,
+        0,
+        -0.67699
+      ],
+      [
+        0.97061,
+        0.64,
+        0.59129
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.32,
+          0
+        ],
+        "size": [
+          1.65,
+          0.64,
+          1.06
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fox lookout rock from Stylized Meadow Fox Dens and Habitat",
+    "dimensions_m": [
+      1.93467,
+      0.64,
+      1.26828
+    ],
+    "file": "portable/burrowfox/lookout.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fox lookout rock",
+    "pivot": "ground",
+    "preview": "previews/burrowfox/lookout.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "14b04be1fda4e90ff52bedbea88c1e9ab2523e85d46d2fe31d91d60a61db0d90",
+    "sockets_m": {},
+    "source": "source/burrowfox.py#lookout",
+    "style": "stylized-low-poly",
+    "subcategory": "lookout",
+    "tags": [
+      "perch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "fox",
+      "meadow"
+    ],
+    "triangles": 196,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "burrowfox.play": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.89635,
+        0,
+        -0.26518
+      ],
+      [
+        0.91661,
+        1.0842,
+        0.26518
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.295,
+          0
+        ],
+        "size": [
+          1.61,
+          0.59,
+          0.41
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cub balancing log from Stylized Meadow Fox Dens and Habitat",
+    "dimensions_m": [
+      1.81296,
+      1.0842,
+      0.53036
+    ],
+    "file": "portable/burrowfox/play.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cub balancing log",
+    "pivot": "ground",
+    "preview": "previews/burrowfox/play.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "691484d813d0294acfb37dca265768ecde28c872de87305268d0f3810d6bcbfe",
+    "sockets_m": {},
+    "source": "source/burrowfox.py#play",
+    "style": "stylized-low-poly",
+    "subcategory": "play",
+    "tags": [
+      "play"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "fox",
+      "meadow"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "burrowfox.pool": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.07239,
+        0,
+        -0.73213
+      ],
+      [
+        1.07239,
+        0.5641,
+        0.72116
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.08,
+          0
+        ],
+        "size": [
+          1.87,
+          0.16,
+          1.26
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Meadow drinking pool from Stylized Meadow Fox Dens and Habitat",
+    "dimensions_m": [
+      2.14478,
+      0.5641,
+      1.45329
+    ],
+    "file": "portable/burrowfox/pool.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Meadow drinking pool",
+    "pivot": "ground",
+    "preview": "previews/burrowfox/pool.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "66a6e50a27422924811ac084ee99333ad2b843592f17d0728101f20735691a04",
+    "sockets_m": {},
+    "source": "source/burrowfox.py#pool",
+    "style": "stylized-low-poly",
+    "subcategory": "pool",
+    "tags": [
+      "water"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "fox",
+      "meadow"
+    ],
+    "triangles": 412,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "burrowfox.roots": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.98499,
+        0,
+        -0.57593
+      ],
+      [
+        1.004,
+        1.566,
+        0.61919
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.68,
+          0
+        ],
+        "size": [
+          1.56,
+          1.36,
+          0.87
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stump root den from Stylized Meadow Fox Dens and Habitat",
+    "dimensions_m": [
+      1.98899,
+      1.566,
+      1.19512
+    ],
+    "file": "portable/burrowfox/roots.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stump root den",
+    "pivot": "ground",
+    "preview": "previews/burrowfox/roots.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c7f25817647645c81630ab6e94e8e1df3d2be44db734737754dca37a0bb7ebcb",
+    "sockets_m": {},
+    "source": "source/burrowfox.py#roots",
+    "style": "stylized-low-poly",
+    "subcategory": "roots",
+    "tags": [
+      "tree"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "fox",
+      "meadow"
+    ],
+    "triangles": 482,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

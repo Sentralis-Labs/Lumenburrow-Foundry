@@ -620,6 +620,22 @@ moonport
 capsulecar
 probetug
 relaycrane
+meadowfox
+burrowfox
+pondheron
+reedheron
+pinehare
+hareholt
+tapirpool
+tapirbank
+gearmount
+hangerbay
+packforms
+harnessrail
+kitlocker
+helmrack
+bootstand
+loadwall
 snowlab
 galeprobe
 grainhex
@@ -1267,6 +1283,22 @@ def pixel_path(path):
 
 
 COLLECTIONS = {
+    "loadwall": ("loadwall.json", "0.1.0"),
+    "bootstand": ("bootstand.json", "0.1.0"),
+    "helmrack": ("helmrack.json", "0.1.0"),
+    "kitlocker": ("kitlocker.json", "0.1.0"),
+    "harnessrail": ("harnessrail.json", "0.1.0"),
+    "packforms": ("packforms.json", "0.1.0"),
+    "hangerbay": ("hangerbay.json", "0.1.0"),
+    "gearmount": ("gearmount.json", "0.1.0"),
+    "tapirbank": ("tapirbank.json", "0.1.0"),
+    "tapirpool": ("tapirpool.json", "0.1.0"),
+    "hareholt": ("hareholt.json", "0.1.0"),
+    "pinehare": ("pinehare.json", "0.1.0"),
+    "reedheron": ("reedheron.json", "0.1.0"),
+    "pondheron": ("pondheron.json", "0.1.0"),
+    "burrowfox": ("burrowfox.json", "0.1.0"),
+    "meadowfox": ("meadowfox.json", "0.1.0"),
     "relaycrane": ("relaycrane.json", "0.1.0"),
     "probetug": ("probetug.json", "0.1.0"),
     "capsulecar": ("capsulecar.json", "0.1.0"),

@@ -6,8 +6,8 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Subject | 3D models | 2D art |
 | --- | ---: | ---: |
-| [Animals and characters](#animals-and-characters) | [89](#animals-and-characters-3d) | [52](#animals-and-characters-2d) |
-| [Architecture and interiors](#architecture-and-interiors) | [147](#architecture-and-interiors-3d) | [24](#architecture-and-interiors-2d) |
+| [Animals and characters](#animals-and-characters) | [97](#animals-and-characters-3d) | [52](#animals-and-characters-2d) |
+| [Architecture and interiors](#architecture-and-interiors) | [155](#architecture-and-interiors-3d) | [24](#architecture-and-interiors-2d) |
 | [Castles and military camps](#castles-and-military-camps) | [26](#castles-and-military-camps-3d) | [8](#castles-and-military-camps-2d) |
 | [Caves and mining](#caves-and-mining) | [57](#caves-and-mining-3d) | [12](#caves-and-mining-2d) |
 | [Crafts and workshops](#crafts-and-workshops) | [83](#crafts-and-workshops-3d) | [33](#crafts-and-workshops-2d) |
@@ -105,12 +105,20 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Shorebird Tracks and Feeding Signs](showcase/tidetrack-v0.1.0-contact-sheet.png) | [Models](portable/tidetrack) | [Guide](docs/TIDETRACK.md) |
 | [Southern Ocean Wildlife](showcase/australis-v0.1.0-contact-sheet.png) | [Models](portable/australis) | [Guide](docs/AUSTRALIS.md) |
 | [Stylized Abyssal Jellyfish](showcase/silkbell-v0.1.0-contact-sheet.png) | [Models](portable/silkbell) | [Guide](docs/SILKBELL.md) |
+| [Stylized Alpine Hare Shelters](showcase/hareholt-v0.1.0-contact-sheet.png) | [Models](portable/hareholt) | [Guide](docs/HAREHOLT.md) |
+| [Stylized Alpine Hares](showcase/pinehare-v0.1.0-contact-sheet.png) | [Models](portable/pinehare) | [Guide](docs/PINEHARE.md) |
+| [Stylized Forest Tapir Family](showcase/tapirpool-v0.1.0-contact-sheet.png) | [Models](portable/tapirpool) | [Guide](docs/TAPIRPOOL.md) |
+| [Stylized Meadow Fox Dens and Habitat](showcase/burrowfox-v0.1.0-contact-sheet.png) | [Models](portable/burrowfox) | [Guide](docs/BURROWFOX.md) |
+| [Stylized Meadow Fox Family](showcase/meadowfox-v0.1.0-contact-sheet.png) | [Models](portable/meadowfox) | [Guide](docs/MEADOWFOX.md) |
 | [Stylized North Atlantic Seabirds](showcase/aeriecliff-v0.1.0-contact-sheet.png) | [Models](portable/aeriecliff) | [Guide](docs/AERIECLIFF.md) |
 | [Stylized Pond Amphibians](showcase/reedcall-v0.1.0-contact-sheet.png) | [Models](portable/reedcall) | [Guide](docs/REEDCALL.md) |
+| [Stylized Pond Heron Family](showcase/pondheron-v0.1.0-contact-sheet.png) | [Models](portable/pondheron) | [Guide](docs/PONDHERON.md) |
+| [Stylized Reed Beds and Heron Nests](showcase/reedheron-v0.1.0-contact-sheet.png) | [Models](portable/reedheron) | [Guide](docs/REEDHERON.md) |
 | [Stylized Reef Rays and Skates](showcase/shellfin-v0.1.0-contact-sheet.png) | [Models](portable/shellfin) | [Guide](docs/SHELLFIN.md) |
 | [Stylized Seal Colony](showcase/sealbank-v0.1.0-contact-sheet.png) | [Models](portable/sealbank) | [Guide](docs/SEALBANK.md) |
 | [Stylized Shore Crabs](showcase/pinchwalk-v0.1.0-contact-sheet.png) | [Models](portable/pinchwalk) | [Guide](docs/PINCHWALK.md) |
 | [Stylized Spice Merchants](showcase/dunekit-v0.1.0-contact-sheet.png) | [Models](portable/dunekit) | [Guide](docs/DUNEKIT.md) |
+| [Stylized Tapir Pools and River Margins](showcase/tapirbank-v0.1.0-contact-sheet.png) | [Models](portable/tapirbank) | [Guide](docs/TAPIRBANK.md) |
 | [Stylized Thermal Spring Wildlife](showcase/heatfin-v0.1.0-contact-sheet.png) | [Models](portable/heatfin) | [Guide](docs/HEATFIN.md) |
 | [Tropical Aquarium Fish](showcase/finpool-v0.1.0-contact-sheet.png) | [Models](portable/finpool) | [Guide](docs/FINPOOL.md) |
 | [Voxel Clockwork Birds](showcase/brassbeak-v0.1.0-contact-sheet.png) | [Models](portable/brassbeak) | [Guide](docs/BRASSBEAK.md) |
@@ -310,6 +318,14 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Plaster Room Niches and Beam Sockets](showcase/plasterbay-v0.1.0-contact-sheet.png) | [Models](portable/plasterbay) | [Guide](docs/PLASTERBAY.md) |
 | [Porch and Door Fittings](showcase/rowanstep-v0.1.0-contact-sheet.png) | [Models](portable/rowanstep) | [Guide](docs/ROWANSTEP.md) |
 | [Realism Alpine Weather Station Modules](showcase/snowlab-v0.1.0-contact-sheet.png) | [Models](portable/snowlab) | [Guide](docs/SNOWLAB.md) |
+| [Realism Equipment Mounting Rails](showcase/gearmount-v0.1.0-contact-sheet.png) | [Models](portable/gearmount) | [Guide](docs/GEARMOUNT.md) |
+| [Realism Expedition Packs and Forms](showcase/packforms-v0.1.0-contact-sheet.png) | [Models](portable/packforms) | [Guide](docs/PACKFORMS.md) |
+| [Realism Footwear Fitting and Boot Storage](showcase/bootstand-v0.1.0-contact-sheet.png) | [Models](portable/bootstand) | [Guide](docs/BOOTSTAND.md) |
+| [Realism Harness Fitting and Maintenance](showcase/harnessrail-v0.1.0-contact-sheet.png) | [Models](portable/harnessrail) | [Guide](docs/HARNESSRAIL.md) |
+| [Realism Helmet Fitting Stations](showcase/helmrack-v0.1.0-contact-sheet.png) | [Models](portable/helmrack) | [Guide](docs/HELMRACK.md) |
+| [Realism Loadout Preparation Walls](showcase/loadwall-v0.1.0-contact-sheet.png) | [Models](portable/loadwall) | [Guide](docs/LOADWALL.md) |
+| [Realism Modular Kit Lockers](showcase/kitlocker-v0.1.0-contact-sheet.png) | [Models](portable/kitlocker) | [Guide](docs/KITLOCKER.md) |
+| [Realism Outfitting Room Hanging Bays](showcase/hangerbay-v0.1.0-contact-sheet.png) | [Models](portable/hangerbay) | [Guide](docs/HANGERBAY.md) |
 | [Retro Lunar Outpost](showcase/lunardome-v0.1.0-contact-sheet.png) | [Models](portable/lunardome) | [Guide](docs/LUNARDOME.md) |
 | [Retro Roadside Motel](showcase/motorcourt-v0.1.0-contact-sheet.png) | [Models](portable/motorcourt) | [Guide](docs/MOTORCOURT.md) |
 | [Retro Walker Hangar](showcase/hangarbay-v0.1.0-contact-sheet.png) | [Models](portable/hangarbay) | [Guide](docs/HANGARBAY.md) |

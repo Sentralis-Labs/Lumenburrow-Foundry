@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Stylized Meadow Fox Family, Stylized Meadow Fox Dens and Habitat, Stylized Pond Heron Family, Stylized Reed Beds and Heron Nests, Stylized Alpine Hares, Stylized Alpine Hare Shelters, Stylized Forest Tapir Family, Stylized Tapir Pools and River Margins, Realism Equipment Mounting Rails, Realism Outfitting Room Hanging Bays, Realism Expedition Packs and Forms, Realism Harness Fitting and Maintenance, Realism Modular Kit Lockers, Realism Helmet Fitting Stations, Realism Footwear Fitting and Boot Storage, Realism Loadout Preparation Walls with GLBs, catalogs and demonstration layouts.
+
 - Added Painted Steppe Meeting House Bays, Painted Solar Roofs and Smoke Caps, Painted Felt Room Furnishings, Painted Guest Tents and Windbreaks, Painted Inn Awnings and Textiles, Painted Caravan Tack Alcoves, Painted Caravan Courtyard Stations, Painted Wayside Inn Furniture, Retro Outpost Freight and Sample Bays, Retro Orbital Freight Siding and Transfer Rails, Retro Moon Freight Trucks, Retro Rover Loading Lifts, Retro Lunar Freight Signals, Retro Sample Capsule Carriers, Retro Orbital Cargo Inspection Drones, Retro Orbital Container Grapples with GLBs, catalogs and demonstration layouts.
 
 - Added Cozy Canal Row House Fronts, Cozy Quayside Gables and Roof Windows, Cozy Canal Window Seats, Cozy Houseboat Cabin Furnishings, Cozy Waterside Tea Furniture, Cozy Canal Lanterns, Cozy Canal Bedroom Furniture, Cozy Laundry and Linen Corners, Voxel Survey Shelter Bays, Voxel Expedition Base Camp Facilities, Voxel Expedition Supply Caches, Voxel Cable Crossings and Ropeways, Voxel Trail Survey Instruments, Voxel Portable Shelter Equipment, Voxel Ridge Route Markers, Voxel Expedition Field Supplies with GLBs, catalogs and demonstration layouts.

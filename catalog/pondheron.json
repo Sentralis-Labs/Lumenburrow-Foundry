@@ -1,0 +1,575 @@
+{
+  "pondheron.chick": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.282,
+        0.0,
+        -0.233
+      ],
+      [
+        0.46353,
+        0.79462,
+        0.233
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.278,
+          0
+        ],
+        "size": [
+          0.433,
+          0.556,
+          0.394
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Calling nestling from Stylized Pond Heron Family",
+    "dimensions_m": [
+      0.74553,
+      0.79462,
+      0.466
+    ],
+    "file": "portable/pondheron/chick.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Calling nestling",
+    "pivot": "ground",
+    "preview": "previews/pondheron/chick.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ebb637d8c7f8183ebde17204344a9f265915aef4d5afcad56e88b5e8a34ea629",
+    "sockets_m": {},
+    "source": "source/pondheron.py#chick",
+    "style": "stylized-low-poly",
+    "subcategory": "chick",
+    "tags": [
+      "tuft"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "heron",
+      "wetland"
+    ],
+    "triangles": 672,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pondheron.display": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.64933,
+        0.0,
+        -0.91983
+      ],
+      [
+        0.43931,
+        1.83601,
+        0.92523
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.669,
+          0
+        ],
+        "size": [
+          0.683,
+          1.338,
+          0.774
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Courting heron from Stylized Pond Heron Family",
+    "dimensions_m": [
+      1.08864,
+      1.83601,
+      1.84506
+    ],
+    "file": "portable/pondheron/display.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Courting heron",
+    "pivot": "ground",
+    "preview": "previews/pondheron/display.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "976863e868ecd88f826994c732f3458753500778683feae8ead5f7eacd7015f6",
+    "sockets_m": {},
+    "source": "source/pondheron.py#display",
+    "style": "stylized-low-poly",
+    "subcategory": "display",
+    "tags": [
+      "raised",
+      "wings"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "heron",
+      "wetland"
+    ],
+    "triangles": 894,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pondheron.flare": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.64933,
+        0.0,
+        -0.89568
+      ],
+      [
+        1.05829,
+        1.19748,
+        0.90108
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.509,
+          0
+        ],
+        "size": [
+          0.741,
+          1.018,
+          0.833
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Landing heron from Stylized Pond Heron Family",
+    "dimensions_m": [
+      1.70762,
+      1.19748,
+      1.79676
+    ],
+    "file": "portable/pondheron/flare.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Landing heron",
+    "pivot": "ground",
+    "preview": "previews/pondheron/flare.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "efcbb23ffe8de1aa6bbb5984abe4be2262873682041cf0f4b2d471c7f4dda96b",
+    "sockets_m": {},
+    "source": "source/pondheron.py#flare",
+    "style": "stylized-low-poly",
+    "subcategory": "flare",
+    "tags": [
+      "spread",
+      "wings"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "heron",
+      "wetland"
+    ],
+    "triangles": 832,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pondheron.juvenile": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.64933,
+        0.0,
+        -0.26813
+      ],
+      [
+        0.5618,
+        1.075,
+        0.26453
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.443,
+          0
+        ],
+        "size": [
+          0.628,
+          0.886,
+          0.373
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Speckled juvenile from Stylized Pond Heron Family",
+    "dimensions_m": [
+      1.21113,
+      1.075,
+      0.53266
+    ],
+    "file": "portable/pondheron/juvenile.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Speckled juvenile",
+    "pivot": "ground",
+    "preview": "previews/pondheron/juvenile.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "43ae958a55c54655e395a07dad7ccdd15b4ec0ed1a569bb231e8b8d041922107",
+    "sockets_m": {},
+    "source": "source/pondheron.py#juvenile",
+    "style": "stylized-low-poly",
+    "subcategory": "juvenile",
+    "tags": [
+      "wing",
+      "stripes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "heron",
+      "wetland"
+    ],
+    "triangles": 904,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pondheron.rest": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.64933,
+        0.0,
+        -0.24651
+      ],
+      [
+        0.48051,
+        1.273,
+        0.25499
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.512,
+          0
+        ],
+        "size": [
+          0.64,
+          1.024,
+          0.346
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Resting heron from Stylized Pond Heron Family",
+    "dimensions_m": [
+      1.12984,
+      1.273,
+      0.5015
+    ],
+    "file": "portable/pondheron/rest.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Resting heron",
+    "pivot": "ground",
+    "preview": "previews/pondheron/rest.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1e7f60b587ebd191713b663d15d7804d1aca5a6668ee2b4280c9ac38f673cbea",
+    "sockets_m": {},
+    "source": "source/pondheron.py#rest",
+    "style": "stylized-low-poly",
+    "subcategory": "rest",
+    "tags": [
+      "one",
+      "leg"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "heron",
+      "wetland"
+    ],
+    "triangles": 752,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pondheron.sentry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.64933,
+        0.0,
+        -0.24651
+      ],
+      [
+        0.87148,
+        1.853,
+        0.25499
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.715,
+          0
+        ],
+        "size": [
+          0.693,
+          1.43,
+          0.389
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Watchful pond heron from Stylized Pond Heron Family",
+    "dimensions_m": [
+      1.52081,
+      1.853,
+      0.5015
+    ],
+    "file": "portable/pondheron/sentry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Watchful pond heron",
+    "pivot": "ground",
+    "preview": "previews/pondheron/sentry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b47e232f7a5a40b38f6dee9399e3fc811505f166108969777a0782430a7344c1",
+    "sockets_m": {},
+    "source": "source/pondheron.py#sentry",
+    "style": "stylized-low-poly",
+    "subcategory": "sentry",
+    "tags": [
+      "upright"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "heron",
+      "wetland"
+    ],
+    "triangles": 838,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pondheron.stalk": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.64933,
+        0.0,
+        -0.24651
+      ],
+      [
+        1.11329,
+        1.349,
+        0.25499
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.541,
+          0
+        ],
+        "size": [
+          0.729,
+          1.082,
+          0.412
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wading heron from Stylized Pond Heron Family",
+    "dimensions_m": [
+      1.76262,
+      1.349,
+      0.5015
+    ],
+    "file": "portable/pondheron/stalk.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wading heron",
+    "pivot": "ground",
+    "preview": "previews/pondheron/stalk.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "616379f47bf329802c9c7a5252e12fd5e3e6bf574a400d0667f6d879d089af1a",
+    "sockets_m": {},
+    "source": "source/pondheron.py#stalk",
+    "style": "stylized-low-poly",
+    "subcategory": "stalk",
+    "tags": [
+      "raised",
+      "foot"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "heron",
+      "wetland"
+    ],
+    "triangles": 838,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "pondheron.strike": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.64933,
+        0.0,
+        -0.24651
+      ],
+      [
+        0.93725,
+        0.884,
+        0.25499
+      ]
+    ],
+    "category": "animal",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3765,
+          0
+        ],
+        "size": [
+          0.781,
+          0.753,
+          0.387
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fishing heron from Stylized Pond Heron Family",
+    "dimensions_m": [
+      1.58658,
+      0.884,
+      0.5015
+    ],
+    "file": "portable/pondheron/strike.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fishing heron",
+    "pivot": "ground",
+    "preview": "previews/pondheron/strike.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "917fde1b356e15cb343f4138d468bede376c1455bed28bf2ef722fe652140bba",
+    "sockets_m": {},
+    "source": "source/pondheron.py#strike",
+    "style": "stylized-low-poly",
+    "subcategory": "strike",
+    "tags": [
+      "strike"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "heron",
+      "wetland"
+    ],
+    "triangles": 776,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

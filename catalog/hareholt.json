@@ -1,0 +1,738 @@
+{
+  "hareholt.drift": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.715,
+        0.0,
+        -0.608
+      ],
+      [
+        0.715,
+        0.898,
+        0.59
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.492,
+          0.191,
+          0
+        ],
+        "size": [
+          0.394,
+          0.382,
+          1.08
+        ]
+      },
+      {
+        "center": [
+          0.492,
+          0.191,
+          0
+        ],
+        "size": [
+          0.394,
+          0.382,
+          1.08
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.634,
+          0
+        ],
+        "size": [
+          1.329,
+          0.504,
+          0.87
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Snow drift hollow from Stylized Alpine Hare Shelters",
+    "dimensions_m": [
+      1.43,
+      0.898,
+      1.198
+    ],
+    "file": "portable/hareholt/drift.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Snow drift hollow",
+    "pivot": "ground",
+    "preview": "previews/hareholt/drift.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "cd43d4e7da0fab94c146c8d68ed319a4dddfd69334ead7f6d6700354b94c5e17",
+    "sockets_m": {},
+    "source": "source/hareholt.py#drift",
+    "style": "stylized-low-poly",
+    "subcategory": "drift",
+    "tags": [
+      "snow"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "alpine",
+      "hare"
+    ],
+    "triangles": 296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hareholt.forage": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.733,
+        0.0,
+        -0.457
+      ],
+      [
+        0.733,
+        0.509,
+        0.457
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.235,
+          0
+        ],
+        "size": [
+          1.38,
+          0.47,
+          0.85
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Alpine clover bank from Stylized Alpine Hare Shelters",
+    "dimensions_m": [
+      1.466,
+      0.509,
+      0.914
+    ],
+    "file": "portable/hareholt/forage.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Alpine clover bank",
+    "pivot": "ground",
+    "preview": "previews/hareholt/forage.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "72fbc1594a66c647b590b146899cc3be15535c7bcf3f7746d63e1252ff51fb79",
+    "sockets_m": {},
+    "source": "source/hareholt.py#forage",
+    "style": "stylized-low-poly",
+    "subcategory": "forage",
+    "tags": [
+      "clover"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "alpine",
+      "hare"
+    ],
+    "triangles": 960,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hareholt.grass": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.688,
+        0.0,
+        -0.627
+      ],
+      [
+        0.688,
+        0.523,
+        0.627
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.043,
+          0
+        ],
+        "size": [
+          1.274,
+          0.086,
+          1.17
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.218,
+          -0.482
+        ],
+        "size": [
+          0.701,
+          0.264,
+          0.216
+        ]
+      },
+      {
+        "center": [
+          -0.512,
+          0.212,
+          0
+        ],
+        "size": [
+          0.278,
+          0.253,
+          0.937
+        ]
+      },
+      {
+        "center": [
+          0.512,
+          0.212,
+          0
+        ],
+        "size": [
+          0.278,
+          0.253,
+          0.937
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dry grass form from Stylized Alpine Hare Shelters",
+    "dimensions_m": [
+      1.376,
+      0.523,
+      1.254
+    ],
+    "file": "portable/hareholt/grass.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dry grass form",
+    "pivot": "ground",
+    "preview": "previews/hareholt/grass.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5a0be96c9ab27db01c61f4631624e82d3e2cb8a9f9f256ad4775450867ad2525",
+    "sockets_m": {},
+    "source": "source/hareholt.py#grass",
+    "style": "stylized-low-poly",
+    "subcategory": "grass",
+    "tags": [
+      "form"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "alpine",
+      "hare"
+    ],
+    "triangles": 940,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hareholt.heather": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.72,
+        0.0,
+        -0.653
+      ],
+      [
+        0.72,
+        0.536,
+        0.653
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.043,
+          0
+        ],
+        "size": [
+          1.274,
+          0.086,
+          1.17
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.218,
+          -0.482
+        ],
+        "size": [
+          0.701,
+          0.264,
+          0.216
+        ]
+      },
+      {
+        "center": [
+          -0.512,
+          0.212,
+          0
+        ],
+        "size": [
+          0.278,
+          0.253,
+          0.937
+        ]
+      },
+      {
+        "center": [
+          0.512,
+          0.212,
+          0
+        ],
+        "size": [
+          0.278,
+          0.253,
+          0.937
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Heather nursery form from Stylized Alpine Hare Shelters",
+    "dimensions_m": [
+      1.44,
+      0.536,
+      1.306
+    ],
+    "file": "portable/hareholt/heather.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Heather nursery form",
+    "pivot": "ground",
+    "preview": "previews/hareholt/heather.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9263810abaad7eea78aa61eaab311bd152dddc208079976faf068cbe7384a1e6",
+    "sockets_m": {},
+    "source": "source/hareholt.py#heather",
+    "style": "stylized-low-poly",
+    "subcategory": "heather",
+    "tags": [
+      "nest"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "alpine",
+      "hare"
+    ],
+    "triangles": 1232,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hareholt.ledge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.777,
+        0.0,
+        -0.565
+      ],
+      [
+        0.777,
+        0.573,
+        0.565
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.285,
+          0
+        ],
+        "size": [
+          1.39,
+          0.57,
+          1.14
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Mossy lookout stone from Stylized Alpine Hare Shelters",
+    "dimensions_m": [
+      1.554,
+      0.573,
+      1.13
+    ],
+    "file": "portable/hareholt/ledge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Mossy lookout stone",
+    "pivot": "ground",
+    "preview": "previews/hareholt/ledge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b0dc0e23fb7a7638049aed56b6184c7c5adf48e509a3084adc14340c9e7929ca",
+    "sockets_m": {},
+    "source": "source/hareholt.py#ledge",
+    "style": "stylized-low-poly",
+    "subcategory": "ledge",
+    "tags": [
+      "lookout"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "alpine",
+      "hare"
+    ],
+    "triangles": 308,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hareholt.root": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.757,
+        0.0,
+        -0.5456
+      ],
+      [
+        0.757,
+        1.039,
+        0.5456
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.492,
+          0.191,
+          0
+        ],
+        "size": [
+          0.394,
+          0.382,
+          1.08
+        ]
+      },
+      {
+        "center": [
+          0.492,
+          0.191,
+          0
+        ],
+        "size": [
+          0.394,
+          0.382,
+          1.08
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.7015,
+          0
+        ],
+        "size": [
+          1.329,
+          0.6389999999999999,
+          0.87
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stump root tunnel from Stylized Alpine Hare Shelters",
+    "dimensions_m": [
+      1.514,
+      1.039,
+      1.0912
+    ],
+    "file": "portable/hareholt/root.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stump root tunnel",
+    "pivot": "ground",
+    "preview": "previews/hareholt/root.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dfbcd9944b2269963ce510451ada3b3a381b2e4986de58e9d8c98d656aab0615",
+    "sockets_m": {},
+    "source": "source/hareholt.py#root",
+    "style": "stylized-low-poly",
+    "subcategory": "root",
+    "tags": [
+      "root"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "alpine",
+      "hare"
+    ],
+    "triangles": 364,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hareholt.talus": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.71388,
+        0.0,
+        -0.6532
+      ],
+      [
+        0.774,
+        0.876,
+        0.6532
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.492,
+          0.191,
+          0
+        ],
+        "size": [
+          0.394,
+          0.382,
+          1.08
+        ]
+      },
+      {
+        "center": [
+          0.492,
+          0.191,
+          0
+        ],
+        "size": [
+          0.394,
+          0.382,
+          1.08
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.603,
+          0
+        ],
+        "size": [
+          1.329,
+          0.44199999999999995,
+          0.87
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Alpine stone shelter from Stylized Alpine Hare Shelters",
+    "dimensions_m": [
+      1.48788,
+      0.876,
+      1.3064
+    ],
+    "file": "portable/hareholt/talus.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Alpine stone shelter",
+    "pivot": "ground",
+    "preview": "previews/hareholt/talus.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a6ccb3621d3559091cb49524f769b78abcea0f7c4ba75920a3e3392c3583e3ac",
+    "sockets_m": {},
+    "source": "source/hareholt.py#talus",
+    "style": "stylized-low-poly",
+    "subcategory": "talus",
+    "tags": [
+      "rock"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "alpine",
+      "hare"
+    ],
+    "triangles": 284,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "hareholt.willow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.678,
+        0.0,
+        -0.619
+      ],
+      [
+        0.678,
+        1.028,
+        0.619
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.492,
+          0.191,
+          0
+        ],
+        "size": [
+          0.394,
+          0.382,
+          1.08
+        ]
+      },
+      {
+        "center": [
+          0.492,
+          0.191,
+          0
+        ],
+        "size": [
+          0.394,
+          0.382,
+          1.08
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.6865,
+          0
+        ],
+        "size": [
+          1.329,
+          0.609,
+          0.87
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Bent willow cover from Stylized Alpine Hare Shelters",
+    "dimensions_m": [
+      1.356,
+      1.028,
+      1.238
+    ],
+    "file": "portable/hareholt/willow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Bent willow cover",
+    "pivot": "ground",
+    "preview": "previews/hareholt/willow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "e27c4835a5800ec9ec2461ef0a852e0e21dd552fb9dc599da391b7483d29f3f1",
+    "sockets_m": {},
+    "source": "source/hareholt.py#willow",
+    "style": "stylized-low-poly",
+    "subcategory": "willow",
+    "tags": [
+      "willow"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "stylized",
+      "alpine",
+      "hare"
+    ],
+    "triangles": 1188,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
