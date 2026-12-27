@@ -1,0 +1,673 @@
+{
+  "poolmoss.chain": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.411,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          0
+        ],
+        "size": [
+          3,
+          0.36,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.12,
+          -0.99
+        ],
+        "size": [
+          3,
+          0.24,
+          1.02
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.12,
+          0.99
+        ],
+        "size": [
+          3,
+          0.24,
+          1.02
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "String of bog pits from Sphagnum Pools and Wet Hollows",
+    "dimensions_m": [
+      3.0,
+      0.411,
+      3.0
+    ],
+    "file": "portable/poolmoss/chain.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "String of bog pits",
+    "pivot": "ground",
+    "preview": "previews/poolmoss/chain.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "68a016e2518d7f7ac33e10666427e7e6a80383b4988af5251f4cf9bb8e7a4628",
+    "sockets_m": {},
+    "source": "source/poolmoss.py#chain",
+    "style": "stylized-low-poly",
+    "subcategory": "chain",
+    "tags": [
+      "chain",
+      "hollow"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "peat",
+      "bog",
+      "wetland"
+    ],
+    "triangles": 1008,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "poolmoss.crescent": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.59288,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.12,
+          0
+        ],
+        "size": [
+          3,
+          0.24,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Half moon bank from Sphagnum Pools and Wet Hollows",
+    "dimensions_m": [
+      3.0,
+      0.59288,
+      3.0
+    ],
+    "file": "portable/poolmoss/crescent.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Half moon bank",
+    "pivot": "ground",
+    "preview": "previews/poolmoss/crescent.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "849b151833719498812be5e20dd1e2408b8710a9704bd2315a214d83f0f63c8a",
+    "sockets_m": {},
+    "source": "source/poolmoss.py#crescent",
+    "style": "stylized-low-poly",
+    "subcategory": "crescent",
+    "tags": [
+      "shore",
+      "crescent"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "peat",
+      "bog",
+      "wetland"
+    ],
+    "triangles": 568,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "poolmoss.divide": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.698,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          0
+        ],
+        "size": [
+          3,
+          0.36,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.12,
+          -0.99
+        ],
+        "size": [
+          3,
+          0.24,
+          1.02
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.12,
+          0.99
+        ],
+        "size": [
+          3,
+          0.24,
+          1.02
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Peat divide path from Sphagnum Pools and Wet Hollows",
+    "dimensions_m": [
+      3.0,
+      0.698,
+      3.0
+    ],
+    "file": "portable/poolmoss/divide.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Peat divide path",
+    "pivot": "ground",
+    "preview": "previews/poolmoss/divide.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "226d14d7f4a4693be90a48db9c2fbdd1630ca7cd9f989c575b069ad7778b8680",
+    "sockets_m": {},
+    "source": "source/poolmoss.py#divide",
+    "style": "stylized-low-poly",
+    "subcategory": "divide",
+    "tags": [
+      "watershed"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "peat",
+      "bog",
+      "wetland"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "poolmoss.eye": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.46,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          0
+        ],
+        "size": [
+          3,
+          0.36,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.12,
+          -0.99
+        ],
+        "size": [
+          3,
+          0.24,
+          1.02
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.12,
+          0.99
+        ],
+        "size": [
+          3,
+          0.24,
+          1.02
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Eye pool crossing from Sphagnum Pools and Wet Hollows",
+    "dimensions_m": [
+      3.0,
+      0.46,
+      3.0
+    ],
+    "file": "portable/poolmoss/eye.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Eye pool crossing",
+    "pivot": "ground",
+    "preview": "previews/poolmoss/eye.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "60f9bc32b50e2fd3e5549725bf05a28602bfd2a8e1e5c3a469c0afa9e55d1130",
+    "sockets_m": {},
+    "source": "source/poolmoss.py#eye",
+    "style": "stylized-low-poly",
+    "subcategory": "eye",
+    "tags": [
+      "path",
+      "pool"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "peat",
+      "bog",
+      "wetland"
+    ],
+    "triangles": 464,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "poolmoss.fingers": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.533,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.18,
+          0
+        ],
+        "size": [
+          3,
+          0.36,
+          0.96
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.12,
+          -0.99
+        ],
+        "size": [
+          3,
+          0.24,
+          1.02
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.12,
+          0.99
+        ],
+        "size": [
+          3,
+          0.24,
+          1.02
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sphagnum fingers from Sphagnum Pools and Wet Hollows",
+    "dimensions_m": [
+      3.0,
+      0.533,
+      3.0
+    ],
+    "file": "portable/poolmoss/fingers.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sphagnum fingers",
+    "pivot": "ground",
+    "preview": "previews/poolmoss/fingers.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "ec76ccf6fc1d3b693f3959f783d8eadb10af775c7924810a6fa5f4f8ddd2825b",
+    "sockets_m": {},
+    "source": "source/poolmoss.py#fingers",
+    "style": "stylized-low-poly",
+    "subcategory": "fingers",
+    "tags": [
+      "tongue",
+      "verge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "peat",
+      "bog",
+      "wetland"
+    ],
+    "triangles": 496,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "poolmoss.kettle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.577,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.12,
+          0
+        ],
+        "size": [
+          3,
+          0.24,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dark kettle hollow from Sphagnum Pools and Wet Hollows",
+    "dimensions_m": [
+      3.0,
+      0.577,
+      3.0
+    ],
+    "file": "portable/poolmoss/kettle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dark kettle hollow",
+    "pivot": "ground",
+    "preview": "previews/poolmoss/kettle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a631f0d0b592207a2fbb28860a7c2d5e3b262626ba6bab84c3abd931e0d21e7f",
+    "sockets_m": {},
+    "source": "source/poolmoss.py#kettle",
+    "style": "stylized-low-poly",
+    "subcategory": "kettle",
+    "tags": [
+      "moss",
+      "ring"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "peat",
+      "bog",
+      "wetland"
+    ],
+    "triangles": 696,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "poolmoss.ridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.737,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.12,
+          0
+        ],
+        "size": [
+          3,
+          0.24,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Fluted peat ridges from Sphagnum Pools and Wet Hollows",
+    "dimensions_m": [
+      3.0,
+      0.737,
+      3.0
+    ],
+    "file": "portable/poolmoss/ridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Fluted peat ridges",
+    "pivot": "ground",
+    "preview": "previews/poolmoss/ridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c6f3035a6aa763aabb91be458bcdf38c01ecc2f84bc82cb38cdea3199e55e962",
+    "sockets_m": {},
+    "source": "source/poolmoss.py#ridge",
+    "style": "stylized-low-poly",
+    "subcategory": "ridge",
+    "tags": [
+      "undulating",
+      "ribs"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "peat",
+      "bog",
+      "wetland"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "poolmoss.sponge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        0.79901,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.12,
+          0
+        ],
+        "size": [
+          3,
+          0.24,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Wet sponge pockets from Sphagnum Pools and Wet Hollows",
+    "dimensions_m": [
+      3.0,
+      0.79901,
+      3.0
+    ],
+    "file": "portable/poolmoss/sponge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Wet sponge pockets",
+    "pivot": "ground",
+    "preview": "previews/poolmoss/sponge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "84fc5f9659093c7e16456394255b0f55a3ac86ce918dc7e1e6c5325fdd931b5f",
+    "sockets_m": {},
+    "source": "source/poolmoss.py#sponge",
+    "style": "stylized-low-poly",
+    "subcategory": "sponge",
+    "tags": [
+      "spore",
+      "moss"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "peat",
+      "bog",
+      "wetland"
+    ],
+    "triangles": 1256,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
