@@ -94,7 +94,7 @@ def stairwell():
 
 items = {
     flight: ("Open half flight","stair",None,(-3.5,2.316,0,0)),
-    rail: ("Banister flight","stairs",None,(-2.5,2.316,0,0)),
+    rail: ("Banister flight","stairs",None,(-2.5,2.316,1.3,180)),
     landing: ("Return landing","switchback",None,(-3,4.316,1.1375,0)),
     raildeck: ("Gallery walkway","deck",None,(-.626,2.316,0,0)),
     turn: ("Corner landing","turn",None,(1.749,2.316,0,0)),
