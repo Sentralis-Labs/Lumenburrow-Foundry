@@ -1,0 +1,739 @@
+{
+  "alebooth.booth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9985,
+        0.0,
+        -0.8115
+      ],
+      [
+        0.9985,
+        1.269,
+        0.8
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.763,
+          0.535,
+          0.023
+        ],
+        "size": [
+          0.441,
+          1.07,
+          1.469
+        ]
+      },
+      {
+        "center": [
+          0.763,
+          0.535,
+          0.023
+        ],
+        "size": [
+          0.441,
+          1.07,
+          1.469
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.619,
+          -0.718
+        ],
+        "size": [
+          1.926,
+          1.238,
+          0.111
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.387,
+          -0.064
+        ],
+        "size": [
+          0.717,
+          0.774,
+          1.28
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Opposed dining booth from Tavern Dining Alcoves",
+    "dimensions_m": [
+      1.997,
+      1.269,
+      1.6115
+    ],
+    "file": "portable/alebooth/booth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Opposed dining booth",
+    "pivot": "ground",
+    "preview": "previews/alebooth/booth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3d73523a3326754bb1a25de805a645cc2b3cbeef8540ce6318aef702ac875f23",
+    "sockets_m": {},
+    "source": "source/alebooth.py#booth",
+    "style": "stylized-low-poly",
+    "subcategory": "booth",
+    "tags": [
+      "table",
+      "facing",
+      "benches"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "tavern",
+      "interior"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "alebooth.drape": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.1175
+      ],
+      [
+        1.0,
+        2.6,
+        0.2745
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.75,
+          1.3,
+          0.051
+        ],
+        "size": [
+          0.5,
+          2.6,
+          0.301
+        ]
+      },
+      {
+        "center": [
+          0.75,
+          1.3,
+          0.051
+        ],
+        "size": [
+          0.5,
+          2.6,
+          0.301
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.374,
+          0.051
+        ],
+        "size": [
+          1,
+          0.452,
+          0.301
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tied curtain entry from Tavern Dining Alcoves",
+    "dimensions_m": [
+      2.0,
+      2.6,
+      0.392
+    ],
+    "file": "portable/alebooth/drape.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tied curtain entry",
+    "pivot": "ground",
+    "preview": "previews/alebooth/drape.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9b9bb0cb2e64849cfba36efebed98135abfe8f49f63b87c40fefa598d7fb9eff",
+    "sockets_m": {},
+    "source": "source/alebooth.py#drape",
+    "style": "stylized-low-poly",
+    "subcategory": "drape",
+    "tags": [
+      "passage",
+      "drapery",
+      "privacy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "tavern",
+      "interior"
+    ],
+    "triangles": 436,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "alebooth.dresser": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.112
+      ],
+      [
+        1.0,
+        2.6,
+        0.477
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3,
+          0
+        ],
+        "size": [
+          2,
+          2.6,
+          0.203
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.481,
+          0.282
+        ],
+        "size": [
+          1.526,
+          0.962,
+          0.362
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.524,
+          0.199
+        ],
+        "size": [
+          1.431,
+          1.124,
+          0.193
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Inset plate dresser from Tavern Dining Alcoves",
+    "dimensions_m": [
+      2.0,
+      2.6,
+      0.589
+    ],
+    "file": "portable/alebooth/dresser.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Inset plate dresser",
+    "pivot": "ground",
+    "preview": "previews/alebooth/dresser.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "15423c076f95887b27e645fdaeabdf5921e56ca45c9f6426a25395d8378fc5c2",
+    "sockets_m": {},
+    "source": "source/alebooth.py#dresser",
+    "style": "stylized-low-poly",
+    "subcategory": "dresser",
+    "tags": [
+      "alcove",
+      "shelves",
+      "dining"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "tavern",
+      "interior"
+    ],
+    "triangles": 744,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "alebooth.lattice": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.979,
+        0.0,
+        -0.289
+      ],
+      [
+        0.979,
+        1.841,
+        0.348
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.846,
+          -0.124
+        ],
+        "size": [
+          0.817,
+          1.692,
+          0.126
+        ]
+      },
+      {
+        "center": [
+          -0.643,
+          0.854,
+          0.028
+        ],
+        "size": [
+          0.528,
+          1.708,
+          0.327
+        ]
+      },
+      {
+        "center": [
+          0.643,
+          0.854,
+          0.028
+        ],
+        "size": [
+          0.528,
+          1.708,
+          0.327
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Three leaf lattice screen from Tavern Dining Alcoves",
+    "dimensions_m": [
+      1.958,
+      1.841,
+      0.637
+    ],
+    "file": "portable/alebooth/lattice.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Three leaf lattice screen",
+    "pivot": "ground",
+    "preview": "previews/alebooth/lattice.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4402ed0f43396be00db6f9da49e870f3b717ce429b14e6bb6d4387e3ec37c5fc",
+    "sockets_m": {},
+    "source": "source/alebooth.py#lattice",
+    "style": "stylized-low-poly",
+    "subcategory": "lattice",
+    "tags": [
+      "divider",
+      "privacy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "tavern",
+      "interior"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "alebooth.oriel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.112
+      ],
+      [
+        1.0,
+        2.6,
+        0.554
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3,
+          0
+        ],
+        "size": [
+          2,
+          2.6,
+          0.203
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.265,
+          0.316
+        ],
+        "size": [
+          1.284,
+          0.53,
+          0.419
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.738,
+          0.232
+        ],
+        "size": [
+          1.456,
+          0.097,
+          0.248
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Diamond pane window seat from Tavern Dining Alcoves",
+    "dimensions_m": [
+      2.0,
+      2.6,
+      0.666
+    ],
+    "file": "portable/alebooth/oriel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Diamond pane window seat",
+    "pivot": "ground",
+    "preview": "previews/alebooth/oriel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d3e4282f11acc7f73b7786050887ad3545a7e80c7d469e2f758a25bb92cc8da6",
+    "sockets_m": {},
+    "source": "source/alebooth.py#oriel",
+    "style": "stylized-low-poly",
+    "subcategory": "oriel",
+    "tags": [
+      "glass",
+      "seat",
+      "mullions"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "tavern",
+      "interior"
+    ],
+    "triangles": 648,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "alebooth.rail": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.196
+      ],
+      [
+        1.0,
+        1.289,
+        0.196
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5345,
+          0
+        ],
+        "size": [
+          1.922,
+          1.069,
+          0.173
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Turned spindle partition from Tavern Dining Alcoves",
+    "dimensions_m": [
+      2.0,
+      1.289,
+      0.392
+    ],
+    "file": "portable/alebooth/rail.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Turned spindle partition",
+    "pivot": "ground",
+    "preview": "previews/alebooth/rail.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c151852a10995a677ac49858c1e7f72accf7ae4cad1382c11304667c4bb287ef",
+    "sockets_m": {},
+    "source": "source/alebooth.py#rail",
+    "style": "stylized-low-poly",
+    "subcategory": "rail",
+    "tags": [
+      "rail",
+      "divider"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "tavern",
+      "interior"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "alebooth.snug": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.112
+      ],
+      [
+        1.0,
+        2.6,
+        0.7065
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.3,
+          0
+        ],
+        "size": [
+          2,
+          2.6,
+          0.203
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.258,
+          0.362
+        ],
+        "size": [
+          1.66,
+          0.516,
+          0.522
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.261,
+          0.267
+        ],
+        "size": [
+          1.648,
+          0.199,
+          0.318
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Crested canopy settle from Tavern Dining Alcoves",
+    "dimensions_m": [
+      2.0,
+      2.6,
+      0.8185
+    ],
+    "file": "portable/alebooth/snug.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Crested canopy settle",
+    "pivot": "ground",
+    "preview": "previews/alebooth/snug.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9261a01ca6e8a0fefab698b5a29f430f26d652b1cc760f4bef9d657dda08481c",
+    "sockets_m": {},
+    "source": "source/alebooth.py#snug",
+    "style": "stylized-low-poly",
+    "subcategory": "snug",
+    "tags": [
+      "bench",
+      "cushion",
+      "canopy"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "tavern",
+      "interior"
+    ],
+    "triangles": 644,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "alebooth.supper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.498,
+        0,
+        -0.498
+      ],
+      [
+        0.498,
+        1.101,
+        0.498
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.377,
+          0
+        ],
+        "size": [
+          0.876,
+          0.754,
+          0.876
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Candlelit pedestal for two from Tavern Dining Alcoves",
+    "dimensions_m": [
+      0.996,
+      1.101,
+      0.996
+    ],
+    "file": "portable/alebooth/supper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Candlelit pedestal for two",
+    "pivot": "ground",
+    "preview": "previews/alebooth/supper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7ab282fd78c1270f6c50208dbef9dde056d1b6f567f1d7ec76a029de0bf2e4c2",
+    "sockets_m": {},
+    "source": "source/alebooth.py#supper",
+    "style": "stylized-low-poly",
+    "subcategory": "supper",
+    "tags": [
+      "platter",
+      "cup"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "tavern",
+      "interior"
+    ],
+    "triangles": 368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
