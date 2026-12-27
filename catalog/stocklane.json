@@ -1,0 +1,842 @@
+{
+  "stocklane.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        2.707,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.054,
+          0
+        ],
+        "size": [
+          3,
+          0.108,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.844,
+          -0.946
+        ],
+        "size": [
+          2.878,
+          1.516,
+          0.174
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.844,
+          0.946
+        ],
+        "size": [
+          2.878,
+          1.516,
+          0.174
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.494,
+          0
+        ],
+        "size": [
+          1.537,
+          0.253,
+          2.119
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Transfer portal from Livestock Transfer Lanes",
+    "dimensions_m": [
+      3.0,
+      2.707,
+      3.0
+    ],
+    "file": "portable/stocklane/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Transfer portal",
+    "pivot": "ground",
+    "preview": "previews/stocklane/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "eb647e46e530c7517ffb13f64e5418df2b59960edb11f0c4d003e5bdd016dba7",
+    "sockets_m": {},
+    "source": "source/stocklane.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "lintel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "pasture",
+      "livestock",
+      "transport",
+      "rural"
+    ],
+    "triangles": 264,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stocklane.bend": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.708,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.054,
+          0
+        ],
+        "size": [
+          3,
+          0.108,
+          3
+        ]
+      },
+      {
+        "center": [
+          -0.551,
+          0.844,
+          1.079
+        ],
+        "size": [
+          1.83,
+          1.516,
+          0.164
+        ]
+      },
+      {
+        "center": [
+          1.058,
+          0.844,
+          -0.441
+        ],
+        "size": [
+          0.174,
+          1.516,
+          1.992
+        ]
+      },
+      {
+        "center": [
+          0.741,
+          0.844,
+          0.812
+        ],
+        "size": [
+          0.512,
+          1.516,
+          0.528
+        ]
+      },
+      {
+        "center": [
+          -1.167,
+          0.844,
+          -1.117
+        ],
+        "size": [
+          0.598,
+          1.516,
+          0.573
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chamfered return from Livestock Transfer Lanes",
+    "dimensions_m": [
+      3.0,
+      1.708,
+      3.0
+    ],
+    "file": "portable/stocklane/bend.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chamfered return",
+    "pivot": "ground",
+    "preview": "previews/stocklane/bend.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "898f7656f31037043ac70108e134d55759e2d3546bf0ccba9e61b179dd5568d4",
+    "sockets_m": {},
+    "source": "source/stocklane.py#bend",
+    "style": "stylized-low-poly",
+    "subcategory": "bend",
+    "tags": [
+      "corner"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "pasture",
+      "livestock",
+      "transport",
+      "rural"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stocklane.flare": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.708,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.054,
+          0
+        ],
+        "size": [
+          3,
+          0.108,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.844,
+          -0.837
+        ],
+        "size": [
+          2.878,
+          1.516,
+          0.174
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.844,
+          0.837
+        ],
+        "size": [
+          2.878,
+          1.516,
+          0.174
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Funnel approach from Livestock Transfer Lanes",
+    "dimensions_m": [
+      3.0,
+      1.708,
+      3.0
+    ],
+    "file": "portable/stocklane/flare.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Funnel approach",
+    "pivot": "ground",
+    "preview": "previews/stocklane/flare.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "7ff8f9ab3987f5edbd7d3c5212b6ad47873bbb956d697cac70ce0102d65e9a64",
+    "sockets_m": {},
+    "source": "source/stocklane.py#flare",
+    "style": "stylized-low-poly",
+    "subcategory": "flare",
+    "tags": [
+      "taper"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "pasture",
+      "livestock",
+      "transport",
+      "rural"
+    ],
+    "triangles": 252,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stocklane.quiet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.708,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.054,
+          0
+        ],
+        "size": [
+          3,
+          0.108,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.844,
+          -1.11
+        ],
+        "size": [
+          2.878,
+          1.516,
+          0.174
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.844,
+          1.11
+        ],
+        "size": [
+          2.878,
+          1.516,
+          0.174
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sight break lane from Livestock Transfer Lanes",
+    "dimensions_m": [
+      3.0,
+      1.708,
+      3.0
+    ],
+    "file": "portable/stocklane/quiet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sight break lane",
+    "pivot": "ground",
+    "preview": "previews/stocklane/quiet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "915e69768bc3851919fdf701b33d78459a397b8030b830f136c2633b47fb616d",
+    "sockets_m": {},
+    "source": "source/stocklane.py#quiet",
+    "style": "stylized-low-poly",
+    "subcategory": "quiet",
+    "tags": [
+      "screen"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "pasture",
+      "livestock",
+      "transport",
+      "rural"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stocklane.siding": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.708,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.054,
+          0
+        ],
+        "size": [
+          3,
+          0.108,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.844,
+          -0.977
+        ],
+        "size": [
+          2.878,
+          1.516,
+          0.174
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.844,
+          0.977
+        ],
+        "size": [
+          2.878,
+          1.516,
+          0.174
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Solid cheek lane from Livestock Transfer Lanes",
+    "dimensions_m": [
+      3.0,
+      1.708,
+      3.0
+    ],
+    "file": "portable/stocklane/siding.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Solid cheek lane",
+    "pivot": "ground",
+    "preview": "previews/stocklane/siding.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "689540b2c5800968970dd85a971491caceb98387e91dc0b432a29c56eab8cdc3",
+    "sockets_m": {},
+    "source": "source/stocklane.py#siding",
+    "style": "stylized-low-poly",
+    "subcategory": "siding",
+    "tags": [
+      "boards"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "pasture",
+      "livestock",
+      "transport",
+      "rural"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stocklane.spur": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.708,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.054,
+          0
+        ],
+        "size": [
+          3,
+          0.108,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.844,
+          1.117
+        ],
+        "size": [
+          2.847,
+          1.516,
+          0.19
+        ]
+      },
+      {
+        "center": [
+          -1.179,
+          0.844,
+          -1.148
+        ],
+        "size": [
+          0.53,
+          1.516,
+          0.511
+        ]
+      },
+      {
+        "center": [
+          1.179,
+          0.844,
+          -1.148
+        ],
+        "size": [
+          0.53,
+          1.516,
+          0.511
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Reserve lane branch from Livestock Transfer Lanes",
+    "dimensions_m": [
+      3.0,
+      1.708,
+      3.0
+    ],
+    "file": "portable/stocklane/spur.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Reserve lane branch",
+    "pivot": "ground",
+    "preview": "previews/stocklane/spur.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "592ae7f05b8f7ee8415490bfbc65c746a20bac24536321a5d23439cf25ec633c",
+    "sockets_m": {},
+    "source": "source/stocklane.py#spur",
+    "style": "stylized-low-poly",
+    "subcategory": "spur",
+    "tags": [
+      "junction"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "pasture",
+      "livestock",
+      "transport",
+      "rural"
+    ],
+    "triangles": 360,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stocklane.swivel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.879,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.054,
+          0
+        ],
+        "size": [
+          3,
+          0.108,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.844,
+          -0.79
+        ],
+        "size": [
+          2.878,
+          1.516,
+          0.174
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.844,
+          0.79
+        ],
+        "size": [
+          2.878,
+          1.516,
+          0.174
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paired swing leaves from Livestock Transfer Lanes",
+    "dimensions_m": [
+      3.0,
+      1.879,
+      3.0
+    ],
+    "file": "portable/stocklane/swivel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paired swing leaves",
+    "pivot": "ground",
+    "preview": "previews/stocklane/swivel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "04525544cb8c4fb01f6ef9f1cf147dc3377b5a8b83c6009d0b3f2f3c1b3906f6",
+    "sockets_m": {},
+    "source": "source/stocklane.py#swivel",
+    "style": "stylized-low-poly",
+    "subcategory": "swivel",
+    "tags": [
+      "hinge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "pasture",
+      "livestock",
+      "transport",
+      "rural"
+    ],
+    "triangles": 384,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "stocklane.turn": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.708,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.054,
+          0
+        ],
+        "size": [
+          3,
+          0.108,
+          3
+        ]
+      },
+      {
+        "center": [
+          -0.551,
+          0.844,
+          1.079
+        ],
+        "size": [
+          1.83,
+          1.516,
+          0.164
+        ]
+      },
+      {
+        "center": [
+          1.058,
+          0.844,
+          -0.441
+        ],
+        "size": [
+          0.174,
+          1.516,
+          1.992
+        ]
+      },
+      {
+        "center": [
+          0.741,
+          0.844,
+          0.812
+        ],
+        "size": [
+          0.512,
+          1.516,
+          0.528
+        ]
+      },
+      {
+        "center": [
+          -1.167,
+          0.844,
+          -1.117
+        ],
+        "size": [
+          0.598,
+          1.516,
+          0.573
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sweep turn from Livestock Transfer Lanes",
+    "dimensions_m": [
+      3.0,
+      1.708,
+      3.0
+    ],
+    "file": "portable/stocklane/turn.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sweep turn",
+    "pivot": "ground",
+    "preview": "previews/stocklane/turn.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "015be5fe4b882f4488aac979fbcee53b94c36ef4841140bf61e24399647d5dec",
+    "sockets_m": {},
+    "source": "source/stocklane.py#turn",
+    "style": "stylized-low-poly",
+    "subcategory": "turn",
+    "tags": [
+      "curve"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "pasture",
+      "livestock",
+      "transport",
+      "rural"
+    ],
+    "triangles": 584,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
