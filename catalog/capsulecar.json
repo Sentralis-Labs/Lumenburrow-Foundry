@@ -1,0 +1,570 @@
+{
+  "capsulecar.cold": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.957,
+        0.0,
+        -0.612
+      ],
+      [
+        0.957,
+        1.257,
+        0.612
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.63,
+          0
+        ],
+        "size": [
+          1.92,
+          1.26,
+          1.23
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cryogenic capsule buggy from Retro Sample Capsule Carriers",
+    "dimensions_m": [
+      1.914,
+      1.257,
+      1.224
+    ],
+    "file": "portable/capsulecar/cold.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cryogenic capsule buggy",
+    "pivot": "ground",
+    "preview": "previews/capsulecar/cold.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "16e88acc0a6e7b511bd03932f16e6fb29e3a09a0624b264a88de1a076d3226ae",
+    "sockets_m": {},
+    "source": "source/capsulecar.py#cold",
+    "style": "stylized-low-poly",
+    "subcategory": "cold",
+    "tags": [
+      "cooler"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "orbit",
+      "cargo"
+    ],
+    "triangles": 792,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "capsulecar.crawler": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.787,
+        0.0,
+        -0.613
+      ],
+      [
+        0.787,
+        1.64292,
+        0.613
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.82,
+          0
+        ],
+        "size": [
+          1.58,
+          1.64,
+          1.24
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Tracked core carrier from Retro Sample Capsule Carriers",
+    "dimensions_m": [
+      1.574,
+      1.64292,
+      1.226
+    ],
+    "file": "portable/capsulecar/crawler.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Tracked core carrier",
+    "pivot": "ground",
+    "preview": "previews/capsulecar/crawler.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c48a83d7af4444ef4e248e1e7d8c6d113b01aff584e34c47f308ab115128b3a4",
+    "sockets_m": {},
+    "source": "source/capsulecar.py#crawler",
+    "style": "stylized-low-poly",
+    "subcategory": "crawler",
+    "tags": [
+      "core"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "orbit",
+      "cargo"
+    ],
+    "triangles": 520,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "capsulecar.ferry": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.131,
+        0.0,
+        -0.6615
+      ],
+      [
+        1.056,
+        0.93425,
+        0.6615
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.465,
+          0
+        ],
+        "size": [
+          2.12,
+          0.93,
+          1.31
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Six cell maglev ferry from Retro Sample Capsule Carriers",
+    "dimensions_m": [
+      2.187,
+      0.93425,
+      1.323
+    ],
+    "file": "portable/capsulecar/ferry.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Six cell maglev ferry",
+    "pivot": "ground",
+    "preview": "previews/capsulecar/ferry.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4b5f03e3ca2e9f21f9d8130c0eaad27ca017abdbe865d64dadf7291b6a69e676",
+    "sockets_m": {},
+    "source": "source/capsulecar.py#ferry",
+    "style": "stylized-low-poly",
+    "subcategory": "ferry",
+    "tags": [
+      "maglev"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "orbit",
+      "cargo"
+    ],
+    "triangles": 876,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "capsulecar.hopper": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.861,
+        0,
+        -0.834
+      ],
+      [
+        0.861,
+        1.29826,
+        0.834
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.65,
+          0
+        ],
+        "size": [
+          1.72,
+          1.3,
+          1.67
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Quad thruster pod from Retro Sample Capsule Carriers",
+    "dimensions_m": [
+      1.722,
+      1.29826,
+      1.668
+    ],
+    "file": "portable/capsulecar/hopper.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Quad thruster pod",
+    "pivot": "ground",
+    "preview": "previews/capsulecar/hopper.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "21ac1c40ce7e788da9b29c5de07b86253965d1578479d53859f62333d45b3667",
+    "sockets_m": {},
+    "source": "source/capsulecar.py#hopper",
+    "style": "stylized-low-poly",
+    "subcategory": "hopper",
+    "tags": [
+      "hopper"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "orbit",
+      "cargo"
+    ],
+    "triangles": 580,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "capsulecar.sidecar": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.83973,
+        0.0,
+        -0.92
+      ],
+      [
+        0.83973,
+        1.13369,
+        0.4585
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.565,
+          0
+        ],
+        "size": [
+          1.74,
+          1.13,
+          1.45
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Motorcycle sample sidecar from Retro Sample Capsule Carriers",
+    "dimensions_m": [
+      1.67946,
+      1.13369,
+      1.3785
+    ],
+    "file": "portable/capsulecar/sidecar.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Motorcycle sample sidecar",
+    "pivot": "ground",
+    "preview": "previews/capsulecar/sidecar.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "de94a723c4d5ea1f8029dea2b1b92b54f32ae6fb44690d35dc433dcec2d6ecb5",
+    "sockets_m": {},
+    "source": "source/capsulecar.py#sidecar",
+    "style": "stylized-low-poly",
+    "subcategory": "sidecar",
+    "tags": [
+      "sidecar"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "orbit",
+      "cargo"
+    ],
+    "triangles": 736,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "capsulecar.sled": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.14841,
+        0.0,
+        -0.491
+      ],
+      [
+        0.9497,
+        1.031,
+        0.491
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.495,
+          0
+        ],
+        "size": [
+          2.12,
+          0.99,
+          0.99
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Triple capsule push sled from Retro Sample Capsule Carriers",
+    "dimensions_m": [
+      2.09811,
+      1.031,
+      0.982
+    ],
+    "file": "portable/capsulecar/sled.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Triple capsule push sled",
+    "pivot": "ground",
+    "preview": "previews/capsulecar/sled.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "9caa3fc4eddac029a0e913026b05bea23bfeb4d5bd28056c4c5aee4c24dd4344",
+    "sockets_m": {},
+    "source": "source/capsulecar.py#sled",
+    "style": "stylized-low-poly",
+    "subcategory": "sled",
+    "tags": [
+      "sled"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "orbit",
+      "cargo"
+    ],
+    "triangles": 396,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "capsulecar.trike": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.97404,
+        0.0,
+        -0.505
+      ],
+      [
+        0.72855,
+        1.36485,
+        0.505
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.675,
+          0
+        ],
+        "size": [
+          1.87,
+          1.35,
+          1
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Rush sample trike from Retro Sample Capsule Carriers",
+    "dimensions_m": [
+      1.70259,
+      1.36485,
+      1.01
+    ],
+    "file": "portable/capsulecar/trike.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Rush sample trike",
+    "pivot": "ground",
+    "preview": "previews/capsulecar/trike.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b8bd52856a96e49c3222123cb51d301a5863b88ed526726aa8a1423ec6d1790c",
+    "sockets_m": {},
+    "source": "source/capsulecar.py#trike",
+    "style": "stylized-low-poly",
+    "subcategory": "trike",
+    "tags": [
+      "tricycle"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "orbit",
+      "cargo"
+    ],
+    "triangles": 596,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "capsulecar.unicycle": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.74281,
+        0.0,
+        -0.2845
+      ],
+      [
+        0.74281,
+        1.78975,
+        0.2845
+      ]
+    ],
+    "category": "vehicle",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.895,
+          0
+        ],
+        "size": [
+          1.51,
+          1.79,
+          0.56
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stabilized courier wheel from Retro Sample Capsule Carriers",
+    "dimensions_m": [
+      1.48562,
+      1.78975,
+      0.569
+    ],
+    "file": "portable/capsulecar/unicycle.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stabilized courier wheel",
+    "pivot": "ground",
+    "preview": "previews/capsulecar/unicycle.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "79a577acd86e3131142cf7fa849c81719704e5ad7bc5d27816da4ac863c75bc4",
+    "sockets_m": {},
+    "source": "source/capsulecar.py#unicycle",
+    "style": "stylized-low-poly",
+    "subcategory": "unicycle",
+    "tags": [
+      "rider"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "retro",
+      "orbit",
+      "cargo"
+    ],
+    "triangles": 608,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
