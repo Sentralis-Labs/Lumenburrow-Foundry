@@ -8,7 +8,7 @@ from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 
 GAMES = {
     "abbeycanon": ("Abbey Bell Canon", "roseglass.bell roseglass.rose roseglass.key roseglass.crown roseglass.wing roseglass.lancet"),
-    "crocusharvest": ("Crocus Harvest", "goldpollen.basket goldpollen.buds goldpollen.crocus goldpollen.bulb goldpollen.rows"),
+    "crocusharvest": ("Crocus Harvest", "goldpollen.basket goldpollen.buds goldpollen.crocus goldpollen.bulb saffronwind.bud"),
     "recyclingline": ("Recycling Line", "sortables.phone sortables.returner liftlight.intercom liftlight.camera liftlight.kiosk prizepin.robot sortables.board sortables.cord sortables.voucher"),
 }
 

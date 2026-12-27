@@ -9,7 +9,7 @@ var day := 1
 var note := "Only pick the open blooms"
 
 func _ready() -> void:
-    prepare("basket buds crocus bulb rows")
+    prepare("basket bud crocus bulb buds")
 
 func turn(plot: int) -> void:
     if plot == -1:
@@ -62,7 +62,7 @@ func _draw() -> void:
         panel(x-119,y-81,238,168,"4e344a" if ripe else "203e3f")
         panel(x-105,y-66,35,35,"16262e")
         caption(x-88,y-41,str(i+1),20)
-        icon(["bulb","buds","crocus","rows"][stage],x,y-15,120)
+        icon(["bulb","bud","crocus","buds"][stage],x,y-15,120)
         caption(x,y+67,["Bulb","Bud","BLOOM","Dormant"][stage],19,"ffce90" if ripe else "bcdad1")
     footer("1 – 6   Pick one plot      /      SPACE  Rest a day")
 

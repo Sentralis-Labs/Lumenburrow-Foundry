@@ -83,9 +83,25 @@ func _draw() -> void:
         panel(x-85,220,170,192,shade)
         panel(x-80,220,160,188,"765250" if lit else "272345")
         if lit:
-            draw_circle(Vector2(x,269),68,Color("ffdb82"))
-        icon(CRESTS[i],x,178,64)
-        icon("bell",x,265 if lit else 290,96+i*12)
+            draw_circle(Vector2(x,272),61,Color("ffe8b6"))
+        icon(CRESTS[i],x,174,64)
+        var y := 272 if lit else 290
+        var span: Vector2 = [Vector2(96,96),Vector2(96,132),Vector2(150,104),Vector2(148,144)][i]
+        draw_texture_rect(art.bell,Rect2(Vector2(x,y)-span/2,span),false)
+        var bronze := Color("904728")
+        match i:
+            0:
+                draw_circle(Vector2(x,y),7,bronze)
+            1:
+                panel(x-3,y-12,6,24,"904728")
+                panel(x-7,y+6,7,5,"904728")
+                draw_circle(Vector2(x,y-12),7,bronze,false,3)
+            2:
+                for j in [-1,0,1]:
+                    panel(x+j*12-3,y-8+abs(j)*6,6,17-abs(j)*6,"904728")
+            3:
+                for j in range(3):
+                    panel(x-17+4*j,y-11+7*j,34-j*8,4,"904728")
         caption(x,391,["A","S","D","F"][i],26)
     for i in range(count):
         var filled := i <= playback if playback >= 0 else i < cursor
