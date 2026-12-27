@@ -1,0 +1,52 @@
+name: Phase four style audit
+on:
+  push:
+    branches: ['batch/phase-four-audit']
+permissions:
+  contents: read
+jobs:
+  coverage:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: d79c741a9306ab781053d5f17c7952a234204ed5
+          persist-credentials: false
+      - name: Match every original asset to exactly one style
+        run: |
+          test "$(git rev-parse HEAD)" = d79c741a9306ab781053d5f17c7952a234204ed5
+          python3 - <<'PY'
+          from pathlib import Path
+          import re, json, os
+          from collections import Counter
+          from tools.inventory import audit
+          info = audit("")
+          data = info["assets"]
+          titles = json.loads(Path("collection_names.json").read_text())
+          assert set(info["collections"]) == set(titles)
+          names = {v:k for k,v in titles.items()}
+          assert len(names) == len(titles)
+          index = Path("styles/README.md").read_text()
+          rows = re.findall(r'\*\*\[([^\]]+)\]\(([a-z]+)/\)\*\* \| (\d+) \|',index)
+          assert len(rows)==12 and {r[1] for r in rows}==set("classic cozy voxel pixel painted retro cartoon gothic stylized realism miniature ink".split())
+          seen=set()
+          result=["## Phase 4 audit at d79c741a9306ab781053d5f17c7952a234204ed5","","| Style | Collections | Models | Pixel designs |","|---|---:|---:|---:|"]
+          totals=Counter()
+          for title,folder,n in rows:
+              md = Path("styles",folder,"README.md").read_text()
+              matches=re.findall(r'^\| \[([^\]]+)\]\(',md,re.M)
+              assert len(matches)==int(n), (folder,len(matches),n)
+              keys={names[name] for name in matches}
+              assert not keys & seen and len(keys)==int(n), (title,keys & seen)
+              seen |= keys
+              counts=Counter(Path(record["file"]).suffix for id,record in data.items() if id.partition(".")[0] in keys)
+              assert sum(counts.values())==sum(info["collections"][key]["count"] for key in keys)>0
+              totals.update(counts)
+              result.append(f"| {title} | {n} | {counts['.glb']} | {counts['.png']} |")
+          assert seen==set(titles) and len(data)==15000
+          assert totals==Counter({".glb":7732,".png":7268}),totals
+          result.append(f"| Total | {len(seen)} | 7732 | 7268 |")
+          print("\n".join(result))
+          Path(os.environ["GITHUB_STEP_SUMMARY"]).write_text("\n".join(result)+"\n")
+          PY
