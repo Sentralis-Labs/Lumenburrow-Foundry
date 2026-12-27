@@ -1,0 +1,626 @@
+{
+  "rimevault.arch": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.1875,
+        0.0,
+        -1.413
+      ],
+      [
+        0.1875,
+        2.4,
+        1.413
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.126,
+          -1.172
+        ],
+        "size": [
+          0.319,
+          2.252,
+          0.433
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.126,
+          1.172
+        ],
+        "size": [
+          0.319,
+          2.252,
+          0.433
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.326,
+          0
+        ],
+        "size": [
+          0.364,
+          0.148,
+          2.768
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Ochre ring transition from Buried Mountain Refuge and Tunnel Junctions",
+    "dimensions_m": [
+      0.375,
+      2.4,
+      2.826
+    ],
+    "file": "portable/rimevault/arch.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Ochre ring transition",
+    "pivot": "ground",
+    "preview": "previews/rimevault/arch.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "0a2726674b3384f8040907a465a747499ca743302518697e39fd400eff574861",
+    "sockets_m": {},
+    "source": "source/rimevault.py#arch",
+    "style": "stylized-low-poly",
+    "subcategory": "arch",
+    "tags": [
+      "arch",
+      "junction"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "winter",
+      "mountain"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rimevault.drift": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0,
+        -0.2915
+      ],
+      [
+        1.5,
+        2.4,
+        0.318
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2,
+          0
+        ],
+        "size": [
+          3,
+          2.4,
+          0.452
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Part buried crib wall from Buried Mountain Refuge and Tunnel Junctions",
+    "dimensions_m": [
+      3.0,
+      2.4,
+      0.6095
+    ],
+    "file": "portable/rimevault/drift.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Part buried crib wall",
+    "pivot": "ground",
+    "preview": "previews/rimevault/drift.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4ad120da9097a011b47ef33a29b064894c8be5df2544c0e17c7f96fef14991ed",
+    "sockets_m": {},
+    "source": "source/rimevault.py#drift",
+    "style": "stylized-low-poly",
+    "subcategory": "drift",
+    "tags": [
+      "snow",
+      "barrier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "winter",
+      "mountain"
+    ],
+    "triangles": 144,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rimevault.lining": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.2,
+        1.724
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6,
+          0
+        ],
+        "size": [
+          3,
+          1.2,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Refuge sill and sleepers from Buried Mountain Refuge and Tunnel Junctions",
+    "dimensions_m": [
+      3.0,
+      1.2,
+      3.224
+    ],
+    "file": "portable/rimevault/lining.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Refuge sill and sleepers",
+    "pivot": "ground",
+    "preview": "previews/rimevault/lining.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3619ddda59f9ae3ae560be7ac8871e9d5b8f13ea4ba25f88918000bb6db22855",
+    "sockets_m": {},
+    "source": "source/rimevault.py#lining",
+    "style": "stylized-low-poly",
+    "subcategory": "lining",
+    "tags": [
+      "deck",
+      "entrance"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "winter",
+      "mountain"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rimevault.niche": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.258
+      ],
+      [
+        1.5,
+        2.4,
+        0.3
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.195,
+          1.084,
+          0
+        ],
+        "size": [
+          0.61,
+          2.168,
+          0.466
+        ]
+      },
+      {
+        "center": [
+          1.195,
+          1.084,
+          0
+        ],
+        "size": [
+          0.61,
+          2.168,
+          0.466
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.284,
+          0
+        ],
+        "size": [
+          3,
+          0.232,
+          0.516
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cross passage throat from Buried Mountain Refuge and Tunnel Junctions",
+    "dimensions_m": [
+      3.0,
+      2.4,
+      0.558
+    ],
+    "file": "portable/rimevault/niche.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cross passage throat",
+    "pivot": "ground",
+    "preview": "previews/rimevault/niche.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "11d286fd110b3e06f6c16d09def84b4f35dbb015d2aab05e6c4ec475d989b43a",
+    "sockets_m": {},
+    "source": "source/rimevault.py#niche",
+    "style": "stylized-low-poly",
+    "subcategory": "niche",
+    "tags": [
+      "refuge",
+      "junction"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "winter",
+      "mountain"
+    ],
+    "triangles": 192,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rimevault.shoulder": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.2275
+      ],
+      [
+        1.5,
+        2.4,
+        0.255
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.2,
+          0
+        ],
+        "size": [
+          3,
+          2.4,
+          0.392
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Coursed tunnel lining from Buried Mountain Refuge and Tunnel Junctions",
+    "dimensions_m": [
+      3.0,
+      2.4,
+      0.4825
+    ],
+    "file": "portable/rimevault/shoulder.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Coursed tunnel lining",
+    "pivot": "ground",
+    "preview": "previews/rimevault/shoulder.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fd4d5114f69c39690725573d021cbf6bad164bde2704e41c2cd8b029e9c41462",
+    "sockets_m": {},
+    "source": "source/rimevault.py#shoulder",
+    "style": "stylized-low-poly",
+    "subcategory": "shoulder",
+    "tags": [
+      "wall",
+      "brace"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "winter",
+      "mountain"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rimevault.signal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.268,
+        0.0,
+        -0.268
+      ],
+      [
+        0.268,
+        2.206,
+        0.268
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.055,
+          0
+        ],
+        "size": [
+          0.289,
+          2.11,
+          0.294
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Refuge light post from Buried Mountain Refuge and Tunnel Junctions",
+    "dimensions_m": [
+      0.536,
+      2.206,
+      0.536
+    ],
+    "file": "portable/rimevault/signal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Refuge light post",
+    "pivot": "ground",
+    "preview": "previews/rimevault/signal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "502aaa8dbb55c3cc67717dd313f2514733e5a41b446e2c2f5b5b4b7ff67c03eb",
+    "sockets_m": {},
+    "source": "source/rimevault.py#signal",
+    "style": "stylized-low-poly",
+    "subcategory": "signal",
+    "tags": [
+      "beacon",
+      "lantern"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "winter",
+      "mountain"
+    ],
+    "triangles": 172,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rimevault.vault": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.575
+      ],
+      [
+        1.5,
+        0.875,
+        1.575
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.3785,
+          0
+        ],
+        "size": [
+          3,
+          0.757,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Drifted tunnel crown from Buried Mountain Refuge and Tunnel Junctions",
+    "dimensions_m": [
+      3.0,
+      0.875,
+      3.15
+    ],
+    "file": "portable/rimevault/vault.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Drifted tunnel crown",
+    "pivot": "ground",
+    "preview": "previews/rimevault/vault.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b1ed2cd4a1bb45404f2c80eaf07ef354a86af306abcc7598872872229168f90e",
+    "sockets_m": {},
+    "source": "source/rimevault.py#vault",
+    "style": "stylized-low-poly",
+    "subcategory": "vault",
+    "tags": [
+      "roof",
+      "snow"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "winter",
+      "mountain"
+    ],
+    "triangles": 120,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "rimevault.wicket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.8495,
+        0.0,
+        -0.068
+      ],
+      [
+        0.8495,
+        2.136,
+        0.3215
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.068,
+          0
+        ],
+        "size": [
+          1.682,
+          2.136,
+          0.208
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Refuge hatch with latch from Buried Mountain Refuge and Tunnel Junctions",
+    "dimensions_m": [
+      1.699,
+      2.136,
+      0.3895
+    ],
+    "file": "portable/rimevault/wicket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Refuge hatch with latch",
+    "pivot": "ground",
+    "preview": "previews/rimevault/wicket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1bd3035ef7adc92068cbb1ccddc0058d772faeb745811eb2e7e22a39bf2de843",
+    "sockets_m": {},
+    "source": "source/rimevault.py#wicket",
+    "style": "stylized-low-poly",
+    "subcategory": "wicket",
+    "tags": [
+      "side",
+      "door"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "winter",
+      "mountain"
+    ],
+    "triangles": 240,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

@@ -1,0 +1,574 @@
+{
+  "talusworks.apron": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.9305
+      ],
+      [
+        1.5,
+        1.06,
+        0.9305
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.346,
+          0
+        ],
+        "size": [
+          3,
+          0.692,
+          1.861
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Loose talus apron from Mountain Rockfall Cribs and Catchments",
+    "dimensions_m": [
+      3.0,
+      1.06,
+      1.861
+    ],
+    "file": "portable/talusworks/apron.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Loose talus apron",
+    "pivot": "ground",
+    "preview": "previews/talusworks/apron.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4351375fe938605d6d0d00a39afb5f616d50d65d0c97a1e59bcd25513363e286",
+    "sockets_m": {},
+    "source": "source/talusworks.py#apron",
+    "style": "stylized-low-poly",
+    "subcategory": "apron",
+    "tags": [
+      "toe",
+      "sill"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "winter",
+      "mountain",
+      "trail"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "talusworks.basket": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.89039,
+        0,
+        -0.89039
+      ],
+      [
+        0.89039,
+        1.817,
+        0.928
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.801,
+          0
+        ],
+        "size": [
+          1.49,
+          1.602,
+          1.49
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Flared rock basket from Mountain Rockfall Cribs and Catchments",
+    "dimensions_m": [
+      1.78078,
+      1.817,
+      1.81839
+    ],
+    "file": "portable/talusworks/basket.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Flared rock basket",
+    "pivot": "ground",
+    "preview": "previews/talusworks/basket.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6c2365d587c597ac1ecd26a75f290935534219bca229e60b9ea090fc8bb685df",
+    "sockets_m": {},
+    "source": "source/talusworks.py#basket",
+    "style": "stylized-low-poly",
+    "subcategory": "basket",
+    "tags": [
+      "wire",
+      "cage"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "winter",
+      "mountain",
+      "trail"
+    ],
+    "triangles": 744,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "talusworks.chute": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.32,
+        0.0,
+        -0.8525
+      ],
+      [
+        1.32,
+        1.8638,
+        0.89
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7495,
+          0
+        ],
+        "size": [
+          2.444,
+          1.499,
+          1.701
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Scree fan chute from Mountain Rockfall Cribs and Catchments",
+    "dimensions_m": [
+      2.64,
+      1.8638,
+      1.7425
+    ],
+    "file": "portable/talusworks/chute.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Scree fan chute",
+    "pivot": "ground",
+    "preview": "previews/talusworks/chute.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4448f763e3b288151e1ed2a7e96da650df920f4e568383cf75903fd9e0491a44",
+    "sockets_m": {},
+    "source": "source/talusworks.py#chute",
+    "style": "stylized-low-poly",
+    "subcategory": "chute",
+    "tags": [
+      "skids"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "winter",
+      "mountain",
+      "trail"
+    ],
+    "triangles": 368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "talusworks.crib": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.4035,
+        0.0,
+        -0.7225
+      ],
+      [
+        1.4035,
+        1.735,
+        0.7225
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6795,
+          0
+        ],
+        "size": [
+          2.756,
+          1.359,
+          1.322
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Larch rock crib from Mountain Rockfall Cribs and Catchments",
+    "dimensions_m": [
+      2.807,
+      1.735,
+      1.445
+    ],
+    "file": "portable/talusworks/crib.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Larch rock crib",
+    "pivot": "ground",
+    "preview": "previews/talusworks/crib.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "efdc5c5d72b39f66c6e6760bea23f5c20b0f59739f0ecc13887f9fb6a42a4a31",
+    "sockets_m": {},
+    "source": "source/talusworks.py#crib",
+    "style": "stylized-low-poly",
+    "subcategory": "crib",
+    "tags": [
+      "cross",
+      "ties"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "winter",
+      "mountain",
+      "trail"
+    ],
+    "triangles": 672,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "talusworks.meshwall": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.4365,
+        0.0,
+        -0.674
+      ],
+      [
+        1.4365,
+        2.469,
+        0.777
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.1865,
+          0
+        ],
+        "size": [
+          2.63,
+          2.373,
+          0.839
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Diamond rockfall mesh from Mountain Rockfall Cribs and Catchments",
+    "dimensions_m": [
+      2.873,
+      2.469,
+      1.451
+    ],
+    "file": "portable/talusworks/meshwall.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Diamond rockfall mesh",
+    "pivot": "ground",
+    "preview": "previews/talusworks/meshwall.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5c41b31746d8bcb088a121ddafa3e3f772489209a441b419f0aaa10e50adbd39",
+    "sockets_m": {},
+    "source": "source/talusworks.py#meshwall",
+    "style": "stylized-low-poly",
+    "subcategory": "meshwall",
+    "tags": [
+      "netting"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "winter",
+      "mountain",
+      "trail"
+    ],
+    "triangles": 952,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "talusworks.prow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.2837,
+        0,
+        -0.752
+      ],
+      [
+        1.3175,
+        1.857,
+        1.12711
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.7855,
+          0
+        ],
+        "size": [
+          1.905,
+          1.571,
+          1.634
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Slate splitter prow from Mountain Rockfall Cribs and Catchments",
+    "dimensions_m": [
+      2.6012,
+      1.857,
+      1.87911
+    ],
+    "file": "portable/talusworks/prow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Slate splitter prow",
+    "pivot": "ground",
+    "preview": "previews/talusworks/prow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "fa370997776383009b7b0672bb7a733e547d2328f4433dbb352ca9dacb6e61f8",
+    "sockets_m": {},
+    "source": "source/talusworks.py#prow",
+    "style": "stylized-low-poly",
+    "subcategory": "prow",
+    "tags": [
+      "wedge"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "winter",
+      "mountain",
+      "trail"
+    ],
+    "triangles": 194,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "talusworks.rack": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.486
+      ],
+      [
+        1.5,
+        1.98065,
+        0.873
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.786,
+          0
+        ],
+        "size": [
+          3,
+          1.572,
+          0.967
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Boulder rake from Mountain Rockfall Cribs and Catchments",
+    "dimensions_m": [
+      3.0,
+      1.98065,
+      1.359
+    ],
+    "file": "portable/talusworks/rack.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Boulder rake",
+    "pivot": "ground",
+    "preview": "previews/talusworks/rack.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "643a6d13320cbe7cf13cf1550139daf60093f407d990392a1f410b3641a51ac3",
+    "sockets_m": {},
+    "source": "source/talusworks.py#rack",
+    "style": "stylized-low-poly",
+    "subcategory": "rack",
+    "tags": [
+      "timber",
+      "tines"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "winter",
+      "mountain",
+      "trail"
+    ],
+    "triangles": 472,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "talusworks.tower": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.6715,
+        0.0,
+        -0.636
+      ],
+      [
+        0.6715,
+        2.5145,
+        0.636
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.257,
+          0
+        ],
+        "size": [
+          1.205,
+          2.514,
+          1.192
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Terminal stone crib from Mountain Rockfall Cribs and Catchments",
+    "dimensions_m": [
+      1.343,
+      2.5145,
+      1.272
+    ],
+    "file": "portable/talusworks/tower.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Terminal stone crib",
+    "pivot": "ground",
+    "preview": "previews/talusworks/tower.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "dd64d89ffe64953c24c43ef3a6bd6eaebd09f981090b095014c0ef074277543c",
+    "sockets_m": {},
+    "source": "source/talusworks.py#tower",
+    "style": "stylized-low-poly",
+    "subcategory": "tower",
+    "tags": [
+      "pier"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "winter",
+      "mountain",
+      "trail"
+    ],
+    "triangles": 428,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

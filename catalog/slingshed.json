@@ -1,0 +1,586 @@
+{
+  "slingshed.blocks": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.947,
+        0.0,
+        -0.516
+      ],
+      [
+        0.947,
+        1.7375,
+        0.222
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8665,
+          0
+        ],
+        "size": [
+          1.892,
+          1.733,
+          0.696
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sheave block cabinet from Freight Harnesses and Rigging Store",
+    "dimensions_m": [
+      1.894,
+      1.7375,
+      0.738
+    ],
+    "file": "portable/slingshed/blocks.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sheave block cabinet",
+    "pivot": "ground",
+    "preview": "previews/slingshed/blocks.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "565be18045a5e478975f928d9fd9a20e8f462080e61ecdbe6ba157ce0bae765c",
+    "sockets_m": {},
+    "source": "source/slingshed.py#blocks",
+    "style": "stylized-low-poly",
+    "subcategory": "blocks",
+    "tags": [
+      "tackle",
+      "cabinet"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "warehouse",
+      "trade",
+      "river"
+    ],
+    "triangles": 1032,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slingshed.cask": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.813,
+        0.0,
+        -0.4135
+      ],
+      [
+        0.813,
+        1.54997,
+        0.4135
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.77,
+          0
+        ],
+        "size": [
+          1.616,
+          1.54,
+          0.809
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cask lifting jaws from Freight Harnesses and Rigging Store",
+    "dimensions_m": [
+      1.626,
+      1.54997,
+      0.827
+    ],
+    "file": "portable/slingshed/cask.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cask lifting jaws",
+    "pivot": "ground",
+    "preview": "previews/slingshed/cask.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "303ae75e3b5dfdaf03481077679cefb9e6dda2d924e28878337f4356558d4487",
+    "sockets_m": {},
+    "source": "source/slingshed.py#cask",
+    "style": "stylized-low-poly",
+    "subcategory": "cask",
+    "tags": [
+      "clamp",
+      "barrel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "warehouse",
+      "trade",
+      "river"
+    ],
+    "triangles": 408,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slingshed.comb": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.877,
+        0.0,
+        -0.254
+      ],
+      [
+        0.877,
+        1.0215,
+        0.254
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.5085,
+          0
+        ],
+        "size": [
+          1.71,
+          1.017,
+          0.503
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Hook comb from Freight Harnesses and Rigging Store",
+    "dimensions_m": [
+      1.754,
+      1.0215,
+      0.508
+    ],
+    "file": "portable/slingshed/comb.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Hook comb",
+    "pivot": "ground",
+    "preview": "previews/slingshed/comb.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "19e2a11d17b8af9815a7594c6f5e572add06c97939ff1383873c7e6e6bde4cbb",
+    "sockets_m": {},
+    "source": "source/slingshed.py#comb",
+    "style": "stylized-low-poly",
+    "subcategory": "comb",
+    "tags": [
+      "hooks",
+      "iron"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "warehouse",
+      "trade",
+      "river"
+    ],
+    "triangles": 1368,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slingshed.net": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.65416,
+        0,
+        -0.62396
+      ],
+      [
+        0.65416,
+        2.21381,
+        0.62396
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0995,
+          0
+        ],
+        "size": [
+          1.263,
+          2.199,
+          1.179
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gathered freight net from Freight Harnesses and Rigging Store",
+    "dimensions_m": [
+      1.30832,
+      2.21381,
+      1.24792
+    ],
+    "file": "portable/slingshed/net.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gathered freight net",
+    "pivot": "ground",
+    "preview": "previews/slingshed/net.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "05010f6b195a6bd5918f3692b3467eafd091756c34fcc17a68cf7542455c00cc",
+    "sockets_m": {},
+    "source": "source/slingshed.py#net",
+    "style": "stylized-low-poly",
+    "subcategory": "net",
+    "tags": [
+      "rope",
+      "mesh"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "warehouse",
+      "trade",
+      "river"
+    ],
+    "triangles": 1024,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slingshed.pallet": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9945,
+        0.0,
+        -0.5805
+      ],
+      [
+        0.9945,
+        1.96473,
+        0.68
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.9795,
+          0
+        ],
+        "size": [
+          1.979,
+          1.959,
+          1.157
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Slatted pallet sling from Freight Harnesses and Rigging Store",
+    "dimensions_m": [
+      1.989,
+      1.96473,
+      1.2605
+    ],
+    "file": "portable/slingshed/pallet.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Slatted pallet sling",
+    "pivot": "ground",
+    "preview": "previews/slingshed/pallet.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c82a12d851982ad303a15a7bf029124430fccf75e0bca50aea90caf9571498cf",
+    "sockets_m": {},
+    "source": "source/slingshed.py#pallet",
+    "style": "stylized-low-poly",
+    "subcategory": "pallet",
+    "tags": [
+      "rope",
+      "deck"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "warehouse",
+      "trade",
+      "river"
+    ],
+    "triangles": 456,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slingshed.spreader": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.1785,
+        0.0,
+        -0.3435
+      ],
+      [
+        1.1785,
+        2.02729,
+        0.3435
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.005,
+          0
+        ],
+        "size": [
+          2.331,
+          2.01,
+          0.61
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Four eye spreader from Freight Harnesses and Rigging Store",
+    "dimensions_m": [
+      2.357,
+      2.02729,
+      0.687
+    ],
+    "file": "portable/slingshed/spreader.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Four eye spreader",
+    "pivot": "ground",
+    "preview": "previews/slingshed/spreader.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "54c2c9a2722ea8ddcd737fb963456a7501bb7c133da9f6eae7d6421fc861726e",
+    "sockets_m": {},
+    "source": "source/slingshed.py#spreader",
+    "style": "stylized-low-poly",
+    "subcategory": "spreader",
+    "tags": [
+      "lifting",
+      "beam"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "warehouse",
+      "trade",
+      "river"
+    ],
+    "triangles": 980,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slingshed.stretcher": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.094,
+        0.0,
+        -0.488
+      ],
+      [
+        1.094,
+        0.979,
+        0.694
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.4815,
+          0
+        ],
+        "size": [
+          2.178,
+          0.963,
+          0.893
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Webbing stretcher from Freight Harnesses and Rigging Store",
+    "dimensions_m": [
+      2.188,
+      0.979,
+      1.182
+    ],
+    "file": "portable/slingshed/stretcher.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Webbing stretcher",
+    "pivot": "ground",
+    "preview": "previews/slingshed/stretcher.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "8794f3cc90338fb58b7cf009b1eb1a9746059792f0884bf54d67744ce5a98e65",
+    "sockets_m": {},
+    "source": "source/slingshed.py#stretcher",
+    "style": "stylized-low-poly",
+    "subcategory": "stretcher",
+    "tags": [
+      "strap",
+      "crank"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "warehouse",
+      "trade",
+      "river"
+    ],
+    "triangles": 388,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "slingshed.webbing": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.7435,
+        0,
+        -0.49
+      ],
+      [
+        0.7435,
+        2.137,
+        0.49
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.06,
+          0
+        ],
+        "size": [
+          1.423,
+          2.12,
+          0.883
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Web sling tree from Freight Harnesses and Rigging Store",
+    "dimensions_m": [
+      1.487,
+      2.137,
+      0.98
+    ],
+    "file": "portable/slingshed/webbing.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Web sling tree",
+    "pivot": "ground",
+    "preview": "previews/slingshed/webbing.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3f802020162e18cd84e148d64e24d09ebd3f707c39cb3db64b31b1fa31a131ff",
+    "sockets_m": {},
+    "source": "source/slingshed.py#webbing",
+    "style": "stylized-low-poly",
+    "subcategory": "webbing",
+    "tags": [
+      "fabric",
+      "hanging"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "warehouse",
+      "trade",
+      "river"
+    ],
+    "triangles": 404,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

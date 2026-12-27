@@ -1,0 +1,626 @@
+{
+  "snowshed.apron": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.9075,
+        0.0,
+        -0.193
+      ],
+      [
+        0.9075,
+        0.6305,
+        0.193
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.149,
+          0
+        ],
+        "size": [
+          1.81,
+          0.298,
+          0.333
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gallery curb and wands from Open Avalanche Gallery and Snow Deflectors",
+    "dimensions_m": [
+      1.815,
+      0.6305,
+      0.386
+    ],
+    "file": "portable/snowshed/apron.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gallery curb and wands",
+    "pivot": "ground",
+    "preview": "previews/snowshed/apron.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "39970afd18974666946d90fc7a08999908c31144659ff24d9e6edf2a3675bb82",
+    "sockets_m": {},
+    "source": "source/snowshed.py#apron",
+    "style": "stylized-low-poly",
+    "subcategory": "apron",
+    "tags": [
+      "verge",
+      "paint"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "winter",
+      "mountain"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "snowshed.breast": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.178
+      ],
+      [
+        1.5,
+        2.8,
+        0.295
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.4,
+          0
+        ],
+        "size": [
+          3,
+          2.8,
+          0.393
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Uphill breast wall from Open Avalanche Gallery and Snow Deflectors",
+    "dimensions_m": [
+      3.0,
+      2.8,
+      0.473
+    ],
+    "file": "portable/snowshed/breast.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Uphill breast wall",
+    "pivot": "ground",
+    "preview": "previews/snowshed/breast.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f065711c099bc3f0be87ba4d00bbe526d92ceb7d65ca571e88274305245b04dc",
+    "sockets_m": {},
+    "source": "source/snowshed.py#breast",
+    "style": "stylized-low-poly",
+    "subcategory": "breast",
+    "tags": [
+      "backing",
+      "slate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "winter",
+      "mountain"
+    ],
+    "triangles": 276,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "snowshed.fin": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2645,
+        0,
+        -0.806
+      ],
+      [
+        0.2645,
+        1.532,
+        0.771
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.595,
+          0
+        ],
+        "size": [
+          0.342,
+          1.19,
+          1.492
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stone flow divider from Open Avalanche Gallery and Snow Deflectors",
+    "dimensions_m": [
+      0.529,
+      1.532,
+      1.577
+    ],
+    "file": "portable/snowshed/fin.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stone flow divider",
+    "pivot": "ground",
+    "preview": "previews/snowshed/fin.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "96ccc47d880f78d55264daecf4cbc347a3c88c254364f3d663c27b93eeeb14de",
+    "sockets_m": {},
+    "source": "source/snowshed.py#fin",
+    "style": "stylized-low-poly",
+    "subcategory": "fin",
+    "tags": [
+      "deflector",
+      "nose"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "winter",
+      "mountain"
+    ],
+    "triangles": 60,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "snowshed.footway": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        1.2,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.6,
+          0
+        ],
+        "size": [
+          3,
+          1.2,
+          3
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gallery paving and verge from Open Avalanche Gallery and Snow Deflectors",
+    "dimensions_m": [
+      3.0,
+      1.2,
+      3.0
+    ],
+    "file": "portable/snowshed/footway.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gallery paving and verge",
+    "pivot": "ground",
+    "preview": "previews/snowshed/footway.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "5153aa8125ace6dc87444184c18765750c98a20873a6327e720104d01c15420a",
+    "sockets_m": {},
+    "source": "source/snowshed.py#footway",
+    "style": "stylized-low-poly",
+    "subcategory": "footway",
+    "tags": [
+      "walkway",
+      "lane"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "winter",
+      "mountain"
+    ],
+    "triangles": 444,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "snowshed.piers": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.206
+      ],
+      [
+        1.5,
+        2.4,
+        0.206
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -1.185,
+          1.092,
+          0
+        ],
+        "size": [
+          0.318,
+          2.184,
+          0.323
+        ]
+      },
+      {
+        "center": [
+          1.185,
+          1.092,
+          0
+        ],
+        "size": [
+          0.318,
+          2.184,
+          0.323
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.285,
+          0
+        ],
+        "size": [
+          3,
+          0.23,
+          0.319
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Valley post frame from Open Avalanche Gallery and Snow Deflectors",
+    "dimensions_m": [
+      3.0,
+      2.4,
+      0.412
+    ],
+    "file": "portable/snowshed/piers.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Valley post frame",
+    "pivot": "ground",
+    "preview": "previews/snowshed/piers.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "67065a1d4b6f0c8ae94d29b3995c8435c4a0b6a89c481c30166f3abcf490771f",
+    "sockets_m": {},
+    "source": "source/snowshed.py#piers",
+    "style": "stylized-low-poly",
+    "subcategory": "piers",
+    "tags": [
+      "larch",
+      "support"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "winter",
+      "mountain"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "snowshed.shed": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.684
+      ],
+      [
+        1.5,
+        1.037,
+        1.684
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.332,
+          1.2
+        ],
+        "size": [
+          3,
+          0.634,
+          0.864
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.584,
+          0
+        ],
+        "size": [
+          3,
+          0.353,
+          1.535
+        ]
+      },
+      {
+        "center": [
+          0,
+          0.736,
+          -1.2
+        ],
+        "size": [
+          3,
+          0.658,
+          0.864
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Raking snow deck from Open Avalanche Gallery and Snow Deflectors",
+    "dimensions_m": [
+      3.0,
+      1.037,
+      3.368
+    ],
+    "file": "portable/snowshed/shed.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Raking snow deck",
+    "pivot": "ground",
+    "preview": "previews/snowshed/shed.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2c5b4e0c211e574ef30e9506d9562172950392c385de45058ea21cc999530d7a",
+    "sockets_m": {},
+    "source": "source/snowshed.py#shed",
+    "style": "stylized-low-poly",
+    "subcategory": "shed",
+    "tags": [
+      "sloped",
+      "roof"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "winter",
+      "mountain"
+    ],
+    "triangles": 180,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "snowshed.shutter": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.78,
+        0.0,
+        -0.132
+      ],
+      [
+        0.78,
+        1.548,
+        0.21
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.774,
+          0
+        ],
+        "size": [
+          1.499,
+          1.548,
+          0.226
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Windward vent shutters from Open Avalanche Gallery and Snow Deflectors",
+    "dimensions_m": [
+      1.56,
+      1.548,
+      0.342
+    ],
+    "file": "portable/snowshed/shutter.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Windward vent shutters",
+    "pivot": "ground",
+    "preview": "previews/snowshed/shutter.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "c76718e6f73d60beb4e0ff1fb49bcecc0f7653ad979990c0161ef8825e2b24fa",
+    "sockets_m": {},
+    "source": "source/snowshed.py#shutter",
+    "style": "stylized-low-poly",
+    "subcategory": "shutter",
+    "tags": [
+      "slat",
+      "screen"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "winter",
+      "mountain"
+    ],
+    "triangles": 160,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "snowshed.teeth": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -0.091
+      ],
+      [
+        1.5,
+        0.451,
+        0.1325
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.123,
+          0
+        ],
+        "size": [
+          3,
+          0.246,
+          0.18
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Toothed discharge lip from Open Avalanche Gallery and Snow Deflectors",
+    "dimensions_m": [
+      3.0,
+      0.451,
+      0.2235
+    ],
+    "file": "portable/snowshed/teeth.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Toothed discharge lip",
+    "pivot": "ground",
+    "preview": "previews/snowshed/teeth.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1b2b30ed3597bc341adebc94853423af292cc7d5de2d2b8de1292777e243ed7e",
+    "sockets_m": {},
+    "source": "source/snowshed.py#teeth",
+    "style": "stylized-low-poly",
+    "subcategory": "teeth",
+    "tags": [
+      "eaves",
+      "iron"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "winter",
+      "mountain"
+    ],
+    "triangles": 204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

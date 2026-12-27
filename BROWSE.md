@@ -13,7 +13,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Crafts and workshops](#crafts-and-workshops) | [75](#crafts-and-workshops-3d) | [33](#crafts-and-workshops-2d) |
 | [Fantasy and magic](#fantasy-and-magic) | [86](#fantasy-and-magic-3d) | [51](#fantasy-and-magic-2d) |
 | [Farms and food production](#farms-and-food-production) | [109](#farms-and-food-production-3d) | [44](#farms-and-food-production-2d) |
-| [Landscapes and trails](#landscapes-and-trails) | [43](#landscapes-and-trails-3d) | [28](#landscapes-and-trails-2d) |
+| [Landscapes and trails](#landscapes-and-trails) | [51](#landscapes-and-trails-3d) | [28](#landscapes-and-trails-2d) |
 | [Maps and inventory icons](#maps-and-inventory-icons) | — | [50](#maps-and-inventory-icons-2d) |
 | [Music and festivals](#music-and-festivals) | [30](#music-and-festivals-3d) | [12](#music-and-festivals-2d) |
 | [Plants and gardens](#plants-and-gardens) | [49](#plants-and-gardens-3d) | [21](#plants-and-gardens-2d) |
@@ -21,7 +21,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Roads and transportation](#roads-and-transportation) | [66](#roads-and-transportation-3d) | [23](#roads-and-transportation-2d) |
 | [Shops and hospitality](#shops-and-hospitality) | [49](#shops-and-hospitality-3d) | [25](#shops-and-hospitality-2d) |
 | [Sports and recreation](#sports-and-recreation) | [44](#sports-and-recreation-3d) | [30](#sports-and-recreation-2d) |
-| [Waterways and seafaring](#waterways-and-seafaring) | [52](#waterways-and-seafaring-3d) | [37](#waterways-and-seafaring-2d) |
+| [Waterways and seafaring](#waterways-and-seafaring) | [60](#waterways-and-seafaring-3d) | [37](#waterways-and-seafaring-2d) |
 
 ## Animals and characters
 
@@ -954,17 +954,24 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Antarctic Rookery Terrain](showcase/pebbleice-v0.1.0-contact-sheet.png) | [Models](portable/pebbleice) | [Guide](docs/PEBBLEICE.md) |
 | [Arctic Ground Cover](showcase/tundramat-v0.1.0-contact-sheet.png) | [Models](portable/tundramat) | [Guide](docs/TUNDRAMAT.md) |
 | [Braided Tree and Mossy Crossing](showcase/twistfen-v0.1.0-contact-sheet.png) | [Models](portable/twistfen) | [Guide](docs/TWISTFEN.md) |
+| [Buried Mountain Refuge and Tunnel Junctions](showcase/rimevault-v0.1.0-contact-sheet.png) | [Models](portable/rimevault) | [Guide](docs/RIMEVAULT.md) |
 | [Carved Moorland Megaliths](showcase/greywold-v0.1.0-contact-sheet.png) | [Models](portable/greywold) | [Guide](docs/GREYWOLD.md) |
+| [Cliffside Stair Runs](showcase/cliffstep-v0.1.0-contact-sheet.png) | [Models](portable/cliffstep) | [Guide](docs/CLIFFSTEP.md) |
 | [Coastal Cliff Habitats](showcase/skerry-v0.1.0-contact-sheet.png) | [Models](portable/skerry) | [Guide](docs/SKERRY.md) |
 | [Coastal Stairs and Rock Arch](showcase/spindrift-v0.1.0-contact-sheet.png) | [Models](portable/spindrift) | [Guide](docs/SPINDRIFT.md) |
 | [Desert Caravan Equipment](showcase/saffronway-v0.1.0-contact-sheet.png) | [Models](portable/saffronway) | [Guide](docs/SAFFRONWAY.md) |
 | [Desert Signal Markers](showcase/sunvane-v0.1.0-contact-sheet.png) | [Models](portable/sunvane) | [Guide](docs/SUNVANE.md) |
 | [Earth and Fieldstone Terrain](showcase/hillfold-v0.1.0-contact-sheet.png) | [Models](portable/hillfold) | [Guide](docs/HILLFOLD.md) |
+| [Elevated Ravine Crossings](showcase/hightread-v0.1.0-contact-sheet.png) | [Models](portable/hightread) | [Guide](docs/HIGHTREAD.md) |
 | [Frozen Hot Spring Terraces](showcase/opalrime-v0.1.0-contact-sheet.png) | [Models](portable/opalrime) | [Guide](docs/OPALRIME.md) |
+| [Glacial Runoff Crossings](showcase/meltarch-v0.1.0-contact-sheet.png) | [Models](portable/meltarch) | [Guide](docs/MELTARCH.md) |
 | [Hillside Caravan Tents](showcase/hearthstride-v0.1.0-contact-sheet.png) | [Models](portable/hearthstride) | [Guide](docs/HEARTHSTRIDE.md) |
 | [Hillside Flagstone Stairs](showcase/flintbend-v0.1.0-contact-sheet.png) | [Models](portable/flintbend) | [Guide](docs/FLINTBEND.md) |
 | [Miniature Kingdom Mountain Sites](showcase/ridgehex-v0.1.0-contact-sheet.png) | [Models](portable/ridgehex) | [Guide](docs/RIDGEHEX.md) |
 | [Mountain Caravan Shelter](showcase/packridge-v0.1.0-contact-sheet.png) | [Models](portable/packridge) | [Guide](docs/PACKRIDGE.md) |
+| [Mountain Pass Supply Caches](showcase/ridgecache-v0.1.0-contact-sheet.png) | [Models](portable/ridgecache) | [Guide](docs/RIDGECACHE.md) |
+| [Mountain Rockfall Cribs and Catchments](showcase/talusworks-v0.1.0-contact-sheet.png) | [Models](portable/talusworks) | [Guide](docs/TALUSWORKS.md) |
+| [Open Avalanche Gallery and Snow Deflectors](showcase/snowshed-v0.1.0-contact-sheet.png) | [Models](portable/snowshed) | [Guide](docs/SNOWSHED.md) |
 | [Peat Banks and Trench Crossing](showcase/moorcut-v0.1.0-contact-sheet.png) | [Models](portable/moorcut) | [Guide](docs/MOORCUT.md) |
 | [Prehistoric Winter Camp](showcase/ivorycamp-v0.1.0-contact-sheet.png) | [Models](portable/ivorycamp) | [Guide](docs/IVORYCAMP.md) |
 | [Rainforest Rope Crossing](showcase/vinespan-v0.1.0-contact-sheet.png) | [Models](portable/vinespan) | [Guide](docs/VINESPAN.md) |
@@ -978,6 +985,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Sandworm Desert Crossing](showcase/dunetrace-v0.1.0-contact-sheet.png) | [Models](portable/dunetrace) | [Guide](docs/DUNETRACE.md) |
 | [Savanna Waterhole](showcase/ochrepool-v0.1.0-contact-sheet.png) | [Models](portable/ochrepool) | [Guide](docs/OCHREPOOL.md) |
 | [Seaside Promenade Modules](showcase/tidestrip-v0.1.0-contact-sheet.png) | [Models](portable/tidestrip) | [Guide](docs/TIDESTRIP.md) |
+| [Snow Drift Barriers and Slope Retention](showcase/driftguard-v0.1.0-contact-sheet.png) | [Models](portable/driftguard) | [Guide](docs/DRIFTGUARD.md) |
 | [Snowy Mountain Checkpoint](showcase/rimewatch-v0.1.0-contact-sheet.png) | [Models](portable/rimewatch) | [Guide](docs/RIMEWATCH.md) |
 | [Snowy Mountain Trail](showcase/rimeswitch-v0.1.0-contact-sheet.png) | [Models](portable/rimeswitch) | [Guide](docs/RIMESWITCH.md) |
 | [Stone Switchback Trail](showcase/shalewind-v0.1.0-contact-sheet.png) | [Models](portable/shalewind) | [Guide](docs/SHALEWIND.md) |
@@ -1667,8 +1675,10 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 
 | Preview | Files | Reference |
 | --- | --- | --- |
+| [Bale Compression and Bundling Machinery](showcase/riverpress-v0.1.0-contact-sheet.png) | [Models](portable/riverpress) | [Guide](docs/RIVERPRESS.md) |
 | [Basalt Tide Pools](showcase/lowstrand-v0.1.0-contact-sheet.png) | [Models](portable/lowstrand) | [Guide](docs/LOWSTRAND.md) |
 | [Brass Diving Station](showcase/brassdeep-v0.1.0-contact-sheet.png) | [Models](portable/brassdeep) | [Guide](docs/BRASSDEEP.md) |
+| [Bulk Cargo Gauges and Receiving Stations](showcase/dockscale-v0.1.0-contact-sheet.png) | [Models](portable/dockscale) | [Guide](docs/DOCKSCALE.md) |
 | [Canal Narrowboat Exterior](showcase/rushcabin-v0.1.0-contact-sheet.png) | [Models](portable/rushcabin) | [Guide](docs/RUSHCABIN.md) |
 | [Canal Towpath Modules](showcase/lockbend-v0.1.0-contact-sheet.png) | [Models](portable/lockbend) | [Guide](docs/LOCKBEND.md) |
 | [Canal Walls and Stairs](showcase/tidemark-v0.1.0-contact-sheet.png) | [Models](portable/tidemark) | [Guide](docs/TIDEMARK.md) |
@@ -1677,10 +1687,12 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Cold Water Kelp Forest](showcase/goldcurrent-v0.1.0-contact-sheet.png) | [Models](portable/goldcurrent) | [Guide](docs/GOLDCURRENT.md) |
 | [Covered Ferry Landing](showcase/bellreach-v0.1.0-contact-sheet.png) | [Models](portable/bellreach) | [Guide](docs/BELLREACH.md) |
 | [Cozy Otter Fishing Camp](showcase/reedlodge-v0.1.0-contact-sheet.png) | [Models](portable/reedlodge) | [Guide](docs/REEDLODGE.md) |
+| [Dockside Cargo Protection and Lashing](showcase/loadtwine-v0.1.0-contact-sheet.png) | [Models](portable/loadtwine) | [Guide](docs/LOADTWINE.md) |
 | [Dockside Net Repair Shop](showcase/knotshore-v0.1.0-contact-sheet.png) | [Models](portable/knotshore) | [Guide](docs/KNOTSHORE.md) |
 | [Dragon Prow Longship](showcase/wavewyrm-v0.1.0-contact-sheet.png) | [Models](portable/wavewyrm) | [Guide](docs/WAVEWYRM.md) |
 | [Dry Dock Machinery](showcase/keelpit-v0.1.0-contact-sheet.png) | [Models](portable/keelpit) | [Guide](docs/KEELPIT.md) |
 | [Fishing Wharf and Boat](showcase/brinehook-v0.1.0-contact-sheet.png) | [Models](portable/brinehook) | [Guide](docs/BRINEHOOK.md) |
+| [Freight Harnesses and Rigging Store](showcase/slingshed-v0.1.0-contact-sheet.png) | [Models](portable/slingshed) | [Guide](docs/SLINGSHED.md) |
 | [Hand Cranked Chain Ferry](showcase/chainford-v0.1.0-contact-sheet.png) | [Models](portable/chainford) | [Guide](docs/CHAINFORD.md) |
 | [Lagoon Gondola Landing](showcase/lagoonwalk-v0.1.0-contact-sheet.png) | [Models](portable/lagoonwalk) | [Guide](docs/LAGOONWALK.md) |
 | [Lagoon Gondolas and Rowing Gear](showcase/lagoonboat-v0.1.0-contact-sheet.png) | [Models](portable/lagoonboat) | [Guide](docs/LAGOONBOAT.md) |
@@ -1697,10 +1709,13 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Pirate Captain Quarters](showcase/chartberth-v0.1.0-contact-sheet.png) | [Models](portable/chartberth) | [Guide](docs/CHARTBERTH.md) |
 | [Pirate Island Hideout](showcase/keelcove-v0.1.0-contact-sheet.png) | [Models](portable/keelcove) | [Guide](docs/KEELCOVE.md) |
 | [Quay Steps and Mooring Gear](showcase/tiderise-v0.1.0-contact-sheet.png) | [Models](portable/tiderise) | [Guide](docs/TIDERISE.md) |
+| [Raised River Warehouse Foundations and Flood Bays](showcase/quaystore-v0.1.0-contact-sheet.png) | [Models](portable/quaystore) | [Guide](docs/QUAYSTORE.md) |
 | [Reed Boat and Ferry Landing](showcase/rushwing-v0.1.0-contact-sheet.png) | [Models](portable/rushwing) | [Guide](docs/RUSHWING.md) |
 | [Retro Deep Sea Laboratory](showcase/trenchlab-v0.1.0-contact-sheet.png) | [Models](portable/trenchlab) | [Guide](docs/TRENCHLAB.md) |
 | [Retro Research Submersibles](showcase/finpod-v0.1.0-contact-sheet.png) | [Models](portable/finpod) | [Guide](docs/FINPOD.md) |
 | [River Boathouse and Pontoon](showcase/oarholt-v0.1.0-contact-sheet.png) | [Models](portable/oarholt) | [Guide](docs/OARHOLT.md) |
+| [River Consignment Registers](showcase/tallydesk-v0.1.0-contact-sheet.png) | [Models](portable/tallydesk) | [Guide](docs/TALLYDESK.md) |
+| [River Customs Inspection Fixtures](showcase/tollproof-v0.1.0-contact-sheet.png) | [Models](portable/tollproof) | [Guide](docs/TOLLPROOF.md) |
 | [Rural Bridge and Drainage Modules](showcase/runstone-v0.1.0-contact-sheet.png) | [Models](portable/runstone) | [Guide](docs/RUNSTONE.md) |
 | [Ship Rope Finishing Tools](showcase/tarhaven-v0.1.0-contact-sheet.png) | [Models](portable/tarhaven) | [Guide](docs/TARHAVEN.md) |
 | [Ship Supply Shop](showcase/tallowquay-v0.1.0-contact-sheet.png) | [Models](portable/tallowquay) | [Guide](docs/TALLOWQUAY.md) |
@@ -1716,6 +1731,7 @@ Choose a number to jump to a format. Select a title to preview the collection, o
 | [Voxel Deep Sea Explorers](showcase/depthcrew-v0.1.0-contact-sheet.png) | [Models](portable/depthcrew) | [Guide](docs/DEPTHCREW.md) |
 | [Voxel Offshore Service Vessels](showcase/galefleet-v0.1.0-contact-sheet.png) | [Models](portable/galefleet) | [Guide](docs/GALEFLEET.md) |
 | [Voxel Sunken City](showcase/brinegrid-v0.1.0-contact-sheet.png) | [Models](portable/brinegrid) | [Guide](docs/BRINEGRID.md) |
+| [Warehouse Lifting Galleries and Floor Hatches](showcase/hoistbay-v0.1.0-contact-sheet.png) | [Models](portable/hoistbay) | [Guide](docs/HOISTBAY.md) |
 | [Waterway Structures](showcase/lockwater-v0.1.0-contact-sheet.png) | [Models](portable/lockwater) | [Guide](docs/LOCKWATER.md) |
 | [Wetland Plants and Heron](showcase/nileplume-v0.1.0-contact-sheet.png) | [Models](portable/nileplume) | [Guide](docs/NILEPLUME.md) |
 | [Wool Barge and Canal Dock](showcase/lockmere-v0.1.0-contact-sheet.png) | [Models](portable/lockmere) | [Guide](docs/LOCKMERE.md) |

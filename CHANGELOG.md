@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Raised River Warehouse Foundations and Flood Bays, Warehouse Lifting Galleries and Floor Hatches, Freight Harnesses and Rigging Store, Bale Compression and Bundling Machinery, River Consignment Registers, River Customs Inspection Fixtures, Dockside Cargo Protection and Lashing, Bulk Cargo Gauges and Receiving Stations, Open Avalanche Gallery and Snow Deflectors, Buried Mountain Refuge and Tunnel Junctions, Cliffside Stair Runs, Elevated Ravine Crossings, Mountain Rockfall Cribs and Catchments, Snow Drift Barriers and Slope Retention, Glacial Runoff Crossings, Mountain Pass Supply Caches with GLBs, catalogs and demonstration layouts.
+
 - Added Chained Communal Reading Bays, Restricted Vault Stacks and Access, Library Folio Transport, Ink Flow Combination Puzzles, Archive Light Path Puzzles, Rotating Manuscript Comparators, Dungeon Oath Seal Stations, Speaking Archive Index, Infirmary Visitor Entrance and Transfer Hatches, Infirmary Quiet Rooms and Isolation Bays, Mountain Rescue Carriers and Rests, Infirmary Heating and Bed Warmers, Infirmary Laundry and Drying Fixtures, Salve and Lozenge Shop Fixtures, Infirmary Herb Grinding Equipment, Infirmary Meal Service with GLBs, catalogs and demonstration layouts.
 
 - Added Wave-Cut Cave Passages, Sea Cave Blowholes and Skylights, Tidal Sandstone Walkways, Intertidal Access Pontoons, Sea Cave Bivouac Fixtures, Cliff Supply Cable and Landing, Sea Cave Acoustic Survey, High Tide Cave Debris with GLBs, catalogs and demonstration layouts.
