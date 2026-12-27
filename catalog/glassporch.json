@@ -1,0 +1,910 @@
+{
+  "glassporch.apron": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.628,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          3,
+          0.9,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.026,
+          -1.279
+        ],
+        "size": [
+          3,
+          2.252,
+          0.237
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.649,
+          -0.872
+        ],
+        "size": [
+          3,
+          1.498,
+          0.505
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sloped glazing skirt from Winter Garden Enclosures",
+    "dimensions_m": [
+      3.0,
+      3.628,
+      3.0
+    ],
+    "file": "portable/glassporch/apron.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sloped glazing skirt",
+    "pivot": "ground",
+    "preview": "previews/glassporch/apron.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "574b3ed7a31df1af2ddcfaeb73fb7e64deef9c0ebc55d8338b48c48669e4e618",
+    "sockets_m": {},
+    "source": "source/glassporch.py#apron",
+    "style": "stylized-low-poly",
+    "subcategory": "apron",
+    "tags": [
+      "angled",
+      "sill"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "porch",
+      "garden",
+      "house",
+      "modular"
+    ],
+    "triangles": 516,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "glassporch.bow": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        2.624,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.075,
+          0
+        ],
+        "size": [
+          3,
+          0.15,
+          3
+        ]
+      },
+      {
+        "center": [
+          -1.158,
+          1.3659999999999999,
+          -0.8889999999999999
+        ],
+        "size": [
+          0.579,
+          2.432,
+          0.194
+        ]
+      },
+      {
+        "center": [
+          -0.579,
+          1.3659999999999999,
+          -1.192
+        ],
+        "size": [
+          0.579,
+          2.432,
+          0.194
+        ]
+      },
+      {
+        "center": [
+          0.0,
+          1.3659999999999999,
+          -1.293
+        ],
+        "size": [
+          0.579,
+          2.432,
+          0.194
+        ]
+      },
+      {
+        "center": [
+          0.579,
+          1.3659999999999999,
+          -1.192
+        ],
+        "size": [
+          0.579,
+          2.432,
+          0.194
+        ]
+      },
+      {
+        "center": [
+          1.158,
+          1.3659999999999999,
+          -0.8889999999999999
+        ],
+        "size": [
+          0.579,
+          2.432,
+          0.194
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Stepped bow window from Winter Garden Enclosures",
+    "dimensions_m": [
+      3.0,
+      2.624,
+      3.0
+    ],
+    "file": "portable/glassporch/bow.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Stepped bow window",
+    "pivot": "ground",
+    "preview": "previews/glassporch/bow.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "d33e9aea4cdfed19b857795af45f3cba21e5b59cb608733da544d4a8045e9997",
+    "sockets_m": {},
+    "source": "source/glassporch.py#bow",
+    "style": "stylized-low-poly",
+    "subcategory": "bow",
+    "tags": [
+      "alcove",
+      "panes"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "porch",
+      "garden",
+      "house",
+      "modular"
+    ],
+    "triangles": 564,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "glassporch.lantern": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.212,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.075,
+          0
+        ],
+        "size": [
+          3,
+          0.15,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.2759999999999998,
+          -1.279
+        ],
+        "size": [
+          3,
+          2.252,
+          0.237
+        ]
+      },
+      {
+        "center": [
+          -1.314,
+          1.2779999999999998,
+          1.263
+        ],
+        "size": [
+          0.221,
+          2.256,
+          0.222
+        ]
+      },
+      {
+        "center": [
+          1.314,
+          1.2779999999999998,
+          1.263
+        ],
+        "size": [
+          0.221,
+          2.256,
+          0.222
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.521,
+          0
+        ],
+        "size": [
+          3,
+          0.158,
+          2.846
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Clerestory lantern from Winter Garden Enclosures",
+    "dimensions_m": [
+      3.0,
+      3.212,
+      3.0
+    ],
+    "file": "portable/glassporch/lantern.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Clerestory lantern",
+    "pivot": "ground",
+    "preview": "previews/glassporch/lantern.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "6cf39769677d886d20d42ada6179d89d82ec08273b54cfc8debf1fb9ea0a34a3",
+    "sockets_m": {},
+    "source": "source/glassporch.py#lantern",
+    "style": "stylized-low-poly",
+    "subcategory": "lantern",
+    "tags": [
+      "monitor",
+      "roof"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "porch",
+      "garden",
+      "house",
+      "modular"
+    ],
+    "triangles": 720,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "glassporch.monitor": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.908,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          3,
+          0.9,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.026,
+          -1.279
+        ],
+        "size": [
+          3,
+          2.252,
+          0.237
+        ]
+      },
+      {
+        "center": [
+          -1.314,
+          2.028,
+          1.263
+        ],
+        "size": [
+          0.221,
+          2.256,
+          0.222
+        ]
+      },
+      {
+        "center": [
+          1.314,
+          2.028,
+          1.263
+        ],
+        "size": [
+          0.221,
+          2.256,
+          0.222
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.271,
+          0
+        ],
+        "size": [
+          3,
+          0.158,
+          2.846
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Sawtooth light well from Winter Garden Enclosures",
+    "dimensions_m": [
+      3.0,
+      3.908,
+      3.0
+    ],
+    "file": "portable/glassporch/monitor.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Sawtooth light well",
+    "pivot": "ground",
+    "preview": "previews/glassporch/monitor.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "95b40903b20c37ff53e419dcb4d1ae9f930d21cca30ce616cbcbb217784e3b2e",
+    "sockets_m": {},
+    "source": "source/glassporch.py#monitor",
+    "style": "stylized-low-poly",
+    "subcategory": "monitor",
+    "tags": [
+      "north",
+      "roof"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "porch",
+      "garden",
+      "house",
+      "modular"
+    ],
+    "triangles": 720,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "glassporch.ridge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        4.2315,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          3,
+          0.9,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.026,
+          -1.279
+        ],
+        "size": [
+          3,
+          2.252,
+          0.237
+        ]
+      },
+      {
+        "center": [
+          -1.314,
+          2.028,
+          1.263
+        ],
+        "size": [
+          0.221,
+          2.256,
+          0.222
+        ]
+      },
+      {
+        "center": [
+          1.314,
+          2.028,
+          1.263
+        ],
+        "size": [
+          0.221,
+          2.256,
+          0.222
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.271,
+          0
+        ],
+        "size": [
+          3,
+          0.158,
+          2.846
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Gabled palm bay from Winter Garden Enclosures",
+    "dimensions_m": [
+      3.0,
+      4.2315,
+      3.0
+    ],
+    "file": "portable/glassporch/ridge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Gabled palm bay",
+    "pivot": "ground",
+    "preview": "previews/glassporch/ridge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "10f8e24fcbcb51dcccd3108aa022c89d84706dc8b8b9b6e07efa67d5c6af2280",
+    "sockets_m": {},
+    "source": "source/glassporch.py#ridge",
+    "style": "stylized-low-poly",
+    "subcategory": "ridge",
+    "tags": [
+      "ridge",
+      "roof"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "porch",
+      "garden",
+      "house",
+      "modular"
+    ],
+    "triangles": 684,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "glassporch.shed": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.235,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.075,
+          0
+        ],
+        "size": [
+          3,
+          0.15,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.2759999999999998,
+          -1.279
+        ],
+        "size": [
+          3,
+          2.252,
+          0.237
+        ]
+      },
+      {
+        "center": [
+          -1.314,
+          1.2779999999999998,
+          1.263
+        ],
+        "size": [
+          0.221,
+          2.256,
+          0.222
+        ]
+      },
+      {
+        "center": [
+          1.314,
+          1.2779999999999998,
+          1.263
+        ],
+        "size": [
+          0.221,
+          2.256,
+          0.222
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.521,
+          0
+        ],
+        "size": [
+          3,
+          0.158,
+          2.846
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Lean to sunroom from Winter Garden Enclosures",
+    "dimensions_m": [
+      3.0,
+      3.235,
+      3.0
+    ],
+    "file": "portable/glassporch/shed.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Lean to sunroom",
+    "pivot": "ground",
+    "preview": "previews/glassporch/shed.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "f7b9190c7505983232f7fba4be85a37625d8d80a245a32ca317bd3b72ec8419c",
+    "sockets_m": {},
+    "source": "source/glassporch.py#shed",
+    "style": "stylized-low-poly",
+    "subcategory": "shed",
+    "tags": [
+      "slope",
+      "eaves"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "porch",
+      "garden",
+      "house",
+      "modular"
+    ],
+    "triangles": 432,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "glassporch.transom": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        3.8215,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.45,
+          0
+        ],
+        "size": [
+          3,
+          0.9,
+          3
+        ]
+      },
+      {
+        "center": [
+          -1.073,
+          1.9729999999999999,
+          -1.303
+        ],
+        "size": [
+          0.854,
+          2.146,
+          0.192
+        ]
+      },
+      {
+        "center": [
+          1.073,
+          1.9729999999999999,
+          -1.303
+        ],
+        "size": [
+          0.854,
+          2.146,
+          0.192
+        ]
+      },
+      {
+        "center": [
+          0,
+          3.404,
+          -1.296
+        ],
+        "size": [
+          2.952,
+          0.728,
+          0.178
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Transom gateway from Winter Garden Enclosures",
+    "dimensions_m": [
+      3.0,
+      3.8215,
+      3.0
+    ],
+    "file": "portable/glassporch/transom.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Transom gateway",
+    "pivot": "ground",
+    "preview": "previews/glassporch/transom.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "a7b6ca4f926b342ccc351e311a9224abe5979ce685ebcb6b983b5a0816a2c7f7",
+    "sockets_m": {},
+    "source": "source/glassporch.py#transom",
+    "style": "stylized-low-poly",
+    "subcategory": "transom",
+    "tags": [
+      "opening",
+      "fanlight"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "porch",
+      "garden",
+      "house",
+      "modular"
+    ],
+    "triangles": 372,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "glassporch.vent": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.5,
+        0.0,
+        -1.5
+      ],
+      [
+        1.5,
+        2.879,
+        1.5
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.075,
+          0
+        ],
+        "size": [
+          3,
+          0.15,
+          3
+        ]
+      },
+      {
+        "center": [
+          0,
+          1.2759999999999998,
+          -1.279
+        ],
+        "size": [
+          3,
+          2.252,
+          0.237
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Open vent panels from Winter Garden Enclosures",
+    "dimensions_m": [
+      3.0,
+      2.879,
+      3.0
+    ],
+    "file": "portable/glassporch/vent.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Open vent panels",
+    "pivot": "ground",
+    "preview": "previews/glassporch/vent.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "57bc789a430787fa22ceb06877935193acd4fe8ca6d9ec365d524b8883ea0d8d",
+    "sockets_m": {},
+    "source": "source/glassporch.py#vent",
+    "style": "stylized-low-poly",
+    "subcategory": "vent",
+    "tags": [
+      "awning",
+      "window"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "porch",
+      "garden",
+      "house",
+      "modular"
+    ],
+    "triangles": 420,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
