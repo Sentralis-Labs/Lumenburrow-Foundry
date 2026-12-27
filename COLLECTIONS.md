@@ -144,6 +144,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Badger Bakery Sprites](showcase/bunbeat-v0.1.0-contact-sheet.png) · [Sprites](portable/bunbeat) · [Godot render](previews/bunbeat/bunbeat-v0.1.0-showcase.png) · [Setup](docs/BUNBEAT.md)
 
+[Bakehouse Chimneys and Hoods](showcase/fluebay-v0.1.0-contact-sheet.png) · [Models](portable/fluebay) · [Demo](previews/fluebay/fluebay-v0.1.0-preview.png) · [Guide](docs/FLUEBAY.md)
+
 [Bakehouse Hearth and Tools](showcase/crustmere-v0.1.0-contact-sheet.png) · [Models](portable/crustmere) · [Demo](previews/crustmere/crustmere-v0.1.0-preview.png) · [Guide](docs/CRUSTMERE.md)
 
 [Bakery Tools and Fixtures](showcase/crustmill-v0.1.0-contact-sheet.png) · [Models](portable/crustmill) · [Demo](previews/crustmill/crustmill-v0.1.0-preview.png) · [Guide](docs/CRUSTMILL.md)
@@ -549,6 +551,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Courtroom Furniture](showcase/oakcircuit-v0.1.0-contact-sheet.png) · [Models](portable/oakcircuit) · [Demo](previews/oakcircuit/oakcircuit-v0.1.0-preview.png) · [Guide](docs/OAKCIRCUIT.md)
 
 [Courtroom Staff and Furniture Sprites](showcase/writdesk-v0.1.0-contact-sheet.png) · [Sprites](portable/writdesk) · [Godot render](previews/writdesk/writdesk-v0.1.0-showcase.png) · [Setup](docs/WRITDESK.md)
+
+[Courtyard Drains and Rain Chains](showcase/gutterstone-v0.1.0-contact-sheet.png) · [Models](portable/gutterstone) · [Demo](previews/gutterstone/gutterstone-v0.1.0-preview.png) · [Guide](docs/GUTTERSTONE.md)
 
 [Courtyard Koi Pond](showcase/cinnapool-v0.1.0-contact-sheet.png) · [Models](portable/cinnapool) · [Demo](previews/cinnapool/cinnapool-v0.1.0-preview.png) · [Guide](docs/CINNAPOOL.md)
 
@@ -1682,6 +1686,10 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 ## O
 
+[Oak Attic Frames and Dormers](showcase/oakattic-v0.1.0-contact-sheet.png) · [Models](portable/oakattic) · [Demo](previews/oakattic/oakattic-v0.1.0-preview.png) · [Guide](docs/OAKATTIC.md)
+
+[Oak Stairwells and Gallery Landings](showcase/stairbay-v0.1.0-contact-sheet.png) · [Models](portable/stairbay) · [Demo](previews/stairbay/stairbay-v0.1.0-preview.png) · [Guide](docs/STAIRBAY.md)
+
 [Oasis Irrigation Channels](showcase/ringrill-v0.1.0-contact-sheet.png) · [Models](portable/ringrill) · [Demo](previews/ringrill/ringrill-v0.1.0-preview.png) · [Guide](docs/RINGRILL.md)
 
 [Obsidian Encounter Sprites](showcase/ventpulse-v0.1.0-contact-sheet.png) · [Sprites](portable/ventpulse) · [Godot render](previews/ventpulse/ventpulse-v0.1.0-showcase.png) · [Setup](docs/VENTPULSE.md)
@@ -1901,6 +1909,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Planetarium Sprites](showcase/starpass-v0.1.0-contact-sheet.png) · [Sprites](portable/starpass) · [Godot render](previews/starpass/starpass-v0.1.0-showcase.png) · [Setup](docs/STARPASS.md)
 
 [Planetarium Star Map Tiles](showcase/orbitchart-v0.1.0-contact-sheet.png) · [Tiles](portable/orbitchart) · [Godot render](previews/orbitchart/orbitchart-v0.1.0-showcase.png) · [Setup](docs/ORBITCHART.md)
+
+[Plaster Room Niches and Beam Sockets](showcase/plasterbay-v0.1.0-contact-sheet.png) · [Models](portable/plasterbay) · [Demo](previews/plasterbay/plasterbay-v0.1.0-preview.png) · [Guide](docs/PLASTERBAY.md)
 
 [Polar Ice Fracture Tiles](showcase/icefault-v0.1.0-contact-sheet.png) · [Tiles](portable/icefault) · [Godot render](previews/icefault/icefault-v0.1.0-showcase.png) · [Setup](docs/ICEFAULT.md)
 
@@ -2360,6 +2370,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Stone Switchback Trail](showcase/shalewind-v0.1.0-contact-sheet.png) · [Models](portable/shalewind) · [Demo](previews/shalewind/shalewind-v0.1.0-preview.png) · [Guide](docs/SHALEWIND.md)
 
+[Stone Undercroft Vault Transitions](showcase/vaultbay-v0.1.0-contact-sheet.png) · [Models](portable/vaultbay) · [Demo](previews/vaultbay/vaultbay-v0.1.0-preview.png) · [Guide](docs/VAULTBAY.md)
+
 [Stone Yard Equipment](showcase/slatecut-v0.1.0-contact-sheet.png) · [Models](portable/slatecut) · [Demo](previews/slatecut/slatecut-v0.1.0-preview.png) · [Guide](docs/SLATECUT.md)
 
 [Street Basketball Court](showcase/halfpark-v0.1.0-contact-sheet.png) · [Models](portable/halfpark) · [Demo](previews/halfpark/halfpark-v0.1.0-preview.png) · [Guide](docs/HALFPARK.md)
@@ -2440,6 +2452,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 
 [Tannery and Leatherworking Tools](showcase/oakstain-v0.1.0-contact-sheet.png) · [Models](portable/oakstain) · [Demo](previews/oakstain/oakstain-v0.1.0-preview.png) · [Guide](docs/OAKSTAIN.md)
 
+[Tavern Dining Alcoves](showcase/alebooth-v0.1.0-contact-sheet.png) · [Models](portable/alebooth) · [Demo](previews/alebooth/alebooth-v0.1.0-preview.png) · [Guide](docs/ALEBOOTH.md)
+
 [Tavern Entertainment Icons](showcase/innbet-v0.1.0-contact-sheet.png) · [Inventory sprites](portable/innbet) · [Godot render](previews/innbet/innbet-v0.1.0-showcase.png) · [Setup](docs/INNBET.md)
 
 [Tavern Music Stage](showcase/honeystring-v0.1.0-contact-sheet.png) · [Models](portable/honeystring) · [Demo](previews/honeystring/honeystring-v0.1.0-preview.png) · [Guide](docs/HONEYSTRING.md)
@@ -2499,6 +2513,8 @@ Use the descriptive titles below to browse. Download paths and asset IDs retain 
 [Tide Pool Wildlife Sprites](showcase/tidebrim-v0.1.0-contact-sheet.png) · [Sprites](portable/tidebrim) · [Godot render](previews/tidebrim/tidebrim-v0.1.0-showcase.png) · [Setup](docs/TIDEBRIM.md)
 
 [Tiled Stove Room](showcase/hearthblue-v0.1.0-contact-sheet.png) · [Models](portable/hearthblue) · [Demo](previews/hearthblue/hearthblue-v0.1.0-preview.png) · [Guide](docs/HEARTHBLUE.md)
+
+[Timber Shop Service Counters](showcase/hatchbay-v0.1.0-contact-sheet.png) · [Models](portable/hatchbay) · [Demo](previews/hatchbay/hatchbay-v0.1.0-preview.png) · [Guide](docs/HATCHBAY.md)
 
 [Tomb Guardian Sprites](showcase/sunward-v0.1.0-contact-sheet.png) · [Sprites](portable/sunward) · [Godot render](previews/sunward/sunward-v0.1.0-showcase.png) · [Setup](docs/SUNWARD.md)
 

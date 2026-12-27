@@ -1,0 +1,642 @@
+{
+  "vaultbay.arcade": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.24
+      ],
+      [
+        1.0,
+        2.44198,
+        0.24
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.822,
+          0.824,
+          0
+        ],
+        "size": [
+          0.348,
+          1.648,
+          0.44
+        ]
+      },
+      {
+        "center": [
+          0.822,
+          0.824,
+          0
+        ],
+        "size": [
+          0.348,
+          1.648,
+          0.44
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.161,
+          0
+        ],
+        "size": [
+          1.644,
+          0.374,
+          0.44
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Round arch portal from Stone Undercroft Vault Transitions",
+    "dimensions_m": [
+      2.0,
+      2.44198,
+      0.48
+    ],
+    "file": "portable/vaultbay/arcade.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Round arch portal",
+    "pivot": "ground",
+    "preview": "previews/vaultbay/arcade.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4635d54e9db12ffbe7f98084564ffe6021e61a95c4f69ebd1b952b07ae89300b",
+    "sockets_m": {},
+    "source": "source/vaultbay.py#arcade",
+    "style": "stylized-low-poly",
+    "subcategory": "arcade",
+    "tags": [
+      "arch"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "cellar",
+      "stone"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultbay.colonnade": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.261
+      ],
+      [
+        1.0,
+        2.57457,
+        0.261
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8505,
+          0
+        ],
+        "size": [
+          1.741,
+          1.701,
+          0.455
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Dwarf column screen from Stone Undercroft Vault Transitions",
+    "dimensions_m": [
+      2.0,
+      2.57457,
+      0.522
+    ],
+    "file": "portable/vaultbay/colonnade.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Dwarf column screen",
+    "pivot": "ground",
+    "preview": "previews/vaultbay/colonnade.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "48fc1cb80e8e610917f3334ffddb1efb4868fba195d02b04cb445f1196e608f9",
+    "sockets_m": {},
+    "source": "source/vaultbay.py#colonnade",
+    "style": "stylized-low-poly",
+    "subcategory": "colonnade",
+    "tags": [
+      "screen"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "cellar",
+      "stone"
+    ],
+    "triangles": 348,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultbay.niche": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.313
+      ],
+      [
+        1.0,
+        2.44198,
+        0.289
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0705,
+          0
+        ],
+        "size": [
+          1.991,
+          2.141,
+          0.443
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cellar wall recess from Stone Undercroft Vault Transitions",
+    "dimensions_m": [
+      2.0,
+      2.44198,
+      0.602
+    ],
+    "file": "portable/vaultbay/niche.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cellar wall recess",
+    "pivot": "ground",
+    "preview": "previews/vaultbay/niche.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "3e6abd8739678a66e47b7bb1bfc1da5e0cdb1e96dc67a030b53eaaa611cddd53",
+    "sockets_m": {},
+    "source": "source/vaultbay.py#niche",
+    "style": "stylized-low-poly",
+    "subcategory": "niche",
+    "tags": [
+      "shelf"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "cellar",
+      "stone"
+    ],
+    "triangles": 468,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultbay.pier": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.4715,
+        0.0,
+        -0.4715
+      ],
+      [
+        0.4715,
+        2.1,
+        0.4715
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0365,
+          0
+        ],
+        "size": [
+          0.799,
+          2.073,
+          0.799
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Cruciform pier from Stone Undercroft Vault Transitions",
+    "dimensions_m": [
+      0.943,
+      2.1,
+      0.943
+    ],
+    "file": "portable/vaultbay/pier.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Cruciform pier",
+    "pivot": "ground",
+    "preview": "previews/vaultbay/pier.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1eb1fbf645fc94505a4048aedcf16bce00b7ade1e5f1b16b4d2541066e65f095",
+    "sockets_m": {},
+    "source": "source/vaultbay.py#pier",
+    "style": "stylized-low-poly",
+    "subcategory": "pier",
+    "tags": [
+      "column"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "cellar",
+      "stone"
+    ],
+    "triangles": 156,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultbay.portal": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.24
+      ],
+      [
+        1.0,
+        2.44198,
+        0.24
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.073,
+          0
+        ],
+        "size": [
+          1.944,
+          2.146,
+          0.435
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Iron grate arch from Stone Undercroft Vault Transitions",
+    "dimensions_m": [
+      2.0,
+      2.44198,
+      0.48
+    ],
+    "file": "portable/vaultbay/portal.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Iron grate arch",
+    "pivot": "ground",
+    "preview": "previews/vaultbay/portal.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "094b1211474b08799ee4dbc7899f561a93c88f92dcab4110ab07477de6503d88",
+    "sockets_m": {},
+    "source": "source/vaultbay.py#portal",
+    "style": "stylized-low-poly",
+    "subcategory": "portal",
+    "tags": [
+      "gate"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "cellar",
+      "stone"
+    ],
+    "triangles": 504,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultbay.tunnel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        2.43999,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.847,
+          0.824,
+          0
+        ],
+        "size": [
+          0.303,
+          1.648,
+          2
+        ]
+      },
+      {
+        "center": [
+          0.847,
+          0.824,
+          0
+        ],
+        "size": [
+          0.303,
+          1.648,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.161,
+          0
+        ],
+        "size": [
+          1.694,
+          0.374,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Barrel vault bay from Stone Undercroft Vault Transitions",
+    "dimensions_m": [
+      2.0,
+      2.43999,
+      2.0
+    ],
+    "file": "portable/vaultbay/tunnel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Barrel vault bay",
+    "pivot": "ground",
+    "preview": "previews/vaultbay/tunnel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "13d8a3d785bf6af7a6f5293d344849c3ddb158f2b30966764574de1a6a1dd70b",
+    "sockets_m": {},
+    "source": "source/vaultbay.py#tunnel",
+    "style": "stylized-low-poly",
+    "subcategory": "tunnel",
+    "tags": [
+      "tunnel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "cellar",
+      "stone"
+    ],
+    "triangles": 876,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultbay.vent": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.24
+      ],
+      [
+        1.0,
+        2.44198,
+        0.24
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          1.0495,
+          0
+        ],
+        "size": [
+          1.981,
+          2.099,
+          0.45
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "High barred opening from Stone Undercroft Vault Transitions",
+    "dimensions_m": [
+      2.0,
+      2.44198,
+      0.48
+    ],
+    "file": "portable/vaultbay/vent.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "High barred opening",
+    "pivot": "ground",
+    "preview": "previews/vaultbay/vent.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "1779da88c7cb9dd85d98f120b4f441c1ff0dfce52d5e41f7eb443d9bd86c3870",
+    "sockets_m": {},
+    "source": "source/vaultbay.py#vent",
+    "style": "stylized-low-poly",
+    "subcategory": "vent",
+    "tags": [
+      "grille"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "cellar",
+      "stone"
+    ],
+    "triangles": 624,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "vaultbay.wedge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        2.42014,
+        1.0
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          -0.712,
+          0.824,
+          0
+        ],
+        "size": [
+          0.43,
+          1.648,
+          2
+        ]
+      },
+      {
+        "center": [
+          0.712,
+          0.824,
+          0
+        ],
+        "size": [
+          0.43,
+          1.648,
+          2
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.161,
+          0
+        ],
+        "size": [
+          1.424,
+          0.374,
+          2
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Narrowing vault from Stone Undercroft Vault Transitions",
+    "dimensions_m": [
+      2.0,
+      2.42014,
+      2.0
+    ],
+    "file": "portable/vaultbay/wedge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Narrowing vault",
+    "pivot": "ground",
+    "preview": "previews/vaultbay/wedge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "230e939da964c92eb917fa7c5788e1a89418571952927370c2a1667404587dc8",
+    "sockets_m": {},
+    "source": "source/vaultbay.py#wedge",
+    "style": "stylized-low-poly",
+    "subcategory": "wedge",
+    "tags": [
+      "transition"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "medieval",
+      "cellar",
+      "stone"
+    ],
+    "triangles": 564,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}

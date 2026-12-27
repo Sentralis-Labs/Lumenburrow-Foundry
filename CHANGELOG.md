@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Plaster Room Niches and Beam Sockets, Stone Undercroft Vault Transitions, Oak Attic Frames and Dormers, Courtyard Drains and Rain Chains, Oak Stairwells and Gallery Landings, Timber Shop Service Counters, Tavern Dining Alcoves, Bakehouse Chimneys and Hoods with GLBs, catalogs and demonstration layouts.
+
 - Added Audiology Clinic Equipment, Prosthetics Workshop Equipment, Hospital Pharmacy Fixtures, Mobility Aids and Transfer Equipment, Airport Service Vehicles, Airport Approach Lighting and Navigation, Sound and Resonance Exhibits, Hydraulics and Water Exhibits, Mechanical Science Exhibits, Optics and Color Science Gallery, Wooden Marble Run Tracks, Marble Run Junctions and Lifts, Marble Run Trestles and Supports, Marble Run Starts and Finishes with GLBs, catalogs and demonstration layouts.
 
 - Added Optician Examination Room, Dental Treatment Room, Veterinary Surgery Equipment, Physiotherapy Gym Equipment with GLBs, catalogs and demonstration layouts.

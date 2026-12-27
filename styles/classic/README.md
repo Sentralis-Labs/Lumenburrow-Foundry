@@ -48,6 +48,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Apartment Lounge and Pet Accessories](../../showcase/larkden-v0.1.0-contact-sheet.png) | [Models](../../portable/larkden) | [Guide](../../docs/LARKDEN.md) |
 | [Attic Framing and Furnishings](../../showcase/peakrest-v0.1.0-contact-sheet.png) | [Models](../../portable/peakrest) | [Guide](../../docs/PEAKREST.md) |
 | [Attic Furniture](../../showcase/eaveroom-v0.1.0-contact-sheet.png) | [Models](../../portable/eaveroom) | [Guide](../../docs/EAVEROOM.md) |
+| [Bakehouse Chimneys and Hoods](../../showcase/fluebay-v0.1.0-contact-sheet.png) | [Models](../../portable/fluebay) | [Guide](../../docs/FLUEBAY.md) |
 | [Bathhouse Supplies and Boiler](../../showcase/embermint-v0.1.0-contact-sheet.png) | [Models](../../portable/embermint) | [Guide](../../docs/EMBERMINT.md) |
 | [Birch Library Study Area](../../showcase/stackmere-v0.1.0-contact-sheet.png) | [Models](../../portable/stackmere) | [Guide](../../docs/STACKMERE.md) |
 | [Blacksmith’s Sleeping Loft](../../showcase/bellowsrest-v0.1.0-contact-sheet.png) | [Models](../../portable/bellowsrest) | [Guide](../../docs/BELLOWSREST.md) |
@@ -57,6 +58,7 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Cedar Bathhouse Furniture](../../showcase/mistlinen-v0.1.0-contact-sheet.png) | [Models](../../portable/mistlinen) | [Guide](../../docs/MISTLINEN.md) |
 | [Compact Apartment Bedroom](../../showcase/larkflat-v0.1.0-contact-sheet.png) | [Models](../../portable/larkflat) | [Guide](../../docs/LARKFLAT.md) |
 | [Cottage Furniture and Hearth](../../showcase/oakrest-v0.1.0-contact-sheet.png) | [Six models](../../portable/oakrest) | [Guide](../../docs/OAKREST.md) |
+| [Courtyard Drains and Rain Chains](../../showcase/gutterstone-v0.1.0-contact-sheet.png) | [Models](../../portable/gutterstone) | [Guide](../../docs/GUTTERSTONE.md) |
 | [Desert Salon Pavilion](../../showcase/amberveil-v0.1.0-contact-sheet.png) | [Models](../../portable/amberveil) | [Guide](../../docs/AMBERVEIL.md) |
 | [Desert Terrace Furnishings](../../showcase/sunpalm-v0.1.0-contact-sheet.png) | [Models](../../portable/sunpalm) | [Guide](../../docs/SUNPALM.md) |
 | [Desert Wind Tower Modules](../../showcase/siroccourt-v0.1.0-contact-sheet.png) | [Models](../../portable/siroccourt) | [Guide](../../docs/SIROCCOURT.md) |
@@ -95,20 +97,26 @@ Low-poly 3D models with faceted shapes and vertex colors.
 | [Modular Stilt House](../../showcase/rushfen-v0.1.0-contact-sheet.png) | [Models](../../portable/rushfen) | [Guide](../../docs/RUSHFEN.md) |
 | [Modular Timber Buildings](../../showcase/timbercross-v0.1.0-contact-sheet.png) | [Models](../../portable/timbercross) | [Guide](../../docs/TIMBERCROSS.md) |
 | [Mosaic Courtyard Furniture](../../showcase/knotcourt-v0.1.0-contact-sheet.png) | [Models](../../portable/knotcourt) | [Guide](../../docs/KNOTCOURT.md) |
+| [Oak Attic Frames and Dormers](../../showcase/oakattic-v0.1.0-contact-sheet.png) | [Models](../../portable/oakattic) | [Guide](../../docs/OAKATTIC.md) |
+| [Oak Stairwells and Gallery Landings](../../showcase/stairbay-v0.1.0-contact-sheet.png) | [Models](../../portable/stairbay) | [Guide](../../docs/STAIRBAY.md) |
 | [Office Tower Lobby](../../showcase/atriumdesk-v0.1.0-contact-sheet.png) | [Models](../../portable/atriumdesk) | [Guide](../../docs/ATRIUMDESK.md) |
 | [Ossuary Records Room](../../showcase/vigilwax-v0.1.0-contact-sheet.png) | [Models](../../portable/vigilwax) | [Guide](../../docs/VIGILWAX.md) |
 | [Ossuary Vaults and Sculptures](../../showcase/marrowarch-v0.1.0-contact-sheet.png) | [Models](../../portable/marrowarch) | [Guide](../../docs/MARROWARCH.md) |
 | [Outdoor Hearth Kitchen](../../showcase/kettleacre-v0.1.0-contact-sheet.png) | [Models](../../portable/kettleacre) | [Guide](../../docs/KETTLEACRE.md) |
 | [Painted Palace Hall](../../showcase/sunbull-v0.1.0-contact-sheet.png) | [Models](../../portable/sunbull) | [Guide](../../docs/SUNBULL.md) |
 | [Patterned Serving Dishes](../../showcase/delfbloom-v0.1.0-contact-sheet.png) | [Models](../../portable/delfbloom) | [Guide](../../docs/DELFBLOOM.md) |
+| [Plaster Room Niches and Beam Sockets](../../showcase/plasterbay-v0.1.0-contact-sheet.png) | [Models](../../portable/plasterbay) | [Guide](../../docs/PLASTERBAY.md) |
 | [Porch and Door Fittings](../../showcase/rowanstep-v0.1.0-contact-sheet.png) | [Models](../../portable/rowanstep) | [Guide](../../docs/ROWANSTEP.md) |
 | [Romanesque Cloister Modules](../../showcase/dawnclose-v0.1.0-contact-sheet.png) | [Models](../../portable/dawnclose) | [Guide](../../docs/DAWNCLOSE.md) |
 | [Sandstone Temple Entrance](../../showcase/dayvault-v0.1.0-contact-sheet.png) | [Models](../../portable/dayvault) | [Guide](../../docs/DAYVAULT.md) |
 | [Shopping Mall Concourse](../../showcase/mallbay-v0.1.0-contact-sheet.png) | [Models](../../portable/mallbay) | [Guide](../../docs/MALLBAY.md) |
 | [Snowy Sauna Cabin](../../showcase/emberbirch-v0.1.0-contact-sheet.png) | [Models](../../portable/emberbirch) | [Guide](../../docs/EMBERBIRCH.md) |
 | [Stone Shrine Courtyard](../../showcase/solstice-v0.1.0-contact-sheet.png) | [Models](../../portable/solstice) | [Guide](../../docs/SOLSTICE.md) |
+| [Stone Undercroft Vault Transitions](../../showcase/vaultbay-v0.1.0-contact-sheet.png) | [Models](../../portable/vaultbay) | [Guide](../../docs/VAULTBAY.md) |
+| [Tavern Dining Alcoves](../../showcase/alebooth-v0.1.0-contact-sheet.png) | [Models](../../portable/alebooth) | [Guide](../../docs/ALEBOOTH.md) |
 | [Thatched Cottage Frame](../../showcase/bowhall-v0.1.0-contact-sheet.png) | [Models](../../portable/bowhall) | [Guide](../../docs/BOWHALL.md) |
 | [Tiled Stove Room](../../showcase/hearthblue-v0.1.0-contact-sheet.png) | [Models](../../portable/hearthblue) | [Guide](../../docs/HEARTHBLUE.md) |
+| [Timber Shop Service Counters](../../showcase/hatchbay-v0.1.0-contact-sheet.png) | [Models](../../portable/hatchbay) | [Guide](../../docs/HATCHBAY.md) |
 | [Town Paving and Curbs](../../showcase/roundsett-v0.1.0-contact-sheet.png) | [Models](../../portable/roundsett) | [Guide](../../docs/ROUNDSETT.md) |
 | [Townhouse Heirlooms and Furniture](../../showcase/eaveskeep-v0.1.0-contact-sheet.png) | [Models](../../portable/eaveskeep) | [Guide](../../docs/EAVESKEEP.md) |
 | [Turf Roof Cottage Exterior](../../showcase/rootbank-v0.1.0-contact-sheet.png) | [Models](../../portable/rootbank) | [Guide](../../docs/ROOTBANK.md) |
