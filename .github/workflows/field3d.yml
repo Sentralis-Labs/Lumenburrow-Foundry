@@ -1,7 +1,7 @@
 name: Field games 3D
 on:
   pull_request:
-    paths: ['starters/field3d/**','starters/orienteering/**','starters/taxischool/**','starters/mesasurvey/**','starters/mothsanctuary/**','tools/field3d.py','tools/review_png.py','portable/nightspire/**','catalog/nightspire.json','portable/glassmoth/**','catalog/glassmoth.json','portable/floatport/**','catalog/floatport.json','portable/winglake/**','catalog/winglake.json','portable/dashcrew/**','catalog/dashcrew.json','portable/presswalk/**','catalog/presswalk.json','portable/windmesa/**','catalog/windmesa.json','portable/sandbloom/**','catalog/sandbloom.json','portable/sunvane/**','catalog/sunvane.json','LICENSE','LICENSING.md','.github/workflows/field3d.yml']
+    paths: ['starters/field3d/**','showcase/orienteering-*-showcase.png','showcase/taxischool-*-showcase.png','showcase/mesasurvey-*-showcase.png','showcase/mothsanctuary-*-showcase.png','starters/orienteering/**','starters/taxischool/**','starters/mesasurvey/**','starters/mothsanctuary/**','tools/field3d.py','tools/review_png.py','portable/nightspire/**','catalog/nightspire.json','portable/glassmoth/**','catalog/glassmoth.json','portable/floatport/**','catalog/floatport.json','portable/winglake/**','catalog/winglake.json','portable/dashcrew/**','catalog/dashcrew.json','portable/presswalk/**','catalog/presswalk.json','portable/windmesa/**','catalog/windmesa.json','portable/sandbloom/**','catalog/sandbloom.json','portable/sunvane/**','catalog/sunvane.json','LICENSE','LICENSING.md','.github/workflows/field3d.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -48,14 +48,15 @@ jobs:
           path=Path("build")/(mode+"-v0.1.0-showcase.png")
           path.write_bytes(compact(Path("build/play-"+mode+"/review.png").read_bytes()))
           check(path)
-          import base64
+          from PIL import Image, ImageChops, ImageStat
           sheet = Path("showcase")/path.name
-          if not sheet.exists():
-              encoded = base64.b64encode(path.read_bytes()).decode()
-              for i in range(0,len(encoded),2048):
-                  print("FIELD_PNG", encoded[i:i+2048])
-          else:
-              check(sheet)
+          check(sheet)
+          with Image.open(path) as generated, Image.open(sheet) as reviewed:
+              assert generated.size == reviewed.size
+              difference = ImageChops.difference(generated.convert("RGB"),reviewed.convert("RGB"))
+              # Allow small driver and quantization variations on hosted runners.
+              if max(ImageStat.Stat(difference).mean) > 2.5:
+                  raise SystemExit("Review the changed scene and update its showcase")
           PY
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
         with:
