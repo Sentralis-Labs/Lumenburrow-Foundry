@@ -40,7 +40,7 @@ def forepond():
     bed()
     for i in range(4):
         z=.298+i*.138
-        y=.231+i*.221
+        y=.221+i*.221
         box(0,y,z/2,1.683,.223,z,19)
         box(0,y,z,1.607,.229,.035,26)
         box(0,y-.103,z-.059,1.607,.021,.143,26)
@@ -99,7 +99,7 @@ edges=[proxy(.907*s,.231,0,.18,.462,2) for s in (-1,1)]
 proxies={name:edges+[proxy(0,.105,0,1.638,.21,2),proxy(0,(h+.21)/2,0,1.59,h-.21,1.412)] for name,h in (
     ("comb",.72),("baffle",.73),("silt",.479),("raft",.621),("sump",.557),("skimmer",.719))}
 proxies["divide"]=edges+[proxy(0,.412,0,.261,.416,2),proxy(0,.102,0,1.626,.204,2)]
-proxies["forepond"]=edges+[proxy(0,.131,.44,1.622,.261,1.12)]+[proxy(0,(.298+i*.138)/2,-.231-i*.221,1.616,.298+i*.138,.222) for i in range(4)]
+proxies["forepond"]=edges+[proxy(0,.131,.445,1.622,.261,1.11)]+[proxy(0,(.298+i*.138)/2,-.221-i*.221,1.616,.298+i*.138,.222) for i in range(4)]
 
 
 items = {
