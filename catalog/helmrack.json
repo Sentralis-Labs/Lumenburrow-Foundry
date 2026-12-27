@@ -1,0 +1,570 @@
+{
+  "helmrack.block": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.233,
+        0,
+        -0.2216
+      ],
+      [
+        0.233,
+        0.593,
+        0.2216
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.297,
+          0
+        ],
+        "size": [
+          0.466,
+          0.594,
+          0.46
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Turned fitting head block from Realism Helmet Fitting Stations",
+    "dimensions_m": [
+      0.466,
+      0.593,
+      0.4432
+    ],
+    "file": "portable/helmrack/block.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Turned fitting head block",
+    "pivot": "ground",
+    "preview": "previews/helmrack/block.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "b4fb4f2675394c51564908aeea6b7707f02d7d4760997335c79be4bdc3232b18",
+    "sockets_m": {},
+    "source": "source/helmrack.py#block",
+    "style": "stylized-low-poly",
+    "subcategory": "block",
+    "tags": [
+      "fitting"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "outfit",
+      "equipment"
+    ],
+    "triangles": 316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "helmrack.carousel": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.458,
+        0,
+        -0.43558
+      ],
+      [
+        0.458,
+        1.737,
+        0.4515
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.8685,
+          0
+        ],
+        "size": [
+          0.914,
+          1.737,
+          0.92
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Three tier helmet carousel from Realism Helmet Fitting Stations",
+    "dimensions_m": [
+      0.916,
+      1.737,
+      0.88708
+    ],
+    "file": "portable/helmrack/carousel.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Three tier helmet carousel",
+    "pivot": "ground",
+    "preview": "previews/helmrack/carousel.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "036ebdfaa91ea410d87483e0e893d4b95435f4c19eaf4ddb10f9312ffbfeeecc",
+    "sockets_m": {},
+    "source": "source/helmrack.py#carousel",
+    "style": "stylized-low-poly",
+    "subcategory": "carousel",
+    "tags": [
+      "carousel"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "outfit",
+      "equipment"
+    ],
+    "triangles": 1128,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "helmrack.drying": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.5715,
+        0.0,
+        -0.272
+      ],
+      [
+        0.5715,
+        1.759,
+        0.274
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.88,
+          0
+        ],
+        "size": [
+          1.14,
+          1.76,
+          0.56
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Helmet liner drying frame from Realism Helmet Fitting Stations",
+    "dimensions_m": [
+      1.143,
+      1.759,
+      0.546
+    ],
+    "file": "portable/helmrack/drying.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Helmet liner drying frame",
+    "pivot": "ground",
+    "preview": "previews/helmrack/drying.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "16e83e7f1aea3c8b48f9281024e1140531123696c9370832b8542dd8cb0c77b9",
+    "sockets_m": {},
+    "source": "source/helmrack.py#drying",
+    "style": "stylized-low-poly",
+    "subcategory": "drying",
+    "tags": [
+      "drying"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "outfit",
+      "equipment"
+    ],
+    "triangles": 1204,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "helmrack.gauge": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.2315,
+        0.0,
+        -0.207
+      ],
+      [
+        0.2315,
+        0.4445,
+        0.207
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.223,
+          0
+        ],
+        "size": [
+          0.46,
+          0.446,
+          0.414
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Head circumference gauge from Realism Helmet Fitting Stations",
+    "dimensions_m": [
+      0.463,
+      0.4445,
+      0.414
+    ],
+    "file": "portable/helmrack/gauge.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Head circumference gauge",
+    "pivot": "ground",
+    "preview": "previews/helmrack/gauge.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4b46352c490fc42012d1e2503c5a5a462d5ada75bd328b7d79f581d00cbf3d22",
+    "sockets_m": {},
+    "source": "source/helmrack.py#gauge",
+    "style": "stylized-low-poly",
+    "subcategory": "gauge",
+    "tags": [
+      "sizing"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "outfit",
+      "equipment"
+    ],
+    "triangles": 300,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "helmrack.mirror": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.464,
+        0.0,
+        -0.2895
+      ],
+      [
+        0.464,
+        1.8725,
+        0.4945
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.935,
+          0.102
+        ],
+        "size": [
+          0.926,
+          1.87,
+          0.783
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Helmet fitting mirror from Realism Helmet Fitting Stations",
+    "dimensions_m": [
+      0.928,
+      1.8725,
+      0.784
+    ],
+    "file": "portable/helmrack/mirror.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Helmet fitting mirror",
+    "pivot": "ground",
+    "preview": "previews/helmrack/mirror.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "154e47fedca00c9e5aac2db95df68b119bb81a840a2720091b44e4611c02a0c2",
+    "sockets_m": {},
+    "source": "source/helmrack.py#mirror",
+    "style": "stylized-low-poly",
+    "subcategory": "mirror",
+    "tags": [
+      "mirror"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "outfit",
+      "equipment"
+    ],
+    "triangles": 344,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "helmrack.pairs": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.595,
+        0.0,
+        -0.305
+      ],
+      [
+        0.595,
+        1.544,
+        0.3585
+      ]
+    ],
+    "category": "structure",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.772,
+          0
+        ],
+        "size": [
+          1.19,
+          1.544,
+          0.653
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Paired helmet issue locker from Realism Helmet Fitting Stations",
+    "dimensions_m": [
+      1.19,
+      1.544,
+      0.6635
+    ],
+    "file": "portable/helmrack/pairs.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Paired helmet issue locker",
+    "pivot": "ground",
+    "preview": "previews/helmrack/pairs.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "4419f49021fcdb580ca70483852b50424e7967ce9d71306dc2bde41144d04bbf",
+    "sockets_m": {},
+    "source": "source/helmrack.py#pairs",
+    "style": "stylized-low-poly",
+    "subcategory": "pairs",
+    "tags": [
+      "locker"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "outfit",
+      "equipment"
+    ],
+    "triangles": 1288,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "helmrack.strap": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.361,
+        0.0,
+        -0.1905
+      ],
+      [
+        0.361,
+        0.46,
+        0.1905
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.234,
+          0
+        ],
+        "size": [
+          0.722,
+          0.468,
+          0.38
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Chin strap fixture from Realism Helmet Fitting Stations",
+    "dimensions_m": [
+      0.722,
+      0.46,
+      0.381
+    ],
+    "file": "portable/helmrack/strap.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Chin strap fixture",
+    "pivot": "ground",
+    "preview": "previews/helmrack/strap.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "2d7685149e96846743d4bc6b45fd709d7dc8425b6746a9a98bd8029f954cfa25",
+    "sockets_m": {},
+    "source": "source/helmrack.py#strap",
+    "style": "stylized-low-poly",
+    "subcategory": "strap",
+    "tags": [
+      "strap"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "outfit",
+      "equipment"
+    ],
+    "triangles": 316,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  },
+  "helmrack.visors": {
+    "animation": null,
+    "bounds_m": [
+      [
+        -0.195,
+        0.0,
+        -0.1805
+      ],
+      [
+        0.195,
+        0.432,
+        0.1965
+      ]
+    ],
+    "category": "furniture",
+    "collision": "static-boxes",
+    "collision_boxes_m": [
+      {
+        "center": [
+          0,
+          0.216,
+          0
+        ],
+        "size": [
+          0.39,
+          0.432,
+          0.39
+        ]
+      }
+    ],
+    "dependencies": [],
+    "description": "Replacement visor trays from Realism Helmet Fitting Stations",
+    "dimensions_m": [
+      0.39,
+      0.432,
+      0.377
+    ],
+    "file": "portable/helmrack/visors.glb",
+    "license": "CC0-1.0",
+    "material": "matte vertex RGB",
+    "name": "Replacement visor trays",
+    "pivot": "ground",
+    "preview": "previews/helmrack/visors.png",
+    "provenance": "Original AI-assisted Sentralis Labs procedural geometry",
+    "rig": null,
+    "scale_m": 1,
+    "sha256": "bb309eef97f3f8195c16d5b1f07d5776c3d90a311d7d0a79508c6f225ce830e7",
+    "sockets_m": {},
+    "source": "source/helmrack.py#visors",
+    "style": "stylized-low-poly",
+    "subcategory": "visors",
+    "tags": [
+      "visor"
+    ],
+    "targets": [
+      "godot-3d",
+      "roblox"
+    ],
+    "tested": [
+      "godot-3d/4.8.stable.official.6b1d9928d"
+    ],
+    "texture": null,
+    "theme": [
+      "realism",
+      "outfit",
+      "equipment"
+    ],
+    "triangles": 296,
+    "validation": "geometry, import and static physics",
+    "version": "0.1.0"
+  }
+}
