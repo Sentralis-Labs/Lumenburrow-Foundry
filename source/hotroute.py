@@ -12,7 +12,7 @@ title = "Insulated Meal Dispatch Stations"
 def legs(w,d,h):
     for x in (-w*.432,w*.432):
         for y in (-d*.397,d*.397):
-            box(x,y,h/2,.096,.096,h,6)
+            box(x,y,(h-.037)/2,.096,.096,h-.037,6)
     box(0,0,h-.041,w,d,.082,7)
 
 
