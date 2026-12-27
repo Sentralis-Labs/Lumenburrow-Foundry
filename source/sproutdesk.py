@@ -19,7 +19,7 @@ def bend(points,r,c,n=6):
 
 
 def pod(x,y,z,r,c=P):
-    pot(x,y,z,[(0,.31*r),(.76*r,r),(1.51*r,.82*r),(2.34*r,.127*r)],c,7)
+    pot(x,y,z,[(0,.31*r),(.76*r,r),(1.51*r,.82*r),(2.34*r,.127*r)],c,5 if r<.07 else 7)
 
 
 def leaf(x,y,z,s,r):
@@ -106,7 +106,7 @@ def stamp():
     pod(0,-.037,1.127,.164,G)
     for s in sides:
         leaf(0,-.034,1.113,s,.379)
-    knot(0,-.276,.287,.182)
+    knot(0,-.253,.287,.182)
 
 
 def nest():
