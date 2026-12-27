@@ -39,7 +39,7 @@ def courtyard():
     for i in range(6):
         box((i-2.5)*.5,0,.104,.498,3,.032,20 if i%2 else 21)
     for s in sides:
-        box(0,s*1.421,.116,3,.068,.017,28)
+        box(0,s*1.446,.116,3,.068,.017,28)
 
 
 def clay():
